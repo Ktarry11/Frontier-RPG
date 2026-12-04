@@ -3895,14 +3895,14 @@
         "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 34,
+        "hit_rating": 13
       },
       "armor_value": 90,
       "required_level": 60,
       "sell_price": 23914,
       "flavor_text": "The colour of the sky an hour before dawn, which is when the people who wore it did their work.",
-      "identity": "rogue_crit",
+      "identity": "assassin",
       "icon_id": "gear_epic_fq_mantle_of_the_long_night",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -3918,17 +3918,16 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 11,
-        "intellect": 9
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 48
+        "healing_power": 53
       },
       "armor_value": 90,
       "required_level": 60,
       "sell_price": 23914,
       "flavor_text": "Sea-grey linen that smells of salt for years. It calms whoever's lying under it.",
-      "identity": "healer",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_fq_drape_of_the_quiet_shore",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -3968,19 +3967,19 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 30
+        "stamina": 27,
+        "agility": 18
       },
       "secondary_stats": {
-        "defense_rating": 20,
         "dodge_rating": 13
       },
       "armor_value": 90,
       "required_level": 60,
       "sell_price": 23914,
       "flavor_text": "A white cat's pelt from the high steppe. It's still warm, and it's always a little too heavy.",
-      "identity": "tank_any",
+      "identity": "bear",
       "icon_id": "gear_epic_fq_pelt_of_the_pale_stalker",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4022,17 +4021,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 20
       },
       "secondary_stats": {
-        "arcane_spell_power": 45,
-        "crit_chance_spell": 15
+        "arcane_spell_power": 52
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "There's a tiny night sky inside, and it isn't the one above you.",
-      "identity": "arcane_crit",
+      "identity": "arcane",
       "icon_id": "gear_epic_fq_locket_of_the_starwell",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4051,14 +4049,14 @@
         "strength": 13
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 34,
+        "hit_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Black iron links taken off a gate that burned. They still smell of smoke.",
-      "identity": "strength_crit",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_fq_choker_of_the_ashen_pass",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4074,17 +4072,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 15,
-        "intellect": 15
+        "intellect": 11,
+        "spirit": 9
       },
       "secondary_stats": {
-        "healing_power": 39
+        "healing_power": 48
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Travellers used to leave these at roadside shrines. This one was left for you.",
-      "identity": "spirit_healer",
+      "identity": "high_healer",
       "icon_id": "gear_epic_fq_pendant_of_the_wayside_shrine",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4100,17 +4098,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 13
+        "agility": 14,
+        "stamina": 12
       },
       "secondary_stats": {
-        "attack_power": 34,
-        "hit_rating": 13
+        "attack_power": 41
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "One tooth on a leather cord. The rest of the pack keeps its distance from whoever wears it.",
-      "identity": "assassin",
+      "identity": "feral",
       "icon_id": "gear_epic_fq_fang_of_the_alpha",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4211,16 +4209,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 20
+        "stamina": 16
       },
       "secondary_stats": {
-        "fire_spell_power": 52
+        "spell_power": 30,
+        "crit_chance_spell": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A band of red glass with a slow fire moving inside it.",
-      "identity": "fire",
+      "identity": "battlemage",
       "icon_id": "gear_epic_fq_ember_glass_loop",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4262,17 +4261,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 20,
-        "strength": 7
+        "stamina": 30
       },
       "secondary_stats": {
-        "block_value": 18
+        "defense_rating": 20,
+        "dodge_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Ironwood polished harder than steel, with a seal cut into its face.",
-      "identity": "shield_tank",
+      "identity": "tank_any",
       "icon_id": "gear_epic_fq_ironbark_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4288,16 +4287,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "stamina": 14,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 46
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A grey pearl set in silver. It's always cool, and it's always a little damp.",
-      "identity": "plate_healer",
+      "identity": "healer_stam",
       "icon_id": "gear_epic_fq_tidebound_pearl",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -4339,17 +4339,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 18,
-        "stamina": 12
+        "intellect": 21
       },
       "secondary_stats": {
-        "shadow_spell_power": 53
+        "shadow_spell_power": 48,
+        "haste": 15
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Black stone that drinks the light around it. Your hand looks a little thinner when you wear it.",
-      "identity": "void",
+      "identity": "dark_haste",
       "icon_id": "gear_epic_fq_ring_of_hollow_shadows",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5440,17 +5440,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 17
       },
       "secondary_stats": {
-        "spell_power": 37,
-        "crit_chance_spell": 15
+        "spell_power": 44,
+        "haste": 12
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The last of the three. Line them up and see what happens.",
-      "identity": "caster_crit",
+      "identity": "haste_caster",
       "icon_id": "gear_epic_fq_starcrossed_signet",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5521,17 +5521,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 15,
-        "intellect": 15
+        "intellect": 13
       },
       "secondary_stats": {
-        "healing_power": 39
+        "healing_power": 51,
+        "haste": 10
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Worn thin by years of kneeling beside cots.",
-      "identity": "spirit_healer",
+      "identity": "healer_haste",
       "icon_id": "gear_epic_fq_hearthkeeper_s_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5602,17 +5602,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 13
+        "agility": 16,
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 41
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Carved from the alpha's last bone, so the pack runs with you.",
-      "identity": "rogue_crit",
+      "identity": "agility",
       "icon_id": "gear_epic_fq_bloodline_bone_ring",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5683,17 +5683,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 29,
-        "strength": 12
+        "stamina": 29
       },
       "secondary_stats": {
-        "defense_rating": 24
+        "hit_rating": 12,
+        "defense_rating": 14
       },
-      "armor_value": 0,
+      "armor_value": 35,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The seal that sealed the oath. It's never come off a hand that broke it.",
-      "identity": "tank",
+      "identity": "tank_weapon",
       "icon_id": "gear_epic_fq_oathstone_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5764,17 +5764,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 20
       },
       "secondary_stats": {
-        "arcane_spell_power": 45,
-        "crit_chance_spell": 15
+        "arcane_spell_power": 52
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Clear as a frozen lake, and just as cold.",
-      "identity": "arcane_crit",
+      "identity": "arcane",
       "icon_id": "gear_epic_fq_stillwater_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5845,17 +5844,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 18,
-        "stamina": 12
+        "intellect": 22
       },
       "secondary_stats": {
-        "shadow_spell_power": 53
+        "shadow_spell_power": 49
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The quietest voice, and the hungriest.",
-      "identity": "void",
+      "identity": "hex",
       "icon_id": "gear_epic_fq_hollow_chorus_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -5924,16 +5922,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 20
+        "intellect": 18,
+        "stamina": 18
       },
       "secondary_stats": {
-        "fire_spell_power": 52
+        "spell_power": 35
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Pressed into molten rock by someone who swore never to let it cool.",
-      "identity": "fire",
+      "identity": "sturdy_caster",
       "icon_id": "gear_epic_fq_cinderborn_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6004,17 +6003,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 21
+        "spirit": 20
       },
       "secondary_stats": {
-        "nature_spell_power": 48,
-        "haste": 15
+        "nature_spell_power": 52
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Copper and iron twisted together, so the lightning has somewhere to go.",
-      "identity": "storm",
+      "identity": "nature",
       "icon_id": "gear_epic_fq_thunderhead_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6085,8 +6083,8 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 11,
-        "intellect": 9
+        "intellect": 11,
+        "spirit": 9
       },
       "secondary_stats": {
         "healing_power": 48
@@ -6095,7 +6093,7 @@
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "It grows a little every spring. Nobody knows where it gets the gold.",
-      "identity": "healer",
+      "identity": "high_healer",
       "icon_id": "gear_epic_fq_verdant_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6164,16 +6162,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "spirit": 11
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 37,
+        "mp5": 5
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Worn by a shaman who promised the sea she'd send everyone home.",
-      "identity": "tide_healer",
+      "identity": "healer_deep",
       "icon_id": "gear_epic_fq_tidecaller_s_loop",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6190,16 +6189,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 42,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A gold sun, worn smooth by a thumb that rubbed it before every prayer.",
-      "identity": "plate_healer",
+      "identity": "healer_crit",
       "icon_id": "gear_epic_fq_lightbearer_s_medallion",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6216,16 +6216,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 42,
+        "crit_chance_spell": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "It glows faintly in the dark, enough to read by.",
-      "identity": "plate_healer",
+      "identity": "healer_crit",
       "icon_id": "gear_epic_fq_lightbearer_s_ring",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6242,16 +6243,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 12
+        "spirit": 11
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 39,
+        "crit_chance_spell": 14
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The seal of an order that swore to carry the light into every dark place.",
-      "identity": "plate_healer",
+      "identity": "healer_bright",
       "icon_id": "gear_epic_fq_lightbearer_s_signet",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6322,17 +6324,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 20,
-        "strength": 7
+        "stamina": 19
       },
       "secondary_stats": {
-        "block_value": 18
+        "defense_rating": 16,
+        "block_value": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Every member of the wall wore one, and every one of them held.",
-      "identity": "shield_tank",
+      "identity": "tank_block",
       "icon_id": "gear_epic_fq_shieldwall_signet",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6405,18 +6407,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 18,
-        "agility": 19
+        "stamina": 27,
+        "agility": 18
       },
       "secondary_stats": {
-        "defense_rating": 16,
-        "dodge_rating": 11
+        "dodge_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "Carved from an old bear's bone, polished by a lifetime of paws.",
-      "identity": "feral_guard",
+      "identity": "bear",
       "icon_id": "gear_epic_fq_thickhide_bone_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6487,17 +6488,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 13
+        "strength": 16,
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 41
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The brotherhood only had one rule, and it's cut into the face of this ring.",
-      "identity": "strength_crit",
+      "identity": "strength",
       "icon_id": "gear_epic_fq_ironjaw_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6517,14 +6518,14 @@
         "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 34,
+        "hit_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The signal whistle of a company that watched the border for a hundred years.",
-      "identity": "hunter_crit",
+      "identity": "hunter_precise",
       "icon_id": "gear_epic_fq_longwatch_whistle_cord",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6544,14 +6545,14 @@
         "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 34,
+        "hit_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A thumb-ring, grooved by ten thousand bowstrings.",
-      "identity": "hunter_crit",
+      "identity": "hunter_precise",
       "icon_id": "gear_epic_fq_longwatch_ring",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6568,17 +6569,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 13
+        "agility": 18
       },
       "secondary_stats": {
-        "attack_power": 33,
-        "crit_chance_physical": 13
+        "attack_power": 46,
+        "haste": 15
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The company's mark, a single open eye.",
-      "identity": "hunter_crit",
+      "identity": "hunter_haste",
       "icon_id": "gear_epic_fq_longwatch_signet",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6649,17 +6650,18 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 15,
-        "intellect": 15
+        "strength": 13,
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 38
+        "attack_power": 33,
+        "crit_chance_physical": 10
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The seal of a pact between those who fight and those who mend.",
-      "identity": "crusader",
+      "identity": "crusader_crit",
       "icon_id": "gear_epic_fq_dawnward_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6730,17 +6732,18 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 14,
-        "intellect": 12
+        "agility": 15,
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 41
+        "attack_power": 34,
+        "crit_chance_physical": 8
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "A ring of carved horn. Animals don't startle near it.",
-      "identity": "hunter",
+      "identity": "hunter_keen",
       "icon_id": "gear_epic_fq_beastbond_band",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6809,16 +6812,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 20
+        "spirit": 22
       },
       "secondary_stats": {
-        "spell_power": 43
+        "spell_power": 40
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "The seal that closes every binding. It's never been broken.",
-      "identity": "caster",
+      "identity": "spirit_caster",
       "icon_id": "gear_epic_fq_binder_s_seal",
       "frontier_line": "frontier",
       "frontier_price": 38,
@@ -6838,13 +6841,13 @@
         "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 30
+        "frost_spell_power": 36
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "A chip of the ice round Azurmaw's eggs. Something inside it still moves now and then.",
-      "identity": "caster",
+      "identity": "frost",
       "icon_id": "gear_epic_neck_3",
       "heroic_only": "Azurmaw, Eldest of Mazthoril",
       "bound": true
@@ -6858,17 +6861,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 7
+        "stamina": 21,
+        "strength": 9
       },
       "secondary_stats": {
-        "attack_power": 32
+        "defense_rating": 18
       },
       "armor_value": 359,
       "required_level": 60,
       "sell_price": 12567,
       "flavor_text": "The seal-chains Ixarath wore round his wrists, forged into a girdle. They're heavier than they look.",
-      "identity": "strength",
+      "identity": "tank",
       "icon_id": "gear_epic_waist_plate_1",
       "heroic_only": "Lord Ixarath, Breaker of Seals",
       "bound": true
@@ -6906,17 +6909,16 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 8,
-        "intellect": 6
+        "intellect": 8
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 36
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "Sea-glass with seawater sealed inside it. On a quiet night you can hear the tide.",
-      "identity": "healer",
+      "identity": "tide_healer",
       "icon_id": "hb_echo_of_the_queen",
       "heroic_only": "Echo of the Queen",
       "bound": true
@@ -6930,17 +6932,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 7
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 27,
+        "hit_rating": 10
       },
       "armor_value": 359,
       "required_level": 60,
       "sell_price": 14852,
       "flavor_text": "Taken off the Baron's own boots. His horse never came back for them.",
-      "identity": "strength",
+      "identity": "strength_hit",
       "icon_id": "hb_rivendare",
       "heroic_only": "Baron Rivendare",
       "bound": true
@@ -6981,13 +6983,13 @@
         "intellect": 17
       },
       "secondary_stats": {
-        "spell_power": 37
+        "shadow_spell_power": 45
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "Every student Gandling ever taught, and what became of them. Most of the pages end the same way.",
-      "identity": "caster",
+      "identity": "shadow",
       "icon_id": "hb_gandling",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -7015,7 +7017,7 @@
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "A sliver of the Heart, cooled and set in iron. It's warm against the skin all the time.",
-      "identity": "crusader",
+      "identity": "earthen",
       "icon_id": "hb_wounds_heart",
       "heroic_only": "The Wound's Heart",
       "bound": true
@@ -7029,17 +7031,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 9
+        "strength": 12
       },
       "secondary_stats": {
-        "attack_power": 39
+        "attack_power": 33,
+        "crit_chance_physical": 12
       },
       "armor_value": 439,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "The Grand Crusader's gilded helm, cracked the night the thing inside him stopped pretending.",
-      "identity": "strength",
+      "identity": "strength_crit",
       "icon_id": "hb_dathrohan",
       "heroic_only": "Grand Crusader Dathrohan",
       "bound": true
@@ -7053,17 +7055,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 11,
-        "stamina": 6
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 28
+        "attack_power": 24,
+        "hit_rating": 9
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "The crystal that told the Warheart how fast to burn, set in a ring by a deserter at the Dawnspear.",
-      "identity": "agility",
+      "identity": "assassin",
       "icon_id": "hb_warheart",
       "heroic_only": "The Warheart",
       "bound": true
@@ -7077,17 +7079,17 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 16,
-        "stamina": 9
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 41
+        "attack_power": 31,
+        "crit_chance_physical": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 21706,
       "flavor_text": "Xavras cut her gardens with it. The spores on the blade still glow.",
-      "identity": "agility",
+      "identity": "rogue_crit",
       "icon_id": "hb_xavras",
       "weapon_damage_min": 114,
       "weapon_damage_max": 154,
@@ -7103,19 +7105,19 @@
       "rarity": "rare",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "agility": 11,
-        "intellect": 9
+        "strength": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 30
       },
       "armor_value": 239,
       "required_level": 60,
       "sell_price": 14852,
       "flavor_text": "Dark iron that went into the Caldera's heart and came out with molten seams through it.",
-      "identity": "hunter",
+      "identity": "earthen",
       "icon_id": "hb_caldera",
       "heroic_only": "The Caldera",
       "bound": true
@@ -7129,8 +7131,8 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 12,
-        "stamina": 7
+        "agility": 11,
+        "stamina": 9
       },
       "secondary_stats": {
         "attack_power": 32
@@ -7139,7 +7141,7 @@
       "required_level": 60,
       "sell_price": 11424,
       "flavor_text": "Hide glazed with the Hive-Mother's royal jelly, which sets harder than chitin.",
-      "identity": "agility",
+      "identity": "feral",
       "icon_id": "hb_ahnthera",
       "heroic_only": "Hive-Mother Ahn'thera",
       "bound": true
@@ -7181,16 +7183,17 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 39
+        "stamina": 43,
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 87
+        "shadow_spell_power": 97
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 28561,
       "flavor_text": "The staff Zar'gothrax was bound with, until he wasn't. The fel crystal still remembers him.",
-      "identity": "caster",
+      "identity": "fel",
       "icon_id": "hb_zargothrax",
       "weapon_damage_min": 62,
       "weapon_damage_max": 84,
@@ -7208,17 +7211,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 8,
-        "intellect": 6
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 27
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "Three thin bands that hum in a chord when they touch. The Cistern's water sang the same note before the Thirst drank it.",
-      "identity": "healer",
+      "identity": "spirit_healer",
       "icon_id": "hb_resonance",
       "heroic_only": "The Thirst",
       "bound": true
@@ -7260,17 +7263,17 @@
       "weapon_type": "gun",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 11,
-        "stamina": 6
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 28
+        "attack_power": 23,
+        "crit_chance_physical": 9
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "The captain's pistol, loaded for one shot and kept that way for years.",
-      "identity": "agility",
+      "identity": "hunter_crit",
       "icon_id": "hb_tarpot",
       "weapon_damage_min": 97,
       "weapon_damage_max": 131,
@@ -7288,8 +7291,8 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 9,
-        "intellect": 8
+        "intellect": 9,
+        "spirit": 8
       },
       "secondary_stats": {
         "healing_power": 42
@@ -7298,7 +7301,7 @@
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "Her prayers, written in her own hand, with every name she ever raised in the margins.",
-      "identity": "healer",
+      "identity": "high_healer",
       "icon_id": "hb_whitemane",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -7316,16 +7319,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 18
+        "spirit": 18
       },
       "secondary_stats": {
-        "spell_power": 42
+        "nature_spell_power": 50
       },
       "armor_value": 91,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "Stitched with the Index's catalogue in spore-thread that glows whenever you read anything.",
-      "identity": "caster",
+      "identity": "nature",
       "icon_id": "hb_the_index",
       "heroic_only": "The Deep Bloom",
       "bound": true
@@ -7335,21 +7338,21 @@
       "slot": "waist",
       "item_level": 66,
       "rarity": "rare",
-      "armor_type": "plate",
+      "armor_type": "leather",
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 7
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 27,
+        "crit_chance_physical": 10
       },
-      "armor_value": 359,
+      "armor_value": 149,
       "required_level": 60,
       "sell_price": 12567,
       "flavor_text": "The arena's champion's belt. Jen'shala won it from Vek'tar and wore it every fight after.",
-      "identity": "strength",
+      "identity": "strength_crit",
       "icon_id": "hb_vektar",
       "heroic_only": "Jen'shala, the House Favourite",
       "bound": true
@@ -7373,7 +7376,7 @@
       "required_level": 60,
       "sell_price": 28561,
       "flavor_text": "The Scarlet Champion's axe, lacquered red so the blood wouldn't show.",
-      "identity": "strength",
+      "identity": "bruiser",
       "icon_id": "hb_herod",
       "weapon_damage_min": 154,
       "weapon_damage_max": 208,
@@ -7394,13 +7397,13 @@
         "intellect": 21
       },
       "secondary_stats": {
-        "spell_power": 49
+        "fire_spell_power": 59
       },
       "armor_value": 108,
       "required_level": 60,
       "sell_price": 22849,
       "flavor_text": "Doan's robe, burned at the hem from the night he tried the detonation indoors.",
-      "identity": "caster",
+      "identity": "fire",
       "icon_id": "hb_doan",
       "heroic_only": "Arcanist Doan",
       "bound": true
@@ -7414,17 +7417,17 @@
       "weapon_type": "bow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 11,
-        "stamina": 6
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 28
+        "attack_power": 24,
+        "hit_rating": 9
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "A Stromgarde hunting bow with falcons carved down its length.",
-      "identity": "agility",
+      "identity": "hunter_precise",
       "icon_id": "hb_falconcrest",
       "weapon_damage_min": 97,
       "weapon_damage_max": 131,
@@ -7442,17 +7445,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 9,
-        "intellect": 7
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 38
+        "healing_power": 31
       },
       "armor_value": 74,
       "required_level": 60,
       "sell_price": 12567,
       "flavor_text": "Zul'keth wore it through the worst of the plague and never once caught it.",
-      "identity": "healer",
+      "identity": "spirit_healer",
       "icon_id": "hb_zulketh",
       "heroic_only": "Dark Sorcerer Zul'keth",
       "bound": true
@@ -7466,17 +7469,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 18,
-        "stamina": 11
+        "agility": 14
       },
       "secondary_stats": {
-        "attack_power": 46
+        "attack_power": 38,
+        "crit_chance_physical": 14
       },
       "armor_value": 346,
       "required_level": 60,
       "sell_price": 22849,
       "flavor_text": "Mail woven through with the Kraul's thorns, which still grow a little every spring.",
-      "identity": "agility",
+      "identity": "hunter_crit",
       "icon_id": "hb_razorflank",
       "heroic_only": "Charlga Razorflank",
       "bound": true
@@ -7490,7 +7493,7 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 18
+        "stamina": 18
       },
       "secondary_stats": {
         "spell_power": 42
@@ -7499,7 +7502,7 @@
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "A red crystal at each point, grown from what Thalnos spent and never paid back.",
-      "identity": "caster",
+      "identity": "blood",
       "icon_id": "hb_thalnos",
       "heroic_only": "Bloodmage Thalnos",
       "bound": true
@@ -7513,17 +7516,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 12,
-        "stamina": 7
+        "stamina": 20,
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 32
+        "dodge_rating": 10
       },
       "armor_value": 149,
       "required_level": 60,
       "sell_price": 14852,
       "flavor_text": "Black hide sewn with thread that moves when you aren't looking at it.",
-      "identity": "agility",
+      "identity": "bear",
       "icon_id": "hb_lord_nightmare",
       "heroic_only": "Lord Nightmare",
       "bound": true
@@ -7537,17 +7540,17 @@
       "weapon_type": "sword_1h",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 15,
-        "stamina": 9
+        "agility": 12
       },
       "secondary_stats": {
-        "attack_power": 39
+        "attack_power": 34,
+        "hit_rating": 12
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 21706,
       "flavor_text": "The captain's cutlass, salt-pitted and sharper than it looks. He named it after his mother.",
-      "identity": "agility",
+      "identity": "assassin",
       "icon_id": "gear_inv_sword_29",
       "weapon_damage_min": 114,
       "weapon_damage_max": 154,
@@ -7565,17 +7568,17 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 15,
-        "intellect": 13
+        "agility": 19,
+        "intellect": 17
       },
       "secondary_stats": {
-        "attack_power": 46
+        "attack_power": 39
       },
       "armor_value": 216,
       "required_level": 60,
       "sell_price": 22849,
       "flavor_text": "Crane's coat, cut long against the spray, with every ship she ever took stitched inside the hem.",
-      "identity": "hunter",
+      "identity": "wildheart",
       "icon_id": "gear_inv_chest_leather_02",
       "heroic_only": "Admiral Hedessa Crane",
       "bound": true
@@ -7617,22 +7620,22 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 7
+        "stamina": 15,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 32
+        "block_value": 14
       },
-      "armor_value": 403,
+      "armor_value": 673,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "Durnholde's gate shield. The Baron's guard held the door with it for nine years.",
-      "identity": "strength",
+      "identity": "shield_tank",
       "icon_id": "gear_inv_shield_02",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 47,
+      "block_value": 78,
       "heroic_only": "Baron Aliden Perenolde",
       "bound": true
     },
@@ -7672,13 +7675,13 @@
         "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 30
+        "arcane_spell_power": 36
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "Arugal called the worgen with it. It only glows under a full moon.",
-      "identity": "caster",
+      "identity": "arcane",
       "icon_id": "gear_inv_wand_07",
       "weapon_damage_min": 97,
       "weapon_damage_max": 131,
@@ -7696,16 +7699,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 15
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 33
+        "spell_power": 33,
+        "haste": 9
       },
       "armor_value": 74,
       "required_level": 60,
       "sell_price": 14852,
       "flavor_text": "Silk dipped in the tower's amber and left to set.",
-      "identity": "caster",
+      "identity": "haste_caster",
       "icon_id": "gear_inv_gauntlets_03",
       "heroic_only": "Archmage Atiesh",
       "bound": true
@@ -7767,17 +7771,17 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 24,
-        "intellect": 19
+        "intellect": 29
       },
       "secondary_stats": {
-        "healing_power": 107
+        "healing_power": 106,
+        "mp5": 6
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 28561,
       "flavor_text": "A druid's staff the Devourer swallowed. It came back out greener.",
-      "identity": "healer",
+      "identity": "tide_healer",
       "icon_id": "gear_inv_staff_21",
       "weapon_damage_min": 62,
       "weapon_damage_max": 84,
@@ -7795,8 +7799,8 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 13,
-        "intellect": 10
+        "intellect": 13,
+        "spirit": 10
       },
       "secondary_stats": {
         "healing_power": 54
@@ -7805,7 +7809,7 @@
       "required_level": 60,
       "sell_price": 22849,
       "flavor_text": "Spun from the Matriarch's own silk, which is stronger than anything a loom makes.",
-      "identity": "healer",
+      "identity": "high_healer",
       "icon_id": "gear_inv_pants_01",
       "heroic_only": "Matriarch Velaxis",
       "bound": true
@@ -7819,17 +7823,17 @@
       "weapon_type": "fist_weapon",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 16,
-        "stamina": 9
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 41
+        "attack_power": 31,
+        "crit_chance_physical": 13
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 21706,
       "flavor_text": "They're still warm. They're always warm.",
-      "identity": "agility",
+      "identity": "hunter_crit",
       "icon_id": "gear_inv_weapon_shortblade_03",
       "weapon_damage_min": 114,
       "weapon_damage_max": 154,
@@ -7847,16 +7851,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 14
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 30
+        "spell_power": 25,
+        "crit_chance_spell": 10
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 13709,
       "flavor_text": "A black pearl the size of a thumbnail, found inside the crab. Nobody asks how it got there.",
-      "identity": "caster",
+      "identity": "caster_crit",
       "icon_id": "gear_inv_jewelry_ring_08",
       "heroic_only": "Old Ironshell",
       "bound": true
@@ -7870,18 +7875,18 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 12,
-        "stamina": 7
+        "agility": 10
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 27,
+        "hit_rating": 10
       },
       "armor_value": 239,
       "required_level": 60,
       "sell_price": 12567,
       "flavor_text": "A length of Veyl's anchor chain the Underjaw swallowed, cut down to a belt.",
-      "identity": "agility",
-      "icon_id": "gear_inv_belt_18",
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_belt_33",
       "heroic_only": "The Underjaw",
       "bound": true
     },
@@ -7974,16 +7979,17 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 25
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 58
+        "arcane_spell_power": 59,
+        "crit_chance_spell": 20
       },
       "armor_value": 122,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "Cut from a robe that hadn't been worn by anyone living in a long time.",
-      "identity": "caster",
+      "identity": "arcane_crit",
       "icon_id": "gear_epic_hh_shade_stitched_mantle",
       "heroic_only": "The Archmage's Shade",
       "hidden_heroic": true,
@@ -7995,21 +8001,21 @@
       "slot": "hands",
       "item_level": 68,
       "rarity": "epic",
-      "armor_type": "leather",
+      "armor_type": "mail",
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 17,
-        "stamina": 10
+        "agility": 14
       },
       "secondary_stats": {
-        "attack_power": 45
+        "attack_power": 39,
+        "hit_rating": 14
       },
-      "armor_value": 199,
+      "armor_value": 319,
       "required_level": 60,
       "sell_price": 27408,
       "flavor_text": "Black as the water they came out of, and just as cold.",
-      "identity": "agility",
+      "identity": "hunter_precise",
       "icon_id": "gear_epic_hh_lightless_grips",
       "heroic_only": "Ul'gotha, Mother of the Deep",
       "hidden_heroic": true,
@@ -8025,17 +8031,17 @@
       "weapon_type": "axe_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 64,
-        "stamina": 53
+        "strength": 83
       },
       "secondary_stats": {
-        "attack_power": 71
+        "attack_power": 61,
+        "crit_chance_physical": 24
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 52708,
       "flavor_text": "Notched from edge to haft, and every notch is old.",
-      "identity": "strength",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_hh_broodmother_s_cleaver",
       "weapon_damage_min": 204,
       "weapon_damage_max": 277,
@@ -8055,16 +8061,17 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 23
+        "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 53
+        "spell_power": 45,
+        "spell_hit_rating": 17
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "Every page is blank until you need it, and then it isn't.",
-      "identity": "caster",
+      "identity": "precise_caster",
       "icon_id": "gear_epic_hh_the_unwritten_codex",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -8108,19 +8115,19 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 19,
-        "intellect": 16
+        "agility": 17
       },
       "secondary_stats": {
-        "attack_power": 54
+        "attack_power": 44,
+        "crit_chance_physical": 17
       },
       "armor_value": 390,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "Salt crusts back over it however often you scrub it.",
-      "identity": "hunter",
+      "identity": "hunter_crit",
       "icon_id": "gear_epic_hh_crown_of_the_brine",
       "heroic_only": "The Brine King",
       "hidden_heroic": true,
@@ -8139,13 +8146,13 @@
         "intellect": 19
       },
       "secondary_stats": {
-        "spell_power": 42
+        "fire_spell_power": 51
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "Fused sand, pulled into a ring while it was still running.",
-      "identity": "caster",
+      "identity": "fire",
       "icon_id": "gear_epic_hh_glassblown_choker",
       "heroic_only": "Old Blister",
       "hidden_heroic": true,
@@ -8161,17 +8168,17 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 11,
-        "intellect": 8
+        "spirit": 14,
+        "intellect": 14
       },
       "secondary_stats": {
-        "healing_power": 48
+        "healing_power": 39
       },
       "armor_value": 88,
       "required_level": 60,
       "sell_price": 23192,
       "flavor_text": "Damp at the hem, always, as if she'd just walked out of the water.",
-      "identity": "healer",
+      "identity": "spirit_healer",
       "icon_id": "gear_epic_hh_the_widow_s_mourning_veil",
       "heroic_only": "The Widow of the Mere",
       "hidden_heroic": true,
@@ -8187,22 +8194,22 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 17,
-        "stamina": 10
+        "stamina": 21,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 45
+        "block_value": 19
       },
-      "armor_value": 538,
+      "armor_value": 897,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "A slab of root grown hard as iron round a knot that was once a face.",
-      "identity": "strength",
+      "identity": "shield_tank",
       "icon_id": "gear_epic_hh_mangrove_rootguard",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 62,
+      "block_value": 104,
       "heroic_only": "Grandfather Mangrove",
       "hidden_heroic": true,
       "bound": true,
@@ -8217,17 +8224,16 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 12,
-        "intellect": 10
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 53
+        "healing_power": 58
       },
       "armor_value": 319,
       "required_level": 60,
       "sell_price": 21083,
       "flavor_text": "The beads on them were offerings once. Nobody came back for them.",
-      "identity": "healer",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_hh_idol_keeper_s_bindings",
       "heroic_only": "Idol-Keeper Zun'jal",
       "hidden_heroic": true,
@@ -8243,8 +8249,8 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 14,
-        "intellect": 11
+        "intellect": 14,
+        "spirit": 11
       },
       "secondary_stats": {
         "healing_power": 59
@@ -8253,7 +8259,7 @@
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "Every debt in it was paid in full, one way or another.",
-      "identity": "healer",
+      "identity": "high_healer",
       "icon_id": "gear_epic_hh_the_caravan_master_s_ledger",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -8273,17 +8279,17 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 23,
-        "stamina": 13
+        "agility": 18
       },
       "secondary_stats": {
-        "attack_power": 61
+        "attack_power": 47,
+        "hit_rating": 18
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 40058,
       "flavor_text": "Cut with it once, and you'll feel the second cut a moment later.",
-      "identity": "agility",
+      "identity": "assassin",
       "icon_id": "gear_epic_hh_echoing_thornblade",
       "weapon_damage_min": 151,
       "weapon_damage_max": 205,
@@ -8303,8 +8309,8 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 17,
-        "intellect": 14
+        "intellect": 17,
+        "spirit": 14
       },
       "secondary_stats": {
         "healing_power": 77
@@ -8313,7 +8319,7 @@
       "required_level": 60,
       "sell_price": 42167,
       "flavor_text": "Grey as a moonless night, and it drinks the lamplight round it.",
-      "identity": "healer",
+      "identity": "high_healer",
       "icon_id": "gear_epic_hh_vestments_of_the_unlit",
       "heroic_only": "The Unlit Priestess",
       "hidden_heroic": true,
@@ -8332,13 +8338,14 @@
         "intellect": 19
       },
       "secondary_stats": {
-        "spell_power": 42
+        "nature_spell_power": 47,
+        "haste": 14
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "There's a hum in it before thunder, and you'll learn to listen for it.",
-      "identity": "caster",
+      "identity": "storm",
       "icon_id": "gear_epic_hh_stormcaller_s_band",
       "heroic_only": "The Calling Stone",
       "hidden_heroic": true,
@@ -8354,17 +8361,17 @@
       "weapon_type": "mace_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 64,
-        "stamina": 53
+        "strength": 85
       },
       "secondary_stats": {
-        "attack_power": 71
+        "attack_power": 61,
+        "hit_rating": 24
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 52708,
       "flavor_text": "Apple wood bound in iron. It smells of cider when it's warm.",
-      "identity": "strength",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_hh_bramley_s_orchard_maul",
       "weapon_damage_min": 204,
       "weapon_damage_max": 277,
@@ -8410,16 +8417,16 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 21
+        "spirit": 21
       },
       "secondary_stats": {
-        "spell_power": 47
+        "nature_spell_power": 57
       },
       "armor_value": 99,
       "required_level": 60,
       "sell_price": 23192,
       "flavor_text": "Reeds from the mere, woven tight enough to hold water.",
-      "identity": "caster",
+      "identity": "nature",
       "icon_id": "gear_epic_hh_sedgewoven_sash",
       "heroic_only": "Old Mother Sedge",
       "hidden_heroic": true,
@@ -8438,13 +8445,13 @@
         "intellect": 19
       },
       "secondary_stats": {
-        "spell_power": 42
+        "holy_spell_power": 51
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "She held this right to the end, and the end was a long time coming.",
-      "identity": "caster",
+      "identity": "holy",
       "icon_id": "gear_epic_hh_dawnsong_s_last_wand",
       "weapon_damage_min": 129,
       "weapon_damage_max": 174,
@@ -8523,13 +8530,13 @@
         "intellect": 25
       },
       "secondary_stats": {
-        "spell_power": 58
+        "arcane_spell_power": 70
       },
       "armor_value": 122,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "Seven tiny rings turn round the brow, slower than you'd think.",
-      "identity": "caster",
+      "identity": "arcane",
       "icon_id": "gear_epic_hh_orrery_keeper_s_circlet",
       "heroic_only": "The Orrery-Keeper",
       "hidden_heroic": true,
@@ -8545,17 +8552,17 @@
       "weapon_type": "sword_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 21,
-        "stamina": 12
+        "stamina": 39
       },
       "secondary_stats": {
-        "attack_power": 55
+        "hit_rating": 16,
+        "defense_rating": 19
       },
-      "armor_value": 0,
+      "armor_value": 235,
       "required_level": 60,
       "sell_price": 40058,
       "flavor_text": "Ground from a tooth that bit through oak and iron both.",
-      "identity": "strength",
+      "identity": "tank_weapon",
       "icon_id": "gear_epic_hh_hull_eater_s_jaw",
       "weapon_damage_min": 151,
       "weapon_damage_max": 205,
@@ -8575,17 +8582,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 25,
-        "stamina": 15
+        "stamina": 46,
+        "strength": 19
       },
       "secondary_stats": {
-        "attack_power": 65
+        "defense_rating": 37
       },
       "armor_value": 693,
       "required_level": 60,
       "sell_price": 42167,
       "flavor_text": "Dented, patched and dented again. He never left his post.",
-      "identity": "strength",
+      "identity": "tank",
       "icon_id": "gear_epic_hh_the_reeve_s_last_stand",
       "heroic_only": "The Orchard-Eater",
       "hidden_heroic": true,
@@ -8601,17 +8608,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 25,
-        "stamina": 15
+        "agility": 20
       },
       "secondary_stats": {
-        "attack_power": 65
+        "attack_power": 53,
+        "crit_chance_physical": 20
       },
       "armor_value": 288,
       "required_level": 60,
       "sell_price": 42167,
       "flavor_text": "There's a gnat in the amber at the knee, and it's still moving.",
-      "identity": "agility",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_hh_amber_caught_leggings",
       "heroic_only": "The First Thing Caught",
       "hidden_heroic": true,
@@ -8663,7 +8670,7 @@
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "The signet he pressed into the last brick.",
-      "identity": "crusader",
+      "identity": "earthen",
       "icon_id": "gear_epic_hh_penmore_s_seal",
       "heroic_only": "Fellow Aldric Penmore, Who Walled It",
       "hidden_heroic": true,
@@ -8705,17 +8712,17 @@
       "weapon_type": "bow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 16,
-        "stamina": 9
+        "agility": 12
       },
       "secondary_stats": {
-        "attack_power": 40
+        "attack_power": 33,
+        "crit_chance_physical": 12
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 33733,
       "flavor_text": "Strung with frostsaber sinew, and it never goes slack in the cold.",
-      "identity": "agility",
+      "identity": "hunter_crit",
       "icon_id": "gear_epic_hh_saber_rider_s_longbow",
       "weapon_damage_min": 129,
       "weapon_damage_max": 174,
@@ -8735,17 +8742,16 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 11,
-        "intellect": 8
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 48
+        "healing_power": 51
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 25300,
       "flavor_text": "Hold it to your ear and you'll hear the ice singing.",
-      "identity": "healer",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_hh_hymnstone_pendant",
       "heroic_only": "The Glacier's Hymn",
       "hidden_heroic": true,
@@ -8759,23 +8765,23 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 44,
-        "intellect": 36
+        "agility": 83,
+        "stamina": 67
       },
       "secondary_stats": {
-        "attack_power": 131
+        "dodge_rating": 13
       },
-      "armor_value": 0,
+      "armor_value": 122,
       "required_level": 60,
       "sell_price": 54349,
       "flavor_text": "Cut from the oldest root in the world, and it knows it.",
-      "identity": "hunter",
+      "identity": "bear_weapon",
       "icon_id": "gear_epic_hh_root_father_s_heartwood",
       "weapon_damage_min": 84,
       "weapon_damage_max": 114,
-      "attack_speed": 3.2,
+      "attack_speed": 3.6,
       "block_value": 0,
       "heroic_only": "The Root-Father",
       "hidden_heroic": true,
@@ -8791,16 +8797,17 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 24
+        "intellect": 22,
+        "stamina": 15
       },
       "secondary_stats": {
-        "spell_power": 55
+        "shadow_spell_power": 67
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 26088,
       "flavor_text": "One page, older than writing, and you can almost read it.",
-      "identity": "caster",
+      "identity": "void",
       "icon_id": "gear_epic_hh_the_page_before_writing",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -8830,7 +8837,7 @@
       "required_level": 60,
       "sell_price": 43479,
       "flavor_text": "A plate off something that crawled before there were flowers.",
-      "identity": "crusader",
+      "identity": "earthen",
       "icon_id": "gear_epic_hh_coal_forest_carapace",
       "heroic_only": "Gulpmaw",
       "hidden_heroic": true,
@@ -8846,17 +8853,18 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 19,
-        "intellect": 16
+        "agility": 20,
+        "intellect": 13
       },
       "secondary_stats": {
-        "attack_power": 58
+        "attack_power": 49,
+        "crit_chance_physical": 10
       },
       "armor_value": 247,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "Thick red wool over hide, warm enough for the Long Winter.",
-      "identity": "hunter",
+      "identity": "hunter_keen",
       "icon_id": "gear_epic_hh_mammoth_mother_s_mantle",
       "heroic_only": "Mother of the Herd",
       "hidden_heroic": true,
@@ -8872,17 +8880,17 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 24,
-        "stamina": 14
+        "agility": 18
       },
       "secondary_stats": {
-        "attack_power": 62
+        "attack_power": 46,
+        "crit_chance_physical": 18
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 41305,
       "flavor_text": "Long as a hand and curved, and it never quite stops smelling of rain.",
-      "identity": "agility",
+      "identity": "rogue_crit",
       "icon_id": "gear_epic_hh_the_old_jaguar_s_fang",
       "weapon_damage_min": 153,
       "weapon_damage_max": 208,
@@ -8902,17 +8910,17 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 22,
-        "stamina": 12
+        "agility": 19,
+        "stamina": 16
       },
       "secondary_stats": {
-        "attack_power": 57
+        "attack_power": 58
       },
       "armor_value": 247,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "Grey feathers that rise on their own when something's watching.",
-      "identity": "agility",
+      "identity": "feral",
       "icon_id": "gear_epic_hh_harpia_crest",
       "heroic_only": "Old Harpia",
       "hidden_heroic": true,
@@ -8928,17 +8936,17 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 16,
-        "stamina": 9
+        "strength": 13
       },
       "secondary_stats": {
-        "attack_power": 41
+        "attack_power": 33,
+        "crit_chance_physical": 13
       },
       "armor_value": 90,
       "required_level": 60,
       "sell_price": 23914,
       "flavor_text": "Black and white flight feathers, wide enough to ride the wind on.",
-      "identity": "strength",
+      "identity": "strength_crit",
       "icon_id": "gear_epic_hh_mallku_s_condor_cloak",
       "heroic_only": "Mallku",
       "hidden_heroic": true,
@@ -8950,7 +8958,7 @@
       "slot": "feet",
       "item_level": 69,
       "rarity": "epic",
-      "armor_type": "plate",
+      "armor_type": "leather",
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
@@ -8960,7 +8968,7 @@
       "secondary_stats": {
         "attack_power": 47
       },
-      "armor_value": 486,
+      "armor_value": 202,
       "required_level": 60,
       "sell_price": 28262,
       "flavor_text": "The soles are still hot. You'll want thick socks.",

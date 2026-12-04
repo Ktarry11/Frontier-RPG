@@ -286,24 +286,24 @@ UNIQUE = [
      ("proc", {"trigger": "on_damage_cast", "chance": 6, "icd": 5, "damage_flat": 90, "school": "arcane",
                "describe": "Your damaging spells have a chance to call down a falling star on the target for 90 "
                            "arcane damage."})),
-    ("Mantle of the Long Night", "back", "armor", None, "rogue_crit",
+    ("Mantle of the Long Night", "back", "armor", None, "assassin",
      "The colour of the sky an hour before dawn, which is when the people who wore it did their work.", None),
-    ("Drape of the Quiet Shore", "back", "armor", None, "healer",
+    ("Drape of the Quiet Shore", "back", "armor", None, "tide_healer",
      "Sea-grey linen that smells of salt for years. It calms whoever's lying under it.", None),
     ("Banner of the Last Outpost", "back", "armor", None, "strength_hit",
      "Cut down from the flagpole of an outpost that held. The stitching's been mended a dozen times.", None),
-    ("Pelt of the Pale Stalker", "back", "armor", None, "tank_any",
+    ("Pelt of the Pale Stalker", "back", "armor", None, "bear",
      "A white cat's pelt from the high steppe. It's still warm, and it's always a little too heavy.", None),
     ("Windrider's Shawl", "back", "armor", None, "hunter",
      "Light as a feather and cut to stay out of the bowstring's way.", None),
     # ---- necks
-    ("Locket of the Starwell", "neck", "armor", None, "arcane_crit",
+    ("Locket of the Starwell", "neck", "armor", None, "arcane",
      "There's a tiny night sky inside, and it isn't the one above you.", None),
-    ("Choker of the Ashen Pass", "neck", "armor", None, "strength_crit",
+    ("Choker of the Ashen Pass", "neck", "armor", None, "strength_hit",
      "Black iron links taken off a gate that burned. They still smell of smoke.", None),
-    ("Pendant of the Wayside Shrine", "neck", "armor", None, "spirit_healer",
+    ("Pendant of the Wayside Shrine", "neck", "armor", None, "high_healer",
      "Travellers used to leave these at roadside shrines. This one was left for you.", None),
-    ("Fang of the Alpha", "neck", "armor", None, "assassin",
+    ("Fang of the Alpha", "neck", "armor", None, "feral",
      "One tooth on a leather cord. The rest of the pack keeps its distance from whoever wears it.", None),
     ("Torc of the Unbowed", "neck", "armor", None, "tank",
      "A heavy bronze torc. It's said nobody who wore it ever knelt to anyone.",
@@ -314,17 +314,17 @@ UNIQUE = [
      "Worn smooth on the inside by a hand that never stopped walking.", None),
     ("Signet of the Seventh Gate", "ring", "armor", None, "precise_caster",
      "Six gates fell before the seventh held. This was its warden's ring.", None),
-    ("Ember-Glass Loop", "ring", "armor", None, "fire",
+    ("Ember-Glass Loop", "ring", "armor", None, "battlemage",
      "A band of red glass with a slow fire moving inside it.", None),
     ("Knot of Wild Thorns", "ring", "armor", None, "wildheart",
      "Living briar, twisted into a ring. It doesn't prick the person it likes.", None),
-    ("Ironbark Seal", "ring", "armor", None, "shield_tank",
+    ("Ironbark Seal", "ring", "armor", None, "tank_any",
      "Ironwood polished harder than steel, with a seal cut into its face.", None),
-    ("Tidebound Pearl", "ring", "armor", None, "plate_healer",
+    ("Tidebound Pearl", "ring", "armor", None, "healer_stam",
      "A grey pearl set in silver. It's always cool, and it's always a little damp.", None),
     ("Gravel-Oath Band", "ring", "armor", None, "strength_hit",
      "Two scouts swore an oath on a handful of gravel and pressed it into this band.", None),
-    ("Ring of Hollow Shadows", "ring", "armor", None, "void",
+    ("Ring of Hollow Shadows", "ring", "armor", None, "dark_haste",
      "Black stone that drinks the light around it. Your hand looks a little thinner when you wear it.", None),
     # ---- weapons, one for every hand
     ("Starfall Spire", "main_hand", "weapon", "staff", "caster_crit",
@@ -383,6 +383,29 @@ UNIQUE = [
 
 #: an identity the crafting table doesn't have: the feral tank who lives on agility, defense and dodge
 FERAL_GUARD = ({"stamina": 0.3, "agility": 0.3, "defense_rating": 0.2, "dodge_rating": 0.2}, "agi_physical")
+#: More leans, so no two pieces of the 60 endgame read the same (Kyle, 4 Dec 2026: "then make sure things are
+#: different bro"). Spell crit is the healer's crit stat (combat/abilities.py), haste works for anyone.
+EXTRA_IDENTS = {
+    "healer_crit": ({"healing_power": 0.5, "intellect": 0.2, "crit_chance_spell": 0.3}, "spi_healer"),
+    "healer_haste": ({"healing_power": 0.5, "intellect": 0.25, "haste": 0.25}, "spi_healer"),
+    "healer_stam": ({"healing_power": 0.5, "stamina": 0.3, "intellect": 0.2}, "spi_healer"),
+    "crusader_crit": ({"attack_power": 0.35, "strength": 0.25, "intellect": 0.2, "crit_chance_physical": 0.2},
+                      "str_int_hybrid"),
+    "hunter_haste": ({"attack_power": 0.4, "agility": 0.3, "haste": 0.3}, "agi_physical"),
+    "healer_deep": ({"healing_power": 0.45, "mp5": 0.3, "spirit": 0.25}, "spi_healer"),
+    "healer_bright": ({"healing_power": 0.45, "spirit": 0.25, "crit_chance_spell": 0.3}, "spi_healer"),
+    "tank_block": ({"stamina": 0.5, "defense_rating": 0.3, "block_value": 0.2}, "str_physical"),
+    "hunter_keen": ({"attack_power": 0.35, "agility": 0.3, "intellect": 0.2, "crit_chance_physical": 0.15},
+                    "agi_int_hybrid"),
+}
+#: A jewellery set's second ring leans a different way from its first, and from every other ring on the shelf, so
+#: the pair isn't one ring twice.
+SECOND_RING = {"fq_starcrossed": "haste_caster", "fq_hearthkeeper": "healer_haste", "fq_bloodline": "agility",
+               "fq_oathstone": "tank_weapon", "fq_stillwater": "arcane", "fq_hollow_chorus": "hex",
+               "fq_cinderborn": "sturdy_caster", "fq_thunderhead": "nature", "fq_verdant": "high_healer",
+               "fq_tidecaller": "healer_deep", "fq_lightbearer": "healer_bright", "fq_shieldwall": "tank_block",
+               "fq_thickhide": "bear", "fq_ironjaw": "strength", "fq_longwatch": "hunter_haste",
+               "fq_dawnward": "crusader_crit", "fq_beastbond": "hunter_keen", "fq_binders_covenant": "spirit_caster"}
 
 
 
@@ -464,7 +487,7 @@ JEWEL_SETS = {
         "pieces": [("Tidecaller's Shell", 'neck', 'Hold it to your ear and you hear the sea, and something calling back.'), ("Tidecaller's Ring", 'ring', 'Mother-of-pearl, cool and always a little wet.'), ("Tidecaller's Loop", 'ring', "Worn by a shaman who promised the sea she'd send everyone home.")],
         "bonuses": {"2": {"stats": {'healing_power': 30, 'mp5': 6}}, "3": {"proc": {'trigger': 'on_heal_cast', 'chance': 12, 'icd': 3, 'splash_heal': {'pct': 0.3, 'max_targets': 2}, 'describe': 'Your heals have a chance to wash over up to two other allies for 30% as much.'}}}},
     "fq_lightbearer": {
-        "name": "The Lightbearer's Vow", "ident": "plate_healer",
+        "name": "The Lightbearer's Vow", "ident": "healer_crit",
         "pieces": [("Lightbearer's Medallion", 'neck', 'A gold sun, worn smooth by a thumb that rubbed it before every prayer.'), ("Lightbearer's Ring", 'ring', 'It glows faintly in the dark, enough to read by.'), ("Lightbearer's Signet", 'ring', 'The seal of an order that swore to carry the light into every dark place.')],
         "bonuses": {"2": {"stats": {'healing_power': 45}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 25, 'icd': 4, 'smart_heal_pct': 50, 'describe': 'Your critical heals and strikes have a chance to send half as much healing to your most wounded ally.'}}}},
     "fq_shieldwall": {
@@ -480,7 +503,7 @@ JEWEL_SETS = {
         "pieces": [('Ironjaw Chain', 'neck', 'A heavy chain that once held a gate. It still holds.'), ('Ironjaw Knuckle-Ring', 'ring', 'Made for a fist, and better for hitting than for wearing.'), ('Ironjaw Seal', 'ring', "The brotherhood only had one rule, and it's cut into the face of this ring.")],
         "bonuses": {"2": {"stats": {'strength': 20}}, "3": {"proc": {'trigger': 'on_weapon_swing', 'chance': 12, 'icd': 3, 'apply_effect': {'effect_id': 'fq_deep_wound', 'name': 'Deep Wound', 'effect_type': 'dot', 'duration': 3, 'potency': 20, 'damage_school': 'physical', 'power_coef': 0.3, 'on_target': True}, 'describe': 'Your attacks have a chance to open a deep wound, making the target bleed over 3 turns. Grows with your attack power.'}}}},
     "fq_longwatch": {
-        "name": 'The Longwatch Company', "ident": "hunter_crit",
+        "name": 'The Longwatch Company', "ident": "hunter_precise",
         "pieces": [('Longwatch Whistle-Cord', 'neck', 'The signal whistle of a company that watched the border for a hundred years.'), ('Longwatch Ring', 'ring', 'A thumb-ring, grooved by ten thousand bowstrings.'), ('Longwatch Signet', 'ring', "The company's mark, a single open eye.")],
         "bonuses": {"2": {"stats": {'attack_power': 50}}, "3": {"proc": {'trigger': 'on_crit', 'chance': 15, 'icd': 4, 'extra_attack': True, 'describe': 'Your critical strikes have a chance to let you loose a second shot at once.'}}}},
     "fq_dawnward": {
@@ -572,132 +595,137 @@ def stock_rows():
     rows += UNIQUE
     rows += [(name, "back", "armor", None, ident, flav, ("proc", proc)) for name, ident, flav, proc in CLOAKS]
     for set_id, st in JEWEL_SETS.items():
-        rows += [(name, slot, "armor", None, st["ident"], flav, None) for name, slot, flav in st["pieces"]]
+        rings = [n for n, sl, _f in st["pieces"] if sl == "ring"]
+        rows += [(name, slot, "armor", None,
+                  SECOND_RING[set_id] if len(rings) > 1 and name == rings[1] else st["ident"], flav, None)
+                 for name, slot, flav in st["pieces"]]
     return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
             for r in rows for n in [r[0]]]
 
 
-#: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat template, flavour, icon or None)
+#: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat identity, flavour, icon or None).
+#: Kyle, 4 Dec 2026: "then make sure things are different bro". Each item names its own build_crafted_gear identity
+#: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
 HEROIC_ONLY = {
     "Azurmaw, Eldest of Mazthoril": ("hb_heart_of_the_frozen_clutch", "Heart of the Frozen Clutch", "neck", "armor",
-                                     None, "int_caster", "A chip of the ice round Azurmaw's eggs. Something inside it "
+                                     None, "frost", "A chip of the ice round Azurmaw's eggs. Something inside it "
                                      "still moves now and then.", "gear_epic_neck_3"),
     "Lord Ixarath, Breaker of Seals": ("hb_chains_of_the_breaker", "Chains of the Breaker", "waist", "armor", "plate",
-                                       "str_physical", "The seal-chains Ixarath wore round his wrists, forged into "
+                                       "tank", "The seal-chains Ixarath wore round his wrists, forged into "
                                        "a girdle. They're heavier than they look.", "gear_epic_waist_plate_1"),
     "Exarch Lucan Thessaly": ("hb_halo_of_floating_shards", "Halo of Floating Shards", "head", "armor", "plate",
-                              "str_int_hybrid", "The ring of shards the Exarch wore over his helm, still turning "
+                              "crusader", "The ring of shards the Exarch wore over his helm, still turning "
                               "slowly when nobody's wearing it.", "hb_exarch"),
-    "Echo of the Queen": ("hb_tear_of_zin_azshari", "Tear of Zin-Azshari", "neck", "armor", None, "spi_healer",
+    "Echo of the Queen": ("hb_tear_of_zin_azshari", "Tear of Zin-Azshari", "neck", "armor", None, "tide_healer",
                           "Sea-glass with seawater sealed inside it. On a quiet night you can hear the tide.",
                           "hb_echo_of_the_queen"),
-    "Baron Rivendare": ("hb_deathcharger_spurs", "Deathcharger's Spurs", "feet", "armor", "plate", "str_physical",
+    "Baron Rivendare": ("hb_deathcharger_spurs", "Deathcharger's Spurs", "feet", "armor", "plate", "strength_hit",
                         "Taken off the Baron's own boots. His horse never came back for them.", "hb_rivendare"),
     "Grand Crusader Victor Hale": ("hb_cloak_of_the_last_crusade", "Cloak of the Last Crusade", "back", "armor",
-                                   None, "str_physical", "Hale's own cloak, the flame on it stitched by his "
+                                   None, "strength", "Hale's own cloak, the flame on it stitched by his "
                                    "mother before Hearthglen fell.", "hb_victor_hale"),
     "Darkmaster Gandling": ("hb_the_headmasters_register", "The Headmaster's Register", "off_hand", "weapon", "tome",
-                            "int_caster", "Every student Gandling ever taught, and what became of them. Most of "
+                            "shadow", "Every student Gandling ever taught, and what became of them. Most of "
                             "the pages end the same way.", "hb_gandling"),
-    "The Wound's Heart": ("hb_shard_of_the_wound", "Shard of the Wound", "neck", "armor", None, "str_int_hybrid",
+    "The Wound's Heart": ("hb_shard_of_the_wound", "Shard of the Wound", "neck", "armor", None, "earthen",
                           "A sliver of the Heart, cooled and set in iron. It's warm against the skin all the time.",
                           "hb_wounds_heart"),
     "Grand Crusader Dathrohan": ("hb_dathrohans_broken_halo", "Dathrohan's Broken Halo", "head", "armor", "plate",
-                                 "str_physical", "The Grand Crusader's gilded helm, cracked the night the thing "
+                                 "strength_crit", "The Grand Crusader's gilded helm, cracked the night the thing "
                                  "inside him stopped pretending.", "hb_dathrohan"),
-    "The Warheart": ("hb_governor_of_the_warheart", "Governor of the Warheart", "ring", "armor", None, "agi_physical",
+    "The Warheart": ("hb_governor_of_the_warheart", "Governor of the Warheart", "ring", "armor", None, "assassin",
                      "The crystal that told the Warheart how fast to burn, set in a ring by a deserter at the "
                      "Dawnspear.", "hb_warheart"),
     "Xavras the Gloomtender": ("hb_gloomtenders_pruning_knife", "Gloomtender's Pruning Knife", "main_hand",
-                               "weapon", "dagger", "agi_physical", "Xavras cut her gardens with it. The spores on "
+                               "weapon", "dagger", "rogue_crit", "Xavras cut her gardens with it. The spores on "
                                "the blade still glow.", "hb_xavras"),
     "The Caldera": ("hb_caldera_cracked_gauntlets", "Caldera-Cracked Gauntlets", "hands", "armor", "mail",
-                    "agi_int_hybrid", "Dark iron that went into the Caldera's heart and came out with molten seams "
+                    "earthen", "Dark iron that went into the Caldera's heart and came out with molten seams "
                     "through it.", "hb_caldera"),
     "Hive-Mother Ahn'thera": ("hb_royal_jelly_wristguards", "Royal Jelly Wristguards", "wrist", "armor", "leather",
-                              "agi_physical", "Hide glazed with the Hive-Mother's royal jelly, which sets harder "
+                              "feral", "Hide glazed with the Hive-Mother's royal jelly, which sets harder "
                               "than chitin.", "hb_ahnthera"),
     "Thane Morrun the Unmade": ("hb_hammer_of_the_unmade_thane", "Hammer of the Unmade Thane", "main_hand",
-                                "weapon", "mace_2h", "str_physical", "Morrun's hammer, made before he was unmade. "
+                                "weapon", "mace_2h", "strength", "Morrun's hammer, made before he was unmade. "
                                 "The runes on it only light for a dwarf.", "hb_morrun"),
     "Zar'gothrax the Unbound": ("hb_unbound_felstaff", "Unbound Felstaff", "main_hand", "weapon", "staff",
-                                "int_caster", "The staff Zar'gothrax was bound with, until he wasn't. The fel "
+                                "fel", "The staff Zar'gothrax was bound with, until he wasn't. The fel "
                                 "crystal still remembers him.", "hb_zargothrax"),
-    "The Thirst": ("hb_band_of_three_tones", "Band of Three Tones", "ring", "armor", None, "spi_healer",
+    "The Thirst": ("hb_band_of_three_tones", "Band of Three Tones", "ring", "armor", None, "spirit_healer",
                    "Three thin bands that hum in a chord when they touch. The Cistern's water sang the same note "
                    "before the Thirst drank it.",
                   "hb_resonance"),
     "Glassmaw": ("hb_pitboss_gilded_pick", "Pitboss's Gilded Pick", "main_hand", "weapon", "axe_1h",
-                 "agi_physical", "Grebble dropped it down Glassmaw's throat years ago. It came back out with the rest "
+                 "agility", "Grebble dropped it down Glassmaw's throat years ago. It came back out with the rest "
                  "of Glassmaw.",
                              "hb_grebble_vask"),
     "Captain Ardessa Rake": ("hb_rakes_boarding_pistol", "Rake's Boarding Pistol", "ranged", "weapon", "gun",
-                             "agi_physical", "The captain's pistol, loaded for one shot and kept that way for years.",
+                             "hunter_crit", "The captain's pistol, loaded for one shot and kept that way for years.",
                            "hb_tarpot"),
     "High Inquisitor Whitemane": ("hb_whitemanes_last_psalter", "Whitemane's Last Psalter", "off_hand", "weapon",
-                                  "tome", "spi_healer", "Her prayers, written in her own hand, with every name she "
+                                  "tome", "high_healer", "Her prayers, written in her own hand, with every name she "
                                   "ever raised in the margins.", "hb_whitemane"),
-    "The Deep Bloom": ("hb_bloomwoven_cowl", "Bloomwoven Cowl", "head", "armor", "cloth", "int_caster",
+    "The Deep Bloom": ("hb_bloomwoven_cowl", "Bloomwoven Cowl", "head", "armor", "cloth", "nature",
                        "Stitched with the Index's catalogue in spore-thread that glows whenever you read anything.",
                        "hb_the_index"),
     "Jen'shala, the House Favourite": ("hb_belt_of_the_house_favourite", "Belt of the House Favourite", "waist",
-                                       "armor", "plate", "str_physical", "The arena's champion's belt. Jen'shala won "
+                                       "armor", "leather", "strength_crit", "The arena's champion's belt. Jen'shala won "
                                        "it from Vek'tar and wore it every fight after.", "hb_vektar"),
-    "Herod": ("hb_herods_red_axe", "Herod's Red Axe", "main_hand", "weapon", "axe_2h", "str_physical",
+    "Herod": ("hb_herods_red_axe", "Herod's Red Axe", "main_hand", "weapon", "axe_2h", "bruiser",
               "The Scarlet Champion's axe, lacquered red so the blood wouldn't show.", "hb_herod"),
-    "Arcanist Doan": ("hb_doans_scorched_robe", "Doan's Scorched Robe", "chest", "armor", "cloth", "int_caster",
+    "Arcanist Doan": ("hb_doans_scorched_robe", "Doan's Scorched Robe", "chest", "armor", "cloth", "fire",
                       "Doan's robe, burned at the hem from the night he tried the detonation indoors.", "hb_doan"),
-    "Lord Falconcrest": ("hb_falconcrest_longbow", "Falconcrest Longbow", "ranged", "weapon", "bow", "agi_physical",
+    "Lord Falconcrest": ("hb_falconcrest_longbow", "Falconcrest Longbow", "ranged", "weapon", "bow", "hunter_precise",
                          "A Stromgarde hunting bow with falcons carved down its length.", "hb_falconcrest"),
     "Dark Sorcerer Zul'keth": ("hb_zulketh_plague_sash", "Zul'keth's Plague Sash", "waist", "armor", "cloth",
-                               "spi_healer", "Zul'keth wore it through the worst of the plague and never once "
+                               "spirit_healer", "Zul'keth wore it through the worst of the plague and never once "
                                "caught it.", "hb_zulketh"),
     "Charlga Razorflank": ("hb_razorflank_thornmail", "Razorflank Thornmail", "chest", "armor", "mail",
-                           "agi_physical", "Mail woven through with the Kraul's thorns, which still grow a little "
+                           "hunter_crit", "Mail woven through with the Kraul's thorns, which still grow a little "
                            "every spring.", "hb_razorflank"),
     "Bloodmage Thalnos": ("hb_thalnos_bloodstone_mantle", "Thalnos's Bloodstone Mantle", "shoulder", "armor",
-                          "cloth", "int_caster", "A red crystal at each point, grown from what Thalnos spent "
+                          "cloth", "blood", "A red crystal at each point, grown from what Thalnos spent "
                           "and never paid back.", "hb_thalnos"),
     "Lord Nightmare": ("hb_nightmare_stitched_boots", "Nightmare-Stitched Boots", "feet", "armor", "leather",
-                       "agi_physical", "Black hide sewn with thread that moves when you aren't looking at it.",
+                       "bear", "Black hide sewn with thread that moves when you aren't looking at it.",
                        "hb_lord_nightmare"),
     # the ships and the Eldest Sequoia, on the dungeon list since 21 Nov 2026 (Kyle: "ensure all Dungeons are counting
     # as Dungeons"), and the ten lowest dungeons, wear stock icons
     "Captain Ruel Scuttler": ("hb_scuttlers_sea_cutlass", "Scuttler's Sea Cutlass", "main_hand", "weapon", "sword_1h",
-                              "agi_physical", "The captain's cutlass, salt-pitted and sharper than it looks. He named "
+                              "assassin", "The captain's cutlass, salt-pitted and sharper than it looks. He named "
                               "it after his mother.", None),
     "Admiral Hedessa Crane": ("hb_admirals_long_coat", "The Admiral's Long Coat", "chest", "armor", "leather",
-                              "agi_int_hybrid", "Crane's coat, cut long against the spray, with every ship she ever "
+                              "wildheart", "Crane's coat, cut long against the spray, with every ship she ever "
                               "took stitched inside the hem.", None),
     "The Eldest": ("hb_heartwood_staff_of_the_eldest", "Heartwood Staff of the Eldest", "main_hand", "weapon",
-                   "staff", "spi_healer", "A limb the Eldest let fall when it was done fighting. It still puts out "
+                   "staff", "healer", "A limb the Eldest let fall when it was done fighting. It still puts out "
                    "leaves in the spring.", None),
     "Baron Aliden Perenolde": ("hb_perenoldes_gate_shield", "Perenolde's Gate Shield", "off_hand", "weapon",
-                               "shield", "str_physical", "Durnholde's gate shield. The Baron's guard held the door "
+                               "shield", "shield_tank", "Durnholde's gate shield. The Baron's guard held the door "
                                "with it for nine years.", None),
-    "Aku'mai": ("hb_akumai_scale_leggings", "Aku'mai Scale Leggings", "legs", "armor", "mail", "spi_healer",
+    "Aku'mai": ("hb_akumai_scale_leggings", "Aku'mai Scale Leggings", "legs", "armor", "mail", "healer",
                 "Scales off the old hydra, still cold from the deep water.", None),
-    "Archmage Arugal": ("hb_arugals_moonlit_wand", "Arugal's Moonlit Wand", "ranged", "weapon", "wand", "int_caster",
+    "Archmage Arugal": ("hb_arugals_moonlit_wand", "Arugal's Moonlit Wand", "ranged", "weapon", "wand", "arcane",
                         "Arugal called the worgen with it. It only glows under a full moon.", None),
-    "Archmage Atiesh": ("hb_amberglass_handwraps", "Amberglass Handwraps", "hands", "armor", "cloth", "int_caster",
+    "Archmage Atiesh": ("hb_amberglass_handwraps", "Amberglass Handwraps", "hands", "armor", "cloth", "haste_caster",
                         "Silk dipped in the tower's amber and left to set.", None),
-    "Alpha Fenris": ("hb_fenris_pelt_cloak", "Fenris Pelt Cloak", "back", "armor", None, "agi_physical",
+    "Alpha Fenris": ("hb_fenris_pelt_cloak", "Fenris Pelt Cloak", "back", "armor", None, "agility",
                      "The alpha's own pelt. The pack still follows whoever wears it, a little way.", None),
     "Broodspiral Queen": ("hb_brood_queens_carapace_bracers", "Brood Queen's Carapace Bracers", "wrist", "armor",
-                          "plate", "str_int_hybrid", "Plates of the Queen's shell, fitted to a wrist.", None),
+                          "plate", "crusader", "Plates of the Queen's shell, fitted to a wrist.", None),
     "Mutanus the Devourer": ("hb_mutanus_dreaming_staff", "Mutanus's Dreaming Staff", "main_hand", "weapon", "staff",
-                             "spi_healer", "A druid's staff the Devourer swallowed. It came back out greener.", None),
-    "Matriarch Velaxis": ("hb_widowsilk_leggings", "Widowsilk Leggings", "legs", "armor", "cloth", "spi_healer",
+                             "tide_healer", "A druid's staff the Devourer swallowed. It came back out greener.", None),
+    "Matriarch Velaxis": ("hb_widowsilk_leggings", "Widowsilk Leggings", "legs", "armor", "cloth", "high_healer",
                           "Spun from the Matriarch's own silk, which is stronger than anything a loom makes.", None),
     "Bazzalan": ("hb_bazzalans_burning_knuckles", "Bazzalan's Burning Knuckles", "main_hand", "weapon",
-                 "fist_weapon", "agi_physical", "They're still warm. They're always warm.", None),
-    "Old Ironshell": ("hb_grotto_pearl_ring", "Grotto Pearl Ring", "ring", "armor", None, "int_caster",
+                 "fist_weapon", "hunter_crit", "They're still warm. They're always warm.", None),
+    "Old Ironshell": ("hb_grotto_pearl_ring", "Grotto Pearl Ring", "ring", "armor", None, "caster_crit",
                    "A black pearl the size of a thumbnail, found inside the crab. Nobody asks how it got there.",
                    None),
-    "The Underjaw": ("hb_underjaw_chain_belt", "Underjaw Chain Belt", "waist", "armor", "mail", "agi_physical",
+    "The Underjaw": ("hb_underjaw_chain_belt", "Underjaw Chain Belt", "waist", "armor", "mail", "hunter_precise",
                      "A length of Veyl's anchor chain the Underjaw swallowed, cut down to a belt.", None),
     "Archmagister Solenne": ("hb_solennes_founding_seal", "Solenne's Founding Seal", "neck", "armor", None,
-                             "spi_healer", "The seal she shut the Athenaeum with. It's still warm from holding.",
+                             "healer", "The seal she shut the Athenaeum with. It's still warm from holding.",
                              None),
 }
 
@@ -715,6 +743,8 @@ def jewel_set_defs():
 def build_items():
     import build_crafted_gear as C
     C.IDENTITIES.setdefault("feral_guard", FERAL_GUARD)
+    for k, v in EXTRA_IDENTS.items():
+        C.IDENTITIES.setdefault(k, v)
     # A Frontier shield keeps the stats it was written with: the crafting table turns any non-healer shield into a
     # tank's, and the caster and tinker shields came out Stamina and block (Kyle, 4 Dec 2026: "Caster dps (crit
     # based) Healer, tanks, agi shield (tinkerer lol)")
@@ -741,21 +771,21 @@ def build_items():
         bad += b
         audit.append((name, slot, kind, typ, C.IDENTITIES[ident][1]))
     for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
-        d, b = author_unique(iid, name, slot, kind, typ, IDENT[mix], HEROIC_ILVL, "rare", flav, 0)
+        d, b = author_unique(iid, name, slot, kind, typ, IDENT.get(mix, mix), HEROIC_ILVL, "rare", flav, 0)
         d.pop("price", None)
         d.update(heroic_only=boss, bound=True)
         if icon:
             d["icon_id"] = icon
         items[iid] = d
         bad += b
-        audit.append((name, slot, kind, typ, mix))
+        audit.append((name, slot, kind, typ, C.IDENTITIES[IDENT.get(mix, mix)][1]))
     # THE HIDDEN PLACES' HEROICS (Kyle, 4 Dec 2026: "A heroic-only epic per place"): an epic from each one's last boss,
     # at its heroic level, 68 or 69 (tools/hidden_heroic_only.py, world/heroic.SPECIAL_ITEM_LEVEL). Kept off the
     # shelves and out of the spread check: they're secrets.
     from hidden_heroic_only import HIDDEN_HEROIC_ONLY
     from world.heroic import SPECIAL_ITEM_LEVEL
     for boss, (iid, name, slot, kind, typ, mix, flav, place) in HIDDEN_HEROIC_ONLY.items():
-        d, b = author_unique(iid, name, slot, kind, typ, IDENT[mix], SPECIAL_ITEM_LEVEL[place], "epic", flav, 0)
+        d, b = author_unique(iid, name, slot, kind, typ, IDENT.get(mix, mix), SPECIAL_ITEM_LEVEL[place], "epic", flav, 0)
         d.pop("price", None)
         d.update(heroic_only=boss, hidden_heroic=True, bound=True, never_on_shelf=True)
         d["required_level"] = 60
