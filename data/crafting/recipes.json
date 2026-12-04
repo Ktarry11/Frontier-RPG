@@ -7670,7 +7670,7 @@
             "kind": "armor",
             "slot": "shoulder",
             "armor_type": "cloth",
-            "stat_template": "agi_int_hybrid",
+            "stat_template": "int_caster",
             "item_level": 37,
             "rarity": "rare",
             "material_tier": "dusk_velvet",
@@ -7681,19 +7681,18 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 8,
-                "intellect": 8
+                "intellect": 9
               },
               "secondary_stats": {
-                "healing_power": 19
+                "spell_power": 22
               },
               "armor_value": 51,
               "required_level": 35,
               "sell_price": 5422,
               "flavor_text": "Dusk velvet, dyed the colour of the sky an hour after sunset.",
-              "identity": "spirit_healer",
+              "identity": "caster",
               "icon_id": "gear_inv_shoulder_05"
             }
           }
@@ -10342,7 +10341,7 @@
             "kind": "armor",
             "slot": "shoulder",
             "armor_type": "cloth",
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "item_level": 32,
             "rarity": "rare",
             "material_tier": "netherweave",
@@ -10353,19 +10352,18 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 5,
-                "intellect": 4
+                "intellect": 8
               },
               "secondary_stats": {
-                "healing_power": 21
+                "spell_power": 19
               },
               "armor_value": 44,
               "required_level": 30,
               "sell_price": 3997,
               "flavor_text": "Netherweave is cold to the touch, and it stays that way.",
-              "identity": "healer",
+              "identity": "caster",
               "icon_id": "gear_inv_shoulder_21"
             }
           }
@@ -11440,7 +11438,7 @@
             "kind": "armor",
             "slot": "feet",
             "armor_type": "cloth",
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "item_level": 50,
             "rarity": "rare",
             "material_tier": "bloodsilk",
@@ -11451,19 +11449,18 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 8,
-                "intellect": 8
+                "intellect": 11
               },
               "secondary_stats": {
-                "healing_power": 23
+                "spell_power": 24
               },
               "armor_value": 56,
               "required_level": 48,
               "sell_price": 8290,
               "flavor_text": "Bloodsilk's dyed in something the tailor won't name.",
-              "identity": "spirit_healer",
+              "identity": "caster",
               "icon_id": "gear_wow_feet_cloth_61"
             }
           }
@@ -11857,7 +11854,7 @@
             "kind": "armor",
             "slot": "feet",
             "armor_type": "cloth",
-            "stat_template": "agi_int_hybrid",
+            "stat_template": "int_caster",
             "item_level": 57,
             "rarity": "epic",
             "material_tier": "soulcloth",
@@ -11868,19 +11865,18 @@
               "rarity": "epic",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 12,
-                "intellect": 12
+                "intellect": 16
               },
               "secondary_stats": {
-                "healing_power": 31
+                "spell_power": 34
               },
               "armor_value": 83,
               "required_level": 55,
               "sell_price": 18921,
               "flavor_text": "Soulcloth is cold, and on quiet nights it whispers.",
-              "identity": "spirit_healer",
+              "identity": "caster",
               "icon_id": "gear_epic_crafted_soulcloth_slippers"
             }
           }
@@ -12190,18 +12186,19 @@
               "rarity": "epic",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "int_caster",
+              "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 18
+                "spirit": 9,
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 33
+                "healing_power": 40
               },
               "armor_value": 88,
               "required_level": 58,
               "sell_price": 17831,
               "flavor_text": "Imperial silk, the best a healer can wear that a tailor can make.",
-              "identity": "spirit_caster",
+              "identity": "healer",
               "icon_id": "gear_epic_crafted_imperial_silk_sash"
             }
           }
@@ -12281,19 +12278,19 @@
               "rarity": "epic",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "int_caster",
+              "stat_template": "spi_healer",
               "primary_stats": {
-                "stamina": 13
+                "intellect": 10,
+                "spirit": 8
               },
               "secondary_stats": {
-                "spell_power": 26,
-                "crit_chance_spell": 13
+                "healing_power": 41
               },
               "armor_value": 89,
               "required_level": 59,
               "sell_price": 21818,
               "flavor_text": "Imperial silk, the best a healer can wear that a tailor can make.",
-              "identity": "battlemage",
+              "identity": "high_healer",
               "icon_id": "gear_epic_crafted_imperial_silk_slippers"
             }
           }
@@ -13877,7 +13874,7 @@
             "item_level": 66,
             "rarity": "rare",
             "required_level": 60,
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "material_tier": "dreamsilk",
             "fixed_item_level": true,
             "armor_type": "cloth",
@@ -13888,19 +13885,18 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 10,
-                "spirit": 9
+                "intellect": 18
               },
               "secondary_stats": {
-                "healing_power": 46
+                "spell_power": 42
               },
               "armor_value": 91,
               "required_level": 60,
               "sell_price": 18279,
               "flavor_text": "Light on the shoulders, like a hand that means well.",
-              "identity": "high_healer",
+              "identity": "caster",
               "icon_id": "gear_m60_dreamsilk_mantle"
             }
           }
@@ -14020,7 +14016,7 @@
             "item_level": 66,
             "rarity": "rare",
             "required_level": 60,
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "material_tier": "dreamsilk",
             "fixed_item_level": true,
             "armor_type": "cloth",
@@ -14031,19 +14027,19 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 9,
-                "intellect": 7
+                "intellect": 8
               },
               "secondary_stats": {
-                "healing_power": 38
+                "spell_power": 29,
+                "crit_chance_spell": 11
               },
               "armor_value": 74,
               "required_level": 60,
               "sell_price": 14852,
               "flavor_text": "Every stitch was a wish for someone else's health.",
-              "identity": "healer",
+              "identity": "caster_crit",
               "icon_id": "gear_m60_dreamsilk_gloves"
             }
           }
@@ -14116,7 +14112,7 @@
             "item_level": 66,
             "rarity": "rare",
             "required_level": 60,
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "material_tier": "dreamsilk",
             "fixed_item_level": true,
             "armor_type": "cloth",
@@ -14127,19 +14123,19 @@
               "rarity": "rare",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "spirit": 17,
-                "intellect": 17
+                "intellect": 11
               },
               "secondary_stats": {
-                "healing_power": 45
+                "spell_power": 41,
+                "spell_hit_rating": 17
               },
               "armor_value": 108,
               "required_level": 60,
               "sell_price": 22849,
               "flavor_text": "Soft enough to sleep in, which is rather the point.",
-              "identity": "spirit_healer",
+              "identity": "precise_caster",
               "icon_id": "gear_m60_dreamsilk_leggings"
             }
           }
@@ -14311,7 +14307,7 @@
             "item_level": 68,
             "rarity": "epic",
             "required_level": 60,
-            "stat_template": "spi_healer",
+            "stat_template": "int_caster",
             "material_tier": "chronoweave",
             "fixed_item_level": true,
             "armor_type": "cloth",
@@ -14322,19 +14318,18 @@
               "rarity": "epic",
               "armor_type": "cloth",
               "weapon_type": null,
-              "stat_template": "spi_healer",
+              "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 17,
-                "spirit": 14
+                "intellect": 30
               },
               "secondary_stats": {
-                "healing_power": 77
+                "spell_power": 68
               },
               "armor_value": 144,
               "required_level": 60,
               "sell_price": 42167,
               "flavor_text": "Every wound it sees, it remembers how it looked before.",
-              "identity": "high_healer",
+              "identity": "caster",
               "icon_id": "gear_m60_chronoweave_vestments"
             }
           }

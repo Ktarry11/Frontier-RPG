@@ -5656,7 +5656,7 @@
         "kind": "armor",
         "slot": "chest",
         "armor_type": "mail",
-        "stat_template": "agi_physical",
+        "stat_template": "agi_int_hybrid",
         "item_level": 3,
         "rarity": "uncommon",
         "material_tier": "weakstone",
@@ -5667,16 +5667,16 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 2
+            "agility": 2
           },
           "secondary_stats": {},
           "armor_value": 12,
           "required_level": 1,
           "sell_price": 23,
           "flavor_text": "Weakstone links, light enough for a hunter just starting out.",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_wow_chest_mail_11_1"
         }
       }
@@ -5961,17 +5961,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 5,
-            "strength": 2
+            "strength": 3,
+            "stamina": 2
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "attack_power": 8
           },
           "armor_value": 96,
           "required_level": 14,
           "sell_price": 777,
           "flavor_text": "Tin plate. It's soft as metals go, but it turns a blade well enough.",
-          "identity": "tank",
+          "identity": "strength",
           "icon_id": "gear_wow_legs_plate_09"
         }
       }
@@ -6520,18 +6520,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "healing_power": 11
           },
           "armor_value": 69,
           "required_level": 23,
           "sell_price": 1091,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "hunter_crit",
+          "identity": "tide_healer",
           "icon_id": "gear_inv_belt_25"
         }
       }
@@ -6554,7 +6554,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "mail",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 26,
         "rarity": "uncommon",
         "material_tier": "living_copper",
@@ -6565,18 +6565,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 16
+            "healing_power": 18
           },
           "armor_value": 104,
           "required_level": 24,
           "sell_price": 2154,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "mail_caster",
+          "identity": "tide_healer",
           "icon_id": "gear_wow_legs_mail_06_2"
         }
       }
@@ -6818,19 +6818,18 @@
           "rarity": "uncommon",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "str_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "stamina": 8,
-            "strength": 4
+            "intellect": 3
           },
           "secondary_stats": {
-            "defense_rating": 7
+            "healing_power": 17
           },
           "armor_value": 152,
           "required_level": 28,
           "sell_price": 2327,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "tank",
+          "identity": "plate_healer",
           "icon_id": "gear_inv_shoulder_17"
         }
       }
@@ -6853,7 +6852,7 @@
         "kind": "armor",
         "slot": "chest",
         "armor_type": "plate",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 31,
         "rarity": "rare",
         "material_tier": "frostveined_tin",
@@ -6864,19 +6863,18 @@
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "str_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "strength": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 6
+            "healing_power": 27
           },
           "armor_value": 244,
           "required_level": 29,
           "sell_price": 4674,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "strength_crit",
+          "identity": "plate_healer",
           "icon_id": "gear_wow_chest_plate09"
         }
       }
@@ -7108,7 +7106,7 @@
         "kind": "armor",
         "slot": "waist",
         "armor_type": "mail",
-        "stat_template": "spi_healer",
+        "stat_template": "int_caster",
         "item_level": 35,
         "rarity": "rare",
         "material_tier": "verdant_iron",
@@ -7119,19 +7117,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "agility": 6
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 6
+            "spell_power": 15,
+            "crit_chance_spell": 5
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "hunter_precise",
+          "identity": "mail_caster",
           "icon_id": "gear_inv_belt_25"
         }
       }
@@ -7166,19 +7164,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "strength": 8,
-            "intellect": 8
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 22
+            "spell_power": 24,
+            "haste": 7
           },
           "armor_value": 189,
           "required_level": 34,
           "sell_price": 6398,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "earthen",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_legs_mail_16"
         }
       }
@@ -8036,19 +8034,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 9,
-            "intellect": 9
+            "agility": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 25
           },
           "armor_value": 204,
           "required_level": 44,
           "sell_price": 8564,
           "flavor_text": "Deepearth scale, dark as a mine shaft and twice as tough.",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_inv_shoulder_18"
         }
       }
@@ -8082,19 +8080,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "intellect": 15
+            "agility": 10
           },
           "secondary_stats": {
-            "spell_power": 31,
-            "haste": 9
+            "attack_power": 25,
+            "crit_chance_physical": 10
           },
           "armor_value": 246,
           "required_level": 45,
           "sell_price": 11200,
           "flavor_text": "Deepearth scale, dark as a mine shaft and twice as tough.",
-          "identity": "haste_caster",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_mail_25"
         }
       }
@@ -8634,7 +8632,7 @@
         "kind": "armor",
         "slot": "shoulder",
         "armor_type": "plate",
-        "stat_template": "spi_healer",
+        "stat_template": "str_physical",
         "item_level": 48,
         "rarity": "rare",
         "material_tier": "truesilver",
@@ -8645,18 +8643,19 @@
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "intellect": 7
+            "strength": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "healing_power": 34
+            "attack_power": 27
           },
           "armor_value": 319,
           "required_level": 46,
           "sell_price": 9365,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "plate_healer",
+          "identity": "strength",
           "icon_id": "gear_inv_shoulder_03"
         }
       }
@@ -9291,7 +9290,7 @@
         "kind": "armor",
         "slot": "chest",
         "armor_type": "mail",
-        "stat_template": "agi_physical",
+        "stat_template": "agi_int_hybrid",
         "item_level": 55,
         "rarity": "epic",
         "material_tier": "ashen_steel",
@@ -9302,19 +9301,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 15,
-            "intellect": 15
+            "agility": 15,
+            "intellect": 13
           },
           "secondary_stats": {
-            "attack_power": 42
+            "attack_power": 46
           },
           "armor_value": 373,
           "required_level": 53,
           "sell_price": 27006,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_epic_crafted_ashen_steel_hauberk"
         }
       }
@@ -9563,19 +9562,18 @@
           "rarity": "epic",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "str_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "stamina": 24,
-            "strength": 9
+            "intellect": 9
           },
           "secondary_stats": {
-            "defense_rating": 19
+            "healing_power": 42
           },
           "armor_value": 409,
           "required_level": 56,
           "sell_price": 16606,
           "flavor_text": "Arcanite, the finest a smith can work. Healers who wear it rarely fall.",
-          "identity": "tank",
+          "identity": "plate_healer",
           "icon_id": "gear_epic_crafted_arcanite_girdle"
         }
       }
@@ -9599,7 +9597,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "plate",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 59,
         "rarity": "epic",
         "material_tier": "arcanite",
@@ -9610,19 +9608,18 @@
           "rarity": "epic",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "str_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "strength": 15
+            "intellect": 14
           },
           "secondary_stats": {
-            "attack_power": 40,
-            "crit_chance_physical": 15
+            "healing_power": 62
           },
           "armor_value": 601,
           "required_level": 57,
           "sell_price": 31296,
           "flavor_text": "Arcanite, the finest a smith can work. Healers who wear it rarely fall.",
-          "identity": "strength_crit",
+          "identity": "plate_healer",
           "icon_id": "gear_epic_crafted_arcanite_legplates"
         }
       }
@@ -9854,7 +9851,7 @@
         "kind": "armor",
         "slot": "shoulder",
         "armor_type": "plate",
-        "stat_template": "str_int_hybrid",
+        "stat_template": "str_physical",
         "item_level": 60,
         "rarity": "epic",
         "material_tier": "elementium",
@@ -9867,17 +9864,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 30,
-            "strength": 12
+            "strength": 16,
+            "stamina": 9
           },
           "secondary_stats": {
-            "defense_rating": 24
+            "attack_power": 42
           },
           "armor_value": 517,
           "required_level": 58,
           "sell_price": 25936,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "tank",
+          "identity": "strength",
           "icon_id": "gear_epic_crafted_elementium_pauldrons"
         }
       }
@@ -9911,18 +9908,19 @@
           "rarity": "epic",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "intellect": 14
+            "strength": 16
           },
           "secondary_stats": {
-            "healing_power": 65
+            "attack_power": 42,
+            "crit_chance_physical": 16
           },
           "armor_value": 621,
           "required_level": 59,
           "sell_price": 33566,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "plate_healer",
+          "identity": "strength_crit",
           "icon_id": "gear_epic_crafted_elementium_breastplate"
         }
       }
@@ -11937,17 +11935,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 26,
-            "strength": 11
+            "strength": 15,
+            "stamina": 9
           },
           "secondary_stats": {
-            "defense_rating": 20
+            "attack_power": 39
           },
           "armor_value": 439,
           "required_level": 60,
           "sell_price": 18279,
           "flavor_text": "Frostforged silver keeps its edge in the cold and its shape in the fire.",
-          "identity": "tank",
+          "identity": "strength",
           "icon_id": "gear_m60_frostforged_helm"
         }
       }
@@ -12033,17 +12031,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 31,
-            "strength": 13
+            "strength": 14
           },
           "secondary_stats": {
-            "defense_rating": 24
+            "attack_power": 38,
+            "crit_chance_physical": 14
           },
           "armor_value": 519,
           "required_level": 60,
           "sell_price": 22849,
           "flavor_text": "Quenched in snowmelt three times. The smith swears by it.",
-          "identity": "tank",
+          "identity": "strength_crit",
           "icon_id": "gear_m60_frostforged_breastplate"
         }
       }
@@ -12164,7 +12162,7 @@
         "item_level": 66,
         "rarity": "rare",
         "required_level": 60,
-        "stat_template": "spi_healer",
+        "stat_template": "str_int_hybrid",
         "material_tier": "frostforged_silver",
         "fixed_item_level": true,
         "armor_type": "plate",
@@ -12175,18 +12173,19 @@
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "intellect": 9
+            "strength": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 41
+            "attack_power": 30
           },
           "armor_value": 359,
           "required_level": 60,
           "sell_price": 12567,
           "flavor_text": "A paladin's belt, buckled with a silver sun.",
-          "identity": "plate_healer",
+          "identity": "crusader",
           "icon_id": "gear_m60_frostforged_girdle"
         }
       }
@@ -12224,17 +12223,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 31,
-            "strength": 13
+            "strength": 15
           },
           "secondary_stats": {
-            "defense_rating": 24
+            "attack_power": 40,
+            "hit_rating": 15
           },
           "armor_value": 519,
           "required_level": 60,
           "sell_price": 22849,
           "flavor_text": "Built to stand in a doorway and not move.",
-          "identity": "tank",
+          "identity": "strength_hit",
           "icon_id": "gear_m60_frostforged_legplates"
         }
       }
@@ -12579,17 +12578,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 25,
-            "stamina": 15
+            "stamina": 46,
+            "strength": 19
           },
           "secondary_stats": {
-            "attack_power": 65
+            "defense_rating": 37
           },
           "armor_value": 693,
           "required_level": 60,
           "sell_price": 42167,
           "flavor_text": "Green-silver, light as oak, harder than the anvil it was made on.",
-          "identity": "strength",
+          "identity": "tank",
           "icon_id": "gear_m60_sylvanite_breastplate"
         }
       }
@@ -19296,7 +19295,7 @@
         "kind": "armor",
         "slot": "head",
         "armor_type": "plate",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 55,
         "rarity": "rare",
         "material_tier": "thorium",
@@ -19309,19 +19308,18 @@
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "crit_chance_spell": 11
+            "healing_power": 39
           },
           "armor_value": 366,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "plate_healer",
           "icon_id": "gear_wow_head_121_1"
         }
       },
@@ -19501,7 +19499,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "plate",
-        "stat_template": "spi_healer",
+        "stat_template": "str_physical",
         "item_level": 66,
         "rarity": "rare",
         "material_tier": "frostforged_silver",
@@ -19516,18 +19514,19 @@
           "rarity": "rare",
           "armor_type": "plate",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "str_physical",
           "primary_stats": {
-            "intellect": 13
+            "strength": 18,
+            "stamina": 11
           },
           "secondary_stats": {
-            "healing_power": 59
+            "attack_power": 46
           },
           "armor_value": 519,
           "required_level": 60,
           "sell_price": 22849,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "strength",
           "icon_id": "gear_inv_pants_14"
         }
       },
@@ -19660,7 +19659,7 @@
         "kind": "armor",
         "slot": "shoulder",
         "armor_type": "mail",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 66,
         "rarity": "rare",
         "material_tier": "frostforged_silver",
@@ -19675,19 +19674,18 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 40,
-            "crit_chance_spell": 7
+            "healing_power": 50
           },
           "armor_value": 293,
           "required_level": 60,
           "sell_price": 18279,
           "flavor_text": "",
-          "identity": "mail_caster",
+          "identity": "tide_healer",
           "icon_id": "gear_inv_shoulder_13"
         }
       },
