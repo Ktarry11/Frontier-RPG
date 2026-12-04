@@ -83,3 +83,7 @@ face-first into every wall, and not obvious either.
 - Kyle: "maybe have 2 skull zones and 1 frontier zone in all of WS". Two skull maps and one frontier behind one of them (`tools/handbuilt_skull_zones.py`, `tools/build_hidden_content.py`, baked by `tools/bake_skull_zones.py`): THE COMB, THE HOURGLASS and THE BRANCHED GORGE. Each has a giver, three or four quests (elite for the bosses) and two or three bosses. Doors placed blind; where they are is never written down here.
 - The shapes, beside every hidden map already in the game: `docs/hidden_shapes_dec04.png` (names only).
 - Gathering: West's pool lost icecap to the level retable (55-57 can't reach it); `tools/build_winterspring_openworld.py` now says blindweed there so the two agree.
+
+## World map (4 Dec 2026)
+
+- Kalimdor's canvas grew by 360 at the top and every zone moved down with it (Kyle: "i didnt paint it yet, this is fine"). Winterspring's ring sits north-east of Felwood: West touching North Felwood's top, Everlook's gap in the middle (it's a town, drawn as its icon), East to the right, North above, South below. Re-baked with `tools/bake_world_maps.py`.
