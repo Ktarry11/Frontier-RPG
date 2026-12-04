@@ -5635,6 +5635,10 @@ class Ability:
                 # branch.
                 if self.dot_immune:
                     effect.dot_immune = True
+                # WHO CAST IT, as a DoT carries it: each tick feeds the healer's tick procs (Unwithering Bloom)
+                effect.source_caster = caster
+                effect.source_ability_id = self.ability_id
+                effect.source_engine = engine
                 recipient.apply_status_effect(effect)
 
             if len(recipients) > 1:

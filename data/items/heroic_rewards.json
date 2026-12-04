@@ -3143,6 +3143,161 @@
       "bound": true,
       "never_drops": true
     },
+    "fq_phylactery_of_bound_spirits": {
+      "name": "Phylactery of Bound Spirits",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Whatever's trapped in the skull hums when your servants fight, and they fight harder for hearing it.",
+      "identity": "caster",
+      "icon_id": "gear_epic_fq_phylactery_of_bound_spirits",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "fq_bound_spirits",
+          "name": "Bound Fury",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 25
+          },
+          "on_pets": true
+        },
+        "describe": "Your damaging spells have a chance to drive your pets into a fury, raising the damage they deal by 25% for 3 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_packleaders_collar": {
+      "name": "Packleader's Collar",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Taken off the first wolf that ever followed a frontier hunter home. The pack still knows the smell of it.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_fq_packleader_s_collar",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "fq_packleader",
+          "name": "Pack Frenzy",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "damage_dealt_pct": 25
+          },
+          "on_pets": true
+        },
+        "describe": "Your critical strikes have a chance to send your pets into a frenzy, raising the damage they deal by 25% for 3 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_unwithering_bloom": {
+      "name": "Unwithering Bloom",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "A flower from a glade where nothing's ever died. It opens a little wider every time something mends.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_unwithering_bloom",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 2,
+        "ticks_only": true,
+        "smart_heal_pct": 100,
+        "describe": "Each tick of your heals over time has a chance to bloom, healing your most wounded ally for as much again."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_rot_heart_of_the_mire": {
+      "name": "Rot-Heart of the Mire",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "It still beats, slowly, and everything near it starts to go soft.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_rot_heart_of_the_mire",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 2,
+        "ticks_only": true,
+        "splash_damage": {
+          "pct": 1.0,
+          "school": "same",
+          "max_targets": 2
+        },
+        "describe": "Each tick of your damage over time has a chance to spread, dealing that tick again to up to two other enemies."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
     "fq_cloak_of_falling_stars": {
       "name": "Cloak of Falling Stars",
       "slot": "back",
@@ -4060,6 +4215,126 @@
       "flavor_text": "A gilded shield with a sunburst on its face. It's warm even in the snow.",
       "identity": "shield_tank",
       "icon_id": "gear_epic_fq_sunward_aegis",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 106,
+      "frontier_line": "frontier",
+      "frontier_price": 50,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_aegis_of_the_seventh_star": {
+      "name": "Aegis of the Seventh Star",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 910,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "A shield of black glass with seven silver stars set in it. Hit it and they flare.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_aegis_of_the_seventh_star",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 106,
+      "frontier_line": "frontier",
+      "frontier_price": 50,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_ward_of_the_mending_hearth": {
+      "name": "Ward of the Mending Hearth",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 910,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "Round and plain, painted with a hearth fire. Whoever stands behind it feels warmer.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_ward_of_the_mending_hearth",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 106,
+      "frontier_line": "frontier",
+      "frontier_price": 50,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_bulwark_of_the_unbroken_line": {
+      "name": "Bulwark of the Unbroken Line",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 910,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "The line held at the last ford because the woman with this shield didn't take a step back.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_bulwark_of_the_unbroken_line",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 106,
+      "frontier_line": "frontier",
+      "frontier_price": 50,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_cogwork_kite_shield": {
+      "name": "Cogwork Kite-Shield",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 910,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "A gnomish shield with a clockwork rim that spins when it's hit. Nobody's sure it needs to.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_cogwork_kite_shield",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
