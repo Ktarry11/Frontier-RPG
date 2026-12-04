@@ -62,3 +62,9 @@ face-first into every wall, and not obvious either.
 - The Ice Thistle Caves (East, 56-58): THE PAW. Heel, pad, four toes, a claw pocket off each. Matriarch Icemaw; Old Shatterhide (optional).
 - The Winterfall Deeps (North, 58-60): THE ARCH, two doors. Den tunnels up each side with burrows, the Rot Hollow where they meet, the Throat, the Ice Cavern. Five bosses (Kyle: "make it have a few boss spawns"): Den-Warden Ursok and the Thaw-Mother (optional, either side), Grumbar the Rot-Speaker, Rimecaller Vosh, High Chieftain Snowmaw.
 - 22 creatures on the game's own sprites, 36 boss items. Backgrounds per room.
+
+## Open world (4 Dec 2026)
+
+- `tools/build_winterspring_openworld.py`: 60 creatures (12 rares, 48 rare items) over the four maps, every subzone tabled, Starfall Village and Timbermaw Post safe. The game's own sprites throughout.
+- Rares: Old Spruceback, Archmage Vaelthas, The Frostfire Matriarch (West); Old Moonfeather, Ursol'tak the Rotted, Ragecrag the Frostmaul (East); Pale Queen Ishaara, Scarback, The Thawed Matriarch (North); Azurescale, Vathrax the Gatebreaker, Old Meltmaw (South).
+- Gathering: 50s tier only (not pure 60), icecap first.
