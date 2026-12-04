@@ -419,6 +419,7 @@ ZONE_BIOME = {
     "East Azshara": "coast",                 # painted ground (baked); the biome only names the fallback
     "Everlook": "mountain",
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
+    "Winterspring East": "mountain",
     "Deadwind West": "decayed_forest",       # painted ground (baked); the biome only names the fallback
     "Deadwind East": "decayed_forest",
     "Ariden's Watch": "decayed_forest",
