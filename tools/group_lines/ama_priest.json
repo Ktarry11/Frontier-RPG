@@ -1,279 +1,304 @@
 {
- "voice": "ama_priest.voice.md",
- "arc": {
-  "shape": "let_go",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Right, you lot, that was a ward round with no sister on it. Three of you went for the same bed and left the rest crying.",
-   "I've seen toddlers with better sense of where the danger is, and toddlers put Lego up their noses."
-  ],
-  "g_fire_back": [
-   "Says the one who lost four hands of cards to me last night and still owes me a whole pie.",
-   "Fair, that was a good one. It'll rattle about in your empty head for a week."
-  ],
-  "g_pile_on": [
-   "Twice, everyone, the same mistake. On my ward the second time you get a quiet word with sister, and nobody enjoys that.",
-   "Write it on your hand in biro: look first, then go. A seven year old could manage it."
-  ],
-  "g_peacemake": "Both of you, sit down. No, now, sit. Water first, then you each get one turn, and nobody interrupts, or I start taking names.",
-  "g_take_side": "Both heard, {name} gave me the facts, the other one gave me feelings. I'm with {name}.",
-  "g_left_out": "Go on, the lot of you. I've got bandages to count, and they never answer back.",
-  "g_include": "Sit here, love, by me. I'm shuffling, and you can cut. Don't worry, I only cheat against people who deserve it.",
-  "g_bad_plan": "Right, my plan: I stand at the door in my level voice and tell them all to sit down. It works on parents at three in the morning.",
-  "g_plan_yes": "Good, that's sensible, everybody knows where they're standing. I'll be at the back counting heads.",
-  "g_plan_no": "No, four patients in four rooms and one of me, and I can't be in four rooms.",
-  "g_hype": "Listen to me, all of you. Stay in my sight, shout the second you're hurt, and don't be brave about it. I'm right behind you.",
-  "g_toast": "To all of you, then, every one of you still upright, and every one of you owing me money.",
-  "g_cheers": "Cheers, everyone, proper jollof rice up here, and I stop taking that person's money at cards for a week.",
-  "g_quiet_line": "Everybody's breathing, I've checked twice.",
-  "g_after_wipe": "Nobody gets up. I mean it, stay down. I'm coming round to each of you, and you tell me where it hurts, properly, no being brave.",
-  "g_crew": "You lot would make a decent night shift, everyone, and from me that's the top mark there is.",
-  "g_exasperated": "For God's sake, everyone, I said wait for me! Four of you on the floor and one pair of hands, how is that sensible?",
-  "g_love_sharp": "That bleed, {name}, you spotted it first. Fourteen years of nights, and you beat me. Don't get cocky.",
-  "g_love_kind": "You sat with the frightened one until they stopped shaking, {name}. Good nurses do that, and nobody taught you.",
-  "g_love_funny": "That was the first time I've laughed mid fight in years, {name}. Don't do it again, I nearly dropped someone.",
-  "g_love_brave": "You stood in front of the hurt one when it came at them, {name}. Stupid, and exactly right.",
-  "g_love_steady": "Steady as anything, those hands of yours, {name}, even at the worst. On my ward I'd have given you the sickest bay.",
-  "g_love_clever": "You worked out what was wrong before anyone said a word, {name}. I'd have had you on the triage desk.",
-  "g_love_honest": "You told me to sit down, {name}, to my face, in my own voice. Nobody does that, I sat.",
-  "g_love_quiet": "An evening at the fire with you and a deck of cards and hardly a word, {name}, is the best rest I get.",
-  "g_love_fierce": "When it went for the wounded, {name}, you didn't hesitate for a second. I want you on my shift.",
-  "g_love_warm": "You're like a cup of tea at four in the morning on a bad night, {name}. Everyone breathes out when you arrive.",
-  "g_loved": [
-   "Stop that, my face has gone hot and I've nowhere to put it.",
-   "Well, love, that's kind. I'll pretend I didn't hear it, and keep it anyway."
-  ],
-  "g_hate_sharp": "Lower your voice, {name}. You shout at someone frightened, and they stop telling you where it hurts.",
-  "g_hate_kind": "A graze, nothing. Somebody over there's really hurt, go to them.",
-  "g_hate_funny": "Save it, {name}. Jokes when every chest is rising, love.",
-  "g_hate_brave": "Rushing in with nobody behind you again, {name}, and me running after you with my hands full.",
-  "g_hate_steady": "Move, {name}, waiting doesn't stop the bleeding.",
-  "g_hate_clever": "I know what shock looks like, {name}. Fourteen years, I promise you I know.",
-  "g_hate_honest": "Once was enough, {name}. The whole ward doesn't need the repeat.",
-  "g_hate_quiet": "Show me the sore bit, {name}. I can't treat a face.",
-  "g_hate_fierce": "Calm yourself, {name}. Angry patients are the worst patients.",
-  "g_hate_warm": "Not now with the cuddles, {name}, my hands are full.",
-  "g_respect": "We rub along badly, you and me, {name}, and wards are full of people who don't get on. But you carried the wounded out today without being told, and that's what I judge people by.",
-  "g_call_out": "That one's on you, {name}. You went in without me, and somebody's bleeding for it.",
-  "g_stung": "Fair, I was counting the wrong heads.",
-  "g_concede": "I went over it, {name}, bed by bed, and you were right. My mistake, and I'll own it out loud.",
-  "g_nod": "And you, love. Now give me your wrist, I'm taking your pulse whether you like it or not.",
-  "g_callback_save": "Down on the road I went, {name}, and you dragged me clear by the back of my robe. Nobody's carried me since Shenra.",
-  "g_callback_clutch": "At the end it was you and me with everyone down behind us, {name}, and we kept every one of them breathing. Best shift I've done up here.",
-  "g_callback_callout": "You told me I heal everybody so nobody can make me rest, {name}. I didn't speak to you for a day. Then I had a nap, and you were right.",
-  "g_former_rivals": "In my head you were a bad patient, {name}, a drip-puller. You're a lovely patient. Your notes are updated.",
-  "g_changed": "I went to bed at ten last night, everyone, and slept until it was light. Somebody else kept watch on the infirmary. I didn't check once. Well, I checked once.",
-  "g_unguarded": [
-   "Between us, I do sums in my head in every fight. How many hurt, how many hands, who first. I've done them since I was twenty-two, and I can't stop.",
-   "My dad ran a phone shop on Rye Lane and the church committee, and nobody could tell him anything. I get it from him, and I'm not sorry."
-  ],
-  "g_clipped": "Right, fine, your decision.",
-  "g_noticed_open": "Well, I've talked more sitting down tonight than in a year. Usually I talk standing up, hands busy.",
-  "arg_ask": [
-   "Right, {player}, both sides are in. Which of us is talking sense?",
-   "Settle it, {player}, and quickly, I've got patients."
-  ],
-  "arg_backed_me": "Thank you, {player}. I was right, and now there's a second signature on the chart.",
-  "arg_backed_them": "Fine, fair, I'll go over it again with a cup of tea.",
-  "arg_stayed_out": "Sensible, two nurses with opinions is a war zone.",
-  "arg_always_their_side": "Them, every time, {player}. On a ward we'd call that a favourite, and favourites cause trouble.",
-  "arg_wallflower": "Nobody, then I'll decide, and you'll all live with it, like the night staff always do.",
-  "arg_reject": "No, I won't sign off on that, somebody gets hurt.",
-  "arg_grumble": "Fine, dropped, it's going in the notes, though.",
-  "arg_settled": "Good, sorted, who wants a hand of cards?",
-  "seen_listens": "People get to finish with you, {player}, even the rambling ones. Good sisters let parents talk, because that's where the real symptom is.",
-  "seen_truth": "How bad it is, you put straight, {player}, and kindly. Most doctors never learn that.",
-  "seen_jokes": "Every bad room, a joke from you first, {player}, and shoulders drop all round. I used to do that for frightened kids.",
-  "seen_stays_out": "Small squabbles you leave be, {player}, and the next shift's forgotten them, wise.",
-  "seen_biased": "Same name top of your list every time, {player}. On a ward, favourites get noticed, believe me.",
-  "seen_harsh": "Far too hard, that telling off, {player}. Frightened staff make more mistakes, not fewer.",
-  "seed_right": "One night you made me hand the ward over, {player}. I hated it. I slept, nobody died, and it's stayed with me.",
-  "seed_remember": "Not the only pair of hands, you said, {player}, and it's written inside my cards box now.",
-  "seed_wrong": "Your way, {player}, I let the others patch themselves up. Somebody hid a broken rib from me. Back to checking everyone.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. For a second there I was the one on the floor, and I didn't like it.",
-  "talk_aftermath_wipe": "All of us flat out, {player}. I keep redoing the sums in my head, and the count won't come right.",
-  "talk_aftermath_blame_self": "I went to the wrong bed first, {player}. {name} was worse, and I didn't see it.",
-  "talk_aftermath_first_clear": "Nobody hurt, {player}, not a scratch on anyone! Fetch me a chair before my knees give out.",
-  "talk_development": "A question, {player}, and an honest answer, please. Lately I let the others do some of the healing. Sensible, or lazy?",
-  "talk_relationship_hard_on": "I was sharp with {name} after the fight, {player}, sharper than they'd earned. I'll tell them.",
-  "talk_relationship_likes_me": "Be straight with me, {player}. With {name}, am I a friend, or only the woman who stops the bleeding?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. Not eating, quiet, rubbing their side. I don't like any of it.",
-  "talk_relationship_respect_hate": "No love lost between {name} and me, {player}, ever. But they carried the wounded, and I won't forget it.",
-  "talk_confrontation_favour": "{name} on top of the list again, {player}. Not bothered for myself. The others are.",
-  "talk_confrontation_dislike": "{name} and I make a bad team, {player}. Hear it from me before a bad night shows you.",
-  "talk_confrontation_risks": "In we go again, {player}, no plan, no order. The Light stretches a long way, but not to everyone at once.",
-  "talk_confrontation_wrong": "At supper my tongue ran away with me about {name}, {player}, everybody listening. The sorry goes in front of everybody too.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say wait, and you go.",
-  "talk_confrontation_decided": "Grasha says {name} has been given the new robes, {player}. You tell the sister first.",
-  "talk_lands_aftermath": "Thank you, love, it helps. Tea, then bed, at a sensible hour, for once.",
-  "talk_lands_development": "Perhaps, love, perhaps it's allowed.",
-  "talk_lands_relationship": "Right, yes, tomorrow morning they'll hear it from me.",
-  "talk_lands_confrontation": "Right, fair, that's sorted.",
-  "talk_shrug_aftermath": "Maybe sleep will help, usually does.",
-  "talk_shrug_development": "Maybe, ask me again in a month.",
-  "talk_shrug_relationship": "People come round, love, usually.",
-  "talk_shrug_confrontation": "Your call, love. My eyes are on it.",
-  "talk_stings_aftermath": "Cruel, {player}, and tonight of all nights.",
-  "talk_stings_development": "So I'm just the nurse, right, noted.",
-  "talk_stings_relationship": "Out of line, {player}, well out of line, and you know it.",
-  "talk_stings_confrontation": "Fine, I've got patients. That's us finished tonight.",
-  "talk_door_closed": "Not now, love. I've got somebody on the cot.",
-  "arc_cracks": "Grasha set a splint on her own today, {player}, while I was busy at the other end. It was perfect. I stood there and couldn't think of a single thing to correct.",
-  "arc_turn": "I've been looking for a replacement for two years, {player}, and turning everyone down. It was never them. It was me, frightened of what's left when I stop. I'm going to let her try.",
-  "arc_become": "Grasha runs the infirmary three nights a week now, everyone. I sleep in a bed, in the dark, and I've started losing at cards because I'm well rested. It turns out there's a fair bit of me left.",
-  "arc_failed": "I'll keep the infirmary, {player}. It's mine, and I'm still standing in it.",
-  "alt_turn": "There's no limit to it up here, {player}. On the ward there was always a form, a reason to stop. Here the cot's never empty, and the Light keeps coming, and I keep giving it, and some nights I can't feel my hands.",
-  "alt_become": "I'm still at the infirmary, everyone, every hour. I don't play cards much now. I don't really sit down. The cot's never empty.",
-  "g_roast_after": "Right, you lot, that was a shambles, and I love you anyway. Grasha would have done it better, and she's seventeen.",
-  "g_after_wipe_after": "Nobody gets up. I'm coming round, and you tell me where it hurts. Then slowly home. Somebody else can take the night tonight, and that's fine.",
-  "g_toast_after": "To all of you, still upright, and to Grasha, who's on nights so I don't have to be.",
-  "g_crew_after": "You'd all make a decent night shift, everyone, and any of you could cover for me. I'd even sleep while you did it.",
-  "g_quiet_line_after": "Everybody's breathing, and I didn't have to check twice.",
-  "g_loved_after": [
-   "Stop that, I'll go soft. I've gone soft enough as it is.",
-   "Well, love, that's lovely. Kept, and I'll admit I heard it."
-  ],
-  "g_roast_alt_after": "That was a mess, everyone. Never mind, line up, I'll patch you all.",
-  "g_after_wipe_alt_after": "Stay down, all of you. I'll reach everyone, I always do.",
-  "g_toast_alt_after": "To all of you. Everybody's breathing, that's what matters.",
-  "g_crew_alt_after": "You'd make a decent night shift, everyone. I'll keep you all going, that's my job now.",
-  "g_quiet_line_alt_after": "Next one, then.",
-  "g_loved_alt_after": [
-   "That's kind of you. Sorry, I'm tired.",
-   "Thank you, love. I'll hear it properly tomorrow."
-  ],
-  "lately_lean": "Has been seen letting Grasha take a patient while she watched.",
-  "lately_lean_alt": "Works past midnight at the infirmary most nights.",
-  "lately_set": "Goes to bed at a sensible hour, now and then, and admits it.",
-  "lately_set_alt": "Hasn't sat down for a hand of cards in a while.",
-  "lately_done": "Lets Grasha run the nights, sleeps in the dark, and loses at cards now.",
-  "lately_done_alt": "Still firm and quick and kind, and grey around the eyes.",
-  "lately_failed": "Keeps the infirmary, and says it's hers and she's still standing."
- },
- "history": [
-  {
-   "id": "the_ward",
-   "stage": 0,
-   "open": "Fourteen years on nights on a children's ward in London, {player}. Four cots to a bay, never enough staff, and a biscuit in my pocket for anyone who was scared of me.",
-   "options": [
-    {
-     "text": "Were they scared of you?",
-     "reply": "All of them, at first. Then they weren't. That's the right order.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Why nights?",
-     "reply": "Because nights are when the frightened ones are most frightened, and the doctors are asleep.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "A biscuit bribe?",
-     "reply": "Custard creams, specifically. Everyone has a price, and for under fives it's a custard cream.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "ama_priest.voice.md",
+  "arc": {
+    "shape": "let_go",
+    "alt": "burnout"
   },
-  {
-   "id": "rye_lane",
-   "stage": 1,
-   "open": "I grew up over my dad's phone shop on Rye Lane, {player}, with my little brother Kofi. Dad ran the shop and the church committee, and nobody could tell him anything.",
-   "options": [
-    {
-     "text": "Like you, then.",
-     "reply": "Exactly like me, and he'd say I'm worse, he's right.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Have you found them?",
-     "reply": "Not yet, I check the lists, and I keep it to myself.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Tell me about Kofi.",
-     "reply": "Younger, taller, useless with money, and the kindest man I know. He cried at every film we ever watched.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Right, you lot, that was a ward round with no sister on it. Three of you went for the same bed and left the rest crying.",
+      "I've seen toddlers with better sense of where the danger is, and toddlers put Lego up their noses."
+    ],
+    "g_fire_back": [
+      "Says the one who lost four hands of cards to me last night and still owes me a whole pie.",
+      "Fair, that was a good one. It'll rattle about in your empty head for a week."
+    ],
+    "g_pile_on": [
+      "Twice, everyone, the same mistake. On my ward the second time you get a quiet word with sister, and nobody enjoys that.",
+      "Write it on your hand in biro: look first, then go. A seven year old could manage it."
+    ],
+    "g_peacemake": "Both of you, sit down. No, now, sit. Water first, then you each get one turn, and nobody interrupts, or I start taking names.",
+    "g_take_side": "Both heard, {name} gave me the facts, the other one gave me feelings. I'm with {name}.",
+    "g_left_out": "Go on, the lot of you. I've got bandages to count, and they never answer back.",
+    "g_include": "Sit here, love, by me. I'm shuffling, and you can cut. Don't worry, I only cheat against people who deserve it.",
+    "g_bad_plan": "Right, my plan: I stand at the door in my level voice and tell them all to sit down. It works on parents at three in the morning.",
+    "g_plan_yes": "Good, that's sensible, everybody knows where they're standing. I'll be at the back counting heads.",
+    "g_plan_no": "No, four patients in four rooms and one of me, and I can't be in four rooms.",
+    "g_hype": "Listen to me, all of you. Stay in my sight, shout the second you're hurt, and don't be brave about it. I'm right behind you.",
+    "g_toast": "To all of you, then, every one of you still upright, and every one of you owing me money.",
+    "g_cheers": "Cheers, everyone, proper jollof rice up here, and I stop taking that person's money at cards for a week.",
+    "g_quiet_line": "Everybody's breathing, I've checked twice.",
+    "g_after_wipe": "Nobody gets up. I mean it, stay down. I'm coming round to each of you, and you tell me where it hurts, properly, no being brave.",
+    "g_crew": "You lot would make a decent night shift, everyone, and from me that's the top mark there is.",
+    "g_exasperated": "For God's sake, everyone, I said wait for me! Four of you on the floor and one pair of hands, how is that sensible?",
+    "g_love_sharp": "That bleed, {name}, you spotted it first. Fourteen years of nights, and you beat me. Don't get cocky.",
+    "g_love_kind": "You sat with the frightened one until they stopped shaking, {name}. Good nurses do that, and nobody taught you.",
+    "g_love_funny": "That was the first time I've laughed mid fight in years, {name}. Don't do it again, I nearly dropped someone.",
+    "g_love_brave": "You stood in front of the hurt one when it came at them, {name}. Stupid, and exactly right.",
+    "g_love_steady": "Steady as anything, those hands of yours, {name}, even at the worst. On my ward I'd have given you the sickest bay.",
+    "g_love_clever": "You worked out what was wrong before anyone said a word, {name}. I'd have had you on the triage desk.",
+    "g_love_honest": "You told me to sit down, {name}, to my face, in my own voice. Nobody does that, I sat.",
+    "g_love_quiet": "An evening at the fire with you and a deck of cards and hardly a word, {name}, is the best rest I get.",
+    "g_love_fierce": "When it went for the wounded, {name}, you didn't hesitate for a second. I want you on my shift.",
+    "g_love_warm": "You're like a cup of tea at four in the morning on a bad night, {name}. Everyone breathes out when you arrive.",
+    "g_loved": [
+      "Stop that, my face has gone hot and I've nowhere to put it.",
+      "Well, love, that's kind. I'll pretend I didn't hear it, and keep it anyway."
+    ],
+    "g_hate_sharp": "Lower your voice, {name}. You shout at someone frightened, and they stop telling you where it hurts.",
+    "g_hate_kind": "A graze, nothing. Somebody over there's really hurt, go to them.",
+    "g_hate_funny": "Save it, {name}. Jokes when every chest is rising, love.",
+    "g_hate_brave": "Rushing in with nobody behind you again, {name}, and me running after you with my hands full.",
+    "g_hate_steady": "Move, {name}, waiting doesn't stop the bleeding.",
+    "g_hate_clever": "I know what shock looks like, {name}. Fourteen years, I promise you I know.",
+    "g_hate_honest": "Once was enough, {name}. The whole ward doesn't need the repeat.",
+    "g_hate_quiet": "Show me the sore bit, {name}. I can't treat a face.",
+    "g_hate_fierce": "Calm yourself, {name}. Angry patients are the worst patients.",
+    "g_hate_warm": "Not now with the cuddles, {name}, my hands are full.",
+    "g_respect": "We rub along badly, you and me, {name}, and wards are full of people who don't get on. But you carried the wounded out today without being told, and that's what I judge people by.",
+    "g_call_out": "That one's on you, {name}. You went in without me, and somebody's bleeding for it.",
+    "g_stung": "Fair, I was counting the wrong heads.",
+    "g_concede": "I went over it, {name}, bed by bed, and you were right. My mistake, and I'll own it out loud.",
+    "g_nod": "And you, love. Now give me your wrist, I'm taking your pulse whether you like it or not.",
+    "g_callback_save": "Down on the road I went, {name}, and you dragged me clear by the back of my robe. Nobody's carried me since Shenra.",
+    "g_callback_clutch": "At the end it was you and me with everyone down behind us, {name}, and we kept every one of them breathing. Best shift I've done up here.",
+    "g_callback_callout": "You told me I heal everybody so nobody can make me rest, {name}. I didn't speak to you for a day. Then I had a nap, and you were right.",
+    "g_former_rivals": "In my head you were a bad patient, {name}, a drip-puller. You're a lovely patient. Your notes are updated.",
+    "g_changed": "I went to bed at ten last night, everyone, and slept until it was light. Somebody else kept watch on the infirmary. I didn't check once. Well, I checked once.",
+    "g_unguarded": [
+      "Between us, I do sums in my head in every fight. How many hurt, how many hands, who first. I've done them since I was twenty-two, and I can't stop.",
+      "My dad ran a phone shop on Rye Lane and the church committee, and nobody could tell him anything. I get it from him, and I'm not sorry."
+    ],
+    "g_clipped": "Right, fine, your decision.",
+    "g_noticed_open": "Well, I've talked more sitting down tonight than in a year. Usually I talk standing up, hands busy.",
+    "arg_ask": [
+      "Right, {player}, both sides are in. Which of us is talking sense?",
+      "Settle it, {player}, and quickly, I've got patients."
+    ],
+    "arg_backed_me": "Thank you, {player}. I was right, and now there's a second signature on the chart.",
+    "arg_backed_them": "Fine, fair, I'll go over it again with a cup of tea.",
+    "arg_stayed_out": "Sensible, two nurses with opinions is a war zone.",
+    "arg_always_their_side": "Them, every time, {player}. On a ward we'd call that a favourite, and favourites cause trouble.",
+    "arg_wallflower": "Nobody, then I'll decide, and you'll all live with it, like the night staff always do.",
+    "arg_reject": "No, I won't sign off on that, somebody gets hurt.",
+    "arg_grumble": "Fine, dropped, it's going in the notes, though.",
+    "arg_settled": "Good, sorted, who wants a hand of cards?",
+    "seen_listens": "People get to finish with you, {player}, even the rambling ones. Good sisters let parents talk, because that's where the real symptom is.",
+    "seen_truth": "How bad it is, you put straight, {player}, and kindly. Most doctors never learn that.",
+    "seen_jokes": "Every bad room, a joke from you first, {player}, and shoulders drop all round. I used to do that for frightened kids.",
+    "seen_stays_out": "Small squabbles you leave be, {player}, and the next shift's forgotten them, wise.",
+    "seen_biased": "Same name top of your list every time, {player}. On a ward, favourites get noticed, believe me.",
+    "seen_harsh": "Far too hard, that telling off, {player}. Frightened staff make more mistakes, not fewer.",
+    "seed_right": "One night you made me hand the ward over, {player}. I hated it. I slept, nobody died, and it's stayed with me.",
+    "seed_remember": "Not the only pair of hands, you said, {player}, and it's written inside my cards box now.",
+    "seed_wrong": "Your way, {player}, I let the others patch themselves up. Somebody hid a broken rib from me. Back to checking everyone.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. For a second there I was the one on the floor, and I didn't like it.",
+    "talk_aftermath_wipe": "All of us flat out, {player}. I keep redoing the sums in my head, and the count won't come right.",
+    "talk_aftermath_blame_self": "I went to the wrong bed first, {player}. {name} was worse, and I didn't see it.",
+    "talk_aftermath_first_clear": "Nobody hurt, {player}, not a scratch on anyone! Fetch me a chair before my knees give out.",
+    "talk_development": "A question, {player}, and an honest answer, please. Lately I let the others do some of the healing. Sensible, or lazy?",
+    "talk_relationship_hard_on": "I was sharp with {name} after the fight, {player}, sharper than they'd earned. I'll tell them.",
+    "talk_relationship_likes_me": "Be straight with me, {player}. With {name}, am I a friend, or only the woman who stops the bleeding?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. Not eating, quiet, rubbing their side. I don't like any of it.",
+    "talk_relationship_respect_hate": "No love lost between {name} and me, {player}, ever. But they carried the wounded, and I won't forget it.",
+    "talk_confrontation_favour": "{name} on top of the list again, {player}. Not bothered for myself. The others are.",
+    "talk_confrontation_dislike": "{name} and I make a bad team, {player}. Hear it from me before a bad night shows you.",
+    "talk_confrontation_risks": "In we go again, {player}, no plan, no order. The Light stretches a long way, but not to everyone at once.",
+    "talk_confrontation_wrong": "At supper my tongue ran away with me about {name}, {player}, everybody listening. The sorry goes in front of everybody too.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say wait, and you go.",
+    "talk_confrontation_decided": "Grasha says {name} has been given the new robes, {player}. You tell the sister first.",
+    "talk_lands_aftermath": "Thank you, love, it helps. Tea, then bed, at a sensible hour, for once.",
+    "talk_lands_development": "Perhaps, love, perhaps it's allowed.",
+    "talk_lands_relationship": "Right, yes, tomorrow morning they'll hear it from me.",
+    "talk_lands_confrontation": "Right, fair, that's sorted.",
+    "talk_shrug_aftermath": "Maybe sleep will help, usually does.",
+    "talk_shrug_development": "Maybe, ask me again in a month.",
+    "talk_shrug_relationship": "People come round, love, usually.",
+    "talk_shrug_confrontation": "Your call, love. My eyes are on it.",
+    "talk_stings_aftermath": "Cruel, {player}, and tonight of all nights.",
+    "talk_stings_development": "So I'm just the nurse, right, noted.",
+    "talk_stings_relationship": "Out of line, {player}, well out of line, and you know it.",
+    "talk_stings_confrontation": "Fine, I've got patients. That's us finished tonight.",
+    "talk_door_closed": "Not now, love. I've got somebody on the cot.",
+    "arc_cracks": "Grasha set a splint on her own today, {player}, while I was busy at the other end. It was perfect. I stood there and couldn't think of a single thing to correct.",
+    "arc_turn": "I've been looking for a replacement for two years, {player}, and turning everyone down. It was never them. It was me, frightened of what's left when I stop. I'm going to let her try.",
+    "arc_become": "Grasha runs the infirmary three nights a week now, everyone. I sleep in a bed, in the dark, and I've started losing at cards because I'm well rested. It turns out there's a fair bit of me left.",
+    "arc_failed": "I'll keep the infirmary, {player}. It's mine, and I'm still standing in it.",
+    "alt_turn": "There's no limit to it up here, {player}. On the ward there was always a form, a reason to stop. Here the cot's never empty, and the Light keeps coming, and I keep giving it, and some nights I can't feel my hands.",
+    "alt_become": "I'm still at the infirmary, everyone, every hour. I don't play cards much now. I don't really sit down. The cot's never empty.",
+    "g_roast_after": "Right, you lot, that was a shambles, and I love you anyway. Grasha would have done it better, and she's seventeen.",
+    "g_after_wipe_after": "Nobody gets up. I'm coming round, and you tell me where it hurts. Then slowly home. Somebody else can take the night tonight, and that's fine.",
+    "g_toast_after": "To all of you, still upright, and to Grasha, who's on nights so I don't have to be.",
+    "g_crew_after": "You'd all make a decent night shift, everyone, and any of you could cover for me. I'd even sleep while you did it.",
+    "g_quiet_line_after": "Everybody's breathing, and I didn't have to check twice.",
+    "g_loved_after": [
+      "Stop that, I'll go soft. I've gone soft enough as it is.",
+      "Well, love, that's lovely. Kept, and I'll admit I heard it."
+    ],
+    "g_roast_alt_after": "That was a mess, everyone. Never mind, line up, I'll patch you all.",
+    "g_after_wipe_alt_after": "Stay down, all of you. I'll reach everyone, I always do.",
+    "g_toast_alt_after": "To all of you. Everybody's breathing, that's what matters.",
+    "g_crew_alt_after": "You'd make a decent night shift, everyone. I'll keep you all going, that's my job now.",
+    "g_quiet_line_alt_after": "Next one, then.",
+    "g_loved_alt_after": [
+      "That's kind of you. Sorry, I'm tired.",
+      "Thank you, love. I'll hear it properly tomorrow."
+    ],
+    "lately_lean": "Has been seen letting Grasha take a patient while she watched.",
+    "lately_lean_alt": "Works past midnight at the infirmary most nights.",
+    "lately_set": "Goes to bed at a sensible hour, now and then, and admits it.",
+    "lately_set_alt": "Hasn't sat down for a hand of cards in a while.",
+    "lately_done": "Lets Grasha run the nights, sleeps in the dark, and loses at cards now.",
+    "lately_done_alt": "Still firm and quick and kind, and grey around the eyes.",
+    "lately_failed": "Keeps the infirmary, and says it's hers and she's still standing.",
+    "talk_re_aftermath_comfort": "Here, yes, all of us breathing. The sums still don't come right, but here's the first line of the chart.",
+    "talk_re_aftermath_tough": "Right, now you're talking sense. We fix it before the next one, and nobody goes in half asleep.",
+    "talk_re_aftermath_joke": "Don't, love, for God's sake. I'm too tired to laugh and too sore to clip your ear.",
+    "talk_re_aftermath_honest": "Right, I'll tell you. I lost sight of the front at the second pull, and that's when it went.",
+    "talk_re_aftermath_listen": "Not much to say yet, love. Sit there and let me shuffle these, it helps me think.",
+    "talk_re_clear_comfort": "Enjoy it, aye, in a minute. Tea first, I'm not a savage.",
+    "talk_re_clear_tough": "Quite right, and good of you to say. Clean today and tomorrow's another night shift entirely.",
+    "talk_re_clear_joke": "Same time tomorrow, is it? Give my knees a day off first, and then we'll talk.",
+    "talk_re_clear_honest": "Well, I did keep my eye on the front. Thank you, and don't go on about it.",
+    "talk_re_clear_listen": "Everybody walking out and nothing in my hands but my bag. Heaven, that is, love.",
+    "talk_re_development_comfort": "Lighter, maybe, or just sleeping. At my age that counts as a change.",
+    "talk_re_development_tough": "Right, I'll own it. Anybody who complains can do the healing themselves.",
+    "talk_re_development_joke": "You cheeky so and so. I was asking you something proper, {player}.",
+    "talk_re_development_honest": "Like handing over at the end of a night shift, and trusting the next nurse. Took me long enough.",
+    "talk_re_development_listen": "Thinking it through, letting someone else heal is a skill too. Who'd have thought, at my age.",
+    "talk_re_relationship_comfort": "Time heals some things, love. Not everything, I've seen enough of both.",
+    "talk_re_relationship_tough": "Right, fair enough. I'll find {name} in the morning and say it straight.",
+    "talk_re_relationship_joke": "Very funny, I'm sure. {name} and I aren't a pantomime, love.",
+    "talk_re_relationship_honest": "Aye, that's about the size of it with {name}. Thank you for saying so.",
+    "talk_re_relationship_listen": "Not much more to tell, love. {name} rubs me up wrong and I can't put my finger on it.",
+    "talk_re_confrontation_comfort": "An explanation, is it? Let's hear it, then, and I'll judge it by next week.",
+    "talk_re_confrontation_tough": "That's straight, at least. Straight I can respect, even when I don't like it.",
+    "talk_re_confrontation_joke": "Don't be daft, love. Ask me tomorrow, when I've slept.",
+    "talk_re_confrontation_honest": "Thank you, that's honest. Honest I can work with.",
+    "talk_re_confrontation_listen": "There's not much to my side, love. Fair is fair, same as on any ward."
   },
-  {
-   "id": "the_cards",
-   "stage": 2,
-   "open": "I run a card game in Razor Hill, {player}, a vicious one. I take everybody's money, including Adrian's, and I enjoy it.",
-   "options": [
+  "history": [
     {
-     "text": "Do you cheat?",
-     "reply": "Only against people who deserve it. Adrian deserves it. He holds his cards like a referee's notebook.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_ward",
+      "stage": 0,
+      "open": "Fourteen years on nights on a children's ward in London, {player}. Four cots to a bay, never enough staff, and a biscuit in my pocket for anyone who was scared of me.",
+      "options": [
+        {
+          "text": "Were they scared of you?",
+          "reply": "All of them, at first. Then they weren't. That's the right order.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Why nights?",
+          "reply": "Because nights are when the frightened ones are most frightened, and the doctors are asleep.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "A biscuit bribe?",
+          "reply": "Custard creams, specifically. Everyone has a price, and for under fives it's a custard cream.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Why cards?",
-     "reply": "Because for an hour nobody needs me to be anything but good at cards. That's the only time.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "rye_lane",
+      "stage": 1,
+      "open": "I grew up over my dad's phone shop on Rye Lane, {player}, with my little brother Kofi. Dad ran the shop and the church committee, and nobody could tell him anything.",
+      "options": [
+        {
+          "text": "Like you, then.",
+          "reply": "Exactly like me, and he'd say I'm worse, he's right.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Have you found them?",
+          "reply": "Not yet, I check the lists, and I keep it to myself.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about Kofi.",
+          "reply": "Younger, taller, useless with money, and the kindest man I know. He cried at every film we ever watched.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Teach me.",
-     "reply": "Sit down, then. You'll lose, everyone loses the first year.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_cards",
+      "stage": 2,
+      "open": "I run a card game in Razor Hill, {player}, a vicious one. I take everybody's money, including Adrian's, and I enjoy it.",
+      "options": [
+        {
+          "text": "Do you cheat?",
+          "reply": "Only against people who deserve it. Adrian deserves it. He holds his cards like a referee's notebook.",
+          "trust": 3,
+          "impression": "jokes"
+        },
+        {
+          "text": "Why cards?",
+          "reply": "Because for an hour nobody needs me to be anything but good at cards. That's the only time.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Teach me.",
+          "reply": "Sit down, then. You'll lose, everyone loses the first year.",
+          "trust": 3,
+          "impression": "listens"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "You've earned it, {player}, so here it is, just the once. The first two years up here, there was no limit, so I didn't stop. I healed until I passed out, and got up and did it again. In the end Shenra lifted me off the floor. And there's a notebook, with every child I lost on the ward in it, by first name.",
+      "options": [
+        {
+          "text": "You don't have to carry them alone.",
+          "reply": "No, maybe not. Nobody's ever said that to me, love.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about Shenra.",
+          "reply": "Big, gentle, terrifying. Her son had a fever, I kept him breathing, and she decided I was hers to look after. I let her.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, love. On a ward that means I'd put you on my shift any night, and I'll always come for you first.",
+      "options": [
+        {
+          "text": "And I'll always sit down when you tell me.",
+          "reply": "Well, finally, that's all I've ever wanted from anybody.",
+          "trust": 3
+        },
+        {
+          "text": "First?",
+          "reply": "First, and the others needn't know.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sorted it out over a hand of cards, {player}. I let them win one, which says a lot.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a grudge on a ward goes septic if you leave it.",
+          "trust": 2
+        },
+        {
+          "text": "Who was right?",
+          "reply": "Me, mostly, some of it was them. Don't tell them I said that.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "You've earned it, {player}, so here it is, just the once. The first two years up here, there was no limit, so I didn't stop. I healed until I passed out, and got up and did it again. In the end Shenra lifted me off the floor. And there's a notebook, with every child I lost on the ward in it, by first name.",
-   "options": [
-    {
-     "text": "You don't have to carry them alone.",
-     "reply": "No, maybe not. Nobody's ever said that to me, love.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about Shenra.",
-     "reply": "Big, gentle, terrifying. Her son had a fever, I kept him breathing, and she decided I was hers to look after. I let her.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, love. On a ward that means I'd put you on my shift any night, and I'll always come for you first.",
-   "options": [
-    {
-     "text": "And I'll always sit down when you tell me.",
-     "reply": "Well, finally, that's all I've ever wanted from anybody.",
-     "trust": 3
-    },
-    {
-     "text": "First?",
-     "reply": "First, and the others needn't know.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sorted it out over a hand of cards, {player}. I let them win one, which says a lot.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a grudge on a ward goes septic if you leave it.",
-     "trust": 2
-    },
-    {
-     "text": "Who was right?",
-     "reply": "Me, mostly, some of it was them. Don't tell them I said that.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
