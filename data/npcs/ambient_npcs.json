@@ -34153,9 +34153,9 @@
     {
       "npc_id": "rq_haidar_altamimi",
       "name": "Haidar Al-Tamimi",
-      "zone": "moonglade",
-      "x": 50,
-      "y": 50,
+      "zone": "northern_barrens",
+      "x": 200,
+      "y": 178,
       "greeting": "Peace be with you. My boys are somewhere by the water with their uncle, shouting at birds. That's how you'll find them.",
       "gender": "male",
       "race": "human",
@@ -34909,6 +34909,19 @@
       "race": "aetherian",
       "appearance_variant": 11,
       "facing": "right"
+    },
+    {
+      "npc_id": "rq_oasis_waterbearer",
+      "name": "Water-Bearer Talo Sandhoof",
+      "zone": "northern_barrens",
+      "x": 196,
+      "y": 176,
+      "greeting": "The caravans fill their skins here because there's nowhere else for a day in any direction. I'd rather they didn't.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 4,
+      "facing": "down",
+      "recruit_quest": "faris_shaman"
     }
   ]
 }
