@@ -913,6 +913,25 @@ class PortalManager:
             "Winterspring South": {
                 (30, 2): ("Winterspring West", 176, 174),           # up to West's south way: arrive (176,174)
                 (170, 2): ("Winterspring East", 26, 174),           # up to East's south way: arrive (26,174)
+                (42, 92): ("Mazthoril", 80, 126),                   # the crystal rift: arrive (80,126)
+                (124, 158): ("Darkwhisper Gorge", 85, 116),         # the fel cave at the gorge's end: arrive (85,116)
+            },
+            # Winterspring's dungeons (tools/handbuilt_winterspring_dungeons.py): two floors each, a stair, a fast exit
+            "Mazthoril": {
+                (80, 128): ("Winterspring South", 42, 95),          # out onto the Slopes
+                (150, 10): ("Mazthoril: The Deep Lair", 20, 6),     # the stair down
+            },
+            "Mazthoril: The Deep Lair": {
+                (20, 2): ("Mazthoril", 150, 14),                    # back up the stair
+                (147, 92): ("Winterspring South", 42, 95),          # the fast exit past Azurmaw
+            },
+            "Darkwhisper Gorge": {
+                (85, 118): ("Winterspring South", 124, 161),        # out onto the Approach
+                (150, 14): ("Darkwhisper Gorge: The Rift", 20, 6),  # the stair down into the rift
+            },
+            "Darkwhisper Gorge: The Rift": {
+                (20, 2): ("Darkwhisper Gorge", 150, 18),            # back up the stair
+                (147, 100): ("Winterspring South", 124, 161),       # the fast exit past Lord Ixarath
             },
             # ===== THE WORLD TREE (docs/worldtree_brief.md, 19 Nov 2026): the island, by boat from either continent =====
             "Rootwater Isle": {
