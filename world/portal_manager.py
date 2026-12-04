@@ -884,6 +884,7 @@ class PortalManager:
                 (2, 40): ("Moonglade", 187, 40),                    # over the pass: arrive (187,40)
                 (197, 92): ("Everlook", 4, 60),                     # Everlook's west gate: arrive (4,60)
                 (176, 2): ("Winterspring North", 30, 174),          # the north way: arrive (30,174)
+                (176, 177): ("Winterspring South", 30, 5),          # the south way: arrive (30,5)
             },
             "Everlook": {
                 (1, 60): ("Winterspring West", 194, 92),            # out of the west gate: arrive (194,92)
@@ -892,10 +893,15 @@ class PortalManager:
             "Winterspring East": {
                 (2, 92): ("Everlook", 155, 60),                     # Everlook's east gate: arrive (155,60)
                 (26, 2): ("Winterspring North", 170, 174),          # the north way: arrive (170,174)
+                (26, 177): ("Winterspring South", 170, 5),          # the south way: arrive (170,5)
             },
             "Winterspring North": {
                 (30, 177): ("Winterspring West", 176, 5),           # down to West's north way: arrive (176,5)
                 (170, 177): ("Winterspring East", 26, 5),           # down to East's north way: arrive (26,5)
+            },
+            "Winterspring South": {
+                (30, 2): ("Winterspring West", 176, 174),           # up to West's south way: arrive (176,174)
+                (170, 2): ("Winterspring East", 26, 174),           # up to East's south way: arrive (26,174)
             },
             # ===== THE WORLD TREE (docs/worldtree_brief.md, 19 Nov 2026): the island, by boat from either continent =====
             "Rootwater Isle": {

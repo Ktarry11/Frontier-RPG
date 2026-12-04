@@ -47,3 +47,10 @@ face-first into every wall, and not obvious either.
 - A braided river was tried as three channels; the engine paints the bars between close channels as mud, so it's one wide river.
 - Three people placed: Mattie Kaye (Wade's trapline partner), Orrin Mossmane (Timbermaw), Eske Halvard (glaciologist, Fairbanks).
 - Verified: 24.8k walkable, every portal, NPC and chest reachable, nothing skipped.
+
+## Winterspring South (4 Dec 2026)
+
+- `tools/handbuilt_winterspring_south.py`, 200x180, 58-60. Two ways in on the north edge: from West's south way (30,2) and East's south way (170,2), joined by the moraine road (the ring's bottom). The Glacier Foot (icefall, moraine, meltwater lake, the guide's camp: Ximena's spot), the Mazthoril Slopes with the dungeon door (42,92), the Hyjal Border (sealed: wardstones, great trees, a runed waygate that goes nowhere yet), the Darkwhisper Approach with the dungeon door cut into the gorge's end (124,158), and the Frostsaber Run. No caves (Kyle).
+- The outdoor subzones aren't named "Mazthoril" or "Darkwhisper Gorge", so they never share a name with the dungeon maps.
+- Four people placed: Tomas Quispe (guide, Huaraz, came with Ximena), Apprentice Vael Frostquill (Magister Coldspark's watcher), Watcher Ise Nightfrost, Aeris Greenwarden (the Hyjal druid).
+- The ring is closed: West, North, East and South all connect without passing through Everlook.

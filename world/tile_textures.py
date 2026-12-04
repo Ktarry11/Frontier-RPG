@@ -421,6 +421,7 @@ ZONE_BIOME = {
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",
+    "Winterspring South": "mountain",
     "Deadwind West": "decayed_forest",       # painted ground (baked); the biome only names the fallback
     "Deadwind East": "decayed_forest",
     "Ariden's Watch": "decayed_forest",

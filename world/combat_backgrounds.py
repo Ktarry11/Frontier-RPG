@@ -330,7 +330,14 @@ ZONE_BACKGROUND = {
     "The Deeps' West Door": "ws_deep_dens",
     "The Deeps' East Door": "ws_deep_dens",
     "The Winterfall Deeps": "ws_deep_dens",       # the cave (map goes in with the caves); its glacier end gets ws_ice_cavern
-    "Winterspring South": "ws_glacier_foot",
+    "Winterspring South": "ws_glacier_foot",      # the icefall, the moraine and the meltwater lake
+    "The Southern Snows": "ws_glacier_foot",
+    "The Moraine": "ws_glacier_foot",
+    "The Glacier Foot": "ws_glacier_foot",
+    "The Hyjal Border": "ws_hyjal_border",        # winter stops at a wall of pale light
+    "The Frostsaber Run": "ws_ice_thistle",
+    "The Mazthoril Slopes": "ws_high_glacier",    # outside the caves: the dungeon gets mz_ice_halls
+    "The Darkwhisper Approach": "dw_gorge",       # the open gorge up to the door is the WS3 gorge picture
     "Mazthoril": "mz_ice_halls",                  # WS3: the blue dragons' caves; the lair is for its last bosses
     "Darkwhisper Gorge": "dw_gorge",              # WS3: the demon gorge; the depths are for its last bosses
     "Deadwind West": "deadwind_west",             # the dead forest and the Widows' Wood
