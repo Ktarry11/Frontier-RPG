@@ -4471,6 +4471,10 @@ class Character(StatusEffectMixin):
         if not casting:
             return 1.0
         extra = self.get_talent_effect("mana_regen_while_casting", 0.0) if hasattr(self, "get_talent_effect") else 0.0
+        # and from a buff (Mage Armor, 3 Dec 2026): casting_regen_pct, a fraction like the talents'
+        if hasattr(self, "get_status_stat_mod"):
+            buff = self.get_status_stat_mod("casting_regen_pct") or 0.0
+            extra = (extra or 0.0) + (buff / 100.0 if buff > 1 else buff)
         return max(0.0, min(1.0, self.CASTING_SPIRIT_REGEN + (extra or 0.0)))
 
     def mana_per_turn(self, casting=False):
@@ -4480,6 +4484,12 @@ class Character(StatusEffectMixin):
         if getattr(self, "mana", 0) <= 0:
             return 0
         spirit = self.effective_spirit * self.MANA_PER_SPIRIT_PER_TURN * self.spirit_regen_fraction(casting)
+        # spirit_regen_pct from a buff multiplies the Spirit part (Innervate: +400%, Kyle 3 Dec 2026: "druid innervate
+        # should regen mana based on spirit, 350 mana is a joke")
+        if hasattr(self, "get_status_stat_mod"):
+            boost = self.get_status_stat_mod("spirit_regen_pct") or 0.0
+            if boost:
+                spirit *= 1.0 + (boost / 100.0 if boost > 1 else boost)
         # the bar is world-curve sized (combat/world_curve.py), so what refills it is too
         from combat.world_curve import world_scale as _world_scale
         return (spirit + self.mp5_total()) * _world_scale(self.level)
