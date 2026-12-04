@@ -96,11 +96,11 @@ LINES = {
               "Sweet, and it clears the head.", [
         ("Honey Cakes", {F: 1, H: 1}, "Food_73CinnamonRoll.png"),
         ("Baked Apples", {FR: 2, H: 1}, "Food_19.png"),
-        ("Orchard Tart", {F: 2, FR: 2}, "Food_10.png"),
+        ("Orchard Tart", {F: 2, FR: 2, "egg_speckled": 1}, "Food_10.png"),      # a gathered extra (3 Dec 2026)
         ("Sage-Honey Roast", {M: 2, H: 2}, "Food_18.png"),
         ("Fruit-Stuffed Loin", {M: 2, FR: 2}, "Food_105_SnowPlum.png"),
         ("Mead-Glazed Steak", {M: 2, H: 2}, "Food_108_MeadCaribou.png"),
-        ("Vigil Pudding", {F: 2, FR: 2, H: 2}, "Food_146_CakeSlice.png"),
+        ("Vigil Pudding", {F: 2, FR: 2, H: 2, "egg_giant": 1}, "Food_146_CakeSlice.png"),
         ("Seer's Table", {M: 2, FR: 2, H: 2}, "Food_145_Cake.png")]),
     "spiced": ({"attack_power": A(6, 10, 14, 20, 26, 30, 36, 44)},
                "Hot enough to make you want to hit something.", [
@@ -127,7 +127,7 @@ LINES = {
         ("Cheese Toastie", {B: 1, C: 1}, "Food_35.png"),
         ("Herder's Melt", {M: 1, C: 1, B: 1}, "Food_04.png"),
         ("Shepherd's Bake", {M: 2, C: 1, R: 1}, "Food_102_FlatBread.png"),
-        ("Mender's Gratin", {R: 2, C: 2}, "Food_100_HardCheese.png"),
+        ("Mender's Gratin", {R: 2, C: 2, "egg_speckled": 1}, "Food_100_HardCheese.png"),
         ("Hearthkeeper's Pie", {M: 2, C: 2, F: 1}, "Food_94_GaradarSharp .png"),
         ("Chaplain's Platter", {M: 2, C: 2, B: 1}, "Food_95_Grainbread.png"),
         ("Mercy Roast", {M: 2, C: 2, R: 1}, "Food_101_SourCheese.png"),
