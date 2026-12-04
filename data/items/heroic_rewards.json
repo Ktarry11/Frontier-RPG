@@ -4201,19 +4201,19 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "strength": 16,
+        "intellect": 16
       },
       "secondary_stats": {
-        "block_value": 20
+        "attack_power": 43
       },
       "armor_value": 910,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "A gilded shield with a sunburst on its face. It's warm even in the snow.",
-      "identity": "shield_tank",
+      "identity": "crusader",
       "icon_id": "gear_epic_fq_sunward_aegis",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -4231,19 +4231,19 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "intellect": 11
       },
       "secondary_stats": {
-        "block_value": 20
+        "spell_power": 42,
+        "crit_chance_spell": 17
       },
       "armor_value": 910,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "A shield of black glass with seven silver stars set in it. Hit it and they flare.",
-      "identity": "shield_tank",
+      "identity": "caster_crit",
       "icon_id": "gear_epic_fq_aegis_of_the_seventh_star",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -4293,17 +4293,17 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "stamina": 33,
+        "strength": 13
       },
       "secondary_stats": {
-        "block_value": 20
+        "defense_rating": 27
       },
       "armor_value": 910,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "The line held at the last ford because the woman with this shield didn't take a step back.",
-      "identity": "shield_tank",
+      "identity": "tank",
       "icon_id": "gear_epic_fq_bulwark_of_the_unbroken_line",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -4321,19 +4321,19 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 22,
-        "strength": 8
+        "agility": 18,
+        "stamina": 10
       },
       "secondary_stats": {
-        "block_value": 20
+        "attack_power": 47
       },
       "armor_value": 910,
       "required_level": 60,
       "sell_price": 34784,
       "flavor_text": "A gnomish shield with a clockwork rim that spins when it's hit. Nobody's sure it needs to.",
-      "identity": "shield_tank",
+      "identity": "agility",
       "icon_id": "gear_epic_fq_cogwork_kite_shield",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -5296,17 +5296,17 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 15,
-        "strength": 6
+        "strength": 12,
+        "stamina": 7
       },
       "secondary_stats": {
-        "block_value": 14
+        "attack_power": 32
       },
       "armor_value": 673,
       "required_level": 60,
       "sell_price": 18279,
       "flavor_text": "Durnholde's gate shield. The Baron's guard held the door with it for nine years.",
-      "identity": "shield_tank",
+      "identity": "strength",
       "icon_id": "gear_inv_shield_02",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
