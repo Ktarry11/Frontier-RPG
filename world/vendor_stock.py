@@ -82,6 +82,12 @@ def resolve_vendor_item(item_id, consumable_manager=None, gathering_manager=None
     # data/items/secret_uniques.json, the same shape as a boss's fixed drop.
     if isinstance(item_id, str) and item_id.startswith("unique:"):
         return make_unique(item_id[len("unique:"):])
+    if isinstance(item_id, str) and item_id.startswith("heroicdrop:"):
+        # A BOSS'S HEROIC DROP, exactly as it drops on a heroic run (the Frontier Quartermasters' Heroic line,
+        # tools/build_heroic_rewards.heroic_shelf): heroicdrop:<boss>|<item name>
+        boss, _, name = item_id[len("heroicdrop:"):].partition("|")
+        from world.atlas import drop_item
+        return drop_item(boss, "heroic", name)
     # A COLLECTABLE (a quartermaster's Exalted mount, world/faction_manager.vendor_unlocks)
     if isinstance(item_id, str) and item_id.startswith("collection:"):
         from world.collection import make_item as make_collectable

@@ -10,7 +10,9 @@ capital cities only. Org, UC, and Auerlion", "we should have an icon for them on
   2. a quartermaster stands in Orgrimmar, the Undercity and Aurelion and nowhere else, on a walkable tile, trading
      for marks; every item on the shelf resolves, has a whole positive price in marks and lands in one of the shelf's
      tabs, and no tab is empty
-  3. the Pathfinder line is item level 66 and the Horizon line 68 and dearer, all worn at 60
+  3. the Frontier line (4 Dec 2026) is all item level 69 epics worn at 60, priced by slot (a two-hander costs a
+     one-hander plus an off-hand), each with its own epic picture; every trinket does something, and every proc
+     has a chance and an internal cooldown; none of them is in a loot table, a chest or another seller's stock
   4. every dungeon's last boss (the last floor of every dungeon chain) has a heroic-only item at 66, and the roll
      gives it at its chance and never to a boss that isn't a last boss
   5. nothing the quartermasters sell and no heroic-only item can go on the auction house or in the mail
@@ -130,19 +132,40 @@ def main():
         check(scr.vendor_inventory == sorted(scr.vendor_inventory, key=scr._shelf_key),
               f"{v['name']}'s shelf isn't sorted by tab and slot")
 
-    # 3. the two lines
-    path = [d for d in items.values() if d.get("frontier_line") == "path"]
-    hor = [d for d in items.values() if d.get("frontier_line") == "horizon"]
-    check(path and all(d["item_level"] == 66 for d in path), "a Pathfinder piece isn't item level 66")
-    check(hor and all(d["item_level"] == 68 for d in hor), "a Horizon piece isn't item level 68")
-    check(all(d.get("required_level") == 60 for d in path + hor), "a quartermaster piece isn't worn at 60")
-    by_slot = {}
-    for d in path:
-        by_slot.setdefault(d["slot"], []).append(d["frontier_price"])
-    for d in hor:
-        if d["slot"] in by_slot:
-            check(d["frontier_price"] > max(by_slot[d["slot"]]), f"{d['name']} isn't dearer than the Pathfinder "
-                                                                 f"pieces in its slot")
+    # 3. the Frontier line
+    fr = [d for d in items.values() if d.get("frontier_line")]
+    check(fr and all(d["item_level"] == 69 and d["rarity"] == "epic" for d in fr), "a Frontier piece isn't a 69 epic")
+    check(all(d.get("required_level") == 60 for d in fr), "a Frontier piece isn't worn at 60")
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_heroic_rewards as BH
+    for d in fr:
+        key = "two_hand" if d.get("weapon_type") in BH.TWO_HANDED else d["slot"]
+        check(d["frontier_price"] == BH.FRONTIER_PRICE[key], f"{d['name']} isn't priced by its slot")
+        check(str(d.get("icon_id", "")).startswith("gear_epic_fq_")
+              and (ROOT / f"assets/icons/gear/{d['icon_id']}.png").exists(), f"{d['name']} has no picture of its own")
+        if d["slot"] == "trinket":
+            check(d.get("proc") or d.get("use"), f"{d['name']} is a trinket that does nothing")
+        if d.get("proc"):
+            check(d["proc"].get("chance") and d["proc"].get("icd"), f"{d['name']}'s proc has no chance or cooldown")
+    check(BH.FRONTIER_PRICE["two_hand"] == BH.FRONTIER_PRICE["main_hand"] + BH.FRONTIER_PRICE["off_hand"],
+          "a two-hander doesn't cost a one-hander plus an off-hand")
+    check(len({d["icon_id"] for d in fr}) == len(fr), "two Frontier pieces share a picture")
+    # bought, never dropped (Kyle, 4 Dec 2026: "These should not be dropable. Only bought")
+    names = {d["name"] for d in fr}
+    ids = {iid for iid, d in items.items() if d.get("frontier_line")}
+    for path in list((ROOT / "data").rglob("*.json")):
+        if path.name in ("heroic_rewards.json",):
+            continue
+        txt = path.read_text(encoding="utf-8", errors="ignore")
+        if path.name == "vendors.json":
+            vd = json.loads(txt)
+            for vv in vd["vendors"]:
+                if not str(vv.get("vendor_id", "")).startswith("fq_"):
+                    hit = [x for x in vv.get("sells") or [] if str(x).partition(":")[2] in ids]
+                    check(not hit, f"{vv['vendor_id']} sells Frontier pieces: {hit[:3]}")
+            continue
+        hit = [n for n in names if f'"{n}"' in txt] + [i for i in ids if f'"{i}"' in txt or f'unique:{i}"' in txt]
+        check(not hit, f"{path.relative_to(ROOT)} holds Frontier pieces, so they could drop: {hit[:3]}")
     check(not any("badge" in d["name"].lower() for d in items.values()), "an item is called a badge")
 
     # 4. heroic-only items, one per dungeon's last boss
@@ -185,7 +208,7 @@ def main():
     ms = (ROOT / "ui/screens/map_screen.py").read_text(encoding="utf-8")
     check('"frontier"' in ms and "frontier_mark.png" in ms, "the map has no glyph for the quartermasters")
 
-    print(f"{len(fq)} Frontier Quartermasters; {len(path)} Pathfinder (66) and {len(hor)} Horizon (68) pieces; "
+    print(f"{len(fq)} Frontier Quartermasters; {len(fr)} Frontier epics (69); "
           f"{len(only)} heroic-only items for {len(finals)} dungeons")
     if FAILS:
         print(f"FAIL ({len(FAILS)})")

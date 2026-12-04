@@ -684,10 +684,7 @@ def shelf():
         sells.append(gid)
         prices[gid] = n
         tabs[gid] = tab
-    for kit, n in KITS.items():
-        sells.append(kit)
-        prices[kit] = int(round(n * KIT_PACE))
-        tabs[kit] = "workshop"
+    # (no upgrade kits since 4 Dec 2026, Kyle: "no upgrade kits" - crafters make them, and marks shouldn't buy gold)
     return sells, prices, tabs
 
 
