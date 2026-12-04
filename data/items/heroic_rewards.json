@@ -163,6 +163,396 @@
           }
         }
       }
+    },
+    "fq_stillwater": {
+      "name": "The Lens of Stillwater",
+      "pieces": {
+        "neck": "Stillwater Pendant",
+        "ring1": "Stillwater Loop",
+        "ring2": "Stillwater Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "arcane_spell_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 20,
+            "icd": 4,
+            "splash_damage": {
+              "pct": 0.4,
+              "school": "arcane",
+              "max_targets": 2
+            },
+            "describe": "Your critical strikes have a chance to refract through the lens, striking up to two other enemies for 40% as much arcane damage."
+          }
+        }
+      }
+    },
+    "fq_hollow_chorus": {
+      "name": "The Hollow Chorus",
+      "pieces": {
+        "neck": "Hollow Chorus Choker",
+        "ring1": "Hollow Chorus Ring",
+        "ring2": "Hollow Chorus Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "shadow_spell_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 2,
+            "ticks_only": true,
+            "leech_pct": 0.5,
+            "describe": "Each tick of your damage over time has a chance to drain half of it back to you as health."
+          }
+        }
+      }
+    },
+    "fq_cinderborn": {
+      "name": "The Cinderborn Oath",
+      "pieces": {
+        "neck": "Cinderborn Torc",
+        "ring1": "Cinderborn Ring",
+        "ring2": "Cinderborn Seal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "fire_spell_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 30,
+            "icd": 4,
+            "school_filter": "fire",
+            "apply_effect": {
+              "effect_id": "fq_cinderburn",
+              "name": "Cinderburn",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 20,
+              "damage_school": "fire",
+              "power_coef": 0.5,
+              "on_target": true
+            },
+            "describe": "Your fire critical strikes have a chance to set the target smouldering, burning it over 3 turns. Grows with your spell power."
+          }
+        }
+      }
+    },
+    "fq_thunderhead": {
+      "name": "The Thunderhead Accord",
+      "pieces": {
+        "neck": "Thunderhead Amulet",
+        "ring1": "Thunderhead Ring",
+        "ring2": "Thunderhead Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "nature_spell_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 4,
+            "damage_flat": 80,
+            "school": "nature",
+            "describe": "Your damaging spells have a chance to call down a lightning strike on the target for 80 nature damage."
+          }
+        }
+      }
+    },
+    "fq_verdant": {
+      "name": "The Verdant Ring",
+      "pieces": {
+        "neck": "Verdant Chain",
+        "ring1": "Verdant Ring",
+        "ring2": "Verdant Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 2,
+            "ticks_only": true,
+            "grant_resource": {
+              "resource": "mana",
+              "pct_max": 0.02
+            },
+            "describe": "Each tick of your heals over time has a chance to return 2% of your mana."
+          }
+        }
+      }
+    },
+    "fq_tidecaller": {
+      "name": "The Tidecaller's Promise",
+      "pieces": {
+        "neck": "Tidecaller's Shell",
+        "ring1": "Tidecaller's Ring",
+        "ring2": "Tidecaller's Loop"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 30,
+            "mp5": 6
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 12,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.3,
+              "max_targets": 2
+            },
+            "describe": "Your heals have a chance to wash over up to two other allies for 30% as much."
+          }
+        }
+      }
+    },
+    "fq_lightbearer": {
+      "name": "The Lightbearer's Vow",
+      "pieces": {
+        "neck": "Lightbearer's Medallion",
+        "ring1": "Lightbearer's Ring",
+        "ring2": "Lightbearer's Signet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 25,
+            "icd": 4,
+            "smart_heal_pct": 50,
+            "describe": "Your critical heals and strikes have a chance to send half as much healing to your most wounded ally."
+          }
+        }
+      }
+    },
+    "fq_shieldwall": {
+      "name": "The Shieldwall Covenant",
+      "pieces": {
+        "neck": "Shieldwall Gorget",
+        "ring1": "Shieldwall Ring",
+        "ring2": "Shieldwall Signet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "block_value": 30,
+            "stamina": 15
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_block",
+            "chance": 20,
+            "icd": 3,
+            "damage_flat": 60,
+            "describe": "When you block, you have a chance to slam the attacker with your shield for 60 damage."
+          }
+        }
+      }
+    },
+    "fq_thickhide": {
+      "name": "The Thickhide Clan",
+      "pieces": {
+        "neck": "Thickhide Fang-Cord",
+        "ring1": "Thickhide Claw Ring",
+        "ring2": "Thickhide Bone Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "dodge_rating": 15,
+            "agility": 15
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_dodge",
+            "chance": 30,
+            "icd": 3,
+            "heal_flat": 50,
+            "describe": "When you dodge, you have a chance to shake it off and heal for 50."
+          }
+        }
+      }
+    },
+    "fq_ironjaw": {
+      "name": "The Ironjaw Brotherhood",
+      "pieces": {
+        "neck": "Ironjaw Chain",
+        "ring1": "Ironjaw Knuckle-Ring",
+        "ring2": "Ironjaw Seal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "strength": 20
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 12,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "fq_deep_wound",
+              "name": "Deep Wound",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 20,
+              "damage_school": "physical",
+              "power_coef": 0.3,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a deep wound, making the target bleed over 3 turns. Grows with your attack power."
+          }
+        }
+      }
+    },
+    "fq_longwatch": {
+      "name": "The Longwatch Company",
+      "pieces": {
+        "neck": "Longwatch Whistle-Cord",
+        "ring1": "Longwatch Ring",
+        "ring2": "Longwatch Signet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 50
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 15,
+            "icd": 4,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to let you loose a second shot at once."
+          }
+        }
+      }
+    },
+    "fq_dawnward": {
+      "name": "The Dawnward Compact",
+      "pieces": {
+        "neck": "Dawnward Pendant",
+        "ring1": "Dawnward Ring",
+        "ring2": "Dawnward Seal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 30,
+            "healing_power": 30
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 12,
+            "icd": 3,
+            "smart_heal_pct": 30,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 30% of the damage they deal."
+          }
+        }
+      }
+    },
+    "fq_beastbond": {
+      "name": "The Beastbond Pact",
+      "pieces": {
+        "neck": "Beastbond Totem-Cord",
+        "ring1": "Beastbond Ring",
+        "ring2": "Beastbond Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 50
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_cast",
+            "chance": 12,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "fq_beastbond",
+              "name": "Beastbond",
+              "effect_type": "buff",
+              "duration": 4,
+              "stat_mods": {
+                "damage_dealt_pct": 20
+              },
+              "on_pets": true
+            },
+            "describe": "Your abilities have a chance to bind you to your pets, raising the damage they deal by 20% for 4 turns."
+          }
+        }
+      }
+    },
+    "fq_binders_covenant": {
+      "name": "The Binder's Covenant",
+      "pieces": {
+        "neck": "Binder's Phylactery-Chain",
+        "ring1": "Binder's Ring",
+        "ring2": "Binder's Seal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 30
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_cast",
+            "chance": 12,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "fq_binders_covenant",
+              "name": "Covenant Bound",
+              "effect_type": "buff",
+              "duration": 4,
+              "stat_mods": {
+                "damage_dealt_pct": 20
+              },
+              "on_pets": true
+            },
+            "describe": "Your spells have a chance to call on the covenant, raising the damage your summoned servants deal by 20% for 4 turns."
+          }
+        }
+      }
     }
   },
   "items": {
@@ -5269,6 +5659,1131 @@
       "bound": true,
       "never_drops": true,
       "set_id": "fq_oathstone"
+    },
+    "fq_stillwater_pendant": {
+      "name": "Stillwater Pendant",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 45,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A drop of water that never fell, held still in crystal.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_fq_stillwater_pendant",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_stillwater"
+    },
+    "fq_stillwater_loop": {
+      "name": "Stillwater Loop",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 45,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Look through it and the world bends a little.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_fq_stillwater_loop",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_stillwater"
+    },
+    "fq_stillwater_band": {
+      "name": "Stillwater Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 45,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Clear as a frozen lake, and just as cold.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_fq_stillwater_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_stillwater"
+    },
+    "fq_hollow_chorus_choker": {
+      "name": "Hollow Chorus Choker",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "You can hear singing when it's quiet. Nobody else can.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_hollow_chorus_choker",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hollow_chorus"
+    },
+    "fq_hollow_chorus_ring": {
+      "name": "Hollow Chorus Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "One voice of the choir. It wants the others back.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_hollow_chorus_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hollow_chorus"
+    },
+    "fq_hollow_chorus_band": {
+      "name": "Hollow Chorus Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The quietest voice, and the hungriest.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_hollow_chorus_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hollow_chorus"
+    },
+    "fq_cinderborn_torc": {
+      "name": "Cinderborn Torc",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Forged in a fire that's still burning somewhere under the mountain.",
+      "identity": "fire",
+      "icon_id": "gear_epic_fq_cinderborn_torc",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_cinderborn"
+    },
+    "fq_cinderborn_ring": {
+      "name": "Cinderborn Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Too hot to hold for long, and you won't want to.",
+      "identity": "fire",
+      "icon_id": "gear_epic_fq_cinderborn_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_cinderborn"
+    },
+    "fq_cinderborn_seal": {
+      "name": "Cinderborn Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Pressed into molten rock by someone who swore never to let it cool.",
+      "identity": "fire",
+      "icon_id": "gear_epic_fq_cinderborn_seal",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_cinderborn"
+    },
+    "fq_thunderhead_amulet": {
+      "name": "Thunderhead Amulet",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 48,
+        "haste": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A bead of storm-glass that flickers before the weather turns.",
+      "identity": "storm",
+      "icon_id": "gear_epic_fq_thunderhead_amulet",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thunderhead"
+    },
+    "fq_thunderhead_ring": {
+      "name": "Thunderhead Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 48,
+        "haste": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "It tingles when you point at something.",
+      "identity": "storm",
+      "icon_id": "gear_epic_fq_thunderhead_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thunderhead"
+    },
+    "fq_thunderhead_band": {
+      "name": "Thunderhead Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 48,
+        "haste": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Copper and iron twisted together, so the lightning has somewhere to go.",
+      "identity": "storm",
+      "icon_id": "gear_epic_fq_thunderhead_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thunderhead"
+    },
+    "fq_verdant_chain": {
+      "name": "Verdant Chain",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A chain of living vine. It blooms when someone near you is healing.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_verdant_chain",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_verdant"
+    },
+    "fq_verdant_ring": {
+      "name": "Verdant Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A green ring that smells of rain on leaves.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_verdant_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_verdant"
+    },
+    "fq_verdant_band": {
+      "name": "Verdant Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "It grows a little every spring. Nobody knows where it gets the gold.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_verdant_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_verdant"
+    },
+    "fq_tidecallers_shell": {
+      "name": "Tidecaller's Shell",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Hold it to your ear and you hear the sea, and something calling back.",
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_fq_tidecaller_s_shell",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_tidecaller"
+    },
+    "fq_tidecallers_ring": {
+      "name": "Tidecaller's Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Mother-of-pearl, cool and always a little wet.",
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_fq_tidecaller_s_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_tidecaller"
+    },
+    "fq_tidecallers_loop": {
+      "name": "Tidecaller's Loop",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Worn by a shaman who promised the sea she'd send everyone home.",
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_fq_tidecaller_s_loop",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_tidecaller"
+    },
+    "fq_lightbearers_medallion": {
+      "name": "Lightbearer's Medallion",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A gold sun, worn smooth by a thumb that rubbed it before every prayer.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_fq_lightbearer_s_medallion",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_lightbearer"
+    },
+    "fq_lightbearers_ring": {
+      "name": "Lightbearer's Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "It glows faintly in the dark, enough to read by.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_fq_lightbearer_s_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_lightbearer"
+    },
+    "fq_lightbearers_signet": {
+      "name": "Lightbearer's Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The seal of an order that swore to carry the light into every dark place.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_fq_lightbearer_s_signet",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_lightbearer"
+    },
+    "fq_shieldwall_gorget": {
+      "name": "Shieldwall Gorget",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 20,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "block_value": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Plate links taken from the shoulders of a line that never broke.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_shieldwall_gorget",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_shieldwall"
+    },
+    "fq_shieldwall_ring": {
+      "name": "Shieldwall Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 20,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "block_value": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A band of beaten steel, scarred where a blade caught it.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_shieldwall_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_shieldwall"
+    },
+    "fq_shieldwall_signet": {
+      "name": "Shieldwall Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 20,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "block_value": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Every member of the wall wore one, and every one of them held.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_fq_shieldwall_signet",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_shieldwall"
+    },
+    "fq_thickhide_fang_cord": {
+      "name": "Thickhide Fang-Cord",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 18,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Teeth from every bear the clan ever raised, strung on a thong of their hide.",
+      "identity": "feral_guard",
+      "icon_id": "gear_epic_fq_thickhide_fang_cord",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thickhide"
+    },
+    "fq_thickhide_claw_ring": {
+      "name": "Thickhide Claw Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 18,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "One great claw, bent round. It's still sharp.",
+      "identity": "feral_guard",
+      "icon_id": "gear_epic_fq_thickhide_claw_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thickhide"
+    },
+    "fq_thickhide_bone_band": {
+      "name": "Thickhide Bone Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 18,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Carved from an old bear's bone, polished by a lifetime of paws.",
+      "identity": "feral_guard",
+      "icon_id": "gear_epic_fq_thickhide_bone_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_thickhide"
+    },
+    "fq_ironjaw_chain": {
+      "name": "Ironjaw Chain",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A heavy chain that once held a gate. It still holds.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_fq_ironjaw_chain",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_ironjaw"
+    },
+    "fq_ironjaw_knuckle_ring": {
+      "name": "Ironjaw Knuckle-Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Made for a fist, and better for hitting than for wearing.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_fq_ironjaw_knuckle_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_ironjaw"
+    },
+    "fq_ironjaw_seal": {
+      "name": "Ironjaw Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The brotherhood only had one rule, and it's cut into the face of this ring.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_fq_ironjaw_seal",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_ironjaw"
+    },
+    "fq_longwatch_whistle_cord": {
+      "name": "Longwatch Whistle-Cord",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The signal whistle of a company that watched the border for a hundred years.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_fq_longwatch_whistle_cord",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_longwatch"
+    },
+    "fq_longwatch_ring": {
+      "name": "Longwatch Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A thumb-ring, grooved by ten thousand bowstrings.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_fq_longwatch_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_longwatch"
+    },
+    "fq_longwatch_signet": {
+      "name": "Longwatch Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The company's mark, a single open eye.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_fq_longwatch_signet",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_longwatch"
+    },
+    "fq_dawnward_pendant": {
+      "name": "Dawnward Pendant",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A sunburst on a chain, warm as the first light over a hill.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_fq_dawnward_pendant",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_dawnward"
+    },
+    "fq_dawnward_ring": {
+      "name": "Dawnward Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Silver, with a little gold sun set in it.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_fq_dawnward_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_dawnward"
+    },
+    "fq_dawnward_seal": {
+      "name": "Dawnward Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The seal of a pact between those who fight and those who mend.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_fq_dawnward_seal",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_dawnward"
+    },
+    "fq_beastbond_totem_cord": {
+      "name": "Beastbond Totem-Cord",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A cord braided with fur from every animal that's ever followed you home.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_fq_beastbond_totem_cord",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_beastbond"
+    },
+    "fq_beastbond_ring": {
+      "name": "Beastbond Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Your pet sniffs at it, then settles, as if it's been told something.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_fq_beastbond_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_beastbond"
+    },
+    "fq_beastbond_band": {
+      "name": "Beastbond Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A ring of carved horn. Animals don't startle near it.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_fq_beastbond_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_beastbond"
+    },
+    "fq_binders_phylactery_chain": {
+      "name": "Binder's Phylactery-Chain",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A tiny bone cage on a chain. Something inside agreed to serve.",
+      "identity": "caster",
+      "icon_id": "gear_epic_fq_binder_s_phylactery_chain",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_binders_covenant"
+    },
+    "fq_binders_ring": {
+      "name": "Binder's Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Inscribed with the terms of a pact. The small print is very small.",
+      "identity": "caster",
+      "icon_id": "gear_epic_fq_binder_s_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_binders_covenant"
+    },
+    "fq_binders_seal": {
+      "name": "Binder's Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The seal that closes every binding. It's never been broken.",
+      "identity": "caster",
+      "icon_id": "gear_epic_fq_binder_s_seal",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_binders_covenant"
     },
     "hb_halo_of_floating_shards": {
       "name": "Halo of Floating Shards",
