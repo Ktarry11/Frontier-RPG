@@ -1156,6 +1156,8 @@ class Character(StatusEffectMixin):
             self.current_energy = 0
         self._recalculate_derived_stats()
         self._carry_health_through_max_change(old_max_health, old_current_health)
+        if hasattr(self, "_sync_cryo_converted_abilities"):
+            self._sync_cryo_converted_abilities()
         return True, f"{self.name} shifts into {form['name']}."
 
     def _carry_health_through_max_change(self, old_max_health, old_current_health):
@@ -1208,6 +1210,8 @@ class Character(StatusEffectMixin):
             self.current_energy = 0
         self._recalculate_derived_stats()
         self._carry_health_through_max_change(old_max_health, old_current_health)
+        if hasattr(self, "_sync_cryo_converted_abilities"):
+            self._sync_cryo_converted_abilities()
         return True, f"{self.name} reverts to normal form."
 
     def get_basic_attack_id(self):
@@ -2710,8 +2714,11 @@ class Character(StatusEffectMixin):
         talent_tree_screen.py's spend/refund handlers.
         """
         effects = self.get_talent_effects()
-        frostbolt_on = bool(effects.get("cryo_convert_frostbolt"))
-        ice_lance_on = bool(effects.get("cryo_convert_ice_lance"))
+        # ONLY IN THE STANCE (3 Dec 2026): the talents teach it, the Cryotherapy stance switches it on, and the stance
+        # is where the damage and Mana price are paid (combat/forms.py "cryotherapy")
+        in_stance = getattr(self, "current_form", None) == "cryotherapy"
+        frostbolt_on = in_stance and bool(effects.get("cryo_convert_frostbolt"))
+        ice_lance_on = in_stance and bool(effects.get("cryo_convert_ice_lance"))
         for ability in self.ability_book.get_all_abilities():
             if ability.ability_id == "mage_frostbolt":
                 ability.cryo_converted = frostbolt_on

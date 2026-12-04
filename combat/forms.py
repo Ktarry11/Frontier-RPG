@@ -112,6 +112,21 @@ FORMS = {
         "description": "Increases healing done by 6% and reduces the Mana cost of your heal-over-time spells by 20%.",
         "stat_mods": {"healing_done": 0.06, "hot_cost_pct": 0.20},
     },
+    # A STANCE, NOT A SHAPE (Kyle, 3 Dec 2026: "frostbolt needs to cost way way way more when it gets cryotherapy ...
+    # give cryotherapist a 'stance' that causes reduced frostbolt / icelance damage, increased frostbolt / icelance
+    # cost, and allows it to do the healing....so that way theres a tradeoff. Like a T0 talent"). Cryobolt and Cryolance
+    # only turn the nukes into heals while the mage is in it (Character._sync_cryo_converted_abilities); in it they hit
+    # for 30% less and cost 90% more. No art: the mage walks as himself.
+    "cryotherapy": {
+        "name": "Cryotherapy",
+        "class": "Mage",
+        "level_req": 10,
+        "resource_type": ResourceType.MANA,
+        "description": ("A healer's stance. Your Frostbolt (and Ice Lance, with Cryolance) heals your neediest ally, "
+                        "but deals 30% less damage and costs 90% more Mana."),
+        "stat_mods": {"ability_mage_frostbolt_damage": -0.30, "ability_mage_ice_lance_damage": -0.30,
+                      "ability_mage_frostbolt_cost_pct": -0.90, "ability_mage_ice_lance_cost_pct": -0.90},
+    },
     "shadowform": {
         "name": "Shadowform",
         "class": "Priest",
