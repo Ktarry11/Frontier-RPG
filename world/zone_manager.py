@@ -118,6 +118,8 @@ class ZoneManager:
         from world.prop_clearance import clear_props_through_props
         self.props_cleared_off_props = sum(
             clear_props_through_props(entry["tilemap"]) for entry in self.zones.values())
+        from world.prop_clearance import save_footprints
+        save_footprints()
 
         # Hidden paths, hidden sellers, one-time caches and the map's lies about them
         # (world/secrets.py). Last, so nothing above moves a cache or a passage after it is laid.

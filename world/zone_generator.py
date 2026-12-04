@@ -5659,18 +5659,116 @@ def _save_world(key, zones):
         print(f"[world] couldn't save the built world ({e}); the next launch will build it again")
 
 
+# ONLY WHAT THE BUILD READS (Kyle, 4 Dec 2026: "Can you check initial frontier load time please?"). The key above
+# watched every .py in tools/ and every data file, so a new quest, a callboard notice or a balance number rebuilt all
+# the maps on the next launch: about two minutes, after nearly every update. A fresh build now writes down what it
+# actually read (the project's own modules it ran, and every data file it opened) to .cache/world_deps.json, and
+# the next launch keys on those files and the tile art alone. No list yet, or an unreadable one: the old wide key.
+_DEPS_PATH = _CACHE_DIR / "world_deps.json"
+#: modules that are the game's screens and state, not the world: loaded before the build, never read by it
+_DEPS_SKIP_MODS = ("ui.", "core.")
+#: data folders no map is built from: quests, gear, factions, balance, talk, classes and the trades
+_DEPS_SKIP_DATA = tuple(f"data/{d}" for d in (
+    "saves", "_saves_qa_backup", "quests", "items", "factions", "atlas", "balance", "banter", "abilities", "talents",
+    "training", "races", "reference", "migrations", "collection", "consumables", "loot", "crafting", "professions",
+    "blacksmithing", "leatherworking", "enchanting", "jewelcrafting", "runecrafting"))
+
+
+def _deps_key():
+    import hashlib
+    import json as _json
+    try:
+        deps = _json.loads(_DEPS_PATH.read_text(encoding="utf-8"))
+        if deps.get("version") != _CACHE_VERSION or not deps.get("files"):
+            return None
+    except Exception:
+        return None
+    h = hashlib.sha1(f"deps-v{_CACHE_VERSION}".encode())
+    for rel in ["config.py", "world/zone_generator.py"] + sorted(deps["files"]):
+        try:
+            st = (_ROOT / rel).stat()
+        except OSError:
+            return None                          # a file the build read is gone: build again
+        h.update(f"{rel}|{st.st_size}|{st.st_mtime_ns}".encode())
+    # The data the build might have read before the recording started (a table loaded and kept earlier in the
+    # launch) still counts: every data file, except the folders that are plainly not maps.
+    for top, exts in (("data", (".json",)), ("assets/tiles", None)):
+        for dirpath, dirnames, filenames in _os.walk(_ROOT / top):
+            rd = _os.path.relpath(dirpath, _ROOT).replace(_os.sep, "/")
+            if rd.startswith(_DEPS_SKIP_DATA) or "__pycache__" in rd:
+                dirnames[:] = []
+                continue
+            dirnames.sort()
+            for fn in sorted(filenames):
+                if exts and not fn.endswith(exts):
+                    continue
+                try:
+                    st = _os.stat(_os.path.join(dirpath, fn))
+                except OSError:
+                    continue
+                h.update(f"{rd}/{fn}|{st.st_size}|{st.st_mtime_ns}".encode())
+    return "d" + h.hexdigest()[:15]
+
+
+def _build_recording_deps():
+    """_build_all_zones, writing down every project file it opens and every project module it has loaded."""
+    import builtins
+    import io
+    import json as _json
+    import sys as _sys
+    opened = set()
+    root = str(_ROOT)
+    real_open, real_io_open = builtins.open, io.open
+
+    def _note(f):
+        try:
+            p = _os.path.abspath(_os.fspath(f))
+        except TypeError:
+            return
+        if p.startswith(root) and "/.cache/" not in p and "/data/saves" not in p:
+            opened.add(_os.path.relpath(p, root).replace(_os.sep, "/"))
+
+    def _open(file, *a, **k):
+        _note(file)
+        return real_open(file, *a, **k)
+
+    def _io_open(file, *a, **k):
+        _note(file)
+        return real_io_open(file, *a, **k)
+
+    builtins.open, io.open = _open, _io_open
+    try:
+        zones = _build_all_zones()
+    finally:
+        builtins.open, io.open = real_open, real_io_open
+    for name, mod in list(_sys.modules.items()):
+        f = getattr(mod, "__file__", None)
+        if not f or name.startswith(_DEPS_SKIP_MODS):
+            continue
+        f = _os.path.abspath(f)
+        if f.startswith(root) and f.endswith(".py"):
+            opened.add(_os.path.relpath(f, root).replace(_os.sep, "/"))
+    files = sorted(x for x in opened if not x.startswith("assets/tiles/") and (_ROOT / x).is_file())
+    try:
+        _CACHE_DIR.mkdir(exist_ok=True)
+        _DEPS_PATH.write_text(_json.dumps({"version": _CACHE_VERSION, "files": files}, indent=0), encoding="utf-8")
+    except Exception:
+        pass
+    return zones
+
+
 def create_all_zones():
     """Every map in the game: the saved copy when nothing that builds it has changed, otherwise built fresh and
     saved (see the note above)."""
     if _os.environ.get("FRONTIER_NO_ZONE_CACHE"):
         return _build_all_zones()
-    key = _world_key()
+    key = _deps_key() or _world_key()
     zones = _load_saved_world(key)
     if zones is not None:
         return zones
     print("[world] building the world (this happens once after an update; later launches load it in seconds)")
-    zones = _build_all_zones()
-    _save_world(_world_key(), zones)
+    zones = _build_recording_deps()
+    _save_world(_deps_key() or _world_key(), zones)
     return zones
 
 

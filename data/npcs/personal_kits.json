@@ -8701,11 +8701,13 @@
             "rank": 1,
             "level_req": 1,
             "cost": 30,
-            "effect_value": 20
+            "effect_value": 20,
+            "mana_restore_pct": 20
           }
         ],
         "is_instant": true,
-        "mana_restore_pct": 20
+        "mana_restore_pct": 20,
+        "restore_resource_type": "mana"
       }
     ]
   },
@@ -11163,11 +11165,13 @@
             "rank": 1,
             "level_req": 1,
             "cost": 30,
-            "effect_value": 15
+            "effect_value": 15,
+            "mana_restore_pct": 15
           }
         ],
         "is_instant": true,
-        "mana_restore_pct": 15
+        "mana_restore_pct": 15,
+        "restore_resource_type": "mana"
       }
     ]
   },
@@ -12204,11 +12208,13 @@
             "rank": 1,
             "level_req": 1,
             "cost": 30,
-            "effect_value": 15
+            "effect_value": 15,
+            "mana_restore_pct": 15
           }
         ],
         "is_instant": true,
-        "mana_restore_pct": 15
+        "mana_restore_pct": 15,
+        "restore_resource_type": "mana"
       }
     ]
   },
