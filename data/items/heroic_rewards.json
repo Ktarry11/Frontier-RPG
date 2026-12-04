@@ -45,6 +45,126 @@
     "The Underjaw": "hb_underjaw_chain_belt",
     "Archmagister Solenne": "hb_solennes_founding_seal"
   },
+  "sets": {
+    "fq_starcrossed": {
+      "name": "The Starcrossed Trinity",
+      "pieces": {
+        "neck": "Starcrossed Choker",
+        "ring1": "Starcrossed Band",
+        "ring2": "Starcrossed Signet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 30
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 100,
+            "icd": 2,
+            "grant_resource": {
+              "resource": "mana",
+              "pct_max": 0.04
+            },
+            "describe": "Your critical strikes line up the stars and return 4% of your mana."
+          }
+        }
+      }
+    },
+    "fq_hearthkeeper": {
+      "name": "The Hearthkeeper's Circle",
+      "pieces": {
+        "neck": "Hearthkeeper's Locket",
+        "ring1": "Hearthkeeper's Ring",
+        "ring2": "Hearthkeeper's Band"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 45
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 15,
+            "icd": 4,
+            "apply_effect": {
+              "effect_id": "fq_hearthward",
+              "name": "Hearthward",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {},
+              "absorb_pct_max_health": 0.06,
+              "on_target": false,
+              "on_healed": true
+            },
+            "describe": "Your heals have a chance to leave a Hearthward on the ally you healed, absorbing 6% of their health."
+          }
+        }
+      }
+    },
+    "fq_bloodline": {
+      "name": "The Bloodline of the Pack",
+      "pieces": {
+        "neck": "Bloodline Fang-Torc",
+        "ring1": "Bloodline Claw Ring",
+        "ring2": "Bloodline Bone Ring"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 50
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 15,
+            "icd": 4,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to bring the pack in with you, granting a free attack at once."
+          }
+        }
+      }
+    },
+    "fq_oathstone": {
+      "name": "The Oathstone Bond",
+      "pieces": {
+        "neck": "Oathstone Gorget",
+        "ring1": "Oathstone Ring",
+        "ring2": "Oathstone Seal"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "defense_rating": 15,
+            "stamina": 15
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_taken",
+            "chance": 10,
+            "icd": 5,
+            "apply_effect": {
+              "effect_id": "fq_oath_holds",
+              "name": "The Oath Holds",
+              "effect_type": "buff",
+              "duration": 3,
+              "stat_mods": {
+                "armor_pct": 10
+              },
+              "on_target": false
+            },
+            "describe": "When you're struck, you have a chance to hold the oath, raising your armour by 10% for 3 turns."
+          }
+        }
+      }
+    }
+  },
   "items": {
     "fq_starwake_hood": {
       "name": "Starwake Hood",
@@ -4552,6 +4672,604 @@
       "bound": true,
       "never_drops": true
     },
+    "fq_cloak_of_the_wandering_fog": {
+      "name": "Cloak of the Wandering Fog",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "Grey wool that never quite stops moving, as if there were a breeze only it can feel.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_fq_cloak_of_the_wandering_fog",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 30,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "fq_out_of_fog",
+          "name": "Out of the Fog",
+          "effect_type": "buff",
+          "duration": 2,
+          "stat_mods": {
+            "attack_power": 70
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge or parry, you have a chance to step out of the fog with 70 attack power for 2 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_mantle_of_the_ember_wake": {
+      "name": "Mantle of the Ember Wake",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "Its hem smoulders. It's never burned through, and it's never gone out.",
+      "identity": "fire",
+      "icon_id": "gear_epic_fq_mantle_of_the_ember_wake",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 12,
+        "icd": 3,
+        "school_filter": "fire",
+        "apply_effect": {
+          "effect_id": "fq_ember_wake",
+          "name": "Ember Wake",
+          "effect_type": "dot",
+          "duration": 3,
+          "potency": 15,
+          "damage_school": "fire",
+          "power_coef": 0.4,
+          "on_target": true
+        },
+        "describe": "Your fire spells have a chance to leave an Ember Wake on the target, burning it over 3 turns. Grows with your spell power."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_shroud_of_the_gravewind": {
+      "name": "Shroud of the Gravewind",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 53
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "It flutters toward whatever's dying. The spirits it catches go to work for you.",
+      "identity": "void",
+      "icon_id": "gear_epic_fq_shroud_of_the_gravewind",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 3,
+        "leech_pct": {
+          "pct": 0.5,
+          "smart": true
+        },
+        "describe": "When an enemy dies to your attack, its spirit heals your most wounded ally for half the blow that killed it."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_cloak_of_mended_wings": {
+      "name": "Cloak of Mended Wings",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "Stitched from the feathers of birds the healers saved. It's lighter than it should be.",
+      "identity": "healer",
+      "icon_id": "gear_epic_fq_cloak_of_mended_wings",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "pct_max": 0.03
+        },
+        "describe": "Your heals have a chance to return 3% of your mana."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_wolfskin_of_the_last_winter": {
+      "name": "Wolfskin of the Last Winter",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 13
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "The pelt of a wolf that walked out of the worst winter anyone remembers. It's still not cold.",
+      "identity": "tank_any",
+      "icon_id": "gear_epic_fq_wolfskin_of_the_last_winter",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 15,
+        "icd": 4,
+        "heal_flat": 50,
+        "describe": "When you're struck, you have a chance to catch a second wind and heal for 50."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_stormcloak_of_the_highest_peak": {
+      "name": "Stormcloak of the Highest Peak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "nature_spell_power": 48,
+        "haste": 15
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "Cut on a summit in a thunderstorm. The hairs on your arms stand up when you wear it.",
+      "identity": "storm",
+      "icon_id": "gear_epic_fq_stormcloak_of_the_highest_peak",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "fq_static_charge",
+          "name": "Static Charge",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 40
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to charge you, granting 40 haste rating for 3 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_banner_cloak_of_the_silver_vow": {
+      "name": "Banner-Cloak of the Silver Vow",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "A paladin's banner cut down into a cloak after the last stand. It still remembers the charge.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_fq_banner_cloak_of_the_silver_vow",
+      "proc": {
+        "trigger": "on_damage_or_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "fq_silver_vow",
+          "name": "Silver Vow",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 50,
+            "healing_power": 40
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks and heals have a chance to renew the Silver Vow: 50 attack power and 40 healing power for 3 turns."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true
+    },
+    "fq_starcrossed_choker": {
+      "name": "Starcrossed Choker",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Three stars on a silver chain, always a little out of line.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_fq_starcrossed_choker",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_starcrossed"
+    },
+    "fq_starcrossed_band": {
+      "name": "Starcrossed Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "One of the three. It's cold until the other two are near.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_fq_starcrossed_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_starcrossed"
+    },
+    "fq_starcrossed_signet": {
+      "name": "Starcrossed Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The last of the three. Line them up and see what happens.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_fq_starcrossed_signet",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_starcrossed"
+    },
+    "fq_hearthkeepers_locket": {
+      "name": "Hearthkeeper's Locket",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A lock of hair from everyone the hearthkeeper ever nursed back to their feet.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_fq_hearthkeeper_s_locket",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hearthkeeper"
+    },
+    "fq_hearthkeepers_ring": {
+      "name": "Hearthkeeper's Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Warm, like a hand on your shoulder.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_fq_hearthkeeper_s_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hearthkeeper"
+    },
+    "fq_hearthkeepers_band": {
+      "name": "Hearthkeeper's Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Worn thin by years of kneeling beside cots.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_fq_hearthkeeper_s_band",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_hearthkeeper"
+    },
+    "fq_bloodline_fang_torc": {
+      "name": "Bloodline Fang-Torc",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A torc strung with the teeth of a pack that hunted together for nine generations.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_fq_bloodline_fang_torc",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_bloodline"
+    },
+    "fq_bloodline_claw_ring": {
+      "name": "Bloodline Claw Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A curved claw bent round into a ring.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_fq_bloodline_claw_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_bloodline"
+    },
+    "fq_bloodline_bone_ring": {
+      "name": "Bloodline Bone Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 33,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Carved from the alpha's last bone, so the pack runs with you.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_fq_bloodline_bone_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_bloodline"
+    },
+    "fq_oathstone_gorget": {
+      "name": "Oathstone Gorget",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A slab of grey stone on an iron collar, carved with an oath to stand.",
+      "identity": "tank",
+      "icon_id": "gear_epic_fq_oathstone_gorget",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_oathstone"
+    },
+    "fq_oathstone_ring": {
+      "name": "Oathstone Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A stone ring that gets heavier when you think about running.",
+      "identity": "tank",
+      "icon_id": "gear_epic_fq_oathstone_ring",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_oathstone"
+    },
+    "fq_oathstone_seal": {
+      "name": "Oathstone Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "strength": 12
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "The seal that sealed the oath. It's never come off a hand that broke it.",
+      "identity": "tank",
+      "icon_id": "gear_epic_fq_oathstone_seal",
+      "frontier_line": "frontier",
+      "frontier_price": 38,
+      "bound": true,
+      "never_drops": true,
+      "set_id": "fq_oathstone"
+    },
     "hb_halo_of_floating_shards": {
       "name": "Halo of Floating Shards",
       "slot": "head",
@@ -5409,7 +6127,7 @@
       "sell_price": 12567,
       "flavor_text": "The alpha's own pelt. The pack still follows whoever wears it, a little way.",
       "identity": "agility",
-      "icon_id": "gear_inv_misc_cape_12",
+      "icon_id": "gear_inv_misc_cape_20",
       "heroic_only": "Alpha Fenris",
       "bound": true
     },
@@ -5584,7 +6302,7 @@
       "sell_price": 13709,
       "flavor_text": "The seal she shut the Athenaeum with. It's still warm from holding.",
       "identity": "healer",
-      "icon_id": "gear_inv_jewelry_necklace_07",
+      "icon_id": "gear_inv_jewelry_necklace_04",
       "heroic_only": "Archmagister Solenne",
       "bound": true
     }
