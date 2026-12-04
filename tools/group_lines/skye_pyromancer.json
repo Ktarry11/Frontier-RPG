@@ -1,279 +1,304 @@
 {
- "voice": "skye_pyromancer.voice.md",
- "arc": {
-  "shape": "rise",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Strewth, crew, that was like watching six blokes try to roll one hose. Everybody grabbed the same end.",
-   "Mate, if that had been a grass fire we'd all be on the evening news, and not the good bit."
-  ],
-  "g_fire_back": [
-   "Says the one who stood downwind of my last spell and lost an eyebrow. It'll grow back, probably.",
-   "Ha, fair cop. That one landed. Points to you, mate."
-  ],
-  "g_pile_on": [
-   "Twice now, crew. At the brigade, second time you do it, you're on tea duty for a month.",
-   "Stand upwind, two words. My four volunteers learned it in one night, and one of them's sixty-eight."
-  ],
-  "g_peacemake": "Right, both of you, hoses down. Sit, one at a time, and the other one listens, like a debrief after a burn, no dramas.",
-  "g_take_side": "Two stories, {name} gave me the fire's path. The other gave me their feelings. {name}'s got it.",
-  "g_left_out": "No dramas, go on. Someone's got to mop up properly, and it's always me.",
-  "g_include": "Sit here, mate, kettle's on. Grab a mug. Talking's optional, the tea isn't.",
-  "g_bad_plan": "My plan: set a backburn, let it eat everything in front of us, and then stand there looking smug, classic.",
-  "g_plan_yes": "Beauty, a plan with an escape route in it. Love that, I'll be at the front with the wet stuff.",
-  "g_plan_no": "Nah, that plan's got no way out. Never go in anywhere you can't walk back out of, crew.",
-  "g_hype": "Righto, crew, briefing: stand upwind, watch your mates, and if I yell move, you bloody move, go!",
-  "g_toast": "To you lot, then. Everyone home, nothing burnt that shouldn't be. Best kind of night.",
-  "g_cheers": "Cheers, crew, a snag in bread with onions, here, and I'd shout every one of you a beer forever.",
-  "g_quiet_line": "Nothing burning tonight, beautiful.",
-  "g_after_wipe": "Nobody move, breathe. Check yourselves, then check your mate. I'll come round. Then we walk back out the way we came in, nice and slow.",
-  "g_crew": "You lot are a proper crew now. Any of you could ride my tanker, and that's the biggest compliment I've got.",
-  "g_exasperated": "Strewth, crew, I said upwind! Up, the other one! The way the smoke isn't going!",
-  "g_love_sharp": "That wind change, {name}, you called it first. Eleven seasons and you beat me, bloody brilliant.",
-  "g_love_kind": "You went back for the dog, {name}. Nobody asked you to. That's a firefighter, right there.",
-  "g_love_funny": "I laughed so hard at that I nearly set the tent on fire, {name}. Again, when I'm holding nothing.",
-  "g_love_brave": "You stood your ground at the fire front, {name}, and didn't run. Most people bolt, you stayed.",
-  "g_love_steady": "Cool as anything, {name}. Back of a tanker in a wind change, you'd be calm.",
-  "g_love_clever": "You had an escape route sorted before we even went in, {name}. Proper crew leader stuff.",
-  "g_love_honest": "You told me I was showing off with the fire, {name}. I was, fair cop.",
-  "g_love_quiet": "A cuppa with you at dawn, nobody talking, {name}. That's the shed on a quiet night.",
-  "g_love_fierce": "That thing went for the young one, {name}, and you were through the smoke before I could yell, legend.",
-  "g_love_warm": "Like the brigade shed in winter, {name}. Kettle on, everyone squashed in, nobody wanting to go.",
-  "g_loved": [
-   "Ah, stop it, I'll cry, and then I'll put myself out.",
-   "Mate, thanks, that's going on the shed wall."
-  ],
-  "g_hate_sharp": "Pull your head in, {name}. Yelling at a crew just makes them hold the hose wrong.",
-  "g_hate_kind": "Scratch, mate, the tanker's done worse. Somebody over there's actually crook.",
-  "g_hate_funny": "Not now, {name}. Watching the wind.",
-  "g_hate_brave": "Running in with no exit again, {name}, and me hauling you back out by the collar again.",
-  "g_hate_steady": "Move, {name}, standing still in front of a fire is how you become part of it.",
-  "g_hate_clever": "Fire behaviour, {name}? Eleven seasons, I'm good.",
-  "g_hate_honest": "Heard you, {name}. First time was plenty.",
-  "g_hate_quiet": "Say something, {name}, or I'll assume you're on fire.",
-  "g_hate_fierce": "Cool it, {name}. Hot heads start spot fires.",
-  "g_hate_warm": "Later, {name}, got a fire to babysit.",
-  "g_respect": "We're not mates, {name}, and no dramas, not every crew's mates. But when it got hot today you held, and I clocked it.",
-  "g_call_out": "Yours, {name}, no exit, and we all had to come and get you.",
-  "g_stung": "Fair cop, I was watching my fire, not my crew.",
-  "g_concede": "Went over it in my head, {name}. You had it. I didn't, bugger.",
-  "g_nod": "You too, mate. Arm, let me see.",
-  "g_callback_save": "Roof caved in on me, {name}, and you got a fistful of my jacket and pulled. I owe you a beer for every season I've got left.",
-  "g_callback_clutch": "The two of us at the end, {name}, holding the line with the whole lot coming. Best burn I've ever been on.",
-  "g_callback_callout": "You told me I joke at every fire so nobody sees how knackered I am, {name}. Shut me up for a day, that did, fair.",
-  "g_former_rivals": "Reckoned you were a cowboy, {name}. A show-off. You're not, you're careful, my bad.",
-  "g_changed": "Five of my volunteers turned up to training today, crew. Five out of six. Best turnout in the history of firefighting. I nearly cried into the kettle.",
-  "g_unguarded": [
-   "Between us, the first fire I put out here sorted my head out for a year. The first one I started is on my mind every single day.",
-   "This torch on my belt has been dead since week one. I click it anyway. Habit, my whole brigade carried the same model."
-  ],
-  "g_clipped": "No dramas, your call.",
-  "g_noticed_open": "Strewth, I've been yapping. That's a kettle's worth of talking.",
-  "arg_ask": [
-   "You heard the both of us, {player}. Who's right, quick, the kettle's boiling.",
-   "Your call, {player}. Handshake after, whichever way."
-  ],
-  "arg_backed_me": "Beauty, cheers, {player}, knew it.",
-  "arg_backed_them": "Ah, fair cop. I'll wear it.",
-  "arg_stayed_out": "Smart move, two firies and a wind argument, stay well back.",
-  "arg_always_their_side": "Them again, {player}? Brewing for everyone but me here.",
-  "arg_wallflower": "Nobody's game, then I'll pick, and if it's wrong, I'll mop it up.",
-  "arg_reject": "Nah, that gets someone burnt, and I've seen burns.",
-  "arg_grumble": "Righto, dropped, still reckon I'm right.",
-  "arg_settled": "Sorted, who wants a cuppa?",
-  "seen_listens": "Even the ramblers get to the end with you, {player}. Good crew leaders allow that.",
-  "seen_truth": "Bad news straight, then the fix, that's how you brief, {player}, proper.",
-  "seen_jokes": "Right before the scary bit there's always a gag from you, {player}, and the whole crew breathes again.",
-  "seen_stays_out": "Small blues you let burn themselves out, {player}. Smart, most of them do.",
-  "seen_biased": "One name's always on the hose first with you, {player}, crew notices.",
-  "seen_harsh": "Bit hard, {player}. Scared crew hold the hose wrong.",
-  "seed_right": "Let the volunteers run a burn themselves, you said, {player}. Scared me stupid. They nailed it.",
-  "seed_remember": "More firefighter than fire, you said, {player}. Stuck in my head like a siren, that one.",
-  "seed_wrong": "Let the little ones burn themselves out, you said, {player}. One didn't, back to mopping up.",
-  "talk_aftermath_near_death": "Give us a sec, {player}. For a moment there I couldn't see the way out. I always see the way out.",
-  "talk_aftermath_wipe": "Whole crew flattened, {player}. I'm writing it up in my head like a fire report, hunting where it got away from us.",
-  "talk_aftermath_blame_self": "I had my eyes on the fire, {player}, not the crew. {name} copped it.",
-  "talk_aftermath_first_clear": "Nobody hurt, {player}! Nothing burnt, come here, I'm giving you a hug, smoke and all!",
-  "talk_development": "Question, {player}, these days I'm teaching more than fighting. Good sign, or have I gone soft?",
-  "talk_relationship_hard_on": "I chewed {name} out, {player}, and it was me being cranky. I'll sort it.",
-  "talk_relationship_likes_me": "Real talk, {player}. Is {name} keen on me, or just keen on the fire going where I say?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. Gone quiet, and quiet on a fireground is bad news.",
-  "talk_relationship_respect_hate": "{name} and me won't be mates, {player}. They hold the line, though. Credit where it's due.",
-  "talk_confrontation_favour": "{name} on point, every job, {player}. Not for me. Crew notices that stuff.",
-  "talk_confrontation_dislike": "{name} and me, {player}, two hoses, one hydrant. Worth a heads-up.",
-  "talk_confrontation_risks": "No exit, job after job, {player}. One of these days there's no way out, and I can't carry everyone.",
-  "talk_confrontation_wrong": "I had a go at {name} round the fire, {player}, in front of the lot. I'll own it in front of the lot.",
-  "talk_confrontation_decided": "{name}'s got a new staff, and the quartermaster told me, {player}. Not you, crew tells crew.",
-  "talk_lands_aftermath": "Cheers, {player}, yeah. Cuppa, then bed.",
-  "talk_lands_development": "Maybe, maybe that's the job now.",
-  "talk_lands_relationship": "Yeah, righto, first thing tomorrow.",
-  "talk_lands_confrontation": "Fair cop, sorted.",
-  "talk_shrug_aftermath": "She'll look better after a sleep.",
-  "talk_shrug_development": "Maybe, ask me after the next burn.",
-  "talk_shrug_relationship": "They'll come good. Most people do.",
-  "talk_shrug_confrontation": "If you reckon, I'm watching.",
-  "talk_stings_aftermath": "Mate, not tonight. That was rough.",
-  "talk_stings_development": "Just the fire girl, then, righto.",
-  "talk_stings_relationship": "Low blow, {player}.",
-  "talk_stings_confrontation": "Righto, done, going to check the wind.",
-  "talk_door_closed": "Not now, mate, something's smouldering.",
-  "arc_cracks": "One of my volunteers spotted a spot fire before I did today, {player}. Called it, put it out, didn't even look at me. Proud as anything, I had to go and boil the kettle.",
-  "arc_turn": "I've been running to every fire myself, {player}, because I'm the only one who knows how. But that's not a brigade, that's just me. A brigade's a crew who can do it without me. I want that.",
-  "arc_become": "There's a proper brigade in the Needles now, crew. Trained, kitted, six volunteers, and they turn up. All six, some nights they head out without me. Best feeling in the world.",
-  "arc_failed": "I'll keep going to the fires, {player}. Somebody's got to.",
-  "alt_turn": "Three fires last week, {player}, and I was at every one, because nobody else knows how. I can't stop. If I stop, something burns. So I don't stop.",
-  "alt_become": "Still going to every fire, crew. I don't train the volunteers much now. No time, there's always another one, and I'm always the one who goes.",
-  "g_roast_after": "Strewth, crew, six blokes on one hose again, and every one of you's still welcome in my brigade. Sit, watch me.",
-  "g_after_wipe_after": "Nobody move, breathe. Check your mate. Then out slow, and my volunteers will have the kettle on at the shed.",
-  "g_toast_after": "To you lot, and to my brigade in the Needles, who'd have done it cleaner.",
-  "g_crew_after": "You're my crew, and so's the brigade. Two crews now, lucky me.",
-  "g_quiet_line_after": "Nothing burning, and my brigade's watching too.",
-  "g_loved_after": [
-   "Ah, stop, I'll tell the brigade and they'll never let me live it down.",
-   "Thanks, mate, that one goes on the shed wall, next to the roster."
-  ],
-  "g_roast_alt_after": "Bad, crew, no dramas. I'll go and put out whatever's next.",
-  "g_after_wipe_alt_after": "Stay put, I'll handle it. I always handle it.",
-  "g_toast_alt_after": "To you lot. Another one out.",
-  "g_crew_alt_after": "You're a good crew. I'll go first. I always go first.",
-  "g_quiet_line_alt_after": "Quiet, for now.",
-  "g_loved_alt_after": [
-   "Cheers, mate, thanks.",
-   "Ah, thanks, sorry, I'm wrecked tonight."
-  ],
-  "lately_lean": "Lets her volunteers run a burn while she watches, some nights.",
-  "lately_lean_alt": "Goes out to every fire herself now, every single one.",
-  "lately_set": "Runs training nights for her brigade, and they all turn up.",
-  "lately_set_alt": "Hasn't run a training night in weeks.",
-  "lately_done": "Has a trained brigade of six in the Needles, and lets them go out without her.",
-  "lately_done_alt": "Still loud and funny, and always the first one to every fire.",
-  "lately_failed": "Goes to every fire, and says somebody's got to.",
-  "talk_confrontation_trust": "My calls, {player}. You reckon they're good? I yell move, and you're still standing there."
- },
- "history": [
-  {
-   "id": "the_brigade",
-   "stage": 0,
-   "open": "Eleven seasons with a volunteer brigade outside Ballarat, {player}. A tanker, a pager, a shed with a kettle, and every summer gone.",
-   "options": [
-    {
-     "text": "Every summer?",
-     "reply": "Every one, ate most of my friendships too. I'd do it again.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did you love about it?",
-     "reply": "The crew, the bit at four in the morning when it's out and everybody's black with smoke and laughing.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Volunteer, for free?",
-     "reply": "Free, mate, paid in sausages and mateship. Best deal going.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "skye_pyromancer.voice.md",
+  "arc": {
+    "shape": "rise",
+    "alt": "burnout"
   },
-  {
-   "id": "ballarat",
-   "stage": 1,
-   "open": "I grew up in Ballarat, {player}. Dad was a postie, Mum taught primary. I trained as a vet nurse to pay the bills.",
-   "options": [
-    {
-     "text": "A vet nurse?",
-     "reply": "Dogs, mostly, cats that hated me. One cockatoo who swore better than I do.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "The dogs, every day. There's nothing up here that wags properly.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What was Ballarat like?",
-     "reply": "Cold for Australia, old gold town, good pubs. Everyone knows everyone.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Strewth, crew, that was like watching six blokes try to roll one hose. Everybody grabbed the same end.",
+      "Mate, if that had been a grass fire we'd all be on the evening news, and not the good bit."
+    ],
+    "g_fire_back": [
+      "Says the one who stood downwind of my last spell and lost an eyebrow. It'll grow back, probably.",
+      "Ha, fair cop. That one landed. Points to you, mate."
+    ],
+    "g_pile_on": [
+      "Twice now, crew. At the brigade, second time you do it, you're on tea duty for a month.",
+      "Stand upwind, two words. My four volunteers learned it in one night, and one of them's sixty-eight."
+    ],
+    "g_peacemake": "Right, both of you, hoses down. Sit, one at a time, and the other one listens, like a debrief after a burn, no dramas.",
+    "g_take_side": "Two stories, {name} gave me the fire's path. The other gave me their feelings. {name}'s got it.",
+    "g_left_out": "No dramas, go on. Someone's got to mop up properly, and it's always me.",
+    "g_include": "Sit here, mate, kettle's on. Grab a mug. Talking's optional, the tea isn't.",
+    "g_bad_plan": "My plan: set a backburn, let it eat everything in front of us, and then stand there looking smug, classic.",
+    "g_plan_yes": "Beauty, a plan with an escape route in it. Love that, I'll be at the front with the wet stuff.",
+    "g_plan_no": "Nah, that plan's got no way out. Never go in anywhere you can't walk back out of, crew.",
+    "g_hype": "Righto, crew, briefing: stand upwind, watch your mates, and if I yell move, you bloody move, go!",
+    "g_toast": "To you lot, then. Everyone home, nothing burnt that shouldn't be. Best kind of night.",
+    "g_cheers": "Cheers, crew, a snag in bread with onions, here, and I'd shout every one of you a beer forever.",
+    "g_quiet_line": "Nothing burning tonight, beautiful.",
+    "g_after_wipe": "Nobody move, breathe. Check yourselves, then check your mate. I'll come round. Then we walk back out the way we came in, nice and slow.",
+    "g_crew": "You lot are a proper crew now. Any of you could ride my tanker, and that's the biggest compliment I've got.",
+    "g_exasperated": "Strewth, crew, I said upwind! Up, the other one! The way the smoke isn't going!",
+    "g_love_sharp": "That wind change, {name}, you called it first. Eleven seasons and you beat me, bloody brilliant.",
+    "g_love_kind": "You went back for the dog, {name}. Nobody asked you to. That's a firefighter, right there.",
+    "g_love_funny": "I laughed so hard at that I nearly set the tent on fire, {name}. Again, when I'm holding nothing.",
+    "g_love_brave": "You stood your ground at the fire front, {name}, and didn't run. Most people bolt, you stayed.",
+    "g_love_steady": "Cool as anything, {name}. Back of a tanker in a wind change, you'd be calm.",
+    "g_love_clever": "You had an escape route sorted before we even went in, {name}. Proper crew leader stuff.",
+    "g_love_honest": "You told me I was showing off with the fire, {name}. I was, fair cop.",
+    "g_love_quiet": "A cuppa with you at dawn, nobody talking, {name}. That's the shed on a quiet night.",
+    "g_love_fierce": "That thing went for the young one, {name}, and you were through the smoke before I could yell, legend.",
+    "g_love_warm": "Like the brigade shed in winter, {name}. Kettle on, everyone squashed in, nobody wanting to go.",
+    "g_loved": [
+      "Ah, stop it, I'll cry, and then I'll put myself out.",
+      "Mate, thanks, that's going on the shed wall."
+    ],
+    "g_hate_sharp": "Pull your head in, {name}. Yelling at a crew just makes them hold the hose wrong.",
+    "g_hate_kind": "Scratch, mate, the tanker's done worse. Somebody over there's actually crook.",
+    "g_hate_funny": "Not now, {name}. Watching the wind.",
+    "g_hate_brave": "Running in with no exit again, {name}, and me hauling you back out by the collar again.",
+    "g_hate_steady": "Move, {name}, standing still in front of a fire is how you become part of it.",
+    "g_hate_clever": "Fire behaviour, {name}? Eleven seasons, I'm good.",
+    "g_hate_honest": "Heard you, {name}. First time was plenty.",
+    "g_hate_quiet": "Say something, {name}, or I'll assume you're on fire.",
+    "g_hate_fierce": "Cool it, {name}. Hot heads start spot fires.",
+    "g_hate_warm": "Later, {name}, got a fire to babysit.",
+    "g_respect": "We're not mates, {name}, and no dramas, not every crew's mates. But when it got hot today you held, and I clocked it.",
+    "g_call_out": "Yours, {name}, no exit, and we all had to come and get you.",
+    "g_stung": "Fair cop, I was watching my fire, not my crew.",
+    "g_concede": "Went over it in my head, {name}. You had it. I didn't, bugger.",
+    "g_nod": "You too, mate. Arm, let me see.",
+    "g_callback_save": "Roof caved in on me, {name}, and you got a fistful of my jacket and pulled. I owe you a beer for every season I've got left.",
+    "g_callback_clutch": "The two of us at the end, {name}, holding the line with the whole lot coming. Best burn I've ever been on.",
+    "g_callback_callout": "You told me I joke at every fire so nobody sees how knackered I am, {name}. Shut me up for a day, that did, fair.",
+    "g_former_rivals": "Reckoned you were a cowboy, {name}. A show-off. You're not, you're careful, my bad.",
+    "g_changed": "Five of my volunteers turned up to training today, crew. Five out of six. Best turnout in the history of firefighting. I nearly cried into the kettle.",
+    "g_unguarded": [
+      "Between us, the first fire I put out here sorted my head out for a year. The first one I started is on my mind every single day.",
+      "This torch on my belt has been dead since week one. I click it anyway. Habit, my whole brigade carried the same model."
+    ],
+    "g_clipped": "No dramas, your call.",
+    "g_noticed_open": "Strewth, I've been yapping. That's a kettle's worth of talking.",
+    "arg_ask": [
+      "You heard the both of us, {player}. Who's right, quick, the kettle's boiling.",
+      "Your call, {player}. Handshake after, whichever way."
+    ],
+    "arg_backed_me": "Beauty, cheers, {player}, knew it.",
+    "arg_backed_them": "Ah, fair cop. I'll wear it.",
+    "arg_stayed_out": "Smart move, two firies and a wind argument, stay well back.",
+    "arg_always_their_side": "Them again, {player}? Brewing for everyone but me here.",
+    "arg_wallflower": "Nobody's game, then I'll pick, and if it's wrong, I'll mop it up.",
+    "arg_reject": "Nah, that gets someone burnt, and I've seen burns.",
+    "arg_grumble": "Righto, dropped, still reckon I'm right.",
+    "arg_settled": "Sorted, who wants a cuppa?",
+    "seen_listens": "Even the ramblers get to the end with you, {player}. Good crew leaders allow that.",
+    "seen_truth": "Bad news straight, then the fix, that's how you brief, {player}, proper.",
+    "seen_jokes": "Right before the scary bit there's always a gag from you, {player}, and the whole crew breathes again.",
+    "seen_stays_out": "Small blues you let burn themselves out, {player}. Smart, most of them do.",
+    "seen_biased": "One name's always on the hose first with you, {player}, crew notices.",
+    "seen_harsh": "Bit hard, {player}. Scared crew hold the hose wrong.",
+    "seed_right": "Let the volunteers run a burn themselves, you said, {player}. Scared me stupid. They nailed it.",
+    "seed_remember": "More firefighter than fire, you said, {player}. Stuck in my head like a siren, that one.",
+    "seed_wrong": "Let the little ones burn themselves out, you said, {player}. One didn't, back to mopping up.",
+    "talk_aftermath_near_death": "Give us a sec, {player}. For a moment there I couldn't see the way out. I always see the way out.",
+    "talk_aftermath_wipe": "Whole crew flattened, {player}. I'm writing it up in my head like a fire report, hunting where it got away from us.",
+    "talk_aftermath_blame_self": "I had my eyes on the fire, {player}, not the crew. {name} copped it.",
+    "talk_aftermath_first_clear": "Nobody hurt, {player}! Nothing burnt, come here, I'm giving you a hug, smoke and all!",
+    "talk_development": "Question, {player}, these days I'm teaching more than fighting. Good sign, or have I gone soft?",
+    "talk_relationship_hard_on": "I chewed {name} out, {player}, and it was me being cranky. I'll sort it.",
+    "talk_relationship_likes_me": "Real talk, {player}. Is {name} keen on me, or just keen on the fire going where I say?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. Gone quiet, and quiet on a fireground is bad news.",
+    "talk_relationship_respect_hate": "{name} and me won't be mates, {player}. They hold the line, though. Credit where it's due.",
+    "talk_confrontation_favour": "{name} on point, every job, {player}. Not for me. Crew notices that stuff.",
+    "talk_confrontation_dislike": "{name} and me, {player}, two hoses, one hydrant. Worth a heads-up.",
+    "talk_confrontation_risks": "No exit, job after job, {player}. One of these days there's no way out, and I can't carry everyone.",
+    "talk_confrontation_wrong": "I had a go at {name} round the fire, {player}, in front of the lot. I'll own it in front of the lot.",
+    "talk_confrontation_decided": "{name}'s got a new staff, and the quartermaster told me, {player}. Not you, crew tells crew.",
+    "talk_lands_aftermath": "Cheers, {player}, yeah. Cuppa, then bed.",
+    "talk_lands_development": "Maybe, maybe that's the job now.",
+    "talk_lands_relationship": "Yeah, righto, first thing tomorrow.",
+    "talk_lands_confrontation": "Fair cop, sorted.",
+    "talk_shrug_aftermath": "She'll look better after a sleep.",
+    "talk_shrug_development": "Maybe, ask me after the next burn.",
+    "talk_shrug_relationship": "They'll come good. Most people do.",
+    "talk_shrug_confrontation": "If you reckon, I'm watching.",
+    "talk_stings_aftermath": "Mate, not tonight. That was rough.",
+    "talk_stings_development": "Just the fire girl, then, righto.",
+    "talk_stings_relationship": "Low blow, {player}.",
+    "talk_stings_confrontation": "Righto, done, going to check the wind.",
+    "talk_door_closed": "Not now, mate, something's smouldering.",
+    "arc_cracks": "One of my volunteers spotted a spot fire before I did today, {player}. Called it, put it out, didn't even look at me. Proud as anything, I had to go and boil the kettle.",
+    "arc_turn": "I've been running to every fire myself, {player}, because I'm the only one who knows how. But that's not a brigade, that's just me. A brigade's a crew who can do it without me. I want that.",
+    "arc_become": "There's a proper brigade in the Needles now, crew. Trained, kitted, six volunteers, and they turn up. All six, some nights they head out without me. Best feeling in the world.",
+    "arc_failed": "I'll keep going to the fires, {player}. Somebody's got to.",
+    "alt_turn": "Three fires last week, {player}, and I was at every one, because nobody else knows how. I can't stop. If I stop, something burns. So I don't stop.",
+    "alt_become": "Still going to every fire, crew. I don't train the volunteers much now. No time, there's always another one, and I'm always the one who goes.",
+    "g_roast_after": "Strewth, crew, six blokes on one hose again, and every one of you's still welcome in my brigade. Sit, watch me.",
+    "g_after_wipe_after": "Nobody move, breathe. Check your mate. Then out slow, and my volunteers will have the kettle on at the shed.",
+    "g_toast_after": "To you lot, and to my brigade in the Needles, who'd have done it cleaner.",
+    "g_crew_after": "You're my crew, and so's the brigade. Two crews now, lucky me.",
+    "g_quiet_line_after": "Nothing burning, and my brigade's watching too.",
+    "g_loved_after": [
+      "Ah, stop, I'll tell the brigade and they'll never let me live it down.",
+      "Thanks, mate, that one goes on the shed wall, next to the roster."
+    ],
+    "g_roast_alt_after": "Bad, crew, no dramas. I'll go and put out whatever's next.",
+    "g_after_wipe_alt_after": "Stay put, I'll handle it. I always handle it.",
+    "g_toast_alt_after": "To you lot. Another one out.",
+    "g_crew_alt_after": "You're a good crew. I'll go first. I always go first.",
+    "g_quiet_line_alt_after": "Quiet, for now.",
+    "g_loved_alt_after": [
+      "Cheers, mate, thanks.",
+      "Ah, thanks, sorry, I'm wrecked tonight."
+    ],
+    "lately_lean": "Lets her volunteers run a burn while she watches, some nights.",
+    "lately_lean_alt": "Goes out to every fire herself now, every single one.",
+    "lately_set": "Runs training nights for her brigade, and they all turn up.",
+    "lately_set_alt": "Hasn't run a training night in weeks.",
+    "lately_done": "Has a trained brigade of six in the Needles, and lets them go out without her.",
+    "lately_done_alt": "Still loud and funny, and always the first one to every fire.",
+    "lately_failed": "Goes to every fire, and says somebody's got to.",
+    "talk_confrontation_trust": "My calls, {player}. You reckon they're good? I yell move, and you're still standing there.",
+    "talk_re_aftermath_comfort": "Yeah, no dramas, mate, cheers. Doesn't put the fire out, though.",
+    "talk_re_aftermath_tough": "Righto, too right! We write it up, learn it, go again.",
+    "talk_re_aftermath_joke": "Ha, strewth, that's good, mate! Okay, I'm laughing.",
+    "talk_re_aftermath_honest": "Fire report, then. It got away from us at the second room, wind change, and I didn't call it.",
+    "talk_re_aftermath_listen": "Cheers for sitting, mate. Kettle's on, and I'll talk you through it.",
+    "talk_re_clear_comfort": "No dramas, I'll enjoy it, cuppa then bed.",
+    "talk_re_clear_tough": "Righto, fair cop. Next fire front's always worse.",
+    "talk_re_clear_joke": "Ha, loot, mate, and a sausage sizzle to celebrate!",
+    "talk_re_clear_honest": "Cheers, mate, but the whole crew put it out.",
+    "talk_re_clear_listen": "Nobody hurt, nothing burnt. Come here, I'm giving you a hug, smoke and all!",
+    "talk_re_development_comfort": "Yeah, no dramas, cheers.",
+    "talk_re_development_tough": "Righto, own it! A real brigade, trained up.",
+    "talk_re_development_joke": "Ha, the fire's my whole job, mate, I'm keeping an eye on it!",
+    "talk_re_development_honest": "Like having a real brigade instead of four of six volunteers. Big change, mate.",
+    "talk_re_development_listen": "Cheers for the ear. A real brigade, crew, maybe that's mine now.",
+    "talk_re_relationship_comfort": "Yeah, cheers for that. Easy with {name}, no dramas.",
+    "talk_re_relationship_tough": "Yeah, righto, first thing tomorrow, {name} and I talk.",
+    "talk_re_relationship_joke": "Ha, strewth, good one! Saving it for {name} at the sizzle.",
+    "talk_re_relationship_honest": "Righto, that's {name} and me, fair cop.",
+    "talk_re_relationship_listen": "{name} stands downwind every time, mate, and won't move when I tell 'em.",
+    "talk_re_confrontation_comfort": "Yeah, no dramas, cheers.",
+    "talk_re_confrontation_tough": "Righto, done, going to check the wind.",
+    "talk_re_confrontation_joke": "Ha, bloody hell, you got me!",
+    "talk_re_confrontation_honest": "Cheers, that's honest, fair cop.",
+    "talk_re_confrontation_listen": "My view is everybody on the crew gets the same training, mate, no shortcuts."
   },
-  {
-   "id": "dave",
-   "stage": 2,
-   "open": "I was married, {player}. Dave, a mechanic. Four years, we split at twenty-nine. Amicably, mostly, the brigade was most of the reason, and I'd do it again.",
-   "options": [
+  "history": [
     {
-     "text": "Do you regret it?",
-     "reply": "Not the brigade. Maybe how I told him. I just never came home in summer.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_brigade",
+      "stage": 0,
+      "open": "Eleven seasons with a volunteer brigade outside Ballarat, {player}. A tanker, a pager, a shed with a kettle, and every summer gone.",
+      "options": [
+        {
+          "text": "Every summer?",
+          "reply": "Every one, ate most of my friendships too. I'd do it again.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did you love about it?",
+          "reply": "The crew, the bit at four in the morning when it's out and everybody's black with smoke and laughing.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Volunteer, for free?",
+          "reply": "Free, mate, paid in sausages and mateship. Best deal going.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about him.",
-     "reply": "Good bloke, could fix anything with an engine. Couldn't fix me being out every night.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "ballarat",
+      "stage": 1,
+      "open": "I grew up in Ballarat, {player}. Dad was a postie, Mum taught primary. I trained as a vet nurse to pay the bills.",
+      "options": [
+        {
+          "text": "A vet nurse?",
+          "reply": "Dogs, mostly, cats that hated me. One cockatoo who swore better than I do.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "The dogs, every day. There's nothing up here that wags properly.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What was Ballarat like?",
+          "reply": "Cold for Australia, old gold town, good pubs. Everyone knows everyone.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Amicably?",
-     "reply": "He kept the ute, I kept the dog, fair trade.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "dave",
+      "stage": 2,
+      "open": "I was married, {player}. Dave, a mechanic. Four years, we split at twenty-nine. Amicably, mostly, the brigade was most of the reason, and I'd do it again.",
+      "options": [
+        {
+          "text": "Do you regret it?",
+          "reply": "Not the brigade. Maybe how I told him. I just never came home in summer.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about him.",
+          "reply": "Good bloke, could fix anything with an engine. Couldn't fix me being out every night.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Amicably?",
+          "reply": "He kept the ute, I kept the dog, fair trade.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "I've got a rule, {player}, and nobody's ever heard it. I never start a fire I couldn't put out myself. Not once, because the day I do, I'm not a firefighter any more. I'm just fire.",
+      "options": [
+        {
+          "text": "You'll never break it.",
+          "reply": "Reckon you're right. Hope you are, thanks, mate.",
+          "trust": 3
+        },
+        {
+          "text": "Why does it scare you so much?",
+          "reply": "Because I can start them now. Back home I could only put them out.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, brigade rules: I come and get you, whatever's burning, and I'll never leave you without a way out.",
+      "options": [
+        {
+          "text": "And I'll always stand upwind.",
+          "reply": "Ha, best promise I've ever heard, you're in.",
+          "trust": 3
+        },
+        {
+          "text": "Whatever's burning?",
+          "reply": "Whatever's burning, you've got my word.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and me had it out over a cuppa, {player}, sorted.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Yeah, leave a grudge smouldering and it flares up later.",
+          "trust": 2
+        },
+        {
+          "text": "Who was right?",
+          "reply": "Bit of both. Mostly me, don't tell them.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "I've got a rule, {player}, and nobody's ever heard it. I never start a fire I couldn't put out myself. Not once, because the day I do, I'm not a firefighter any more. I'm just fire.",
-   "options": [
-    {
-     "text": "You'll never break it.",
-     "reply": "Reckon you're right. Hope you are, thanks, mate.",
-     "trust": 3
-    },
-    {
-     "text": "Why does it scare you so much?",
-     "reply": "Because I can start them now. Back home I could only put them out.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, brigade rules: I come and get you, whatever's burning, and I'll never leave you without a way out.",
-   "options": [
-    {
-     "text": "And I'll always stand upwind.",
-     "reply": "Ha, best promise I've ever heard, you're in.",
-     "trust": 3
-    },
-    {
-     "text": "Whatever's burning?",
-     "reply": "Whatever's burning, you've got my word.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and me had it out over a cuppa, {player}, sorted.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Yeah, leave a grudge smouldering and it flares up later.",
-     "trust": 2
-    },
-    {
-     "text": "Who was right?",
-     "reply": "Bit of both. Mostly me, don't tell them.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
