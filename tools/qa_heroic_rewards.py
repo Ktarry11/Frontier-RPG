@@ -171,7 +171,9 @@ def main():
     check(not any("badge" in d["name"].lower() for d in items.values()), "an item is called a badge")
 
     # 4. heroic-only items, one per dungeon's last boss
-    only = rw.get("heroic_only") or {}
+    # the hidden places' heroic-only epics (68 and 69) have their own check, tools/qa_hidden_heroics.py
+    only = {b: i for b, i in (rw.get("heroic_only") or {}).items()
+            if not ((rw.get("items") or {}).get(i) or {}).get("hidden_heroic")}
     global CR
     CR = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
     finals = {}
