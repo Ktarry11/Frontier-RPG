@@ -26,6 +26,9 @@ answers on 4 Dec 2026. Everything under "Proposed" is a draft layout for him to 
 - **The threats are separate** (Kyle): the Winterfall corruption, the blue dragonflight at Mazthoril and the demons in
   Darkwhisper Gorge have nothing to do with each other.
 - **Use the art we have before adding more** (Kyle): new sheets only for what nothing in the game can stand in for.
+- **Dungeons:** Mazthoril is 58-60 and Darkwhisper Gorge is 60, and both get heroic modes (Kyle: "58-60 and 60 - both
+  with heroics too"). They join the heroic catalogue, so each heroic boss drops Frontier Marks and their drops go on the
+  quartermasters' Heroic shelf like every other heroic.
 - **Recruits:** Wade Lindgren (Whitehorse, Barbarian Headhunting) and Ximena Huamán (Huaraz, Primalist Mountain King
   tank). No more. Both were brought down to 58 by the recruit level cap (`tools/qa_recruit_placement.py`), and
   `tools/build_sheet5_recruits.py --write` places them once the maps exist.
@@ -96,6 +99,5 @@ chests, gathering at the 55-60 tier (no new materials), and secrets that a playe
 
 ## Still open
 
-1. The two dungeons' bands: Mazthoril 58-60 and Darkwhisper Gorge 60, or both 60 with heroics.
-2. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
+1. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
    since she's a mountain woman from the Andes far from home in the cold).
