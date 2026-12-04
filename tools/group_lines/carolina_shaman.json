@@ -1,280 +1,305 @@
 {
- "voice": "carolina_shaman.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "Nossa, my crew, you went at that like a boat steering straight into a sandbar in September. I could hear the hull scraping from here.",
-   "Three of you fought the current at once, meu bem, and the current won. It always wins if you fight it."
-  ],
-  "g_fire_back": [
-   "Says the one who fell in the stream yesterday trying to look cool. I saw it, the frogs saw it, everyone saw it.",
-   "Hah, that was a good one! I'll let it float."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, everybody! Even a cargo captain learns after the second grounding.",
-   "Somebody carve it on a paddle: feel the water before you push. The Manaus boatmen know that at six."
-  ],
-  "g_peacemake": "Calma, both of you, calma. Sit down here at the edge, feet in the water if there is water. Then each of you tells me slowly where the boat grounded.",
-  "g_take_side": "Both of you, I listened, meu bem, and {name} read the water right. Sorry, but that's how I saw it.",
-  "g_left_out": "Go on, I'm happy here. There's a stream, and I've been meaning to talk to it.",
-  "g_include": "Come and sit with me on the edge, feet in the water. Don't worry, it's warm, mostly.",
-  "g_bad_plan": "My plan: we float down the river past them all, very quietly, and wave. Works on caimans. Probably works on orcs.",
-  "g_plan_yes": "Boa, it goes with the current instead of against it. Everyone knows their channel.",
-  "g_plan_no": "No, meu bem, that plan swims straight upstream. We'll be exhausted before we get anywhere.",
-  "g_hype": "Okay, my crew, listen. Go with the flow of it, don't fight, stay in my sight. When it comes, it comes like a flood, so be ready, vai!",
-  "g_toast": "To all of you, then, my crew, nobody drowned, and everybody wet, which is how a good day should end.",
-  "g_cheers": "Saude, everybody, if somebody finds acai up here, I'll pilot them anywhere they like, forever.",
-  "g_quiet_line": "The water's calm tonight, good.",
-  "g_after_wipe": "Stay down, everybody, calma, and breathe like the river. Slow, in, out. Then we drift back the way we came, gently, and I'll carry anyone who can't swim.",
-  "g_crew": "My crew, all of you, everybody. Any of you could come aboard my boat, and I'm very fussy.",
-  "g_exasperated": "Nossa, everybody, I said wait for the current! I said it twice, and you all jumped in the deep end!",
-  "g_love_sharp": "That change, {name}, you felt it first. Like feeling the bottom through the hull, and not many people can.",
-  "g_love_kind": "You carried the frightened one through the deep part, {name}, and talked the whole way. That's a pilot's heart.",
-  "g_love_funny": "You made me laugh so hard I nearly fell in, {name}. Do it again, I'll hold onto something.",
-  "g_love_brave": "You stood your ground when it came at us like a flood, {name}. Most people run, and running is how you drown.",
-  "g_love_steady": "You're like deep water, {name}. Nothing on the surface moves you.",
-  "g_love_clever": "You read that fight like a channel in March, {name}. I've been doing this twelve years and you had it before me.",
-  "g_love_honest": "You told me straight when I was being stubborn, {name}. Thank you, meu bem, I needed it.",
-  "g_love_quiet": "Sitting on the bank beside you at dawn, {name}, not talking, feet in the water, is my favourite thing on this world.",
-  "g_love_fierce": "When it went for the young one, {name}, you went in like a current. Nobody could have stopped you.",
-  "g_love_warm": "You're like a forro night in Manaus, {name}. Everyone's happy when you're around.",
-  "g_loved": [
-   "Nossa, stop it, the tears are coming, and I'm already wet.",
-   "Hah, obrigada, meu bem! That one goes straight in my pocket, with the compass."
-  ],
-  "g_hate_sharp": "Calma, {name}, gently. You shout at a frightened person, they go under.",
-  "g_hate_kind": "A scratch, a reed did worse to me once. Somebody's really hurt, go to them.",
-  "g_hate_funny": "Shh, {name}, the water's talking.",
-  "g_hate_brave": "Into the deep end again without a look, {name}, and me fishing you out again.",
-  "g_hate_steady": "Sometimes you have to push off from the bank, {name}. The river won't wait for you.",
-  "g_hate_clever": "The current, {name}? Twelve years on the Amazon. I know where it goes.",
-  "g_hate_honest": "I heard you, meu bem. You don't have to shout it across the whole river.",
-  "g_hate_quiet": "Talk to me, {name}, please. Even the river tells me more than you do.",
-  "g_hate_fierce": "Calma, {name}, angry water floods everything.",
-  "g_hate_warm": "Not now, {name}, my arms are full of spirits.",
-  "g_respect": "We don't flow together, {name}, you and me, and that's all right. But when the water rose today you stayed, and the whole river will hear it.",
-  "g_call_out": "That was yours, meu bem. You fought the current, and everybody got swept.",
-  "g_stung": "Fair, that's fair. I was watching the water and not the bank.",
-  "g_concede": "I thought about it on the bank, {name}, and you were right. I read it wrong. Even pilots ground sometimes.",
-  "g_nod": "And you, meu bem. Now give me that arm, keep it still.",
-  "g_callback_save": "When the spirits pulled me under, {name}, you grabbed my collar and dragged me up. I owe you a whole river.",
-  "g_callback_clutch": "At the end it was you and me in the deep part, {name}, the whole flood against us, and we held. I'd pilot anything with you.",
-  "g_callback_callout": "You told me I go with the current so I never have to choose a direction, {name}. I sulked for a day. Then I chose, and you were right.",
-  "g_former_rivals": "In my head you were a sandbar, {name}, something to steer round. You turned out to be a good deep channel.",
-  "g_changed": "I built a little platform on stilts by the stream today, everyone, just for sitting. I've never built anything that stays. On the river everything moves.",
-  "g_unguarded": [
-   "Between us, the spirits talk to me in an accent I'm still learning. Some mornings I can't understand them at all, and I'm frightened they'll stop.",
-   "On the Amazon a channel that was deep in March would ground you by September. I always knew. I'm the only woman the cargo captains ever trusted, and it took them a season."
-  ],
-  "g_clipped": "Okay, meu bem, as you like.",
-  "g_noticed_open": "Nossa, so much talking. Usually only the river gets this much from me.",
-  "arg_ask": [
-   "Both of us talking, {player}, meu bem. Which way does the water go?",
-   "Settle it for us, {player}, por favor, or we'll both sulk like wet cats."
-  ],
-  "arg_backed_me": "Obrigada, {player}, I knew it, and now you know it too.",
-  "arg_backed_them": "Okay, okay, fair. I'll go and ask the river where I steered wrong.",
-  "arg_stayed_out": "Very smart, keeping out of two pilots' fight about a channel.",
-  "arg_always_their_side": "Their current wins again, {player}? I'm the boat nobody wants to steer.",
-  "arg_wallflower": "No pilot, then the current decides, and the current always takes the long way.",
-  "arg_reject": "No, meu bem, I won't. Somebody would drown.",
-  "arg_grumble": "Fine, I'll let it float. But I'm right, and the river agrees.",
-  "arg_settled": "Boa, done, who wants music?",
-  "seen_listens": "Everything comes out with you, {player}, like letting a flood go down. Not many allow that.",
-  "seen_truth": "Bad water, you call it plainly and gently, {player}, and nobody panics. The best cargo captains spoke like that.",
-  "seen_jokes": "Before the bad places everybody's laughing because of you, {player}, and it loosens them. Like music on the boat in a storm.",
-  "seen_stays_out": "Little rows pass you by, {player}, like a squall on the river.",
-  "seen_biased": "Some always get the good channel with you, {player}, and the other boats feel it.",
-  "seen_harsh": "Too hard, {player}. People tense up, and tense swimmers sink.",
-  "seed_right": "You told me to pick a direction for once, {player}, and swim it. I hated it. I swam it, and it was the right way.",
-  "seed_remember": "Allowed to stay somewhere, you said, {player}, and it's in my pocket now, with the compass.",
-  "seed_wrong": "Your way, {player}, fighting the current head on, I tried it. Everybody got swept. Back to going with it.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. Just then the bottom disappeared under me, and it never does.",
-  "talk_aftermath_wipe": "All of us aground, {player}. Like a bad channel, again and again, I'm looking for the sandbar.",
-  "talk_aftermath_blame_self": "Listening to the spirits, {player}, not watching. {name} got hit for it.",
-  "talk_aftermath_first_clear": "Clean run, {player}, nobody even wet! Nossa, a first!",
-  "talk_development": "A question, {player}, from the bank. Lately I'm thinking of staying somewhere, building something. Is that me, or am I losing the river?",
-  "talk_relationship_hard_on": "By the water I had a short temper with {name}, {player}, and I'll make it up to them.",
-  "talk_relationship_likes_me": "Tell me true, meu bem. With {name}, is it me they love, or the water I'm always near?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. Gone still, like water before a storm.",
-  "talk_relationship_respect_hate": "Close we'll never be, {name} and I, {player}, and yet they stayed when the water rose. I respect that.",
-  "talk_confrontation_favour": "With you, {player}, the good channel is always {name}'s. Not for me, meu bem, I don't mind. The others mind.",
-  "talk_confrontation_dislike": "{name} and I flow in different directions, {player}. Better said now.",
-  "talk_confrontation_risks": "We keep diving in without feeling the water first, {player}. One day it'll be too deep.",
-  "talk_confrontation_wrong": "At the fire I said hard things of {name}, {player}, with the whole crew hearing. I'll mend it the same way.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say the water's bad, and you jump in.",
-  "talk_confrontation_decided": "A boatman knew about the new totem before I did, {player}, and it went to {name}. You tell the pilot first.",
-  "talk_lands_aftermath": "Obrigada, meu bem, it helps. Down by the water I'll sleep.",
-  "talk_lands_development": "Hmm, maybe, maybe a pilot can stay.",
-  "talk_lands_relationship": "You're right, meu bem. Tomorrow, by the water, they'll hear it.",
-  "talk_lands_confrontation": "Okay, fair, that's settled.",
-  "talk_shrug_aftermath": "Maybe dawn will show the channel.",
-  "talk_shrug_development": "Maybe, maybe not. The river will tell me.",
-  "talk_shrug_relationship": "They'll come round. Everybody does, eventually.",
-  "talk_shrug_confrontation": "If you say so, meu bem. My eyes stay on the water.",
-  "talk_stings_aftermath": "Ai, {player}, not tonight, unfair.",
-  "talk_stings_development": "So I'm just the woman who talks to rivers, okay.",
-  "talk_stings_relationship": "Low, {player}, meu bem, that was low.",
-  "talk_stings_confrontation": "Basta, done for tonight. I'm going to the water.",
-  "talk_door_closed": "Not now, meu bem. I'm listening to something.",
-  "arc_cracks": "The Darkspear boy I'm teaching read a reef by feel today, {player}, eyes closed, and steered round it. I sat in the canoe and cried, and I couldn't tell you why.",
-  "arc_turn": "My whole life I've moved with the water, {player}, never staying anywhere. My grandfather had a house on the river, and I never did. I'd like one now. Maybe I'm allowed to stop drifting.",
-  "arc_become": "I built a stilt house on the Echo Isles, everyone, over the water, with a porch for sitting. The boy comes every morning. I'll be learning these channels for twenty years, and nothing's ever sounded better.",
-  "arc_failed": "I'll keep drifting, {player}. The river doesn't stay, so why should I?",
-  "alt_turn": "I tried to remember the Amazon at dawn today, {player}, the black water and the brown side by side. I couldn't see it properly. I sat on the shore and tried for an hour, it's going.",
-  "alt_become": "I still pilot the channels, everyone. But every morning I close my eyes and try to see the meeting of the waters, and some mornings it doesn't come. No river here is the Amazon.",
-  "g_roast_after": "Nossa, my crew, straight into the sandbar again, and I love you anyway. Come to the stilt house, I'll teach you properly.",
-  "g_after_wipe_after": "Stay down, everybody, calma, breathe like the river. Then we go home slowly, to the stilt house, and I'll carry anyone who can't swim.",
-  "g_toast_after": "To all of you, my crew, and to my house on the water, which isn't going anywhere.",
-  "g_crew_after": "You're my crew, everybody, and there's a room in the stilt house for any of you, forever.",
-  "g_quiet_line_after": "The water's calm, and I'm home.",
-  "g_loved_after": [
-   "Nossa, stop, I'll cry into the river. Come to the porch, I'll make you coffee.",
-   "Obrigada, meu bem. That's going on the porch wall."
-  ],
-  "g_roast_alt_after": "That was a mess, everybody. Never mind, did any of you see the river at dawn this morning? I keep missing it.",
-  "g_after_wipe_alt_after": "Stay down, all of you. I'll float you out like the old boats.",
-  "g_toast_alt_after": "To all of you, and to the Amazon, wherever it is.",
-  "g_crew_alt_after": "You're my crew, everybody. I'd take you to Manaus if I could find the way.",
-  "g_quiet_line_alt_after": "It's not the right river.",
-  "g_loved_alt_after": [
-   "Obrigada, that's kind.",
-   "Thank you, meu bem. Sorry, I was somewhere else."
-  ],
-  "lately_lean": "Sits with the Darkspear boy at dawn, teaching him the reef.",
-  "lately_lean_alt": "Sits by the water with her eyes closed at dawn, trying to see something.",
-  "lately_set": "Talks about building a house on stilts, and has started gathering wood.",
-  "lately_set_alt": "Talks about the Amazon more than she talks about the water here.",
-  "lately_done": "Lives in a stilt house over the channels, and an apprentice comes every morning.",
-  "lately_done_alt": "Still warm and laughing, and quiet every dawn.",
-  "lately_failed": "Keeps drifting, and says the river doesn't stay either.",
-  "g_admire": "Nossa, look at {name} coming out of the water like that, everybody. Somebody hold my compass, I've forgotten how to steer."
- },
- "history": [
-  {
-   "id": "the_river",
-   "stage": 0,
-   "open": "Twelve years piloting cargo boats on the Amazon, {player}. Channels that move every season. A channel deep in March would ground you by September, and I always knew.",
-   "options": [
-    {
-     "text": "How did you know?",
-     "reply": "The colour of the water, the birds on the banks, and the feel of the bottom through the hull. You learn it, and then one day you just feel it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Were you the only woman?",
-     "reply": "One of very few. The captains didn't trust me the first season. After that they asked for me.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Ever run aground?",
-     "reply": "Once, in my first month. I never told the captain it was my fault. I'm telling you now.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "carolina_shaman.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "homesick"
   },
-  {
-   "id": "manaus",
-   "stage": 1,
-   "open": "I grew up in Manaus, {player}, where the Rio Negro meets the Amazon. The black water and the brown run side by side for miles and never mix.",
-   "options": [
-    {
-     "text": "Never?",
-     "reply": "Not for six kilometres. Different temperatures, different speeds. Like some families.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "Every morning, I put my hand in the water up here and I think of it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What was it like?",
-     "reply": "Hot, loud, rain every afternoon at four, forro music in the evenings, and the river everywhere.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Nossa, my crew, you went at that like a boat steering straight into a sandbar in September. I could hear the hull scraping from here.",
+      "Three of you fought the current at once, meu bem, and the current won. It always wins if you fight it."
+    ],
+    "g_fire_back": [
+      "Says the one who fell in the stream yesterday trying to look cool. I saw it, the frogs saw it, everyone saw it.",
+      "Hah, that was a good one! I'll let it float."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, everybody! Even a cargo captain learns after the second grounding.",
+      "Somebody carve it on a paddle: feel the water before you push. The Manaus boatmen know that at six."
+    ],
+    "g_peacemake": "Calma, both of you, calma. Sit down here at the edge, feet in the water if there is water. Then each of you tells me slowly where the boat grounded.",
+    "g_take_side": "Both of you, I listened, meu bem, and {name} read the water right. Sorry, but that's how I saw it.",
+    "g_left_out": "Go on, I'm happy here. There's a stream, and I've been meaning to talk to it.",
+    "g_include": "Come and sit with me on the edge, feet in the water. Don't worry, it's warm, mostly.",
+    "g_bad_plan": "My plan: we float down the river past them all, very quietly, and wave. Works on caimans. Probably works on orcs.",
+    "g_plan_yes": "Boa, it goes with the current instead of against it. Everyone knows their channel.",
+    "g_plan_no": "No, meu bem, that plan swims straight upstream. We'll be exhausted before we get anywhere.",
+    "g_hype": "Okay, my crew, listen. Go with the flow of it, don't fight, stay in my sight. When it comes, it comes like a flood, so be ready, vai!",
+    "g_toast": "To all of you, then, my crew, nobody drowned, and everybody wet, which is how a good day should end.",
+    "g_cheers": "Saude, everybody, if somebody finds acai up here, I'll pilot them anywhere they like, forever.",
+    "g_quiet_line": "The water's calm tonight, good.",
+    "g_after_wipe": "Stay down, everybody, calma, and breathe like the river. Slow, in, out. Then we drift back the way we came, gently, and I'll carry anyone who can't swim.",
+    "g_crew": "My crew, all of you, everybody. Any of you could come aboard my boat, and I'm very fussy.",
+    "g_exasperated": "Nossa, everybody, I said wait for the current! I said it twice, and you all jumped in the deep end!",
+    "g_love_sharp": "That change, {name}, you felt it first. Like feeling the bottom through the hull, and not many people can.",
+    "g_love_kind": "You carried the frightened one through the deep part, {name}, and talked the whole way. That's a pilot's heart.",
+    "g_love_funny": "You made me laugh so hard I nearly fell in, {name}. Do it again, I'll hold onto something.",
+    "g_love_brave": "You stood your ground when it came at us like a flood, {name}. Most people run, and running is how you drown.",
+    "g_love_steady": "You're like deep water, {name}. Nothing on the surface moves you.",
+    "g_love_clever": "You read that fight like a channel in March, {name}. I've been doing this twelve years and you had it before me.",
+    "g_love_honest": "You told me straight when I was being stubborn, {name}. Thank you, meu bem, I needed it.",
+    "g_love_quiet": "Sitting on the bank beside you at dawn, {name}, not talking, feet in the water, is my favourite thing on this world.",
+    "g_love_fierce": "When it went for the young one, {name}, you went in like a current. Nobody could have stopped you.",
+    "g_love_warm": "You're like a forro night in Manaus, {name}. Everyone's happy when you're around.",
+    "g_loved": [
+      "Nossa, stop it, the tears are coming, and I'm already wet.",
+      "Hah, obrigada, meu bem! That one goes straight in my pocket, with the compass."
+    ],
+    "g_hate_sharp": "Calma, {name}, gently. You shout at a frightened person, they go under.",
+    "g_hate_kind": "A scratch, a reed did worse to me once. Somebody's really hurt, go to them.",
+    "g_hate_funny": "Shh, {name}, the water's talking.",
+    "g_hate_brave": "Into the deep end again without a look, {name}, and me fishing you out again.",
+    "g_hate_steady": "Sometimes you have to push off from the bank, {name}. The river won't wait for you.",
+    "g_hate_clever": "The current, {name}? Twelve years on the Amazon. I know where it goes.",
+    "g_hate_honest": "I heard you, meu bem. You don't have to shout it across the whole river.",
+    "g_hate_quiet": "Talk to me, {name}, please. Even the river tells me more than you do.",
+    "g_hate_fierce": "Calma, {name}, angry water floods everything.",
+    "g_hate_warm": "Not now, {name}, my arms are full of spirits.",
+    "g_respect": "We don't flow together, {name}, you and me, and that's all right. But when the water rose today you stayed, and the whole river will hear it.",
+    "g_call_out": "That was yours, meu bem. You fought the current, and everybody got swept.",
+    "g_stung": "Fair, that's fair. I was watching the water and not the bank.",
+    "g_concede": "I thought about it on the bank, {name}, and you were right. I read it wrong. Even pilots ground sometimes.",
+    "g_nod": "And you, meu bem. Now give me that arm, keep it still.",
+    "g_callback_save": "When the spirits pulled me under, {name}, you grabbed my collar and dragged me up. I owe you a whole river.",
+    "g_callback_clutch": "At the end it was you and me in the deep part, {name}, the whole flood against us, and we held. I'd pilot anything with you.",
+    "g_callback_callout": "You told me I go with the current so I never have to choose a direction, {name}. I sulked for a day. Then I chose, and you were right.",
+    "g_former_rivals": "In my head you were a sandbar, {name}, something to steer round. You turned out to be a good deep channel.",
+    "g_changed": "I built a little platform on stilts by the stream today, everyone, just for sitting. I've never built anything that stays. On the river everything moves.",
+    "g_unguarded": [
+      "Between us, the spirits talk to me in an accent I'm still learning. Some mornings I can't understand them at all, and I'm frightened they'll stop.",
+      "On the Amazon a channel that was deep in March would ground you by September. I always knew. I'm the only woman the cargo captains ever trusted, and it took them a season."
+    ],
+    "g_clipped": "Okay, meu bem, as you like.",
+    "g_noticed_open": "Nossa, so much talking. Usually only the river gets this much from me.",
+    "arg_ask": [
+      "Both of us talking, {player}, meu bem. Which way does the water go?",
+      "Settle it for us, {player}, por favor, or we'll both sulk like wet cats."
+    ],
+    "arg_backed_me": "Obrigada, {player}, I knew it, and now you know it too.",
+    "arg_backed_them": "Okay, okay, fair. I'll go and ask the river where I steered wrong.",
+    "arg_stayed_out": "Very smart, keeping out of two pilots' fight about a channel.",
+    "arg_always_their_side": "Their current wins again, {player}? I'm the boat nobody wants to steer.",
+    "arg_wallflower": "No pilot, then the current decides, and the current always takes the long way.",
+    "arg_reject": "No, meu bem, I won't. Somebody would drown.",
+    "arg_grumble": "Fine, I'll let it float. But I'm right, and the river agrees.",
+    "arg_settled": "Boa, done, who wants music?",
+    "seen_listens": "Everything comes out with you, {player}, like letting a flood go down. Not many allow that.",
+    "seen_truth": "Bad water, you call it plainly and gently, {player}, and nobody panics. The best cargo captains spoke like that.",
+    "seen_jokes": "Before the bad places everybody's laughing because of you, {player}, and it loosens them. Like music on the boat in a storm.",
+    "seen_stays_out": "Little rows pass you by, {player}, like a squall on the river.",
+    "seen_biased": "Some always get the good channel with you, {player}, and the other boats feel it.",
+    "seen_harsh": "Too hard, {player}. People tense up, and tense swimmers sink.",
+    "seed_right": "You told me to pick a direction for once, {player}, and swim it. I hated it. I swam it, and it was the right way.",
+    "seed_remember": "Allowed to stay somewhere, you said, {player}, and it's in my pocket now, with the compass.",
+    "seed_wrong": "Your way, {player}, fighting the current head on, I tried it. Everybody got swept. Back to going with it.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. Just then the bottom disappeared under me, and it never does.",
+    "talk_aftermath_wipe": "All of us aground, {player}. Like a bad channel, again and again, I'm looking for the sandbar.",
+    "talk_aftermath_blame_self": "Listening to the spirits, {player}, not watching. {name} got hit for it.",
+    "talk_aftermath_first_clear": "Clean run, {player}, nobody even wet! Nossa, a first!",
+    "talk_development": "A question, {player}, from the bank. Lately I'm thinking of staying somewhere, building something. Is that me, or am I losing the river?",
+    "talk_relationship_hard_on": "By the water I had a short temper with {name}, {player}, and I'll make it up to them.",
+    "talk_relationship_likes_me": "Tell me true, meu bem. With {name}, is it me they love, or the water I'm always near?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. Gone still, like water before a storm.",
+    "talk_relationship_respect_hate": "Close we'll never be, {name} and I, {player}, and yet they stayed when the water rose. I respect that.",
+    "talk_confrontation_favour": "With you, {player}, the good channel is always {name}'s. Not for me, meu bem, I don't mind. The others mind.",
+    "talk_confrontation_dislike": "{name} and I flow in different directions, {player}. Better said now.",
+    "talk_confrontation_risks": "We keep diving in without feeling the water first, {player}. One day it'll be too deep.",
+    "talk_confrontation_wrong": "At the fire I said hard things of {name}, {player}, with the whole crew hearing. I'll mend it the same way.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say the water's bad, and you jump in.",
+    "talk_confrontation_decided": "A boatman knew about the new totem before I did, {player}, and it went to {name}. You tell the pilot first.",
+    "talk_lands_aftermath": "Obrigada, meu bem, it helps. Down by the water I'll sleep.",
+    "talk_lands_development": "Hmm, maybe, maybe a pilot can stay.",
+    "talk_lands_relationship": "You're right, meu bem. Tomorrow, by the water, they'll hear it.",
+    "talk_lands_confrontation": "Okay, fair, that's settled.",
+    "talk_shrug_aftermath": "Maybe dawn will show the channel.",
+    "talk_shrug_development": "Maybe, maybe not. The river will tell me.",
+    "talk_shrug_relationship": "They'll come round. Everybody does, eventually.",
+    "talk_shrug_confrontation": "If you say so, meu bem. My eyes stay on the water.",
+    "talk_stings_aftermath": "Ai, {player}, not tonight, unfair.",
+    "talk_stings_development": "So I'm just the woman who talks to rivers, okay.",
+    "talk_stings_relationship": "Low, {player}, meu bem, that was low.",
+    "talk_stings_confrontation": "Basta, done for tonight. I'm going to the water.",
+    "talk_door_closed": "Not now, meu bem. I'm listening to something.",
+    "arc_cracks": "The Darkspear boy I'm teaching read a reef by feel today, {player}, eyes closed, and steered round it. I sat in the canoe and cried, and I couldn't tell you why.",
+    "arc_turn": "My whole life I've moved with the water, {player}, never staying anywhere. My grandfather had a house on the river, and I never did. I'd like one now. Maybe I'm allowed to stop drifting.",
+    "arc_become": "I built a stilt house on the Echo Isles, everyone, over the water, with a porch for sitting. The boy comes every morning. I'll be learning these channels for twenty years, and nothing's ever sounded better.",
+    "arc_failed": "I'll keep drifting, {player}. The river doesn't stay, so why should I?",
+    "alt_turn": "I tried to remember the Amazon at dawn today, {player}, the black water and the brown side by side. I couldn't see it properly. I sat on the shore and tried for an hour, it's going.",
+    "alt_become": "I still pilot the channels, everyone. But every morning I close my eyes and try to see the meeting of the waters, and some mornings it doesn't come. No river here is the Amazon.",
+    "g_roast_after": "Nossa, my crew, straight into the sandbar again, and I love you anyway. Come to the stilt house, I'll teach you properly.",
+    "g_after_wipe_after": "Stay down, everybody, calma, breathe like the river. Then we go home slowly, to the stilt house, and I'll carry anyone who can't swim.",
+    "g_toast_after": "To all of you, my crew, and to my house on the water, which isn't going anywhere.",
+    "g_crew_after": "You're my crew, everybody, and there's a room in the stilt house for any of you, forever.",
+    "g_quiet_line_after": "The water's calm, and I'm home.",
+    "g_loved_after": [
+      "Nossa, stop, I'll cry into the river. Come to the porch, I'll make you coffee.",
+      "Obrigada, meu bem. That's going on the porch wall."
+    ],
+    "g_roast_alt_after": "That was a mess, everybody. Never mind, did any of you see the river at dawn this morning? I keep missing it.",
+    "g_after_wipe_alt_after": "Stay down, all of you. I'll float you out like the old boats.",
+    "g_toast_alt_after": "To all of you, and to the Amazon, wherever it is.",
+    "g_crew_alt_after": "You're my crew, everybody. I'd take you to Manaus if I could find the way.",
+    "g_quiet_line_alt_after": "It's not the right river.",
+    "g_loved_alt_after": [
+      "Obrigada, that's kind.",
+      "Thank you, meu bem. Sorry, I was somewhere else."
+    ],
+    "lately_lean": "Sits with the Darkspear boy at dawn, teaching him the reef.",
+    "lately_lean_alt": "Sits by the water with her eyes closed at dawn, trying to see something.",
+    "lately_set": "Talks about building a house on stilts, and has started gathering wood.",
+    "lately_set_alt": "Talks about the Amazon more than she talks about the water here.",
+    "lately_done": "Lives in a stilt house over the channels, and an apprentice comes every morning.",
+    "lately_done_alt": "Still warm and laughing, and quiet every dawn.",
+    "lately_failed": "Keeps drifting, and says the river doesn't stay either.",
+    "g_admire": "Nossa, look at {name} coming out of the water like that, everybody. Somebody hold my compass, I've forgotten how to steer.",
+    "talk_re_aftermath_comfort": "Obrigada, meu bem, that helps. The whole crew's still afloat, more or less.",
+    "talk_re_aftermath_tough": "Calma, meu bem, already the lecture? Even the river slows down after a storm.",
+    "talk_re_aftermath_joke": "Ha, porra, that's a good one! The water's calmer now, I'm laughing.",
+    "talk_re_aftermath_honest": "It was a sandbar in the second room, meu bem. The water changed colour and I didn't read it.",
+    "talk_re_aftermath_listen": "Quiet for now, meu bem. Let me put my hand in the water a while.",
+    "talk_re_clear_comfort": "Nossa, I will! Grilled fish and forro, if anybody can play.",
+    "talk_re_clear_tough": "Calma, meu bem, one evening on the deck first.",
+    "talk_re_clear_joke": "Ha, loot, meu bem, and a raft to float it home!",
+    "talk_re_clear_honest": "Obrigada, meu bem, but my crew paddled together.",
+    "talk_re_clear_listen": "Clean run, nobody even wet. Like coming home through the meeting of the waters, meu bem.",
+    "talk_re_development_comfort": "Obrigada, meu bem, that's kind.",
+    "talk_re_development_tough": "Calma, just like that? Rivers take a season to move, meu bem.",
+    "talk_re_development_joke": "Ha, the fire dries me out, meu bem, I'm always wet!",
+    "talk_re_development_honest": "Like finding my own channel on a new river. Slow, but it's mine.",
+    "talk_re_development_listen": "Obrigada for listening. Maybe I'll build a stilt house here, on my own river.",
+    "talk_re_relationship_comfort": "Obrigada, meu bem. Calma with {name}, like the current.",
+    "talk_re_relationship_tough": "So quick, meu bem? Tomorrow, by the water, {name} will hear it.",
+    "talk_re_relationship_joke": "Ha, nossa, that's good! I'll tell {name} that one by the river.",
+    "talk_re_relationship_honest": "Vai, you read {name} and me like water.",
+    "talk_re_relationship_listen": "{name} swims against the current, meu bem, and wears themselves out.",
+    "talk_re_confrontation_comfort": "Obrigada, meu bem, that settles the water.",
+    "talk_re_confrontation_tough": "Basta, your call. I'm going to the water.",
+    "talk_re_confrontation_joke": "Ha, caramba, you got me, meu bem!",
+    "talk_re_confrontation_honest": "Obrigada, that's honest, clear water.",
+    "talk_re_confrontation_listen": "My view is the river belongs to the whole crew, meu bem, nobody owns the best channel."
   },
-  {
-   "id": "seu_raimundo",
-   "stage": 2,
-   "open": "My grandfather, Seu Raimundo, was a river pilot, {player}. He taught me to feel the bottom through the hull. He died when I was thirty, and I scattered his ashes at the meeting of the waters.",
-   "options": [
+  "history": [
     {
-     "text": "He'd be proud of you.",
-     "reply": "I hope so. I think he'd be proudest that the water talks to me now. He always said it did.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_river",
+      "stage": 0,
+      "open": "Twelve years piloting cargo boats on the Amazon, {player}. Channels that move every season. A channel deep in March would ground you by September, and I always knew.",
+      "options": [
+        {
+          "text": "How did you know?",
+          "reply": "The colour of the water, the birds on the banks, and the feel of the bottom through the hull. You learn it, and then one day you just feel it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Were you the only woman?",
+          "reply": "One of very few. The captains didn't trust me the first season. After that they asked for me.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Ever run aground?",
+          "reply": "Once, in my first month. I never told the captain it was my fault. I'm telling you now.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about him.",
-     "reply": "Small, quiet, and he whistled to the dolphins. He never read a chart in his life.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "manaus",
+      "stage": 1,
+      "open": "I grew up in Manaus, {player}, where the Rio Negro meets the Amazon. The black water and the brown run side by side for miles and never mix.",
+      "options": [
+        {
+          "text": "Never?",
+          "reply": "Not for six kilometres. Different temperatures, different speeds. Like some families.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "Every morning, I put my hand in the water up here and I think of it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What was it like?",
+          "reply": "Hot, loud, rain every afternoon at four, forro music in the evenings, and the river everywhere.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Is that his compass?",
-     "reply": "Yes, I never use it. He never did either. It's for holding.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "seu_raimundo",
+      "stage": 2,
+      "open": "My grandfather, Seu Raimundo, was a river pilot, {player}. He taught me to feel the bottom through the hull. He died when I was thirty, and I scattered his ashes at the meeting of the waters.",
+      "options": [
+        {
+          "text": "He'd be proud of you.",
+          "reply": "I hope so. I think he'd be proudest that the water talks to me now. He always said it did.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about him.",
+          "reply": "Small, quiet, and he whistled to the dolphins. He never read a chart in his life.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Is that his compass?",
+          "reply": "Yes, I never use it. He never did either. It's for holding.",
+          "trust": 3,
+          "impression": "listens"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "Something I keep close, meu bem. I was married for five years, to Joana, a schoolteacher. We split two years before the light came, because I was on the river three weeks in four. We stayed friends. Lunch every month. I miss those lunches terribly.",
+      "options": [
+        {
+          "text": "She sounds lovely.",
+          "reply": "She is, patient, funny, and she corrected my spelling in every message. Wherever she is, I hope the school's a good one.",
+          "trust": 3
+        },
+        {
+          "text": "Do you regret it?",
+          "reply": "The river, no. Not having lunch with her, every single month.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. On the river that means you're my crew forever, and I'll always find you a channel through, whatever the water does.",
+      "options": [
+        {
+          "text": "And I'll always feel the water first.",
+          "reply": "Nossa, no pilot has ever heard better.",
+          "trust": 3
+        },
+        {
+          "text": "Whatever the water does?",
+          "reply": "Whatever it does, meu bem. I'll find the way.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I sat by the water until it was all said, {player}. It's all downstream now.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a grudge is like a dam, it only gets worse the longer you leave it.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a little, two currents pulling.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "Something I keep close, meu bem. I was married for five years, to Joana, a schoolteacher. We split two years before the light came, because I was on the river three weeks in four. We stayed friends. Lunch every month. I miss those lunches terribly.",
-   "options": [
-    {
-     "text": "She sounds lovely.",
-     "reply": "She is, patient, funny, and she corrected my spelling in every message. Wherever she is, I hope the school's a good one.",
-     "trust": 3
-    },
-    {
-     "text": "Do you regret it?",
-     "reply": "The river, no. Not having lunch with her, every single month.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me. On the river that means you're my crew forever, and I'll always find you a channel through, whatever the water does.",
-   "options": [
-    {
-     "text": "And I'll always feel the water first.",
-     "reply": "Nossa, no pilot has ever heard better.",
-     "trust": 3
-    },
-    {
-     "text": "Whatever the water does?",
-     "reply": "Whatever it does, meu bem. I'll find the way.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I sat by the water until it was all said, {player}. It's all downstream now.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a grudge is like a dam, it only gets worse the longer you leave it.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a little, two currents pulling.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
