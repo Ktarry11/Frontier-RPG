@@ -39,7 +39,8 @@ HARD CONTRACTS (world/portal_manager.py)
            (4,108) going out
   portal   (12,34) <-> Moonglade (156,169), the Moonglade passage's end (opened 18 Nov 2026, when Moonglade was built):
            you arrive at (12,36) coming back and (156,165) going in
-  later    the Winterspring passage's end (146,8) becomes a door when Winterspring exists; its rockfall comes out then
+  portal   (146,8) <-> Winterspring West (20,177), the Winterspring passage's end (opened 4 Dec 2026): you arrive at
+           (146,11) coming back and (20,174) going in
   NPC ids  tm_*, written by tools/build_timbermaw_hold.py from NPC_POSITIONS
 """
 from world.tilemap import Tilemap
@@ -56,8 +57,9 @@ EAST_PORTAL = (177, 152)
 START = (90, 192)
 #: the Moonglade passage's end (18 Nov 2026): the way up into Moonglade
 MOON_PORTAL = (12, 34)
-#: where the shut passage ends; a door when Winterspring exists
-LATER_DOORS = {(146, 8): "Winterspring"}
+#: the Winterspring passage's end (4 Dec 2026): the way up into Winterspring West
+WINTER_PORTAL = (146, 8)
+LATER_DOORS = {}
 
 PATHS = {   # (points, width at start, width at end)
     # the switchbacks up from Felwood
@@ -142,6 +144,10 @@ def build_tunnel():
     for dy in range(0, 3):
         zone.collision_layer[my + dy][mx] = None
     L.mark("portal", mx, my)
+    wx, wy = WINTER_PORTAL
+    for dy in range(0, 3):
+        zone.collision_layer[wy + dy][wx] = None
+    L.mark("portal", wx, wy)
     for npc_id, (x, y) in NPC_POSITIONS.items():
         if not zone.is_walkable(x, y):
             raise AssertionError(f"{NAME}: {npc_id} at ({x},{y}) is not on walkable ground")
@@ -221,16 +227,16 @@ def dress(zone, L):
     P("fw_timbermaw_totem", 134, 34, 7, solid="core")
     P("ash_glow_mushroom_ring", 128, 39, 3)
     P("ash_furbolg_lodge", 111, 28, 7, solid="core")
-    # ---- the Winterspring passage: the roof came down here too, and the cold still comes through it
-    for (x, y, h, name) in [(142, 9, 5, "asp_boulder"), (146, 7, 6, "asp_boulder_split"),
-                            (150, 9, 5, "asp_boulder_lichen")]:
+    # ---- the Winterspring passage: the roof came down here too, and it's been dug through (4 Dec 2026); the cold
+    # still comes in
+    for (x, y, h, name) in [(140, 10, 5, "asp_boulder"), (152, 10, 5, "asp_boulder_lichen")]:
         P(name, x, y, h, solid=True, near_ok=True)
     P("ashx_ice_stalagmites", 138, 18, 4)
     return zone, L
 
 
 def finish(zone, L):
-    return L.finish([PORTAL, EAST_PORTAL, MOON_PORTAL] + list(NPC_POSITIONS.values()))
+    return L.finish([PORTAL, EAST_PORTAL, MOON_PORTAL, WINTER_PORTAL] + list(NPC_POSITIONS.values()))
 
 
 def build_tunnel_baked():

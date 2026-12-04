@@ -1,0 +1,30 @@
+# Winterspring: the build log
+
+The plan is `docs/winterspring_brief.md`, the art audit `docs/winterspring_art_audit.md`. This log records what's in
+the game, step by step, so nothing is lost between sessions.
+
+Kyle, 4 Dec 2026: "Do a nice complete zone and remember, this isnt a pure 60 zone so no end-game frontier nodes",
+"same as always, we need rep vendor, link up everlook rep to the dungeons etc. Proper quests and any art that is
+needed", and on secrets: somewhere a player looks at the map and thinks "there could be a secret there", not
+face-first into every wall, and not obvious either.
+
+## 1. Winterspring West (done, 4 Dec 2026)
+
+- `tools/handbuilt_winterspring_west.py`, 200x180, levels 55-57. Baked by `tools/bake_ashenvale.py winterspring_west`
+  into `assets/tiles/winterspring/baked_west` from WINTERSPRING_SHEET (cold_lands snow, glacier and frozen water;
+  aspen spruce floor, creeks and rock; Caelora frost moss; frost stone and Azshara snow rock for cliffs).
+- WoW's shape: the Timbermaw Tunnel's mouth and Timbermaw Post in the south-west, Moonglade Pass in the north-west,
+  Starfall Village (a small night elf camp, no town) north-west, Lake Kel'Theril frozen in the middle with the
+  highborne ruins on its north shore, Winterfall Hollow (the first Winterfall camp gone bad) to the north-east, the
+  Frostfire Hot Springs and the grotto under them in the south, the Everlook Road east to the goblin gate.
+- The ring: the east side's road runs north to Winterspring North (176,2) and south to Winterspring South (176,177).
+- Props are all existing art: the Long Winter's snow set, aspen conifers, beaver lodge and dam, Timbermaw buildings,
+  Felwood's highborne ruins and corrupted totems, Feathermoon's moonwell and sentinel kit, Stonetalon's steam vents.
+- Doors opened: the Timbermaw Tunnel's Winterspring passage (146,8), its rockfall pushed aside; Moonglade's north-east
+  pass (190,40). Both re-baked.
+- Wired: zone_generator, portal_manager (tunnel and Moonglade both ways), zone_levels (55-57), zone_effects
+  (WINTERSPRING: light snow, winter sun, the aurora now and then), tile_textures, combat_backgrounds (frozen_ruins).
+- Reachability: every walkable tile, all six portals, all arrivals and all five NPC spots reach from Timbermaw Post.
+- Still to come on this map: creatures and encounters, gathering (55-60 tiers only), secrets, its people, the cave.
+- World map placement waits until all four maps exist (Felwood sits at the top of the Kalimdor map; Winterspring
+  needs room north-east of it).
