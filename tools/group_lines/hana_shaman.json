@@ -1,279 +1,304 @@
 {
- "voice": "hana_shaman.voice.md",
- "arc": {
-  "shape": "rise",
-  "alt": "homesick"
- },
- "lines": {
-  "g_roast": [
-   "Mate, that was swimming outside the flags in a rip with your eyes shut. All of you, at once.",
-   "Three of you went straight in without checking the water. Even the tourists at Port Waikato read the sign first."
-  ],
-  "g_fire_back": [
-   "Says the one who tried to swim in his armour yesterday. I had to fish you out, mate. With a stick.",
-   "Ha, chur, that one was good. I'll let you off, once."
-  ],
-  "g_pile_on": [
-   "Same mistake again, team! On patrol the second time, you sit on the beach with the kids and watch.",
-   "Write it on your arm in sunscreen: check the water, then go in. Five year olds manage it."
-  ],
-  "g_peacemake": "Oi, both of you, out of the water. Sit, one at a time, the whole story, no talking over, or you're both on the sand.",
-  "g_take_side": "Heard the pair of you. {name} described the water. The other one described a feeling. {name}'s right, sorry.",
-  "g_left_out": "Go on, I'm sweet. Somebody's got to watch the water.",
-  "g_include": "Sit here, mate, by me. I'm watching the break. If you're quiet you'll see the rip form. It's pretty, actually. Deadly, but pretty.",
-  "g_bad_plan": "My plan: everyone stays between the flags and I shout at the monster through a megaphone. Works on tourists, mostly.",
-  "g_plan_yes": "Sweet as, proper plan. Everyone knows their spot, I'm watching the water, ka pai.",
-  "g_plan_no": "Nah, mate, all of us in the rip at once, and the rip keeps the lot.",
-  "g_hype": "Right, team, listen up! Stay in my sight, shout early, don't be a hero. When it comes, it comes like a set, go!",
-  "g_toast": "To all of you, then, nobody drowned, nobody even close. Best patrol I've had up here.",
-  "g_cheers": "Chur, everyone, whoever finds me a proper feed of fish and chips up here, I'll pull them out of any rip, free.",
-  "g_quiet_line": "Water's flat tonight, sweet.",
-  "g_after_wipe": "Everyone, stay down, breathe, count with me. I'll get to every one of you. Then slow, together, up the beach, and nobody's left on the sand.",
-  "g_crew": "You lot are my patrol now, team. I'd put any of you in the tower with me.",
-  "g_exasperated": "Mate, team, I said wait for my call! I said it LOUD! Every single one of you went!",
-  "g_love_sharp": "That rip, {name}, you clocked it first. Fourteen summers on patrol, and you beat me. Stoked, and furious.",
-  "g_love_kind": "You stayed with the panicking one, {name}, talked them through it. That's the whole of lifeguarding, right there.",
-  "g_love_funny": "That joke nearly made me drop my staff in a fight, {name}. Legend, do it again later.",
-  "g_love_brave": "You went in for the one who was going under, {name}, no hesitation. That's a lifeguard, respect.",
-  "g_love_steady": "Zero panic in you, {name}, ever. I'd put you in the tower on a big day.",
-  "g_love_clever": "You read that fight like a set coming in, {name}. I'd have you on patrol with me any time.",
-  "g_love_honest": "You told me straight I was being cocky, {name}. I was, ta. My uncle used to do that.",
-  "g_love_quiet": "Sitting on the rocks with you watching the waves, {name}, nobody talking. Best thing on this whole coast.",
-  "g_love_fierce": "It went for the little one, {name}, and you got there before anyone, like a shark. A nice shark.",
-  "g_love_warm": "You're like a Sunday at the beach with the whole whanau, {name}. Everyone's happy and fed.",
-  "g_loved": [
-   "Oi, stop it, you'll make me go red, and I'm meant to look tough.",
-   "Chur, mate, ta. I'm keeping that one."
-  ],
-  "g_hate_sharp": "Oi, {name}, ease off. Yell at a panicking swimmer and they go under faster.",
-  "g_hate_kind": "It's a graze, mate, the reef's done worse. Go help someone who's actually hurt.",
-  "g_hate_funny": "Shh, {name}, eyes on the water.",
-  "g_hate_brave": "Diving in unchecked again, {name}, and me hauling you up by the scruff again.",
-  "g_hate_steady": "Sometimes you just go in, {name}. Standing on the sand doesn't save anybody.",
-  "g_hate_clever": "Rips, {name}, fourteen summers, mate.",
-  "g_hate_honest": "Heard you, {name}. Don't need it on the loudspeaker.",
-  "g_hate_quiet": "Oi, {name}, speak up! A quiet swimmer's a drowning swimmer.",
-  "g_hate_fierce": "Easy, {name}, angry swimmers tire out.",
-  "g_hate_warm": "Later, {name}, I'm on watch.",
-  "g_respect": "We clash, mate, you and me, {name}, and that's sweet. But you held your spot today when the set came in, and the whole coast'll hear it.",
-  "g_call_out": "That was yours, {name}. Outside the flags, and everyone had to come and get you.",
-  "g_stung": "Fair, I was watching the water and not the beach.",
-  "g_concede": "Thought it over, {name}, and you were right. I was wrong. Don't tell anyone, I've got a reputation.",
-  "g_nod": "You too, mate. Give us a look at that cut.",
-  "g_callback_save": "When the tide had me under, {name}, you grabbed my cap and pulled me up by it. Still got the cap. Still got me.",
-  "g_callback_clutch": "At the end it was you and me in the surf with everything coming in, {name}, and we held the line. Best patrol ever.",
-  "g_callback_callout": "You said I'm loud so nobody treats me like a kid, {name}. Sulked overnight, next day I shut up, and you'd nailed it.",
-  "g_former_rivals": "Reckoned you were a tourist at first, {name}, the kind who swims outside the flags. You're not, sorry, mate.",
-  "g_changed": "One of the fishermen asked me where to set his nets today, team. Not as the kid. As the one who knows. I went and stood in the water for a bit.",
-  "g_unguarded": [
-   "Between us, I spent my whole first year up here being treated like the kid. Nineteen, with a whole patrol behind me. That stung worse than the cold.",
-   "Our beach had a rip that took somebody every few years, whatever signs went up. Fourteen summers I watched it. I can still see it when I close my eyes."
-  ],
-  "g_clipped": "Sweet, your call.",
-  "g_noticed_open": "Oi, I've been yapping for ages. Normally only a megaphone gets this much out of me.",
-  "arg_ask": [
-   "Both of us yelling, {player}, mate, who's right?",
-   "Your call, {player}. Quick, before the tide turns."
-  ],
-  "arg_backed_me": "Chur, {player}, knew it, but it's good hearing the boss say so.",
-  "arg_backed_them": "Yeah, nah, fair. I'll have a think on the rocks.",
-  "arg_stayed_out": "Smart, two lifeguards arguing about a rip, stay well clear.",
-  "arg_always_their_side": "You always back them, {player}. Junior on the beach, that's me.",
-  "arg_wallflower": "No ref, then the tide decides, and the tide always wins.",
-  "arg_reject": "Nah, no way. Somebody drowns doing that.",
-  "arg_grumble": "Fine, dropping it. I'm still right, mate.",
-  "arg_settled": "Sweet, sorted, who's hungry?",
-  "seen_listens": "Even wafflers get to the end with you, {player}, and that's where you hear where they last saw their kid.",
-  "seen_truth": "Bad water, you call it straight, {player}, and nobody panics. Patrol captain stuff, that.",
-  "seen_jokes": "Before the bad bits you crack everyone up, {player}, and they loosen. Like a good patrol briefing.",
-  "seen_stays_out": "Little rows you leave to wash out, {player}, like footprints at high tide, smart.",
-  "seen_biased": "Same name on top of your roster every outing, {player}. The patrol notices, believe me.",
-  "seen_harsh": "Too hard, mate. Scare people and they freeze, and freezing in water kills you.",
-  "seed_right": "You told me to let the fisherman's kid try the swim alone, {player}, while I watched. Scared me stupid. She did it.",
-  "seed_remember": "Not the kid, you said, {player}, the one who knows. It's stuck in my head like a song.",
-  "seed_wrong": "Let the fishermen read the water themselves, you said, {player}. Lost two nets and nearly a cousin. Back to teaching.",
-  "talk_aftermath_near_death": "Give me a sec, {player}. For a moment I was the one going under, and I hated it.",
-  "talk_aftermath_wipe": "All of us on the sand, {player}. I keep replaying it, a bad rescue, and where I lost sight won't show itself.",
-  "talk_aftermath_blame_self": "Watching the wrong stretch, {player}, I was. {name} got caught because I looked away.",
-  "talk_aftermath_first_clear": "Clean patrol, {player}, zero rescues! Hug incoming, you can't stop me.",
-  "talk_development": "Question for you, {player}. Lately the fishing families ask me things, like I'm the expert. Is that real, or are they being nice to the kid?",
-  "talk_relationship_hard_on": "I yelled at {name} on the rocks, {player}, like they were a tourist. Not fair, I'll sort it.",
-  "talk_relationship_likes_me": "Straight up, {player}. Is {name} my mate, or just glad I keep pulling them out of stuff?",
-  "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. They're floating, not swimming. Know what I mean?",
-  "talk_relationship_respect_hate": "{name} and me won't be mates, {player}. Still, they held their spot, and I respect that.",
-  "talk_confrontation_favour": "Always {name} in the tower with you, {player}. Not for me, I don't care. The patrol cares.",
-  "talk_confrontation_dislike": "{name} and me grate, {player}, like sand in a wetsuit. Reckoned you should know.",
-  "talk_confrontation_risks": "Every time, straight in, nobody checks the water, {player}. One day the rip won't let go.",
-  "talk_confrontation_wrong": "At the fire I mouthed off about {name}, {player}, the whole patrol listening. Same patrol, same fire, I'll unsay it.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say stay out, and you're already wet.",
-  "talk_confrontation_decided": "Some fisherman told me about {name} and the totem, {player}. You tell the patrol captain first, mate.",
-  "talk_lands_aftermath": "Chur, {player}, that helps. Feed, then sleep.",
-  "talk_lands_development": "Yeah, maybe, maybe I'm not the kid any more.",
-  "talk_lands_relationship": "Yeah, fair, I'll find them in the morning.",
-  "talk_lands_confrontation": "Sweet, fair, sorted.",
-  "talk_shrug_aftermath": "Low tide might show it different.",
-  "talk_shrug_development": "Maybe, we'll see.",
-  "talk_shrug_relationship": "They'll come round. Everyone does after a swim.",
-  "talk_shrug_confrontation": "If you reckon. I'll keep watching.",
-  "talk_stings_aftermath": "Oi, {player}, not tonight, unfair.",
-  "talk_stings_development": "So I'm just the kid with the whistle, sweet.",
-  "talk_stings_relationship": "Oi, that was low, {player}, and you know it.",
-  "talk_stings_confrontation": "Fine, done, I'm going to watch the water.",
-  "talk_door_closed": "Not now, mate. There's somebody in the water.",
-  "arc_cracks": "A fisherman's kid asked me to teach her to swim today, {player}. Not her dad. Her, because I'm the one who knows, she said. I had to look at the sea for a bit.",
-  "arc_turn": "I've been loud my whole time up here, {player}, so nobody would call me the kid. Today I didn't shout once, and they listened anyway. Maybe I don't have to prove it every day.",
-  "arc_become": "I've got a junior patrol now, team, six fishing kids, and they read the water better than their dads. The old men come and ask me about the tide. Uncle Rawiri would lose it.",
-  "arc_failed": "I'll keep watching the water, {player}. It's my job, eh.",
-  "alt_turn": "Every list I've read, {player}, no Tamihanas. Not one, they're together somewhere, I know it, and I'm the one missing. I keep looking at the sea like it might bring them in.",
-  "alt_become": "I still watch the water, team, every day. But I'm watching for a boat now, mostly. Any boat, one that might have my cousins on it.",
-  "g_roast_after": "Mate, outside the flags again, all of you! My junior patrol would be ashamed. Sit down, I'm teaching.",
-  "g_after_wipe_after": "Stay down, breathe, count with me. I'm coming round. Then slow, back up the beach, and my juniors will have the fire going.",
-  "g_toast_after": "To all of you, zero drownings, and to my junior patrol, who'd have spotted it before me.",
-  "g_crew_after": "You're my patrol, team, the senior squad, and I'd put any of you with my juniors.",
-  "g_quiet_line_after": "Water's flat, and the juniors are watching it too.",
-  "g_loved_after": [
-   "Oi, stop it! The juniors are hearing about this, and I'll never live it down.",
-   "Chur, mate, that one's going on the tower wall."
-  ],
-  "g_roast_alt_after": "That was bad, team. Never mind, anyone see a boat out there?",
-  "g_after_wipe_alt_after": "Stay down, I'll get you. I'm always watching anyway.",
-  "g_toast_alt_after": "To all of you. And to whoever's on the next ship in.",
-  "g_crew_alt_after": "You're good, team. If my whanau ever turns up, you'll meet them first.",
-  "g_quiet_line_alt_after": "No boats tonight.",
-  "g_loved_alt_after": [
-   "Chur, ta, mate.",
-   "Thanks, mate, sorry, I was watching the horizon."
-  ],
-  "lately_lean": "Has been seen teaching a fisherman's child to swim.",
-  "lately_lean_alt": "Watches the horizon for ships more than the water for swimmers.",
-  "lately_set": "The fishing families ask her about the tide, and she answers without shouting.",
-  "lately_set_alt": "Reads every list that comes in, twice.",
-  "lately_done": "Runs a junior patrol of fishing kids, and the old men ask her about the tide.",
-  "lately_done_alt": "Still cheeky and loud, and always watching for a boat.",
-  "lately_failed": "Keeps watching the water, and says it's her job."
- },
- "history": [
-  {
-   "id": "the_tower",
-   "stage": 0,
-   "open": "Fourteen summers on patrol at Port Waikato, {player}. Junior at five, on patrol at fifteen, running it at eighteen. The rip took somebody every few years, no matter how many signs went up.",
-   "options": [
-    {
-     "text": "You ran it at eighteen?",
-     "reply": "Yeah, the old blokes didn't like it. Then they did.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What's the worst part?",
-     "reply": "Watching people ignore the flags. Every single day. Every single summer.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did you get paid?",
-     "reply": "In fish and chips, mostly, worth it.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "hana_shaman.voice.md",
+  "arc": {
+    "shape": "rise",
+    "alt": "homesick"
   },
-  {
-   "id": "port_waikato",
-   "stage": 1,
-   "open": "Port Waikato's a little town, {player}, black sand, heavy water, where the river meets the sea. My dad builds houses, my mum works at the school. I'm the oldest, the only girl.",
-   "options": [
-    {
-     "text": "The only girl?",
-     "reply": "Yeah, and I can out-swim the lot of them. Everyone hates it.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you miss it?",
-     "reply": "Every day, the sand's the wrong colour here.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Your uncle was a lifeguard?",
-     "reply": "Uncle Rawiri, sat in that tower before me. I followed him up the ladder at five.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Mate, that was swimming outside the flags in a rip with your eyes shut. All of you, at once.",
+      "Three of you went straight in without checking the water. Even the tourists at Port Waikato read the sign first."
+    ],
+    "g_fire_back": [
+      "Says the one who tried to swim in his armour yesterday. I had to fish you out, mate. With a stick.",
+      "Ha, chur, that one was good. I'll let you off, once."
+    ],
+    "g_pile_on": [
+      "Same mistake again, team! On patrol the second time, you sit on the beach with the kids and watch.",
+      "Write it on your arm in sunscreen: check the water, then go in. Five year olds manage it."
+    ],
+    "g_peacemake": "Oi, both of you, out of the water. Sit, one at a time, the whole story, no talking over, or you're both on the sand.",
+    "g_take_side": "Heard the pair of you. {name} described the water. The other one described a feeling. {name}'s right, sorry.",
+    "g_left_out": "Go on, I'm sweet. Somebody's got to watch the water.",
+    "g_include": "Sit here, mate, by me. I'm watching the break. If you're quiet you'll see the rip form. It's pretty, actually. Deadly, but pretty.",
+    "g_bad_plan": "My plan: everyone stays between the flags and I shout at the monster through a megaphone. Works on tourists, mostly.",
+    "g_plan_yes": "Sweet as, proper plan. Everyone knows their spot, I'm watching the water, ka pai.",
+    "g_plan_no": "Nah, mate, all of us in the rip at once, and the rip keeps the lot.",
+    "g_hype": "Right, team, listen up! Stay in my sight, shout early, don't be a hero. When it comes, it comes like a set, go!",
+    "g_toast": "To all of you, then, nobody drowned, nobody even close. Best patrol I've had up here.",
+    "g_cheers": "Chur, everyone, whoever finds me a proper feed of fish and chips up here, I'll pull them out of any rip, free.",
+    "g_quiet_line": "Water's flat tonight, sweet.",
+    "g_after_wipe": "Everyone, stay down, breathe, count with me. I'll get to every one of you. Then slow, together, up the beach, and nobody's left on the sand.",
+    "g_crew": "You lot are my patrol now, team. I'd put any of you in the tower with me.",
+    "g_exasperated": "Mate, team, I said wait for my call! I said it LOUD! Every single one of you went!",
+    "g_love_sharp": "That rip, {name}, you clocked it first. Fourteen summers on patrol, and you beat me. Stoked, and furious.",
+    "g_love_kind": "You stayed with the panicking one, {name}, talked them through it. That's the whole of lifeguarding, right there.",
+    "g_love_funny": "That joke nearly made me drop my staff in a fight, {name}. Legend, do it again later.",
+    "g_love_brave": "You went in for the one who was going under, {name}, no hesitation. That's a lifeguard, respect.",
+    "g_love_steady": "Zero panic in you, {name}, ever. I'd put you in the tower on a big day.",
+    "g_love_clever": "You read that fight like a set coming in, {name}. I'd have you on patrol with me any time.",
+    "g_love_honest": "You told me straight I was being cocky, {name}. I was, ta. My uncle used to do that.",
+    "g_love_quiet": "Sitting on the rocks with you watching the waves, {name}, nobody talking. Best thing on this whole coast.",
+    "g_love_fierce": "It went for the little one, {name}, and you got there before anyone, like a shark. A nice shark.",
+    "g_love_warm": "You're like a Sunday at the beach with the whole whanau, {name}. Everyone's happy and fed.",
+    "g_loved": [
+      "Oi, stop it, you'll make me go red, and I'm meant to look tough.",
+      "Chur, mate, ta. I'm keeping that one."
+    ],
+    "g_hate_sharp": "Oi, {name}, ease off. Yell at a panicking swimmer and they go under faster.",
+    "g_hate_kind": "It's a graze, mate, the reef's done worse. Go help someone who's actually hurt.",
+    "g_hate_funny": "Shh, {name}, eyes on the water.",
+    "g_hate_brave": "Diving in unchecked again, {name}, and me hauling you up by the scruff again.",
+    "g_hate_steady": "Sometimes you just go in, {name}. Standing on the sand doesn't save anybody.",
+    "g_hate_clever": "Rips, {name}, fourteen summers, mate.",
+    "g_hate_honest": "Heard you, {name}. Don't need it on the loudspeaker.",
+    "g_hate_quiet": "Oi, {name}, speak up! A quiet swimmer's a drowning swimmer.",
+    "g_hate_fierce": "Easy, {name}, angry swimmers tire out.",
+    "g_hate_warm": "Later, {name}, I'm on watch.",
+    "g_respect": "We clash, mate, you and me, {name}, and that's sweet. But you held your spot today when the set came in, and the whole coast'll hear it.",
+    "g_call_out": "That was yours, {name}. Outside the flags, and everyone had to come and get you.",
+    "g_stung": "Fair, I was watching the water and not the beach.",
+    "g_concede": "Thought it over, {name}, and you were right. I was wrong. Don't tell anyone, I've got a reputation.",
+    "g_nod": "You too, mate. Give us a look at that cut.",
+    "g_callback_save": "When the tide had me under, {name}, you grabbed my cap and pulled me up by it. Still got the cap. Still got me.",
+    "g_callback_clutch": "At the end it was you and me in the surf with everything coming in, {name}, and we held the line. Best patrol ever.",
+    "g_callback_callout": "You said I'm loud so nobody treats me like a kid, {name}. Sulked overnight, next day I shut up, and you'd nailed it.",
+    "g_former_rivals": "Reckoned you were a tourist at first, {name}, the kind who swims outside the flags. You're not, sorry, mate.",
+    "g_changed": "One of the fishermen asked me where to set his nets today, team. Not as the kid. As the one who knows. I went and stood in the water for a bit.",
+    "g_unguarded": [
+      "Between us, I spent my whole first year up here being treated like the kid. Nineteen, with a whole patrol behind me. That stung worse than the cold.",
+      "Our beach had a rip that took somebody every few years, whatever signs went up. Fourteen summers I watched it. I can still see it when I close my eyes."
+    ],
+    "g_clipped": "Sweet, your call.",
+    "g_noticed_open": "Oi, I've been yapping for ages. Normally only a megaphone gets this much out of me.",
+    "arg_ask": [
+      "Both of us yelling, {player}, mate, who's right?",
+      "Your call, {player}. Quick, before the tide turns."
+    ],
+    "arg_backed_me": "Chur, {player}, knew it, but it's good hearing the boss say so.",
+    "arg_backed_them": "Yeah, nah, fair. I'll have a think on the rocks.",
+    "arg_stayed_out": "Smart, two lifeguards arguing about a rip, stay well clear.",
+    "arg_always_their_side": "You always back them, {player}. Junior on the beach, that's me.",
+    "arg_wallflower": "No ref, then the tide decides, and the tide always wins.",
+    "arg_reject": "Nah, no way. Somebody drowns doing that.",
+    "arg_grumble": "Fine, dropping it. I'm still right, mate.",
+    "arg_settled": "Sweet, sorted, who's hungry?",
+    "seen_listens": "Even wafflers get to the end with you, {player}, and that's where you hear where they last saw their kid.",
+    "seen_truth": "Bad water, you call it straight, {player}, and nobody panics. Patrol captain stuff, that.",
+    "seen_jokes": "Before the bad bits you crack everyone up, {player}, and they loosen. Like a good patrol briefing.",
+    "seen_stays_out": "Little rows you leave to wash out, {player}, like footprints at high tide, smart.",
+    "seen_biased": "Same name on top of your roster every outing, {player}. The patrol notices, believe me.",
+    "seen_harsh": "Too hard, mate. Scare people and they freeze, and freezing in water kills you.",
+    "seed_right": "You told me to let the fisherman's kid try the swim alone, {player}, while I watched. Scared me stupid. She did it.",
+    "seed_remember": "Not the kid, you said, {player}, the one who knows. It's stuck in my head like a song.",
+    "seed_wrong": "Let the fishermen read the water themselves, you said, {player}. Lost two nets and nearly a cousin. Back to teaching.",
+    "talk_aftermath_near_death": "Give me a sec, {player}. For a moment I was the one going under, and I hated it.",
+    "talk_aftermath_wipe": "All of us on the sand, {player}. I keep replaying it, a bad rescue, and where I lost sight won't show itself.",
+    "talk_aftermath_blame_self": "Watching the wrong stretch, {player}, I was. {name} got caught because I looked away.",
+    "talk_aftermath_first_clear": "Clean patrol, {player}, zero rescues! Hug incoming, you can't stop me.",
+    "talk_development": "Question for you, {player}. Lately the fishing families ask me things, like I'm the expert. Is that real, or are they being nice to the kid?",
+    "talk_relationship_hard_on": "I yelled at {name} on the rocks, {player}, like they were a tourist. Not fair, I'll sort it.",
+    "talk_relationship_likes_me": "Straight up, {player}. Is {name} my mate, or just glad I keep pulling them out of stuff?",
+    "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. They're floating, not swimming. Know what I mean?",
+    "talk_relationship_respect_hate": "{name} and me won't be mates, {player}. Still, they held their spot, and I respect that.",
+    "talk_confrontation_favour": "Always {name} in the tower with you, {player}. Not for me, I don't care. The patrol cares.",
+    "talk_confrontation_dislike": "{name} and me grate, {player}, like sand in a wetsuit. Reckoned you should know.",
+    "talk_confrontation_risks": "Every time, straight in, nobody checks the water, {player}. One day the rip won't let go.",
+    "talk_confrontation_wrong": "At the fire I mouthed off about {name}, {player}, the whole patrol listening. Same patrol, same fire, I'll unsay it.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say stay out, and you're already wet.",
+    "talk_confrontation_decided": "Some fisherman told me about {name} and the totem, {player}. You tell the patrol captain first, mate.",
+    "talk_lands_aftermath": "Chur, {player}, that helps. Feed, then sleep.",
+    "talk_lands_development": "Yeah, maybe, maybe I'm not the kid any more.",
+    "talk_lands_relationship": "Yeah, fair, I'll find them in the morning.",
+    "talk_lands_confrontation": "Sweet, fair, sorted.",
+    "talk_shrug_aftermath": "Low tide might show it different.",
+    "talk_shrug_development": "Maybe, we'll see.",
+    "talk_shrug_relationship": "They'll come round. Everyone does after a swim.",
+    "talk_shrug_confrontation": "If you reckon. I'll keep watching.",
+    "talk_stings_aftermath": "Oi, {player}, not tonight, unfair.",
+    "talk_stings_development": "So I'm just the kid with the whistle, sweet.",
+    "talk_stings_relationship": "Oi, that was low, {player}, and you know it.",
+    "talk_stings_confrontation": "Fine, done, I'm going to watch the water.",
+    "talk_door_closed": "Not now, mate. There's somebody in the water.",
+    "arc_cracks": "A fisherman's kid asked me to teach her to swim today, {player}. Not her dad. Her, because I'm the one who knows, she said. I had to look at the sea for a bit.",
+    "arc_turn": "I've been loud my whole time up here, {player}, so nobody would call me the kid. Today I didn't shout once, and they listened anyway. Maybe I don't have to prove it every day.",
+    "arc_become": "I've got a junior patrol now, team, six fishing kids, and they read the water better than their dads. The old men come and ask me about the tide. Uncle Rawiri would lose it.",
+    "arc_failed": "I'll keep watching the water, {player}. It's my job, eh.",
+    "alt_turn": "Every list I've read, {player}, no Tamihanas. Not one, they're together somewhere, I know it, and I'm the one missing. I keep looking at the sea like it might bring them in.",
+    "alt_become": "I still watch the water, team, every day. But I'm watching for a boat now, mostly. Any boat, one that might have my cousins on it.",
+    "g_roast_after": "Mate, outside the flags again, all of you! My junior patrol would be ashamed. Sit down, I'm teaching.",
+    "g_after_wipe_after": "Stay down, breathe, count with me. I'm coming round. Then slow, back up the beach, and my juniors will have the fire going.",
+    "g_toast_after": "To all of you, zero drownings, and to my junior patrol, who'd have spotted it before me.",
+    "g_crew_after": "You're my patrol, team, the senior squad, and I'd put any of you with my juniors.",
+    "g_quiet_line_after": "Water's flat, and the juniors are watching it too.",
+    "g_loved_after": [
+      "Oi, stop it! The juniors are hearing about this, and I'll never live it down.",
+      "Chur, mate, that one's going on the tower wall."
+    ],
+    "g_roast_alt_after": "That was bad, team. Never mind, anyone see a boat out there?",
+    "g_after_wipe_alt_after": "Stay down, I'll get you. I'm always watching anyway.",
+    "g_toast_alt_after": "To all of you. And to whoever's on the next ship in.",
+    "g_crew_alt_after": "You're good, team. If my whanau ever turns up, you'll meet them first.",
+    "g_quiet_line_alt_after": "No boats tonight.",
+    "g_loved_alt_after": [
+      "Chur, ta, mate.",
+      "Thanks, mate, sorry, I was watching the horizon."
+    ],
+    "lately_lean": "Has been seen teaching a fisherman's child to swim.",
+    "lately_lean_alt": "Watches the horizon for ships more than the water for swimmers.",
+    "lately_set": "The fishing families ask her about the tide, and she answers without shouting.",
+    "lately_set_alt": "Reads every list that comes in, twice.",
+    "lately_done": "Runs a junior patrol of fishing kids, and the old men ask her about the tide.",
+    "lately_done_alt": "Still cheeky and loud, and always watching for a boat.",
+    "lately_failed": "Keeps watching the water, and says it's her job.",
+    "talk_re_aftermath_comfort": "Chur, {player}, that helps heaps. Everyone's back between the flags.",
+    "talk_re_aftermath_tough": "Yeah, sweet as, we fix it! Read the rip first, next time.",
+    "talk_re_aftermath_joke": "Ha, mate, you're terrible! I'm cracking up, it's working.",
+    "talk_re_aftermath_honest": "Straight up, the rip was in the second room, and I lost sight of the swimmers.",
+    "talk_re_aftermath_listen": "Not much to say, mate. Let me watch the water a bit.",
+    "talk_re_clear_comfort": "Ka pai, I will! Fish and chips on the beach, team!",
+    "talk_re_clear_tough": "Yeah, sweet as, next shift's always rougher.",
+    "talk_re_clear_joke": "Ha, loot, and it rides home on a board!",
+    "talk_re_clear_honest": "Chur, mate, but the whole patrol did it.",
+    "talk_re_clear_listen": "Clean patrol, zero rescues, everybody home. Best day on the beach.",
+    "talk_re_development_comfort": "Chur, mate, that's sweet as.",
+    "talk_re_development_tough": "Yeah, own it, I'm not a kid!",
+    "talk_re_development_joke": "Ha, the fire dries my hair, mate, it's practical!",
+    "talk_re_development_honest": "Like the coast trusting me with the flags. Big feeling, mate.",
+    "talk_re_development_listen": "Chur for the ear. The coast trusts me now, maybe.",
+    "talk_re_relationship_comfort": "Chur for that, mate. Patient with {name}, then.",
+    "talk_re_relationship_tough": "Yeah, fair, I'll find {name} in the morning.",
+    "talk_re_relationship_joke": "Ha, that's good, mate! {name}'s getting that one at breakfast.",
+    "talk_re_relationship_honest": "Yeah, that's {name} and me, sweet as.",
+    "talk_re_relationship_listen": "{name} swims outside the flags, mate, and I keep watching.",
+    "talk_re_confrontation_comfort": "Chur, mate, that helps.",
+    "talk_re_confrontation_tough": "Fine, done, I'm going to watch the water.",
+    "talk_re_confrontation_joke": "Ha, you got me, mate!",
+    "talk_re_confrontation_honest": "Chur, that's honest, ka pai.",
+    "talk_re_confrontation_listen": "My view is everybody swims between the flags, team, no exceptions."
   },
-  {
-   "id": "the_boys",
-   "stage": 2,
-   "open": "I've got three little brothers, {player}. They were all at the beach that morning, for my cousin's birthday. Loud, stupid, brilliant. I'd trade the whole coast to have them annoying me now.",
-   "options": [
+  "history": [
     {
-     "text": "Tell me about them.",
-     "reply": "Hemi's the clever one, Nikau's the funny one, and Ari's the baby. Ari followed me everywhere, everywhere.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_tower",
+      "stage": 0,
+      "open": "Fourteen summers on patrol at Port Waikato, {player}. Junior at five, on patrol at fifteen, running it at eighteen. The rip took somebody every few years, no matter how many signs went up.",
+      "options": [
+        {
+          "text": "You ran it at eighteen?",
+          "reply": "Yeah, the old blokes didn't like it. Then they did.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What's the worst part?",
+          "reply": "Watching people ignore the flags. Every single day. Every single summer.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you get paid?",
+          "reply": "In fish and chips, mostly, worth it.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "You'll find them.",
-     "reply": "Yeah, I reckon. I have to reckon, or I'd go mad.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "port_waikato",
+      "stage": 1,
+      "open": "Port Waikato's a little town, {player}, black sand, heavy water, where the river meets the sea. My dad builds houses, my mum works at the school. I'm the oldest, the only girl.",
+      "options": [
+        {
+          "text": "The only girl?",
+          "reply": "Yeah, and I can out-swim the lot of them. Everyone hates it.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you miss it?",
+          "reply": "Every day, the sand's the wrong colour here.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Your uncle was a lifeguard?",
+          "reply": "Uncle Rawiri, sat in that tower before me. I followed him up the ladder at five.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Did they swim?",
-     "reply": "Like fish, I taught them. I was very strict about the flags.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_boys",
+      "stage": 2,
+      "open": "I've got three little brothers, {player}. They were all at the beach that morning, for my cousin's birthday. Loud, stupid, brilliant. I'd trade the whole coast to have them annoying me now.",
+      "options": [
+        {
+          "text": "Tell me about them.",
+          "reply": "Hemi's the clever one, Nikau's the funny one, and Ari's the baby. Ari followed me everywhere, everywhere.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You'll find them.",
+          "reply": "Yeah, I reckon. I have to reckon, or I'd go mad.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Did they swim?",
+          "reply": "Like fish, I taught them. I was very strict about the flags.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "There's two I didn't save, {player}. Peter, an old man, and Tama, a boy of fourteen. Tama's family still don't speak to me. Both names, I remember. Nobody up here knows them.",
+      "options": [
+        {
+          "text": "You saved hundreds.",
+          "reply": "Yeah, I know. It doesn't swap, though. That's not how it works.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about Tama.",
+          "reply": "Cocky, funny, swam like me at that age. Went out past the flags on a dare. I nearly got him.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, mate, on patrol, that means you're my partner in the tower, and I'll always come in for you, every time.",
+      "options": [
+        {
+          "text": "And I'll always swim between the flags.",
+          "reply": "Chur, no lifeguard's ever been promised better.",
+          "trust": 3
+        },
+        {
+          "text": "Every time?",
+          "reply": "Every time, doesn't matter how big the set.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and me sorted it on the rocks, {player}. We're sweet now.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Yeah, it is. Grudges are like rips, they drag you out.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a bit. Mostly them, don't tell them.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "There's two I didn't save, {player}. Peter, an old man, and Tama, a boy of fourteen. Tama's family still don't speak to me. Both names, I remember. Nobody up here knows them.",
-   "options": [
-    {
-     "text": "You saved hundreds.",
-     "reply": "Yeah, I know. It doesn't swap, though. That's not how it works.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about Tama.",
-     "reply": "Cocky, funny, swam like me at that age. Went out past the flags on a dare. I nearly got him.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, mate, on patrol, that means you're my partner in the tower, and I'll always come in for you, every time.",
-   "options": [
-    {
-     "text": "And I'll always swim between the flags.",
-     "reply": "Chur, no lifeguard's ever been promised better.",
-     "trust": 3
-    },
-    {
-     "text": "Every time?",
-     "reply": "Every time, doesn't matter how big the set.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and me sorted it on the rocks, {player}. We're sweet now.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Yeah, it is. Grudges are like rips, they drag you out.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a bit. Mostly them, don't tell them.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
