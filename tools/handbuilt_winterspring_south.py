@@ -134,7 +134,7 @@ def satyr_field(P, wp):
 
 
 NPC_POSITIONS = {
-    "ws_s_tomas":        (98, 78),      # Tomas Quispe, a mountain guide from Huaraz who came through with Ximena
+    "ws_s_tomas":        (98, 78),      # Tomas Quispe, a porter from Caraz in the Cordillera Blanca
     "ws_s_kirin_vael":   (50, 98),      # Apprentice Vael Frostquill, Magister Coldspark's watcher at Mazthoril
     "ws_s_watcher_ise":  (130, 128),    # Watcher Ise Nightfrost, holding the mouth of Darkwhisper Gorge
     "ws_s_hyjal_aeris":  (34, 148),     # Aeris Greenwarden, the druid keeping watch at the Hyjal border

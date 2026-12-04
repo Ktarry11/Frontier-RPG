@@ -45,14 +45,14 @@ face-first into every wall, and not obvious either.
 
 - `tools/handbuilt_winterspring_north.py`, 200x180, 58-60. Two ways in on the south edge: from West's north way (30,177) and East's north way (170,177), joined by a crossing road (the ring's top). The Winterfall Deeps open at (44,148) by the West way and (156,148) by the East way: one cave, two doors. The Trapline (Wade's camp), Frostsaber Rock (north-west), the High Glacier (north-east), the Braided Flats (middle) and the Slumps (east).
 - A braided river was tried as three channels; the engine paints the bars between close channels as mud, so it's one wide river.
-- Three people placed: Mattie Kaye (Wade's trapline partner), Orrin Mossmane (Timbermaw), Eske Halvard (glaciologist, Fairbanks).
+- Three people placed: Mattie Kaye (a Carmacks trapper), Orrin Mossmane (Timbermaw), Eske Halvard (glaciologist, Fairbanks).
 - Verified: 24.8k walkable, every portal, NPC and chest reachable, nothing skipped.
 
 ## Winterspring South (4 Dec 2026)
 
 - `tools/handbuilt_winterspring_south.py`, 200x180, 58-60. Two ways in on the north edge: from West's south way (30,2) and East's south way (170,2), joined by the moraine road (the ring's bottom). The Glacier Foot (icefall, moraine, meltwater lake, the guide's camp: Ximena's spot), the Mazthoril Slopes with the dungeon door (42,92), the Hyjal Border (sealed: wardstones, great trees, a runed waygate that goes nowhere yet), the Darkwhisper Approach with the dungeon door cut into the gorge's end (124,158), and the Frostsaber Run. No caves (Kyle).
 - The outdoor subzones aren't named "Mazthoril" or "Darkwhisper Gorge", so they never share a name with the dungeon maps.
-- Four people placed: Tomas Quispe (guide, Huaraz, came with Ximena), Apprentice Vael Frostquill (Magister Coldspark's watcher), Watcher Ise Nightfrost, Aeris Greenwarden (the Hyjal druid).
+- Four people placed: Tomas Quispe (a porter from Caraz), Apprentice Vael Frostquill (Magister Coldspark's watcher), Watcher Ise Nightfrost, Aeris Greenwarden (the Hyjal druid).
 - The ring is closed: West, North, East and South all connect without passing through Everlook.
 
 ## The three caves (4 Dec 2026)
@@ -68,3 +68,8 @@ face-first into every wall, and not obvious either.
 - `tools/build_winterspring_openworld.py`: 60 creatures (12 rares, 48 rare items) over the four maps, every subzone tabled, Starfall Village and Timbermaw Post safe. The game's own sprites throughout.
 - Rares: Old Spruceback, Archmage Vaelthas, The Frostfire Matriarch (West); Old Moonfeather, Ursol'tak the Rotted, Ragecrag the Frostmaul (East); Pale Queen Ishaara, Scarback, The Thawed Matriarch (North); Azurescale, Vathrax the Gatebreaker, Old Meltmaw (South).
 - Gathering: 50s tier only (not pure 60), icecap first.
+
+## People and recruits (4 Dec 2026)
+
+- `tools/build_winterspring_people.py`: the 16 people out in the four zones (Timbermaw at the post and the Deeps' door, Starfall's sentinel and druid, Sabine at the springs, the owls' druid, June Tetlichi of Fort McPherson on the muskeg, the Watchers at Frostwhisper and Darkwhisper, Mattie Kaye at the Trapline, Eske Halvard at the glacier, Tomas Quispe at the Glacier Foot, Vael Frostquill at Mazthoril, Aeris Greenwarden at the Hyjal border).
+- Wade Lindgren at the Trapline (58,108) and Ximena Huaman at the Glacier Foot (102,90), pinned in `tools/build_sheet5_recruits.py`. The builder is stale for the other recruits (their prose has moved on), so only these two records and kits were merged into the data; the rest was left alone.

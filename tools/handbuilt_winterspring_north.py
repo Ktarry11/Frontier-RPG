@@ -12,7 +12,7 @@ gravel, a glacier coming down off black peaks, and permafrost slumping where the
 
     The two ways in ........ the south edge: from West (30,177), from East (170,177)
     The Deeps' doors ....... (44,148) by the West way, (156,148) by the East way: one cave, two doors
-    The Trapline ........... west (56,100): a transplant trapper's camp (Wade Lindgren's, when he's placed)
+    The Trapline ........... west (56,100): a transplant trapper's camp; Wade Lindgren camps here
     Frostsaber Rock ........ north-west (44,40): a great rock in the snow, the frostsabers' ground
     The High Glacier ....... north and north-east (134,28): seracs, black peaks, the river's source
     The Braided Flats ...... the middle (100,96): the river running wide across the gravel
@@ -135,7 +135,7 @@ def satyr_field(P, wp):
 
 
 NPC_POSITIONS = {
-    "ws_n_trap_mattie":  (62, 96),      # Mattie Kaye, who ran the trapline with Wade out of Whitehorse
+    "ws_n_trap_mattie":  (62, 96),      # Mattie Kaye, a trapper from Carmacks who runs the trapline
     "ws_n_tm_orrin":     (40, 140),     # Orrin Mossmane, the Timbermaw watching the Deeps' west door
     "ws_n_glacier_eske": (128, 38),     # Eske Halvard, a glaciologist from Fairbanks camped at the snout
 }
