@@ -184,6 +184,17 @@ def role_scores(t):
     return s
 
 
+#: THE FIVE (Kyle, 3 Dec 2026): the player, Kourosh, Kesten, Faris and Tarek. "when these 4 are together i want special
+#: interactions ... only romance possible, gay romance, with these 4 ... like only as a group". He chose: the three of
+#: them bi and Tarek gay as before, backstories kept, all five together and with each other, flirty and warm, fade to
+#: black. Their scenes are the "the_five" series in tools/group_lines/_ensembles.json (whose cast IS the four: no id is
+#: named in code, tools/qa_group_dynamics "data only"), played in order, only with all
+#: four in the party, each waiting on the player's bond with all four (min_bond, bond_manager.STAGES) and some on a
+#: rest. Romance never happens anywhere else: these four admire only each other, and nobody else is written into it.
+FIVE_CHANCE = {"outing": 0.35, "rest": 0.6}
+FIVE_GAP = 4                         # outings between two of their scenes, so it unfolds rather than rushes
+
+
 class GroupDynamics:
     def __init__(self, rm):
         self.rm = rm                    # the RelationshipManager that owns this
@@ -205,6 +216,7 @@ class GroupDynamics:
         self.topics, self.ensembles = [], []
         self.topics_heard = []          # campfire topic ids, most recent last
         self.ensembles_heard = []       # written ensembles already played (each plays once)
+        self.five_last = -999           # the outing count when the five last had a scene of their own
         self._fill = {}                 # extra placeholders for the beat being built ({topic})
         self._load()
 
@@ -470,6 +482,8 @@ class GroupDynamics:
         self._drift_from_company(ids)
         if len(ids) == 2 and random.random() < SMALL_SCENE_CHANCE and self._small_scene(ids, "outing"):
             return True
+        if self._the_five(ids, "outing"):
+            return True
         if len(ids) < 3 and not self._pair_growth(ids):
             return False
         played = self._milestones(ids)
@@ -483,6 +497,8 @@ class GroupDynamics:
 
     def on_rest(self, ids):
         ids = self.ids(ids)
+        if self._the_five(ids, "rest"):
+            return True
         if len(ids) == 2:
             return random.random() < SMALL_SCENE_CHANCE * 1.5 and self._small_scene(ids, "rest")
         if len(ids) < 3:
@@ -1015,11 +1031,42 @@ class GroupDynamics:
         """A written conversation for exactly these people, or some of them: two to four recruits and the player.
         Each plays once. Some stop for the player's answer; most just talk about them."""
         here = set(ids)
-        fits = [e for e in self.ensembles if e["id"] not in self.ensembles_heard and set(e["cast"]) <= here]
+        fits = [e for e in self.ensembles if e["id"] not in self.ensembles_heard and set(e["cast"]) <= here
+                and not e.get("series")]
         if not fits:
             return False
         fits.sort(key=lambda e: -len(e["cast"]))       # the biggest scene this party can play
         e = fits[0] if random.random() < 0.7 else random.choice(fits)
+        return self._play_ensemble(e, ids)
+
+    def five_cast(self):
+        """The four recruits of the five's series (the player is the fifth), from the scenes themselves."""
+        if getattr(self, "_five_cast", None) is None:
+            self._five_cast = tuple(next((e["cast"] for e in self.ensembles if e.get("series") == "the_five"), ()))
+        return self._five_cast
+
+    def _the_five(self, ids, when):
+        """The next scene of the five's story, if all four are here and it's time for it."""
+        five = self.five_cast()
+        if not five or not set(five) <= set(ids) or self.outings - self.five_last < FIVE_GAP:
+            return False
+        if random.random() >= FIVE_CHANCE.get(when, 0.3):
+            return False
+        series = sorted((e for e in self.ensembles if e.get("series") == "the_five"), key=lambda e: e.get("order", 0))
+        nxt = next((e for e in series if e["id"] not in self.ensembles_heard), None)
+        if nxt is None:
+            return False
+        if nxt.get("when") == "rest" and when != "rest":
+            return False
+        need = int(nxt.get("min_bond", 0) or 0)
+        if any(self._bond_stage(r) < need for r in five):
+            return False
+        if not self._play_ensemble(nxt, ids):
+            return False
+        self.five_last = self.outings
+        return True
+
+    def _play_ensemble(self, e, ids):
         rows = []
         name = self._player_name()
         for rid, text in e["lines"]:
@@ -1278,6 +1325,9 @@ class GroupDynamics:
             into = {"gay": {"male"}, "lesbian": {"female"}, "bi": {"male", "female"},
                     "straight": {"female"} if self.rm.gender(s) == "male" else {"male"}}.get(self.orient[s], set())
             targets = [x for x in ids if x != s and self.rm.gender(x) in into and self.state(s, x) not in BAD]
+            five = self.five_cast()
+            if s in five:
+                targets = [x for x in targets if x in five]      # the five flirt only within the five
             if not targets:
                 continue
             o = random.choice(targets)
@@ -1448,7 +1498,7 @@ class GroupDynamics:
     def to_dict(self):
         return {k: getattr(self, k) for k in ("crews", "together", "drift", "arc_state", "story", "called_back",
                                               "sore", "truce", "first_down", "admired_at", "noticed", "outings",
-                                              "topics_heard", "ensembles_heard")} | \
+                                              "topics_heard", "ensembles_heard", "five_last")} | \
             {"sore_meta": {k: list(v) for k, v in getattr(self, "_sore_meta", {}).items()}}
 
     def load_state(self, d):
@@ -1460,5 +1510,6 @@ class GroupDynamics:
         self.noticed = list(d.get("noticed") or [])
         self.topics_heard = list(d.get("topics_heard") or [])
         self.ensembles_heard = list(d.get("ensembles_heard") or [])
+        self.five_last = int(d.get("five_last", -999))
         self.outings = int(d.get("outings") or 0)
         self._sore_meta = {k: tuple(v) for k, v in (d.get("sore_meta") or {}).items()}

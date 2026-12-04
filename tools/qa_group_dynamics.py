@@ -391,7 +391,9 @@ def findings():
     for e in g.ensembles:
         rm.queue.clear()
         g.ensembles_heard = [x["id"] for x in g.ensembles if x["id"] != e["id"]]   # only this one is left to play
-        if not g._ensemble(list(e["cast"])) or g.ensembles_heard[-1:] != [e["id"]]:
+        # a series scene (the five's, 3 Dec 2026) plays through its own picker, in order, never the general one
+        play = (lambda: g._play_ensemble(e, list(e["cast"]))) if e.get("series") else (lambda: g._ensemble(list(e["cast"])))
+        if not play() or g.ensembles_heard[-1:] != [e["id"]]:
             bad.append(f"ensemble {e['id']}: didn't play for its own cast")
             continue
         first = e["lines"][0][1][:20]
