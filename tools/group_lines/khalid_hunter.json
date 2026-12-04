@@ -1,279 +1,304 @@
 {
- "voice": "khalid_hunter.voice.md",
- "arc": {
-  "shape": "belonging",
-  "alt": "let_go"
- },
- "lines": {
-  "g_roast": [
-   "People, I've watched young falcons on their first flight land on a goat. That was more dignified than today.",
-   "I once rerouted four hundred bags after a gate change in a sandstorm, and it went more smoothly than that fight."
-  ],
-  "g_fire_back": [
-   "From the man who tried to hunt a rabbit by shouting at it. I was there, it was very loud.",
-   "I've written that down in my head, where I keep everything. Memory is my one real talent."
-  ],
-  "g_pile_on": [
-   "It also happened yesterday, and the day before. I didn't say anything, until now.",
-   "Mashallah, I've waited a week for somebody to mention that one."
-  ],
-  "g_peacemake": "Both of you, quietly. A falcon that fights the glove never flies, and neither will either of you.",
-  "g_take_side": "Sorry, but {name} is right. I watched from up the slope, the view was very clear.",
-  "g_left_out": "It's fine, people. I'll watch the sky, it doesn't argue with me.",
-  "g_include": "Sit with me, there's coffee, and nobody will make you talk. That's the best offer in camp.",
-  "g_bad_plan": "A suggestion, people. We wait in silence for six hours until they get bored and leave. Boring is the aim.",
-  "g_plan_yes": "Yalla, then, I'll go ahead and find the quiet way in.",
-  "g_plan_no": "No, wallah, no. I've seen birds with better judgement fly into windows.",
-  "g_hype": "Yalla, people, quiet feet and eyes up. Nobody does anything interesting, because interesting is how people die.",
-  "g_toast": "To a boring day, people, the best kind there is, and to everybody who came back.",
-  "g_cheers": "Inshallah, and more coffee for whoever's still awake.",
-  "g_quiet_line": "Well, that wasn't boring.",
-  "g_after_wipe": "Everybody stay down, slowly. Count your breath like waiting for a bird. Then we get up, one at a time.",
-  "g_crew": "You keep coming back, people, all of you, every time. With a bird, that's the whole thing.",
-  "g_exasperated": "Astaghfirullah, people, there was a quiet way round, and every one of you chose the loud one.",
-  "g_love_sharp": "You cut through the noise, {name}, without raising your voice. I respect anybody who can do that.",
-  "g_love_kind": "You look after the hurt ones the way a good falconer handles a young bird, {name}, gently, without fuss.",
-  "g_love_funny": "You make it out of me somehow, {name}, the laugh. It doesn't reach my face, but it's there, and that's rare enough to mention once.",
-  "g_love_brave": "Into the worst places first, {name}, and back out again. With a bird, the coming back is what matters.",
-  "g_love_steady": "Nothing rattles you, {name}. My grandmother would call it the patience of the desert at noon.",
-  "g_love_clever": "You read the ground before you walk on it, {name}. Most people never learn that, and you just do it.",
-  "g_love_honest": "You've never once flattered me, {name}. In Al Ain everybody flatters everybody, so this is restful.",
-  "g_love_quiet": "We can sit an hour without a word, {name}, and it's the best hour of my day.",
-  "g_love_fierce": "You keep hunting, {name}, even when the bird's gone over the hill. I admire that a great deal.",
-  "g_love_warm": "You make camp feel like one of my family's gatherings, {name}, only quieter, which is an improvement.",
-  "g_loved": [
-   "Thank you, truly. I'll pretend I didn't enjoy that, but I did.",
-   "Mashallah, that's kind. I'll make you the first coffee tomorrow."
-  ],
-  "g_hate_sharp": "Your tongue's like a hawk on a short leash, {name}, always going for somebody. Let it rest.",
-  "g_hate_kind": "I'm fine, {name}, truly, please stop. I've been fine in deserts with far less water.",
-  "g_hate_funny": "Not every silence needs a joke, {name}. A few of us were listening to something.",
-  "g_hate_brave": "You rush in, {name}, like a young bird that hasn't learned the wind. It ends the same way.",
-  "g_hate_steady": "Patience is good, {name}, but you stand so long the prey grows old and dies on its own.",
-  "g_hate_clever": "You explain the wind to me, {name}. I was reading it in the dunes as a small boy, long before school.",
-  "g_hate_honest": "Some truths you keep in the hood until the bird's ready, {name}. Not every one has to fly.",
-  "g_hate_quiet": "Even I talk sometimes, {name}. You make me look like a radio.",
-  "g_hate_fierce": "It isn't a race, {name}. In falconry the one who races loses the bird.",
-  "g_hate_warm": "You're louder than my whole family at a wedding, {name}, and I left Al Ain for a quieter life.",
-  "g_respect": "We'll never be easy together, {name}, but you held that ridge like a good perch, and I saw it.",
-  "g_call_out": "{name}, a quiet word. That one was on you, you went before the signal, and the signal is everything.",
-  "g_stung": "Fine, I heard. I'll walk up the slope for a while and watch the sky.",
-  "g_concede": "About the other week, {name}, I thought it over at dawn, three mornings running. You were right.",
-  "g_nod": "Thank you, and likewise. No need to say more.",
-  "g_callback_save": "That day you hauled me out, {name}, I was sure I'd be food for something. You came back for me, like a good bird.",
-  "g_callback_clutch": "The final two up that day, {name}, and neither of us said a word the whole time. That's how a hunt should go.",
-  "g_callback_callout": "After you put me in my place, {name}, I scouted the whole valley alone until midnight. It was a very thorough valley.",
-  "g_former_rivals": "At the start, {name}, I had you as the kind that doesn't come back to the glove. You've come back every time.",
-  "g_changed": "I told a joke at the fire tonight, people, out loud, to everybody. My cousins wouldn't believe it.",
-  "g_unguarded": [
-   "Only you two, so. I carry this hood for a reason, and one day I'll tell you whose it is.",
-   "Between us, I've stopped counting the days since home. I used to count them every morning."
-  ],
-  "g_clipped": "Yalla, then, I'll scout ahead alone.",
-  "g_noticed_open": "That was a whole story, with an ending. Mashallah, more, please, I'll make coffee.",
-  "arg_ask": [
-   "{player}, a fair hearing, please. Look at it the way you'd read the ground, and I think it's mine.",
-   "Let {player} decide, quietly, and whoever loses makes the coffee tomorrow."
-  ],
-  "arg_backed_me": "Thank you, {player}. The first coffee's yours tomorrow, and it's a good one.",
-  "arg_backed_them": "Inshallah, {player}, I'll accept it. The bird doesn't always land where you want.",
-  "arg_stayed_out": "Wise choice, {player}. Watching from the slope is underrated.",
-  "arg_always_their_side": "You always choose them, {player}. I don't say much, but I keep count.",
-  "arg_wallflower": "Nobody's deciding, so it falls to me, quietly, the boring way, and we move on.",
-  "arg_reject": "No, {player}, wallah, no. I know where that path ends, and it's not boring.",
-  "arg_grumble": "I've let it go. I'll mention it to the sky later, the sky won't mind.",
-  "arg_settled": "Settled, and nobody raised their voice. The best argument is a quiet one.",
-  "seen_listens": "People talk to you and you wait, {player}, like a falconer waits for a bird. That's rare, and it works.",
-  "seen_truth": "You tell people plainly, {player}, no decoration. In my family we'd call that rude, and secretly admire it.",
-  "seen_jokes": "When it's bad, {player}, you find the funny side out loud, and people laugh. Mine are funny too, but nobody can tell.",
-  "seen_stays_out": "You keep out of the noise, {player}. I approve of that deeply, in my quiet way.",
-  "seen_biased": "The good things land with one person, {player}, over and over. I scout, I notice patterns, and that's one.",
-  "seen_harsh": "You pull people in too hard, {player}, like a heavy hand on the jesses. Some of them will stop coming back.",
-  "seed_right": "Your words after that defeat, {player}, sat badly with me. Then it happened twice more, and you were right, wallah.",
-  "seed_remember": "I think about what you said at dawn, {player}, while the coffee's brewing. Only think, nothing more yet.",
-  "seed_wrong": "I tried it your way, {player}, carefully. The bird didn't come back, so I've returned to mine.",
-  "talk_aftermath_near_death": "{player}, sit a moment, if you would. That one nearly had me, and I didn't see it coming, which never happens.",
-  "talk_aftermath_wipe": "All of us on the ground, {player}, and I'd scouted that ground. I keep asking what I missed.",
-  "talk_aftermath_blame_self": "It reached {name} before I saw it, {player}. Seeing it first is my whole job here.",
-  "talk_aftermath_first_clear": "We finished it, {player}, everybody standing, and it was nearly boring. That's the best compliment I have.",
-  "talk_development": "Something I'd like answered straight, {player}. I've started enjoying the noise round the fire. Is that me changing, or the noise?",
-  "talk_relationship_hard_on": "I've given {name} the cold side of me, {player}. When I'm worn out I go silent, and silence can sound like contempt.",
-  "talk_relationship_likes_me": "Will {name} come back to me, {player}, do you think? With people I can never tell.",
-  "talk_relationship_acting_off": "{name} isn't coming back to the fire, {player}. A bird that stops coming back is sick or leaving.",
-  "talk_relationship_respect_hate": "{name} and I will never sit easily together, {player}. Still, on a ridge, there's nobody I'd rather have beside me.",
-  "talk_confrontation_favour": "A quiet observation, {player}. Every good thing goes {name}'s way, and I'm trying to see the reason.",
-  "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. I'd prefer you heard it from me, not from how I stand.",
-  "talk_confrontation_risks": "The ground you're choosing is bad, {player}, too often. I scout it first, so believe me.",
-  "talk_confrontation_wrong": "I was unfair about {name}, {player}, and I said it where people heard. I'd like to correct that.",
-  "talk_confrontation_trust": "Do you trust what I see, {player}? I scout every path, and you rarely ask me what's on it.",
-  "talk_confrontation_decided": "Somebody gave my kit to {name}, {player}, and I only noticed because I notice everything. A word first, and I'd have offered it myself.",
-  "talk_lands_aftermath": "That eases it, {player}, though my face won't say so.",
-  "talk_lands_development": "It's possible, yes. Give me a dawn or two with it.",
-  "talk_lands_relationship": "A fair point, {player}. Tomorrow at dawn I'll bring them coffee.",
-  "talk_lands_confrontation": "Good, then, it's settled, quietly.",
-  "talk_shrug_aftermath": "Inshallah, we'll see how the morning looks.",
-  "talk_shrug_development": "Could be, {player}. Birds moult slowly.",
-  "talk_shrug_relationship": "Perhaps they will, {player}, perhaps not. People come back in their own time.",
-  "talk_shrug_confrontation": "As you like, {player}. I'll keep watching.",
-  "talk_stings_aftermath": "Ah, {player}, I'd hoped for something gentler tonight.",
-  "talk_stings_development": "So I'm only the quiet scout to you. All right, then.",
-  "talk_stings_relationship": "Hard words, {player}, and I'll leave them in the hood.",
-  "talk_stings_confrontation": "Then we're finished tonight. I'll be up the slope.",
-  "talk_door_closed": "That's all I have in me tonight, {player}. You'll find me with the coffee at dawn.",
-  "arc_cracks": "I caught myself thinking about next spring here, {player}, where I'd set up the mews. Not there, here.",
-  "arc_turn": "I've started calling this place home in my head, {player}, without meaning to. I don't know yet what that says about me.",
-  "arc_become": "This is home now, people, the open country and the birds and all of you. I can say it without whispering.",
-  "arc_failed": "Forget I said it, {player}. I'm a guest here, that's all, and guests don't unpack.",
-  "alt_turn": "I keep looking at every falcon that passes, {player}, hoping it's one I knew. It never is.",
-  "alt_become": "I've stopped looking up for one particular bird, {player}. I still look up, but not for her.",
-  "g_roast_after": "People, that was less dignified than a young falcon landing on a goat. Still, this is the flock I'd fly with.",
-  "g_after_wipe_after": "Stay down, slowly, and breathe. We rise as one, and then we go home, and home is here.",
-  "g_toast_after": "To home, people, the one with all of you in it.",
-  "g_crew_after": "You're the reason I unpacked, people, all of you. I hadn't, for three years.",
-  "g_quiet_line_after": "Well, that's how it goes, at home.",
-  "g_loved_after": [
-   "Thank you, and I won't pretend I didn't enjoy it this time.",
-   "Mashallah, that's lovely. I'll keep it."
-  ],
-  "g_roast_alt_after": "People, that was undignified, but I've seen worse from young birds, and they learned eventually.",
-  "g_after_wipe_alt_after": "Stay down, slowly. Look up, if you like, there's sky. I still look up, just not for anyone in particular.",
-  "g_toast_alt_after": "To a boring day, people, and to the birds that came back, and the ones we let go.",
-  "g_crew_alt_after": "You keep coming back, people, and that matters to me deeply. Some birds don't, and I've made my peace with that.",
-  "g_quiet_line_alt_after": "Well, the sky's still there.",
-  "g_loved_alt_after": [
-   "That's a gift, and I'll keep it safe.",
-   "Mashallah, kind words. I'll make you the first coffee."
-  ],
-  "lately_lean": "Has been planning next spring here, and where he'd set up the mews.",
-  "lately_lean_alt": "Watches every falcon that passes, hoping for one in particular.",
-  "lately_set": "Calls this place home now, quietly, without meaning to.",
-  "lately_set_alt": "Looks up at the sky less often, and more calmly when he does.",
-  "lately_done": "Has unpacked properly, and says home without whispering.",
-  "lately_done_alt": "Still looks up, and isn't looking for anyone in particular.",
-  "lately_failed": "Lives like a guest again, nothing unpacked."
- },
- "history": [
-  {
-   "id": "the_gate",
-   "stage": 0,
-   "open": "I was a logistics coordinator at Al Ain airport, {player}. A thousand bags a day, every one going somewhere. The least interesting thing anybody ever did well.",
-   "options": [
-    {
-     "text": "Did you like it?",
-     "reply": "I liked the weekends, which I spent with my birds. The bags paid for the birds, that was the arrangement.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Sounds boring.",
-     "reply": "Boring is the aim, {player}. A boring day at an airport means nobody lost anything.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Why falcons?",
-     "reply": "My family's flown them longer than anybody wrote down. A bird that chooses to come back to you, there's nothing else like it.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "khalid_hunter.voice.md",
+  "arc": {
+    "shape": "belonging",
+    "alt": "let_go"
   },
-  {
-   "id": "the_family",
-   "stage": 1,
-   "open": "My whole family lives within a mile of each other in Al Ain, {player}. Parents, brothers, uncles, cousins. A gathering is fifty people and three dallahs of coffee.",
-   "options": [
-    {
-     "text": "Sounds wonderful.",
-     "reply": "It is, and it's very loud, and I'm the quiet one in the corner. They love me anyway, inshallah.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Do you miss the noise?",
-     "reply": "It caught me by surprise, how much. Here I have all the quiet I wanted, and sometimes it's too much.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Who's the loudest?",
-     "reply": "My uncle Saeed, without question. He could call a falcon back from the next emirate.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "People, I've watched young falcons on their first flight land on a goat. That was more dignified than today.",
+      "I once rerouted four hundred bags after a gate change in a sandstorm, and it went more smoothly than that fight."
+    ],
+    "g_fire_back": [
+      "From the man who tried to hunt a rabbit by shouting at it. I was there, it was very loud.",
+      "I've written that down in my head, where I keep everything. Memory is my one real talent."
+    ],
+    "g_pile_on": [
+      "It also happened yesterday, and the day before. I didn't say anything, until now.",
+      "Mashallah, I've waited a week for somebody to mention that one."
+    ],
+    "g_peacemake": "Both of you, quietly. A falcon that fights the glove never flies, and neither will either of you.",
+    "g_take_side": "Sorry, but {name} is right. I watched from up the slope, the view was very clear.",
+    "g_left_out": "It's fine, people. I'll watch the sky, it doesn't argue with me.",
+    "g_include": "Sit with me, there's coffee, and nobody will make you talk. That's the best offer in camp.",
+    "g_bad_plan": "A suggestion, people. We wait in silence for six hours until they get bored and leave. Boring is the aim.",
+    "g_plan_yes": "Yalla, then, I'll go ahead and find the quiet way in.",
+    "g_plan_no": "No, wallah, no. I've seen birds with better judgement fly into windows.",
+    "g_hype": "Yalla, people, quiet feet and eyes up. Nobody does anything interesting, because interesting is how people die.",
+    "g_toast": "To a boring day, people, the best kind there is, and to everybody who came back.",
+    "g_cheers": "Inshallah, and more coffee for whoever's still awake.",
+    "g_quiet_line": "Well, that wasn't boring.",
+    "g_after_wipe": "Everybody stay down, slowly. Count your breath like waiting for a bird. Then we get up, one at a time.",
+    "g_crew": "You keep coming back, people, all of you, every time. With a bird, that's the whole thing.",
+    "g_exasperated": "Astaghfirullah, people, there was a quiet way round, and every one of you chose the loud one.",
+    "g_love_sharp": "You cut through the noise, {name}, without raising your voice. I respect anybody who can do that.",
+    "g_love_kind": "You look after the hurt ones the way a good falconer handles a young bird, {name}, gently, without fuss.",
+    "g_love_funny": "You make it out of me somehow, {name}, the laugh. It doesn't reach my face, but it's there, and that's rare enough to mention once.",
+    "g_love_brave": "Into the worst places first, {name}, and back out again. With a bird, the coming back is what matters.",
+    "g_love_steady": "Nothing rattles you, {name}. My grandmother would call it the patience of the desert at noon.",
+    "g_love_clever": "You read the ground before you walk on it, {name}. Most people never learn that, and you just do it.",
+    "g_love_honest": "You've never once flattered me, {name}. In Al Ain everybody flatters everybody, so this is restful.",
+    "g_love_quiet": "We can sit an hour without a word, {name}, and it's the best hour of my day.",
+    "g_love_fierce": "You keep hunting, {name}, even when the bird's gone over the hill. I admire that a great deal.",
+    "g_love_warm": "You make camp feel like one of my family's gatherings, {name}, only quieter, which is an improvement.",
+    "g_loved": [
+      "Thank you, truly. I'll pretend I didn't enjoy that, but I did.",
+      "Mashallah, that's kind. I'll make you the first coffee tomorrow."
+    ],
+    "g_hate_sharp": "Your tongue's like a hawk on a short leash, {name}, always going for somebody. Let it rest.",
+    "g_hate_kind": "I'm fine, {name}, truly, please stop. I've been fine in deserts with far less water.",
+    "g_hate_funny": "Not every silence needs a joke, {name}. A few of us were listening to something.",
+    "g_hate_brave": "You rush in, {name}, like a young bird that hasn't learned the wind. It ends the same way.",
+    "g_hate_steady": "Patience is good, {name}, but you stand so long the prey grows old and dies on its own.",
+    "g_hate_clever": "You explain the wind to me, {name}. I was reading it in the dunes as a small boy, long before school.",
+    "g_hate_honest": "Some truths you keep in the hood until the bird's ready, {name}. Not every one has to fly.",
+    "g_hate_quiet": "Even I talk sometimes, {name}. You make me look like a radio.",
+    "g_hate_fierce": "It isn't a race, {name}. In falconry the one who races loses the bird.",
+    "g_hate_warm": "You're louder than my whole family at a wedding, {name}, and I left Al Ain for a quieter life.",
+    "g_respect": "We'll never be easy together, {name}, but you held that ridge like a good perch, and I saw it.",
+    "g_call_out": "{name}, a quiet word. That one was on you, you went before the signal, and the signal is everything.",
+    "g_stung": "Fine, I heard. I'll walk up the slope for a while and watch the sky.",
+    "g_concede": "About the other week, {name}, I thought it over at dawn, three mornings running. You were right.",
+    "g_nod": "Thank you, and likewise. No need to say more.",
+    "g_callback_save": "That day you hauled me out, {name}, I was sure I'd be food for something. You came back for me, like a good bird.",
+    "g_callback_clutch": "The final two up that day, {name}, and neither of us said a word the whole time. That's how a hunt should go.",
+    "g_callback_callout": "After you put me in my place, {name}, I scouted the whole valley alone until midnight. It was a very thorough valley.",
+    "g_former_rivals": "At the start, {name}, I had you as the kind that doesn't come back to the glove. You've come back every time.",
+    "g_changed": "I told a joke at the fire tonight, people, out loud, to everybody. My cousins wouldn't believe it.",
+    "g_unguarded": [
+      "Only you two, so. I carry this hood for a reason, and one day I'll tell you whose it is.",
+      "Between us, I've stopped counting the days since home. I used to count them every morning."
+    ],
+    "g_clipped": "Yalla, then, I'll scout ahead alone.",
+    "g_noticed_open": "That was a whole story, with an ending. Mashallah, more, please, I'll make coffee.",
+    "arg_ask": [
+      "{player}, a fair hearing, please. Look at it the way you'd read the ground, and I think it's mine.",
+      "Let {player} decide, quietly, and whoever loses makes the coffee tomorrow."
+    ],
+    "arg_backed_me": "Thank you, {player}. The first coffee's yours tomorrow, and it's a good one.",
+    "arg_backed_them": "Inshallah, {player}, I'll accept it. The bird doesn't always land where you want.",
+    "arg_stayed_out": "Wise choice, {player}. Watching from the slope is underrated.",
+    "arg_always_their_side": "You always choose them, {player}. I don't say much, but I keep count.",
+    "arg_wallflower": "Nobody's deciding, so it falls to me, quietly, the boring way, and we move on.",
+    "arg_reject": "No, {player}, wallah, no. I know where that path ends, and it's not boring.",
+    "arg_grumble": "I've let it go. I'll mention it to the sky later, the sky won't mind.",
+    "arg_settled": "Settled, and nobody raised their voice. The best argument is a quiet one.",
+    "seen_listens": "People talk to you and you wait, {player}, like a falconer waits for a bird. That's rare, and it works.",
+    "seen_truth": "You tell people plainly, {player}, no decoration. In my family we'd call that rude, and secretly admire it.",
+    "seen_jokes": "When it's bad, {player}, you find the funny side out loud, and people laugh. Mine are funny too, but nobody can tell.",
+    "seen_stays_out": "You keep out of the noise, {player}. I approve of that deeply, in my quiet way.",
+    "seen_biased": "The good things land with one person, {player}, over and over. I scout, I notice patterns, and that's one.",
+    "seen_harsh": "You pull people in too hard, {player}, like a heavy hand on the jesses. Some of them will stop coming back.",
+    "seed_right": "Your words after that defeat, {player}, sat badly with me. Then it happened twice more, and you were right, wallah.",
+    "seed_remember": "I think about what you said at dawn, {player}, while the coffee's brewing. Only think, nothing more yet.",
+    "seed_wrong": "I tried it your way, {player}, carefully. The bird didn't come back, so I've returned to mine.",
+    "talk_aftermath_near_death": "{player}, sit a moment, if you would. That one nearly had me, and I didn't see it coming, which never happens.",
+    "talk_aftermath_wipe": "All of us on the ground, {player}, and I'd scouted that ground. I keep asking what I missed.",
+    "talk_aftermath_blame_self": "It reached {name} before I saw it, {player}. Seeing it first is my whole job here.",
+    "talk_aftermath_first_clear": "We finished it, {player}, everybody standing, and it was nearly boring. That's the best compliment I have.",
+    "talk_development": "Something I'd like answered straight, {player}. I've started enjoying the noise round the fire. Is that me changing, or the noise?",
+    "talk_relationship_hard_on": "I've given {name} the cold side of me, {player}. When I'm worn out I go silent, and silence can sound like contempt.",
+    "talk_relationship_likes_me": "Will {name} come back to me, {player}, do you think? With people I can never tell.",
+    "talk_relationship_acting_off": "{name} isn't coming back to the fire, {player}. A bird that stops coming back is sick or leaving.",
+    "talk_relationship_respect_hate": "{name} and I will never sit easily together, {player}. Still, on a ridge, there's nobody I'd rather have beside me.",
+    "talk_confrontation_favour": "A quiet observation, {player}. Every good thing goes {name}'s way, and I'm trying to see the reason.",
+    "talk_confrontation_dislike": "{name} and I don't suit each other, {player}. I'd prefer you heard it from me, not from how I stand.",
+    "talk_confrontation_risks": "The ground you're choosing is bad, {player}, too often. I scout it first, so believe me.",
+    "talk_confrontation_wrong": "I was unfair about {name}, {player}, and I said it where people heard. I'd like to correct that.",
+    "talk_confrontation_trust": "Do you trust what I see, {player}? I scout every path, and you rarely ask me what's on it.",
+    "talk_confrontation_decided": "Somebody gave my kit to {name}, {player}, and I only noticed because I notice everything. A word first, and I'd have offered it myself.",
+    "talk_lands_aftermath": "That eases it, {player}, though my face won't say so.",
+    "talk_lands_development": "It's possible, yes. Give me a dawn or two with it.",
+    "talk_lands_relationship": "A fair point, {player}. Tomorrow at dawn I'll bring them coffee.",
+    "talk_lands_confrontation": "Good, then, it's settled, quietly.",
+    "talk_shrug_aftermath": "Inshallah, we'll see how the morning looks.",
+    "talk_shrug_development": "Could be, {player}. Birds moult slowly.",
+    "talk_shrug_relationship": "Perhaps they will, {player}, perhaps not. People come back in their own time.",
+    "talk_shrug_confrontation": "As you like, {player}. I'll keep watching.",
+    "talk_stings_aftermath": "Ah, {player}, I'd hoped for something gentler tonight.",
+    "talk_stings_development": "So I'm only the quiet scout to you. All right, then.",
+    "talk_stings_relationship": "Hard words, {player}, and I'll leave them in the hood.",
+    "talk_stings_confrontation": "Then we're finished tonight. I'll be up the slope.",
+    "talk_door_closed": "That's all I have in me tonight, {player}. You'll find me with the coffee at dawn.",
+    "arc_cracks": "I caught myself thinking about next spring here, {player}, where I'd set up the mews. Not there, here.",
+    "arc_turn": "I've started calling this place home in my head, {player}, without meaning to. I don't know yet what that says about me.",
+    "arc_become": "This is home now, people, the open country and the birds and all of you. I can say it without whispering.",
+    "arc_failed": "Forget I said it, {player}. I'm a guest here, that's all, and guests don't unpack.",
+    "alt_turn": "I keep looking at every falcon that passes, {player}, hoping it's one I knew. It never is.",
+    "alt_become": "I've stopped looking up for one particular bird, {player}. I still look up, but not for her.",
+    "g_roast_after": "People, that was less dignified than a young falcon landing on a goat. Still, this is the flock I'd fly with.",
+    "g_after_wipe_after": "Stay down, slowly, and breathe. We rise as one, and then we go home, and home is here.",
+    "g_toast_after": "To home, people, the one with all of you in it.",
+    "g_crew_after": "You're the reason I unpacked, people, all of you. I hadn't, for three years.",
+    "g_quiet_line_after": "Well, that's how it goes, at home.",
+    "g_loved_after": [
+      "Thank you, and I won't pretend I didn't enjoy it this time.",
+      "Mashallah, that's lovely. I'll keep it."
+    ],
+    "g_roast_alt_after": "People, that was undignified, but I've seen worse from young birds, and they learned eventually.",
+    "g_after_wipe_alt_after": "Stay down, slowly. Look up, if you like, there's sky. I still look up, just not for anyone in particular.",
+    "g_toast_alt_after": "To a boring day, people, and to the birds that came back, and the ones we let go.",
+    "g_crew_alt_after": "You keep coming back, people, and that matters to me deeply. Some birds don't, and I've made my peace with that.",
+    "g_quiet_line_alt_after": "Well, the sky's still there.",
+    "g_loved_alt_after": [
+      "That's a gift, and I'll keep it safe.",
+      "Mashallah, kind words. I'll make you the first coffee."
+    ],
+    "lately_lean": "Has been planning next spring here, and where he'd set up the mews.",
+    "lately_lean_alt": "Watches every falcon that passes, hoping for one in particular.",
+    "lately_set": "Calls this place home now, quietly, without meaning to.",
+    "lately_set_alt": "Looks up at the sky less often, and more calmly when he does.",
+    "lately_done": "Has unpacked properly, and says home without whispering.",
+    "lately_done_alt": "Still looks up, and isn't looking for anyone in particular.",
+    "lately_failed": "Lives like a guest again, nothing unpacked.",
+    "talk_re_aftermath_comfort": "Thank you, {player}. We came back, every one. Like a bird that chose to return.",
+    "talk_re_aftermath_tough": "Yalla, we fix it. But tonight, coffee, then plans.",
+    "talk_re_aftermath_joke": "Not tonight, wallah. My scouting failed, and that isn't funny.",
+    "talk_re_aftermath_honest": "Then I'll tell you. The wind changed at the second room, and I didn't read it.",
+    "talk_re_aftermath_listen": "Shukran for sitting. Let me make coffee, and we'll watch the sky.",
+    "talk_re_clear_comfort": "I will, inshallah, quietly. It was nearly boring, which is the aim.",
+    "talk_re_clear_tough": "Inshallah, the next one is boring too. That's my hope.",
+    "talk_re_clear_joke": "Bigger bag, sure, provided it doesn't go to the wrong gate.",
+    "talk_re_clear_honest": "Kind, {player}, but a falcon flies because the falconer waits. Everyone waited for it.",
+    "talk_re_clear_listen": "The moment everyone came out and the sky was empty. Boring, wallah, and perfect.",
+    "talk_re_development_comfort": "That's kind of you, {player}, mashallah.",
+    "talk_re_development_tough": "Own it, you say. Maybe, but falcons are trained slowly.",
+    "talk_re_development_joke": "The fire is where the coffee is, {player}. That's logistics, not change.",
+    "talk_re_development_honest": "Like a hood coming off a bird. Everything's bright, and you're not sure where to look.",
+    "talk_re_development_listen": "Said aloud, maybe I'm happier here, and the guilt can wait. Shukran for the time.",
+    "talk_re_relationship_comfort": "Shukran, {player}. I'll wait for {name}, like a bird that needs to choose.",
+    "talk_re_relationship_tough": "Maybe so, {player}. Tomorrow at dawn I'll bring {name} coffee.",
+    "talk_re_relationship_joke": "That's almost funny, {player}. {name} would laugh, I wouldn't.",
+    "talk_re_relationship_honest": "That's {name} and me, wallah. You read people like wind.",
+    "talk_re_relationship_listen": "{name} circles before landing, {player}, and I can't tell if they'll come back.",
+    "talk_re_confrontation_comfort": "Shukran, {player}, I'll take that.",
+    "talk_re_confrontation_tough": "Your decision, then. I'll be up the slope.",
+    "talk_re_confrontation_joke": "Almost funny, {player}. I'll allow it.",
+    "talk_re_confrontation_honest": "Wallah, that's honest, and I'll take it.",
+    "talk_re_confrontation_listen": "My view is that every bag gets to the right gate, {player}, not only the first class ones."
   },
-  {
-   "id": "the_hood",
-   "stage": 2,
-   "open": "This hood, {player}, it was sized for Hurra. I flew her for eleven years. She was in the mews when it happened, and I don't know if she's alive.",
-   "options": [
+  "history": [
     {
-     "text": "She might have flown free.",
-     "reply": "Inshallah she did. Somebody would have opened the mews, my brother maybe. I have to believe that.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_gate",
+      "stage": 0,
+      "open": "I was a logistics coordinator at Al Ain airport, {player}. A thousand bags a day, every one going somewhere. The least interesting thing anybody ever did well.",
+      "options": [
+        {
+          "text": "Did you like it?",
+          "reply": "I liked the weekends, which I spent with my birds. The bags paid for the birds, that was the arrangement.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Sounds boring.",
+          "reply": "Boring is the aim, {player}. A boring day at an airport means nobody lost anything.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Why falcons?",
+          "reply": "My family's flown them longer than anybody wrote down. A bird that chooses to come back to you, there's nothing else like it.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "Tell me about her.",
-     "reply": "A saker, pale and stubborn, and she always came back, even when she was angry with me, most of all then.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_family",
+      "stage": 1,
+      "open": "My whole family lives within a mile of each other in Al Ain, {player}. Parents, brothers, uncles, cousins. A gathering is fifty people and three dallahs of coffee.",
+      "options": [
+        {
+          "text": "Sounds wonderful.",
+          "reply": "It is, and it's very loud, and I'm the quiet one in the corner. They love me anyway, inshallah.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Do you miss the noise?",
+          "reply": "It caught me by surprise, how much. Here I have all the quiet I wanted, and sometimes it's too much.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Who's the loudest?",
+          "reply": "My uncle Saeed, without question. He could call a falcon back from the next emirate.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "That must be hard.",
-     "reply": "Every time a bird passes overhead, I look. That's three years of looking.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_hood",
+      "stage": 2,
+      "open": "This hood, {player}, it was sized for Hurra. I flew her for eleven years. She was in the mews when it happened, and I don't know if she's alive.",
+      "options": [
+        {
+          "text": "She might have flown free.",
+          "reply": "Inshallah she did. Somebody would have opened the mews, my brother maybe. I have to believe that.",
+          "trust": 3,
+          "impression": "protective"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "A saker, pale and stubborn, and she always came back, even when she was angry with me, most of all then.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "That must be hard.",
+          "reply": "Every time a bird passes overhead, I look. That's three years of looking.",
+          "trust": 3,
+          "impression": "truth"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so I'll say it, {player}. The first year here was the best I'd had in a decade. Open country, weather, birds, no airport. Not a soul knows that, because of what it says about home.",
+      "options": [
+        {
+          "text": "It doesn't make you a bad son.",
+          "reply": "Wallah, I've waited three years for someone to say that. Thank you, {player}, it means a great deal.",
+          "trust": 3
+        },
+        {
+          "text": "You're allowed to be happy.",
+          "reply": "Allowed, perhaps, on paper. Learning to believe it is the slow part, like training a young bird.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "So we're sworn, {player}. In my family that means you're at every gathering, in the good seat, with the first coffee. And I'd fly any bird to find you.",
+      "options": [
+        {
+          "text": "I'll always come back.",
+          "reply": "I've no doubt of it. That's why I trust you, the way I'd trust a bird.",
+          "trust": 3
+        },
+        {
+          "text": "The good seat?",
+          "reply": "Next to my uncle Saeed, so not that good. But it's an honour, I promise.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I had coffee at dawn and settled things, {player}. It was quiet, which suited us both.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "So am I. A bird you've fallen out with is a long walk home.",
+          "trust": 2
+        },
+        {
+          "text": "Who spoke first?",
+          "reply": "Nobody, for a long time. Then we both said sorry at once, and laughed.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so I'll say it, {player}. The first year here was the best I'd had in a decade. Open country, weather, birds, no airport. Not a soul knows that, because of what it says about home.",
-   "options": [
-    {
-     "text": "It doesn't make you a bad son.",
-     "reply": "Wallah, I've waited three years for someone to say that. Thank you, {player}, it means a great deal.",
-     "trust": 3
-    },
-    {
-     "text": "You're allowed to be happy.",
-     "reply": "Allowed, perhaps, on paper. Learning to believe it is the slow part, like training a young bird.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "So we're sworn, {player}. In my family that means you're at every gathering, in the good seat, with the first coffee. And I'd fly any bird to find you.",
-   "options": [
-    {
-     "text": "I'll always come back.",
-     "reply": "I've no doubt of it. That's why I trust you, the way I'd trust a bird.",
-     "trust": 3
-    },
-    {
-     "text": "The good seat?",
-     "reply": "Next to my uncle Saeed, so not that good. But it's an honour, I promise.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I had coffee at dawn and settled things, {player}. It was quiet, which suited us both.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "So am I. A bird you've fallen out with is a long walk home.",
-     "trust": 2
-    },
-    {
-     "text": "Who spoke first?",
-     "reply": "Nobody, for a long time. Then we both said sorry at once, and laughed.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
