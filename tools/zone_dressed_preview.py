@@ -33,6 +33,7 @@ ZONES = {
     "eclipsed_taurajo": "tools.handbuilt_eclipsed_taurajo",
     "winterspring_west": "tools.handbuilt_winterspring_west",
     "winterspring_east": "tools.handbuilt_winterspring_east",
+    "winterspring_north": "tools.handbuilt_winterspring_north",
     "everlook": "tools.handbuilt_everlook",
     "camp_taurajo": "tools.handbuilt_camp_taurajo",
     "white_expanse": "tools.handbuilt_caelora_white_expanse",

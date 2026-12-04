@@ -40,3 +40,10 @@ face-first into every wall, and not obvious either.
 - `tools/handbuilt_winterspring_east.py`, 200x180, 56-58. In from Everlook's east gate on the west edge (2,92); the north and south ways up the west side (26,2) and (26,177); the Ice Thistle Caves door at (170,140). Owl Wing Thicket (north), Winterfall Village (north-east, the Timbermaw kit turned), the Muskeg (middle, kettle ponds), the Ice Thistle Hills (south-east) and Frostwhisper Gorge with the Watchers' camp (south).
 - Four people placed for build_winterspring_people.py: Burr Ashpelt (Timbermaw scout), Maelis Featherveil (the owls' druid), June Tetlichi (Fort McPherson, the muskeg), Watcher Ryn Coldvigil.
 - Verified: 24k walkable tiles, every portal, NPC and chest reachable, nothing skipped. Backgrounds wired per subzone.
+
+## Winterspring North (4 Dec 2026)
+
+- `tools/handbuilt_winterspring_north.py`, 200x180, 58-60. Two ways in on the south edge: from West's north way (30,177) and East's north way (170,177), joined by a crossing road (the ring's top). The Winterfall Deeps open at (44,148) by the West way and (156,148) by the East way: one cave, two doors. The Trapline (Wade's camp), Frostsaber Rock (north-west), the High Glacier (north-east), the Braided Flats (middle) and the Slumps (east).
+- A braided river was tried as three channels; the engine paints the bars between close channels as mud, so it's one wide river.
+- Three people placed: Mattie Kaye (Wade's trapline partner), Orrin Mossmane (Timbermaw), Eske Halvard (glaciologist, Fairbanks).
+- Verified: 24.8k walkable, every portal, NPC and chest reachable, nothing skipped.
