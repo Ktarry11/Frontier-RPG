@@ -19,7 +19,7 @@ THE NUMBERS are Azshara's caves' (the game's 52-58 caves): a boss's basic hit 10
 for the ones on the way through and 2.3 for the optional ones. Every boss carries something dangerous, and
 tools/qa_dungeon_boss_turns.py holds them to it.
 
-THE SPRITES are the game's own (Kyle: "Use what we have before adding more art"): the rot furbolgs and shamans from
+THE SPRITES are the game's own, except Icemaw's and Snowmaw's (Kyle's WD1 sheet, 4 Dec 2026) (Kyle: "Use what we have before adding more art"): the rot furbolgs and shamans from
 Azshara and Felwood, the yetis, the cave and fel bears, Stonetalon's steam elemental.
 
 LOOT. Four items a boss, item level = the boss's level + 2 (the caves' lift), spread over every armour type and the six
@@ -66,7 +66,7 @@ ROSTER = {
     "Ice Thistle Matron":          ("beast_large",       57, 58, None, "yeti_1", T_),
     "Rimecave Bear":               ("beast_large",       56, 57, None, "ps_cave_bear", T_),
     "Thistle Cave Prowler":        ("beast_fast",        56, 58, None, "ps_dire_wolf", T_),
-    "Matriarch Icemaw":            ("beast_large",       58, 58, 2.5, "fe_rage_scar_yeti", T_),
+    "Matriarch Icemaw":            ("beast_large",       58, 58, 2.5, "wd_matriarch_icemaw", T_),
     "Old Shatterhide":             ("beast_large",       58, 58, 2.3, "yeti_2", T_),
     # ---- the Winterfall Deeps
     "Winterfall Denkeeper":        ("humanoid_warrior",  58, 59, None, "az_rot_furbolg", D_),
@@ -78,7 +78,7 @@ ROSTER = {
     "The Thaw-Mother":             ("beast_large",       59, 59, 2.3, "ps_cave_bear", D_),
     "Grumbar the Rot-Speaker":     ("humanoid_caster",   59, 59, 2.5, "fw_deadwood_shaman", D_),
     "Rimecaller Vosh":             ("humanoid_caster",   60, 60, 2.5, "az_rot_shaman", D_),
-    "High Chieftain Snowmaw":      ("humanoid_warrior",  60, 60, 2.5, "az_rot_furbolg", D_),
+    "High Chieftain Snowmaw":      ("humanoid_warrior",  60, 60, 2.5, "wd_high_chieftain_snowmaw", D_),
 }
 BOSSES = {n for n, r in ROSTER.items() if r[3]}
 
