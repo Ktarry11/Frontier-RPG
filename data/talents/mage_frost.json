@@ -532,26 +532,30 @@
     {
       "talent_id": "mage_cryotherapist_cryobolt",
       "name": "Cryobolt",
-      "description": "Your Frostbolt also heals your neediest ally for part of the damage it deals.",
-      "node_type": "passive",
+      "description": "Teaches Cryotherapy, a stance in which your Frostbolt also heals your neediest ally for part of the damage it deals, but hits 30% softer and costs 90% more Mana.",
+      "node_type": "active",
       "tier": 0,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": 5,
       "hex_y": -6,
       "effects": {
-        "cryo_convert_frostbolt": 1
+        "cryo_convert_frostbolt": 1,
+        "unlock_ability": "mage_cryotherapy_stance"
       },
       "_source": "KYLE'S HOMEBREW CRYOTHERAPIST, preserved exactly through the Frost rebuild of 5 Nov 2026 - same talent_id, effects, proc, values, tier, column, links and icon_id. NOT a WotLK talent. The whole branch was verified live before anything was touched: cryo_convert_frostbolt and cryo_convert_ice_lance are read at character.py:1928 and turn the mage's nukes into smart-heals; on_heal_cast and on_damage_cast are real triggers; smart_heal is a real payload; healing_done_pct inside a status effect is read at abilities.py:1661. This is the entry point of the healing branch and the reason the Cryotherapist works at all.",
       "connected_to": [
         "mage_cryotherapist_spirit_frost"
       ],
-      "icon_id": "mage_cryotherapist_cryobolt"
+      "icon_id": "mage_cryotherapist_cryobolt",
+      "_tuning": [
+        "3 Dec 2026, Kyle: \"frostbolt needs to cost way way way more when it gets cryotherapy ... give cryotherapist a 'stance' ... Like a T0 talent\". Teaches the Cryotherapy stance (combat/forms.py); the heal only works in it."
+      ]
     },
     {
       "talent_id": "mage_cryotherapist_cryolance",
       "name": "Cryolance",
-      "description": "Your Ice Lance also heals your neediest ally for part of the damage it deals.",
+      "description": "In Cryotherapy, your Ice Lance also heals your neediest ally for part of the damage it deals.",
       "node_type": "passive",
       "tier": 0,
       "max_points": 1,
