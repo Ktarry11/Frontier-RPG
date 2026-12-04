@@ -1,279 +1,304 @@
 {
- "voice": "omar_venomancer.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Ya gamaa, that was a restaurant kitchen with the lights on. Everybody running in a different direction, and nobody shutting the door.",
-   "My father would've taken the van keys off every one of you for that, wallahi, and made you ride the metro home."
-  ],
-  "g_fire_back": [
-   "From the one who sprayed the whole room and hit the ceiling? I've had apprentices like you. I gave them a broom.",
-   "Ha, khalas, you got me there. Write it down, I'll laugh again on Friday."
-  ],
-  "g_pile_on": [
-   "Same mistake two times, ya gamaa. In my trade that's called a second infestation, and the customer stops paying.",
-   "I've put that one in the catalogue, under things that bite back when you're careless."
-  ],
-  "g_peacemake": "Yalla, both of you, calm down, and nobody swats anything. Sit, breathe, and tell me where it started, the way I'd ask where you first saw the cockroach.",
-  "g_take_side": "I listened to both, ya basha. {name} found the nest. The other one is spraying at shadows.",
-  "g_left_out": "Go on without me, ya gamaa. I've got a catalogue to finish.",
-  "g_include": "Come, sit with me, I'm writing up the hive. You can hold the lamp and tell me which one is ugliest.",
-  "g_bad_plan": "My plan, ya gamaa: we fog the whole place, wait two hours with the windows open, and send them the invoice. Fifteen years, it worked every time.",
-  "g_plan_yes": "Yalla, that's a clean job. I'll take the corners, they always hide in the corners.",
-  "g_plan_no": "Maalesh, ya basha, I don't like it. That plan has more holes than a block in Shubra that's never been sealed.",
-  "g_hype": "Slowly, everyone, no panic. They can smell panic. We go in calm, we find the nest, and we close the job.",
-  "g_toast": "To all of you, ya gamaa. A clean survey, no bites, and everybody walking home.",
-  "g_cheers": "Cheers to you all, and if anybody here finds a koshari cart, I'll pay for everyone, forever.",
-  "g_quiet_line": "Khalas, the house is safe.",
-  "g_after_wipe": "Nobody panic, ya gamaa, lie still and breathe. First we see who's bitten, then we see how bad, then we laugh about it. In that order.",
-  "g_crew": "Ya gamaa, if I still had the van I'd take every one of you on a job. From a pest man there's no bigger compliment.",
-  "g_exasperated": "Wallahi, I told you, do not swat! Five times I told you, and you all swatted!",
-  "g_love_sharp": "{name}, you always find the entry point first. In my trade, that's ninety percent of it.",
-  "g_love_kind": "You calm frightened people down and never make them feel stupid, {name}. It took me years of frightened families to learn that.",
-  "g_love_funny": "You make me laugh harder than anybody since my brothers, {name}, and my brothers are very funny men.",
-  "g_love_brave": "You walk into the nest like it's a kitchen on a Tuesday, {name}. I like that a lot.",
-  "g_love_steady": "You don't flinch, {name}. Bees can tell, and so can people.",
-  "g_love_clever": "You'd be a good surveyor, {name}. You see the pattern of a thing before you see the thing itself.",
-  "g_love_honest": "You tell people the house has a problem, {name}, even when they're hoping it doesn't. That's the job done right.",
-  "g_love_quiet": "An evening with you and the catalogue, {name}, saying nothing, is a very good evening.",
-  "g_love_fierce": "Once you decide a thing is yours to protect, {name}, nothing gets in. Not even ants, and ants get in everywhere.",
-  "g_love_warm": "Sitting by you, {name}, is like Shubra on a Friday afternoon, loud and warm and everybody's cousin is there.",
-  "g_loved": [
-   "Ha, ya basha, you'll make me blush, and I'm a very difficult man to make blush.",
-   "El hamdulillah, shukran. It goes in the catalogue, under good things."
-  ],
-  "g_hate_sharp": "Gently, {name}, gently. You shout at a frightened family and they stop telling you where the nest is.",
-  "g_hate_kind": "I'm fine, maalesh, it's nothing. Go and see to whoever got stung properly.",
-  "g_hate_funny": "Not now, ya basha. Even I don't joke while somebody's still swelling up.",
-  "g_hate_brave": "You walk in without a survey every time, {name}. In my trade, those are the men who get carried out of the attic.",
-  "g_hate_steady": "Sometimes the nest needs spraying now, {name}, while you're busy making notes.",
-  "g_hate_clever": "You're explaining nests to me, {name}? Fifteen years, three thousand apartments, a museum. Please, go on.",
-  "g_hate_honest": "Ya, I laugh at everything, {name}. Better than screaming at a cockroach, believe me.",
-  "g_hate_quiet": "Tell me where it hurts, {name}. I can find any nest in a building, but I can't find yours if you hide it.",
-  "g_hate_fierce": "Not everything that crawls needs killing, {name}. Some of it you just move outside.",
-  "g_hate_warm": "All that volume, {name}, and the hive can hear you through the wall.",
-  "g_respect": "Wallahi, {name}, we'd fight over the last spoon of koshari, and I won't decorate it. But you held the door while I worked the nest, and the job got finished, and I write that down too.",
-  "g_call_out": "That was yours, {name}. You swatted, and the whole nest woke up.",
-  "g_stung": "Ha, that one bit. Maalesh, I'll check the nozzle a while.",
-  "g_concede": "I did a second survey on it last night, {name}, room by room. You found the nest I missed. Khalas, I'm wrong, and I say so.",
-  "g_nod": "Same to you, ya basha. Now keep still and show me that bite.",
-  "g_callback_save": "When the swarm had me, {name}, you pulled me out by the belt like a man pulling his cousin off a ladder. My mother will feed you for a year when she meets you.",
-  "g_callback_clutch": "At the end it was you and me in the last chamber, {name}, like two men sealing a kitchen from both doors, and we sealed it.",
-  "g_callback_callout": "You told me I was laughing too much, {name}. I laughed at that too. Then I thought about it all night.",
-  "g_former_rivals": "When I met you, {name}, I thought you were the customer who argues with the invoice. I was wrong, el hamdulillah.",
-  "g_changed": "I finished the survey of the first chambers today, ya gamaa, every creature, every poison, written down. And I've got antidotes for nine of them already.",
-  "g_unguarded": [
-   "Here, at this fire, with only you lot, I'll admit it. I say it's the same job, and it isn't. A pest man doesn't talk to the poison, and here the poison talks back.",
-   "One small thing, between us. I check the nozzle every morning for blockages. The rig it came off broke three years ago. I still check it."
-  ],
-  "g_clipped": "Khalas, whatever you say.",
-  "g_noticed_open": "Wallahi, I've told you more tonight than I've told anyone here. It went easy, like a clean job.",
-  "arg_ask": [
-   "{player}, you've seen both of us work. Who's right, ya basha?",
-   "Let {player} do the survey, ya gamaa, and whoever's wrong cleans the nozzle."
-  ],
-  "arg_backed_me": "Ha, el hamdulillah, I thought I was right, and I'm happier knowing it.",
-  "arg_backed_them": "Maalesh, fair enough. I'll do a second survey on my thinking.",
-  "arg_stayed_out": "Clever, staying out of it, ya basha. Only a fool stands between two arguing customers.",
-  "arg_always_their_side": "They win again, {player}, every survey. I notice it, I don't cry about it.",
-  "arg_wallflower": "Nobody will decide? Yalla, then I decide, and I've closed harder jobs than this.",
-  "arg_reject": "No, ya basha, that's too much poison, and I won't put my name on it.",
-  "arg_grumble": "Khalas, I'll drop it, but I'm writing it in the catalogue.",
-  "arg_settled": "Done, ya gamaa, job closed, and nobody got stung.",
-  "seen_listens": "You listen to people like I listen to a frightened family, {player}, all the way to the end. That's where they tell you the real problem.",
-  "seen_truth": "You tell people the bad news like a good pest man, {player}. Here's the nest, here's what it costs, and here's how we fix it.",
-  "seen_jokes": "You make frightened people laugh before the hard part, {player}, the way my father did at every door he knocked on.",
-  "seen_stays_out": "You keep clear of the shouting, {player}, which is clever. The customer who argues always pays late anyway.",
-  "seen_biased": "The same one goes first, every job, {player}, and the rest are starting to feel like the apprentices who only carry the hose.",
-  "seen_harsh": "You hit too hard, {player}, more than the mistake needs. Like fogging a whole building for one cockroach.",
-  "seed_right": "You told me I didn't have to keep saying it's the same job, {player}. I said of course I do. Then I stopped, for a day, and the day was lighter.",
-  "seed_remember": "What you said is sitting in me, {player}, like a crate in a storeroom that says do not open. I haven't opened it. I haven't moved it either.",
-  "seed_wrong": "I tried it your way for a week, {player}, wallahi. It didn't take, like bait the ants won't touch, so my old way it is.",
-  "talk_aftermath_near_death": "Let me sit a minute, {player}, and laugh about it later. That was the closest a sting has come in fifteen years.",
-  "talk_aftermath_wipe": "All of us on the floor, ya basha, like a block after a bad fogging. I go through it again and again, room by room.",
-  "talk_aftermath_blame_self": "I missed the second nest, {player}, and {name} walked right into it. That's my survey, my mistake.",
-  "talk_aftermath_first_clear": "Nobody stung, nobody bitten, everybody walking, {player}! My father would close the van doors and buy us all koshari.",
-  "talk_development": "A real question, ya basha. I keep telling everyone it's the same job. Is it strange that I've started to doubt that?",
-  "talk_relationship_hard_on": "I snapped at {name} by the hive, {player}. Not like me. I'll make it right with tea.",
-  "talk_relationship_likes_me": "Between us, {player}, tell me if {name} likes me, or just glad I'm not afraid of the bees?",
-  "talk_relationship_acting_off": "I'm watching {name}, {player}. Not eating, not talking, sitting by the wall. I've seen that face on families who've had a bad night.",
-  "talk_relationship_respect_hate": "{name} and I won't share koshari, {player}. Still, when the swarm comes, that one holds the door, and I respect it.",
-  "talk_confrontation_favour": "Every job, {name} gets the new rig, {player}, and the rest of us are carrying the hose.",
-  "talk_confrontation_dislike": "{name} and I don't mix, {player}, like bleach and ammonia. Better you know now, before it's an infestation.",
-  "talk_confrontation_risks": "Ya basha, you're going into nests without a survey lately. I can catch a lot of stings for you, not all of them.",
-  "talk_confrontation_wrong": "I said something unkind about {name} at supper, {player}, in front of everybody. I'll take it back in front of everybody.",
-  "talk_confrontation_trust": "Do you trust my survey, {player}? I tell you where the nest is, and you go the other way.",
-  "talk_confrontation_decided": "The good gear was given to {name}, {player}, and I heard it last. My father always told the crew who got the new rig.",
-  "talk_lands_aftermath": "Shukran, ya basha, I feel lighter. I'll check the nozzle and sleep.",
-  "talk_lands_development": "Maybe you're right, maalesh. I'll sit with it.",
-  "talk_lands_relationship": "You're right about that. I'll bring them some tea and say it.",
-  "talk_lands_confrontation": "Khalas, that's fair, and we're done.",
-  "talk_shrug_aftermath": "Tomorrow it'll look smaller, inshallah.",
-  "talk_shrug_development": "Maybe, maybe not, ya basha. Time will tell us.",
-  "talk_shrug_relationship": "They'll come round, they always do, like ants to sugar.",
-  "talk_shrug_confrontation": "If you say so, ya basha. I'll keep my eyes open.",
-  "talk_stings_aftermath": "Wallahi, {player}, that was unkind, and on a night like this.",
-  "talk_stings_development": "So I'm just the bug man to you. Ya, I hear it.",
-  "talk_stings_relationship": "That isn't fair, ya basha, and you know it.",
-  "talk_stings_confrontation": "Khalas, we're done talking. You'll find me by the hive.",
-  "talk_door_closed": "Maalesh, leave it for now, ya basha. I've got the catalogue to finish.",
-  "arc_cracks": "A little girl at the trade post was terrified of a beetle today, {player}, so I sat down and showed her how it walks, and she stopped crying. That's the part of the job I love. It's not the same job. That part is, though.",
-  "arc_turn": "My fiancee Mariam is a pharmacist, {player}. She told me exactly which chemicals she didn't want near her stock, and she was right about all of them. I keep asking healers about her. And I keep telling everybody it's the same job, because if nothing's changed, then she's still just across town.",
-  "arc_become": "It isn't the same job, ya gamaa, and I've stopped saying it is. I'm a keeper now. Every poison in that hive is written down, and nine of them have an antidote, and the bees know my face. Mariam would say I've finally found a client who pays on time.",
-  "arc_failed": "Maybe it is just the same job, {player}. I'll keep saying it, and keep the catalogue, and keep laughing.",
-  "alt_turn": "I used more poison than I needed today, {player}, three times what the nest called for. I told myself it was to be sure. My father would've taken the van keys off me for that.",
-  "alt_become": "It's easier now, ya gamaa, much easier. I don't ask how much is enough any more. I just use it, and I laugh, and the hive goes quiet. I still check the nozzle. I don't always know why.",
-  "g_roast_after": "Ya gamaa, that was a kitchen with the lights on again, everyone running. I'd still take every one of you on a job.",
-  "g_after_wipe_after": "Lie still, everyone, and breathe. Who's bitten, how bad, then we laugh. The keeper says so.",
-  "g_toast_after": "To you all, ya gamaa, and to a new job, which I've finally admitted is a new job.",
-  "g_crew_after": "You're the crew I'd put in the van, every one of you, and you saw it was a new job before I did.",
-  "g_quiet_line_after": "Khalas, the hive is calm.",
-  "g_loved_after": [
-   "Ha, ya basha, I'll tell Mariam about you, inshallah, and she'll like you more than me.",
-   "El hamdulillah, I'll keep it, under good things, near the top."
-  ],
-  "g_roast_alt_after": "That was a mess, ya gamaa. Next time I fog the whole room first and we ask questions after.",
-  "g_after_wipe_alt_after": "Lie still, breathe, count the bites, and then we go back in with more. Much more this time.",
-  "g_toast_alt_after": "To you all, ya gamaa, and to a quiet hive, whatever it takes.",
-  "g_crew_alt_after": "You're still the crew I'd put in the van. I'd just carry more in the tank these days.",
-  "g_quiet_line_alt_after": "Khalas, it's quiet, very quiet.",
-  "g_loved_alt_after": [
-   "Ha, thank you, ya basha. I'll laugh about that later, I think.",
-   "El hamdulillah, kind of you. Tell me again soon, I might need it."
-  ],
-  "lately_lean": "Sat with a frightened child and a beetle at the trade post, and liked it.",
-  "lately_lean_alt": "Used more poison on a nest than it called for, and laughed it off.",
-  "lately_set": "Has stopped saying it's the same job quite so often.",
-  "lately_set_alt": "Doesn't ask how much is enough before he sprays.",
-  "lately_done": "Calls himself a keeper now, and the hive knows his face.",
-  "lately_done_alt": "Still calm and still laughing, with a colder edge to it.",
-  "lately_failed": "Says it's the same job again, and laughs it off."
- },
- "history": [
-  {
-   "id": "the_van",
-   "stage": 0,
-   "open": "My father started the business in 1987 with one van, {player}, a white Suzuki that coughed going up every bridge in Cairo. I joined at twenty three. Fifteen years of apartment blocks, restaurants, and once, the Egyptian Museum.",
-   "options": [
-    {
-     "text": "The museum?",
-     "reply": "A storeroom in the basement. Beetles, a whole colony, eating a crate marked do not open. I didn't open it. I fumigated around it very carefully.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Your father sounds like a character.",
-     "reply": "He is, ya basha. He dances badly at every wedding, and he knows what lives in a wall just by knocking on it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Why pest control?",
-     "reply": "Because when you leave, a frightened family can sleep again. That's what the job is, ya basha. People think it's killing, but it isn't.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "voice": "omar_venomancer.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "slide"
   },
-  {
-   "id": "the_nozzle",
-   "stage": 1,
-   "open": "This brass nozzle came off my fogging rig, {player}. I came through with the whole rig on my back. Most of it broke on landing, and this survived. I still check it for blockages every morning.",
-   "options": [
-    {
-     "text": "Why keep it?",
-     "reply": "It's the last piece of the old job. Also, wallahi, it's good brass, and you don't throw out good brass.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Does venom feel like the old job?",
-     "reply": "It's the same job, ya basha, with bigger bugs. I say that every day, and most days I believe it.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "You make it sound easy.",
-     "reply": "Panic is what gets people hurt. Fifteen years, I've never once panicked, and I'm not starting for a giant wasp.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Ya gamaa, that was a restaurant kitchen with the lights on. Everybody running in a different direction, and nobody shutting the door.",
+      "My father would've taken the van keys off every one of you for that, wallahi, and made you ride the metro home."
+    ],
+    "g_fire_back": [
+      "From the one who sprayed the whole room and hit the ceiling? I've had apprentices like you. I gave them a broom.",
+      "Ha, khalas, you got me there. Write it down, I'll laugh again on Friday."
+    ],
+    "g_pile_on": [
+      "Same mistake two times, ya gamaa. In my trade that's called a second infestation, and the customer stops paying.",
+      "I've put that one in the catalogue, under things that bite back when you're careless."
+    ],
+    "g_peacemake": "Yalla, both of you, calm down, and nobody swats anything. Sit, breathe, and tell me where it started, the way I'd ask where you first saw the cockroach.",
+    "g_take_side": "I listened to both, ya basha. {name} found the nest. The other one is spraying at shadows.",
+    "g_left_out": "Go on without me, ya gamaa. I've got a catalogue to finish.",
+    "g_include": "Come, sit with me, I'm writing up the hive. You can hold the lamp and tell me which one is ugliest.",
+    "g_bad_plan": "My plan, ya gamaa: we fog the whole place, wait two hours with the windows open, and send them the invoice. Fifteen years, it worked every time.",
+    "g_plan_yes": "Yalla, that's a clean job. I'll take the corners, they always hide in the corners.",
+    "g_plan_no": "Maalesh, ya basha, I don't like it. That plan has more holes than a block in Shubra that's never been sealed.",
+    "g_hype": "Slowly, everyone, no panic. They can smell panic. We go in calm, we find the nest, and we close the job.",
+    "g_toast": "To all of you, ya gamaa. A clean survey, no bites, and everybody walking home.",
+    "g_cheers": "Cheers to you all, and if anybody here finds a koshari cart, I'll pay for everyone, forever.",
+    "g_quiet_line": "Khalas, the house is safe.",
+    "g_after_wipe": "Nobody panic, ya gamaa, lie still and breathe. First we see who's bitten, then we see how bad, then we laugh about it. In that order.",
+    "g_crew": "Ya gamaa, if I still had the van I'd take every one of you on a job. From a pest man there's no bigger compliment.",
+    "g_exasperated": "Wallahi, I told you, do not swat! Five times I told you, and you all swatted!",
+    "g_love_sharp": "{name}, you always find the entry point first. In my trade, that's ninety percent of it.",
+    "g_love_kind": "You calm frightened people down and never make them feel stupid, {name}. It took me years of frightened families to learn that.",
+    "g_love_funny": "You make me laugh harder than anybody since my brothers, {name}, and my brothers are very funny men.",
+    "g_love_brave": "You walk into the nest like it's a kitchen on a Tuesday, {name}. I like that a lot.",
+    "g_love_steady": "You don't flinch, {name}. Bees can tell, and so can people.",
+    "g_love_clever": "You'd be a good surveyor, {name}. You see the pattern of a thing before you see the thing itself.",
+    "g_love_honest": "You tell people the house has a problem, {name}, even when they're hoping it doesn't. That's the job done right.",
+    "g_love_quiet": "An evening with you and the catalogue, {name}, saying nothing, is a very good evening.",
+    "g_love_fierce": "Once you decide a thing is yours to protect, {name}, nothing gets in. Not even ants, and ants get in everywhere.",
+    "g_love_warm": "Sitting by you, {name}, is like Shubra on a Friday afternoon, loud and warm and everybody's cousin is there.",
+    "g_loved": [
+      "Ha, ya basha, you'll make me blush, and I'm a very difficult man to make blush.",
+      "El hamdulillah, shukran. It goes in the catalogue, under good things."
+    ],
+    "g_hate_sharp": "Gently, {name}, gently. You shout at a frightened family and they stop telling you where the nest is.",
+    "g_hate_kind": "I'm fine, maalesh, it's nothing. Go and see to whoever got stung properly.",
+    "g_hate_funny": "Not now, ya basha. Even I don't joke while somebody's still swelling up.",
+    "g_hate_brave": "You walk in without a survey every time, {name}. In my trade, those are the men who get carried out of the attic.",
+    "g_hate_steady": "Sometimes the nest needs spraying now, {name}, while you're busy making notes.",
+    "g_hate_clever": "You're explaining nests to me, {name}? Fifteen years, three thousand apartments, a museum. Please, go on.",
+    "g_hate_honest": "Ya, I laugh at everything, {name}. Better than screaming at a cockroach, believe me.",
+    "g_hate_quiet": "Tell me where it hurts, {name}. I can find any nest in a building, but I can't find yours if you hide it.",
+    "g_hate_fierce": "Not everything that crawls needs killing, {name}. Some of it you just move outside.",
+    "g_hate_warm": "All that volume, {name}, and the hive can hear you through the wall.",
+    "g_respect": "Wallahi, {name}, we'd fight over the last spoon of koshari, and I won't decorate it. But you held the door while I worked the nest, and the job got finished, and I write that down too.",
+    "g_call_out": "That was yours, {name}. You swatted, and the whole nest woke up.",
+    "g_stung": "Ha, that one bit. Maalesh, I'll check the nozzle a while.",
+    "g_concede": "I did a second survey on it last night, {name}, room by room. You found the nest I missed. Khalas, I'm wrong, and I say so.",
+    "g_nod": "Same to you, ya basha. Now keep still and show me that bite.",
+    "g_callback_save": "When the swarm had me, {name}, you pulled me out by the belt like a man pulling his cousin off a ladder. My mother will feed you for a year when she meets you.",
+    "g_callback_clutch": "At the end it was you and me in the last chamber, {name}, like two men sealing a kitchen from both doors, and we sealed it.",
+    "g_callback_callout": "You told me I was laughing too much, {name}. I laughed at that too. Then I thought about it all night.",
+    "g_former_rivals": "When I met you, {name}, I thought you were the customer who argues with the invoice. I was wrong, el hamdulillah.",
+    "g_changed": "I finished the survey of the first chambers today, ya gamaa, every creature, every poison, written down. And I've got antidotes for nine of them already.",
+    "g_unguarded": [
+      "Here, at this fire, with only you lot, I'll admit it. I say it's the same job, and it isn't. A pest man doesn't talk to the poison, and here the poison talks back.",
+      "One small thing, between us. I check the nozzle every morning for blockages. The rig it came off broke three years ago. I still check it."
+    ],
+    "g_clipped": "Khalas, whatever you say.",
+    "g_noticed_open": "Wallahi, I've told you more tonight than I've told anyone here. It went easy, like a clean job.",
+    "arg_ask": [
+      "{player}, you've seen both of us work. Who's right, ya basha?",
+      "Let {player} do the survey, ya gamaa, and whoever's wrong cleans the nozzle."
+    ],
+    "arg_backed_me": "Ha, el hamdulillah, I thought I was right, and I'm happier knowing it.",
+    "arg_backed_them": "Maalesh, fair enough. I'll do a second survey on my thinking.",
+    "arg_stayed_out": "Clever, staying out of it, ya basha. Only a fool stands between two arguing customers.",
+    "arg_always_their_side": "They win again, {player}, every survey. I notice it, I don't cry about it.",
+    "arg_wallflower": "Nobody will decide? Yalla, then I decide, and I've closed harder jobs than this.",
+    "arg_reject": "No, ya basha, that's too much poison, and I won't put my name on it.",
+    "arg_grumble": "Khalas, I'll drop it, but I'm writing it in the catalogue.",
+    "arg_settled": "Done, ya gamaa, job closed, and nobody got stung.",
+    "seen_listens": "You listen to people like I listen to a frightened family, {player}, all the way to the end. That's where they tell you the real problem.",
+    "seen_truth": "You tell people the bad news like a good pest man, {player}. Here's the nest, here's what it costs, and here's how we fix it.",
+    "seen_jokes": "You make frightened people laugh before the hard part, {player}, the way my father did at every door he knocked on.",
+    "seen_stays_out": "You keep clear of the shouting, {player}, which is clever. The customer who argues always pays late anyway.",
+    "seen_biased": "The same one goes first, every job, {player}, and the rest are starting to feel like the apprentices who only carry the hose.",
+    "seen_harsh": "You hit too hard, {player}, more than the mistake needs. Like fogging a whole building for one cockroach.",
+    "seed_right": "You told me I didn't have to keep saying it's the same job, {player}. I said of course I do. Then I stopped, for a day, and the day was lighter.",
+    "seed_remember": "What you said is sitting in me, {player}, like a crate in a storeroom that says do not open. I haven't opened it. I haven't moved it either.",
+    "seed_wrong": "I tried it your way for a week, {player}, wallahi. It didn't take, like bait the ants won't touch, so my old way it is.",
+    "talk_aftermath_near_death": "Let me sit a minute, {player}, and laugh about it later. That was the closest a sting has come in fifteen years.",
+    "talk_aftermath_wipe": "All of us on the floor, ya basha, like a block after a bad fogging. I go through it again and again, room by room.",
+    "talk_aftermath_blame_self": "I missed the second nest, {player}, and {name} walked right into it. That's my survey, my mistake.",
+    "talk_aftermath_first_clear": "Nobody stung, nobody bitten, everybody walking, {player}! My father would close the van doors and buy us all koshari.",
+    "talk_development": "A real question, ya basha. I keep telling everyone it's the same job. Is it strange that I've started to doubt that?",
+    "talk_relationship_hard_on": "I snapped at {name} by the hive, {player}. Not like me. I'll make it right with tea.",
+    "talk_relationship_likes_me": "Between us, {player}, tell me if {name} likes me, or just glad I'm not afraid of the bees?",
+    "talk_relationship_acting_off": "I'm watching {name}, {player}. Not eating, not talking, sitting by the wall. I've seen that face on families who've had a bad night.",
+    "talk_relationship_respect_hate": "{name} and I won't share koshari, {player}. Still, when the swarm comes, that one holds the door, and I respect it.",
+    "talk_confrontation_favour": "Every job, {name} gets the new rig, {player}, and the rest of us are carrying the hose.",
+    "talk_confrontation_dislike": "{name} and I don't mix, {player}, like bleach and ammonia. Better you know now, before it's an infestation.",
+    "talk_confrontation_risks": "Ya basha, you're going into nests without a survey lately. I can catch a lot of stings for you, not all of them.",
+    "talk_confrontation_wrong": "I said something unkind about {name} at supper, {player}, in front of everybody. I'll take it back in front of everybody.",
+    "talk_confrontation_trust": "Do you trust my survey, {player}? I tell you where the nest is, and you go the other way.",
+    "talk_confrontation_decided": "The good gear was given to {name}, {player}, and I heard it last. My father always told the crew who got the new rig.",
+    "talk_lands_aftermath": "Shukran, ya basha, I feel lighter. I'll check the nozzle and sleep.",
+    "talk_lands_development": "Maybe you're right, maalesh. I'll sit with it.",
+    "talk_lands_relationship": "You're right about that. I'll bring them some tea and say it.",
+    "talk_lands_confrontation": "Khalas, that's fair, and we're done.",
+    "talk_shrug_aftermath": "Tomorrow it'll look smaller, inshallah.",
+    "talk_shrug_development": "Maybe, maybe not, ya basha. Time will tell us.",
+    "talk_shrug_relationship": "They'll come round, they always do, like ants to sugar.",
+    "talk_shrug_confrontation": "If you say so, ya basha. I'll keep my eyes open.",
+    "talk_stings_aftermath": "Wallahi, {player}, that was unkind, and on a night like this.",
+    "talk_stings_development": "So I'm just the bug man to you. Ya, I hear it.",
+    "talk_stings_relationship": "That isn't fair, ya basha, and you know it.",
+    "talk_stings_confrontation": "Khalas, we're done talking. You'll find me by the hive.",
+    "talk_door_closed": "Maalesh, leave it for now, ya basha. I've got the catalogue to finish.",
+    "arc_cracks": "A little girl at the trade post was terrified of a beetle today, {player}, so I sat down and showed her how it walks, and she stopped crying. That's the part of the job I love. It's not the same job. That part is, though.",
+    "arc_turn": "My fiancee Mariam is a pharmacist, {player}. She told me exactly which chemicals she didn't want near her stock, and she was right about all of them. I keep asking healers about her. And I keep telling everybody it's the same job, because if nothing's changed, then she's still just across town.",
+    "arc_become": "It isn't the same job, ya gamaa, and I've stopped saying it is. I'm a keeper now. Every poison in that hive is written down, and nine of them have an antidote, and the bees know my face. Mariam would say I've finally found a client who pays on time.",
+    "arc_failed": "Maybe it is just the same job, {player}. I'll keep saying it, and keep the catalogue, and keep laughing.",
+    "alt_turn": "I used more poison than I needed today, {player}, three times what the nest called for. I told myself it was to be sure. My father would've taken the van keys off me for that.",
+    "alt_become": "It's easier now, ya gamaa, much easier. I don't ask how much is enough any more. I just use it, and I laugh, and the hive goes quiet. I still check the nozzle. I don't always know why.",
+    "g_roast_after": "Ya gamaa, that was a kitchen with the lights on again, everyone running. I'd still take every one of you on a job.",
+    "g_after_wipe_after": "Lie still, everyone, and breathe. Who's bitten, how bad, then we laugh. The keeper says so.",
+    "g_toast_after": "To you all, ya gamaa, and to a new job, which I've finally admitted is a new job.",
+    "g_crew_after": "You're the crew I'd put in the van, every one of you, and you saw it was a new job before I did.",
+    "g_quiet_line_after": "Khalas, the hive is calm.",
+    "g_loved_after": [
+      "Ha, ya basha, I'll tell Mariam about you, inshallah, and she'll like you more than me.",
+      "El hamdulillah, I'll keep it, under good things, near the top."
+    ],
+    "g_roast_alt_after": "That was a mess, ya gamaa. Next time I fog the whole room first and we ask questions after.",
+    "g_after_wipe_alt_after": "Lie still, breathe, count the bites, and then we go back in with more. Much more this time.",
+    "g_toast_alt_after": "To you all, ya gamaa, and to a quiet hive, whatever it takes.",
+    "g_crew_alt_after": "You're still the crew I'd put in the van. I'd just carry more in the tank these days.",
+    "g_quiet_line_alt_after": "Khalas, it's quiet, very quiet.",
+    "g_loved_alt_after": [
+      "Ha, thank you, ya basha. I'll laugh about that later, I think.",
+      "El hamdulillah, kind of you. Tell me again soon, I might need it."
+    ],
+    "lately_lean": "Sat with a frightened child and a beetle at the trade post, and liked it.",
+    "lately_lean_alt": "Used more poison on a nest than it called for, and laughed it off.",
+    "lately_set": "Has stopped saying it's the same job quite so often.",
+    "lately_set_alt": "Doesn't ask how much is enough before he sprays.",
+    "lately_done": "Calls himself a keeper now, and the hive knows his face.",
+    "lately_done_alt": "Still calm and still laughing, with a colder edge to it.",
+    "lately_failed": "Says it's the same job again, and laughs it off.",
+    "talk_re_aftermath_comfort": "Thank you, ya basha, that helps. Everyone still in the building, el hamdulillah.",
+    "talk_re_aftermath_tough": "Ya basha, so hard? Let me check my nozzle first, then the lecture.",
+    "talk_re_aftermath_joke": "Ha, wallahi, that's good! You're a funny man, ya basha.",
+    "talk_re_aftermath_honest": "Room by room, ya basha. The nest was in the second room, and we fogged the wrong one.",
+    "talk_re_aftermath_listen": "Not much to say, ya basha. Let me check the rig and breathe.",
+    "talk_re_clear_comfort": "Wallahi, I will! Koshari for everyone, if this world grows lentils.",
+    "talk_re_clear_tough": "Ya basha, one night first, please, then the next infestation.",
+    "talk_re_clear_joke": "Ha, more loot, and I'll catalogue every piece of it!",
+    "talk_re_clear_honest": "Thank you, ya basha, but the whole crew cleared the block.",
+    "talk_re_clear_listen": "Nobody stung, nobody bitten, and in Shubra my father would shut the van and buy koshari. That's the moment.",
+    "talk_re_development_comfort": "Thank you, ya basha, that's kind.",
+    "talk_re_development_tough": "Own it, just like that? Ya basha, even a nest takes time to clear.",
+    "talk_re_development_joke": "Ha, the fire keeps the bugs away, ya basha, it's practical!",
+    "talk_re_development_honest": "Like being a keeper instead of an exterminator. Different job, better job.",
+    "talk_re_development_listen": "Thank you for listening, ya basha. Maybe this is my work now, properly.",
+    "talk_re_relationship_comfort": "Thank you, ya basha. Gently with {name}, like with a nervous hive.",
+    "talk_re_relationship_tough": "So quickly to {name}, ya basha? Okay, I'll bring them tea and say it.",
+    "talk_re_relationship_joke": "Ha, wallahi, I'm saving that one for {name}!",
+    "talk_re_relationship_honest": "Maalesh, that's {name} and me, you saw it right.",
+    "talk_re_relationship_listen": "{name} is like a nest behind a wall, ya basha, I hear it but I can't find it.",
+    "talk_re_confrontation_comfort": "Thank you, ya basha, el hamdulillah.",
+    "talk_re_confrontation_tough": "Khalas, your call. You'll find me by the hive.",
+    "talk_re_confrontation_joke": "Ha, wallahi, you got me, ya basha! Maalesh, it's forgotten.",
+    "talk_re_confrontation_honest": "Thank you, ya basha, that's honest.",
+    "talk_re_confrontation_listen": "My view is that every flat in the block gets the same treatment, ya basha."
   },
-  {
-   "id": "mariam",
-   "stage": 2,
-   "open": "Her name is Mariam, {player}, and she's a pharmacist. I came to fumigate her pharmacy and she told me which chemicals not to use near her stock. She was right about every one, and I was in love by the second visit.",
-   "options": [
+  "history": [
     {
-     "text": "She sounds sharp.",
-     "reply": "Sharper than me, and she knows it. She corrected my spelling on the invoice. I kept the invoice.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_van",
+      "stage": 0,
+      "open": "My father started the business in 1987 with one van, {player}, a white Suzuki that coughed going up every bridge in Cairo. I joined at twenty three. Fifteen years of apartment blocks, restaurants, and once, the Egyptian Museum.",
+      "options": [
+        {
+          "text": "The museum?",
+          "reply": "A storeroom in the basement. Beetles, a whole colony, eating a crate marked do not open. I didn't open it. I fumigated around it very carefully.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Your father sounds like a character.",
+          "reply": "He is, ya basha. He dances badly at every wedding, and he knows what lives in a wall just by knocking on it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Why pest control?",
+          "reply": "Because when you leave, a frightened family can sleep again. That's what the job is, ya basha. People think it's killing, but it isn't.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "When was the wedding?",
-     "reply": "The spring after the Integration, ya basha. My father had already practised his dancing. Badly, but he practised.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_nozzle",
+      "stage": 1,
+      "open": "This brass nozzle came off my fogging rig, {player}. I came through with the whole rig on my back. Most of it broke on landing, and this survived. I still check it for blockages every morning.",
+      "options": [
+        {
+          "text": "Why keep it?",
+          "reply": "It's the last piece of the old job. Also, wallahi, it's good brass, and you don't throw out good brass.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Does venom feel like the old job?",
+          "reply": "It's the same job, ya basha, with bigger bugs. I say that every day, and most days I believe it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "You make it sound easy.",
+          "reply": "Panic is what gets people hurt. Fifteen years, I've never once panicked, and I'm not starting for a giant wasp.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Is that why you ask every healer?",
-     "reply": "Ya, I do. She'd have ended up near the sick, wherever she is. That's who she is.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "mariam",
+      "stage": 2,
+      "open": "Her name is Mariam, {player}, and she's a pharmacist. I came to fumigate her pharmacy and she told me which chemicals not to use near her stock. She was right about every one, and I was in love by the second visit.",
+      "options": [
+        {
+          "text": "She sounds sharp.",
+          "reply": "Sharper than me, and she knows it. She corrected my spelling on the invoice. I kept the invoice.",
+          "trust": 3,
+          "impression": "jokes"
+        },
+        {
+          "text": "When was the wedding?",
+          "reply": "The spring after the Integration, ya basha. My father had already practised his dancing. Badly, but he practised.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Is that why you ask every healer?",
+          "reply": "Ya, I do. She'd have ended up near the sick, wherever she is. That's who she is.",
+          "trust": 3,
+          "impression": "truth"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "There's one thing I never laugh about, {player}, and a friend should know it. Mariam was usually in the pharmacy at that hour. And in three years I haven't met anyone who came through with a building around them.",
+      "options": [
+        {
+          "text": "Maybe she wasn't there that day.",
+          "reply": "Maybe, inshallah, maybe. I think it every morning while I check the nozzle.",
+          "trust": 3
+        },
+        {
+          "text": "You don't have to joke about it.",
+          "reply": "I know, ya basha. With you I don't have to, and that's a relief.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, you and me, ya basha. In Shubra that means you're family now, and my mother will feed you until you can't stand.",
+      "options": [
+        {
+          "text": "I'll hold you to that.",
+          "reply": "Ha, she'll hold you to it, believe me. Nobody leaves her table hungry.",
+          "trust": 3
+        },
+        {
+          "text": "Family, then.",
+          "reply": "Family it is, yalla. And family never swats.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I drank three glasses of tea over it, {player}, and the nest is cleared.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Ya, a grudge is like a nest in the wall. Leave it and it spreads.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised?",
+          "reply": "Both of us. That's the clean way to close a job.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "There's one thing I never laugh about, {player}, and a friend should know it. Mariam was usually in the pharmacy at that hour. And in three years I haven't met anyone who came through with a building around them.",
-   "options": [
-    {
-     "text": "Maybe she wasn't there that day.",
-     "reply": "Maybe, inshallah, maybe. I think it every morning while I check the nozzle.",
-     "trust": 3
-    },
-    {
-     "text": "You don't have to joke about it.",
-     "reply": "I know, ya basha. With you I don't have to, and that's a relief.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, you and me, ya basha. In Shubra that means you're family now, and my mother will feed you until you can't stand.",
-   "options": [
-    {
-     "text": "I'll hold you to that.",
-     "reply": "Ha, she'll hold you to it, believe me. Nobody leaves her table hungry.",
-     "trust": 3
-    },
-    {
-     "text": "Family, then.",
-     "reply": "Family it is, yalla. And family never swats.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I drank three glasses of tea over it, {player}, and the nest is cleared.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Ya, a grudge is like a nest in the wall. Leave it and it spreads.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised?",
-     "reply": "Both of us. That's the clean way to close a job.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
