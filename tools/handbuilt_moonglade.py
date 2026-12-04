@@ -148,7 +148,7 @@ NPC_POSITIONS = {
 }
 #: the sheet-5 recruits (tools/build_sheet5_recruits.py PINNED): Valentina on the north shore at night, Faris in the
 #: reed beds below the Wakened
-RECRUITS = {"valentina": (84, 44), "faris": (44, 112)}
+RECRUITS = {"valentina": (84, 44)}      # Faris moved to the Stagnant Oasis, Northern Barrens (3 Dec 2026)
 CHESTS = []
 
 

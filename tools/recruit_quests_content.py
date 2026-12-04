@@ -11426,111 +11426,120 @@ RECRUITS["wes_warrior"] = dict(
 )
 
 # =====================================================================================================================
-# FARIS AL-TAMIMI (Shaman 58, Moonglade). Goal: to make the date stone grow. The stream that feeds the lake running wrong,
-# something upstream in Felwood spoiling it; followed up through the corruption to the source; he cleanses the spring
-# himself, talking to it, until it runs clean. Ending (profile): the clean water reaches the lake and three days later the
-# stone sprouts; the druids give him ground by the water; a letter from Astranaar from Haidar, he and the boys together and
-# looking for two years; they come to Moonglade; a flat boat and the names of all the birds here; the palm will fruit in
-# eight years and they'll eat the first dates together on a Friday. Happy. (The spoiled source is Bloodvenom Falls.)
+# FARIS AL-TAMIMI (Shaman 18, the Stagnant Oasis, Northern Barrens; moved from Moonglade at 58, Kyle 3 Dec 2026). Goal:
+# to make the date stone grow. Every oasis in the Barrens drinks from the same water under the ground, and it all comes
+# up out of the Wailing Caverns; the Stagnant Oasis has gone foul and so has Lushwater; he follows it to the spring at
+# the caverns' mouth and cleanses it himself, talking to it, until it runs clean. Ending (profile): the clean water
+# reaches his oasis and three days later the stone sprouts; the Waterkeeper gives him the oasis to keep; a letter from
+# Astranaar from Haidar, he and the boys together and looking for two years; they come to the oasis; a flat boat on the
+# pond and the names of all the birds here; the palm will fruit in eight years and they'll eat the first dates together
+# on a Friday. Happy. (The spoiled source is the spring under the Wailing bluff.)
 # =====================================================================================================================
 RECRUITS["faris_shaman"] = dict(
-    level=58,
-    ask=("Peace be with you. The stream that feeds the lake is running wrong, I can taste it, something upstream in Felwood is "
-         "spoiling it. I'd like to follow it up to the source and ask it what's wrong. Will you walk with me?"),
+    level=18,
+    ask=("Peace be with you. This oasis is sick, and so is every oasis I've tasted between here and Lushwater. The water "
+         "comes up from under the ground, from the same place, and I'd like to follow it down and ask it what's wrong. Will "
+         "you walk with me?"),
     after=("It sprouted, three days after the water came clean, a little green spear out of the stone from my pocket. The boys "
            "know the names of eleven birds here already, and Ammar argues about every one. In eight years we'll eat the first "
            "dates together, on a Friday, inshallah."),
     people=[
-        ("rq_haidar_altamimi", "Haidar Al-Tamimi", "Moonglade", 50, 50, "human", "male", 13,
+        ("rq_haidar_altamimi", "Haidar Al-Tamimi", "Northern Barrens", 200, 180, "human", "male", 13,
          "Peace be with you. My boys are somewhere by the water with their uncle, shouting at birds. That's how you'll find them."),
+        ("rq_oasis_waterbearer", "Water-Bearer Talo Sandhoof", "Northern Barrens", 196, 176, "tauren", "male", 4,
+         "The caravans fill their skins here because there's nowhere else for a day in any direction. I'd rather they didn't."),
     ],
     fights={
-        "rq_faris_falls": dict(
-            zone="North Felwood", sub="Bloodvenom Falls", level=59, scales=True,
-            waves=[["Seepage Ooze", "Seepage Ooze"],
-                   ["Fel-Rotted Bear", "Plaguefang Wolf"],
-                   ["Seepage Ooze", "Fel-Rotted Bear", "Seepage Ooze"]],
-            intro=("The stream runs down out of Felwood clean enough until Bloodvenom Falls, where it comes over the rocks green and "
-                   "thick. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a sick friend "
-                   "where it hurts. The ooze in the pool hears him too."),
+        "rq_faris_spring": dict(
+            zone="Central Barrens", sub="Lushwater Oasis", level=19, scales=True,
+            waves=[["Deviate Ooze", "Deviate Adder"],
+                   ["Fang Initiate", "Deviate Python"],
+                   ["Deviate Ooze", "Druid of the Fang", "Deviate Adder"]],
+            intro=("The water comes up out of the rock under the Wailing bluff, below Lushwater, and it comes up grey and thick and "
+                   "smelling of rot. Faris kneels at the edge, tastes it, and speaks to it quietly in Arabic, like someone asking a "
+                   "sick friend where it hurts. The things living in the spring hear him too."),
             between=["Faris keeps you standing with the water itself, cool and steady, and he never stops talking to the spring, not "
                      "once.",
-                     "A rotted bear comes down the bank. Faris says, gently, that the water first, and the rest after, and calls the "
-                     "stream up around it."],
-            won=("The falls are quiet. Faris walks into the pool up to his knees and stands there, talking, turning his grandfather's "
-                 "beads, for a long time. Slowly the water around him clears, and then the whole pool, and then the falls run clean "
-                 "down toward Moonglade."),
-            where="the source at Bloodvenom Falls"),
+                     "A robed figure comes out of the cave mouth with a snake at its heels. Faris says, gently, that the water comes "
+                     "first, and the rest after, and calls the spring up around it."],
+            won=("The spring is quiet. Faris walks into it up to his knees and stands there, talking, turning his grandfather's "
+                 "beads, for a long time. Slowly the water around him clears, and then the whole spring, and then the channel "
+                 "runs clean down toward Lushwater and on under the ground to every oasis in the Barrens."),
+            where="the spring under the Wailing bluff"),
     },
     quests=[
-        dict(id="rq_faris_taste", title="The Water First", giver="mg_moonwell_keeper", turn_in="mg_moonwell_keeper",
-             zone="Moonglade",
+        dict(id="rq_faris_taste", title="The Water First", giver="rq_oasis_waterbearer", turn_in="rq_oasis_waterbearer",
+             zone="Northern Barrens",
              desc=("Faris grew dates on his family's ninety palms on the Shatt al-Arab outside Basra, where the Tigris and the "
                    "Euphrates meet, and his grandfather taught him to look after the water first, because the palms look after "
                    "themselves. He took his nephews Hussein and Ammar out on the river in a flat boat and taught them every bird. Here "
-                   "the water spirits took to him at once, and Moonglade's lake is the first water he trusts. He's been trying to grow a "
-                   "palm from the last date stone in his pocket, and now he says the stream is running wrong. The moonwell keeper agrees."),
-             objectives=[{"type": "dialogue", "topics": ["the_stream", "the_source", "faris"]}],
-             accept=("Faris tasted it too, then. Sit by the well with me and I'll tell you what we've found."),
-             done=("Bloodvenom Falls, then, in Felwood, where the stream comes over the rocks, and something there has fouled the source. "
-                   "The druids would go, but he asked first, and he asked the water first, he says. Go with him. If anybody can talk a "
-                   "spring clean, I think it's him."),
-             line=("Ask her about the well, please. I'll only talk to the water, and she'll think I'm ignoring her."),
+                   "the water spirits took to him at once, and he's been keeping the Stagnant Oasis because nobody else would. He's "
+                   "trying to grow a palm from the last date stone in his pocket, and now he says every oasis in the Barrens is "
+                   "running wrong. The water-bearer who fills the caravans' skins agrees."),
+             objectives=[{"type": "dialogue", "topics": ["the_water", "the_source", "faris"]}],
+             accept=("Faris tasted it too, then. Sit by the water with me and I'll tell you what we've found."),
+             done=("The spring under the Wailing bluff, then, south of Lushwater, where the water comes up out of the rock, and "
+                   "something there has fouled the source. Waterkeeper Sanu at Lushwater keeps that oasis, and he'll want to send "
+                   "you. Go with Faris. If anybody can talk a spring clean, I think it's him."),
+             line=("Ask him about the water, please. I'll only talk to the oasis, and he'll think I'm ignoring him."),
              topics={
-                 "the_stream": T(
-                     "What's wrong with the stream?",
-                     "It's tasted wrong for a fortnight, bitter, and the fish at the inflow have gone. The moonwell's dimming a little "
-                     "where it feeds from the lake. The druids say it's coming from upstream. Faris said so a week before any of us "
-                     "noticed."),
+                 "the_water": T(
+                     "What's wrong with the oases?",
+                     "This one was always poor, and for a fortnight it's been bitter, and the birds won't land on it. The caravans "
+                     "say Lushwater has gone the same way. Every oasis in the Barrens drinks from the same water under the ground. "
+                     "Faris said so a week before any of us noticed."),
                  "the_source": T(
                      "Where's the source?",
-                     "Up in North Felwood, at Bloodvenom Falls, where the stream comes over the rocks before it runs down to us. The fel "
-                     "has gotten into the pool at the top, and the things living in it. Whatever lives there now spoils everything below it. Nobody goes there willingly."),
+                     "Under the Wailing bluff, south of Lushwater, where the water comes up out of the rock by the caverns' mouth. "
+                     "The druids who went down into those caves came back wrong, and so did the things that live there. Whatever "
+                     "lives in the spring now spoils everything that drinks from it. Nobody goes there willingly."),
                  "faris": T(
                      "What's Faris trying to grow?",
                      "A date palm, from a stone he had in his pocket the morning he came through, the last date from his family's trees. "
-                     "He waters it from the lake every morning and talks to it. It hasn't sprouted, not in two years. He says the water "
-                     "has to be right first."),
+                     "He waters it from this sorry pond every morning and talks to it. It hasn't sprouted, not in two years. He says "
+                     "the water has to be right first."),
              }),
-        dict(id="rq_faris_falls", title="Asking the Spring", giver="mg_moonwell_keeper", turn_in="mg_moonwell_keeper",
-             zone="North Felwood",
-             desc=("Something at Bloodvenom Falls in North Felwood has fouled the source of the stream that feeds Moonglade's lake, and "
-                   "the fel has gotten into the pool and the things that live in it. Faris means to walk into the pool himself and talk "
-                   "to the spring until it runs clean, the way his grandfather talked to the river. Keep the falls off him while he does it, however long it takes. He won't hurry the water. Then come back and tell the moonwell keeper."),
-             objectives=[{"type": "fight", "target": "rq_faris_falls", "count": 1,
-                          "label": "Cleanse the spring at Bloodvenom Falls with Faris"}],
-             accept=("Bring him back, and bring back word of the water. I'll watch the inflow."),
-             done=("The water came down clean this morning, clear as glass, and the fish were back at the inflow by noon. Three days "
-                   "later his stone sprouted, a little green spear, right where he'd planted it by the lake. The archdruid gave him the "
-                   "ground for as long as he wants it. And a letter came today, from Astranaar."),
-             line=("Peace, peace, I'm going in now. Keep the bears off me, habibi, and I'll keep the water."),
+        dict(id="rq_faris_spring", title="Asking the Spring", giver="cb_waterkeeper", turn_in="cb_waterkeeper",
+             zone="Central Barrens",
+             desc=("Something in the spring under the Wailing bluff has fouled the water every oasis in the Barrens drinks from, and "
+                   "the corruption from the caverns has gotten into the spring and the things that live there. Faris means to walk "
+                   "into the spring himself and talk to it until it runs clean, the way his grandfather talked to the river. Keep the "
+                   "caverns off him while he does it, however long it takes. He won't hurry the water. Then come back and tell the "
+                   "Waterkeeper."),
+             objectives=[{"type": "fight", "target": "rq_faris_spring", "count": 1,
+                          "label": "Cleanse the spring under the Wailing bluff with Faris"}],
+             accept=("Bring him back, and bring back word of the water. I'll watch the edges of the oasis."),
+             done=("The water came up clean this morning, clear as glass, and the fish were back at the edges by noon. Three days "
+                   "later his stone sprouted, a little green spear, right where he'd planted it by the Stagnant Oasis. I've given him "
+                   "that oasis to keep for as long as he wants it. And a letter came today, from Astranaar."),
+             line=("Peace, peace, I'm going in now. Keep the snakes off me, habibi, and I'll keep the water."),
              topics={}),
         dict(id="rq_faris_boat", title="The Names of the Birds", giver="rq_haidar_altamimi", turn_in="rq_haidar_altamimi",
-             zone="Moonglade",
-             desc=("The spring at Bloodvenom Falls runs clean, and three days later Faris's date stone sprouted by the lake. Then a "
-                   "letter came from Astranaar, from his brother Haidar: he and the boys came through together, and they've been looking "
-                   "for Faris for two years. They've come to Moonglade. Faris is down by the water with Hussein and Ammar, building "
-                   "something. Talk to Haidar."),
+             zone="Northern Barrens",
+             desc=("The spring under the Wailing bluff runs clean, and three days later Faris's date stone sprouted by the Stagnant "
+                   "Oasis. Then a letter came from Astranaar, from his brother Haidar: he and the boys came through together, and "
+                   "they've been looking for Faris for two years. They've come to the oasis. Faris is down by the water with Hussein "
+                   "and Ammar, building something. Talk to Haidar."),
              objectives=[{"type": "dialogue", "topics": ["astranaar", "the_boat", "eight_years"]}],
-             accept=("Peace be with you. You're the one who went to the falls with him. Sit, sit with me, please."),
-             done=("He's out on the lake now in the boat, with both of them, and I can hear Ammar arguing with him about a heron from "
-                   "here. Two years we looked for him, and he was beside a lake, of course he was, talking to it. Thank you for walking "
-                   "with him. He'd never say it."),
+             accept=("Peace be with you. You're the one who went to the spring with him. Sit, sit with me, please."),
+             done=("He's out on the oasis now in the boat, with both of them, and I can hear Ammar arguing with him about a heron from "
+                   "here. Two years we looked for him, and he was beside a pond in the desert, of course he was, talking to it. Thank "
+                   "you for walking with him. He'd never say it."),
              line=("Hussein, Ammar, come here, both of you. Look how tall. Haidar, habibi, peace be with you."),
              topics={
                  "astranaar": T(
                      "Where have you been?",
                      "In Astranaar, two years, the three of us, working the woods for the elves. We asked every trader who passed if they'd "
-                     "seen a date farmer from Basra who talks to water. A druid passing through said there was one at Moonglade. I wrote "
-                     "that night."),
+                     "seen a date farmer from Basra who talks to water. A Tauren waterkeeper passing through said there was one in the "
+                     "Barrens, keeping an oasis nobody wanted. I wrote that night."),
                  "the_boat": T(
                      "What's Faris building?",
-                     "A flat boat, like the one we had on the river at home, from reeds and timber the druids gave him. He's building it "
-                     "with the boys, and he won't let them hammer anything crooked. Tomorrow he's taking them out to teach them the names of "
-                     "the birds here. He's had two years to learn them."),
+                     "A flat boat, like the one we had on the river at home, from reeds and the timber the caravans carry. He's building "
+                     "it with the boys, and he won't let them hammer anything crooked. Tomorrow he's taking them out on the oasis to teach "
+                     "them the names of the birds here. He's had two years to learn them."),
                  "eight_years": T(
                      "What about the date palm?",
-                     "It's sprouted, by the lake, a little green spear. He says it'll fruit in about eight years, if the water stays "
+                     "It's sprouted, by the oasis, a little green spear. He says it'll fruit in about eight years, if the water stays "
                      "right. The boys will be grown men by then. He says we'll eat the first dates together, all of us, on a Friday."),
              }),
     ],

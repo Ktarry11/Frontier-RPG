@@ -236,7 +236,8 @@ BATCH = {
         "Faris grew dates on his family's land along the Shatt al-Arab outside Basra, where the Tigris and the "
         "Euphrates meet. His grandfather taught him that you look after the water first and the palms look after "
         "themselves. He's gentle, patient and a very good listener, and he misses home with his whole body. The "
-        "water spirits here took to him at once, and Moonglade's lake is the first water since home that he trusts."),
+        "water spirits here took to him at once, and he keeps the Stagnant Oasis in the Barrens, a sorry pond nobody "
+        "else wanted, because somebody has to look after it first."),
     before=(
         "Ninety palms, a house with a courtyard and a fig tree, and a big family that ate together every Friday.\n\n"
         "He took his nephews out on the river in a flat boat and taught them the names of every bird."),
@@ -247,7 +248,7 @@ BATCH = {
         "He wants to plant something here that'll still be standing in a hundred years.\n\n"
         "He's been trying to grow a date palm from the stone of the last date he had in his pocket."),
     now=(
-        "In Moonglade, by the lake, looking after the water and the people who come to it.\n\n"
+        "At the Stagnant Oasis in the Northern Barrens, keeping a sick pond and the caravans that stop at it.\n\n"
         "He keeps his grandfather's prayer beads round his wrist, and he turns them when he's thinking."),
     look=("Iraqi man, 36, medium build and very fit, short black wavy hair, a close-trimmed beard, warm brown skin, dark "
           "eyes. River-blue and palm-green shaman mail and leathers, a wooden totem staff carved with fish and reeds, "
