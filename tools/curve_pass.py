@@ -235,14 +235,41 @@ def fit_stats(item):
     return before, after, note
 
 
+#: a shield that isn't a tank's carries less armour and block (Kyle, 4 Dec 2026: "Give tank shields higher armor
+#: than caster ones"): a caster's, a healer's, a crusader's or a tinker's shield is held for its stats
+NON_TANK_SHIELD = 0.6
+TANK_SHIELD_STATS = {"block_value", "defense_rating", "dodge_rating", "parry_rating", "block_rating"}
+TANK_IDENTS = {"tank", "tank_any", "shield_tank", "bear", "tank_weapon", "bear_weapon", "feral_guard"}
+
+
+#: files the shield rule leaves exactly as they were: Kyle's hidden content is never touched (standing rule)
+PROTECTED = {"secret_uniques.json", "azshara.json"}
+_FILE = [None]
+
+
+def shield_role_mult(item):
+    """1.0 for a tank's shield, NON_TANK_SHIELD for anyone else's. A tank's shield says so in its stats (block,
+    defense, dodge, parry) or its identity, or is all stamina and strength with nothing for a caster or a striker."""
+    if _FILE[0] in PROTECTED or item.get("identity") in TANK_IDENTS:
+        return 1.0
+    stats = {k for k, v in {**(item.get("primary_stats") or {}), **(item.get("secondary_stats") or {})}.items()
+             if isinstance(v, (int, float)) and v > 0}
+    if stats & TANK_SHIELD_STATS:
+        return 1.0
+    if not stats or stats <= {"stamina", "strength"}:
+        return 1.0
+    return NON_TANK_SHIELD
+
+
 def fix_armour(item):
     """Returns a list of (what, old, new)."""
     out = []
     budget, armor, dmg = A.budget_for(item)
     rm = A._RARITY[item["rarity"]]["stat_budget_multiplier"]
     if item.get("weapon_type") == "shield":
-        want_a = int(item["item_level"] * SHIELD_ARMOR_K * rm)
-        want_b = int(item["item_level"] * SHIELD_BLOCK_K * rm)
+        role = shield_role_mult(item)
+        want_a = int(item["item_level"] * SHIELD_ARMOR_K * rm * role)
+        want_b = int(item["item_level"] * SHIELD_BLOCK_K * rm * role)
         if item.get("armor_value") and item["armor_value"] != want_a:
             out.append(("armour", item["armor_value"], want_a))
             item["armor_value"] = want_a
@@ -276,6 +303,7 @@ def findings(limit=15):
     out = []
     for d in DIRS:
         for f in sorted((ROOT / d).rglob("*.json")):
+            _FILE[0] = f.name
             try:
                 data = json.loads(f.read_text(encoding="utf-8"))
             except Exception:
@@ -310,6 +338,7 @@ def main():
     seen_items = 0
     for d in DIRS:
         for f in sorted((ROOT / d).rglob("*.json")):
+            _FILE[0] = f.name
             text = f.read_text(encoding="utf-8")
             try:
                 data = json.loads(text)
