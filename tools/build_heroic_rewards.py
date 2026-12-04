@@ -253,6 +253,33 @@ UNIQUE = [
                                 "on_target": False},
                "describe": "When you dodge, you have a chance to gain 5 rage and thicken your hide, raising your "
                            "armour by 3% for 4 turns. Stacks up to 5 times."})),
+    # pets, heals over time and damage over time (Kyle, 4 Dec 2026: "a spell pet one for necromancer / stormbringer
+    # etc and physical pet one too. Also resto druid / vizier hot Healer. Or a dot dps")
+    ("Phylactery of Bound Spirits", "trinket", "armor", None, "caster",
+     "Whatever's trapped in the skull hums when your servants fight, and they fight harder for hearing it.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 15, "icd": 4,
+               "apply_effect": {"effect_id": "fq_bound_spirits", "name": "Bound Fury", "effect_type": "buff",
+                                "duration": 3, "stat_mods": {"damage_dealt_pct": 25}, "on_pets": True},
+               "describe": "Your damaging spells have a chance to drive your pets into a fury, raising the damage "
+                           "they deal by 25% for 3 turns."})),
+    ("Packleader's Collar", "trinket", "armor", None, "hunter",
+     "Taken off the first wolf that ever followed a frontier hunter home. The pack still knows the smell of it.",
+     ("proc", {"trigger": "on_crit", "chance": 20, "icd": 4,
+               "apply_effect": {"effect_id": "fq_packleader", "name": "Pack Frenzy", "effect_type": "buff",
+                                "duration": 3, "stat_mods": {"damage_dealt_pct": 25}, "on_pets": True},
+               "describe": "Your critical strikes have a chance to send your pets into a frenzy, raising the "
+                           "damage they deal by 25% for 3 turns."})),
+    ("Unwithering Bloom", "trinket", "armor", None, "healer",
+     "A flower from a glade where nothing's ever died. It opens a little wider every time something mends.",
+     ("proc", {"trigger": "on_heal_cast", "chance": 10, "icd": 2, "ticks_only": True, "smart_heal_pct": 100,
+               "describe": "Each tick of your heals over time has a chance to bloom, healing your most wounded ally "
+                           "for as much again."})),
+    ("Rot-Heart of the Mire", "trinket", "armor", None, "void",
+     "It still beats, slowly, and everything near it starts to go soft.",
+     ("proc", {"trigger": "on_damage_cast", "chance": 10, "icd": 2, "ticks_only": True,
+               "splash_damage": {"pct": 1.0, "school": "same", "max_targets": 2},
+               "describe": "Each tick of your damage over time has a chance to spread, dealing that tick again to "
+                           "up to two other enemies."})),
     # ---- cloaks
     ("Cloak of Falling Stars", "back", "armor", None, "caster_crit",
      "Dark blue wool stitched with silver. Now and then one of the stitches falls.",
@@ -328,6 +355,15 @@ UNIQUE = [
      "The last gate on the old border was a shield like this one, and nothing got past it.", None),
     ("Sunward Aegis", "off_hand", "weapon", "shield", "crusader",
      "A gilded shield with a sunburst on its face. It's warm even in the snow.", None),
+    # four more shields (Kyle, 4 Dec 2026: "Caster dps (crit based) Healer, tanks, agi shield (tinkerer lol)")
+    ("Aegis of the Seventh Star", "off_hand", "weapon", "shield", "caster_crit",
+     "A shield of black glass with seven silver stars set in it. Hit it and they flare.", None),
+    ("Ward of the Mending Hearth", "off_hand", "weapon", "shield", "healer",
+     "Round and plain, painted with a hearth fire. Whoever stands behind it feels warmer.", None),
+    ("Bulwark of the Unbroken Line", "off_hand", "weapon", "shield", "tank",
+     "The line held at the last ford because the woman with this shield didn't take a step back.", None),
+    ("Cogwork Kite-Shield", "off_hand", "weapon", "shield", "agility",
+     "A gnomish shield with a clockwork rim that spins when it's hit. Nobody's sure it needs to.", None),
     ("Atlas of Unmapped Stars", "off_hand", "weapon", "tome", "arcane",
      "Every page is a chart of sky nobody's sailed under yet.", None),
     ("Book of Roadside Prayers", "off_hand", "weapon", "tome", "spirit_healer",
@@ -527,7 +563,9 @@ TRINKET_ART = {"Lodestar of the Far Road": "inv_misc_pocketwatch_01", "Hourglass
                "inv_misc_coin_01", "Shepherd's Pipe": "inv_misc_horn_04", "Last Light of a Dying Star":
                "spell_arcane_starfire", "Rimeheart of the Frozen Warden": "spell_frost_frozencore",
                "Crow-Caller's Feather": "inv_feather_05", "Rallying Pennant of the Vanguard":
-               "inv_banner_02", "Den-Mother's Tooth": "inv_misc_bone_09"}
+               "inv_banner_02", "Den-Mother's Tooth": "inv_misc_bone_09",
+               "Phylactery of Bound Spirits": "inv_misc_bone_humanskull_01", "Packleader's Collar": "inv_belt_29",
+               "Unwithering Bloom": "inv_misc_flower_04", "Rot-Heart of the Mire": "inv_misc_organ_01"}
 
 
 def own_epic_icons(items):

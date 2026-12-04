@@ -70,7 +70,13 @@ def findings():
             g = gives_check(stats, set(use.get("stat_mods") or {}))
             if g:
                 bad.append(f"{name}'s on-use {g}")
+        stacks = int(ae.get("max_stacks") or 1) if isinstance(ae, dict) else 1
         for st, v in mods.items():
+            # a percentage is judged at its full stack (Den-Mother's Tooth: 3% armour, five times), and 5% is no sliver
+            if st.endswith("_pct"):
+                if v * stacks < 5:
+                    bad.append(f"{name} hands out a sliver: +{v}% {st}")
+                continue
             floor = il // 2 if st in POWER else (il // 5 if st in PRIMARY else (il * 3 if st == "armor" else il // 5))
             if v < floor:
                 bad.append(f"{name} hands out a sliver: +{v} {st}")
