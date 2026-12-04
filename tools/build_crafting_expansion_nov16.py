@@ -60,6 +60,16 @@ def interp(table, lv):
     return table[-1][1]
 
 
+#: NOT FROM A SHOP ALONE (Kyle, 3 Dec 2026: "vendors that sell cooking items should have some form of level gate
+#: behind them. Currently you can push yourself over lvl 100 cooking in crossroads"; he chose "a gathered extra").
+#: From skill 75 up a drink also needs one herb of its level, so the pot follows where you've been.
+GATHERED_FROM_LEVEL = 19          # the level-19 drinks are skill 90, the first past 75
+
+
+def _gathered(level):
+    return {pick(HERBS, level): 1} if level >= GATHERED_FROM_LEVEL else {}
+
+
 def pick(table, level):
     """The best thing on a [(level, id)] ladder at or below this level."""
     best = table[0][1]
@@ -160,13 +170,13 @@ def cooking():
         ("tea", "Tea", lambda L: {pick(HERBS, L): 1, "cook_water": 1, "cook_honey": 1},
          lambda B: {"spirit": round(B * 0.6), "mp5": max(1, round(B * 0.2))}, "drink_spring_flask",
          "Leaves steeped in hot water with a spoon of honey.", True),
-        ("cider", "Cider", lambda L: {"cook_fruit": 2, "cook_water": 1},
+        ("cider", "Cider", lambda L: {"cook_fruit": 2, "cook_water": 1, **_gathered(L)},
          lambda B: {"stamina": round(B * 0.6), "hp5": max(1, round(B * 0.2))}, "drink_barley_beer",
          "Pressed fruit, left in the cask until it bites back.", False),
-        ("mead", "Mead", lambda L: {"cook_honey": 2, "cook_ale": 1},
+        ("mead", "Mead", lambda L: {"cook_honey": 2, "cook_ale": 1, **_gathered(L)},
          lambda B: {"attack_power": round(B * 1.2)}, "drink_honeyed_mead",
          "Honey and ale, and more honey than ale.", False),
-        ("wine", "Spiced Wine", lambda L: {"cook_fruit": 2, "cook_spice": 1},
+        ("wine", "Spiced Wine", lambda L: {"cook_fruit": 2, "cook_spice": 1, **_gathered(L)},
          lambda B: {"spell_power": round(B * 1.0)}, "drink_birch_wine",
          "Fruit wine warmed with a twist of hot spice.", False),
         ("infusion", "Infusion", lambda L: {pick(HERBS, L): 2, "cook_water": 1},
