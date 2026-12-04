@@ -1484,7 +1484,7 @@
         "kind": "armor",
         "slot": "head",
         "armor_type": "mail",
-        "stat_template": "agi_physical",
+        "stat_template": "agi_int_hybrid",
         "item_level": 38,
         "rarity": "rare",
         "material_tier": "thick",
@@ -1495,19 +1495,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 8
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "crit_chance_spell": 5
+            "attack_power": 21
           },
           "armor_value": 168,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Stormscale crackles a little when it's dry.",
-          "identity": "mail_caster",
+          "identity": "hunter",
           "icon_id": "gear_wow_head_153"
         }
       },
@@ -1859,19 +1859,19 @@
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 8
+            "stamina": 13,
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 18
+            "dodge_rating": 7
           },
           "armor_value": 109,
           "required_level": 46,
           "sell_price": 7609,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "wildheart",
+          "identity": "bear",
           "icon_id": "gear_wow_feet_leather_8"
         }
       },
@@ -6948,19 +6948,18 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 6
+            "healing_power": 20
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "hunter_precise",
+          "identity": "tide_healer",
           "icon_id": "gear_inv_belt_22"
         }
       }
@@ -6983,7 +6982,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "mail",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 36,
         "rarity": "rare",
         "material_tier": "dredged",
@@ -6994,19 +6993,18 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "strength": 8,
-            "intellect": 8
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 22
+            "healing_power": 30
           },
           "armor_value": 189,
           "required_level": 34,
           "sell_price": 6398,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "earthen",
+          "identity": "tide_healer",
           "icon_id": "gear_wow_legs_mail_12_1"
         }
       }
@@ -7533,7 +7531,7 @@
         "kind": "armor",
         "slot": "head",
         "armor_type": "mail",
-        "stat_template": "int_caster",
+        "stat_template": "agi_int_hybrid",
         "item_level": 46,
         "rarity": "rare",
         "material_tier": "hydra",
@@ -7544,19 +7542,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 9,
-            "intellect": 9
+            "agility": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 25
           },
           "armor_value": 204,
           "required_level": 44,
           "sell_price": 8564,
           "flavor_text": "Hydra scale. Every plate's a little different, and every one is tough.",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_wow_head_97_2"
         }
       }
@@ -7763,7 +7761,7 @@
         "kind": "armor",
         "slot": "waist",
         "armor_type": "leather",
-        "stat_template": "agi_int_hybrid",
+        "stat_template": "agi_physical",
         "item_level": 50,
         "rarity": "rare",
         "material_tier": "pristine",
@@ -7776,17 +7774,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 15,
-            "agility": 9
+            "agility": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "dodge_rating": 7
+            "attack_power": 23
           },
           "armor_value": 113,
           "required_level": 48,
           "sell_price": 7015,
           "flavor_text": "Pristine leather without a single flaw. Somebody was very patient.",
-          "identity": "bear",
+          "identity": "agility",
           "icon_id": "gear_inv_belt_20"
         }
       }
@@ -7947,7 +7945,7 @@
         "kind": "armor",
         "slot": "head",
         "armor_type": "leather",
-        "stat_template": "agi_int_hybrid",
+        "stat_template": "agi_physical",
         "item_level": 53,
         "rarity": "rare",
         "material_tier": "savage",
@@ -7960,17 +7958,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 19,
-            "agility": 12
+            "agility": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "dodge_rating": 9
+            "attack_power": 30
           },
           "armor_value": 147,
           "required_level": 51,
           "sell_price": 11532,
           "flavor_text": "Savage hide, still rough at the edges, like whoever wears it.",
-          "identity": "bear",
+          "identity": "agility",
           "icon_id": "gear_wow_head_120"
         }
       },
@@ -8228,7 +8226,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "mail",
-        "stat_template": "agi_int_hybrid",
+        "stat_template": "str_int_hybrid",
         "item_level": 57,
         "rarity": "epic",
         "material_tier": "netherdrake",
@@ -8239,19 +8237,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "intellect": 17
+            "strength": 16,
+            "intellect": 16
           },
           "secondary_stats": {
-            "spell_power": 48,
-            "crit_chance_spell": 9
+            "attack_power": 43
           },
           "armor_value": 387,
           "required_level": 55,
           "sell_price": 29110,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "mail_caster",
+          "identity": "earthen",
           "icon_id": "gear_epic_crafted_netherdrake_pants"
         }
       }
@@ -8274,7 +8272,7 @@
         "kind": "armor",
         "slot": "feet",
         "armor_type": "mail",
-        "stat_template": "agi_physical",
+        "stat_template": "str_int_hybrid",
         "item_level": 58,
         "rarity": "epic",
         "material_tier": "netherdrake",
@@ -8285,19 +8283,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "agility": 10
+            "strength": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 28,
-            "hit_rating": 10
+            "attack_power": 31
           },
           "armor_value": 272,
           "required_level": 56,
           "sell_price": 19625,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "hunter_precise",
+          "identity": "earthen",
           "icon_id": "gear_epic_crafted_netherdrake_boots"
         }
       }
@@ -8552,7 +8550,7 @@
         "kind": "armor",
         "slot": "hands",
         "armor_type": "mail",
-        "stat_template": "int_caster",
+        "stat_template": "spi_healer",
         "item_level": 60,
         "rarity": "epic",
         "material_tier": "mossback",
@@ -8563,19 +8561,18 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 11
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "crit_chance_physical": 11
+            "healing_power": 43
           },
           "armor_value": 282,
           "required_level": 58,
           "sell_price": 21073,
           "flavor_text": "Mossback shell, with something green still growing in the cracks.",
-          "identity": "hunter_crit",
+          "identity": "tide_healer",
           "icon_id": "gear_epic_crafted_mossback_gloves"
         }
       }
@@ -8609,19 +8606,18 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 11
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 30,
-            "hit_rating": 11
+            "healing_power": 45
           },
           "armor_value": 286,
           "required_level": 59,
           "sell_price": 18461,
           "flavor_text": "Mossback shell, with something green still growing in the cracks.",
-          "identity": "hunter_precise",
+          "identity": "tide_healer",
           "icon_id": "gear_epic_crafted_mossback_belt"
         }
       }
@@ -8700,19 +8696,18 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 13
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 36,
-            "crit_chance_spell": 7
+            "healing_power": 45
           },
           "armor_value": 286,
           "required_level": 59,
           "sell_price": 21818,
           "flavor_text": "Mossback shell, with something green still growing in the cracks.",
-          "identity": "mail_caster",
+          "identity": "tide_healer",
           "icon_id": "gear_epic_crafted_mossback_boots"
         }
       }
@@ -9057,7 +9052,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "leather",
-        "stat_template": "agi_int_hybrid",
+        "stat_template": "agi_physical",
         "item_level": 61,
         "rarity": "epic",
         "material_tier": "duskfang",
@@ -9068,19 +9063,19 @@
           "rarity": "epic",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "spirit": 14,
-            "intellect": 11
+            "agility": 19,
+            "stamina": 12
           },
           "secondary_stats": {
-            "healing_power": 60
+            "attack_power": 51
           },
           "armor_value": 259,
           "required_level": 59,
           "sell_price": 33566,
           "flavor_text": "Duskfang leather drinks the light, and whoever wears it goes unnoticed.",
-          "identity": "healer",
+          "identity": "agility",
           "icon_id": "gear_epic_crafted_duskfang_pants"
         }
       }
@@ -9114,19 +9109,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "agility": 11
+            "intellect": 14
           },
           "secondary_stats": {
-            "attack_power": 29,
-            "crit_chance_physical": 11
+            "spell_power": 38,
+            "haste": 10
           },
           "armor_value": 286,
           "required_level": 59,
           "sell_price": 21818,
           "flavor_text": "Frostscale's cold to the touch, and so are the spells cast through it.",
-          "identity": "hunter_crit",
+          "identity": "haste_caster",
           "icon_id": "gear_epic_crafted_frostscale_boots"
         }
       }
@@ -9149,7 +9144,7 @@
         "kind": "armor",
         "slot": "back",
         "armor_type": "mail",
-        "stat_template": "spi_healer",
+        "stat_template": "int_caster",
         "item_level": 61,
         "rarity": "epic",
         "material_tier": "frostscale",
@@ -9160,18 +9155,18 @@
           "rarity": "epic",
           "armor_type": "cloth",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 15
           },
           "secondary_stats": {
-            "healing_power": 41
+            "spell_power": 33
           },
           "armor_value": 79,
           "required_level": 59,
           "sell_price": 18461,
           "flavor_text": "Frostscale's cold to the touch, and so are the spells cast through it.",
-          "identity": "tide_healer",
+          "identity": "caster",
           "icon_id": "gear_epic_crafted_frostscale_cloak"
         }
       }
@@ -9240,7 +9235,7 @@
         "kind": "armor",
         "slot": "shoulder",
         "armor_type": "mail",
-        "stat_template": "spi_healer",
+        "stat_template": "int_caster",
         "item_level": 61,
         "rarity": "epic",
         "material_tier": "frostscale",
@@ -9251,19 +9246,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "int_caster",
           "primary_stats": {
-            "agility": 13
+            "intellect": 15
           },
           "secondary_stats": {
-            "attack_power": 38,
-            "hit_rating": 13
+            "spell_power": 45,
+            "crit_chance_spell": 8
           },
           "armor_value": 350,
           "required_level": 59,
           "sell_price": 26852,
           "flavor_text": "Frostscale's cold to the touch, and so are the spells cast through it.",
-          "identity": "hunter_precise",
+          "identity": "mail_caster",
           "icon_id": "gear_epic_crafted_frostscale_spaulders"
         }
       }
@@ -11100,7 +11095,7 @@
       "output": {
         "kind": "armor",
         "slot": "wrist",
-        "stat_template": "agi_physical",
+        "stat_template": "spi_healer",
         "item_level": 62,
         "rarity": "rare",
         "material_tier": "frostscale",
@@ -11116,19 +11111,19 @@
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "spi_healer",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 6
+            "spirit": 8,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 29
+            "healing_power": 34
           },
           "armor_value": 140,
           "required_level": 60,
           "sell_price": 11791,
           "flavor_text": "Leather pressed with moonleaf, the way the Circle's scouts have worn it since the War of the Ancients.",
-          "identity": "agility",
+          "identity": "healer",
           "icon_id": "gear_wow_wrist_desecrated_leatherbracer"
         }
       },
@@ -12035,7 +12030,7 @@
         "item_level": 68,
         "rarity": "epic",
         "required_level": 60,
-        "stat_template": "int_caster",
+        "stat_template": "agi_int_hybrid",
         "material_tier": "chimera",
         "fixed_item_level": true,
         "armor_type": "mail",
@@ -12046,19 +12041,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "int_caster",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "intellect": 24
+            "agility": 22,
+            "intellect": 18
           },
           "secondary_stats": {
-            "spell_power": 66,
-            "crit_chance_spell": 12
+            "attack_power": 65
           },
           "armor_value": 462,
           "required_level": 60,
           "sell_price": 42167,
           "flavor_text": "Cool as river stone, warm when it counts.",
-          "identity": "mail_caster",
+          "identity": "hunter",
           "icon_id": "gear_m60_chimera_scale_legguards"
         }
       }
@@ -16978,7 +16973,7 @@
         "kind": "armor",
         "slot": "feet",
         "armor_type": "mail",
-        "stat_template": "str_int_hybrid",
+        "stat_template": "agi_int_hybrid",
         "item_level": 55,
         "rarity": "rare",
         "material_tier": "frostscale",
@@ -16991,19 +16986,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 9,
-            "intellect": 9
+            "agility": 8,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 25
           },
           "armor_value": 199,
           "required_level": 53,
           "sell_price": 10127,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_wow_feet_desecrated_mailboots"
         }
       },
@@ -17240,7 +17235,7 @@
         "kind": "armor",
         "slot": "shoulder",
         "armor_type": "mail",
-        "stat_template": "str_int_hybrid",
+        "stat_template": "agi_int_hybrid",
         "item_level": 66,
         "rarity": "rare",
         "material_tier": "manticore",
@@ -17255,19 +17250,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "str_int_hybrid",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "strength": 14,
-            "intellect": 14
+            "agility": 13,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 37
+            "attack_power": 40
           },
           "armor_value": 293,
           "required_level": 60,
           "sell_price": 18279,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "hunter",
           "icon_id": "gear_inv_shoulder_02"
         }
       },
@@ -17344,7 +17339,7 @@
         "kind": "armor",
         "slot": "legs",
         "armor_type": "leather",
-        "stat_template": "spi_healer",
+        "stat_template": "agi_physical",
         "item_level": 48,
         "rarity": "rare",
         "material_tier": "rugged",
@@ -17357,19 +17352,19 @@
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 7
+            "agility": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "healing_power": 37
+            "attack_power": 32
           },
           "armor_value": 157,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "healer",
+          "identity": "agility",
           "icon_id": "gear_wow_legs_leather_26"
         }
       },
@@ -17618,17 +17613,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 29,
-            "agility": 19
+            "agility": 18,
+            "stamina": 11
           },
           "secondary_stats": {
-            "dodge_rating": 14
+            "attack_power": 46
           },
           "armor_value": 216,
           "required_level": 60,
           "sell_price": 22849,
           "flavor_text": "",
-          "identity": "bear",
+          "identity": "agility",
           "icon_id": "gear_wow_chest_desecrated_leatherchest"
         }
       },
@@ -17707,7 +17702,7 @@
         "kind": "armor",
         "slot": "head",
         "armor_type": "leather",
-        "stat_template": "spi_healer",
+        "stat_template": "agi_physical",
         "item_level": 68,
         "rarity": "epic",
         "material_tier": "manticore",
@@ -17722,19 +17717,19 @@
           "rarity": "epic",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "spi_healer",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "spirit": 15,
-            "intellect": 12
+            "agility": 17
           },
           "secondary_stats": {
-            "healing_power": 64
+            "attack_power": 44,
+            "crit_chance_physical": 17
           },
           "armor_value": 244,
           "required_level": 60,
           "sell_price": 33733,
           "flavor_text": "",
-          "identity": "healer",
+          "identity": "rogue_crit",
           "icon_id": "t0_sun_cleric_head"
         }
       },
@@ -18142,18 +18137,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 9
+            "stamina": 18,
+            "agility": 13
           },
           "secondary_stats": {
-            "attack_power": 30,
-            "frost_resistance": 12
+            "dodge_rating": 10
           },
           "armor_value": 152,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "feral",
+          "identity": "bear",
           "icon_id": "gear_inv_shoulder_02"
         }
       },

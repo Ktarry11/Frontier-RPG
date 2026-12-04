@@ -208,6 +208,15 @@ FAMILY = {
 }
 
 
+def role(ident):
+    """agility, strength, caster, healer or tank: the kind of character a piece is for."""
+    if ident in ("tank", "tank_any", "shield_tank", "bear", "bear_weapon", "tank_weapon"):
+        return "tank"
+    template = IDENTITIES.get(ident, (None, ident))[1]
+    return {"agi_physical": "agility", "agi_int_hybrid": "agility", "str_physical": "strength",
+            "str_int_hybrid": "strength", "int_caster": "caster", "spi_healer": "healer"}.get(template, template)
+
+
 def family(ident):
     return next((f for f, members in FAMILY.items() if ident in members), ident)
 
@@ -1031,7 +1040,10 @@ def plan_drift(entries):
         base = es[0]["ident"]
         lean = SCHOOL_GENERIC.get(base, base)
         pool = POOLS[fam]
-        alts = [i for i in pool if i != lean]
+        # ONE ROLE PER LINE (Kyle, 3 Dec 2026: "lets not mix and match set pieces", at Duskfang Pants with healing
+        # power beside Duskfang bracers, gloves and belt of agility, and Frostscale boots of agility beside a healing
+        # cloak). A tier still varies its pieces, but only among identities of the line's own role.
+        alts = [i for i in pool if i != lean and role(i) == role(lean)] or [lean]
         start = zlib.crc32(f"{trade}:{tier}".encode()) % len(alts)
         sig = None
         if base in SCHOOL_GENERIC:          # the one piece that keeps the school
