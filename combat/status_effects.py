@@ -2773,7 +2773,8 @@ class StatusEffectMixin:
                 # above the new, lower max until something unrelated
                 # happens to trigger a recalc.
                 self._on_status_effects_changed()
-        self._tick_attunement(dt)
+        # (the timed Frost/Fire/Arcane attunement cycle is retired: Runemaster's runes carry the element now,
+        # combat/rune_elements.py, Kyle 3 Dec 2026 "Replace it with runes")
         return messages
 
     #: Real out-of-combat regen rates, per point of effective Spirit, per

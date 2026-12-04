@@ -861,6 +861,8 @@ class Ability:
         # False (the default) means "no talent gate" - level_req alone
         # decides is_learned, same as every ability before this existed.
         self.requires_talent = bool(requires_talent)
+        self.rune_element = None          # Runemaster builders: the element of rune made (combat/rune_elements.py)
+        self._cast_rune_school = None
 
         # buff_scope distinguishes WoW's two buff archetypes, per Kyle:
         # a raid buff (Power Word: Fortitude, Mark of the Wild, Blessing of
@@ -1331,6 +1333,8 @@ class Ability:
             # the player has 40 Static banked right now.
             resource_label = self.resource_type.value.replace("_", " ").title()
             shown_cost = self.talented_cost(caster) if caster is not None else int(self.cost)
+            if self.resource_type.value == "runes" and shown_cost == 1:
+                resource_label = "Rune"
             if self.spends_all:
                 cost_bits.append(f"Cost: all your {resource_label} (at least 1)")
             else:
@@ -1367,7 +1371,15 @@ class Ability:
                     n = combo_points(gen_amount)
                     lines.append(f"Generates {n} combo point{'s' if n != 1 else ''}")
                 else:
+                    if gen_resource == "runes":                     # "1 Fire Rune", "3 Arcane Runes"
+                        from combat.rune_elements import own_element, engraving_element, LABELS
+                        el = self.rune_element or (own_element(caster) or engraving_element(caster)
+                                                   if caster is not None else None)
+                        word = "Rune" if int(gen_amount) == 1 else "Runes"
+                        gen_label = f"{LABELS[el]} {word}" if el in LABELS else f"{word} (your Weapon Engraving's element)"
                     lines.append(f"Generates {int(gen_amount)} {gen_label}")
+        if self.resource_type == ResourceType.RUNES and self.target_type in ("enemy", "enemy_aoe", "row"):
+            lines.append("Hits as the element of the runes it spends")
         # a finisher's combo cost, in points (Kyle, 27 Nov 2026: "Combo points should only go to 5")
         if self.secondary_cost and not str(self.ability_id).startswith("templar_"):
             from combat.abilities import get_class_secondary_resource as _sec
@@ -2391,9 +2403,16 @@ class Ability:
         current_attunement yet (matches DamageSchool.ATTUNEMENT's
         documented fallback - see its docstring).
         """
+        # RUNES DECIDE IT NOW (3 Dec 2026, replacing the timed Frost/Fire/Arcane cycle): a rune spender deals the
+        # element of the runes it ate, an "attunement" builder the element of the rune it made (combat/rune_elements)
+        cast_el = getattr(self, "_cast_rune_school", None)
+        if cast_el and (self.resource_type == ResourceType.RUNES or self.damage_school == DamageSchool.ATTUNEMENT):
+            return cast_el
         if self.damage_school != DamageSchool.ATTUNEMENT:
             return self.damage_school
-        return getattr(caster, "current_attunement", None) or DamageSchool.ARCANE
+        from combat.rune_elements import own_element
+        held = list(getattr(caster, "rune_elements", None) or [])
+        return own_element(caster) or (held[-1] if held else None) or DamageSchool.ARCANE
 
     @staticmethod
     def _anticipated_school(engine):
@@ -4340,12 +4359,18 @@ class Ability:
         """Consume this ability's resource, then apply any generation."""
         if cost is None:
             cost = self.cost
+        self._cast_rune_school = None
         if hasattr(caster, "spend_resource"):
             resource_type = self._effective_resource_type(caster)
             if resource_type == ResourceType.HEALTH:
                 caster.current_health -= cost
             else:
+                caster._last_spent_runes = []
                 caster.spend_resource(resource_type, cost)
+                if resource_type == ResourceType.RUNES:
+                    # A SPENDER TAKES ITS RUNES' ELEMENT (Kyle, 3 Dec 2026)
+                    from combat.rune_elements import school_of
+                    self._cast_rune_school = school_of(getattr(caster, "_last_spent_runes", None))
 
             # Spend the secondary pool AFTER the primary, and only if the
             # caster actually has that pool - see _has_secondary_resource
@@ -4397,6 +4422,16 @@ class Ability:
         amount = self.generates.get("amount", 0)
         if not resource or amount <= 0:
             return 0
+        if resource == "runes":
+            # the rune's element: the caster's own, the ability's, their Weapon Engraving's, or the cycle
+            from combat.rune_elements import builder_element
+            element = builder_element(self, caster)
+            caster._next_rune_element = element
+            self._cast_rune_school = element          # an "attunement" builder hits as the rune it makes
+            try:
+                return caster.gain_resource(resource, amount)
+            finally:
+                caster._next_rune_element = None
         return caster.gain_resource(resource, amount)
 
     def _recipients(self, caster, target):
@@ -4993,7 +5028,10 @@ class Ability:
                         # the Gambler Capstone rolls weapon hits too (world/runes.py)
                         from world.runes import gamble as _gamble
                         hit_damage = _gamble(caster, hit_damage)
-                        actual_damage = t.take_damage(hit_damage, "physical", attacker_level=getattr(caster, "level", None), attacker=caster)
+                        # a rune-spending weapon strike lands as its runes' element (Spellblades, Prismatic Blade)
+                        _strike_school = (self._cast_rune_school if self.resource_type == ResourceType.RUNES
+                                          and getattr(self, "_cast_rune_school", None) else "physical")
+                        actual_damage = t.take_damage(hit_damage, _strike_school, attacker_level=getattr(caster, "level", None), attacker=caster)
                         if actual_damage == 0:
                             # Dodge/Parry (see Character.take_damage's
                             # avoidance roll) - the attack landed (passed
@@ -5038,7 +5076,9 @@ class Ability:
                     return f"{caster.name} uses {self.name} on {self._aoe_scope(recipients)} ({', '.join(hit_lines)}){_oh_note}!"
                 if not any_hit:
                     return f"{caster.name}'s {self.name} misses {recipients[0].name}!{_oh_note}"
-                return (f"{caster.name} uses {self.name} on {recipients[0].name} for {first_hit_amount} damage!"
+                _el = getattr(self, "_cast_rune_school", None) if self.resource_type == ResourceType.RUNES else None
+                return (f"{caster.name} uses {self.name} on {recipients[0].name} for {first_hit_amount}"
+                        f"{' ' + _el if _el else ''} damage!"
                         + (" (CRIT!)" if first_hit_crit else "") + _oh_note + self._echo_text(hit_lines))
             return f"{caster.name} uses {self.name}!"
         
@@ -6721,6 +6761,7 @@ def _ability_from_data(entry):
         ability.weapon_share = float(entry["weapon_share"])
     # CAST SPEED (Kyle, 15 Nov 2026: "Speed sets next turn"): quick / normal / slow, or a number of turns
     ability.cast_speed = cast_speed_value(entry.get("cast_speed"))
+    ability.rune_element = entry.get("rune_element")      # the element of rune this builder makes, if fixed
     # A SPECIAL THAT STRIKES WITH BOTH WEAPONS (Stormstrike, Mutilate, Wildclaw...); every other special is the
     # main hand's (15 Nov 2026)
     ability.strikes_both_weapons = bool(entry.get("strikes_both_weapons"))
