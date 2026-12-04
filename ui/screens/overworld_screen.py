@@ -1710,7 +1710,10 @@ class OverworldScreen(BaseScreen):
                  if getattr(m, "beast_lure_seconds", 0) > 0] or [0])
             for member in party.members:
                 if member.consumable_cooldown > 0:
-                    member.consumable_cooldown -= dt
+                    # counted in turns; outside a fight a turn is the same few seconds an ability's is
+                    from combat.abilities import Ability as _Ab
+                    member.consumable_cooldown = max(0.0, member.consumable_cooldown
+                                                     - dt / _Ab.OVERWORLD_SECONDS_PER_TURN)
                 member.update_buff_timers(dt)
                 if hasattr(member, "tick_seconds"):
                     member.tick_seconds(dt)

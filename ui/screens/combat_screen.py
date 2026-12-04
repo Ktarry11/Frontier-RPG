@@ -27,7 +27,8 @@ class _ConsumableTip:
     def get_tooltip_lines(self, caster=None):
         c = self.consumable
         lines = [c.name, f"{c.quantity} in your bags"]
-        cd = getattr(self.actor, "consumable_cooldown", 0) or 0
+        import math
+        cd = math.ceil(getattr(self.actor, "consumable_cooldown", 0) or 0)
         if cd > 0:
             lines.append(f"Ready in {cd} turn{'s' if cd != 1 else ''}")
         if getattr(c, "description", ""):
@@ -1044,9 +1045,9 @@ class CombatScreen(BaseScreen):
         # Ability-cast buffs (Fortitude, Battle Shout, ...) tick on the same
         # real-time clock via tick_seconds() - they run down at the same
         # rate whether the party is in combat or walking the overworld.
+        # The potion cooldown is NOT on this clock: it counts the member's own turns (combat_engine, at the end of
+        # each turn). Kyle, 3 Dec 2026: "i can use one and just sit here and the cooldown counts down".
         for member in self.state_manager.get_party().members:
-            if member.consumable_cooldown > 0:
-                member.consumable_cooldown -= dt
             member.update_buff_timers(dt)
             if hasattr(member, "tick_seconds"):
                 member.tick_seconds(dt)

@@ -379,6 +379,8 @@ class Consumable:
         # Consume the item
         self.quantity -= 1
         if self.consumable_type not in ("meal", "drink"):
+            # TURNS, despite the field's name (3 Dec 2026): a fight counts the drinker's own turns, the overworld
+            # counts a turn's worth of seconds (Ability.OVERWORLD_SECONDS_PER_TURN)
             character.consumable_cooldown = self.cooldown_seconds
         
         if combat_log is not None:

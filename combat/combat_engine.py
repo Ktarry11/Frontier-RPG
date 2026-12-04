@@ -1288,6 +1288,10 @@ class CombatEngine:
             actor.ability_book.decrement_all_cooldowns()
         elif hasattr(actor, "decrement_all_cooldowns"):
             actor.decrement_all_cooldowns()
+        # The shared potion cooldown is counted in the actor's own turns too (Kyle, 3 Dec 2026), not in seconds
+        # that run while you sit and think.
+        if (getattr(actor, "consumable_cooldown", 0) or 0) > 0:
+            actor.consumable_cooldown = max(0.0, actor.consumable_cooldown - 1)
         # A Shaman's totems run down on the same clock (combat/totems.py).
         if getattr(actor, "active_totems", None):
             from combat import totems as _totems
