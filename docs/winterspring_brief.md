@@ -1,0 +1,93 @@
+# Winterspring: the brief
+
+**Not built yet.** Draft for Kyle to review before any map work starts. Everything under "Decided" came from Kyle's
+answers on 4 Dec 2026. Everything under "Proposed" is a draft layout for him to approve or move.
+
+## Decided (Kyle, 4 Dec 2026)
+
+- **Band 55-60, Classic.** Winterspring is Kalimdor's last levelling stretch, beside the Plaguelands and Deadwind.
+- **Four zones and one town.** Winterspring West, from the Timbermaw Tunnel, then Winterspring East. **Everlook** sits
+  between them, with an entrance on each side. Winterspring North and Winterspring South open off the **outer edges of
+  West and East**, not from town. "Only one town for all 4 zones bro. Town should be massive."
+- **Levels:** West 55-57, East 56-58, North and South 58-60.
+- **The Earth hook is the Yukon and Alaska. Land only, no man-made objects.** Boreal spruce, braided glacial rivers,
+  muskeg, kettle lakes, permafrost slumps, tundra, jagged black peaks and the aurora. Earth references stay heavy in
+  the quests, as they should at this level, but nothing built by people came through.
+- **The ground is mostly snow and boreal forest, with some variety.** This zone is the exception to the
+  sparing-snow rule, but not one flat white sheet: frozen lakes, dark spruce, hot springs, and rock and tundra
+  showing through.
+- **Everlook is intact and booming.** It's Steamwheedle goblins cashing in on new land and new customers, and blaming
+  the newcomers for everything. It's the only town in the four zones, so it's massive.
+- **Classic pieces coming back:** Mazthoril and Darkwhisper Gorge, both as **5-player dungeons**. The Winterfall
+  furbolgs, built on the **Timbermaw Hold** faction that already exists (the Timbermaw want their cousins back).
+  The **Hyjal border** as a raid hook for later.
+- **Layout follows WoW's map closely.**
+- **Recruits:** Wade Lindgren (Whitehorse, Barbarian Headhunting) and Ximena Huamán (Huaraz, Primalist Mountain King
+  tank). No more. Both were brought down to 58 by the recruit level cap (`tools/qa_recruit_placement.py`), and
+  `tools/build_sheet5_recruits.py --write` places them once the maps exist.
+
+## The doors that already exist
+
+- **The Timbermaw Tunnel's Winterspring end** (`tools/handbuilt_timbermaw_tunnel.py` LATER_DOORS,
+  `world/portal_manager.py` "goes in when Winterspring exists"). This is the main way in, into the south-west of
+  Winterspring West, the way WoW has it.
+- **Moonglade's north-east pass**, shut by snow and rockfall (`docs/moonglade_brief.md`). It opens into the north-west
+  of Winterspring West.
+- Felwood's quests already promise the tunnel "goes all the way to Winterspring".
+
+## Proposed layout (WoW's map, cut into four)
+
+```
+                 WINTERSPRING NORTH (58-60)
+          Frostsaber Rock, the high glacier,
+          the Winterfall dens (where the rot starts)
+                    |                 (off West's north edge)
+ Moonglade pass     |
+     \              |
+  WINTERSPRING WEST (55-57) ==[W gate] EVERLOOK [E gate]== WINTERSPRING EAST (56-58)
+  Timbermaw Tunnel arrival (SW)                             Winterfall Village, Ice Thistle Hills,
+  Lake Kel'Theril and the ruins on it                       Owl Wing Thicket, Frostwhisper Gorge
+  Starfall Village (a small night elf camp)                           |
+  Frostfire Hot Springs, Timbermaw Post                               | (off East's south edge)
+                                                         WINTERSPRING SOUTH (58-60)
+                                                   Mazthoril (dungeon), Darkwhisper Gorge
+                                                   (dungeon, far south), the Hyjal border (sealed)
+```
+
+- **West** is the arrival: the tunnel, the Timbermaw Post (the Hold's foothold here, their faction), Lake
+  Kel'Theril frozen over, and the first sight of Winterfall furbolgs gone bad.
+- **East** is Winterfall country: their village, the owlkin of Owl Wing Thicket, the hills.
+- **North** is the hard climb: the glacier crown, Frostsaber Rock, and the deep dens where the Winterfall rot started.
+- **South** holds both dungeon doors and the sealed Hyjal border on its west edge.
+- **Everlook** has two gates, east and west. Inn, flight master, merged trainers, bank and auction house, and a lot of
+  goblins with opinions. About 70% of the four zones' quests start here, no giver carries more than four, and dungeon
+  quests are given in town.
+
+## Caves (Kyle, 4 Dec 2026)
+
+"About 1 cave per east, west, and 2 in the north as we have 2 Dungeons and 0 caves in the south", then "Have the
+northern cave have 2 entrances to one large cave system". So:
+
+- **West: one cave.** Proposed: the steam caves under Frostfire Hot Springs, warm and dripping in the middle of the
+  snow, with the first Winterfall furbolgs gone bad holed up inside.
+- **East: one cave.** Proposed: the Ice Thistle yeti caves.
+- **North: one large cave system with two entrances,** a long way apart on the map, so you can come in one door and out
+  the other. Proposed: the Winterfall deep dens, where the rot started, running under the glacier to an ice cavern
+  under Frostsaber Rock. It's shaped into sections, not one open space.
+- **South: no caves.** It has the two dungeons.
+
+## Scale
+
+About 30 quests a zone, so around 120, with roughly 30% Earth tension, leaning high at this level. One chain leaves
+the region (to Moonglade, Felwood or Azshara). Each zone gets the usual drop-started quests, rares in subzone tables,
+chests, gathering at the 55-60 tier (no new materials), and secrets that a player can read from the map.
+
+## Still open
+
+1. Whether North hangs off West (as drawn) and South off East, or the other way round.
+2. The two dungeons' bands: Mazthoril 58-60 and Darkwhisper Gorge 60, or both 60 with heroics.
+3. Who runs Everlook's reputation: the existing goblin faction (Ratchet/Steamwheedle) or Everlook's own.
+4. Where Wade and Ximena stand (proposed: Wade at a trapper's camp in North, Ximena at the foot of the glacier in South,
+   since she's a mountain woman from the Andes far from home in the cold).
+5. The region's story: what has the Winterfall corruption, the blue dragonflight and the demons in the gorge to do
+   with each other, if anything. Proposed: three separate threats, so each zone has its own.
