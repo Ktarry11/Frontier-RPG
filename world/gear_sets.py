@@ -14,14 +14,16 @@ THIS IS THE ENGINE, and it is deliberately small:
   * a piece counts once per SLOT it is worn in, so two copies of a set ring count twice only
     if the set really has two ring pieces.
 
-A proc-style bonus ("your heals have a chance to...") is not built yet. When it is, it rides
-the bridge trinket procs use (Character._sync_equipment_procs) rather than a second system.
+A bonus can also carry a `proc` (4 Dec 2026, the Frontier jewellery sets: Kyle, "set (bonuses) for rings /
+necklace"). It rides the bridge trinket procs use (Character._sync_equipment_procs, via active_procs here), so
+it fires, cools down and scales with power exactly as a trinket's does.
 """
 import json
 from pathlib import Path
 
 _PATH = Path(__file__).parent.parent / "data" / "items" / "gear_sets.json"
 _SETS = None
+_EXTRA = [Path(__file__).parent.parent / "data" / "items" / "heroic_rewards.json"]
 
 
 def all_sets():
@@ -33,6 +35,12 @@ def all_sets():
             _SETS = json.loads(_PATH.read_text(encoding="utf-8")).get("sets", {})
         except (OSError, json.JSONDecodeError):
             _SETS = {}
+        # the Frontier Quartermasters' jewellery sets live with their pieces (tools/build_heroic_rewards.py)
+        for extra in _EXTRA:
+            try:
+                _SETS.update(json.loads(extra.read_text(encoding="utf-8")).get("sets") or {})
+            except (OSError, json.JSONDecodeError):
+                pass
     return _SETS
 
 
@@ -166,6 +174,21 @@ def active_bonuses(character):
     return out
 
 
+def active_procs(character):
+    """[(key, name, proc)] for every earned set bonus that does something, for Character._sync_equipment_procs."""
+    slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
+    out = []
+    for sid in sorted({getattr(item, "set_id", None) for item in slots.values() if item is not None} - {None}):
+        definition = get(sid)
+        if not definition:
+            continue
+        for version, n in version_counts(character, sid).items():
+            for need, bonus in bonuses_for(definition, version):
+                if n >= need and isinstance(bonus.get("proc"), dict):
+                    out.append((f"set_{sid}_{need}", f"{definition.get('name', sid)} ({need})", bonus["proc"]))
+    return out
+
+
 _PRETTY = {"crit_chance": "Critical Strike", "crit_chance_spell": "Spell Critical Strike",
            "hp5": "Health per turn", "mp5": "Mana per turn"}
 _PERCENT = ("crit_chance", "crit_chance_spell", "dodge", "parry", "haste", "block_chance")
@@ -176,6 +199,11 @@ def describe(bonus):
     the stats, so a bonus can never grant something its line does not say."""
     if bonus.get("text"):
         return bonus["text"]
+    if isinstance(bonus.get("proc"), dict):
+        from combat.proc_text import describe as _proc
+        lead = ", ".join(f"+{v:g} {_PRETTY.get(k, k.replace('_', ' ').title())}"
+                         for k, v in (bonus.get("stats") or {}).items())
+        return (lead + ". " if lead else "") + _proc(bonus["proc"], 60)
     parts = []
     for stat, value in (bonus.get("stats") or {}).items():
         label = _PRETTY.get(stat, stat.replace("_pct", "").replace("_", " ").title())

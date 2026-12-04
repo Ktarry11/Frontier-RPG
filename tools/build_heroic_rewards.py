@@ -385,6 +385,107 @@ UNIQUE = [
 FERAL_GUARD = ({"stamina": 0.3, "agility": 0.3, "defense_rating": 0.2, "dodge_rating": 0.2}, "agi_physical")
 
 
+
+#: JEWELLERY SETS (Kyle, 4 Dec 2026: "set (bonuses) for rings / necklace"): a neck and two rings each, one set for
+#: each role, two pieces for a stat and all three for something that happens (world/gear_sets.py runs them)
+JEWEL_SETS = {
+    "fq_starcrossed": {
+        "name": "The Starcrossed Trinity", "ident": "caster_crit",
+        "pieces": [("Starcrossed Choker", "neck", "Three stars on a silver chain, always a little out of line."),
+                   ("Starcrossed Band", "ring", "One of the three. It's cold until the other two are near."),
+                   ("Starcrossed Signet", "ring", "The last of the three. Line them up and see what happens.")],
+        "bonuses": {"2": {"stats": {"spell_power": 30}},
+                    "3": {"proc": {"trigger": "on_crit", "chance": 100, "icd": 2,
+                                   "grant_resource": {"resource": "mana", "pct_max": 0.04},
+                                   "describe": "Your critical strikes line up the stars and return 4% of your "
+                                               "mana."}}}},
+    "fq_hearthkeeper": {
+        "name": "The Hearthkeeper's Circle", "ident": "spirit_healer",
+        "pieces": [("Hearthkeeper's Locket", "neck", "A lock of hair from everyone the hearthkeeper ever "
+                                                     "nursed back to their feet."),
+                   ("Hearthkeeper's Ring", "ring", "Warm, like a hand on your shoulder."),
+                   ("Hearthkeeper's Band", "ring", "Worn thin by years of kneeling beside cots.")],
+        "bonuses": {"2": {"stats": {"healing_power": 45}},
+                    "3": {"proc": {"trigger": "on_heal_cast", "chance": 15, "icd": 4,
+                                   "apply_effect": {"effect_id": "fq_hearthward", "name": "Hearthward",
+                                                    "effect_type": "buff", "duration": 3, "stat_mods": {},
+                                                    "absorb_pct_max_health": 0.06, "on_target": False,
+                                                    "on_healed": True},
+                                   "describe": "Your heals have a chance to leave a Hearthward on the ally you "
+                                               "healed, absorbing 6% of their health."}}}},
+    "fq_bloodline": {
+        "name": "The Bloodline of the Pack", "ident": "rogue_crit",
+        "pieces": [("Bloodline Fang-Torc", "neck", "A torc strung with the teeth of a pack that hunted together "
+                                                   "for nine generations."),
+                   ("Bloodline Claw Ring", "ring", "A curved claw bent round into a ring."),
+                   ("Bloodline Bone Ring", "ring", "Carved from the alpha's last bone, so the pack runs with "
+                                                   "you.")],
+        "bonuses": {"2": {"stats": {"attack_power": 50}},
+                    "3": {"proc": {"trigger": "on_crit", "chance": 15, "icd": 4, "extra_attack": True,
+                                   "describe": "Your critical strikes have a chance to bring the pack in with "
+                                               "you, granting a free attack at once."}}}},
+    "fq_oathstone": {
+        "name": "The Oathstone Bond", "ident": "tank",
+        "pieces": [("Oathstone Gorget", "neck", "A slab of grey stone on an iron collar, carved with an oath "
+                                                "to stand."),
+                   ("Oathstone Ring", "ring", "A stone ring that gets heavier when you think about running."),
+                   ("Oathstone Seal", "ring", "The seal that sealed the oath. It's never come off a hand that "
+                                              "broke it.")],
+        "bonuses": {"2": {"stats": {"defense_rating": 15, "stamina": 15}},
+                    "3": {"proc": {"trigger": "on_damage_taken", "chance": 10, "icd": 5,
+                                   "apply_effect": {"effect_id": "fq_oath_holds", "name": "The Oath Holds",
+                                                    "effect_type": "buff", "duration": 3,
+                                                    "stat_mods": {"armor_pct": 10}, "on_target": False},
+                                   "describe": "When you're struck, you have a chance to hold the oath, raising "
+                                               "your armour by 10% for 3 turns."}}}},
+}
+
+#: CLOAKS THAT DO SOMETHING (Kyle, 4 Dec 2026: "let's get some unique cloaks")
+CLOAKS = [
+    ("Cloak of the Wandering Fog", "rogue_crit",
+     "Grey wool that never quite stops moving, as if there were a breeze only it can feel.",
+     {"trigger": "on_avoid", "chance": 30, "icd": 3,
+      "apply_effect": {"effect_id": "fq_out_of_fog", "name": "Out of the Fog", "effect_type": "buff",
+                       "duration": 2, "stat_mods": {"attack_power": 70}, "on_target": False},
+      "describe": "When you dodge or parry, you have a chance to step out of the fog with 70 attack power for 2 "
+                  "turns."}),
+    ("Mantle of the Ember Wake", "fire",
+     "Its hem smoulders. It's never burned through, and it's never gone out.",
+     {"trigger": "on_damage_cast", "chance": 12, "icd": 3, "school_filter": "fire",
+      "apply_effect": {"effect_id": "fq_ember_wake", "name": "Ember Wake", "effect_type": "dot", "duration": 3,
+                       "potency": 15, "damage_school": "fire", "power_coef": 0.4, "on_target": True},
+      "describe": "Your fire spells have a chance to leave an Ember Wake on the target, burning it over 3 turns. "
+                  "Grows with your spell power."}),
+    ("Shroud of the Gravewind", "void",
+     "It flutters toward whatever's dying. The spirits it catches go to work for you.",
+     {"trigger": "on_kill", "chance": 100, "icd": 3, "leech_pct": {"pct": 0.5, "smart": True},
+      "describe": "When an enemy dies to your attack, its spirit heals your most wounded ally for half the blow "
+                  "that killed it."}),
+    ("Cloak of Mended Wings", "healer",
+     "Stitched from the feathers of birds the healers saved. It's lighter than it should be.",
+     {"trigger": "on_heal_cast", "chance": 10, "icd": 4,
+      "grant_resource": {"resource": "mana", "pct_max": 0.03},
+      "describe": "Your heals have a chance to return 3% of your mana."}),
+    ("Wolfskin of the Last Winter", "tank_any",
+     "The pelt of a wolf that walked out of the worst winter anyone remembers. It's still not cold.",
+     {"trigger": "on_damage_taken", "chance": 15, "icd": 4, "heal_flat": 50,
+      "describe": "When you're struck, you have a chance to catch a second wind and heal for 50."}),
+    ("Stormcloak of the Highest Peak", "storm",
+     "Cut on a summit in a thunderstorm. The hairs on your arms stand up when you wear it.",
+     {"trigger": "on_crit", "chance": 20, "icd": 4,
+      "apply_effect": {"effect_id": "fq_static_charge", "name": "Static Charge", "effect_type": "buff",
+                       "duration": 3, "stat_mods": {"haste": 40}, "on_target": False},
+      "describe": "Your critical strikes have a chance to charge you, granting 40 haste rating for 3 turns."}),
+    ("Banner-Cloak of the Silver Vow", "crusader",
+     "A paladin's banner cut down into a cloak after the last stand. It still remembers the charge.",
+     {"trigger": "on_damage_or_heal_cast", "chance": 10, "icd": 4,
+      "apply_effect": {"effect_id": "fq_silver_vow", "name": "Silver Vow", "effect_type": "buff", "duration": 3,
+                       "stat_mods": {"attack_power": 50, "healing_power": 40}, "on_target": False},
+      "describe": "Your attacks and heals have a chance to renew the Silver Vow: 50 attack power and 40 healing "
+                  "power for 3 turns."}),
+]
+
+
 def stock_rows():
     """[(id, name, slot, kind, type, identity, flavour, effect)] in shelf order: the sets, then the named pieces."""
     rows = []
@@ -393,6 +494,9 @@ def stock_rows():
             name = f"{word} {NOUN[(armour, slot)]}"
             rows.append((name, slot, "armor", armour, ident, flav, None))
     rows += UNIQUE
+    rows += [(name, "back", "armor", None, ident, flav, ("proc", proc)) for name, ident, flav, proc in CLOAKS]
+    for set_id, st in JEWEL_SETS.items():
+        rows += [(name, slot, "armor", None, st["ident"], flav, None) for name, slot, flav in st["pieces"]]
     return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
             for r in rows for n in [r[0]]]
 
@@ -516,6 +620,16 @@ HEROIC_ONLY = {
 }
 
 
+def jewel_set_defs():
+    """The jewellery sets as world/gear_sets.py reads them: name, pieces by slot, bonuses by piece count."""
+    out = {}
+    for set_id, st in JEWEL_SETS.items():
+        slots = iter(["neck", "ring1", "ring2"])
+        out[set_id] = {"name": st["name"], "pieces": {next(slots): n for n, _slot, _f in st["pieces"]},
+                       "bonuses": st["bonuses"]}
+    return out
+
+
 def build_items():
     import build_crafted_gear as C
     C.IDENTITIES.setdefault("feral_guard", FERAL_GUARD)
@@ -538,6 +652,9 @@ def build_items():
             d[effect[0]] = json.loads(json.dumps(effect[1]))
         key = "two_hand" if typ in TWO_HANDED else slot
         d.update(frontier_line="frontier", frontier_price=FRONTIER_PRICE[key], bound=True, never_drops=True)
+        for set_id, st in JEWEL_SETS.items():
+            if name in [p[0] for p in st["pieces"]]:
+                d["set_id"] = set_id
         items[iid] = d
         bad += b
         audit.append((name, slot, kind, typ, C.IDENTITIES[ident][1]))
@@ -740,6 +857,7 @@ def main():
                 "unique:<id> for Frontier Marks) and each dungeon's heroic-only item (heroic_only: its last boss).",
         "mark": MARK, "heroic_only_chance": HEROIC_ONLY_CHANCE,
         "heroic_only": {boss: row[0] for boss, row in HEROIC_ONLY.items()},
+        "sets": jewel_set_defs(),
         "items": items}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_vendors(items)
     # the authored numbers go through the game's one item curve, as every other item has (tools/curve_pass.py): a

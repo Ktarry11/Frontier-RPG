@@ -123,6 +123,7 @@ def _item_from_def(item_def):
         proc=item_def.get("proc"),
         # and an on-use (Item.use): the Frontier trinkets carry theirs in the item itself (4 Dec 2026)
         use=item_def.get("use"),
+        set_id=item_def.get("set_id"),
     ))
 
 
