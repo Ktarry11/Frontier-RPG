@@ -2137,6 +2137,16 @@ class StatusEffectMixin:
                 if effect.duration <= 1 and getattr(effect, "final_burst_mult", 0):
                     healed = int(healed * (1.0 + effect.final_burst_mult))
                 self.heal(healed)
+                # THE TICK FEEDS ITS HEALER'S PROCS, the way a DoT's tick feeds its caster's (above): only a proc
+                # that says include_ticks or ticks_only listens, so no "when you heal" proc fires twice as often.
+                _hsrc = getattr(effect, "source_caster", None)
+                if healed > 0 and _hsrc is not None and hasattr(_hsrc, "fire_proc_trigger") \
+                        and getattr(_hsrc, "is_alive", lambda: True)():
+                    messages.extend(_hsrc.fire_proc_trigger(
+                        ProcTrigger.ON_HEAL_CAST,
+                        {"amount": healed, "target": self, "is_tick": True, "healed": self,
+                         "ability_id": getattr(effect, "source_ability_id", None)},
+                        engine=getattr(effect, "source_engine", None)) or [])
                 if getattr(effect, "tick_growth_pct", 0):
                     effect.potency = max(1, int(round(effect.potency * (1.0 + effect.tick_growth_pct / 100.0))))
                 if getattr(effect, "cleanses_each_tick", False):
@@ -2308,7 +2318,12 @@ class StatusEffectMixin:
                     continue
 
             # A DoT TICK only reaches the procs that drain or ask for ticks (see _tick_status_effects).
-            if context.get("is_tick") and not (proc.get("leech_pct") or proc.get("include_ticks")):
+            if context.get("is_tick") and not (proc.get("leech_pct") or proc.get("include_ticks")
+                                               or proc.get("ticks_only")):
+                continue
+            # ticks_only: a proc that answers ONLY a DoT's or HoT's tick (Rot-Heart of the Mire, Unwithering Bloom:
+            # Kyle, 4 Dec 2026, "resto druid / vizier hot Healer. Or a dot dps")
+            if proc.get("ticks_only") and not context.get("is_tick"):
                 continue
 
             # school_filter: only damage of that school (Vampiric Embrace: "Your Shadow damage heals you"). The
@@ -2545,6 +2560,8 @@ class StatusEffectMixin:
                         else {"pct": splash_dmg})
                 share = max(1, int(amount * spec.get("pct", 0)))
                 school = spec.get("school", effect.damage_school)
+                if school == "same":                  # the school of the hit that set it off (a DoT's tick)
+                    school = context.get("school") or effect.damage_school
                 pool = [e for e in (getattr(engine, "enemies", None) or [])
                         if e is not None and e is not target
                         and getattr(e, "is_alive", lambda: True)()]
@@ -2695,6 +2712,20 @@ class StatusEffectMixin:
                 # on_healed: the ally the triggering heal landed on (Earthliving), not the healer.
                 if apply_spec.get("on_healed") and context.get("healed") is not None:
                     recipient = context.get("healed")
+                # on_pets: every living pet the carrier has out (Kyle, 4 Dec 2026: "a spell pet one for necromancer
+                # / stormbringer etc and physical pet one too"). One spec, one copy for each pet.
+                if apply_spec.get("on_pets"):
+                    _ap = getattr(self, "all_pets", None)
+                    pets = [p for p in ((_ap() if callable(_ap) else _ap) or [])
+                            if p is not None and getattr(p, "is_alive", lambda: True)()]
+                    for pet in pets:
+                        kw = {k: v for k, v in apply_spec.items() if k not in ("on_target", "on_pets")}
+                        kw.setdefault("real_time_seconds", None)
+                        pet.apply_status_effect(StatusEffect(**kw))
+                    if pets:
+                        messages.append(f"{effect.name} empowers {', '.join(p.name for p in pets)}!")
+                        fired_something = True
+                    continue
                 if hasattr(recipient, "apply_status_effect"):
                     spec_kwargs = {k: v for k, v in apply_spec.items()
                                    if k not in ("on_target", "on_healed", "absorb_pct_max_health", "heal_total",
