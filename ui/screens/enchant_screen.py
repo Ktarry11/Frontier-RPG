@@ -16,7 +16,8 @@ from ui.screens.base_screen import BaseScreen
 from ui.scrollbar import ScrollBar, GUTTER
 from ui import backdrops as _bd
 
-LIST_X, LIST_Y, LIST_W, ROW_H = 20, 100, 430, 50
+LIST_X, LIST_Y, LIST_W, ROW_H = 20, 100, 430, 56
+SCROLL_ROW = 46
 PANEL_X = LIST_X + LIST_W + 30
 PANEL_W = SCREEN_WIDTH - PANEL_X - 20
 GREEN = (30, 255, 0)
@@ -38,6 +39,12 @@ class EnchantScreen(BaseScreen):
         self.scroll = 0
         self.scroll_list_offset = 0
         self.gear_bar, self.scrolls_bar = ScrollBar(), ScrollBar()
+        # THE SCROLL LIST IS FILTERED (Kyle, 3 Dec 2026: "this needs better UI" over a 176-row list). With a piece
+        # picked it shows only what fits it; with nothing picked, one slot's group at a time from the pills.
+        self.show_all = False
+        self.group_filter = None
+        self.filter_rects = []
+        self._icons = {}
 
     def start(self, mode="enchant", return_state=None):
         self.mode = mode
@@ -45,6 +52,8 @@ class EnchantScreen(BaseScreen):
         self.selected_item = self.armed_scroll = None
         self.message = ""
         self.scroll = self.scroll_list_offset = 0
+        self.show_all = False
+        self.group_filter = None
 
     # ------------------------------------------------------------ data
     def _gear(self):
@@ -82,6 +91,10 @@ class EnchantScreen(BaseScreen):
                 seen[m.material_id] = seen.get(m.material_id, 0) + m.quantity
         rows = [(sid, n, E.enchant(sid)) for sid, n in seen.items()]
         item = self.selected_item
+        if item is not None and not self.show_all:
+            rows = [r for r in rows if E.fits(item, r[0])]
+        elif item is None and self.group_filter:
+            rows = [r for r in rows if r[2]["group"] == self.group_filter]
         return sorted(rows, key=lambda r: (not (item is not None and E.fits(item, r[0])), r[2]["group"],
                                            -r[2]["level"], r[2]["name"]))
 
@@ -124,6 +137,14 @@ class EnchantScreen(BaseScreen):
                 self.armed_scroll = None
                 self.scroll_list_offset = 0
                 self.message = ""
+                return
+        for key, rect in self.filter_rects:
+            if rect.collidepoint(pos):
+                if key == "__all__":
+                    self.show_all = not self.show_all
+                else:
+                    self.group_filter = None if self.group_filter == key else key
+                self.scroll_list_offset = 0
                 return
         if self.mode == "enchant":
             for sid, rect in self.scroll_rects:
@@ -170,11 +191,7 @@ class EnchantScreen(BaseScreen):
         _bd.fill(screen, "craft_arcane", (12, 12, 18))
         self.renderer.draw_text(screen, "ENCHANTING", (20, 20), size="large", color=COLOR_GOLD)
         for mode, rect in self.tab_rects.items():
-            on = mode == self.mode
-            self.renderer.draw_rect(screen, rect, (45, 40, 60) if on else (30, 30, 36))
-            self.renderer.draw_rect(screen, rect, COLOR_GOLD if on else (90, 90, 100), fill=False)
-            self.renderer.draw_text(screen, mode.capitalize(), (rect.x + 16, rect.y + 9),
-                                    color=COLOR_GOLD if on else (170, 170, 180))
+            self._pill(screen, rect, mode.capitalize(), mode == self.mode)
         hint = ("Pick a piece of gear, then click an enchantment scroll that fits it." if self.mode == "enchant"
                 else "Pick a green, blue or purple item from your bags. Disenchanting destroys it.")
         self.renderer.draw_text(screen, hint, (20, 66), color=(170, 170, 180))
@@ -194,18 +211,22 @@ class EnchantScreen(BaseScreen):
                    else "Nothing in your bags can be disenchanted.")
             self.renderer.draw_text(screen, msg, (LIST_X, y), color=(200, 160, 120))
         for owner, it, where in gear[self.scroll:self.scroll + visible]:
-            rect = pygame.Rect(LIST_X, y, LIST_W - GUTTER, ROW_H - 4)
+            rect = pygame.Rect(LIST_X, y, LIST_W - GUTTER, ROW_H - 6)
             chosen = it is self.selected_item
-            self.renderer.draw_rect(screen, rect, (40, 40, 52) if chosen else (26, 26, 32))
-            self.renderer.draw_rect(screen, rect, it.get_rarity_color() if chosen else (70, 70, 80), fill=False)
-            self.renderer.draw_text(screen, self._fit(it.name, rect.width - 16), (rect.x + 8, rect.y + 3),
+            hover = rect.collidepoint(pygame.mouse.get_pos())
+            self._soft(screen, rect, (52, 46, 62) if chosen else ((40, 40, 50) if hover else (18, 18, 24)),
+                       alpha=225 if chosen else 180, border=it.get_rarity_color() if chosen else None)
+            pygame.draw.rect(screen, it.get_rarity_color(), (rect.x + 4, rect.y + 8, 3, rect.h - 16), border_radius=2)
+            self._tile(screen, rect.x + 12, rect.y + 3, self._item_icon(it, 38), 44)
+            tx = rect.x + 64
+            self.renderer.draw_text(screen, self._fit(it.name, rect.right - tx - 8), (tx, rect.y + 4),
                                     color=it.get_rarity_color())
             if self.mode == "enchant":
                 ench = E.label(getattr(it, "enchant_id", None))
                 sub = f"{where}, " + (f"enchanted: {ench}" if ench else "not enchanted")
             else:
                 sub = f"level {E.item_level(it)}, needs Enchanting {E.skill_needed(it)}"
-            self.renderer.draw_text(screen, self._fit(sub, rect.width - 16, 13), (rect.x + 8, rect.y + 25),
+            self.renderer.draw_text(screen, self._fit(sub, rect.right - tx - 8, 13), (tx, rect.y + 27),
                                     font_size=13, color=(160, 160, 170))
             self.item_rects.append((it, rect))
             y += ROW_H
@@ -223,6 +244,59 @@ class EnchantScreen(BaseScreen):
                 self.renderer.draw_text(screen, line, (20, SCREEN_HEIGHT - 36 + i * 18 - (18 if len(self.message) > 140 else 0)),
                                         color=(140, 220, 160) if self.message_ok else (240, 180, 120))
 
+    # ------------------------------------------------------------ the softer look (as the crafting window's)
+    @staticmethod
+    def _soft(screen, rect, fill, alpha=190, border=None, radius=10):
+        surf = pygame.Surface(rect.size, pygame.SRCALPHA)
+        pygame.draw.rect(surf, (*fill[:3], alpha), surf.get_rect(), border_radius=radius)
+        if border is not None:
+            pygame.draw.rect(surf, (*border[:3], 255), surf.get_rect(), width=1, border_radius=radius)
+        screen.blit(surf, rect.topleft)
+
+    def _pill(self, screen, rect, text, on, colour=None):
+        self._soft(screen, rect, (70, 58, 32) if on else (24, 24, 30), alpha=235 if on else 190,
+                   border=COLOR_GOLD if on else (58, 58, 66), radius=rect.h // 2)
+        font = self.renderer._get_font("small")
+        tw, th = font.size(text)
+        self.renderer.draw_text(screen, text, (rect.centerx - tw // 2, rect.centery - th // 2), size="small",
+                                color=colour or (COLOR_GOLD if on else (175, 175, 182)))
+
+    def _item_icon(self, item, size=40):
+        helper = getattr(self.state_manager, "icon_ui_helper", None)
+        if helper is None or not getattr(item, "icon_id", None):
+            return None
+        key = ("g", item.icon_id, item.rarity, size)
+        if key not in self._icons:
+            try:
+                self._icons[key] = helper.get_item_icon_surface(
+                    {"name": item.name, "icon_id": item.icon_id, "rarity": item.rarity}, size=size)
+            except Exception:                           # noqa: BLE001
+                self._icons[key] = None
+        return self._icons[key]
+
+    def _scroll_icon(self, sid, size=34):
+        key = ("s", sid, size)
+        if key not in self._icons:
+            icon = None
+            try:
+                from world.gathering_manager import get_gathering_node_manager, MATERIAL_TYPE_FOLDERS
+                from ui.sprite_loader import get_icon_sprite
+                m = get_gathering_node_manager().get_material_def(sid) or {}
+                if m.get("icon_id"):
+                    folder = MATERIAL_TYPE_FOLDERS.get(m["material_type"], m["material_type"])
+                    icon = get_icon_sprite(f"assets/gathering_nodes/{folder}/{m['icon_id']}.png", size)
+            except Exception:                           # noqa: BLE001
+                icon = None
+            self._icons[key] = icon
+        return self._icons[key]
+
+    def _tile(self, screen, x, y, icon, size=44):
+        tile = pygame.Rect(x, y, size, size)
+        self._soft(screen, tile, (8, 8, 12), alpha=150, radius=8)
+        if icon is not None:
+            screen.blit(icon, icon.get_rect(center=tile.center))
+        return tile
+
     def _fit(self, text, width, font_size=None):
         """Cut a line to the width, so nothing runs out of its box."""
         return self.renderer.truncate(text, width, font_size=font_size)
@@ -232,48 +306,86 @@ class EnchantScreen(BaseScreen):
         from world.jewelcrafting import stat_text
         py = LIST_Y
         item = self.selected_item
+        # ---- the picked piece, as a card
+        card = pygame.Rect(PANEL_X, py, PANEL_W, 92 if item is not None else 56)
+        self._soft(screen, card, (16, 16, 24), alpha=200, border=(70, 64, 50))
         if item is not None:
-            self.renderer.draw_text(screen, self._fit(item.name, PANEL_W), (PANEL_X, py), color=item.get_rarity_color())
-            py += 26
+            self._tile(screen, card.x + 12, card.y + 12, self._item_icon(item, 56), 64)
+            tx = card.x + 90
+            self.renderer.draw_text(screen, self._fit(item.name, card.right - tx - 12), (tx, card.y + 10),
+                                    color=item.get_rarity_color())
             groups = ", ".join(sorted(E.group_label(g) for g in E.groups_for(item)))
-            self.renderer.draw_text(screen, f"Takes {groups} enchantments.", (PANEL_X, py), font_size=14,
+            self.renderer.draw_text(screen, f"Takes {groups} enchantments", (tx, card.y + 36), font_size=14,
                                     color=(170, 170, 180))
-            py += 22
-            for line in E.tooltip_lines(item) or ["Not enchanted."]:
-                for w in self.renderer.wrap_text(line, PANEL_W):
-                    self.renderer.draw_text(screen, w, (PANEL_X, py), color=GREEN if item.enchant_id else (150, 150, 150))
-                    py += 22
-            py += 10
-        self.renderer.draw_text(screen, "Your enchantment scrolls", (PANEL_X, py), color=COLOR_GOLD)
-        py += 26
+            now = "; ".join(E.tooltip_lines(item)) if getattr(item, "enchant_id", None) else "Not enchanted yet"
+            self.renderer.draw_text(screen, self._fit(now, card.right - tx - 12, 14), (tx, card.y + 60),
+                                    font_size=14, color=GREEN if getattr(item, "enchant_id", None) else (150, 150, 150))
+        else:
+            self.renderer.draw_text(screen, "Pick a piece of gear on the left to see the scrolls that fit it.",
+                                    (card.x + 16, card.y + 18), color=(180, 180, 190))
+        py = card.bottom + 14
+
+        # ---- filters: "fits / all" with a piece picked, the slot groups without one
+        self.filter_rects = []
+        every = self._all_scroll_groups()
+        font = self.renderer._get_font("small")
+        sx = PANEL_X
+        if item is not None:
+            pills = [("__all__", "Showing all scrolls" if self.show_all else "Showing what fits", self.show_all)]
+        else:
+            pills = [(g, E.group_label(g), self.group_filter == g) for g in every]
+        for key, text, on in pills:
+            w = font.size(text)[0] + 22
+            if sx + w > PANEL_X + PANEL_W:
+                sx, py = PANEL_X, py + 30
+            rect = pygame.Rect(sx, py, w, 26)
+            self._pill(screen, rect, text, on)
+            self.filter_rects.append((key, rect))
+            sx += w + 6
+        py += 38
+
         scrolls = self._scrolls()
         self.scroll_rects = []
         if not scrolls:
-            self.renderer.draw_text(screen, "You don't have any. An enchanter makes them from formulas.",
-                                    (PANEL_X, py), color=(160, 160, 170))
+            msg = ("You don't have any scrolls that fit this. An enchanter makes them from formulas."
+                   if item is not None else "You don't have any. An enchanter makes them from formulas.")
+            self.renderer.draw_text(screen, msg, (PANEL_X, py), color=(160, 160, 170))
             return
-        visible = max(1, (SCREEN_HEIGHT - 70 - py) // 40)
+        visible = max(1, (SCREEN_HEIGHT - 70 - py) // SCROLL_ROW)
         self.scroll_list_offset = max(0, min(self.scroll_list_offset, max(0, len(scrolls) - visible)))
-        self.scrolls_bar.draw(screen, ScrollBar.track_for(pygame.Rect(PANEL_X, py, PANEL_W, visible * 40 - 4)),
+        self.scrolls_bar.draw(screen, ScrollBar.track_for(pygame.Rect(PANEL_X, py, PANEL_W, visible * SCROLL_ROW - 6)),
                               self.scroll_list_offset, max(0, len(scrolls) - visible), visible)
+        mouse = pygame.mouse.get_pos()
+        name_w = int(PANEL_W * 0.46)
         for sid, n, e in scrolls[self.scroll_list_offset:self.scroll_list_offset + visible]:
-            rect = pygame.Rect(PANEL_X, py, PANEL_W - GUTTER, 36)
+            rect = pygame.Rect(PANEL_X, py, PANEL_W - GUTTER, SCROLL_ROW - 6)
             fits = item is not None and E.fits(item, sid)
             armed = sid == self.armed_scroll
-            self.renderer.draw_rect(screen, rect, (40, 34, 30) if armed else ((30, 34, 30) if fits else (24, 24, 30)))
-            self.renderer.draw_rect(screen, rect, GREEN if fits else (60, 60, 70), fill=False)
-            what = e["proc"]["describe"] if e.get("proc") else stat_text(e["stats"])
-            self.renderer.draw_text(screen, self._fit(f"{e['name']} x{n}", PANEL_W // 2 - 10), (rect.x + 10, rect.y + 9),
+            hover = rect.collidepoint(mouse)
+            self._soft(screen, rect, (54, 44, 30) if armed else ((40, 40, 50) if hover else (18, 18, 24)),
+                       alpha=215 if (hover or armed) else 175,
+                       border=(110, 190, 130) if (hover and fits) else ((230, 190, 110) if armed else None))
+            pygame.draw.rect(screen, (140, 220, 160) if fits else (70, 70, 80),
+                             (rect.x + 4, rect.y + 8, 3, rect.h - 16), border_radius=2)
+            self._tile(screen, rect.x + 12, rect.y + 2, self._scroll_icon(sid, 30), 36)
+            tx = rect.x + 58
+            name = e["name"].split(": ", 1)[-1] if item is not None and not self.show_all else e["name"]
+            self.renderer.draw_text(screen, self._fit(name, name_w - 58), (tx, rect.y + 10),
                                     color=COLOR_WHITE if fits or item is None else (130, 130, 135))
-            self.renderer.draw_text(screen, self._fit(what, PANEL_W // 2 - 14 - GUTTER, 14), (rect.x + PANEL_W // 2, rect.y + 10),
-                                    font_size=14, color=(140, 220, 160) if fits else (110, 130, 115))
+            what = e["proc"]["describe"] if e.get("proc") else stat_text(e["stats"])
+            self.renderer.draw_text(screen, self._fit(what, rect.right - (PANEL_X + name_w) - 70, 14),
+                                    (PANEL_X + name_w, rect.y + 12), font_size=14,
+                                    color=(140, 220, 160) if (fits or item is None) else (110, 130, 115))
+            count = f"x{n}"
+            cw = font.size(count)[0] + 18
+            self._pill(screen, pygame.Rect(rect.right - cw - 10, rect.centery - 11, cw, 22), count, False,
+                       colour=(200, 190, 160))
             self.scroll_rects.append((sid, rect))
-            py += 40
+            py += SCROLL_ROW
         if len(scrolls) > visible:
-            self.renderer.draw_text(screen, f"{len(scrolls)} scrolls, scroll for more", (PANEL_X, py), font_size=13,
-                                    color=(150, 150, 150))
+            self.renderer.draw_text(screen, f"{len(scrolls)} scrolls here, scroll for more", (PANEL_X, py),
+                                    font_size=13, color=(150, 150, 150))
         # hover a scroll for its whole text (Kyle, 14 Nov: descriptions that run off)
-        mouse = pygame.mouse.get_pos()
         for sid, rect in self.scroll_rects:
             if rect.collidepoint(mouse):
                 e = E.enchant(sid)
@@ -282,6 +394,16 @@ class EnchantScreen(BaseScreen):
                          e["proc"]["describe"] if e.get("proc") else stat_text(e["stats"])]
                 draw_hover(screen, self.renderer, e["name"], lines, mouse)
                 break
+
+    def _all_scroll_groups(self):
+        """The slot groups of the scrolls in the bags, in the order the enchant data lists them."""
+        from world import enchanting as E
+        have = set()
+        for m in self.state_manager.player.materials:
+            if E.is_scroll(m.material_id):
+                have.add((E.enchant(m.material_id) or {}).get("group"))
+        order = list(E.data()["groups"])
+        return [g for g in order if g in have] + sorted(g for g in have if g and g not in order)
 
     def _render_disenchant_panel(self, screen):
         from world import enchanting as E
@@ -306,7 +428,7 @@ class EnchantScreen(BaseScreen):
                 py += 22
             py += 6
         self.action_button.topleft = (PANEL_X, py)
-        self.renderer.draw_rect(screen, self.action_button, (40, 30, 50) if ok else (28, 28, 32))
-        self.renderer.draw_rect(screen, self.action_button, (180, 120, 230) if ok else (70, 70, 80), fill=False)
+        self._soft(screen, self.action_button, (60, 40, 76) if ok else (28, 28, 32), alpha=230,
+                   border=(180, 120, 230) if ok else (70, 70, 80), radius=self.action_button.h // 2)
         self.renderer.draw_text(screen, "Disenchant", (self.action_button.x + 52, self.action_button.y + 11),
                                 color=(220, 190, 250) if ok else (110, 110, 115))
