@@ -597,7 +597,8 @@ class CombatScreen(BaseScreen):
                             self._fight_won_line = _fights().won_text(fid)
                     else:
                         _fights().lost()
-                if not engine.victory and not getattr(engine, "fled", False) and party.is_wiped():
+                wiped = not engine.victory and not getattr(engine, "fled", False) and party.is_wiped()
+                if wiped:
                     self.state_manager.resolve_wipe()
                 # Clear combat engine so next combat reinitializes
                 self.combat_engine = None
@@ -620,7 +621,8 @@ class CombatScreen(BaseScreen):
                     ow = self.state_manager.states.get(GameState.OVERWORLD)
                     if ow is not None and hasattr(ow, "_notify"):
                         ow._notify(won_line, (240, 210, 140), duration=6.0)
-                self.state_manager.transition_to(GameState.OVERWORLD)
+                # a wipe wakes at the spirit healer's first (ui/screens/spirit_rest_screen.py)
+                self.state_manager.transition_to(GameState.SPIRIT_REST if wiped else GameState.OVERWORLD)
             return
         
         if event.type == pygame.MOUSEBUTTONDOWN:

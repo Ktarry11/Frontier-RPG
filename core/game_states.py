@@ -39,5 +39,6 @@ class GameState(Enum):
     BARBER = "barber"            # ui/screens/barber_screen.py: a new face when the old look is gone
     COLLECTION = "collection"
     ATLAS = "atlas"
+    SPIRIT_REST = "spirit_rest"  # ui/screens/spirit_rest_screen.py: where a wiped party wakes
     PAUSED = "paused"
     QUIT = "quit"
