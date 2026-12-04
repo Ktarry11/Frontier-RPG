@@ -4691,6 +4691,7 @@ class Character(StatusEffectMixin):
             "guardian_stance_active": bool(self.guardian_stance_active),
             "tank_stance": self.tank_stance,
             "consumable_cooldown": self.consumable_cooldown,
+            "transmute_day": getattr(self, "transmute_day", None),
             # A buff slot holds (Consumable, seconds left). Written as plain data: the Consumable
             # object itself made json.dump raise half way through writing the save file, so
             # saving with any elixir, food, ammo or oil running left a cut-off save behind.
@@ -4842,6 +4843,7 @@ class Character(StatusEffectMixin):
             char._migrate_known_recipes()
         char.soul_runes = (list(data.get("soul_runes") or []) + [None] * 4)[:4]
         char.consumable_cooldown = data.get("consumable_cooldown", 0.0)
+        char.transmute_day = data.get("transmute_day")
         char.guardian_buff = _buff_from_data(data.get("guardian_buff"))
         char.battle_buff = _buff_from_data(data.get("battle_buff"))
         char.food_buff = _buff_from_data(data.get("food_buff"))
