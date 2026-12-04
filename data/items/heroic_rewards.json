@@ -3095,6 +3095,54 @@
       "bound": true,
       "never_drops": true
     },
+    "fq_den_mothers_tooth": {
+      "name": "Den-Mother's Tooth",
+      "slot": "trinket",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 17,
+        "agility": 18
+      },
+      "secondary_stats": {
+        "defense_rating": 16,
+        "dodge_rating": 11
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30436,
+      "flavor_text": "Pulled from the jaw of the oldest bear in the high woods. She lived that long by letting them swing, and getting harder to hurt every time they missed.",
+      "identity": "feral_guard",
+      "icon_id": "gear_epic_fq_den_mother_s_tooth",
+      "proc": {
+        "trigger": "on_dodge",
+        "chance": 50,
+        "icd": 1,
+        "grant_resource": {
+          "resource": "rage",
+          "amount": 5
+        },
+        "apply_effect": {
+          "effect_id": "fq_den_mother",
+          "name": "Thickened Hide",
+          "effect_type": "buff",
+          "duration": 4,
+          "max_stacks": 5,
+          "stat_mods": {
+            "armor_pct": 3
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge, you have a chance to gain 5 rage and thicken your hide, raising your armour by 3% for 4 turns. Stacks up to 5 times."
+      },
+      "frontier_line": "frontier",
+      "frontier_price": 55,
+      "bound": true,
+      "never_drops": true
+    },
     "fq_cloak_of_falling_stars": {
       "name": "Cloak of Falling Stars",
       "slot": "back",

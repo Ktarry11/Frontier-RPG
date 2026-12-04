@@ -242,6 +242,17 @@ UNIQUE = [
                                 "stat_mods": {"attack_power": 90}, "on_target": False},
                "describe": "When you land a killing blow, you rally: heal for 60 and gain 90 attack power for 3 "
                            "turns."})),
+    # a bear or beetle tank's trinket (Kyle, 4 Dec 2026: "Build one for bear/beetle tank. So agi/defense/dodge")
+    ("Den-Mother's Tooth", "trinket", "armor", None, "feral_guard",
+     "Pulled from the jaw of the oldest bear in the high woods. She lived that long by letting them swing, and "
+     "getting harder to hurt every time they missed.",
+     ("proc", {"trigger": "on_dodge", "chance": 50, "icd": 1,
+               "grant_resource": {"resource": "rage", "amount": 5},
+               "apply_effect": {"effect_id": "fq_den_mother", "name": "Thickened Hide", "effect_type": "buff",
+                                "duration": 4, "max_stacks": 5, "stat_mods": {"armor_pct": 3},
+                                "on_target": False},
+               "describe": "When you dodge, you have a chance to gain 5 rage and thicken your hide, raising your "
+                           "armour by 3% for 4 turns. Stacks up to 5 times."})),
     # ---- cloaks
     ("Cloak of Falling Stars", "back", "armor", None, "caster_crit",
      "Dark blue wool stitched with silver. Now and then one of the stitches falls.",
@@ -332,6 +343,10 @@ UNIQUE = [
     ("Dewlight Wand", "ranged", "weapon", "wand", "healer",
      "A slim wand of pale wood. A bead of dew always clings to its tip.", None),
 ]
+
+
+#: an identity the crafting table doesn't have: the feral tank who lives on agility, defense and dodge
+FERAL_GUARD = ({"stamina": 0.3, "agility": 0.3, "defense_rating": 0.2, "dodge_rating": 0.2}, "agi_physical")
 
 
 def stock_rows():
@@ -467,6 +482,7 @@ HEROIC_ONLY = {
 
 def build_items():
     import build_crafted_gear as C
+    C.IDENTITIES.setdefault("feral_guard", FERAL_GUARD)
     from crafted_icon_palette import Picker
     from build_faction_rewards import author_unique
     C.PICKER = Picker()
@@ -511,7 +527,7 @@ TRINKET_ART = {"Lodestar of the Far Road": "inv_misc_pocketwatch_01", "Hourglass
                "inv_misc_coin_01", "Shepherd's Pipe": "inv_misc_horn_04", "Last Light of a Dying Star":
                "spell_arcane_starfire", "Rimeheart of the Frozen Warden": "spell_frost_frozencore",
                "Crow-Caller's Feather": "inv_feather_05", "Rallying Pennant of the Vanguard":
-               "inv_banner_02"}
+               "inv_banner_02", "Den-Mother's Tooth": "inv_misc_bone_09"}
 
 
 def own_epic_icons(items):
