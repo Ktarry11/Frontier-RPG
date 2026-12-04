@@ -6432,6 +6432,7 @@
    "talk_re_confrontation_joke": "Please, habibi, not now. I'll be by the water.",
    "talk_re_confrontation_honest": "Shukran, habibi, that was clear as spring water.",
    "talk_re_confrontation_listen": "My side is simple, habibi. Water goes to every palm, not only the tallest.",
+   "g_admire": "Look at {name} by the water, everyone, like a heron standing still in the evening light. It's a good thing to see.",
    "t_raise": [
     "Peace be with you, everyone, a question for the fire, slowly: {topic}",
     "Everyone may answer this one, there's no hurry: {topic}"
@@ -11030,6 +11031,7 @@
    "talk_re_confrontation_joke": "I'd rather you didn't, {player}. I'll be reading.",
    "talk_re_confrontation_honest": "An honest answer, correctly recorded, and aitah for it.",
    "talk_re_confrontation_listen": "My view is that every name should be written down the same way, {player}.",
+   "g_admire": "A small observation, everyone, which I've written down with the date. {name} is very handsome when he isn't paying attention.",
    "t_raise": [
     "Everyone, a question for the evening, if you'll humour me: {topic}",
     "May I ask everyone something, and please be accurate: {topic}"
@@ -11603,6 +11605,7 @@
    "talk_re_confrontation_joke": "The probability of that cheering me is low, {player}, but not zero.",
    "talk_re_confrontation_honest": "That's honest, and honesty improves every table.",
    "talk_re_confrontation_listen": "My view is that the odds should be the same for everyone, {player}, and they aren't.",
+   "g_admire": "An observation, my dear colleagues of the back row. {name} looks rather good in this light, and I've checked the figure twice.",
    "t_raise": [
     "A small survey, everyone, and I will be writing the answers down: {topic}",
     "My dear colleagues of the back row, a question, and please be precise: {topic}"
@@ -24425,7 +24428,10 @@
   "florian_runemaster": "gay",
   "carolina_shaman": "lesbian",
   "rosa_hunter": "bi",
-  "camille_ranger": "lesbian"
+  "camille_ranger": "lesbian",
+  "kourosh_mage": "bi",
+  "kesten_the_catalogued": "bi",
+  "faris_shaman": "bi"
  },
  "history": {
   "adrian_templar": [
@@ -55538,6 +55544,949 @@
      [
       "marisol_priest",
       "Nobody, then all three, and we eat at midnight. I've done longer shifts."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_1_the_back_row",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five",
+   "order": 1,
+   "when": "outing",
+   "min_bond": 1,
+   "lines": [
+    [
+     "kourosh_mage",
+     "A small confession, everyone. My notes from today record where {player} was standing at every moment of that fight, and none of it was strictly necessary."
+    ],
+    [
+     "tarek_templar",
+     "Ha, habibi, you mapped him like a water main. Every joint, every bend, and where the pressure was highest."
+    ],
+    [
+     "faris_shaman",
+     "The kingfisher watches the river all morning, and he says it's only for the fish. Nobody believes the kingfisher."
+    ],
+    [
+     "kesten_the_catalogued",
+     "For accuracy, I have the same observation in my own notebook, dated, with a small drawing of {player}'s shoulders that I'm not prepared to discuss."
+    ],
+    [
+     "kourosh_mage",
+     "Then that's two independent records of the same event, which in my profession is called a pattern."
+    ],
+    [
+     "tarek_templar",
+     "Make it three, and don't look at me like that, Faris, you watched him longer than any of us."
+    ],
+    [
+     "faris_shaman",
+     "Peace, peace, it's true. He stands the way the old palms stood, like the wind is welcome to try."
+    ]
+   ],
+   "choice": {
+    "asker": "tarek_templar",
+    "options": [
+     {
+      "text": "You four should know I've been watching you too.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kourosh_mage",
+        "Noted, with a date, and a probability I'm now revising upward with some enthusiasm."
+       ],
+       [
+        "kesten_the_catalogued",
+        "Then the record is mutual, which is the best kind of record there is."
+       ]
+      ]
+     },
+     {
+      "text": "Kesten, I'd like to see that drawing.",
+      "impression": "jokes",
+      "trust": {
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "In time, {player}, and only if you promise not to correct the proportions."
+       ],
+       [
+        "tarek_templar",
+        "He's blushing, everybody, look, the archivist has colour in his face."
+       ]
+      ]
+     },
+     {
+      "text": "Eyes on the road, all of you.",
+      "impression": "responsible",
+      "reply": [
+       [
+        "tarek_templar",
+        "Yalla, you heard him. He said eyes on the road and he smiled while he said it."
+       ],
+       [
+        "faris_shaman",
+        "The road is the second most interesting thing here, inshallah, but we'll look at it."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "faris_shaman",
+      "He doesn't answer, everyone, and he isn't moving away either. The heron does exactly the same when he's pleased."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_2_first_plate",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five",
+   "order": 2,
+   "when": "rest",
+   "min_bond": 1,
+   "lines": [
+    [
+     "tarek_templar",
+     "Yalla, everybody sit, the bread's torn and the tea's poured, and the first plate goes to {player} because I said so."
+    ],
+    [
+     "kourosh_mage",
+     "The seating is the real question, Tarek. There are four of us and only two places beside him, which is a problem of allocation."
+    ],
+    [
+     "kesten_the_catalogued",
+     "May I propose a rota, everyone? Two beside him tonight, two tomorrow, rotating clockwise, with a written record so nobody feels cheated."
+    ],
+    [
+     "faris_shaman",
+     "A rota for sitting by a man, habibi. At home we'd have just pulled the mats closer until everyone fit."
+    ],
+    [
+     "tarek_templar",
+     "Faris is right, khalas, push the mats in. Kesten, you're on his left, I'm across where I can watch him eat."
+    ],
+    [
+     "kourosh_mage",
+     "Then I'll take the right, and Faris can sit behind him and pretend he's listening to the birds."
+    ],
+    [
+     "faris_shaman",
+     "I am listening to the birds, and the birds are saying {player} looks very good by firelight."
+    ]
+   ],
+   "choice": {
+    "asker": "kourosh_mage",
+    "options": [
+     {
+      "text": "Plenty of room. Come closer, all of you.",
+      "impression": "listens",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "You heard the man, closer, and somebody pass Kesten the bread before he files it."
+       ],
+       [
+        "kesten_the_catalogued",
+        "Aitah, {player}, that's a far better arrangement than my rota, and I'm the one who drew it up."
+       ]
+      ]
+     },
+     {
+      "text": "Whoever cooked gets to sit next to me.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Then it's me, every night, and the rest of you can learn to cook."
+       ],
+       [
+        "kourosh_mage",
+        "That's a clear incentive structure, and I resent how well it works."
+       ]
+      ]
+     },
+     {
+      "text": "Kesten's rota sounds fair to me.",
+      "impression": "responsible",
+      "trust": {
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Thank you, {player}. The rota is posted, signed and dated, and Tarek has already broken it."
+       ],
+       [
+        "faris_shaman",
+        "He's sitting in Kesten's place, everyone, and pretending it's an accident."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "kourosh_mage",
+      "No answer, which I'll take as an invitation to all four of us. The probability of that reading being wrong seems acceptably small."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_3_room_on_the_river",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five",
+   "order": 3,
+   "when": "outing",
+   "min_bond": 1,
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "I need to raise something, everyone, before it becomes awkward. We've each noticed {player}, and none of us has stepped back."
+    ],
+    [
+     "tarek_templar",
+     "Why would anybody step back? You don't close three good wells because a fourth one's flowing."
+    ],
+    [
+     "kourosh_mage",
+     "Speaking as someone who prices competition for a living, there's no competition here, Kesten. The numbers don't fall that way at all."
+    ],
+    [
+     "faris_shaman",
+     "On the river at home there was room for every boat, and the boats that went together went faster."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Then it isn't four of us wanting one man, it's something with five people in it. That's a far more interesting document."
+    ],
+    [
+     "tarek_templar",
+     "And {player} hasn't said a word, which means he's been listening to every bit of it, haven't you, habibi."
+    ],
+    [
+     "kourosh_mage",
+     "He has the expression of a man doing sums, and I'd very much like to see his working."
+    ]
+   ],
+   "choice": {
+    "asker": "kesten_the_catalogued",
+    "options": [
+     {
+      "text": "Five works for me. I want all of you.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Then I'll write it down exactly as you said it, {player}, so none of us can pretend we misheard."
+       ],
+       [
+        "faris_shaman",
+        "Inshallah, five boats, one river. My grandfather would have laughed and then cooked for everyone."
+       ]
+      ]
+     },
+     {
+      "text": "And you four? Do you want each other too?",
+      "impression": "listens",
+      "trust": {
+       "kesten_the_catalogued": 1,
+       "kourosh_mage": 1
+      },
+      "reply": [
+       [
+        "kourosh_mage",
+        "A sharp question, and the honest answer is yes, with a confidence interval I won't embarrass anyone by stating."
+       ],
+       [
+        "tarek_templar",
+        "Speak for yourself, Kourosh, I'm not embarrassed. Faris has kind eyes and Kesten's voice does something to me."
+       ]
+      ]
+     },
+     {
+      "text": "Let's not rush it.",
+      "impression": "responsible",
+      "reply": [
+       [
+        "faris_shaman",
+        "No rushing, habibi, the water goes at its own pace and so can we."
+       ],
+       [
+        "tarek_templar",
+        "Slowly, then, but I'm still sitting next to you tonight."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "faris_shaman",
+      "He's quiet, everyone, but he hasn't stepped back either. Let's leave the question by the water and let it settle."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_4_the_four_of_us",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five",
+   "order": 4,
+   "when": "outing",
+   "min_bond": 1,
+   "lines": [
+    [
+     "tarek_templar",
+     "Faris, habibi, you tasted that stream like a man reading a love letter, and now I can't stop thinking about it."
+    ],
+    [
+     "faris_shaman",
+     "And you drew the whole spring in the dirt with a stick, Tarek, every channel, and you didn't notice I was watching your hands."
+    ],
+    [
+     "kourosh_mage",
+     "Kesten, while they're busy, your handwriting is the neatest thing I've seen on this continent, and I've seen crystal lattices."
+    ],
+    [
+     "kesten_the_catalogued",
+     "That's a remarkably specific compliment, Kourosh. I'm recording it, and I'm also recording that you're standing closer than you need to."
+    ],
+    [
+     "kourosh_mage",
+     "Closer by forty centimetres, precisely, and I don't intend to correct the error."
+    ],
+    [
+     "tarek_templar",
+     "Look at {player}, everybody, he's grinning like the cat that found the cream, watching the four of us."
+    ],
+    [
+     "faris_shaman",
+     "Let him look. It's a good thing to watch, people being kind to each other on a long road."
+    ]
+   ],
+   "choice": {
+    "asker": "tarek_templar",
+    "options": [
+     {
+      "text": "I could watch you four all day.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 1,
+       "faris_shaman": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Then get comfortable, habibi, because Faris hasn't let go of my hand yet."
+       ],
+       [
+        "kesten_the_catalogued",
+        "Neither has Kourosh, of mine. I believe we've formed a quorum."
+       ]
+      ]
+     },
+     {
+      "text": "Don't leave me out of this.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kourosh_mage",
+        "Nobody's leaving you out, {player}. You're the reason we're all standing this close in the first place."
+       ],
+       [
+        "faris_shaman",
+        "Come here, then, there's room in the middle. There's always room in the middle."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "kesten_the_catalogued",
+      "He's smiling and saying nothing, everyone. I've filed that under encouraging."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_5_the_question",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.5,
+   "series": "the_five",
+   "order": 5,
+   "when": "rest",
+   "min_bond": 2,
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "I'd like to put the question properly, everyone, because a thing that matters ought to be asked out loud and answered."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Are the five of us together? Not passing through, not keeping each other warm on a cold road, but together, and known to be."
+    ],
+    [
+     "tarek_templar",
+     "I'll say it plainly, then, yes, and I've waited my whole life to say that in front of people without lowering my voice."
+    ],
+    [
+     "kourosh_mage",
+     "Yes, with the highest confidence I've ever put on a figure, and I don't say that lightly."
+    ],
+    [
+     "faris_shaman",
+     "Yes, habibi, all of you. The water's been telling me for weeks, and I'm only slow because I listen carefully."
+    ],
+    [
+     "tarek_templar",
+     "That leaves {player}, and nobody's breathing until he answers, so be quick about it, please."
+    ]
+   ],
+   "choice": {
+    "asker": "kesten_the_catalogued",
+    "options": [
+     {
+      "text": "Yes. All four of you, and all four of you with each other.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 2,
+       "tarek_templar": 2,
+       "faris_shaman": 2,
+       "kesten_the_catalogued": 2
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Then it's recorded, {player}, in ink, which I don't use for anything I expect to change."
+       ],
+       [
+        "tarek_templar",
+        "Khalas, it's done, and somebody hug me before I start crying in front of an archivist."
+       ]
+      ]
+     },
+     {
+      "text": "Yes. Now come here before Tarek cries.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 2,
+       "kourosh_mage": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Too late, habibi, far too late, and I'm not even sorry."
+       ],
+       [
+        "kourosh_mage",
+        "I'd estimated that outcome at roughly even odds, and I'm delighted to have been right."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "faris_shaman",
+      "He's holding out his hand, everyone, and that's an answer the river would understand, so take it."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_6_the_lamp",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.5,
+   "series": "the_five",
+   "order": 6,
+   "when": "rest",
+   "min_bond": 3,
+   "lines": [
+    [
+     "tarek_templar",
+     "The fire's banked and the tent's big enough for five if nobody's shy, and I'm not shy, everybody."
+    ],
+    [
+     "kourosh_mage",
+     "I've calculated the space properly, and it works best if {player} is in the middle."
+    ],
+    [
+     "faris_shaman",
+     "Come in out of the cold, habibi. It's warm here, and it's quiet, and the night birds are singing."
+    ],
+    [
+     "kesten_the_catalogued",
+     "I'll put the lamp out, then. There are some things I've decided I don't need to write down."
+    ],
+    [
+     "tarek_templar",
+     "That's the most romantic thing Kesten's ever said, and he said it to a lamp."
+    ]
+   ],
+   "choice": {
+    "asker": "faris_shaman",
+    "options": [
+     {
+      "text": "Put out the lamp, Kesten.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Gladly, {player}, and goodnight to the record, and good evening to the four of you."
+       ],
+       [
+        "faris_shaman",
+        "Peace be with you all, and stay close, the night's long and it's ours."
+       ]
+      ]
+     },
+     {
+      "text": "Somebody shut Tarek up first.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 1
+      },
+      "reply": [
+       [
+        "kourosh_mage",
+        "That's a task for two people at least, and I volunteer, with Faris as backup."
+       ],
+       [
+        "tarek_templar",
+        "You can all try, habibi, I'll enjoy every attempt."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "kourosh_mage",
+      "He's already lying down in the middle, everyone. The model holds, and someone please put out that lamp."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_7_morning_after",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.2,
+   "series": "the_five",
+   "order": 7,
+   "when": "rest",
+   "min_bond": 3,
+   "lines": [
+    [
+     "tarek_templar",
+     "Good morning, my people. There's ful on the fire and bread in the pan, and nobody gets up until {player} has eaten."
+    ],
+    [
+     "faris_shaman",
+     "A pair of larks was singing over the tent at dawn, everyone, and I swear they were laughing at us."
+    ],
+    [
+     "kourosh_mage",
+     "Kesten's asleep on my arm, which I can no longer feel, and I've decided the arm was a reasonable price."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Not asleep, Kourosh, only resting my eyes, which is an entirely different thing and I won't be told otherwise."
+    ],
+    [
+     "tarek_templar",
+     "He's smiling, everybody, look at that. The archivist is smiling first thing in the morning."
+    ],
+    [
+     "faris_shaman",
+     "So is {player}, habibi. I'd like to wake up to this face for a very long time, inshallah."
+    ]
+   ],
+   "choice": {
+    "asker": "kourosh_mage",
+    "options": [
+     {
+      "text": "Morning, all four of you. Stay in a bit longer.",
+      "impression": "listens",
+      "trust": {
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Ten more minutes, then, and then you eat, and I won't negotiate on the eating."
+       ],
+       [
+        "kourosh_mage",
+        "Ten more minutes is the best figure anyone's proposed all year."
+       ]
+      ]
+     },
+     {
+      "text": "Tarek, may your hands be safe. That smells amazing.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 2
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Ya habibi, he said it in my words. Somebody marry this man for me, I'm busy at the stove."
+       ],
+       [
+        "kesten_the_catalogued",
+        "I believe the four of us already have that matter in hand, Tarek."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "kesten_the_catalogued",
+      "He hasn't said a word, everyone, and he's pulled the blanket back over all of us. I consider the question answered."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_8_the_pocket",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.2,
+   "series": "the_five",
+   "order": 8,
+   "when": "rest",
+   "min_bond": 3,
+   "lines": [
+    [
+     "tarek_templar",
+     "There's a photo in my shirt pocket, everybody, and I'd like you to see it, because the four of you should know."
+    ],
+    [
+     "tarek_templar",
+     "That's Omar, in Heliopolis, laughing at something I said. We had six years, and then somebody made a phone call."
+    ],
+    [
+     "faris_shaman",
+     "He has a good laugh, habibi, you can see it even in a picture. Thank you for showing us."
+    ],
+    [
+     "kourosh_mage",
+     "Nobody here is asking you to put that photo away, Tarek. There's room in this for everyone you've loved."
+    ],
+    [
+     "kesten_the_catalogued",
+     "If you'll allow it, I'd like to keep a note of his name with ours. People ought to be written down properly."
+    ],
+    [
+     "tarek_templar",
+     "Yes, Kesten, write him down, please. {player}, come here a moment, would you? I'd like to be held."
+    ]
+   ],
+   "choice": {
+    "asker": "tarek_templar",
+    "options": [
+     {
+      "text": "Come here. We've got you, all of us.",
+      "impression": "protective",
+      "trust": {
+       "tarek_templar": 2,
+       "kourosh_mage": 1,
+       "faris_shaman": 1,
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "That's all I wanted, habibi, all of you, here, no lowering my voice."
+       ],
+       [
+        "faris_shaman",
+        "We're here, Tarek. Nobody's making any phone calls tonight."
+       ]
+      ]
+     },
+     {
+      "text": "Tell us about him. I'd like to know him.",
+      "impression": "listens",
+      "trust": {
+       "tarek_templar": 2
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "He taught chemistry and laughed at everything, even the danger, and he'd have liked every one of you."
+       ],
+       [
+        "kourosh_mage",
+        "Then he'd have been very welcome at this fire, and so is his memory."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "faris_shaman",
+      "He's holding Tarek and saying nothing, everyone, and that's the right thing to say. Let's sit a while."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_9_what_came_back",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.2,
+   "series": "the_five",
+   "order": 9,
+   "when": "outing",
+   "min_bond": 3,
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "There's something I've been recording that I'd like to share, everyone. It concerns warmth, and whether it returns."
+    ],
+    [
+     "kesten_the_catalogued",
+     "I was married once, in Tallinn, and I kept her name written down because I didn't trust myself to feel anything for it."
+    ],
+    [
+     "kourosh_mage",
+     "And now, Kesten? You've got the face of a man who's revised a figure he thought was settled."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Now I've noticed that my hands are warm when {player} holds them, and when Faris does, and Tarek, and you."
+    ],
+    [
+     "faris_shaman",
+     "That's not the body, habibi, that's you coming back. The water does the same after a long drought."
+    ],
+    [
+     "tarek_templar",
+     "Write it down, Kesten, in ink. The warmth came back, dated today, witnessed by four people who love you."
+    ]
+   ],
+   "choice": {
+    "asker": "kesten_the_catalogued",
+    "options": [
+     {
+      "text": "We love you, Kesten. All of you, the archivist too.",
+      "impression": "truth",
+      "trust": {
+       "kesten_the_catalogued": 2,
+       "kourosh_mage": 1,
+       "tarek_templar": 1,
+       "faris_shaman": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Aitah, {player}, that's the entry I'd like at the top of the page, before the date."
+       ],
+       [
+        "kourosh_mage",
+        "Seconded, and the motion carries, unanimously, with no abstentions."
+       ]
+      ]
+     },
+     {
+      "text": "Your hands are warm right now. I checked.",
+      "impression": "jokes",
+      "trust": {
+       "kesten_the_catalogued": 1
+      },
+      "reply": [
+       [
+        "kesten_the_catalogued",
+        "Then the evidence is independently verified, and I've no grounds left to doubt it."
+       ],
+       [
+        "tarek_templar",
+        "Look at him, everybody, he's laughing. Kesten Ambrose is actually laughing."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "kourosh_mage",
+      "He's taken Kesten's hand and he isn't letting go, everyone. I'd call that peer review."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "the_five_10_a_house_by_the_water",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 1.5,
+   "series": "the_five",
+   "order": 10,
+   "when": "rest",
+   "min_bond": 3,
+   "lines": [
+    [
+     "faris_shaman",
+     "I've been thinking about a house, everyone, with a courtyard and a fig tree, and water close enough to hear at night."
+    ],
+    [
+     "tarek_templar",
+     "I'll dig the well, habibi, a proper one, and it'll still be standing in a hundred years because I'll check every joint."
+    ],
+    [
+     "kourosh_mage",
+     "I'd like a room with good light for the notebooks, and a long table, and a chair beside mine for whoever wants it."
+    ],
+    [
+     "kesten_the_catalogued",
+     "A shelf of records, then, all five of our names on the spine, and room left over for whatever we write next."
+    ],
+    [
+     "tarek_templar",
+     "And {player} sits at the head of the table on Fridays, and everybody eats until they can't move."
+    ],
+    [
+     "faris_shaman",
+     "Inshallah, all of it. Come to bed, my loves, the house can wait until morning and we can't."
+    ]
+   ],
+   "choice": {
+    "asker": "faris_shaman",
+    "options": [
+     {
+      "text": "Build it with me. All four of you.",
+      "impression": "truth",
+      "trust": {
+       "kourosh_mage": 2,
+       "tarek_templar": 2,
+       "faris_shaman": 2,
+       "kesten_the_catalogued": 2
+      },
+      "reply": [
+       [
+        "faris_shaman",
+        "Then it's planted, {player}, like the date stone, and we'll water it every morning."
+       ],
+       [
+        "kourosh_mage",
+        "I'll start the plans tomorrow, after the lamp's out and after a great many other things."
+       ]
+      ]
+     },
+     {
+      "text": "The house can wait. Faris is right, come to bed.",
+      "impression": "jokes",
+      "trust": {
+       "faris_shaman": 2,
+       "tarek_templar": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Yalla, everybody, the man's spoken, and Kesten's already put the lamp out."
+       ],
+       [
+        "kesten_the_catalogued",
+        "I put it out a full minute ago, Tarek. Some of us were paying attention."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "tarek_templar",
+      "He's already pulling Faris toward the tent, everybody. Somebody bank the fire and come on."
      ]
     ]
    }

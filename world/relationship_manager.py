@@ -1,7 +1,8 @@
 """Wave 3: the recruits get to know each other.
 
 Kyle, 19 Nov 2026, on the four open calls: neighbours start on nodding terms (yes); once they're
-friendly a line may use the other one's first name (yes); no romance between recruits; rivals never
+friendly a line may use the other one's first name (yes); no romance between recruits (except the five, Kourosh,
+Kesten, Faris and Tarek with the player, Kyle 3 Dec 2026: see the five in world/group_dynamics.py); rivals never
 refuse to share a party. And: "I'd like more complex interactions that you can manage. Don't skimp
 out, this is very important."
 
