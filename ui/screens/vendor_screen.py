@@ -21,6 +21,7 @@ Overhauled from the tabs-based version:
 4. Tooltip for materials shows description + price; no level requirement
    since reagents aren't level-gated.
 """
+import os
 import pygame
 from core.game_states import GameState
 from ui.screens.base_screen import BaseScreen
@@ -213,6 +214,10 @@ class VendorScreen(BaseScreen):
 
     def _tab_of(self, item):
         """A tabbed shelf's tab for an item: jewellery and cloaks together, weapons by hand, armour by type."""
+        # A SHELF THAT NAMES EACH THING'S TAB (the Callboard Quartermasters': heirlooms, recipes, mounts...)
+        by_id = getattr(getattr(self, "vendor", None), "tab_by_id", None)
+        if by_id:
+            return by_id.get(getattr(item, "_sells_id", None), "other")
         slot = getattr(item, "slot", None)
         if slot in ("neck", "ring", "back", "trinket"):
             return "jewelry"
@@ -223,6 +228,13 @@ class VendorScreen(BaseScreen):
     def _shelf_key(self, item):
         keys = [k for k, _l in self.BUY_FILTERS]
         tab = self._tab_of(item)
+        if getattr(getattr(self, "vendor", None), "tab_by_id", None):
+            # by tab, then a recipe by its trade and skill, then by price, then name
+            from world.recipe_manager import get_recipe_info
+            prof, rec = get_recipe_info(getattr(item, "recipe_id", None)) if getattr(item, "recipe_id", None) \
+                else (None, None)
+            return (keys.index(tab) if tab in keys else len(keys), prof or "",
+                    (rec or {}).get("skill_required", 0) or 0, self._unit_price(item), item.name)
         slot = getattr(item, "slot", "")
         return (keys.index(tab) if tab in keys else len(keys),
                 self.SLOT_ORDER.index(slot) if slot in self.SLOT_ORDER else len(self.SLOT_ORDER),
@@ -407,6 +419,10 @@ class VendorScreen(BaseScreen):
     def _unit_price(self, item):
         b = self._barter()
         if b:
+            if getattr(item, "consumable_id", None) == "craftsman_codex_waymark":
+                # THE CODEX CLIMBS (world/waymark_goods.codex_price): the next step on the ladder Tusk's gold one shares
+                from world.waymark_goods import codex_price
+                return codex_price(self.state_manager.player) or 0
             return int((b.get("prices") or {}).get(getattr(item, "_sells_id", None), b.get("default", 1)))
         price = getattr(item, "vendor_price", None)
         if not price:
@@ -518,7 +534,18 @@ class VendorScreen(BaseScreen):
         if have < price:
             self._show_message(f"{self.vendor.name} wants {self._fmt(price)}. You have {have}.", COLOR_RED)
             return
+        if getattr(item, "consumable_id", None) == "craftsman_codex_waymark":
+            # read on the spot, like Tusk's: a slot, not a thing to carry (world/waymark_goods.py)
+            from world.waymark_goods import codex_price, read_codex
+            if not price or codex_price(player) is None:
+                self._show_message("You already have room for every trade there is.", COLOR_RED)
+                return
+            player.consume_material(b["currency"], price)
+            self._show_message(read_codex(player), COLOR_GOLD)
+            return
         if self._is_gear(item):
+            if str(getattr(self.vendor, "vendor_id", "")).startswith("cbq_"):
+                item.waymark_bound = True      # Kyle, 3 Dec 2026: never on the auction house (world/waymark_goods.py)
             if not player.add_to_inventory(item):
                 self._show_message("Your bags are full.", COLOR_RED)
                 return
@@ -1006,7 +1033,9 @@ class VendorScreen(BaseScreen):
             rect = self._buy_tab_rects()[key]
             active = key == self.buy_filter
             pygame.draw.rect(screen, (58, 50, 26) if active else (26, 26, 33), rect, border_radius=4)
-            art = self._ui_icon("frontier_mark" if key == "all" else f"vendor_tab_{key}", rect.width - 6)
+            # the All tab wears the shelf's own currency (the Frontier Mark, or a Waymark at a Callboard Quartermaster)
+            all_icon = (self._barter() or {}).get("icon") or "frontier_mark"
+            art = self._ui_icon(all_icon if key == "all" else f"vendor_tab_{key}", rect.width - 6)
             if art is not None:
                 if not active:
                     art = art.copy()
@@ -1106,15 +1135,33 @@ class VendorScreen(BaseScreen):
             name_color = COLOR_WHITE
 
         text_x = rect.x + 10
-        if self.tabbed and mode == "buy" and is_gear:
-            # the piece's own picture at the left of the row, in its rarity's colour
+        if self.tabbed and mode == "buy" and (is_gear or getattr(item, "icon_id", None)):
+            # the piece's own picture at the left of the row, in its rarity's colour (and every other thing's on a
+            # shelf that tabs more than gear: the Waymark shelf's goods, kits and the Codex, 3 Dec 2026)
             box = pygame.Rect(rect.x + 4, rect.y + 3, rect.height - 6, rect.height - 6)
             pygame.draw.rect(screen, (12, 12, 16), box)
             drawn = False
-            if self.icon_ui_helper and getattr(item, "icon_id", None):
+            if is_mat:
+                # A MATERIAL'S OWN PICTURE, from its gathering folder, the way the bags draw it (an upgrade kit's art is
+                # in assets/gathering_nodes/upgrade_kits/, where the icon helper never looks: it drew a blue square)
+                try:
+                    from world.gathering_manager import MATERIAL_TYPE_FOLDERS
+                    folder = MATERIAL_TYPE_FOLDERS.get(item.material_type, item.material_type)
+                    path = f"assets/gathering_nodes/{folder}/{getattr(item, 'icon_id', None) or item.material_id}.png"
+                    cache = self.__dict__.setdefault("_mat_icons", {})
+                    if path not in cache:
+                        img = pygame.image.load(path).convert_alpha() if os.path.exists(path) else None
+                        cache[path] = pygame.transform.smoothscale(img, (box.width - 4, box.width - 4)) if img else None
+                    if cache[path] is not None:
+                        screen.blit(cache[path], (box.x + 2, box.y + 2))
+                        drawn = True
+                except Exception:                                      # noqa: BLE001
+                    drawn = False
+            if not drawn and self.icon_ui_helper and getattr(item, "icon_id", None):
                 try:
                     surf = self.icon_ui_helper.get_item_icon_surface(
-                        {"name": item.name, "icon_id": item.icon_id, "rarity": item.rarity}, size=box.width - 4)
+                        {"name": item.name, "icon_id": item.icon_id, "rarity": getattr(item, "rarity", "common")},
+                        size=box.width - 4)
                     if surf:
                         screen.blit(surf, (box.x + 2, box.y + 2))
                         drawn = True
@@ -1178,7 +1225,13 @@ class VendorScreen(BaseScreen):
             tag = upgrade_tag(item)
             if tag:
                 slot_label = f"{slot_label}  ·  {tag}"
-            if self.tabbed and mode == "buy":
+            if getattr(item, "recipe_id", None):
+                # a pattern says which trade and how much skill it wants (the Waymark shelf's Recipes tab)
+                from world.recipe_manager import get_recipe_info
+                prof, rec = get_recipe_info(item.recipe_id)
+                if prof:
+                    slot_label = f"Recipe  ·  {prof.replace('_', ' ').title()} {(rec or {}).get('skill_required', 0)}"
+            elif self.tabbed and mode == "buy" and not getattr(self.vendor, "tab_by_id", None):
                 line = "Horizon" if getattr(item, "item_level", 0) >= 68 else "Pathfinder"
                 slot_label = f"{slot_label}  ·  item level {item.item_level}  ·  {line}"
             self.renderer.draw_text(screen, slot_label, (text_x, rect.y + 24),
@@ -1187,7 +1240,7 @@ class VendorScreen(BaseScreen):
         elif is_mat:
             # Show the profession tag as a sub-label (e.g. "Alchemy · Reagent")
             prof = item.profession.replace("_", " ").title()
-            self.renderer.draw_text(screen, prof, (rect.x + 10, rect.y + 24),
+            self.renderer.draw_text(screen, prof, (text_x, rect.y + 24),
                                     size="small", color=(120, 160, 120))
 
     def _render_tooltip(self, screen, item, mode):

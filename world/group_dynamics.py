@@ -502,6 +502,15 @@ class GroupDynamics:
 
     def on_rest(self, ids):
         ids = self.ids(ids)
+        # A STORY BY THE FIRE (a Waymark good, world/waymark_goods.py): this rest always ends in a group talk
+        forced = getattr(self, "force_rest_scene", False)
+        if forced and len(ids) >= 2:
+            self.force_rest_scene = False
+            if self._the_five(ids, "rest"):
+                return True
+            if len(ids) == 2:
+                return self._small_scene(ids, "rest")
+            return self.scene(ids, "rest") or self._toast(ids)
         if self._the_five(ids, "rest"):
             return True
         if len(ids) == 2:
