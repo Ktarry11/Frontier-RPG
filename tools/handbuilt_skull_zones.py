@@ -1782,6 +1782,177 @@ SPECS["The Salar"] = dict(
 )
 
 
+
+# ============================================================================ WINTERSPRING (4 Dec 2026)
+# Kyle: "maybe have 2 skull zones and 1 frontier zone in all of WS". Two skull maps off two of Winterspring's open
+# maps, and a frontier behind one of them. Not to be told where any of them is. No two the same topology as anything
+# already hidden (docs/secret_rules.md): THE COMB, THE BRANCHED GORGE and THE HOURGLASS are new.
+WSP_PS = "assets/tiles/plaguelands_secrets/props/"
+WSP_AS = "assets/tiles/aspen/props/"
+WSP_ST = "assets/tiles/stonetalon/props/"
+WSP_FW = "assets/tiles/felwood/props/"
+WSP_AZ = "assets/tiles/azshara/props/"
+
+# THE HOLLOW FANGS. Where the first frostsaber riders were laid to rest with their cats, long before Everlook. A
+# ridge runs along the top of the map, and five long valleys hang off it like the teeth of a comb, each one ending in
+# a barrow. The riders and their sabers never quite left, and the cold keeps them company.
+SPECS["The Hollow Fangs"] = dict(
+    slug="hollow_fangs", W=110, H=96, region="Winterspring West", seed=1021,
+    desc="Five long valleys hanging off one ridge like the teeth of a comb, a barrow at the end of every one. The "
+         "first frostsaber riders were buried here with their cats, and neither of them ever quite left.",
+    # THE COMB: the spine is the broad ridge-top along the north; the teeth are five valleys running south from it,
+    # split by ribs of rock that start a little below the spine, so every tooth opens onto it. You come up the middle
+    # tooth from the south, walk the spine, and go down the others one by one.
+    mode="canyon", shore_w=1.6,
+    lakes=[(28, 80, 3.5, 2.4, 0), (78, 72, 3.0, 2.2, 0)],
+    rivers=[],
+    flats=[],
+    open=[],
+    outline=[[(6, 10), (30, 6), (55, 8), (80, 5), (104, 10), (106, 30), (104, 60), (102, 86), (90, 88), (78, 86),
+              (64, 90), (55, 94), (46, 90), (32, 88), (18, 86), (6, 84), (4, 56), (5, 30)]],
+    passes=[([(55, 96), (55, 86)], 8)],
+    rocks=[],
+    rock_lines=[([(24, 30), (23, 60), (24, 88)], 5.0), ([(44, 28), (45, 58), (44, 90)], 5.0),
+                ([(66, 28), (65, 58), (66, 90)], 5.0), ([(86, 30), (87, 60), (86, 88)], 5.0)],
+    roads=[],
+    portal=(55, 93),
+    giver=("hz_fangs_ysolde", (60, 88)),
+    subzones=[("The Spine", 0, 0, 110, 26), ("The Westmost Fang", 0, 26, 24, 70), ("The Long Fang", 24, 26, 21, 70),
+              ("The Middle Fang", 45, 26, 21, 70), ("The Broken Fang", 66, 26, 20, 70),
+              ("The Eastmost Fang", 86, 26, 24, 70), ("The Rider's Barrow", 40, 2, 30, 18)],
+    materials={"land": ("cold_lands/ground/cl_snow_wind", "aspen/materials/asp_snow_packed"),
+               "frost": ("cold_lands/ground/cl_lichen_rock_snow", "cold_lands/ground/cl_stone_frost"),
+               "barrow": ("cold_lands/ground/cl_barrow_turf", "cold_lands/ground/cl_snow_trampled"),
+               "scree": ("cold_lands/ground/cl_scree_snow", "cold_lands/ground/cl_moraine"),
+               "water_s": ("cold_lands/ground/cl_river_ice", None),
+               "water_d": ("cold_lands/ground/cl_icehole_water", None),
+               "rock": ("underdark/materials/ud_frost_rock", "cold_lands/ground/cl_glacier_wall")},
+    regions={"frost": [(55, 16, 40, 6)], "barrow": [(14, 80, 6, 4), (34, 82, 6, 4), (76, 82, 6, 4), (96, 80, 6, 4),
+                                                    (55, 10, 8, 4)],
+             "scree": [(14, 40, 5, 6), (96, 44, 5, 6), (76, 40, 4, 5)]},
+    tint=(0.90, 0.96, 1.08), dark=0.08,
+    scatter=[("ps_snow_pines", WSP_PS, 5, "core", 22, "edge", 1022, 6),
+             ("asp_pine_krummholz", WSP_AS, 4, "core", 10, "land", 1023, 9),
+             ("ps_bone_heap_snow", WSP_PS, 2, False, 8, "land", 1024, 12)],
+    props=[
+        # a barrow at the end of every tooth but the middle one, and the riders' captain's on the spine
+        ("ps_barrow_mound", WSP_PS, 14, 80, 5, "core"), ("ps_barrow_mound", WSP_PS, 34, 82, 5, "core"),
+        ("ps_barrow_mound", WSP_PS, 76, 82, 5, "core"), ("ps_barrow_mound", WSP_PS, 55, 10, 6, "core"),
+        ("ps_wardstone", WSP_PS, 48, 12, 5, "core"), ("ps_wardstone", WSP_PS, 62, 12, 5, "core"),
+        ("ps_elven_lamp_post", WSP_PS, 20, 20, 4, "core"), ("ps_elven_lamp_post", WSP_PS, 90, 20, 4, "core"),
+        ("ps_broken_wardstone", WSP_PS, 34, 46, 4, "core"), ("ps_broken_wardstone", WSP_PS, 76, 48, 4, "core"),
+        ("ps_mammoth_skull", WSP_PS, 14, 52, 3, False), ("ps_bone_heap_snow", WSP_PS, 96, 60, 2, False),
+        ("ps_glacier_seracs", WSP_PS, 100, 18, 5, "core"), ("ps_glacier_seracs", WSP_PS, 10, 16, 5, "core"),
+    ],
+    # the way on: a frozen fall at the foot of the eastmost tooth, and a hollow behind the ice that goes down and out
+    # into somewhere that smells of sulphur
+    great_tree=("ps_frozen_waterfall", WSP_PS, 96, 84, 11),
+    tree_leads_to="The Ten Thousand Smokes",
+)
+
+# THE TEN THOUSAND SMOKES. Behind the Fangs' frozen fall, and a long way from it: the Valley of Ten Thousand Smokes,
+# out of Katmai in Alaska, whole. In 1912 the ground there opened and filled the valley with ash hundreds of feet
+# deep, and the ash smoked for years. Rivers have cut narrow gorges down through it since. A dome of lava stands
+# where the ground opened, snow volcanoes ring the valley, and at the far end a river comes over a falls where the
+# brown bears fish.
+SPECS["The Ten Thousand Smokes"] = dict(
+    slug="ten_thousand_smokes", W=128, H=104, region="Winterspring West", seed=1031,
+    desc="A valley floored with ash hundreds of feet deep, smoking from ten thousand vents. Rivers have cut narrow "
+         "gorges down through it, a dome of black lava stands where the ground opened, and the bears fish at the "
+         "falls.",
+    # THE BRANCHED GORGE: the valley floor is open from wall to wall, but two rivers have cut gorges through the ash
+    # from the north-west and the north-east, meeting in the middle and running out south-east as one. The gorges are
+    # deep, cold and fast: you cross where the ash has fallen in and made a ford, or not at all. The lava dome stands
+    # in the fork between them.
+    mode="canyon", shore_w=1.0,
+    lakes=[],
+    rivers=[([(6, 18), (20, 26), (36, 38), (50, 50), (62, 58)], 7.0, 0.6),
+            ([(122, 14), (106, 24), (90, 36), (76, 48), (62, 58)], 7.0, 0.6),
+            ([(62, 58), (74, 68), (90, 76), (104, 84), (120, 90)], 8.0, 0.6)],
+    flats=[(28, 32, 4.2, 4.2), (98, 30, 4.2, 4.2), (82, 72, 4.6, 4.6), (52, 50, 4.0, 4.0)],
+    open=[],
+    outline=[[(4, 8), (24, 5), (44, 10), (64, 6), (84, 10), (104, 5), (124, 8), (124, 36), (120, 60), (124, 98),
+              (100, 100), (80, 96), (60, 100), (36, 98), (14, 100), (4, 80), (8, 56), (4, 32)]],
+    passes=[([(26, 104), (26, 94)], 8)],
+    rocks=[(118, 70, 4, 6)],
+    rock_rings=[(64, 24, 7, 1.8, [270])],          # the dome: a ring of black lava with one way in
+    roads=[],
+    portal=(26, 101),
+    giver=("hz_smokes_hal", (32, 97)),
+    subzones=[("The Ash Floor", 0, 0, 128, 104), ("The Lethe Gorges", 0, 10, 128, 84),
+              ("Novarupta", 50, 10, 28, 28), ("The Fumarole Fields", 20, 60, 40, 36),
+              ("Baked Mountain", 96, 36, 32, 40), ("The Falls", 100, 80, 28, 24)],
+    materials={"land": ("stonetalon/materials/st_ash_plain", "stonetalon/materials/st_pumice_gravel"),
+               "dunes": ("stonetalon/materials/st_ash_dunes", "stonetalon/materials/st_ash_gully"),
+               "steam": ("stonetalon/materials/st_steaming_ground", "stonetalon/materials/st_sulphur"),
+               "snow": ("cold_lands/ground/cl_snow_wind", "cold_lands/ground/cl_scree_snow"),
+               "basalt": ("stonetalon/materials/st_basalt", "stonetalon/materials/st_scoria"),
+               "water_s": ("stonetalon/materials/st_creek_gravel", None),
+               "water_d": ("cold_lands/ground/cl_mere_deep", None),
+               "rock": ("stonetalon/materials/st_basalt_cliff", "stonetalon/materials/st_obsidian")},
+    regions={"dunes": [(40, 80, 12, 8), (90, 50, 10, 6)], "steam": [(38, 76, 10, 8), (24, 66, 6, 5)],
+             "snow": [(112, 52, 10, 14), (14, 14, 10, 6), (64, 92, 12, 6)], "basalt": [(64, 24, 8, 7)]},
+    tint=(1.02, 0.97, 0.92), dark=0.07,
+    scatter=[("st_fumarole", WSP_ST, 4, "core", 14, (16, 58, 60, 96), 1032, 6),
+             ("st_steam_vents", WSP_ST, 3, "core", 10, "land", 1033, 12),
+             ("st_pumice_pile", WSP_ST, 2, False, 14, "land", 1034, 8),
+             ("st_obsidian_boulder", WSP_ST, 3, "core", 8, "edge", 1035, 12)],
+    props=[
+        # where you come out: Hal's camp, a tent, a fire and his instruments
+        ("st_scout_camp", WSP_ST, 38, 96, 4, "core"),
+        # Novarupta: the dome inside its ring
+        ("st_cinder_cone", WSP_ST, 64, 22, 7, "core"),
+        # the falls at the far end, and the bears' fishing rocks
+        ("asp_boulder_split", WSP_AS, 112, 96, 3, "core"), ("asp_boulder_lichen", WSP_AS, 116, 82, 3, "core"),
+        # baked mountain: snow over black rock
+        ("ps_snow_boulder", WSP_PS, 110, 46, 3, "core"), ("ps_snow_pines", WSP_PS, 116, 56, 5, "core"),
+        ("st_lava_tube_mouth", WSP_ST, 120, 64, 4, "core"),
+    ],
+)
+
+# THE SINGING ICE. Two frozen basins joined by a narrow neck, high under the peaks. In the north basin the wind blows
+# through a forest of ice blades as tall as a house and they sing, all of them, in a chord. In the south a pine wood
+# froze in a single night with every branch mid-sway, round a lake that never thawed. Something keeps the choir in
+# tune.
+SPECS["The Singing Ice"] = dict(
+    slug="singing_ice", W=104, H=100, region="Winterspring North", seed=1041,
+    desc="Two frozen basins joined by a narrow neck. In one, a forest of ice blades sings in the wind; in the other, "
+         "a pine wood froze in a single night round a lake that never thawed.",
+    # THE HOURGLASS: two broad basins, north and south, and nothing between them but one narrow neck through the
+    # rock. The north basin is crowded with ice blades standing in rows (the choir), so it's walked in lanes; the south
+    # is open round its frozen lake.
+    mode="canyon", shore_w=1.6,
+    lakes=[(52, 74, 10, 6, 0)],
+    rivers=[],
+    flats=[],
+    open=[(52, 28, 42, 20, 0), (52, 74, 40, 20, 0)],
+    outline=[],
+    passes=[([(52, 46), (52, 56)], 7), ([(52, 100), (52, 90)], 8)],
+    rocks=[],
+    rock_grid=[(20, 14, 84, 42, 10, 2.4, (0, 4, 7))],     # the choir: ice blades in rows, a few fallen out
+    roads=[],
+    portal=(52, 97),
+    giver=("hz_singing_pete", (58, 93)),
+    subzones=[("The Choir", 8, 6, 88, 44), ("The Neck", 42, 42, 20, 16), ("The Still Wood", 8, 54, 88, 42),
+              ("The Unthawed Lake", 38, 64, 28, 20), ("The Conductor's Stand", 40, 6, 24, 14)],
+    materials={"land": ("cold_lands/ground/cl_snow_wind", "cold_lands/ground/cl_snow_steppe"),
+               "ice": ("cold_lands/ground/cl_glacier_ice", "underdark/materials/ud_ice_floor"),
+               "trampled": ("cold_lands/ground/cl_snow_trampled", "cold_lands/ground/cl_scree_snow"),
+               "water_s": ("cold_lands/ground/cl_river_ice", None),
+               "water_d": ("cold_lands/ground/cl_river_ice", None),
+               "rock": ("underdark/materials/ud_ice_wall", "cold_lands/ground/cl_glacier_wall")},
+    regions={"ice": [(52, 28, 34, 14)], "trampled": [(52, 90, 8, 5), (52, 12, 8, 4)]},
+    tint=(0.88, 0.95, 1.10), dark=0.05,
+    scatter=[("ps_frozen_dead_tree", WSP_PS, 6, "core", 26, (14, 58, 90, 92), 1042, 6),
+             ("ps_snow_pines", WSP_PS, 5, "core", 14, "edge", 1043, 7)],
+    props=[
+        ("ps_ice_boulder_frozen", WSP_PS, 40, 12, 4, "core"), ("ps_ice_boulder_frozen", WSP_PS, 64, 12, 4, "core"),
+        ("ps_elven_arch", WSP_PS, 52, 10, 6, "core"),
+        ("ps_stone_hearth", WSP_PS, 46, 92, 2, False),
+    ],
+)
+
+
 def tile_kind(spec, gx, gy):
     """0 land, 1 shallow, 2 deep, 3 rock; on a sky map 5 the drop and 6 walkable cloud."""
     f = fields(spec, gx, gy)
@@ -2044,7 +2215,9 @@ ISLAND_DOORS = {"The Saltgrave": ("Arathi East", (151, 10)),
 EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
                # the 1-24 sky's (29 Nov 2026): each behind a cover at the end of something (the parent's HIDDEN_DOOR)
                "The Amber Run": ("The Gilded Canopy", (54, 165)), "The Splitlight": ("The South Shardcut", (9, 17)),
-               "The Coil": ("The Lenswold", (57, 174)), "The Hedgewild": ("The Crownlands", (67, 238))}
+               "The Coil": ("The Lenswold", (57, 174)), "The Hedgewild": ("The Crownlands", (67, 238)),
+               # Winterspring's (4 Dec 2026): each behind a lone stone at the end of a track that goes nowhere else
+               "The Hollow Fangs": ("Winterspring West", (84, 156)), "The Singing Ice": ("Winterspring North", (104, 55))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)

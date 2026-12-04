@@ -611,6 +611,53 @@
       ],
       "multi_drop": 2,
       "epic_chance": 0.05
+    },
+    "The Hollow Fangs": {
+      "kind": "skull",
+      "parent": "Winterspring West",
+      "levels": [
+        56,
+        58
+      ],
+      "region": null,
+      "bosses": [
+        "Shirra, First of the Sabers",
+        "Rider-Captain Aelthir"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Ten Thousand Smokes": {
+      "kind": "frontier",
+      "parent": "The Hollow Fangs",
+      "levels": [
+        58,
+        60
+      ],
+      "region": "Winterspring West",
+      "frontier_type": "open",
+      "bosses": [
+        "Old Four-Eighty",
+        "The Novarupta Dome",
+        "The Ash-Flow"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
+    },
+    "The Singing Ice": {
+      "kind": "skull",
+      "parent": "Winterspring North",
+      "levels": [
+        59,
+        60
+      ],
+      "region": null,
+      "bosses": [
+        "The Conductor",
+        "The Glacier's Hymn"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
     }
   }
 }

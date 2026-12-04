@@ -73,6 +73,8 @@ ROADS = {
     "hollow":    ([(176, 66), (160, 64), (144, 62), (134, 60)], 2.4),
     # off the main road down to the hot springs
     "springs":   ([(116, 116), (122, 128), (128, 140), (130, 150)], 2.4),
+    # an old track south off the main road toward the ridge, that stops at a lone stone
+    "spur":      ([(76, 124), (78, 136), (82, 146), (84, 150)], 1.8),
 }
 
 RIVERS = [   # the braided creek off the north hills into Lake Kel'Theril
@@ -103,6 +105,9 @@ WOODS = [
     (66, 158, 9, 6, 0, 0.9), (130, 84, 6, 6, 0, 2.2), (186, 64, 6, 10, 0, 1.3), (44, 168, 6, 5, 0, 0.5),
 ]
 BELTS = []
+#: a hidden way in (tools/handbuilt_skull_zones.EXTRA_DOORS): kept clear of trees, with its cover in front
+HIDDEN_DOOR = (84, 156)
+
 CLEARINGS = [   # carved back out of the forest
     (34, 152, 12, 9),           # Timbermaw Post
     (20, 170, 6, 6),            # the tunnel mouth
@@ -114,6 +119,7 @@ CLEARINGS = [   # carved back out of the forest
     (186, 92, 10, 8),           # before Everlook's gate
     (176, 10, 7, 8),            # the north way out
     (176, 170, 7, 8),           # the south way out
+    (HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
 ]
 #: frost moss and ice heather where the snow's blown thin
 BLUEBELL_PATCHES = [(70, 76, 8, 5), (150, 110, 7, 5), (40, 130, 6, 5), (120, 50, 6, 4)]
@@ -260,8 +266,14 @@ CHEST_SPOTS = [
 
 
 def chests(L):
+    """Each on the nearest open ground to its spot (the forest grows where it likes)."""
+    z = L.z
     for (x, y) in CHEST_SPOTS:
-        L.chest(x, y)
+        best = min(((dx * dx + dy * dy, x + dx, y + dy) for dx in range(-6, 7) for dy in range(-6, 7)
+                    if z.is_walkable(x + dx, y + dy) and z.collision_layer[y + dy][x + dx] is None),
+                   default=None)
+        if best:
+            L.chest(best[1], best[2])
 
 
 def dress(L):
@@ -274,6 +286,7 @@ def dress(L):
     C = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=CE, **kw)         # noqa: E731
     B = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=BLD, **kw)        # noqa: E731
 
+    P_("ps_painted_cave", HIDDEN_DOOR[0], HIDDEN_DOOR[1] + 2, 6, solid="core", nudge=0)
     # ---- the tunnel mouth: the Timbermaw's warning totem where the switchback comes out
     B("tm_warning_totem", 26, 166, 5, solid="core")
     B("tm_paw_stone", 14, 168, 3, solid="core")
@@ -308,9 +321,7 @@ def dress(L):
     U("ud_fallen_arch", 96, 70, 4, solid="core")
     P_("ps_elven_lamp_post", 88, 56, 5, solid="core")
     # ---- the frozen lake: ice holes, a seracked shelf on the far side, a beaver lodge where the creek runs in
-    P_("ps_ice_hole", 84, 88, 3, solid=False)
-    P_("ps_ice_hole", 104, 100, 3, solid=False)
-    P_("ps_glacier_seracs", 118, 98, 6, solid="core")
+    P_("ps_glacier_seracs", 124, 88, 6, solid="core")
     A("asp_beaver_lodge", 96, 76, 4, solid="core")
     A("asp_beaver_dam", 104, 56, 3, solid="core")
     # ---- Winterfall Hollow: a furbolg camp gone bad, the fel in the snow, totems turned
@@ -332,10 +343,10 @@ def dress(L):
     # ---- out on the snowfields: what the permafrost gives up, and the frozen falls off the north hills
     P_("ps_mammoth_skull", 44, 116, 4, solid="core")
     P_("ps_bone_heap_snow", 160, 116, 3, solid="core")
-    P_("ps_frozen_waterfall", 110, 8, 9, solid="core")
+    P_("ps_frozen_waterfall", 124, 12, 9, solid="core")
     A("asp_elk_skull", 76, 140, 3, solid="core")
     P_("ps_glacier_seracs", 148, 22, 6, solid="core")
-    A("asp_talus_pile", 18, 132, 4, solid="core")
+    A("asp_talus_pile", 22, 126, 4, solid="core")
     A("asp_talus_pile", 192, 56, 4, solid="core")
     # ---- the ways out east, north and south
     C("ent_gate_snowpine", 176, 6, 7, solid=False, road_ok=True)

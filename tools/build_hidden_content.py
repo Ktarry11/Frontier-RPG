@@ -1895,7 +1895,8 @@ def write_people():
                     "x": x, "y": y, "greeting": n["greeting"], "facing": "down", "race": n["race"],
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    fresh = quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
+    fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
+             + winterspring_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -3786,6 +3787,339 @@ def _keep_existing(new, old):
     return out
 
 
+
+# ============================================================================ WINTERSPRING (4 Dec 2026)
+# Kyle: "maybe have 2 skull zones and 1 frontier zone in all of WS". Not to be told where any of them is.
+_HF = (56, 58)         # The Hollow Fangs
+_TS = (58, 60)         # The Ten Thousand Smokes (behind the Fangs)
+_SI = (59, 60)         # The Singing Ice
+
+ZONES["The Hollow Fangs"] = dict(
+    kind="skull", parent="Winterspring West", levels=_HF,
+    creatures={
+        "Spectral Frostsaber": _creature("beast_fast", 57, False, "saber_cat", DMG("Ghost Claw"),
+                                         DMG("Pounce From Nowhere", 1.5, 3), DEB("Cold Breath", sch="magic", agility=-16)),
+        "Barrow Rider Shade": _creature("undead_warrior", 57, False, "az_ghost_guard", DMG("Rider's Glaive"),
+                                        DMG("Charge Down the Fang", 1.5, 3), BUF("Old Discipline", armor=70)),
+        "Barrow Wisp": _creature("elemental_caster", 56, False, "wisp_2", DMG("Grave Light", sch="magic"),
+                                 DOT("Barrow Chill", 0.4, sch="magic"), DEB("Lead Astray", intellect=-14, agility=-14)),
+        "Snowbound Revenant": _creature("elemental_bruiser", 57, False, "sk_crystal_elemental", DMG("Ice Fist"),
+                                        DEB("Snowed Under", agility=-18, armor=-30), BUF("Packed Hard", armor=80)),
+        "Shirra, First of the Sabers": _creature("beast_fast", 58, True, "saber_cat",
+            DMG("First Claws"), DMG("Out of the Snow", 1.9, 3), DOT("Opened to the Cold", 0.55, sch="physical", d=4),
+            DEB("Eyes Like Frost", agility=-26), DMG("The Pride Answers", 1.0, 5)),
+        "Rider-Captain Aelthir": _creature("undead_warrior", 58, True, "az_ghost_arcanist",
+            DMG("Captain's Glaive"), DMG("Ride Them Down", 1.3, 3), DMG("Every Rider at Once", 1.0, 5),
+            BUF("The Line Holds", armor=100), DMG("Last Charge", 2.1, 4)),
+    },
+    encounters=_skull_table("The Hollow Fangs", {"Spectral Frostsaber": 2, "Barrow Wisp": 2}, {
+        "The Spine": {"Barrow Rider Shade": 3, "Spectral Frostsaber": 2},
+        "The Westmost Fang": {"Spectral Frostsaber": 3, "Snowbound Revenant": 1, "Shirra, First of the Sabers": 0},
+        "The Long Fang": {"Barrow Wisp": 3, "Barrow Rider Shade": 2},
+        "The Middle Fang": {"Barrow Wisp": 2, "Spectral Frostsaber": 2},
+        "The Broken Fang": {"Snowbound Revenant": 3, "Barrow Wisp": 1},
+        "The Eastmost Fang": {"Snowbound Revenant": 2, "Barrow Rider Shade": 2},
+        "The Rider's Barrow": {"Barrow Rider Shade": 3, "Rider-Captain Aelthir": 0}}),
+    weights={},
+    loot={
+        "Shirra, First of the Sabers": [
+            ("Shirra's Pale Pelt", "back", "of the Assassin", "The first frostsaber anyone ever rode, and she let them.", None, None, "epic"),
+            ("Sabre-Fang Claws", "main_hand", "of the Tiger", "Two fangs set in a riding glove's knuckles.", None, "fist_weapon"),
+            ("Pride-Mother's Leggings", "legs", "of the Monkey", "Soft as snow, tough as hide.", "leather", None),
+            ("Frost-Whisker Circlet", "head", "of the Invoker", "It tickles when danger's near.", "cloth", None),
+            ("Pawprint Signet", "ring", "of the Wolf", "Pressed into silver while it was still warm.", None, None),
+        ],
+        "Rider-Captain Aelthir": [
+            ("Glaive of the First Riders", "main_hand", "of the Champion", "It's been sharp for ten thousand years, and it's still in no hurry.", None, "polearm", "epic"),
+            ("Barrow-Captain's Mantle", "shoulder", "of the Defender", "Night elf steel under a skin of frost.", "plate", None),
+            ("Rider's Saddle-Mail", "chest", "of the Hunt", "Cut for a seat on a saber's back.", "mail", None),
+            ("Moonlit Barrow Wraps", "wrist", "of the Prophet", "Woven for the dead, and kind to the living.", "cloth", None),
+            ("Riding Spurs of Old Winterspring", "feet", "of the Monkey", "The cats never minded them.", "leather", None),
+        ],
+    },
+)
+
+ZONES["The Ten Thousand Smokes"] = dict(
+    kind="frontier", frontier_type="open", parent="The Hollow Fangs", region="Winterspring West", levels=_TS,
+    creatures={
+        "Katmai Brown Bear": _creature("beast_large", 59, False, "bear_2", DMG("Maul", 1.05), DMG("Swipe", 1.5, 3),
+                                       BUF("Autumn Fat", armor=80)),
+        "Smoke Wraith": _creature("elemental_caster", 59, False, "st_ash_elemental", DMG("Choking Ash", sch="magic"),
+                                  DOT("Ash in the Lungs", 0.45, sch="magic"), DEB("Smoke-Blind", agility=-18)),
+        "Fumarole Spirit": _creature("elemental_caster", 58, False, "st_steam_elemental", DMG("Scald", sch="magic"),
+                                     DMG("Vent", 1.4, 3, "magic"), DOT("Sulphur Burn", 0.4, sch="magic")),
+        "Pumice Golem": _creature("elemental_bruiser", 59, False, "st_pumice_golem", DMG("Light Fist"),
+                                  DMG("Crumble", 1.4, 3), BUF("Glass-Hard Skin", armor=90)),
+        "Smoke-Grey Wolf": _creature("beast_fast", 58, False, "az_timber_wolf", DMG("Bite"),
+                                     DEB("Hamstring", agility=-18), BUF("Pack Howl", attack_power=26)),
+        "Old Four-Eighty": _creature("beast_large", 60, True, "bear_1",
+            DMG("Paw the Size of a Shield"), DMG("Sits on You", 1.9, 3), DMG("The Whole Falls", 1.0, 5),
+            BUF("A Whole Summer of Salmon", armor=120), HEAL("Another Fish", 2.0, 5)),
+        "The Novarupta Dome": _creature("elemental_bruiser", 60, True, "st_basalt_elemental",
+            DMG("Lava Fist"), DMG("The Ground Opens", 1.0, 5, "magic"), DOT("Pumice Rain", 0.55, d=5),
+            DMG("Eruption", 1.3, 3, "magic"), BUF("Cooling Crust", armor=110, magic_resistance=50),
+            DMG("Nineteen-Twelve", 2.2, 4, "magic")),
+        "The Ash-Flow": _creature("elemental_caster", 60, True, "elemental_fire_3",
+            DMG("Glowing Avalanche", sch="magic"), DMG("Burying Heat", 1.9, 3, "magic"),
+            DOT("Buried Alive", 0.6, sch="magic", d=4), DEB("Can't Breathe", agility=-24, intellect=-24),
+            DMG("The Valley Fills", 1.0, 5, "magic")),
+    },
+    encounters=_skull_table("The Ten Thousand Smokes", {"Smoke Wraith": 2, "Smoke-Grey Wolf": 2, "Pumice Golem": 1}, {
+        "The Lethe Gorges": {"Fumarole Spirit": 2, "Smoke-Grey Wolf": 3},
+        "Novarupta": {"Pumice Golem": 3, "Fumarole Spirit": 2, "The Novarupta Dome": 0},
+        "The Fumarole Fields": {"Fumarole Spirit": 3, "Smoke Wraith": 2, "The Ash-Flow": 0},
+        "Baked Mountain": {"Pumice Golem": 2, "Smoke-Grey Wolf": 2},
+        "The Falls": {"Katmai Brown Bear": 4, "Old Four-Eighty": 0}}),
+    weights={},
+    loot={
+        "Old Four-Eighty": [
+            ("Paw of the Champion of the Falls", "main_hand", "of the Bear", "Every autumn he was the biggest bear on the river, and every autumn he won.", None, "fist_weapon", "epic"),
+            ("Salmon-Season Hide", "chest", "of the Defender", "Thick enough to sleep through a winter in.", "leather", None),
+            ("Brooks-Falls Waders", "legs", "of the Monkey", "Made for standing in the river all day, waiting.", "mail", None),
+            ("Fisher's Patience Wraps", "wrist", "of the Physician", "You'd have to be patient to catch a fish this way.", "cloth", None),
+            ("Bear's-Tooth Charm", "neck", "of the Champion", "He had plenty to spare.", None, None),
+        ],
+        "The Novarupta Dome": [
+            ("Heart of the Dome", "main_hand", "of the Sorcerer", "Still hot after a century, and it'll be hot for a thousand more.", None, "staff", "epic"),
+            ("Black Lava Bulwark", "off_hand", "of the Defender", "Lava that cooled in the shape of a shield, more or less.", None, "shield", "epic"),
+            ("Pumice-Light Pauldrons", "shoulder", "of the Juggernaut", "Stone that floats.", "plate", None),
+            ("Vent-Woven Robe", "chest", "of the Invoker", "It smells of sulphur forever.", "cloth", None),
+            ("Lava-Dome Girdle", "waist", "of the Hunt", "Plates of obsidian linked with wire.", "mail", None),
+        ],
+        "The Ash-Flow": [
+            ("Glowing Avalanche", "main_hand", "of the Vanquisher", "It came down the valley at a hundred miles an hour and it hasn't stopped.", None, "sword_2h", "epic"),
+            ("Ash-Buried Hood", "head", "of the Prophet", "Dug out of three hundred feet of ash, none the worse.", "cloth", None),
+            ("Pyroclast Gauntlets", "hands", "of the Champion", "Warm on the coldest day.", "plate", None),
+            ("Smoke-Grey Boots", "feet", "of the Assassin", "They leave no tracks in ash.", "leather", None),
+            ("Ten Thousand Smokes", "ring", "of the Sorcerer", "A grey ring that smokes very faintly.", None, None),
+        ],
+    },
+)
+
+ZONES["The Singing Ice"] = dict(
+    kind="skull", parent="Winterspring North", levels=_SI,
+    creatures={
+        "Choir Wraith": _creature("undead_caster", 59, False, "wraith_pale", DMG("Cold Note", sch="magic"),
+                                  DMG("Harmony", 1.4, 3, "magic"), DEB("Hold the Note", agility=-18)),
+        "Ice-Blade Sentinel": _creature("elemental_bruiser", 60, False, "sk_crystal_elemental", DMG("Blade-Edge"),
+                                        DMG("Shatter", 1.4, 3), BUF("Ringing Ice", armor=90)),
+        "Rime Owl": _creature("beast_fast", 59, False, "ps_fen_owl", DMG("Talon"), DMG("Silent Stoop", 1.5, 3),
+                              DEB("Hoot in the Still", agility=-16)),
+        "Hoarfrost Wolf": _creature("beast_fast", 59, False, "az_timber_wolf", DMG("Frost Bite"),
+                                    DEB("Hamstring", agility=-18), BUF("Winter Howl", attack_power=26)),
+        "The Conductor": _creature("undead_caster", 60, True, "az_ghost_noble",
+            DMG("Baton", sch="magic"), DMG("Fortissimo", 1.0, 5, "magic"), DEB("Out of Tune", intellect=-24, agility=-24),
+            DOT("The Long Note", 0.55, d=5), DMG("Finale", 2.1, 4, "magic")),
+        "The Glacier's Hymn": _creature("elemental_bruiser", 60, True, "elemental_water",
+            DMG("Grinding Chord"), DMG("Every Voice at Once", 1.0, 5, "magic"), DOT("Frostbite", 0.55, d=5),
+            BUF("A Mile of Ice", armor=110, magic_resistance=50), DMG("The Hymn Ends", 2.2, 4)),
+    },
+    encounters=_skull_table("The Singing Ice", {"Hoarfrost Wolf": 2, "Rime Owl": 2}, {
+        "The Choir": {"Choir Wraith": 3, "Ice-Blade Sentinel": 2},
+        "The Neck": {"Hoarfrost Wolf": 3},
+        "The Still Wood": {"Rime Owl": 3, "Hoarfrost Wolf": 2},
+        "The Unthawed Lake": {"Ice-Blade Sentinel": 2, "Choir Wraith": 1, "The Glacier's Hymn": 0},
+        "The Conductor's Stand": {"Choir Wraith": 3, "The Conductor": 0}}),
+    weights={},
+    loot={
+        "The Conductor": [
+            ("The Conductor's Baton", "main_hand", "of the Sorcerer", "Ice, not wood. It hums when you wave it.", None, "wand", "epic"),
+            ("Choirmaster's Robes", "chest", "of the Prophet", "Cut for standing very still in very cold places.", "cloth", None),
+            ("Concert Hall Greaves", "legs", "of the Champion", "Plate polished so bright it hurts.", "plate", None),
+            ("Tuning-Fork Pendant", "neck", "of the Invoker", "Strike it and the whole room goes quiet.", None, None),
+            ("Encore Gloves", "hands", "of the Monkey", "Soft leather, for clapping.", "leather", None),
+        ],
+        "The Glacier's Hymn": [
+            ("Chord of the Glacier", "main_hand", "of the Vanquisher", "A blade of ringing ice that never stops singing.", None, "sword_2h", "epic"),
+            ("Ice-Blade Bulwark", "off_hand", "of the Defender", "One of the choir's blades, cut down to a shield.", None, "shield"),
+            ("Still Wood Hauberk", "chest", "of the Hunt", "Frost in every link.", "mail", None),
+            ("Unthawed Wraps", "wrist", "of the Physician", "They've never been warm.", "cloth", None),
+            ("Hymnal Band", "ring", "of the Tiger", "There's a note carved inside it.", None, None),
+        ],
+    },
+)
+
+NPCS["hz_fangs_ysolde"] = dict(name="Ysolde Moonvale", zone="The Hollow Fangs", race="night_elf", gender="female",
+                               greeting="Walk softly. The riders were laid down here with their cats, a very long time "
+                                        "ago, and some of them don't know they're dead yet.")
+NPCS["hz_smokes_hal"] = dict(name="Dr. Hal Olsen", zone="The Ten Thousand Smokes", race="human", gender="male",
+                             greeting="Mind the gorges, they're deeper than they look. I watched this valley from the "
+                                      "observatory in Anchorage for thirty years, and I never thought I'd get to walk "
+                                      "across it.")
+NPCS["hz_singing_pete"] = dict(name="Pete Larsen", zone="The Singing Ice", race="human", gender="male",
+                               greeting="Hear that? It's in D, mostly. I played fiddle in the dance halls in Dawson City "
+                                        "for forty years, and I've never heard anything sing like this place.")
+
+DROPS["Barrow Rider Shade"] = ("riders_token", "Rider's Barrow-Token", "A silver token with a frostsaber stamped on "
+                                                                       "it, cold enough to burn.", 0.75)
+DROPS["Fumarole Spirit"] = ("vent_sulphur", "Vent Sulphur", "A yellow crust scraped off a fumarole's lip. It smells "
+                                                            "exactly like you'd expect.", 0.75)
+DROPS["Choir Wraith"] = ("frozen_note", "Frozen Note", "A splinter of ice that hums one note, very quietly, forever.",
+                         0.75)
+NODE_PARENT.update({"The Hollow Fangs": "winterspring_west", "The Ten Thousand Smokes": "winterspring_west",
+                    "The Singing Ice": "winterspring_north"})
+WINTERSPRING_LEVELS = {"The Hollow Fangs": list(_HF), "The Ten Thousand Smokes": list(_TS),
+                       "The Singing Ice": list(_SI)}
+
+
+def winterspring_quests():
+    hf, ts, si = "the_hollow_fangs", "the_ten_thousand_smokes", "the_singing_ice"
+    return [
+        # ------------------------------------------------------------------ The Hollow Fangs
+        Q("hz_fangs_cats", "The Cats Who Stayed", "hz_fangs_ysolde", hf, _HF[0],
+          [{"type": "kill", "target": "Spectral Frostsaber", "count": 8}, {"type": "kill", "target": "Barrow Wisp", "count": 6}],
+          "Ysolde Moonvale. My order keeps the old graves of Winterspring, and I've come to keep this one, because "
+          "nobody has for a very long time. The riders were buried here with their frostsabers, and the cats never "
+          "settled. Their ghosts walk the fangs, and the barrow wisps lead travellers in among them. I'd like them to "
+          "rest, and I can't do it alone.",
+          "The cats prowl every fang, and the wisps drift where the barrows are thickest.",
+          "That's quieter already. I can hear the wind again, instead of the cats.\n\nThe riders are another matter. "
+          "They still think they're on duty.",
+          R(_HF[0], ("Barrow-Keeper's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Grave-Tender's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+            ("Rider's Belt", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+          nxt="hz_fangs_tokens"),
+        Q("hz_fangs_tokens", "Names in Silver", "hz_fangs_ysolde", hf, _HF[0] + 1,
+          [{"type": "fetch", "target": "riders_token", "count": 6}],
+          "Every rider carried a silver token with their cat stamped on it, so that the living would know who they "
+          "were. The shades still carry theirs. If I have the tokens, I can say the riders' names at the barrows, "
+          "and a name said aloud is a strong thing. Bring me six, and I'll start with those. Be gentle with them if "
+          "you can, though I know you probably can't.",
+          "The rider shades patrol the spine along the top, and some of them wander down into the fangs.",
+          "Six names. I knew two of them from the old songs.\n\nThere's one name that isn't here, and it's the one "
+          "that matters. Their captain still holds the barrow on the spine.",
+          R(_HF[0] + 1, ("Silver Token Pendant", "neck", "of the Invoker", None, None, "Necklace (Int/SP/Crit)"),
+            ("Saber-Rider's Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+            ("Moonvale Staff", "main_hand", "of the Physician", None, "staff", "Staff (Int/Healing)")),
+          nxt="hz_fangs_captain"),
+        Q("hz_fangs_captain", "Rider-Captain Aelthir", "hz_fangs_ysolde", hf, _HF[1],
+          [{"type": "kill", "target": "Rider-Captain Aelthir", "count": 1},
+           {"type": "kill", "target": "Barrow Rider Shade", "count": 5}],
+          "Aelthir led the first riders, and he was buried at the top of the spine so he could watch over all of "
+          "them. He's still watching. Every shade in these valleys answers to him, and none of them will rest while "
+          "he stands. His riders guard the barrow, so take friends. When he falls, I'll say his name at the barrow "
+          "myself.",
+          "The captain's barrow is on the spine, at the top of the middle fang.",
+          "I said his name. The whole spine went still, all at once, as if somebody had finally said 'stand down'.\n\n"
+          "Take whatever you like from what the riders left. They won't need it now.",
+          R(_HF[1], ("Lance of the Spine", "main_hand", "of the Vanquisher", None, "polearm", "Polearm (Str/Crit)"),
+            ("Captain's Riding Leathers", "chest", "of the Assassin", "leather", None, "Leather Chest (Agi/Hit/Crit)"),
+            ("Barrow-Guard Spaulders", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+            ("Hood of the Laid to Rest", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)")),
+          elite=True),
+        Q("hz_fangs_shirra", "First of the Sabers", "hz_fangs_ysolde", hf, _HF[1],
+          [{"type": "kill", "target": "Shirra, First of the Sabers", "count": 1}],
+          "There's one more, and she's the oldest of all. Shirra was the first frostsaber who ever let someone ride "
+          "her, and the riders buried her at the end of the westmost fang, alone, because no cat would share a "
+          "barrow with her. She's still out there, and she's still the queen. Every cat in these valleys comes when "
+          "she calls. Let her go, and they'll go with her.",
+          "Her barrow is at the very end of the westmost fang.",
+          "I heard her go. It sounded like every cat in Winterspring purring at once.\n\nThank you. I'll stay a while "
+          "and keep the graves, now that they can be kept.",
+          R(_HF[1], ("Queen's-Fang Dagger", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Pride Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
+            ("Westmost Wraps", "wrist", "of the Physician", "cloth", None, "Cloth Wrists (Int/Healing)")),
+          elite=True),
+        # ------------------------------------------------------------------ The Ten Thousand Smokes
+        Q("hz_smokes_vents", "Reading the Vents", "hz_smokes_hal", ts, _TS[0],
+          [{"type": "fetch", "target": "vent_sulphur", "count": 6}],
+          "Hal Olsen. I studied this valley for thirty years from an office in Anchorage, and now I'm standing in it. "
+          "It's smoking again, the way it did in 1912, and that shouldn't be possible. The fumarole spirits are what "
+          "the vents have turned into here, and the sulphur they shed tells me how hot the ground is underneath. "
+          "Bring me six samples, and I'll know how worried to be.",
+          "The spirits rise out of the fumarole fields, south of the dome and west of the gorges.",
+          "Hotter than it's been in a century. That's the dome waking up, I'd bet my pension on it.\n\nI'd like to "
+          "see it, and I'd like you with me when I do.",
+          R(_TS[0], ("Field Geologist's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Ash-Proof Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+            ("Survey Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+          nxt="hz_smokes_dome"),
+        Q("hz_smokes_dome", "Novarupta", "hz_smokes_hal", ts, _TS[1],
+          [{"type": "kill", "target": "The Novarupta Dome", "count": 1},
+           {"type": "kill", "target": "Pumice Golem", "count": 6}],
+          "Novarupta is the dome where the ground opened, and here it's opened again, except this time it got up and "
+          "walked. The pumice golems are what it throws off as it cools. If it erupts properly, this valley fills "
+          "with ash all over again, and anyone in it goes under. Put it back to sleep. Take friends, and don't stand "
+          "downwind.",
+          "The dome stands inside its ring of black lava in the fork between the gorges.",
+          "It's cooling. The readings are dropping by the hour, and I've never been so glad to watch a number go "
+          "down.\n\nThere's still the flow, though, and the flow's worse.",
+          R(_TS[1], ("Novarupta Maul", "main_hand", "of the Vanquisher", None, "mace_2h", "Two-Handed Mace (Str/Crit)"),
+            ("Volcanologist's Coat", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
+            ("Dome-Walker Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+            ("Hood of the Cooling Crust", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)")),
+          nxt="hz_smokes_flow", elite=True),
+        Q("hz_smokes_flow", "The Ash-Flow", "hz_smokes_hal", ts, _TS[1],
+          [{"type": "kill", "target": "The Ash-Flow", "count": 1}],
+          "In 1912 a glowing avalanche of ash came down this valley at a hundred miles an hour and buried it, and "
+          "here that avalanche never stopped moving. It's out in the fumarole fields, circling, and it's getting "
+          "bigger every time it passes the dome. I named it the Ash-Flow, because I'm a scientist and not a poet. "
+          "Break it up before it decides to come this way.",
+          "It circles through the fumarole fields, west of the dome.",
+          "That's the whole valley settled, for the first time since it came through.\n\nYou know, I always said I'd "
+          "walk down to the falls one day and watch the bears. I think I've earned it, and so have you.",
+          R(_TS[1], ("Pyroclast Edge", "main_hand", "of the Tiger", None, "sword_1h", "One-Handed Sword (Agi/Crit)"),
+            ("Ashfall Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Glowing Cinder Ring", "ring", "of the Sorcerer", None, None, "Ring (Int/SP/Crit)")),
+          nxt="hz_smokes_falls", elite=True),
+        Q("hz_smokes_falls", "The Biggest Bear on the River", "hz_smokes_hal", ts, _TS[1],
+          [{"type": "kill", "target": "Katmai Brown Bear", "count": 6}],
+          "At the falls on the far side of the valley, the brown bears fish for salmon the way they do back home, "
+          "and they're grumpier than any bears I've ever met. The biggest of them all is an old male who's held the "
+          "best spot on the falls for longer than I've been here. The others keep trying to take it, and the fights "
+          "spill onto the path. Thin out the challengers a little, so I can go and watch in peace. Leave the old "
+          "one be, unless he starts it.",
+          "The bears fish at the falls at the far south-east end of the valley.",
+          "That's better. He's still there, sitting in his spot, looking very pleased with himself.\n\nI could watch "
+          "him all day, and I probably will.",
+          R(_TS[1], ("Salmon-Runner's Boots", "feet", "of the Hunt", "mail", None, "Mail Boots (Agi/Int/AP)"),
+            ("Riverbank Cloak", "back", "of the Monkey", None, None, "Cloak (Agi/Sta)"),
+            ("Bear-Watcher's Wraps", "wrist", "of the Prophet", "cloth", None, "Cloth Wrists (Int/Spi)"))),
+        # ------------------------------------------------------------------ The Singing Ice
+        Q("hz_singing_notes", "Notes Out of Tune", "hz_singing_pete", si, _SI[0],
+          [{"type": "fetch", "target": "frozen_note", "count": 6}],
+          "Pete Larsen. I played fiddle in the dance halls in Dawson City for forty years, so I know a sour note when "
+          "I hear one. The ice blades in the north basin all sing together, and somewhere in the choir there are "
+          "voices singing flat. It's the wraiths. Every one of them carries a note that doesn't belong, and I'd like "
+          "them back, so I can find out whose they are.",
+          "The wraiths drift among the ice blades in the north basin.",
+          "Listen to that. Six notes, and every one of them flat by the same amount.\n\nSomebody's tuning this choir "
+          "on purpose, and it isn't the wind.",
+          R(_SI[0], ("Dance-Hall Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Fiddler's Gloves", "hands", "of the Owl", "cloth", None, "Cloth Gloves (Int/Spi)"),
+            ("Ringing Ice Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta/Def)")),
+          nxt="hz_singing_conductor"),
+        Q("hz_singing_conductor", "The Conductor", "hz_singing_pete", si, _SI[1],
+          [{"type": "kill", "target": "The Conductor", "count": 1},
+           {"type": "kill", "target": "Choir Wraith", "count": 5}],
+          "There's a figure on a stand at the top of the north basin, waving its arms at the ice, and the choir "
+          "follows every move it makes. I've watched it for three nights. When it brings its hands down, the whole "
+          "basin sings loud enough to crack stone, and the wraiths come out of the ice to sing with it. I'd like the "
+          "concert to end. Take friends, and cover your ears.",
+          "The Conductor stands at the top of the north basin, past the rows of ice blades.",
+          "Silence. Real silence, for the first time since I got here.\n\nIt was a lovely piece, I'll give it that. "
+          "I just didn't want to hear it forever.",
+          R(_SI[1], ("Encore Greatsword", "main_hand", "of the Vanquisher", None, "sword_2h", "Two-Handed Sword (Str/Crit)"),
+            ("Concert Coat", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int/AP)"),
+            ("Front-Row Pauldrons", "shoulder", "of the Defender", "plate", None, "Plate Shoulders (Sta/Def/Dodge)"),
+            ("Hood of the Last Note", "head", "of the Prophet", "cloth", None, "Cloth Helm (Int/Spi/Healing)")),
+          nxt="hz_singing_hymn", elite=True),
+        Q("hz_singing_hymn", "The Glacier's Hymn", "hz_singing_pete", si, _SI[1],
+          [{"type": "kill", "target": "The Glacier's Hymn", "count": 1}],
+          "The north basin's quiet, but the south one isn't. There's a low note coming up out of the unthawed lake, "
+          "too low to hear, and you can feel it in your teeth. The pines around the lake froze in one night, mid-sway, "
+          "and I think that note is what froze them. Whatever's singing it lives under the ice. End the hymn, and "
+          "maybe the wood can thaw.",
+          "The lake lies in the middle of the still wood, in the south basin.",
+          "I felt it stop. My teeth stopped aching, and there's water running somewhere for the first time in a long "
+          "while.\n\nI'm going to stay and play for the wood a while. Somebody ought to.",
+          R(_SI[1], ("Thawing Edge", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Still Wood Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Low Note Ring", "ring", "of the Sorcerer", None, None, "Ring (Int/SP/Crit)")),
+          elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -3820,6 +4154,7 @@ def main():
     lp = DATA / "zones/zone_levels.json"
     lv = json.loads(lp.read_text(encoding="utf-8"))
     lv["zones"].update(CAELORA_124_LEVELS)
+    lv["zones"].update(WINTERSPRING_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()
