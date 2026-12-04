@@ -87,3 +87,11 @@ face-first into every wall, and not obvious either.
 ## World map (4 Dec 2026)
 
 - Kalimdor's canvas grew by 360 at the top and every zone moved down with it (Kyle: "i didnt paint it yet, this is fine"). Winterspring's ring sits north-east of Felwood: West touching North Felwood's top, Everlook's gap in the middle (it's a town, drawn as its icon), East to the right, North above, South below. Re-baked with `tools/bake_world_maps.py`.
+
+## The dungeons (4 Dec 2026)
+
+- `tools/handbuilt_winterspring_dungeons.py` (four floors), baked by `tools/bake_winterspring_dungeons.py`, content by `tools/build_winterspring_dungeons_content.py`. Mazthoril: the Ice Halls (Frostwarden Ylthas, the Shardmother, Arcanist Neltheria) and the Deep Lair (Hoardkeeper Rimescale, Azurmaw). Darkwhisper Gorge: the Gorge (Gatewarden Zhaarok, the Whisperer, Grothak the Pit-Fed) and the Rift (the Bound Watcher, Lord Ixarath). Bosses wear Kyle's WD1.
+- Heroics: in `world/zone_classification.DUNGEONS`, so both have heroic modes; tricks and heroic calibration rerun (new bosses added, the rest moved by a thousandth as the medians shifted); boss damage measured for every boss missing one. Heroic-only drops for both finales; their heroic drops are on the quartermasters' Heroic shelf.
+- Two named epics each for Azurmaw and Ixarath (`tools/epic_table.py`); the epic builder's drift on ten older epics was put back, only the four new ones went in.
+- Encounter scripts (`combat/encounters/winterspring.py`): Hoarfrost for Mazthoril, the Whispers for Darkwhisper, and a script for all ten bosses.
+- Atlas lore for both dungeons and all ten bosses. Everlook rep: 75 a boss in either dungeon, their trash 10 to Revered, the open-world Winterfall 10 to Honored.

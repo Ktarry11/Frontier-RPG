@@ -85,6 +85,14 @@
       "dungeon": "The Drowned Palace: The Queen's Vault",
       "chance": 0.05
     },
+    "Azurmaw, Eldest of Mazthoril": {
+      "dungeon": "Mazthoril: The Deep Lair",
+      "chance": 0.05
+    },
+    "Lord Ixarath, Breaker of Seals": {
+      "dungeon": "Darkwhisper Gorge: The Rift",
+      "chance": 0.05
+    },
     "The Wound's Heart": {
       "dungeon": "The Exclusion Zone: The Foot",
       "chance": 0.05
@@ -14459,6 +14467,213 @@
       "recipe_profession": null,
       "power_scale": 3,
       "boss": "Echo of the Queen"
+    },
+    {
+      "item_id": "epic_clutch-wardens_aegis",
+      "name": "Clutch-Warden's Aegis",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": null,
+      "primary_stats": {
+        "stamina": 33
+      },
+      "secondary_stats": {},
+      "armor_value": 831,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 97,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_shield_1",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "A scale off Azurmaw's own breast, shed the winter the clutch came through and shaped into a shield by the flight.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "stamina": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Azurmaw, Eldest of Mazthoril"
+    },
+    {
+      "item_id": "epic_frostfang_of_mazthoril",
+      "name": "Frostfang of Mazthoril",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "crit_chance_spell": 11,
+        "spell_hit_rating": 11
+      },
+      "armor_value": 10,
+      "weapon_damage_min": 120,
+      "weapon_damage_max": 162,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_wand_1",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "A blue dragon's fang the size of a forearm, with the cold of the mountain still in it.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Azurmaw, Eldest of Mazthoril"
+    },
+    {
+      "item_id": "epic_helm_of_the_last_watch",
+      "name": "Helm of the Last Watch",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 12
+      },
+      "armor_value": 362,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_head_mail_1",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "Worn by the Watcher who held the seal from the inside, and found at Ixarath's feet when he fell.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "yellow",
+          "gem": null
+        },
+        {
+          "color": "blue",
+          "gem": null
+        }
+      ],
+      "socket_bonus": {
+        "stamina": 5
+      },
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Lord Ixarath, Breaker of Seals"
+    },
+    {
+      "item_id": "epic_libram_of_the_broken_seal",
+      "name": "Libram of the Broken Seal",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "libram",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "spell_hit_rating": 9
+      },
+      "armor_value": 7,
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "bag_capacity": 0,
+      "icon_id": "gear_epic_libram_1",
+      "required_level": 60,
+      "sell_price": 28735,
+      "flavor_text": "The Watchers' own record of the seal, every ward they ever wrote into it, and the last page left blank.",
+      "set_id": null,
+      "set_variant": null,
+      "sockets": [],
+      "socket_bonus": {},
+      "enchant_id": null,
+      "is_crafted": false,
+      "crafting_material": null,
+      "upgrade_count": 0,
+      "upgrade_deltas": null,
+      "rework_count": 0,
+      "rework_log": [],
+      "attachment": null,
+      "recipe_id": null,
+      "waymark_bound": false,
+      "recipe_profession": null,
+      "use": null,
+      "collection_id": null,
+      "heirloom_id": null,
+      "power_scale": 3,
+      "boss": "Lord Ixarath, Breaker of Seals"
     },
     {
       "item_id": "epic_lead-lined_mantle",
