@@ -1243,6 +1243,109 @@
       "shapeshift_form": "cryotherapy",
       "cast_speed": "instant",
       "_design_note": "3 Dec 2026, Kyle: a T0 stance for the Cryotherapist so healing with Frostbolt is a tradeoff. Taught by the Cryobolt talent (Frost tree, tier 0)."
+    },
+    {
+      "ability_id": "mage_arcane_blast",
+      "name": "Arcane Blast",
+      "resource_type": "mana",
+      "cooldown": 0,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Blasts the target with arcane energy. Each cast leaves a charge on you for 3 turns, up to 4: every charge makes the next Arcane Blast hit 15% harder and cost 75% more.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 20,
+          "cost": 22,
+          "effect_value": 52
+        },
+        {
+          "rank": 2,
+          "level_req": 28,
+          "cost": 28,
+          "effect_value": 62
+        },
+        {
+          "rank": 3,
+          "level_req": 36,
+          "cost": 32,
+          "effect_value": 70
+        },
+        {
+          "rank": 4,
+          "level_req": 44,
+          "cost": 38,
+          "effect_value": 78
+        },
+        {
+          "rank": 5,
+          "level_req": 52,
+          "cost": 42,
+          "effect_value": 86
+        },
+        {
+          "rank": 6,
+          "level_req": 60,
+          "cost": 46,
+          "effect_value": 94
+        }
+      ],
+      "target_type": "enemy",
+      "icon_id": "mage_arcane_arcane_blast",
+      "damage_school": "arcane",
+      "cast_speed": "short",
+      "specs": [
+        "mage_arcane"
+      ],
+      "self_stack": {
+        "max": 4,
+        "damage_per_stack": 0.15,
+        "cost_per_stack": 0.75,
+        "turns": 3
+      },
+      "_design_note": "3 Dec 2026, Kyle: \"arcane mage should get arcane blast\". WotLK: each cast stacks a debuff for 6 sec, +15% damage and +175% cost a stack, to 4. Here +15% damage and +75% cost a stack (self_stack), 3 turns, Arcane spec only (specs). A Frostbolt-sized nuke at the base, short cast, from 20."
+    },
+    {
+      "ability_id": "mage_arcane_barrage",
+      "name": "Arcane Barrage",
+      "resource_type": "mana",
+      "cooldown": 2,
+      "effect_type": "spell_damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Launches several arcane missiles at the target at once. Spends your Arcane Blast charges, dealing 25% more damage for each one.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 40,
+          "cost": 40,
+          "effect_value": 96
+        },
+        {
+          "rank": 2,
+          "level_req": 50,
+          "cost": 46,
+          "effect_value": 108
+        },
+        {
+          "rank": 3,
+          "level_req": 58,
+          "cost": 52,
+          "effect_value": 120
+        }
+      ],
+      "target_type": "enemy",
+      "icon_id": "mage_arcane_arcane_barrage",
+      "damage_school": "arcane",
+      "cast_speed": "instant",
+      "is_instant": true,
+      "requires_talent": true,
+      "spends_stacks": {
+        "of": "mage_arcane_blast",
+        "damage_per_stack": 0.25
+      },
+      "_design_note": "3 Dec 2026, Kyle: \"arcane barage should be a real spell\". WotLK's capstone: an instant arcane nuke on a short cooldown. Here it also spends Arcane Blast's charges (+25% damage each), so the Arcane rotation is build with Blast, spend with Barrage. Taught by the Arcane Barrage talent (tier 6)."
     }
   ]
 }

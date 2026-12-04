@@ -1847,6 +1847,23 @@ class Ability:
             return "Requires Mortal Form (cast from a curse, you return to Mortal Form)"
         return "Requires " + (", ".join(names[:-1]) + " or " + names[-1] if len(names) > 1 else names[0])
 
+    def _own_stacks(self, caster):
+        """How many of its own stacks the caster carries (self_stack: Arcane Blast)."""
+        if not self.self_stack or caster is None or not hasattr(caster, "_effects"):
+            return 0
+        for e in caster._effects():
+            if e.effect_id == f"{self.ability_id}_stack":
+                return int(getattr(e, "stacks", 1) or 1)
+        return 0
+
+    def _add_own_stack(self, caster):
+        """A cast of a self_stack spell adds one of its stacks to the caster (refreshing the rest), up to its max."""
+        from combat.status_effects import StatusEffect, EffectType
+        ss = self.self_stack
+        caster.apply_status_effect(StatusEffect(
+            f"{self.ability_id}_stack", self.name, EffectType.BUFF, int(ss.get("turns", 3)),
+            source_name=caster.name, real_time_seconds=None, max_stacks=int(ss.get("max", 4))))
+
     def _rider_mods(self):
         """hit_debuff's stats: the authored mods sized at this rank's level as a debuff would be."""
         from combat import support_formula as _sf
@@ -1935,6 +1952,9 @@ class Ability:
         """
         reduction = self._talent(caster, f"ability_{self.ability_id}_cost")
         cost = max(0, int(round(self.cost - reduction)))
+        if self.self_stack and cost > 0:
+            # each stack you carry makes the next cast dearer (Arcane Blast: +100% a stack, WoW's 175% softened)
+            cost = int(round(cost * (1.0 + self.self_stack.get("cost_per_stack", 1.0) * self._own_stacks(caster))))
         if cost <= 0:
             return 0
         pct = self._talent(caster, f"ability_{self.ability_id}_cost_pct")
@@ -3519,6 +3539,8 @@ class Ability:
     restore_max_frac = 0.0             # a party restore skips anyone above this share
     unique_target = False              # one copy per caster: a new cast moves it (Earth Shield)
     ranged_roll_mult = 1.0             # the Wand ability doubles its wand's own roll (Kyle, 3 Dec 2026)
+    spends_stacks = None               # Arcane Barrage: {"of": ability_id, "damage_per_stack"}: spends another spell's stacks
+    self_stack = None                  # Arcane Blast: {"max", "damage_per_stack", "cost_per_stack", "turns"} (3 Dec 2026)
     hit_debuff = False                 # size a damage spell's stat rider by rank level, as a debuff's (Frost Shock)
     dispel_each = False                # one effect per listed dispel school (Blight Antidote: a curse and a poison)
     heals_dispelled_damage = False     # a removed poison heals for what it would have dealt
@@ -4951,6 +4973,18 @@ class Ability:
                 base_damage = self._roll_variance(
                     int(self.effect_value + caster.get_effective_spell_power(spell_damage_school) * sp_coef),
                     caster) + wand_dmg
+                if self.self_stack:
+                    base_damage = int(base_damage * (1.0 + self.self_stack.get("damage_per_stack", 0.15)
+                                                     * self._own_stacks(caster)))
+                    self._add_own_stack(caster)
+                if self.spends_stacks and hasattr(caster, "_effects"):
+                    # ARCANE BARRAGE SPENDS ARCANE BLAST'S CHARGES (3 Dec 2026): more damage for each, and they're gone
+                    want = f"{self.spends_stacks.get('of')}_stack"
+                    for _e in list(caster._effects()):
+                        if _e.effect_id == want:
+                            n = int(getattr(_e, "stacks", 1) or 1)
+                            base_damage = int(base_damage * (1.0 + self.spends_stacks.get("damage_per_stack", 0.25) * n))
+                            caster._discard_effect(_e)
                 base_damage = int(base_damage * self._damage_multiplier(
                     caster, "spell", recipient=target) * aoe_mult)
 
@@ -6578,6 +6612,8 @@ def _ability_from_data(entry):
     ability.unique_target = bool(entry.get("unique_target"))
     ability.dispel_each = bool(entry.get("dispel_each"))
     ability.hit_debuff = bool(entry.get("hit_debuff"))
+    ability.self_stack = dict(entry["self_stack"]) if isinstance(entry.get("self_stack"), dict) else None
+    ability.spends_stacks = dict(entry["spends_stacks"]) if isinstance(entry.get("spends_stacks"), dict) else None
     ability.ranged_roll_mult = float(entry.get("ranged_roll_mult", 1.0))
     for key in ("overheal_shared", "restore_buff_each", "auto_lowest_ally", "cleanses_each_tick",
                 "sure_target", "second_try_lands", "refuses_ally_buffs", "turn_on_kill",
