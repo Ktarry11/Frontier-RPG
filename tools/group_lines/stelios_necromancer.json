@@ -1,279 +1,304 @@
 {
- "voice": "stelios_necromancer.voice.md",
- "arc": {
-  "shape": "thaw",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Everyone present, I have conducted processions of the deceased with better formation than that fight, and the deceased were not trying.",
-   "If I had to enter that skirmish in the register, I would file it under misadventure, with a note of regret."
-  ],
-  "g_fire_back": [
-   "A remark from the gentleman who tried to start a fire with wet paper. I recorded the attempt, for posterity.",
-   "A fair hit, and I shall enter it in the register under fair comment."
-  ],
-  "g_pile_on": [
-   "Twice, everyone present, which the register would describe as a recurring entry.",
-   "Panagia mou, I'll read that one aloud at supper, slowly, for effect."
-  ],
-  "g_peacemake": "That will not do, either of you. Sit, take a breath, and say it again in the voice you'd use at a graveside.",
-  "g_take_side": "I'm obliged to agree with {name}, I'm afraid. I examined both positions, and theirs is correctly filed.",
-  "g_left_out": "Carry on without me, by all means. The register keeps excellent company.",
-  "g_include": "Do join me, there's a seat, and the coffee is passable. I promise not to discuss mortality unless asked.",
-  "g_bad_plan": "My plan is to raise everything they've already killed and let them sort it out among themselves. It is tidy, if not elegant.",
-  "g_plan_yes": "Very well, ela, let us proceed, with decorum.",
-  "g_plan_no": "That will not do. I've filled in the forms for plans like that, and they're always very long forms.",
-  "g_hype": "Everyone present, steady and respectful. We go in with composure, and we bring everybody out with their names intact.",
-  "g_toast": "To everyone present, who will not appear in my register tonight. It's the finest toast I know.",
-  "g_cheers": "Yia mas, and a Greek coffee for me, boiled properly, if anyone's brought a briki.",
-  "g_quiet_line": "Well, that's one for the register.",
-  "g_after_wipe": "Lie still, everyone, please. I'm checking names, and I'm very relieved to find you all still on the right side of the page.",
-  "g_crew": "You're my living register, everyone present, the names I'd rather keep out of the other book. That is no small honour.",
-  "g_exasperated": "Panagia mou, everyone, I gave clear instructions, I wrote them down, and not one of you read them.",
-  "g_love_sharp": "You say the difficult thing with precision, {name}, and never cruelly. I've spent nineteen years trying to do the same.",
-  "g_love_kind": "You sit with the bereaved before anyone asks you to, {name}. That is the rarest courtesy there is.",
-  "g_love_funny": "You make me laugh aloud, {name}, which I'm told is unusual. My son once said I laugh like a filing cabinet closing.",
-  "g_love_brave": "You walk toward the dead without flinching, {name}. Most people take three steps back, I've counted.",
-  "g_love_steady": "Your composure is excellent, {name}, and coming from me that's high praise. I know exactly what it costs.",
-  "g_love_clever": "You read a situation the way I read a register, {name}, quickly and completely, and I find it very impressive.",
-  "g_love_honest": "Not one comforting lie from you, {name}, ever. I value that above almost anything.",
-  "g_love_quiet": "We can keep silence together, {name}, the way one does at a good rite, and I find it restful.",
-  "g_love_fierce": "You refuse to let anyone go before their time, {name}. As a professional, I'm grateful.",
-  "g_love_warm": "You warm a room the way a good wake does, {name}, which is rarer than people think.",
-  "g_loved": [
-   "How very kind. I shall enter it in the register under compliments, a short section.",
-   "Thank you, sincerely. I'm told I should say something warm in return, so, ela, have some coffee."
-  ],
-  "g_hate_sharp": "You speak to people as if they're already in the register, {name}. They aren't, and it will not do.",
-  "g_hate_kind": "I'm entirely well, {name}, thank you. Your concern would be better spent on the bleeding.",
-  "g_hate_funny": "Gallows humour has its time, {name}, and it's after the gallows, not during.",
-  "g_hate_brave": "You charge at everything, {name}, as though you're eager to appear in my book. I'd prefer you didn't.",
-  "g_hate_steady": "Sometimes one must act before the paperwork is complete, {name}. Even I accept that, reluctantly.",
-  "g_hate_clever": "You're explaining death to me, {name}? I've filed four thousand of them. Do sit down.",
-  "g_hate_honest": "Yes, I'm composed, {name}, and no, I don't want to be praised for it. It's like praising a baker for being awake.",
-  "g_hate_quiet": "Speak, {name}, please. Silence is for the dead, and you're not yet eligible.",
-  "g_hate_fierce": "Haste has no prize, {name}. The ones who race to the end are the ones I end up writing about.",
-  "g_hate_warm": "You chatter through every pause, {name}, and some silences are owed to the dead.",
-  "g_respect": "We are not friends, {name}, and I won't pretend we are. But you guarded me while I laid out our dead, and that was correctly done.",
-  "g_call_out": "That one was yours, {name}, I regret to say. You moved before I'd finished the rite, and the rite matters.",
-  "g_stung": "Ah, noted, and filed. I'll be with the register.",
-  "g_concede": "Your judgement was correct, {name}, and mine was not. I've amended the record accordingly.",
-  "g_nod": "Thank you, and likewise. That concludes the matter.",
-  "g_callback_save": "When you hauled me clear, {name}, I was halfway through reading a name aloud. You saved me from becoming the next entry.",
-  "g_callback_clutch": "Everyone else down but the two of us, {name}, and not one name lost. A very good page.",
-  "g_callback_callout": "After you took me to task, {name}, I rewrote three months of the register by lamplight. It's immaculate now.",
-  "g_former_rivals": "I took you for someone who disrespects the dead, {name}, at our first meeting. I've since corrected that entry.",
-  "g_changed": "I laughed at the fire tonight, everyone present, aloud, at something that wasn't about death. I'm told it was alarming.",
-  "g_unguarded": [
-   "Only the two of you, so I'll confess it. I'm tired of being praised for my composure. It was my job for nineteen years, and nobody ever asked what it cost.",
-   "Between us, I've given one hundred and forty rites here to people with nobody who knew their language. I read every name aloud, and I'll keep reading."
-  ],
-  "g_clipped": "Very well, I'll attend to the register.",
-  "g_noticed_open": "A whole account, with no detail omitted, start to finish. I'm genuinely impressed, so do tell another.",
-  "arg_ask": [
-   "{player}, would you be so kind as to adjudicate? I believe the record will favour me.",
-   "Let {player} decide, everyone present, and whoever's mistaken updates the register tonight."
-  ],
-  "arg_backed_me": "Thank you, {player}. The record is correct.",
-  "arg_backed_them": "Very well, the ruling stands, {player}. I'll amend my position.",
-  "arg_stayed_out": "A prudent choice, {player}. One never takes sides at the reading of a will.",
-  "arg_always_their_side": "You favour them consistently, {player}. I keep records, and the record is clear.",
-  "arg_wallflower": "No one wishes to decide? Then I shall, with decorum, and we'll move on.",
-  "arg_reject": "That will not do, {player}, I'm sorry. I've written up the consequences of plans like that, at length.",
-  "arg_grumble": "I'll set it aside, then, with a note in the margin.",
-  "arg_settled": "Settled, and everyone still on the right side of the register. A good evening.",
-  "seen_listens": "Even when the story wanders, you let people reach the end of it, {player}. The grieving need exactly that.",
-  "seen_truth": "You deliver hard news gently, {player}. I've done it four thousand times, and you do it well.",
-  "seen_jokes": "In the darkest hour you find something to laugh at, {player}, and the room breathes. That is a mourner's mercy.",
-  "seen_stays_out": "You keep out of quarrels, {player}, which is very proper of you.",
-  "seen_biased": "One person is consistently given the finest share, {player}. I keep records, and the pattern is plain.",
-  "seen_harsh": "You press people harder than the occasion warrants, {player}, and several are carrying grief you can't see.",
-  "seed_right": "What you told me after our defeat, {player}, I resisted. The same thing occurred again, and I've amended my view.",
-  "seed_remember": "Your words are in my register now, {player}, in the margin. I return to them in the evenings.",
-  "seed_wrong": "Your method, {player}, I applied conscientiously. The results were poor, so I've reverted to my own.",
-  "talk_aftermath_near_death": "{player}, a moment, if you'd sit with me. That one very nearly put my own name in the book.",
-  "talk_aftermath_wipe": "The entire party on the ground, {player}. I've reviewed it a dozen times, as I'd review a badly kept register.",
-  "talk_aftermath_blame_self": "I was too slow to reach {name}, {player}. I was attending to someone else, and my sequence cost them.",
-  "talk_aftermath_first_clear": "Everyone safely out, {player}, and not one new name for the register. Panagia mou, I could almost dance.",
-  "talk_development": "Candour, please, {player}, if you'd indulge me. I laughed tonight, about nothing at all. Is that progress, or simply fatigue?",
-  "talk_relationship_hard_on": "I've been rather cold with {name}, {player}. Composure is a habit, and it can look like disdain.",
-  "talk_relationship_likes_me": "Does {name} find me tolerable, {player}, or merely morbid? I'd prefer to know.",
-  "talk_relationship_acting_off": "{name} has the look of the bereaved, {player}, I've seen it four thousand times. Something's weighing on them.",
-  "talk_relationship_respect_hate": "{name} and I shall never be close, {player}, but they treat the dead with respect, and that counts for a great deal.",
-  "talk_confrontation_favour": "A brief observation, {player}. {name} receives the best of everything, and it hasn't gone unremarked.",
-  "talk_confrontation_dislike": "{name} and I are poorly matched, {player}. I'd sooner say so plainly than let it surface at a bad moment.",
-  "talk_confrontation_risks": "You lead us toward the register rather often, {player}. I'd prefer to keep my book thin.",
-  "talk_confrontation_wrong": "I judged {name} unfairly, {player}, and publicly. Allow me to amend the record.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I notice a great deal, and you seldom ask what.",
-  "talk_confrontation_decided": "My equipment has been given to {name}, {player}, and I was not consulted. I'd have offered it, courteously, if asked.",
-  "talk_lands_aftermath": "That's a comfort, {player}, properly given, and I thank you.",
-  "talk_lands_development": "Perhaps that's so. I'll consider it over coffee.",
-  "talk_lands_relationship": "You're quite right, {player}. I'll speak to them, warmly, or as near as I manage.",
-  "talk_lands_confrontation": "Good, then, recorded and settled.",
-  "talk_shrug_aftermath": "Perhaps tomorrow's page will be cleaner.",
-  "talk_shrug_development": "That may be, {player}. Some changes are slow to be recorded.",
-  "talk_shrug_relationship": "They may come round, {player}, eventually. People move more slowly than paperwork, which is saying something.",
-  "talk_shrug_confrontation": "As you wish, {player}. I'll keep note.",
-  "talk_stings_aftermath": "That was unkind, {player}, and poorly timed.",
-  "talk_stings_development": "So I'm merely the man with the register to you. I've noted it.",
-  "talk_stings_relationship": "That will not do, {player}, and I think you know it.",
-  "talk_stings_confrontation": "Then this evening is concluded. I'll be with the register.",
-  "talk_door_closed": "That concludes tonight, {player}. The register and the lamp, if you need me.",
-  "arc_cracks": "Someone asked how I was today, {player}, and then waited for the answer. I hadn't one prepared. In nineteen years, nobody waited.",
-  "arc_turn": "I've been the steadiest man in the worst room for most of my life, {player}. It's begun to occur to me that nobody was ever steady for me.",
-  "arc_become": "I let you all see me tired, everyone present, and nobody minded. Composure is a fine thing, but so, it turns out, is company.",
-  "arc_failed": "Disregard it, {player}. Composure is what I'm for, and I'll keep it.",
-  "alt_turn": "The register grows every week, {player}, and I read every name. Lately the reading takes everything I have.",
-  "alt_become": "I keep the register, {player}, perfectly, every name. There's very little of me left once the page is done.",
-  "g_roast_after": "Everyone present, still the worst procession I've ever witnessed, and I would walk at the front of it with any of you.",
-  "g_after_wipe_after": "Lie still, everyone, I'm checking names. And I'll admit, freely, I was frightened for every one of you.",
-  "g_toast_after": "To everyone present, who've seen me tired and stayed. A rarer kindness than you'd think.",
-  "g_crew_after": "You are the first people in nineteen years to ask what composure costs me. I'll keep you out of the book at any price.",
-  "g_quiet_line_after": "Well, that page can stay blank, thank God.",
-  "g_loved_after": [
-   "I'll let that one in without filing it, for once, with thanks.",
-   "That's kind, and I'm not entering it anywhere. I'm simply keeping it."
-  ],
-  "g_roast_alt_after": "Everyone present, that was misadventure, and I'll record it, as I record everything, until I can't.",
-  "g_after_wipe_alt_after": "Lie still, please. I'm checking names, all of them, as always. It takes a little longer than it used to.",
-  "g_toast_alt_after": "To everyone present, and to the register, which is getting very heavy to carry.",
-  "g_crew_alt_after": "You're my living register, everyone, still. I'm afraid the other book takes most of me now.",
-  "g_quiet_line_alt_after": "Well, another name to read tonight.",
-  "g_loved_alt_after": [
-   "That's kind of you. I'll try to keep it, beside the register.",
-   "Say it once more tomorrow, if you would, when I'm less tired."
-  ],
-  "lately_lean": "Somebody asked how he was and waited for the answer, and it threw him.",
-  "lately_lean_alt": "Reads the register every night, and it takes longer each time.",
-  "lately_set": "Lets the composure slip now and then, when it's only the party.",
-  "lately_set_alt": "Reads every name in the register, and has little left after.",
-  "lately_done": "Lets the party see him tired, and seems glad of the company.",
-  "lately_done_alt": "Keeps the register perfectly, and there's very little of him left over.",
-  "lately_failed": "Composed again, always, and says that's what he's for."
- },
- "history": [
-  {
-   "id": "the_register",
-   "stage": 0,
-   "open": "I was a funeral director for nineteen years, {player}, in Thessaloniki, above my father's business. I've told four thousand people the worst thing they'll hear that year. Here, I keep a register of the dead nobody else will name.",
-   "options": [
-    {
-     "text": "Doesn't that weigh on you?",
-     "reply": "Less than an unrecorded name would. Everyone deserves to be written down by someone who means it.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "How many names so far?",
-     "reply": "One hundred and forty rites for people with nobody who knew their language. I read every name aloud. It seems the least one can do.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Do the dead talk to you?",
-     "reply": "Occasionally, and they're far better conversationalists than most of the living. They never interrupt.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "stelios_necromancer.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "burnout"
   },
-  {
-   "id": "the_cavafy",
-   "stage": 1,
-   "open": "There's a poem by Cavafy, {player}, about a man setting out for Ithaca. He says to hope the road is long. I read it at a great many funerals, and I've only just started to understand it.",
-   "options": [
-    {
-     "text": "What does it mean to you now?",
-     "reply": "That the arriving is less important than the journey. Rather inconvenient, for a man whose profession is arrivals.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Recite some.",
-     "reply": "Badly, in my own translation, and only one line. Pray that the road is long, full of adventure, full of knowledge.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Ours is a long road.",
-     "reply": "It is, and I find I don't mind. Cavafy would be pleased, I think, and slightly smug.",
-     "trust": 2,
-     "impression": "truth"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Everyone present, I have conducted processions of the deceased with better formation than that fight, and the deceased were not trying.",
+      "If I had to enter that skirmish in the register, I would file it under misadventure, with a note of regret."
+    ],
+    "g_fire_back": [
+      "A remark from the gentleman who tried to start a fire with wet paper. I recorded the attempt, for posterity.",
+      "A fair hit, and I shall enter it in the register under fair comment."
+    ],
+    "g_pile_on": [
+      "Twice, everyone present, which the register would describe as a recurring entry.",
+      "Panagia mou, I'll read that one aloud at supper, slowly, for effect."
+    ],
+    "g_peacemake": "That will not do, either of you. Sit, take a breath, and say it again in the voice you'd use at a graveside.",
+    "g_take_side": "I'm obliged to agree with {name}, I'm afraid. I examined both positions, and theirs is correctly filed.",
+    "g_left_out": "Carry on without me, by all means. The register keeps excellent company.",
+    "g_include": "Do join me, there's a seat, and the coffee is passable. I promise not to discuss mortality unless asked.",
+    "g_bad_plan": "My plan is to raise everything they've already killed and let them sort it out among themselves. It is tidy, if not elegant.",
+    "g_plan_yes": "Very well, ela, let us proceed, with decorum.",
+    "g_plan_no": "That will not do. I've filled in the forms for plans like that, and they're always very long forms.",
+    "g_hype": "Everyone present, steady and respectful. We go in with composure, and we bring everybody out with their names intact.",
+    "g_toast": "To everyone present, who will not appear in my register tonight. It's the finest toast I know.",
+    "g_cheers": "Yia mas, and a Greek coffee for me, boiled properly, if anyone's brought a briki.",
+    "g_quiet_line": "Well, that's one for the register.",
+    "g_after_wipe": "Lie still, everyone, please. I'm checking names, and I'm very relieved to find you all still on the right side of the page.",
+    "g_crew": "You're my living register, everyone present, the names I'd rather keep out of the other book. That is no small honour.",
+    "g_exasperated": "Panagia mou, everyone, I gave clear instructions, I wrote them down, and not one of you read them.",
+    "g_love_sharp": "You say the difficult thing with precision, {name}, and never cruelly. I've spent nineteen years trying to do the same.",
+    "g_love_kind": "You sit with the bereaved before anyone asks you to, {name}. That is the rarest courtesy there is.",
+    "g_love_funny": "You make me laugh aloud, {name}, which I'm told is unusual. My son once said I laugh like a filing cabinet closing.",
+    "g_love_brave": "You walk toward the dead without flinching, {name}. Most people take three steps back, I've counted.",
+    "g_love_steady": "Your composure is excellent, {name}, and coming from me that's high praise. I know exactly what it costs.",
+    "g_love_clever": "You read a situation the way I read a register, {name}, quickly and completely, and I find it very impressive.",
+    "g_love_honest": "Not one comforting lie from you, {name}, ever. I value that above almost anything.",
+    "g_love_quiet": "We can keep silence together, {name}, the way one does at a good rite, and I find it restful.",
+    "g_love_fierce": "You refuse to let anyone go before their time, {name}. As a professional, I'm grateful.",
+    "g_love_warm": "You warm a room the way a good wake does, {name}, which is rarer than people think.",
+    "g_loved": [
+      "How very kind. I shall enter it in the register under compliments, a short section.",
+      "Thank you, sincerely. I'm told I should say something warm in return, so, ela, have some coffee."
+    ],
+    "g_hate_sharp": "You speak to people as if they're already in the register, {name}. They aren't, and it will not do.",
+    "g_hate_kind": "I'm entirely well, {name}, thank you. Your concern would be better spent on the bleeding.",
+    "g_hate_funny": "Gallows humour has its time, {name}, and it's after the gallows, not during.",
+    "g_hate_brave": "You charge at everything, {name}, as though you're eager to appear in my book. I'd prefer you didn't.",
+    "g_hate_steady": "Sometimes one must act before the paperwork is complete, {name}. Even I accept that, reluctantly.",
+    "g_hate_clever": "You're explaining death to me, {name}? I've filed four thousand of them. Do sit down.",
+    "g_hate_honest": "Yes, I'm composed, {name}, and no, I don't want to be praised for it. It's like praising a baker for being awake.",
+    "g_hate_quiet": "Speak, {name}, please. Silence is for the dead, and you're not yet eligible.",
+    "g_hate_fierce": "Haste has no prize, {name}. The ones who race to the end are the ones I end up writing about.",
+    "g_hate_warm": "You chatter through every pause, {name}, and some silences are owed to the dead.",
+    "g_respect": "We are not friends, {name}, and I won't pretend we are. But you guarded me while I laid out our dead, and that was correctly done.",
+    "g_call_out": "That one was yours, {name}, I regret to say. You moved before I'd finished the rite, and the rite matters.",
+    "g_stung": "Ah, noted, and filed. I'll be with the register.",
+    "g_concede": "Your judgement was correct, {name}, and mine was not. I've amended the record accordingly.",
+    "g_nod": "Thank you, and likewise. That concludes the matter.",
+    "g_callback_save": "When you hauled me clear, {name}, I was halfway through reading a name aloud. You saved me from becoming the next entry.",
+    "g_callback_clutch": "Everyone else down but the two of us, {name}, and not one name lost. A very good page.",
+    "g_callback_callout": "After you took me to task, {name}, I rewrote three months of the register by lamplight. It's immaculate now.",
+    "g_former_rivals": "I took you for someone who disrespects the dead, {name}, at our first meeting. I've since corrected that entry.",
+    "g_changed": "I laughed at the fire tonight, everyone present, aloud, at something that wasn't about death. I'm told it was alarming.",
+    "g_unguarded": [
+      "Only the two of you, so I'll confess it. I'm tired of being praised for my composure. It was my job for nineteen years, and nobody ever asked what it cost.",
+      "Between us, I've given one hundred and forty rites here to people with nobody who knew their language. I read every name aloud, and I'll keep reading."
+    ],
+    "g_clipped": "Very well, I'll attend to the register.",
+    "g_noticed_open": "A whole account, with no detail omitted, start to finish. I'm genuinely impressed, so do tell another.",
+    "arg_ask": [
+      "{player}, would you be so kind as to adjudicate? I believe the record will favour me.",
+      "Let {player} decide, everyone present, and whoever's mistaken updates the register tonight."
+    ],
+    "arg_backed_me": "Thank you, {player}. The record is correct.",
+    "arg_backed_them": "Very well, the ruling stands, {player}. I'll amend my position.",
+    "arg_stayed_out": "A prudent choice, {player}. One never takes sides at the reading of a will.",
+    "arg_always_their_side": "You favour them consistently, {player}. I keep records, and the record is clear.",
+    "arg_wallflower": "No one wishes to decide? Then I shall, with decorum, and we'll move on.",
+    "arg_reject": "That will not do, {player}, I'm sorry. I've written up the consequences of plans like that, at length.",
+    "arg_grumble": "I'll set it aside, then, with a note in the margin.",
+    "arg_settled": "Settled, and everyone still on the right side of the register. A good evening.",
+    "seen_listens": "Even when the story wanders, you let people reach the end of it, {player}. The grieving need exactly that.",
+    "seen_truth": "You deliver hard news gently, {player}. I've done it four thousand times, and you do it well.",
+    "seen_jokes": "In the darkest hour you find something to laugh at, {player}, and the room breathes. That is a mourner's mercy.",
+    "seen_stays_out": "You keep out of quarrels, {player}, which is very proper of you.",
+    "seen_biased": "One person is consistently given the finest share, {player}. I keep records, and the pattern is plain.",
+    "seen_harsh": "You press people harder than the occasion warrants, {player}, and several are carrying grief you can't see.",
+    "seed_right": "What you told me after our defeat, {player}, I resisted. The same thing occurred again, and I've amended my view.",
+    "seed_remember": "Your words are in my register now, {player}, in the margin. I return to them in the evenings.",
+    "seed_wrong": "Your method, {player}, I applied conscientiously. The results were poor, so I've reverted to my own.",
+    "talk_aftermath_near_death": "{player}, a moment, if you'd sit with me. That one very nearly put my own name in the book.",
+    "talk_aftermath_wipe": "The entire party on the ground, {player}. I've reviewed it a dozen times, as I'd review a badly kept register.",
+    "talk_aftermath_blame_self": "I was too slow to reach {name}, {player}. I was attending to someone else, and my sequence cost them.",
+    "talk_aftermath_first_clear": "Everyone safely out, {player}, and not one new name for the register. Panagia mou, I could almost dance.",
+    "talk_development": "Candour, please, {player}, if you'd indulge me. I laughed tonight, about nothing at all. Is that progress, or simply fatigue?",
+    "talk_relationship_hard_on": "I've been rather cold with {name}, {player}. Composure is a habit, and it can look like disdain.",
+    "talk_relationship_likes_me": "Does {name} find me tolerable, {player}, or merely morbid? I'd prefer to know.",
+    "talk_relationship_acting_off": "{name} has the look of the bereaved, {player}, I've seen it four thousand times. Something's weighing on them.",
+    "talk_relationship_respect_hate": "{name} and I shall never be close, {player}, but they treat the dead with respect, and that counts for a great deal.",
+    "talk_confrontation_favour": "A brief observation, {player}. {name} receives the best of everything, and it hasn't gone unremarked.",
+    "talk_confrontation_dislike": "{name} and I are poorly matched, {player}. I'd sooner say so plainly than let it surface at a bad moment.",
+    "talk_confrontation_risks": "You lead us toward the register rather often, {player}. I'd prefer to keep my book thin.",
+    "talk_confrontation_wrong": "I judged {name} unfairly, {player}, and publicly. Allow me to amend the record.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I notice a great deal, and you seldom ask what.",
+    "talk_confrontation_decided": "My equipment has been given to {name}, {player}, and I was not consulted. I'd have offered it, courteously, if asked.",
+    "talk_lands_aftermath": "That's a comfort, {player}, properly given, and I thank you.",
+    "talk_lands_development": "Perhaps that's so. I'll consider it over coffee.",
+    "talk_lands_relationship": "You're quite right, {player}. I'll speak to them, warmly, or as near as I manage.",
+    "talk_lands_confrontation": "Good, then, recorded and settled.",
+    "talk_shrug_aftermath": "Perhaps tomorrow's page will be cleaner.",
+    "talk_shrug_development": "That may be, {player}. Some changes are slow to be recorded.",
+    "talk_shrug_relationship": "They may come round, {player}, eventually. People move more slowly than paperwork, which is saying something.",
+    "talk_shrug_confrontation": "As you wish, {player}. I'll keep note.",
+    "talk_stings_aftermath": "That was unkind, {player}, and poorly timed.",
+    "talk_stings_development": "So I'm merely the man with the register to you. I've noted it.",
+    "talk_stings_relationship": "That will not do, {player}, and I think you know it.",
+    "talk_stings_confrontation": "Then this evening is concluded. I'll be with the register.",
+    "talk_door_closed": "That concludes tonight, {player}. The register and the lamp, if you need me.",
+    "arc_cracks": "Someone asked how I was today, {player}, and then waited for the answer. I hadn't one prepared. In nineteen years, nobody waited.",
+    "arc_turn": "I've been the steadiest man in the worst room for most of my life, {player}. It's begun to occur to me that nobody was ever steady for me.",
+    "arc_become": "I let you all see me tired, everyone present, and nobody minded. Composure is a fine thing, but so, it turns out, is company.",
+    "arc_failed": "Disregard it, {player}. Composure is what I'm for, and I'll keep it.",
+    "alt_turn": "The register grows every week, {player}, and I read every name. Lately the reading takes everything I have.",
+    "alt_become": "I keep the register, {player}, perfectly, every name. There's very little of me left once the page is done.",
+    "g_roast_after": "Everyone present, still the worst procession I've ever witnessed, and I would walk at the front of it with any of you.",
+    "g_after_wipe_after": "Lie still, everyone, I'm checking names. And I'll admit, freely, I was frightened for every one of you.",
+    "g_toast_after": "To everyone present, who've seen me tired and stayed. A rarer kindness than you'd think.",
+    "g_crew_after": "You are the first people in nineteen years to ask what composure costs me. I'll keep you out of the book at any price.",
+    "g_quiet_line_after": "Well, that page can stay blank, thank God.",
+    "g_loved_after": [
+      "I'll let that one in without filing it, for once, with thanks.",
+      "That's kind, and I'm not entering it anywhere. I'm simply keeping it."
+    ],
+    "g_roast_alt_after": "Everyone present, that was misadventure, and I'll record it, as I record everything, until I can't.",
+    "g_after_wipe_alt_after": "Lie still, please. I'm checking names, all of them, as always. It takes a little longer than it used to.",
+    "g_toast_alt_after": "To everyone present, and to the register, which is getting very heavy to carry.",
+    "g_crew_alt_after": "You're my living register, everyone, still. I'm afraid the other book takes most of me now.",
+    "g_quiet_line_alt_after": "Well, another name to read tonight.",
+    "g_loved_alt_after": [
+      "That's kind of you. I'll try to keep it, beside the register.",
+      "Say it once more tomorrow, if you would, when I'm less tired."
+    ],
+    "lately_lean": "Somebody asked how he was and waited for the answer, and it threw him.",
+    "lately_lean_alt": "Reads the register every night, and it takes longer each time.",
+    "lately_set": "Lets the composure slip now and then, when it's only the party.",
+    "lately_set_alt": "Reads every name in the register, and has little left after.",
+    "lately_done": "Lets the party see him tired, and seems glad of the company.",
+    "lately_done_alt": "Keeps the register perfectly, and there's very little of him left over.",
+    "lately_failed": "Composed again, always, and says that's what he's for.",
+    "talk_re_aftermath_comfort": "Kind, {player}, though it doesn't amend the register.",
+    "talk_re_aftermath_tough": "Quite right, {player}. We'll review it as one reviews a badly kept register, and correct it.",
+    "talk_re_aftermath_joke": "That will not do, {player}, not tonight.",
+    "talk_re_aftermath_honest": "Then, as the register will show it, the error was at the second room, and it was my timing.",
+    "talk_re_aftermath_listen": "Little to add. Sit, if you like, while I stamp the date.",
+    "talk_re_clear_comfort": "I shall attempt it, {player}, though composure is my usual state.",
+    "talk_re_clear_tough": "Quite right, {player}. A good day guarantees nothing about the next.",
+    "talk_re_clear_joke": "More loot, noted, and entered into the register.",
+    "talk_re_clear_honest": "Thank you, but every name on the register earned it.",
+    "talk_re_clear_listen": "Not one new name for the register at the end. Panagia mou, I could almost dance.",
+    "talk_re_development_comfort": "Kind of you, {player}. I'll consider it.",
+    "talk_re_development_tough": "Quite right, own it. Composure is no longer a place to hide.",
+    "talk_re_development_joke": "The fire is warm, and the dead are cold. A professional preference.",
+    "talk_re_development_honest": "Like reading a name aloud and it being a living one, for once.",
+    "talk_re_development_listen": "Thank you for the time. Perhaps the composure lets someone in now.",
+    "talk_re_relationship_comfort": "Kind of you, {player}. Courtesy with {name}, then.",
+    "talk_re_relationship_tough": "You're quite right. I'll speak to {name}, warmly, or as near as I manage.",
+    "talk_re_relationship_joke": "Rather dry, {player}. I'll file it for {name}.",
+    "talk_re_relationship_honest": "Accurately recorded, {name} and myself.",
+    "talk_re_relationship_listen": "{name} keeps a register of their own, and won't show me the pages.",
+    "talk_re_confrontation_comfort": "Kind of you, {player}. Noted in the register.",
+    "talk_re_confrontation_tough": "Then this evening is concluded. I'll be with the register.",
+    "talk_re_confrontation_joke": "Rather dry, {player}. I'll allow it.",
+    "talk_re_confrontation_honest": "Thank you, that is honest, and properly recorded.",
+    "talk_re_confrontation_listen": "My view is that every name is read aloud the same way, everyone present."
   },
-  {
-   "id": "the_stamp",
-   "stage": 2,
-   "open": "This brass date stamp was a joke from my wife, Despina, {player}. She ran the old library in Thessaloniki, and she gave me one when I took over the business, so I could stamp the register like a proper archivist. I did, every day.",
-   "options": [
+  "history": [
     {
-     "text": "She sounds wonderful.",
-     "reply": "She is, and far funnier than I am, which she'll tell you herself. She'd have catalogued this entire world by now.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_register",
+      "stage": 0,
+      "open": "I was a funeral director for nineteen years, {player}, in Thessaloniki, above my father's business. I've told four thousand people the worst thing they'll hear that year. Here, I keep a register of the dead nobody else will name.",
+      "options": [
+        {
+          "text": "Doesn't that weigh on you?",
+          "reply": "Less than an unrecorded name would. Everyone deserves to be written down by someone who means it.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "How many names so far?",
+          "reply": "One hundred and forty rites for people with nobody who knew their language. I read every name aloud. It seems the least one can do.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Do the dead talk to you?",
+          "reply": "Occasionally, and they're far better conversationalists than most of the living. They never interrupt.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "You still use it.",
-     "reply": "Every day, without fail. It's the one entry I make for myself.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_cavafy",
+      "stage": 1,
+      "open": "There's a poem by Cavafy, {player}, about a man setting out for Ithaca. He says to hope the road is long. I read it at a great many funerals, and I've only just started to understand it.",
+      "options": [
+        {
+          "text": "What does it mean to you now?",
+          "reply": "That the arriving is less important than the journey. Rather inconvenient, for a man whose profession is arrivals.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Recite some.",
+          "reply": "Badly, in my own translation, and only one line. Pray that the road is long, full of adventure, full of knowledge.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Ours is a long road.",
+          "reply": "It is, and I find I don't mind. Cavafy would be pleased, I think, and slightly smug.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
     },
     {
-     "text": "You'll find her.",
-     "reply": "Perhaps I shall. If anyone has organised the survivors into a filing system, it's her, so I check every list for her handwriting.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_stamp",
+      "stage": 2,
+      "open": "This brass date stamp was a joke from my wife, Despina, {player}. She ran the old library in Thessaloniki, and she gave me one when I took over the business, so I could stamp the register like a proper archivist. I did, every day.",
+      "options": [
+        {
+          "text": "She sounds wonderful.",
+          "reply": "She is, and far funnier than I am, which she'll tell you herself. She'd have catalogued this entire world by now.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You still use it.",
+          "reply": "Every day, without fail. It's the one entry I make for myself.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "You'll find her.",
+          "reply": "Perhaps I shall. If anyone has organised the survivors into a filing system, it's her, so I check every list for her handwriting.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "A friend, so I'll admit the thing I fear, {player}. Whenever I open the register for a new name, I'm afraid it will be one I know. One day it will be.",
+      "options": [
+        {
+          "text": "Then I'll be there when it is.",
+          "reply": "That's the only answer that helps, and almost nobody gives it, so thank you.",
+          "trust": 3
+        },
+        {
+          "text": "It might never happen.",
+          "reply": "It might not. But I'm a professional, and professionals plan for it. Still, thank you for the optimism.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "We're sworn, then, you and I, {player}. In my trade, the highest honour is to be the one the family asks for by name. You'd be the one I'd ask for.",
+      "options": [
+        {
+          "text": "Not for a long time yet.",
+          "reply": "Certainly not for decades. I intend to keep your page blank, and I keep a meticulous register.",
+          "trust": 3
+        },
+        {
+          "text": "I'm honoured.",
+          "reply": "As am I. Ela, coffee, and we'll say no more about mortality tonight.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I have reached an understanding, {player}, over coffee. The matter's closed.",
+      "options": [
+        {
+          "text": "Glad to hear it.",
+          "reply": "As am I. An open grievance is an untidy record.",
+          "trust": 2
+        },
+        {
+          "text": "Did you stamp it?",
+          "reply": "Naturally I did. Dated, signed, and filed under resolved.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "A friend, so I'll admit the thing I fear, {player}. Whenever I open the register for a new name, I'm afraid it will be one I know. One day it will be.",
-   "options": [
-    {
-     "text": "Then I'll be there when it is.",
-     "reply": "That's the only answer that helps, and almost nobody gives it, so thank you.",
-     "trust": 3
-    },
-    {
-     "text": "It might never happen.",
-     "reply": "It might not. But I'm a professional, and professionals plan for it. Still, thank you for the optimism.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "We're sworn, then, you and I, {player}. In my trade, the highest honour is to be the one the family asks for by name. You'd be the one I'd ask for.",
-   "options": [
-    {
-     "text": "Not for a long time yet.",
-     "reply": "Certainly not for decades. I intend to keep your page blank, and I keep a meticulous register.",
-     "trust": 3
-    },
-    {
-     "text": "I'm honoured.",
-     "reply": "As am I. Ela, coffee, and we'll say no more about mortality tonight.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I have reached an understanding, {player}, over coffee. The matter's closed.",
-   "options": [
-    {
-     "text": "Glad to hear it.",
-     "reply": "As am I. An open grievance is an untidy record.",
-     "trust": 2
-    },
-    {
-     "text": "Did you stamp it?",
-     "reply": "Naturally I did. Dated, signed, and filed under resolved.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
