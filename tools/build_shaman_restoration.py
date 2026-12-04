@@ -238,6 +238,16 @@ T.node("purification", "Purification",
               "and is the global healing multiplier. It is Cleanse Spirit's "
               "prerequisite in the real tree, preserved below.")
 
+T.node("earthliving_weapon", "Earthliving Weapon",
+       "Teaches Earthliving Weapon: your Riptide, Healing Wave and Chain Heal "
+       "may leave a heal over time on their target.",
+       3, 1, 1, node_type="active",
+       effects={"unlock_ability": "shaman_earthliving_weapon"},
+       connected_to=["nature_swiftness"],
+       source="3 Dec 2026, Kyle: \"Resto shamans also need earth living "
+              "weapon\". The ONLY unlock for shaman_earthliving_weapon. "
+              "Tier 3 beside Purification, under Nature's Swiftness.")
+
 # ----------------------------------------------------------------- tier 4
 T.node("natures_guardian", "Nature's Guardian",
        "While badly wounded, increases healing you receive by 6% per rank "

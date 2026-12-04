@@ -308,6 +308,7 @@ CLASS_ABILITY_TREE_OVERRIDES = {
     "shaman_mana_spring_totem": "shaman_restoration",
     "shaman_earth_shield": "shaman_restoration",
     "shaman_riptide": "shaman_restoration",
+    "shaman_earthliving_weapon": "shaman_restoration",
     "shaman_mana_tide_totem": "shaman_restoration",
     "shaman_nature_resistance_totem": "shaman_restoration",
     "shaman_frost_resistance_totem": "shaman_restoration",
