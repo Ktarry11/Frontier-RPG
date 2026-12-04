@@ -65,6 +65,16 @@ class CombatEngine:
             self.heroic = bool(_heroic_active(zone))
         except Exception:
             self.heroic = False
+        # a timewalking run (world/timewalking.py): everybody fights at the dungeon's level, even a recruit who joined
+        # at the door or a game loaded mid-run, and every boss pays Waymarks
+        try:
+            from world import timewalking as _tw
+            self.timewalk = (not self.heroic) and bool(_tw.active(zone))
+            if self.timewalk:
+                _tw.ensure_party(self.party)
+        except Exception as exc:  # noqa: BLE001
+            print(f"WARNING: timewalking setup failed: {exc}")
+            self.timewalk = False
         self._break_resting()
 
         # Keep .enemy pointing at a live enemy for any legacy caller, but the
@@ -1636,6 +1646,16 @@ class CombatEngine:
                         drops.append(only)
                 except Exception as exc:  # a bonus; never let it break victory
                     print(f"WARNING: heroic mark or heroic-only drop failed: {exc}")
+            if getattr(self, "timewalk", False) and getattr(enemy, "is_boss", False):
+                try:
+                    from world.timewalking import boss_marks
+                    wm = boss_marks()
+                    if wm is not None:
+                        self.player.add_material(wm)
+                        self.loot_gained.append(wm)
+                        self.combat_log.append(f"{enemy.name} dropped: {wm.name} x{wm.quantity}.")
+                except Exception as exc:  # a bonus; never let it break victory
+                    print(f"WARNING: timewalking marks failed: {exc}")
             for loot in [d for d in drops if d]:
                 if self.player.add_to_inventory(loot):
                     self.loot_dropped = loot

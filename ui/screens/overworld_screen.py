@@ -190,6 +190,8 @@ class OverworldScreen(BaseScreen):
                     self._enter_dungeon("normal")
                 elif event.key in (pygame.K_h, pygame.K_2):
                     self._enter_dungeon("heroic")
+                elif event.key in (pygame.K_t, pygame.K_3) and self._timewalk_offered():
+                    self._enter_dungeon("timewalk")
             return
 
         # The teleport menu takes over ALL input while it is open, so a click on a town can never
@@ -2208,14 +2210,32 @@ class OverworldScreen(BaseScreen):
         if not dest or pick is None:
             return
         tm = self._travel_manager()
+        from world import timewalking
+        party = self.state_manager.get_party()
         if pick == "heroic":
-            ok, msg = heroic.start(dest[0], heroic.market_clock(self.state_manager.get_party()), tm)
+            ok, msg = heroic.start(dest[0], heroic.market_clock(party), tm)
             self._notify(msg, (230, 170, 90) if ok else (240, 140, 140))
+            if not ok:
+                return
+            timewalking.leave(party, tm)
+        elif pick == "timewalk":
+            heroic.leave(tm)
+            ok, msg = timewalking.start(dest[0], timewalking.market_clock(party), party, tm)
+            self._notify(msg, (150, 200, 240) if ok else (240, 140, 140))
             if not ok:
                 return
         else:
             heroic.leave(tm)
+            timewalking.leave(party, tm)
         self.zone_manager.transition_to_zone(dest[0], dest[1], dest[2])
+
+    def _timewalk_offered(self):
+        """True when the dungeon at this door is on today's timewalking (world/timewalking.py)."""
+        if not self.heroic_door:
+            return False
+        from world import timewalking
+        party = self.state_manager.get_party()
+        return timewalking.offers(self.heroic_door[0], self.state_manager.player, timewalking.market_clock(party))
 
     def _travel_manager(self):
         from world.travel_manager import get_travel_manager
@@ -2228,7 +2248,7 @@ class OverworldScreen(BaseScreen):
         overlay = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
         overlay.fill((0, 0, 0, 170))
         screen.blit(overlay, (0, 0))
-        box = pygame.Rect(0, 0, 560, 250)
+        box = pygame.Rect(0, 0, 560, 290)
         box.center = (SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2)
         self.renderer.draw_rect(screen, box, (25, 25, 30))
         self.renderer.draw_rect(screen, box, (200, 150, 70), fill=False)
@@ -2246,6 +2266,18 @@ class OverworldScreen(BaseScreen):
         self.heroic_door_rects.append((normal, "normal"))
         if not locked:
             self.heroic_door_rects.append((hero, "heroic"))
+        if self._timewalk_offered():
+            # TIMEWALKING (world/timewalking.py): a third way in, on the days this dungeon is on the board
+            from world import timewalking
+            tw_locked = timewalking.locked_today(zone, timewalking.market_clock(self.state_manager.get_party()),
+                                                 self._travel_manager())
+            tw = pygame.Rect(0, 0, 240, 36)
+            tw.midtop = (box.centerx, box.y + 172)
+            self.renderer.draw_button(screen, tw, "Timewalking (T)", color=(50, 50, 60) if tw_locked else (40, 80, 120))
+            self.renderer.draw_text(screen, f"Timewalking: you're level {timewalking.level_of(zone)} for the run, gear "
+                                    f"and all. Once a day.", (box.x + 24, box.y + 90), color=(170, 200, 230))
+            if not tw_locked:
+                self.heroic_door_rects.append((tw, "timewalk"))
         stay = pygame.Rect(0, 0, 140, 36)
         stay.midbottom = (box.centerx, box.bottom - 14)
         self.renderer.draw_button(screen, stay, "Stay out (Esc)")

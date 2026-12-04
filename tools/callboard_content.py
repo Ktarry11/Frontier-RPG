@@ -703,6 +703,25 @@ DUNGEON_NOTICES = [
      "{boss} is dead again, and {dungeon} is quiet for another day. Your marks are under the board."),
 ]
 
+#: TIMEWALKING (world/timewalking.py, Kyle 4 Dec 2026): {dungeon}, {boss} and {level}. Two or three a day.
+TIMEWALK_NOTICES = [
+    ("Timewalking: {dungeon}",
+     "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: {dungeon} wants walking the way it was, "
+     "at level {level}, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear "
+     "and all. Bring {boss} down and come back to any board. Every boss on the way pays Waymarks too.",
+     "{boss} is down, the old way, and {dungeon} remembers you for it. Your marks are under the board."),
+    ("Back Through {dungeon}",
+     "A notice in a careful hand, signed by the old hands at the board: the young ones running {dungeon} could use a "
+     "veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level {level} for the "
+     "run. Clear it to {boss} and report to any board.",
+     "Cleared to {boss} at level {level}, and nobody had to carry anybody. The pouch under the board is yours."),
+    ("The Old Road to {boss}",
+     "Pinned under a sketch of the dungeon's door: {dungeon} is on today's timewalking, and the board wants it run at "
+     "level {level}, the way it was built to be. Choose Timewalking at the door. Bringing down {boss} at the end is "
+     "the proof the board wants, and the Waymarks are waiting.",
+     "{boss} again, after all this time, and at level {level}. The board pays for that. Your marks are in the box."),
+]
+
 # =====================================================================================================================
 # GATHERING NOTICES: {n}, {item} and {who}. Raw goods off the land, handed in at any board.
 # Kyle, 3 Dec 2026: "a gathering tab".

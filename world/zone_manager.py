@@ -676,6 +676,12 @@ class ZoneManager:
                 on_zone_change(getattr(leaving, "name", None), new_zone.name)
             except Exception:
                 pass
+            # ...and a TIMEWALKING run puts everybody back at the same door (world/timewalking.py)
+            try:
+                from world.timewalking import on_zone_change as _tw_zone_change
+                _tw_zone_change(getattr(leaving, "name", None), new_zone.name)
+            except Exception as _e:                     # noqa: BLE001
+                print(f"WARNING: timewalking zone change failed: {_e}")
             # THE DUNGEON ATLAS: a hidden dungeon appears in the Atlas once the account has been inside it
             try:
                 from world.atlas import on_zone_entered

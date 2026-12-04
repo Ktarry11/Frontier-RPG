@@ -51,7 +51,7 @@ MARK_DEF = {"name": "Waymark", "material_type": "reagent", "profession": "trade_
                             "Waymarks can be sold on or sent."),
             "stack_limit": 1000, "vendor_price": 0, "sell_price": 0, "icon_id": MARK}
 #: marks a daily pays
-MARKS = {"zone": 2, "group": 5, "craft": 3, "pair": 5, "gather": 3, "dungeon": 6,
+MARKS = {"zone": 2, "group": 5, "craft": 3, "pair": 5, "gather": 3, "dungeon": 6, "timewalk": 8,
          # the bundles: one a day on each of the Crafting and Gathering tabs, worth a lot more
          "master_craft": 15, "jack": 18, "mixed": 15, "master_gather": 12, "provisioner": 15}
 #: every 55-60 town, and the three capitals (Kyle: "every 55-60 town"; never Eclipsed Taurajo)
@@ -555,6 +555,42 @@ def dungeon_dailies(bad, gold, exp):
     return quests
 
 
+def timewalk_dailies(bad, gold, exp):
+    """One per dungeon in the timewalking pool: its last boss down on a timewalking run (world/timewalking.py). The
+    board shows the day's two or three (world/callboard.today)."""
+    from world.atlas import build_catalogue
+    from world import timewalking
+    quests = []
+    rng = random.Random(4122026)
+    cre = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+    by_run = {r["run"]: r for r in build_catalogue()}
+    for dname, level in sorted(timewalking.pool().items()):
+        run = by_run.get(dname) or {}
+        bosses = [b for b in (run.get("bosses") or []) if (cre.get(b) or {}).get("is_boss")]
+        if not bosses:
+            bad.append(f"timewalking {dname}: no boss to end on")
+            continue
+        boss = bosses[-1]
+        title_p, notice_p, done_p = rng.choice(C.TIMEWALK_NOTICES)
+        desc = notice_p.format(dungeon=dname, boss=boss, level=level)
+        bad += B._text_problems(f"timewalking {dname} desc", desc)
+        done = done_p.format(dungeon=dname, boss=boss, level=level)
+        bad += B._text_problems(f"timewalking {dname} done", done)
+        quests.append(dict(
+            quest_id="cbt_" + zone_key(dname), title=title_p.format(dungeon=dname, boss=boss, level=level),
+            giver_npc_id="callboard", turn_in_npc_id="callboard", zone=zone_key(dname), level_min=LEVEL,
+            level_max=LEVEL, description=desc,
+            objectives=[{"type": "kill_boss", "target": boss, "count": 1, "timewalk": True,
+                         "label": f"Defeat {boss} on a timewalking run of {dname}"}],
+            accept_text=(f"Choose Timewalking at the door of {dname}. Only a timewalking run counts, and every boss "
+                         f"on it pays Waymarks as well."),
+            turn_in_text=done, repeatable=True, reward_gold=int(gold * 1.5), reward_exp=0,
+            callboard={"tab": "timewalk", "dungeon": dname, "level": level, "marks": MARKS["timewalk"]}))
+    if len(quests) < 20:
+        bad.append(f"timewalking: only {len(quests)} dungeons in the pool")
+    return quests
+
+
 _WORLD = []
 
 
@@ -744,22 +780,23 @@ def main():
     gq = gather_dailies(bad, gold, exp, gpools)
     bq = bundles(bad, gold, exp, cpools, gpools)
     dq = dungeon_dailies(bad, gold, exp)
+    tq = timewalk_dailies(bad, gold, exp)
     placed, qms, amb = boards(bad)
-    ids = collections.Counter(q["quest_id"] for q in zq + cq + gq + bq + dq)
+    ids = collections.Counter(q["quest_id"] for q in zq + cq + gq + bq + dq + tq)
     bad += [f"{i}: the id is used twice" for i, n in ids.items() if n > 1]
     if bad:
         print(f"FAILED ({len(bad)}) - fix the dailies, not the check:")
         for b in bad:
             print("  -", b)
         return 1
-    print(f"callboard: {len(zq)} zone dailies over {len(C.ZONES)} zones, {len(cq)} crafting, {len(gq)} gathering, {len(bq)} bundles, {len(dq)} dungeon, "
+    print(f"callboard: {len(zq)} zone dailies over {len(C.ZONES)} zones, {len(cq)} crafting, {len(gq)} gathering, {len(bq)} bundles, {len(dq)} dungeon, {len(tq)} timewalking, "
           f"{len(placed)} boards, {len(qms)} quartermasters")
     if check:
         return 0
     OUT.write_text(json.dumps({
         "_about": "Callboard dailies (world/callboard.py). Built by tools/build_callboard.py from "
                   "tools/callboard_content.py and the recipe books and the Atlas; edit those, not this.",
-        "zones": names, "gear_recipes": gear_recipes, "quests": zq + cq + gq + bq + dq}, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+        "zones": names, "gear_recipes": gear_recipes, "quests": zq + cq + gq + bq + dq + tq}, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
     dd = json.loads(DROPS.read_text(encoding="utf-8"))
     for c in list(dd["drops"]):
         dd["drops"][c] = [x for x in dd["drops"][c] if not x.get("callboard")]

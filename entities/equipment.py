@@ -59,6 +59,12 @@ PAIRED_SLOTS = {
 }
 
 
+
+def _real(item):
+    """A timewalking copy never leaves the slot: taking it off hands back the real item (world/timewalking.py)."""
+    return getattr(item, "tw_original", None) or item
+
+
 class Equipment:
     """Tracks equipped items across all 16 slots for a character."""
 
@@ -149,7 +155,7 @@ class Equipment:
                 self.slots["main_hand"] = None
                 previous = self.slots[target_slot]
                 self.slots[target_slot] = item
-                return previous, current_main
+                return _real(previous), _real(current_main)
 
         previous = self.slots[target_slot]
         self.slots[target_slot] = item
@@ -158,9 +164,9 @@ class Equipment:
         if target_slot == "main_hand" and item.weapon_type and self._is_two_handed(item):
             displaced_offhand = self.slots["off_hand"]
             self.slots["off_hand"] = None
-            return previous, displaced_offhand
+            return _real(previous), _real(displaced_offhand)
 
-        return previous, None
+        return _real(previous), None
 
     def unequip(self, slot):
         """Remove and return the item in a slot (or None)."""
@@ -168,7 +174,7 @@ class Equipment:
             return None
         item = self.slots[slot]
         self.slots[slot] = None
-        return item
+        return _real(item)
 
     def get_equipped(self, slot):
         return self.slots.get(slot)

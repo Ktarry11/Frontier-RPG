@@ -25,8 +25,8 @@ itself.
 
 ## The day
 
-- **Two or three a day.** The board's Timewalking tab shows two or three dungeons from the pool each market day, the
-  same seed every board uses, never the same one two days running.
+- **Two or three a day, in a cycle.** The pool sits in one fixed shuffled order, and each market day takes the next
+  two or three round it, so every run comes round in turn (about every eleven days) and no two days share one.
 - **One at a time.** Like the Heroics tab: you take one, and you're locked to it for the day (`ONE_A_DAY` already
   says so).
 - **At the door,** a level 60 with today's notice gets a third choice beside Normal and Heroic: **Timewalking**. It
@@ -44,8 +44,11 @@ itself.
   the deepest tiers first, and every ability is at the rank that level allows; one learned above it is out of reach
   until you walk back out. Nothing is lost: it all comes back at the door.
 - **Recruits** scale down with you, by the same rule.
-- **The dungeon** stays at its own level, with a bump so a full kit still has to pay attention (about +25% health and
-  +15% damage to start, tuned by `tools/sim_viability.py` the way heroics were).
+- **The dungeon** stays exactly as a normal run has it. A bump was planned, but the sims (the standard party, fourteen
+  bosses from 15 to 39, two fights each) had a scaled 60 party already losing a little more than a native party at the
+  dungeon's level: 24 wins of 28 and 29 deaths against 25 and 16. `MONSTER_BUMP` is there to raise if it plays easy.
+- **Weapon damage** scales by the budget ratio to the 0.8 power, which lands a scaled weapon where a weapon of the
+  dungeon's own level sits.
 - **Walking out** of the dungeons puts everybody back the way they were. Nothing about the scaling is ever saved.
 
 ## Rewards
@@ -57,7 +60,13 @@ normal level".
 - **Loot drops at the dungeon's normal level,** the same drops a normal run gives: good for alts and collections,
   never a rival to endgame gear.
 
-## Build order
+## Built (4 Dec 2026)
+
+`world/timewalking.py`; the door's third button (T); `world/callboard.py` shows the day's runs;
+`tools/build_callboard.py` writes one daily per run (8 Waymarks for the clear), and every boss pays 2 more;
+`tools/qa_timewalking.py` is in the QA gate.
+
+## Build order (as planned)
 
 1. The scaling (`world/timewalking.py`): the effective level, the gear scale, recruits, and back out at the door.
    Sim it against a few runs across the bands before anything else.

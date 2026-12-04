@@ -312,16 +312,18 @@ class Item:
         merged = dict(self.primary_stats)
         for stat, value in self.secondary_stats.items():
             merged[stat] = merged.get(stat, 0) + value
+        # a timewalking copy scales its gems and enchantment with the rest (world/timewalking.py)
+        f = getattr(self, "tw_scale", None) or 1.0
         if self.sockets:
             # gems in the sockets, and the socket bonus when they all fit
             from world.jewelcrafting import socket_stats
             for stat, value in socket_stats(self).items():
-                merged[stat] = merged.get(stat, 0) + value
+                merged[stat] = merged.get(stat, 0) + (value * f if f != 1.0 else value)
         if self.enchant_id:
             # the enchantment read onto it (world/enchanting.py)
             from world.enchanting import stats as _enchant_stats
             for stat, value in _enchant_stats(self).items():
-                merged[stat] = merged.get(stat, 0) + value
+                merged[stat] = merged.get(stat, 0) + (value * f if f != 1.0 else value)
         return merged
 
     def get_rarity_color(self):
@@ -366,6 +368,8 @@ class Item:
 
     def to_dict(self):
         """Serialize for save system."""
+        if getattr(self, "tw_original", None) is not None:
+            return self.tw_original.to_dict()      # a timewalking copy saves as the real item
         return {
             "item_id": self.item_id,
             "name": self.name,
