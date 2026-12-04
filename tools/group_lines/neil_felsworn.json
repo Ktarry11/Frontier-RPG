@@ -1,279 +1,304 @@
 {
- "voice": "neil_felsworn.voice.md",
- "arc": {
-  "shape": "settle",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Now then, everyone, not one method statement between the lot of you. I've seen better planning on a bus to Workington.",
-   "If that had been a decommissioning job, the regulator would've shut us down by the second room, and they'd have been right."
-  ],
-  "g_fire_back": [
-   "Says the marra who walked straight past the sign. It's in capital letters. I painted it twice.",
-   "Aye, fair, that was a good one. I'll give it a half-life of about a week before I stop laughing."
-  ],
-  "g_pile_on": [
-   "Same mistake twice, everyone. At Sellafield the second time is called a trend, and a trend gets a report.",
-   "I'm writing that up as a near miss, with a diagram. You'll all be in the diagram."
-  ],
-  "g_peacemake": "Now then, both of you, stop for a minute and have a brew. Then tell me what happened, step by step, with times, like an incident report. Nobody's in trouble yet.",
-  "g_take_side": "I've heard both. {name} gave me readings. The other one gave me a feeling, and you can't put a feeling in a jar.",
-  "g_left_out": "Carry on, marras. There are jars that want labelling.",
-  "g_include": "Sit down, if you like. I'm only labelling jars, and you can hold the pen. It's surprisingly relaxing, once you get past the contents.",
-  "g_bad_plan": "My plan, everyone: we put up a sign saying do not enter, in capitals, and wait for them to read it. That's never worked once, but I live in hope.",
-  "g_plan_yes": "Aye, that's a proper plan, with steps. I'll stand at the back and watch the numbers.",
-  "g_plan_no": "No, sorry, that plan's got a step missing in the middle, and that's the step that kills people.",
-  "g_hype": "Steady now, everyone. Read the ground, keep your distances, and stay behind me when the green comes out. It doesn't care whose side you're on.",
-  "g_toast": "To all of you, then, and to the sign by the pyre, which none of you have read, and which I love anyway.",
-  "g_cheers": "Cheers to the lot of you. If anybody finds a proper brew on this world, I'll name a jar after them.",
-  "g_quiet_line": "Readings are normal, for now.",
-  "g_after_wipe": "Now then, everyone, nobody move. Readings first, then injuries, and after that we leave slowly, on the route we came in by. Steps, not feelings.",
-  "g_crew": "I'd put every one of you on my permit to work, everyone. That's not a thing I've said about many people.",
-  "g_exasperated": "Everyone, I put up a sign, in capitals, and painted it twice, and every one of you walked straight past it!",
-  "g_love_sharp": "You check the ground before your boots touch it, {name}. I'd have had you on the ponds with me any day.",
-  "g_love_kind": "You explain danger to frightened people and never make them feel daft, {name}. That's harder than the engineering.",
-  "g_love_funny": "That joke was nearly as bad as mine, {name}. I mean that as the highest possible praise.",
-  "g_love_brave": "You go in with a plan, {name}, and you stick to it when it gets frightening. That's the only bravery I've got time for.",
-  "g_love_steady": "No hurry in you, {name}. In twenty years the people who hurried were the ones in the incident log.",
-  "g_love_clever": "You ask the right question first, {name}, before anyone's thought of it. Most people never manage that at all.",
-  "g_love_honest": "You never once said probably today, {name}. I noticed, and I was grateful.",
-  "g_love_quiet": "An evening beside you with the jars and hardly a word, {name}, is about as close to a Sunday on the fells as I get now.",
-  "g_love_fierce": "When you decide a thing's not safe, {name}, nobody gets past you. I'd trust you with my sign.",
-  "g_love_warm": "You're like a brew after a wet walk off Scafell, {name}. Warm, strong, and exactly what everyone needed.",
-  "g_loved": [
-   "Now then, steady on. I'll have to write that down before I believe it.",
-   "Aye, that's kind, marra. I'll keep that on the shelf with the good jars."
-  ],
-  "g_hate_sharp": "Ease off, {name}. Frighten people and they stop reporting their readings, and then you're flying blind.",
-  "g_hate_kind": "It's a scratch, I've logged it. Go and see to the ones who are properly hurt.",
-  "g_hate_funny": "Not now, {name}, the readings are still high. I'll laugh when they're down.",
-  "g_hate_brave": "No plan again, {name}, and the rest of us are writing one round you on the way in.",
-  "g_hate_steady": "You've got to act on the reading you've got sometimes, {name}, not wait for a nicer one.",
-  "g_hate_clever": "Invisible hazards, {name}? Twenty years on the decommissioning programme, but go on, explain them to me.",
-  "g_hate_honest": "Aye, I'm pedantic, {name}. I'd rather be pedantic than be in somebody's report.",
-  "g_hate_quiet": "Give me a number, {name}. I can't do anything with a look on your face.",
-  "g_hate_fierce": "Not everything has to be blown up, {name}. Some of it just has to be labelled and left alone.",
-  "g_hate_warm": "That's a lot of noise, {name}. I'm listening for the ground going bad.",
-  "g_respect": "You and me grate, {name}, and I'm not going to dress it up. But you kept to the plan when it counted, and I've written that in the report with your name spelt right.",
-  "g_call_out": "That was yours, {name}. You skipped a step, and the step was there for a reason.",
-  "g_stung": "Aye, that was a fair reading. I'll go and update the sign.",
-  "g_concede": "I checked every line of my notes, {name}, and your reading was right. Mine was wrong. I've corrected it, in ink.",
-  "g_nod": "Same to you, marra. Now keep still, let me look at that burn.",
-  "g_callback_save": "When the green got away from me, {name}, you pulled me out by the collar. I've written your name in the report as the reason I'm still in it.",
-  "g_callback_clutch": "At the end it was the two of us at the back, {name}, working to the plan while the room came apart, and the plan held. I'd do the job with you again.",
-  "g_callback_callout": "You told me I was hiding behind my clipboard, {name}. Took it badly, I'll admit. Then I looked down, and I was holding a clipboard.",
-  "g_former_rivals": "My first reading on you, {name}, was badly calibrated. I've redone it, and it's much higher.",
-  "g_changed": "Somebody read the sign today, everyone. A young liquidator, all the way to the bottom. She stood exactly where it said. Best day I've had on this world.",
-  "g_unguarded": [
-   "Between ourselves, I've done 196 of the 214 Wainwrights, in order. I was saving the last eighteen for when I retired. I've stopped knowing what retired means.",
-   "I give every danger a number, because a number's something you can plan around. The things I can't give a number to are the ones that keep me up."
-  ],
-  "g_clipped": "Aye, right, as you like.",
-  "g_noticed_open": "Now then, I've not said that much without a clipboard in a long while. It went alright, didn't it.",
-  "arg_ask": [
-   "{player}, you've got both readings in front of you. Which one goes in the report?",
-   "{player} decides, marras, and whoever's wrong updates the sign."
-  ],
-  "arg_backed_me": "Ta for that, {player}. I thought the numbers were right, and it's nice to have it confirmed.",
-  "arg_backed_them": "Aye, fair enough, the morning readings will tell me where I went off.",
-  "arg_stayed_out": "Sensible, keeping out of it. Two engineers with different numbers is no place for a bystander.",
-  "arg_always_their_side": "Their reading wins every time, {player}. I've logged it, and the log's starting to look like a pattern.",
-  "arg_wallflower": "Nobody's going to make the call? Then the method makes it, and anybody can check my working.",
-  "arg_reject": "No, sorry, I'm not signing off on that. The numbers don't support it.",
-  "arg_grumble": "Aye, I'll leave it, but I'm noting my objection in the margin.",
-  "arg_settled": "Right, that's settled and logged. Who's for a brew?",
-  "seen_listens": "You let people give you the whole reading, {player}, top to bottom, before you decide. That's how you catch the number that matters.",
-  "seen_truth": "You give people the dose straight, {player}. Here's what it is, here's what it means, here's what we do. I'd have had you on the safety committee.",
-  "seen_jokes": "Before the bad rooms you find a joke that lets everybody breathe, {player}. Mine make people groan, which is a different service.",
-  "seen_stays_out": "You keep out of the squabbles, {player}, the way a decent shift lead knows it'll blow over by the brew break.",
-  "seen_biased": "One name comes first on every job you plan, {player}, and the others have started reading the rota with a long face.",
-  "seen_harsh": "Your telling-off outweighs the mistake, {player}. Frightened people stop reporting, and that's how near misses turn into incidents.",
-  "seed_right": "You told me to put the clipboard down for one evening, {player}. I said I'd rather not. I did, and the evening went fine without a single reading.",
-  "seed_remember": "What you said is still on my list, {player}, under open actions. I haven't closed it, and I haven't moved it to the bottom either.",
-  "seed_wrong": "I tried it your way for a week, {player}, properly. The results didn't hold, so it's back to the method.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. I'd like to take my own pulse and write it down before I pretend that was fine.",
-  "talk_aftermath_wipe": "Everyone on the floor, {player}. I've been through the sequence three times looking for the step we skipped, and I can't find it, which is worse.",
-  "talk_aftermath_blame_self": "I was at the back watching the numbers, {player}, and I missed one. {name} took what should have been mine.",
-  "talk_aftermath_first_clear": "Same number out as went in, {player}, and not a scratch over the limit! I'm going to update the sign out of pure joy.",
-  "talk_development": "Something I'd like your view on, {player}. I've started planning things here for years ahead. Is that sensible, or is it giving up on something?",
-  "talk_relationship_hard_on": "I was sharp with {name} at the racks, {player}, over a label. It wasn't worth it, and I'll say so.",
-  "talk_relationship_likes_me": "Be honest with me, {player}. With {name}, is it me they like, or just the tea I make?",
-  "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. Off their food, quiet, standing too close to the pyre. I don't like any of those readings.",
-  "talk_relationship_respect_hate": "{name} and I won't be walking the fells together, {player}. But they keep to the plan when it matters, and I'll give them that.",
-  "talk_confrontation_favour": "Every job, {name}'s name is top of the rota, {player}, and the rota's starting to look lopsided. People notice a lopsided rota.",
-  "talk_confrontation_dislike": "{name} and myself are like water and the wrong sort of salt, {player}. Better it's on the record before it's in a fight.",
-  "talk_confrontation_risks": "No plan going in, three times this week, {player}. I can hold the back a long while, but not forever.",
-  "talk_confrontation_wrong": "At supper I was unkind, {player}, about {name}, with everyone listening. I'll correct the record at the same table.",
-  "talk_confrontation_trust": "Do you trust my readings, {player}? I tell you a room's hot, and you walk in.",
-  "talk_confrontation_decided": "That kit was issued to {name}, {player}, and I found out from the log. A proper site tells the crew first.",
-  "talk_lands_aftermath": "Ta, {player}, that's helped. I'll have a brew and turn in.",
-  "talk_lands_development": "Maybe you're right. I'll write it up and look again.",
-  "talk_lands_relationship": "Aye, that's true enough. They're getting a brew from me in the morning, and an apology with it.",
-  "talk_lands_confrontation": "Right, that's fair, and logged as closed.",
-  "talk_shrug_aftermath": "Maybe it reads better in the morning.",
-  "talk_shrug_development": "Maybe, maybe not. I'll keep notes.",
-  "talk_shrug_relationship": "They'll come round, given a few half-lives.",
-  "talk_shrug_confrontation": "If you're sure, then. I'll keep my eye on the numbers.",
-  "talk_stings_aftermath": "That was uncalled for, {player}, and tonight of all nights.",
-  "talk_stings_development": "So I'm just the man with the clipboard. Aye, that's noted.",
-  "talk_stings_relationship": "That was out of order, {player}, and I think you know it.",
-  "talk_stings_confrontation": "Right, that'll do for tonight. I'll be at the racks.",
-  "talk_door_closed": "Not now, if you don't mind. These jars won't label themselves.",
-  "arc_cracks": "A young liquidator read the sign today, {player}, all the way to the bottom, and stood exactly where it said. I went and made a brew so nobody would see my face.",
-  "arc_turn": "The green fire came to me like a bad habit, {player}. It's easy, and I've never trusted anything easy. I've decided it gets a written plan, same as everything, and I've decided I'm staying put to write it.",
-  "arc_become": "I've stopped packing a bag, everyone. My wife Gillian did the crossword in pen, every day, and finished it. I write to her by every cart. But this camp's my site now, and the sign won't update itself.",
-  "arc_failed": "I'll keep the racks and the jars, {player}. I've stopped expecting the plan to go anywhere.",
-  "alt_turn": "I used the green today without writing the plan first, {player}, and it worked. That's what bothers me. It's easier than the steps, and I've always known easy is how it gets you.",
-  "alt_become": "The plans are shorter now, everyone. A line, sometimes. The green does what I ask, and it doesn't need a method statement. I still update the sign. I don't always read it.",
-  "g_roast_after": "Now then, everyone, no method statement again. Every one of you's on my permit anyway, and this is my site now.",
-  "g_after_wipe_after": "Stay put, all of you. Readings, then injuries, then out the way we came, slowly. There's a written plan for exactly this, and it says we'll be alright.",
-  "g_toast_after": "To all of you, and to Ariden's Watch, which I've decided is where I live.",
-  "g_crew_after": "Every one of you's on my permit to work, everyone, and I've told you about Gillian, which I've told nobody.",
-  "g_quiet_line_after": "Readings normal, and the sign's up to date.",
-  "g_loved_after": [
-   "Now then, steady on. I'll tell Gillian about you in the next letter.",
-   "Aye, that's kind. That goes on the good shelf, at the front."
-  ],
-  "g_roast_alt_after": "That was untidy, everyone. Next time I'll just burn the room and we'll skip the plan.",
-  "g_after_wipe_alt_after": "Stay put, all of you. I'll deal with what's left. You don't need a plan for green fire, it turns out.",
-  "g_toast_alt_after": "To all of you. Nobody hurt, and it didn't take a single written step.",
-  "g_crew_alt_after": "You're still on my permit, everyone. The permit's just got a lot shorter.",
-  "g_quiet_line_alt_after": "Readings are fine, probably.",
-  "g_loved_alt_after": [
-   "Aye, ta for that. I'll put it somewhere.",
-   "That's kind, marra. Maybe I'll come back to it."
-  ],
-  "lately_lean": "Was caught smiling after someone read his sign all the way to the bottom.",
-  "lately_lean_alt": "Writes shorter plans these days before he uses the green.",
-  "lately_set": "Talks about the camp's future in years, and has stopped packing.",
-  "lately_set_alt": "Uses the green without writing anything down first, and knows it.",
-  "lately_done": "Calls Ariden's Watch his site, and keeps the sign up to date.",
-  "lately_done_alt": "Still calm and precise, and says probably now, sometimes.",
-  "lately_failed": "Keeps the racks, and says he's stopped expecting the plan to go anywhere."
- },
- "history": [
-  {
-   "id": "the_ponds",
-   "stage": 0,
-   "open": "Twenty years at Sellafield, {player}, on the decommissioning programme. Taking apart buildings that were never meant to be taken apart, very slowly, with a plan for every single bolt.",
-   "options": [
-    {
-     "text": "How slow is slow?",
-     "reply": "One room took us four years. We were early. The regulator sent a card.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "That sounds dangerous.",
-     "reply": "It's only dangerous if you guess. We didn't guess. Everything had a number, and every number had a plan.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Why that job?",
-     "reply": "My dad was a fitter there. Somebody had to tidy up after the people who built it, and I'm a very tidy person.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "voice": "neil_felsworn.voice.md",
+  "arc": {
+    "shape": "settle",
+    "alt": "slide"
   },
-  {
-   "id": "the_fells",
-   "stage": 1,
-   "open": "Every Sunday I walked the fells, {player}, rain or not, and it was mostly rain. I've done 196 of the 214 Wainwright summits, in order, with the date and the weather written down for every one.",
-   "options": [
-    {
-     "text": "Why in order?",
-     "reply": "Because it's the right way to do it, and because it's very satisfying to tick a list.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Eighteen left?",
-     "reply": "Aye, the last eighteen. I was saving them for retirement, and I couldn't tell you now what retirement looks like.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What's your favourite?",
-     "reply": "Haystacks, in October, with the fog lifting off the tarn. Wainwright had his ashes scattered there, which was a sensible choice.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Now then, everyone, not one method statement between the lot of you. I've seen better planning on a bus to Workington.",
+      "If that had been a decommissioning job, the regulator would've shut us down by the second room, and they'd have been right."
+    ],
+    "g_fire_back": [
+      "Says the marra who walked straight past the sign. It's in capital letters. I painted it twice.",
+      "Aye, fair, that was a good one. I'll give it a half-life of about a week before I stop laughing."
+    ],
+    "g_pile_on": [
+      "Same mistake twice, everyone. At Sellafield the second time is called a trend, and a trend gets a report.",
+      "I'm writing that up as a near miss, with a diagram. You'll all be in the diagram."
+    ],
+    "g_peacemake": "Now then, both of you, stop for a minute and have a brew. Then tell me what happened, step by step, with times, like an incident report. Nobody's in trouble yet.",
+    "g_take_side": "I've heard both. {name} gave me readings. The other one gave me a feeling, and you can't put a feeling in a jar.",
+    "g_left_out": "Carry on, marras. There are jars that want labelling.",
+    "g_include": "Sit down, if you like. I'm only labelling jars, and you can hold the pen. It's surprisingly relaxing, once you get past the contents.",
+    "g_bad_plan": "My plan, everyone: we put up a sign saying do not enter, in capitals, and wait for them to read it. That's never worked once, but I live in hope.",
+    "g_plan_yes": "Aye, that's a proper plan, with steps. I'll stand at the back and watch the numbers.",
+    "g_plan_no": "No, sorry, that plan's got a step missing in the middle, and that's the step that kills people.",
+    "g_hype": "Steady now, everyone. Read the ground, keep your distances, and stay behind me when the green comes out. It doesn't care whose side you're on.",
+    "g_toast": "To all of you, then, and to the sign by the pyre, which none of you have read, and which I love anyway.",
+    "g_cheers": "Cheers to the lot of you. If anybody finds a proper brew on this world, I'll name a jar after them.",
+    "g_quiet_line": "Readings are normal, for now.",
+    "g_after_wipe": "Now then, everyone, nobody move. Readings first, then injuries, and after that we leave slowly, on the route we came in by. Steps, not feelings.",
+    "g_crew": "I'd put every one of you on my permit to work, everyone. That's not a thing I've said about many people.",
+    "g_exasperated": "Everyone, I put up a sign, in capitals, and painted it twice, and every one of you walked straight past it!",
+    "g_love_sharp": "You check the ground before your boots touch it, {name}. I'd have had you on the ponds with me any day.",
+    "g_love_kind": "You explain danger to frightened people and never make them feel daft, {name}. That's harder than the engineering.",
+    "g_love_funny": "That joke was nearly as bad as mine, {name}. I mean that as the highest possible praise.",
+    "g_love_brave": "You go in with a plan, {name}, and you stick to it when it gets frightening. That's the only bravery I've got time for.",
+    "g_love_steady": "No hurry in you, {name}. In twenty years the people who hurried were the ones in the incident log.",
+    "g_love_clever": "You ask the right question first, {name}, before anyone's thought of it. Most people never manage that at all.",
+    "g_love_honest": "You never once said probably today, {name}. I noticed, and I was grateful.",
+    "g_love_quiet": "An evening beside you with the jars and hardly a word, {name}, is about as close to a Sunday on the fells as I get now.",
+    "g_love_fierce": "When you decide a thing's not safe, {name}, nobody gets past you. I'd trust you with my sign.",
+    "g_love_warm": "You're like a brew after a wet walk off Scafell, {name}. Warm, strong, and exactly what everyone needed.",
+    "g_loved": [
+      "Now then, steady on. I'll have to write that down before I believe it.",
+      "Aye, that's kind, marra. I'll keep that on the shelf with the good jars."
+    ],
+    "g_hate_sharp": "Ease off, {name}. Frighten people and they stop reporting their readings, and then you're flying blind.",
+    "g_hate_kind": "It's a scratch, I've logged it. Go and see to the ones who are properly hurt.",
+    "g_hate_funny": "Not now, {name}, the readings are still high. I'll laugh when they're down.",
+    "g_hate_brave": "No plan again, {name}, and the rest of us are writing one round you on the way in.",
+    "g_hate_steady": "You've got to act on the reading you've got sometimes, {name}, not wait for a nicer one.",
+    "g_hate_clever": "Invisible hazards, {name}? Twenty years on the decommissioning programme, but go on, explain them to me.",
+    "g_hate_honest": "Aye, I'm pedantic, {name}. I'd rather be pedantic than be in somebody's report.",
+    "g_hate_quiet": "Give me a number, {name}. I can't do anything with a look on your face.",
+    "g_hate_fierce": "Not everything has to be blown up, {name}. Some of it just has to be labelled and left alone.",
+    "g_hate_warm": "That's a lot of noise, {name}. I'm listening for the ground going bad.",
+    "g_respect": "You and me grate, {name}, and I'm not going to dress it up. But you kept to the plan when it counted, and I've written that in the report with your name spelt right.",
+    "g_call_out": "That was yours, {name}. You skipped a step, and the step was there for a reason.",
+    "g_stung": "Aye, that was a fair reading. I'll go and update the sign.",
+    "g_concede": "I checked every line of my notes, {name}, and your reading was right. Mine was wrong. I've corrected it, in ink.",
+    "g_nod": "Same to you, marra. Now keep still, let me look at that burn.",
+    "g_callback_save": "When the green got away from me, {name}, you pulled me out by the collar. I've written your name in the report as the reason I'm still in it.",
+    "g_callback_clutch": "At the end it was the two of us at the back, {name}, working to the plan while the room came apart, and the plan held. I'd do the job with you again.",
+    "g_callback_callout": "You told me I was hiding behind my clipboard, {name}. Took it badly, I'll admit. Then I looked down, and I was holding a clipboard.",
+    "g_former_rivals": "My first reading on you, {name}, was badly calibrated. I've redone it, and it's much higher.",
+    "g_changed": "Somebody read the sign today, everyone. A young liquidator, all the way to the bottom. She stood exactly where it said. Best day I've had on this world.",
+    "g_unguarded": [
+      "Between ourselves, I've done 196 of the 214 Wainwrights, in order. I was saving the last eighteen for when I retired. I've stopped knowing what retired means.",
+      "I give every danger a number, because a number's something you can plan around. The things I can't give a number to are the ones that keep me up."
+    ],
+    "g_clipped": "Aye, right, as you like.",
+    "g_noticed_open": "Now then, I've not said that much without a clipboard in a long while. It went alright, didn't it.",
+    "arg_ask": [
+      "{player}, you've got both readings in front of you. Which one goes in the report?",
+      "{player} decides, marras, and whoever's wrong updates the sign."
+    ],
+    "arg_backed_me": "Ta for that, {player}. I thought the numbers were right, and it's nice to have it confirmed.",
+    "arg_backed_them": "Aye, fair enough, the morning readings will tell me where I went off.",
+    "arg_stayed_out": "Sensible, keeping out of it. Two engineers with different numbers is no place for a bystander.",
+    "arg_always_their_side": "Their reading wins every time, {player}. I've logged it, and the log's starting to look like a pattern.",
+    "arg_wallflower": "Nobody's going to make the call? Then the method makes it, and anybody can check my working.",
+    "arg_reject": "No, sorry, I'm not signing off on that. The numbers don't support it.",
+    "arg_grumble": "Aye, I'll leave it, but I'm noting my objection in the margin.",
+    "arg_settled": "Right, that's settled and logged. Who's for a brew?",
+    "seen_listens": "You let people give you the whole reading, {player}, top to bottom, before you decide. That's how you catch the number that matters.",
+    "seen_truth": "You give people the dose straight, {player}. Here's what it is, here's what it means, here's what we do. I'd have had you on the safety committee.",
+    "seen_jokes": "Before the bad rooms you find a joke that lets everybody breathe, {player}. Mine make people groan, which is a different service.",
+    "seen_stays_out": "You keep out of the squabbles, {player}, the way a decent shift lead knows it'll blow over by the brew break.",
+    "seen_biased": "One name comes first on every job you plan, {player}, and the others have started reading the rota with a long face.",
+    "seen_harsh": "Your telling-off outweighs the mistake, {player}. Frightened people stop reporting, and that's how near misses turn into incidents.",
+    "seed_right": "You told me to put the clipboard down for one evening, {player}. I said I'd rather not. I did, and the evening went fine without a single reading.",
+    "seed_remember": "What you said is still on my list, {player}, under open actions. I haven't closed it, and I haven't moved it to the bottom either.",
+    "seed_wrong": "I tried it your way for a week, {player}, properly. The results didn't hold, so it's back to the method.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. I'd like to take my own pulse and write it down before I pretend that was fine.",
+    "talk_aftermath_wipe": "Everyone on the floor, {player}. I've been through the sequence three times looking for the step we skipped, and I can't find it, which is worse.",
+    "talk_aftermath_blame_self": "I was at the back watching the numbers, {player}, and I missed one. {name} took what should have been mine.",
+    "talk_aftermath_first_clear": "Same number out as went in, {player}, and not a scratch over the limit! I'm going to update the sign out of pure joy.",
+    "talk_development": "Something I'd like your view on, {player}. I've started planning things here for years ahead. Is that sensible, or is it giving up on something?",
+    "talk_relationship_hard_on": "I was sharp with {name} at the racks, {player}, over a label. It wasn't worth it, and I'll say so.",
+    "talk_relationship_likes_me": "Be honest with me, {player}. With {name}, is it me they like, or just the tea I make?",
+    "talk_relationship_acting_off": "Keep an eye on {name} for me, {player}. Off their food, quiet, standing too close to the pyre. I don't like any of those readings.",
+    "talk_relationship_respect_hate": "{name} and I won't be walking the fells together, {player}. But they keep to the plan when it matters, and I'll give them that.",
+    "talk_confrontation_favour": "Every job, {name}'s name is top of the rota, {player}, and the rota's starting to look lopsided. People notice a lopsided rota.",
+    "talk_confrontation_dislike": "{name} and myself are like water and the wrong sort of salt, {player}. Better it's on the record before it's in a fight.",
+    "talk_confrontation_risks": "No plan going in, three times this week, {player}. I can hold the back a long while, but not forever.",
+    "talk_confrontation_wrong": "At supper I was unkind, {player}, about {name}, with everyone listening. I'll correct the record at the same table.",
+    "talk_confrontation_trust": "Do you trust my readings, {player}? I tell you a room's hot, and you walk in.",
+    "talk_confrontation_decided": "That kit was issued to {name}, {player}, and I found out from the log. A proper site tells the crew first.",
+    "talk_lands_aftermath": "Ta, {player}, that's helped. I'll have a brew and turn in.",
+    "talk_lands_development": "Maybe you're right. I'll write it up and look again.",
+    "talk_lands_relationship": "Aye, that's true enough. They're getting a brew from me in the morning, and an apology with it.",
+    "talk_lands_confrontation": "Right, that's fair, and logged as closed.",
+    "talk_shrug_aftermath": "Maybe it reads better in the morning.",
+    "talk_shrug_development": "Maybe, maybe not. I'll keep notes.",
+    "talk_shrug_relationship": "They'll come round, given a few half-lives.",
+    "talk_shrug_confrontation": "If you're sure, then. I'll keep my eye on the numbers.",
+    "talk_stings_aftermath": "That was uncalled for, {player}, and tonight of all nights.",
+    "talk_stings_development": "So I'm just the man with the clipboard. Aye, that's noted.",
+    "talk_stings_relationship": "That was out of order, {player}, and I think you know it.",
+    "talk_stings_confrontation": "Right, that'll do for tonight. I'll be at the racks.",
+    "talk_door_closed": "Not now, if you don't mind. These jars won't label themselves.",
+    "arc_cracks": "A young liquidator read the sign today, {player}, all the way to the bottom, and stood exactly where it said. I went and made a brew so nobody would see my face.",
+    "arc_turn": "The green fire came to me like a bad habit, {player}. It's easy, and I've never trusted anything easy. I've decided it gets a written plan, same as everything, and I've decided I'm staying put to write it.",
+    "arc_become": "I've stopped packing a bag, everyone. My wife Gillian did the crossword in pen, every day, and finished it. I write to her by every cart. But this camp's my site now, and the sign won't update itself.",
+    "arc_failed": "I'll keep the racks and the jars, {player}. I've stopped expecting the plan to go anywhere.",
+    "alt_turn": "I used the green today without writing the plan first, {player}, and it worked. That's what bothers me. It's easier than the steps, and I've always known easy is how it gets you.",
+    "alt_become": "The plans are shorter now, everyone. A line, sometimes. The green does what I ask, and it doesn't need a method statement. I still update the sign. I don't always read it.",
+    "g_roast_after": "Now then, everyone, no method statement again. Every one of you's on my permit anyway, and this is my site now.",
+    "g_after_wipe_after": "Stay put, all of you. Readings, then injuries, then out the way we came, slowly. There's a written plan for exactly this, and it says we'll be alright.",
+    "g_toast_after": "To all of you, and to Ariden's Watch, which I've decided is where I live.",
+    "g_crew_after": "Every one of you's on my permit to work, everyone, and I've told you about Gillian, which I've told nobody.",
+    "g_quiet_line_after": "Readings normal, and the sign's up to date.",
+    "g_loved_after": [
+      "Now then, steady on. I'll tell Gillian about you in the next letter.",
+      "Aye, that's kind. That goes on the good shelf, at the front."
+    ],
+    "g_roast_alt_after": "That was untidy, everyone. Next time I'll just burn the room and we'll skip the plan.",
+    "g_after_wipe_alt_after": "Stay put, all of you. I'll deal with what's left. You don't need a plan for green fire, it turns out.",
+    "g_toast_alt_after": "To all of you. Nobody hurt, and it didn't take a single written step.",
+    "g_crew_alt_after": "You're still on my permit, everyone. The permit's just got a lot shorter.",
+    "g_quiet_line_alt_after": "Readings are fine, probably.",
+    "g_loved_alt_after": [
+      "Aye, ta for that. I'll put it somewhere.",
+      "That's kind, marra. Maybe I'll come back to it."
+    ],
+    "lately_lean": "Was caught smiling after someone read his sign all the way to the bottom.",
+    "lately_lean_alt": "Writes shorter plans these days before he uses the green.",
+    "lately_set": "Talks about the camp's future in years, and has stopped packing.",
+    "lately_set_alt": "Uses the green without writing anything down first, and knows it.",
+    "lately_done": "Calls Ariden's Watch his site, and keeps the sign up to date.",
+    "lately_done_alt": "Still calm and precise, and says probably now, sometimes.",
+    "lately_failed": "Keeps the racks, and says he's stopped expecting the plan to go anywhere.",
+    "talk_re_aftermath_comfort": "Aye, ta, {player}. Everyone's still on the register, which is the minimum requirement.",
+    "talk_re_aftermath_tough": "Now then, that's the right attitude. We revise the method statement and go again.",
+    "talk_re_aftermath_joke": "Not now, marra, please. The readings are still too high for jokes.",
+    "talk_re_aftermath_honest": "Step by step, then. We skipped the second check at the second room, and the dose came from there.",
+    "talk_re_aftermath_listen": "Not much to report yet, marra. I'll write a line in the report while you sit.",
+    "talk_re_clear_comfort": "Aye, I'll enjoy it, within limits. A brew the colour of a brick, ideally.",
+    "talk_re_clear_tough": "Aye, true enough. One clean job doesn't decommission the whole site.",
+    "talk_re_clear_joke": "More loot, aye, and I'll label every jar of it properly.",
+    "talk_re_clear_honest": "Ta, {player}, but the permit to work had everyone's name on it, not mine alone.",
+    "talk_re_clear_listen": "Same number out as went in, and not a reading over the limit. That's the best report there is.",
+    "talk_re_development_comfort": "Aye, ta, {player}. I'll note it and check it again next month.",
+    "talk_re_development_tough": "Aye, own it, then. I'll stop waiting to be posted somewhere else.",
+    "talk_re_development_joke": "The fire's the warmest point, marra. I'm nesh about the cold, everyone knows.",
+    "talk_re_development_honest": "Like Ariden's Watch turning from a posting into a post. Odd feeling, after years of counting down.",
+    "talk_re_development_listen": "Ta for the time, marra. Maybe this is my post now, and I'll update the sign to say so.",
+    "talk_re_relationship_comfort": "Ta for that, {player}. Careful with {name}, as with an old pond.",
+    "talk_re_relationship_tough": "Aye, that's true enough. A brew and an apology for {name} in the morning.",
+    "talk_re_relationship_joke": "That's a half-life of a joke, {player}. I'll pass it on to {name}, they'll find it radiant.",
+    "talk_re_relationship_honest": "Aye, that's {name} and myself measured right.",
+    "talk_re_relationship_listen": "{name} won't read the sign either, marra, and it worries me.",
+    "talk_re_confrontation_comfort": "Ta, {player}, noted and filed.",
+    "talk_re_confrontation_tough": "Right, your decision. I'll be at the racks.",
+    "talk_re_confrontation_joke": "That's a poor pun, {player}, and I respect it.",
+    "talk_re_confrontation_honest": "Ta, that's honest, and I'll put it in the report.",
+    "talk_re_confrontation_listen": "My view is that everyone reads the same sign, marra, and the sign applies to all."
   },
-  {
-   "id": "the_green",
-   "stage": 2,
-   "open": "The first time green fire came out of my hands, {player}, I put it out, filled in a report, and then tried again. I'll be honest with you, it's easy, and nothing easy has ever been safe in my experience.",
-   "options": [
+  "history": [
     {
-     "text": "Easy?",
-     "reply": "Aye, it's easy, and everything dangerous I ever worked with took effort, and this takes none. It's like a bad habit you didn't know you had.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_ponds",
+      "stage": 0,
+      "open": "Twenty years at Sellafield, {player}, on the decommissioning programme. Taking apart buildings that were never meant to be taken apart, very slowly, with a plan for every single bolt.",
+      "options": [
+        {
+          "text": "How slow is slow?",
+          "reply": "One room took us four years. We were early. The regulator sent a card.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "That sounds dangerous.",
+          "reply": "It's only dangerous if you guess. We didn't guess. Everything had a number, and every number had a plan.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Why that job?",
+          "reply": "My dad was a fitter there. Somebody had to tidy up after the people who built it, and I'm a very tidy person.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "You seem to have it under control.",
-     "reply": "That's because there's a plan for it, written down, and I read it every morning. The day I stop reading it is the day you worry.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "the_fells",
+      "stage": 1,
+      "open": "Every Sunday I walked the fells, {player}, rain or not, and it was mostly rain. I've done 196 of the 214 Wainwright summits, in order, with the date and the weather written down for every one.",
+      "options": [
+        {
+          "text": "Why in order?",
+          "reply": "Because it's the right way to do it, and because it's very satisfying to tick a list.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Eighteen left?",
+          "reply": "Aye, the last eighteen. I was saving them for retirement, and I couldn't tell you now what retirement looks like.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What's your favourite?",
+          "reply": "Haystacks, in October, with the fog lifting off the tarn. Wainwright had his ashes scattered there, which was a sensible choice.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "Did you file the report?",
-     "reply": "Of course I did. Nobody had a form for it, so I designed one. The warlocks found it maddening.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "the_green",
+      "stage": 2,
+      "open": "The first time green fire came out of my hands, {player}, I put it out, filled in a report, and then tried again. I'll be honest with you, it's easy, and nothing easy has ever been safe in my experience.",
+      "options": [
+        {
+          "text": "Easy?",
+          "reply": "Aye, it's easy, and everything dangerous I ever worked with took effort, and this takes none. It's like a bad habit you didn't know you had.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "You seem to have it under control.",
+          "reply": "That's because there's a plan for it, written down, and I read it every morning. The day I stop reading it is the day you worry.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you file the report?",
+          "reply": "Of course I did. Nobody had a form for it, so I designed one. The warlocks found it maddening.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "Here's something I keep back, {player}, and you're owed it. My wife Gillian taught maths, did the crossword in pen every day, and finished it. I haven't found her. I write to her by every cart, to anyone who might know her.",
+      "options": [
+        {
+          "text": "You'll find her.",
+          "reply": "Maybe so, aye. I'd like a number on that, but there isn't one, so I'll take your word.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "She was cleverer than me and never let me forget it. She used to read my reports and correct the grammar. I'll tell you more over a brew.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, you and me, then. On site that means you're on my permit for life, and I'll always give you the true reading, good or bad.",
+      "options": [
+        {
+          "text": "And I'll always read the sign.",
+          "reply": "Now then, that's the nicest thing anybody's said to me on this world.",
+          "trust": 3
+        },
+        {
+          "text": "Always the true reading?",
+          "reply": "Always, aye, without fail. I'd sooner lose a friend than dose one.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I went over it with a brew, {player}, step by step, and closed it out.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Aye, it is. An open action's a weight in your pocket.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a bit, in different places. Most incident reports end that way.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "Here's something I keep back, {player}, and you're owed it. My wife Gillian taught maths, did the crossword in pen every day, and finished it. I haven't found her. I write to her by every cart, to anyone who might know her.",
-   "options": [
-    {
-     "text": "You'll find her.",
-     "reply": "Maybe so, aye. I'd like a number on that, but there isn't one, so I'll take your word.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "She was cleverer than me and never let me forget it. She used to read my reports and correct the grammar. I'll tell you more over a brew.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, you and me, then. On site that means you're on my permit for life, and I'll always give you the true reading, good or bad.",
-   "options": [
-    {
-     "text": "And I'll always read the sign.",
-     "reply": "Now then, that's the nicest thing anybody's said to me on this world.",
-     "trust": 3
-    },
-    {
-     "text": "Always the true reading?",
-     "reply": "Always, aye, without fail. I'd sooner lose a friend than dose one.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I went over it with a brew, {player}, step by step, and closed it out.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Aye, it is. An open action's a weight in your pocket.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a bit, in different places. Most incident reports end that way.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
