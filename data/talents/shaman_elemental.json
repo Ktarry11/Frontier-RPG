@@ -329,7 +329,7 @@
     {
       "talent_id": "shaman_elemental_elemental_oath",
       "name": "Elemental Oath",
-      "description": "Increases your spell damage by 5% per rank.",
+      "description": "Raises the spell critical strike chance of everyone in your party by 2.5% per rank, in every fight.",
       "node_type": "passive",
       "tier": 4,
       "max_points": 2,
@@ -337,11 +337,14 @@
       "hex_x": -1,
       "hex_y": 2,
       "effects": {
-        "spell_damage": 0.05
+        "party_aura_crit_chance_spell": 2.5
       },
       "_source": "WotLK row 4, NEW to our tree: 'While Clearcasting from Elemental Focus is active, you deal 5%/10% more spell damage. In addition, party and raid members gain 5% spell critical chance.' DEPARTURE on both clauses - nothing reads whether the ACTOR carries a specific buff as a condition on a damage modifier, and a talent effect can never reach an ally. Delivered unconditionally at the real 10%. The real talent requires Elemental Mastery, reproduced. spell_damage is a FRACTION.",
       "connected_to": [
         "shaman_elemental_elemental_mastery"
+      ],
+      "_tuning": [
+        "3 Dec 2026, Kyle's shaman pass: \"build a proper ... elemental oath\"."
       ]
     },
     {
@@ -411,19 +414,22 @@
     {
       "talent_id": "shaman_elemental_totem_of_wrath",
       "name": "Totem of Wrath",
-      "description": "Increases your spell power by 60.",
-      "node_type": "passive",
+      "description": "Teaches Totem of Wrath, a Fire totem that raises your party's Spell Power and spell critical strike chance.",
+      "node_type": "active",
       "tier": 5,
       "max_points": 1,
       "cost_per_point": 1,
       "hex_x": -1,
       "hex_y": 4,
       "effects": {
-        "spell_power": 60
+        "unlock_ability": "shaman_totem_of_wrath"
       },
       "_source": "WotLK row 5: 'Summons a Totem of Wrath with 5 health at the feet of the caster. The totem increases spell power by 100 for all party and raid members.' DEPARTURE - there is no Totem of Wrath ability to summon and a talent effect can never reach an ally. Delivered as spell power for the shaman at a reduced value, since it is now permanent and personal rather than a totem occupying a Fire slot. spell_power in a talent effect is FLAT.",
       "connected_to": [
         "shaman_elemental_elemental_oath"
+      ],
+      "_tuning": [
+        "3 Dec 2026, Kyle's shaman pass: \"build a proper totem of wrath\"."
       ]
     },
     {

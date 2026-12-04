@@ -1127,7 +1127,13 @@ class StatusEffectMixin:
         # re-adding itself.
         replaced_name = None
         if effect.exclusive_group:
+            # A TOTEM SLOT IS ONE SHAMAN'S (Kyle, 3 Dec 2026: "shaman totems should be by player and only overlap if same
+            # ones are cast - currently two shamans in a team are useless"). Another shaman's Stoneskin doesn't knock
+            # your Strength of Earth off the party; the same totem from two shamans is still one copy (same effect_id).
+            per_caster = str(effect.exclusive_group).startswith("shaman_totem_")
             for existing in list(effects):
+                if per_caster and (getattr(existing, "source_name", None) or "") != (effect.source_name or ""):
+                    continue
                 if (existing.exclusive_group == effect.exclusive_group
                         and existing.effect_id != effect.effect_id):
                     replaced_name = existing.name
