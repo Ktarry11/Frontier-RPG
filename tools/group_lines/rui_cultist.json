@@ -1,279 +1,304 @@
 {
- "voice": "rui_cultist.voice.md",
- "arc": {
-  "shape": "faith",
-  "alt": "slide"
- },
- "lines": {
-  "g_roast": [
-   "Desculpa, everyone, but I've seen the Peniche boats come in through a gale more tidily than we went through that.",
-   "That was a net hauled up in a tangle, everyone, sorry. My father would have sat us all down to mend it before supper."
-  ],
-  "g_fire_back": [
-   "Sorry, but you're the one who tried to fish with a sword yesterday. I saw it, and I didn't tell anyone.",
-   "Pois, that's fair, you got me there. I won't argue with it."
-  ],
-  "g_pile_on": [
-   "Twice in one day, everyone, the same tangle. On the boat we'd have laughed, gently, and then fixed it.",
-   "Desculpa, but that one goes in the logbook, quietly, next to the time the skipper dropped the radio overboard."
-  ],
-  "g_peacemake": "Please, both of you, sorry, could we stop for a moment? The sea's very calm tonight, and it seems a shame to waste it shouting.",
-  "g_take_side": "Sorry, I think {name} is right this time. I listened carefully, and I'm sorry to the other side.",
-  "g_left_out": "No, please, carry on. I'll be by the fire, mending something.",
-  "g_include": "Come and sit nearer the fire, if you like. It's warmer here, and I won't ask you anything.",
-  "g_bad_plan": "I have a plan, sorry, it's not a good one. We wait until they're all asleep, and then we wait some more, and maybe they leave.",
-  "g_plan_yes": "Yes, obrigado, that's sound. I'll stay behind you.",
-  "g_plan_no": "Sorry, no, not that one. It feels like taking the boat out with the glass falling.",
-  "g_hype": "Careful now, everyone, and steady. Stay where I can reach you, and I'll keep you standing, I promise.",
-  "g_toast": "A small toast, sorry, I'm no good at these. To all of you, and to a quiet sea tomorrow.",
-  "g_cheers": "Saude, everyone, and obrigado for letting me sit with you.",
-  "g_quiet_line": "Well, the tide's turning, I think.",
-  "g_after_wipe": "Everyone stay still, please, I'm coming. It's alright, I can mend this, I can mend all of it. Just breathe for me.",
-  "g_crew": "You're my crew, I think, if that's alright. On the boats you trust the man beside you with your life, every night, and I would.",
-  "g_exasperated": "Meu Deus, please, everyone, I asked you to stay where I could reach you, I asked so nicely, and you all ran off like gulls after a trawler.",
-  "g_love_sharp": "You see the weather turning before the rest of us, {name}, like a skipper reading the sky. I'm grateful, really.",
-  "g_love_kind": "You never assume the worst of me, {name}. Hardly anyone does that, obrigado.",
-  "g_love_funny": "You make me laugh even when I'm frightened, {name}, and I'm frightened a lot, so it's worth a great deal.",
-  "g_love_brave": "You go into the dark like it's nothing, {name}. I can't, and I'm sorry, but I admire it very much.",
-  "g_love_steady": "You're like the lighthouse at Cabo Carvoeiro, {name}. Whatever the weather does, there you are.",
-  "g_love_clever": "You understand things before anyone explains them, {name}, which is lucky, because I can't explain much.",
-  "g_love_honest": "You mean what you say, {name}, all of it. I can't always, so I'm glad somebody does.",
-  "g_love_quiet": "A whole evening beside you, {name}, mending and not talking. It's like the boat after the nets are in, thank you.",
-  "g_love_fierce": "Nobody gets past you to the rest of us, {name}. I've watched you, and I feel very safe behind you, sorry, it's true.",
-  "g_love_warm": "You're like a summer night on the Peniche harbour, {name}, sardines on the grill and the whole town out.",
-  "g_loved": [
-   "Oh, desculpa, obrigado, now I've no idea where to look.",
-   "That's very kind, really. I'll keep it, quietly, if that's alright."
-  ],
-  "g_hate_sharp": "Please, {name}, gentler. People hear you just fine without the edge, sorry.",
-  "g_hate_kind": "I'm alright, really, sorry, please look after somebody else. I'd rather you did.",
-  "g_hate_funny": "Desculpa, {name}, not now, please. Somebody's hurt, and I need to listen.",
-  "g_hate_brave": "You keep running off where I can't reach you, {name}, desculpa, but I can't mend what I can't reach.",
-  "g_hate_steady": "Sometimes the boat has to go out, {name}, even when the weather isn't perfect. Waiting can sink you too.",
-  "g_hate_clever": "Sorry, {name}, but you don't need to explain the sea to me. Twenty years on it, every night.",
-  "g_hate_honest": "Yes, I know, {name}, I apologise too much. You've told me. Desculpa, I just did it again.",
-  "g_hate_quiet": "Please tell me, {name}, if it hurts. I'm no good at guessing where.",
-  "g_hate_fierce": "It doesn't always have to be a fight, {name}. Some days you just bring the nets in and go home.",
-  "g_hate_warm": "You're very loud, sorry, {name}, very bright. I'm a quiet person, and it's a lot sometimes.",
-  "g_respect": "We don't sit easily together, {name}, I know that, and I'm sorry for my part. But you stood in front of me while I worked, and I won't forget it.",
-  "g_call_out": "Sorry, {name}, but that one was yours. You moved out of my reach, and I couldn't get to you in time.",
-  "g_stung": "Ah, yes, that one went in. I'll be by the water for a while.",
-  "g_concede": "You had it right, {name}, sorry, I should have listened. I turned it over all night, close to the flames.",
-  "g_nod": "Obrigado, and you too. Now hold still, please, you're bleeding a little.",
-  "g_callback_save": "The night you carried me back, {name}, it was very dark, and I was very frightened. You didn't let go. I think about that more than I say.",
-  "g_callback_clutch": "At the end it was only you and me on our feet, {name}. I wasn't afraid, because you were there, and that's never happened before.",
-  "g_callback_callout": "After what you said to me, {name}, I walked by the sea until morning. You were right, sorry. I'm better for it.",
-  "g_former_rivals": "At first I was sure you'd never trust me, {name}, and I couldn't blame you. I'm glad I was wrong, really.",
-  "g_changed": "I slept a little further from the fire last night, everyone. Not much, a blanket's width. It felt like a long way.",
-  "g_unguarded": [
-   "Just us, so, sorry, I'll say this much. It's louder in the dark. That's why the fire, and that's all I can say.",
-   "Between us, I've asked five people now how to get something out of a person. Priests, shamans, nobody had an answer. I'll ask a sixth."
-  ],
-  "g_clipped": "Sorry, yes, of course.",
-  "g_noticed_open": "Oh, that was a whole story, all of it, from start to finish. Please, if you have another, I'm listening.",
-  "arg_ask": [
-   "Sorry, {player}, could you decide for us? I don't like arguing, and I'm bad at it.",
-   "Maybe {player} can choose, gently, and then we can all stop."
-  ],
-  "arg_backed_me": "Oh, obrigado, I wasn't sure, sorry, I'm glad.",
-  "arg_backed_them": "Pois, that's fair. Sorry, I won't press it.",
-  "arg_stayed_out": "That's wise, staying out of it. I wish I could.",
-  "arg_always_their_side": "Their side, {player}, each time, desculpa, I've noticed. I don't mind, mostly.",
-  "arg_wallflower": "If nobody's deciding, sorry, I'll choose, very quietly, and we can all go to sleep.",
-  "arg_reject": "Sorry, no, I can't agree to that one, I'm sorry.",
-  "arg_grumble": "Alright, I'll stop. I'm still a little sad about it.",
-  "arg_settled": "There, settled, and nobody hurt, obrigado, everyone.",
-  "seen_listens": "You let people take their time, {player}, all the way to the end of what they're trying to say. For someone like me, that's everything.",
-  "seen_truth": "You tell people the worst news gently, {player}. Like the old skippers did, when a boat didn't come back.",
-  "seen_jokes": "When everyone's frightened, {player}, you make the room lighter. On the boats there was always one man like that, and we loved him.",
-  "seen_stays_out": "You keep away from the quarrels, {player}, which is sensible, sorry, I wish I knew how.",
-  "seen_biased": "One of them always has your ear first, {player}, and the others have gone quiet about it. Sorry, I notice quiet things.",
-  "seen_harsh": "Your words land hard on people sometimes, {player}, harder than you mean, and some of them carry it a long time. Sorry, somebody should say.",
-  "seed_right": "What you told me after the wipe, {player}, I didn't believe it. Sorry, I was wrong, and you were right, almost to the day.",
-  "seed_remember": "What you said to me comes back late, when the camp's asleep, {player}. I haven't made up my mind yet. Sorry, I'm slow.",
-  "seed_wrong": "I tried it your way, I really did, {player}, sorry. It never felt like mine, so I'm back doing it the old way.",
-  "talk_aftermath_near_death": "Could you stay a moment, {player}? Sorry, that was too close, and I'm shaking, and I don't want to be by myself.",
-  "talk_aftermath_wipe": "Everybody down at once, {player}. I couldn't reach anyone. I keep going back over it, like the night a boat doesn't come home.",
-  "talk_aftermath_blame_self": "I was too slow getting to {name}, {player}. I was too far back. I'm always too far back, I'm sorry.",
-  "talk_aftermath_first_clear": "Everyone came back, {player}, everyone, all of us! Meu Deus, I could cry, sorry, I think I am.",
-  "talk_development": "Could I ask you something, sorry, {player}? If someone asked five people for help and all five said no, would it be foolish to ask a sixth?",
-  "talk_relationship_hard_on": "I was short with {name} today, {player}, because I was tired. I'm sorry, and I need to tell them so.",
-  "talk_relationship_likes_me": "Sorry, this is silly, {player}. Does {name} care for me, really, or do they put up with me because I heal?",
-  "talk_relationship_acting_off": "I'm worried about {name}, {player}. Quiet, not sleeping, not eating properly. Something's wrong, I think.",
-  "talk_relationship_respect_hate": "{name} and I won't ever be easy with each other, {player}. Yet whenever it matters, they're right there, and I'm grateful.",
-  "talk_confrontation_favour": "Sorry, {player}, can I say something? {name} always gets the first share, and people are starting to see it.",
-  "talk_confrontation_dislike": "{name} and I rub each other wrong, {player}, sorry. Better you hear it quietly from me than see it in a fight.",
-  "talk_confrontation_risks": "Sorry, {player}, but you take us into dark places very often. I can mend a lot, not everything.",
-  "talk_confrontation_wrong": "I said something unkind about {name}, {player}, where others could hear. I'm ashamed, let me make it right.",
-  "talk_confrontation_trust": "Do you trust me, {player}? Sorry, I know what I am. You can say no.",
-  "talk_confrontation_decided": "My things were handed to {name}, {player}, and I only heard later. Sorry, I'd have given them gladly, if you'd asked.",
-  "talk_lands_aftermath": "Obrigado, {player}, truly. I'll warm my hands a while and try to sleep.",
-  "talk_lands_development": "Maybe, yes, thank you. I'll think on it by the water.",
-  "talk_lands_relationship": "You're right, sorry. I'll find them and talk, gently.",
-  "talk_lands_confrontation": "Good, obrigado, that's settled.",
-  "talk_shrug_aftermath": "Maybe it'll be clearer in the morning.",
-  "talk_shrug_development": "Perhaps, I'll keep asking, I think.",
-  "talk_shrug_relationship": "Perhaps they'll soften, in time. I hope so.",
-  "talk_shrug_confrontation": "Alright, if you think so, sorry, I'll watch.",
-  "talk_stings_aftermath": "Oh, that was unkind, {player}, sorry, but it was.",
-  "talk_stings_development": "So I'm just the frightened one who heals. Alright, I'll remember that.",
-  "talk_stings_relationship": "That isn't fair, {player}, sorry, and I think you know it.",
-  "talk_stings_confrontation": "Desculpa, I need to be by the water now.",
-  "talk_door_closed": "Desculpa, I'm tired. I'll be by the fire, if you need me.",
-  "arc_cracks": "A priest in Gadgetzan didn't laugh at my question today, {player}. He said maybe. Nobody has said maybe before. Sorry, it's a small thing.",
-  "arc_turn": "Five people now I've asked how to get something out of a person, {player}, carefully. Every one said no. I'll ask a sixth, and a seventh. Desculpa, I know it's stubborn.",
-  "arc_become": "There's a way out, amigos. I don't know it yet, but I believe in it now, the way my father believed the fish would come. I'll find it.",
-  "arc_failed": "Forget the asking, {player}, please. It's here, and it stays. Sorry for going on about it.",
-  "alt_turn": "I let it heal someone today without fighting it first, {player}. It was easier. That's what frightens me, how much easier it was.",
-  "alt_become": "I've stopped asking how to get it out, {player}. It does what it does, and I let it. I sleep further from the fire now, and I'm not sure that's a good thing.",
-  "g_roast_after": "Desculpa, everyone, but that was a tangle worse than any net in Peniche. I'll mend you all, every one, and gladly.",
-  "g_after_wipe_after": "Everyone stay still, I'm coming. It's alright, there's a way out of everything, I believe that now, so breathe for me.",
-  "g_toast_after": "A small toast, sorry. To all of you, and to the way out, wherever it is. I'll find it, amigos.",
-  "g_crew_after": "You're my crew, amigos. When I find the way out, you'll all be on the beach, I hope, waiting for me.",
-  "g_quiet_line_after": "Well, there's always another tide.",
-  "g_loved_after": [
-   "Obrigado, really, I'm going to believe you, the way I believe the rest.",
-   "That's very kind. I'll keep it for the dark nights, there are fewer of them now."
-  ],
-  "g_roast_alt_after": "That was a tangle, everyone. Sorry, it mended you all, very quickly. I didn't even have to ask it.",
-  "g_after_wipe_alt_after": "Everyone stay still. It's alright, I'll mend you, it's easy now. Don't look at my hands, please.",
-  "g_toast_alt_after": "A small toast, sorry. To all of you, and to quiet nights, even dark ones. I don't mind the dark as much now.",
-  "g_crew_alt_after": "You're still my crew. It looks after you too, now, whether I ask it or not. I'm sorry, I thought you should know.",
-  "g_quiet_line_alt_after": "Well, the dark's not so bad.",
-  "g_loved_alt_after": [
-   "Obrigado, say it again sometime, please, it helps me remember which voice is mine.",
-   "That's kind, I'll keep it near the fire, even if I'm not."
-  ],
-  "lately_lean": "Asked a priest in town a careful question the other day, and came back almost smiling.",
-  "lately_lean_alt": "Heals a little faster than he used to, and looks at his hands afterwards.",
-  "lately_set": "Still asks everyone who might know, carefully, and doesn't stop at no.",
-  "lately_set_alt": "Has stopped hesitating before he heals, and sleeps a blanket's width further from the fire.",
-  "lately_done": "Believes there's a way out, and says so without apologising.",
-  "lately_done_alt": "Heals without a pause now, and doesn't seem afraid of the dark any more.",
-  "lately_failed": "Has stopped asking anyone for help, and apologises when it comes up."
- },
- "history": [
-  {
-   "id": "nights_out",
-   "stage": 0,
-   "open": "Twenty years on the sardine boats out of Peniche, {player}, from sixteen. Nights out, mornings in. When I started there were forty boats in the co-operative. When I left there were nine.",
-   "options": [
-    {
-     "text": "What happened to the others?",
-     "reply": "The fish got fewer and the fuel got dearer, and one by one the men sold up. Sorry, it's a sad story, and a very ordinary one.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Twenty years of night shifts.",
-     "reply": "Pois, the sea doesn't keep office hours. I liked the dawn, though, the nets coming up full. Nothing else feels like that.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Did you ever get seasick?",
-     "reply": "Every spring for the first two days, sorry, even after twenty years. The skipper called me the delicate one.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "rui_cultist.voice.md",
+  "arc": {
+    "shape": "faith",
+    "alt": "slide"
   },
-  {
-   "id": "the_net_needle",
-   "stage": 1,
-   "open": "My father carved this, {player}. A net needle. He was a fisherman too, and the sea took him when I was fourteen. Two years later I went out on the boats myself.",
-   "options": [
-    {
-     "text": "I'm sorry.",
-     "reply": "Obrigado, it was a long time ago. I still mend things with his needle, and that feels like talking to him.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "You went out on the same sea.",
-     "reply": "Pois, somebody had to, for my mother. And it was the only thing I knew how to love and be afraid of at once.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "I'll keep it safe if you ever need me to.",
-     "reply": "That's kind, really. Not yet, I think, but I'll remember you offered.",
-     "trust": 2,
-     "impression": "protective"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Desculpa, everyone, but I've seen the Peniche boats come in through a gale more tidily than we went through that.",
+      "That was a net hauled up in a tangle, everyone, sorry. My father would have sat us all down to mend it before supper."
+    ],
+    "g_fire_back": [
+      "Sorry, but you're the one who tried to fish with a sword yesterday. I saw it, and I didn't tell anyone.",
+      "Pois, that's fair, you got me there. I won't argue with it."
+    ],
+    "g_pile_on": [
+      "Twice in one day, everyone, the same tangle. On the boat we'd have laughed, gently, and then fixed it.",
+      "Desculpa, but that one goes in the logbook, quietly, next to the time the skipper dropped the radio overboard."
+    ],
+    "g_peacemake": "Please, both of you, sorry, could we stop for a moment? The sea's very calm tonight, and it seems a shame to waste it shouting.",
+    "g_take_side": "Sorry, I think {name} is right this time. I listened carefully, and I'm sorry to the other side.",
+    "g_left_out": "No, please, carry on. I'll be by the fire, mending something.",
+    "g_include": "Come and sit nearer the fire, if you like. It's warmer here, and I won't ask you anything.",
+    "g_bad_plan": "I have a plan, sorry, it's not a good one. We wait until they're all asleep, and then we wait some more, and maybe they leave.",
+    "g_plan_yes": "Yes, obrigado, that's sound. I'll stay behind you.",
+    "g_plan_no": "Sorry, no, not that one. It feels like taking the boat out with the glass falling.",
+    "g_hype": "Careful now, everyone, and steady. Stay where I can reach you, and I'll keep you standing, I promise.",
+    "g_toast": "A small toast, sorry, I'm no good at these. To all of you, and to a quiet sea tomorrow.",
+    "g_cheers": "Saude, everyone, and obrigado for letting me sit with you.",
+    "g_quiet_line": "Well, the tide's turning, I think.",
+    "g_after_wipe": "Everyone stay still, please, I'm coming. It's alright, I can mend this, I can mend all of it. Just breathe for me.",
+    "g_crew": "You're my crew, I think, if that's alright. On the boats you trust the man beside you with your life, every night, and I would.",
+    "g_exasperated": "Meu Deus, please, everyone, I asked you to stay where I could reach you, I asked so nicely, and you all ran off like gulls after a trawler.",
+    "g_love_sharp": "You see the weather turning before the rest of us, {name}, like a skipper reading the sky. I'm grateful, really.",
+    "g_love_kind": "You never assume the worst of me, {name}. Hardly anyone does that, obrigado.",
+    "g_love_funny": "You make me laugh even when I'm frightened, {name}, and I'm frightened a lot, so it's worth a great deal.",
+    "g_love_brave": "You go into the dark like it's nothing, {name}. I can't, and I'm sorry, but I admire it very much.",
+    "g_love_steady": "You're like the lighthouse at Cabo Carvoeiro, {name}. Whatever the weather does, there you are.",
+    "g_love_clever": "You understand things before anyone explains them, {name}, which is lucky, because I can't explain much.",
+    "g_love_honest": "You mean what you say, {name}, all of it. I can't always, so I'm glad somebody does.",
+    "g_love_quiet": "A whole evening beside you, {name}, mending and not talking. It's like the boat after the nets are in, thank you.",
+    "g_love_fierce": "Nobody gets past you to the rest of us, {name}. I've watched you, and I feel very safe behind you, sorry, it's true.",
+    "g_love_warm": "You're like a summer night on the Peniche harbour, {name}, sardines on the grill and the whole town out.",
+    "g_loved": [
+      "Oh, desculpa, obrigado, now I've no idea where to look.",
+      "That's very kind, really. I'll keep it, quietly, if that's alright."
+    ],
+    "g_hate_sharp": "Please, {name}, gentler. People hear you just fine without the edge, sorry.",
+    "g_hate_kind": "I'm alright, really, sorry, please look after somebody else. I'd rather you did.",
+    "g_hate_funny": "Desculpa, {name}, not now, please. Somebody's hurt, and I need to listen.",
+    "g_hate_brave": "You keep running off where I can't reach you, {name}, desculpa, but I can't mend what I can't reach.",
+    "g_hate_steady": "Sometimes the boat has to go out, {name}, even when the weather isn't perfect. Waiting can sink you too.",
+    "g_hate_clever": "Sorry, {name}, but you don't need to explain the sea to me. Twenty years on it, every night.",
+    "g_hate_honest": "Yes, I know, {name}, I apologise too much. You've told me. Desculpa, I just did it again.",
+    "g_hate_quiet": "Please tell me, {name}, if it hurts. I'm no good at guessing where.",
+    "g_hate_fierce": "It doesn't always have to be a fight, {name}. Some days you just bring the nets in and go home.",
+    "g_hate_warm": "You're very loud, sorry, {name}, very bright. I'm a quiet person, and it's a lot sometimes.",
+    "g_respect": "We don't sit easily together, {name}, I know that, and I'm sorry for my part. But you stood in front of me while I worked, and I won't forget it.",
+    "g_call_out": "Sorry, {name}, but that one was yours. You moved out of my reach, and I couldn't get to you in time.",
+    "g_stung": "Ah, yes, that one went in. I'll be by the water for a while.",
+    "g_concede": "You had it right, {name}, sorry, I should have listened. I turned it over all night, close to the flames.",
+    "g_nod": "Obrigado, and you too. Now hold still, please, you're bleeding a little.",
+    "g_callback_save": "The night you carried me back, {name}, it was very dark, and I was very frightened. You didn't let go. I think about that more than I say.",
+    "g_callback_clutch": "At the end it was only you and me on our feet, {name}. I wasn't afraid, because you were there, and that's never happened before.",
+    "g_callback_callout": "After what you said to me, {name}, I walked by the sea until morning. You were right, sorry. I'm better for it.",
+    "g_former_rivals": "At first I was sure you'd never trust me, {name}, and I couldn't blame you. I'm glad I was wrong, really.",
+    "g_changed": "I slept a little further from the fire last night, everyone. Not much, a blanket's width. It felt like a long way.",
+    "g_unguarded": [
+      "Just us, so, sorry, I'll say this much. It's louder in the dark. That's why the fire, and that's all I can say.",
+      "Between us, I've asked five people now how to get something out of a person. Priests, shamans, nobody had an answer. I'll ask a sixth."
+    ],
+    "g_clipped": "Sorry, yes, of course.",
+    "g_noticed_open": "Oh, that was a whole story, all of it, from start to finish. Please, if you have another, I'm listening.",
+    "arg_ask": [
+      "Sorry, {player}, could you decide for us? I don't like arguing, and I'm bad at it.",
+      "Maybe {player} can choose, gently, and then we can all stop."
+    ],
+    "arg_backed_me": "Oh, obrigado, I wasn't sure, sorry, I'm glad.",
+    "arg_backed_them": "Pois, that's fair. Sorry, I won't press it.",
+    "arg_stayed_out": "That's wise, staying out of it. I wish I could.",
+    "arg_always_their_side": "Their side, {player}, each time, desculpa, I've noticed. I don't mind, mostly.",
+    "arg_wallflower": "If nobody's deciding, sorry, I'll choose, very quietly, and we can all go to sleep.",
+    "arg_reject": "Sorry, no, I can't agree to that one, I'm sorry.",
+    "arg_grumble": "Alright, I'll stop. I'm still a little sad about it.",
+    "arg_settled": "There, settled, and nobody hurt, obrigado, everyone.",
+    "seen_listens": "You let people take their time, {player}, all the way to the end of what they're trying to say. For someone like me, that's everything.",
+    "seen_truth": "You tell people the worst news gently, {player}. Like the old skippers did, when a boat didn't come back.",
+    "seen_jokes": "When everyone's frightened, {player}, you make the room lighter. On the boats there was always one man like that, and we loved him.",
+    "seen_stays_out": "You keep away from the quarrels, {player}, which is sensible, sorry, I wish I knew how.",
+    "seen_biased": "One of them always has your ear first, {player}, and the others have gone quiet about it. Sorry, I notice quiet things.",
+    "seen_harsh": "Your words land hard on people sometimes, {player}, harder than you mean, and some of them carry it a long time. Sorry, somebody should say.",
+    "seed_right": "What you told me after the wipe, {player}, I didn't believe it. Sorry, I was wrong, and you were right, almost to the day.",
+    "seed_remember": "What you said to me comes back late, when the camp's asleep, {player}. I haven't made up my mind yet. Sorry, I'm slow.",
+    "seed_wrong": "I tried it your way, I really did, {player}, sorry. It never felt like mine, so I'm back doing it the old way.",
+    "talk_aftermath_near_death": "Could you stay a moment, {player}? Sorry, that was too close, and I'm shaking, and I don't want to be by myself.",
+    "talk_aftermath_wipe": "Everybody down at once, {player}. I couldn't reach anyone. I keep going back over it, like the night a boat doesn't come home.",
+    "talk_aftermath_blame_self": "I was too slow getting to {name}, {player}. I was too far back. I'm always too far back, I'm sorry.",
+    "talk_aftermath_first_clear": "Everyone came back, {player}, everyone, all of us! Meu Deus, I could cry, sorry, I think I am.",
+    "talk_development": "Could I ask you something, sorry, {player}? If someone asked five people for help and all five said no, would it be foolish to ask a sixth?",
+    "talk_relationship_hard_on": "I was short with {name} today, {player}, because I was tired. I'm sorry, and I need to tell them so.",
+    "talk_relationship_likes_me": "Sorry, this is silly, {player}. Does {name} care for me, really, or do they put up with me because I heal?",
+    "talk_relationship_acting_off": "I'm worried about {name}, {player}. Quiet, not sleeping, not eating properly. Something's wrong, I think.",
+    "talk_relationship_respect_hate": "{name} and I won't ever be easy with each other, {player}. Yet whenever it matters, they're right there, and I'm grateful.",
+    "talk_confrontation_favour": "Sorry, {player}, can I say something? {name} always gets the first share, and people are starting to see it.",
+    "talk_confrontation_dislike": "{name} and I rub each other wrong, {player}, sorry. Better you hear it quietly from me than see it in a fight.",
+    "talk_confrontation_risks": "Sorry, {player}, but you take us into dark places very often. I can mend a lot, not everything.",
+    "talk_confrontation_wrong": "I said something unkind about {name}, {player}, where others could hear. I'm ashamed, let me make it right.",
+    "talk_confrontation_trust": "Do you trust me, {player}? Sorry, I know what I am. You can say no.",
+    "talk_confrontation_decided": "My things were handed to {name}, {player}, and I only heard later. Sorry, I'd have given them gladly, if you'd asked.",
+    "talk_lands_aftermath": "Obrigado, {player}, truly. I'll warm my hands a while and try to sleep.",
+    "talk_lands_development": "Maybe, yes, thank you. I'll think on it by the water.",
+    "talk_lands_relationship": "You're right, sorry. I'll find them and talk, gently.",
+    "talk_lands_confrontation": "Good, obrigado, that's settled.",
+    "talk_shrug_aftermath": "Maybe it'll be clearer in the morning.",
+    "talk_shrug_development": "Perhaps, I'll keep asking, I think.",
+    "talk_shrug_relationship": "Perhaps they'll soften, in time. I hope so.",
+    "talk_shrug_confrontation": "Alright, if you think so, sorry, I'll watch.",
+    "talk_stings_aftermath": "Oh, that was unkind, {player}, sorry, but it was.",
+    "talk_stings_development": "So I'm just the frightened one who heals. Alright, I'll remember that.",
+    "talk_stings_relationship": "That isn't fair, {player}, sorry, and I think you know it.",
+    "talk_stings_confrontation": "Desculpa, I need to be by the water now.",
+    "talk_door_closed": "Desculpa, I'm tired. I'll be by the fire, if you need me.",
+    "arc_cracks": "A priest in Gadgetzan didn't laugh at my question today, {player}. He said maybe. Nobody has said maybe before. Sorry, it's a small thing.",
+    "arc_turn": "Five people now I've asked how to get something out of a person, {player}, carefully. Every one said no. I'll ask a sixth, and a seventh. Desculpa, I know it's stubborn.",
+    "arc_become": "There's a way out, amigos. I don't know it yet, but I believe in it now, the way my father believed the fish would come. I'll find it.",
+    "arc_failed": "Forget the asking, {player}, please. It's here, and it stays. Sorry for going on about it.",
+    "alt_turn": "I let it heal someone today without fighting it first, {player}. It was easier. That's what frightens me, how much easier it was.",
+    "alt_become": "I've stopped asking how to get it out, {player}. It does what it does, and I let it. I sleep further from the fire now, and I'm not sure that's a good thing.",
+    "g_roast_after": "Desculpa, everyone, but that was a tangle worse than any net in Peniche. I'll mend you all, every one, and gladly.",
+    "g_after_wipe_after": "Everyone stay still, I'm coming. It's alright, there's a way out of everything, I believe that now, so breathe for me.",
+    "g_toast_after": "A small toast, sorry. To all of you, and to the way out, wherever it is. I'll find it, amigos.",
+    "g_crew_after": "You're my crew, amigos. When I find the way out, you'll all be on the beach, I hope, waiting for me.",
+    "g_quiet_line_after": "Well, there's always another tide.",
+    "g_loved_after": [
+      "Obrigado, really, I'm going to believe you, the way I believe the rest.",
+      "That's very kind. I'll keep it for the dark nights, there are fewer of them now."
+    ],
+    "g_roast_alt_after": "That was a tangle, everyone. Sorry, it mended you all, very quickly. I didn't even have to ask it.",
+    "g_after_wipe_alt_after": "Everyone stay still. It's alright, I'll mend you, it's easy now. Don't look at my hands, please.",
+    "g_toast_alt_after": "A small toast, sorry. To all of you, and to quiet nights, even dark ones. I don't mind the dark as much now.",
+    "g_crew_alt_after": "You're still my crew. It looks after you too, now, whether I ask it or not. I'm sorry, I thought you should know.",
+    "g_quiet_line_alt_after": "Well, the dark's not so bad.",
+    "g_loved_alt_after": [
+      "Obrigado, say it again sometime, please, it helps me remember which voice is mine.",
+      "That's kind, I'll keep it near the fire, even if I'm not."
+    ],
+    "lately_lean": "Asked a priest in town a careful question the other day, and came back almost smiling.",
+    "lately_lean_alt": "Heals a little faster than he used to, and looks at his hands afterwards.",
+    "lately_set": "Still asks everyone who might know, carefully, and doesn't stop at no.",
+    "lately_set_alt": "Has stopped hesitating before he heals, and sleeps a blanket's width further from the fire.",
+    "lately_done": "Believes there's a way out, and says so without apologising.",
+    "lately_done_alt": "Heals without a pause now, and doesn't seem afraid of the dark any more.",
+    "lately_failed": "Has stopped asking anyone for help, and apologises when it comes up.",
+    "talk_re_aftermath_comfort": "Obrigado, {player}, desculpa. Everyone's still here, and that helps so much.",
+    "talk_re_aftermath_tough": "Desculpa, that's hard to hear right now. Can I be near the fire first?",
+    "talk_re_aftermath_joke": "Desculpa, not now, please, meu Deus.",
+    "talk_re_aftermath_honest": "I'll try to say it. In the second room I couldn't reach anyone, and I froze, desculpa.",
+    "talk_re_aftermath_listen": "Obrigado for sitting, desculpa. Can we just look at the fire a moment?",
+    "talk_re_clear_comfort": "Obrigado, I will, desculpa, I'm still crying a little.",
+    "talk_re_clear_tough": "Desculpa, can we have one quiet evening first?",
+    "talk_re_clear_joke": "Desculpa, the loot doesn't matter to me. Everyone came back, that's the catch.",
+    "talk_re_clear_honest": "Obrigado, desculpa, but it was everyone, not me.",
+    "talk_re_clear_listen": "Everyone came back, every one of us. Like the boats all coming in at dawn, desculpa, I'm emotional.",
+    "talk_re_development_comfort": "Obrigado, {player}, that helps, desculpa.",
+    "talk_re_development_tough": "Desculpa, just like that? I'm not ready, I think.",
+    "talk_re_development_joke": "Desculpa, it was a real question, and that's not quite an answer.",
+    "talk_re_development_honest": "Like a net that's been mended so many times it's mostly new. Still a net, pois.",
+    "talk_re_development_listen": "Obrigado for listening. Maybe there's a way out, and I'll keep asking.",
+    "talk_re_relationship_comfort": "Obrigado for that, {player}. Softly with {name}, desculpa.",
+    "talk_re_relationship_tough": "Desculpa, so quickly? Okay, I'll find {name} and talk, gently.",
+    "talk_re_relationship_joke": "Desculpa, please, not about {name}.",
+    "talk_re_relationship_honest": "Pois, that's {name} and me, desculpa.",
+    "talk_re_relationship_listen": "{name} watches the dark like I do, desculpa, and I can't tell what they see there.",
+    "talk_re_confrontation_comfort": "Obrigado, {player}, desculpa, that helps.",
+    "talk_re_confrontation_tough": "Desculpa, okay, your call. I need to be by the water now.",
+    "talk_re_confrontation_joke": "Desculpa, not now, please.",
+    "talk_re_confrontation_honest": "Obrigado, that's honest, desculpa.",
+    "talk_re_confrontation_listen": "Desculpa, but my view is that everyone gets the same share of the catch."
   },
-  {
-   "id": "the_rocks",
-   "stage": 2,
-   "open": "I landed on the rocks at Tanaris with my leg broken, {player}, alone, in the dark. Something offered to help. I said yes. Sorry, that's all I can tell you about it.",
-   "options": [
+  "history": [
     {
-     "text": "You don't have to tell me more.",
-     "reply": "Obrigado, most people want the rest. You're the first who didn't ask. I won't forget that.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "nights_out",
+      "stage": 0,
+      "open": "Twenty years on the sardine boats out of Peniche, {player}, from sixteen. Nights out, mornings in. When I started there were forty boats in the co-operative. When I left there were nine.",
+      "options": [
+        {
+          "text": "What happened to the others?",
+          "reply": "The fish got fewer and the fuel got dearer, and one by one the men sold up. Sorry, it's a sad story, and a very ordinary one.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Twenty years of night shifts.",
+          "reply": "Pois, the sea doesn't keep office hours. I liked the dawn, though, the nets coming up full. Nothing else feels like that.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Did you ever get seasick?",
+          "reply": "Every spring for the first two days, sorry, even after twenty years. The skipper called me the delicate one.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "You'd have died otherwise.",
-     "reply": "Yes, I've never pretended it was a good choice, only the one I made. I'm paying for it, and I'll keep paying.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_net_needle",
+      "stage": 1,
+      "open": "My father carved this, {player}. A net needle. He was a fisherman too, and the sea took him when I was fourteen. Two years later I went out on the boats myself.",
+      "options": [
+        {
+          "text": "I'm sorry.",
+          "reply": "Obrigado, it was a long time ago. I still mend things with his needle, and that feels like talking to him.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "You went out on the same sea.",
+          "reply": "Pois, somebody had to, for my mother. And it was the only thing I knew how to love and be afraid of at once.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "I'll keep it safe if you ever need me to.",
+          "reply": "That's kind, really. Not yet, I think, but I'll remember you offered.",
+          "trust": 2,
+          "impression": "protective"
+        }
+      ]
     },
     {
-     "text": "I won't assume the worst.",
-     "reply": "Meu Deus, {player}. Sorry, nobody's said that to me. I'll try to deserve it.",
-     "trust": 3,
-     "impression": "protective"
+      "id": "the_rocks",
+      "stage": 2,
+      "open": "I landed on the rocks at Tanaris with my leg broken, {player}, alone, in the dark. Something offered to help. I said yes. Sorry, that's all I can tell you about it.",
+      "options": [
+        {
+          "text": "You don't have to tell me more.",
+          "reply": "Obrigado, most people want the rest. You're the first who didn't ask. I won't forget that.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "You'd have died otherwise.",
+          "reply": "Yes, I've never pretended it was a good choice, only the one I made. I'm paying for it, and I'll keep paying.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "I won't assume the worst.",
+          "reply": "Meu Deus, {player}. Sorry, nobody's said that to me. I'll try to deserve it.",
+          "trust": 3,
+          "impression": "protective"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "You're my friend now, so I'll tell you something I'm ashamed of, {player}. I sent money home every week for twenty years, to my mother and my sisters, Ines and Sofia. And I think about the money more than I think about them.",
+      "options": [
+        {
+          "text": "That doesn't make you a bad son.",
+          "reply": "Maybe not, but I'd like to think about their faces, and I can't always find them. Obrigado for saying it, though.",
+          "trust": 3
+        },
+        {
+          "text": "The money was how you loved them.",
+          "reply": "Pois, maybe, I hadn't thought of it like that. I'll sit with it, by the fire.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me, if that's alright. On the boats it meant you'd go into the water after a man, any night, any weather. I would, desculpa, I'm clumsy with these words.",
+      "options": [
+        {
+          "text": "So would I.",
+          "reply": "Then neither of us drowns. That's a good bargain, a better one than I usually make.",
+          "trust": 3
+        },
+        {
+          "text": "No more apologising to me.",
+          "reply": "Desculpa, I'll try. Sorry, that was the last one, I promise.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I talked, {player}, quietly, by the water. It's mended now, I think.",
+      "options": [
+        {
+          "text": "I'm glad.",
+          "reply": "So am I, really. I don't like being at odds with anyone. It sits on me like wet wool.",
+          "trust": 2
+        },
+        {
+          "text": "Who apologised?",
+          "reply": "Me, of course, sorry. Then they did too, which surprised me.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "You're my friend now, so I'll tell you something I'm ashamed of, {player}. I sent money home every week for twenty years, to my mother and my sisters, Ines and Sofia. And I think about the money more than I think about them.",
-   "options": [
-    {
-     "text": "That doesn't make you a bad son.",
-     "reply": "Maybe not, but I'd like to think about their faces, and I can't always find them. Obrigado for saying it, though.",
-     "trust": 3
-    },
-    {
-     "text": "The money was how you loved them.",
-     "reply": "Pois, maybe, I hadn't thought of it like that. I'll sit with it, by the fire.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me, if that's alright. On the boats it meant you'd go into the water after a man, any night, any weather. I would, desculpa, I'm clumsy with these words.",
-   "options": [
-    {
-     "text": "So would I.",
-     "reply": "Then neither of us drowns. That's a good bargain, a better one than I usually make.",
-     "trust": 3
-    },
-    {
-     "text": "No more apologising to me.",
-     "reply": "Desculpa, I'll try. Sorry, that was the last one, I promise.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I talked, {player}, quietly, by the water. It's mended now, I think.",
-   "options": [
-    {
-     "text": "I'm glad.",
-     "reply": "So am I, really. I don't like being at odds with anyone. It sits on me like wet wool.",
-     "trust": 2
-    },
-    {
-     "text": "Who apologised?",
-     "reply": "Me, of course, sorry. Then they did too, which surprised me.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
