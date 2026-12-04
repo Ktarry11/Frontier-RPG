@@ -1578,7 +1578,9 @@ class CombatEngine:
             # a hidden-zone monster drops more often than ordinary trash.
             lift = int(getattr(enemy, "loot_ilvl_bonus", 0) or 0)
             if getattr(enemy, "is_boss", False):
-                from world.heroic import ITEM_LEVEL as _HEROIC_ILVL
+                # 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone (world/heroic.item_level_for)
+                from world.heroic import item_level_for as _hilvl
+                _HEROIC_ILVL = _hilvl(self.zone)
                 drops = get_fixed_boss_loot_all(enemy.name, heroic_ilvl=_HEROIC_ILVL if self.heroic else None)
                 if not drops and not shares_hoard(enemy.name):
                     drops = [self.loot_generator.generate_boss_loot(
@@ -1588,7 +1590,8 @@ class CombatEngine:
                     )]
             elif self.heroic and getattr(enemy, "_heroic", False):
                 # heroic trash drops above a normal level-60 dungeon's gear (world/heroic.TRASH_ITEM_LEVEL)
-                from world.heroic import TRASH_ITEM_LEVEL as _HT
+                from world.heroic import trash_item_level_for as _htlvl
+                _HT = _htlvl(self.zone)
                 drops = [self.loot_generator.generate_loot_for_creature(
                     creature_level=_HT, char_class=self.player.char_class, player_level=_HT)]
             else:

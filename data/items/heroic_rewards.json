@@ -45,7 +45,46 @@
     "Bazzalan": "hb_bazzalans_burning_knuckles",
     "Old Ironshell": "hb_grotto_pearl_ring",
     "The Underjaw": "hb_underjaw_chain_belt",
-    "Archmagister Solenne": "hb_solennes_founding_seal"
+    "Archmagister Solenne": "hb_solennes_founding_seal",
+    "The Furnace Heart": "hh_coalheart_greathelm",
+    "Vel'dran the Unwaking": "hh_dreamers_drowse",
+    "The Archmage's Shade": "hh_shade_stitched_mantle",
+    "Ul'gotha, Mother of the Deep": "hh_lightless_grips",
+    "Skrell, Mother of Ravagers": "hh_broodmothers_cleaver",
+    "The First Draft": "hh_unwritten_codex",
+    "The Thorn-Mother": "hh_thornmothers_embrace",
+    "The Brine King": "hh_crown_of_the_brine",
+    "Old Blister": "hh_glassblown_choker",
+    "The Widow of the Mere": "hh_mourning_veil",
+    "Grandfather Mangrove": "hh_mangrove_rootguard",
+    "Idol-Keeper Zun'jal": "hh_idolkeepers_bindings",
+    "The Last Caravan Master": "hh_caravan_masters_ledger",
+    "The Thorn-Mother's Echo": "hh_echoing_thornblade",
+    "The Unlit Priestess": "hh_unlit_vestments",
+    "The Calling Stone": "hh_stormcallers_band",
+    "Old Bramley": "hh_bramleys_orchard_maul",
+    "The Clockwork": "hh_clockwork_gauntlets",
+    "Old Mother Sedge": "hh_sedgewoven_sash",
+    "Magister Aerith Dawnsong": "hh_dawnsongs_last_wand",
+    "Grandmother Croak": "hh_rainmakers_treads",
+    "The Last Stormcaller": "hh_last_stormcallers_spear",
+    "The Orrery-Keeper": "hh_orrery_keepers_circlet",
+    "The Hull-Eater": "hh_hull_eaters_jaw",
+    "The Orchard-Eater": "hh_reeves_last_stand",
+    "The First Thing Caught": "hh_amber_caught_leggings",
+    "The Dark Between": "hh_shoulders_of_the_dark_between",
+    "Fellow Aldric Penmore, Who Walled It": "hh_penmores_seal",
+    "Lady Imelda Delacorte, Who Planted It": "hh_hedge_ladys_cuffs",
+    "Rider-Captain Aelthir": "hh_saber_riders_longbow",
+    "The Glacier's Hymn": "hh_hymnstone_pendant",
+    "The Root-Father": "hh_root_fathers_heartwood",
+    "The Keeper of the First Page": "hh_page_before_writing",
+    "Gulpmaw": "hh_coal_forest_carapace",
+    "Mother of the Herd": "hh_mammoth_mothers_mantle",
+    "The Old Jaguar": "hh_old_jaguars_fang",
+    "Old Harpia": "hh_harpia_crest",
+    "Mallku": "hh_mallkus_condor_cloak",
+    "The Ash-Flow": "hh_ash_flow_greaves"
   },
   "sets": {
     "fq_starcrossed": {
@@ -7869,6 +7908,1068 @@
       "icon_id": "gear_inv_jewelry_necklace_04",
       "heroic_only": "Archmagister Solenne",
       "bound": true
+    },
+    "hh_coalheart_greathelm": {
+      "name": "Coalheart Greathelm",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 55
+      },
+      "armor_value": 586,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Still warm on the inside, however long it sits in the snow.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_coalheart_greathelm",
+      "heroic_only": "The Furnace Heart",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_dreamers_drowse": {
+      "name": "Dreamer's Drowse",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 35,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "healing_power": 156
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "Whoever carries it sleeps very well and remembers none of it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_dreamer_s_drowse",
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 112,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "heroic_only": "Vel'dran the Unwaking",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_shade_stitched_mantle": {
+      "name": "Shade-Stitched Mantle",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 58
+      },
+      "armor_value": 122,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Cut from a robe that hadn't been worn by anyone living in a long time.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_shade_stitched_mantle",
+      "heroic_only": "The Archmage's Shade",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_lightless_grips": {
+      "name": "Lightless Grips",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 45
+      },
+      "armor_value": 199,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "Black as the water they came out of, and just as cold.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_lightless_grips",
+      "heroic_only": "Ul'gotha, Mother of the Deep",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_broodmothers_cleaver": {
+      "name": "Broodmother's Cleaver",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 64,
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "attack_power": 71
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "Notched from edge to haft, and every notch is old.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_broodmother_s_cleaver",
+      "weapon_damage_min": 204,
+      "weapon_damage_max": 277,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "heroic_only": "Skrell, Mother of Ravagers",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_unwritten_codex": {
+      "name": "The Unwritten Codex",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 53
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "Every page is blank until you need it, and then it isn't.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_the_unwritten_codex",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "heroic_only": "The First Draft",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_thornmothers_embrace": {
+      "name": "Thorn-Mother's Embrace",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 22,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "attack_power": 65
+      },
+      "armor_value": 288,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "Grown, not stitched. It still puts out a thorn now and then.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hh_thorn_mother_s_embrace",
+      "heroic_only": "The Thorn-Mother",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_crown_of_the_brine": {
+      "name": "Crown of the Brine",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 54
+      },
+      "armor_value": 390,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Salt crusts back over it however often you scrub it.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hh_crown_of_the_brine",
+      "heroic_only": "The Brine King",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_glassblown_choker": {
+      "name": "Glassblown Choker",
+      "slot": "neck",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 42
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "Fused sand, pulled into a ring while it was still running.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_glassblown_choker",
+      "heroic_only": "Old Blister",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_mourning_veil": {
+      "name": "The Widow's Mourning Veil",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 88,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "Damp at the hem, always, as if she'd just walked out of the water.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_the_widow_s_mourning_veil",
+      "heroic_only": "The Widow of the Mere",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_mangrove_rootguard": {
+      "name": "Mangrove Rootguard",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 45
+      },
+      "armor_value": 538,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "A slab of root grown hard as iron round a knot that was once a face.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_mangrove_rootguard",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 62,
+      "heroic_only": "Grandfather Mangrove",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_idolkeepers_bindings": {
+      "name": "Idol-Keeper's Bindings",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 319,
+      "required_level": 60,
+      "sell_price": 21083,
+      "flavor_text": "The beads on them were offerings once. Nobody came back for them.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_idol_keeper_s_bindings",
+      "heroic_only": "Idol-Keeper Zun'jal",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_caravan_masters_ledger": {
+      "name": "The Caravan Master's Ledger",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "Every debt in it was paid in full, one way or another.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_the_caravan_master_s_ledger",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "heroic_only": "The Last Caravan Master",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_echoing_thornblade": {
+      "name": "Echoing Thornblade",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 23,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 61
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 40058,
+      "flavor_text": "Cut with it once, and you'll feel the second cut a moment later.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_echoing_thornblade",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 205,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "heroic_only": "The Thorn-Mother's Echo",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_unlit_vestments": {
+      "name": "Vestments of the Unlit",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 77
+      },
+      "armor_value": 144,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "Grey as a moonless night, and it drinks the lamplight round it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_vestments_of_the_unlit",
+      "heroic_only": "The Unlit Priestess",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_stormcallers_band": {
+      "name": "Stormcaller's Band",
+      "slot": "ring",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 42
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "There's a hum in it before thunder, and you'll learn to listen for it.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_stormcaller_s_band",
+      "heroic_only": "The Calling Stone",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_bramleys_orchard_maul": {
+      "name": "Bramley's Orchard Maul",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 64,
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "attack_power": 71
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "Apple wood bound in iron. It smells of cider when it's warm.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_bramley_s_orchard_maul",
+      "weapon_damage_min": 204,
+      "weapon_damage_max": 277,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "heroic_only": "Old Bramley",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_clockwork_gauntlets": {
+      "name": "Clockwork Gauntlets",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 42
+      },
+      "armor_value": 479,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "They tick when you make a fist. Nobody has worked out how to wind them.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_hh_clockwork_gauntlets",
+      "heroic_only": "The Clockwork",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_sedgewoven_sash": {
+      "name": "Sedgewoven Sash",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 47
+      },
+      "armor_value": 99,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "Reeds from the mere, woven tight enough to hold water.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_sedgewoven_sash",
+      "heroic_only": "Old Mother Sedge",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_dawnsongs_last_wand": {
+      "name": "Dawnsong's Last Wand",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 42
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "She held this right to the end, and the end was a long time coming.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_dawnsong_s_last_wand",
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 174,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "heroic_only": "Magister Aerith Dawnsong",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_rainmakers_treads": {
+      "name": "Rainmaker's Treads",
+      "slot": "feet",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 53
+      },
+      "armor_value": 319,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "Every step leaves a little puddle behind it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_rainmaker_s_treads",
+      "heroic_only": "Grandmother Croak",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_last_stormcallers_spear": {
+      "name": "The Last Stormcaller's Spear",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 64,
+        "stamina": 53
+      },
+      "secondary_stats": {
+        "attack_power": 71
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "The tip draws sparks off the air on a dry day.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_the_last_stormcaller_s_spear",
+      "weapon_damage_min": 204,
+      "weapon_damage_max": 277,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "heroic_only": "The Last Stormcaller",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_orrery_keepers_circlet": {
+      "name": "Orrery-Keeper's Circlet",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 58
+      },
+      "armor_value": 122,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Seven tiny rings turn round the brow, slower than you'd think.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_orrery_keeper_s_circlet",
+      "heroic_only": "The Orrery-Keeper",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_hull_eaters_jaw": {
+      "name": "Hull-Eater's Jaw",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 55
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 40058,
+      "flavor_text": "Ground from a tooth that bit through oak and iron both.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_hull_eater_s_jaw",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 205,
+      "attack_speed": 2.4,
+      "block_value": 0,
+      "heroic_only": "The Hull-Eater",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_reeves_last_stand": {
+      "name": "The Reeve's Last Stand",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 65
+      },
+      "armor_value": 693,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "Dented, patched and dented again. He never left his post.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_the_reeve_s_last_stand",
+      "heroic_only": "The Orchard-Eater",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_amber_caught_leggings": {
+      "name": "Amber-Caught Leggings",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 65
+      },
+      "armor_value": 288,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "There's a gnat in the amber at the knee, and it's still moving.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_amber_caught_leggings",
+      "heroic_only": "The First Thing Caught",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_shoulders_of_the_dark_between": {
+      "name": "Shoulders of the Dark Between",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 54
+      },
+      "armor_value": 390,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "One side catches the light, and the other never does.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hh_shoulders_of_the_dark_between",
+      "heroic_only": "The Dark Between",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_penmores_seal": {
+      "name": "Penmore's Seal",
+      "slot": "ring",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 37
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "The signet he pressed into the last brick.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_hh_penmore_s_seal",
+      "heroic_only": "Fellow Aldric Penmore, Who Walled It",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_hedge_ladys_cuffs": {
+      "name": "The Hedge-Lady's Cuffs",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 42
+      },
+      "armor_value": 479,
+      "required_level": 60,
+      "sell_price": 21083,
+      "flavor_text": "Thorned on the inside, which was her idea of a joke.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_hh_the_hedge_lady_s_cuffs",
+      "heroic_only": "Lady Imelda Delacorte, Who Planted It",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_saber_riders_longbow": {
+      "name": "Saber-Rider's Longbow",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 33733,
+      "flavor_text": "Strung with frostsaber sinew, and it never goes slack in the cold.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_saber_rider_s_longbow",
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 174,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "heroic_only": "Rider-Captain Aelthir",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_hymnstone_pendant": {
+      "name": "Hymnstone Pendant",
+      "slot": "neck",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 11,
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "healing_power": 48
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "Hold it to your ear and you'll hear the ice singing.",
+      "identity": "healer",
+      "icon_id": "gear_epic_hh_hymnstone_pendant",
+      "heroic_only": "The Glacier's Hymn",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_root_fathers_heartwood": {
+      "name": "Root-Father's Heartwood",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 44,
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "attack_power": 131
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "flavor_text": "Cut from the oldest root in the world, and it knows it.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hh_root_father_s_heartwood",
+      "weapon_damage_min": 84,
+      "weapon_damage_max": 114,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "heroic_only": "The Root-Father",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_page_before_writing": {
+      "name": "The Page Before Writing",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 55
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "One page, older than writing, and you can almost read it.",
+      "identity": "caster",
+      "icon_id": "gear_epic_hh_the_page_before_writing",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "heroic_only": "The Keeper of the First Page",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_coal_forest_carapace": {
+      "name": "Coal-Forest Carapace",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_value": 468,
+      "required_level": 60,
+      "sell_price": 43479,
+      "flavor_text": "A plate off something that crawled before there were flowers.",
+      "identity": "crusader",
+      "icon_id": "gear_epic_hh_coal_forest_carapace",
+      "heroic_only": "Gulpmaw",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_mammoth_mothers_mantle": {
+      "name": "Mammoth-Mother's Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 58
+      },
+      "armor_value": 247,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "Thick red wool over hide, warm enough for the Long Winter.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_hh_mammoth_mother_s_mantle",
+      "heroic_only": "Mother of the Herd",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_old_jaguars_fang": {
+      "name": "The Old Jaguar's Fang",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41305,
+      "flavor_text": "Long as a hand and curved, and it never quite stops smelling of rain.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_the_old_jaguar_s_fang",
+      "weapon_damage_min": 153,
+      "weapon_damage_max": 208,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "heroic_only": "The Old Jaguar",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_harpia_crest": {
+      "name": "Harpia Crest",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 247,
+      "required_level": 60,
+      "sell_price": 34784,
+      "flavor_text": "Grey feathers that rise on their own when something's watching.",
+      "identity": "agility",
+      "icon_id": "gear_epic_hh_harpia_crest",
+      "heroic_only": "Old Harpia",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_mallkus_condor_cloak": {
+      "name": "Mallku's Condor Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 16,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 90,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "Black and white flight feathers, wide enough to ride the wind on.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_mallku_s_condor_cloak",
+      "heroic_only": "Mallku",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_ash_flow_greaves": {
+      "name": "Ash-Flow Greaves",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 486,
+      "required_level": 60,
+      "sell_price": 28262,
+      "flavor_text": "The soles are still hot. You'll want thick socks.",
+      "identity": "strength",
+      "icon_id": "gear_epic_hh_ash_flow_greaves",
+      "heroic_only": "The Ash-Flow",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
     }
   }
 }

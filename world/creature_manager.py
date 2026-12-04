@@ -382,10 +382,11 @@ class CreatureManager:
             level = random.randint(level_range[0], level_range[1])
         
         # A HEROIC RUN (world/heroic.py): everything in the dungeon is level 60, whatever the normal level.
-        # A hidden creature never is (its own heroics are the special kind, not built yet).
         from world import heroic
         from world.hidden_zones import creature_kinds
-        is_heroic = heroic.active() and creature_name not in creature_kinds()
+        # A hidden creature is heroic only on its own place's heroic run (heroic.active is False for a dungeon's run
+        # in a hidden place, and True in the place itself on that place's run)
+        is_heroic = heroic.active() and (creature_name not in creature_kinds() or heroic.hidden_run() is not None)
         if is_heroic:
             level = heroic.MONSTER_LEVEL
 

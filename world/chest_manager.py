@@ -250,7 +250,8 @@ class ChestManager:
                     if mat is not None:
                         mat.quantity = qty
                         return mat
-                lv = heroic.ITEM_LEVEL if is_boss_chest else heroic.TRASH_ITEM_LEVEL
+                lv = (heroic.item_level_for(tilemap.name) if is_boss_chest
+                      else heroic.trash_item_level_for(tilemap.name))
                 item = self._roll_chest(loot_gen, lv, lv, is_boss_chest)
                 if item is not None and (getattr(item, "required_level", 0) or 0) > heroic.WORN_AT:
                     item.required_level = heroic.WORN_AT

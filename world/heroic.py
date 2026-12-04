@@ -28,7 +28,7 @@ WORN_AT = 60
 #: chests at ITEM_LEVEL, and its coin and vendor trash pay this much more than a normal level-60 kill.
 TRASH_ITEM_LEVEL = 63
 COIN_MULT = 1.5
-#: the heroics of the two special kinds of place, for when they're built (Kyle, 18 Nov 2026)
+#: the heroics of the two special kinds of place (Kyle, 18 Nov 2026; built 4 Dec 2026, see hidden_place below)
 SPECIAL_ITEM_LEVEL = {"skull": 68, "frontier": 69}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
@@ -40,8 +40,8 @@ def _tm():
 
 
 def is_heroic_dungeon(zone_name):
-    """A real dungeon that has a heroic: every dungeon in world/zone_classification.DUNGEONS. The hidden levels
-    under dungeons are dungeons too but aren't heroic (their own heroics are the special kind, not built yet)."""
+    """A real dungeon that has a heroic: every dungeon in world/zone_classification.DUNGEONS. The hidden places have
+    their own heroics (hidden_place below), asked at their secret doors."""
     if not zone_name:
         return False
     from world.zone_classification import dungeon_name
@@ -60,12 +60,55 @@ def market_clock(party=None):
         return 0.0
 
 
+# ------------------------------------------------------------------------------- the hidden places' heroics
+# Kyle, 4 Dec 2026: every one of the 39 hidden places gets a heroic, "Skull zones and hidden dungeon levels at 68,
+# frontier zones at 69"; asked at the secret door the way a dungeon asks, once per market day; "Level 60, elite, on
+# top" of the place's own hidden multipliers; and its normal drops rebuilt at 68 or 69, Frontier Marks from every boss,
+# the top-tier materials, and one heroic-only epic per place from its last boss (tools/hidden_heroic_only.py).
+# A hidden place is its own run: walking out of it ends that run (and a dungeon's heroic run you found it from picks
+# up again when you step back into that dungeon).
+def hidden_place(zone_name):
+    """The hidden place's own name for a display name or a combat key, or None."""
+    if not zone_name:
+        return None
+    from world.hidden_zones import registry
+    reg = registry()
+    if zone_name in reg:
+        return zone_name
+    from world.zone_classification import _key
+    k = _key(zone_name)
+    return next((n for n in reg if _key(n) == k), None)
+
+
+def special_kind(zone_name):
+    """"frontier" for a frontier zone, "skull" for any other hidden place (a skull zone or a hidden level), else None."""
+    place = hidden_place(zone_name)
+    if not place:
+        return None
+    from world.hidden_zones import kind
+    return "frontier" if kind(place) == "frontier" else "skull"
+
+
+def item_level_for(zone_name):
+    """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone."""
+    return SPECIAL_ITEM_LEVEL.get(special_kind(zone_name), ITEM_LEVEL)
+
+
+def trash_item_level_for(zone_name):
+    """A heroic's trash and side chests: three under its bosses (63 in a dungeon, 65 and 66 in the hidden places)."""
+    return item_level_for(zone_name) - (ITEM_LEVEL - TRASH_ITEM_LEVEL)
+
+
 def offers_choice(dest_zone, from_zone, leader):
-    """True when walking from `from_zone` into `dest_zone` should ask Normal or Heroic: into a dungeon from
-    outside the dungeons, with a level-60 leader."""
+    """True when walking from `from_zone` into `dest_zone` should ask Normal or Heroic, with a level-60 leader: into a
+    dungeon from outside the dungeons, or through the door of any hidden place from anywhere else."""
     from world.zone_classification import is_dungeon
-    return (is_heroic_dungeon(dest_zone) and not is_dungeon(from_zone or "")
-            and (getattr(leader, "level", 0) or 0) >= OPEN_LEVEL)
+    if (getattr(leader, "level", 0) or 0) < OPEN_LEVEL:
+        return False
+    place = hidden_place(dest_zone)
+    if place:
+        return place != hidden_place(from_zone)
+    return is_heroic_dungeon(dest_zone) and not is_dungeon(from_zone or "")
 
 
 def locked_today(run, clock, tm=None):
@@ -74,35 +117,75 @@ def locked_today(run, clock, tm=None):
 
 
 def start(run, clock, tm=None):
-    """Begin a heroic run of `run` (the dungeon entered from outside). -> (ok, message). Locks it for the day."""
+    """Begin a heroic run of `run` (the dungeon or hidden place entered). -> (ok, message). Locks it for the day."""
     tm = tm or _tm()
     if locked_today(run, clock, tm):
         return False, f"You've already run heroic {run} today. It opens again at the next market day."
     tm.heroic_locks[run] = day_of(clock)
+    if hidden_place(run):
+        # a dungeon's heroic run you found this place from waits for you to step back into it
+        outer = tm.heroic_run if tm.heroic_run and not hidden_place(tm.heroic_run) else getattr(tm, "heroic_outer", None)
+        tm.heroic_outer = outer
+        tm.heroic_run = run
+        return True, (f"Heroic {run}: everything inside is level 60 and elite, and its bosses drop item level "
+                      f"{item_level_for(run)}. Good luck.")
     tm.heroic_run = run
     return True, f"Heroic {run}: everything inside is level 60 and elite. Good luck."
 
 
+def hidden_run(tm=None):
+    """The hidden place whose heroic run is in progress, or None."""
+    try:
+        run = getattr(tm or _tm(), "heroic_run", None)
+    except Exception:                                   # noqa: BLE001
+        return None
+    return run if run and hidden_place(run) else None
+
+
 def leave(tm=None):
-    (tm or _tm()).heroic_run = None
+    tm = tm or _tm()
+    tm.heroic_run = None
+    tm.heroic_outer = None
+
+
+def enter_hidden_normally(tm=None):
+    """The hidden place's door, answered Normal: a hidden heroic run in progress ends, a dungeon's waits outside."""
+    tm = tm or _tm()
+    if tm.heroic_run and hidden_place(tm.heroic_run):
+        tm.heroic_run = getattr(tm, "heroic_outer", None)
+        tm.heroic_outer = None
 
 
 def on_zone_change(from_zone, to_zone, tm=None):
-    """Called on every zone change (world/zone_manager.transition_to_zone): walking out of the dungeons ends the
-    run. The day's lockout stays."""
+    """Called on every zone change (world/zone_manager.transition_to_zone). A dungeon's run ends walking out of the
+    dungeons (a hidden place found inside one doesn't end it); a hidden place's run ends walking out of that place,
+    and the dungeon's run it was found from picks up again in that dungeon. The day's lockouts stay."""
     from world.zone_classification import is_dungeon
     tm = tm or _tm()
-    if tm.heroic_run and not is_dungeon(to_zone or ""):
+    run = tm.heroic_run
+    if not run:
+        return
+    if hidden_place(run):
+        if hidden_place(to_zone) == run:
+            return
+        outer = getattr(tm, "heroic_outer", None)
+        tm.heroic_run = outer if (outer and is_dungeon(to_zone or "") and not hidden_place(to_zone)) else None
+        if tm.heroic_run is None:
+            tm.heroic_outer = None
+        return
+    if not is_dungeon(to_zone or "") and not hidden_place(to_zone):
         tm.heroic_run = None
 
 
 def active(zone_name=None):
-    """True when the party is on a heroic run and standing in one of its dungeons."""
+    """True when the party is on a heroic run and standing where it counts: one of its dungeons for a dungeon's run
+    (never a hidden place inside one), or the hidden place itself for a hidden place's run."""
     try:
         tm = _tm()
     except Exception:
         return False
-    if not getattr(tm, "heroic_run", None):
+    run = getattr(tm, "heroic_run", None)
+    if not run:
         return False
     if zone_name is None:
         try:
@@ -110,7 +193,10 @@ def active(zone_name=None):
             zone_name = LIVE.current_zone.name
         except Exception:
             return False
-    return is_heroic_dungeon(zone_name)
+    place = hidden_place(zone_name)
+    if hidden_place(run):
+        return place == run
+    return place is None and is_heroic_dungeon(zone_name)
 
 
 # ----------------------------------------------------------------------------------------------- materials
