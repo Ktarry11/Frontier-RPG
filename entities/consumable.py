@@ -239,6 +239,17 @@ class Consumable:
                 word = "Well fed" if self.buff_category == "food" else "Refreshed"
                 log_msg += f" {word}: {bonus_text(self.stat_bonuses)} for 30 minutes."
 
+        elif self.consumable_type in ("recruit_feast", "recruit_letters", "recruit_story"):
+            # WAYMARK GOODS FOR THE PEOPLE YOU TRAVEL WITH (Kyle, 3 Dec 2026: "items to speed up friendship of
+            # recruits? Single use items etc....nothing game breaking but pure quality of life"). world/waymark_goods.py
+            from world.waymark_goods import use_recruit_item
+            ok, log_msg = use_recruit_item(self.consumable_type)
+            if not ok:
+                if combat_log is not None:
+                    combat_log.append(log_msg)
+                self._last_refusal = log_msg
+                return False
+
         elif self.consumable_type == "curio":
             # carried, not used: the Pathfinder's Lantern works from the bags (world/pathfinder.py)
             return False

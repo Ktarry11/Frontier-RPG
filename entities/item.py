@@ -283,6 +283,9 @@ class Item:
         # (world/collection.py), bound to the account, so it can't be sold, mailed or auctioned.
         self.collection_id = None
         self.heirloom_id = None
+        # BOUGHT WITH WAYMARKS (Kyle, 3 Dec 2026: "The things with callboard marks will never be on AH"): this copy
+        # of a recipe scroll came off a Callboard Quartermaster's shelf, so it stays with whoever bought it
+        self.waymark_bound = False
 
     def get_dps(self):
         """Damage per second for weapons. Returns 0 for non-weapons/shields.
@@ -359,7 +362,7 @@ class Item:
 
     @property
     def market_locked(self):
-        return bool(self.heirloom_id)
+        return bool(self.heirloom_id) or bool(getattr(self, "waymark_bound", False))
 
     def to_dict(self):
         """Serialize for save system."""
@@ -398,6 +401,7 @@ class Item:
             "rework_log": list(getattr(self, "rework_log", None) or []),
             "attachment": self.attachment,
             "recipe_id": self.recipe_id,
+            "waymark_bound": bool(getattr(self, "waymark_bound", False)),
             "recipe_profession": self.recipe_profession,
             "proc": self.proc,
             "use": self.use,
@@ -449,6 +453,7 @@ class Item:
         )
         item.collection_id = data.get("collection_id")
         item.heirloom_id = data.get("heirloom_id")
+        item.waymark_bound = bool(data.get("waymark_bound", False))
         item.rework_count = int(data.get("rework_count", 0) or 0)
         item.rework_log = list(data.get("rework_log") or [])
         item.socket_bonus = dict(data.get("socket_bonus") or {})

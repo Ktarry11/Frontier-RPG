@@ -1222,7 +1222,7 @@ class QuestDialogScreen(BaseScreen):
             pass        # a reward preview must never be what stops a quest being readable
         marks = (getattr(quest, "callboard", None) or {}).get("marks")
         if marks:
-            reward_lines.append(f"{marks} Callboard Marks")
+            reward_lines.append(f"{marks} Waymarks")
         self.renderer.draw_text(screen, "Rewards", (40, reward_y),
                                 color=COLOR_GOLD, font_size=18)
         reward_y += 24
@@ -1457,7 +1457,7 @@ class QuestDialogScreen(BaseScreen):
             reward_lines.append("+ choice of gear")
         marks = (getattr(quest, "callboard", None) or {}).get("marks")
         if marks:
-            reward_lines.append(f"+ {marks} Callboard Marks")
+            reward_lines.append(f"+ {marks} Waymarks")
         # The rewards start under what was said, however long it ran. They sat at a fixed y of 260, and a turn-in
         # speech of three paragraphs ran straight through them (Kyle, 23 Nov 2026: "weird ass overlap").
         ry = max(260, int(end or 130) + 16)

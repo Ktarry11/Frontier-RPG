@@ -11443,5 +11443,63 @@
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 0
     }
+  ],
+  "waymark_goods": [
+    {
+      "consumable_id": "shared_feast",
+      "name": "Shared Feast",
+      "consumable_type": "recruit_feast",
+      "description": "A whole roast, flatbreads and a pot of something spiced, enough for everyone. Use it and the whole party eats together: every recruit with you warms to you, about as much as a dungeon run and a half together.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 1,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 0
+    },
+    {
+      "consumable_id": "bundle_of_letters",
+      "name": "Bundle of Letters",
+      "consumable_type": "recruit_letters",
+      "description": "Letters gathered from every callboard, some of them for the people you travel with. Hand them out and every recruit in the party takes a real step closer to you, about four dungeon runs' worth. A recruit only gets letters once a week.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 1,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 0
+    },
+    {
+      "consumable_id": "story_by_the_fire",
+      "name": "Story by the Fire",
+      "consumable_type": "recruit_story",
+      "description": "A worn chapbook of tall tales from the frontier towns. Read one aloud and the party's next rest is a long one: they always end up talking together.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 1,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 0
+    },
+    {
+      "consumable_id": "craftsman_codex_waymark",
+      "name": "Craftsman Codex",
+      "consumable_type": "curio",
+      "description": "Read on the spot: one more primary profession you can learn. The same codex Merchant Tusk sells for gold, and the same count: whichever you buy from, the next one costs the next step.",
+      "effect_value": 0,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 1,
+      "cooldown_seconds": 0,
+      "stack_limit": 1,
+      "vendor_price": 0,
+      "sell_price": 0
+    }
   ]
 }

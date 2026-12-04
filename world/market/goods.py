@@ -31,6 +31,10 @@ def can_trade(obj):
         return False, "Set tokens can't be sold or sent."
     if getattr(obj, "market_locked", False):
         return False, "That can't be sold or sent."
+    # Kyle, 3 Dec 2026: "The things with callboard marks will never be on AH" (world/waymark_goods.py)
+    from world.waymark_goods import is_waymark_good
+    if is_waymark_good(obj):
+        return False, "Bought with Waymarks: it can't be sold or sent."
     # Kyle, 16 Nov 2026: "neeever allow rep items to be sold! ever!" (world/rep_items.py)
     from world.rep_items import is_rep_item
     if is_rep_item(obj):
