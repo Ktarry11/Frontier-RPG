@@ -57,6 +57,8 @@ class BondTestScreen(BaseScreen):
         super().__init__(state_manager)
         self.close_button = pygame.Rect(SCREEN_WIDTH - 140, 20, 110, 40)
         self.reset_button = pygame.Rect(SCREEN_WIDTH - 330, 20, 170, 40)
+        # Kyle, 4 Dec 2026: "need testing option to reset trips for party members"
+        self.trips_button = pygame.Rect(SCREEN_WIDTH - 520, 20, 180, 40)
         self.rects = []
         self.note = ""
         self.pick = 0             # which absent recruit the picker shows
@@ -222,6 +224,9 @@ class BondTestScreen(BaseScreen):
         if self.close_button.collidepoint(event.pos):
             self.state_manager.transition_to(GameState.PARTY)
             return
+        if self.trips_button.collidepoint(event.pos):
+            self.note = self._reset_trips()
+            return
         if self.reset_button.collidepoint(event.pos):
             from world.bond_manager import Bond
             bm = self._bm()
@@ -249,6 +254,31 @@ class BondTestScreen(BaseScreen):
                     self._per(key, rid)
                 return
 
+    def _reset_trips(self):
+        """Every pair among the recruits with you (party and bench) back to strangers with no outings shared, and
+        their crews' and groups' counts with them. Their bonds with you are left alone ("Reset friendship" does those)."""
+        ids = set(self._with_you())
+        if len(ids) < 2:
+            return "Bring two recruits along first."
+        rm = self._bm().rel
+        mine = lambda key: set(str(key).split("|")) <= ids      # noqa: E731
+        n = 0
+        for key in [k for k in rm.rels if mine(k)]:
+            del rm.rels[key]
+            n += 1
+        g = rm.groups
+        for table in (g.crews, g.together, g.story, g.called_back, g.sore, g.truce):
+            for key in [k for k in table if mine(k)]:
+                del table[key]
+        g.five_last = -999
+        bm = self._bm()
+        pt = getattr(bm, "pair_time", None)
+        if isinstance(pt, dict):
+            for key in [k for k in pt if mine(k if isinstance(k, str) else "|".join(k))]:
+                del pt[key]
+        rm.queue.clear()
+        return f"Trips reset for {len(ids)} with you ({n} pairs back to strangers)."
+
     # ------------------------------------------------------------ drawing
     def render(self, screen):
         from world.bond_manager import STAGE_NAMES, THRESHOLDS, STAGES
@@ -259,6 +289,7 @@ class BondTestScreen(BaseScreen):
         self.renderer.draw_text(screen, f"Outings so far: {bm.deeds}.  Events act on your real party.",
                                 (30, 64), font_size=15, color=(170, 170, 180))
         self.renderer.draw_button(screen, self.reset_button, "Reset friendship")
+        self.renderer.draw_button(screen, self.trips_button, "Reset trips")
         self.renderer.draw_button(screen, self.close_button, "Close")
 
         x, y = 30, 96
