@@ -143,3 +143,23 @@ Top-tier materials". Counts only here: the places are secrets.
   five (`tools/hidden_heroic_only.py`, built into `data/items/heroic_rewards.json` by `tools/build_heroic_rewards.py`).
   The 39 epics each have their own picture, are never on a shelf or the auction house, and none is a trinket or relic.
 - **QA:** `tools/qa_hidden_heroics.py`, in the gate.
+
+## No two pieces read the same (4 Dec 2026)
+
+Kyle: "then make sure things are different bro. Do we have agi 2H? Do we support all 30 classes and 90+ specs?"
+
+- Every dungeon heroic-only item and every hidden-place epic now names its own stat lean (crit, hit, haste, a spell
+  school, mp5, a tank, bear or block profile) instead of one of the six plain templates, so two pieces for the same
+  slot never share a stat line. Five new leans were added for this: healer crit, healer haste, healer stamina,
+  crusader crit and agility haste, plus healer mp5, healer spirit crit, tank block and a hybrid agility crit for the
+  jewellery.
+- The Frontier jewellery sets' second ring leans a different way from the first (SECOND_RING in
+  tools/build_heroic_rewards.py), and the plain cloaks, necks and rings no longer copy a proc'd or set piece.
+- `tools/qa_heroic_rewards.py` check 7 fails any two un-proc'd pieces for the same slot and type with identical stats.
+  Trinkets that differ only by their proc are allowed.
+- Niche gaps filled by retargeting: mail agility now has its own pieces in the hidden pool (hunters, witch hunters,
+  reapers), and leather strength (barbarians) has one piece in each of the hidden pool and the dungeon heroic pool.
+- Agility two-handers: the hidden pool has an agility spear (damage) and an agility staff built for a bear or beetle
+  tank. All 97 specs can use at least 6 items in each heroic pool and at least 30 on the Frontier shelf.
+- Still open: the Frontier shelf sells no mail strength/intellect armour (Primalist, 3 specs) and no leather strength
+  armour (Barbarian, 2 specs). They have jewellery, cloaks and weapons there, but no armour line.
