@@ -18,7 +18,7 @@ from scipy import ndimage as ndi
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools" / "asset_pipeline"))
-from slice_sheet import despill, key_magenta  # noqa: E402
+from slice_sheet import key_magenta  # noqa: E402
 
 SCENES = ("barrens", "plaguelands", "sky", "deadwind", "azshara")
 NAMES = ("1_sky.png", "2_far.png", "3_mid.png", "4_near.png")
@@ -30,16 +30,43 @@ def _panels(sheet):
     w, h = im.size
     for r in range(2):
         for c in range(2):
-            yield im.crop((c * w // 2, r * h // 2, (c + 1) * w // 2, (r + 1) * h // 2))
+            # a few pixels in from each edge: the generator draws a faint seam where the panels meet
+            yield im.crop((c * w // 2 + 4, r * h // 2 + 4, (c + 1) * w // 2 - 4, (r + 1) * h // 2 - 4))
 
 
 def _keyed(panel):
     arr = np.array(panel)
     bg = key_magenta(arr)
-    fg = ndi.binary_opening(~bg, iterations=1)
-    arr = despill(arr, fg)
-    alpha = ndi.gaussian_filter(fg.astype(float), 0.8)
+    rgb = arr[:, :, :3].astype(int)
+    tint = np.minimum(rgb[:, :, 0], rgb[:, :, 2]) - rgb[:, :, 1]
+    # magenta the keyer leaves behind: pockets between branches and spokes. Only strong magenta goes, so a purple
+    # mountain or a rusty wheel survives.
+    pinkish = (tint > 100) & (rgb[:, :, 0] > 160) & (rgb[:, :, 2] > 140)
+    fg = ~(bg | pinkish)
+    # drop specks rather than opening the mask, which ate thin things like a wheel rim or a fence rail
+    lab, n = ndi.label(fg)
+    if n:
+        sizes = ndi.sum(fg, lab, range(1, n + 1))
+        fg &= np.isin(lab, np.nonzero(sizes >= 40)[0] + 1)
+    # the generator blends a few pixels of pink into every edge. Rather than despill them (which turns them green
+    # and leaves a rim round each ridge), paint them over with the nearest clean colour from inside the shape.
+    near_edge = fg & ~ndi.binary_erosion(fg, iterations=5)
+    dirty = near_edge & (tint > 55)
+    clean = fg & ~dirty
+    if dirty.any() and clean.any():
+        _, (iy, ix) = ndi.distance_transform_edt(~clean, return_indices=True)
+        arr[dirty, :3] = arr[iy[dirty], ix[dirty], :3]
+    # what's left is a soft pink cast on thin things (twigs, spokes) that have no clean middle to borrow from
+    rgb = arr[:, :, :3].astype(int)
+    over = np.clip(np.minimum(rgb[:, :, 0], rgb[:, :, 2]) - rgb[:, :, 1] - 12, 0, None)
+    thin = fg & ~ndi.binary_dilation(ndi.binary_erosion(fg, iterations=3), iterations=3)
+    for c in (0, 2):
+        ch = rgb[:, :, c]
+        ch[thin] -= (over[thin] * 0.85).astype(int)
+        arr[:, :, c] = np.clip(ch, 0, 255).astype(np.uint8)
+    alpha = ndi.gaussian_filter(fg.astype(float), 0.7)
     arr[:, :, 3] = (np.clip(alpha, 0, 1) * 255).astype(np.uint8)
+    arr[~fg & (alpha < 0.05), :3] = 0
     return Image.fromarray(arr)
 
 
