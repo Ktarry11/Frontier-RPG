@@ -4431,6 +4431,258 @@
       "block_value": 104,
       "price": 2800000,
       "faction": "aetherians"
+    },
+    "ev_shareholders_medallion": {
+      "name": "Everlook Shareholder's Medallion",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 8
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "One share in Everlook, stamped in brass. It pays a dividend every winter, and so far every winter has paid.",
+      "identity": "agility",
+      "icon_id": "gear_inv_jewelry_amulet_05",
+      "price": 400000,
+      "faction": "everlook"
+    },
+    "ev_toll_clerks_robe": {
+      "name": "Toll Clerk's Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 19
+      },
+      "armor_value": 108,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Lined with three layers of wool and one of ledger paper, because Nixa never stops working.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "price": 640000,
+      "faction": "everlook"
+    },
+    "ev_snowdrift_treads": {
+      "name": "Snowdrift Treads",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 35
+      },
+      "armor_value": 74,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Dr. Mercier's own boots, copied by the town's cobbler. They've walked to every bed in Everlook.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_feet_cloth_1",
+      "price": 520000,
+      "faction": "everlook"
+    },
+    "ev_furtraders_parka": {
+      "name": "Furtrader's Parka",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 216,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Vizzle's best pelts, stitched into a coat nobody's ever been cold in.",
+      "identity": "agility",
+      "icon_id": "gear_inv_chest_leather_02",
+      "price": 640000,
+      "faction": "everlook"
+    },
+    "ev_sled_racers_goggles": {
+      "name": "Sled-Racer's Goggles",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 49
+      },
+      "armor_value": 293,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "Dazzle swears they make you faster. They certainly make you look faster.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_helmet_19",
+      "price": 580000,
+      "faction": "everlook"
+    },
+    "ev_boilermans_gauntlets": {
+      "name": "Boilerman's Gauntlets",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 40
+      },
+      "armor_value": 373,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "Heavy enough to shovel coal into the town's boilers all night, and to hit things with all morning.",
+      "identity": "strength",
+      "icon_id": "gear_inv_gauntlets_30",
+      "price": 580000,
+      "faction": "everlook"
+    },
+    "ev_ironbelly_girdle": {
+      "name": "Ironbelly Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 21,
+        "strength": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 18
+      },
+      "armor_value": 359,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Riveted from the hull of a shredder that froze solid. Captain Boltjaw's guards wear them on the gates.",
+      "identity": "tank",
+      "icon_id": "gear_inv_belt_22",
+      "price": 520000,
+      "faction": "everlook"
+    },
+    "ev_frostcog_boomstick": {
+      "name": "The Frostcog Boomstick",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 46,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "The Mayor's own rifle, built by Tazz Rivetsnap. It's loud, it's gold-plated, and it's never missed a bill.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_gun_1",
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 174,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "everlook"
+    },
+    "ev_mayors_gavel": {
+      "name": "The Mayor's Gavel",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 85
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "Grizzle Frostcog bangs it once at every town meeting and twice when he wins the vote.",
+      "identity": "healer",
+      "icon_id": "gear_epic_mace_1h_2",
+      "weapon_damage_min": 151,
+      "weapon_damage_max": 205,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "everlook"
+    },
+    "ev_avalanche_cleaver": {
+      "name": "Avalanche Cleaver",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 24
+      },
+      "secondary_stats": {
+        "attack_power": 61,
+        "crit_chance_physical": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "Forged in the Works from ore out of Mazthoril's foothills, and heavy enough to start the thing it's named for.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_axe_2h_1",
+      "weapon_damage_min": 204,
+      "weapon_damage_max": 277,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "everlook"
     }
   }
 }

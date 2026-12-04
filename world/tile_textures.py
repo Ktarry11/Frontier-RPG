@@ -417,6 +417,7 @@ ZONE_BIOME = {
     "Timbermaw Hold": "mountain",
     "Central Azshara": "mythical_forest",    # painted ground (baked); the biome only names the fallback
     "East Azshara": "coast",                 # painted ground (baked); the biome only names the fallback
+    "Everlook": "mountain",
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Deadwind West": "decayed_forest",       # painted ground (baked); the biome only names the fallback
     "Deadwind East": "decayed_forest",

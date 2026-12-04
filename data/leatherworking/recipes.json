@@ -18653,6 +18653,58 @@
         "kind": "material",
         "material_id": "upgrade_kit_savage"
       }
+    },
+    "rep_ev_trappers_fur_bracers": {
+      "name": "Trapper's Fur Bracers",
+      "inputs": {
+        "leather_frostscale": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostscale",
+        "identity": "agility",
+        "flavor": "Silas Okpik's pattern from the Mackenzie Delta: fur turned in, so the cold stays out.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Trapper's Fur Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 40
+          },
+          "armor_value": 149,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "Silas Okpik's pattern from the Mackenzie Delta: fur turned in, so the cold stays out.",
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_18"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "everlook",
+      "_rare_ingredients_todo": true
     }
   }
 }

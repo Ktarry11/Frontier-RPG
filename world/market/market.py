@@ -57,6 +57,7 @@ MARKETS = {
 AUCTIONEER_MARKET = {
     "org_auctioneer": "horde", "uc_auctioneer": "horde", "fw_auctioneer": "horde",
     "bb_auctioneer": "goblin", "ratchet_auctioneer": "goblin", "stw_auctioneer": "goblin",
+    "ev_auctioneer": "goblin",     # Everlook (tools/build_everlook.py): the same goblin book
 }
 DURATIONS = (12, 24, 48)
 

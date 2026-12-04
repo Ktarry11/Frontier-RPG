@@ -25247,6 +25247,123 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "ev_qm",
+      "name": "Quartermaster Zixie Coldbolt",
+      "zone": "everlook",
+      "x": 90,
+      "y": 34,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 58,
+      "sells_gear": true,
+      "race": "goblin",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "Everlook rewards the people who keep it running, and I keep the list of who that is. Do some work for the town and your name moves up the page. Further up the page, the better the shelf gets.",
+      "sells": [
+        "kit_field_repair",
+        "healing_potion_masterwork",
+        "mana_potion_masterwork"
+      ]
+    },
+    {
+      "vendor_id": "ev_emporium",
+      "name": "Proprietor Gazlo Nickelnose",
+      "zone": "everlook",
+      "x": 28,
+      "y": 28,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 56,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 4,
+      "facing": "down",
+      "greeting": "If it's sold anywhere in Kalimdor, I stock it, and if I don't stock it, I can get it by Tuesday. Prices are fair. Fair to me, anyway, and I'm the one who carried it up the mountain.",
+      "sells": [
+        "parchment",
+        "cook_water",
+        "cook_flour",
+        "kit_field_repair",
+        "whetstone"
+      ]
+    },
+    {
+      "vendor_id": "ev_fireworks",
+      "name": "Sparkle Fusebright",
+      "zone": "everlook",
+      "x": 22,
+      "y": 36,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 56,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "female",
+      "appearance_variant": 2,
+      "facing": "right",
+      "greeting": "Nothing cheers up a town under six feet of snow like a rocket going off over it. Most of my stock is meant for yetis, though, and the Mayor made me promise to stop testing it indoors.",
+      "sells": [
+        "bomb_ember_cluster",
+        "bomb_emberglass",
+        "bomb_sapper",
+        "spc_bomb_goblin_rocket"
+      ]
+    },
+    {
+      "vendor_id": "ev_cook",
+      "name": "Cookie Grubsnout",
+      "zone": "everlook",
+      "x": 88,
+      "y": 100,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 56,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 5,
+      "facing": "down",
+      "greeting": "Up here you eat hot or you don't eat at all. Everything on my stove has been boiling since the Integration, and I'm not letting it stop now.",
+      "sells": [
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "high_table_feast",
+        "cook_flour",
+        "cook_spice",
+        "cook_water",
+        "cook_mushroom"
+      ]
+    },
+    {
+      "vendor_id": "ev_smith",
+      "name": "Forgeboss Ratchet Cogsmelt",
+      "zone": "everlook",
+      "x": 116,
+      "y": 98,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 56,
+      "sells_gear": true,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "left",
+      "greeting": "Cold steel snaps. That's not a saying up here, it's a warning. Let me warm your gear through and look it over before it fails you halfway up a glacier.",
+      "sells": [
+        "kit_field_repair",
+        "whetstone",
+        "flux_strong"
+      ]
     }
   ]
 }

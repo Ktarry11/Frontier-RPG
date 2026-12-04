@@ -4032,6 +4032,24 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 9700
+    },
+    {
+      "consumable_id": "ev_furnace_tonic",
+      "name": "Frostcog Furnace Tonic",
+      "consumable_type": "elixir",
+      "description": "A goblin tonic that tastes like hot pennies and keeps you warm for hours. +25 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 52,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 90,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 25
+      }
     }
   ],
   "food": [
