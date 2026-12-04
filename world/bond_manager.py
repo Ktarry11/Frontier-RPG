@@ -127,6 +127,9 @@ class BondManager:
         self.pairs = []
         self.deeds = 0
         self.pair_time = {}
+        #: recruits the Testing menu took DOWN a level (world/testing.set_member_level): rid -> the level they now count
+        #: as their own, so they can be hired back by mail at it instead of springing back to their authored level
+        self.test_levels = {}
         self.pairs_heard = []
         self.log = []                   # [(rid, text)] for the test panel and the party screen
         self.party = None
@@ -863,7 +866,7 @@ class BondManager:
     # ------------------------------------------------------------ save
     def to_dict(self):
         return {"deeds": self.deeds, "pair_time": self.pair_time, "pairs_heard": self.pairs_heard,
-                "towns": dict(self.towns),
+                "towns": dict(self.towns), "test_levels": dict(getattr(self, "test_levels", {}) or {}),
                 "bonds": {rid: b.to_dict() for rid, b in self.bonds.items()},
                 "relationships": self.rel.to_dict(),
                 "conversations": __import__("world.conversations", fromlist=["x"]).get_conversations().to_dict()}
@@ -874,12 +877,27 @@ class BondManager:
         self.pair_time = dict(d.get("pair_time", {}))
         self.pairs_heard = list(d.get("pairs_heard", []))
         self.towns = dict(d.get("towns", {}))
+        self.test_levels = {k: int(v) for k, v in (d.get("test_levels") or {}).items() if isinstance(v, (int, float))}
+        apply_test_levels(self.test_levels)
         for rid, bd in (d.get("bonds") or {}).items():
             if rid in self.bonds:
                 self.bonds[rid].load(bd)
         self.rel.load_state(d.get("relationships"))
         from world.conversations import get_conversations
         get_conversations().load_state(d.get("conversations"))
+
+
+def apply_test_levels(levels):
+    """A recruit the Testing menu brought down counts that level as their own (BondManager.test_levels)."""
+    try:
+        from world.recruit_manager import get_recruit_manager
+        recruits = get_recruit_manager().recruits
+    except Exception:                                   # noqa: BLE001
+        return
+    for rid, lvl in (levels or {}).items():
+        r = recruits.get(rid)
+        if r is not None and rid != "asher_coleman":
+            r.level = int(lvl)
 
 
 _bond_manager = None
