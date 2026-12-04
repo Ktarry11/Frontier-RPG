@@ -801,7 +801,8 @@ class PartyScreen(BaseScreen):
             ("Mana per turn", self._num(member.mana_per_turn() if hasattr(member, "mana_per_turn") else 0), "mana_per_turn"),
             ("  while casting", self._num(member.mana_per_turn(casting=True) if hasattr(member, "mana_per_turn") else 0), "mana_per_turn_casting"),
             ("Health per turn", self._num(member.hp5_total() if hasattr(member, "hp5_total") else 0), "hp5"),
-            ("Spell pen.", self._num(getattr(member, "spell_penetration", 0)), "spell_penetration"),
+            ("Spell pen.", f"{self._num(getattr(member, 'spell_penetration', 0))} / "
+                           f"{getattr(member, 'SPELL_PEN_USEFUL_MAX', 30)}", "spell_penetration"),
         ], col2, start)
 
         # RESISTANCES. Always shown, including the zeroes - a resistance of 0
