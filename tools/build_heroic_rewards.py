@@ -579,6 +579,12 @@ def stock_rows():
 
 #: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat template, flavour, icon or None)
 HEROIC_ONLY = {
+    "Azurmaw, Eldest of Mazthoril": ("hb_heart_of_the_frozen_clutch", "Heart of the Frozen Clutch", "neck", "armor",
+                                     None, "int_caster", "A chip of the ice round Azurmaw's eggs. Something inside it "
+                                     "still moves now and then.", "gear_epic_neck_3"),
+    "Lord Ixarath, Breaker of Seals": ("hb_chains_of_the_breaker", "Chains of the Breaker", "waist", "armor", "plate",
+                                       "str_physical", "The seal-chains Ixarath wore round his wrists, forged into "
+                                       "a girdle. They're heavier than they look.", "gear_epic_waist_plate_1"),
     "Exarch Lucan Thessaly": ("hb_halo_of_floating_shards", "Halo of Floating Shards", "head", "armor", "plate",
                               "str_int_hybrid", "The ring of shards the Exarch wore over his helm, still turning "
                               "slowly when nobody's wearing it.", "hb_exarch"),
