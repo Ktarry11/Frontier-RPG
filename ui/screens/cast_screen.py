@@ -54,7 +54,15 @@ class CastScreen(BaseScreen):
     ABILITY_WIDTH = SCREEN_WIDTH - ABILITY_X - 40
     ABILITY_HEIGHT = SCREEN_HEIGHT - PANEL_Y - PANEL_BOTTOM_MARGIN
     ABILITY_ROW_HEIGHT = 56
-    VISIBLE_ROWS = ABILITY_HEIGHT // ABILITY_ROW_HEIGHT
+    #: the category tabs along the top of the spell panel (Kyle, 3 Dec 2026: "tab it in here too? to split
+    #: between heals, buffs, short term / long buffs")
+    TAB_H = 34
+    VISIBLE_ROWS = (ABILITY_HEIGHT - TAB_H) // ABILITY_ROW_HEIGHT
+
+    #: (key, label). A long buff is buff_scope "raid" (thirty minutes, carries between fights: Fortitude, Mark
+    #: of the Wild, weapon imbues, the long totems); a short one lasts the fight it's cast in.
+    CATEGORIES = (("all", "All"), ("heal", "Heals"), ("long", "Long Buffs"), ("short", "Short Buffs"),
+                  ("utility", "Utility"))
 
     #: Rows are inset inside their panel so a row's border never sits on top
     #: of the panel's own border.
@@ -70,6 +78,7 @@ class CastScreen(BaseScreen):
         self.selected_caster = None
         self.selected_ability = None
         self.ability_scroll_offset = 0
+        self.category = "all"            # the open tab, kept as you switch casters
 
         # Target picker overlay state - shown as a centered floating list
         # rather than a 4th screen/stage, since it's a short-lived choice
@@ -124,6 +133,7 @@ class CastScreen(BaseScreen):
         self.selected_ability = None
         self.ability_scroll_offset = 0
         self.picking_target = False
+        self.category = getattr(self, "category", "all")
         self.message = None
         if return_state is not None:
             self.return_state = return_state
@@ -152,6 +162,30 @@ class CastScreen(BaseScreen):
                 continue
             out.append(ability)
         return out
+
+    @staticmethod
+    def _category_of(ability):
+        et = getattr(ability, "effect_type", None)
+        if et in ("heal", "hot", "revive"):
+            return "heal"
+        if et == "totem_loadout" or (et == "buff" and getattr(ability, "buff_scope", None) == "raid"):
+            return "long"
+        if et in ("buff", "enable_instant_cast", "reset_cooldowns", "restore_resource"):
+            return "short"
+        return "utility"                     # dispels, forms, stances, summons
+
+    def _listed_abilities(self, member):
+        """The castable list, narrowed to the open tab."""
+        castable = self._castable_abilities(member) if member else []
+        cat = getattr(self, "category", "all")
+        if cat == "all":
+            return castable
+        return [a for a in castable if self._category_of(a) == cat]
+
+    def _set_category(self, key):
+        self.category = key
+        self.ability_scroll_offset = 0
+        self.hovered_ability = None
 
     def _can_afford(self, actor, ability):
         """Paid from the ABILITY's own pool (Invigorating Surge spends Static, not the Stormbringer's mana), the same
@@ -261,6 +295,12 @@ class CastScreen(BaseScreen):
                 elif answer == "cancel":
                     self._hand_picker = None
             return
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_TAB and not self.picking_target:
+            keys = [k for k, _ in self.CATEGORIES]
+            i = keys.index(getattr(self, "category", "all"))
+            step = -1 if (event.mod & pygame.KMOD_SHIFT) else 1
+            self._set_category(keys[(i + step) % len(keys)])
+            return
         if event.type == pygame.KEYDOWN and event.key == pygame.K_ESCAPE:
             if self.picking_target:
                 self.picking_target = False
@@ -269,7 +309,7 @@ class CastScreen(BaseScreen):
             return
 
         if event.type == pygame.MOUSEWHEEL and not self.picking_target:
-            castable = self._castable_abilities(self.selected_caster) if self.selected_caster else []
+            castable = self._listed_abilities(self.selected_caster)
             max_offset = max(0, len(castable) - self.VISIBLE_ROWS)
             self.ability_scroll_offset = max(0, min(max_offset, self.ability_scroll_offset - event.y))
             return
@@ -514,6 +554,34 @@ class CastScreen(BaseScreen):
 
             self._roster_rects.append((rect, lambda m=member: self._pick_caster(m)))
 
+    def _render_tabs(self, screen, everything):
+        """Category tabs across the top of the spell panel, each with its count; empty ones are dimmed."""
+        counts = {"all": len(everything)}
+        for a in everything:
+            c = self._category_of(a)
+            counts[c] = counts.get(c, 0) + 1
+        font = self.renderer._get_font(font_size=16)
+        x, y = self.ABILITY_X + self.ROW_INSET, self.ABILITY_Y + 6
+        for key, label in self.CATEGORIES:
+            n = counts.get(key, 0)
+            text = f"{label} ({n})"
+            w = font.size(text)[0] + 24
+            rect = pygame.Rect(x, y, w, self.TAB_H - 10)
+            active = key == self.category
+            fill = (70, 64, 40) if active else (34, 34, 44)
+            edge = (200, 180, 100) if active else (70, 70, 85)
+            pygame.draw.rect(screen, fill, rect, border_radius=8)
+            pygame.draw.rect(screen, edge, rect, 1, border_radius=8)
+            tcol = (235, 220, 150) if active else ((200, 200, 210) if n else (100, 100, 110))
+            self.renderer.draw_text(screen, text, (rect.x + 12, rect.y + (rect.h - font.get_height()) // 2),
+                                    font_size=16, color=tcol)
+            self._ability_rects.append((rect, lambda k=key: self._set_category(k)))
+            x += w + 8
+        hint = "Tab to switch"
+        hw = font.size(hint)[0]
+        self.renderer.draw_text(screen, hint, (self.ABILITY_X + self.ABILITY_WIDTH - hw - 14, y + 4),
+                                font_size=16, color=(110, 110, 125))
+
     def _render_abilities(self, screen):
         self._ability_rects = []
         self._ability_hover_rects = []
@@ -527,9 +595,12 @@ class CastScreen(BaseScreen):
                                     font_size=16, color=COLOR_DARK_GRAY)
             return
 
-        castable = self._castable_abilities(actor)
+        everything = self._castable_abilities(actor)
+        castable = self._listed_abilities(actor)
+        self._render_tabs(screen, everything)
+        list_y = self.ABILITY_Y + self.TAB_H
 
-        header = f"{actor.name}'s Spells ({len(castable)})"
+        header = f"{actor.name}'s Spells ({len(everything)})"
         if len(castable) > self.VISIBLE_ROWS:
             lo = self.ability_scroll_offset + 1
             hi = min(self.ability_scroll_offset + self.VISIBLE_ROWS, len(castable))
@@ -559,6 +630,11 @@ class CastScreen(BaseScreen):
                 (self.ABILITY_X + self.ABILITY_WIDTH - 10 - pool_w, self.HEADER_Y + 12),
                 font_size=18, color=(150, 190, 255))
 
+        if everything and not castable:
+            label = dict(self.CATEGORIES)[self.category]
+            self.renderer.draw_text(screen, f"Nothing under {label} for {actor.name}.",
+                                    (self.ABILITY_X + 16, list_y + 20), font_size=18, color=(170, 170, 180))
+            return
         if not castable:
             # An empty list here is usually correct rather than broken: this
             # screen casts OUT of combat, so a class with no buffs or heals
@@ -581,7 +657,7 @@ class CastScreen(BaseScreen):
         visible = castable[self.ability_scroll_offset:self.ability_scroll_offset + self.VISIBLE_ROWS]
 
         for i, ability in enumerate(visible):
-            row_y = self.ABILITY_Y + self.ROW_INSET + i * self.ABILITY_ROW_HEIGHT
+            row_y = list_y + self.ROW_INSET + i * self.ABILITY_ROW_HEIGHT
             rect = pygame.Rect(self.ABILITY_X + self.ROW_INSET, row_y,
                                self.ABILITY_WIDTH - self.ROW_INSET * 2,
                                self.ABILITY_ROW_HEIGHT - 4)
