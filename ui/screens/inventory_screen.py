@@ -474,7 +474,8 @@ class InventoryScreen(BaseScreen):
             # to do about it.
             if (subject.consumable_cooldown > 0
                     and consumable.consumable_type not in ("meal", "drink")):
-                self.equip_error = f"On cooldown ({subject.consumable_cooldown:.0f}s)."
+                _t = -(-subject.consumable_cooldown // 1)
+                self.equip_error = f"On cooldown ({_t:.0f} turn{'s' if _t != 1 else ''})."
             elif consumable.buff_category == "guardian" and subject.guardian_buff is not None:
                 self.equip_error = "A guardian elixir is already active."
             elif consumable.buff_category == "battle" and subject.battle_buff is not None:
@@ -1194,7 +1195,8 @@ class InventoryScreen(BaseScreen):
                 active.append(f"{label}: {name}" + (f" ({int(secs)}s)" if secs else ""))
         cd = getattr(subject, "consumable_cooldown", 0) or 0
         if cd > 0:
-            active.append(f"Potion cooldown: {cd:.0f}s")
+            _t = -(-cd // 1)
+            active.append(f"Potion cooldown: {_t:.0f} turn{'s' if _t != 1 else ''}")
         self.renderer.draw_text(screen,
                                 "   ".join(active) if active else "No consumable buffs active.",
                                 (20, 60), color=COLOR_LIGHT_GRAY)
