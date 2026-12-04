@@ -6276,6 +6276,9 @@ def _build_all_zones():
     from tools import handbuilt_drowned_palace as dpal         # Azshara's last dungeon, 59-60, two floors
     for _floor in dpal.FLOORS:
         zones[_floor] = dpal.generate_floor(_floor)
+    from tools import handbuilt_winterspring_dungeons as dwsd  # Mazthoril (58-60) and Darkwhisper Gorge (60), two floors each
+    for _floor in dwsd.FLOORS:
+        zones[_floor] = dwsd.generate_floor(_floor)
     from tools import handbuilt_gravity_foundry as dgfo       # the Citadel of Ascent's south gate, 56-58, two floors
     from tools import handbuilt_ascendant_spire as dasp       # and its north gate, 60, two floors
     for _mod in (dgfo, dasp):

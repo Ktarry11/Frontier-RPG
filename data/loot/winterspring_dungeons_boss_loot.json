@@ -1,0 +1,709 @@
+{
+  "_notes": "Boss loot for Winterspring's two dungeons, Mazthoril (58-60) and Darkwhisper Gorge (60), off Winterspring South. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_winterspring_dungeons_content.py.",
+  "Frostwarden Ylthas": [
+    {
+      "name": "Frostwarden's Glaive",
+      "slot": "main_hand",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 37,
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "defense_rating": 28
+      },
+      "weapon_damage_min": 143,
+      "weapon_damage_max": 193,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "wsd_frostwardens_glaive"
+    },
+    {
+      "name": "Warden-Rune Bracers",
+      "slot": "wrist",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "armor_type": "cloth",
+      "armor_value": 69,
+      "stat_template": "int_caster",
+      "item_id": "wsd_warden_rune_bracers"
+    },
+    {
+      "name": "Gatekeeper's Scaled Boots",
+      "slot": "feet",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "agility": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_type": "mail",
+      "armor_value": 221,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_gatekeepers_scaled_boots"
+    },
+    {
+      "name": "Ward of the Frozen Gate",
+      "slot": "neck",
+      "item_level": 61,
+      "rarity": "rare",
+      "required_level": 58,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wsd_ward_of_the_frozen_gate"
+    }
+  ],
+  "The Shardmother": [
+    {
+      "name": "Shardmother's Core",
+      "slot": "off_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsd_shardmothers_core"
+    },
+    {
+      "name": "Crystal-Grown Pauldrons",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 21,
+        "intellect": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 413,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsd_crystal_grown_pauldrons"
+    },
+    {
+      "name": "Shard-Studded Jerkin",
+      "slot": "chest",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 24,
+        "agility": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 203,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_shard_studded_jerkin"
+    },
+    {
+      "name": "Reformed Crystal Band",
+      "slot": "ring",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "wsd_reformed_crystal_band"
+    }
+  ],
+  "Arcanist Neltheria": [
+    {
+      "name": "Neltheria's Ley Staff",
+      "slot": "main_hand",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 42,
+        "stamina": 42
+      },
+      "secondary_stats": {
+        "spell_power": 34
+      },
+      "weapon_damage_min": 59,
+      "weapon_damage_max": 80,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "wsd_neltherias_ley_staff"
+    },
+    {
+      "name": "Mantle of Borrowed Shape",
+      "slot": "shoulder",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "stamina": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 25
+      },
+      "armor_type": "cloth",
+      "armor_value": 86,
+      "stat_template": "spi_healer",
+      "item_id": "wsd_mantle_of_borrowed_shape"
+    },
+    {
+      "name": "Dragonclaw Gauntlets",
+      "slot": "hands",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "agility": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 225,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsd_dragonclaw_gauntlets"
+    },
+    {
+      "name": "Study-Warden's Girdle",
+      "slot": "waist",
+      "item_level": 62,
+      "rarity": "rare",
+      "required_level": 59,
+      "primary_stats": {
+        "strength": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 338,
+      "stat_template": "str_physical",
+      "item_id": "wsd_study_wardens_girdle"
+    }
+  ],
+  "Hoardkeeper Rimescale": [
+    {
+      "name": "Hoardkeeper's Fang",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 22,
+        "agility": 22
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 109,
+      "weapon_damage_max": 147,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_hoardkeepers_fang"
+    },
+    {
+      "name": "Gilded Frost Legplates",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "defense_rating": 13
+      },
+      "armor_type": "plate",
+      "armor_value": 496,
+      "stat_template": "str_physical",
+      "item_id": "wsd_gilded_frost_legplates"
+    },
+    {
+      "name": "Coin-Sewn Robe",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "crit_chance_spell": 10
+      },
+      "armor_type": "cloth",
+      "armor_value": 103,
+      "stat_template": "int_caster",
+      "item_id": "wsd_coin_sewn_robe"
+    },
+    {
+      "name": "Scale of the Old Drake",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wsd_scale_of_the_old_drake"
+    }
+  ],
+  "Azurmaw, Eldest of Mazthoril": [
+    {
+      "name": "Eldest's Frost Talon",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "wsd_eldests_frost_talon"
+    },
+    {
+      "name": "Clutch-Warden Hauberk",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_type": "mail",
+      "armor_value": 330,
+      "stat_template": "spi_healer",
+      "item_id": "wsd_clutch_warden_hauberk"
+    },
+    {
+      "name": "Azure Wing Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 206,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_azure_wing_leggings"
+    },
+    {
+      "name": "Signet of the Frozen Clutch",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsd_signet_of_the_frozen_clutch"
+    }
+  ],
+  "Gatewarden Zhaarok": [
+    {
+      "name": "Shield of the Broken Seal",
+      "slot": "off_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 29
+      },
+      "armor_value": 642,
+      "block_value": 74,
+      "stat_template": "str_physical",
+      "item_id": "wsd_shield_of_the_broken_seal"
+    },
+    {
+      "name": "Gatewarden's Spiked Helm",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 419,
+      "stat_template": "str_physical",
+      "item_id": "wsd_gatewardens_spiked_helm"
+    },
+    {
+      "name": "Felscorched Sash",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 26,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 71,
+      "stat_template": "int_caster",
+      "item_id": "wsd_felscorched_sash"
+    },
+    {
+      "name": "Seal-Breaker Boots",
+      "slot": "feet",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 143,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_seal_breaker_boots"
+    }
+  ],
+  "The Whisperer": [
+    {
+      "name": "Hood of a Thousand Voices",
+      "slot": "head",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 87,
+      "stat_template": "int_caster",
+      "item_id": "wsd_hood_of_a_thousand_voices"
+    },
+    {
+      "name": "Whisper-Woven Leggings",
+      "slot": "legs",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 206,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsd_whisper_woven_leggings"
+    },
+    {
+      "name": "Doubt-Eater Gloves",
+      "slot": "hands",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 229,
+      "stat_template": "spi_healer",
+      "item_id": "wsd_doubt_eater_gloves"
+    },
+    {
+      "name": "The Quiet Wand",
+      "slot": "ranged",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 6
+      },
+      "weapon_damage_min": 92,
+      "weapon_damage_max": 125,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wsd_the_quiet_wand"
+    }
+  ],
+  "Grothak the Pit-Fed": [
+    {
+      "name": "Grothak's Gnawed Club",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 29
+      },
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "wsd_grothaks_gnawed_club"
+    },
+    {
+      "name": "Pit-Fed Hide Vest",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 25,
+        "agility": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 206,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_pit_fed_hide_vest"
+    },
+    {
+      "name": "Chain-Broken Bracers",
+      "slot": "wrist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 343,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wsd_chain_broken_bracers"
+    },
+    {
+      "name": "Rim of the Pit Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "armor_type": "mail",
+      "armor_value": 279,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_rim_of_the_pit_mantle"
+    }
+  ],
+  "The Bound Watcher": [
+    {
+      "name": "Watcher's Moonglaive",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 50,
+        "stamina": 50
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.3,
+      "stat_template": "agi_physical",
+      "item_id": "wsd_watchers_moonglaive"
+    },
+    {
+      "name": "Seal-Bound Vestments",
+      "slot": "chest",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_type": "cloth",
+      "armor_value": 103,
+      "stat_template": "spi_healer",
+      "item_id": "wsd_seal_bound_vestments"
+    },
+    {
+      "name": "Ten Thousand Year Cloak",
+      "slot": "back",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "wsd_ten_thousand_year_cloak"
+    },
+    {
+      "name": "Chains of the Last Watch",
+      "slot": "waist",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 229,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wsd_chains_of_the_last_watch"
+    }
+  ],
+  "Lord Ixarath, Breaker of Seals": [
+    {
+      "name": "Brand of the Seal-Breaker",
+      "slot": "main_hand",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_2h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "defense_rating": 29
+      },
+      "weapon_damage_min": 147,
+      "weapon_damage_max": 199,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "wsd_brand_of_the_seal_breaker"
+    },
+    {
+      "name": "Doom Lord's Pauldrons",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 419,
+      "stat_template": "str_physical",
+      "item_id": "wsd_doom_lords_pauldrons"
+    },
+    {
+      "name": "Rift-Woven Mantle",
+      "slot": "shoulder",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_type": "cloth",
+      "armor_value": 87,
+      "stat_template": "int_caster",
+      "item_id": "wsd_rift_woven_mantle"
+    },
+    {
+      "name": "Ring of the Shut Rift",
+      "slot": "ring",
+      "item_level": 63,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wsd_ring_of_the_shut_rift"
+    }
+  ]
+}

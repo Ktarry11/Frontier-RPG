@@ -55,6 +55,8 @@ ONE_WAY_OK = {
     ("Scholomance: Lower Halls", "Western Plaguelands South"),
     ("Stratholme: Slaughter Square", "Eastern Plaguelands West"),
     ("The Drowned Palace: The Queen's Vault", "East Azshara"),
+    ("Mazthoril: The Deep Lair", "Winterspring South"),
+    ("Darkwhisper Gorge: The Rift", "Winterspring South"),
     ("The Gravity Foundry: The Keelworks", "The Ascendant Bastions"),
     ("The Ascendant Spire: The Command Spire", "The Ascendant Bastions"),
     ("The Eldest's Crown", "Stonetalon West"),

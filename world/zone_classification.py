@@ -91,6 +91,8 @@ DUNGEONS = [
     # Added 2026-11-18: Azshara's first dungeon, under Timbermaw Hold (tools/build_rotroot_deeps_content.py)
     "The Rotroot Deeps",
     "The Drowned Palace", "The Drowned Palace: The Queen's Vault",   # Azshara's last (tools/build_drowned_palace_content.py)
+    "Mazthoril", "Mazthoril: The Deep Lair",                         # Winterspring's two (tools/build_winterspring_dungeons_content.py)
+    "Darkwhisper Gorge", "Darkwhisper Gorge: The Rift",
     "The Gravity Foundry", "The Gravity Foundry: The Keelworks",     # the Citadel of Ascent's two dungeons on the
     "The Ascendant Spire", "The Ascendant Spire: The Command Spire",  # Ascendant Bastions (tools/build_citadel_dungeons_content.py)
     "The Meridian Athenaeum", "The Meridian Athenaeum: The Sealed Wing",   # the Lenswold's, 18-23, nine bosses
