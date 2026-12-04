@@ -26,6 +26,25 @@ _RUNES = Path(__file__).parent.parent / "data" / "runecrafting" / "recipes.json"
 _GEAR_KINDS = ("armor", "weapon", "bag", "fixed")
 
 
+
+# ---- TRANSMUTES, ONE A DAY (Kyle, 3 Dec 2026: "Transmute (alchemy) should have a day cooldown"). Every transmute
+# shares the one cooldown, the way WoW's do, and the day is the game's own (world/callboard.day, the same day the
+# callboards and dailies turn over on).
+def is_transmute(profession, recipe_id, recipe):
+    return profession == "alchemy" and ("transmute" in str(recipe_id) or
+                                        str(recipe.get("name", "")).startswith("Transmute"))
+
+
+def transmute_wait(character, profession, recipe_id, recipe):
+    """Why this transmute can't be done yet, or None."""
+    if not is_transmute(profession, recipe_id, recipe):
+        return None
+    from world import callboard as _cb
+    if getattr(character, "transmute_day", None) != _cb.day():
+        return None
+    hours = max(1, int(round(_cb.hours_left())))
+    return (f"You've already done today's transmute. It's ready again in {hours} hour{'s' if hours != 1 else ''}.")
+
 class CraftingManager:
     def __init__(self):
         self.recipes = {}   # profession -> {recipe_id: recipe}
@@ -77,6 +96,8 @@ class CraftingManager:
         from world.specialisations import allowed
         if not allowed(character, profession, r)[0]:
             return False
+        if transmute_wait(character, profession, recipe_id, r):
+            return False
         return character.has_materials(r["inputs"])
 
     @staticmethod
@@ -125,6 +146,9 @@ class CraftingManager:
             return False, f"You need a {tool.get('name', first)}{better} in your bags.", None
         if not character.has_materials(r["inputs"]):
             return False, missing_text(character, r["inputs"]), None
+        wait = transmute_wait(character, profession, recipe_id, r)
+        if wait:
+            return False, wait, None
         out = r["output"]
         if out["kind"] in _GEAR_KINDS and len(character.inventory) >= character.inventory_capacity:
             return False, "Your bags are full.", None
@@ -153,6 +177,9 @@ class CraftingManager:
             if not character.add_to_inventory(product):
                 return False, "Your bags are full.", None
 
+        if is_transmute(profession, recipe_id, r):
+            from world import callboard as _cb
+            character.transmute_day = _cb.day()
         self._skill_up(character, profession, r)
         if not r.get("no_xp"):
             # no_xp: swapping three lesser essences for a greater one (and back) isn't a craft

@@ -461,6 +461,17 @@ def want(item):
     return min(1.0, n / 12.0)
 
 
+def epic_lift(item):
+    """Endgame purples are dearer still (Kyle, 3 Dec 2026: "epics on the AH are way too cheap? 17g for an ilvl 68
+    weapon?" and "generally epics should be a bit more"). Grows with the cube of the level so a levelling epic barely
+    moves (x1.2 at 32) and a level 60 one is two and a half times what it was (17g becomes about 43g, and a piece a
+    dozen specs want well over 200g). Only epics and legendaries."""
+    if getattr(item, "rarity", "") not in ("epic", "legendary"):
+        return 1.0
+    lv = max(1, min(60, int(getattr(item, "required_level", 1) or 1)))
+    return 1.0 + 1.5 * (lv / 60.0) ** 3
+
+
 def gear_value(item, crafted_inputs=None):
     from entities.pricing import gear_sell_price
     sell = int(getattr(item, "sell_price", 0) or 0) or gear_sell_price(
@@ -471,7 +482,7 @@ def gear_value(item, crafted_inputs=None):
         return max(1, int(vp * 0.9))
     if getattr(item, "recipe_id", None):
         return recipe_scroll_value(item)
-    g = RARITY_G.get(getattr(item, "rarity", "common"), 1.0)
+    g = RARITY_G.get(getattr(item, "rarity", "common"), 1.0) * epic_lift(item)
     v = sell * g * fit_mult(want(item)) * level_premium(getattr(item, "required_level", 1))
     if crafted_inputs:
         cost = sum(value(i, "material") * n for i, n in crafted_inputs.items())

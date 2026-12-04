@@ -929,7 +929,11 @@ class ProfessionsScreen(BaseScreen):
                 self.renderer.draw_text(screen, text, (px, rect.y + 25), size="small", color=colour)
                 px += small.size(text)[0] + 16
             input_rows.append((pygame.Rect(text_x, rect.y + 22, max(40, px - text_x), 20), recipe))
-            if unlocked:
+            from world.crafting_manager import transmute_wait as _tw
+            if unlocked and _tw(player, profession, recipe_id, recipe):
+                from world import callboard as _cb
+                tag, tag_col = f"Ready in {max(1, round(_cb.hours_left()))}h", (200, 170, 110)
+            elif unlocked:
                 tag, tag_col = (("Ready", (140, 220, 160)) if can_craft else
                                 (f"Skill {req}", self._difficulty_color(skill, recipe)))
             else:
