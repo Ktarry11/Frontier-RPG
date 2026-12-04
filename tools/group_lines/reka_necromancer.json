@@ -1,279 +1,304 @@
 {
- "voice": "reka_necromancer.voice.md",
- "arc": {
-  "shape": "voice",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Na, everyone, that fight had the timing of a first-year animation student. Everybody moved on the same frame, and nobody followed through.",
-   "If that had been a film, my dears, I'd have thrown out every shot and started again on Monday."
-  ],
-  "g_fire_back": [
-   "Says the one whose left knee bends the wrong way when he runs. I've been watching. I could fix it.",
-   "Ha, jo, that was good. My crow laughed. Look, he's shaking."
-  ],
-  "g_pile_on": [
-   "Again, the identical slip, everyone. In the studio, twice means you reshoot the whole scene.",
-   "Weight first, then move. A puppet knows that, and a puppet is made of wire and felt."
-  ],
-  "g_peacemake": "Na, both of you, stop. Sit, speak, listen, then trade places. Small adjustments, not big ones.",
-  "g_take_side": "Two versions, {name} described the movement. The other described a feeling. {name} is right, sorry.",
-  "g_left_out": "Go on, I'll stay and tidy up. Someone has to put the bones back.",
-  "g_include": "Sit, if you like. Hold this wing for me. Gently, there, now you're helping.",
-  "g_bad_plan": "My plan: I raise a very small crow, it does something very charming, and they all stop to watch. Works on festival juries.",
-  "g_plan_yes": "Jo, a plan with good timing. Everybody moves on their own frame. I'll be at the back, adjusting things.",
-  "g_plan_no": "No, everyone moving at once, and then the whole thing looks like jelly.",
-  "g_hype": "Listen, my dears. Watch your weight, move on your beat, follow through. And don't trip over my crow.",
-  "g_toast": "To all of you, then. Nobody dead, which is my professional opinion, and I'm qualified.",
-  "g_cheers": "Egeszsegedre, everyone, find me a proper langos up here, garlic and cheese, and I'll animate you anything.",
-  "g_quiet_line": "Everyone's in one piece, good work.",
-  "g_after_wipe": "Don't move, small adjustments, one of you at a time. Then slowly back, and I mean slowly.",
-  "g_crew": "You're a good cast, everyone. Any of you could be in a film. Alive ones, naturally, mostly.",
-  "g_exasperated": "Basszus, everyone, one beat, I said! Wait one beat, nobody waited!",
-  "g_love_sharp": "The timing was off, {name}, and you saw it first. Twelve years of frames and you beat me, irritating, lovely.",
-  "g_love_kind": "You helped the fallen one up before you checked yourself, {name}. Very good acting. I mean that as real.",
-  "g_love_funny": "That joke was so dark, {name}, my crow fell off my shoulder. Again, please, he liked it.",
-  "g_love_brave": "It came at you and you stayed still, {name}. Perfect weight, not one frame wasted.",
-  "g_love_steady": "Steady hands, {name}, never a tremor. Stop-motion would love you. Very boring, but wonderful.",
-  "g_love_clever": "You'd worked out the pattern before I'd finished sketching it, {name}. That never happens.",
-  "g_love_honest": "You told me I was being macabre at dinner, {name}. I was, thank you. I'll be macabre later.",
-  "g_love_quiet": "An evening beside you, no talking, {name}. Like the studio at night. Just the light and the work.",
-  "g_love_fierce": "It went for the young one and you were there in a single frame, {name}, beautiful movement.",
-  "g_love_warm": "You're like the bakery under my studio at six in the morning, {name}. Everyone comes in for the warmth.",
-  "g_loved": [
-   "Na, stop, I'll go pink, and pink doesn't suit a necromancer.",
-   "Jo, thank you. My crow is embarrassed for me."
-  ],
-  "g_hate_sharp": "Softer, {name}, shout at a performer and they stiffen, and then nothing moves well.",
-  "g_hate_kind": "Graze, my puppets survived worse. Fuss over somebody actually broken.",
-  "g_hate_funny": "Shh, {name}, elbow.",
-  "g_hate_brave": "Charging in off the beat again, {name}, and me fixing the frames after.",
-  "g_hate_steady": "Move, {name}, holding a pose too long, you become furniture.",
-  "g_hate_clever": "Movement, {name}, twelve years, I'm aware.",
-  "g_hate_honest": "Heard, once was plenty, {name}.",
-  "g_hate_quiet": "Words, {name}, even my crow manages more.",
-  "g_hate_fierce": "Calm, {name}, angry movement is jerky movement.",
-  "g_hate_warm": "Later, {name}, hands full of bones.",
-  "g_respect": "We grate, {name}, and I won't pretend. But every frame of yours today was right, and I noticed.",
-  "g_call_out": "Yours, {name}, early, you moved, and the whole scene fell apart.",
-  "g_stung": "Fair, I was watching my crow, not the scene.",
-  "g_concede": "Frame by frame, I checked it. {name} had it, annoying.",
-  "g_nod": "And you, still, please, I'll look.",
-  "g_callback_save": "Beetles on top of me, {name}, and you grabbed my collar, and my crow bit you for it. Sorry, he's grateful too.",
-  "g_callback_clutch": "Our last scene, {name}, holding the line together, and the timing perfect. I'd keep that take.",
-  "g_callback_callout": "Jokes about the dead so nobody sees how much I hate what I've become, you said, {name}. I sulked all day. Then I drew you. You were right.",
-  "g_former_rivals": "I thought you were clumsy, {name}. You're not, you just move in a different frame rate, sorry.",
-  "g_changed": "I drew something today, everyone, that wasn't a movement study or a bone. Just a drawing. A bird, I haven't done that since I landed.",
-  "g_unguarded": [
-   "Between us, the first thing I raised, I knew exactly what I'd done wrong with the elbow. That frightened me more than the raising.",
-   "This little wooden mannequin was in my hand on the last morning. There's still wire in its arm. I fidget with it so I don't fidget with the dead."
-  ],
-  "g_clipped": "Jo, as you like.",
-  "g_noticed_open": "Na, I talked a lot. Normally only the crow gets this much.",
-  "arg_ask": [
-   "Two takes, {player}. Which do we keep?",
-   "Choose, {player}, quickly. My crow's getting bored."
-  ],
-  "arg_backed_me": "Jo, thank you, {player}. The crow agrees.",
-  "arg_backed_them": "Fine, I'll do another take.",
-  "arg_stayed_out": "Smart, two animators and one elbow, keep well clear.",
-  "arg_always_their_side": "Their take again, {player}. I'm on the cutting room floor, apparently.",
-  "arg_wallflower": "Nobody chooses, then I will, and it'll be the better take.",
-  "arg_reject": "No, that breaks something that can't be fixed with a small adjustment.",
-  "arg_grumble": "Jo, dropped, I'm still right.",
-  "arg_settled": "Good, that's a wrap.",
-  "seen_listens": "Whole thoughts get finished with you, {player}. Good directors allow that. Most of mine didn't.",
-  "seen_truth": "No soft lighting on bad news, with you, {player}. I like that.",
-  "seen_jokes": "You make them giggle at the threshold, {player}, and the stiffness goes. Exactly like a good director.",
-  "seen_stays_out": "Small quarrels settle near you, {player}, like dust between frames, wise.",
-  "seen_biased": "Same name gets the lead every time with you, {player}. The cast notices.",
-  "seen_harsh": "Harsh, {player}, performers stiffen when they're scared.",
-  "seed_right": "Make something that doesn't walk, you told me, {player}. I drew a bird. It's stayed with me.",
-  "seed_remember": "Artist first, you said, {player}. Like a frame I can't delete, it sits there.",
-  "seed_wrong": "Your way, {player}, raising more and faster. It was sloppy. Back to small adjustments.",
-  "talk_aftermath_near_death": "One moment, {player}. For a second I was the one lying still, and I didn't like the angle.",
-  "talk_aftermath_wipe": "All of us on the floor, {player}. I'm going through it frame by frame, looking for where the timing went.",
-  "talk_aftermath_blame_self": "My crow had my attention, {player}, and {name} needed it.",
-  "talk_aftermath_first_clear": "Not a scratch on anyone, {player}, and every movement clean! I'm almost moved, almost.",
-  "talk_development": "Tell me, {player}. Lately I draw more than I raise. Healthy, or losing my nerve?",
-  "talk_relationship_hard_on": "A joke of mine cut {name} too deep, {player}. Too dark, an apology's coming.",
-  "talk_relationship_likes_me": "Be honest with me, {player}. Is it me {name} enjoys, or the crow?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. They're moving stiff. Something's wrong inside.",
-  "talk_relationship_respect_hate": "Friends, {name} and I? Never, {player}, good movement, though, that counts.",
-  "talk_confrontation_favour": "{name} gets the lead every scene, {player}. Not for me. The cast keeps score.",
-  "talk_confrontation_dislike": "{name} and I don't share a frame rate, {player}, worth knowing.",
-  "talk_confrontation_risks": "No timing, ever, {player}. One day the whole scene collapses.",
-  "talk_confrontation_wrong": "Supper, and my joke about {name} got a laugh, {player}. It wasn't funny. I'll say so to the same table.",
-  "talk_confrontation_decided": "A beetle-catcher mentioned {name}'s wand, {player}, and you didn't. You tell the cast first.",
-  "talk_lands_aftermath": "Thank you, {player}. Jo, that helps, sleep now.",
-  "talk_lands_development": "Maybe, maybe drawing's allowed.",
-  "talk_lands_relationship": "Jo, tomorrow, then.",
-  "talk_lands_confrontation": "Fair, cut, print.",
-  "talk_shrug_aftermath": "It'll look different in the morning light.",
-  "talk_shrug_development": "Maybe, we'll see what I draw next.",
-  "talk_shrug_relationship": "They'll come round. Otherwise the scene stays cut.",
-  "talk_shrug_confrontation": "If you say. My crow's watching.",
-  "talk_stings_aftermath": "Not tonight, {player}. That was cruel.",
-  "talk_stings_development": "Only the necromancer, then, jo, lovely.",
-  "talk_stings_relationship": "Beneath you, {player}.",
-  "talk_stings_confrontation": "Fine, that's a wrap for tonight.",
-  "talk_door_closed": "Not now, I'm in the middle of an elbow.",
-  "arc_cracks": "A child on the shore watched me draw today, {player}, not raise, just draw. She asked what the bird was doing. I told her flying. She looked so pleased.",
-  "arc_turn": "Everything I've made here walks, {player}, and everything that walks was dead first. I'm an animator. I want to make something move that isn't dead. The how escapes me. I'm going to try.",
-  "arc_become": "I drew all day today, everyone, and nothing I made had to die first. I showed the children on the shore. They cheered, I'm an artist again, I'd forgotten.",
-  "arc_failed": "I'll keep raising crows, {player}. They're very good crows.",
-  "alt_turn": "The shore keeps asking for more, {player}. Crows to scare the beetles, bones to haul the nets. I raised nine today. My hands ache like they did before a festival deadline, and there's no festival.",
-  "alt_become": "Still raising, everyone, every day, whatever the shore needs hauled. No drawing now. No time, and no hands left for it by night. Everything I make walks, that's all.",
-  "g_roast_after": "Na, everyone, first-year timing again, and you're still my favourite cast. Sit, I'll sketch it for you.",
-  "g_after_wipe_after": "Don't move, small adjustments, one by one. Then back slowly, and I'll draw you all something on the way.",
-  "g_toast_after": "To all of you, nobody dead, and to the children on the shore, who like my birds.",
-  "g_crew_after": "You're my cast, everyone, and I'm making things again. Drawings, mostly, lovely, isn't it.",
-  "g_quiet_line_after": "Everyone in one piece, and I've a drawing to finish.",
-  "g_loved_after": [
-   "Na, stop, I'll draw that one day, with wings.",
-   "Jo, thank you. I'll draw it."
-  ],
-  "g_roast_alt_after": "Sloppy, everyone, never mind. I'll raise something to cover it. I always do.",
-  "g_after_wipe_alt_after": "Lie still, I'll raise something to carry you. Give me a moment, my hands are tired.",
-  "g_toast_alt_after": "To all of you, still walking.",
-  "g_crew_alt_after": "You're a good cast. I'd stay, but the shore needs more crows by morning.",
-  "g_quiet_line_alt_after": "Quiet, finally, my hands are grateful.",
-  "g_loved_alt_after": [
-   "Jo, thank you.",
-   "Thank you, people are too much for me tonight."
-  ],
-  "lately_lean": "Has been seen drawing birds on the shore while children watch.",
-  "lately_lean_alt": "Raises whatever the shore asks for, from dawn till dark, and asks for nothing back.",
-  "lately_set": "Sketches flying things in every spare moment, and talks about frames again.",
-  "lately_set_alt": "Hasn't drawn anything in weeks, and rubs her hands at the fire.",
-  "lately_done": "Draws for the children on the shore, and calls herself an artist again.",
-  "lately_done_alt": "Still sly and precise, and worn thin by everything the shore asks of her.",
-  "lately_failed": "Raises crows, and says they're very good crows.",
-  "talk_confrontation_trust": "My timing, {player}. Do you believe in it? I say wait a beat, and you've already jumped."
- },
- "history": [
-  {
-   "id": "the_studio",
-   "stage": 0,
-   "open": "Twelve years a stop-motion animator in Budapest, {player}. A studio above a bakery, a puppet, a camera, and one millimetre at a time.",
-   "options": [
-    {
-     "text": "One millimetre?",
-     "reply": "Then a photograph. Then another millimetre. Twelve frames for one second. Very patient work.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What did you love about it?",
-     "reply": "The moment you play it back and something that's never been alive moves.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did you ever lose patience?",
-     "reply": "Every day, then I'd go downstairs for bread and come back.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "voice": "reka_necromancer.voice.md",
+  "arc": {
+    "shape": "voice",
+    "alt": "burnout"
   },
-  {
-   "id": "annecy",
-   "stage": 1,
-   "open": "My short film won a prize at Annecy, {player}. A puppet who wanted to become a real bird. Nine minutes, three years of my life.",
-   "options": [
-    {
-     "text": "Three years for nine minutes?",
-     "reply": "That's fast, actually. The puppet's wings took eight months.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "What happens in it?",
-     "reply": "He tries everything to fly. In the end he does. Or he thinks he does. I left it open.",
-     "trust": 2,
-     "impression": "listens"
-    },
-    {
-     "text": "Did you go to the ceremony?",
-     "reply": "In a borrowed dress, with my cat's hair all over it. I won anyway.",
-     "trust": 2,
-     "impression": "jokes"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Na, everyone, that fight had the timing of a first-year animation student. Everybody moved on the same frame, and nobody followed through.",
+      "If that had been a film, my dears, I'd have thrown out every shot and started again on Monday."
+    ],
+    "g_fire_back": [
+      "Says the one whose left knee bends the wrong way when he runs. I've been watching. I could fix it.",
+      "Ha, jo, that was good. My crow laughed. Look, he's shaking."
+    ],
+    "g_pile_on": [
+      "Again, the identical slip, everyone. In the studio, twice means you reshoot the whole scene.",
+      "Weight first, then move. A puppet knows that, and a puppet is made of wire and felt."
+    ],
+    "g_peacemake": "Na, both of you, stop. Sit, speak, listen, then trade places. Small adjustments, not big ones.",
+    "g_take_side": "Two versions, {name} described the movement. The other described a feeling. {name} is right, sorry.",
+    "g_left_out": "Go on, I'll stay and tidy up. Someone has to put the bones back.",
+    "g_include": "Sit, if you like. Hold this wing for me. Gently, there, now you're helping.",
+    "g_bad_plan": "My plan: I raise a very small crow, it does something very charming, and they all stop to watch. Works on festival juries.",
+    "g_plan_yes": "Jo, a plan with good timing. Everybody moves on their own frame. I'll be at the back, adjusting things.",
+    "g_plan_no": "No, everyone moving at once, and then the whole thing looks like jelly.",
+    "g_hype": "Listen, my dears. Watch your weight, move on your beat, follow through. And don't trip over my crow.",
+    "g_toast": "To all of you, then. Nobody dead, which is my professional opinion, and I'm qualified.",
+    "g_cheers": "Egeszsegedre, everyone, find me a proper langos up here, garlic and cheese, and I'll animate you anything.",
+    "g_quiet_line": "Everyone's in one piece, good work.",
+    "g_after_wipe": "Don't move, small adjustments, one of you at a time. Then slowly back, and I mean slowly.",
+    "g_crew": "You're a good cast, everyone. Any of you could be in a film. Alive ones, naturally, mostly.",
+    "g_exasperated": "Basszus, everyone, one beat, I said! Wait one beat, nobody waited!",
+    "g_love_sharp": "The timing was off, {name}, and you saw it first. Twelve years of frames and you beat me, irritating, lovely.",
+    "g_love_kind": "You helped the fallen one up before you checked yourself, {name}. Very good acting. I mean that as real.",
+    "g_love_funny": "That joke was so dark, {name}, my crow fell off my shoulder. Again, please, he liked it.",
+    "g_love_brave": "It came at you and you stayed still, {name}. Perfect weight, not one frame wasted.",
+    "g_love_steady": "Steady hands, {name}, never a tremor. Stop-motion would love you. Very boring, but wonderful.",
+    "g_love_clever": "You'd worked out the pattern before I'd finished sketching it, {name}. That never happens.",
+    "g_love_honest": "You told me I was being macabre at dinner, {name}. I was, thank you. I'll be macabre later.",
+    "g_love_quiet": "An evening beside you, no talking, {name}. Like the studio at night. Just the light and the work.",
+    "g_love_fierce": "It went for the young one and you were there in a single frame, {name}, beautiful movement.",
+    "g_love_warm": "You're like the bakery under my studio at six in the morning, {name}. Everyone comes in for the warmth.",
+    "g_loved": [
+      "Na, stop, I'll go pink, and pink doesn't suit a necromancer.",
+      "Jo, thank you. My crow is embarrassed for me."
+    ],
+    "g_hate_sharp": "Softer, {name}, shout at a performer and they stiffen, and then nothing moves well.",
+    "g_hate_kind": "Graze, my puppets survived worse. Fuss over somebody actually broken.",
+    "g_hate_funny": "Shh, {name}, elbow.",
+    "g_hate_brave": "Charging in off the beat again, {name}, and me fixing the frames after.",
+    "g_hate_steady": "Move, {name}, holding a pose too long, you become furniture.",
+    "g_hate_clever": "Movement, {name}, twelve years, I'm aware.",
+    "g_hate_honest": "Heard, once was plenty, {name}.",
+    "g_hate_quiet": "Words, {name}, even my crow manages more.",
+    "g_hate_fierce": "Calm, {name}, angry movement is jerky movement.",
+    "g_hate_warm": "Later, {name}, hands full of bones.",
+    "g_respect": "We grate, {name}, and I won't pretend. But every frame of yours today was right, and I noticed.",
+    "g_call_out": "Yours, {name}, early, you moved, and the whole scene fell apart.",
+    "g_stung": "Fair, I was watching my crow, not the scene.",
+    "g_concede": "Frame by frame, I checked it. {name} had it, annoying.",
+    "g_nod": "And you, still, please, I'll look.",
+    "g_callback_save": "Beetles on top of me, {name}, and you grabbed my collar, and my crow bit you for it. Sorry, he's grateful too.",
+    "g_callback_clutch": "Our last scene, {name}, holding the line together, and the timing perfect. I'd keep that take.",
+    "g_callback_callout": "Jokes about the dead so nobody sees how much I hate what I've become, you said, {name}. I sulked all day. Then I drew you. You were right.",
+    "g_former_rivals": "I thought you were clumsy, {name}. You're not, you just move in a different frame rate, sorry.",
+    "g_changed": "I drew something today, everyone, that wasn't a movement study or a bone. Just a drawing. A bird, I haven't done that since I landed.",
+    "g_unguarded": [
+      "Between us, the first thing I raised, I knew exactly what I'd done wrong with the elbow. That frightened me more than the raising.",
+      "This little wooden mannequin was in my hand on the last morning. There's still wire in its arm. I fidget with it so I don't fidget with the dead."
+    ],
+    "g_clipped": "Jo, as you like.",
+    "g_noticed_open": "Na, I talked a lot. Normally only the crow gets this much.",
+    "arg_ask": [
+      "Two takes, {player}. Which do we keep?",
+      "Choose, {player}, quickly. My crow's getting bored."
+    ],
+    "arg_backed_me": "Jo, thank you, {player}. The crow agrees.",
+    "arg_backed_them": "Fine, I'll do another take.",
+    "arg_stayed_out": "Smart, two animators and one elbow, keep well clear.",
+    "arg_always_their_side": "Their take again, {player}. I'm on the cutting room floor, apparently.",
+    "arg_wallflower": "Nobody chooses, then I will, and it'll be the better take.",
+    "arg_reject": "No, that breaks something that can't be fixed with a small adjustment.",
+    "arg_grumble": "Jo, dropped, I'm still right.",
+    "arg_settled": "Good, that's a wrap.",
+    "seen_listens": "Whole thoughts get finished with you, {player}. Good directors allow that. Most of mine didn't.",
+    "seen_truth": "No soft lighting on bad news, with you, {player}. I like that.",
+    "seen_jokes": "You make them giggle at the threshold, {player}, and the stiffness goes. Exactly like a good director.",
+    "seen_stays_out": "Small quarrels settle near you, {player}, like dust between frames, wise.",
+    "seen_biased": "Same name gets the lead every time with you, {player}. The cast notices.",
+    "seen_harsh": "Harsh, {player}, performers stiffen when they're scared.",
+    "seed_right": "Make something that doesn't walk, you told me, {player}. I drew a bird. It's stayed with me.",
+    "seed_remember": "Artist first, you said, {player}. Like a frame I can't delete, it sits there.",
+    "seed_wrong": "Your way, {player}, raising more and faster. It was sloppy. Back to small adjustments.",
+    "talk_aftermath_near_death": "One moment, {player}. For a second I was the one lying still, and I didn't like the angle.",
+    "talk_aftermath_wipe": "All of us on the floor, {player}. I'm going through it frame by frame, looking for where the timing went.",
+    "talk_aftermath_blame_self": "My crow had my attention, {player}, and {name} needed it.",
+    "talk_aftermath_first_clear": "Not a scratch on anyone, {player}, and every movement clean! I'm almost moved, almost.",
+    "talk_development": "Tell me, {player}. Lately I draw more than I raise. Healthy, or losing my nerve?",
+    "talk_relationship_hard_on": "A joke of mine cut {name} too deep, {player}. Too dark, an apology's coming.",
+    "talk_relationship_likes_me": "Be honest with me, {player}. Is it me {name} enjoys, or the crow?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. They're moving stiff. Something's wrong inside.",
+    "talk_relationship_respect_hate": "Friends, {name} and I? Never, {player}, good movement, though, that counts.",
+    "talk_confrontation_favour": "{name} gets the lead every scene, {player}. Not for me. The cast keeps score.",
+    "talk_confrontation_dislike": "{name} and I don't share a frame rate, {player}, worth knowing.",
+    "talk_confrontation_risks": "No timing, ever, {player}. One day the whole scene collapses.",
+    "talk_confrontation_wrong": "Supper, and my joke about {name} got a laugh, {player}. It wasn't funny. I'll say so to the same table.",
+    "talk_confrontation_decided": "A beetle-catcher mentioned {name}'s wand, {player}, and you didn't. You tell the cast first.",
+    "talk_lands_aftermath": "Thank you, {player}. Jo, that helps, sleep now.",
+    "talk_lands_development": "Maybe, maybe drawing's allowed.",
+    "talk_lands_relationship": "Jo, tomorrow, then.",
+    "talk_lands_confrontation": "Fair, cut, print.",
+    "talk_shrug_aftermath": "It'll look different in the morning light.",
+    "talk_shrug_development": "Maybe, we'll see what I draw next.",
+    "talk_shrug_relationship": "They'll come round. Otherwise the scene stays cut.",
+    "talk_shrug_confrontation": "If you say. My crow's watching.",
+    "talk_stings_aftermath": "Not tonight, {player}. That was cruel.",
+    "talk_stings_development": "Only the necromancer, then, jo, lovely.",
+    "talk_stings_relationship": "Beneath you, {player}.",
+    "talk_stings_confrontation": "Fine, that's a wrap for tonight.",
+    "talk_door_closed": "Not now, I'm in the middle of an elbow.",
+    "arc_cracks": "A child on the shore watched me draw today, {player}, not raise, just draw. She asked what the bird was doing. I told her flying. She looked so pleased.",
+    "arc_turn": "Everything I've made here walks, {player}, and everything that walks was dead first. I'm an animator. I want to make something move that isn't dead. The how escapes me. I'm going to try.",
+    "arc_become": "I drew all day today, everyone, and nothing I made had to die first. I showed the children on the shore. They cheered, I'm an artist again, I'd forgotten.",
+    "arc_failed": "I'll keep raising crows, {player}. They're very good crows.",
+    "alt_turn": "The shore keeps asking for more, {player}. Crows to scare the beetles, bones to haul the nets. I raised nine today. My hands ache like they did before a festival deadline, and there's no festival.",
+    "alt_become": "Still raising, everyone, every day, whatever the shore needs hauled. No drawing now. No time, and no hands left for it by night. Everything I make walks, that's all.",
+    "g_roast_after": "Na, everyone, first-year timing again, and you're still my favourite cast. Sit, I'll sketch it for you.",
+    "g_after_wipe_after": "Don't move, small adjustments, one by one. Then back slowly, and I'll draw you all something on the way.",
+    "g_toast_after": "To all of you, nobody dead, and to the children on the shore, who like my birds.",
+    "g_crew_after": "You're my cast, everyone, and I'm making things again. Drawings, mostly, lovely, isn't it.",
+    "g_quiet_line_after": "Everyone in one piece, and I've a drawing to finish.",
+    "g_loved_after": [
+      "Na, stop, I'll draw that one day, with wings.",
+      "Jo, thank you. I'll draw it."
+    ],
+    "g_roast_alt_after": "Sloppy, everyone, never mind. I'll raise something to cover it. I always do.",
+    "g_after_wipe_alt_after": "Lie still, I'll raise something to carry you. Give me a moment, my hands are tired.",
+    "g_toast_alt_after": "To all of you, still walking.",
+    "g_crew_alt_after": "You're a good cast. I'd stay, but the shore needs more crows by morning.",
+    "g_quiet_line_alt_after": "Quiet, finally, my hands are grateful.",
+    "g_loved_alt_after": [
+      "Jo, thank you.",
+      "Thank you, people are too much for me tonight."
+    ],
+    "lately_lean": "Has been seen drawing birds on the shore while children watch.",
+    "lately_lean_alt": "Raises whatever the shore asks for, from dawn till dark, and asks for nothing back.",
+    "lately_set": "Sketches flying things in every spare moment, and talks about frames again.",
+    "lately_set_alt": "Hasn't drawn anything in weeks, and rubs her hands at the fire.",
+    "lately_done": "Draws for the children on the shore, and calls herself an artist again.",
+    "lately_done_alt": "Still sly and precise, and worn thin by everything the shore asks of her.",
+    "lately_failed": "Raises crows, and says they're very good crows.",
+    "talk_confrontation_trust": "My timing, {player}. Do you believe in it? I say wait a beat, and you've already jumped.",
+    "talk_re_aftermath_comfort": "Jo, thanks, but nice words don't fix the timing, my dears.",
+    "talk_re_aftermath_tough": "Jo, exactly that. We redo the frames until the motion's clean.",
+    "talk_re_aftermath_joke": "Ha, basszus, that's good! Even my crow laughed, I swear.",
+    "talk_re_aftermath_honest": "Frame by frame, then. The timing slipped at the second room, half a beat late, and I was the animator.",
+    "talk_re_aftermath_listen": "Not much to add. I'll adjust the crow's bones while you sit.",
+    "talk_re_clear_comfort": "Jo, enjoying it, once I've sketched everyone's walk out.",
+    "talk_re_clear_tough": "Exactly right, one clean take doesn't make the film.",
+    "talk_re_clear_joke": "Ha, loot, and the crow gets first pick, my dears!",
+    "talk_re_clear_honest": "Na, the whole cast moved together. I just pulled some strings.",
+    "talk_re_clear_listen": "Every movement clean, first frame to last, nobody hurt. I'm almost moved, almost.",
+    "talk_re_development_comfort": "Jo, maybe, thanks.",
+    "talk_re_development_tough": "Exactly, own it. I'll make art again, not just things that walk.",
+    "talk_re_development_joke": "Ha, the fire lights my sketches best, and the crow likes the warmth!",
+    "talk_re_development_honest": "Like drawing something for myself after years of drawing for clients. Strange, my dears.",
+    "talk_re_development_listen": "Thanks for the ear. That film, one day, na.",
+    "talk_re_relationship_comfort": "Jo, thanks for that. Handle {name} like a fragile armature, then.",
+    "talk_re_relationship_tough": "Jo, tomorrow, then, {name} and I talk.",
+    "talk_re_relationship_joke": "Ha, a francba, that's good! The crow and I will tell {name}.",
+    "talk_re_relationship_honest": "Jo, that's {name} and me, perfectly animated.",
+    "talk_re_relationship_listen": "{name} moves like a puppet with one string cut, and I can't find which.",
+    "talk_re_confrontation_comfort": "Jo, thanks, that's fine.",
+    "talk_re_confrontation_tough": "Fine, that's a wrap for tonight.",
+    "talk_re_confrontation_joke": "Ha, you got me, basszus!",
+    "talk_re_confrontation_honest": "Jo, that's honest, clean frames.",
+    "talk_re_confrontation_listen": "My view is every puppet deserves care, my dears, even the ugly ones."
   },
-  {
-   "id": "kocka",
-   "stage": 2,
-   "open": "I had a cat called Kocka, {player}. It means cube. She hated every puppet I made and knocked over every set. I miss her more than is reasonable.",
-   "options": [
+  "history": [
     {
-     "text": "I'm sure she's fine.",
-     "reply": "Cats usually are. She's probably running someone's life somewhere.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_studio",
+      "stage": 0,
+      "open": "Twelve years a stop-motion animator in Budapest, {player}. A studio above a bakery, a puppet, a camera, and one millimetre at a time.",
+      "options": [
+        {
+          "text": "One millimetre?",
+          "reply": "Then a photograph. Then another millimetre. Twelve frames for one second. Very patient work.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did you love about it?",
+          "reply": "The moment you play it back and something that's never been alive moves.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you ever lose patience?",
+          "reply": "Every day, then I'd go downstairs for bread and come back.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Tell me about her.",
-     "reply": "Grey, square, furious. Slept on the warm lights. Bit the director once. I loved her for it.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "annecy",
+      "stage": 1,
+      "open": "My short film won a prize at Annecy, {player}. A puppet who wanted to become a real bird. Nine minutes, three years of my life.",
+      "options": [
+        {
+          "text": "Three years for nine minutes?",
+          "reply": "That's fast, actually. The puppet's wings took eight months.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What happens in it?",
+          "reply": "He tries everything to fly. In the end he does. Or he thinks he does. I left it open.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Did you go to the ceremony?",
+          "reply": "In a borrowed dress, with my cat's hair all over it. I won anyway.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
     },
     {
-     "text": "Did she ruin a film?",
-     "reply": "Two, both were better after.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "kocka",
+      "stage": 2,
+      "open": "I had a cat called Kocka, {player}. It means cube. She hated every puppet I made and knocked over every set. I miss her more than is reasonable.",
+      "options": [
+        {
+          "text": "I'm sure she's fine.",
+          "reply": "Cats usually are. She's probably running someone's life somewhere.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "Grey, square, furious. Slept on the warm lights. Bit the director once. I loved her for it.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "Did she ruin a film?",
+          "reply": "Two, both were better after.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "My father was a puppeteer, {player}. A little theatre in Pecs. I grew up backstage watching him make wood come alive. Nineteen, I was, when his heart stopped. Everything I've done since is trying to do what his hands did. I'm afraid I'm forgetting his hands.",
+      "options": [
+        {
+          "text": "You won't forget.",
+          "reply": "Maybe, you make it easier to believe.",
+          "trust": 3
+        },
+        {
+          "text": "Tell me about him.",
+          "reply": "Big hands, very gentle. He'd make a puppet bow to me before every show. I was his only audience who never paid.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, an animator's promise: I see you clearly, every frame, and nobody who doesn't care about you gets to move you.",
+      "options": [
+        {
+          "text": "And I'll always laugh at the crow jokes.",
+          "reply": "Ha, jo, that's the best promise anyone's ever made me.",
+          "trust": 3
+        },
+        {
+          "text": "Every frame?",
+          "reply": "Every frame, twelve a second.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I went over it frame by frame, {player}, it's settled.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "Jo, a bad frame left in ruins the whole film.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a millimetre each.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "My father was a puppeteer, {player}. A little theatre in Pecs. I grew up backstage watching him make wood come alive. Nineteen, I was, when his heart stopped. Everything I've done since is trying to do what his hands did. I'm afraid I'm forgetting his hands.",
-   "options": [
-    {
-     "text": "You won't forget.",
-     "reply": "Maybe, you make it easier to believe.",
-     "trust": 3
-    },
-    {
-     "text": "Tell me about him.",
-     "reply": "Big hands, very gentle. He'd make a puppet bow to me before every show. I was his only audience who never paid.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, an animator's promise: I see you clearly, every frame, and nobody who doesn't care about you gets to move you.",
-   "options": [
-    {
-     "text": "And I'll always laugh at the crow jokes.",
-     "reply": "Ha, jo, that's the best promise anyone's ever made me.",
-     "trust": 3
-    },
-    {
-     "text": "Every frame?",
-     "reply": "Every frame, twelve a second.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I went over it frame by frame, {player}, it's settled.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "Jo, a bad frame left in ruins the whole film.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a millimetre each.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
