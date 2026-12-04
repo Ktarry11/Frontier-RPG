@@ -148,6 +148,13 @@ def set_member_level(party, member, target):
     recruit = rm.recruits.get(member.recruit_id)
     if recruit is None:
         return f"{member.name} isn't a recruit this menu knows."
+    # Kyle, 4 Dec 2026: "i bring them down to lvl 1 etc. then when they expire on trips i cant recruit them back via
+    # mail unless i cheat", and back they came at their authored 36 in fresh gear. The level they're brought down to
+    # now counts as their own, saved with the bonds, so the mail hires them back at it (or the usual catch-up to you).
+    if member.recruit_id != "asher_coleman":
+        from world.bond_manager import get_bond_manager
+        get_bond_manager().test_levels[member.recruit_id] = target
+        recruit.level = target
     keep_level = recruit.effective_level
     recruit.effective_level = lambda player_level=None: target      # test only: build them at exactly this level
     try:
