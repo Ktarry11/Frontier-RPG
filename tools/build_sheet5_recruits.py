@@ -38,6 +38,7 @@ from writing.sheet5_recruits import BATCH  # noqa: E402
 
 #: Deadwind's four live in Ariden's Watch, the liquidators' camp (tools/handbuilt_ariden_watch.py, 18 Nov 2026)
 DEADWIND, MOONGLADE, WINTERSPRING = "Ariden's Watch", "Moonglade", "Winterspring"
+WINTERSPRING_N, WINTERSPRING_S = "Winterspring North", "Winterspring South"
 #: the camp's four stand at their posts (docs/deadwind_quest_plan.md), not where the walk would drop them: Taras at
 #: the wash troughs inside the gate with Kashtan, Wes on the east fence, Mariana at the infirmary, Neil at the
 #: apothecaries' sample racks
@@ -46,7 +47,10 @@ PINNED = {"taras_witchhunter": (34, 17), "wes_warrior": (89, 31), "mariana_pries
           # Moonglade's (tools/handbuilt_moonglade.py RECRUITS, 18 Nov 2026): Valentina on the north shore under the open sky
           "valentina_starcaller": (84, 44),
           # Faris moved to the Stagnant Oasis's south shore at 18 (Kyle, 3 Dec 2026: "18 is good in stagnant oasis")
-          "faris_shaman": (204, 178)}
+          "faris_shaman": (204, 178),
+          # Winterspring (docs/winterspring_brief.md, 4 Dec 2026): Wade at the trapline camp in North, Ximena at the
+          # foot of the glacier in South
+          "wade_barbarian": (58, 108), "ximena_primalist": (102, 90)}
 
 #: id -> (name, spec, class, level, zone, gender, colour, row)
 ROSTER = {
@@ -59,8 +63,8 @@ ROSTER = {
     "valentina_starcaller": ("Valentina Soto", "starcaller_warden", "Starcaller", 58, MOONGLADE, "female", "#7F9BD6", "front"),
     "faris_shaman":         ("Faris Al-Tamimi", "shaman_restoration", "Shaman", 18, "Northern Barrens", "male", "#3C8DAD", "back"),
     "iker_guardian":        ("Iker Etxeberria", "guardian_inspiration", "Guardian", 30, "Arathi West", "male", "#C8102E", "front"),
-    "wade_barbarian":       ("Wade Lindgren", "barbarian_headhunting", "Barbarian", 58, WINTERSPRING, "male", "#9C7B55", "front"),
-    "ximena_primalist":     ("Ximena Huamán", "primalist_mountain_king", "Primalist", 58, WINTERSPRING, "female", "#7D8A96", "front"),
+    "wade_barbarian":       ("Wade Lindgren", "barbarian_headhunting", "Barbarian", 58, WINTERSPRING_N, "male", "#9C7B55", "front"),
+    "ximena_primalist":     ("Ximena Huamán", "primalist_mountain_king", "Primalist", 58, WINTERSPRING_S, "female", "#7D8A96", "front"),
     "hector_witchdoctor":   ("Héctor Salinas", "witch_doctor_shadowhunting", "Witch Doctor", 36, "Gurbashi Arena", "male", "#5A3D7A", "back"),
     "tobias_paladin":       ("Tobias Keller", "paladin_protection", "Paladin", 56, "Light's Hope Chapel", "male", "#D9C27A", "front"),
     "camila_venomancer":    ("Camila Ortega", "venomancer_stalking", "Venomancer", 43, "Northern Tanaris", "female", "#3F7A3A", "front"),
