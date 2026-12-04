@@ -107,8 +107,8 @@ def _item_from_def(item_def):
         armor_type=armor_type,
         weapon_type=weapon_type,
         stat_template=item_def.get("stat_template"),
-        primary_stats=dict(item_def.get("primary_stats", {})),
-        secondary_stats=dict(item_def.get("secondary_stats", {})),
+        primary_stats=dict(item_def.get("primary_stats") or {}),
+        secondary_stats=dict(item_def.get("secondary_stats") or {}),      # null in a few authored rows
         armor_value=item_def.get("armor_value", 0),
         required_level=item_def.get("required_level", max(1, item_def["item_level"] - 2)),
         sell_price=item_def.get("sell_price", max(1, int(item_def["item_level"] * 1.7))),
@@ -121,6 +121,8 @@ def _item_from_def(item_def):
         # A trinket that does something (see Item.proc). Dropping this here would be the
         # project's oldest bug again: authored in the JSON, read by nothing.
         proc=item_def.get("proc"),
+        # and an on-use (Item.use): the Frontier trinkets carry theirs in the item itself (4 Dec 2026)
+        use=item_def.get("use"),
     ))
 
 

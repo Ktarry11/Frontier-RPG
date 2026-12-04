@@ -217,6 +217,8 @@ class VendorManager:
                 # a shelf split into tabs ([[key, label], ...]; the Frontier Quartermasters', ui/screens/vendor_screen)
                 vendor.tabs = vendor_def.get("tabs")
                 vendor.tab_by_id = vendor_def.get("tab_by_id")   # each sells id -> its tab (the Callboard Quartermasters')
+                vendor.lines = vendor_def.get("lines")           # a shelf with lines (the Frontier Quartermasters': Heroic, Frontier)
+                vendor.line_by_id = vendor_def.get("line_by_id") or {}
                 vendor.shelf = vendor_def.get("shelf")
                 self.vendors[vendor.vendor_id] = vendor
                 

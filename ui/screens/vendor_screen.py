@@ -94,6 +94,8 @@ class VendorScreen(BaseScreen):
         if self.tabbed:
             self.BUY_FILTERS = [("all", "All")] + [tuple(t) for t in vendor.tabs]
             self.buy_filter = self.BUY_FILTERS[1][0]
+        lines = getattr(vendor, "lines", None)
+        self.line = lines[0][0] if lines else None
         self.icon_ui_helper = getattr(state_manager, "icon_ui_helper", None)
 
         self.message = None
@@ -262,9 +264,36 @@ class VendorScreen(BaseScreen):
         """What the vendor panel shows: the stock in the open tab, or the buyback list."""
         if self.buy_filter == "buyback":
             return [e["item"] for e in self._buyback()]
+        stock = self.vendor_inventory
+        line = getattr(self, "line", None)
+        if line:
+            # A SHELF WITH LINES (the Frontier Quartermasters': Heroic, then Frontier): the open line first
+            by_line = getattr(self.vendor, "line_by_id", {}) or {}
+            stock = [i for i in stock if by_line.get(getattr(i, "_sells_id", None)) == line]
         if self.buy_filter == "all":
-            return self.vendor_inventory
-        return [i for i in self.vendor_inventory if self._vendor_category(i) == self.buy_filter]
+            return stock
+        return [i for i in stock if self._vendor_category(i) == self.buy_filter]
+
+    def _line_rects(self):
+        """key -> rect for a lined shelf's switch, under the vendor panel."""
+        lines = getattr(getattr(self, "vendor", None), "lines", None) or []
+        font = self.renderer._get_font("small")
+        x, y, out = self.VENDOR_PANEL_X, self.PANEL_Y + self.PANEL_HEIGHT + 10, {}
+        by_line = getattr(self.vendor, "line_by_id", {}) or {}
+        for key, label in lines:
+            n = sum(1 for i in self.vendor_inventory if by_line.get(getattr(i, "_sells_id", None)) == key)
+            w = font.size(f"{label} ({n})")[0] + 28
+            out[key] = (pygame.Rect(x, y, w, 30), f"{label} ({n})")
+            x += w + 8
+        return out
+
+    def _draw_line_switch(self, screen):
+        for key, (rect, text) in self._line_rects().items():
+            active = key == getattr(self, "line", None)
+            pygame.draw.rect(screen, (70, 58, 24) if active else (26, 26, 33), rect, border_radius=15)
+            pygame.draw.rect(screen, COLOR_GOLD if active else (80, 80, 95), rect, 2 if active else 1, border_radius=15)
+            col = COLOR_GOLD if active else (175, 175, 185)
+            self.renderer.draw_text(screen, text, (rect.x + 14, rect.y + 6), size="small", color=col)
 
     def _record_sale(self, item, qty=1):
         """Put what was just sold on the buyback list. Gear goes on as itself; a stack goes on as a
@@ -544,8 +573,10 @@ class VendorScreen(BaseScreen):
             self._show_message(read_codex(player), COLOR_GOLD)
             return
         if self._is_gear(item):
-            if str(getattr(self.vendor, "vendor_id", "")).startswith("cbq_"):
-                item.waymark_bound = True      # Kyle, 3 Dec 2026: never on the auction house (world/waymark_goods.py)
+            if str(getattr(self.vendor, "vendor_id", "")).startswith(("cbq_", "fq_")):
+                # bought with marks, so bound to the buyer: never on the auction house or in the mail (Kyle, 3 Dec
+                # 2026; the Frontier Quartermasters' heroic drops too, 4 Dec - a dropped copy still trades)
+                item.waymark_bound = True
             if not player.add_to_inventory(item):
                 self._show_message("Your bags are full.", COLOR_RED)
                 return
@@ -779,6 +810,13 @@ class VendorScreen(BaseScreen):
                     self.selected_player_item = None
                     return
 
+            for key, (rect, _t) in self._line_rects().items():
+                if rect.collidepoint(pos):
+                    self.line = key
+                    self.scroll_vendor = 0
+                    self.selected_vendor_item = None
+                    self.buy_qty = 1
+                    return
             # Vendor item list
             for key, rect in self._buy_tab_rects().items():
                 if rect.collidepoint(pos):
@@ -908,6 +946,7 @@ class VendorScreen(BaseScreen):
         else:
             self._draw_panel_header(screen, self.VENDOR_PANEL_X, "Vendor Stock")
         self._draw_buy_tabs(screen)
+        self._draw_line_switch(screen)
         shown = self._vendor_list()
         row_mode = "buyback" if self.buy_filter == "buyback" else "buy"
         for i, item in enumerate(shown[self.scroll_vendor:self.scroll_vendor + self.VISIBLE_ROWS]):
@@ -1232,8 +1271,9 @@ class VendorScreen(BaseScreen):
                 if prof:
                     slot_label = f"Recipe  ·  {prof.replace('_', ' ').title()} {(rec or {}).get('skill_required', 0)}"
             elif self.tabbed and mode == "buy" and not getattr(self.vendor, "tab_by_id", None):
-                line = "Horizon" if getattr(item, "item_level", 0) >= 68 else "Pathfinder"
-                slot_label = f"{slot_label}  ·  item level {item.item_level}  ·  {line}"
+                # slot and item level, nothing more (Kyle, 4 Dec 2026: "We don't need all the extra nonsense text
+                # after items about who drops it")
+                slot_label = f"{slot_label}  ·  item level {item.item_level}"
             self.renderer.draw_text(screen, slot_label, (text_x, rect.y + 24),
                                     size="small", color=(205, 180, 110) if self.tabbed and getattr(
                                         item, "item_level", 0) >= 68 else (160, 160, 170))
