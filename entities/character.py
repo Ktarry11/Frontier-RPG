@@ -1452,6 +1452,11 @@ class Character(StatusEffectMixin):
 
     def _recalculate_derived_stats(self):
         """Recalculate all derived stats from base stats + equipped gear bonuses."""
+        # TIMEWALKING (world/timewalking.py): gear above the run's level is worn as a scaled copy, whatever was just
+        # put on.
+        if getattr(self, "tw_level", None):
+            from world.timewalking import scale_equipped
+            scale_equipped(self)
         # Gear that DOES something rides along with gear that adds stats. Here rather than in
         # equip_item/unequip_item because this already runs on every path that changes what is
         # worn - equip, unequip, load, creation, and the death wipe (clear_status_effects
@@ -2178,6 +2183,8 @@ class Character(StatusEffectMixin):
         gains are aggregated into `self.last_level_gains` so the combat log
         can also report what the level(s) actually granted.
         """
+        if getattr(self, "tw_saved", None):
+            return 0                    # nobody levels while timewalking (world/timewalking.py)
         from config import get_exp_needed_for_level
 
         # The Collection's heirlooms (world/collection.py): +10% or +20% each while worn, +80% at most, none at 60.
@@ -4630,6 +4637,10 @@ class Character(StatusEffectMixin):
     
     def to_dict(self):
         """Serialize to dict."""
+        if getattr(self, "tw_saved", None):
+            # a save taken mid-timewalk writes the real character (world/timewalking.save_dict)
+            from world.timewalking import save_dict
+            return save_dict(self)
         return {
             "name": self.name,
             "class": self.char_class,

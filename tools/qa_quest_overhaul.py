@@ -176,6 +176,9 @@ def main():
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
+    # Timewalking: scaled down to the run and back, the day's cycle, the board (tools/qa_timewalking.py)
+    from qa_timewalking import findings as timewalking_findings
+    bad += [f"timewalking: {x}" for x in timewalking_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings

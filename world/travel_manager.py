@@ -69,6 +69,9 @@ class TravelManager:
         # day each heroic was last entered, for the once-a-day lockout
         self.heroic_run = None
         self.heroic_locks = {}
+        # timewalking (world/timewalking.py): the run in progress and the market day each run was last entered
+        self.timewalk_run = None
+        self.timewalk_locks = {}
         self.active_title = None
         try:
             from world.collection import apply_feathers
@@ -375,6 +378,8 @@ class TravelManager:
             "form_looks": dict(self.form_looks),
             "heroic_run": self.heroic_run,
             "heroic_locks": dict(self.heroic_locks),
+            "timewalk_run": getattr(self, "timewalk_run", None),
+            "timewalk_locks": dict(getattr(self, "timewalk_locks", {}) or {}),
             "active_title": self.active_title,
             "visited_zones": sorted(getattr(self, "visited_zones", set())),
         }
@@ -419,6 +424,9 @@ class TravelManager:
         self.heroic_run = data.get("heroic_run") if isinstance(data.get("heroic_run"), str) else None
         self.heroic_locks = {k: int(v) for k, v in (data.get("heroic_locks") or {}).items()
                              if isinstance(v, (int, float))}
+        self.timewalk_run = data.get("timewalk_run") if isinstance(data.get("timewalk_run"), str) else None
+        self.timewalk_locks = {k: int(v) for k, v in (data.get("timewalk_locks") or {}).items()
+                               if isinstance(v, (int, float))}
         self.active_title = data.get("active_title")
         try:
             from world.collection import apply_feathers, form_ids

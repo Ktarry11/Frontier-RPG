@@ -22548,6 +22548,816 @@
         "dungeon": "The Ascendant Spire",
         "marks": 6
       }
+    },
+    {
+      "quest_id": "cbt_ambermill_tower",
+      "title": "Timewalking: Ambermill Tower",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ambermill_tower",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: Ambermill Tower wants walking the way it was, at level 23, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Archmage Atiesh down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archmage Atiesh",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Archmage Atiesh on a timewalking run of Ambermill Tower"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Ambermill Tower. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Archmage Atiesh is down, the old way, and Ambermill Tower remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Ambermill Tower",
+        "level": 23,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_blackfathom_deeps",
+      "title": "The Old Road to Aku'mai",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "blackfathom_deeps",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Blackfathom Deeps is on today's timewalking, and the board wants it run at level 27, the way it was built to be. Choose Timewalking at the door. Bringing down Aku'mai at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Aku'mai",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Aku'mai on a timewalking run of Blackfathom Deeps"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Blackfathom Deeps. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Aku'mai again, after all this time, and at level 27. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Blackfathom Deeps",
+        "level": 27,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_durnholde_keep",
+      "title": "The Old Road to Baron Aliden Perenolde",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "durnholde_keep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Durnholde Keep is on today's timewalking, and the board wants it run at level 29, the way it was built to be. Choose Timewalking at the door. Bringing down Baron Aliden Perenolde at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Baron Aliden Perenolde",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Baron Aliden Perenolde on a timewalking run of Durnholde Keep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Durnholde Keep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Baron Aliden Perenolde again, after all this time, and at level 29. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Durnholde Keep",
+        "level": 29,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_groms_rest",
+      "title": "Back Through Grom's Rest",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "groms_rest",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Grom's Rest could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 30 for the run. Clear it to Lord Nightmare and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Lord Nightmare",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Lord Nightmare on a timewalking run of Grom's Rest"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Grom's Rest. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Lord Nightmare at level 30, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Grom's Rest",
+        "level": 30,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_gurbashi_arena",
+      "title": "Back Through Gurbashi Arena",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "gurbashi_arena",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Gurbashi Arena could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 37 for the run. Clear it to Jen'shala, the House Favourite and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Jen'shala, the House Favourite",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Jen'shala, the House Favourite on a timewalking run of Gurbashi Arena"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Gurbashi Arena. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Jen'shala, the House Favourite at level 37, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Gurbashi Arena",
+        "level": 37,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_plague_depths",
+      "title": "Timewalking: Plague Depths",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "plague_depths",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: Plague Depths wants walking the way it was, at level 32, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Dark Sorcerer Zul'keth down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Dark Sorcerer Zul'keth",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Dark Sorcerer Zul'keth on a timewalking run of Plague Depths"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Plague Depths. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Dark Sorcerer Zul'keth is down, the old way, and Plague Depths remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Plague Depths",
+        "level": 32,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_ragefire_chasm",
+      "title": "Timewalking: Ragefire Chasm",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "ragefire_chasm",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: Ragefire Chasm wants walking the way it was, at level 16, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Cinderfang down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Cinderfang",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Cinderfang on a timewalking run of Ragefire Chasm"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Ragefire Chasm. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cinderfang is down, the old way, and Ragefire Chasm remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Ragefire Chasm",
+        "level": 16,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_razorfen_kraul",
+      "title": "Timewalking: Razorfen Kraul",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "razorfen_kraul",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: Razorfen Kraul wants walking the way it was, at level 32, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Thornjaw the Gorger down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Thornjaw the Gorger",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Thornjaw the Gorger on a timewalking run of Razorfen Kraul"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Razorfen Kraul. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Thornjaw the Gorger is down, the old way, and Razorfen Kraul remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Razorfen Kraul",
+        "level": 32,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_scarlet_monastery:_armory",
+      "title": "The Old Road to Herod",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scarlet_monastery:_armory",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Scarlet Monastery: Armory is on today's timewalking, and the board wants it run at level 38, the way it was built to be. Choose Timewalking at the door. Bringing down Herod at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Herod",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Herod on a timewalking run of Scarlet Monastery: Armory"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Scarlet Monastery: Armory. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Herod again, after all this time, and at level 38. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Scarlet Monastery: Armory",
+        "level": 38,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_scarlet_monastery:_cathedral",
+      "title": "Back Through Scarlet Monastery: Cathedral",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scarlet_monastery:_cathedral",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Scarlet Monastery: Cathedral could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 41 for the run. Clear it to Scarlet Commander Mograine and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Scarlet Commander Mograine",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Scarlet Commander Mograine on a timewalking run of Scarlet Monastery: Cathedral"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Scarlet Monastery: Cathedral. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Scarlet Commander Mograine at level 41, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Scarlet Monastery: Cathedral",
+        "level": 41,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_scarlet_monastery:_graveyard",
+      "title": "Back Through Scarlet Monastery: Graveyard",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scarlet_monastery:_graveyard",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Scarlet Monastery: Graveyard could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 31 for the run. Clear it to Bloodmage Thalnos and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Bloodmage Thalnos",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Bloodmage Thalnos on a timewalking run of Scarlet Monastery: Graveyard"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Scarlet Monastery: Graveyard. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Bloodmage Thalnos at level 31, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Scarlet Monastery: Graveyard",
+        "level": 31,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_scarlet_monastery:_library",
+      "title": "Back Through Scarlet Monastery: Library",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scarlet_monastery:_library",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Scarlet Monastery: Library could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 35 for the run. Clear it to Arcanist Doan and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Arcanist Doan",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Arcanist Doan on a timewalking run of Scarlet Monastery: Library"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Scarlet Monastery: Library. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Arcanist Doan at level 35, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Scarlet Monastery: Library",
+        "level": 35,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_shadowfang_keep",
+      "title": "Back Through Shadowfang Keep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "shadowfang_keep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Shadowfang Keep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 25 for the run. Clear it to Archmage Arugal and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archmage Arugal",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Archmage Arugal on a timewalking run of Shadowfang Keep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Shadowfang Keep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Archmage Arugal at level 25, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Shadowfang Keep",
+        "level": 25,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_shadowpine_altar",
+      "title": "Back Through Shadowpine Altar",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "shadowpine_altar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Shadowpine Altar could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 24 for the run. Clear it to Alpha Fenris and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Alpha Fenris",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Alpha Fenris on a timewalking run of Shadowpine Altar"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Shadowpine Altar. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Alpha Fenris at level 24, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Shadowpine Altar",
+        "level": 24,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_stromgarde_keep",
+      "title": "Back Through Stromgarde Keep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "stromgarde_keep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Stromgarde Keep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 34 for the run. Clear it to The Vault-Thing and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Vault-Thing",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Vault-Thing on a timewalking run of Stromgarde Keep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Stromgarde Keep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to The Vault-Thing at level 34, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Stromgarde Keep",
+        "level": 34,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_sunken_grotto_of_the_deep",
+      "title": "Back Through Sunken Grotto of the Deep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "sunken_grotto_of_the_deep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running Sunken Grotto of the Deep could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 12 for the run. Clear it to Ves'thalla the Shrinekeeper and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ves'thalla the Shrinekeeper",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Ves'thalla the Shrinekeeper on a timewalking run of Sunken Grotto of the Deep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Sunken Grotto of the Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Ves'thalla the Shrinekeeper at level 12, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Sunken Grotto of the Deep",
+        "level": 12,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_bloodsail_raider",
+      "title": "Timewalking: The Bloodsail Raider",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "bloodsail_raider",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Bloodsail Raider wants walking the way it was, at level 42, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Captain Ruel Scuttler down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Captain Ruel Scuttler",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Captain Ruel Scuttler on a timewalking run of The Bloodsail Raider"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Bloodsail Raider. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Captain Ruel Scuttler is down, the old way, and The Bloodsail Raider remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Bloodsail Raider",
+        "level": 42,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_broodspiral",
+      "title": "Back Through The Broodspiral",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "broodspiral",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Broodspiral could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 23 for the run. Clear it to Chitterlord Skrix and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Chitterlord Skrix",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Chitterlord Skrix on a timewalking run of The Broodspiral"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Broodspiral. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to Chitterlord Skrix at level 23, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Broodspiral",
+        "level": 23,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_deep_bloom",
+      "title": "The Old Road to The Deep Bloom",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "deep_bloom",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: The Deep Bloom is on today's timewalking, and the board wants it run at level 39, the way it was built to be. Choose Timewalking at the door. Bringing down The Deep Bloom at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Deep Bloom",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Deep Bloom on a timewalking run of The Deep Bloom"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Deep Bloom. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "The Deep Bloom again, after all this time, and at level 39. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Deep Bloom",
+        "level": 39,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_eldest_sequoia",
+      "title": "Back Through The Eldest Sequoia",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "eldest_sequoia",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Eldest Sequoia could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 33 for the run. Clear it to The Eldest and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Eldest",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Eldest on a timewalking run of The Eldest Sequoia"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Eldest Sequoia. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to The Eldest at level 33, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Eldest Sequoia",
+        "level": 33,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_galleons_weather_deck",
+      "title": "The Old Road to Fleet-Captain Orin Dace",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "galleons_weather_deck",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: The Galleon's Weather Deck is on today's timewalking, and the board wants it run at level 51, the way it was built to be. Choose Timewalking at the door. Bringing down Fleet-Captain Orin Dace at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Fleet-Captain Orin Dace",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Fleet-Captain Orin Dace on a timewalking run of The Galleon's Weather Deck"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Galleon's Weather Deck. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Fleet-Captain Orin Dace again, after all this time, and at level 51. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Galleon's Weather Deck",
+        "level": 51,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_hanging_deep",
+      "title": "Timewalking: The Hanging Deep",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "hanging_deep",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Hanging Deep wants walking the way it was, at level 12, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring The Underjaw down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Underjaw",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Underjaw on a timewalking run of The Hanging Deep"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Hanging Deep. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "The Underjaw is down, the old way, and The Hanging Deep remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Hanging Deep",
+        "level": 12,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_lashings",
+      "title": "The Old Road to Captain Ardessa Rake",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "lashings",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: The Lashings is on today's timewalking, and the board wants it run at level 48, the way it was built to be. Choose Timewalking at the door. Bringing down Captain Ardessa Rake at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Captain Ardessa Rake",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Captain Ardessa Rake on a timewalking run of The Lashings"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Lashings. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Captain Ardessa Rake again, after all this time, and at level 48. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Lashings",
+        "level": 48,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_meridian_athenaeum",
+      "title": "Timewalking: The Meridian Athenaeum",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "meridian_athenaeum",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters, on paper gone yellow at the edges: The Meridian Athenaeum wants walking the way it was, at level 23, by people who remember it. Choose Timewalking at the door and you'll go in at that level, gear and all. Bring Archmagister Solenne down and come back to any board. Every boss on the way pays Waymarks too.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archmagister Solenne",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Archmagister Solenne on a timewalking run of The Meridian Athenaeum"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Meridian Athenaeum. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Archmagister Solenne is down, the old way, and The Meridian Athenaeum remembers you for it. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Meridian Athenaeum",
+        "level": 23,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_mother_vein",
+      "title": "Back Through The Mother Vein",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "mother_vein",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice in a careful hand, signed by the old hands at the board: the young ones running The Mother Vein could use a veteran beside them, at their level, not yours. Pick Timewalking at the door and you'll be level 52 for the run. Clear it to The Thirst and report to any board.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Thirst",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat The Thirst on a timewalking run of The Mother Vein"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of The Mother Vein. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Cleared to The Thirst at level 52, and nobody had to carry anybody. The pouch under the board is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "The Mother Vein",
+        "level": 52,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_wailing_caverns",
+      "title": "The Old Road to Sporeback the Bloated",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "wailing_caverns",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Wailing Caverns is on today's timewalking, and the board wants it run at level 22, the way it was built to be. Choose Timewalking at the door. Bringing down Sporeback the Bloated at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Sporeback the Bloated",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Sporeback the Bloated on a timewalking run of Wailing Caverns"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Wailing Caverns. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Sporeback the Bloated again, after all this time, and at level 22. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Wailing Caverns",
+        "level": 22,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_widows_lair",
+      "title": "The Old Road to Matriarch Velaxis",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "widows_lair",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Widow's Lair is on today's timewalking, and the board wants it run at level 19, the way it was built to be. Choose Timewalking at the door. Bringing down Matriarch Velaxis at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Matriarch Velaxis",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Matriarch Velaxis on a timewalking run of Widow's Lair"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Widow's Lair. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Matriarch Velaxis again, after all this time, and at level 19. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Widow's Lair",
+        "level": 19,
+        "marks": 8
+      }
     }
   ]
 }

@@ -238,6 +238,10 @@ def factor(monster, what):
     # its level climbs, on top of their row (dungeon_ramp below; tools/sim_endgame.py --content normal,normal_trash).
     if not getattr(monster, "_heroic", False) and in_normal_dungeon(monster):
         f *= dungeon_ramp(monster, what)
+    # TIMEWALKING (world/timewalking.py): the dungeon's own level, a little harder for a full kit at the old numbers
+    if getattr(monster, "_timewalk", False):
+        from world.timewalking import monster_factor
+        f *= monster_factor(monster, what)
     # HEROIC BOSSES (29 Nov 2026) have their own sub-row ("boss") and a per-boss normaliser (heroic_norm below): a
     # heroic Ragefire boss lifted to 60 hit half as hard as a native level-60 one, so one multiplier made the low
     # dungeons' heroics pushovers and the high ones walls (tools/sim_endgame.py).
