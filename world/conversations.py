@@ -38,37 +38,155 @@ FIT_TRUST = {"lands": 3, "shrug": 1, "stings": -2}
 #: an argument chip left alone this many seconds after its beat is settled without the player
 WALLFLOWER_SECONDS = 25.0
 
-#: what the player can say, by kind (the player's own voice, so it's shared). {name} is the other recruit.
+#: what the player can say, by kind and then by what the talk is about (the player's own voice, so it's shared across
+#: recruits). {name} is the other recruit, only used where the talk has one. "_" is the fallback for a sub with no set
+#: of its own. Kyle, 3 Dec 2026 (#165): the replies were five stock lines per kind whatever the recruit had just said,
+#: so a celebration got "You're still here, and that's what matters" and an apology got "I made the call". Each topic
+#: now gets answers that follow from its opener.
 PLAYER = {
     "aftermath": {
-        "comfort": "Hey. You're still here, and that's what matters right now.",
-        "tough": "That one was on us, and we'll fix it before the next one.",
-        "joke": "Look on the bright side, the floor's never going to forget us.",
-        "honest": "It went wrong. Tell me what you saw, and we'll go through it.",
-        "listen": "Sit down a minute. I'm listening.",
+        "near_death": {
+            "comfort": "You're here, and you're breathing. Sit with me until the shaking stops.",
+            "tough": "Close calls come with this work. Let it out tonight, because we need you sharp tomorrow.",
+            "joke": "You scared ten years off me, and I didn't have many spare.",
+            "honest": "That was too close, and part of it was on me. Tell me where it went wrong for you.",
+            "listen": "Take your time, and tell me what it was like in there.",
+        },
+        "wipe": {
+            "comfort": "We all went down, and we all got back up. That's what counts tonight.",
+            "tough": "That one was on us, and we'll fix it before the next one.",
+            "joke": "Look on the bright side, the floor's never going to forget us.",
+            "honest": "It went wrong, and pretending it didn't won't help. Tell me what you saw.",
+            "listen": "Sit down a minute and go through it with me, from the start.",
+        },
+        "blame_self": {
+            "comfort": "{name} going down wasn't on you alone. We all had a hand in that fight.",
+            "tough": "Then learn from it and hold the line next time. Guilt won't help {name}.",
+            "joke": "{name} is telling everyone they meant to lie down there. You're off the hook.",
+            "honest": "You were a step late, and you know it. So was I, so let's both fix it.",
+            "listen": "Tell me what happened, from the moment it turned.",
+        },
+        "first_clear": {
+            "comfort": "Everybody walked out of there. You earned this one, so enjoy it.",
+            "tough": "Good work, but don't get comfortable. The next one won't be this kind to us.",
+            "joke": "Same time tomorrow? I'll bring a bigger bag for the loot.",
+            "honest": "That went better than I expected, and a lot of that was down to you.",
+            "listen": "Tell me your favourite moment in there. I want to hear it.",
+        },
     },
     "development": {
-        "comfort": "Whatever's changing, it's not making you worse. I'd tell you.",
-        "tough": "Then own it. Stop waiting for permission to be who you are now.",
-        "joke": "Changed? You still can't make a decent cup of tea, so no.",
-        "honest": "Yeah, I've noticed. Want to tell me what it feels like from the inside?",
-        "listen": "Go on. Say it the way it is in your head.",
+        "_": {
+            "comfort": "From where I'm standing, it's a good change. You seem lighter for it.",
+            "tough": "Stop asking whether it's allowed. If it feels right, own it.",
+            "joke": "You still hog the best spot by the fire, so you can't have changed that much.",
+            "honest": "Yeah, I've noticed it too. What does it feel like from the inside?",
+            "listen": "Think it through out loud with me. I've got time.",
+        },
     },
     "relationship": {
-        "comfort": "Give it time. People come round, and so do you.",
-        "tough": "Then go and say it to their face, not to me.",
-        "joke": "Want me to stand between you two? I'll bring snacks.",
-        "honest": "From where I'm standing, you're both a bit right and a bit stubborn.",
-        "listen": "Tell me what happened. All of it.",
+        "hard_on": {
+            "comfort": "You were worn out, and {name} knows that. It isn't too late to fix it.",
+            "tough": "Then go and say sorry to {name}, not to me.",
+            "joke": "Want me to hold {name} still while you apologise? I'm only mostly kidding.",
+            "honest": "Yeah, you were sharp with {name}. A quiet word would go a long way.",
+            "listen": "What's going on between you and {name}? Tell me all of it.",
+        },
+        "likes_me": {
+            "comfort": "{name} likes you. I've seen them save you a seat at the fire.",
+            "tough": "Ask {name} yourself. Guessing at it won't tell you anything.",
+            "joke": "{name} puts up with your snoring every night, so I'd call that love.",
+            "honest": "I can't speak for {name}, but I haven't seen anything to worry about.",
+            "listen": "What makes you think they might not? Talk me through it.",
+        },
+        "respect_hate": {
+            "comfort": "That sounds like respect to me. It doesn't have to be friendship to count.",
+            "tough": "Then stop fighting it and tell {name} you've got their back.",
+            "joke": "You two sound like an old married couple. Want me to book the hall?",
+            "honest": "You argue because you're both stubborn, and you trust each other for the same reason.",
+            "listen": "Tell me about it. When did you first notice that?",
+        },
+        "acting_off": {
+            "comfort": "Good of you to notice. We'll keep an eye on {name} together.",
+            "tough": "Then go and ask {name} what's wrong. It'll mean more coming from you.",
+            "joke": "Maybe {name} lost at cards again. I'll check on them anyway.",
+            "honest": "I've seen it too, and I don't know what it is yet. We'll find out.",
+            "listen": "What have you noticed? Tell me everything you've seen.",
+        },
+        "_": {
+            "comfort": "Give it time. People come round, and so do you.",
+            "tough": "Then go and say it to their face, not to me.",
+            "joke": "Want me to stand between you two? I'll bring snacks.",
+            "honest": "From where I'm standing, you're both a bit right and a bit stubborn.",
+            "listen": "Tell me what happened, all of it.",
+        },
     },
     "confrontation": {
-        "comfort": "You're right that I owe you an explanation. Here it is.",
-        "tough": "I made the call, and I'd make it again. That's on me.",
-        "joke": "Is this the part where you storm off? Let me get comfortable.",
-        "honest": "Fair. I didn't think it through from your side.",
-        "listen": "Say all of it. I won't interrupt.",
+        "favour": {
+            "comfort": "You deserve a straight answer, and you'll get one. The gear goes round more evenly from now on.",
+            "tough": "The gear goes where it does the most good, and right now that's {name}.",
+            "joke": "{name} just looks better in it. Kidding, kidding, I'll spread it round.",
+            "honest": "That's a fair point, and I haven't been watching who gets what.",
+            "listen": "Tell me what you've seen. I want to hear it from your side.",
+        },
+        "dislike": {
+            "comfort": "Thanks for telling me before it boiled over. We'll work something out.",
+            "tough": "You don't have to like {name}. You do have to fight beside them.",
+            "joke": "Want me to put you at opposite ends of the camp? I'll draw a line in the dirt.",
+            "honest": "I'd noticed, and it's starting to show in the fights too.",
+            "listen": "What is it about {name}? Say all of it.",
+        },
+        "risks": {
+            "comfort": "You're right to worry. Nobody gets left behind while I'm calling it.",
+            "tough": "Risk is how we get anywhere out here, and I'll keep making those calls.",
+            "joke": "Plans are overrated. Fine, fine, I'll draw a map next time.",
+            "honest": "That's fair, and I've been pushing us harder than I should.",
+            "listen": "Tell me where you think it'll go wrong, and I'll listen.",
+        },
+        "wrong": {
+            "comfort": "It takes guts to say that. Thanks for owning it.",
+            "tough": "Good, but say it to {name}. They're the one who needs to hear it.",
+            "joke": "You, wrong about something? Let me write the date down.",
+            "honest": "You were out of line, and now you've said so. That's the right move.",
+            "listen": "What changed your mind about {name}? I'd like to hear it.",
+        },
+        "trust": {
+            "comfort": "I trust you, and leaving you out wasn't about that. Let me explain.",
+            "tough": "It's about the fight, not about you. Earn the spot back and it's yours.",
+            "joke": "Do I trust you? You still owe me two silver, but yes.",
+            "honest": "That's a fair question, and I've left you out more than I meant to.",
+            "listen": "Tell me how it's looked from your side.",
+        },
+        "decided": {
+            "comfort": "You're right, and I should have asked you first. Sorry about that.",
+            "tough": "It was the right call for the group, even if nobody asked you.",
+            "joke": "In my defence, {name} asked nicely and you were asleep.",
+            "honest": "That was my call, and I made it badly. Next time I'll ask.",
+            "listen": "Tell me how you found out. I want to hear it.",
+        },
+        "_": {
+            "comfort": "You're right that I owe you an explanation. Here it is.",
+            "tough": "I made the call, and I'd make it again. That's on me.",
+            "joke": "Is this the part where you storm off? Let me get comfortable.",
+            "honest": "That's fair, and I didn't think it through from your side.",
+            "listen": "Say all of it. I won't interrupt.",
+        },
     },
 }
+
+
+#: the reply types each recruit writes a line for, per approach: a win reads nothing like a wipe, so it's its own
+REPLY_TYPES = ("aftermath", "clear", "development", "relationship", "confrontation")
+
+
+def reply_type(kind, sub):
+    return "clear" if (kind, sub) == ("aftermath", "first_clear") else kind
+
+
+def player_options(kind, sub):
+    """The player's five answers for a talk of this kind about this sub: {approach: text}."""
+    by_kind = PLAYER.get(kind) or PLAYER["aftermath"]
+    return by_kind.get(sub) or by_kind.get("_") or next(iter(by_kind.values()))
+
 
 #: what each approach tells a recruit about the player
 APPROACH_IMPRESSION = {"comfort": "protective", "tough": "truth", "joke": "jokes", "honest": "truth",
@@ -150,7 +268,7 @@ class Conversations:
         t = self.t(rid)
         tags = set(t.get("is", []))
         pride = self._dial(rid, "pride")
-        raw = sub in ("near_death", "blame_self", "wipe", "dislike", "decided")
+        raw = sub in ("near_death", "blame_self", "wipe")
         if approach == "comfort":
             if t.get("manner") == "gentle" or "young" in tags or t.get("talk") == "quiet":
                 return "lands"
@@ -379,8 +497,8 @@ class Conversations:
         if not opener:
             self.wants.pop(rid, None)
             return None
-        texts = PLAYER.get(kind, PLAYER["aftermath"])
-        opts = [(texts[a].replace("{name}", self.name(about) if about else "them"), a) for a in APPROACHES]
+        texts = player_options(kind, sub)
+        opts = [(self._fill(texts[a].replace("{name}", self.name(about) if about else "them")), a) for a in APPROACHES]
         return {"rid": rid, "kind": kind, "sub": sub, "about": about, "line": opener, "options": opts}
 
     def choose(self, rid, choice):
@@ -444,10 +562,16 @@ class Conversations:
                 g.move(rid, about, 1.0)
             elif approach == "joke" and f == "stings":
                 g.move(rid, about, -1.0)
-        reply = self.say(rid, f"talk_{f}_{kind}", about) or self.say(rid, f"talk_{f}", about) or ""
-        if kind == "confrontation" and f == "stings":
-            reply = self.say(rid, "talk_door_closed", about) or reply
-            self.bm()._mood(self.bm().bonds[rid], -3) if self.bm().bonds.get(rid) else None
+        # what they say back answers what the player actually said (Kyle, 3 Dec 2026: "We need to write based on
+        # our response"): each recruit has a line per talk type and approach, written for how that approach usually
+        # lands with them. The old lands/shrug/stings pools are only a fallback.
+        reply = self.say(rid, f"talk_re_{reply_type(kind, sub)}_{approach}", about)
+        if not reply:
+            reply = self.say(rid, f"talk_{f}_{kind}", about) or self.say(rid, f"talk_{f}", about) or ""
+            if kind == "confrontation" and f == "stings":
+                reply = self.say(rid, "talk_door_closed", about) or reply
+        if kind == "confrontation" and f == "stings" and self.bm().bonds.get(rid):
+            self.bm()._mood(self.bm().bonds[rid], -3)
         return reply
 
     def _fill(self, text):
