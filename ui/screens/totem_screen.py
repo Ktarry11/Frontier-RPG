@@ -60,7 +60,7 @@ class TotemScreen(BaseScreen):
         self.character.set_totem(totem_ability_id)
 
     def render(self, screen):
-        _bd.fill(screen, "wilds", (15, 15, 20))
+        _bd.fill(screen, "class_elements", (15, 15, 20))
         char = self.character or getattr(self.state_manager, "player", None)
 
         self.renderer.draw_text(screen, "Totem Loadout", (40, 30), size="large", color=COLOR_GOLD)

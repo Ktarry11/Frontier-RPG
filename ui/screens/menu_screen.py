@@ -102,7 +102,7 @@ class MenuScreen(BaseScreen):
         #: load-bearing and already debugged once this week, and a new screen
         #: would have had to grow its own copy of it.
         from ui.parallax import ParallaxBackdrop
-        self.backdrop = ParallaxBackdrop()
+        self.backdrop = ParallaxBackdrop(cycle=True)
 
 
     def _build_slot_rects(self):
