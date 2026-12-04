@@ -1,279 +1,304 @@
 {
- "voice": "lukas_starcaller.voice.md",
- "arc": {
-  "shape": "thaw",
-  "alt": "burnout"
- },
- "lines": {
-  "g_roast": [
-   "Three of you crossed that slope at once, everyone, with the cornice hanging over you. On the mountain I'd have taken your lift passes.",
-   "Nobody looked up, not one of you. Most of what kills you comes from above, and you all stared at your boots."
-  ],
-  "g_fire_back": [
-   "Says the one who slid down the ledge on his backside yesterday. I saw it. The whole night crew saw it.",
-   "Fair, that was a good one. It can go down the mountain."
-  ],
-  "g_pile_on": [
-   "Twice, everyone, the same thing. On patrol the second time, you get a talk in the hut, and the hut is cold.",
-   "If this were a ski run, the lot of you would be on the beginners' slope, with the children, and the children would be faster."
-  ],
-  "g_peacemake": "Both of you, stop, please. Sit down, have something hot, and tell me one at a time what happened. Nobody shouts on a ledge, it brings the snow down.",
-  "g_take_side": "I've heard you both. {name} looked at the slope before stepping out. That's the right way, so I'm with them.",
-  "g_left_out": "Go ahead without me, passt schon. The ledge above us wants watching anyway.",
-  "g_include": "Sit, if you like, the rock's warm here. I'm only watching the moon come up, and it's better with company.",
-  "g_bad_plan": "My plan: we wait for a full moon, then we ski down the side of the island on our shields. It's never been tried, which is why it might work.",
-  "g_plan_yes": "Good, that's sensible. Everybody knows their line, and I'll watch the slope above.",
-  "g_plan_no": "No, sorry, that plan puts all of us on one slope at once. One slide, and it takes everyone.",
-  "g_hype": "Everyone, spread out and keep your eyes up. If I shout move, you move first and ask later. Stay behind my shield when it comes down.",
-  "g_toast": "To all of you, every one of you off the mountain in one piece. That's the only toast I ever want to make.",
-  "g_cheers": "Prost, everyone, if anyone finds a hot schnapps up here, I'll carry them home on the sled.",
-  "g_quiet_line": "Clear sky tonight, and the slope's holding.",
-  "g_after_wipe": "Lie still, everyone, and let me count you. Then we go down slowly, the way we came, one at a time. Nobody's going to be buried tonight.",
-  "g_crew": "I'd take any of you on patrol, everyone. I've said that about one other person in nine years.",
-  "g_exasperated": "Everyone, please, the cornice! I pointed at it, twice! You all walked right underneath it!",
-  "g_love_sharp": "You heard the slope go first, {name}. Nine years on patrol, and you beat me to it.",
-  "g_love_kind": "You stayed with that hurt miner until the crew came, {name}, talking all the while. Rescue work, done properly.",
-  "g_love_funny": "A laugh out of me on a ledge, {name}, nobody manages that. Do it again, quietly.",
-  "g_love_brave": "You went out on the bad rock to fetch the young one, {name}. I'd have gone myself, but you got there first.",
-  "g_love_steady": "The ledge moves and you don't, {name}. Night patrol would suit you.",
-  "g_love_clever": "You read the weather before anyone else did, {name}. I've met old mountain guides who couldn't.",
-  "g_love_honest": "You told me straight I was too tired to be out there, {name}. Correct, and danke.",
-  "g_love_quiet": "A whole silent night watch beside you, {name}, is the best company I've had since the mountain.",
-  "g_love_fierce": "It came over the ledge and you didn't step back, {name}. I want you beside me when it's dark.",
-  "g_love_warm": "You're like the patrol hut at the end of a shift, {name}. Warm, and everybody's glad to get there.",
-  "g_loved": [
-   "Ah, passt schon, stop. Now I'm red, and I'll have to stand in the snow until it fades.",
-   "That's kind, danke. I'll keep that, the way you keep a good lamp."
-  ],
-  "g_hate_sharp": "Quieter, {name}, please. You shout at people on a ledge, they look round instead of down.",
-  "g_hate_kind": "It's a bruise, nothing. I've taken worse from a snowcat door. See to the others.",
-  "g_hate_funny": "Quiet, {name}, the slope's talking.",
-  "g_hate_brave": "Out you step without a glance, {name}, and out I go to fetch you. One day the snow won't wait.",
-  "g_hate_steady": "Sometimes you have to cross, {name}. Standing at the top all night won't make the slope any safer.",
-  "g_hate_clever": "Cornices, {name}, I've cut a few hundred down myself.",
-  "g_hate_honest": "Heard you, {name}. There's no need to say it twice on a ledge.",
-  "g_hate_quiet": "Call out, {name}, please. On the mountain, the quiet ones are the ones you lose.",
-  "g_hate_fierce": "Calm down, {name}. Anger on a mountain gets people killed.",
-  "g_hate_warm": "Later, {name}, danke. I'm watching the rock.",
-  "g_respect": "We grate, {name}, and not every patrol is friends. But you held your line on that ledge today, and I'll say so in any hut on this island.",
-  "g_call_out": "That one was yours, {name}. You stepped out without looking up, and it came down.",
-  "g_stung": "Fair, I was watching the slope behind us, not the one in front.",
-  "g_concede": "I thought it over on the watch, {name}, and you had it. I read the snow wrong, and I'll say so.",
-  "g_nod": "Same to you. Now your arm, keep it still.",
-  "g_callback_save": "When the ledge went under me, {name}, you grabbed my belt and held on. I've fetched a lot of people off mountains. Nobody's ever fetched me.",
-  "g_callback_clutch": "At the end it was you and me on the ledge, {name}, rock coming down and nowhere to go, and we held. I'll remember it on every full moon.",
-  "g_callback_callout": "You told me I watch the slope so I don't have to look at anybody, {name}. I didn't speak to you for a day. Then I looked, and you were right.",
-  "g_former_rivals": "My first reading of you, {name}, was avalanche risk, high. I've revised it to considerable, which for me is very warm.",
-  "g_changed": "I told one of the night crew a joke today, everyone. A bad one, about a snowcat. She laughed, and so did I. First laugh on a ledge since I landed, I think.",
-  "g_unguarded": [
-   "Between us, I took the night shift because I liked the quiet. Nine years of it. Up here it's quiet all the time, and I've started to mind.",
-   "My girlfriend Marlene is a ski instructor. She skied into my snowcat on her first day at the resort. I was going to ask her to marry me at the end of the season."
-  ],
-  "g_clipped": "Fine, passt schon.",
-  "g_noticed_open": "Off the mountain I've never talked so long. It wasn't as bad as I feared.",
-  "arg_ask": [
-   "{player}, you've seen both lines. Which one do we take?",
-   "Make the call, {player}. On patrol the lead decides, and we both follow."
-  ],
-  "arg_backed_me": "Danke, {player}, I was sure, but the lead agreeing is better.",
-  "arg_backed_them": "Fair enough, I read the snow wrong, then.",
-  "arg_stayed_out": "Sensible, keeping clear of two people arguing about snow.",
-  "arg_always_their_side": "Their line again, {player}, the third time. I'm the spare sled here.",
-  "arg_wallflower": "Nobody wants to call it? Then we wait for daylight, and daylight decides.",
-  "arg_reject": "No, sorry, that puts people on a slope I wouldn't send a dog down.",
-  "arg_grumble": "Fine, it's left. I'll be watching that slope all night, though.",
-  "arg_settled": "Good, that's settled. Who wants something hot?",
-  "seen_listens": "Slow talkers too, {player}, you let them reach the end, and the end is where the important bit hides.",
-  "seen_truth": "How bad the conditions are, you say plainly, {player}, without making it worse. A good patrol lead does exactly that.",
-  "seen_jokes": "Before the bad slopes a joke comes from you, {player}, and shoulders drop all round. I can't do that. I've been watching how.",
-  "seen_stays_out": "Little squabbles you leave to melt, {player}, like spring snow.",
-  "seen_biased": "One name always goes out first with you, {player}. The rest of the patrol notices, believe me.",
-  "seen_harsh": "Too hard, {player}. Frightened people on a mountain freeze, and freezing is worse than mistakes.",
-  "seed_right": "One night you had me hand the watch to someone else, {player}. I didn't sleep, but nobody needed fetching. It's stayed with me.",
-  "seed_remember": "Not every slope is mine to watch, you told me, {player}. It sits on the lamp table, where I see it.",
-  "seed_wrong": "I tried it your way, {player}, sleeping through the night watch. The crew had a rockfall at two. I'm back on the ledges.",
-  "talk_aftermath_near_death": "Give me a minute, {player}. For a moment there I couldn't tell which way was up, and I always know which way is up.",
-  "talk_aftermath_wipe": "Everyone down, {player}. In my head I keep walking that slope, looking for the crack I missed.",
-  "talk_aftermath_blame_self": "Wrong slope, {player}, I watched the wrong slope. {name} took the hit while I looked away.",
-  "talk_aftermath_first_clear": "Everyone off the mountain, {player}, all of them, and nobody buried. No better night exists.",
-  "talk_development": "Your view, {player}, if you'd give it. Lately I talk to the night crews, about nothing, the moon, the weather. Good, or am I going soft in the cold?",
-  "talk_relationship_hard_on": "I was short with {name} on the ledge, {player}, too short. I'll tell them.",
-  "talk_relationship_likes_me": "Plainly, {player}, with {name}: is it me, or just that I'm always awake?",
-  "talk_relationship_acting_off": "Watch {name} for me, {player}. They've stopped looking up, and on a mountain that's the first sign.",
-  "talk_relationship_respect_hate": "Friendship isn't coming, not with {name}, {player}. They held their line, though, and I respect that.",
-  "talk_confrontation_favour": "{name} goes out first, always, {player}. For myself I don't care. The patrol cares.",
-  "talk_confrontation_dislike": "{name} and I work badly on the same slope, {player}. You should know before a rockfall tells you.",
-  "talk_confrontation_risks": "We keep crossing without checking, {player}. I can fetch people off a lot, but not everything.",
-  "talk_confrontation_wrong": "At the fire I wronged {name}, {player}, with the whole patrol watching. The whole patrol will watch me mend it.",
-  "talk_confrontation_trust": "Do you trust me, {player}? I say the slope's bad, and you walk out on it.",
-  "talk_confrontation_decided": "The night crew mentioned {name} has the new shield, {player}. On patrol, you tell your partner.",
-  "talk_lands_aftermath": "Danke, {player}, it helps. First watch is mine, and I'll think.",
-  "talk_lands_development": "Perhaps, yes, perhaps a quiet man can have friends.",
-  "talk_lands_relationship": "Passt, you're right. In the morning, then.",
-  "talk_lands_confrontation": "Fair, that's settled, then.",
-  "talk_shrug_aftermath": "Daylight might show it differently.",
-  "talk_shrug_development": "Maybe, maybe not. Depends on the weather.",
-  "talk_shrug_relationship": "Give it time, or the snow will settle it.",
-  "talk_shrug_confrontation": "As you say. I'll watch the slope.",
-  "talk_stings_aftermath": "Not tonight, {player}. That was cold, even for me.",
-  "talk_stings_development": "So I'm just the man with the lamp, fine.",
-  "talk_stings_relationship": "Uncalled for, {player}.",
-  "talk_stings_confrontation": "Passt, enough for one night. I'll be on the ledges.",
-  "talk_door_closed": "Not now, sorry. The slope's moving, I need to watch it.",
-  "arc_cracks": "One of the night crew sat with me on the ledge tonight, {player}, silent, and stayed till dawn. I didn't send her away. I usually send people away.",
-  "arc_turn": "I've been standing on these ledges every night like the quiet would bring Toni back, {player}. It doesn't, Toni talked enough for both of us, and he'd hate me sitting up here alone. I'm learning to let the crews sit with me.",
-  "arc_become": "The night crews eat with me now, everyone, in the hut by the lamp. They talk, and I talk back, about the moon mostly. Toni would laugh until he fell off the bench. The Moon has friends.",
-  "arc_failed": "I'll keep the ledges, {player}. The quiet suits me well enough.",
-  "alt_turn": "There's always another rockfall, {player}, always another crew on the ledge. On Earth the shift ended at six. Up here it never ends, and I've stopped noticing whether I've slept.",
-  "alt_become": "I still watch the ledges, everyone, every night, all night. I don't talk to the crews much. There isn't time. There's always another slope.",
-  "g_roast_after": "Nobody looked up again, everyone. I love every one of you, and you'd all be buried by Christmas.",
-  "g_after_wipe_after": "Lie still, everyone, let me count you. Then down slowly, together. We've got each other, and nobody's going to be buried tonight.",
-  "g_toast_after": "To all of you, off the mountain in one piece, and to the night crews, who've decided I'm their friend.",
-  "g_crew_after": "You're my patrol, everyone, all of you, and you know about Toni. Nobody knows about Toni.",
-  "g_quiet_line_after": "Clear sky, and good company.",
-  "g_loved_after": [
-   "Ah, stop, the crew will hear about this, and tease me all winter.",
-   "That's kind, danke. I'll keep that by the lamp."
-  ],
-  "g_roast_alt_after": "Nobody looked up. It doesn't matter. I'll catch whatever comes down.",
-  "g_after_wipe_alt_after": "Stay down, me at the front, same as always.",
-  "g_toast_alt_after": "To all of you. Another night off the mountain.",
-  "g_crew_alt_after": "You're my patrol, everyone. I'll watch the slope for you. I'll watch it all night.",
-  "g_quiet_line_alt_after": "Another slope to watch.",
-  "g_loved_alt_after": [
-   "Thanks, that's kind.",
-   "Danke, I'm tired, sorry."
-  ],
-  "lately_lean": "Has been seen sitting with the night crews instead of on his own.",
-  "lately_lean_alt": "Takes every night watch on the ledges, without being asked.",
-  "lately_set": "Talks to the crews about the moon, and laughs sometimes.",
-  "lately_set_alt": "Hasn't been seen asleep in days.",
-  "lately_done": "Eats with the night crews by the lamp, and they call the Moon a friend.",
-  "lately_done_alt": "Still calm and watchful, and never off the ledges.",
-  "lately_failed": "Keeps the ledges, and says the quiet suits him."
- },
- "history": [
-  {
-   "id": "the_patrol",
-   "stage": 0,
-   "open": "Nine years on night patrol above Innsbruck, {player}. Grooming the runs, checking the slopes, and fetching people off the mountain in the dark.",
-   "options": [
-    {
-     "text": "Why nights?",
-     "reply": "I liked the quiet. Just me, the snow and the moon, and the city lights down in the valley.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Who did you fetch?",
-     "reply": "Lost tourists, broken legs, a man in a gorilla suit once. Mostly people who didn't look up.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Did you love it?",
-     "reply": "Every night of it. Even the cold ones. Especially the cold ones.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "voice": "lukas_starcaller.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "burnout"
   },
-  {
-   "id": "marlene",
-   "stage": 1,
-   "open": "My girlfriend Marlene is a ski instructor, {player}. She skied into my snowcat on her very first day at the resort.",
-   "options": [
-    {
-     "text": "Into your snowcat?",
-     "reply": "Straight into the side. She stood up, apologised, and asked me out, and I agreed before my brain caught up.",
-     "trust": 2,
-     "impression": "jokes"
-    },
-    {
-     "text": "Do you think she's here?",
-     "reply": "I don't know. I hope she's down in the valley somewhere, teaching children to snowplough.",
-     "trust": 2,
-     "impression": "truth"
-    },
-    {
-     "text": "Tell me about her.",
-     "reply": "Loud, fast, brave, and she laughs at everything I say, even when I'm not joking, especially then.",
-     "trust": 2,
-     "impression": "listens"
-    }
-   ]
+  "lines": {
+    "g_roast": [
+      "Three of you crossed that slope at once, everyone, with the cornice hanging over you. On the mountain I'd have taken your lift passes.",
+      "Nobody looked up, not one of you. Most of what kills you comes from above, and you all stared at your boots."
+    ],
+    "g_fire_back": [
+      "Says the one who slid down the ledge on his backside yesterday. I saw it. The whole night crew saw it.",
+      "Fair, that was a good one. It can go down the mountain."
+    ],
+    "g_pile_on": [
+      "Twice, everyone, the same thing. On patrol the second time, you get a talk in the hut, and the hut is cold.",
+      "If this were a ski run, the lot of you would be on the beginners' slope, with the children, and the children would be faster."
+    ],
+    "g_peacemake": "Both of you, stop, please. Sit down, have something hot, and tell me one at a time what happened. Nobody shouts on a ledge, it brings the snow down.",
+    "g_take_side": "I've heard you both. {name} looked at the slope before stepping out. That's the right way, so I'm with them.",
+    "g_left_out": "Go ahead without me, passt schon. The ledge above us wants watching anyway.",
+    "g_include": "Sit, if you like, the rock's warm here. I'm only watching the moon come up, and it's better with company.",
+    "g_bad_plan": "My plan: we wait for a full moon, then we ski down the side of the island on our shields. It's never been tried, which is why it might work.",
+    "g_plan_yes": "Good, that's sensible. Everybody knows their line, and I'll watch the slope above.",
+    "g_plan_no": "No, sorry, that plan puts all of us on one slope at once. One slide, and it takes everyone.",
+    "g_hype": "Everyone, spread out and keep your eyes up. If I shout move, you move first and ask later. Stay behind my shield when it comes down.",
+    "g_toast": "To all of you, every one of you off the mountain in one piece. That's the only toast I ever want to make.",
+    "g_cheers": "Prost, everyone, if anyone finds a hot schnapps up here, I'll carry them home on the sled.",
+    "g_quiet_line": "Clear sky tonight, and the slope's holding.",
+    "g_after_wipe": "Lie still, everyone, and let me count you. Then we go down slowly, the way we came, one at a time. Nobody's going to be buried tonight.",
+    "g_crew": "I'd take any of you on patrol, everyone. I've said that about one other person in nine years.",
+    "g_exasperated": "Everyone, please, the cornice! I pointed at it, twice! You all walked right underneath it!",
+    "g_love_sharp": "You heard the slope go first, {name}. Nine years on patrol, and you beat me to it.",
+    "g_love_kind": "You stayed with that hurt miner until the crew came, {name}, talking all the while. Rescue work, done properly.",
+    "g_love_funny": "A laugh out of me on a ledge, {name}, nobody manages that. Do it again, quietly.",
+    "g_love_brave": "You went out on the bad rock to fetch the young one, {name}. I'd have gone myself, but you got there first.",
+    "g_love_steady": "The ledge moves and you don't, {name}. Night patrol would suit you.",
+    "g_love_clever": "You read the weather before anyone else did, {name}. I've met old mountain guides who couldn't.",
+    "g_love_honest": "You told me straight I was too tired to be out there, {name}. Correct, and danke.",
+    "g_love_quiet": "A whole silent night watch beside you, {name}, is the best company I've had since the mountain.",
+    "g_love_fierce": "It came over the ledge and you didn't step back, {name}. I want you beside me when it's dark.",
+    "g_love_warm": "You're like the patrol hut at the end of a shift, {name}. Warm, and everybody's glad to get there.",
+    "g_loved": [
+      "Ah, passt schon, stop. Now I'm red, and I'll have to stand in the snow until it fades.",
+      "That's kind, danke. I'll keep that, the way you keep a good lamp."
+    ],
+    "g_hate_sharp": "Quieter, {name}, please. You shout at people on a ledge, they look round instead of down.",
+    "g_hate_kind": "It's a bruise, nothing. I've taken worse from a snowcat door. See to the others.",
+    "g_hate_funny": "Quiet, {name}, the slope's talking.",
+    "g_hate_brave": "Out you step without a glance, {name}, and out I go to fetch you. One day the snow won't wait.",
+    "g_hate_steady": "Sometimes you have to cross, {name}. Standing at the top all night won't make the slope any safer.",
+    "g_hate_clever": "Cornices, {name}, I've cut a few hundred down myself.",
+    "g_hate_honest": "Heard you, {name}. There's no need to say it twice on a ledge.",
+    "g_hate_quiet": "Call out, {name}, please. On the mountain, the quiet ones are the ones you lose.",
+    "g_hate_fierce": "Calm down, {name}. Anger on a mountain gets people killed.",
+    "g_hate_warm": "Later, {name}, danke. I'm watching the rock.",
+    "g_respect": "We grate, {name}, and not every patrol is friends. But you held your line on that ledge today, and I'll say so in any hut on this island.",
+    "g_call_out": "That one was yours, {name}. You stepped out without looking up, and it came down.",
+    "g_stung": "Fair, I was watching the slope behind us, not the one in front.",
+    "g_concede": "I thought it over on the watch, {name}, and you had it. I read the snow wrong, and I'll say so.",
+    "g_nod": "Same to you. Now your arm, keep it still.",
+    "g_callback_save": "When the ledge went under me, {name}, you grabbed my belt and held on. I've fetched a lot of people off mountains. Nobody's ever fetched me.",
+    "g_callback_clutch": "At the end it was you and me on the ledge, {name}, rock coming down and nowhere to go, and we held. I'll remember it on every full moon.",
+    "g_callback_callout": "You told me I watch the slope so I don't have to look at anybody, {name}. I didn't speak to you for a day. Then I looked, and you were right.",
+    "g_former_rivals": "My first reading of you, {name}, was avalanche risk, high. I've revised it to considerable, which for me is very warm.",
+    "g_changed": "I told one of the night crew a joke today, everyone. A bad one, about a snowcat. She laughed, and so did I. First laugh on a ledge since I landed, I think.",
+    "g_unguarded": [
+      "Between us, I took the night shift because I liked the quiet. Nine years of it. Up here it's quiet all the time, and I've started to mind.",
+      "My girlfriend Marlene is a ski instructor. She skied into my snowcat on her first day at the resort. I was going to ask her to marry me at the end of the season."
+    ],
+    "g_clipped": "Fine, passt schon.",
+    "g_noticed_open": "Off the mountain I've never talked so long. It wasn't as bad as I feared.",
+    "arg_ask": [
+      "{player}, you've seen both lines. Which one do we take?",
+      "Make the call, {player}. On patrol the lead decides, and we both follow."
+    ],
+    "arg_backed_me": "Danke, {player}, I was sure, but the lead agreeing is better.",
+    "arg_backed_them": "Fair enough, I read the snow wrong, then.",
+    "arg_stayed_out": "Sensible, keeping clear of two people arguing about snow.",
+    "arg_always_their_side": "Their line again, {player}, the third time. I'm the spare sled here.",
+    "arg_wallflower": "Nobody wants to call it? Then we wait for daylight, and daylight decides.",
+    "arg_reject": "No, sorry, that puts people on a slope I wouldn't send a dog down.",
+    "arg_grumble": "Fine, it's left. I'll be watching that slope all night, though.",
+    "arg_settled": "Good, that's settled. Who wants something hot?",
+    "seen_listens": "Slow talkers too, {player}, you let them reach the end, and the end is where the important bit hides.",
+    "seen_truth": "How bad the conditions are, you say plainly, {player}, without making it worse. A good patrol lead does exactly that.",
+    "seen_jokes": "Before the bad slopes a joke comes from you, {player}, and shoulders drop all round. I can't do that. I've been watching how.",
+    "seen_stays_out": "Little squabbles you leave to melt, {player}, like spring snow.",
+    "seen_biased": "One name always goes out first with you, {player}. The rest of the patrol notices, believe me.",
+    "seen_harsh": "Too hard, {player}. Frightened people on a mountain freeze, and freezing is worse than mistakes.",
+    "seed_right": "One night you had me hand the watch to someone else, {player}. I didn't sleep, but nobody needed fetching. It's stayed with me.",
+    "seed_remember": "Not every slope is mine to watch, you told me, {player}. It sits on the lamp table, where I see it.",
+    "seed_wrong": "I tried it your way, {player}, sleeping through the night watch. The crew had a rockfall at two. I'm back on the ledges.",
+    "talk_aftermath_near_death": "Give me a minute, {player}. For a moment there I couldn't tell which way was up, and I always know which way is up.",
+    "talk_aftermath_wipe": "Everyone down, {player}. In my head I keep walking that slope, looking for the crack I missed.",
+    "talk_aftermath_blame_self": "Wrong slope, {player}, I watched the wrong slope. {name} took the hit while I looked away.",
+    "talk_aftermath_first_clear": "Everyone off the mountain, {player}, all of them, and nobody buried. No better night exists.",
+    "talk_development": "Your view, {player}, if you'd give it. Lately I talk to the night crews, about nothing, the moon, the weather. Good, or am I going soft in the cold?",
+    "talk_relationship_hard_on": "I was short with {name} on the ledge, {player}, too short. I'll tell them.",
+    "talk_relationship_likes_me": "Plainly, {player}, with {name}: is it me, or just that I'm always awake?",
+    "talk_relationship_acting_off": "Watch {name} for me, {player}. They've stopped looking up, and on a mountain that's the first sign.",
+    "talk_relationship_respect_hate": "Friendship isn't coming, not with {name}, {player}. They held their line, though, and I respect that.",
+    "talk_confrontation_favour": "{name} goes out first, always, {player}. For myself I don't care. The patrol cares.",
+    "talk_confrontation_dislike": "{name} and I work badly on the same slope, {player}. You should know before a rockfall tells you.",
+    "talk_confrontation_risks": "We keep crossing without checking, {player}. I can fetch people off a lot, but not everything.",
+    "talk_confrontation_wrong": "At the fire I wronged {name}, {player}, with the whole patrol watching. The whole patrol will watch me mend it.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I say the slope's bad, and you walk out on it.",
+    "talk_confrontation_decided": "The night crew mentioned {name} has the new shield, {player}. On patrol, you tell your partner.",
+    "talk_lands_aftermath": "Danke, {player}, it helps. First watch is mine, and I'll think.",
+    "talk_lands_development": "Perhaps, yes, perhaps a quiet man can have friends.",
+    "talk_lands_relationship": "Passt, you're right. In the morning, then.",
+    "talk_lands_confrontation": "Fair, that's settled, then.",
+    "talk_shrug_aftermath": "Daylight might show it differently.",
+    "talk_shrug_development": "Maybe, maybe not. Depends on the weather.",
+    "talk_shrug_relationship": "Give it time, or the snow will settle it.",
+    "talk_shrug_confrontation": "As you say. I'll watch the slope.",
+    "talk_stings_aftermath": "Not tonight, {player}. That was cold, even for me.",
+    "talk_stings_development": "So I'm just the man with the lamp, fine.",
+    "talk_stings_relationship": "Uncalled for, {player}.",
+    "talk_stings_confrontation": "Passt, enough for one night. I'll be on the ledges.",
+    "talk_door_closed": "Not now, sorry. The slope's moving, I need to watch it.",
+    "arc_cracks": "One of the night crew sat with me on the ledge tonight, {player}, silent, and stayed till dawn. I didn't send her away. I usually send people away.",
+    "arc_turn": "I've been standing on these ledges every night like the quiet would bring Toni back, {player}. It doesn't, Toni talked enough for both of us, and he'd hate me sitting up here alone. I'm learning to let the crews sit with me.",
+    "arc_become": "The night crews eat with me now, everyone, in the hut by the lamp. They talk, and I talk back, about the moon mostly. Toni would laugh until he fell off the bench. The Moon has friends.",
+    "arc_failed": "I'll keep the ledges, {player}. The quiet suits me well enough.",
+    "alt_turn": "There's always another rockfall, {player}, always another crew on the ledge. On Earth the shift ended at six. Up here it never ends, and I've stopped noticing whether I've slept.",
+    "alt_become": "I still watch the ledges, everyone, every night, all night. I don't talk to the crews much. There isn't time. There's always another slope.",
+    "g_roast_after": "Nobody looked up again, everyone. I love every one of you, and you'd all be buried by Christmas.",
+    "g_after_wipe_after": "Lie still, everyone, let me count you. Then down slowly, together. We've got each other, and nobody's going to be buried tonight.",
+    "g_toast_after": "To all of you, off the mountain in one piece, and to the night crews, who've decided I'm their friend.",
+    "g_crew_after": "You're my patrol, everyone, all of you, and you know about Toni. Nobody knows about Toni.",
+    "g_quiet_line_after": "Clear sky, and good company.",
+    "g_loved_after": [
+      "Ah, stop, the crew will hear about this, and tease me all winter.",
+      "That's kind, danke. I'll keep that by the lamp."
+    ],
+    "g_roast_alt_after": "Nobody looked up. It doesn't matter. I'll catch whatever comes down.",
+    "g_after_wipe_alt_after": "Stay down, me at the front, same as always.",
+    "g_toast_alt_after": "To all of you. Another night off the mountain.",
+    "g_crew_alt_after": "You're my patrol, everyone. I'll watch the slope for you. I'll watch it all night.",
+    "g_quiet_line_alt_after": "Another slope to watch.",
+    "g_loved_alt_after": [
+      "Thanks, that's kind.",
+      "Danke, I'm tired, sorry."
+    ],
+    "lately_lean": "Has been seen sitting with the night crews instead of on his own.",
+    "lately_lean_alt": "Takes every night watch on the ledges, without being asked.",
+    "lately_set": "Talks to the crews about the moon, and laughs sometimes.",
+    "lately_set_alt": "Hasn't been seen asleep in days.",
+    "lately_done": "Eats with the night crews by the lamp, and they call the Moon a friend.",
+    "lately_done_alt": "Still calm and watchful, and never off the ledges.",
+    "lately_failed": "Keeps the ledges, and says the quiet suits him.",
+    "talk_re_aftermath_comfort": "Danke for that, {player}. Everyone's off the mountain, and nothing else counts tonight.",
+    "talk_re_aftermath_tough": "Passt, you're right. We check the slope better next time.",
+    "talk_re_aftermath_joke": "Himmel, not tonight, {player}.",
+    "talk_re_aftermath_honest": "The cornice gave way at the second room, and I didn't look up first. That's how I saw it.",
+    "talk_re_aftermath_listen": "Danke for sitting. I'll keep the lamp lit, no talking needed.",
+    "talk_re_clear_comfort": "Passt, I will. A hot schnapps would help.",
+    "talk_re_clear_tough": "Passt schon, tomorrow's another night shift.",
+    "talk_re_clear_joke": "Bigger bag, okay, the snowcat can tow it.",
+    "talk_re_clear_honest": "Danke, but the whole patrol brought them down.",
+    "talk_re_clear_listen": "Everyone off the mountain at the end, and nobody buried. That's the best night.",
+    "talk_re_development_comfort": "Danke, {player}, that's kind.",
+    "talk_re_development_tough": "Passt, that's fair. No more sitting alone in the hut.",
+    "talk_re_development_joke": "The fire's where the lamp is, {player}. That's patrol, not change.",
+    "talk_re_development_honest": "Like the night crews sitting with me in the hut, and me not minding.",
+    "talk_re_development_listen": "Danke for the time. Maybe I let people sit with me now, passt.",
+    "talk_re_relationship_comfort": "Danke for that, {player}. With {name}, slow steps, like on a slope that slides.",
+    "talk_re_relationship_tough": "Passt, you're right. In the morning, with {name}.",
+    "talk_re_relationship_joke": "Ha, almost funny. {name} might like it.",
+    "talk_re_relationship_honest": "Ja, that's {name} and me, passt.",
+    "talk_re_relationship_listen": "{name} watches the slope like they expect it to go, and I can't tell why.",
+    "talk_re_confrontation_comfort": "Danke, {player}, passt.",
+    "talk_re_confrontation_tough": "Passt, your call. I'll be on the ledges.",
+    "talk_re_confrontation_joke": "Ha, almost funny, {player}, passt schon.",
+    "talk_re_confrontation_honest": "Danke, that's honest, and good.",
+    "talk_re_confrontation_listen": "My view is that the patrol brings everyone down, {player}, not just some."
   },
-  {
-   "id": "toni",
-   "stage": 2,
-   "open": "There was a man I worked beside for eight years, {player}. Toni, he talked enough for both of us. We were checking a slope a hundred metres apart when the light came.",
-   "options": [
+  "history": [
     {
-     "text": "And now?",
-     "reply": "My beacon's been searching for his signal ever since. It's never found it.",
-     "trust": 3,
-     "impression": "truth"
+      "id": "the_patrol",
+      "stage": 0,
+      "open": "Nine years on night patrol above Innsbruck, {player}. Grooming the runs, checking the slopes, and fetching people off the mountain in the dark.",
+      "options": [
+        {
+          "text": "Why nights?",
+          "reply": "I liked the quiet. Just me, the snow and the moon, and the city lights down in the valley.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Who did you fetch?",
+          "reply": "Lost tourists, broken legs, a man in a gorilla suit once. Mostly people who didn't look up.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Did you love it?",
+          "reply": "Every night of it. Even the cold ones. Especially the cold ones.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "What was he like?",
-     "reply": "Loud, cheerful, and he sang in the snowcat, badly. What I wouldn't give to hear it again.",
-     "trust": 3,
-     "impression": "listens"
+      "id": "marlene",
+      "stage": 1,
+      "open": "My girlfriend Marlene is a ski instructor, {player}. She skied into my snowcat on her very first day at the resort.",
+      "options": [
+        {
+          "text": "Into your snowcat?",
+          "reply": "Straight into the side. She stood up, apologised, and asked me out, and I agreed before my brain caught up.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you think she's here?",
+          "reply": "I don't know. I hope she's down in the valley somewhere, teaching children to snowplough.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about her.",
+          "reply": "Loud, fast, brave, and she laughs at everything I say, even when I'm not joking, especially then.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
     },
     {
-     "text": "He talked for both of you?",
-     "reply": "Every night, for eight years, nonstop. I never had to say a word, and the silence now is enormous.",
-     "trust": 3,
-     "impression": "jokes"
+      "id": "toni",
+      "stage": 2,
+      "open": "There was a man I worked beside for eight years, {player}. Toni, he talked enough for both of us. We were checking a slope a hundred metres apart when the light came.",
+      "options": [
+        {
+          "text": "And now?",
+          "reply": "My beacon's been searching for his signal ever since. It's never found it.",
+          "trust": 3,
+          "impression": "truth"
+        },
+        {
+          "text": "What was he like?",
+          "reply": "Loud, cheerful, and he sang in the snowcat, badly. What I wouldn't give to hear it again.",
+          "trust": 3,
+          "impression": "listens"
+        },
+        {
+          "text": "He talked for both of you?",
+          "reply": "Every night, for eight years, nonstop. I never had to say a word, and the silence now is enormous.",
+          "trust": 3,
+          "impression": "jokes"
+        }
+      ]
     }
-   ]
+  ],
+  "milestones": {
+    "friend": {
+      "open": "The crews passed something on, {player}. A year ago, before a collapse in the Old Workings, somebody saw an Earthborn man in a red jacket down there. Patrol jackets are red. My beacon's been searching all this time, and he might have been a few hundred metres away.",
+      "options": [
+        {
+          "text": "We'll go and look.",
+          "reply": "Danke, I've been frightened to go alone. With you, I can.",
+          "trust": 3
+        },
+        {
+          "text": "Are you sure you want to know?",
+          "reply": "No, but not knowing is worse. I've tried it long enough.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. On patrol that means you're my partner, and wherever you fall, I'll come and find you. I'll always find you.",
+      "options": [
+        {
+          "text": "And I'll always look up.",
+          "reply": "Ha, no patroller ever heard better.",
+          "trust": 3
+        },
+        {
+          "text": "Always?",
+          "reply": "Always, that's what the beacon's for.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "{name} and I talked it through on the ledge, {player}, under the moon. It's settled now.",
+      "options": [
+        {
+          "text": "Good to hear.",
+          "reply": "It is, a grudge on a mountain is like a crack in the snow, it only gets bigger.",
+          "trust": 2
+        },
+        {
+          "text": "Who was wrong?",
+          "reply": "Both of us, a little, the way it goes in bad weather.",
+          "trust": 2
+        }
+      ]
+    }
   }
- ],
- "milestones": {
-  "friend": {
-   "open": "The crews passed something on, {player}. A year ago, before a collapse in the Old Workings, somebody saw an Earthborn man in a red jacket down there. Patrol jackets are red. My beacon's been searching all this time, and he might have been a few hundred metres away.",
-   "options": [
-    {
-     "text": "We'll go and look.",
-     "reply": "Danke, I've been frightened to go alone. With you, I can.",
-     "trust": 3
-    },
-    {
-     "text": "Are you sure you want to know?",
-     "reply": "No, but not knowing is worse. I've tried it long enough.",
-     "trust": 3
-    }
-   ]
-  },
-  "sworn": {
-   "open": "Sworn, then, you and me. On patrol that means you're my partner, and wherever you fall, I'll come and find you. I'll always find you.",
-   "options": [
-    {
-     "text": "And I'll always look up.",
-     "reply": "Ha, no patroller ever heard better.",
-     "trust": 3
-    },
-    {
-     "text": "Always?",
-     "reply": "Always, that's what the beacon's for.",
-     "trust": 3
-    }
-   ]
-  },
-  "reconciled": {
-   "open": "{name} and I talked it through on the ledge, {player}, under the moon. It's settled now.",
-   "options": [
-    {
-     "text": "Good to hear.",
-     "reply": "It is, a grudge on a mountain is like a crack in the snow, it only gets bigger.",
-     "trust": 2
-    },
-    {
-     "text": "Who was wrong?",
-     "reply": "Both of us, a little, the way it goes in bad weather.",
-     "trust": 2
-    }
-   ]
-  }
- }
 }
