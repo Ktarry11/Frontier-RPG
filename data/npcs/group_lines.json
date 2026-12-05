@@ -58219,6 +58219,884 @@
      ]
     ]
    }
+  },
+  {
+   "id": "the_five_chat_the_rota_holds",
+   "cast": [
+    "kesten_the_catalogued",
+    "tarek_templar",
+    "kourosh_mage",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "The rota's been abandoned, everyone, and nobody filed the paperwork. Last night there were four of us beside {player}, which shouldn't be physically possible."
+    ],
+    [
+     "tarek_templar",
+     "It's possible if you stop measuring, habibi. Engineers call it a load that finds its own path."
+    ],
+    [
+     "kourosh_mage",
+     "The tent pole would like a word about load. It's leaning at an angle I'd call actuarially interesting."
+    ],
+    [
+     "faris_shaman",
+     "Leave the pole alone, everyone, it held. Like the rest of us, it bent and didn't break."
+    ],
+    [
+     "tarek_templar",
+     "And {player}'s smiling into his tea and saying nothing, which tells me he enjoyed every minute of it."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_cold_river",
+   "cast": [
+    "tarek_templar",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_6_the_lamp",
+   "lines": [
+    [
+     "tarek_templar",
+     "The river's freezing, habibi, and I'm going in anyway. Kourosh, stop pretending to read and come in with us."
+    ],
+    [
+     "kourosh_mage",
+     "My reading isn't pretend, Tarek. It's simply very slow, because {player} keeps taking his shirt off at the edge of my page."
+    ],
+    [
+     "tarek_templar",
+     "Then put the book down, you terrible liar. The water's cold for exactly one minute, and then it's wonderful."
+    ],
+    [
+     "kourosh_mage",
+     "One minute is a claim, and claims need evidence. Hold my notebook, {player}, and catch me if the evidence is wrong."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_good_hands",
+   "cast": [
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_6_the_lamp",
+   "lines": [
+    [
+     "faris_shaman",
+     "Sit down in front of me, {player}, your shoulders are up around your ears again. You carried that shield like it owed you money."
+    ],
+    [
+     "faris_shaman",
+     "My father's hands could find the knot in a palm trunk by touch alone. Mine are only half as good, but they'll find yours."
+    ],
+    [
+     "faris_shaman",
+     "There it is, under the blade, tight as a fist. Breathe out slowly and let it go, habibi, nobody's chasing you tonight."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_index_card",
+   "cast": [
+    "kesten_the_catalogued",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "There's an index card for {player} in my box now, Kourosh. It's cross referenced under five headings, which is a personal record."
+    ],
+    [
+     "kourosh_mage",
+     "Five headings is restrained, Kesten. My notebook has him under nineteen, and one of them is just a drawing of his jaw."
+    ],
+    [
+     "kesten_the_catalogued",
+     "A drawing isn't a heading, it's a confession. It would have been filed as one."
+    ],
+    [
+     "kourosh_mage",
+     "Then file it next to yours. There's a card under D for distraction in your box with his name on it, and you know it."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_dare",
+   "cast": [
+    "tarek_templar",
+    "kourosh_mage",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "tarek_templar",
+     "Here's a dare for you, Kourosh, and everyone's a witness. Kiss {player} right now, in daylight, in front of the whole road."
+    ],
+    [
+     "kourosh_mage",
+     "In front of the road is a significant escalation from in front of the tent, Tarek. The road has merchants on it."
+    ],
+    [
+     "faris_shaman",
+     "The merchants have seen worse, habibi, they've seen Tarek dance."
+    ],
+    [
+     "kourosh_mage",
+     "Fine, the odds of dying of embarrassment are lower than they look. Hold still, {player}, and nobody count how long it takes."
+    ],
+    [
+     "tarek_templar",
+     "Long enough that the merchant stopped walking, everybody. That's what we call a successful test."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_who_blushes",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "kourosh_mage",
+     "A wager, everyone, and the stakes are serious. Whoever makes {player} blush first today gets the warm side of the tent tonight."
+    ],
+    [
+     "tarek_templar",
+     "Easy money, habibi, I've been doing it since the first plate of bread."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Blushing is a physical response, so it can be measured. There should be a scale, and it should be agreed in advance."
+    ],
+    [
+     "faris_shaman",
+     "No scale needed, everyone. Look at him now, he's already red to the ears and nobody's said anything yet."
+    ],
+    [
+     "kourosh_mage",
+     "That's a draw, which is the worst possible outcome for a betting man. We'll all have to share the warm side."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_stolen_blanket",
+   "cast": [
+    "kesten_the_catalogued",
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "Somebody stole the blanket in the night, Tarek, and left me only a corner. The evidence points at you."
+    ],
+    [
+     "tarek_templar",
+     "Your evidence is wrong, habibi, the blanket went where the warmth was. That's just water finding the low ground."
+    ],
+    [
+     "kesten_the_catalogued",
+     "So it went to {player}, and you went with it. That's two thefts, and only one of them was the blanket."
+    ],
+    [
+     "tarek_templar",
+     "Write it in your book, then. The second theft was the best thing I've done all week."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_shepherd",
+   "cast": [
+    "faris_shaman",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "faris_shaman",
+     "That bright one low over the hills is the one my grandmother called the shepherd, Kourosh. She said he watches the flock all night."
+    ],
+    [
+     "kourosh_mage",
+     "Nothing up there matches the sky at home, Faris. The distances are wrong in a way that keeps me awake."
+    ],
+    [
+     "faris_shaman",
+     "Then don't measure it tonight, habibi. Lie back with {player} between us and let the shepherd do the watching."
+    ],
+    [
+     "kourosh_mage",
+     "Lying back is a skill that's still being learned. It turns out the teacher is very warm and doesn't mind elbows."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_koshari",
+   "cast": [
+    "tarek_templar",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "tarek_templar",
+     "Taste this, Kesten, it's koshari the way my aunt made it, with too much vinegar and not enough patience."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It's very good, Tarek, and very sour. There's a note about the vinegar, which may be read later."
+    ],
+    [
+     "tarek_templar",
+     "No notes on my aunt's koshari, habibi. {player}, come here and taste it properly, from the spoon, so Kesten can see how it's done."
+    ],
+    [
+     "kesten_the_catalogued",
+     "That's not how a spoon is used. That's an observation, not a complaint."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_scar",
+   "cast": [
+    "faris_shaman",
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_9_what_came_back",
+   "lines": [
+    [
+     "faris_shaman",
+     "That new scar on {player}'s ribs is healing badly, Tarek. He keeps pulling it when he swings."
+    ],
+    [
+     "tarek_templar",
+     "He's stubborn, habibi, like a pipe that leaks at the same joint however often you patch it."
+    ],
+    [
+     "faris_shaman",
+     "Then we take turns patching him, you in the morning and me at night. He'll grumble, and he'll let us."
+    ],
+    [
+     "tarek_templar",
+     "He'll pretend to grumble. Look, he's already lying down so you can reach it."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_merchant",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_11_the_arithmetic",
+   "lines": [
+    [
+     "kourosh_mage",
+     "That merchant in the square spent four minutes pricing a single apple for {player}, everyone. It was timed."
+    ],
+    [
+     "tarek_templar",
+     "Four minutes and a wink, habibi. I saw the wink, and nearly bought his whole cart to make him leave."
+    ],
+    [
+     "kesten_the_catalogued",
+     "His apples were bruised, which should be noted, and his manners were worse."
+    ],
+    [
+     "faris_shaman",
+     "Peace, everyone, he only looked. A man can look at the river, but he doesn't get to drink from it."
+    ],
+    [
+     "kourosh_mage",
+     "That's very wise, Faris, and next time somebody's still going to stand between them."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_without_asking",
+   "cast": [
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_12_uneven",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "May something be done without asking first, {player}? That's the request, which makes it a contradiction, but bear with me."
+    ],
+    [
+     "kesten_the_catalogued",
+     "There, that was a kiss, and nobody gave permission, and the world didn't end. It's been on the list of things that would never happen."
+    ],
+    [
+     "kesten_the_catalogued",
+     "These hands are shaking now, which is ridiculous. Stay where you are for a moment, please, until they stop."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_lesson_two",
+   "cast": [
+    "tarek_templar",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_8_the_pocket",
+   "lines": [
+    [
+     "tarek_templar",
+     "Lesson two, Kourosh, and you've been dreading it. Tonight you sit beside {player} and you don't ask him first."
+    ],
+    [
+     "kourosh_mage",
+     "Not asking goes against every principle of my old profession, Tarek. We asked people their weight, their habits and their grandfather's cause of death."
+    ],
+    [
+     "tarek_templar",
+     "And look how happy those people were. Go on, habibi, sit, and put your hand on his knee like it belongs there."
+    ],
+    [
+     "kourosh_mage",
+     "There, it's on his knee, and he's smiling. Asking isn't always the kind thing, it turns out."
+    ],
+    [
+     "tarek_templar",
+     "Good, that's the lesson. Lesson three involves the tent, and it'll be explained later."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_one_cloak",
+   "cast": [
+    "faris_shaman",
+    "kourosh_mage",
+    "tarek_templar",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "faris_shaman",
+     "Rain's coming, everyone, the swallows have gone low. Under the cloak, all of you, there's room if we're friendly."
+    ],
+    [
+     "kourosh_mage",
+     "There's room for exactly two and a half adults under that cloak, Faris. The arithmetic's been done."
+    ],
+    [
+     "tarek_templar",
+     "Then we'll be very friendly, habibi. Squeeze in, Kesten, and stop apologising to {player}'s elbow."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It's a well mannered elbow, and it deserves an apology. Although it seems to be on my waist now, which is less well mannered."
+    ],
+    [
+     "faris_shaman",
+     "That's not his elbow, habibi, that's Tarek's hand, and he knows it."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_motion",
+   "cast": [
+    "tarek_templar",
+    "kourosh_mage",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "tarek_templar",
+     "A motion before the camp, everybody. In this heat, {player} should be banned from wearing a shirt until we reach the coast."
+    ],
+    [
+     "kourosh_mage",
+     "Seconded, on grounds of public morale. Kesten, write it down before somebody becomes sensible."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It's written, and it's a terrible precedent. The minutes will show four in favour and one blushing."
+    ],
+    [
+     "faris_shaman",
+     "Let them show my vote was for medical reasons, everyone. The sun is good for his scar."
+    ],
+    [
+     "tarek_templar",
+     "Medical reasons, habibi, of course. The motion carries, and the shirt goes in the bag."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_razor",
+   "cast": [
+    "faris_shaman",
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_8_the_pocket",
+   "lines": [
+    [
+     "faris_shaman",
+     "Sit still, Tarek, or you'll lose an ear. My father shaved every man in our village before weddings, and none of them lost anything."
+    ],
+    [
+     "tarek_templar",
+     "You're shaving me for a wedding now, habibi? You might have asked first, or at least bought me dinner."
+    ],
+    [
+     "faris_shaman",
+     "Dinner was bought, it was the fish you complained about. Now be quiet and tilt your chin toward {player}, he likes the view."
+    ],
+    [
+     "tarek_templar",
+     "He isn't looking at my chin, Faris, and you know exactly what he's looking at."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_one_in_four",
+   "cast": [
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_6_the_lamp",
+   "lines": [
+    [
+     "kourosh_mage",
+     "Every morning there's a calculation of the odds that you'll walk beside me, {player}. This morning they were poor, about one in four."
+    ],
+    [
+     "kourosh_mage",
+     "Then you winked at me over Tarek's shoulder, which isn't in any table ever printed. The model's in pieces, and that's delightful."
+    ],
+    [
+     "kourosh_mage",
+     "Walk on the left today, if you would. That's the side my hand is on, and it's been waiting since breakfast."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_deep_end",
+   "cast": [
+    "tarek_templar",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_9_what_came_back",
+   "lines": [
+    [
+     "tarek_templar",
+     "You can't swim, Kesten? You've lived beside an ocean for a year and never once gone in?"
+    ],
+    [
+     "kesten_the_catalogued",
+     "The archive didn't require swimming, Tarek. There was a deep pool under the north stacks, and it was catalogued, not entered."
+    ],
+    [
+     "tarek_templar",
+     "Then today we enter it. I'll hold you under the arms, {player} will hold your hands, and nobody lets go."
+    ],
+    [
+     "kesten_the_catalogued",
+     "That's a great deal of holding for one lesson. It's an arrangement that can be tolerated, possibly for several lessons."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_last_dates",
+   "cast": [
+    "faris_shaman",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_11_the_arithmetic",
+   "lines": [
+    [
+     "faris_shaman",
+     "Try this, Kourosh, it's the last of the dates from the Oasis. The sweet ones grow on the palm that gets the most wind."
+    ],
+    [
+     "kourosh_mage",
+     "That's an argument for hardship that can't be entirely accepted, Faris. There's plenty of wind out here, and nobody's getting sweeter."
+    ],
+    [
+     "faris_shaman",
+     "You're sweeter than you know, habibi. Ask {player}, he's the one you whisper to at night when you think we're all asleep."
+    ],
+    [
+     "kourosh_mage",
+     "You were all asleep, and that was a private negotiation. The minutes should be struck from the record."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_leave_the_lamp",
+   "cast": [
+    "tarek_templar",
+    "kourosh_mage",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_15_after_the_shouting",
+   "lines": [
+    [
+     "tarek_templar",
+     "Kesten's lamp is still burning, everybody, and the tent's very quiet. Somebody should go and put it out."
+    ],
+    [
+     "kourosh_mage",
+     "Somebody should, and somebody will. The question is which of us, and whether {player} is coming too."
+    ],
+    [
+     "kesten_the_catalogued",
+     "The lamp can stay, it's well trimmed. Nobody needs light for what comes next, and that's a sentence that would never have been said a year ago."
+    ],
+    [
+     "faris_shaman",
+     "Then leave it burning low, everyone, and close the flap. The birds don't need to see everything."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_what_we_call_him",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "kourosh_mage",
+     "We all have names for {player} now, everyone, and it's getting confusing. Tarek, what do you call him?"
+    ],
+    [
+     "tarek_templar",
+     "Habibi, obviously, the same as everyone I love, and he knows it means something different when it's for him."
+    ],
+    [
+     "faris_shaman",
+     "He's my morning star, quietly, when the others are still asleep. He pretends he doesn't hear it."
+    ],
+    [
+     "kesten_the_catalogued",
+     "There's a name in my notebook that's only used in the margins. It won't be read aloud, so don't ask."
+    ],
+    [
+     "kourosh_mage",
+     "And mine is a number, which sounds cold until you find out which number. Let's just say it isn't small."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_six_minutes",
+   "cast": [
+    "kourosh_mage",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_14_the_argument",
+   "lines": [
+    [
+     "kourosh_mage",
+     "When {player} went down today, everyone, these hands stopped working. Three spells half finished, and none of them went anywhere."
+    ],
+    [
+     "faris_shaman",
+     "Mine shook too, habibi. The water came when it was called, but thin and slow, like a dry season."
+    ],
+    [
+     "kesten_the_catalogued",
+     "There's no column in any ledger for that. Nothing was written down for six minutes, which has never happened before."
+    ],
+    [
+     "kourosh_mage",
+     "Then let's not write it, and just sit close to him tonight. He's warm and he's breathing, and that's the only figure that matters."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_bent_spectacles",
+   "cast": [
+    "tarek_templar",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "tarek_templar",
+     "Your spectacles are bent again, Kesten, the left arm's sitting on your cheek. Give them here before you walk into a tree."
+    ],
+    [
+     "kesten_the_catalogued",
+     "That's kind, Tarek, and unnecessary. They've been bent since the Barrens, and the world looks perfectly fine."
+    ],
+    [
+     "tarek_templar",
+     "The world looks crooked, habibi, you just got used to it. There, try them now, and look at {player}."
+    ],
+    [
+     "kesten_the_catalogued",
+     "He's very much in focus now. That's alarming, and it would have been easier not to know."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_inn_music",
+   "cast": [
+    "tarek_templar",
+    "faris_shaman",
+    "kourosh_mage"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "tarek_templar",
+     "There's music from the inn, everybody, and it's almost a proper rhythm. Up, {player}, you're dancing with me first."
+    ],
+    [
+     "faris_shaman",
+     "Then with me, habibi. At home we danced in a long line at weddings, shoulder to shoulder, and nobody stopped until dawn."
+    ],
+    [
+     "kourosh_mage",
+     "Count me out, both of you. My dancing was assessed once at a cousin's wedding, and the family still talks about it."
+    ],
+    [
+     "tarek_templar",
+     "Then we'll give them new talk, habibi. Take {player}'s hand, he's a terrible dancer too, and you can be terrible together."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_letters_to_cairo",
+   "cast": [
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_17_the_river_calls",
+   "lines": [
+    [
+     "tarek_templar",
+     "Sometimes there are letters to my mother, {player}, even though no courier in this world could carry them home."
+    ],
+    [
+     "tarek_templar",
+     "Last night's letter told her about all four of you, the scholar, the archivist, the farmer and you, and how nobody can decide where to sit at dinner."
+    ],
+    [
+     "tarek_templar",
+     "She'd have fed every one of you until you couldn't stand. Then she'd have asked when the wedding was, and which of you was paying."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_good_harvest",
+   "cast": [
+    "faris_shaman",
+    "kourosh_mage",
+    "kesten_the_catalogued",
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_18_in_ink",
+   "lines": [
+    [
+     "faris_shaman",
+     "Four hands on the same blanket, everyone, and {player} in the middle. My grandmother would call it a good harvest."
+    ],
+    [
+     "kourosh_mage",
+     "My mother would call it a statistical anomaly, and then she'd ask whether we'd all eaten."
+    ],
+    [
+     "kesten_the_catalogued",
+     "The archive would have no category for it, which is the first time that's ever felt like good news."
+    ],
+    [
+     "tarek_templar",
+     "Then make a new one, habibi, and file us under home. Now somebody blow out the lamp, it's late and he's warm."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_the_column",
+   "cast": [
+    "kourosh_mage",
+    "kesten_the_catalogued",
+    "tarek_templar"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_11_the_arithmetic",
+   "lines": [
+    [
+     "kourosh_mage",
+     "Kesten, is that a tally of who kisses {player} most? There's a new column in your book."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It's a column of affection, Kourosh, not a tally, and the distinction matters. Tarek's ahead by a wide margin."
+    ],
+    [
+     "tarek_templar",
+     "Of course I'm ahead, habibi, nobody's waiting for a reason. The two of you schedule it."
+    ],
+    [
+     "kourosh_mage",
+     "Scheduling is a form of devotion, Tarek. It's just devotion with a calendar."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Then the calendar has today circled, everyone, and the column is about to change."
+    ]
+   ]
+  },
+  {
+   "id": "the_five_chat_cold_feet",
+   "cast": [
+    "kourosh_mage",
+    "tarek_templar",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.8,
+   "series": "the_five_chat",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "kourosh_mage",
+     "Whose feet are these, everyone? They're ice, and they're on my shins."
+    ],
+    [
+     "tarek_templar",
+     "Those are {player}'s, habibi. He hides them under whoever's warmest, and tonight that's you."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It was me last night, and the night before was Faris. The pattern suggests a rotation, which is very fair of him."
+    ],
+    [
+     "faris_shaman",
+     "Let him, Kourosh. Cold feet are the price of a warm heart, my grandmother said, and he's paying it to all of us."
+    ]
+   ]
   }
  ]
 }
