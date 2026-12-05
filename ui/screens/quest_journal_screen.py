@@ -845,7 +845,7 @@ class QuestJournalScreen(BaseScreen):
                 # Without this branch the summary always showed a static,
                 # never-updating "0/1 topics" regardless of how many
                 # topics had actually been asked.
-                parts.append(f"{len(o.topics_asked)}/{len(o.topics)} topics")
+                parts.append(f"{self._talk_label(quest, o)} {len(o.topics_asked)}/{len(o.topics)}")
                 continue
             label = o.display_label()
             parts.append(f"{o.progress}/{o.count} {label}")
@@ -920,7 +920,7 @@ class QuestJournalScreen(BaseScreen):
         for o in quest.objectives:
             if o.objective_type == ObjectiveType.STORY:
                 continue
-            label = o.display_label()
+            label = self._talk_label(quest, o) if o.objective_type == ObjectiveType.DIALOGUE else o.display_label()
             done = o.is_complete()
             color = (120, 220, 140) if done else COLOR_WHITE
             check = "[X]" if done else "[ ]"
@@ -1037,6 +1037,19 @@ class QuestJournalScreen(BaseScreen):
         if stats:
             self._draw_wrapped_text(screen, "  ".join(stats), (rect.x + 8, y), max_width=rect.width - 16,
                                     line_height=19, font_size=15)
+
+    @staticmethod
+    def _talk_label(quest, o):
+        """A talk objective says who to talk to and where (Kyle, 4 Dec 2026: "companion quests dont have
+        objectives" - they read "0/3 topics" and nothing else). An authored label wins."""
+        if getattr(o, "label", None):
+            return o.label
+        try:
+            from world.quest_locator import npc_place
+            who = npc_place(quest.collector_npc_id)
+        except Exception:                       # noqa: BLE001
+            who = ""
+        return f"Talk to {who}" if who else "Talk it through"
 
     def _draw_wrapped_text(self, screen, text, pos, max_width, color=COLOR_WHITE, line_height=24, font_size=None,
                            shadow=False):
