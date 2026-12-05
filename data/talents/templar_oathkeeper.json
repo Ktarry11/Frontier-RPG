@@ -103,7 +103,7 @@
     {
       "talent_id": "templar_oathkeeper_staffguard",
       "name": "Staffguard",
-      "description": "Sacred Swing raises a guard, absorbing damage equal to 8% of your maximum health for 3 turns.",
+      "description": "Sacred Swing raises a guard, absorbing damage equal to 3% of your maximum health per rank for 3 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -116,7 +116,7 @@
       ],
       "proc": {
         "trigger": "on_damage_cast",
-        "chance": 33,
+        "chance": 100,
         "icd": 0,
         "ability_filter": [
           "templar_sacred_swing"
@@ -127,11 +127,15 @@
           "effect_type": "buff",
           "duration": 3,
           "max_stacks": 1,
-          "absorb_pct_max_health": 0.08,
+          "absorb_pct_max_health": 0.03,
           "on_target": false
-        }
+        },
+        "rank_scale": [
+          "absorb_pct_max_health"
+        ]
       },
-      "_source": "CoA verbatim: 'Casting Sacred Swing now grants you Staffguard, absorbing damage, scaling with Stamina, parry and dodge rating, for 8 sec.' USES absorb_pct_max_health, a payload field most of this audit has not needed: an apply_effect can carry a shield sized as a percentage of the recipient's maximum health (status_effects.py:1479). That is the one honest way to build 'absorbs, scaling with Stamina' - a payload cannot read a stat, but maximum health already carries Stamina, so the scaling is real rather than faked. 8 sec is 3 turns."
+      "_source": "CoA verbatim: 'Casting Sacred Swing now grants you Staffguard, absorbing damage, scaling with Stamina, parry and dodge rating, for 8 sec.' USES absorb_pct_max_health, a payload field most of this audit has not needed: an apply_effect can carry a shield sized as a percentage of the recipient's maximum health (status_effects.py:1479). That is the one honest way to build 'absorbs, scaling with Stamina' - a payload cannot read a stat, but maximum health already carries Stamina, so the scaling is real rather than faked. 8 sec is 3 turns.",
+      "_fix": "4 Dec 2026, Kyle at 1/3: 'doesnt work'. It was a 33% chance per rank, so at one rank two Sacred Swings in three gave nothing. Now every Sacred Swing guards, and the guard grows 3/6/9% of maximum health by rank (rank_scale)."
     },
     {
       "talent_id": "templar_oathkeeper_sacred_resistance",

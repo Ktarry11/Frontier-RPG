@@ -149,7 +149,7 @@
     {
       "talent_id": "priest_holy_inspiration",
       "name": "Inspiration",
-      "description": "Your critical heals harden the target against physical damage.",
+      "description": "Your critical heals harden their target, reducing the physical damage they take by 3% per rank for 4 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -162,8 +162,8 @@
         "priest_holy_holy_specialization"
       ],
       "proc": {
-        "trigger": "on_crit",
-        "chance": 33,
+        "trigger": "on_heal_cast",
+        "chance": 100,
         "icd": 0,
         "apply_effect": {
           "effect_id": "inspiration",
@@ -171,11 +171,17 @@
           "effect_type": "buff",
           "duration": 4,
           "stat_mods": {
-            "physical_damage_taken_pct": -10.0
+            "physical_damage_taken_pct": -3.0
           },
-          "on_target": false
-        }
-      }
+          "on_target": false,
+          "on_healed": true
+        },
+        "crit_only": true,
+        "rank_scale": [
+          "stat_mods.physical_damage_taken_pct"
+        ]
+      },
+      "_fix": "4 Dec 2026 (Kyle on Ancestral Healing: 'should be on target'): the same self-instead-of-target workaround, now landing on whoever the heal or cleanse reached. Every critical heal now, 3/6/9% by rank."
     },
     {
       "talent_id": "priest_holy_holy_reach",
