@@ -2453,9 +2453,22 @@ class Character(StatusEffectMixin):
                     # unspending/respending ranks always recomputes from
                     # the same per-rank base rather than compounding.
                     effective_proc = proc
-                    if "chance" in proc and node.max_points > 1:
+                    if "chance" in proc and node.max_points > 1 and not proc.get("rank_scale"):
                         effective_proc = dict(proc)
                         effective_proc["chance"] = min(100, proc["chance"] * node.points_spent)
+                    # rank_scale: the proc always fires and its SIZE grows by rank instead (Kyle, 4 Dec 2026, on
+                    # Staffguard at 1/3: "doesnt work" - it was a 33% chance a rank, so a guard that should come off
+                    # every Sacred Swing mostly didn't). Each listed apply_effect field, "stat_mods.<stat>" for a stat,
+                    # is authored per rank and multiplied by the points spent.
+                    if proc.get("rank_scale") and node.points_spent > 1:
+                        import copy as _copy
+                        effective_proc = _copy.deepcopy(effective_proc)
+                        spec = effective_proc.get("apply_effect") or {}
+                        for field in proc["rank_scale"]:
+                            holder, _, key = field.rpartition(".")
+                            box = spec.get(holder) if holder else spec
+                            if isinstance(box, dict) and isinstance(box.get(key), (int, float)):
+                                box[key] = box[key] * node.points_spent
 
                     # DROP ANY EXISTING COPY FIRST. Without this, the
                     # rank-scaled chance computed just above never actually

@@ -450,7 +450,7 @@
     {
       "talent_id": "priest_discipline_divine_aegis",
       "name": "Divine Aegis",
-      "description": "Your critical heals leave a protective shield on you.",
+      "description": "Your critical heals leave a protective shield on their target, absorbing 67 damage per rank for 4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 3,
@@ -463,18 +463,24 @@
         "priest_discipline_focused_will"
       ],
       "proc": {
-        "trigger": "on_crit",
-        "chance": 33,
+        "trigger": "on_heal_cast",
+        "chance": 100,
         "icd": 0,
         "apply_effect": {
           "effect_id": "divine_aegis",
           "name": "Divine Aegis",
           "effect_type": "buff",
           "duration": 4,
-          "absorb": 200,
-          "on_target": false
-        }
-      }
+          "absorb": 67,
+          "on_target": false,
+          "on_healed": true
+        },
+        "crit_only": true,
+        "rank_scale": [
+          "absorb"
+        ]
+      },
+      "_fix": "4 Dec 2026 (Kyle on Ancestral Healing: 'should be on target'): the same self-instead-of-target workaround, now landing on whoever the heal or cleanse reached. Every critical heal now, sized by rank, rather than a 33%-a-rank chance."
     },
     {
       "talent_id": "priest_discipline_pain_suppression",
@@ -534,7 +540,7 @@
     {
       "talent_id": "priest_discipline_grace",
       "name": "Grace",
-      "description": "Your Heal and Penance bless the target, increasing healing they receive.",
+      "description": "Your Heal, Greater Heal and Penance have a 50% chance per rank to bless their target, increasing the healing they receive by 6% for 4 turns.",
       "node_type": "passive",
       "tier": 5,
       "max_points": 2,
@@ -558,9 +564,16 @@
           "stat_mods": {
             "healing_taken_pct": 6.0
           },
-          "on_target": false
-        }
-      }
+          "on_target": false,
+          "on_healed": true
+        },
+        "ability_filter": [
+          "priest_heal",
+          "priest_greater_heal",
+          "priest_penance"
+        ]
+      },
+      "_fix": "4 Dec 2026 (Kyle on Ancestral Healing: 'should be on target'): the same self-instead-of-target workaround, now landing on whoever the heal or cleanse reached."
     },
     {
       "talent_id": "priest_discipline_penance",

@@ -141,7 +141,7 @@
     {
       "talent_id": "shaman_restoration_ancestral_healing",
       "name": "Ancestral Healing",
-      "description": "Your critical heals harden you against physical damage for 4 turns.",
+      "description": "Your critical heals harden their target, reducing the physical damage they take by 3% per rank for 4 turns.",
       "node_type": "passive",
       "tier": 1,
       "max_points": 3,
@@ -154,8 +154,8 @@
         "shaman_restoration_tidal_force"
       ],
       "proc": {
-        "trigger": "on_crit",
-        "chance": 33,
+        "trigger": "on_heal_cast",
+        "chance": 100,
         "icd": 0,
         "apply_effect": {
           "effect_id": "ancestral_healing",
@@ -163,11 +163,17 @@
           "effect_type": "buff",
           "duration": 4,
           "stat_mods": {
-            "physical_damage_taken_pct": -10.0
+            "physical_damage_taken_pct": -3.0
           },
-          "on_target": false
-        }
-      }
+          "on_target": false,
+          "on_healed": true
+        },
+        "crit_only": true,
+        "rank_scale": [
+          "stat_mods.physical_damage_taken_pct"
+        ]
+      },
+      "_fix": "4 Dec 2026, Kyle: 'should be on target'. on_heal_cast with crit_only now, landing on the ally the critical heal reached (on_healed), 3/6/9% by rank like WotLK's 3/7/10, on every critical heal rather than a 33%-a-rank chance."
     },
     {
       "talent_id": "shaman_restoration_healing_way",

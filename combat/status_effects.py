@@ -2309,6 +2309,11 @@ class StatusEffectMixin:
             ability_filter = proc.get("ability_filter")
             if ability_filter and ability_id not in ability_filter:
                 continue
+            # crit_only: answers only a critical cast (Ancestral Healing: "your critical heals"), on whichever
+            # trigger it listens to, so a heal crit can reach the ally it landed on (on_healed) - ON_CRIT carries no
+            # recipient for a heal
+            if proc.get("crit_only") and not is_crit:
+                continue
 
             # THE HAND (30 Nov 2026): a weapon swing says which hand made it. An off-hand imbue answers only the off
             # hand's swings, and everything else (main-hand imbues, Windfury Totem, trinkets) only the main hand's,
