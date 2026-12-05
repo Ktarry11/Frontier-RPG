@@ -56,8 +56,10 @@ def main():
     out = {}
     for name in names:
         rare = bool(CREATURES[name][4].get("is_boss"))
-        lo, hi = 1.0, 16.0
-        for _ in range(6):
+        # up to 64 since the item curve steepened (5 Dec 2026): an item level 66 party is a third stronger than it
+        # was, and the old ceiling of 16 left most creatures short of the target
+        lo, hi = 1.0, 64.0
+        for _ in range(7):
             mid = (lo * hi) ** 0.5
             win, deaths = measure(cm, gen, name, rare, mid, "h66", args.fights)
             too_easy = (win > RARE_WIN_TARGET) if rare else (deaths < DEATHS_TARGET)

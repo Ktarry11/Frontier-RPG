@@ -187,34 +187,38 @@ CREATURES = {
 #: each creature's own fit (tools/tune_mulgore.py, 1 Dec 2026, 8 to 16 fights a point). Regulars: health x1.6, damage
 #: so an item level 66 party averages 0.3 deaths a pair. Rares (health from the rare row): damage so it wins ~85%.
 #: Chieftain Hesk is fitted with his quest fight.
+#: REFITTED 5 Dec 2026 on the steeper item curve (entities/item_budget, 6% a level past 60): the item level 66 party is
+#: a third stronger than a fresh 60 now, so the same targets put fresh 60s in normal-dungeon blues on about a death a
+#: pull and under a quarter of the rares. Gorefather Trask and Old Palemane don't answer damage alone (the party kills
+#: them first), so theirs carry health x4, fitted by hand with tools/sim_mulgore.py --tunes: h66 wins about 4 in 5.
 TUNE = {
-    "Gorehide Brute": {"health": 1.6, "damage": 10.6},
-    "Thornspitter": {"health": 1.6, "damage": 9.72},
-    "Fleshweaver Mystic": {"health": 1.6, "damage": 5.78},
-    "Bristleback Gorger": {"health": 1.6, "damage": 8.18},
-    "Bramblesow": {"health": 1.6, "damage": 6.3},
-    "Gorefield Broodling": {"health": 1.6, "damage": 12.07},
-    "Gorefather Trask": {"health": 1.0, "damage": 12.07},
-    "Splithorn Kodo": {"health": 1.6, "damage": 10.15},
-    "Hollowed Plainstrider": {"health": 1.6, "damage": 7.18},
-    "Thornback Prairie Wolf": {"health": 1.6, "damage": 11.07},
-    "Bramble War-Boar": {"health": 1.6, "damage": 10.15},
-    "Gorefield Carrion Hog": {"health": 1.6, "damage": 10.15},
-    "Brambleblade Ravager": {"health": 1.6, "damage": 12.61},
-    "Ravine Thornguard": {"health": 1.6, "damage": 12.07},
-    "Bramble Horror": {"health": 1.6, "damage": 11.07},
-    "Broodmother Vashka": {"health": 1.0, "damage": 5.78},
-    # fitted with his quest fight (tools/mulgore_act2_quests.py mq2_hesk_thornmaw, 5 Dec 2026): with his Bramble Horror,
-    # an item level 66 party wins about three in four, at about two deaths
-    "Chieftain Hesk Thornmaw": {"health": 1.1, "damage": 1.2},
-    "Unrested Brave": {"health": 1.6, "damage": 8.54},
-    "Wrapped Seer": {"health": 1.6, "damage": 4.86},
-    "Boneknit Kodo": {"health": 1.6, "damage": 8.18},
-    "The Torn Elder": {"health": 1.0, "damage": 5.54},
-    "Palemane Husk": {"health": 1.6, "damage": 9.72},
-    "Palemane Howler": {"health": 1.6, "damage": 7.83},
-    "Old Palemane": {"health": 1.0, "damage": 13.75},
-    "Riftlit Scavenger": {"health": 1.6, "damage": 4.86},
+    "Gorehide Brute": {"health": 1.6, "damage": 23.0},
+    "Thornspitter": {"health": 1.6, "damage": 17.73},
+    "Fleshweaver Mystic": {"health": 1.6, "damage": 9.88},
+    "Bristleback Gorger": {"health": 1.6, "damage": 13.67},
+    "Bramblesow": {"health": 1.6, "damage": 17.17},
+    "Gorefield Broodling": {"health": 1.6, "damage": 17.73},
+    "Gorefather Trask": {"health": 4.0, "damage": 47.0},
+    "Splithorn Kodo": {"health": 1.6, "damage": 16.09},
+    "Hollowed Plainstrider": {"health": 1.6, "damage": 12.4},
+    "Thornback Prairie Wolf": {"health": 1.6, "damage": 16.62},
+    "Bramble War-Boar": {"health": 1.6, "damage": 13.24},
+    "Gorefield Carrion Hog": {"health": 1.6, "damage": 21.55},
+    "Brambleblade Ravager": {"health": 1.6, "damage": 10.54},
+    "Ravine Thornguard": {"health": 1.6, "damage": 33.96},
+    "Bramble Horror": {"health": 1.6, "damage": 13.24},
+    "Broodmother Vashka": {"health": 1.0, "damage": 25.35},
+    # fitted with his quest fight (tools/mulgore_act2_quests.py mq2_hesk_thornmaw, 5 Dec 2026, on the steeper curve):
+    # with his Bramble Horror, an item level 66 party wins 83% at under two deaths, fresh 60s 17%
+    "Chieftain Hesk Thornmaw": {"health": 1.2, "damage": 2.0},
+    "Unrested Brave": {"health": 1.6, "damage": 13.24},
+    "Wrapped Seer": {"health": 1.6, "damage": 7.14},
+    "Boneknit Kodo": {"health": 1.6, "damage": 11.25},
+    "The Torn Elder": {"health": 1.0, "damage": 16.09},
+    "Palemane Husk": {"health": 1.6, "damage": 28.87},
+    "Palemane Howler": {"health": 1.6, "damage": 15.57},
+    "Old Palemane": {"health": 4.0, "damage": 80.0},
+    "Riftlit Scavenger": {"health": 1.6, "damage": 5.88},
 }
 
 
