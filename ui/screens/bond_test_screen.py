@@ -255,29 +255,20 @@ class BondTestScreen(BaseScreen):
                 return
 
     def _reset_trips(self):
-        """Every pair among the recruits with you (party and bench) back to strangers with no outings shared, and
-        their crews' and groups' counts with them. Their bonds with you are left alone ("Reset friendship" does those)."""
-        ids = set(self._with_you())
-        if len(ids) < 2:
-            return "Bring two recruits along first."
-        rm = self._bm().rel
-        mine = lambda key: set(str(key).split("|")) <= ids      # noqa: E731
-        n = 0
-        for key in [k for k in rm.rels if mine(k)]:
-            del rm.rels[key]
-            n += 1
-        g = rm.groups
-        for table in (g.crews, g.together, g.story, g.called_back, g.sore, g.truce):
-            for key in [k for k in table if mine(k)]:
-                del table[key]
-        g.five_last = -999
+        """Everyone with you (party and bench) starts a fresh trip: "Trip 0/N" with a new length for their stage, no
+        leave warning pending. Kyle, 4 Dec 2026: "when i said reset trips i meant these ... not their friendship and
+        outtings": bonds, moods and the pairs between them are left alone."""
+        ids = self._with_you()
+        if not ids:
+            return "Bring a recruit along first."
         bm = self._bm()
-        pt = getattr(bm, "pair_time", None)
-        if isinstance(pt, dict):
-            for key in [k for k in pt if mine(k if isinstance(k, str) else "|".join(k))]:
-                del pt[key]
-        rm.queue.clear()
-        return f"Trips reset for {len(ids)} with you ({n} pairs back to strangers)."
+        for rid in ids:
+            b = bm.bonds[rid]
+            b.outings = 0
+            b.stint_len = bm._stint_length(b)
+            b.warned = b.leave_cause = None
+            b.asked_this_stint = False
+        return f"Fresh trip for {len(ids)} with you."
 
     # ------------------------------------------------------------ drawing
     def render(self, screen):
