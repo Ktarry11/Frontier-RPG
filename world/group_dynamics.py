@@ -197,6 +197,10 @@ FIVE_GAP = 4                         # outings between two of their scenes, so i
 #: series, any order, each once, still only with all four in the party. A chat names the story scene it follows
 #: ("after") and waits on the bond of the ones who speak in it. Between two story scenes, a chat is half the odds.
 FIVE_CHAT_GAP = 2
+#: A NIGHT AT THE INN (Kyle, 5 Dec 2026: "options to rest at inn for fast recovery as well which can help group
+#: scenes"): resting at an innkeeper always ends in a scene when one is ready, any party of two or more, but only once
+#: every this many outings, so the inn helps the talk along without turning it into a vending machine.
+INN_REST_GAP = 2
 FIVE_CHAT_SHARE = 0.5
 
 
@@ -222,6 +226,7 @@ class GroupDynamics:
         self.topics_heard = []          # campfire topic ids, most recent last
         self.ensembles_heard = []       # written ensembles already played (each plays once)
         self.five_last = -999           # the outing count when the five last had a scene of their own
+        self.inn_rest_at = -999         # the outing count at the last night at an inn that ended in a scene
         self._fill = {}                 # extra placeholders for the beat being built ({topic})
         self._load()
 
@@ -500,13 +505,25 @@ class GroupDynamics:
             return self.scene(ids, "outing")
         return False
 
+    def on_inn_rest(self, ids):
+        """A night at an inn (ui/screens/quest_dialog_screen, "Rest at the Inn"). True if it'll end in a scene."""
+        ids = self.ids(ids)
+        if len(ids) >= 2 and self.outings - self.inn_rest_at >= INN_REST_GAP:
+            self.force_rest_scene = True
+            if self.on_rest(ids):
+                self.inn_rest_at = self.outings
+                return True
+            self.force_rest_scene = False
+            return False
+        return bool(self.on_rest(ids))
+
     def on_rest(self, ids):
         ids = self.ids(ids)
         # A STORY BY THE FIRE (a Waymark good, world/waymark_goods.py): this rest always ends in a group talk
         forced = getattr(self, "force_rest_scene", False)
         if forced and len(ids) >= 2:
             self.force_rest_scene = False
-            if self._the_five(ids, "rest"):
+            if self._the_five(ids, "rest", force=True):
                 return True
             if len(ids) == 2:
                 return self._small_scene(ids, "rest")
@@ -1059,18 +1076,19 @@ class GroupDynamics:
             self._five_cast = tuple(next((e["cast"] for e in self.ensembles if e.get("series") == "the_five"), ()))
         return self._five_cast
 
-    def _the_five(self, ids, when):
-        """The next scene of the five's story, or one of their small chats, if all four are here and it's time."""
+    def _the_five(self, ids, when, force=False):
+        """The next scene of the five's story, or one of their small chats, if all four are here and it's time.
+        force (a night at the inn, or a story by the fire): no waiting and no dice, if a scene is ready it plays."""
         five = self.five_cast()
         if not five or not set(five) <= set(ids):
             return False
         gap = self.outings - self.five_last
-        if gap < FIVE_CHAT_GAP:
+        if gap < FIVE_CHAT_GAP and not force:
             return False
-        if random.random() >= FIVE_CHANCE.get(when, 0.3):
+        if not force and random.random() >= FIVE_CHANCE.get(when, 0.3):
             return False
         story = None
-        if gap >= FIVE_GAP:
+        if gap >= FIVE_GAP or force:
             series = sorted((e for e in self.ensembles if e.get("series") == "the_five"), key=lambda e: e.get("order", 0))
             nxt = next((e for e in series if e["id"] not in self.ensembles_heard), None)
             if nxt is not None and self._five_ready(nxt, five, when):
@@ -1526,7 +1544,7 @@ class GroupDynamics:
     def to_dict(self):
         return {k: getattr(self, k) for k in ("crews", "together", "drift", "arc_state", "story", "called_back",
                                               "sore", "truce", "first_down", "admired_at", "noticed", "outings",
-                                              "topics_heard", "ensembles_heard", "five_last")} | \
+                                              "topics_heard", "ensembles_heard", "five_last", "inn_rest_at")} | \
             {"sore_meta": {k: list(v) for k, v in getattr(self, "_sore_meta", {}).items()}}
 
     def load_state(self, d):
@@ -1539,5 +1557,6 @@ class GroupDynamics:
         self.topics_heard = list(d.get("topics_heard") or [])
         self.ensembles_heard = list(d.get("ensembles_heard") or [])
         self.five_last = int(d.get("five_last", -999))
+        self.inn_rest_at = int(d.get("inn_rest_at", -999))
         self.outings = int(d.get("outings") or 0)
         self._sore_meta = {k: tuple(v) for k, v in (d.get("sore_meta") or {}).items()}

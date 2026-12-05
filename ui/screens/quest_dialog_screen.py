@@ -730,7 +730,7 @@ class QuestDialogScreen(BaseScreen):
             return
 
     # ------------------------------------------------------------------ greeting action row
-    SERVICE_LABELS = {"revive": "Revive the Fallen", "inn": "Bind Hearthstone", "flight": "Fly", "riding": "Train Riding", "mounts": "Buy Mounts",
+    SERVICE_LABELS = {"revive": "Revive the Fallen", "rest": "Rest at the Inn", "inn": "Bind Hearthstone", "flight": "Fly", "riding": "Train Riding", "mounts": "Buy Mounts",
                       "train_class": "Train Skills", "train_prof": "Train Profession",
                       "set_exchange": "Exchange Set Gear", "jeweller": "Remove Gems",
                       "auction": "Browse Auctions", "inn2": "Bind Second Home"}
@@ -745,6 +745,8 @@ class QuestDialogScreen(BaseScreen):
         out = list(self.services)
         if "inn" in out and self.state_manager.get_party().fallen_members():
             out.insert(out.index("inn"), "revive")
+        if "inn" in out:
+            out.insert(out.index("inn"), "rest")
         # the Collection's Hearthstone of the Second Home binds at any innkeeper too
         if "inn" in out and get_travel_manager().has_second_hearth():
             out.insert(out.index("inn") + 1, "inn2")
@@ -834,6 +836,8 @@ class QuestDialogScreen(BaseScreen):
             who = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
             self.result_message = (f"{who} {'is' if len(names) == 1 else 'are'} back on "
                                    f"their feet, rested and whole.")
+        elif action == "rest":
+            self.result_message = self._rest_at_inn()
         elif action == "inn":
             zm = sm._live_zone_manager()
             zone = zm.current_zone
@@ -858,6 +862,29 @@ class QuestDialogScreen(BaseScreen):
             screen = sm.states.get(GameState.TRAVEL)
             screen.open_service(action, self.npc)
             sm.transition_to(GameState.TRAVEL)
+
+    def _rest_at_inn(self):
+        """A night at the inn (Kyle, 5 Dec 2026: "options to rest at inn for fast recovery as well which can help group
+        scenes (for my group or others)"). Free, like raising the fallen: everyone standing wakes whole, and a party
+        of two or more sits down together, which ends in a scene whenever one is ready (GroupDynamics.on_inn_rest:
+        the five's next chat, a pair's small scene, the crew round the table), at most once every couple of outings."""
+        sm = self.state_manager
+        party = sm.get_party()
+        party.rest_at_inn(extra=[sm.player])
+        talk = False
+        try:
+            from world.bond_manager import get_bond_manager
+            from world.banter_manager import get_banter_manager
+            bm = get_bond_manager()
+            ids = [m.recruit_id for m in bm._members(party)]
+            talk = bm.rel.groups.on_inn_rest(ids)
+            if talk:
+                get_banter_manager().since_scene = 1e9      # it plays as soon as you're back on the road
+        except Exception:                                   # noqa: BLE001
+            pass
+        if talk:
+            return "You all sleep well, and over breakfast the talk starts before the bread's even cut."
+        return "A night in a real bed. Everyone wakes rested and whole."
 
     def update(self, dt):
         pass
