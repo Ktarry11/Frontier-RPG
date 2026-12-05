@@ -223,7 +223,14 @@ class FactionManager:
     def quest_reward(self, quest):
         """(faction_id, amount), never more than QUEST_REP_CAP. See _quest_reward for how it's found."""
         fid, amt = self._quest_reward(quest)
-        return fid, min(int(amt or 0), QUEST_REP_CAP)
+        amt = min(int(amt or 0), QUEST_REP_CAP)
+        # A faction whose quests stop paying at a standing (quest_rep.cap_standing): the Unbroken Horn's quests take you
+        # a quarter of the way into Honored and no further (Kyle, 5 Dec 2026: "This forces raids").
+        f = self.factions.get(fid) if fid else None
+        cap = (f.quest_rep or {}).get("cap_standing") if f is not None else None
+        if cap is not None:
+            amt = max(0, min(amt, int(cap) - f.standing))
+        return fid, amt
 
     def _quest_reward(self, quest):
         """How much standing a quest is worth, and to whom. Returns (faction_id, amount) or (None, 0).

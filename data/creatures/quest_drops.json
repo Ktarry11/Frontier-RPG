@@ -7947,6 +7947,13 @@
         "category": "quest",
         "description": "A pinch of the grey ash that sheds from the unrested as they walk. It's cold, and it doesn't blow away.",
         "chance": 0.75
+      },
+      {
+        "item_id": "mq2_bound_brave",
+        "name": "Bound Unrested Brave",
+        "category": "quest",
+        "description": "An unrested brave in Merrit's chains, still walking its circle on the end of the lead. It doesn't pull, and it doesn't look at you.",
+        "chance": 0.35
       }
     ],
     "Wrapped Seer": [
@@ -7983,6 +7990,13 @@
         "category": "quest",
         "description": "A tight braid of red grass knotted the same way every time, cut and worn by the Palemane quillboar.",
         "chance": 0.75
+      },
+      {
+        "item_id": "mq2_broken_horn_gear",
+        "name": "Gear Marked With a Broken Horn",
+        "category": "quest",
+        "description": "Old tauren war gear, a bracer or a buckle or a spear head, with a broken horn burned into it.",
+        "chance": 0.4
       }
     ],
     "Palemane Howler": [
@@ -9468,6 +9482,24 @@
         "description": "A thumb-sized seed already split open and sending out a white root. It's growing in your hand.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Bramble Horror": [
+      {
+        "item_id": "mq2_horror_heartwood",
+        "name": "Bramble Horror Heartwood",
+        "category": "quest",
+        "description": "The knot of dark wood a Bramble Horror grew around itself. It's warm in the middle, and it beats once when you squeeze it.",
+        "chance": 0.75
+      }
+    ],
+    "Brambleblade Ravager": [
+      {
+        "item_id": "mq2_broken_horn_gear",
+        "name": "Gear Marked With a Broken Horn",
+        "category": "quest",
+        "description": "Old tauren war gear, a bracer or a buckle or a spear head, with a broken horn burned into it.",
+        "chance": 0.4
       }
     ]
   }

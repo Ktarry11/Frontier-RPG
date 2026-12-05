@@ -21,6 +21,7 @@ after): the Cloudbreak's mural, whole and then broken open (ui/tilemap_renderer.
 #: being the part of the painting on screen as (x, y, w, h) fractions; extras: "shake", "flood_in" (light floods to white
 #: over the end of the shot), "flood_out" (white fades down from the start), "text".
 CS = "assets/ui/cutscenes/crown/"
+ML = "assets/ui/cutscenes/mulgore_lookout/"
 CUTSCENES = {
     "crown": dict(
         shots=[
@@ -33,6 +34,17 @@ CUTSCENES = {
             (CS + "cs6_islands.png", 7.0, (0.0, 0.12, 0.75, 0.75), (0.25, 0.12, 0.75, 0.75), {}),
         ],
         then=("The Sunward Crown", 100, 169),         # the Mural Gate: south of the gate, facing the Lookdown
+    ),
+    # MULGORE'S LOOKOUT (docs/mulgore_act2_plan.md, The Lookout): Keiko's ledge on the Torn Edge. The chasm, Bloodhoof's
+    # fires on the far side, and the bluffs under the black sun. No destination: you're left standing on the ledge.
+    "mulgore_lookout": dict(
+        shots=[
+            (ML + "ml1_the_ledge.png", 4.0, (0.0, 0.1, 0.9, 0.9), (0.1, 0.0, 0.9, 0.9), {}),
+            (ML + "ml2_the_chasm.png", 5.0, (0.05, 0.0, 0.9, 0.9), (0.05, 0.1, 0.9, 0.9), {}),
+            (ML + "ml3_bloodhoof_fires.png", 5.0, (0.0, 0.0, 1.0, 1.0), (0.2, 0.15, 0.7, 0.7), {}),
+            (ML + "ml4_the_bluffs.png", 6.0, (0.1, 0.25, 0.8, 0.75), (0.0, 0.0, 1.0, 1.0), {}),
+        ],
+        then=None,
     ),
 }
 
@@ -56,8 +68,33 @@ def _learn_keepsake(cid, commit=True):
 TRIGGERS = {}
 
 
-def register_trigger(zone, cutscene, tiles):
+def register_trigger(zone, cutscene, tiles, during_quest=None):
+    """during_quest: the trigger only fires while that quest is in progress (Mulgore's lookout fires on The Lookout)."""
     TRIGGERS.setdefault(zone, []).append((cutscene, set(map(tuple, tiles))))
+    if during_quest:
+        DURING[cutscene] = during_quest
+
+
+#: cutscene id -> the quest that has to be in progress for its trigger to fire
+DURING = {}
+
+
+def _ready(cid):
+    """A cutscene plays only once every frame it needs is on disk; until then its trigger stays armed (Mulgore's
+    lookout was wired before Kyle painted it, and its quest finishes either way)."""
+    import os
+    cs = CUTSCENES.get(cid)
+    return bool(cs) and all(os.path.exists(shot[0]) for shot in cs["shots"])
+
+
+def _quest_open(qid):
+    try:
+        from world.quest_manager import get_quest_manager
+        from world.quest import QuestStatus
+        q = get_quest_manager().quests.get(qid)
+    except Exception:
+        return False
+    return q is not None and q.status in (QuestStatus.ACTIVE, QuestStatus.READY_TO_TURN_IN)
 
 
 class CutsceneManager:
@@ -69,6 +106,8 @@ class CutsceneManager:
         """The player stepped on (x, y). Returns a cutscene id the first time one of its trigger tiles is stepped on."""
         for cid, tiles in TRIGGERS.get(zone_name, ()):
             if (x, y) in tiles and cid not in self.seen:
+                if not _ready(cid) or (cid in DURING and not _quest_open(DURING[cid])):
+                    continue
                 self.seen.add(cid)
                 _learn_keepsake(cid)
                 return cid

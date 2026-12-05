@@ -387,6 +387,10 @@ def register_baked(zone):
 def generate_quillboar_ground():
     L = build_layout()
     register_baked(L.zone)
+    # Act 2's lookout over the chasm (tools/mulgore_act2_quests.py): Keiko's ledge plays its cutscene once
+    from world.cutscenes import register_trigger
+    from tools import mulgore_act2_quests as A2
+    register_trigger(NAME, A2.LOOKOUT_CUTSCENE, A2.LOOKOUT_TILES, during_quest="mq2_the_lookout")
     return L.zone
 
 

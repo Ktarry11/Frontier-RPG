@@ -63,6 +63,9 @@ class AmbientNPC:
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.
         self.plays_cutscene = data.get("plays_cutscene")
+        #: Someone who arrives with the story (Mulgore's Act 2, 5 Dec 2026: Torvah walks in after Hesk falls, the Act 2
+        #: allies come down after the Turn): not in the world until every quest listed here is completed.
+        self.appears_after = list(data.get("appears_after") or [])
 
 
 class AmbientNPCManager:
@@ -133,7 +136,24 @@ class AmbientNPCManager:
         # "*" is a UNIVERSAL class trainer - one per town, teaches everybody - so it is always shown.
         # The per-class records this filter was written for are gone; it stays for older save data.
         return [n for n in npcs
-                if not n.trains_class or n.trains_class == "*" or n.trains_class == viewer]
+                if (not n.trains_class or n.trains_class == "*" or n.trains_class == viewer) and self._arrived(n)]
+
+    @staticmethod
+    def _arrived(npc):
+        """False until the quests a story NPC arrives after are completed (AmbientNPC.appears_after)."""
+        if not npc.appears_after:
+            return True
+        try:
+            from world.quest_manager import get_quest_manager
+            from world.quest import QuestStatus
+            qm = get_quest_manager()
+        except Exception:
+            return True
+        for qid in npc.appears_after:
+            q = qm.quests.get(qid)
+            if q is None or q.status != QuestStatus.COMPLETED:
+                return False
+        return True
 
     def get_npc_at_location(self, zone, x, y):
         """Ambient NPC at a specific tile, if any."""

@@ -252,6 +252,7 @@ _ZONE_TOPIC_MODULES = (
     "black_strand",
     "tempest",
     "mulgore",
+    "mulgore_act2",
     "specialisations",
     "recruits",
     "world_chains",
