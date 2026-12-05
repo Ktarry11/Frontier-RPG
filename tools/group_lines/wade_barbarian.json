@@ -1,0 +1,316 @@
+{
+  "voice": "wade_barbarian.voice.md",
+  "arc": {
+    "shape": "thaw",
+    "alt": "homesick"
+  },
+  "lines": {
+    "g_roast": [
+      "Thirty winters guiding, and that's the worst pull of the lot. I had a client once shoot his own hat, and he moved better than that.",
+      "Well, folks, that was a mess. A moose with a sore foot would've done it cleaner."
+    ],
+    "g_fire_back": [
+      "That's rich from somebody who tripped over a stump yesterday. I saw it, and so did the stump.",
+      "All right, that one landed. I'll wear it and say nothing."
+    ],
+    "g_pile_on": [
+      "Go on, then, everybody take a shot. I'll wait, I've got all winter.",
+      "Ha, they've got you now. Keep your head down and wait for it to pass, like weather."
+    ],
+    "g_peacemake": "Easy, both of you. Cold nights make short tempers, and it's a long way to anywhere warm.",
+    "g_take_side": "I'm with {name} on this one. They read the ground right, and you didn't.",
+    "g_left_out": "Nobody asked the guide, then. That's fine, the fire and me will manage.",
+    "g_include": "{name}, come and sit closer to the fire. There's room, and you look cold.",
+    "g_bad_plan": "That plan puts us on thin ice with the wind at our backs. I've seen people try it, and I've helped carry them home.",
+    "g_plan_yes": "That plan works for me. Simple, and nobody has to be clever, which is how I like a plan.",
+    "g_plan_no": "No, we'll come at it from downwind. Trust me on this, it's what I did for a living.",
+    "g_hype": "Good work, all of you, clean and quick. That's what guiding's supposed to look like.",
+    "g_toast": "Here's to the folks who came home tonight. A guide doesn't drink to anything else.",
+    "g_cheers": "Good, that's good. Drink up while it's hot.",
+    "g_quiet_line": "The northern lights used to come out over the river at home in February. Green, mostly, and once in a while red.",
+    "g_after_wipe": "Everybody check your hands and your feet. Then we sit, and we work out what we missed.",
+    "g_crew": "This lot's all right. I'd take any of you out on a hunt, and I'm fussy about that.",
+    "g_exasperated": "Again, folks, again. I need to stand somewhere quiet for a minute.",
+    "g_love_sharp": "Sharp eyes on {name}. You'd track a moose over bare rock, and I don't say that often.",
+    "g_love_kind": "{name} has a kind way with people. My sister's like that, and she's the best of us.",
+    "g_love_funny": "{name} gets a laugh out of me, which takes some doing. Ask anybody from Whitehorse.",
+    "g_love_brave": "{name} walked straight in when it mattered. Nerve like that doesn't come from nowhere.",
+    "g_love_steady": "{name} doesn't rattle. You want that kind on the end of a rope.",
+    "g_love_clever": "{name} thinks things through before the trouble starts. I've guided plenty of people who didn't.",
+    "g_love_honest": "{name} tells it straight. That's worth more out here than a good axe.",
+    "g_love_quiet": "{name} and me can sit a whole hour and say nothing. Up north we'd call that good company.",
+    "g_love_fierce": "{name} fights like a sow with cubs. Remind me never to get between you and anything.",
+    "g_love_warm": "{name} warms a cold camp like a stove does. Don't know how, but you do.",
+    "g_loved": [
+      "Steady on, now. You'll have me blushing, and it's hard to see under the beard.",
+      "Well, that's kind. I'll carve you something for that, one of these nights."
+    ],
+    "g_hate_sharp": "{name} has a tongue like a skinning knife. I'd rather it stayed in its sheath.",
+    "g_hate_kind": "{name} would feed a bear by hand to be nice to it. Folks get eaten that way.",
+    "g_hate_funny": "{name} jokes about everything, even the things that ought to make a man stop and think.",
+    "g_hate_brave": "{name} charges in like the ice'll hold. One day it won't, and I'll be the one going in after them.",
+    "g_hate_steady": "{name} won't change pace for anything, not even when the weather's turning. That's not steady, that's stubborn.",
+    "g_hate_clever": "{name} has an answer for everything. Out here the ground decides, not the clever folks.",
+    "g_hate_honest": "{name} says every hard thing out loud the second they think it. A hard word wants a day to settle first.",
+    "g_hate_quiet": "{name} won't say when they've seen something. I don't trust a quiet I can't read.",
+    "g_hate_fierce": "{name} goes in angry. Angry hunters make messy kills, and I don't hold with messy kills.",
+    "g_hate_warm": "{name} fusses over everybody all day long. Let a body be cold in peace once in a while.",
+    "g_respect": "I don't much like you, {name}, but you do the work right. I'll say that much.",
+    "g_call_out": "{name}, you went in before we'd read the ground. Folks end up under the ice like that.",
+    "g_stung": "Fair enough, {name}. That stung, and I suppose it was meant to.",
+    "g_concede": "{name} read that ground and I misread it. I'll remember that one.",
+    "g_nod": "That's good clean work, {name}.",
+    "g_callback_save": "{name} pulled me out of that mess back there. I don't forget a thing like that.",
+    "g_callback_clutch": "Remember when {name} held that line on their own? It comes back to me at night.",
+    "g_callback_callout": "{name} told me I was wrong about the ground, back then. Turned out I was, and it still itches.",
+    "g_former_rivals": "{name} and me didn't get on once. Now I'd hand them my axe, which tells you something.",
+    "g_changed": "This lot's changed me, and I'm too old to be changed. I talk more, for one thing.",
+    "g_unguarded": [
+      "My sister writes me a letter every month, on paper, and I answer about one in three. I'd answer every one now, if the post ran that far.",
+      "Some nights I still hear the river breaking up in spring. You can hear it for miles, like a gunshot that goes on all day."
+    ],
+    "g_clipped": "Never you mind me. It wasn't important anyway.",
+    "g_noticed_open": "Wade's talking more these days. Nobody says it to his face, in case he stops.",
+    "arg_ask": [
+      "Two trails here, {player}, and they both look good. Which one do we take?",
+      "Somebody's got to make the call, {player}, and it isn't going to be me this time."
+    ],
+    "arg_backed_me": "Thank you, {player}. You read that the way I did.",
+    "arg_backed_them": "All right, {player}, we go your way. I'll walk in front and check the ice.",
+    "arg_stayed_out": "You kept out of it, {player}. Fair enough, sometimes that's the smart thing.",
+    "arg_always_their_side": "You always pick {name}'s side, {player}. I've noticed, and I'm not the only one.",
+    "arg_wallflower": "Nobody's saying anything, then. Fine, I'll decide, and nobody complain later.",
+    "arg_reject": "No, I won't do it that way, {player}. I'll do a lot for you, but I won't walk people onto bad ice.",
+    "arg_grumble": "We'll find out soon enough. I've been wrong before, but not often about ground.",
+    "arg_settled": "That's settled, then, and we walk on. No sense dragging it behind us.",
+    "seen_listens": "{player} listens before they decide anything. That's rare in a leader.",
+    "seen_truth": "{player} tells you straight, even when you won't like it. I respect that.",
+    "seen_jokes": "{player} can make anybody laugh, even me, and I'm hard work.",
+    "seen_stays_out": "{player} keeps out of the squabbles. Smart, but sometimes a leader has to wade in.",
+    "seen_biased": "{player} has favourites. Nobody says it, but nobody's blind either.",
+    "seen_harsh": "{player} can be hard on folks. Hard's fine out here, but not all the time.",
+    "seed_right": "You called that one right, {player}, back there. It's been on my mind since.",
+    "seed_remember": "What you said on the trail stuck with me, {player}. I'm still chewing on it.",
+    "seed_wrong": "That call back there was wrong, {player}. We got away with it, and that's not the same as right.",
+    "talk_aftermath_near_death": "That one nearly had us, {player}. Sit with me a while, the fire's good tonight.",
+    "talk_aftermath_wipe": "We lost that one badly. Let's walk through it, slow, the way I'd go over a bad hunt.",
+    "talk_aftermath_blame_self": "That was my fault, {player}. I read the ground wrong, and everybody paid for it.",
+    "talk_aftermath_first_clear": "We cleared it, all of us, clean. That's one for the carving pile.",
+    "talk_development": "Spare me a minute, {player}? Something's been on my mind out on the trapline.",
+    "talk_relationship_hard_on": "You've come down hard on {name} lately, {player}. They don't deserve all of it.",
+    "talk_relationship_likes_me": "{name}'s been bringing me tea in the mornings, {player}. A man gets suspicious of kindness at my age.",
+    "talk_relationship_respect_hate": "{name} grates on me like a dull blade, {player}, and I'd trust them with my life. Make sense of that for me.",
+    "talk_relationship_acting_off": "{name}'s been off for days, {player}. Like an animal that's hurt and hiding it.",
+    "talk_confrontation_favour": "You lean on {name} whenever it gets hard, {player}. The rest of us notice.",
+    "talk_confrontation_dislike": "{name} rubs you the wrong way, {player}, and it shows. It's getting under everybody's skin.",
+    "talk_confrontation_risks": "You take risks you don't need to, {player}. I've buried clients who thought like that.",
+    "talk_confrontation_wrong": "You were wrong about {name} back there, {player}. Somebody had to say it.",
+    "talk_confrontation_trust": "Do you trust me, {player}? I need to know before the next trail.",
+    "talk_confrontation_decided": "Your mind's settled on {name}, {player}. I hope you settled it right.",
+    "talk_lands_aftermath": "Thank you, {player}. That does me more good than I'd have thought.",
+    "talk_lands_development": "That's good advice. I'll sleep on it, and then I'll probably take it.",
+    "talk_lands_relationship": "You've got {name} figured better than me. I'll take my tea over to them, and take it slow.",
+    "talk_lands_confrontation": "All right, I hear you. Let's both do better, then.",
+    "talk_shrug_aftermath": "Could be you're right. The trapline's a good place for thinking it through.",
+    "talk_shrug_development": "Hard to say, this far from home. It might be so.",
+    "talk_shrug_relationship": "It might be so. {name}'s a hard one to read.",
+    "talk_shrug_confrontation": "We'll see about that, I suppose.",
+    "talk_stings_aftermath": "That's rough to swallow tonight. I'll be out at the traps for a bit.",
+    "talk_stings_development": "That's not what I needed to hear, but maybe it's what I needed.",
+    "talk_stings_relationship": "That's harsh on {name}, and on me. Leave it there.",
+    "talk_stings_confrontation": "That cuts, {player}. I'll walk it off.",
+    "talk_door_closed": "Leave it a while, please. I'm working something out, and it needs quiet.",
+    "talk_re_aftermath_comfort": "That's kind of you, {player}, and I don't get much of that.",
+    "talk_re_aftermath_honest": "You're right, and it's not easy to hear. Better from you than from the ground.",
+    "talk_re_aftermath_joke": "Ha, that one's going round the campfire tonight.",
+    "talk_re_aftermath_listen": "You let me talk, and that's rare for me. Thank you for it.",
+    "talk_re_aftermath_tough": "It was a bad hunt and it's time to move on. You've got that right.",
+    "talk_re_clear_comfort": "It was a good one, wasn't it? Everybody came home.",
+    "talk_re_clear_honest": "We did well, but we got lucky in that second room. Let's not count on luck twice.",
+    "talk_re_clear_joke": "Ha, I'll carve something for that one. A small something, mind.",
+    "talk_re_clear_listen": "Thanks for hearing me out. A man needs to say a thing aloud once in a while.",
+    "talk_re_clear_tough": "Right, enough celebrating, there's another trail tomorrow.",
+    "talk_re_confrontation_comfort": "That's decent of you. I'll take it in the spirit it's meant.",
+    "talk_re_confrontation_honest": "Straight answer, good. That's all I wanted.",
+    "talk_re_confrontation_joke": "You'd joke your way out of an avalanche, you would. Fine, we'll leave it.",
+    "talk_re_confrontation_listen": "You heard me out, and that's what I needed. We're square now.",
+    "talk_re_confrontation_tough": "All right, you've told me. I'll stop pushing on it.",
+    "talk_re_development_comfort": "Kind of you to say. I'll take that out on the trapline with me.",
+    "talk_re_development_honest": "That's straight, and I needed straight. I'm grateful for it.",
+    "talk_re_development_joke": "Ha, could be so. You're about as useful as my sister, and she's very useful.",
+    "talk_re_development_listen": "You let me ramble, and I don't ramble for just anybody. Thanks for the patience.",
+    "talk_re_development_tough": "Right, stop chewing on it and get on with it. You sound like my father.",
+    "talk_re_relationship_comfort": "You're probably right about {name}. I'll go a bit easier on them.",
+    "talk_re_relationship_honest": "That's the truth about {name}, even if I don't like it.",
+    "talk_re_relationship_joke": "Ha, maybe {name} and me just need a long walk and no talking.",
+    "talk_re_relationship_listen": "Thanks for hearing me out about {name}. It's off my chest now.",
+    "talk_re_relationship_tough": "Fine, I'll sort it out with {name} myself. You're right to push me.",
+    "arc_cracks": "I've been out on the trapline on my own most of my life, {player}. Lately I keep walking back to camp early, and I can't say why.",
+    "arc_turn": "I'm building a cabin up here, {player}. I always said it was so nobody could knock. Now I'm thinking about where folks would sit when they do.",
+    "arc_become": "Cabin's up, and the stove draws well. There's a chair for anybody in this party who wants it, and I mean that.",
+    "arc_failed": "I'll be at the trapline if anybody needs me. I'd rather nobody did, to be honest with you.",
+    "alt_turn": "I keep writing letters to Ingrid, {player}, one every night, and there's no post to Dawson City. I'm further out on the trapline every week.",
+    "alt_become": "Out here's quieter than the camp. I'll come back when you need the axe, and not much before.",
+    "g_roast_after": "That was a mess, folks, but I've seen worse, and some of it was mine. We'll fix it by the fire.",
+    "g_after_wipe_after": "Everybody up and check yourselves. Then come and sit, there's room at the stove.",
+    "g_toast_after": "Here's to everybody who came home, and to whoever knocks next. The door's open.",
+    "g_crew_after": "This is my crew. I never thought I'd have one, and here you all are, eating my stew.",
+    "g_quiet_line_after": "I used to watch the northern lights alone. These days I wake somebody up to see them.",
+    "g_loved_after": "Ha, thank you. Come by the cabin, the kettle's always on, and you can say it again.",
+    "g_roast_alt_after": "That was bad. Sort it out, all of you. I'll be out on the line.",
+    "g_after_wipe_alt_after": "Everybody get up. I'm going out for a walk.",
+    "g_toast_alt_after": "Here's to the Yukon. You'd have hated it, and I'd have liked that.",
+    "g_crew_alt_after": "You're a good enough crew. I work better on my own, though.",
+    "g_quiet_line_alt_after": "The river at home breaks up in May. I'd trade a lot to hear it one more time.",
+    "g_loved_alt_after": "That's kind of you. I'll chew on it out on the trapline.",
+    "lately_lean": "Has been seen walking back to camp early, and sitting closer to the fire.",
+    "lately_lean_alt": "Has been walking the far end of the trapline alone, and coming back late.",
+    "lately_set": "Has started asking people where they'd like to sit, in a cabin that isn't built yet.",
+    "lately_set_alt": "Writes a letter every night, and folds it away without sending it.",
+    "lately_done": "Leaves the cabin door unlatched now, and keeps a pot of stew on the stove.",
+    "lately_done_alt": "Spends most nights out on the trapline, and says less than ever.",
+    "lately_failed": "Keeps to himself again, and has stopped whittling by the fire.",
+    "t_raise": [
+      "Here's one for the fire, folks, and take your time with it: {topic}",
+      "Nobody's talking, so I'll ask something. Think about it a minute first: {topic}"
+    ],
+    "t_react_warm": "I'll keep that answer, {name}. It's a keeper.",
+    "t_react_laugh": "Ha, {name}, you'd do well round a fire in Whitehorse with that one.",
+    "t_react_tease": "That's a city answer, {name}, if I ever heard one.",
+    "t_react_same": "Same for me, {name}, near enough word for word.",
+    "t_ask_player": "Your turn, {player}. No rush, the night's long.",
+    "t_guess_player": "I'd bet {player} keeps it brief and true, then goes back to watching the fire.",
+    "topic_miss_most": "The river freezing up in November, the whole Yukon going quiet overnight. You can walk on it by Christmas.",
+    "topic_first_night": "I slept in a snowbank with my back against a rock and the axe across my knees. A barbarian clan found me in the morning and gave me tea.",
+    "topic_worst_shift": "A client who shot at a moose and hit my truck. We walked forty miles home, and he talked the whole way.",
+    "topic_last_meal": "Moose stew off a woodstove, bannock to wipe the pot, and the river outside freezing up for the winter.",
+    "topic_useless_skill": "I can call a moose in with a birchbark horn. Not one moose in this whole country, so that one's wasted.",
+    "topic_here_better": "The country's bigger, and nobody's put a road through any of it. A man can walk for a week and see nobody.",
+    "topic_kid_trouble": "I took my dad's truck out on the river ice at twelve to see if it would hold. It held, and he made me walk home.",
+    "topic_settle_down": "A cabin, a good stove, a woodpile to the eaves and a door that I open when I want to."
+  },
+  "history": [
+    {
+      "id": "thirty_winters",
+      "stage": 0,
+      "open": "Thirty winters I guided out of Whitehorse, {player}. Moose, sheep, the odd grizzly, and a lot of city men who'd never been properly cold.",
+      "options": [
+        {
+          "text": "What was the worst client?",
+          "reply": "A man who brought a folding chair and a cooler of beer up a sheep mountain. He carried neither down.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Did you like the work?",
+          "reply": "Most of it. I liked being out there, and I liked bringing people home. The rest was weather.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about the trophies.",
+          "reply": "One from every hunt, carved from bone. Each one's a story, and I'll tell you all of them, slowly.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
+    },
+    {
+      "id": "ingrid",
+      "stage": 1,
+      "open": "My sister Ingrid lives up in Dawson City, {player}, or she did. She wrote me a letter every month, on paper, the old way.",
+      "options": [
+        {
+          "text": "Did you write back?",
+          "reply": "About one in three. She'd write back complaining about the other two. That was half the fun for her.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you think she's here?",
+          "reply": "It could be so. Dawson's a long way from Whitehorse, and the light didn't care much about distance. I hope so, and I don't know.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What did she write about?",
+          "reply": "The weather, the neighbours, the price of gas. Nothing, really, and I'd read every one of them twice.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
+    },
+    {
+      "id": "the_client",
+      "stage": 2,
+      "open": "I came through on a sheep hunt, {player}, with a client who'd never fired a rifle. One minute we were glassing a ram, and the next he wasn't there.",
+      "options": [
+        {
+          "text": "That wasn't your fault.",
+          "reply": "It might not have been. A guide brings people home, though, and I didn't bring him home.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "What was his name?",
+          "reply": "Doug, from Calgary. I never asked his last name, and I wish I had. It'd be something to put on a list.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Maybe he landed somewhere softer.",
+          "reply": "That's a kind thought. I'll keep it, if you don't mind.",
+          "trust": 2,
+          "impression": "jokes"
+        }
+      ]
+    }
+  ],
+  "milestones": {
+    "friend": {
+      "open": "You've walked enough trail with me for this, {player}. The client I lost was Doug, from Calgary. I never asked his last name. Thirty winters and he's the only one I didn't bring home.",
+      "options": [
+        {
+          "text": "You'd bring him home if you could.",
+          "reply": "I'd do it, all right. I'd walk to Calgary to do it.",
+          "trust": 3
+        },
+        {
+          "text": "Why does the last name bother you?",
+          "reply": "Because a man ought to be more than a first name in somebody's story. I'll ask everyone's surname from now on.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "So we're sworn, then. For a guide that's simple: wherever you walk, I walk in front and check the ice, and I bring you home.",
+      "options": [
+        {
+          "text": "Then I'll knock on your cabin door.",
+          "reply": "You'd better knock. I'll have the kettle on, and there's a chair with your name on it.",
+          "trust": 3
+        },
+        {
+          "text": "Same goes for you.",
+          "reply": "Glad to hear it. Nobody's said that to me in a long time.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "We got off on the wrong foot, {player}, and I'm too old to keep walking on it. Call it square?",
+      "options": [
+        {
+          "text": "Square.",
+          "reply": "Good, then pull up a log. The fire's warm.",
+          "trust": 3
+        },
+        {
+          "text": "Only if you carve me something.",
+          "reply": "Ha, all right. Something small, mind, and you'll have to wait.",
+          "trust": 3
+        }
+      ]
+    }
+  }
+}

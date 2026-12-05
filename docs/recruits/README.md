@@ -313,3 +313,6 @@ fourth).
 | 124 | Lukas Brenner | Starcaller 11 | The North Shardcut | `lukas_brenner.md` | Sad | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
 | 125 | Rafael Mendes | Tinker 17 | Lowstair (the Lenswold) | `rafael_mendes.md` | Happy | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
 | 126 | Samir Haddadin | Stormbringer 22 | The Coffer Ring | `samir_haddadin.md` | Still unknown | Draft 1, Waves 2 to 4 done (29 Nov 2026) |
+| 127 | Rafa | Guardian 24 | Ratchet (the tavern) | `rafa.md` | Happy | Claude's own recruit; every wave, his quest and the five (5 Dec 2026) |
+| 128 | Wade Lindgren | Barbarian 58 | Winterspring North (the trapline) | `wade_lindgren.md` | Still unknown | Waves 2 to 4, group lines and his quest (5 Dec 2026) |
+| 129 | Ximena Huamán | Primalist 58 | Winterspring South (the Glacier Foot) | `ximena_huaman.md` | Happy | Waves 2 to 4, group lines and her quest (5 Dec 2026) |

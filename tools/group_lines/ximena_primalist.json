@@ -1,0 +1,316 @@
+{
+  "voice": "ximena_primalist.voice.md",
+  "arc": {
+    "shape": "let_go",
+    "alt": "fray"
+  },
+  "lines": {
+    "g_roast": [
+      "Ay, everybody, that was terrible. If we'd been on a mountain I'd have turned us around and sent you all home to your mothers.",
+      "Mira, I've seen tourists in rented boots move better than that. And they were crying."
+    ],
+    "g_fire_back": [
+      "Says the one who tied their bootlaces together yesterday. I saw it, and I laughed for an hour.",
+      "Okay, okay, that was a good one. You got me, enjoy it, it won't happen twice."
+    ],
+    "g_pile_on": [
+      "Oh, everybody's brave now? Come on, then, all of you, I can take it.",
+      "Ay, they've got you, and they're not letting go. Just smile and wait for the weather to change."
+    ],
+    "g_peacemake": "Enough, both of you. On a rope you don't get to stay angry, so sit down and eat something.",
+    "g_take_side": "{name}'s right, and I'm not saying it to be nice. Listen to them.",
+    "g_left_out": "Nobody asks the guide, then. Fine, I'll coil rope and pretend I'm not listening.",
+    "g_include": "{name}, come here, sit next to me. You've barely eaten, and I noticed.",
+    "g_bad_plan": "Ay, that plan gets somebody killed. I've watched people try that on Huascaran, and I've carried them down.",
+    "g_plan_yes": "Good, that works. Simple, and everybody comes back, so vamos.",
+    "g_plan_no": "No, we go around, slow and roped. Trust me on this one, it's my whole job.",
+    "g_hype": "That's it, everybody, that's a clean climb! Nobody fell off anything!",
+    "g_toast": "Here's to everybody coming back down. That's the only summit that counts.",
+    "g_cheers": "Salud to all of you! Now eat, all of you, you're too thin.",
+    "g_quiet_line": "From the top of Huascaran at dawn the whole Cordillera goes pink under you. Eleven times, and it never got old.",
+    "g_after_wipe": "Everybody up, slowly. Count your fingers, then count each other, out loud.",
+    "g_crew": "This is a good rope team. I'd take all of you up a mountain, and I'm fussy.",
+    "g_exasperated": "Again, everybody, again! I'm going to coil rope until I calm down.",
+    "g_love_sharp": "{name} spots trouble before I do, and nobody spots trouble before I do.",
+    "g_love_kind": "{name} looks after people without being asked. You'd be a good guide.",
+    "g_love_funny": "{name} makes me laugh so hard I forget to be bossy. That's a gift.",
+    "g_love_brave": "{name} doesn't flinch. I'd rope up with you on any face.",
+    "g_love_steady": "{name} keeps calm when everything's falling down. That's worth gold on a mountain.",
+    "g_love_clever": "{name} thinks before they move. I wish all my clients had done that.",
+    "g_love_honest": "{name} tells me the truth to my face. I like that, even when I hate it.",
+    "g_love_quiet": "{name} doesn't need to talk, and I like that, because I talk enough for both of us.",
+    "g_love_fierce": "{name} fights like my grandmother arguing about the price of potatoes. Nobody wins against that.",
+    "g_love_warm": "{name} makes this camp feel like Sunday lunch at home. Please don't ever stop.",
+    "g_loved": [
+      "Ay, enough, you'll set me off crying, and then nobody gets fed.",
+      "Okay, that's sweet, thank you. Now eat something before it goes cold."
+    ],
+    "g_hate_sharp": "{name} says cruel things and calls them clever. On a mountain I'd leave you at base camp.",
+    "g_hate_kind": "{name} is so nice to everybody they'd let a client climb unroped. Nice gets people hurt.",
+    "g_hate_funny": "{name} jokes when it's time to listen. There's a time for jokes, and it's at dinner.",
+    "g_hate_brave": "{name} charges ahead off the rope. Brave and stupid look the same until somebody falls.",
+    "g_hate_steady": "{name} won't hurry even when the snow's going soft. That's not calm, that's dangerous.",
+    "g_hate_clever": "{name} always has a better idea. The mountain doesn't care about better ideas.",
+    "g_hate_honest": "{name} tells everybody every hard truth, all the time. Some truths you save for the bottom.",
+    "g_hate_quiet": "{name} never says when something's wrong. Silence gets people killed on a rope.",
+    "g_hate_fierce": "{name} fights angry. Angry climbers make mistakes, and the rest of the rope pays.",
+    "g_hate_warm": "{name} fusses over everybody, and that's my job. Get your own rope team.",
+    "g_respect": "I don't like you much, {name}, but you'd hold a rope. I'll give you that.",
+    "g_call_out": "{name}, you went before I said go. On a mountain that's the end of your climb.",
+    "g_stung": "Okay, {name}, that one hurt, and you meant it to.",
+    "g_concede": "{name} had it and I didn't, and I'll say so. Mark the date, it doesn't happen often.",
+    "g_nod": "Good work, {name}. Clean and safe.",
+    "g_callback_save": "{name} caught me back there when I slipped. I owe you a rope, and a dinner.",
+    "g_callback_clutch": "Remember {name} holding that line alone? I've seen guides do less on Huascaran.",
+    "g_callback_callout": "{name} told me I was wrong, back then, in front of everybody. They were right, which is annoying.",
+    "g_former_rivals": "{name} and me used to fight about everything. Now I'd rope up with them first.",
+    "g_changed": "This party's softened me, which my cousin would say is impossible. Don't tell her.",
+    "g_unguarded": [
+      "My grandmother cooked for twenty every Sunday, and she'd hit you with the spoon if you left anything. I'd let her hit me a hundred times to sit at that table again.",
+      "There's a girl's name I don't say. One day I'll say it, and you'll know why I check everybody's knots twice."
+    ],
+    "g_clipped": "Never mind, it's nothing. Forget I said it.",
+    "g_noticed_open": "Ximena's talking about home more lately. Everybody's pretending not to notice, so she keeps going.",
+    "arg_ask": [
+      "Two routes, {player}, and they've both got a problem. You choose, and quickly.",
+      "Somebody decides now, {player}, before the weather does it for us."
+    ],
+    "arg_backed_me": "Thank you, {player}. You saw it the same way, good.",
+    "arg_backed_them": "Fine, {player}, we go your way. I'm still going first.",
+    "arg_stayed_out": "You stayed out of it, {player}. Coward, but a smart one.",
+    "arg_always_their_side": "You always take {name}'s side, {player}, whatever the fight's about. I've been keeping count.",
+    "arg_wallflower": "If nobody's choosing, then I choose, and nobody complains at the bottom.",
+    "arg_reject": "I won't do it, {player}, not that. I'll do almost anything for you, but I won't lead people onto bad snow.",
+    "arg_grumble": "Fine, we'll find out. I'll be the one saying I told you so, very politely.",
+    "arg_settled": "Good, that's decided, and we go. No more talking about it.",
+    "seen_listens": "{player} listens to everybody before they choose. That's a good guide.",
+    "seen_truth": "{player} tells you the truth, even the ugly bits. I trust that.",
+    "seen_jokes": "{player} makes everybody laugh when it's bad. That's worth a lot on a long climb.",
+    "seen_stays_out": "{player} stays out of every fight. Sometimes a leader has to get in the middle.",
+    "seen_biased": "{player} has favourites, and everybody knows who they are.",
+    "seen_harsh": "{player} is hard on people. I'm hard on people, so I know it when I see it.",
+    "seed_right": "Your call back there was the right one, {player}. It's been in my head all day.",
+    "seed_remember": "I remember what you said on the trail, {player}. It stuck with me.",
+    "seed_wrong": "That call was wrong, {player}. We got lucky, and lucky isn't a plan.",
+    "talk_aftermath_near_death": "That was close, {player}, too close. Sit with me, I'm making soup.",
+    "talk_aftermath_wipe": "We lost that one. Sit, and we take it apart like a bad climb, step by step.",
+    "talk_aftermath_blame_self": "That was my fault, {player}. I said go too early, and everybody fell.",
+    "talk_aftermath_first_clear": "We cleared it, all of us, and everybody's still here! That's a summit day.",
+    "talk_development": "Oye, {player}, do you have a minute? Something's been on my mind on the ice.",
+    "talk_relationship_hard_on": "Lately you snap at {name} over nothing, {player}. Too much, I think.",
+    "talk_relationship_likes_me": "{name} keeps sitting next to me at dinner, {player}. I think they like my cooking.",
+    "talk_relationship_respect_hate": "{name} makes me crazy, {player}, and I'd still rope up with them. Explain that to me.",
+    "talk_relationship_acting_off": "{name}'s been strange for days, {player}, far too quiet. Something's wrong with them.",
+    "talk_confrontation_favour": "You lean on {name} for everything, {player}. The rest of us see it.",
+    "talk_confrontation_dislike": "You don't like {name}, {player}, and everybody can tell.",
+    "talk_confrontation_risks": "You take risks you don't need, {player}. I've carried people down who climbed like you.",
+    "talk_confrontation_wrong": "You misjudged {name}, {player}, and somebody had to say it.",
+    "talk_confrontation_trust": "Do you trust me, {player}, really and truly? I need to know before the next climb.",
+    "talk_confrontation_decided": "Your mind's settled on {name}, {player}. I hope it's right.",
+    "talk_lands_aftermath": "Thank you, {player}. That helps, it really does.",
+    "talk_lands_development": "That's good advice. I'll take it, and I don't take advice.",
+    "talk_lands_relationship": "You've got {name} figured better than me. I'll find them tonight.",
+    "talk_lands_confrontation": "Okay, I hear you. We both do better, deal?",
+    "talk_shrug_aftermath": "Could be you've got a point. I'll chew on it while I coil the rope.",
+    "talk_shrug_development": "Could be, could be. Hard to say up here.",
+    "talk_shrug_relationship": "Maybe so, I don't know. {name}'s hard to read.",
+    "talk_shrug_confrontation": "We'll see about that, then.",
+    "talk_stings_aftermath": "That's a hard one to take tonight. I'm going for a walk.",
+    "talk_stings_development": "That's not what I wanted, but maybe it's what I needed.",
+    "talk_stings_relationship": "That's unfair on {name}, and on me. Drop it, please.",
+    "talk_stings_confrontation": "That hurts, {player}. I'll walk it off.",
+    "talk_door_closed": "Later, please, later. I'm checking the ropes, and I need to think.",
+    "talk_re_aftermath_comfort": "Gracias, {player}, that's kind, and I needed it.",
+    "talk_re_aftermath_honest": "You're right, even if I hate it. Better from you than from the mountain.",
+    "talk_re_aftermath_joke": "Ay, you're terrible! But I'm laughing, so okay.",
+    "talk_re_aftermath_listen": "You let me talk, and I talked a lot. Thank you for listening.",
+    "talk_re_aftermath_tough": "Fine, it was bad, it's over, we go again. You've got that right.",
+    "talk_re_clear_comfort": "It was beautiful, wasn't it? Everybody came down.",
+    "talk_re_clear_honest": "We did well, but we got lucky once. Next time we don't count on luck.",
+    "talk_re_clear_joke": "Ha, I'll cook something special for that. Maybe even cuy, if anyone's brave enough.",
+    "talk_re_clear_listen": "Thanks for listening to me go on. I get excited after a good day.",
+    "talk_re_clear_tough": "Okay, enough celebrating, tomorrow we climb again.",
+    "talk_re_confrontation_comfort": "That's kind of you. I'll take it.",
+    "talk_re_confrontation_honest": "A straight answer, good. That's all I ever want.",
+    "talk_re_confrontation_joke": "You'd joke your way out of an avalanche. Fine, we leave it.",
+    "talk_re_confrontation_listen": "You heard me, and that's enough for me. We're good now.",
+    "talk_re_confrontation_tough": "Okay, you've said it. I'll stop pushing.",
+    "talk_re_development_comfort": "That's sweet of you. I'll keep it with me on the ice.",
+    "talk_re_development_honest": "That's honest, and I needed honest. Thank you for it.",
+    "talk_re_development_joke": "Ha, maybe you're right! You sound like my cousin, and she's never right.",
+    "talk_re_development_listen": "You let me go on and on, and you didn't even yawn. Gracias for that.",
+    "talk_re_development_tough": "Okay, stop worrying and climb, you're right. My grandmother would hit me with the spoon for less.",
+    "talk_re_relationship_comfort": "Okay, maybe I've been a mountain to {name} when they needed a hill. I'll be gentler, a little.",
+    "talk_re_relationship_honest": "That's true about {name}, even if I don't like it.",
+    "talk_re_relationship_joke": "Ha, maybe {name} and me just need to rope up together and stop talking.",
+    "talk_re_relationship_listen": "Thank you for letting me complain about {name}. I feel better.",
+    "talk_re_relationship_tough": "Fine, I'll fix it with {name} myself. You're right to push.",
+    "arc_cracks": "I check everybody's knots twice, {player}. Three times, lately. I wake up at night and check them again in my head.",
+    "arc_turn": "There's a name I haven't said in three years, {player}. I think I'm going to have to say it, soon, out loud, on a mountain.",
+    "arc_become": "Her name was Daniela, and I say it every time somebody asks what the route's called. I check the knots once now, and that's enough.",
+    "arc_failed": "I'll be at the Glacier Foot for a while. Nobody needs me checking their knots tonight.",
+    "alt_turn": "I've stopped asking people to rope up, {player}. I just tell them. Whoever won't, can climb with somebody else.",
+    "alt_become": "On my mountain we do it my way, or we don't go. I don't care who likes it any more.",
+    "g_roast_after": "That was terrible, everybody, and I love you, and we're doing it again after dinner.",
+    "g_after_wipe_after": "Everybody up, slowly. Nobody's lost, and nothing else matters.",
+    "g_toast_after": "Here's to everybody coming down, and to the ones we couldn't bring. Say their names.",
+    "g_crew_after": "This is my rope team, all of you. I'd go up anything with you, and I'd bring you all home.",
+    "g_quiet_line_after": "I used to watch the sun come up on summits alone. Now I wake somebody, so they can see it too.",
+    "g_loved_after": "Ay, thank you. Come and eat, I made too much, I always make too much.",
+    "g_roast_alt_after": "That was bad. Do it again, properly, or don't come with me.",
+    "g_after_wipe_alt_after": "Get up, all of you. We go again, and this time you listen.",
+    "g_toast_alt_after": "To the mountain. It never asks how I feel.",
+    "g_crew_alt_after": "You'll do for a rope team. I've climbed with worse, and with better.",
+    "g_quiet_line_alt_after": "Huascaran doesn't care who comes down. I used to think that was the worst thing about it.",
+    "g_loved_alt_after": "Okay, thank you for that. Now check your harness.",
+    "lately_lean": "Has been heard humming in the mornings while she coils the rope.",
+    "lately_lean_alt": "Has stopped asking anybody to rope up, and just ties them in.",
+    "lately_set": "Has started saying one name under her breath when she checks a knot.",
+    "lately_set_alt": "Shouts at anyone who's slow on the ice, even when there's no ice.",
+    "lately_done": "Checks every knot once now, and laughs much more on the climb.",
+    "lately_done_alt": "Climbs alone at dawn, and comes back without a word to anybody.",
+    "lately_failed": "Has gone quiet at dinner, and stopped cooking for everyone.",
+    "t_raise": [
+      "Okay, everybody, a question, and nobody's allowed to say nothing: {topic}",
+      "While the soup's cooking, everybody answers this, me last: {topic}"
+    ],
+    "t_react_warm": "Ay, {name}, that's lovely. You get more soup for that one.",
+    "t_react_laugh": "Ha, {name}, that's terrible and wonderful at the same time!",
+    "t_react_tease": "That's a tourist answer, {name}. Try again, properly.",
+    "t_react_same": "Yes, {name}, yes, exactly the same for me!",
+    "t_ask_player": "Your turn, {player}. Everybody's waiting, and I'm very nosy.",
+    "t_guess_player": "My money's on {player} saying three words, and me dragging the rest out of them.",
+    "topic_miss_most": "My grandmother's kitchen on Sunday, twenty of us shouting, and the smell of lomo saltado coming through the door.",
+    "topic_first_night": "I dug a snow hole on a glacier I didn't know and sat out a storm with my rope on my lap. In the morning I walked down into a different world.",
+    "topic_worst_shift": "A storm on Huascaran, two rescues in one night. The first one ended well, so that's the one you get.",
+    "topic_last_meal": "Lomo saltado at my grandmother's table, a cold Inca Kola, and my cousin cheating at cards after.",
+    "topic_useless_skill": "I can tell you the weather on the Cordillera Blanca from the colour of the morning. These mountains lie about the weather.",
+    "topic_here_better": "Nobody's climbed any of these peaks. Every route here is a first, and I'm going to name them all.",
+    "topic_kid_trouble": "I climbed the church tower in Huaraz at ten to see the mountains better. The priest made me ring the bell for a month.",
+    "topic_settle_down": "A little house at the foot of a big peak, a school for climbers, and twenty people for Sunday lunch."
+  },
+  "history": [
+    {
+      "id": "eleven_summits",
+      "stage": 0,
+      "open": "Eleven times on top of Huascaran, {player}, and I brought every client down. Well, almost every one, but that's a story for another night.",
+      "options": [
+        {
+          "text": "What's the view like?",
+          "reply": "At dawn the whole Cordillera goes pink, and you can see the curve of the world. Then you turn around and do the hard part.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "Worst client?",
+          "reply": "A man who brought a speaker up to play music on the summit. I made him carry it down with the batteries out.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Why the hard part?",
+          "reply": "Most people die coming down, not going up. Everybody's tired and happy, and happy people get careless.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
+    },
+    {
+      "id": "sunday_lunch",
+      "stage": 1,
+      "open": "Every Sunday, {player}, twenty of us at my grandmother's table in Huaraz, and nobody ever waiting their turn to talk.",
+      "options": [
+        {
+          "text": "What did she cook?",
+          "reply": "Lomo saltado, mostly, and cuy for birthdays. She'd hit you with the spoon if you left anything.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "Do you think they're all right?",
+          "reply": "My grandmother survived the earthquake of 1970. Whatever happened, she's still cooking. I'm almost sure of it.",
+          "trust": 2,
+          "impression": "truth"
+        },
+        {
+          "text": "Tell me about your cousin.",
+          "reply": "Yesenia, my partner in the company, and a cheat at cards. She owes me money from 2019, and I'd forgive it to see her.",
+          "trust": 2,
+          "impression": "listens"
+        }
+      ]
+    },
+    {
+      "id": "the_storm",
+      "stage": 2,
+      "open": "The season of the big storm, {player}, I led two rescues on Huascaran in one night. The first one, I carried a man down on my back.",
+      "options": [
+        {
+          "text": "And the second?",
+          "reply": "Not tonight, not yet. Ask me again when I've climbed something big here. I'll tell you then.",
+          "trust": 2,
+          "impression": "listens"
+        },
+        {
+          "text": "That's incredible.",
+          "reply": "It was heavy, that's all. He was a big man, and he cried the whole way.",
+          "trust": 2,
+          "impression": "jokes"
+        },
+        {
+          "text": "You don't have to tell me.",
+          "reply": "I know you won't push. That's why I might tell you, one day.",
+          "trust": 2,
+          "impression": "truth"
+        }
+      ]
+    }
+  ],
+  "milestones": {
+    "friend": {
+      "open": "You've climbed enough with me for this, {player}. The second rescue was a girl, nineteen, her first big mountain. I went back up twice, and I came down alone.",
+      "options": [
+        {
+          "text": "You went back twice.",
+          "reply": "Twice, and I'd have gone a third time if they hadn't tied me down. That's the bit nobody tells you.",
+          "trust": 3
+        },
+        {
+          "text": "What was her name?",
+          "reply": "Not yet, but soon. I'll say it on top of something, one day, and you'll be there.",
+          "trust": 3
+        }
+      ]
+    },
+    "sworn": {
+      "open": "Sworn, then, you and me. On a mountain I promise everybody I'll bring them down. I'm promising you that everywhere.",
+      "options": [
+        {
+          "text": "Then I'm on your rope.",
+          "reply": "Always, from now on. Clip in, and do what I say, and we'll be friends forever.",
+          "trust": 3
+        },
+        {
+          "text": "I'll bring you down too.",
+          "reply": "Ay, nobody's said a thing like that to me before. Okay, deal, we bring each other down.",
+          "trust": 3
+        }
+      ]
+    },
+    "reconciled": {
+      "open": "We've been fighting, {player}, and I'm tired of it. Come and eat with me, and call it even?",
+      "options": [
+        {
+          "text": "Even.",
+          "reply": "Good, now sit, before the soup goes cold.",
+          "trust": 3
+        },
+        {
+          "text": "Only if there's cuy.",
+          "reply": "Ha, you're braver than you look. Okay, next birthday.",
+          "trust": 3
+        }
+      ]
+    }
+  }
+}
