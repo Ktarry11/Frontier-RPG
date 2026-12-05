@@ -1045,21 +1045,24 @@ class QuestJournalScreen(BaseScreen):
         if not text:
             return y
         font = self.renderer.font_normal
-        words = text.split(" ")
         lines = []
-        current = ""
-        for word in words:
-            test = f"{current} {word}".strip()
-            width = font.size(test)[0]
-            if font_size:
-                width = int(width * font_size / 20)
-            if width > max_width and current:
-                lines.append(current)
-                current = word
-            else:
-                current = test
-        if current:
+        # a line break in the text starts a new line, and a blank line is a paragraph gap: the font has no glyph for
+        # "\n" and drew two boxes mid-sentence (Kyle's screenshot of Beyond the Valley, 4 Dec 2026)
+        for para in text.split("\n"):
+            current = ""
+            for word in para.split(" "):
+                test = f"{current} {word}".strip()
+                width = font.size(test)[0]
+                if font_size:
+                    width = int(width * font_size / 20)
+                if width > max_width and current:
+                    lines.append(current)
+                    current = word
+                else:
+                    current = test
             lines.append(current)
+        while lines and not lines[-1]:
+            lines.pop()
 
         draw = self._shadowed_text if shadow else self.renderer.draw_text
         for line in lines:
