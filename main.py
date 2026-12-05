@@ -60,6 +60,78 @@ def _compute_letterbox(display_size, logical_size):
     return target_w, target_h, offset_x, offset_y
 
 
+def _build_with_loading_screen(display_screen, logical_screen):
+    """Build the GameStateManager on a worker thread while this one keeps the window alive with a loading screen.
+
+    Kyle, 4 Dec 2026: "optimization ... Launch / first load". Building every screen and loading the world takes a
+    few seconds, and the window used to sit black and unanswering the whole time (on Windows that's the "Not
+    responding" greying). Now the title and a gold bar come up at once, the bar follows the world as it loads
+    (world/ready_world.PROGRESS), and the window keeps answering. Any error in the build is raised here, as before.
+    """
+    import threading
+    import time
+    from ui import theme
+    from world import ready_world
+
+    box = {}
+
+    def _building():
+        from world import zone_generator as _zg
+        return _zg.BUILDING
+
+    def work():
+        try:
+            box["sm"] = GameStateManager(logical_screen)
+        except BaseException as e:          # handed back to the main thread below
+            box["error"] = e
+
+    worker = threading.Thread(target=work, name="frontier-load", daemon=True)
+    worker.start()
+    title = pygame.font.Font(theme.FONT_BOLD, 54)
+    small = pygame.font.Font(theme.FONT_ITALIC, 16)
+    head = title.render("Frontier", True, theme.TEXT_HEADING)
+    shown = 0.0
+    start = time.perf_counter()
+    while worker.is_alive():
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                pygame.quit()
+                sys.exit()
+        prog = ready_world.PROGRESS
+        # the bar follows the world's bytes when it's loading from the save, and creeps on its own otherwise
+        # (a first launch after an update builds the world, which has no count to follow)
+        if prog["total"]:
+            want = 0.1 + 0.85 * prog["done"] / prog["total"]
+        else:
+            want = min(0.9, (time.perf_counter() - start) / (150.0 if _building() else 12.0))
+        shown += (max(shown, want) - shown) * 0.25
+        logical_screen.fill(theme.SCREEN_BG)
+        cx, cy = SCREEN_WIDTH // 2, SCREEN_HEIGHT // 2
+        logical_screen.blit(head, head.get_rect(center=(cx, cy - 40)))
+        bar = pygame.Rect(0, 0, 360, 6)
+        bar.center = (cx, cy + 20)
+        pygame.draw.rect(logical_screen, theme.PANEL_INSET_BOTTOM, bar)
+        fill = bar.copy()
+        fill.width = int(bar.width * shown)
+        pygame.draw.rect(logical_screen, theme.ACCENT, fill)
+        pygame.draw.rect(logical_screen, theme.FRAME_INNER, bar, 1)
+        from world import zone_generator as _zg
+        words = ("Building the world, once after an update" if _zg.BUILDING else "Loading the world")
+        note = small.render(words + "." * (int(time.perf_counter() * 2) % 4), True, theme.TEXT_DIM)
+        logical_screen.blit(note, note.get_rect(midtop=(cx, cy + 36)))
+        if display_screen.get_size() == (SCREEN_WIDTH, SCREEN_HEIGHT):
+            display_screen.blit(logical_screen, (0, 0))
+        else:
+            tw, th, ox, oy = _compute_letterbox(display_screen.get_size(), (SCREEN_WIDTH, SCREEN_HEIGHT))
+            display_screen.fill((0, 0, 0))
+            display_screen.blit(pygame.transform.smoothscale(logical_screen, (tw, th)), (ox, oy))
+        pygame.display.flip()
+        worker.join(1 / 60)
+    if "error" in box:
+        raise box["error"]
+    return box["sm"]
+
+
 def main():
     """Main game loop."""
     _set_windows_dpi_awareness()
@@ -92,7 +164,7 @@ def main():
     # so every screen's internal geometry (mouse hit-testing rects
     # included) is computed in the same fixed 1280x720 space it's always
     # used, regardless of what size the real window is.
-    state_manager = GameStateManager(logical_screen)
+    state_manager = _build_with_loading_screen(display_screen, logical_screen)
     
     # Pass icon_ui_helper to state manager
     state_manager.icon_ui_helper = icon_ui_helper
