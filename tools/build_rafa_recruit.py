@@ -33,9 +33,10 @@ KITS = {
           "He brings the whole room in for the last chorus. For 3 turns every ally deals 15% more damage.",
           stat_mods={"damage_dealt_pct": 15}),
         A("rafa_guardian", "Read the Room", "'he can tell you which couples were going to make it from the second verse'",
-          "live: reveals_intent and sure_target", "debuff", "enemy", 12, 3, 0,
-          "He clocks what's coming before it happens. For 3 turns, shows what the target will do next, and the "
-          "party's attacks on it cannot miss.", reveals_intent="all", sure_target=True),
+          "existing (party buff stat_mods) and live: sheds_threat_pct", "buff", "party", 12, 3, 0,
+          "He tells everyone when to hit. For 3 turns every ally's critical strike chance rises by 10%, and on every "
+          "enemy whoever has the most threat without tanking sheds half of it.",
+          stat_mods={"crit_chance_physical": 10, "crit_chance_spell": 10}, sheds_threat_pct=50),
         A("rafa_guardian", "Next Round's on Me", "'he never forgets an order'",
           "live: heals_party_pct_max and party_resource_pct", "heal", "party", 15, 0, 40,
           "He sends a round down the line. Heals the party for 20% of their maximum health and gives back 15% of "
