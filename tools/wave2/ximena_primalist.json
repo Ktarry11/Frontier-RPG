@@ -1,0 +1,79 @@
+{
+ "bond": {
+  "home": "Winterspring South",
+  "dials": {"warmth": 1.3, "nerve": 1.4, "pride": 1.2, "restless": 1.0},
+  "likes": ["new_ground", "boss"],
+  "dislikes": ["grinding", "quest_abandoned"],
+  "stages": {
+   "stranger": "I'm Ximena, the one at the Glacier Foot yelling at people to clip in. If you're going up the ice, come and see me first, and I'll tell you if you're coming back.",
+   "acquaintance": "Huaraz, in the Cordillera Blanca, in Peru. I ran a guiding company with my cousin Yesenia, and I summited Huascaran eleven times. On a mountain I'm very rude. Down here I'll feed you until you can't move.",
+   "companion": "Sunday lunch at my grandmother's, every week, twenty of us at one table, cuy if it was a birthday, and everybody shouting. My cousin Yesenia still owes me money from a card game in 2019. I'd give her the money just to hear her argue about it.",
+   "friend": "I led two rescues on Huascaran in the same storm. The first one I carried down on my back. The second was a girl, nineteen, her first big mountain, and I went back up for her twice. I came down on my own. I don't say her name, and I'd like you not to ask yet.",
+   "sworn": "On the mountain I promise everybody the same thing, that I bring them down. I've only broken it once. I'm making it to you now, off the mountain too, wherever you go."
+  },
+  "moments": [
+   {
+    "id": "the_carabiner",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "She's cleaning the red carabiner on her belt with her thumb, the one she never lends to anyone.",
+    "options": [
+     {"text": "That one's been to the top eleven times, hasn't it?", "trust": 12, "reply": "Eleven, and it held every time. Some things you trust because they've earned it. You're starting to."},
+     {"text": "Can I borrow it?", "trust": 0, "reply": "Nobody borrows it, not ever. Ask me for anything else."}
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe she's on her feet first, counting heads out loud, twice.",
+    "line": "Everybody's here, good. Now, who unclipped? Because somebody went in before I said go.",
+    "options": [
+     {"text": "That was me. It won't happen again.", "trust": 8, "mood": 4, "reply": "Good, you own it, that's how people get old. Next time you wait for my word."},
+     {"text": "Nobody's roped together in a dungeon.", "trust": 2, "mood": -3, "reply": "You are when I'm leading. Think of it as a rope you can't see."}
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've been on the same flat ground for days. My legs are forgetting what a slope is.",
+   "leaving_good": "Good season, everyone came home, that's the only thing I count. I'm going back to the Glacier Foot to teach.",
+   "leaving_bored": "This is a walk, and I didn't come for walking. Find me at the Glacier Foot when you've got something to climb.",
+   "after_wipe": "Everybody up, slowly. Count your fingers, then count each other.",
+   "wipe_warning": "That makes twice. On a mountain, after twice, I turn the team around, and I'm thinking about it now.",
+   "wipe_leave": "No, I'm turning around. I'm going back to the Glacier Foot, because I don't lose people three times.",
+   "zone_warning": "This is beyond us. A good guide knows when the mountain's saying no, and it's saying no.",
+   "zone_leave": "I'm turning back, and you should too. Come and find me at the Glacier Foot when we're stronger.",
+   "gear_refuse": "No, my kit stays on me. I check every piece myself, and I'm not starting over.",
+   "gear_taken": "Fine, take it. Check the straps before you trust it, though.",
+   "gear_short": "This plate's seen too many falls. Something heavy, with a good shield, and I'll stand in front of anything.",
+   "gear_upgrade": "Now that's good kit. I'd climb anything in this, and I mean anything.",
+   "back": "There you are! I've got the rope coiled already. Where are we going?",
+   "send_word": "Ximena has sent word from the Glacier Foot. Her students can tie a knot now, and she's ready to climb something.",
+   "walkout_talk": "I walked off, and I'm not proud of it. Sit with me, I'll tell you why.",
+   "neglect": "You left me on the bench so long I taught Tomas three new knots. He hated all of them.",
+   "asked_to_stay": "One more climb, then. After that the students need me.",
+   "on_break": "Ximena is teaching rope teams at the Glacier Foot in Winterspring South. She'll be ready to climb again soon.",
+   "mail_yes": "Your letter came! I'll be in {town} in a few days. Have something to eat ready.",
+   "mail_later": "Not yet, I've got students on the ice this week and they'll fall off without me.",
+   "mail_see_me": "That's too much for a letter. Come to the Glacier Foot, and I'll make you soup."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {"text": "Food first, then the shops, then sleep. In that order, everyone.", "kind": "open"},
+   {"text": "I'm buying rope. You can never have too much rope.", "kind": "reply"}
+  ],
+  "dungeon_clear": [
+   {"text": "Everybody came back, and that's a good day. Count heads anyway.", "kind": "open"}
+  ],
+  "boss_down": [
+   {"text": "That was a summit! Big, ugly, and we stood on top of it.", "kind": "reply"}
+  ],
+  "close_call": [
+   {"text": "Behind me, now! Stay behind me until I say!", "kind": "open"}
+  ],
+  "zone_arrive": [
+   {"text": "Look at the ridge on that. I'd climb it in a day if somebody held the rope.", "kind": "open"}
+  ]
+ }
+}
