@@ -149,3 +149,35 @@ Keep every figure fully separated in its own cell. Before you finish, check that
 
 Slices (`assets/npcs/leaders/<id>/down.png`, `tools/asset_pipeline/slice_leader_sheet.py`): `et_hakan`, `et_ottavin`,
 `et_bertrand`, `et_danny`, `qg_sasha`, `et_gate_sergeant`.
+
+---------------------------------------------------------------------
+# Sheet MW3: Torvah Gloomwalker and the five Act 2 allies (6 people)
+
+For Act 2 (docs/mulgore_act2_plan.md, 5 Dec 2026). Front-only, like MW2 (`assets/npcs/leaders/<npc_id>/down.png`).
+**Nothing on Torvah's art may hint at his daughter or what he did** (that lore is raid-only).
+
+| Sheet | What | Image | Grid (cell) | Key |
+|---|---|---|---|---|
+| MW3 | Torvah and the five Act 2 allies | 1536x1024 | 3 x 2 (512 x 512) | magenta |
+
+**References to attach:** `assets/npcs/leaders/et_hakan/down.png`, `assets/npcs/leaders/et_ottavin/down.png` and
+`assets/npcs/leaders/et_danny/down.png` (the MW2 style and scale, an Aetherian-era figure, an Earthborn figure).
+
+```
+Generate ONE sprite sheet image, 1536x1024, a grid of 3 columns x 2 rows = 6 separate full-body character sprites (each cell 512x512). Flat pure #FF00FF magenta background everywhere. Each character stands fully inside its own cell with a wide margin and does NOT touch or overlap neighbours or the image edge. Every character is a single standing figure, FULL BODY head to feet, facing straight toward the viewer (front view, "facing down" on a top-down game map), slight 3/4 top-down camera angle. All 6 are drawn at the same scale as the attached references, so a tauren is taller than an orc, an orc taller than a human, and every figure's feet sit at the same baseline in its cell. No ground shadow, no ground plane, no text, no letters, no labels, no grid lines, no frames or borders. Match the attached references EXACTLY in style: crisp detailed pixel art with a clean dark outline, the same head size, rich colours, consistent lighting from the top-left. Never use magenta or pink anywhere on the characters. These are named people of a war camp on the edge of a land under a long, unnatural eclipse: each is more detailed than ordinary townsfolk, with one clear signature detail, dressed for hard fighting.
+
+The 6, in order, row by row:
+Row 1:
+1. TORVAH GLOOMWALKER, a tauren warrior who has lived alone in a cursed land for years (tauren are huge horned bull-people with hooves): very tall and gaunt for a tauren, dark grey-black hide with pale old scars, one horn snapped off short, a matted grey mane, hollow tired eyes and a hard jaw, ragged hide armour patched with bone, a heavy curved war horn made of a great pale horn bound in dark iron slung across his back on a leather strap, a long notched spear in one hand, a broken-horn symbol painted in faded red on his chest. He looks furious and grieving at once, but the art shows no other figure, keepsake or clue.
+2. WAR-CAPTAIN GRENNA SPLITJAW, an orc war-captain, female: broad and muscular, green skin, a jaw scar that splits her lower lip, black hair in a tight war braid, heavy dark iron plate with red Horde cloth, a big double-bladed axe resting on her shoulder, a captain's horn and a rolled map at her belt, an impatient scowl.
+3. APOTHECARY MERRIT VOSSEL, a Forsaken apothecary (Forsaken are undead humans with grey-green skin, sunken glowing yellow eyes, exposed jaw and thin bony limbs): neat and polite-looking, a clean dark purple and black apothecary coat with many small pockets, a leather bandolier of glass vials holding sickly green liquids, round spectacles, a small notebook and quill in one hand, a gentle curious half-smile.
+Row 2:
+4. MAGISTER CAELITH DUSKWANE, a blood elf magister (blood elves are tall slender elves with long ears and glowing green eyes): sharp proud face, long pale gold hair tied back, rich crimson and gold robes with a high collar, a short crystal-tipped measuring rod in one hand, a small floating shard of pale violet crystal hovering above the other palm, a satchel of crystal shards at his hip, an arrogant look.
+5. KEIKO ARAI, a young Japanese woman from our world, a mountain search-and-rescue volunteer: about thirty, short black hair under a faded orange climbing helmet, a sun-faded orange and red rescue jacket worn over borrowed leather armour, a coil of climbing rope over one shoulder, a hand-drawn map in a clear plastic sleeve hanging from a cord, a compass on her wrist, calm watchful eyes with tired shadows under them.
+6. SYLVORIN MOSSMANTLE, an old night elf druid (night elves are tall elves with purple skin, long ears and glowing silver eyes, no pupils): long white-green hair and a long beard woven with moss and small leaves, deep green and brown druid robes with a mantle of living moss across the shoulders, antler-like wooden pauldrons, a gnarled wooden staff topped with a closed seed pod, a bear-claw necklace he keeps one hand on, a wary, held-back expression.
+
+Keep every figure fully separated in its own cell. Before you finish, check that there are 6 different people, each standing alone in their own cell on flat magenta.
+```
+
+Slices (`assets/npcs/leaders/<id>/down.png`, `tools/asset_pipeline/slice_leader_sheet.py`): `et_torvah`, `et_grenna`,
+`et_merrit`, `et_caelith`, `et_keiko`, `et_sylvorin`.
