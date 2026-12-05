@@ -848,6 +848,18 @@ class CombatEngine:
                     table[actor] = max(table.get(actor, 0), top * self.STICKY_FRONT + 1)
                     self._aggro[enemy] = actor
 
+            # sheds_threat_pct (Rafa's "Read the Room"): on each enemy, the ally with the most threat who isn't tanking
+            # loses that share of it, so the damage dealer about to pull gets a breath. A tank keeps every point: anyone set
+            # to tank on the Party screen, or in a tank stance (combat/party_role.is_tanking).
+            shed = getattr(ability, "sheds_threat_pct", 0) or 0
+            if shed > 0:
+                from combat.party_role import is_tanking
+                for enemy, table in self.threat_tables.items():
+                    pool = [a for a in table if not is_tanking(a) and getattr(a, "is_alive", lambda: True)()]
+                    if pool:
+                        top = max(pool, key=lambda a: table[a])
+                        table[top] = int(table[top] * (1 - shed / 100.0))
+
             if getattr(ability, "wipes_threat", False):
                 for enemy, table in self.threat_tables.items():
                     if not getattr(enemy, "is_boss", False):

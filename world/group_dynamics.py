@@ -201,6 +201,12 @@ FIVE_CHAT_GAP = 2
 #: scenes"): resting at an innkeeper always ends in a scene when one is ready, any party of two or more, but only once
 #: every this many outings, so the inn helps the talk along without turning it into a vending machine.
 INN_REST_GAP = 2
+#: A GUEST WITH THE FIVE (Kyle, 5 Dec 2026, of Rafa: "special interactions with my group", "let them talk to you
+#: too. Give them teasing lines"): the "five_guest" series is a recruit outside the romance with one to three of the
+#: four, so it plays when exactly its cast is here (the party is the player and four, so a guest and all four never
+#: fit). Same gap and odds as the five's own chats, each once, waiting on its "after" scene and its cast's bond.
+#: "at_bench" lines: one of the five here answers whoever just chipped in from the bench, {bench} is that name.
+AT_BENCH_CHANCE = 0.5
 #: how often someone on the bench with "bench_five" lines chips in when the five have a scene (_bench_word)
 BENCH_CHANCE = 0.5
 FIVE_CHAT_SHARE = 0.5
@@ -494,7 +500,7 @@ class GroupDynamics:
         self._drift_from_company(ids)
         if len(ids) == 2 and random.random() < SMALL_SCENE_CHANCE and self._small_scene(ids, "outing"):
             return True
-        if self._the_five(ids, "outing"):
+        if self._the_five(ids, "outing") or self._five_guest(ids, "outing"):
             return True
         if len(ids) < 3 and not self._pair_growth(ids):
             return False
@@ -525,12 +531,12 @@ class GroupDynamics:
         forced = getattr(self, "force_rest_scene", False)
         if forced and len(ids) >= 2:
             self.force_rest_scene = False
-            if self._the_five(ids, "rest", force=True):
+            if self._the_five(ids, "rest", force=True) or self._five_guest(ids, "rest", force=True):
                 return True
             if len(ids) == 2:
                 return self._small_scene(ids, "rest")
             return self.scene(ids, "rest") or self._toast(ids)
-        if self._the_five(ids, "rest"):
+        if self._the_five(ids, "rest") or self._five_guest(ids, "rest"):
             return True
         if len(ids) == 2:
             return random.random() < SMALL_SCENE_CHANCE * 1.5 and self._small_scene(ids, "rest")
@@ -1106,6 +1112,26 @@ class GroupDynamics:
         self.five_last = self.outings
         return True
 
+    def _five_guest(self, ids, when, force=False):
+        """A chat between a guest and some of the five ("five_guest"), when exactly its cast is in the party."""
+        if not self.five_cast():
+            return False
+        if self.outings - self.five_last < FIVE_CHAT_GAP and not force:
+            return False
+        if not force and random.random() >= FIVE_CHANCE.get(when, 0.3):
+            return False
+        here = set(ids)
+        chats = [e for e in self.ensembles if e.get("series") == "five_guest" and e["id"] not in self.ensembles_heard
+                 and set(e["cast"]) <= here and self._five_ready(e, e["cast"], when)]
+        if not chats:
+            return False
+        chats.sort(key=lambda e: -len(e["cast"]))
+        pick = chats[0] if random.random() < 0.5 else random.choice(chats)
+        if not self._play_ensemble(pick, ids):
+            return False
+        self.five_last = self.outings
+        return True
+
     def _five_ready(self, e, who, when):
         """A five's scene may play now: its time of day, the story scene it follows, and everyone's bond in it."""
         if e.get("when") == "rest" and when != "rest":
@@ -1138,6 +1164,13 @@ class GroupDynamics:
             text = random.choice(pool)
             last[rid] = text
             out.append((rid, text))
+            # one of the five here answers him ("at_bench"), half the time
+            back = [r for r in ids if self.line_opts(r, "at_bench")]
+            if back and random.random() < AT_BENCH_CHANCE:
+                who = random.choice(back)
+                name = self.first(rid)
+                line = random.choice(self.line_opts(who, "at_bench")).replace("{bench}", name)
+                out.append((who, line))
         return out
 
     def _play_ensemble(self, e, ids, tail=()):

@@ -218,6 +218,29 @@ def main():
     cast(ch, ab, mobs[0], eng)
     check(mobs[0] in eng.revealed_intents(), "If You Know the Hand: the target's next move is not shown")
 
+    # Rafa's Read the Room (Kyle, 5 Dec 2026: "Crit + threat drop"): the top non-tank sheds half, everyone crits more
+    ch, ab, others, mobs, eng = setup("Read the Room", friends=2)
+    fill(ch, ab)
+    for c in others:
+        c.party_role = "dps"
+    eng.threat_tables[mobs[0]] = {ch: 100, others[0]: 1000, others[1]: 400}
+    ok, _ = eng._execute_ability_core(ch, ab.ability_id, eng.living_allies())
+    t = eng.threat_tables[mobs[0]]
+    check(ok and t[others[0]] == 500 and t[others[1]] == 400 and t[ch] == 100,
+          f"Read the Room: threat after {sorted(t.values())}, wanted the top one halved and nobody else touched")
+    check(all(any(e.name == "Read the Room" for e in c.active_effects) for c in [ch] + others),
+          "Read the Room: the crit buff missed someone")
+
+    # ... and a member set to tank keeps every point (Kyle: "Ensure it doesn't shed from tank")
+    ch, ab, others, mobs, eng = setup("Read the Room", friends=2)
+    fill(ch, ab)
+    others[0].party_role, others[1].party_role = "tank", "dps"
+    eng.threat_tables[mobs[0]] = {ch: 100, others[0]: 1000, others[1]: 400}
+    eng._execute_ability_core(ch, ab.ability_id, eng.living_allies())
+    t = eng.threat_tables[mobs[0]]
+    check(t[others[0]] == 1000 and t[others[1]] == 200,
+          f"Read the Room with a tank: {t[others[0]]}/{t[others[1]]}, wanted the tank kept and the next one halved")
+
     print("14 abilities in a real fight; no ability noted as unfinished")
     if bad:
         print(f"FAIL: {len(bad)}")

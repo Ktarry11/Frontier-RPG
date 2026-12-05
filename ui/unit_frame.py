@@ -90,6 +90,13 @@ def draw_unit_frame(renderer, screen, char, x, y, width, big=False, highlight=Fa
             img.fill((90, 90, 95, 255), special_flags=pygame.BLEND_RGBA_MULT)
         screen.blit(img, (prect.x + 2, prect.y + 2))
     pygame.draw.rect(screen, theme.FRAME if big else theme.FRAME_INNER, prect, 1, border_radius=3)
+    # the role badge in the portrait's top-left corner (combat/party_role.py); the form icon has the bottom-right
+    try:
+        from combat.party_role import draw_role_icon
+        b = 16 if big else 14
+        draw_role_icon(screen, char, pygame.Rect(prect.x - 3, prect.y - 3, b, b), dim=not alive)
+    except Exception:                                           # noqa: BLE001
+        pass
 
     # name and the level line
     tx = prect.right + 9

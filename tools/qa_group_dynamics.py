@@ -416,6 +416,25 @@ def findings():
             cv.wallflower(item[3])
             if not rm.queue:
                 bad.append(f"ensemble {e['id']}: silence got no reply")
+    # A GUEST WITH THE FIVE (5 Dec 2026): a "five_guest" chat fits a real party (the player and four), plays through
+    # its own picker when exactly its cast is here, and someone of the five answers a bench line with "at_bench"
+    guests = [e for e in g.ensembles if e.get("series") == "five_guest"]
+    five = set(g.five_cast())
+    stage = g._bond_stage
+    g._bond_stage = lambda _r: 9
+    for e in guests:
+        if len(e["cast"]) > 4 or not (set(e["cast"]) & five) or set(e["cast"]) >= five:
+            bad.append(f"five_guest {e['id']}: its cast can't be a party of the player and four with some of the five")
+        g.ensembles_heard = [x["id"] for x in g.ensembles if x["id"] != e["id"]]
+        g.five_last = -999
+        if not g._five_guest(list(e["cast"]), e.get("when") or "rest", force=True) or g.ensembles_heard[-1:] != [e["id"]]:
+            bad.append(f"five_guest {e['id']}: didn't play for its own cast")
+    g._bond_stage = stage
+    for rid in five:
+        for t in g.line_opts(rid, "at_bench") or []:
+            if "{bench}" not in t:
+                bad.append(f"at_bench {rid}: a line never names who it answers: {t[:50]}")
+    rm.queue.clear()
     # a party of the player and two recruits gets these scenes on its own
     rm.queue.clear()
     g.topics_heard.clear()

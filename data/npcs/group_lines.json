@@ -6433,6 +6433,12 @@
    "talk_re_confrontation_honest": "Shukran, habibi, that was clear as spring water.",
    "talk_re_confrontation_listen": "My side is simple, habibi. Water goes to every palm, not only the tallest.",
    "g_admire": "Look at {name} by the water, everyone, like a heron standing still in the evening light. It's a good thing to see.",
+   "at_bench": [
+    "Let him talk, my brothers. {bench} talks the way the river runs, there's no stopping it.",
+    "{bench}, habibi, come closer to the fire. You'll catch cold sitting out there judging us.",
+    "The birds have gone quiet to listen to {bench}. That's more than the rest of us manage.",
+    "We heard you, {bench}. Everyone in this valley heard you, the herons too."
+   ],
    "t_raise": [
     "Peace be with you, everyone, a question for the fire, slowly: {topic}",
     "Everyone may answer this one, there's no hurry: {topic}"
@@ -11032,6 +11038,12 @@
    "talk_re_confrontation_honest": "An honest answer, correctly recorded, and aitah for it.",
    "talk_re_confrontation_listen": "My view is that every name should be written down the same way, {player}.",
    "g_admire": "A small observation, everyone, which I've written down with the date. {name} is very handsome when he isn't paying attention.",
+   "at_bench": [
+    "It's noted, {bench}. Your remark is going in the margin, with a small drawing of you.",
+    "{bench}, please speak up a little, I'd like the quote to be exact when I write it down.",
+    "We'll take that under advisement, {bench}. The advisement is a box I keep under the bed.",
+    "Thank you, {bench}, for that review. It's been filed under music, mostly unkind."
+   ],
    "t_raise": [
     "Everyone, a question for the evening, if you'll humour me: {topic}",
     "May I ask everyone something, and please be accurate: {topic}"
@@ -11606,6 +11618,13 @@
    "talk_re_confrontation_honest": "That's honest, and honesty improves every table.",
    "talk_re_confrontation_listen": "My view is that the odds should be the same for everyone, {player}, and they aren't.",
    "g_admire": "An observation, my dear colleagues of the back row. {name} looks rather good in this light, and I've checked the figure twice.",
+   "at_bench": [
+    "{bench}, if you're going to narrate from over there, at least get the numbers right.",
+    "Thank you, {bench}. I'll add your commentary to the table, in the column marked unsolicited.",
+    "{bench} jan, you've been listening for an hour. The odds you'll keep quiet were never good.",
+    "There's a seat on the bench for a reason, {bench}. It's very comfortable, and very far away.",
+    "Oh, you want to watch, habibi? Pull the bench a little closer then, {bench}, you're missing the good part."
+   ],
    "t_raise": [
     "A small survey, everyone, and I will be writing the answers down: {topic}",
     "My dear colleagues of the back row, a question, and please be precise: {topic}"
@@ -17598,7 +17617,12 @@
     "That rota's never going to last, by the way. I've seen weddings with better seating plans.",
     "The four of you are worse than any first dance I've ever played, and I've played eleven hundred.",
     "Somebody wake me when it's my turn in, and not before you've all stopped making eyes at each other.",
-    "Put me in, coach, before I start writing a song about the four of you. Too late, I've started."
+    "Put me in, coach, before I start writing a song about the four of you. Too late, I've started.",
+    "Kesten, put the pencil down and look at him, the book can wait five minutes.",
+    "Faris, you've said six words tonight and four of them were his name. That's a love song, tio.",
+    "Somebody tell Kourosh the odds are fine. They've been fine since Ratchet, I watched it happen.",
+    "Don't mind me, everyone, I'm only the band. Carry on, you're all doing beautifully.",
+    "Tarek, feed the man before you kiss him, he's had nothing since breakfast."
    ],
    "t_raise": [
     "Right, everyone, a question for the table, and nobody passes: {topic}",
@@ -21863,6 +21887,12 @@
    "talk_re_confrontation_joke": "Malesh, not now, habibi.",
    "talk_re_confrontation_honest": "Shukran, an honest answer is clean water.",
    "talk_re_confrontation_listen": "My view is every village gets the same well, habibi, nobody drinks first.",
+   "at_bench": [
+    "{bench}, habibi, have you eaten? Come and sit with us instead of shouting from over there.",
+    "Ignore him, everybody. {bench} only heckles people he likes, it's a Valencia thing.",
+    "Keep talking, {bench}, and you're on washing up for a week, songs or no songs.",
+    "{bench}, if you want in on the bread, you'll have to knead it yourself, I'm not bringing it over."
+   ],
    "t_raise": [
     "Everybody eat, and while you eat, answer me this: {topic}",
     "A question for the fire, my people, and nobody answers on an empty stomach: {topic}"
@@ -59432,14 +59462,14 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_clocked_it",
+   "id": "five_guest_rafa_clocked_it",
    "cast": [
     "rafa_guardian",
     "tarek_templar",
     "kourosh_mage"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "outing",
    "min_bond": 1,
    "after": "the_five_3_room_on_the_river",
@@ -59467,13 +59497,13 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_the_tally",
+   "id": "five_guest_rafa_the_tally",
    "cast": [
     "rafa_guardian",
     "kesten_the_catalogued"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "rest",
    "min_bond": 3,
    "after": "the_five_7_morning_after",
@@ -59501,7 +59531,7 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_first_dance",
+   "id": "five_guest_rafa_first_dance",
    "cast": [
     "rafa_guardian",
     "faris_shaman",
@@ -59509,7 +59539,7 @@
     "kesten_the_catalogued"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "rest",
    "min_bond": 3,
    "after": "the_five_10_a_house_by_the_water",
@@ -59537,13 +59567,13 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_on_kourosh",
+   "id": "five_guest_rafa_on_kourosh",
    "cast": [
     "rafa_guardian",
     "kourosh_mage"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "outing",
    "min_bond": 2,
    "after": "the_five_5_the_question",
@@ -59567,13 +59597,13 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_on_faris",
+   "id": "five_guest_rafa_on_faris",
    "cast": [
     "rafa_guardian",
     "faris_shaman"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "rest",
    "min_bond": 3,
    "after": "the_five_8_the_pocket",
@@ -59597,13 +59627,13 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_tarek_the_kitchen",
+   "id": "five_guest_rafa_tarek_the_kitchen",
    "cast": [
     "rafa_guardian",
     "tarek_templar"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "rest",
    "min_bond": 2,
    "after": "the_five_4_the_four_of_us",
@@ -59627,14 +59657,14 @@
    ]
   },
   {
-   "id": "the_five_chat_rafa_proud_of_them",
+   "id": "five_guest_rafa_proud_of_them",
    "cast": [
     "rafa_guardian",
     "tarek_templar",
     "faris_shaman"
    ],
    "affinity": 0.6,
-   "series": "the_five_chat",
+   "series": "five_guest",
    "when": "rest",
    "min_bond": 3,
    "after": "the_five_18_in_ink",
@@ -59658,6 +59688,492 @@
     [
      "faris_shaman",
      "Then we'll all do it, Rafa, on your behalf. It's the least we can do for the band."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_want_to_watch",
+   "cast": [
+    "rafa_guardian",
+    "kourosh_mage",
+    "tarek_templar"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "rafa_guardian",
+     "Don't mind me, everyone, I'm only tuning. Carry on with whatever that was, it looked lovely."
+    ],
+    [
+     "kourosh_mage",
+     "Oh, you want to watch, habibi?"
+    ],
+    [
+     "rafa_guardian",
+     "Kourosh Behzadi, did you just make a joke? Somebody write down the date, because nobody back home will believe me."
+    ],
+    [
+     "tarek_templar",
+     "He's been saving that one since breakfast, Rafa. He asked me if habibi was the right word for it."
+    ],
+    [
+     "kourosh_mage",
+     "The odds of a better moment were very low, so I took this one. Your face was worth the wait."
+    ],
+    [
+     "rafa_guardian",
+     "Fine, you win, tio. I'm going to tune somewhere far away from you lot, and {player} can tell me how it ends."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_single",
+   "cast": [
+    "rafa_guardian",
+    "faris_shaman",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 2,
+   "after": "the_five_6_the_lamp",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "Rafa, a question I've been saving. In eleven years of weddings, how many times were you the one getting married?"
+    ],
+    [
+     "rafa_guardian",
+     "Zero, Kesten, and thank you for asking in front of everybody. Always the singer, never the groom."
+    ],
+    [
+     "faris_shaman",
+     "That's a sad song, habibi. You should write it down, people would cry at it."
+    ],
+    [
+     "rafa_guardian",
+     "Faris, you don't get to be funny. You're the quiet one, that's the deal we made."
+    ],
+    [
+     "kesten_the_catalogued",
+     "There's no deal on file, and Faris is allowed to be funny. {player} and I will open a page for your prospects."
+    ],
+    [
+     "rafa_guardian",
+     "Please don't open a page for me, Kesten. My mother already has one, and it's full of crossings out."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_write_us_a_song",
+   "cast": [
+    "rafa_guardian",
+    "tarek_templar",
+    "kourosh_mage"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "outing",
+   "min_bond": 2,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "tarek_templar",
+     "Rafa, habibi, you've played eleven hundred weddings. When are you writing one for us?"
+    ],
+    [
+     "rafa_guardian",
+     "The day somebody finds me a word that rhymes with Kesten, Tarek. I've been trying for a week."
+    ],
+    [
+     "kourosh_mage",
+     "Questing, resting, and investing. That's three, and the last one would please him enormously."
+    ],
+    [
+     "rafa_guardian",
+     "You're not helping, Kourosh. Nobody has ever cried at a song about investing."
+    ],
+    [
+     "tarek_templar",
+     "Then sing about the bread, Rafa, and about {player} eating it. Everyone cries at bread if you do it right."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_heckled",
+   "cast": [
+    "rafa_guardian",
+    "kourosh_mage",
+    "faris_shaman",
+    "tarek_templar"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 2,
+   "after": "the_five_5_the_question",
+   "lines": [
+    [
+     "rafa_guardian",
+     "Right, here's one from my Valencia set. Settle in, it's got a key change."
+    ],
+    [
+     "tarek_templar",
+     "We've heard the key change, Rafa. Every night this week we've heard the key change."
+    ],
+    [
+     "kourosh_mage",
+     "Seven nights, to be exact, and the key change has arrived at the same verse every time. It's very reliable."
+    ],
+    [
+     "faris_shaman",
+     "Let him sing, my brothers. The birds come closer when he does, and so does {player}."
+    ],
+    [
+     "rafa_guardian",
+     "Thank you, Faris. You're the only man here with taste, the other two can stand at the back."
+    ],
+    [
+     "kourosh_mage",
+     "Standing at the back is my favourite place, Rafa, so that's hardly a punishment."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_the_other_column",
+   "cast": [
+    "rafa_guardian",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_9_what_came_back",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "Rafa, I've started a column of my own, since you were so interested in mine."
+    ],
+    [
+     "rafa_guardian",
+     "Kesten, tio, that sounds like a threat dressed up as paperwork."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Every town since Ratchet, you've winked at whoever was pouring. That's fourteen barmen and one very surprised dwarf."
+    ],
+    [
+     "rafa_guardian",
+     "The dwarf winked first, and you can write that down in your nice clean hand."
+    ],
+    [
+     "kesten_the_catalogued",
+     "It's noted, with a footnote. {player} asked to see the column, and he laughed for some time."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_who_feeds_who",
+   "cast": [
+    "rafa_guardian",
+    "tarek_templar"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "outing",
+   "min_bond": 2,
+   "after": "the_five_4_the_four_of_us",
+   "lines": [
+    [
+     "tarek_templar",
+     "Rafa, have you eaten? You've been pouring for everyone all night, and your own plate's empty."
+    ],
+    [
+     "rafa_guardian",
+     "Tarek, that's my line. I'm the bartender, I'm meant to be the one asking."
+    ],
+    [
+     "tarek_templar",
+     "Not in this camp, habibi. In this camp the engineer feeds everyone, {player} gets seconds, and the singer sits down."
+    ],
+    [
+     "rafa_guardian",
+     "My mother would like you very much, and she'd hate that you're right. Pass me the lentils then."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_snoring",
+   "cast": [
+    "rafa_guardian",
+    "kourosh_mage",
+    "kesten_the_catalogued"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_7_morning_after",
+   "lines": [
+    [
+     "rafa_guardian",
+     "Good morning, everyone. Quick question from the man sleeping by the fire, who snores in E flat?"
+    ],
+    [
+     "kesten_the_catalogued",
+     "That would be Tarek. I have it written down, with dates, and a note on the volume."
+    ],
+    [
+     "kourosh_mage",
+     "The other three of us harmonise with him, Rafa. It took some practice, but we're nearly a choir."
+    ],
+    [
+     "rafa_guardian",
+     "A choir, he says. You sound like a pump station with feelings, and I've played a lot of rough rooms."
+    ],
+    [
+     "kesten_the_catalogued",
+     "We'll take that as a review. {player} keeps the reviews, so I'll pass it on, filed under music, mostly unkind."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_wingmen",
+   "cast": [
+    "rafa_guardian",
+    "kourosh_mage",
+    "kesten_the_catalogued",
+    "faris_shaman"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "kourosh_mage",
+     "We've had a meeting, Rafa. The four of us have decided to find you a man in the next town."
+    ],
+    [
+     "rafa_guardian",
+     "Absolutely not, Kourosh. You four can barely work out who sits next to {player}, and you want to plan my love life?"
+    ],
+    [
+     "kesten_the_catalogued",
+     "We've drawn up criteria. He must like music, tolerate key changes, and laugh at your jokes at least one time in three."
+    ],
+    [
+     "faris_shaman",
+     "And he must be kind to the horse, habibi. That's my only rule, but it's a firm one."
+    ],
+    [
+     "kourosh_mage",
+     "By my figures there's a man like that in roughly one town in twenty. We have a lot of walking ahead of us."
+    ],
+    [
+     "rafa_guardian",
+     "You've ruined me, all of you. That's exactly what I'd ask for, and now I can't pretend otherwise."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_who_leads",
+   "cast": [
+    "rafa_guardian",
+    "tarek_templar",
+    "faris_shaman"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_10_a_house_by_the_water",
+   "lines": [
+    [
+     "rafa_guardian",
+     "Dance lesson, gentlemen, because I refuse to play your first dance to two men stepping on each other."
+    ],
+    [
+     "tarek_templar",
+     "Faris leads, obviously. He's steady, he's patient, and he doesn't count out loud like Kourosh."
+    ],
+    [
+     "faris_shaman",
+     "Tarek's the one who can actually dance, habibi. I'll only walk him round in a slow circle."
+    ],
+    [
+     "rafa_guardian",
+     "A slow circle's half of every wedding I've ever played. {player}, you settle it, who's leading?"
+    ]
+   ],
+   "choice": {
+    "asker": "rafa_guardian",
+    "options": [
+     {
+      "text": "Faris leads. Slow circles are underrated.",
+      "impression": "listens",
+      "trust": {
+       "faris_shaman": 1
+      },
+      "reply": [
+       [
+        "faris_shaman",
+        "Then hold on, Tarek, and try not to steer from the back like you do with the cart."
+       ],
+       [
+        "rafa_guardian",
+        "Lovely, that's the shape of it. Faris, chin up, you're not checking an irrigation channel."
+       ]
+      ]
+     },
+     {
+      "text": "Tarek leads. He's the only one who can dance.",
+      "impression": "truth",
+      "trust": {
+       "tarek_templar": 1
+      },
+      "reply": [
+       [
+        "tarek_templar",
+        "Thank you, habibi. Faris, give me your hand, and stop looking at your feet."
+       ],
+       [
+        "rafa_guardian",
+        "Look at that, Tarek's actually good. I'm putting you two on after the cake."
+       ]
+      ]
+     },
+     {
+      "text": "I'll dance with both of them, Rafa can count us in.",
+      "impression": "jokes",
+      "trust": {
+       "tarek_templar": 1,
+       "faris_shaman": 1
+      },
+      "reply": [
+       [
+        "rafa_guardian",
+        "A three-way slow circle, he says. Eleven years and nobody's ever asked me for that, give me a minute."
+       ],
+       [
+        "faris_shaman",
+        "We'll manage, habibi. We've managed stranger things on this road."
+       ]
+      ]
+     }
+    ],
+    "silent": [
+     [
+      "rafa_guardian",
+      "Nobody decides, then you'll all go round together, and I'll play it slow enough for the archivist to keep up."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "five_guest_rafa_the_setlist",
+   "cast": [
+    "rafa_guardian",
+    "kesten_the_catalogued",
+    "kourosh_mage"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "rest",
+   "min_bond": 3,
+   "after": "the_five_12_uneven",
+   "lines": [
+    [
+     "kesten_the_catalogued",
+     "Rafa, there's a new line on the back of your setlist. It's in pencil, and it's been rubbed out twice."
+    ],
+    [
+     "rafa_guardian",
+     "That's private, Kesten, and you can put it back in my pocket where you found it."
+    ],
+    [
+     "kourosh_mage",
+     "It scans, Rafa. Whatever it is, it scans, and it's got {player}'s name in the second line. As someone who counts syllables for fun, that's high praise."
+    ],
+    [
+     "rafa_guardian",
+     "It's half a song, tio. Half a song's nothing, every singer I know has a drawer full of them."
+    ],
+    [
+     "kesten_the_catalogued",
+     "Then I'd like to keep it safe for you until it's whole. That's what an archive is for, after all."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_wedding_singer",
+   "cast": [
+    "rafa_guardian",
+    "faris_shaman",
+    "tarek_templar"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "outing",
+   "min_bond": 1,
+   "after": "the_five_3_room_on_the_river",
+   "lines": [
+    [
+     "faris_shaman",
+     "Rafa, can I ask why you wear a shirt like that to fight monsters in?"
+    ],
+    [
+     "rafa_guardian",
+     "Because I'm a wedding singer, Faris. We're contractually required to sparkle, it's in the small print."
+    ],
+    [
+     "tarek_templar",
+     "He ironed it last night, habibi. On a rock, with a pan, and he wouldn't let me help."
+    ],
+    [
+     "rafa_guardian",
+     "A man can be lost in another world and still look sharp, Tarek. Besides, {player} said it suited me."
+    ]
+   ]
+  },
+  {
+   "id": "five_guest_rafa_the_count",
+   "cast": [
+    "rafa_guardian",
+    "kourosh_mage"
+   ],
+   "affinity": 0.6,
+   "series": "five_guest",
+   "when": "outing",
+   "min_bond": 3,
+   "after": "the_five_11_the_arithmetic",
+   "lines": [
+    [
+     "kourosh_mage",
+     "Rafa, I've done some counting of my own. You've said everyone two hundred and fourteen times since Ratchet."
+    ],
+    [
+     "rafa_guardian",
+     "Kourosh, that's because there's always an everyone. It's how you get a room to listen to you."
+    ],
+    [
+     "kourosh_mage",
+     "You also call every man tio and every woman guapa, which simplifies your tables enormously."
+    ],
+    [
+     "rafa_guardian",
+     "Simple tables are how you keep a bar running, tio. You'd make a dreadful bartender, you'd want to know everyone's surname."
+    ],
+    [
+     "kourosh_mage",
+     "Everyone's surname and their likely age at death. {player} says the tips would be terrible, and I admit he's right."
     ]
    ]
   }
