@@ -4756,6 +4756,57 @@
    }
   }
  },
+ "wade_barbarian": {
+  "from": "Wave 4: 'what he resolves is the client he lost on the mountain, and never knowing. ... one blow, taken cleanly, where he said it would land. It can't miss and it always lands true.'",
+  "ability": {
+   "ability_id": "personal_sworn_wade_one_blow",
+   "name": "Where He Said It Would Land",
+   "engine": "live: one heavy strike that cannot miss and always crits, ignoring half the target's armour (cannot_miss, always_crits, armor_ignore_pct 50)",
+   "effect_type": "damage",
+   "target_type": "enemy",
+   "resource_type": "energy",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "stat_mods": {},
+   "description": "Wade reads the animal, says where the blow will land, and lands it there. One heavy strike that can't miss, always crits, and ignores half its armour.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 160
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 30,
+     "effect_value": 336
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 30,
+     "effect_value": 513
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 30,
+     "effect_value": 690
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 30,
+     "effect_value": 866
+    }
+   ],
+   "cannot_miss": true,
+   "always_crits": true,
+   "armor_ignore_pct": 50
+  }
+ },
  "wes_warrior": {
   "from": "Wave 4: 'what he resolves is the girl he couldn't protect. ... he plants his shield and takes every attack aimed at the party for a turn, and can't fall while he does.'",
   "ability": {
@@ -4787,6 +4838,65 @@
     "lethal_only": true,
     "uses": 99,
     "holds": true
+   }
+  }
+ },
+ "ximena_primalist": {
+  "from": "Wave 4: 'what she resolves is the girl she couldn't bring down. ... she ropes the whole party to her, and for three turns everyone is shielded, and a blow that would drop any of them leaves them standing.'",
+  "ability": {
+   "ability_id": "personal_sworn_ximena_everybody_comes_down",
+   "name": "Everybody Comes Down",
+   "engine": "live: party absorb for 3 turns, and death_prevent (hp 1, lethal only, one use each)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Ximena ropes the whole party to her. For 3 turns everyone is shielded, and a blow that would drop one of them leaves them standing on 1 health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100,
+     "absorb": 90
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 42,
+     "effect_value": 100,
+     "absorb": 192
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 54,
+     "effect_value": 100,
+     "absorb": 294
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 66,
+     "effect_value": 100,
+     "absorb": 395
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 78,
+     "effect_value": 100,
+     "absorb": 497
+    }
+   ],
+   "absorb": 90,
+   "death_prevent": {
+    "hp": 1,
+    "lethal_only": true,
+    "uses": 1
    }
   }
  },

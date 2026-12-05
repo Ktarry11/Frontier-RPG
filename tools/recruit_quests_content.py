@@ -15020,3 +15020,329 @@ RECRUITS["tariq_bloodmage"] = dict(
              }),
     ],
 )
+
+# =====================================================================================================================
+# RAFA (Guardian 24, Ratchet). Claude's own recruit (claude/recruit_profile_rafa.md). Goal: to know if his band made it
+# through, and to sing something nobody requested. Toni the drummer, always late, is found drumming the rowing beat on
+# a Southsea ship off the Merchant Coast, press-ganged and still late on every stroke. Marta and Javi stay unknown.
+# Ending (Claude's, for Kyle to confirm, 5 Dec 2026): Toni comes back to Ratchet, and Rafa plays his own song at
+# Molka's tavern with Toni coming in late on the drums. Happy.
+# =====================================================================================================================
+RECRUITS["rafa_guardian"] = dict(
+    level=24,
+    ask=("Venga, I need a favour, and it's a big one. A sailor at the bar last night said there's a drummer on a "
+         "Southsea ship who's late on every stroke of the oars. I know exactly one drummer who's late on every beat."),
+    after=("Toni's behind the kit at Molka's, late on every bar, and I've never heard anything better. I played "
+           "something of my own tonight, the whole thing, start to finish. Nobody requested it, and nobody walked out."),
+    people=[
+        ("rq_toni_ferrer", "Toni Ferrer", "Ratchet", 18, 38, "human", "male", 6,
+         "Sorry, sorry, I'm late, I know. I'm always late, ask anyone. The singer's going to kill me."),
+    ],
+    fights={
+        "rq_rafa_merchant_coast": dict(
+            zone="Northern Barrens", sub="Merchant Coast", level=24, scales=True,
+            waves=[["Southsea Brigand", "Southsea Brigand"],
+                   ["Southsea Cannoneer", "Southsea Brigand", "Southsea Cannoneer"],
+                   ["Captain Saltspray", "Southsea Brigand"]],
+            intro=("Out past the surf a Southsea longboat sits on the sand, and somebody under the deck is beating "
+                   "the rowing time on a barrel, a little behind where it should be. Rafa goes very still, then "
+                   "starts singing over it, loud, and the beat underneath stops dead and comes back in harmony."),
+            between=["The pirates come up the beach swearing about the noise. Rafa keeps singing the whole time, a "
+                     "wedding song from Valencia, so the man under the deck knows exactly who's coming.",
+                     "Captain Saltspray comes down off the longboat himself, furious, shouting that the drummer's "
+                     "the only one who knows the beat and nobody's taking him."],
+            won=("The beach goes quiet. A skinny man in a torn band shirt climbs up out of the hold with a barrel "
+                 "stave in each hand, blinking at the light, and says sorry, sorry, he's late. Rafa laughs so hard he "
+                 "has to sit down in the sand."),
+            where="the Southsea longboat on the Merchant Coast"),
+    },
+    quests=[
+        dict(id="rq_rafa_last_orders", title="Last Orders", giver="ratchet_tavern_keeper",
+             turn_in="ratchet_tavern_keeper", zone="Ratchet",
+             desc=("Rafa sang in a wedding band in Valencia for eleven years, four of them in a van every weekend. "
+                   "There was Toni on drums, Marta on keys and Javi on bass, and Rafa out front with the microphone. "
+                   "He doesn't know if any of them came through. Last night a sailor at the bar talked about a "
+                   "drummer on a Southsea ship who keeps the rowing time and comes in late on every single stroke. "
+                   "Rafa laughed at the story for a full minute and then went very quiet. Tavern Keeper Molka hears "
+                   "everything said in her tavern, and she'll know which sailor it was and what else he said."),
+             objectives=[{"type": "dialogue", "topics": ["the_sailor", "the_ship", "about_rafa"]}],
+             accept=("Sit down, both of you, and I'll tell you what I heard. He's been pouring the wrong drinks all "
+                     "morning, so I know something's eating him."),
+             done=("So that's the whole of it. A Southsea longboat, beached on the Merchant Coast for repairs, and a "
+                   "drummer in the hold they won't sell because he's the only one who can keep their time. Go and "
+                   "get him. I'll keep the stage warm, and I'll keep your singer from pouring salt in the beer."),
+             line=("Toni's late to everything, his own birthday, his sister's wedding, every soundcheck we ever had. "
+                   "If there's a drummer behind the beat somewhere on this coast, it's him."),
+             topics={
+                 "the_sailor": T("Who told the story about the drummer?",
+                                 "A deckhand off the Southsea crews, drinking on credit. He said they took a "
+                                 "newcomer off the beach months back, a skinny one who wouldn't stop tapping on "
+                                 "things. They gave him a barrel and made him beat the rowing time. He said the man's "
+                                 "always a little behind, and the captain's given up shouting about it."),
+                 "the_ship": T("Where's the ship now?",
+                               "Beached on the Merchant Coast, north of here, while they patch the hull. They're "
+                               "Southsea, so they'll fight for anything they think is worth money, and they think "
+                               "the drummer is. Captain Saltspray runs that crew, and he doesn't let go of anything. "
+                               "Take somebody who can hit things, and take your singer."),
+                 "about_rafa": T("How's Rafa taking it?",
+                                 "He laughed at the story for a full minute, and then he went and stood out on the "
+                                 "dock on his own for an hour. That man never stands anywhere on his own. When he "
+                                 "came back in he'd been crying, and he told me it was the wind. There isn't any wind in "
+                                 "here, so I let him have it."),
+             }),
+        dict(id="rq_rafa_late_on_the_beat", title="Late on the Beat", giver="ratchet_tavern_keeper",
+             turn_in="rq_toni_ferrer", zone="Northern Barrens",
+             desc=("The Southsea longboat is beached on the Merchant Coast, and there's a drummer in the hold who's "
+                   "been beating the rowing time for months, always a little late. Rafa is certain it's Toni. He "
+                   "hasn't said it out loud, because if he says it and he's wrong, he'll have to hear himself say "
+                   "it. Captain Saltspray won't give up anyone he thinks is worth money. Go down to the coast with "
+                   "Rafa and bring the drummer home, whoever he turns out to be."),
+             objectives=[{"type": "fight", "target": "rq_rafa_merchant_coast", "count": 1,
+                          "label": "Free the drummer from the Southsea longboat with Rafa"}],
+             accept=("Bring him back in one piece. I've got a stage that needs a drummer, and I'm not paying "
+                     "goblins to bang on pots any more."),
+             done=("Rafa, hombre, is that you? You look terrible, and you're wearing armour. Sorry, sorry, I'm late, I "
+                   "know. I've been on that boat for months, and I counted every stroke, and I was behind on all of "
+                   "them. I thought nobody was coming, and then I heard you singing the Albufera song over the waves "
+                   "and I dropped the stick."),
+             line=("If it's him, he's going to say sorry, he's late. If it isn't him, I'm going to sing anyway, so "
+                   "whoever's down there knows somebody came."),
+             topics={}),
+        dict(id="rq_rafa_nobody_requested", title="The Song Nobody Requested", giver="rq_toni_ferrer",
+             turn_in="ratchet_tavern_keeper", zone="Ratchet",
+             desc=("Toni Ferrer, the drummer from Rafa's wedding band, is back in Ratchet, sunburnt, skinny and still "
+                   "late to everything. He hasn't seen Marta or Javi since the night the worlds came together, and "
+                   "neither has anyone he asked on the boat. Rafa wrote a song of his own on the road, the first one "
+                   "that's ever been his, and he's never played it to anyone. Toni wants to play it with him tonight "
+                   "at Molka's, the two of them, and he's asked you to be in the front row. Rafa has said yes, which "
+                   "Toni says is the most frightened he's ever seen him look."),
+             objectives=[{"type": "explore", "target": "Ratchet", "near_npc": "ct_ratchet", "radius": 5,
+                          "count": 1, "label": "Sit in the front row at Molka's when Rafa plays"}],
+             accept=("Front row, please, where he can see you. He'll look at the floor the whole time otherwise, and "
+                     "the floor in Molka's isn't worth looking at."),
+             done=("Well, that's never happened in my tavern before. He played it start to finish, a song about a "
+                   "road and the people on it, and the whole room went quiet and stayed quiet. The drummer came in "
+                   "late on the second verse and nobody minded one bit. Then a goblin at the back stood up and asked "
+                   "for it again, and Rafa laughed and said no, because nobody gets to request that one."),
+             line=("Okay, okay, I'm ready. I'm not ready at all, actually, but Toni's here, and if I don't do it "
+                   "tonight I'll find a reason not to do it for the rest of my life."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# WADE LINDGREN (Barbarian 58, Winterspring North, the trapline). Goal: to take the biggest thing in Winterspring,
+# cleanly, and carve it well; a cabin with a good stove and nobody knocking. The Thawed Matriarch, a mammoth the
+# advancing glacier has pushed out of the permafrost slumps, old and dying, harried by the river wolves. His sister
+# Ingrid in Dawson City, who wrote him actual letters. Ending (Claude's, for Kyle to confirm, 5 Dec 2026): he takes the
+# matriarch cleanly and thanks her the old way; the cabin goes up at the trapline with a goblin stove; Bud Halvorsen of
+# Dawson knew Ingrid by sight but not where she is, and Wade leaves a letter for her at Everlook's post. Still unknown.
+# =====================================================================================================================
+RECRUITS["wade_barbarian"] = dict(
+    level=58,
+    ask=("Mattie's seen the old cow in the Slumps again, the big one that came out of the ground. The wolves are on "
+         "her. If anybody's going to take her, it should be done right, and I'd like you along."),
+    after=("Cabin's up, stove draws well, and there's a bone handle on the door that I carved from her tusk. You can "
+           "knock. You're about the only one who can, so don't make a habit of it."),
+    people=[],
+    fights={
+        "rq_wade_the_slumps": dict(
+            zone="Winterspring North", sub="The Slumps", level=58, scales=True,
+            waves=[["Glacial River Wolf", "Glacial River Wolf"],
+                   ["Glacial River Wolf", "Glacial River Wolf", "Glacial River Wolf"],
+                   ["The Thawed Matriarch"]],
+            intro=("The slope has slumped where the permafrost let go, a raw bank of black mud and ice, and the old "
+                   "matriarch stands in the bottom of it with her head low. The river wolves circle her, waiting "
+                   "for her to fall. Wade puts his hat on straight and says the wolves go first."),
+            between=["More wolves come down the slump, thin and bold. Wade keeps himself between them and the "
+                     "mammoth and doesn't once look away from her.",
+                     "The wolves are gone. The matriarch turns to face you, slow, enormous, older than anything "
+                     "you've ever seen alive, and Wade says quietly that she knows, and she's going to make him "
+                     "earn it."],
+            won=("It's one blow, clean, where he said it would land. Wade kneels in the mud beside her for a long "
+                 "time with his hand on her side, and he says something in a low voice that you don't catch, the "
+                 "way the old trappers taught him to."),
+            where="the bottom of the Slumps"),
+    },
+    quests=[
+        dict(id="rq_wade_the_old_cow", title="The Old Cow", giver="ws_n_trap_mattie", turn_in="ws_n_trap_mattie",
+             zone="Winterspring North",
+             desc=("Wade guided hunters out of Whitehorse for thirty winters, and he's never taken an animal he "
+                   "didn't respect. He came to Winterspring wanting to take the biggest thing in it, cleanly, and "
+                   "carve it well. Since the glacier started advancing, the permafrost in the Slumps has been "
+                   "letting go, and something came out of the ground with it: a woolly mammoth, a matriarch, old "
+                   "past counting. Mattie Kaye runs the trapline and has watched her for weeks. Wade won't go after "
+                   "her until he knows everything Mattie knows."),
+             objectives=[{"type": "dialogue", "topics": ["the_matriarch", "the_wolves", "about_wade"]}],
+             accept=("He wants it done right, which is more than most up here want. Sit by the fire and ask. I'll "
+                     "tell you what I've seen, and none of it's pretty."),
+             done=("That's all of it. She's sick from the thaw, the wolves know it, and they'll pull her down slow "
+                   "if nobody gets there first. Wade's sharpening the axe by the stove and hasn't said a word in an "
+                   "hour, which for him is chatty. Go with him, and make sure it's one blow."),
+             line=("A thing that old deserves better than wolves. We'll do it properly, or we won't do it."),
+             topics={
+                 "the_matriarch": T("What is she?",
+                                    "A mammoth, the woolly kind, the size of a cabin. The glacier's pushing the "
+                                    "ground ahead of it, and when the Slumps let go she walked out of the mud like "
+                                    "she'd been asleep. She's old, older than anything I've ever seen, and she "
+                                    "isn't well. She coughs at night, and the sound carries for miles."),
+                 "the_wolves": T("What about the wolves?",
+                                 "The river wolves have been following her for nine days. They don't attack, they "
+                                 "wait, the way wolves do when something's dying. Every night they get a little "
+                                 "closer. On the Yukon we'd call that a bad end, and Wade would say worse."),
+                 "about_wade": T("Why does Wade want to do this?",
+                                 "He told me once that a hunter takes an animal so nothing else gets to take it "
+                                 "badly. He's carved a trophy from every hunt he's ever done, and every one has a "
+                                 "story he'll tell you, slowly. I think he wants this one to be the story he's "
+                                 "proudest of. He won't say so, of course, because he's Wade."),
+             }),
+        dict(id="rq_wade_taken_cleanly", title="Taken Cleanly", giver="ws_n_trap_mattie", turn_in="ev_silas",
+             zone="Winterspring North",
+             desc=("The old matriarch is standing in the bottom of the Slumps, sick from the thaw, and the river "
+                   "wolves are closing on her a little more every night. Wade means to take her before they do, "
+                   "with one blow, cleanly, the way he was taught. The wolves will have to be dealt with first. "
+                   "Afterwards he wants to go into Everlook and find Silas Okpik, who ran a trapline out of Aklavik "
+                   "for forty winters. Wade says there's a right way to thank an animal, and Silas will know the "
+                   "words better than he does."),
+             objectives=[{"type": "fight", "target": "rq_wade_the_slumps", "count": 1,
+                          "label": "Take the Thawed Matriarch cleanly with Wade"}],
+             accept=("He promised her one blow, and he'll keep his word. Don't you get in the way of it."),
+             done=("Sit, the both of you, the tea's hot. One blow, you say, and he knelt with her after? That's "
+                   "how it's done where I come from. I've told him the words my uncle used, and he wrote them on the "
+                   "back of his licence so he won't forget. He's going to carve her tusk, he says, and not sell an "
+                   "ounce of it."),
+             line=("The wolves go first. Then her, once, and properly, so stand back when I tell you."),
+             topics={}),
+        dict(id="rq_wade_a_good_stove", title="A Good Stove", giver="ev_silas", turn_in="ws_n_trap_mattie",
+             zone="Winterspring North",
+             desc=("Wade has wanted a cabin up here since the day he came through, with a stove that draws well and "
+                   "nobody knocking at the door. Krank Scrapmonger in Everlook sells stoves salvaged from goblin "
+                   "wrecks, and Wade has saved for one. There's something else he hasn't said out loud. His sister "
+                   "Ingrid lived in Dawson City and wrote him actual letters every month, and Bud Halvorsen in "
+                   "Everlook spent fifty-one winters in Dawson. Wade wants to ask Bud if he knew her, and then take "
+                   "the stove back to the trapline and build."),
+             objectives=[{"type": "explore", "target": "Everlook", "near_npc": "ev_krank", "radius": 4, "count": 1,
+                          "label": "Buy a stove from Krank Scrapmonger with Wade"},
+                         {"type": "explore", "target": "Everlook", "near_npc": "ev_bud", "radius": 4, "count": 1,
+                          "label": "Ask Bud Halvorsen about Ingrid with Wade"},
+                         {"type": "explore", "target": "Winterspring North", "near_npc": "ws_n_trap_mattie",
+                          "radius": 5, "count": 1, "label": "Carry the stove back to the trapline"}],
+             accept=("Go and get his stove. And let him ask Bud on his own time, he's been working up to it for a "
+                     "month."),
+             done=("Well, look at that, a cabin on my trapline, smoke coming out of a goblin stove, and a door handle "
+                   "carved from that tusk. Bud knew his sister by sight, the woman at the post office who wrote too "
+                   "many letters, but he doesn't know where she landed. Wade wrote her one anyway and pinned it up at "
+                   "the Everlook post for anybody from Dawson. He says he'll write her one every month, same as she "
+                   "did."),
+             line=("We get the stove first, then I talk to Bud, and then I'm putting up four walls and a roof, and anybody who wants in can "
+                   "knock."),
+             topics={}),
+    ],
+)
+
+# =====================================================================================================================
+# XIMENA HUAMAN (Primalist 58, Winterspring South, the Glacier Foot). Goal: to climb the highest peak in Winterspring,
+# first, and name the route; to teach people here to climb roped and careful. The two rescues she led on Huascaran and
+# never talks about: she brought the first climber down, and went back up for the second, Daniela, nineteen, and came
+# down without her. Ending (Claude's, for Kyle to confirm, 5 Dec 2026): the summit above the High Glacier, roped with
+# the player; she names the route Ruta Daniela and says the name aloud for the first time; she and Tomas Quispe start
+# teaching rope teams at the Glacier Foot. Happy.
+# =====================================================================================================================
+RECRUITS["ximena_primalist"] = dict(
+    level=58,
+    ask=("I've looked at the big peak above the High Glacier for a month, and I've got a line up it. I need one person "
+         "I trust on the other end of the rope. That's you, if you'll do what I tell you."),
+    after=("It's called Ruta Daniela now, and it's on Eske's map in ink. Tomas and I've got six goblins and a very "
+           "nervous tauren roped up at the Glacier Foot every morning. Nobody's falling off anything on my watch."),
+    people=[],
+    fights={
+        "rq_ximena_high_glacier": dict(
+            zone="Winterspring North", sub="The High Glacier", level=58, scales=True,
+            waves=[["Glacier Revenant", "Glacier Revenant"],
+                   ["High Glacier Giant", "Glacier Revenant"],
+                   ["High Glacier Giant", "High Glacier Giant"]],
+            intro=("Ximena ropes you in at the foot of the ice and checks your knot twice, then a third time. Above "
+                   "you the glacier is moving, slow and loud, and things are walking down out of it. She says the "
+                   "mountain doesn't care who goes first, so you go when she says."),
+            between=["Halfway up, the ice cracks open and the revenants climb out of it. Ximena plants herself in "
+                     "front of you like a boulder and tells you to keep your feet under you.",
+                     "The giants come off the high ice as the light goes gold. Ximena laughs, the first time you've "
+                     "heard her laugh on a mountain, and says now it's a real climb."],
+            won=("The top is a knife of black rock above a sea of cloud, and the wind is enormous. Ximena unclips the "
+                 "red carabiner from her harness, holds it for a long moment, and then clips it to a crack in the "
+                 "summit rock and leaves it there."),
+            where="the peak above the High Glacier"),
+    },
+    quests=[
+        dict(id="rq_ximena_the_line", title="The Line", giver="ws_s_tomas", turn_in="ws_n_glacier_eske",
+             zone="Winterspring South",
+             desc=("Ximena guided climbers out of Huaraz and summited Huascaran eleven times. She wants to be the "
+                   "first up the highest peak in Winterspring, the black one standing over the High Glacier, and to "
+                   "name the route herself. Tomas Quispe carried packs for climbers out of Caraz for half his life, "
+                   "and he was on Huascaran with her years ago, the season she led two rescues and never spoke of "
+                   "the second. Ximena wants you to hear from Tomas what the climb will ask of you, and from Eske "
+                   "Halvard in the north what the glacier is doing, before she trusts you on her rope. She checks every knot "
+                   "twice, and she says she checks every partner the same way."),
+             objectives=[{"type": "dialogue", "topics": ["the_peak", "her_rules", "the_rescue"]}],
+             accept=("She sent you to me, so she's serious. Sit down out of the wind. I'll tell you how she climbs, "
+                     "and one thing she won't tell you herself."),
+             done=("So Tomas told you about Daniela. Good, she'd never have said it. Now listen to me, because the "
+                   "glacier above that peak is advancing, which no glacier on Earth was doing, and it's throwing "
+                   "things out of the ice as it comes. Go up fast, go up roped, and come back down. I'll be watching "
+                   "from here with my notebook."),
+             line=("Tomas will tell you I'm bossy, and he'd be right. On the mountain I'm the boss, and off it you can call "
+                   "me anything you like."),
+             topics={
+                 "the_peak": T("What's the peak like?",
+                               "Black rock and blue ice, higher than anything else here, with a glacier hanging off "
+                               "its shoulder that won't keep still. Ximena has watched it every morning for a month "
+                               "and drawn her line up the east ridge. She says it goes, and when she says a line "
+                               "goes, it goes. Nobody's ever stood on top of it, not even the dragons."),
+                 "her_rules": T("What will she ask of me?",
+                                "You go up roped, you do what she says the moment she says it, and you don't argue "
+                                "until you're both back down. She's rude on a mountain, everybody says so, because "
+                                "polite gets people killed up there. Off the mountain she'll cook you dinner and ask "
+                                "about your mother. I've never met anybody who was both, until her."),
+                 "the_rescue": T("What happened with the rescues?",
+                                 "The season of the storm she led two rescues on Huascaran. The first, she brought "
+                                 "a man down alive on her own back. The second was a girl called Daniela, nineteen, "
+                                 "her first big mountain. Ximena went back up for her twice and came down alone. She "
+                                 "has never said that name out loud since, and I've carried her packs for six years."),
+             }),
+        dict(id="rq_ximena_roped_in", title="Roped In", giver="ws_n_glacier_eske", turn_in="ws_n_glacier_eske",
+             zone="Winterspring North",
+             desc=("Ximena has her line up the black peak above the High Glacier, the east ridge, and she wants you "
+                   "on the other end of her rope. The glacier is advancing and throwing revenants and giants out of "
+                   "the ice as it comes, and Eske Halvard says it's getting worse by the week. Ximena doesn't mind. "
+                   "She says a mountain that fights back is the only kind worth naming. Go up with her, roped, fast, "
+                   "and do exactly what she tells you."),
+             objectives=[{"type": "fight", "target": "rq_ximena_high_glacier", "count": 1,
+                          "label": "Climb the peak above the High Glacier, roped to Ximena"}],
+             accept=("Up and down, please, both of you. I want to measure that glacier, not dig you out of it."),
+             done=("You're back, both of you, and in one piece, which my notebook didn't predict. She came down "
+                   "quiet, and she's left that red carabiner on top, the one she never lends anyone. She asked me for "
+                   "my map and a pen, and then she asked to be left alone with them for a while."),
+             line=("Your knot's good, now check mine. Listen to me, on this mountain you're mine, and I bring everyone "
+                   "down."),
+             topics={}),
+        dict(id="rq_ximena_ruta_daniela", title="Ruta Daniela", giver="ws_n_glacier_eske", turn_in="ws_s_tomas",
+             zone="Winterspring South",
+             desc=("Ximena climbed the highest peak in Winterspring first, with you on her rope, and she left her red "
+                   "carabiner clipped to the summit rock. She's named the route, and she wrote the name on Eske's "
+                   "map in ink. Now she wants to do the other thing she came here for, which is teach people to climb "
+                   "properly, roped and careful, so they stop falling off things. Tomas Quispe has been waiting at "
+                   "the Glacier Foot with a coil of new rope and a line of nervous students. Walk down with her."),
+             objectives=[{"type": "explore", "target": "Winterspring South", "near_npc": "ws_s_tomas", "radius": 5,
+                          "count": 1, "label": "Walk down to the Glacier Foot with Ximena"}],
+             accept=("Go down with her. She told me the name of the route, and then she asked me to say it back to "
+                     "her, twice. I think she needed to hear somebody else say it."),
+             done=("She stood in front of the students and told them the route on the black peak is called Ruta "
+                   "Daniela, for a girl of nineteen she couldn't bring down. Then she said the name again, out loud, "
+                   "like she was testing it would hold. Then she roped up six goblins and a tauren and shouted at "
+                   "them for an hour, and they loved her for it. I've carried her packs for six years. That's the "
+                   "first time I've seen her climb down off something lighter than she went up."),
+             line=("Her name was Daniela. I can say it now, and I'm going to say it every time somebody asks "
+                   "what the route's called."),
+             topics={}),
+    ],
+)

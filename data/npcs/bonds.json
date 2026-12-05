@@ -10455,6 +10455,94 @@
         "mail_see_me": "Not in a letter, bre. Come up to the pass, sit down, eat, and then we talk."
       }
     },
+    "wade_barbarian": {
+      "home": "Winterspring North",
+      "dials": {
+        "warmth": 0.8,
+        "nerve": 1.3,
+        "pride": 1.1,
+        "restless": 0.8
+      },
+      "likes": [
+        "beast",
+        "new_ground"
+      ],
+      "dislikes": [
+        "grinding",
+        "full_party"
+      ],
+      "stages": {
+        "stranger": "The name's Wade, and I run the north end of the trapline with Mattie. If you're heading out on the flats, watch the river ice, it's thinner than it looks.",
+        "acquaintance": "Whitehorse, on the Yukon. I guided hunters up into the mountains after moose and sheep for thirty winters. Most of them couldn't shoot, and all of them could talk.",
+        "companion": "There's a log cabin at the edge of town with my truck parked outside it, three hundred thousand miles on the clock. My sister Ingrid lives up in Dawson City and writes me actual letters, on paper, every month. I answer about one in three.",
+        "friend": "I came through on a sheep hunt with a client who'd never fired a rifle. One second he was asking me if the ram could see us, and the next the mountain was gone and so was he. I never found out what happened to him. I think about it most nights.",
+        "sworn": "I don't say this kind of thing, so listen the first time. You're the one person I'd hand the axe to if my hands went. Anywhere you go, I'll walk ahead and check the ice."
+      },
+      "moments": [
+        {
+          "id": "the_trophies",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning one of the carved bone trophies on his necklace over and over in his fingers by the fire.",
+          "options": [
+            {
+              "text": "Which hunt was that one?",
+              "trust": 12,
+              "reply": "First moose I ever guided a client to. The kid cried after, and I told him that was the right thing to do. Sit down, it's a long story."
+            },
+            {
+              "text": "Don't you get tired of carrying those?",
+              "trust": 0,
+              "reply": "They're not heavy, and if they were I'd still carry them."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's standing apart from everyone, looking back the way you came.",
+          "line": "We walked into that blind. Thirty winters and I'd never have let a client do it.",
+          "options": [
+            {
+              "text": "Then scout ahead next time, and we'll follow you.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "I'll do that. Keep to my tracks and nobody goes through the ice."
+            },
+            {
+              "text": "We're not your clients.",
+              "trust": 2,
+              "mood": -3,
+              "reply": "No, my clients listened better. Fair enough, though."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same field, same animals, three days now. A man starts to feel like a fence post.",
+        "leaving_good": "That was a good season, everybody fed, everybody home. I'm going back up to the trapline before the snow gets deep.",
+        "leaving_bored": "I didn't come to Winterspring to walk in circles. Find me at the trapline when you've got a real trail.",
+        "after_wipe": "Is everybody up? Take it slowly, and check your hands and your feet before you stand.",
+        "wipe_warning": "That makes twice. Where I'm from, a guide who loses the party twice doesn't get a third season.",
+        "wipe_leave": "I'm going back to the trapline for a while. I don't walk people into the ground three times.",
+        "zone_warning": "This country's beyond us. I can feel it in the back of my neck, the way you feel a bear watching.",
+        "zone_leave": "I'm not taking you any further in here. Come and find me at the trapline when we're ready for it.",
+        "gear_refuse": "No, I'll keep that. A man looks after his own kit up here, or he doesn't come home.",
+        "gear_taken": "Take it, then. Look after it, and it'll look after you.",
+        "gear_short": "These furs are mended more than they're fur. Anything heavy and warm, mail or leather, would help.",
+        "gear_upgrade": "Now that's a proper bit of kit. It'll see a few winters, if I treat it right.",
+        "back": "There you are. The trapline can run itself for a few days. Where are we headed?",
+        "send_word": "Wade has sent word from the trapline. He's mended everything he owns and he's ready to walk.",
+        "walkout_talk": "I left without saying much, and I should've said more. Sit down a minute, and I'll try.",
+        "neglect": "You left me on the bench long enough to grow a second beard. I'd started to think you'd forgotten the way.",
+        "asked_to_stay": "One more trail, then. After that the traps need checking.",
+        "on_break": "Wade is out on the trapline in Winterspring North. He'll be ready to walk again soon.",
+        "mail_yes": "Got your letter. I'll be in {town} in a few days, weather permitting, and it usually doesn't.",
+        "mail_later": "Can't come yet. The traps are full and the wolves are bold this month.",
+        "mail_see_me": "That's too much for a letter. Come up to the trapline and say it to my face, I'll put the kettle on."
+      }
+    },
     "wes_warrior": {
       "home": "Ariden's Watch",
       "dials": {
@@ -10538,6 +10626,94 @@
         "mail_yes": "Copy that, I'm on my way. I'll be in {town}. Have the job and the procedure ready.",
         "mail_later": "I'm on the fence for a few more rotations, and I don't leave a post early. After my last rotation, I'll come.",
         "mail_see_me": "We'll go through it step by step, and that's done across a table. Come to the fence at Ariden's Watch."
+      }
+    },
+    "ximena_primalist": {
+      "home": "Winterspring South",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.4,
+        "pride": 1.2,
+        "restless": 1.0
+      },
+      "likes": [
+        "new_ground",
+        "boss"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "I'm Ximena, the one at the Glacier Foot yelling at people to clip in. If you're going up the ice, come and see me first, and I'll tell you if you're coming back.",
+        "acquaintance": "Huaraz, in the Cordillera Blanca, in Peru. I ran a guiding company with my cousin Rosa, and I summited Huascaran eleven times. On a mountain I'm very rude. Down here I'll feed you until you can't move.",
+        "companion": "Sunday lunch at my grandmother's, every week, twenty of us at one table, cuy if it was a birthday, and everybody shouting. My cousin Rosa still owes me money from a card game in 2019. I'd give her the money just to hear her argue about it.",
+        "friend": "I led two rescues on Huascaran in the same storm. The first one I carried down on my back. The second was a girl, nineteen, her first big mountain, and I went back up for her twice. I came down on my own. I don't say her name, and I'd like you not to ask yet.",
+        "sworn": "On the mountain I promise everybody the same thing, that I bring them down. I've only broken it once. I'm making it to you now, off the mountain too, wherever you go."
+      },
+      "moments": [
+        {
+          "id": "the_carabiner",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "She's cleaning the red carabiner on her belt with her thumb, the one she never lends to anyone.",
+          "options": [
+            {
+              "text": "That one's been to the top eleven times, hasn't it?",
+              "trust": 12,
+              "reply": "Eleven, and it held every time. Some things you trust because they've earned it. You're starting to."
+            },
+            {
+              "text": "Can I borrow it?",
+              "trust": 0,
+              "reply": "Nobody borrows it, not ever. Ask me for anything else."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe she's on her feet first, counting heads out loud, twice.",
+          "line": "Everybody's here, good. Now, who unclipped? Because somebody went in before I said go.",
+          "options": [
+            {
+              "text": "That was me. It won't happen again.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Good, you own it, that's how people get old. Next time you wait for my word."
+            },
+            {
+              "text": "Nobody's roped together in a dungeon.",
+              "trust": 2,
+              "mood": -3,
+              "reply": "You are when I'm leading. Think of it as a rope you can't see."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been on the same flat ground for days. My legs are forgetting what a slope is.",
+        "leaving_good": "Good season, everyone came home, that's the only thing I count. I'm going back to the Glacier Foot to teach.",
+        "leaving_bored": "This is a walk, and I didn't come for walking. Find me at the Glacier Foot when you've got something to climb.",
+        "after_wipe": "Everybody up, slowly. Count your fingers, then count each other.",
+        "wipe_warning": "That makes twice. On a mountain, after twice, I turn the team around, and I'm thinking about it now.",
+        "wipe_leave": "No, I'm turning around. I'm going back to the Glacier Foot, because I don't lose people three times.",
+        "zone_warning": "This is beyond us. A good guide knows when the mountain's saying no, and it's saying no.",
+        "zone_leave": "I'm turning back, and you should too. Come and find me at the Glacier Foot when we're stronger.",
+        "gear_refuse": "No, my kit stays on me. I check every piece myself, and I'm not starting over.",
+        "gear_taken": "Fine, take it. Check the straps before you trust it, though.",
+        "gear_short": "This plate's seen too many falls. Something heavy, with a good shield, and I'll stand in front of anything.",
+        "gear_upgrade": "Now that's good kit. I'd climb anything in this, and I mean anything.",
+        "back": "There you are! I've got the rope coiled already. Where are we going?",
+        "send_word": "Ximena has sent word from the Glacier Foot. Her students can tie a knot now, and she's ready to climb something.",
+        "walkout_talk": "I walked off, and I'm not proud of it. Sit with me, I'll tell you why.",
+        "neglect": "You left me on the bench so long I taught Tomas three new knots. He hated all of them.",
+        "asked_to_stay": "One more climb, then. After that the students need me.",
+        "on_break": "Ximena is teaching rope teams at the Glacier Foot in Winterspring South. She'll be ready to climb again soon.",
+        "mail_yes": "Your letter came! I'll be in {town} in a few days. Have something to eat ready.",
+        "mail_later": "Not yet, I've got students on the ice this week and they'll fall off without me.",
+        "mail_see_me": "That's too much for a letter. Come to the Glacier Foot, and I'll make you soup."
       }
     },
     "yiannis_paladin": {
