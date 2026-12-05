@@ -675,6 +675,15 @@ def budgets(gen, char_class):
     return out
 
 
+def _sec(stat, raw):
+    """One secondary on the item scale: ratings in rating points (never under 5), spell power and healing lifted."""
+    from entities.power_scale import lift, lift_rating, RATING_KEYS
+    from entities.item_budget import MIN_RATING
+    if stat in RATING_KEYS:
+        return max(MIN_RATING, int(lift_rating(stat, raw)))
+    return max(1, int(round(lift(stat, raw))))
+
+
 def build():
     from build_t0_sets import PROFILES
     with contextlib.redirect_stdout(io.StringIO()):
@@ -694,8 +703,11 @@ def build():
                 pieces[slot] = {
                     "name": f"{word} {WORDS[words][i]}",
                     "primary_stats": split_whole(total, p["split"]),
-                    # T1 secondaries a notch above T0's, as an epic's are
-                    "secondary_stats": {k: max(1, int(round(v * 1.4 * total / chest))) for k, v in p["sec"].items()},
+                    # T1 secondaries a notch above T0's, as an epic's are. T0's profiles are on the OLD scale (whole
+                    # percents of a rating, pre-lift spell power): T0's own pieces were lifted afterwards by
+                    # tools/rescale_power_stats.py, so T1 lifts them here (5 Dec 2026: "+1 Hit Rating (0.1%)" on a T1
+                    # chest), and no rating ever lands under Kyle's 5-point floor
+                    "secondary_stats": {k: _sec(k, v * 1.4 * total / chest) for k, v in p["sec"].items()},
                 }
             variants[key] = {"label": label, "profile": prof, "role": role, "pieces": pieces,
                              "bonuses": {"2": ROLE_TWO[role], "4": four, "6": six}}
