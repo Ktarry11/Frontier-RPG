@@ -3435,5 +3435,32 @@
     "haste": -30
    }
   }
+ },
+ "rafa_guardian": {
+  "from": "Wave 4 (Claude's own pick, 5 Dec 2026): what he resolves is singing something of his own. ... he sings the song nobody requested, and the whole party fights to it.",
+  "ability": {
+   "ability_id": "personal_sworn_rafa_the_song_nobody_requested",
+   "name": "The Song Nobody Requested",
+   "engine": "live: party buff stat_mods (damage dealt up, damage taken down)",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "energy",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {
+    "damage_dealt_pct": 20,
+    "damage_taken_pct": -0.15
+   },
+   "description": "Rafa sings the song he wrote for all of you. For 3 turns every ally deals 20% more damage and takes 15% less.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 100
+    }
+   ]
+  }
  }
 }

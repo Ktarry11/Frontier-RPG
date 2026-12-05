@@ -3529,6 +3529,34 @@
         "now": "In Winterspring, at the foot of the high peaks, mending her rope and watching the weather.\n\nThe red carabiner on her belt is the one she's clipped to on every summit. She doesn't lend it to anyone."
       },
       "look": "Peruvian woman, 32, strong and athletic, long thick black hair in two braids, warm brown skin with sun-flushed cheeks, dark eyes. Heavy primalist plate studded with granite and ice crystal, a big stone-headed hammer, a stone shield, a red carabiner and a coil of rope on her belt."
+    },
+    {
+      "recruit_id": "rafa_guardian",
+      "name": "Rafa",
+      "char_class": "Guardian",
+      "spec": "guardian_inspiration",
+      "level": 24,
+      "zone": "Ratchet",
+      "x": 17,
+      "y": 40,
+      "row": "front",
+      "npc_color": "#9A2A3A",
+      "backstory": "Rafa sang in a wedding band in Valencia every weekend for eleven years and tended bar the rest of the week. He was halfway through the last chorus of a first dance, microphone up, when the light came, and he landed on a goblin dock with the cable still in his fist. Ratchet's tavern took him on for a week's food, and he's been behind that bar ever since. He sings, he pours, and he hears everything anybody says after the third drink.",
+      "greeting": "You're the first person in a week who hasn't asked for that song, so the next drink's on me. I'm Rafa, and I sing here for tips and terrible requests.",
+      "gear_theme": "melee_dps",
+      "home_town": null,
+      "home_x": null,
+      "home_y": null,
+      "home_note": null,
+      "gender": "male",
+      "appearance_variant": 1,
+      "background_sections": {
+        "before": "He grew up above his parents' bar in Ruzafa, the youngest of four, and learned to sing by harmonising with the jukebox at closing time. He trained as a sound engineer and never once worked as one, because the band paid better and the weddings were more fun.\n\nHe's seen eleven hundred first dances, give or take, and he can tell you which couples were going to make it from the second verse.",
+        "adjustment": "The first month he was sure he'd been drugged at the wedding, and he kept waiting to wake up in the bride's uncle's spare room.\n\nWhen that didn't happen, he did what he always does in a strange room. He found the bar, made friends with whoever ran it, and started learning everyone's name.",
+        "forward": "He wants to know if his band made it through, and whether the couple ever got their last chorus.\n\nMore than that, he wants to stand at the front of a room of people he loves and sing something nobody requested.",
+        "now": "He works the tavern in Ratchet, singing for whoever pays and pouring for everyone else. The goblins like him because he's loud, and the sailors like him because he never forgets an order.\n\nHe keeps a laminated setlist from his last wedding tucked under his bracer, with every song he's sick of crossed out, and he's still sick of most of them."
+      },
+      "look": "Spanish man, 32, tall and lean, tousled dark hair, short stubble, warm olive skin, hazel eyes, a crooked half-smile, a silver hoop in one ear and a treble clef tattoo on his forearm. Burgundy and gold battle-bard plate, a sun banner on his back, a longsword and a battered lute."
     }
   ],
   "notes": "Recruitable companions - diverse classes, specs (FIXED), locations, and backgrounds. Each has distinctive NPC color for visibility. Backgrounds shortened to fit screen. Spec-locked recruitment identity. Recruits with \"placed\": false are fully authored (class, spec, background, art slot) but not yet standing anywhere in the world; \"suggested_zone\" is only a hint for when they are placed (several will go to the Eastern Kingdoms). A recruit's level matches the zone they are found in (Kyle, 2026-10-22), so nobody is a level 2 in a level 14 town."
