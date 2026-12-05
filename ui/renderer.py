@@ -165,20 +165,22 @@ class Renderer:
         no longer disagree about which font is on screen.
         """
         font = self._get_font(size=size, font_size=font_size)
-        words = text.split(' ')
         lines = []
-        current_line = ""
-
-        for word in words:
-            test_line = f"{current_line} {word}".strip()
-            if font.size(test_line)[0] <= max_width:
-                current_line = test_line
-            else:
-                if current_line:
-                    lines.append(current_line)
-                current_line = word
-        if current_line:
+        # a "\n" in the text is a line break (a blank line between paragraphs stays blank): the font has no glyph
+        # for it, so it used to draw as a box mid-sentence
+        for para in (text or "").split("\n"):
+            current_line = ""
+            for word in para.split(' '):
+                test_line = f"{current_line} {word}".strip()
+                if font.size(test_line)[0] <= max_width:
+                    current_line = test_line
+                else:
+                    if current_line:
+                        lines.append(current_line)
+                    current_line = word
             lines.append(current_line)
+        while len(lines) > 1 and not lines[-1]:
+            lines.pop()
 
         return lines if lines else [""]
 
