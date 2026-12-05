@@ -27,9 +27,11 @@ SHEETS = {
             "sc_warleader", "sc_envoy", "ce_tether_lead", "af_tilt_lead"],
     # Mulgore's five allies and the gate sergeant (docs/mulgore_warcamp_art_prompts.md MW2, 1 Dec 2026), 2 x 3
     "MW2": ["et_hakan", "et_ottavin", "et_bertrand", "et_danny", "qg_sasha", "et_gate_sergeant"],
+    # Torvah Gloomwalker and the five Act 2 allies (MW3, 5 Dec 2026), 2 x 3
+    "MW3": ["et_torvah", "et_grenna", "et_merrit", "et_caelith", "et_keiko", "et_sylvorin"],
 }
 #: rows x columns per sheet (FL1 and FL2 are 3 x 4)
-GRID = {"MW2": (2, 3)}
+GRID = {"MW2": (2, 3), "MW3": (2, 3)}
 ROWS, COLS = 3, 4
 
 
