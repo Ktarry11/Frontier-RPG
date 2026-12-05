@@ -55,6 +55,34 @@ class ZoneManager:
     
     def _initialize_zones(self):
         """Create all zones with tilemaps."""
+        # THE READY WORLD (world/ready_world.py): the maps as the passes below leave them, saved, so a launch
+        # skips about three seconds of work that gives the same answer every time.
+        from world import ready_world as RW
+        from world.zone_generator import current_key
+        use_ready = RW.genuine()
+        ready_key = RW.key(current_key()) if use_ready else None
+        ready = RW.load(ready_key)
+        if ready is not None:
+            all_zones = ready["zones"]
+            for zone_name, tilemap in all_zones.items():
+                self.zones[zone_name] = {"tilemap": tilemap}
+            self.cave_names = {name for name, tm in all_zones.items() if getattr(tm, "is_cave", False)}
+            for attr, value in ready["stats"].items():
+                setattr(self, attr, value)
+        else:
+            with RW.recording() as rec:
+                all_zones = self._run_passes()
+            if use_ready:
+                stats = {a: getattr(self, a) for a in ("exit_props_cleared", "zones_with_effects", "exit_frames",
+                                                       "props_thinned", "props_cleared_off_npcs",
+                                                       "props_cleared_off_props")}
+                RW.save(current_key(), {"zones": all_zones, "stats": stats}, rec.opened)
+        from world.prop_clearance import save_footprints
+        save_footprints()
+        self._finish_zones()
+
+    def _run_passes(self):
+        """Load the maps and run every pass over them; returns {name: tilemap}."""
         all_zones = create_all_zones()
         
         # No prop over a door, on any map, whichever generator built it - see
@@ -118,8 +146,10 @@ class ZoneManager:
         from world.prop_clearance import clear_props_through_props
         self.props_cleared_off_props = sum(
             clear_props_through_props(entry["tilemap"]) for entry in self.zones.values())
-        from world.prop_clearance import save_footprints
-        save_footprints()
+        return all_zones
+
+    def _finish_zones(self):
+        """What runs on every launch, after the maps are ready."""
 
         # Hidden paths, hidden sellers, one-time caches and the map's lies about them
         # (world/secrets.py). Last, so nothing above moves a cache or a passage after it is laid.
