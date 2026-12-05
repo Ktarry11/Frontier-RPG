@@ -640,7 +640,7 @@ HEROIC_ONLY = {
                                "weapon", "dagger", "rogue_crit", "Xavras cut her gardens with it. The spores on "
                                "the blade still glow.", "hb_xavras"),
     "The Caldera": ("hb_caldera_cracked_gauntlets", "Caldera-Cracked Gauntlets", "hands", "armor", "mail",
-                    "earthen", "Dark iron that went into the Caldera's heart and came out with molten seams "
+                    "hunter_keen", "Dark iron that went into the Caldera's heart and came out with molten seams "
                     "through it.", "hb_caldera"),
     "Hive-Mother Ahn'thera": ("hb_royal_jelly_wristguards", "Royal Jelly Wristguards", "wrist", "armor", "leather",
                               "feral", "Hide glazed with the Hive-Mother's royal jelly, which sets harder "
