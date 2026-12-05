@@ -328,10 +328,16 @@ class QuestManager:
         return have is None
 
     def _find_predecessor(self, quest_id):
-        for quest in self.quests.values():
-            if quest.next_quest_id == quest_id:
-                return quest
-        return None
+        """The quest whose next_quest_id is this one. Kyle, 4 Dec 2026: "omg org fps is tanked wtf" - this walked
+        every quest in the game, for every quest of every giver on screen, every frame: Orgrimmar ran at 8 fps. The
+        chains are fixed once the quests are loaded, so the lookup is built once (and again only if quests are added)."""
+        if getattr(self, "_pred_n", None) != len(self.quests):
+            pred = {}
+            for quest in self.quests.values():
+                if quest.next_quest_id is not None:
+                    pred.setdefault(quest.next_quest_id, quest)     # the first one, as the old walk found
+            self._pred, self._pred_n = pred, len(self.quests)
+        return self._pred.get(quest_id)
 
     # ---------- Player-facing actions ----------
 

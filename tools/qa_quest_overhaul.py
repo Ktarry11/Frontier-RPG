@@ -182,6 +182,9 @@ def main():
     # The hidden places' heroics: doors, runs, 68/69 loot, a heroic-only epic each (tools/qa_hidden_heroics.py)
     from qa_hidden_heroics import findings as hidden_heroic_findings
     bad += [f"hidden heroics: {x}" for x in hidden_heroic_findings()]
+    # Quest markers cheap enough for every frame in a capital (tools/qa_quest_marker_speed.py)
+    from qa_quest_marker_speed import findings as marker_speed_findings
+    bad += [f"quest markers: {x}" for x in marker_speed_findings()]
     # Every item on one curve: stats within 0.9-1.1 of their line, armour, block and weapon damage on the generator's
     # formulas (Kyle, 1 Dec 2026: "Theres no sense of progress when things are all over"; tools/curve_pass.py).
     from curve_pass import findings as curve_findings
