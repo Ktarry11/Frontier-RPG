@@ -161,5 +161,9 @@ Kyle: "then make sure things are different bro. Do we have agi 2H? Do we support
   reapers), and leather strength (barbarians) has one piece in each of the hidden pool and the dungeon heroic pool.
 - Agility two-handers: the hidden pool has an agility spear (damage) and an agility staff built for a bear or beetle
   tank. All 97 specs can use at least 6 items in each heroic pool and at least 30 on the Frontier shelf.
-- Still open: the Frontier shelf sells no mail strength/intellect armour (Primalist, 3 specs) and no leather strength
-  armour (Barbarian, 2 specs). They have jewellery, cloaks and weapons there, but no armour line.
+- Primalist is plate strength/intellect, ret paladin gear (Kyle: "primalist is plate bro", "primalist is basically ret
+  pally gear"). world/spec_gear_needs had all four Primalist specs in mail, now fixed. Nobody wears mail
+  strength/intellect, so the two pieces sent there went back: the Coal-Forest Carapace is plate, the Caldera-Cracked
+  Gauntlets are mail agility/intellect.
+- Still open: the Frontier shelf sells no leather strength armour (Barbarian, 2 specs). They have jewellery, cloaks and
+  weapons there, but no armour line.

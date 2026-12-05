@@ -7105,19 +7105,20 @@
       "rarity": "rare",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "strength": 11,
-        "intellect": 11
+        "agility": 12,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 30
+        "attack_power": 27,
+        "crit_chance_physical": 6
       },
       "armor_value": 239,
       "required_level": 60,
       "sell_price": 14852,
       "flavor_text": "Dark iron that went into the Caldera's heart and came out with molten seams through it.",
-      "identity": "earthen",
+      "identity": "hunter_keen",
       "icon_id": "hb_caldera",
       "heroic_only": "The Caldera",
       "bound": true
@@ -8823,7 +8824,7 @@
       "slot": "chest",
       "item_level": 69,
       "rarity": "epic",
-      "armor_type": "mail",
+      "armor_type": "plate",
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
@@ -8833,7 +8834,7 @@
       "secondary_stats": {
         "attack_power": 62
       },
-      "armor_value": 468,
+      "armor_value": 703,
       "required_level": 60,
       "sell_price": 43479,
       "flavor_text": "A plate off something that crawled before there were flowers.",
