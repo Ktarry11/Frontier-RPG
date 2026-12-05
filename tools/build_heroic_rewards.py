@@ -118,6 +118,13 @@ SETS = {
     "Stonewall": ("plate", "tank", "Plate built to stand in a dungeon's doorway and not move, however much comes "
                                    "through it."),
 }
+#: Armour lines added after the shelf's first build. They're authored after everything else, so the icon palette hands
+#: every older piece the same picture it always had.
+LATE_SETS = {
+    # Kyle, 4 Dec 2026: the Barbarians' leather strength line, the one armour niche the shelf didn't sell
+    "Tuskbreaker": ("leather", "strength_hit", "Thick hide off something that charged, cured over a smoky fire and "
+                                           "studded with iron wherever the blows tend to land."),
+}
 #: the named pieces: (name, slot, kind, armour or weapon type or None, crafting identity, flavour, proc or use)
 PROC_AP = {"trigger": "on_crit", "chance": 15, "icd": 4,
            "apply_effect": {"effect_id": "fq_ember_first_camp", "name": "First Camp's Fire", "effect_type": "buff",
@@ -585,13 +592,16 @@ CLOAKS = [
 ]
 
 
-def stock_rows():
+def stock_rows(late=False):
     """[(id, name, slot, kind, type, identity, flavour, effect)] in shelf order: the sets, then the named pieces."""
     rows = []
-    for word, (armour, ident, flav) in SETS.items():
+    for word, (armour, ident, flav) in (LATE_SETS if late else SETS).items():
         for slot in SLOTS:
             name = f"{word} {NOUN[(armour, slot)]}"
             rows.append((name, slot, "armor", armour, ident, flav, None))
+    if late:
+        return [("fq_" + n.lower().replace(" ", "_").replace("'", "").replace("-", "_"),) + r
+                for r in rows for n in [r[0]]]
     rows += UNIQUE
     rows += [(name, "back", "armor", None, ident, flav, ("proc", proc)) for name, ident, flav, proc in CLOAKS]
     for set_id, st in JEWEL_SETS.items():
@@ -754,7 +764,7 @@ def build_items():
     from build_faction_rewards import author_unique
     C.PICKER = Picker()
     items, bad, audit = {}, [], []
-    for (iid, name, slot, kind, typ, ident, flav, effect) in stock_rows():
+    def frontier_piece(iid, name, slot, kind, typ, ident, flav, effect):
         # every Frontier piece: item level 69, epic, bought and never dropped (Kyle, 4 Dec 2026)
         d, b = author_unique(iid, name, slot, kind, typ, ident, FRONTIER_ILVL, "epic", flav, 0)
         d.pop("price", None)
@@ -768,8 +778,10 @@ def build_items():
             if name in [p[0] for p in st["pieces"]]:
                 d["set_id"] = set_id
         items[iid] = d
-        bad += b
+        bad.extend(b)
         audit.append((name, slot, kind, typ, C.IDENTITIES[ident][1]))
+    for row in stock_rows():
+        frontier_piece(*row)
     for boss, (iid, name, slot, kind, typ, mix, flav, icon) in HEROIC_ONLY.items():
         d, b = author_unique(iid, name, slot, kind, typ, IDENT.get(mix, mix), HEROIC_ILVL, "rare", flav, 0)
         d.pop("price", None)
@@ -791,6 +803,8 @@ def build_items():
         d["required_level"] = 60
         items[iid] = d
         bad += b
+    for row in stock_rows(late=True):
+        frontier_piece(*row)
     keep_off_epics(items)
     own_epic_icons(items)
     return items, bad, audit
@@ -814,6 +828,14 @@ TRINKET_ART = {"Lodestar of the Far Road": "inv_misc_pocketwatch_01", "Hourglass
                "Unwithering Bloom": "inv_misc_flower_04", "Rot-Heart of the Mire": "inv_misc_organ_01"}
 
 
+#: the Tuskbreaker line's pictures, picked by hand from pack icons no epic wears (4 Dec 2026): horn, fur, bone and
+#: brown hide, so the eight read as one barbarian's kit
+LATE_ART = {"Tuskbreaker Cap": "gear_inv_helmet_25", "Tuskbreaker Shoulderpads": "gear_inv_shoulder_19",
+            "Tuskbreaker Jerkin": "gear_inv_chest_leather_02", "Tuskbreaker Grips": "gear_inv_gauntlets_21",
+            "Tuskbreaker Belt": "gear_inv_belt_02", "Tuskbreaker Breeches": "gear_inv_pants_wolf",
+            "Tuskbreaker Boots": "gear_inv_boots_wolf", "Tuskbreaker Bracers": "gear_inv_bracer_15"}
+
+
 def own_epic_icons(items):
     """An epic only honours a gear_epic_ icon (gear_icons.resolve_icon): a gear_inv_ id on one is thrown away for the
     epic pool's four stand-ins, and six Frontier cloaks wore the same picture. So every Frontier epic gets its chosen
@@ -831,7 +853,7 @@ def own_epic_icons(items):
         if d.get("rarity") != "epic" or not (d.get("frontier_line") or d.get("hidden_heroic")):
             continue
         src = gear / "source_fq" / f"fq_{TRINKET_ART[d['name']]}.png" if d["name"] in TRINKET_ART else \
-            gear / f"{d['icon_id']}.png"
+            gear / f"{LATE_ART.get(d['name'], d['icon_id'])}.png"
         own = ("gear_epic_hh_" if d.get("hidden_heroic") else "gear_epic_fq_") + re.sub(r"[^a-z0-9]+", "_", d["name"].lower()).strip("_")
         # a ring or neck whose picture another Frontier piece already wears takes the next unused one from the
         # jewellery pool fetched on 4 Dec 2026 (assets/icons/gear/source_fq/jewel_*.png): twenty jewellery sets
