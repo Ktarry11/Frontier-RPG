@@ -384,7 +384,9 @@ class LootGenerator:
         armor_value = 0
         if slot_data["armor_slot"] and effective_armor_type in self.armor_types["armor_types"]:
             armor_mult = self.armor_types["armor_types"][effective_armor_type]["armor_multiplier"]
-            armor_value = int(item_level * 1.5 * armor_mult * slot_weight * rarity_data["stat_budget_multiplier"])
+            from entities.item_budget import gear_level    # armour bends past 60 with the stats
+            armor_value = int(gear_level(item_level, rarity) * 1.5 * armor_mult * slot_weight
+                              * rarity_data["stat_budget_multiplier"])
 
         name = self._generate_armor_name(rarity, slot, stat_template, suffix_name)
         item_id = f"{slot}_{effective_armor_type}_{stat_template}_{item_level}_{rarity}_{uuid.uuid4().hex[:6]}"
@@ -513,9 +515,10 @@ class LootGenerator:
             # 64% of a trash hit. At 0.7 it blocks 42, which is ~30% of a
             # trash hit and ~14% of a boss hit. Kyle, 6 Nov: block "is not a
             # very high value, should be better for trash, worse for bosses."
-            armor_value = int(item_level * self.SHIELD_ARMOR_K
+            from entities.item_budget import gear_level    # a shield's armour and block bend past 60 too
+            armor_value = int(gear_level(item_level, rarity) * self.SHIELD_ARMOR_K
                               * rarity_data["stat_budget_multiplier"])
-            block_value = int(item_level * self.SHIELD_BLOCK_K
+            block_value = int(gear_level(item_level, rarity) * self.SHIELD_BLOCK_K
                               * rarity_data["stat_budget_multiplier"])
         elif weapon_data.get("relic") or weapon_data.get("non_weapon"):
             # Relics (Totem/Libram/Idol) and held-in-off-hand items (Tome) are
@@ -575,7 +578,8 @@ class LootGenerator:
             # multiplies it (see above). The name/variable is kept as
             # target_dps to avoid touching every downstream reference, but
             # it's really "target average hit" now.
-            target_dps = (item_level * 1.1 + 6.4) * rarity_data["stat_budget_multiplier"] * tier_mult
+            from entities.item_budget import gear_level    # weapon damage bends past 60 with the stats
+            target_dps = (gear_level(item_level, rarity) * 1.1 + 6.4) * rarity_data["stat_budget_multiplier"] * tier_mult
             avg_damage = target_dps
             # Spread +/-15% around the average for a min/max roll range (WoW-style weapon damage range)
             weapon_damage_min = max(1, int(avg_damage * 0.85))
@@ -1165,37 +1169,6 @@ class LootGenerator:
         self._suffix_template_cache[cache_key] = matches
         return matches
 
-    def _bonus_pool(self, stat_template):
-        """The bonus-roll pool, filtered to stats this template should carry.
-
-        FIXING THE SUFFIX WAS ONLY HALF OF IT. The suffix test above decides
-        the item's core stats; bonus_stat_rolls then layer extra secondaries
-        on top of Rare and Epic items, and that pool was the raw eight-stat
-        list from stat_templates.json with no template filter at all. So an
-        agility weapon whose suffix was now clean could still pick up Healing
-        Power on the bonus roll, which is exactly the item Kyle asked about,
-        arriving by the other door.
-
-        Derived from the same wanted/banned sets as the suffix pool rather
-        than a hand-kept parallel list, so a stat added to one is added to
-        both. Falls back to the unfiltered pool for an unknown template,
-        which is the same fail-soft the suffix path uses.
-
-        `haste` nearly left the game here. It is in none of the 83 authored
-        suffixes, so the first version of this filter dropped it for every
-        template and bonus Haste rolls stopped happening - quietly, which is
-        the wrong way for a stat to die. audit_stat_coherence then found two
-        hand-authored quest items carrying it, so it is now in the shared
-        set and survives. It still has no suffix, which means it reaches
-        gear only by bonus roll or by hand; adding one is Kyle's call.
-        """
-        pool = self.stat_templates["secondary_stat_pool"]
-        wanted = self._SUFFIX_TEMPLATE_STATS.get(stat_template)
-        if not wanted:
-            return pool
-        banned = self._SUFFIX_TEMPLATE_EXCLUDES.get(stat_template, frozenset())
-        return [s for s in pool if s in wanted and s not in banned] or pool
-
     def _roll_stats(self, stat_template, total_budget, bonus_rolls, rarity=None,
                     item_level=None, school=None):
         """Pick a real suffix (data/items/gear_suffixes.json) appropriate
@@ -1235,6 +1208,13 @@ class LootGenerator:
             weights=[self._suffix_weight(n, stat_template) for n in candidates],
         )[0]
         suffix_stats = self.gear_suffixes[suffix_name]["stats"]
+
+        # NO BONUS ROLL (Kyle, 5 Dec 2026, on a "Robe of Spirit" carrying +4 Spell Power: "drop the bonus role"). Rares
+        # and epics used to layer one or two extra secondaries on top of the suffix, 15% of the budget split between
+        # them, which came out as slivers (+3 Attack Power on a plate chest, +4 Spell Power on a Spirit robe) that
+        # barely grew with item level. That 15% now goes to the suffix's own stats, so an item has one clear identity.
+        if bonus_rolls > 0 and not low_level:
+            total_budget *= 1.15
 
         # Real budget-cost-aware division: each stat's raw weight is
         # divided by its cost, so an expensive stat (Haste, cost 12.0)
@@ -1278,31 +1258,6 @@ class LootGenerator:
                 rounding_loss += (raw_value - value) * cost
             if value > 0:
                 (primary_stats if stat_name in PRIMARY_STAT_NAMES else secondary_stats)[stat_name] = value
-
-        # Bonus secondary rolls (Rare+ items) still pull from the older
-        # generic secondary_stat_pool (crit/haste/dodge/spell_power/AP/
-        # healing/hit) as EXTRA stats layered on top of the suffix's own
-        # allocation - a suffix defines the item's core identity, bonus
-        # rolls are the "and also a little of something else" flavor
-        # rarer items get, same role bonus_stat_rolls always played.
-        # Skipped entirely below LOW_LEVEL_STAT_CAP - a rare/epic drop at
-        # level 4 has no business rolling bonus Haste/Crit Rating when
-        # those stats don't exist on gear yet at that level.
-        if bonus_rolls > 0 and not low_level:
-            pool = self._bonus_pool(stat_template)
-            available = [s for s in pool if s not in secondary_stats]
-            chosen = random.sample(available, min(bonus_rolls, len(available)))
-            bonus_budget = total_budget * 0.15
-            for stat_name in chosen:
-                cost = self.stat_budget_costs.get(stat_name, 1.0)
-                raw = (bonus_budget / len(chosen)) / cost
-                value = whole(raw)
-                if stat_name in _RATING_KEYS and value < RATING_FLOOR:
-                    rounding_loss += raw * cost
-                    continue
-                rounding_loss += (raw - value) * cost
-                if value > 0:
-                    secondary_stats[stat_name] = secondary_stats.get(stat_name, 0) + value
 
         # Hand the rounded-away budget to the main stat (the item's biggest primary, or Stamina
         # on a piece with none). Whole points only, and only when rounding cost the item

@@ -10,13 +10,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 14,
-        "stamina": 7
+        "agility": 19,
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 35
+        "attack_power": 47
       },
-      "armor_value": 156,
+      "armor_value": 229,
       "required_level": 60,
       "sell_price": 187500,
       "flavor_text": "Worn thin at the toe by roads that stopped being roads.",
@@ -34,12 +34,12 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 20
+        "intellect": 27
       },
       "secondary_stats": {
-        "spell_power": 45
+        "spell_power": 60
       },
-      "armor_value": 459,
+      "armor_value": 674,
       "required_level": 60,
       "sell_price": 206250,
       "flavor_text": "Engraved with a map, and every line on it trails off.",
@@ -57,13 +57,13 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 24,
-        "strength": 9
+        "stamina": 32,
+        "strength": 12
       },
       "secondary_stats": {
-        "defense_rating": 19
+        "defense_rating": 25
       },
-      "armor_value": 376,
+      "armor_value": 552,
       "required_level": 60,
       "sell_price": 187500,
       "flavor_text": "Made for holding a line that nobody else can see.",
@@ -81,13 +81,13 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 9,
-        "intellect": 7
+        "spirit": 12,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 41
+        "healing_power": 55
       },
-      "armor_value": 78,
+      "armor_value": 115,
       "required_level": 60,
       "sell_price": 181250,
       "flavor_text": "A hook on the left hip for a lantern, and scorch marks where it hung.",
@@ -105,13 +105,13 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 17,
-        "intellect": 14
+        "agility": 23,
+        "intellect": 19
       },
       "secondary_stats": {
-        "attack_power": 50
+        "attack_power": 67
       },
-      "armor_value": 362,
+      "armor_value": 532,
       "required_level": 60,
       "sell_price": 225000,
       "flavor_text": "Scratched by brush that doesn't grow anywhere you've been.",
@@ -129,11 +129,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 21
+        "stamina": 28
       },
       "secondary_stats": {
-        "defense_rating": 14,
-        "dodge_rating": 10
+        "defense_rating": 19,
+        "dodge_rating": 13
       },
       "armor_value": 0,
       "required_level": 60,
@@ -153,11 +153,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 28,
-        "crit_chance_spell": 11
+        "spell_power": 38,
+        "crit_chance_spell": 15
       },
       "armor_value": 0,
       "required_level": 60,
@@ -177,12 +177,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 45
+        "healing_power": 60
       },
-      "armor_value": 250,
+      "armor_value": 367,
       "required_level": 60,
       "sell_price": 175000,
       "flavor_text": "Etched with stars. Not the ones you know.",
@@ -200,10 +200,10 @@
       "weapon_type": "gun",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 39
+        "healing_power": 52
       },
       "armor_value": 0,
       "required_level": 60,
@@ -211,8 +211,8 @@
       "flavor_text": "Built to call for help. Turns out it can be the help.",
       "identity": "tide_healer",
       "icon_id": "gear_inv_weapon_rifle_08",
-      "weapon_damage_min": 101,
-      "weapon_damage_max": 136,
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 195,
       "attack_speed": 2.6,
       "block_value": 0,
       "price": 1700000,
@@ -227,13 +227,13 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 19,
-        "stamina": 11
+        "strength": 25,
+        "stamina": 15
       },
       "secondary_stats": {
-        "attack_power": 50
+        "attack_power": 67
       },
-      "armor_value": 226,
+      "armor_value": 332,
       "required_level": 60,
       "sell_price": 218750,
       "flavor_text": "Cut loose and heavy across the shoulders, for someone who climbs with their arms.",
@@ -251,13 +251,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 27,
-        "agility": 17
+        "stamina": 36,
+        "agility": 23
       },
       "secondary_stats": {
-        "dodge_rating": 13
+        "dodge_rating": 17
       },
-      "armor_value": 306,
+      "armor_value": 450,
       "required_level": 60,
       "sell_price": 206250,
       "flavor_text": "The dents all face forward.",
@@ -275,10 +275,10 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 14
+        "intellect": 19
       },
       "secondary_stats": {
-        "spell_power": 32
+        "spell_power": 43
       },
       "armor_value": 0,
       "required_level": 60,
@@ -286,8 +286,8 @@
       "flavor_text": "It was a lamp-lighting taper once. It still finds the dark.",
       "identity": "caster",
       "icon_id": "gear_inv_wand_11",
-      "weapon_damage_min": 101,
-      "weapon_damage_max": 136,
+      "weapon_damage_min": 145,
+      "weapon_damage_max": 195,
       "attack_speed": 1.9,
       "block_value": 0,
       "price": 1500000,
@@ -302,11 +302,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 8
+        "stamina": 11
       },
       "secondary_stats": {
-        "attack_power": 30,
-        "hit_rating": 8
+        "attack_power": 40,
+        "hit_rating": 11
       },
       "armor_value": 0,
       "required_level": 60,
@@ -342,13 +342,13 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 32,
-        "crit_chance_spell": 12
+        "spell_power": 43,
+        "crit_chance_spell": 16
       },
-      "armor_value": 156,
+      "armor_value": 229,
       "required_level": 60,
       "sell_price": 187500,
       "flavor_text": "Ink-stained at the fingertips from maps nobody finished.",
@@ -366,11 +366,11 @@
       "weapon_type": "axe_1h",
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 17,
-        "intellect": 15
+        "agility": 23,
+        "intellect": 20
       },
       "secondary_stats": {
-        "attack_power": 37
+        "attack_power": 50
       },
       "armor_value": 0,
       "required_level": 60,
@@ -378,8 +378,8 @@
       "flavor_text": "A climber's axe, the last grip before the drop. Somebody pried it loose and kept it.",
       "identity": "wildheart",
       "icon_id": "gear_inv_axe_14",
-      "weapon_damage_min": 118,
-      "weapon_damage_max": 160,
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
       "attack_speed": 2.6,
       "block_value": 0,
       "price": 1700000,
@@ -394,11 +394,11 @@
       "weapon_type": "fist_weapon",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 24
+        "agility": 37
       },
       "secondary_stats": {
-        "attack_power": 64,
-        "crit_chance_physical": 24
+        "attack_power": 98,
+        "crit_chance_physical": 37
       },
       "armor_value": 0,
       "required_level": 60,
@@ -406,8 +406,8 @@
       "flavor_text": "Everything on this side of it has a name.",
       "identity": "rogue_crit",
       "icon_id": "gear_epic_fist_weapon_2",
-      "weapon_damage_min": 172,
-      "weapon_damage_max": 233,
+      "weapon_damage_min": 363,
+      "weapon_damage_max": 492,
       "attack_speed": 1.8,
       "block_value": 0,
       "price": 5600000,
@@ -422,11 +422,11 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 19,
-        "intellect": 15
+        "spirit": 29,
+        "intellect": 23
       },
       "secondary_stats": {
-        "healing_power": 83
+        "healing_power": 128
       },
       "armor_value": 0,
       "required_level": 60,
@@ -450,13 +450,13 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 30,
-        "strength": 11
+        "stamina": 46,
+        "strength": 17
       },
       "secondary_stats": {
-        "block_value": 27
+        "block_value": 41
       },
-      "armor_value": 1029,
+      "armor_value": 2259,
       "required_level": 60,
       "sell_price": 675000,
       "flavor_text": "Somebody has to stand where the map runs out.",
@@ -465,7 +465,7 @@
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 120,
+      "block_value": 263,
       "price": 5400000,
       "faction": "the_unnamed"
     },
@@ -478,11 +478,11 @@
       "weapon_type": "bow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 17
+        "agility": 26
       },
       "secondary_stats": {
-        "attack_power": 47,
-        "crit_chance_physical": 17
+        "attack_power": 72,
+        "crit_chance_physical": 26
       },
       "armor_value": 0,
       "required_level": 60,
@@ -490,8 +490,8 @@
       "flavor_text": "There's no road where you're aiming. There never was.",
       "identity": "hunter_crit",
       "icon_id": "gear_epic_bow_2",
-      "weapon_damage_min": 146,
-      "weapon_damage_max": 198,
+      "weapon_damage_min": 308,
+      "weapon_damage_max": 418,
       "attack_speed": 2.8,
       "block_value": 0,
       "price": 6000000,
@@ -506,13 +506,13 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 36,
-        "stamina": 20
+        "strength": 55,
+        "stamina": 31
       },
       "secondary_stats": {
-        "attack_power": 91
+        "attack_power": 140
       },
-      "armor_value": 795,
+      "armor_value": 1746,
       "required_level": 60,
       "sell_price": 725000,
       "flavor_text": "The ridge was in the way. Now it isn't.",
@@ -530,12 +530,12 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 36
+        "intellect": 55
       },
       "secondary_stats": {
-        "spell_power": 82
+        "spell_power": 126
       },
-      "armor_value": 140,
+      "armor_value": 307,
       "required_level": 60,
       "sell_price": 700000,
       "flavor_text": "The last lamp before the dark. Whoever wore it kept walking.",
@@ -553,13 +553,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 59,
-        "agility": 39
+        "stamina": 91,
+        "agility": 60
       },
       "secondary_stats": {
-        "dodge_rating": 30
+        "dodge_rating": 46
       },
-      "armor_value": 331,
+      "armor_value": 727,
       "required_level": 60,
       "sell_price": 750000,
       "flavor_text": "Whatever lives out past the edge didn't get through this. It tried.",
@@ -577,13 +577,13 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 36
+        "intellect": 55
       },
       "secondary_stats": {
-        "spell_power": 98,
-        "haste": 27
+        "spell_power": 151,
+        "haste": 41
       },
-      "armor_value": 530,
+      "armor_value": 1164,
       "required_level": 60,
       "sell_price": 750000,
       "flavor_text": "The last word anyone heard from out there came from someone wearing this.",
@@ -601,11 +601,11 @@
       "weapon_type": "polearm",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 92,
-        "stamina": 75
+        "agility": 141,
+        "stamina": 115
       },
       "secondary_stats": {
-        "attack_power": 99
+        "attack_power": 152
       },
       "armor_value": 0,
       "required_level": 60,
@@ -613,8 +613,8 @@
       "flavor_text": "For prodding the things you'd rather not get any closer to.",
       "identity": "agility",
       "icon_id": "gear_epic_polearm_2",
-      "weapon_damage_min": 232,
-      "weapon_damage_max": 314,
+      "weapon_damage_min": 490,
+      "weapon_damage_max": 663,
       "attack_speed": 3.3,
       "block_value": 0,
       "price": 5800000,
@@ -629,11 +629,11 @@
       "weapon_type": "sword_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 116
+        "strength": 178
       },
       "secondary_stats": {
-        "attack_power": 89,
-        "crit_chance_physical": 33
+        "attack_power": 137,
+        "crit_chance_physical": 51
       },
       "armor_value": 0,
       "required_level": 60,
@@ -641,8 +641,8 @@
       "flavor_text": "It isn't a figure of speech. You'll know the place when you see it.",
       "identity": "strength_crit",
       "icon_id": "gear_epic_sword_2h_2",
-      "weapon_damage_min": 232,
-      "weapon_damage_max": 314,
+      "weapon_damage_min": 490,
+      "weapon_damage_max": 663,
       "attack_speed": 3.4,
       "block_value": 0,
       "price": 6000000,
@@ -657,20 +657,20 @@
       "weapon_type": "mace_2h",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 112,
-        "stamina": 90
+        "agility": 172,
+        "stamina": 138
       },
       "secondary_stats": {
-        "dodge_rating": 18
+        "dodge_rating": 28
       },
-      "armor_value": 166,
+      "armor_value": 364,
       "required_level": 60,
       "sell_price": 725000,
       "flavor_text": "Plant it, and nothing gets past. Not even you.",
       "identity": "bear_weapon",
       "icon_id": "gear_epic_mace_2h_2",
-      "weapon_damage_min": 232,
-      "weapon_damage_max": 314,
+      "weapon_damage_min": 490,
+      "weapon_damage_max": 663,
       "attack_speed": 3.6,
       "block_value": 0,
       "price": 5800000,
@@ -685,11 +685,11 @@
       "weapon_type": "totem",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 33
+        "intellect": 51
       },
       "secondary_stats": {
-        "spell_power": 44,
-        "crit_chance_spell": 8
+        "spell_power": 68,
+        "crit_chance_spell": 12
       },
       "armor_value": 0,
       "required_level": 60,
@@ -713,13 +713,13 @@
       "weapon_type": "shield",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 17,
-        "intellect": 14
+        "spirit": 26,
+        "intellect": 22
       },
       "secondary_stats": {
-        "healing_power": 75
+        "healing_power": 115
       },
-      "armor_value": 617,
+      "armor_value": 1355,
       "required_level": 60,
       "sell_price": 700000,
       "flavor_text": "Polished bright enough to signal with. Whoever held it wanted to be found.",
@@ -728,7 +728,7 @@
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 72,
+      "block_value": 158,
       "price": 5600000,
       "faction": "the_unnamed"
     },
@@ -741,11 +741,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 12
+        "intellect": 23,
+        "spirit": 18
       },
       "secondary_stats": {
-        "healing_power": 67
+        "healing_power": 103
       },
       "armor_value": 0,
       "required_level": 60,
@@ -785,13 +785,13 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 24
+        "intellect": 37
       },
       "secondary_stats": {
-        "healing_power": 86,
-        "mp5": 5
+        "healing_power": 132,
+        "mp5": 8
       },
-      "armor_value": 672,
+      "armor_value": 1475,
       "required_level": 60,
       "sell_price": 700000,
       "flavor_text": "Somebody kept the light at the edge burning for years, and kept everyone near it alive.",
@@ -809,11 +809,11 @@
       "weapon_type": "axe_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 147
+        "strength": 267
       },
       "secondary_stats": {
-        "attack_power": 113,
-        "crit_chance_physical": 42
+        "attack_power": 205,
+        "crit_chance_physical": 76
       },
       "armor_value": 0,
       "required_level": 60,
@@ -821,8 +821,8 @@
       "flavor_text": "The old maps warned you. This is what the warning was for.",
       "identity": "strength_crit",
       "icon_id": "gear_epic_axe_2h_1",
-      "weapon_damage_min": 252,
-      "weapon_damage_max": 341,
+      "weapon_damage_min": 731,
+      "weapon_damage_max": 989,
       "attack_speed": 3.6,
       "block_value": 0,
       "price": 12000000,
@@ -837,11 +837,11 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 59
+        "intellect": 107
       },
       "secondary_stats": {
-        "spell_power": 189,
-        "crit_chance_spell": 76
+        "spell_power": 343,
+        "crit_chance_spell": 138
       },
       "armor_value": 0,
       "required_level": 60,
@@ -849,8 +849,8 @@
       "flavor_text": "It always points the same way. Nobody knows what's there.",
       "identity": "caster_crit",
       "icon_id": "gear_epic_staff_2",
-      "weapon_damage_min": 102,
-      "weapon_damage_max": 139,
+      "weapon_damage_min": 296,
+      "weapon_damage_max": 403,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 11500000,
@@ -865,20 +865,20 @@
       "weapon_type": "sword_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 70
+        "stamina": 127
       },
       "secondary_stats": {
-        "hit_rating": 28,
-        "defense_rating": 34
+        "hit_rating": 51,
+        "defense_rating": 62
       },
-      "armor_value": 422,
+      "armor_value": 1278,
       "required_level": 60,
       "sell_price": 1312500,
       "flavor_text": "Nothing comes back over the edge while this is drawn.",
       "identity": "tank_weapon",
       "icon_id": "gear_epic_sword_1h_2",
-      "weapon_damage_min": 186,
-      "weapon_damage_max": 252,
+      "weapon_damage_min": 539,
+      "weapon_damage_max": 731,
       "attack_speed": 2.4,
       "block_value": 0,
       "price": 10500000,
@@ -893,11 +893,11 @@
       "weapon_type": "crossbow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 23
+        "agility": 42
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "hit_rating": 23
+        "attack_power": 109,
+        "hit_rating": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -905,8 +905,8 @@
       "flavor_text": "You can see a long way from the edge. Further than is comfortable.",
       "identity": "hunter_precise",
       "icon_id": "gear_inv_weapon_crossbow_01",
-      "weapon_damage_min": 158,
-      "weapon_damage_max": 214,
+      "weapon_damage_min": 458,
+      "weapon_damage_max": 621,
       "attack_speed": 2.4,
       "block_value": 0,
       "price": 10000000,
@@ -921,11 +921,11 @@
       "weapon_type": "mace_1h",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 26,
-        "spirit": 21
+        "intellect": 47,
+        "spirit": 38
       },
       "secondary_stats": {
-        "healing_power": 117
+        "healing_power": 212
       },
       "armor_value": 0,
       "required_level": 60,
@@ -933,8 +933,8 @@
       "flavor_text": "Everyone who made it back came the long way.",
       "identity": "high_healer",
       "icon_id": "gear_epic_mace_1h_1",
-      "weapon_damage_min": 186,
-      "weapon_damage_max": 252,
+      "weapon_damage_min": 539,
+      "weapon_damage_max": 731,
       "attack_speed": 2.6,
       "block_value": 0,
       "price": 10500000,
@@ -949,11 +949,11 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 31
+        "agility": 56
       },
       "secondary_stats": {
-        "attack_power": 81,
-        "crit_chance_physical": 31
+        "attack_power": 147,
+        "crit_chance_physical": 56
       },
       "armor_value": 0,
       "required_level": 60,
@@ -961,8 +961,8 @@
       "flavor_text": "If it isn't on the map, it can't be found. Neither can you.",
       "identity": "rogue_crit",
       "icon_id": "gear_epic_dagger_2",
-      "weapon_damage_min": 186,
-      "weapon_damage_max": 252,
+      "weapon_damage_min": 539,
+      "weapon_damage_max": 731,
       "attack_speed": 1.7,
       "block_value": 0,
       "price": 10000000,
@@ -977,11 +977,11 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 17
+        "intellect": 31
       },
       "secondary_stats": {
-        "spell_power": 64,
-        "spell_hit_rating": 26
+        "spell_power": 116,
+        "spell_hit_rating": 47
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1001,11 +1001,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 46,
-        "agility": 31
+        "stamina": 84,
+        "agility": 56
       },
       "secondary_stats": {
-        "dodge_rating": 23
+        "dodge_rating": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1040,13 +1040,13 @@
       "weapon_type": "shield",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 30
+        "intellect": 54
       },
       "secondary_stats": {
-        "spell_power": 82,
-        "crit_chance_spell": 15
+        "spell_power": 149,
+        "crit_chance_spell": 27
       },
-      "armor_value": 673,
+      "armor_value": 2039,
       "required_level": 60,
       "sell_price": 1250000,
       "flavor_text": "The only map of the far side is painted on the inside of this shield. Don't lose it.",
@@ -1055,7 +1055,7 @@
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 78,
+      "block_value": 236,
       "price": 10000000,
       "faction": "the_unnamed"
     },
@@ -1068,11 +1068,11 @@
       "weapon_type": "idol",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 23,
-        "intellect": 20
+        "spirit": 42,
+        "intellect": 36
       },
       "secondary_stats": {
-        "healing_power": 75
+        "healing_power": 136
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1096,11 +1096,11 @@
       "weapon_type": "libram",
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 29,
-        "intellect": 29
+        "strength": 53,
+        "intellect": 53
       },
       "secondary_stats": {
-        "attack_power": 56
+        "attack_power": 102
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1124,11 +1124,11 @@
       "weapon_type": "thrown",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 23
+        "agility": 42
       },
       "secondary_stats": {
-        "attack_power": 58,
-        "crit_chance_physical": 23
+        "attack_power": 105,
+        "crit_chance_physical": 42
       },
       "armor_value": 0,
       "required_level": 60,
@@ -1136,8 +1136,8 @@
       "flavor_text": "Thrown from the very last step. It came back.",
       "identity": "rogue_crit",
       "icon_id": "gear_inv_throwingaxe_04",
-      "weapon_damage_min": 158,
-      "weapon_damage_max": 214,
+      "weapon_damage_min": 458,
+      "weapon_damage_max": 621,
       "attack_speed": 1.8,
       "block_value": 0,
       "price": 9500000,
@@ -1152,13 +1152,13 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 41,
-        "intellect": 41
+        "strength": 74,
+        "intellect": 74
       },
       "secondary_stats": {
-        "attack_power": 108
+        "attack_power": 196
       },
-      "armor_value": 866,
+      "armor_value": 2624,
       "required_level": 60,
       "sell_price": 1437500,
       "flavor_text": "Lit at the edge, so the next ones would know how far the last ones got.",
@@ -1176,13 +1176,13 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 32,
-        "spirit": 25
+        "intellect": 58,
+        "spirit": 45
       },
       "secondary_stats": {
-        "healing_power": 137
+        "healing_power": 249
       },
-      "armor_value": 361,
+      "armor_value": 1094,
       "required_level": 60,
       "sell_price": 1375000,
       "flavor_text": "Tied to the one behind you, so nobody goes over the edge alone.",
@@ -1200,13 +1200,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 18
+        "stamina": 33
       },
       "secondary_stats": {
-        "attack_power": 72,
-        "hit_rating": 18
+        "attack_power": 131,
+        "hit_rating": 33
       },
-      "armor_value": 111,
+      "armor_value": 336,
       "required_level": 60,
       "sell_price": 1250000,
       "flavor_text": "Dyed the colour of the sky right where it meets the edge.",

@@ -82,6 +82,9 @@ def budget_for(item):
     rarity = item.get("rarity")
     if not ilvl or rarity not in _RARITY:
         return None, None, None
+    # past 60 every line bends (entities/item_budget: stats, armour, block and weapon damage alike, 5 Dec 2026)
+    from entities.item_budget import gear_level
+    ilvl = gear_level(ilvl, rarity)
     rm = _RARITY[rarity]["stat_budget_multiplier"]
     wtype = item.get("weapon_type")
 

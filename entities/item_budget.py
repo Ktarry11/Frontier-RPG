@@ -153,27 +153,30 @@ def stat_value(item, mods=None):
 # to measure stats", and "I want past 60, especially with rares, epics and stuff to work towards that the
 # linear line changes."
 #
-# Up to item level 60 a piece's budget is a straight line in its level, as it always was. Past 60 the world
-# keeps compounding (combat/world_curve: +3.5% a level from the knee on) while the line only added 1/60th a
-# level, so an item level 73 epic was 22% better than a 60 one in a world 56% bigger. Now a rare or better
-# spends as if its level were 60 x 1.035^(levels past 60 x STEEPNESS[rarity]): an epic follows the world
-# exactly, a rare three quarters of it, a legendary a little faster. Commons and greens stay on the line.
+# Up to item level 60 a piece's budget is a straight line in its level, as it always was. Past 60 a rare or better
+# spends as if its level were 60 x BEND_RATE^(levels past 60 x STEEPNESS[rarity]).
 #
-#   item level            61     66     73     80     92
-#   epic budget level     62.1   73.8   93.8  119.4  180.4   (the line: 61 66 73 80 92)
-#   rare budget level     61.6   70.0   83.9  100.5  137.0
+# STEEPER, 5 Dec 2026. Kyle: "if theres no real stat difference between ilvl 60 or ilvl 66 or ilvl 72", then "Lets
+# steepen it. I want a sense of progression", "lets do 6%. Because numbers can get large, thats fine". It was 3.5% a
+# level with blues at three quarters of it: an ilvl 66 party was about 11% stronger than a fresh 60 in blues, inside
+# the sim's noise, so nothing past 60 felt like progress and gear couldn't keep fresh 60s out of Mulgore. Now it's 6%
+# a level and blues climb at the full rate (an epic stays ahead through its rarity multiplier and its sockets):
 #
-# What it means for raid tiers (PRELIMINARY): an epic's stats against a level 60 epic's
-#   item level   66     70     73     76     80     86     92
-#   epic         x1.23  x1.41  x1.56  x1.73  x1.99  x2.45  x3.01
-# Rares climb at three quarters of that, so a raid blue never catches the same tier's epic.
+#   item level            61     66     72     76     80     86     92
+#   rare/epic budget lv   63.6   85.1  120.7  152.4  192.4  272.9  387.2   (the line: 61 66 72 76 80 86 92)
+#   against an ilvl 60    x1.06  x1.42  x2.01  x2.54  x3.21  x4.55  x6.45
+#
+# Measured on real party members (5 Dec 2026): ilvl 66 blues +26-31% on each role's core stats over fresh 60 blues,
+# ilvl 72 blues +67-78%. ARMOUR, BLOCK AND WEAPON DAMAGE BEND THE SAME WAY (gear_level below), so a physical class's
+# weapon grows with its stats instead of staying on the old straight line.
 #
 # Every budget in the game asks this one function: LootGenerator (drops, shops), tools/build_crafted_gear.py
-# (crafted, reputation), and expected_budget below (the audits).
+# (crafted, reputation), world/heroic.py (heroic rebuilds), and expected_budget below (the audits). Authored items past
+# 60 were rescaled to the new curve in place by tools/rescale_past_60.py (keeping each item's place on its line).
 # ---------------------------------------------------------------------------------------------------------
 BEND_FROM = 60
-BEND_RATE = 1.035
-STEEPNESS = {"rare": 0.75, "epic": 1.0, "legendary": 1.15}
+BEND_RATE = 1.06
+STEEPNESS = {"rare": 1.0, "epic": 1.0, "legendary": 1.15}
 
 
 def budget_level(item_level, rarity):
@@ -184,6 +187,13 @@ def budget_level(item_level, rarity):
     if not k or lv <= BEND_FROM:
         return lv
     return max(lv, BEND_FROM * BEND_RATE ** ((lv - BEND_FROM) * k))
+
+
+def gear_level(item_level, rarity):
+    """The level an item's ARMOUR, BLOCK VALUE AND WEAPON DAMAGE are computed at: the same bend as its stats, so a
+    weapon past 60 grows with the rest of the item (Kyle, 5 Dec 2026). Up to 60, and for commons and greens, its own
+    level."""
+    return budget_level(item_level, rarity)
 
 
 def expected_budget(item):

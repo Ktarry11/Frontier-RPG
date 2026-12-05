@@ -268,8 +268,10 @@ def fix_armour(item):
     rm = A._RARITY[item["rarity"]]["stat_budget_multiplier"]
     if item.get("weapon_type") == "shield":
         role = shield_role_mult(item)
-        want_a = int(item["item_level"] * SHIELD_ARMOR_K * rm * role)
-        want_b = int(item["item_level"] * SHIELD_BLOCK_K * rm * role)
+        from entities.item_budget import gear_level     # bends past 60 like everything else
+        gl = gear_level(item["item_level"], item["rarity"])
+        want_a = int(gl * SHIELD_ARMOR_K * rm * role)
+        want_b = int(gl * SHIELD_BLOCK_K * rm * role)
         if item.get("armor_value") and item["armor_value"] != want_a:
             out.append(("armour", item["armor_value"], want_a))
             item["armor_value"] = want_a
