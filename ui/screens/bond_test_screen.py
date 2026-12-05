@@ -61,6 +61,8 @@ class BondTestScreen(BaseScreen):
         self.trips_button = pygame.Rect(SCREEN_WIDTH - 520, 20, 180, 40)
         self.rects = []
         self.note = ""
+        self.log_scroll = 0         # wrapped lines scrolled up from the newest (mouse wheel over the log)
+        self.log_rect = None
         self.pick = 0             # which absent recruit the picker shows
 
     # ------------------------------------------------------------ helpers
@@ -218,6 +220,10 @@ class BondTestScreen(BaseScreen):
     def handle_event(self, event):
         if event.type == pygame.KEYDOWN and event.key in (pygame.K_ESCAPE, pygame.K_F9):
             self.state_manager.transition_to(GameState.PARTY)
+            return
+        if event.type == pygame.MOUSEWHEEL:
+            if self.log_rect and self.log_rect.collidepoint(pygame.mouse.get_pos()):
+                self.log_scroll = max(0, self.log_scroll + event.y * 3)
             return
         if event.type != pygame.MOUSEBUTTONDOWN:
             return
@@ -402,12 +408,42 @@ class BondTestScreen(BaseScreen):
                 if py > SCREEN_HEIGHT - 16:
                     break
 
+        # THE LOG (Kyle, 4 Dec 2026: "can we have a log we can scroll through"): every line whole, wrapped, newest at
+        # the bottom; the mouse wheel over it scrolls back through the last LOG_KEEP lines
         log = [(rid, t) for rid, t in rm.log] or list(bm.log)
-        rows_left = max(1, (SCREEN_HEIGHT - 16 - ly) // 18)
-        for rid, text in log[-rows_left:]:
+        font = self.renderer._get_font(font_size=13)
+        width = half - 24
+        rows = []
+        for rid, text in log:
             who = bm.name_of(rid).split()[0] if rid else "News"
-            self._fit(screen, f"{who}: {text}", 40 + half, ly, half - 10, 13, (220, 220, 225))
-            ly += 18
+            cur, first = "", True
+            for w in f"{who}: {text}".split():
+                trial = f"{cur} {w}" if cur else w
+                if cur and font.size(trial)[0] > width - (0 if first else 16):
+                    rows.append((cur, first))
+                    cur, first = w, False
+                else:
+                    cur = trial
+            if cur:
+                rows.append((cur, first))
+        self.log_rect = pygame.Rect(40 + half, ly, half - 10, SCREEN_HEIGHT - 16 - ly)
+        fit = max(1, self.log_rect.height // 17)
+        self.log_scroll = min(self.log_scroll, max(0, len(rows) - fit))
+        end = len(rows) - self.log_scroll
+        for text, first in rows[max(0, end - fit):end]:
+            self.renderer.draw_text(screen, text, (40 + half + (0 if first else 16), ly), font_size=13,
+                                    color=(220, 220, 225) if first else (190, 190, 200))
+            ly += 17
+        if len(rows) > fit:
+            # a thin bar on the right: where in the log you are
+            track = pygame.Rect(self.log_rect.right - 4, self.log_rect.y, 3, self.log_rect.height)
+            pygame.draw.rect(screen, (50, 54, 70), track)
+            h = max(16, track.height * fit // len(rows))
+            top = track.y + (track.height - h) * (end - fit) // max(1, len(rows) - fit)
+            pygame.draw.rect(screen, (214, 180, 96), (track.x, top, 3, h))
+            if self.log_scroll:
+                self.renderer.draw_text(screen, f"{self.log_scroll} lines up; scroll down for the newest",
+                                        (40 + half, self.log_rect.bottom + 1), font_size=11, color=(150, 150, 165))
 
     def _fit(self, screen, text, x, y, width, size, color):
         """One line, cut to fit the width it's given, measured in the font it's drawn in."""
