@@ -363,9 +363,10 @@
           "stat_mods": {
             "magic_damage_taken_pct": -10.0
           },
-          "on_target": false
+          "on_target": true
         }
-      }
+      },
+      "_fix": "4 Dec 2026 (Kyle on Ancestral Healing: 'should be on target'): the same self-instead-of-target workaround, now landing on whoever the heal or cleanse reached."
     },
     {
       "talent_id": "paladin_holy_holy_shock",
