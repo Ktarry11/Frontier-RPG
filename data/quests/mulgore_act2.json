@@ -1,0 +1,520 @@
+{
+  "quests": [
+    {
+      "quest_id": "mq2_the_war_captain",
+      "title": "The War-Captain",
+      "giver_npc_id": "et_thrall",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Orgrimmar sent down fresh grunts in the night, and a war-captain I asked for by name. Grenna Splitjaw held the Barrens road for three years with fewer warriors than she wanted and more raiders than anyone believed. She doesn't like waiting, which is exactly why she's here, because the waiting is over. Every road south runs past Brambleblade Ravine, and the quillboar in it have to be broken before an army can pass. Go and find her at the Horde's tents, and tell her I said you're the one she'll be working with. Expect her to judge you before she says hello.",
+      "objectives": [
+        {
+          "type": "story",
+          "label": "Report to War-Captain Grenna Splitjaw at the Horde camp"
+        }
+      ],
+      "accept_text": "Grenna doesn't salute and she doesn't flatter anyone. If she gives you a job straight away, take it as the compliment it is.",
+      "turn_in_text": "So you're the one Thrall keeps talking about.\n\nMy own mind gets made up by me, if it's all the same to you. Three years I held a road with half the grunts it needed, and I didn't do it by trusting people on someone else's word. Sit with me a moment before we go anywhere. Whoever stands next to me in that ravine, I'd like to know them first.",
+      "next_quest_id": "mq2_sit_with_grenna",
+      "turn_in_npc_id": "et_grenna",
+      "requires_quests": [
+        "mq_the_turn"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_sit_with_grenna",
+      "title": "Sit with Grenna",
+      "giver_npc_id": "et_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Most people in this camp have been here for months, and I've been here since yesterday, so you'll forgive me if I skip the pleasantries. The Warchief says you held the west gate. That's a good start, and it's the only thing I know about you so far. Ask me what you want to know about me, and I'll answer it straight. Then I'll know whether you ask good questions, and that tells me more than any story about a gate.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_road",
+            "why_volunteer",
+            "the_ravine"
+          ]
+        }
+      ],
+      "accept_text": "Sit wherever you like. The grunts won't mind, since they've all decided you're lucky and they're hoping it rubs off.",
+      "turn_in_text": "You'll do, and I don't say that often.\n\nThe ravine first, then its chieftain, and then the road south is ours to take. Most of my grunts have never fought anything like what's in there. Neither have I, but I've never let that stop me, and I'm not going to start now.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_the_war_captain"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_the_ravines_teeth",
+      "title": "The Ravine's Teeth",
+      "giver_npc_id": "et_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Brambleblade Ravine is a canyon with one way in, and the quillboar have grown that way shut with thorn and with bodies. The Ravine Thornguards stand in the mouth, armoured in bark they've grown themselves, and the Brambleblade Ravagers run the slopes above them and drop on anyone who looks up. On the Barrens road we broke raiders by killing whoever held the gate, and this is no different. Thin the thornguards and the ravagers until the mouth stands open. After that I'll know how many of them we're facing, and so will they.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ravine Thornguard",
+          "count": 6,
+          "zone": "quillboar_ground"
+        },
+        {
+          "type": "kill",
+          "target": "Brambleblade Ravager",
+          "count": 6,
+          "zone": "quillboar_ground"
+        }
+      ],
+      "accept_text": "Watch the slopes, not the gate. The ravagers wait till you've committed to the thornguards, and then they come down screaming.",
+      "turn_in_text": "The mouth's open, and my scouts walked in and out again without a scratch on them.\n\nThey saw the den at the bottom of the ravine, and the chieftain in it, and the bramble he's grown over himself. Hesk Thornmaw has held that ravine since before the eclipse. Now he's grown into something that won't fit back out through the mouth, which suits me fine.",
+      "next_quest_id": "mq2_hesk_thornmaw",
+      "requires_quests": [
+        "mq2_sit_with_grenna"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_hesk_thornmaw",
+      "title": "Hesk Thornmaw",
+      "giver_npc_id": "et_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Chieftain Hesk Thornmaw sits in his den at the bottom of the ravine, under a bramble so old the quillboar pray to it. Every warband on these plains answers to him, and when Trask fell it was Hesk who sent the rest of them against our wall. He won't come out, so you'll go in, and my grunts will hold the mouth behind you. His guard will meet you first, and then he'll come out of that bramble himself with something grown on his back. Kill him in his den. When the plains hear he's dead, the road south goes quiet for the first time in three years.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq2_hesk_thornmaw",
+          "count": 1,
+          "label": "Kill Chieftain Hesk Thornmaw in his den"
+        }
+      ],
+      "accept_text": "Kill whatever's grown on his back before you turn to him. It feeds him while it lives, and you'll be swinging at a wall.",
+      "turn_in_text": "Hesk is dead, and the ravine's quiet, and my grunts are carving his tusks into something ugly.\n\nI'll tell the Warchief myself, because I'd like to see his face when I do. Get some rest if you can. The sergeant at the west gate sent a runner a moment ago, and the runner looked like he'd seen a ghost, so I doubt you'll get it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_the_ravines_teeth"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_the_man_at_the_gate",
+      "title": "The Man at the Gate",
+      "giver_npc_id": "et_gate_sergeant",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Something walked out of the dark toward the west gate tonight, alone, and every bow on the wall was drawn on it. It was a tauren, gaunt as a winter wolf, with a great horn slung across his back and a spear he never raised. My braves came a breath away from loosing, and he stood there and let them. He won't give his name, and he won't speak to me at all. He asked for Elder Longtread, once, in a voice like gravel, and then he sat down in the dirt outside the gate to wait. Go and bring the elder, because I'm not opening that gate on my own judgement.",
+      "objectives": [
+        {
+          "type": "story",
+          "label": "Bring Elder Longtread to the stranger at the west gate"
+        }
+      ],
+      "accept_text": "Don't go out to him yourself. He hasn't threatened anyone, but I've seen dead things sit and wait like that, and some of them were patient.",
+      "turn_in_text": "A stranger at the gate asking for me by name, and the sergeant won't open it.\n\nWalk with me, and keep your hand off your weapon. Few tauren are left who'd come to this camp out of the dark, and fewer still who know my name. If it's who I think it is, I'll need someone beside me who wasn't there three years ago.",
+      "next_quest_id": "mq2_torvah_gloomwalker",
+      "turn_in_npc_id": "et_longtread",
+      "requires_quests": [
+        "mq2_hesk_thornmaw"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_torvah_gloomwalker",
+      "title": "Torvah Gloomwalker",
+      "giver_npc_id": "et_longtread",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "His name is Torvah Gloomwalker, and three years ago I sang him into the earth with the rest of the dead, because nobody had seen him since the bluffs fell. He's let us bring him in, and he's sitting by the gate with his back to the wall, and he's said perhaps twenty words since. He carries a war horn on his back that I've never seen before, and he won't say where he got it. Ask me what you want to know about him, and I'll tell you everything I can. Be warned that it isn't much, and none of it explains the man sitting by that gate.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "who_he_was",
+            "the_silence",
+            "the_horn"
+          ]
+        }
+      ],
+      "accept_text": "Don't stare at him while we talk. He knows we're talking about him, and he hasn't decided yet whether he minds.",
+      "turn_in_text": "That's all I have, and I've told it to nobody else.\n\nHe's asked to speak with you, which surprised me more than his coming back. He calls himself the Unbroken Horn, as though he were a whole war band, and I think he means to become one. Whatever he wants from you, he'll ask plainly, and I doubt he'll tell you why. Go gently with him, and go carefully too.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_the_man_at_the_gate"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_a_living_specimen",
+      "title": "A Living Specimen",
+      "giver_npc_id": "et_merrit",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Dark Lady's samples from Red Rocks were very informative, and I thank you for them. Ash and linen only tell you what something was, though, and never what it's doing now. An Unrested Brave still walks its circle, and if I could watch one walking, I could learn what calls it. Take these chains out to the burial ground and bind one, gently if you can. Most of them will fall apart before you've finished, so keep trying until one holds. Please don't tell the young man from the Pale Flame where you're going, because he'll want to come.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq2_bound_brave",
+          "count": 1
+        }
+      ],
+      "accept_text": "The chains are blessed, by a priest of the Light, which amuses me more than it should. They'll hold an unrested where rope won't.",
+      "turn_in_text": "Oh, look at it, still walking, even on the lead.\n\nI'll need a cage, and a quiet corner, and a great deal of time. The trouble is that Danny Whitlock saw you bring it in, and he's on his way over here now with a look on his face. He'll ask you for it, and so will I, and only one of us can have it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq_the_turn"
+      ],
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "mq2_merrits_chains",
+            "name": "Merrit's Blessed Chains",
+            "description": "Fine iron chains, blessed by a priest of the Light at the request of a Forsaken apothecary. The links are cold, and they hum faintly near the dead.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_for_the_apothecary",
+      "title": "For the Apothecary",
+      "giver_npc_id": "et_merrit",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Danny means well, and he's right that the brave was a person once, and I won't insult you by pretending otherwise. What walks in that cage now isn't the brave. Every unrested on these plains is a question, and this is the only one we've ever been able to sit down and ask. If I learn what calls them, the Dark Lady's people can learn to answer it, and the next brave who dies out there might be allowed to stay dead. Give it to me, and I'll treat it more carefully than anything I've ever studied. That's a promise, and I don't make many.",
+      "objectives": [
+        {
+          "type": "story",
+          "label": "Give the bound brave to Apothecary Merrit"
+        }
+      ],
+      "accept_text": "Danny won't thank you for this. He'll forgive you, though, sooner than he'll forgive me, so don't worry too much about it.",
+      "turn_in_text": "Thank you, truly.\n\nI'll keep notes on everything it does, and when I understand it, I'll tell you before I tell anyone, even the Dark Lady. She'll forgive me that. Go and find Danny when you can. He shouldn't be on his own tonight, and I'm the last person in this camp he'd want comforting him.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_a_living_specimen"
+      ],
+      "excludes_quests": [
+        "mq2_a_clean_death"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_a_clean_death",
+      "title": "A Clean Death",
+      "giver_npc_id": "et_danny",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Please hear me out before you give that thing to the apothecary. That was somebody's son, or somebody's father, and the people at Red Rocks buried him with every rite they had, and he still can't rest. The Order puts down what can't think, quickly and kindly, and that's the whole reason I walked out of the Crusade. Putting him in a cage so somebody can watch him walk in circles isn't kind, whatever Merrit learns from it. Let me do it, here, with the prayer said properly. You brought him back, so it's your call, and I'll stand by whatever you decide.",
+      "objectives": [
+        {
+          "type": "story",
+          "label": "Let Danny give the bound brave a clean death"
+        }
+      ],
+      "accept_text": "Thank you for even asking me. Back home nobody ever asked, they'd just do whatever they thought was best and tell me afterwards.",
+      "turn_in_text": "He's still now, and he's facing west, toward Red Rocks, where he walked all those circles.\n\nThe prayer got said twice, once for him and once for whoever buried him. Merrit's angry, but he was polite about it, which almost made it worse. Tonight this goes in the letter. My mom would have done the same, and I'd like her to know I did too.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_a_living_specimen"
+      ],
+      "excludes_quests": [
+        "mq2_for_the_apothecary"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_anchors_again",
+      "title": "Anchors, Again",
+      "giver_npc_id": "et_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Grand Magister's door needs a second anchor, and the second anchor needs twice the crystal the first did, because the far side is further than anyone measured. Chief Liquidator Bondar will tell you that's the chasm warning us, and she's told the council so twice this week. A coward measures a door and calls it a wound, and a magister walks through it. The Riftlit Scavengers on the Torn Edge are still chewing the best stone this camp will ever see. Bring me their crystal, and wrap it well, because the hum gets worse the more of it you carry together.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq_rift_crystal",
+          "count": 8
+        }
+      ],
+      "accept_text": "Bondar will try to stop you on the way back. Be polite, keep walking, and she'll shout at me instead.",
+      "turn_in_text": "Good, these are better than the last batch, and warmer.\n\nAnd here she comes, of course, straight across the camp with her readings in her fist. Stand there a moment, would you? She shouts less when there's a witness, and I'd like to finish this sentence before she starts. The door will open, Halyna, whatever your needles say.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq_the_turn"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_paths_in_the_dark",
+      "title": "Paths in the Dark",
+      "giver_npc_id": "et_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Back on Earth I spent nine years finding hikers who'd walked off the trail in the Japanese Alps, and I've never once been lost myself. Here I'm the only person in camp who still sleeps through the night, and every night I walk these plains in my dreams. Dr. Sandvik thinks I'm mapping something, and she's asked me to check. Three places keep coming back: a kodo standing up out of the ground, a tent torn clean in two near the edge, and a handprint on a stone where the road goes west into nothing. If they're real, I'd like to know before I go to sleep again tonight.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quillboar_ground",
+          "target_x": 136,
+          "target_y": 78,
+          "radius": 4,
+          "label": "Find the kodo standing up out of the ground"
+        },
+        {
+          "type": "explore",
+          "target": "quillboar_ground",
+          "target_x": 134,
+          "target_y": 44,
+          "radius": 4,
+          "label": "Find the tent torn in two near the Torn Edge"
+        },
+        {
+          "type": "explore",
+          "target": "quillboar_ground",
+          "target_x": 14,
+          "target_y": 116,
+          "radius": 4,
+          "label": "Find the handprint on the stone where the road goes west"
+        }
+      ],
+      "accept_text": "Don't touch anything you find out there. In the dreams I never do, and I'd like to keep it that way.",
+      "turn_in_text": "All three, exactly where I walked them.\n\nThat's either very good news or very bad news, and Dr. Sandvik can't decide which. The map in my head is right, which means I can find a way through these plains nobody else can. It also means something's showing it to me, and I'd love to know why. There's one more place, and I'd like you with me when I see it.",
+      "next_quest_id": "mq2_the_lookout",
+      "requires_quests": [
+        "mq_the_turn"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_the_lookout",
+      "title": "The Lookout",
+      "giver_npc_id": "et_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every dream ends in the same spot, on a ledge out over the chasm, and every time I wake up before I can see what's across it. It's the furthest point north along the Torn Edge, where the ground runs out over nothing. Rescue work teaches you that the best view of a valley is the one from the ridge across from it. Go out to the ledge and look, properly, at everything on the far side. Then come back and tell me whether the view matches the one I keep almost seeing.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "quillboar_ground",
+          "target_x": 90,
+          "target_y": 20,
+          "radius": 2,
+          "label": "Look out over the chasm from the ledge on the Torn Edge"
+        }
+      ],
+      "accept_text": "Stay back from the lip. The ground's thinner than it looks out there, and nobody's come back from that fall to say how deep it goes.",
+      "turn_in_text": "Fires, across the chasm, in Bloodhoof, and the bluffs behind them black against the black sun.\n\nThat's what I almost see, every night. Nothing crosses that chasm, not from here, and not anywhere along the edge that I've walked in my sleep. The only way round is south, through Narache, and I can lead people through the plains to get there. Tell the Warchief, because I don't think he'll believe it from me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_paths_in_the_dark"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_what_answers_the_bear",
+      "title": "What Answers the Bear",
+      "giver_npc_id": "et_sylvorin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Forty years I've worn the bear in Felwood, and I've never once been afraid of it until I came here. When I reach for that shape on these plains, something in the red growth reaches back, and it's glad to see me. The Arch Druid's cuttings told her what the growth is, and now I need to know what it wants. The Bramblesows carry it raw on their backs, and the Bramble Horrors grow a heart of dark wood when it takes them over completely. Bring me cuttings off the sows and the heartwood out of the horrors. When I hold the two side by side, I'll know whether what answers me is hungry or only lonely.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq_growth_cutting",
+          "count": 6
+        },
+        {
+          "type": "fetch",
+          "target": "mq2_horror_heartwood",
+          "count": 4
+        }
+      ],
+      "accept_text": "Kill the horrors before they kneel. When they kneel, they're rooting, and the heartwood goes down into the ground with them.",
+      "turn_in_text": "It's hungry, and it's lonely too, and it knows my name.\n\nNot the name the Arch Druid calls me, the one the bear has, which nobody alive has ever said out loud. I'm going to sit by the fire for a while, and I'd be glad of company. You don't have to say anything at all.",
+      "next_quest_id": "mq2_sit_with_sylvorin",
+      "requires_quests": [
+        "mq_the_turn"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_sit_with_sylvorin",
+      "title": "Sit with Sylvorin",
+      "giver_npc_id": "et_sylvorin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Arch Druid thinks I should talk about what the growth said to me, and she's usually right about such things. Felwood taught me to keep my fears to myself, because a warden who's afraid makes the whole grove afraid. Most of my life I've spent among trees, and they never once asked me how I felt. You seem the sort who'll listen without making a fuss of it. Sit down, ask me what you like, and I'll tell you what I can.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "felwood",
+            "the_bear",
+            "what_the_growth_said"
+          ]
+        }
+      ],
+      "accept_text": "The tea's bitter on purpose. It keeps you awake, and out here that's a kindness, whatever Ingrid says.",
+      "turn_in_text": "Thank you for sitting with an old warden.\n\nI'll keep the bear shut away for as long as we're on these plains, and I'll fight in this old skin instead. It's slower, but it's mine. Keep an eye on me out there, if you would, and if I ever reach for the bear without meaning to, stop me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_what_answers_the_bear"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_stand_or_go_home",
+      "title": "Stand or Go Home",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're the one Longtread sent, and you held the wall, and you killed Hesk in his den. Those were all good things to do, but none of them were mine. Out at Red Rocks something walks among the dead that the other dead step aside for, an elder wrapped in grave linen with a crown of bone. They call it The Torn Elder. Find it and kill it, and don't come back to me until it's done. If you can stand in front of that, you can stand beside the Horn. If you can't, go home, and nobody here will think less of you, least of all me.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Torn Elder",
+          "count": 1,
+          "zone": "quillboar_ground"
+        }
+      ],
+      "accept_text": "It walks at the heart of the burial ground when it walks at all. Hunt it, and it'll come out to meet you.",
+      "turn_in_text": "It's dead, then, and you're still standing.\n\nYou'll want to know why that one, and I won't tell you, so don't ask. The Horn takes anyone who'll stand. You'll stand, so you're the Horn's now, for as long as you want to be.",
+      "next_quest_id": "mq2_marked_with_a_broken_horn",
+      "requires_quests": [
+        "mq2_torvah_gloomwalker"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_marked_with_a_broken_horn",
+      "title": "Marked With a Broken Horn",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's gear out on these plains with a broken horn burned into it, bracers and buckles and spear heads, and the quillboar have taken most of it for their own. The Palemane Husks wear it for luck, and the Brambleblade Ravagers wear it because it's hard and it fits. Every piece belongs to the Horn, and the Horn wants it back. Cut it off them and bring it to me. Don't clean it, and don't ask me whose it was.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq2_broken_horn_gear",
+          "count": 6
+        }
+      ],
+      "accept_text": "Some of it's been worn so long the quillboar have grown round it. Cut wide, and don't worry about the boar.",
+      "turn_in_text": "That's enough of it.\n\nI'll keep this one, the bracer with the notch in it. The rest goes in the fire by the gate, where it can't be taken again. Don't look at me like that, there's nothing to say about it.",
+      "next_quest_id": "mq2_the_old_wolf",
+      "requires_quests": [
+        "mq2_stand_or_go_home"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_the_old_wolf",
+      "title": "The Old Wolf",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "On Palemane Rock there's a wolf older than the quillboar who live there, grey to the muzzle and the size of a kodo calf. The Palemane call it Old Palemane and leave it meat, and it's never once been hunted down. It should have died years ago, and the eclipse won't let it. Kill it, and bring me its pelt. It won't come out for anyone who's afraid of it, so don't be.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Palemane",
+          "count": 1,
+          "zone": "quillboar_ground"
+        }
+      ],
+      "accept_text": "It always knows where you are before you know where it is. Walk in like you belong there, and it'll show itself.",
+      "turn_in_text": "The pelt's thick, even now.\n\nI'll keep half of it and burn the other half on the pyre by the gate, and you won't ask me why, and I won't tell you. The Horn's taking you south with the rest of them. Go and hear what the Warchief has to say, because he's sent for every leader in camp, and for me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_marked_with_a_broken_horn"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq2_the_road_south",
+      "title": "The Road South",
+      "giver_npc_id": "et_thrall",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keiko's maps, the ledge on the Torn Edge and Hesk's empty den have settled the argument the council's been having for a month. Nothing crosses the chasm from this side. Velanthe's door can carry a handful of us when it opens, but never an army, and an army is what Bloodhoof will need. So we go south through Narache, all of us, with Keiko leading the way through the plains, and the Unbroken Horn walking in front. Sit down and ask me what you need to. When you stand up, we march.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_door_wont_carry_us",
+            "keikos_road",
+            "the_horn_goes_first"
+          ]
+        }
+      ],
+      "accept_text": "Ask me plainly, the way you always have. The other leaders are listening from the door, and they'd like to hear the answers too.",
+      "turn_in_text": "Then it's decided, and the camp knows it.\n\nThe road to Bloodhoof goes through Narache, and Narache is full of demons. We'll go anyway, and we'll go together, and we'll go soon. Rest while you can, because the next time you sleep, it'll be under Narache's sky, if you sleep at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq2_the_lookout",
+        "mq2_the_old_wolf",
+        "mq2_sit_with_sylvorin",
+        "mq2_anchors_again"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    }
+  ]
+}

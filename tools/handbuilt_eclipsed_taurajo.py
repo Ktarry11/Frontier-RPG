@@ -7,8 +7,8 @@ and generals". So the camp was rebuilt at 96x80 and no longer copies Camp T's fo
 
   - TEN FACTION CAMPS round the council fire, each its own pocket: the leader at their tent's door, their general or
     ally beside them, two of the faction's own guards, and the faction's banners and fixtures. The five Act 2 allies
-    (war-captain, apothecary, magister, scout, druid) have a spot kept in their leader's camp (ACT2_SPOTS) and stand
-    there once Act 2 names them. Sasha stands out on the Quillboar Ground, so Halyna's camp keeps his crew's kit.
+    (Grenna, Merrit, Caelith, Keiko, Sylvorin) stand in their leaders' camps once the Turn is done, and Torvah at his
+    burnt tent by the wall once Hesk falls. Sasha stands out on the Quillboar Ground, so Halyna's camp keeps his crew's kit.
   - the quarters: the Horde and the tauren north round the council lodge; the Aetherians and the Sunreach east; the
     Earthborn orders along the south; the Dawn and the Forsaken by the wall and its pyres; the Emerald camp beside
     the infirmary and the spring.
@@ -134,6 +134,10 @@ NPC_POSITIONS = {
     "et_halyna": (38, 64), "et_guard_lq_1": (34, 66), "et_guard_lq_2": (42, 66),
     "et_rory": (54, 64), "et_danny": (60, 63), "et_guard_pf_1": (51, 66), "et_guard_pf_2": (57, 66),
     "et_ingrid": (68, 62), "et_guard_wk_1": (64, 64), "et_guard_wk_2": (72, 63),
+    # ---- Act 2 (docs/mulgore_act2_plan.md): the five new allies in their leaders' camps (arriving after the Turn), and
+    # Torvah Gloomwalker alone at his burnt tent by the wall (arriving after Hesk falls)
+    "et_grenna": (73, 25), "et_merrit": (27, 31), "et_caelith": (76, 35), "et_keiko": (75, 62),
+    "et_sylvorin": (32, 61), "et_torvah": (13, 22),
     # ---- the wall
     "et_gate_sergeant": (11, 37),
     # ---- the services, by the east gate
@@ -143,13 +147,6 @@ NPC_POSITIONS = {
     "pt_et_herbs": (56, 49), "pt_et_enchant": (60, 49), "pt_et_wood": (64, 49), "pt_et_hide": (68, 49),
     "pt_et_smith": (72, 49), "pt_et_engineer": (76, 49), "pt_et_cook": (80, 49),
 }
-#: where the five Act 2 allies will stand, in their leader's camp (not placed until Act 2 names them; kept clear of
-#: props now so they fit later)
-ACT2_SPOTS = {
-    "thrall_war_captain": (73, 25), "sylvanas_apothecary": (27, 31), "velanthe_magister": (76, 35),
-    "ingrid_scout": (75, 62), "aelyra_druid": (32, 61),
-}
-EXTRA_NPC_XY = list(ACT2_SPOTS.values())
 CHESTS = []
 
 #: the gate is the gap in the palisade at y 37 to 43
@@ -278,14 +275,17 @@ def dress(L):
     B("ae_soldier_tent", 80, 15, 4, nudge=2)
     B("dw_canvas_tent", 40, 72, 4, nudge=2)
     B("tl_research_tent", 70, 71, 4, nudge=2)
-    B("ek_command_tent", 15, 22, 4, nudge=2)
+    # THE UNBROKEN HORN (Act 2): Torvah's burnt tent by the wall, one fire, nobody else's banners
+    B("tau_tent_burned", 12, 20, 5, nudge=1)
+    D("vot_fire_pit", 17, 22, 2, solid=False)
+    P("br_tauren_totem", 8, 22, 6)
     # the corral where the war kodos are kept, south-east behind the row
     B("taurajo_stables", 84, 62, 6, nudge=2)
     P("br_hitching_trough", 78, 60, 3)
 
     # ================================================================= what grew here is dead
     P("br_kodo_skeleton", 36, 73, 4)
-    for (x, y) in [(10, 18), (86, 16), (12, 70), (90, 56), (40, 12), (58, 74)]:
+    for (x, y) in [(20, 8), (86, 16), (12, 70), (90, 56), (40, 12), (58, 74)]:
         P("br_dead_tree_vulture", x, y, 7)
     for (x, y) in [(16, 14), (80, 70), (24, 72), (90, 52), (56, 13)]:
         P("br_thorn_scrub", x, y, 3)

@@ -122,7 +122,7 @@ FIGHTS = {
         "objective": "mq_readings_at_the_lip", "where": "Sasha's post on the chasm's lip",
     },
     "mq_hold_the_wall": {
-        "zone": "Eclipsed Taurajo", "at": [7, 28], "radius": 2, "level": 61,
+        "zone": "Eclipsed Taurajo", "at": [8, 40], "radius": 2, "level": 61,
         "waves": [["Gorehide Brute", "Thornspitter", "Thornspitter"],         # h66: about 1.8 deaths over all three
                   ["Unrested Brave", "Unrested Brave", "Boneknit Kodo"],
                   ["Bramble Horror", "Fleshweaver Mystic", "Fleshweaver Mystic"]],
