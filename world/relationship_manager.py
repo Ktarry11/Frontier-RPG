@@ -77,6 +77,8 @@ GAP = 150.0
 STALE = 2
 #: ...except the newest one waiting, which still plays if it's no older than this
 STALE_LAST = 6
+#: lines kept for the Friendship Test's scrolling log (Kyle, 4 Dec 2026: "can we have a log we can scroll through")
+LOG_KEEP = 400
 
 #: the keys that can only happen between friends, so {name} is allowed in them
 NAMED = {"tease_quiet", "tease_talker", "tease_careful", "tease_bold", "tease_any", "tease_back",
@@ -441,7 +443,7 @@ class RelationshipManager:
         self.queue = self.queue[:3]
         for rid, text in out:
             self.log.append((rid, text))
-        self.log = self.log[-60:]
+        self.log = self.log[-LOG_KEEP:]
         return True
 
     def _chem_parts(self, a, b):
@@ -599,6 +601,7 @@ class RelationshipManager:
         self.queue = self.queue[:3]
         for rid, t in step["lines"]:
             self.log.append((rid, t))
+        self.log = self.log[-LOG_KEEP:]
         if r.sig_step == 0:
             # an arc opens with the two of them finding out where each other's from and what they
             # did, so the ordinary "where are you from" and "you speak Greek too" beats would only
