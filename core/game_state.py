@@ -141,6 +141,15 @@ class GameStateManager:
         self._prev_state = self.current_state
         self.current_state = new_state
         self._entered_state_fresh = True
+        # PANELS OPEN AND CLOSE (Kyle, 4 Dec 2026): the screen being left is kept for a moment and faded off the top
+        # of the one arriving (render, below), so a window eases in rather than popping
+        if self._prev_state != new_state and self.screen is not None and new_state not in self.NO_FADE:
+            try:
+                self._fade_from = self.screen.copy()
+                import time
+                self._fade_at = time.perf_counter()
+            except Exception:
+                self._fade_from = None
     
     @property
     def player(self):
@@ -644,3 +653,23 @@ class GameStateManager:
 
         if self.current_state in self.states:
             self.states[self.current_state].render(screen)
+        self._draw_fade(screen)
+
+    #: how long the screen just left takes to fade off the new one, in seconds
+    FADE_TIME = 0.16
+    #: states that arrive without the fade (the game's own cutscenes have their own pacing)
+    NO_FADE = frozenset()
+
+    def _draw_fade(self, screen):
+        old = getattr(self, "_fade_from", None)
+        if old is None:
+            return
+        import time
+        t = (time.perf_counter() - self._fade_at) / self.FADE_TIME
+        if t >= 1.0 or old.get_size() != screen.get_size():
+            self._fade_from = None
+            return
+        ease = 1 - (1 - t) ** 3                 # quick out of the old screen, settling into the new
+        old.set_alpha(int(255 * (1 - ease)))
+        screen.blit(old, (0, 0))
+        old.set_alpha(None)

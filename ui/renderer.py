@@ -20,6 +20,12 @@ from ui import theme
 FONT_SIZE_SMALL = 16
 
 
+
+def _mix(a, b, t):
+    """Colour a moved t of the way toward colour b."""
+    t = max(0.0, min(1.0, t))
+    return tuple(int(x + (y - x) * t) for x, y in zip(a[:3], b[:3]))
+
 class Renderer:
     """Shared UI drawing. Styled by ui/theme.py (Frontier Dark).
 
@@ -222,14 +228,49 @@ class Renderer:
         would undo the theme), it tints the FRAME while the body keeps the
         theme's gradient. A caller passing nothing gets the plain gold frame.
         """
-        self.draw_vgradient(screen, rect, theme.BTN_TOP, theme.BTN_BOTTOM)
-        pygame.draw.rect(screen, color or theme.FRAME, rect, 2)
+        # HOVER AND PRESS (Kyle, 4 Dec 2026: "Hover and click feel"): under the mouse a button eases into a lighter
+        # body, a brighter frame and a soft gold glow round it; held down, it sinks a pixel and darkens. The ease is
+        # kept per button, so moving across a row of them reads as light following the pointer.
+        rect = pygame.Rect(rect)
+        h = self._hover_amount(rect)
+        down = h > 0.5 and pygame.mouse.get_pressed()[0]
+        if h > 0.02:
+            glow = pygame.Surface((rect.w + 12, rect.h + 12), pygame.SRCALPHA)
+            for i, a in enumerate((26, 44, 70)):
+                pygame.draw.rect(glow, (*theme.ACCENT, int(a * h)), glow.get_rect().inflate(-4 * i, -4 * i),
+                                 border_radius=6)
+            screen.blit(glow, (rect.x - 6, rect.y - 6))
+        body = rect.move(0, 1) if down else rect
+        top = _mix(theme.BTN_TOP, theme.BTN_TOP_HOVER, h)
+        bottom = _mix(theme.BTN_BOTTOM, theme.BTN_BOTTOM_HOVER, h)
+        if down:
+            top, bottom = _mix(top, (0, 0, 0), 0.25), _mix(bottom, (0, 0, 0), 0.25)
+        self.draw_vgradient(screen, body, top, bottom)
+        pygame.draw.rect(screen, _mix(color or theme.FRAME, theme.FRAME_SELECTED, h * 0.6), body, 2)
         pygame.draw.line(screen, theme.FRAME_INNER,
-                         (rect.x + 3, rect.y + 2), (rect.right - 4, rect.y + 2))
+                         (body.x + 3, body.y + 2), (body.right - 4, body.y + 2))
 
-        text_surface = self.font_normal.render(text, True, text_color or theme.TEXT)
-        text_rect = text_surface.get_rect(center=rect.center)
+        text_surface = self.font_normal.render(text, True, _mix(text_color or theme.TEXT, (255, 248, 230), h * 0.5))
+        text_rect = text_surface.get_rect(center=body.center)
         screen.blit(text_surface, text_rect)
+
+    def _hover_amount(self, rect):
+        """0..1, eased toward 1 while the mouse is over rect and back to 0 when it leaves (about a tenth of a second)."""
+        import time
+        now = time.perf_counter()
+        key = (rect.x, rect.y, rect.w, rect.h)
+        states = self.__dict__.setdefault("_hover", {})
+        value, last = states.get(key, (0.0, now))
+        if now - last > 0.5:
+            value = 0.0                     # not drawn for a while: a fresh screen starts unlit
+        want = 1.0 if rect.collidepoint(pygame.mouse.get_pos()) else 0.0
+        step = min(1.0, (now - last) / 0.09)
+        value += (want - value) * step if want < value else min(want - value, step)
+        states[key] = (value, now)
+        if len(states) > 600:
+            for k in [k for k, (_v, t) in states.items() if now - t > 2.0]:
+                del states[k]
+        return value
     
     def draw_character_box(self, screen, char, pos):
         """Draw a character representation (placeholder)."""
