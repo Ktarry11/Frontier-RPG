@@ -5638,11 +5638,17 @@ def _load_saved_world(key):
     path = _CACHE_DIR / f"world_{key}.pkl.z"
     if not path.exists():
         return None
+    import gc
+    was = gc.isenabled()
+    gc.disable()                                # see world/ready_world.load: the collector was half the load
     try:
         return pickle.loads(zlib.decompress(path.read_bytes()))
     except Exception as e:                      # a half-written or old file: build fresh instead
         print(f"[world] saved world unreadable ({e}); building fresh")
         return None
+    finally:
+        if was:
+            gc.enable()
 
 
 def _save_world(key, zones):
@@ -5665,8 +5671,9 @@ def _save_world(key, zones):
 # actually read (the project's own modules it ran, and every data file it opened) to .cache/world_deps.json, and
 # the next launch keys on those files and the tile art alone. No list yet, or an unreadable one: the old wide key.
 _DEPS_PATH = _CACHE_DIR / "world_deps.json"
-#: modules that are the game's screens and state, not the world: loaded before the build, never read by it
-_DEPS_SKIP_MODS = ("ui.", "core.")
+#: modules that are the game's screens and state, not the world: loaded before the build, never read by it (the zone
+#: manager and its ready-world cache run after the build, and key on their own files: world/ready_world.py)
+_DEPS_SKIP_MODS = ("ui.", "core.", "world.ready_world", "world.zone_manager")
 #: data folders no map is built from: quests, gear, factions, balance, talk, classes and the trades
 _DEPS_SKIP_DATA = tuple(f"data/{d}" for d in (
     "saves", "_saves_qa_backup", "quests", "items", "factions", "atlas", "balance", "banter", "abilities", "talents",
@@ -5757,6 +5764,17 @@ def _build_recording_deps():
     return zones
 
 
+#: True while a launch is building the world rather than loading it
+BUILDING = False
+
+
+def current_key():
+    """The saved world's key as things stand, without loading it (world/ready_world.py keys on it)."""
+    if _os.environ.get("FRONTIER_NO_ZONE_CACHE"):
+        return None
+    return _deps_key() or _world_key()
+
+
 def create_all_zones():
     """Every map in the game: the saved copy when nothing that builds it has changed, otherwise built fresh and
     saved (see the note above)."""
@@ -5767,6 +5785,8 @@ def create_all_zones():
     if zones is not None:
         return zones
     print("[world] building the world (this happens once after an update; later launches load it in seconds)")
+    global BUILDING
+    BUILDING = True                             # the loading screen says so (main.py)
     zones = _build_recording_deps()
     _save_world(_deps_key() or _world_key(), zones)
     return zones
