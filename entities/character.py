@@ -564,7 +564,7 @@ class Character(StatusEffectMixin):
             "Tinker": {  # Mail, Agi/Int hybrid, Rounds
                 "strength": 8, "stamina": 12, "intellect": 14, "spirit": 9, "agility": 15
             },
-            "Runemaster": {  # Cloth, hybrid Int(Glyphic)/Agi(Engravement/Riftblade), Mana+Runes
+            "Runemaster": {  # Leather (Kyle, 5 Dec 2026), hybrid Int(Glyphic)/Agi(Engravement/Riftblade), Mana+Runes
                 "strength": 8, "stamina": 11, "intellect": 15, "spirit": 10, "agility": 13
             },
             "Primalist": {  # Plate (Kyle, 12 Nov 2026), Strength (melee) / Intellect (Geomancy) hybrid
