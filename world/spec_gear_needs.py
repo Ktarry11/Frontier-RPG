@@ -9,7 +9,7 @@ intellect. It is useless for:
 
     Shaman          mail,  int_caster   - but Enhancement is a melee agility spec
     Starcaller      plate, int_caster   - but Moon Guard tanks and Warden is a melee weaver
-    Runemaster      cloth, int_caster   - and BOTH its melee specs really are intellect, in cloth
+    Runemaster      leather (Kyle, 5 Dec 2026), int_caster - and BOTH its melee specs really are intellect
     Witch Doctor    leather, agi_int    - but Voodoo is a pure caster and Shadowhunting is an archer
     Druid           leather, int_caster - but Feral is the agility cat-and-bear tree
 
@@ -155,11 +155,12 @@ SPEC_GEAR = {
         "derived: melee or tank on the class's own template"),
     "rogue_subtlety": ("leather", "agi_physical", "melee_dps",
         "derived: melee or tank on the class's own template"),
-    "runemaster_engravement": ("cloth", "int_caster", "melee_dps",
+    # Runemaster wears leather (Kyle, 5 Dec 2026: "Let's move them to leather").
+    "runemaster_engravement": ("leather", "int_caster", "melee_dps",
         "Kyle 29 Oct: 'runemaster is a melee int character'"),
-    "runemaster_glyphic": ("cloth", "int_caster", "ranged_dps",
+    "runemaster_glyphic": ("leather", "int_caster", "ranged_dps",
         "derived: ranged caster"),
-    "runemaster_riftblade": ("cloth", "int_caster", "melee_dps",
+    "runemaster_riftblade": ("leather", "int_caster", "melee_dps",
         "Kyle 29 Oct: 'runemaster is a melee int character'"),
     "shaman_elemental": ("mail", "int_caster", "ranged_dps",
         "derived: ranged caster"),
