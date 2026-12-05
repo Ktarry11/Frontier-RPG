@@ -2375,6 +2375,12 @@ class StatusEffectMixin:
             if proc.get("require_mechsuit") and not getattr(self, "current_mechsuit", False):
                 continue
 
+            # require_effect (T1 sets, Black Knight: "each parry brands the attacker, and your next Dawn Blade on it
+            # heals you"): fires only while this character carries that effect, and spends it when it fires
+            _need = proc.get("require_effect")
+            if _need and not any(getattr(e, "effect_id", None) == _need for e in self._effects()):
+                continue
+
             if effect.proc_icd_remaining > 0:
                 continue
 
@@ -2533,6 +2539,8 @@ class StatusEffectMixin:
                 pool = [a for a in (getattr(engine, "allies", None) or [])
                         if a is not None and a is not self
                         and getattr(a, "is_alive", lambda: True)()]
+                if spec.get("lowest"):          # the most hurt first (T1 sets: "onto the lowest other ally")
+                    pool.sort(key=lambda a: getattr(a, "current_health", 0) / max(1, getattr(a, "health", 1)))
                 pool = pool[:spec.get("max_targets", 3)]
                 for ally in pool:
                     if hasattr(ally, "heal"):
@@ -2843,6 +2851,58 @@ class StatusEffectMixin:
                     if _ok:
                         messages.append(f"{effect.name} triggers {cast_ability.name}! {cast_msg}")
                         fired_something = True
+
+            # refund_cost_pct (T1 sets, 5 Dec 2026: "your critical strikes have a 25% chance to refund 15% of that
+            # ability's cost"): part of what the triggering ability just cost comes back, in its own resource.
+            refund = proc.get("refund_cost_pct")
+            if refund and ability_id and hasattr(self, "ability_book") and hasattr(self, "gain_resource"):
+                _ab = self.ability_book.get_ability(ability_id)
+                if _ab is not None:
+                    try:
+                        _cost = _ab.talented_cost(self)
+                        _res = _ab._effective_resource_type(self)
+                    except Exception:                                  # noqa: BLE001
+                        _cost, _res = 0, None
+                    _back = int(round(_cost * refund))
+                    if _back > 0 and _res is not None and getattr(_res, "value", _res) != "health":
+                        got = self.gain_resource(_res, _back)
+                        if got:
+                            messages.append(f"{effect.name} refunds {got} {getattr(_res, 'value', _res)} to {self.name}.")
+                            fired_something = True
+
+            # empower (T1 sets): the named abilities' NEXT cast is cheaper, stronger, sure to crit or taunts every
+            # enemy, and the buff is spent by that cast (Ability.use). {"abilities": [...], "cost_pct": 1.0 (free),
+            # "damage_pct": 0.3, "crit": true, "taunts_all": true, "duration": 3}
+            emp = proc.get("empower")
+            if emp and hasattr(self, "apply_status_effect"):
+                _eff = StatusEffect(
+                    effect_id=f"empower_{emp.get('label', 'x').lower().replace(' ', '_')}", name=emp.get("name", effect.name),
+                    effect_type=EffectType.BUFF, duration=int(emp.get("duration", 3)),
+                    stat_mods={}, real_time_seconds=None)
+                _eff.empower = {k: v for k, v in emp.items() if k not in ("name", "duration")}
+                self.apply_status_effect(_eff)
+                messages.append(f"{effect.name} empowers {self.name}'s next {emp.get('label', 'ability')}!")
+                fired_something = True
+
+            # extend_buffs (T1 sets, Inspiration: "Ballad of Steel crits add 1 turn to every song you have running on
+            # the party"): every ally's effect from one of these abilities, cast by this character, lasts longer.
+            ext = proc.get("extend_buffs")
+            if ext:
+                ids = set(ext.get("abilities") or [])
+                turns = int(ext.get("turns", 1))
+                hit = 0
+                for ally in (getattr(engine, "allies", None) or [self]):
+                    for e in (getattr(ally, "active_effects", None) or []):
+                        src_id = getattr(e, "source_ability_id", None) or getattr(e, "effect_id", None)
+                        if src_id in ids and getattr(e, "duration", 0) and e.duration < 900:
+                            e.duration += turns
+                            hit += 1
+                if hit:
+                    messages.append(f"{effect.name} draws out {self.name}'s songs by {turns} turn{'s' if turns != 1 else ''}.")
+                    fired_something = True
+
+            if fired_something and _need:
+                self.active_effects = [e for e in self._effects() if getattr(e, "effect_id", None) != _need]
 
             if fired_something:
                 icd = proc.get("icd", 0)

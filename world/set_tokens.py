@@ -53,12 +53,13 @@ def roll(boss_name, rng=random):
              "sell_price": 0}]
 
 
-def _set_for(member):
-    """(set_id, definition) of the T0 set for this character's class, or (None, None)."""
+def _set_for(member, tier="T0"):
+    """(set_id, definition) of this tier's set for this character's class, or (None, None). T1 (5 Dec 2026) redeems
+    the same way T0 does, a token for a slot and an armour type."""
     from world import gear_sets
     cls = (getattr(member, "char_class", "") or "").lower()
     for set_id, definition in gear_sets.all_sets().items():
-        if definition.get("tier") == "T0" and definition.get("class", "").lower() == cls:
+        if definition.get("tier") == tier and definition.get("class", "").lower() == cls:
             return set_id, definition
     return None, None
 
@@ -73,7 +74,7 @@ def redeemable(player, party):
         if count_loot_items(player, token_id) <= 0:
             continue
         for member in members:
-            set_id, definition = _set_for(member)
+            set_id, definition = _set_for(member, t.get("tier", "T0"))
             if not definition or definition.get("armor_type") != t["armor_type"]:
                 continue
             versions = definition.get("variants") or {}
@@ -91,7 +92,7 @@ def redeem(player, token_id, member):
     from entities.loot_item import count_loot_items, remove_loot_items
     from world import gear_sets
     t = token(token_id)
-    set_id, definition = _set_for(member)
+    set_id, definition = _set_for(member, (t or {}).get("tier", "T0"))
     if t is None or count_loot_items(player, token_id) <= 0:
         return False, "You are not carrying that token."
     if not definition or definition.get("armor_type") != t["armor_type"]:

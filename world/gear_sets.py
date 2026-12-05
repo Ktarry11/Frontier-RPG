@@ -186,6 +186,29 @@ def active_procs(character):
             for need, bonus in bonuses_for(definition, version):
                 if n >= need and isinstance(bonus.get("proc"), dict):
                     out.append((f"set_{sid}_{need}", f"{definition.get('name', sid)} ({need})", bonus["proc"]))
+                # T1 (5 Dec 2026): a bonus may need two procs (a tank's block AND dodge, Grovekeeper's hit AND heal)
+                if n >= need:
+                    for i, p in enumerate(bonus.get("procs") or []):
+                        if isinstance(p, dict):
+                            out.append((f"set_{sid}_{need}_{i}", f"{definition.get('name', sid)} ({need})", p))
+    return out
+
+
+def active_effects(character):
+    """{key: total} of the talent-channel effects earned set bonuses carry (T1, 5 Dec 2026): per-ability damage,
+    healing, crit, cooldown, duration and cost (ability_<id>_*), in the units talents use. Folded into
+    Character.get_talent_effects, so a set's "Lava Burst deals 15% more" is read exactly where a talent's is."""
+    slots = getattr(getattr(character, "equipment", None), "slots", None) or {}
+    out = {}
+    for sid in {getattr(item, "set_id", None) for item in slots.values() if item is not None} - {None}:
+        definition = get(sid)
+        if not definition:
+            continue
+        for version, n in version_counts(character, sid).items():
+            for need, bonus in bonuses_for(definition, version):
+                if n >= need:
+                    for key, value in (bonus.get("effects") or {}).items():
+                        out[key] = out.get(key, 0) + value
     return out
 
 

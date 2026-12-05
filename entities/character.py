@@ -858,6 +858,14 @@ class Character(StatusEffectMixin):
             pass
         # RUNES ON THE SOUL (world/runes.py): the same pool, so every formula that reads a talent
         # key reads a rune's too.
+        # T1 SET BONUSES that change one ability (world/gear_sets.active_effects): read where a talent's are
+        try:
+            from world.gear_sets import active_effects as _set_effects
+            for key, value in _set_effects(self).items():
+                if isinstance(totals.get(key, 0), (int, float)):
+                    totals[key] = totals.get(key, 0) + value
+        except Exception:
+            pass
         if getattr(self, "soul_runes", None):
             try:
                 from world.runes import effects as _rune_effects
