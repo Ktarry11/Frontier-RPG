@@ -165,5 +165,7 @@ Kyle: "then make sure things are different bro. Do we have agi 2H? Do we support
   pally gear"). world/spec_gear_needs had all four Primalist specs in mail, now fixed. Nobody wears mail
   strength/intellect, so the two pieces sent there went back: the Coal-Forest Carapace is plate, the Caldera-Cracked
   Gauntlets are mail agility/intellect.
-- Still open: the Frontier shelf sells no leather strength armour (Barbarian, 2 specs). They have jewellery, cloaks and
-  weapons there, but no armour line.
+- The Tuskbreaker line (4 Dec 2026, Kyle: "Sure, go for it"): eight leather strength pieces for the Barbarians, the
+  one armour niche the shelf didn't sell. Strength, attack power and hit, priced like every other Frontier armour
+  line. It sits in LATE_SETS and is authored after everything else, so no older piece's picture moved; its pictures
+  are hand-picked pack icons no epic wears (LATE_ART). Every armour niche on the shelf now has a full line.
