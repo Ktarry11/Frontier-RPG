@@ -25,7 +25,7 @@ THE CHASM is the Spec's sea (it paints from the sea, beach and wet-sand slots, a
 of it, the lip included, is impassable (MulgoreSpec.tile_kind).
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  Eclipsed Taurajo (216,80) <-> its west gate (1,28); the Narache road (4,118), linked when Narache is built
+  portals  Eclipsed Taurajo (216,80) <-> its west gate (1,40); the Narache road (4,118), linked when Narache is built
 """
 import math
 

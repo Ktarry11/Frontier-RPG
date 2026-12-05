@@ -31,7 +31,8 @@ MAPS = {"camp": ET, "ground": QG}
 
 SERVICES = {"et_innkeeper": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
-#: trainers stand together round the herb hut, in the pairs the rest of the game uses.
+#: trainers stand along the crafters' row, each at their own station (Kyle, 5 Dec 2026), in the pairs the rest of the
+#: game uses.
 CLASS_TRAINERS = ()
 TRAINERS = {
     "pt_et_herbs": ["herbalism", "alchemy"],
@@ -120,6 +121,68 @@ AMBIENT = {
                          "You walked in from Taurajo, so you've seen the sky go dark already. That's the eclipse, and "
                          "it doesn't lift. Report to Elder Longtread at the roundhouse, and keep your weapon close "
                          "inside the wall."),
+    # ---------------------------------------------------------------- the camps' guards, two to a faction (Kyle, 5 Dec
+    # 2026: each faction camp holds its leader, their general or ally, and two of its own guards)
+    "et_guard_bh_1": ("camp", "Taurajo Brave", "tauren", M, 12, "down",
+                      "The elder walked out of Taurajo with nothing but his staff, and we walked out behind him. We'll "
+                      "walk him up the bluff the same way."),
+    "et_guard_bh_2": ("camp", "Taurajo Brave", "tauren", F, 14, "down",
+                      "I keep my spear pointed west and my back to the fire. The braves who held this camp for three "
+                      "years taught me that much."),
+    "et_guard_org_1": ("camp", "Orgrimmar Grunt", "orc", M, 11, "down",
+                       "The Warchief came down from Orgrimmar himself, so the rest of us came too. Keep your voice down "
+                       "near his tent. He hasn't slept."),
+    "et_guard_org_2": ("camp", "Orgrimmar Grunt", "orc", F, 14, "down",
+                       "I've stood guard in Durotar, the Barrens and Ashenvale, and none of them had a sky like this. "
+                       "I'd still take it over another night in Ashenvale."),
+    "et_guard_uc_1": ("camp", "Deathguard", "forsaken", M, 6, "down",
+                      "The Dark Lady's tent is behind me, and you're close enough to it now. The dead out there don't "
+                      "stay down, and neither do we, so we get the night watch."),
+    "et_guard_uc_2": ("camp", "Deathguard", "forsaken", F, 9, "down",
+                      "The apothecaries keep asking me to stand nearer the cauldrons. I've told them I've got no nose "
+                      "left, and they still won't explain what's in them."),
+    "et_guard_ae_1": ("camp", "Aetherian Lancer", "aetherian", M, 3, "down",
+                      "The houses sent us down from the sky to stand on dirt. I don't mind the dirt, but this sky "
+                      "makes my crystals ache."),
+    "et_guard_ae_2": ("camp", "Aetherian Lancer", "aetherian", M, 9, "down",
+                      "Engineer Ottavin's machine swings an arm every hour, so stand clear of it. The First Speaker "
+                      "wants every bolt on it accounted for."),
+    "et_guard_su_1": ("camp", "Sunreach Spellguard", "blood_elf", F, 3, "down",
+                      "The Grand Magister works on her door through the night, and we guard it through the night. "
+                      "Don't touch the frame, it hums."),
+    "et_guard_su_2": ("camp", "Sunreach Spellguard", "blood_elf", M, 6, "down",
+                      "The mana cells drain twice as fast under the eclipse. I've reported it, and the Grand "
+                      "Magister found it fascinating, which wasn't the answer I wanted."),
+    "et_guard_lq_1": ("camp", "Liquidator", "human", M, 4, "down",
+                      "I measured fallout for a living before the sky opened. Our chief's rule is the same here as it "
+                      "was back home, so keep your hands off anything that glows."),
+    "et_guard_lq_2": ("camp", "Liquidator", "human", F, 6, "down",
+                      "The dosimeters click louder every night we're here. Halyna logs every reading, and I log her "
+                      "coffee, because somebody has to."),
+    "et_guard_pf_1": ("camp", "Pale Flame Brother", "human", M, 5, "down",
+                      "I was an electrician back on Earth. Now I keep a flame lit through the night for the Order, and "
+                      "honestly it's the better job."),
+    "et_guard_pf_2": ("camp", "Pale Flame Sister", "human", F, 3, "down",
+                      "Rory says the things at Red Rocks don't think, and he's right. Mind how you go out there, and "
+                      "bring Danny home if you see him."),
+    "et_guard_wk_1": ("camp", "Wakened Watcher", "human", F, 7, "down",
+                      "We take turns sleeping so somebody's always awake to write the dreams down. Mine are the same "
+                      "as everyone's, and I'd rather not say them out loud."),
+    "et_guard_wk_2": ("camp", "Wakened Watcher", "human", M, 8, "down",
+                      "Dr. Sandvik ran the sleep clinic where I was a patient, back on Earth. I owe her a lot, so when "
+                      "she asked, I followed her here."),
+    "et_guard_ad_1": ("camp", "Argent Defender", "human", M, 6, "down",
+                      "Brother Bertrand blesses the biers, and I stand by them with a hammer in case the blessing "
+                      "isn't enough. It usually is."),
+    "et_guard_ad_2": ("camp", "Argent Defender", "human", F, 2, "down",
+                      "The Commander has held worse walls than this one, and he'll tell you about every one of them. "
+                      "Ask about Light's Hope if you've got an hour."),
+    "et_guard_er_1": ("camp", "Emerald Sentinel", "night_elf", F, 7, "down",
+                      "The Arch Druid says the growth here isn't fel, and I believe her. I spent three years in "
+                      "Felwood, and fel never looked at me back."),
+    "et_guard_er_2": ("camp", "Emerald Sentinel", "night_elf", M, 5, "down",
+                      "The healers in the hut beside us lose fewer of the wounded since we came. The Arch Druid sits "
+                      "with every one of them before dawn."),
     # ---------------------------------------------------------------- the camp's services
     "et_innkeeper": ("camp", "Innkeeper Mahkra", "tauren", F, 5, "down",
                      "There's a fire and a bedroll, and that's the whole inn. Nobody sleeps well under the eclipse, "
