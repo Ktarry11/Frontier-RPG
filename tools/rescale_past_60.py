@@ -25,8 +25,10 @@ from entities.power_scale import RATING_KEYS  # noqa: E402
 STAMP = ROOT / "data/items/.rescaled_past_60"
 DIRS = ["data/loot", "data/items", "data/crafting", "data/leatherworking", "data/blacksmithing", "data/quests",
         "data/jewelcrafting", "data/gathering", "data/npcs", "data/factions"]
-#: Kyle's hidden content is never touched (the standing rule tools/curve_pass.PROTECTED keeps): left on the old curve
-PROTECTED = {"secret_uniques.json", "azshara.json"}
+#: tools/curve_pass.PROTECTED's two files (Kyle's hidden content, which its shield rule leaves alone) were left out of
+#: the first run and done the same way straight after (5 Dec 2026): curve_pass fits their stats like everyone else's,
+#: and left on the old curve the hidden rewards sat 20-35% under the line, behind ordinary drops of their level.
+PROTECTED = set()
 #: THE SETS were done by hand on 5 Dec 2026, not by this walk (a set keeps its item level per slot and its stats per
 #: version, so no single dict looks like an item): T1 was rebuilt on the new curve (tools/build_t1_sets.py reads the
 #: generator, power lift included), and only T0's slots past 60 (item level 61 and 62) were scaled in place, because

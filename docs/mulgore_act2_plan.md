@@ -93,9 +93,10 @@ checks plus Act 2's, writes `data/quests/mulgore_act2.json`). What came with it:
   Torvah after Hesk. Their own art is sheet MW3.
 - **The Unbroken Horn** is a faction now (`data/factions/factions.json`), and its quests stop paying at a standing of
   12,000, a quarter of the way into Honored (`quest_rep.cap_standing`, `world/faction_manager.quest_reward`).
-- **Hesk's fight** is in his den (46,148). He got a tune of his own (health 1.1, damage 1.2): with his Bramble Horror
-  an item level 66 party wins about three in four. The sim can't separate heroic blues from normal-dungeon blues on
-  this fight (both land 75-80%), so tuning alone can't keep fresh 60s out.
+- **Hesk's fight** is in his den (46,148). On the first pass the sim couldn't separate heroic blues from fresh 60s
+  (both 75-80%), which is what led to the steeper item curve (`entities/item_budget`, 6% a level past 60, the same
+  day). Refitted on it (health 1.2, damage 2.0): with his Bramble Horror an item level 66 party wins 83%, fresh 60s
+  17%. The whole Quillboar Ground was refitted at the same time (`tools/build_mulgore_creatures.TUNE`).
 - **The lookout's cutscene** is wired (`mulgore_lookout`), and plays only while The Lookout is open and only once its
   four frames exist (`docs/mulgore_cutscene_prompts.md`). The quest completes on the ledge either way.
 - Changes from the plan: *Torvah Gloomwalker* is Longtread's sit-down about him (three topics), so Torvah gives only
