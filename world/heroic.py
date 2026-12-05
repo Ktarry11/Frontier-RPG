@@ -299,12 +299,15 @@ def heroic_def(item_def, item_level=ITEM_LEVEL):
     if d.get("rarity") in (None, "common", "uncommon"):
         d["rarity"] = "rare"                 # heroic loot is blue at the least
     fit_to_curve(d, target=1.0)
-    k = _weapon_hit(item_level) / _weapon_hit(old)
+    # weapon damage and armour grow as the generator's do, bending past 60 with the stats (item_budget.gear_level)
+    from entities.item_budget import gear_level
+    k = _weapon_hit(gear_level(item_level, d["rarity"])) / _weapon_hit(gear_level(old, item_def.get("rarity")))
     for key in ("weapon_damage_min", "weapon_damage_max"):
         if d.get(key):
             d[key] = max(1, int(round(d[key] * k)))
     if d.get("armor_value"):
-        d["armor_value"] = max(1, int(round(d["armor_value"] * item_level / old)))
+        d["armor_value"] = max(1, int(round(d["armor_value"] * gear_level(item_level, d["rarity"])
+                                            / gear_level(old, item_def.get("rarity")))))
     if d.get("sell_price"):
         d["sell_price"] = max(d["sell_price"], int(item_level * 1.7 * 30))
     d["heroic"] = True
