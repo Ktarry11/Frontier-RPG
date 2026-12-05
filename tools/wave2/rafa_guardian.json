@@ -1,0 +1,125 @@
+{
+  "bond": {
+    "home": "Ratchet",
+    "dials": {
+      "warmth": 1.4,
+      "nerve": 1.1,
+      "pride": 1.0,
+      "restless": 1.3
+    },
+    "likes": [
+      "full_party",
+      "boss"
+    ],
+    "dislikes": [
+      "grinding"
+    ],
+    "stages": {
+      "stranger": "I'm Rafa, I sing at the tavern here for tips and terrible requests. You've got the look of somebody with a story, and stories pay better than songs.",
+      "acquaintance": "Valencia, Ruzafa, above my parents' bar. I learned to sing with the jukebox at closing time, and for eleven years I sang at somebody else's wedding every weekend. Eleven hundred first dances, give or take, and I cried at maybe forty of them.",
+      "companion": "There was a band, Toni on drums, Marta on keys and Javi on bass. Four of us in a van every Saturday, arguing about the setlist, eating sandwiches out of a cooler at two in the morning. I don't know if they came through. Some nights I can still hear Toni coming in late.",
+      "friend": "The night I came through I was halfway through the last chorus of a first dance, two nervous kids from Paterna. I've never once had a first dance of my own. I always told people I was too busy, and that was a lie, because the man with the microphone is the one nobody asks.",
+      "sworn": "There's a song I've been writing since the Barrens, the first one that's ever been mine. It's about all of you, and you're going to hear it first, front row. If anybody requests something else, they're out of the band."
+    },
+    "moments": [
+      {
+        "id": "the_request",
+        "stage": "friend",
+        "when": "talk",
+        "prompt": "He's asked you, quietly, what you'd want him to sing if nobody was paying.",
+        "options": [
+          {
+            "text": "Something of your own.",
+            "trust": 12,
+            "reply": "Madre mia, you don't ask the easy ones. Give me a few nights and you'll have it."
+          },
+          {
+            "text": "Whatever makes the room happy.",
+            "trust": 0,
+            "reply": "That's what everybody says. I'll do that, then, like always."
+          }
+        ]
+      },
+      {
+        "id": "first_wipe",
+        "stage": "any",
+        "when": "wipe",
+        "prompt": "After the wipe he's sitting on a rock, tapping a rhythm on his breastplate, unusually quiet.",
+        "line": "That one's on me. I called the count, and I called it wrong, and everybody went in on my word.",
+        "options": [
+          {
+            "text": "We'll run it again, slower. Count us in.",
+            "trust": 8,
+            "mood": 4,
+            "reply": "Slower it is, from the top. This time I watch the room instead of playing to it."
+          },
+          {
+            "text": "Less singing, more watching.",
+            "trust": 2,
+            "mood": -3,
+            "reply": "Vale, that's fair. You're not the first critic I've had, but you might be the harshest."
+          }
+        ]
+      }
+    ],
+    "lines": {
+      "bored_warning": "If we fight one more boar in this field, I'm writing a ballad about it, and it'll be long, and you'll all have to listen.",
+      "leaving_good": "That was a proper tour, every room cleared and everyone standing. I'm going back to Ratchet to sing about it, and you're all in the chorus.",
+      "leaving_bored": "Days of the same field and the same boars. Ratchet's tavern has better company, and it pays. Come and find me at the bar.",
+      "after_wipe": "Okay, is everyone breathing? Next time I watch the room before I count us in.",
+      "wipe_warning": "That's twice now. I've played rough weddings, and none of them killed the band.",
+      "wipe_leave": "No, I'm done for a while. I'll be at the bar in Ratchet, pouring drinks for people who don't die on me.",
+      "zone_warning": "We're well out of our league here. Even I know when a crowd's going to turn.",
+      "zone_leave": "No, this place is beyond us, and I'm not singing at my own funeral. Find me in Ratchet when we're stronger.",
+      "gear_refuse": "Sorry, I can't hand that over. A man needs his stage clothes.",
+      "gear_taken": "Have it, then. I'll find something shinier, and I'll look better in it.",
+      "gear_short": "This plate's held together with string and good intentions. Anything heavy that doesn't squeak on the high notes would be lovely.",
+      "gear_upgrade": "Look at this, it shines! I'm going to stand right in the light from now on.",
+      "back": "There they are! The tavern can spare me a few days. Where are we playing?",
+      "send_word": "Rafa has sent word from Ratchet. He's sung every song he knows twice, and he's ready for a new crowd.",
+      "walkout_talk": "I walked off mid-set, and that wasn't fair on you. Sit down, let me explain it properly.",
+      "neglect": "There you are! I'd started to think you'd left me on the bench for good.",
+      "asked_to_stay": "One more show, then. After that the tavern gets me back.",
+      "on_break": "Rafa is singing at the tavern in Ratchet. He'll be ready to come out again soon.",
+      "mail_yes": "At last, a letter! I'll be in {town} in a day or two, and I'm bringing the lute.",
+      "mail_later": "I can't come yet, there's a wedding at the tavern on the weekend, and I promised the bride.",
+      "mail_see_me": "That's too much for a letter. Come to Ratchet, and find me behind the bar."
+    }
+  },
+  "banter": {
+    "town_arrive": [
+      {
+        "text": "Right, where's the tavern in this town? I need to know where I'm playing tonight.",
+        "kind": "open"
+      },
+      {
+        "text": "First round's mine, and then somebody tell me where the stage is.",
+        "kind": "reply"
+      }
+    ],
+    "dungeon_clear": [
+      {
+        "text": "Every room cleared and nobody dead! That's a standing ovation in my book.",
+        "kind": "open"
+      }
+    ],
+    "boss_down": [
+      {
+        "text": "And that's the big finish, ladies and gentlemen! Thank you, you've been a wonderful crowd.",
+        "kind": "reply"
+      }
+    ],
+    "close_call": [
+      {
+        "text": "Hostia, back up, back up! That one wasn't on the setlist.",
+        "kind": "open"
+      }
+    ],
+    "zone_arrive": [
+      {
+        "text": "Listen to the echo in this place. You could fit a whole wedding in here, and the acoustics are perfect.",
+        "kind": "open"
+      }
+    ]
+  }
+}

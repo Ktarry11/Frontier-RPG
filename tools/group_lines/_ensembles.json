@@ -12287,5 +12287,235 @@
     "Let him, Kourosh. Cold feet are the price of a warm heart, my grandmother said, and he's paying it to all of us."
    ]
   ]
+ },
+ {
+  "id": "the_five_chat_rafa_clocked_it",
+  "cast": [
+   "rafa_guardian",
+   "tarek_templar",
+   "kourosh_mage"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "outing",
+  "min_bond": 1,
+  "after": "the_five_3_room_on_the_river",
+  "lines": [
+   [
+    "rafa_guardian",
+    "Day one, everyone, and I clocked it before the first fight. Four men all trying to walk next to {player} on a road built for two."
+   ],
+   [
+    "tarek_templar",
+    "Nobody asked you, habibi. Sing something and mind your business."
+   ],
+   [
+    "rafa_guardian",
+    "Tarek, I've played eleven hundred weddings. I can spot a seating problem from the far end of a dance hall."
+   ],
+   [
+    "kourosh_mage",
+    "If it helps the odds, Rafa, the seating problem is mostly Tarek."
+   ],
+   [
+    "rafa_guardian",
+    "Kourosh, you've been drawing his jaw in that notebook for a week. Nobody here is innocent."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_the_tally",
+  "cast": [
+   "rafa_guardian",
+   "kesten_the_catalogued"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "rest",
+  "min_bond": 3,
+  "after": "the_five_7_morning_after",
+  "lines": [
+   [
+    "rafa_guardian",
+    "Kesten, tio, I've got a tally going, and I need the official figures. Who's in the lead?"
+   ],
+   [
+    "kesten_the_catalogued",
+    "There's no tally, Rafa, and if there were, it wouldn't be shared with the band."
+   ],
+   [
+    "rafa_guardian",
+    "There's a column in your book with Tarek's name at the top and a lot of little marks. I can read upside down, it's a bartender thing."
+   ],
+   [
+    "kesten_the_catalogued",
+    "That column is private, and you're a menace. Please don't tell {player}."
+   ],
+   [
+    "rafa_guardian",
+    "He knows, Kesten. Look at him, he's grinning into his soup."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_first_dance",
+  "cast": [
+   "rafa_guardian",
+   "faris_shaman",
+   "tarek_templar",
+   "kesten_the_catalogued"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "rest",
+  "min_bond": 3,
+  "after": "the_five_10_a_house_by_the_water",
+  "lines": [
+   [
+    "rafa_guardian",
+    "Right, the four of you, listen. I've played eleven hundred first dances, and I'm calling it now: you lot are getting one."
+   ],
+   [
+    "faris_shaman",
+    "We don't dance, habibi. Tarek dances, and the rest of us stand near him and hope."
+   ],
+   [
+    "rafa_guardian",
+    "Then I'll play something slow enough for farmers and actuaries. {player} goes in the middle, and nobody steps on the archivist."
+   ],
+   [
+    "kesten_the_catalogued",
+    "That's a reasonable arrangement, and it's alarming how much thought has gone into it."
+   ],
+   [
+    "tarek_templar",
+    "He's had the song picked for weeks, everybody, I've heard him humming it."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_on_kourosh",
+  "cast": [
+   "rafa_guardian",
+   "kourosh_mage"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "outing",
+  "min_bond": 2,
+  "after": "the_five_5_the_question",
+  "lines": [
+   [
+    "rafa_guardian",
+    "Kourosh, a word from someone who's watched a lot of men fall in love at a bar. Stop calculating and just tell {player}."
+   ],
+   [
+    "kourosh_mage",
+    "Telling him is the easy part, Rafa. Choosing the right figure of speech is the hard part."
+   ],
+   [
+    "rafa_guardian",
+    "Tio, nobody in history has ever been won over by the right figure of speech. Say it badly, say it out loud, and let him laugh."
+   ],
+   [
+    "kourosh_mage",
+    "That's appalling advice, and annoyingly sound. You'd have made a dreadful actuary."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_on_faris",
+  "cast": [
+   "rafa_guardian",
+   "faris_shaman"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "rest",
+  "min_bond": 3,
+  "after": "the_five_8_the_pocket",
+  "lines": [
+   [
+    "rafa_guardian",
+    "Faris, how do you do it? You say three words a night, and every one of them lands like a chorus."
+   ],
+   [
+    "faris_shaman",
+    "My father said a farmer talks to the palms in the morning and to people only when it matters, habibi."
+   ],
+   [
+    "rafa_guardian",
+    "I talk to everyone, all the time, and maybe one in ten matters. You're ruining my whole method."
+   ],
+   [
+    "faris_shaman",
+    "Your method keeps the fire warm, Rafa. Mine just makes {player} sit a little closer to it."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_tarek_the_kitchen",
+  "cast": [
+   "rafa_guardian",
+   "tarek_templar"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "rest",
+  "min_bond": 2,
+  "after": "the_five_4_the_four_of_us",
+  "lines": [
+   [
+    "tarek_templar",
+    "Rafa, you're on bread, I'm on lentils, and if you sing while you knead it, the bread rises better."
+   ],
+   [
+    "rafa_guardian",
+    "Is that Egyptian science, Tarek, or just a man who wants a concert?"
+   ],
+   [
+    "tarek_templar",
+    "It's both, habibi. And sing the one {player} likes, the slow one, because I want him in a good mood tonight."
+   ],
+   [
+    "rafa_guardian",
+    "I knew it. You don't want bread, you want a soundtrack."
+   ]
+  ]
+ },
+ {
+  "id": "the_five_chat_rafa_proud_of_them",
+  "cast": [
+   "rafa_guardian",
+   "tarek_templar",
+   "faris_shaman"
+  ],
+  "affinity": 0.6,
+  "series": "the_five_chat",
+  "when": "rest",
+  "min_bond": 3,
+  "after": "the_five_18_in_ink",
+  "lines": [
+   [
+    "rafa_guardian",
+    "I want to say something, everyone, and nobody heckle me, because I mean it."
+   ],
+   [
+    "rafa_guardian",
+    "I've watched a lot of people fall in love from behind a microphone. Most of it's nerves and good lighting. The five of you did it on a road, in the rain, with monsters, and you meant every bit of it."
+   ],
+   [
+    "tarek_templar",
+    "Rafa, habibi, are you crying?"
+   ],
+   [
+    "rafa_guardian",
+    "It's the smoke from the fire, Tarek. Pass me the bread, and somebody give {player} a kiss from me, because I'm busy."
+   ],
+   [
+    "faris_shaman",
+    "Then we'll all do it, Rafa, on your behalf. It's the least we can do for the band."
+   ]
+  ]
  }
 ]
