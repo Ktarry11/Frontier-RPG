@@ -75,6 +75,8 @@ TAG_CHANCE = 0.20       # 0.35 until 26 Nov 2026
 GAP = 150.0
 #: beats waiting longer than this many outings are dropped; nobody wants an old conversation
 STALE = 2
+#: ...except the newest one waiting, which still plays if it's no older than this
+STALE_LAST = 6
 
 #: the keys that can only happen between friends, so {name} is allowed in them
 NAMED = {"tease_quiet", "tease_talker", "tease_careful", "tease_bold", "tease_any", "tease_back",
@@ -866,7 +868,14 @@ class RelationshipManager:
         if since_last < GAP or not self.queue:
             return None
         now = self._deeds()
-        self.queue = [q for q in self.queue if now - q[1] <= STALE]
+        fresh = [q for q in self.queue if now - q[1] <= STALE]
+        if not fresh:
+            # Everything waiting is a couple of fights old. The newest still plays, if it's from the last few
+            # outings: in a run of quick fights nothing was ever fresh enough when the gap opened, and the party
+            # went silent (4 Dec 2026). Older than that and it really is an old conversation.
+            newest = max(self.queue, key=lambda q: q[1])
+            fresh = [newest] if now - newest[1] <= STALE_LAST else []
+        self.queue = fresh
         if not self.queue:
             return None
         item = self.queue.pop(0)

@@ -155,6 +155,12 @@ class BanterManager:
         self.recent_lines = []
         self.current = None
         self.since_last_beat = BEAT_COOLDOWN   # so the first real event can speak
+        # Seconds since the last PARTY SCENE (two recruits talking, world/relationship_manager.py), kept apart from
+        # since_last_beat. Kyle, 4 Dec 2026: "text isnt appearing in overworld as my guys talk ... only when i give them
+        # equipment". Scenes wait GAP (150 s) after the last one, but every gear thank-you, arrival line and ambient
+        # remark reset that shared clock to zero, and two fights later the waiting scene was thrown out as stale. In
+        # real play a scene almost never got its turn. Now only a scene restarts the scene clock.
+        self.since_scene = 1e9
         self._load()
 
     def _load(self):
@@ -174,6 +180,7 @@ class BanterManager:
     # ---------------------------------------------------------------- firing
     def update(self, dt):
         self.since_last_beat += dt
+        self.since_scene += dt
         if self.current and not self.current.update(dt):
             ask = getattr(self.current, "ask", None)
             if ask and not getattr(self.current, "ask_taken", False):
@@ -195,12 +202,13 @@ class BanterManager:
         try:
             from world.bond_manager import get_bond_manager
             bm = get_bond_manager()
-            lines = bm.rel.pop_beat(self.since_last_beat)
+            lines = bm.rel.pop_beat(self.since_scene)
         except Exception:
             return
         if lines:
             self.current = BanterBeat([(rid, bm.name_of(rid), f"\"{t}\"") for rid, t in lines], hold=6.0)
             self.since_last_beat = 0.0
+            self.since_scene = 0.0
             ask = getattr(bm.rel, "last_ask", None)
             if ask:
                 # an argument that pulls the player in (Kyle, 25 Nov 2026: "Diego says 'NAME - What do you think'
