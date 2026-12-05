@@ -726,6 +726,14 @@ class CombatEngine:
                 if in_tank_posture(actor):
                     _cleave_restore = (ability.target_type, ability.max_targets)
                     ability.target_type, ability.max_targets = "enemy_aoe", _n
+        # "ability_<id>_extra_targets": N (T1 sets, Protection Paladin: "Avenger's Shield ... hits one more target"):
+        # an area ability reaches N more enemies this cast. Put back after the cast, like the cleave above.
+        if getattr(ability, "target_type", None) == "enemy_aoe" and _cleave_restore is None \
+                and hasattr(actor, "get_talent_effect") and getattr(ability, "max_targets", None):
+            _x = int(actor.get_talent_effect(f"ability_{ability.ability_id}_extra_targets", 0) or 0)
+            if _x > 0:
+                _cleave_restore = (ability.target_type, ability.max_targets)
+                ability.max_targets = ability.max_targets + _x
         if getattr(ability, "target_type", None) == "enemy_aoe":
             # AN AOE HITS ONE ROW, AND THE PLAYER PICKS IT. Kyle's spec,
             # 6 Nov: "a warrior cleave only hits the front row when other
@@ -822,7 +830,7 @@ class CombatEngine:
             # far as every ordinary enemy is concerned. A boss does not forget.
             # taunts_all (Gianluca Ferri's "A Running Commentary"): every enemy is pulled onto
             # the caster, even though the ability itself is aimed at the party.
-            if getattr(ability, "taunts_all", False):
+            if getattr(ability, "taunts_all", False) or (getattr(ability, "_empower_active", None) or {}).get("taunts_all"):
                 for enemy in self.living_enemies():
                     top = max(self.threat_tables.get(enemy, {}).values(), default=0)
                     self.gain_threat(actor, enemy, max(500, getattr(enemy, "level", 1) * 500) + top)

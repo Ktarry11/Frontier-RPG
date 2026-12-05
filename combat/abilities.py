@@ -1944,6 +1944,14 @@ class Ability:
     # Monsters have no talent_trees attribute, so every lookup degrades to
     # the neutral value for them - no branching needed at the call sites.
 
+    def _empower(self, caster):
+        """The empower buff (T1 sets, status_effects "empower") waiting for this ability, or None."""
+        for e in (getattr(caster, "active_effects", None) or []):
+            emp = getattr(e, "empower", None)
+            if emp and self.ability_id in (emp.get("abilities") or []):
+                return e
+        return None
+
     def _talent(self, caster, key, default=0.0):
         getter = getattr(caster, "get_talent_effect", None)
         if getter is None:
@@ -1978,6 +1986,11 @@ class Ability:
             return 0
         pct = self._talent(caster, f"ability_{self.ability_id}_cost_pct")
         pct += self._talent(caster, "all_ability_cost_pct")
+        _emp = self._empower(caster) if caster is not None else None
+        if _emp is not None:
+            if float(_emp.empower.get("cost_pct", 0) or 0) >= 1.0:
+                return 0                                    # "your next X is free": the 90% cap below isn't for this
+            pct += float(_emp.empower.get("cost_pct", 0) or 0)
         # BUFF-SOURCED COST REDUCTION TOO, not just talents. This read the
         # talent channel only, so an ABILITY that buffs "reduce ability
         # costs" was silently dropped - Primalist's Boon of the Hawk
@@ -2247,6 +2260,8 @@ class Ability:
         # so any talent using it did nothing. Stored as percentage points, the
         # same unit as crit_chance_physical/_spell above.
         crit_chance += self._talent(caster, f"ability_{self.ability_id}_crit")
+        if (getattr(self, "_empower_active", None) or {}).get("crit"):
+            crit_chance += 100.0
 
         crit_taken_reduction = 0.0
         if hasattr(target, "get_talent_effect"):
@@ -2801,6 +2816,7 @@ class Ability:
         """
         per_ability = self._talent(caster, f"ability_{self.ability_id}_damage")
         per_ability += getattr(self, "_stack_bonus", 0.0)
+        per_ability += float((getattr(self, "_empower_active", None) or {}).get("damage_pct", 0) or 0)
         if school == "healing":
             # A heal's per-ability talent key reads more naturally as
             # ability_<id>_healing, and 18 talents across Cultist,
@@ -3213,6 +3229,16 @@ class Ability:
 
             # Consume resource
             self._consume_resource(caster, cost)
+        # AN EMPOWERED CAST (T1 sets): the waiting buff is spent here and powers this one cast's damage, crit and
+        # taunt (read in _damage_multiplier, the crit roll and CombatEngine)
+        self._empower_active = None
+        _emp = self._empower(caster) if caster is not None else None
+        if _emp is not None:
+            self._empower_active = dict(_emp.empower)
+            try:
+                caster.active_effects = [e for e in caster.active_effects if e is not _emp]
+            except Exception:                                       # noqa: BLE001
+                pass
 
         # The price in blood, if the ability has one. Charged even on a `free` cast: it is
         # the point of the ability, not a resource a proc can waive.
