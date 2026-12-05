@@ -95,7 +95,7 @@ HIDDEN_HEROIC_ONLY = {
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),
     "The Keeper of the First Page": ("hh_page_before_writing", "The Page Before Writing", "off_hand", "weapon", "tome", "void",
                                      "One page, older than writing, and you can almost read it.", "frontier"),
-    "Gulpmaw": ("hh_coal_forest_carapace", "Coal-Forest Carapace", "chest", "armor", "mail", "earthen",
+    "Gulpmaw": ("hh_coal_forest_carapace", "Coal-Forest Carapace", "chest", "armor", "plate", "earthen",
                 "A plate off something that crawled before there were flowers.", "frontier"),
     "Mother of the Herd": ("hh_mammoth_mothers_mantle", "Mammoth-Mother's Mantle", "shoulder", "armor", "leather",
                            "hunter_keen", "Thick red wool over hide, warm enough for the Long Winter.", "frontier"),
