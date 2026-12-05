@@ -201,6 +201,8 @@ FIVE_CHAT_GAP = 2
 #: scenes"): resting at an innkeeper always ends in a scene when one is ready, any party of two or more, but only once
 #: every this many outings, so the inn helps the talk along without turning it into a vending machine.
 INN_REST_GAP = 2
+#: how often someone on the bench with "bench_five" lines chips in when the five have a scene (_bench_word)
+BENCH_CHANCE = 0.5
 FIVE_CHAT_SHARE = 0.5
 
 
@@ -1094,11 +1096,12 @@ class GroupDynamics:
             if nxt is not None and self._five_ready(nxt, five, when):
                 story = nxt
         chats = [e for e in self.ensembles if e.get("series") == "the_five_chat"
-                 and e["id"] not in self.ensembles_heard and self._five_ready(e, e["cast"], when)]
+                 and e["id"] not in self.ensembles_heard and set(e["cast"]) <= set(ids)
+                 and self._five_ready(e, e["cast"], when)]
         pick = story
         if chats and (story is None or random.random() < FIVE_CHAT_SHARE):
             pick = random.choice(chats)
-        if pick is None or not self._play_ensemble(pick, ids):
+        if pick is None or not self._play_ensemble(pick, ids, tail=self._bench_word(ids)):
             return False
         self.five_last = self.outings
         return True
@@ -1112,10 +1115,35 @@ class GroupDynamics:
         need = int(e.get("min_bond", 0) or 0)
         return not any(self._bond_stage(r) < need for r in who)
 
-    def _play_ensemble(self, e, ids):
+    def _bench_word(self, ids):
+        """A line from the bench toward the five (Kyle, 5 Dec 2026, of his friend Rafa: "allow him lines when on the
+        bench", "Only have his lines on bench towards the group of 5"). Anyone whose group lines carry "bench_five" and
+        who's sitting on the bench while the five have a scene may chip in, half the time, never the same line twice
+        running. Nobody is named here: it's whoever has the lines."""
+        try:
+            from world.bond_manager import get_bond_manager
+            party = get_bond_manager().party
+            bench = [getattr(m, "recruit_id", None) for m in (getattr(party, "bench", None) or [])]
+        except Exception:                               # noqa: BLE001
+            return []
+        out = []
+        for rid in bench:
+            if not rid or rid in ids:
+                continue
+            opts = self.line_opts(rid, "bench_five")
+            if not opts or random.random() >= BENCH_CHANCE:
+                continue
+            last = self.__dict__.setdefault("_bench_last", {})
+            pool = [t for t in opts if t != last.get(rid)] or list(opts)
+            text = random.choice(pool)
+            last[rid] = text
+            out.append((rid, text))
+        return out
+
+    def _play_ensemble(self, e, ids, tail=()):
         rows = []
         name = self._player_name()
-        for rid, text in e["lines"]:
+        for rid, text in list(e["lines"]) + list(tail):
             rows.append((rid, self.rm.address(text.replace("{player}", name), None)))
         ask = None
         ch = e.get("choice")
@@ -1127,7 +1155,8 @@ class GroupDynamics:
         self.rm.queue = self.rm.queue[:3]
         for rid, text in rows:
             self.rm.log.append((rid, text))
-        self.rm.log = self.rm.log[-60:]
+        from world.relationship_manager import LOG_KEEP
+        self.rm.log = self.rm.log[-LOG_KEEP:]
         self.ensembles_heard.append(e["id"])
         for a in e["cast"]:
             for b in e["cast"]:
