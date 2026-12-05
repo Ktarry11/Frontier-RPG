@@ -433,7 +433,7 @@ class Ability:
                  same_kind_only=False,
                  wipes_threat=False,
                  reach=None,
-                 health_cost_pct=0, spares_bosses=False, taunts_all=False,
+                 health_cost_pct=0, spares_bosses=False, taunts_all=False, sheds_threat_pct=0,
                  immediate=None,
                  variance_mode=None, reveals_intent=None, mark=None, bonus_vs_debuffers_pct=0,
                  breaks_on_attack=False, idle_charge=None, counter_on_miss=False,
@@ -710,6 +710,9 @@ class Ability:
         #: buff that also makes enemies "target him first"). Applied by the engine after the
         #: cast, which is where the threat tables live.
         self.taunts_all = bool(taunts_all)
+        #: On every enemy, whoever has the most threat and isn't tanking sheds this percent of it (Rafa's "Read the
+        #: Room", Kyle 5 Dec 2026: "Crit + threat drop"). Applied by the engine after the cast.
+        self.sheds_threat_pct = float(sheds_threat_pct or 0)
         #: An action taken on state that ALREADY EXISTS, rather than an
         #: effect applied. Five kit abilities rearrange rather than add:
         #:   {"action": "extend_buffs", "turns": 2}
@@ -6715,6 +6718,7 @@ def _ability_from_data(entry):
         health_cost_pct=entry.get("health_cost_pct", 0),
         spares_bosses=entry.get("spares_bosses", False),
         taunts_all=entry.get("taunts_all", False),
+        sheds_threat_pct=entry.get("sheds_threat_pct", 0),
         immediate=entry.get("immediate"),
         variance_mode=entry.get("variance_mode"),
         reveals_intent=entry.get("reveals_intent"),

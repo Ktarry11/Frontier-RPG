@@ -477,6 +477,8 @@ class Character(StatusEffectMixin):
         #   recruit_id  - links back to the RecruitNPC definition
         self.row = None
         self.locked_spec = None
+        # tank / healer / dps picked on the Party screen, None = what the spec is built for (combat/party_role.py)
+        self.party_role = None
         self.recruit_id = None
         self.backstory = ""
 
@@ -4769,6 +4771,7 @@ class Character(StatusEffectMixin):
             # their spec lock and their row assignment.
             "row": self.row,
             "locked_spec": self.locked_spec,
+            "party_role": self.party_role,
             "recruit_id": self.recruit_id,
             "backstory": self.backstory,
             "background_sections": self.background_sections,
@@ -4804,6 +4807,7 @@ class Character(StatusEffectMixin):
         # Party identity (save v6); absent in v5 and earlier, where the
         # defaults set by __init__ are the correct fallback.
         char.row = data.get("row") or None
+        char.party_role = data.get("party_role") or None
         char.locked_spec = data.get("locked_spec")
         char.recruit_id = data.get("recruit_id")
         char.backstory = data.get("backstory", "")

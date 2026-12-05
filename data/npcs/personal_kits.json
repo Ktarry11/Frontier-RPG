@@ -14606,14 +14606,17 @@
         "ability_id": "personal_rafa_read_the_room",
         "name": "Read the Room",
         "from": "'he can tell you which couples were going to make it from the second verse'",
-        "engine": "live: reveals_intent and sure_target",
-        "effect_type": "debuff",
-        "target_type": "enemy",
+        "engine": "existing (party buff stat_mods) and live: sheds_threat_pct",
+        "effect_type": "buff",
+        "target_type": "party",
         "resource_type": "energy",
         "cooldown": 12,
         "duration": 3,
-        "stat_mods": {},
-        "description": "He clocks what's coming before it happens. For 3 turns, shows what the target will do next, and the party's attacks on it cannot miss.",
+        "stat_mods": {
+          "crit_chance_physical": 10,
+          "crit_chance_spell": 10
+        },
+        "description": "He tells everyone when to hit. For 3 turns every ally's critical strike chance rises by 10%, and on every enemy whoever has the most threat without tanking sheds half of it.",
         "ranks": [
           {
             "rank": 1,
@@ -14623,8 +14626,7 @@
           }
         ],
         "is_instant": true,
-        "reveals_intent": "all",
-        "sure_target": true
+        "sheds_threat_pct": 50
       },
       {
         "ability_id": "personal_rafa_next_round_s_on_me",

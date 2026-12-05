@@ -316,6 +316,10 @@ class PartyScreen(BaseScreen):
                 self._toggle_row(target)
             elif action == "bench":
                 self._toggle_bench(target)
+            elif action == "role":
+                from combat.party_role import next_role, LABEL
+                target.party_role = next_role(target)
+                self._notify(f"{target.name} is now your {LABEL[target.party_role].lower() if target.party_role != 'dps' else 'DPS'}.")
             elif action == "gear":
                 self._open_gear(target)
             elif action == "talents":
@@ -477,6 +481,8 @@ class PartyScreen(BaseScreen):
                 face.fill((150, 150, 150, 255), special_flags=pygame.BLEND_RGBA_MULT)
             screen.blit(face, frame)
         self.renderer.draw_rect(screen, frame, COLOR_GOLD if member is party.player else (95, 95, 108), fill=False)
+        from combat.party_role import draw_role_icon       # the role badge (Kyle: "a small icon perhaps")
+        draw_role_icon(screen, member, pygame.Rect(frame.x - 4, frame.y - 4, 18, 18), dim=benched)
         tx = frame.right + 10
 
         row_tag = "F" if getattr(member, "row", FRONT_ROW) == FRONT_ROW else "B"
@@ -1224,6 +1230,8 @@ class PartyScreen(BaseScreen):
         buttons = []
         row = getattr(member, "row", FRONT_ROW)
         buttons.append(("row", "To Back" if row == FRONT_ROW else "To Front"))
+        from combat.party_role import role_of, LABEL
+        buttons.append(("role", f"Role: {LABEL[role_of(member)]}"))
         buttons.append(("gear", "Gear"))
         buttons.append(("talents", "Talents"))
         buttons.append(("skills", "Skills"))
