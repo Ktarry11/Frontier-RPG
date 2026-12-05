@@ -475,7 +475,10 @@ def drop_other_zones_chunks(tilemap):
         keep.update(chunk["sprite_key"] for chunk in getattr(tilemap, name, []) or [])
 
     def is_stale_chunk(path):
-        return isinstance(path, str) and "/baked/" in path.replace("\\", "/") and path not in keep
+        # "/baked" and not "/baked/": most zones since November bake into baked_<name>/ folders (Mulgore's
+        # baked_quillboar_ground, the sky's baked_anchorfields...), which the old test never matched, so half the
+        # game's ground was kept forever and a session grew 100-450 MB per zone visited (re-measured 4 Dec 2026)
+        return isinstance(path, str) and "/baked" in path.replace("\\", "/") and path not in keep
 
     dropped = 0
     for key in [k for k in _sprite_cache
