@@ -2280,8 +2280,22 @@ def _hidden_sprites():
     return _HIDDEN
 
 
+#: sprite_for's answers. It runs a few hundred name rules per creature, and the overworld asks for every creature on
+#: screen every frame: in a busy cave that was most of the frame (Kyle, 4 Dec 2026: "screen all towns"). The rules
+#: don't change while the game runs, so each name is matched once.
+_SPRITE_FOR = {}
+
+
 def sprite_for(name, template=None):
     """-> sprite id for a creature. Never None, so nothing ever renders as a red box again."""
+    key = (name, template)
+    hit = _SPRITE_FOR.get(key)
+    if hit is None:
+        hit = _SPRITE_FOR[key] = _sprite_for(name, template)
+    return hit
+
+
+def _sprite_for(name, template=None):
     if name in _hidden_sprites():
         return _hidden_sprites()[name]
     fam = None
