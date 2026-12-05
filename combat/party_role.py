@@ -46,6 +46,15 @@ def draw_role_icon(screen, character, rect, dim=False):
     the callers, which keeps it off every bar and off the form icon in the bottom-right."""
     import pygame
     role = role_of(character)
+    # Kyle's art (5 Dec 2026): assets/ui/roles/role_<role>.png, a sun shield, a green cross and crossed swords. The
+    # drawn badge below is only the fallback if a file's missing.
+    img = _role_art(role, rect.width, dim)
+    if img is not None:
+        disc = pygame.Surface(rect.size, pygame.SRCALPHA)
+        pygame.draw.circle(disc, (10, 9, 14, 190), (rect.width // 2, rect.height // 2), rect.width // 2)
+        screen.blit(disc, rect.topleft)
+        screen.blit(img, rect.topleft)
+        return
     col = COLOR[role]
     if dim:
         col = tuple(c // 2 for c in col)
@@ -68,3 +77,24 @@ def draw_role_icon(screen, character, rect, dim=False):
         pygame.draw.line(screen, w, (cx - 1.5 * u, cy + 1.5 * u), (cx + 4.2 * u, cy - 4.2 * u), max(2, int(2.2 * u)))
         pygame.draw.line(screen, w, (cx - 3.0 * u, cy + 0.0 * u), (cx + 0.0 * u, cy + 3.0 * u), max(2, int(1.6 * u)))
         pygame.draw.line(screen, w, (cx - 3.8 * u, cy + 3.8 * u), (cx - 1.5 * u, cy + 1.5 * u), max(1, int(1.2 * u)))
+
+
+_ART = {}
+
+
+def _role_art(role, size, dim=False):
+    key = (role, size, dim)
+    if key not in _ART:
+        import os
+        import pygame
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "ui", "roles",
+                            f"role_{role}.png")
+        img = None
+        try:
+            img = pygame.transform.smoothscale(pygame.image.load(path).convert_alpha(), (size, size))
+            if dim:
+                img.fill((120, 120, 120, 255), special_flags=pygame.BLEND_RGBA_MULT)
+        except Exception:                                           # noqa: BLE001
+            img = None
+        _ART[key] = img
+    return _ART[key]
