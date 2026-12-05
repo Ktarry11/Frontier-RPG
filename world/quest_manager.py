@@ -256,7 +256,14 @@ class QuestManager:
         from world import callboard as _cb
         npc_id = _cb.giver_key(npc_id)
         result = []
-        for qid in self.quests_by_giver.get(npc_id, []):
+        # THE TALK HAPPENS WITH WHOEVER THE QUEST SENDS YOU TO (Kyle, 4 Dec 2026: "companion quests dont have
+        # objectives"). A recruit's quest is given in one place and talked through in another - A New Name is
+        # taken at the Splintertree innkeeper and read through at Scribe Ilthara's desk in Astranaar - but the
+        # topics were only ever offered by the giver, so the scribe had nothing to say. They can be asked of the
+        # quest's collector now as well as the giver (some of them are told by the giver first and carried on), so either
+        # one has the conversation ready.
+        ids = list(dict.fromkeys(self.quests_by_giver.get(npc_id, []) + self.quests_by_collector.get(npc_id, [])))
+        for qid in ids:
             quest = self.quests[qid]
             if quest.status != QuestStatus.ACTIVE:
                 continue
