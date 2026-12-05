@@ -312,6 +312,11 @@
           "scq_carry_it_to_the_war_leader",
           "wex_meat_for_the_envoy",
           "wex_testing_the_sentries",
+          "mq2_the_war_captain",
+          "mq2_sit_with_grenna",
+          "mq2_the_ravines_teeth",
+          "mq2_hesk_thornmaw",
+          "mq2_the_road_south",
           "mq_know_the_enemy",
           "mq_break_the_raiders",
           "mq_the_turn"
@@ -564,6 +569,8 @@
           "pls_samples_for_the_bulwark",
           "lzx_a_specimen_of_my_own",
           "lzx_dead_who_read_the_stars",
+          "mq2_a_living_specimen",
+          "mq2_for_the_apothecary",
           "mq_what_rises_at_red_rocks"
         ]
       },
@@ -817,6 +824,8 @@
           "sm_the_sleepless",
           "gcx_the_maddened_stags",
           "gcx_the_rotting_wood",
+          "mq2_the_man_at_the_gate",
+          "mq2_torvah_gloomwalker",
           "mq_the_line",
           "mq_under_the_eclipse",
           "mq_the_war_council",
@@ -1115,6 +1124,8 @@
           "emerald_sanctuary"
         ],
         "also": [
+          "mq2_what_answers_the_bear",
+          "mq2_sit_with_sylvorin",
           "mq_the_crimson_growth"
         ]
       },
@@ -1392,6 +1403,7 @@
           "pln_closing_hearthglens_books",
           "pln_the_infirmary",
           "pln_the_kennels",
+          "mq2_a_clean_death",
           "mq_mindless",
           "mq_a_letter_home"
         ]
@@ -2562,6 +2574,7 @@
           "dhq_room_for_everyone",
           "cwx_wisps_on_the_plinths",
           "cwx_the_gravity_binders",
+          "mq2_anchors_again",
           "mq_anchors_for_the_portal"
         ]
       },
@@ -3224,6 +3237,8 @@
           "mg_a_doctor_and_a_keeper",
           "mg_the_ones_who_dont_wake",
           "mg_iron_from_nothing",
+          "mq2_paths_in_the_dark",
+          "mq2_the_lookout",
           "mq_nobody_sleeps"
         ]
       },
@@ -4298,6 +4313,40 @@
             "revered"
           ]
         }
+      }
+    },
+    "unbroken_horn": {
+      "name": "The Unbroken Horn",
+      "description": "Torvah Gloomwalker's war band, gathered at Eclipsed Taurajo out of anyone who'll stand, and sworn to go up the bluff.",
+      "home_zone": "eclipsed_taurajo",
+      "home_name": "Torvah's tent by the west wall, Eclipsed Taurajo",
+      "leader": {
+        "title": "War Chief",
+        "name": "Torvah Gloomwalker",
+        "npc_id": "et_torvah",
+        "location": "A burnt tent by the west wall, Eclipsed Taurajo",
+        "line": "Stand, or go home. The Horn takes anyone who'll stand."
+      },
+      "_lore_note": "Kyle, 30 Nov 2026: the Unbroken Horn is Bloodhoof's raid faction. Kyle, 5 Dec 2026: quest rep and quest lore stop a quarter of the way into Honored, 'This forces raids'. The Revered and Exalted lore (docs/mulgore_brief.md) is raid-only and is NOT written here.",
+      "lore": [
+        "A war chief of the Gloomwalker tribe walked out of the dark to Eclipsed Taurajo's west gate, three years after the camp had sung him into the earth. He carries a war horn nobody had seen before, and he hasn't sounded it.",
+        "He calls himself the Unbroken Horn, as though he were a whole war band, and within a week of his coming he was one. The braves who follow him don't ask where he's been. Neither does anyone else, twice."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/build_mulgore_act2_quests.py). cap_standing: quests stop paying at a quarter of the way into Honored (Kyle, 5 Dec 2026).",
+        "default": 250,
+        "boss": 250,
+        "cap_standing": 12000,
+        "capstones": {},
+        "zones": [],
+        "also": [
+          "mq2_stand_or_go_home",
+          "mq2_marked_with_a_broken_horn",
+          "mq2_the_old_wolf"
+        ]
+      },
+      "rewards": {
+        "quests": {}
       }
     }
   }

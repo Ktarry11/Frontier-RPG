@@ -204,6 +204,9 @@ TUNE = {
     "Ravine Thornguard": {"health": 1.6, "damage": 12.07},
     "Bramble Horror": {"health": 1.6, "damage": 11.07},
     "Broodmother Vashka": {"health": 1.0, "damage": 5.78},
+    # fitted with his quest fight (tools/mulgore_act2_quests.py mq2_hesk_thornmaw, 5 Dec 2026): with his Bramble Horror,
+    # an item level 66 party wins about three in four, at about two deaths
+    "Chieftain Hesk Thornmaw": {"health": 1.1, "damage": 1.2},
     "Unrested Brave": {"health": 1.6, "damage": 8.54},
     "Wrapped Seer": {"health": 1.6, "damage": 4.86},
     "Boneknit Kodo": {"health": 1.6, "damage": 8.18},

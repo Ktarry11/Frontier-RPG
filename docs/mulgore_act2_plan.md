@@ -84,3 +84,19 @@ Agreed with Kyle on 5 Dec 2026:
 
 ## Open
 - When the Sunreach portal lights (proposed: Act 4, the capture of Bloodhoof).
+
+## Built (5 Dec 2026)
+All 18 quests are in the game (the choice is two quests that exclude each other): `tools/mulgore_act2_quests.py`
+(text), `world/quest_dialogue_mulgore_act2.py` (the four sit-downs), `tools/build_mulgore_act2_quests.py` (Act 1's
+checks plus Act 2's, writes `data/quests/mulgore_act2.json`). What came with it:
+- **People arrive with the story** (`appears_after`, `world/ambient_npc_manager.py`): the five allies after *The Turn*,
+  Torvah after Hesk. Their own art is sheet MW3.
+- **The Unbroken Horn** is a faction now (`data/factions/factions.json`), and its quests stop paying at a standing of
+  12,000, a quarter of the way into Honored (`quest_rep.cap_standing`, `world/faction_manager.quest_reward`).
+- **Hesk's fight** is in his den (46,148). He got a tune of his own (health 1.1, damage 1.2): with his Bramble Horror
+  an item level 66 party wins about three in four. The sim can't separate heroic blues from normal-dungeon blues on
+  this fight (both land 75-80%), so tuning alone can't keep fresh 60s out.
+- **The lookout's cutscene** is wired (`mulgore_lookout`), and plays only while The Lookout is open and only once its
+  four frames exist (`docs/mulgore_cutscene_prompts.md`). The quest completes on the ledge either way.
+- Changes from the plan: *Torvah Gloomwalker* is Longtread's sit-down about him (three topics), so Torvah gives only
+  his three Horn quests; Merrit's specimen uses blessed chains on an Unrested Brave (about one in three binds).

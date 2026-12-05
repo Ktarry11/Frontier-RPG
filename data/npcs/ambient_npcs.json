@@ -35840,6 +35840,96 @@
       "race": "night_elf",
       "appearance_variant": 5,
       "facing": "down"
+    },
+    {
+      "npc_id": "et_grenna",
+      "name": "War-Captain Grenna Splitjaw",
+      "zone": "eclipsed_taurajo",
+      "x": 73,
+      "y": 25,
+      "greeting": "Sixty grunts walked here from Orgrimmar behind me, and they're all waiting on an order. You look like someone who'd rather be moving too.",
+      "gender": "female",
+      "race": "orc",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq_the_turn"
+      ]
+    },
+    {
+      "npc_id": "et_merrit",
+      "name": "Apothecary Merrit Vossel",
+      "zone": "eclipsed_taurajo",
+      "x": 27,
+      "y": 31,
+      "greeting": "Good evening, and do mind the vials. The Dark Lady tells me you're the one who brought back her samples, and I'd like to thank you properly.",
+      "gender": "male",
+      "race": "forsaken",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq_the_turn"
+      ]
+    },
+    {
+      "npc_id": "et_caelith",
+      "name": "Magister Caelith Duskwane",
+      "zone": "eclipsed_taurajo",
+      "x": 76,
+      "y": 35,
+      "greeting": "The Grand Magister's door will open, whatever the Liquidators' needles say. If you've come to help, I'll find you something useful to carry.",
+      "gender": "male",
+      "race": "blood_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq_the_turn"
+      ]
+    },
+    {
+      "npc_id": "et_keiko",
+      "name": "Keiko Arai",
+      "zone": "eclipsed_taurajo",
+      "x": 75,
+      "y": 62,
+      "greeting": "Hi, I'm Keiko, Dr. Sandvik's scout. I'm the one in camp who actually sleeps, which everyone finds much stranger than I do.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq_the_turn"
+      ]
+    },
+    {
+      "npc_id": "et_sylvorin",
+      "name": "Sylvorin Mossmantle",
+      "zone": "eclipsed_taurajo",
+      "x": 32,
+      "y": 61,
+      "greeting": "Sit, if you like, the fire's warm. I'm Sylvorin, and I kept the groves in Felwood for longer than most of this camp has been alive.",
+      "gender": "male",
+      "race": "night_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq_the_turn"
+      ]
+    },
+    {
+      "npc_id": "et_torvah",
+      "name": "Torvah Gloomwalker",
+      "zone": "eclipsed_taurajo",
+      "x": 13,
+      "y": 22,
+      "greeting": "Longtread vouched for you, and I'll take his word. Stand, or go home, and either way don't ask me about the horn.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 0,
+      "facing": "down",
+      "appears_after": [
+        "mq2_hesk_thornmaw"
+      ]
     }
   ]
 }

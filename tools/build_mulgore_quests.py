@@ -71,8 +71,13 @@ def echo(desc, accept):
     return overlap >= 0.6, run
 
 
-def mulgore_audit(qs):
-    from world.quest_dialogue_mulgore import QUEST_TOPICS
+def mulgore_audit(qs, mq=None, topics=None):
+    """Mulgore's own checks. Act 2 (tools/build_mulgore_act2_quests.py) passes its own module and topics."""
+    if topics is None:
+        from world.quest_dialogue_mulgore import QUEST_TOPICS
+    else:
+        QUEST_TOPICS = topics
+    MQ_ = mq or MQ
     bad = []
     creatures = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))
     creatures = creatures.get("creatures", creatures)
@@ -102,7 +107,7 @@ def mulgore_audit(qs):
                     if not (tp["response"] + tp["label"]).isascii():
                         bad.append(f"{qid}/{t}: non-ASCII")
             if o["type"] == "fight":
-                f = MQ.FIGHTS.get(o["target"])
+                f = MQ_.FIGHTS.get(o["target"])
                 if f is None:
                     bad.append(f"{qid}: fight {o['target']} isn't defined")
                     continue
@@ -115,7 +120,7 @@ def mulgore_audit(qs):
                         bad.append(f"{qid} fight line: {p}")
                 if len(f.get("between") or []) != len(f["waves"]) - 1:
                     bad.append(f"{qid}: fight needs one between line per wave after the first")
-        if q["giver_npc_id"] not in MQ.FACTIONS:
+        if q["giver_npc_id"] not in MQ_.FACTIONS:
             bad.append(f"{qid}: giver {q['giver_npc_id']} pays nobody")
     for qid, topics in QUEST_TOPICS.items():
         if qid not in {q["quest_id"] for q in qs}:

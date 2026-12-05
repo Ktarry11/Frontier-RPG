@@ -121,6 +121,26 @@ AMBIENT = {
                          "You walked in from Taurajo, so you've seen the sky go dark already. That's the eclipse, and "
                          "it doesn't lift. Report to Elder Longtread at the roundhouse, and keep your weapon close "
                          "inside the wall."),
+    # ---------------------------------------------------------------- Act 2 (docs/mulgore_act2_plan.md, 5 Dec 2026): the
+    # five new allies, who come down after the Turn, and Torvah Gloomwalker, who walks in after Hesk falls (APPEARS_AFTER)
+    "et_grenna": ("camp", "War-Captain Grenna Splitjaw", "orc", F, 0, "down",
+                  "Sixty grunts walked here from Orgrimmar behind me, and they're all waiting on an order. You look "
+                  "like someone who'd rather be moving too."),
+    "et_merrit": ("camp", "Apothecary Merrit Vossel", "forsaken", M, 0, "down",
+                  "Good evening, and do mind the vials. The Dark Lady tells me you're the one who brought back her "
+                  "samples, and I'd like to thank you properly."),
+    "et_caelith": ("camp", "Magister Caelith Duskwane", "blood_elf", M, 0, "down",
+                   "The Grand Magister's door will open, whatever the Liquidators' needles say. If you've come to "
+                   "help, I'll find you something useful to carry."),
+    "et_keiko": ("camp", "Keiko Arai", "human", F, 0, "down",
+                 "Hi, I'm Keiko, Dr. Sandvik's scout. I'm the one in camp who actually sleeps, which everyone finds "
+                 "much stranger than I do."),
+    "et_sylvorin": ("camp", "Sylvorin Mossmantle", "night_elf", M, 0, "down",
+                    "Sit, if you like, the fire's warm. I'm Sylvorin, and I kept the groves in Felwood for longer than "
+                    "most of this camp has been alive."),
+    "et_torvah": ("camp", "Torvah Gloomwalker", "tauren", M, 0, "down",
+                  "Longtread vouched for you, and I'll take his word. Stand, or go home, and either way don't ask me "
+                  "about the horn."),
     # ---------------------------------------------------------------- the camps' guards, two to a faction (Kyle, 5 Dec
     # 2026: each faction camp holds its leader, their general or ally, and two of its own guards)
     "et_guard_bh_1": ("camp", "Taurajo Brave", "tauren", M, 12, "down",
@@ -213,6 +233,11 @@ AMBIENT = {
                    "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
                    "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
 }
+#: npc_id -> the quests that must be completed before they're in the camp (world/ambient_npc_manager appears_after)
+APPEARS_AFTER = {
+    "et_grenna": ["mq_the_turn"], "et_merrit": ["mq_the_turn"], "et_caelith": ["mq_the_turn"],
+    "et_keiko": ["mq_the_turn"], "et_sylvorin": ["mq_the_turn"], "et_torvah": ["mq2_hesk_thornmaw"],
+}
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 
@@ -269,6 +294,8 @@ def main():
                    race=race, appearance_variant=var, facing=facing)
         if nid in ART_OF:
             rec["art_of"] = ART_OF[nid]
+        if nid in APPEARS_AFTER:
+            rec["appears_after"] = list(APPEARS_AFTER[nid])
         if nid in CLASS_TRAINERS:
             rec["trains_class"] = "*"
         if nid == "et_banker":
