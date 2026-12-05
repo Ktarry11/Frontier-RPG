@@ -312,6 +312,23 @@ class Party:
             raised.append(member)
         return raised
 
+    def rest_at_inn(self, extra=()):
+        """A night at the inn: everyone standing (party, bench, and anyone in extra, the leader) wakes at full health,
+        mana and energy. Kyle, 5 Dec 2026: "options to rest at inn for fast recovery". Returns how many needed it."""
+        rested = 0
+        for member in list(extra) + list(self.members) + list(getattr(self, "bench", []) or []):
+            if member is None or not member.is_alive():
+                continue
+            before = (member.current_health, getattr(member, "current_mana", 0))
+            member.current_health = member.health
+            if hasattr(member, "current_mana"):
+                member.current_mana = getattr(member, "mana", 0)
+            if hasattr(member, "current_energy") and hasattr(member, "max_energy"):
+                member.current_energy = member.max_energy
+            if before != (member.current_health, getattr(member, "current_mana", 0)):
+                rested += 1
+        return rested
+
     def restore_after_combat(self):
         """
         Strip everything that belonged to the fight off everyone once it ends - see
