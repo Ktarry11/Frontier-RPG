@@ -223,15 +223,15 @@ class PortalManager:
                 (32, 2): ("Central Barrens", 150, 296),
                 (32, 53): ("Southern Barrens", 130, 2),
                 # the walk west into Mulgore, level 60 (world/zone_gates.py; docs/mulgore_brief.md)
-                (1, 25): ("Eclipsed Taurajo", 60, 28),
+                (1, 25): ("Eclipsed Taurajo", 92, 40),
             },
             # MULGORE (30 Nov 2026). The Quillboar Ground's west road to Narache is added with that map.
             "Eclipsed Taurajo": {
-                (62, 28): ("Camp Taurajo", 3, 25),
-                (1, 28): ("The Quillboar Ground", 213, 80),
+                (94, 40): ("Camp Taurajo", 3, 25),
+                (1, 40): ("The Quillboar Ground", 213, 80),
             },
             "The Quillboar Ground": {
-                (216, 80): ("Eclipsed Taurajo", 4, 28),
+                (216, 80): ("Eclipsed Taurajo", 4, 40),
             },
             "Northern Barrens": {
                 (150, 256): ("Central Barrens", 150, 4),
