@@ -187,13 +187,6 @@ def why_not(qm, quest):
     d = day()
     if quest.quest_id not in today(d):
         return "That isn't on the board today."
-    from world.quest import QuestStatus
-    # a notice somewhere the story hasn't opened yet (Mulgore's west before Act 6's road, the foot before Act 7):
-    # its callboard "after" list
-    for req in (getattr(quest, "callboard", None) or {}).get("after") or ():
-        other = qm.quests.get(req)
-        if other is None or other.status != QuestStatus.COMPLETED:
-            return "Nobody's been sent that far yet. The Horn will say when the road's open."
     tab = cb.get("tab")
     cap = REPEATS_BY_TAB.get(tab, REPEATS)
     if times_today(qm, quest.quest_id, d) >= cap:
@@ -354,3 +347,15 @@ def market_boost(ikey):
         return MARKET_BOOST if ikey in market_keys() else 1.0
     except Exception:                                   # noqa: BLE001 - prices must never fail over a board
         return 1.0
+
+
+def not_yet(qm, quest):
+    """A notice somewhere the story hasn't opened yet (Mulgore's west before Act 6's road, the foot before Act 7): its
+    callboard "after" list. The board still shows it, the same to everyone (tools/qa_callboard: every board shows the
+    same day), and only taking it is refused, with the reason."""
+    from world.quest import QuestStatus
+    for req in (getattr(quest, "callboard", None) or {}).get("after") or ():
+        other = qm.quests.get(req)
+        if other is None or other.status != QuestStatus.COMPLETED:
+            return "Nobody's been sent that far yet. The Horn will say when the road's open."
+    return None
