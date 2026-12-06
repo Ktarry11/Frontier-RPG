@@ -165,7 +165,9 @@ SPEC = NaracheSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DE
 
 #: the one person out on the mesa (tools/build_mulgore_people.py): Ottavin's crew foreman in the yard behind the engine.
 #: Every quest giver stays back at Eclipsed Taurajo (docs/mulgore_act3_plan.md).
-NPC_POSITIONS = {"na_ledge_foreman": (106, 36)}
+NPC_POSITIONS = {"na_ledge_foreman": (106, 36),
+                 # Act 5: Dr. Osei at the wrecked supply wagon on the march road, until she goes to Eclipsed Taurajo
+                 "na_osei": (168, 130)}
 
 
 def fields(gx, gy):

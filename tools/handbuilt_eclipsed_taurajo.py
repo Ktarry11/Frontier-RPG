@@ -144,6 +144,9 @@ NPC_POSITIONS = {
     "et_joel": (17, 46), "et_rizzik": (78, 46),
     # ---- Act 4: Joel at Rizzik's stall, in Rizzik's coat, if you took him (mq4_joels_stall)
     "na_joel_coat": (78, 46),
+    # ---- Act 5: the field hospital (Dr. Osei), and the refugees coming through Velanthe's door
+    "et_osei": (84, 40), "et_refugee_1": (70, 36), "et_refugee_2": (74, 38), "et_refugee_3": (83, 36),
+    "et_refugee_4": (66, 40), "et_refugee_5": (70, 42), "et_refugee_6": (88, 43),
     # ---- the wall
     "et_gate_sergeant": (11, 37),
     # ---- the services, by the east gate

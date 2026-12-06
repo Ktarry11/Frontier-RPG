@@ -24,6 +24,24 @@ from build_mulgore_creatures import A, enrage, summon  # noqa: E402
 ZONE = "The Bloodhoof Approach"
 
 CREATURES = {
+    # ---- Act 5 (docs/mulgore_act5_plan.md). Kyle, 6 Dec 2026: "Lol Kyle can be a rare boss", "No ahab". Ahab
+    # Wheathoof's dog, from classic Mulgore, who waited on Stonebull Lake's shore for three years. He wears the
+    # Palemane Howler's sprite (reuse).
+    "Kyle the Frenzied": ("beast_fast", [61, 61], "bh_rare_kyle_the_frenzied", [
+        A("Fetch", "damage", 300),
+        A("Who's a Good Boy", "buff", 0, 5, duration=3, self_only=True, stat_mods={"attack_power": 16}),
+        A("Shake It Off", "damage", 210, 3, is_aoe=True),
+        A("Won't Let Go", "dot", 70, 3, duration=3, authored_mechanic="bleed"),
+        enrage("Waited Too Long", 24),
+    ], {"is_boss": True, "boss_multiplier": 2.2}),
+    # the use path's breaches (docs/mulgore_act3_plan.md, Use It): what follows the power through Velanthe's door
+    # once you've held it (mq5_hold_the_door). It wears the Unfinished Hulk's sprite (reuse).
+    "The Breach-Born": ("elemental_bruiser", [61, 61], "bh_rare_breach_born", [
+        A("Through the Door", "damage", 300),
+        A("Spill", "damage", 220, 3, school="shadow", is_aoe=True),
+        summon("Shed", "Pitborn Spawnling", "vermin_swarm", "na_pitborn_spawnling", 2, cd=5),
+        enrage("Hungry for the Light", 24),
+    ], {"is_boss": True, "boss_multiplier": 2.2, "needs_quest": "mq5_hold_the_door"}),
     "The Hearth-Taker": ("demon_caster", [62, 62], "bh_boss_hearth_taker", [
         A("Hooked Poker", "damage", 330),
         A("The Hearth Flares", "damage", 240, 3, school="fire", is_aoe=True),
@@ -38,14 +56,18 @@ CREATURES = {
 #: fitted with its quest fight (tools/sim_quest_fight.py mq4_the_hearth_taker, 16 fights a point, 5 Dec 2026): at
 #: damage 5.6 an item level 66 party won 94% and fresh 60s 25%, at 6.0 they won 75% and 12%; 5.8 sits between, about
 #: the Midwife's 81% and 19%. Its penitents are Penitent Braves: Leashed ones (fitted at 63, for pairs) wiped the room.
-TUNE = {"The Hearth-Taker": {"health": 0.9, "damage": 5.8}}
+TUNE = {"The Hearth-Taker": {"health": 0.9, "damage": 5.8},
+        # Act 5's rares: the Quillboar Ground's and Narache's rare fit (h66 alone about 82%) until tune_mulgore runs
+        "Kyle the Frenzied": {"health": 1.0, "damage": 19.0}, "The Breach-Born": {"health": 1.0, "damage": 10.9}}
 
 #: subzone -> creature weights. Every name here but the Hearth-Taker is reused.
 ENCOUNTERS = {
     "open_zone": {"Seam Hound": 2, "Stitched Brute": 2, "Penitent Brave": 2, "Thornback Prairie Wolf": 2,
                   "Splithorn Kodo": 1, "Hollowed Plainstrider": 1},
     "The Approach": {"Seam Hound": 3, "Stitched Brute": 2, "Penitent Brave": 2, "Patchwork Kodo": 2, "Hookwright": 2,
-                     "Pitborn Wretch": 1},
+                     "Pitborn Wretch": 1, "The Breach-Born": 0},
+    "Stonebull Lake": {"Hollowed Plainstrider": 3, "Thornback Prairie Wolf": 2, "Seam Hound": 2,
+                       "Kyle the Frenzied": 0},
     "Bloodhoof": {"Hookwright": 3, "Chainwarden": 2, "Iron Confessor": 2, "Penitent Brave": 2, "Kennel-Keeper": 2,
                   "Leashed Penitent": 2, "Choir Cantor": 2},
     "The Market": {"Hookwright Pilgrim": 3, "Hookwright": 2, "Leashed Penitent": 2},
@@ -54,6 +76,7 @@ ENCOUNTERS = {
 }
 #: the bridgehead is the army's: nothing rolls there (creature_manager.is_safe_subzone)
 SAFE = ("The Bridgehead",)
+TOWN = ("Bloodhoof", "The Market", "The Chieftain's Hall")
 
 #: Joel's stall (tools/mulgore_act4_quests.py mq4_joels_stall): the stall's own recipe, very good and cheap. Nobody
 #: says what's in it.
@@ -76,8 +99,9 @@ def build():
     for name, (template, levels, kit_id, kit, extra) in CREATURES.items():
         d = {"template": template, "level_range": levels, "is_boss": bool(extra.get("is_boss")),
              "ability_kit": kit_id, "zone_tag": "mulgore"}
-        if extra.get("boss_multiplier"):
-            d["boss_multiplier"] = extra["boss_multiplier"]
+        for key in ("boss_multiplier", "needs_quest"):
+            if extra.get(key):
+                d[key] = extra[key]
         if name in TUNE:
             d["tune"] = TUNE[name]
         C["creatures"][name] = d
@@ -91,6 +115,9 @@ def build():
             t["subzones"][sub] = {"name": sub, "creatures": weights}
     for sub in SAFE:
         t["subzones"][sub] = {"name": sub, "creatures": {}, "safe": True}
+    # Bloodhoof's streets are safe once the last demons are cleared out of them (Act 5, mq5_a_town_again)
+    for sub in TOWN:
+        t["subzones"][sub]["safe_after_quest"] = "mq5_a_town_again"
     E["zones"][ZONE] = t
     for p, d in ((cpath, C), (kpath, K), (epath, E)):
         p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

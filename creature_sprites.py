@@ -286,7 +286,9 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
-    (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
+    (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),
+    (r"^kyle\ the\ frenzied$", "qg_palemane_howler"),     # Ahab's dog (Act 5), the howler's sprite
+    (r"^the\ breach\-born$", "na_unfinished_hulk"),        # the use path's breaches (Act 5)     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
     # MULGORE BOUNTY ELITES (tools/build_mulgore_bounties.py): each wears the sprite of what it's a named one of
     (r"^gorehide\ butcher\-chief$", "qg_gorehide_brute"),
     (r"^mother\ thornspit$", "qg_thornspitter"),

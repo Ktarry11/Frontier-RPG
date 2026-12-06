@@ -5143,6 +5143,125 @@
       "won": "The last of them falls back into the split, and Sasha picks up his hammer and climbs down the ladder.",
       "objective": "mq4_under_bloodhoof",
       "where": "the split beside Bloodhoof's totem"
+    },
+    "mq5_let_go": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        172,
+        50
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Unrested Brave",
+          "Wrapped Seer"
+        ],
+        [
+          "Boneknit Kodo",
+          "Unrested Brave"
+        ],
+        [
+          "Palemane Husk",
+          "Palemane Husk"
+        ]
+      ],
+      "intro": "Narm lifts his hands off the totem for the first time in three years, and the graves at Red Rocks open all at once.",
+      "between": [
+        "The first of the dead fall back, and Narm starts to sing them down, one name at a time.",
+        "The last of the graves give up what's left in them, and Narm's voice is cracking."
+      ],
+      "won": "The dead lie down, and stay down, and Narm sits on the stones and cries.",
+      "objective": "mq5_let_go",
+      "where": "the stones at Red Rocks"
+    },
+    "mq5_the_well_fire": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        128,
+        72
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Seam Hound",
+          "Seam Hound"
+        ],
+        [
+          "Stitched Brute",
+          "Patchwork Kodo"
+        ],
+        [
+          "Hookwright",
+          "Kennel-Keeper"
+        ]
+      ],
+      "intro": "The well's signal fire is burning low, and the hounds are already circling it.",
+      "between": [
+        "The hounds go down, and something heavier comes out of the dark toward the elders.",
+        "The Hookwrights come last, with their leashes, the way they always do."
+      ],
+      "won": "The well's clear, and the elders come up out of it one by one, into the light of the relief party's torches. Far away to the west, the other fire goes out.",
+      "objective": "mq5_the_well_fire",
+      "where": "the Winterhoof well"
+    },
+    "mq5_the_ledge_fire": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        36,
+        108
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Stitched Pair",
+          "Seam Hound"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Wretch"
+        ]
+      ],
+      "intro": "The crew's fire is on a ledge under the gorge's lip, and the things in the gorge are climbing up to it.",
+      "between": [
+        "The first of them fall back into the gorge, and the crew start lowering a rope.",
+        "Something big hauls itself up over the lip, and the rope stops moving."
+      ],
+      "won": "The ledge is clear, and the crew climb up the rope one by one. Far away to the east, the other fire goes out.",
+      "objective": "mq5_the_ledge_fire",
+      "where": "the ledge under the gorge's lip"
+    },
+    "mq5_hold_the_door": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        72,
+        58
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Crawler"
+        ]
+      ],
+      "intro": "Velanthe's door flickers, and something on the far side of the Great Pit's anchor follows the power through.",
+      "between": [
+        "The door flares again, brighter, and a bigger shape steps out of it."
+      ],
+      "won": "The door settles, and nothing else comes through tonight.",
+      "objective": "mq5_hold_the_door",
+      "where": "Velanthe's door in Bloodhoof"
     }
   }
 }
