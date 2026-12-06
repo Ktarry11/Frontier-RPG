@@ -25992,6 +25992,23 @@
       "needs_art": false,
       "found_only": true,
       "source": "cutscene:mulgore_lookout"
+    },
+    {
+      "id": "keepsake_first_span_bolt",
+      "name": "A Bolt from the First Span",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "The first bolt Ottavin drove into the bridge over the gorge, with a chip of his crystal set in the brass. Whoever crossed first kept it. Hold it and you're on the span again, the drop under you and Bloodhoof ahead.",
+      "effect": {
+        "from": "the crossing of the gorge, at the end of Narache",
+        "cutscene": "mulgore_across"
+      },
+      "icon_id": "col_keepsake_first_span_bolt",
+      "art": "col_keepsake_first_span_bolt",
+      "needs_art": false,
+      "found_only": true,
+      "source": "cutscene:mulgore_across"
     }
   ]
 }

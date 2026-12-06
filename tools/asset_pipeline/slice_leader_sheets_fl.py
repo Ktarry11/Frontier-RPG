@@ -29,9 +29,13 @@ SHEETS = {
     "MW2": ["et_hakan", "et_ottavin", "et_bertrand", "et_danny", "qg_sasha", "et_gate_sergeant"],
     # Torvah Gloomwalker and the five Act 2 allies (MW3, 5 Dec 2026), 2 x 3
     "MW3": ["et_torvah", "et_grenna", "et_merrit", "et_caelith", "et_keiko", "et_sylvorin"],
+    # Narache's five survivors, Joel in Rizzik's coat, and Rizzik (MW4, 5 Dec 2026), 4 on top and 3 below
+    "MW4": ["na_ruth", "na_dev", "na_augie", "na_noor", "na_joel", "na_joel_coat", "et_rizzik"],
 }
+#: sheets whose rows aren't all full: figures per row
+ROW_LENGTHS = {"MW4": [4, 3]}
 #: rows x columns per sheet (FL1 and FL2 are 3 x 4)
-GRID = {"MW2": (2, 3), "MW3": (2, 3)}
+GRID = {"MW2": (2, 3), "MW3": (2, 3), "MW4": (2, 4)}
 ROWS, COLS = 3, 4
 
 
@@ -54,8 +58,9 @@ def extract(sheet, n):
     for cut in sorted(gaps) + [len(blobs) - 1]:
         rows.append(sorted(blobs[start:cut + 1], key=lambda b: b["x0"]))
         start = cut + 1
-    if [len(r) for r in rows] != [COLS] * ROWS:
-        raise SystemExit(f"rows came out {[len(r) for r in rows]}, expected {[COLS] * ROWS}")
+    want = ROW_LENGTHS.get(WHICH) or [COLS] * ROWS
+    if [len(r) for r in rows] != want:
+        raise SystemExit(f"rows came out {[len(r) for r in rows]}, expected {want}")
     inner = ndimage.binary_erosion(solid, iterations=1)
     ring = inner & ~ndimage.binary_erosion(inner, iterations=2)
     crops = []
@@ -84,8 +89,12 @@ def extract(sheet, n):
     return out
 
 
+WHICH = None
+
+
 def main(which, sheet, out="assets/npcs/leaders"):
-    global ROWS, COLS
+    global ROWS, COLS, WHICH
+    WHICH = which
     ROWS, COLS = GRID.get(which, (3, 4))
     ids = SHEETS[which]
     crops = extract(sheet, len(ids))

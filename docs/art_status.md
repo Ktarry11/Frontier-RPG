@@ -81,14 +81,14 @@ everything sliced from them is on `main`, which is what the game loads.
 ## Mulgore Act 3 (prompts written 5 Dec 2026, `docs/mulgore_act3_art_prompts.md`)
 | Sheet | What | Status |
 |---|---|---|
-| MN1 | 12 ground tiles: the mesa, camp, pits, ledge | prompt ready |
-| MN2 | 20 props: Camp Narache's ruins and the Old Well | prompt ready |
-| MN3 | 20 props: the Spawning Pits and the Hook Orchard | prompt ready |
-| MN4 | 20 props: Ottavin's engine and the survivors' cave | prompt ready |
-| MN5 | 6 landmarks | prompt ready |
-| MN6, MN7 | 24 demons (20 regulars, 4 rares) | prompt ready |
-| MN8 | the Midwife of Hooks | prompt ready |
-| MW4 | the five survivors, Joel in the coat, Rizzik | prompt ready |
+| MN1 | 12 ground tiles: the mesa, camp, pits, ledge | **delivered and sliced 5 Dec 2026** |
+| MN2 | 20 props: Camp Narache's ruins and the Old Well | **delivered and sliced 5 Dec 2026** |
+| MN3 | 20 props: the Spawning Pits and the Hook Orchard | **delivered and sliced 5 Dec 2026** |
+| MN4 | 20 props: Ottavin's engine and the survivors' cave | **delivered and sliced 5 Dec 2026** |
+| MN5 | 6 landmarks | **delivered and sliced 5 Dec 2026** |
+| MN6, MN7 | 24 demons (20 regulars, 4 rares) | **delivered and sliced 5 Dec 2026** |
+| MN8 | the Midwife of Hooks | **delivered and sliced 5 Dec 2026** |
+| MW4 | the five survivors, Joel in the coat, Rizzik | **delivered and sliced 5 Dec 2026** |
 | MC1-4 | the cutscene *Across* | **delivered 5 Dec 2026**, in `assets/ui/cutscenes/mulgore_across/`, registered as `mulgore_across` |
-| MK1 | the *Across* keepsake icon | prompt ready |
+| MK1 | the *Across* keepsake icon | **delivered and sliced 5 Dec 2026** |
 

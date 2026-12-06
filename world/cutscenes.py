@@ -64,7 +64,8 @@ CUTSCENES = {
 #: cutscene id -> the Collection keepsake that plays it again (docs/crown_cutscene.md, "Watching it again"): the account
 #: learns it the first time any character sees the cutscene
 KEEPSAKES = {"crown": "keepsake_mural_shard",
-             "mulgore_lookout": "keepsake_lookout_map"}      # Keiko's Map Page (Kyle, 5 Dec 2026)
+             "mulgore_lookout": "keepsake_lookout_map",      # Keiko's Map Page (Kyle, 5 Dec 2026)
+             "mulgore_across": "keepsake_first_span_bolt"}   # A Bolt from the First Span (Act 3, 5 Dec 2026)
 
 
 def _learn_keepsake(cid, commit=True):

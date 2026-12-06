@@ -625,6 +625,13 @@ add("keepsake_lookout_map", "Keiko's Map Page", "keepsake", 0, "epic",
     "col_keepsake_lookout_map" if (ROOT / "assets/icons/collection/col_keepsake_lookout_map.png").exists()
     else "qi_tablet")
 ITEMS[-1].update(found_only=True, source="cutscene:mulgore_lookout", art="col_keepsake_lookout_map")
+add("keepsake_first_span_bolt", "A Bolt from the First Span", "keepsake", 0, "epic",
+    "The first bolt Ottavin drove into the bridge over the gorge, with a chip of his crystal set in the brass. Whoever "
+    "crossed first kept it. Hold it and you're on the span again, the drop under you and Bloodhoof ahead.",
+    {"from": "the crossing of the gorge, at the end of Narache", "cutscene": "mulgore_across"},
+    "col_keepsake_first_span_bolt" if (ROOT / "assets/icons/collection/col_keepsake_first_span_bolt.png").exists()
+    else "qi_tablet")
+ITEMS[-1].update(found_only=True, source="cutscene:mulgore_across", art="col_keepsake_first_span_bolt")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
