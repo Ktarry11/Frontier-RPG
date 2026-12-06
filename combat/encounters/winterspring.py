@@ -182,6 +182,11 @@ class TheBoundWatcher(WS):
 
 @boss("Lord Ixarath, Breaker of Seals")
 class LordIxarath(WS):
+    # normal only (5 Dec 2026, the boss sweep): a party playing every mechanic lost 6-7 of 8 to attrition with him on
+    # 7-58%; each mechanic is the game's standard size, there are just more of them (a buster, a row, adds, a spread,
+    # a ramp) on top of the biggest kit at 60. Heroic is untouched.
+    KIT = (0.6, 0.9)
+    NORMAL = {"kit_health": 0.75}
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Through the breach!\" Doomguard step out of the rift behind him.",
                    "He tears the last chain off his wrist, and the rift opens wider.")

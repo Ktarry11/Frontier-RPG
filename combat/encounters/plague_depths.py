@@ -205,7 +205,9 @@ class PlagueKeeperVoss(Encounter):
 @boss("Vile Plague Abomination")
 class VilePlagueAbomination(Encounter):
     OWNS = ("Putrid Explosion", "Plague Aura")
-    NORMAL = {"every": 4, "boom": 0.273, "per_stack": 0.02, "aura": 0}
+    # kit_health on normal (5 Dec 2026, the boss sweep): a party playing the plague right lost 8 of 8 with him on
+    # 11-24% - a damage race lost at the line, on 1.2x the health of the bosses round his level.
+    NORMAL = {"every": 4, "boom": 0.2, "per_stack": 0.02, "aura": 0, "kit_health": 0.8}
     HEROIC = {"every": 5, "boom": 0.25, "per_stack": 0.03, "aura": 0.015}
     ATLAS = (
         ('Putrid Explosion', 'Every {v:every} turns, after a 2-turn warning, deals {dmg:boom} Shadow damage to every party member, plus {dmg:per_stack} for every plague stack in the party.'),
