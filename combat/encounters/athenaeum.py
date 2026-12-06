@@ -211,7 +211,8 @@ class KeeperOfTheIndex(Encounter):
 
 @boss("The Masterwork")
 class Masterwork(Encounter):
-    NORMAL = {"every": 6, "heal": 0.015, "armour": 0.25, "fury": 25, "hp": 0.07}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"every": 6, "heal": 0.015, "armour": 0.25, "fury": 25, "hp": 0.07, "kit_health": 0.86}
     HEROIC = {"every": 5, "heal": 0.025, "armour": 0.35, "fury": 35, "hp": 0.08}
     ATLAS = (
         ('Assistants', 'Every {v:every} turns, builds an assistant, in turn: a Welder that repairs it for {hp:heal} every turn, a Calibrator that makes it deal {pctp:fury} more damage, and a Riveter that makes it take {pct:armour} less damage. Up to three at once.', {'seen': ('builds an assistant',)}),
@@ -320,7 +321,8 @@ class DeanVey(Encounter):
 
 @boss("The Founding Specimen")
 class FoundingSpecimen(Encounter):
-    NORMAL = {"cases": 5, "feed": 0.12, "hp": 0.03}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"cases": 5, "feed": 0.12, "hp": 0.03, "kit_health": 0.82}
     HEROIC = {"cases": 4, "feed": 0.2, "hp": 0.03}
     ATLAS = (
         ('Burst Cases', 'Every {v:cases} turns, two Sealed Specimens crawl out of the broken glass.'),
