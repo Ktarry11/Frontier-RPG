@@ -4,7 +4,8 @@
   "quillboar_ground": "The Quillboar Ground",
   "narache": "Narache",
   "bloodhoof_approach": "The Bloodhoof Approach",
-  "western_mulgore": "Western Mulgore"
+  "western_mulgore": "Western Mulgore",
+  "the_fallen_bluff_approach": "The Fallen Bluff Approach"
  },
  "quests": [
   {
@@ -445,6 +446,40 @@
    },
    "requires_quests": [
     "mq5_a_town_standing"
+   ]
+  },
+  {
+   "quest_id": "cbm_the_hornbreaker_risen",
+   "title": "Bounty: The Hornbreaker, Risen",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "the_fallen_bluff_approach",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice nailed through a broken horn: the thing that killed Grenna is standing at the foot of the lifts again, on the same spot, as if it never fell. The braves won't sleep while it's out there. Thrall wants it down again, and he wants it down every time it stands. Bring a group, and bring Grenna's name. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Hornbreaker, Risen",
+     "count": 1,
+     "zone": "the_fallen_bluff_approach",
+     "label": "Kill The Hornbreaker, Risen in The Foot"
+    }
+   ],
+   "accept_text": "It hits like the counterweight it carries, and the dead come down off the cliffs to help it.",
+   "turn_in_text": "It's down again. It'll stand again too, and the board will have it when it does. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 32000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "the_fallen_bluff_approach",
+    "slot": 14,
+    "group": true,
+    "marks": 8
+   },
+   "requires_quests": [
+    "mq7_taking_the_foot"
    ]
   }
  ]

@@ -26083,6 +26083,72 @@
         "ench_bracer_major_healing",
         "ench_boots_major_vigor"
       ]
+    },
+    {
+      "vendor_id": "ft_siege_qm",
+      "name": "Siege Quartermaster Drogga",
+      "zone": "fallen_bluff_approach",
+      "x": 74,
+      "y": 53,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "orc",
+      "gender": "female",
+      "appearance_variant": 2,
+      "facing": "down",
+      "greeting": "The army came up the old road with everything it owns, and I'm selling what we can spare. Elixirs, charges and potions, all of it priced for people about to climb a cliff.",
+      "appears_after": [
+        "mq7_the_old_road"
+      ],
+      "sells": [
+        "alch_x16_might_60",
+        "alch_x16_grace_60",
+        "alch_x16_fury_60",
+        "alch_x16_sorcery_60",
+        "alch_x16_vigor_60",
+        "alch_x16_calm_60",
+        "alch_x16_clarity_60",
+        "alch_x16_mending_60",
+        "bomb_arcanite",
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "kit_field_repair",
+        "high_table_feast"
+      ]
+    },
+    {
+      "vendor_id": "ft_horn_scout",
+      "name": "Horn Scout Lessa Windrunner",
+      "zone": "fallen_bluff_approach",
+      "x": 74,
+      "y": 53,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "tauren",
+      "gender": "female",
+      "appearance_variant": 6,
+      "facing": "down",
+      "greeting": "Torvah's path feeds a hunter better than the road ever fed the army. Arrows, shot, trail food and a lure or two for whatever you'd rather it came to you.",
+      "appears_after": [
+        "mq7_torvahs_path"
+      ],
+      "sells": [
+        "starleaf_arrows",
+        "starleaf_bolts",
+        "shot_arcanite",
+        "beast_lure_greater",
+        "meal_ember_glazed_ribs",
+        "meal_house_jerky",
+        "drink_starfall_wine",
+        "drink_deepwell_cordial",
+        "healing_potion_sovereign"
+      ]
     }
   ]
 }

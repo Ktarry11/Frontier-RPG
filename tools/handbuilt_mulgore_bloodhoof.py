@@ -42,8 +42,10 @@ MU = "assets/tiles/mulgore/props/"
 BRIDGE_END = (80, 126)
 DOOR = (72, 62)
 WEST_EXIT = (2, 86)               # Act 6: the west road out to Western Mulgore (tools/handbuilt_mulgore_west.py)
-PORTALS = {BRIDGE_END: "Narache", DOOR: "Eclipsed Taurajo", WEST_EXIT: "Western Mulgore"}
-ARRIVALS = [(80, 122), (72, 65), (6, 86)]
+NORTH_EXIT = (80, 2)              # Act 7: over the lake's north bridge to the Fallen Bluff Approach
+PORTALS = {BRIDGE_END: "Narache", DOOR: "Eclipsed Taurajo", WEST_EXIT: "Western Mulgore",
+           NORTH_EXIT: "The Fallen Bluff Approach"}
+ARRIVALS = [(80, 122), (72, 65), (6, 86), (80, 6)]
 START = (80, 120)
 
 CAMP = (80, 108)

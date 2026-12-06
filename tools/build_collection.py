@@ -670,6 +670,18 @@ add("keepsake_miners_lamp", "Joost's Lamp", "keepsake", 0, "epic",
     "col_keepsake_miners_lamp" if (ROOT / "assets/icons/collection/col_keepsake_miners_lamp.png").exists()
     else "qi_tablet")
 ITEMS[-1].update(found_only=True, source="quest:mq6_kill_gazzik", art="col_keepsake_miners_lamp")
+# MULGORE ACT 7 (docs/mulgore_act7_plan.md, Kyle's AK1): Grenna's badge from Thrall, and the horn from Torvah
+add("keepsake_grennas_badge", "Grenna's Badge", "keepsake", 0, "epic",
+    "War-Captain Grenna Splitjaw's badge of rank, cut from her armour after she held the foot of the bluffs with her "
+    "last breath. Thrall gave it to the one who stood next to her.",
+    {"from": "Thrall, at the foot of the bluffs"}, "col_keepsake_grennas_badge")
+ITEMS[-1].update(found_only=True, source="quest:mq7_thralls_watch", art="col_keepsake_grennas_badge")
+add("keepsake_unbroken_horn", "The Unbroken Horn", "keepsake", 0, "epic",
+    "A tauren war-horn of carved bone banded in iron, carried up the lifts on the fourth attempt and carried back down, "
+    "and never blown. Torvah Gloomwalker gave it to you at the foot of the bluffs. When the way up opens, you'll blow "
+    "it, and the Horn will follow.",
+    {"from": "Torvah Gloomwalker, at the siege camp"}, "col_keepsake_unbroken_horn")
+ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake_unbroken_horn")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",

@@ -5907,6 +5907,7 @@ def _build_all_zones():
     from tools import handbuilt_mulgore_narache as dmna       # Mulgore Act 3 (docs/mulgore_act3_plan.md)
     from tools import handbuilt_mulgore_bloodhoof as dmbh     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
     from tools import handbuilt_mulgore_west as dmwe          # Mulgore Act 6 (docs/mulgore_act6_plan.md)
+    from tools import handbuilt_mulgore_north as dmno         # Mulgore Act 7 (docs/mulgore_act7_plan.md)
     from tools import handbuilt_feathermoon_stronghold as dfms
     from tools.handbuilt_zukkash_hive import generate_zukkash_hive
     from tools import handbuilt_timbermaw_hold as dth
@@ -6147,6 +6148,7 @@ def _build_all_zones():
         "Narache": dmna.generate_narache(),                           # Act 3: Red Cloud Mesa and the Spawning Pits
         "The Bloodhoof Approach": dmbh.generate_bloodhoof(),          # Act 4: over the gorge, and Bloodhoof
         "Western Mulgore": dmwe.generate_west(),                       # Act 6: the west, the mine and Bael'dun
+        "The Fallen Bluff Approach": dmno.generate_north(),            # Act 7: the road north, the foot, the rises
         "Feathermoon Stronghold": dfms.generate_feathermoon_stronghold(),  # the Sentinels' island, by boat
         "The Zukk'ash Hive": generate_zukkash_hive(),                 # the silithid cave; its tunnel reaches the Dry Deep
         # HAMMERFALL IS ITS OWN ZONE as of 7 Nov. It was nine props on the open moor
