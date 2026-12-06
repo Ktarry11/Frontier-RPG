@@ -447,6 +447,26 @@ class MonsterAbility:
         return True, f"{caster.name} uses {self.name} and calls in {who}!"
 
     def use(self, caster, target, party=None, engine=None):
+        """See _use. EVERYDAY SWINGS UNDER TEMPO (Kyle, 5 Dec 2026, "B: no dead turns, today's difficulty"): a
+        cooldown-0 ability is the swing that fills a sped-up monster's extra turns, so it stays on cooldown 0 and
+        each swing shrinks by a further ceil(tempo). Before this, 26 Nov's tempo stretched the 0 to ceil(tempo)-1,
+        so at tempo 3 a lone boss had its basic attack down two turns in three and, with no special ready, stood
+        there: 248 of 270 dungeon bosses "hesitated" on 15-36% of their turns (Mutanus, the playtest). The extra
+        ceil(tempo) keeps the damage the swing did then (one swing per ceil(tempo) turns), which every fight since
+        26 Nov is tuned to; the dead turns become small swings instead. Measured on all 270 bosses on normal, a
+        careless party at level: 91% -> 96% won, the same fight lengths."""
+        tempo = max(1.0, getattr(caster, "_tempo", 1.0))
+        if self.cooldown or tempo <= 1.0:
+            return self._use(caster, target, party, engine)
+        import math as _m
+        prev = getattr(caster, "_swing_split", 1)
+        caster._swing_split = int(_m.ceil(tempo))
+        try:
+            return self._use(caster, target, party, engine)
+        finally:
+            caster._swing_split = prev
+
+    def _use(self, caster, target, party=None, engine=None):
         """party/engine are accepted and ignored.
 
         CombatEngine calls .use() on player Abilities and MonsterAbilities
@@ -478,7 +498,7 @@ class MonsterAbility:
         # 127 to 280. So the specials keep their rhythm and the extra turns are the smaller everyday swings.
         if tempo > 1.0:
             import math as _m
-            cd = int(_m.ceil(self.cooldown * tempo)) if self.cooldown else int(_m.ceil(tempo)) - 1
+            cd = int(_m.ceil(self.cooldown * tempo)) if self.cooldown else 0      # 0: an everyday swing (use())
         self.turns_remaining = cd
         if self.mana_cost > 0 and hasattr(caster, "current_mana"):
             caster.current_mana = max(0, caster.current_mana - self.mana_cost)
@@ -1113,7 +1133,9 @@ class Monster(StatusEffectMixin):
         # Global difficulty for where this monster stands (world/difficulty.py, 14 Nov 2026).
         from world.difficulty import factor
         # enemy tempo: acting up to 3x as often against a big party, each hit is that much smaller
-        return max(0.0, 1.0 + pct / 100.0) * factor(self, "damage") / max(1.0, getattr(self, "_tempo", 1.0))
+        # and an everyday swing under tempo is split once more (MonsterAbility.use, 5 Dec 2026)
+        return (max(0.0, 1.0 + pct / 100.0) * factor(self, "damage") / max(1.0, getattr(self, "_tempo", 1.0))
+                / max(1, getattr(self, "_swing_split", 1)))
 
     def is_alive(self):
         return self.current_health > 0
