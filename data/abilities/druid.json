@@ -1140,7 +1140,7 @@
       "effect_type": "damage",
       "duration": 0,
       "stat_mods": {},
-      "description": "Requires Cat or Bear Form. A sweeping strike hitting all nearby enemies.",
+      "description": "Requires Cat Form. A sweeping strike hitting all nearby enemies.",
       "ranks": [
         {
           "rank": 1,
@@ -1175,9 +1175,7 @@
       ],
       "target_type": "enemy_aoe",
       "requires_form": [
-        "cat",
-        "bear",
-        "dire_bear"
+        "cat"
       ],
       "is_instant": true,
       "icon_id": null,
@@ -1185,8 +1183,66 @@
       "_tuning": [
         "21 Nov 2026: a short cast for the turn timeline (tools/build_cast_speeds.py), sized 0.82x for 0.92x the cost",
         "21 Nov 2026: re-sized for the quarter-mark speeds (Kyle: \"Instant should lift .25 of the bar max\"): short is now 0.5 of the meter against medium's 0.75 (tools/build_cast_speeds.py)",
-        "2 Dec 2026: a weak first rank at 12 so the tank has an AoE early (tools/add_tank_early_aoe.py)"
+        "2 Dec 2026: a weak first rank at 12 so the tank has an AoE early (tools/add_tank_early_aoe.py)",
+        "5 Dec 2026: Cat Form only. Bears paid these energy-sized ranks in rage (33-40 rage from 26 for 32-55 damage, Thunder Clap is 15-19 for 44-87), so they couldn't afford their AoE; Kyle: 'Druid bears need swipe too'. Bears have druid_swipe_bear now."
       ]
+    },
+    {
+      "ability_id": "druid_swipe_bear",
+      "name": "Swipe",
+      "resource_type": "rage",
+      "cooldown": 1,
+      "effect_type": "damage",
+      "duration": 0,
+      "stat_mods": {},
+      "description": "Requires Bear or Dire Bear Form. Swipes all nearby enemies, holding their attention.",
+      "ranks": [
+        {
+          "rank": 1,
+          "level_req": 10,
+          "cost": 15,
+          "effect_value": 30
+        },
+        {
+          "rank": 2,
+          "level_req": 18,
+          "cost": 15,
+          "effect_value": 40
+        },
+        {
+          "rank": 3,
+          "level_req": 26,
+          "cost": 15,
+          "effect_value": 49
+        },
+        {
+          "rank": 4,
+          "level_req": 36,
+          "cost": 15,
+          "effect_value": 59
+        },
+        {
+          "rank": 5,
+          "level_req": 46,
+          "cost": 15,
+          "effect_value": 70
+        },
+        {
+          "rank": 6,
+          "level_req": 56,
+          "cost": 18,
+          "effect_value": 85
+        }
+      ],
+      "target_type": "enemy_aoe",
+      "requires_form": [
+        "bear",
+        "dire_bear"
+      ],
+      "is_instant": true,
+      "icon_id": null,
+      "cast_speed": "short",
+      "_design": "5 Dec 2026, Kyle: 'Druid bears need swipe too'. The bear's AoE threat tool, learned with Bear Form at 10: rage and size of the Warrior's Thunder Clap (15-19 rage, 44-87), a touch lighter early since it comes 4 levels later in the kit."
     },
     {
       "ability_id": "druid_maul",
