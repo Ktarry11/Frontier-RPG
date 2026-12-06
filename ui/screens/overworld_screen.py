@@ -480,8 +480,10 @@ class OverworldScreen(BaseScreen):
                     dest = self.zone_manager.portal_destination()
                     from world import heroic
                     here = self.zone_manager.current_zone.name if self.zone_manager.current_zone else None
-                    from world.zone_gates import refusal as _gate
+                    from world.zone_gates import refusal as _gate, door_refusal as _door
                     turned_away = _gate(dest[0], self.state_manager.player) if dest else None
+                    if dest and not turned_away and here:
+                        turned_away = _door(here, self.zone_manager.player_x, self.zone_manager.player_y)
                     if turned_away:
                         # a level-gated zone (world/zone_gates.py): the walk west into Mulgore needs 60
                         self._notify(turned_away, (240, 170, 120), duration=4.0)

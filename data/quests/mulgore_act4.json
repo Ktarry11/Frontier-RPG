@@ -1,0 +1,468 @@
+{
+  "quests": [
+    {
+      "quest_id": "mq4_the_bridgehead",
+      "title": "The Bridgehead",
+      "giver_npc_id": "bh_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "We're across, every one of us, and the Warchief says it's the first time any army's stood on this side of the gorge with a road home behind it. I mean to keep it that way. The camp goes up at the bridge's end, barricades first and tents after, and nobody sleeps until the line's dug in. The Seam Hounds on the approach have been sniffing round our pickets since we landed. Walk the barricade line with me, and then go out and thin the hounds before they work out how few of us are on watch.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 80,
+          "target_y": 100,
+          "radius": 4,
+          "label": "Walk the barricade line at the bridgehead"
+        },
+        {
+          "type": "kill",
+          "target": "Seam Hound",
+          "count": 6,
+          "zone": "bloodhoof_approach"
+        }
+      ],
+      "accept_text": "They hunt in pairs and they go for whoever's alone. Don't be alone.",
+      "turn_in_text": "It's a lot quieter out there, and the pickets can hear themselves think now.\n\nKeiko's been staring at those walls since we landed, and she says she knows where they're weakest. Go and hear her out. Tomorrow we find out whether she's right.",
+      "next_quest_id": "mq4_walls_of_bloodhoof",
+      "requires_quests": [
+        "mq3_across"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_walls_of_bloodhoof",
+      "title": "Walls of Bloodhoof",
+      "giver_npc_id": "bh_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "For a week before we crossed I dreamt about these walls, the same palisade, the same towers, and every night the dream walked me round them to the gate. My dreams have been right about everything else in Mulgore. Ingrid says I'm to treat them like any other scout report, so I'd like it checked by someone awake. Walk round the outside of the palisade, east and west, and then look at the gate from the front. If the dream's right, the gate's the one place they've grown in thin.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 46,
+          "target_y": 44,
+          "radius": 4,
+          "label": "Look at Bloodhoof's west wall"
+        },
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 112,
+          "target_y": 46,
+          "radius": 4,
+          "label": "Look at Bloodhoof's east wall"
+        },
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 80,
+          "target_y": 77,
+          "radius": 4,
+          "label": "Look at the great gate from the front"
+        }
+      ],
+      "accept_text": "Keep out of bowshot of the towers. The demons on them don't shoot, but they throw hooks.",
+      "turn_in_text": "So the walls are grown through solid, and the gate's only timber with the growth painted on the outside.\n\nThat's what I dreamt, and I hate that it's right. Ottavin's been listening from his bench this whole time, and he says he can do something with a gate.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq4_the_bridgehead"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_joels_stall",
+      "title": "Fair Prices",
+      "giver_npc_id": "et_joel",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Rizzik's gone, did you hear? Hela says he packed up for Ratchet in the night and never settled his tab, and she's furious about it. He left the whole stall, though, and all his stock, and even his coat. Somebody had to keep it open, so I've been keeping it open, at fair prices, the way my uncle taught me. Come and see it, would you? I've added something of my own to the shelf.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eclipsed_taurajo",
+          "target_x": 78,
+          "target_y": 48,
+          "radius": 4,
+          "label": "Visit Joel's stall by the supply crates"
+        }
+      ],
+      "accept_text": "The coat's too big, I know. It's warm, though, and it's got so many pockets.",
+      "turn_in_text": "A pound of the jerky, bought for study, and wrapped in waxed paper.\n\nIt's excellent, and the boy won't tell me what's in it, and he hasn't eaten a strip himself all day. Brother Bertrand stood and looked at it for a long time this morning, and then he walked away without buying any. It'll be under the lens by tonight. You might not want to know what I find.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "et_merrit",
+      "requires_quests": [
+        "mq3_take_joel",
+        "mq4_the_bridgehead"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_ottavins_last_engine",
+      "title": "Ottavin's Last Engine",
+      "giver_npc_id": "bh_ottavin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keiko's right about the gate, and I can take it down, but not the way anyone's going to like. The engine's crystal core can be pushed past what it was built for, a long way past, and when it goes, it goes all at once and outward. Point it at the gate and the gate's gone, and the engine with it. Somebody has to stand at the levers until the last second, because she won't hold it on her own. Keep the demons off me while she charges, and then get well back, and don't argue with me about who stands at the levers.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq4_ottavins_last_engine",
+          "count": 1,
+          "label": "Guard Ottavin's engine while it charges at the gate"
+        }
+      ],
+      "accept_text": "Give Hakan my tools afterwards, all of them. He won't know what any of them do, so make sure he keeps the good spanner.",
+      "turn_in_text": "You saw it go, the whole gate, and the engine, and him with it.\n\nHe wouldn't let me take the levers. He said a tauren would only break them. The gate's open, and I'm going through it first, for him, and you're coming with me.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bh_hakan",
+      "requires_quests": [
+        "mq4_walls_of_bloodhoof"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_breach",
+      "title": "The Breach",
+      "giver_npc_id": "bh_hakan",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ottavin bought us that gate, and I won't waste a minute of it. My grandmother was born in Bloodhoof, and she told me about this town until I could have walked it blind. Everything the demons have left in there will come for the breach as soon as we're through it. Somebody has to stand in the gap until the army's past, and it's going to be me, so don't bother asking. Come through with me, and hold it at my side as long as it takes.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq4_the_breach",
+          "count": 1,
+          "label": "Hold the breach in Bloodhoof's gate with Hakan"
+        }
+      ],
+      "accept_text": "Stand on my left, the shield side. Ottavin always said I forget I've got one.",
+      "turn_in_text": "The army's through, and the breach held, and Hakan held it.\n\nHe was still sitting against the gatepost when I got to him, with Ottavin's spanner in one hand and his carving knife in the other, and a little wooden kodo he never finished in his lap. Keep them, both of them. We'll bury the two of them together, under the wall, the old way, and the Horn will stand over them tonight.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bh_torvah",
+      "requires_quests": [
+        "mq4_ottavins_last_engine"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_market",
+      "title": "The Market",
+      "giver_npc_id": "bh_danny",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There are people in the market, ours, the first wave through the gate, and they're hurt and they can't walk out on their own. The Hookwrights have them pinned under the stalls on the west side of town. Brother Bertrand's set up a tent by the gate for them, if we can get them there. I've done this before, back home with a vanful of kids and a flooded road, and it's mostly carrying. Help me get them out, all of them.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 58,
+          "target_y": 50,
+          "radius": 4,
+          "label": "Pull the wounded out from under the north stalls"
+        },
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 68,
+          "target_y": 60,
+          "radius": 4,
+          "label": "Pull the wounded out from under the south stalls"
+        },
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 63,
+          "target_y": 61,
+          "radius": 4,
+          "label": "Get the last of them out of the overturned cart"
+        }
+      ],
+      "accept_text": "If I go back in for anyone, let me. That's the only rule. I'll be quick.",
+      "turn_in_text": "Danny went back in for the last one, a grunt nobody else could reach. He got him out, too.\n\nHe didn't make it to the tent himself. His letter was in his pack, in the oilskin, the way he said, and I've put it in your hands because he'd want someone who was there to carry it. Rory's going to read every page. He asked me to say a prayer for him, a long time ago, and I'm going to go and say it now.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bh_bertrand",
+      "requires_quests": [
+        "mq4_the_breach"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_long_night",
+      "title": "The Long Night",
+      "giver_npc_id": "bh_bertrand",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The line's moving on into the town tonight, and the wounded in this tent can't move with it. Some of them won't see the morning, and I'm not going to let them see the night out alone. The Commander says I'm needed at the front, and I've told him the front can manage without a chaplain for one night. These people can't. Sit with me a while before you go after the others, and ask me whatever you like. It'll do me good to talk to somebody who's going to wake up tomorrow.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_tent",
+            "danny",
+            "the_morning"
+          ]
+        }
+      ],
+      "accept_text": "There's a stool by the lamp. Mind the man by the door, he's asleep at last.",
+      "turn_in_text": "He stayed with them all night, the way he said he would.\n\nIn the morning he was still on his stool by the lamp, with his book in his lap and his hand on the shoulder of the man by the door. The man by the door is going to live. Bertrand made sure of that much, and I'm going to make sure the Dawn hears it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bh_keiko",
+      "requires_quests": [
+        "mq4_the_market"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_hearth_taker",
+      "title": "The Hearth-Taker",
+      "giver_npc_id": "bh_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Everything in that town answers to something in the chieftain's hall. The scouts call it the Hearth-Taker, and they say it sits in the chieftain's seat wearing the chief's own headdress and keeps every fire in the hall burning. It's paid for four of ours already, and I won't let it have a fifth. You and I go into that hall together, with Torvah's braves at the door, and we put it out. Then the town's ours.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq4_the_hearth_taker",
+          "count": 1,
+          "label": "Kill the Hearth-Taker in the chieftain's hall"
+        }
+      ],
+      "accept_text": "It drags people into the fire with that poker. Stay off the hearthstones, and you'll stay out of its reach.",
+      "turn_in_text": "It's dead, and the fires are out, and the hall's dark for the first time in three years.\n\nTorvah walked straight past me to the chieftain's seat and stood there looking at it, and he didn't say a word. Leave him be for now. Sasha's at the totem, and he's got his hammer out, and he wants you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq4_the_long_night"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": [
+        {
+          "name": "Hearth-Taker's Hooked Poker",
+          "slot": "main_hand",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 42
+          },
+          "secondary_stats": {
+            "attack_power": 110,
+            "crit_chance_physical": 42
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32317,
+          "flavor_text": "Long, black and hooked at the end, and still warm from the chieftain's fires.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_weapon_halberd_04",
+          "weapon_damage_min": 243,
+          "weapon_damage_max": 328,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Headdress of the False Chief",
+          "slot": "head",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 28
+          },
+          "secondary_stats": {
+            "nature_spell_power": 77
+          },
+          "armor_value": 298,
+          "required_level": 60,
+          "sell_price": 20683,
+          "flavor_text": "Feathers and kodo horn, far too fine for what was wearing it.",
+          "identity": "nature",
+          "icon_id": "gear_inv_helmet_11"
+        },
+        {
+          "name": "Ember-Hearted Vestments",
+          "slot": "chest",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 33
+          },
+          "secondary_stats": {
+            "fire_spell_power": 90
+          },
+          "armor_value": 176,
+          "required_level": 60,
+          "sell_price": 25854,
+          "flavor_text": "There's a warm spot over the heart that never cools, however long you wear it.",
+          "identity": "fire",
+          "icon_id": "gear_inv_shirt_01"
+        },
+        {
+          "name": "Chain of Carved Totems",
+          "slot": "waist",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 34
+          },
+          "secondary_stats": {
+            "defense_rating": 22,
+            "dodge_rating": 15
+          },
+          "armor_value": 390,
+          "required_level": 60,
+          "sell_price": 14220,
+          "flavor_text": "Hung with little carved tauren totems. They'll be returned to Bloodhoof's lodges, one by one.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_belt_35"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq4_under_bloodhoof",
+      "title": "Under Bloodhoof",
+      "giver_npc_id": "bh_sasha",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a split in the ground beside Bloodhoof's totem, and every needle I've got is pointing straight down it. Under this town there's a rift, the same as the pits only far bigger, and while it's open, Velanthe's door can't hold. Somebody has to go down and seal it from the inside, because that's the only side a seal holds from. I've sealed worse, though not many. Guard the split while I drive the spikes, and then I'll go down, and you'll stay up here.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq4_under_bloodhoof",
+          "count": 1,
+          "label": "Guard the split while Sasha drives his spikes"
+        }
+      ],
+      "accept_text": "If my watch stops, it's just the watch. Tell Halyna it was half past three in Kharkiv, and she'll know.",
+      "turn_in_text": "The needles are flat, every one of them, and the seal's holding.\n\nHe didn't come back up the ladder. Halyna's crew pulled up his watch on its strap, and it's stopped at half past three. I'll light the door now, because that's what he did it for, and I'll make sure the Grand Magister knows it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bh_caelith",
+      "requires_quests": [
+        "mq4_the_hearth_taker"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_door_opens",
+      "title": "The Door Opens",
+      "giver_npc_id": "bh_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Moroz sealed the rift, and the door can hold now, so the Grand Magister's sent the last crystals over the bridge for the pad by the market. I've argued with that man every day since Taurajo, and he was right about the rift, and I'll tell the council so. Set the crystals on the pad, all of them, and step back. When it lights, Bloodhoof and Eclipsed Taurajo are a step apart. The army never has to walk that long road again.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 72,
+          "target_y": 65,
+          "radius": 4,
+          "label": "Set the last crystals on Velanthe's door pad"
+        }
+      ],
+      "accept_text": "If the pad hums, it's working. If it screams, step back faster.",
+      "turn_in_text": "It's lit, and Eclipsed Taurajo is on the other side of it.\n\nThe Grand Magister came through it herself a moment ago, and the first thing she did was ask where Moroz was buried. Grenna's calling everyone to the totem. She's going to read the names.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq4_under_bloodhoof"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_the_count",
+      "title": "The Count",
+      "giver_npc_id": "bh_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The whole army's at the totem, and the council's come through the door to hear it. I'm going to read out every name we lost taking this town, and I'm going to read the five you knew last, because they earned it. Most of the names are grunts and braves you never met. Every one of them walked over that bridge knowing what was on this side of it. Before I do, sit with me a minute. My voice holds better when I've said it once to someone first.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_names",
+            "the_town",
+            "what_next"
+          ]
+        }
+      ],
+      "accept_text": "Take your time. The army's not going anywhere, and neither am I.",
+      "turn_in_text": "That's the count, all of it, read out in front of everyone.\n\nBloodhoof's ours, and Eclipsed Taurajo's a step away through the door. There are people still alive out there in Mulgore, ours and the tauren's, and now we've got somewhere to bring them. That's the next job, and it starts tomorrow.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq4_the_door_opens"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq4_home",
+      "title": "Home",
+      "giver_npc_id": "bh_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Walk with me through the town, if you'll stand it. I've been standing in that hall since the fires went out, and I can't seem to leave it on my own. Every attempt on the bluffs went past this town without stopping. This time it's ours, and there's somewhere to come back to. Walk with me to the totem, and don't ask me anything on the way.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 86,
+          "target_y": 50,
+          "radius": 4,
+          "label": "Walk through Bloodhoof with Torvah to the totem"
+        }
+      ],
+      "accept_text": "Walk on my right. Don't talk until we get there.",
+      "turn_in_text": "This is far enough.\n\nThe Horn stays in Bloodhoof from tonight. We'll build it up from here, and we'll bring in whoever's still out there alive, and when it's strong enough, we'll look up at the bluffs, and not before. You'll be at the front when we do, because the Horn walks first.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq4_the_hearth_taker"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    }
+  ]
+}

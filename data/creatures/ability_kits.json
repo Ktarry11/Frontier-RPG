@@ -121515,6 +121515,75 @@
           "attack_power": 28
         }
       }
+    ],
+    "bh_boss_hearth_taker": [
+      {
+        "name": "Hooked Poker",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Hearth Flares",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Drag to the Fire",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Call the Penitents",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Penitent Brave",
+          "template": "undead_warrior",
+          "kit": "na_penitent_brave",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Chief's Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
     ]
   }
 }

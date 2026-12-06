@@ -287,6 +287,7 @@ ZONE_BACKGROUND = {
     "Eclipsed Taurajo": "st_mulgore_rim",         # the town wall's defence; stand-in until Mulgore has its own
     "The Quillboar Ground": "st_mulgore_rim",     # stand-in until Mulgore has its own
     "Narache": "st_mulgore_rim",
+    "The Bloodhoof Approach": "st_mulgore_rim",
     "The Survivors' Cave": "cave_warm",
     "Feathermoon Stronghold": "coast",            # the Sentinels' island
     "The Zukk'ash Hive": "hive",                  # the silithid dig

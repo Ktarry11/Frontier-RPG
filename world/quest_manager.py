@@ -523,6 +523,15 @@ class QuestManager:
             self.specialisation_message = msg
 
         quest.status = QuestStatus.COMPLETED
+        # A KEEPSAKE FROM A QUEST (Mulgore's Act 4: each of the dead leaves something behind): any Collection entry
+        # whose source is "quest:<this id>" is learned when it's turned in (tools/build_collection.py)
+        try:
+            from world import collection as _col
+            for _e in _col.entries():
+                if _e.get("source") == f"quest:{quest_id}":
+                    _col.grant(_e["id"])
+        except Exception:
+            pass
         self.marks_message = None
         if getattr(quest, "callboard", None):
             from world import callboard as _cb
@@ -908,7 +917,7 @@ class QuestManager:
 #: PRESTIGE NEVER RESETS THESE (docs/mulgore_brief.md; Kyle, 30 Nov 2026: prestige "restarts you to lvl 1 and
 #: refreshes each quest except here"). Prestige doesn't reset any quests yet; whatever builds that reset must skip
 #: every quest whose zone is in this set, and the scripted fights and world changes those quests left behind.
-PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave"})
+PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach"})
 
 _quest_manager = None
 

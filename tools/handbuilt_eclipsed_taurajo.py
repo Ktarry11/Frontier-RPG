@@ -37,8 +37,9 @@ DESC = "Camp Taurajo under the eclipse: the Horde's war camp at the edge of Mulg
 REGION = "Mulgore"
 W, H = 96, 80
 BAKED_DIR = "assets/tiles/eclipsed_taurajo/baked"
-PORTALS = {(94, 40): "Camp Taurajo", (1, 40): "The Quillboar Ground"}
-ARRIVALS = [(92, 40), (4, 40)]
+#: Velanthe's door (77,35) links to Bloodhoof once it's lit (Act 4's end; world/zone_gates.PORTAL_NEEDS_QUEST)
+PORTALS = {(94, 40): "Camp Taurajo", (1, 40): "The Quillboar Ground", (77, 35): "The Bloodhoof Approach"}
+ARRIVALS = [(92, 40), (4, 40), (77, 37)]
 START = (88, 40)
 CX, CY = 48, 40                                   # the council fire
 
@@ -141,6 +142,8 @@ NPC_POSITIONS = {
     # ---- Act 3 (docs/mulgore_act3_plan.md): Joel by the pyres with Bertrand, if you took him out of the cave, and
     # Rizzik Coinhook's stall by the supply crates (he follows the army in whichever way that went)
     "et_joel": (17, 46), "et_rizzik": (78, 46),
+    # ---- Act 4: Joel at Rizzik's stall, in Rizzik's coat, if you took him (mq4_joels_stall)
+    "na_joel_coat": (78, 46),
     # ---- the wall
     "et_gate_sergeant": (11, 37),
     # ---- the services, by the east gate
@@ -206,6 +209,10 @@ def dress(L):
     # Velanthe's camp: her command tent and the door she's building, not lit in Act 1
     B("be_command_tent", 70, 31, 6, nudge=2)
     B("mw_sunreach_portal_unlit", 77, 33, 5, nudge=2)
+    for lm in L.z.landmarks:                 # lit once Act 4 opens it (ui/tilemap_renderer._landmark_key)
+        if lm["sprite_key"].endswith("mw_sunreach_portal_unlit.png"):
+            lm["after_quest"] = "mq4_the_door_opens"
+            lm["after_sprite"] = "assets/buildings/mw_sunreach_portal_lit.png"
     B("be_guard_post", 65, 31, 3, nudge=1)
     B("tl_mana_cell_rack", 74, 30, 3, nudge=2)
     # the services by the east gate: the inn's fire, the bank and mail, the quartermaster's post
