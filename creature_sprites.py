@@ -287,6 +287,19 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
     (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
+    # MULGORE BOUNTY ELITES (tools/build_mulgore_bounties.py): each wears the sprite of what it's a named one of
+    (r"^gorehide\ butcher\-chief$", "qg_gorehide_brute"),
+    (r"^mother\ thornspit$", "qg_thornspitter"),
+    (r"^old\ splithorn$", "qg_splithorn_kodo"),
+    (r"^hesk\ thornmaw,\ risen$", "qg_boss_hesk_thornmaw"),
+    (r"^the\ chain\-father$", "na_chainwarden"),
+    (r"^cantor\ of\ the\ last\ hymn$", "na_choir_cantor"),
+    (r"^the\ kennel\-master$", "na_kennel_keeper"),
+    (r"^the\ stitch\-twins$", "na_stitched_pair"),
+    (r"^the\ midwife,\ risen$", "na_boss_midwife_of_hooks"),
+    (r"^gaunt\ seam\-mother$", "na_seam_hound"),
+    (r"^the\ penitent\ chief$", "na_penitent_brave"),
+    (r"^the\ hearth\-taker,\ risen$", "bh_boss_hearth_taker"),
     # MULGORE, NARACHE (tools/build_narache_creatures.py; docs/mulgore_act3_art_prompts.md MN6 to MN8).
     (r"^pitborn\ wretch$", "na_pitborn_wretch"),
     (r"^pitborn\ crawler$", "na_pitborn_crawler"),

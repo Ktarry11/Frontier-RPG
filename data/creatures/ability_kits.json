@@ -121584,6 +121584,655 @@
           "attack_power": 28
         }
       }
+    ],
+    "mb_gorehide_butcher_chief": [
+      {
+        "name": "Bramble Club",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gore Swing",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Hardened Growth",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 260,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_mother_thornspit": [
+      {
+        "name": "Bone Quill",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Quill Volley",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Barbed Quill",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_old_splithorn": [
+      {
+        "name": "Horn Crown",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stampede",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Thick Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "armor": 260
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_hesk_thornmaw_risen": [
+      {
+        "name": "Sabre Tusks",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thorn Eruption",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Throne Roots",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "is_aoe": true,
+        "stat_mods": {
+          "agility": -35,
+          "dodge": -5
+        }
+      },
+      {
+        "name": "Call the Thornguard",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 7,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Ravine Thornguard",
+          "template": "humanoid_warrior",
+          "kit": "qg_ravine_thornguard",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Bramble Takes Him",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_chain_father": [
+      {
+        "name": "Chain Lash",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sweep of Chains",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Chain Mail of Chains",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 240,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_cantor_of_the_last_hymn": [
+      {
+        "name": "Dirge",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Hush",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_kennel_master": [
+      {
+        "name": "Goad",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slip the Leash",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Leashed Penitent",
+          "template": "undead_basic",
+          "kit": "na_leashed_penitent",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Crack the Whip",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 14
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_stitch_twins": [
+      {
+        "name": "Both Arms",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two Swings",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Seams Split",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Seam Hound",
+          "template": "demon_hound",
+          "kit": "na_seam_hound",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 1,
+          "max_casts": 1
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_midwife_risen": [
+      {
+        "name": "Delivering Hook",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Labour",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Drawn Up From the Pit",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Bring Them Forth",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Pitborn Spawnling",
+          "template": "vermin_swarm",
+          "kit": "na_pitborn_spawnling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Last Delivery",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_gaunt_seam_mother": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn Seam",
+        "kind": "dot",
+        "amount": 58,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Hunt Together",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 12
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_penitent_chief": [
+      {
+        "name": "Broken Spear",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Old War Stomp",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_hearth_taker_risen": [
+      {
+        "name": "Hooked Poker",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Hearth Flares",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Drag to the Fire",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Call the Penitents",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Penitent Brave",
+          "template": "undead_warrior",
+          "kit": "na_penitent_brave",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Chief's Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
     ]
   }
 }

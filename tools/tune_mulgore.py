@@ -21,7 +21,10 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import sim_endgame as SE     # noqa: E402
-if "--act3" in sys.argv:          # Narache (tools/build_narache_creatures.py)
+if "--bounties" in sys.argv:      # the Horn's bounty elites (tools/build_mulgore_bounties.py)
+    sys.argv.remove("--bounties")
+    from build_mulgore_bounties import CREATURES, ZONE     # noqa: E402
+elif "--act3" in sys.argv:        # Narache (tools/build_narache_creatures.py)
     sys.argv.remove("--act3")
     from build_narache_creatures import CREATURES, ZONE     # noqa: E402
 else:

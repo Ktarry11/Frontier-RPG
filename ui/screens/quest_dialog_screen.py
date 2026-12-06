@@ -281,7 +281,7 @@ class QuestDialogScreen(BaseScreen):
         from world import callboard as _cb
         self.tab_rects = []
         x = 40
-        for key, label in _cb.TABS:
+        for key, label in _cb.tabs_for(self.npc_id):
             rect = pygame.Rect(x, y, 158, 34)
             on = key == self.board_tab
             self.renderer.draw_panel(screen, rect, selected=on, inset=not on, studs=False)

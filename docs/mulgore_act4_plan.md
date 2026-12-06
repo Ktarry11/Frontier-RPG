@@ -129,4 +129,17 @@ One new special demon holds Bloodhoof from the chieftain's longhouse.
   - The Hearth-Taker pays an item level 70 pick of four.
   - **Joel's stall:** if you took Joel, *Fair Prices* swaps Rizzik for Joel in the coat, at fair prices and with House
     Jerky, and Merrit buys a pound for study.
-- **Still to come:** the Mulgore callboard (the farming), and Act 5.
+- **The Horn's bounty board** (`tools/build_mulgore_bounties.py`, 6 Dec 2026). The farming's in:
+  - **Where and when:** the board stands in Bloodhoof by the totem once *The Count* is read.
+  - **Its own tab:** "Horn Bounties" shows only on this board (`world/callboard.LOCAL_TABS`). The shared five tabs are
+    on it too.
+  - **The rotation:** four of twelve named elites a day, the same four for everyone, each once a day.
+  - **The elites:** four on each map, and three of them are the story bosses risen again (Hesk, the Midwife, the
+    Hearth-Taker). Each is a named one of a kind Mulgore already has, wearing its sprite (reuse). Each walks only
+    while someone holds its bounty, and joins a subzone's rares from its own side (`rare_in`, new).
+  - **The fit:** an item level 66 party alone wins 81 to 94%. They're group notices.
+  - **Pay:** gold, 4 Marks (8 for the risen), and 100 Horn standing, under the Horn's cap.
+  - **Loot:** every one of Mulgore's eight rares and every bounty elite now drops its own hand-crafted rares
+    (`data/loot/mulgore_rare_loot.json`, 68 items at item level 66, the risen 68). Before this, no Mulgore rare
+    dropped anything of its own.
+- **Still to come:** Act 5.

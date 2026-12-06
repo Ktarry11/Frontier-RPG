@@ -1,0 +1,382 @@
+{
+ "_about": "The Horn's bounty board at Bloodhoof (world/callboard.py tab 'bounty'). Built by tools/build_mulgore_bounties.py; edit that, not this.",
+ "zones": {
+  "quillboar_ground": "The Quillboar Ground",
+  "narache": "Narache",
+  "bloodhoof_approach": "The Bloodhoof Approach"
+ },
+ "quests": [
+  {
+   "quest_id": "cbm_gorehide_butcher_chief",
+   "title": "Bounty: Gorehide Butcher-Chief",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "quillboar_ground",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a cleaver drawn on it in charcoal: the biggest Gorehide on the Gorefields has started hanging what it kills on the old fence posts, and the scouts going west won't pass it. It's twice the size of the others and it carries a butcher's cleaver it took off somebody's cart. The Horn wants it down, and nobody should go alone. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Gorehide Butcher-Chief",
+     "count": 1,
+     "zone": "quillboar_ground",
+     "label": "Kill Gorehide Butcher-Chief in The Gorefields"
+    }
+   ],
+   "accept_text": "It works the fence line on the Gorefields' east side. Bring friends, because it calls the others when it's hurt.",
+   "turn_in_text": "That's the cleaver, and the fence posts can come down now. The Horn's pouch is under the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "quillboar_ground",
+    "slot": 0,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_mother_thornspit",
+   "title": "Bounty: Mother Thornspit",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "quillboar_ground",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice pinned with a thorn as long as a finger: an old Thornspitter sow in Brambleblade Ravine has taught the young ones to shoot at anything that moves on the ravine road. She shoots first and best, and she never comes out of the brambles. Two of our runners have come back full of thorns. The Horn wants her quiet. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Mother Thornspit",
+     "count": 1,
+     "zone": "quillboar_ground",
+     "label": "Kill Mother Thornspit in Brambleblade Ravine"
+    }
+   ],
+   "accept_text": "She sits high in the ravine's north brambles. Rush her, because she'll shoot you full of holes at range.",
+   "turn_in_text": "The young ones scattered when she fell, and the ravine road's open again. Your pouch is under the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "quillboar_ground",
+    "slot": 1,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_old_splithorn",
+   "title": "Bounty: Old Splithorn",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "quillboar_ground",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a hoofprint stamped on it in red clay: the oldest Splithorn kodo in Mulgore walks the Red Rocks, and its horn has split all the way to the skull. The tauren say it was the Red Rocks' own herd bull before the eclipse. It charges anything on two legs now. The Horn wants it put to rest, properly. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Old Splithorn",
+     "count": 1,
+     "zone": "quillboar_ground",
+     "label": "Kill Old Splithorn in Red Rocks"
+    }
+   ],
+   "accept_text": "It circles the Red Rocks at dusk. Don't stand in front of it when it lowers its head.",
+   "turn_in_text": "The old bull's at rest, and the tauren at the pyres sang for it last night. Your pouch is under the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "quillboar_ground",
+    "slot": 2,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_hesk_thornmaw_risen",
+   "title": "Bounty: Hesk Thornmaw, Risen",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "quillboar_ground",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice in Grenna's square hand, pinned dead centre: Hesk Thornmaw got up again. The scouts saw him on the Line last night, walking the same ground we killed him on, with the brambles grown back through him. The dead keep rising out here, and he was always going to be one of them. Kill him again, and keep killing him every time he gets up. Bring a group. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Hesk Thornmaw, Risen",
+     "count": 1,
+     "zone": "quillboar_ground",
+     "label": "Kill Hesk Thornmaw, Risen in The Line"
+    }
+   ],
+   "accept_text": "He walks where the Line was, and he still fights like a chieftain. Don't let him get his back to the brambles.",
+   "turn_in_text": "Down again. He'll get up again, too, and when he does, he'll be back on the board. Your pouch is under it. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 32000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "quillboar_ground",
+    "slot": 3,
+    "group": true,
+    "marks": 8
+   }
+  },
+  {
+   "quest_id": "cbm_the_chain_father",
+   "title": "Bounty: The Chain-Father",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "narache",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a chain link drawn on it: something in the Hook Orchard wears more chain than any Chainwarden, and the others bow to it. The scouts call it the Chain-Father. It drags its chains through the Orchard every night, and the sound carries all the way to the camp. The Horn wants it silent. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Chain-Father",
+     "count": 1,
+     "zone": "narache",
+     "label": "Kill The Chain-Father in The Hook Orchard"
+    }
+   ],
+   "accept_text": "It's slow until it's close, and then it isn't. Stay out of its chains' reach, or it'll pull you in.",
+   "turn_in_text": "The Orchard's quiet at night now. I didn't know quiet could sound like that. Your pouch is under the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "narache",
+    "slot": 4,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_cantor_of_the_last_hymn",
+   "title": "Bounty: Cantor of the Last Hymn",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "narache",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice that somebody's scrawled over twice: there's a Cantor in the Hook Orchard that sings louder than the rest, one long note that doesn't end. Casters who hear it can't get a word out for a breath or two after. Our healers won't go into the Orchard while it's singing. Make it stop. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Cantor of the Last Hymn",
+     "count": 1,
+     "zone": "narache",
+     "label": "Kill Cantor of the Last Hymn in The Hook Orchard"
+    }
+   ],
+   "accept_text": "It hushes casters first. If you've got a healer, keep them behind something solid.",
+   "turn_in_text": "The note's stopped. Half the camp woke up when it did, because nobody remembered what silence was like. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "narache",
+    "slot": 5,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_the_kennel_master",
+   "title": "Bounty: The Kennel-Master",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "narache",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a broken leash nailed through it: the Kennel-Keepers in Camp Narache answer to one bigger than the rest, and it keeps more Penitents than all of them together. Brother Bertrand burned the ones we found. This one's breeding more. The Horn wants it dead, and its leashes cut. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Kennel-Master",
+     "count": 1,
+     "zone": "narache",
+     "label": "Kill The Kennel-Master in Camp Narache"
+    }
+   ],
+   "accept_text": "It slips every leash it's holding when it sees you. Cut the Penitents down fast, then go for the master.",
+   "turn_in_text": "Every leash in the camp's cut, and the Penitents it held are at rest. Bertrand would have liked that. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "narache",
+    "slot": 6,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_the_stitch_twins",
+   "title": "Bounty: The Stitch-Twins",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "narache",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with two figures drawn back to back: the Stitched on the Engine Ledge have made something new out of two of their own, sewn together at the back, so it never has a blind side. It tears at the bridge's anchor ropes every night. Ottavin built that bridge, and the Horn won't see it come down. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Stitch-Twins",
+     "count": 1,
+     "zone": "narache",
+     "label": "Kill The Stitch-Twins in The Engine Ledge"
+    }
+   ],
+   "accept_text": "It's got no back to get behind, so don't try. Split its attention, and it gets confused.",
+   "turn_in_text": "The ropes are holding, and they'll keep holding. He'd have been very rude about how we put them back. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "narache",
+    "slot": 7,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_the_midwife_risen",
+   "title": "Bounty: The Midwife, Risen",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "narache",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a hook drawn on it in red, pinned upside down: the Midwife of Hooks is back in the Great Pit. The dead keep rising out here, and she was always going to be one of them. Sealed or not, the pit's got her again, and she's delivering. Kill her again, and keep killing her. Bring a group. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Midwife, Risen",
+     "count": 1,
+     "zone": "narache",
+     "label": "Kill The Midwife, Risen in The Spawning Pits"
+    }
+   ],
+   "accept_text": "She drags people into the pit on her hooks. Don't stand near its edge when she pulls.",
+   "turn_in_text": "She's down again, and nothing climbed out after. She'll get up again, and she'll be back on the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 32000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "narache",
+    "slot": 8,
+    "group": true,
+    "marks": 8
+   }
+  },
+  {
+   "quest_id": "cbm_gaunt_seam_mother",
+   "title": "Bounty: Gaunt Seam-Mother",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "bloodhoof_approach",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice with a pawprint the size of a hand: the Seam Hounds on the approach have a mother, gaunt and stitched up the middle, and she still hunts our pickets every night. The scouts say she circles the bridgehead and waits for someone to stand alone. Kill her before she teaches the litter. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "Gaunt Seam-Mother",
+     "count": 1,
+     "zone": "bloodhoof_approach",
+     "label": "Kill Gaunt Seam-Mother in The Approach"
+    }
+   ],
+   "accept_text": "She hunts whoever's alone. Stay together, and she'll come to you.",
+   "turn_in_text": "The pickets slept last night, every one of them. That's the first time since we crossed. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "bloodhoof_approach",
+    "slot": 9,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_the_penitent_chief",
+   "title": "Bounty: The Penitent Chief",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "bloodhoof_approach",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice in tauren script, with a horn painted beside it: one of the Penitents on the approach still wears a chief's paint, and the others follow it. The tauren at the pyres think they know who it was. They won't say the name. Give it rest, and bring back its paint for the pyres. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Penitent Chief",
+     "count": 1,
+     "zone": "bloodhoof_approach",
+     "label": "Kill The Penitent Chief in The Approach"
+    }
+   ],
+   "accept_text": "It still fights like a chief, braves at its back. Don't let it call them all at once.",
+   "turn_in_text": "The paint's at the pyres, and they've sung for it. Nobody said the name, and nobody will. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "bloodhoof_approach",
+    "slot": 10,
+    "group": true,
+    "marks": 4
+   }
+  },
+  {
+   "quest_id": "cbm_the_hearth_taker_risen",
+   "title": "Bounty: The Hearth-Taker, Risen",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "bloodhoof_approach",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice burned rather than written, the edges black: the Hearth-Taker's got up again, out on the approach, with a fire in its chest and nowhere to sit. It walks toward the town every night and the watch turns it back. The dead keep rising, and it was always going to be one of them. Put it out again. Bring a group. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Hearth-Taker, Risen",
+     "count": 1,
+     "zone": "bloodhoof_approach",
+     "label": "Kill The Hearth-Taker, Risen in The Approach"
+    }
+   ],
+   "accept_text": "It drags people to the fire with that poker. Stay out of its reach, and keep your healer behind you.",
+   "turn_in_text": "It's out again. It'll get up again, too, and the board will have it when it does. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 32000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "bloodhoof_approach",
+    "slot": 11,
+    "group": true,
+    "marks": 8
+   }
+  }
+ ]
+}
