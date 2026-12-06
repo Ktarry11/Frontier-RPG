@@ -22,6 +22,7 @@ after): the Cloudbreak's mural, whole and then broken open (ui/tilemap_renderer.
 #: over the end of the shot), "flood_out" (white fades down from the start), "text".
 CS = "assets/ui/cutscenes/crown/"
 ML = "assets/ui/cutscenes/mulgore_lookout/"
+MA = "assets/ui/cutscenes/mulgore_across/"
 CUTSCENES = {
     "crown": dict(
         shots=[
@@ -43,6 +44,18 @@ CUTSCENES = {
             (ML + "ml2_the_chasm.png", 5.0, (0.05, 0.0, 0.9, 0.9), (0.05, 0.1, 0.9, 0.9), {}),
             (ML + "ml3_bloodhoof_fires.png", 5.0, (0.0, 0.0, 1.0, 1.0), (0.2, 0.15, 0.7, 0.7), {}),
             (ML + "ml4_the_bluffs.png", 6.0, (0.1, 0.25, 0.8, 0.75), (0.0, 0.0, 1.0, 1.0), {}),
+        ],
+        then=None,
+    ),
+    # MULGORE, ACROSS (docs/mulgore_act3_plan.md, quest 19, the end of Act 3): Ottavin's engine lowers the bridge, the
+    # army crosses the gorge with one figure walking out ahead, steps off onto the far side, and sees Bloodhoof held by
+    # the demons. Kyle's four frames, 5 Dec 2026. The trigger is registered with Act 3's quests (not built yet).
+    "mulgore_across": dict(
+        shots=[
+            (MA + "ma1_the_engine.png", 5.0, (0.0, 0.05, 0.85, 0.85), (0.15, 0.1, 0.85, 0.85), {}),
+            (MA + "ma2_the_crossing.png", 6.0, (0.0, 0.1, 0.8, 0.8), (0.2, 0.1, 0.8, 0.8), {}),
+            (MA + "ma3_the_far_side.png", 5.0, (0.1, 0.1, 0.8, 0.8), (0.05, 0.05, 0.9, 0.9), {}),
+            (MA + "ma4_bloodhoof.png", 7.0, (0.0, 0.3, 0.7, 0.7), (0.0, 0.0, 1.0, 1.0), {}),
         ],
         then=None,
     ),
