@@ -21482,6 +21482,23 @@
       "needs_art": true,
       "found_only": true,
       "source": "cutscene:crown"
+    },
+    {
+      "id": "keepsake_lookout_map",
+      "name": "Keiko's Map Page",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A page torn from Keiko's map of the plains, the ledge on the Torn Edge drawn in its corner in careful pencil. Look at it long enough and you're standing out over the chasm again, watching Bloodhoof burn under the black sun.",
+      "effect": {
+        "from": "the lookout over the chasm, on the Torn Edge",
+        "cutscene": "mulgore_lookout"
+      },
+      "icon_id": "col_keepsake_lookout_map",
+      "art": "col_keepsake_lookout_map",
+      "needs_art": false,
+      "found_only": true,
+      "source": "cutscene:mulgore_lookout"
     }
   ]
 }
