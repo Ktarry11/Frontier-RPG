@@ -181,7 +181,8 @@ class LarvalBroodguard(Encounter):
 
 @boss("Broodspiral Queen")
 class BroodspiralQueen(Encounter):
-    NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"screech": 5, "screech_dmg": 0.1, "guard_hp": 0.09, "guard_cut": 0.6, "frenzy": 6, "kit_health": 0.67}
     HEROIC = {"screech": 5, "screech_dmg": 0.15, "guard_hp": 0.07, "guard_cut": 0.75, "frenzy": 8}
     ATLAS = (
         ('Hivemind Screech', 'Above 60% health, every {v:screech} turns: deals {dmg:screech_dmg} Nature damage to every party member and silences them for 1 turn.'),

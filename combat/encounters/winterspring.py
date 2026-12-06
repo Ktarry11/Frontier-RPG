@@ -160,6 +160,8 @@ class TheWhisperer(WS):
 
 @boss("Grothak the Pit-Fed")
 class GrothakThePitFed(WS):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.74}
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("Grothak bellows, and the felhounds come up out of the pit to feed.",
                    "\"Still hungry.\" It starts eating anything it can reach.")

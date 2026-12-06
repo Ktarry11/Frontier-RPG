@@ -132,7 +132,8 @@ class BrannocTeal(Encounter):
 
 @boss("The Slag Colossus")
 class SlagColossus(Encounter):
-    NORMAL = {"every": 5, "pour": 0.045, "pour_turns": 3}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"every": 5, "pour": 0.045, "pour_turns": 3, "kit_health": 0.7}
     HEROIC = {"every": 4, "pour": 0.07, "pour_turns": 3}
     ATLAS = (
         ('Pour Over', 'Every {v:every} turns, pours molten slag across the floor: {dmg:pour} Fire damage to every party member every turn for {turns:pour_turns}.', {'seen': ('Pours Over',)}),
@@ -497,7 +498,8 @@ class Coreless(Encounter):
 
 @boss("The Warheart")
 class Warheart(Encounter):
-    NORMAL = {"broadside": 0.06, "burn": 0.08, "ram_every": 4, "ram": 0.3, "crew_hp": 0.05}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"broadside": 0.06, "burn": 0.08, "ram_every": 4, "ram": 0.3, "crew_hp": 0.05, "kit_health": 0.83}
     HEROIC = {"broadside": 0.09, "burn": 0.2, "ram_every": 3, "ram": 0.55, "crew_hp": 0.06}
     ATLAS = (
         ('Broadside', 'Each Keelworks Marine alive fires a deck gun every boss turn: {dmg:broadside} Fire damage to a party member.', {'seen': ('Broadside',)}),
