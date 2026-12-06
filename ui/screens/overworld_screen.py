@@ -1687,6 +1687,16 @@ class OverworldScreen(BaseScreen):
         # ZoneManager does not own the party, so hand it the live one - arrivals fire from inside the
         # transition and need it there before the player walks through a door.
         self.zone_manager.set_banter_party(self.state_manager.get_party())
+        # RECRUITS DRINK FOR THEMSELVES under 40% mana, from the bags, and now and then say so (world/recruit_upkeep.py)
+        try:
+            from world.recruit_upkeep import get_upkeep
+            for who, text in get_upkeep().tick(dt, self.state_manager.player, party, self._rest_stock):
+                get_banter_manager().say(getattr(who, "recruit_id", None), who.name, text)
+            pool = getattr(self.state_manager.player, "consumables", None)
+            if pool and any(c.consumable_type == "drink" and c.quantity <= 0 for c in pool):
+                pool[:] = [c for c in pool if not (c.consumable_type == "drink" and c.quantity <= 0)]
+        except Exception:                                   # noqa: BLE001 - ambience never stops the game
+            pass
 
         if self.recruit_message_timer > 0:
             self.recruit_message_timer -= dt
