@@ -146,15 +146,23 @@ vendor, stealing his stuff, now selling it")
       - **A stronger portal.** When the Sunreach portal lights in Act 4 it reaches the Engine Ledge as well as
         Bloodhoof and Eclipsed Taurajo, so Narache is one step from either end.
       - **The rift keeps feeding it.** Bloodhoof gets **breaches**: now and then demons come through at the portal,
-        and the party holds it (a short repeatable fight with its own small reward). It's the price of the shortcut,
-        for as long as you play.
+        and the party holds it (a short repeatable fight with its own loot). It's the price of the shortcut, for as
+        long as you play.
+      - The pits stay open, so Narache stays as busy as ever, and the pits' rare keeps spawning there.
       - Caelith remembers you backed him, and Halyna doesn't forget it either.
     - **Back Sasha (seal it):** Liquidator rep, and Sasha's reward.
-      - **Narache goes quieter for good.** The Spawning Pits are sealed, so pit-born come up far less often around
-        Narache (Mulgore's world-change exception), and the pits' rare stops appearing.
+      - **Narache changes for good.** The Spawning Pits are sealed, so pit-born come up far less often around
+        Narache (Mulgore's world-change exception). The ground is quieter and safer to cross.
+      - **A different rare, not none** (Kyle: "pits rares not showing is punishment. keep in mind players are loot
+        whores"). The pits' rare stays on the Caelith path. On this path the seal draws its own: **the Pit-Warden**,
+        something that comes up to the sealed pit trying to get back in, with its own loot table, just as good.
+      - **The Liquidators pay for it.** Halyna's people sell one extra recipe at Bloodhoof on this path, the matching
+        number to what the breaches give the Caelith path.
       - **The basic portal.** It links Bloodhoof and Eclipsed Taurajo only, as the brief always had it. No breaches.
       - **Sasha's good day.** A scene that only exists on this path: one evening at the pyres before Act 4, him, his
         crew and the watch on Kharkiv time. It makes Act 4 hurt more.
+    - **Loot parity:** neither path loses loot. Each has its own rare and its own repeatable source of drops (the
+      breaches, or the Liquidators' recipe and the Pit-Warden), sized to be worth about the same.
     - Saved as a flag Acts 4 to 7 read, and kept through prestige like everything else in Mulgore.
 16. *The Midwife of Hooks* (Grenna): the act's boss fight, in the Spawning Pits.
 
