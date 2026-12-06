@@ -1,0 +1,342 @@
+{
+  "_about": "What each mana-using recruit says when they sit down to drink, and when the bags have no water left (world/recruit_upkeep.py). Kyle, 5 Dec 2026: 'Recruits drink when under 40% and complain sometimes when low', 'They can sometimes comment that they forgot drinks etc if we are out. Don't make it obnoxious though or spammy', 'Indicate that it's a mana issue too, subtly', 'Write for mana users'. Written from each recruit's voice notes in docs/recruits/. Every 'dry' line says, without saying 'mana', what the water was for. Recruits not listed use the generic lines in world/recruit_upkeep.py. Hand-written: edit here.",
+  "lines": {
+    "tarek_templar": {
+      "drinking": ["Give me a minute. When a pump runs dry, you stop and prime it.", "Sit down a moment. Drink something yourself too. Have you eaten?", "Pressure's low. Two minutes and I'm back to working order."],
+      "dry": ["Fourteen years keeping water running for a city, and I didn't pack one flask. The casters are running dry, and it's my fault. Don't tell anyone.", "We're out of water. No water, no spells. Next town, I'm buying enough for all of us, and counting it.", "No water left, and the healer's pressure is dropping. I'll check the bags before we leave next time."]
+    },
+    "faris_shaman": {
+      "drinking": ["A moment. Water first, then we go.", "Sit with me a little. The next ones will wait for us.", "Shh. Let me drink. The water's been patient with me, so I'll be patient too."],
+      "dry": ["The bags are dry, habibi, and so am I. My healing won't last. Next river we pass, I'll ask it nicely.", "We forgot the water. It's alright. Inshallah the next town has a good well, before my spirits run out.", "Nothing left to drink, and the spirits answer slower when I'm thirsty. Yalla, let's not take long."]
+    },
+    "kourosh_mage": {
+      "drinking": ["Give me a minute. My odds improve considerably after a drink.", "Drinking. Each sip moves the next pull about four percent in our favour.", "One moment, jan. I'd rather not cast on credit."],
+      "dry": ["No water, and my mana's at a figure I'd rather not say. I'd put the next pull at sixty percent.", "We've forgotten the water. Someone always does, statistically. My spellbook is taking it personally.", "The bags are empty, jan. I'll be casting on hope, which has a poor track record."]
+    },
+    "kesten_the_catalogued": {
+      "drinking": ["One moment. I'm at thirty-one percent, and I'd like to be at a hundred.", "I'll be twenty seconds. Please don't pull anything.", "Drinking. I'll tell you when I'm ready, not before."],
+      "dry": ["There's no water in the bags. I counted twice. My runes will last nine more casts, perhaps ten.", "We have no drink left. None. I've noted it for the next town, beside my mana, which is also low.", "No water. I'd write it down, but I'd rather someone simply bought some before my glyphs go dark."]
+    },
+
+    "ama_priest": {
+      "drinking": ["Everyone stays where they are. I'm drinking, and then I'm checking all of you.", "Two minutes, love. Nobody pulls anything."],
+      "dry": ["Who packed the bags? Because there's no water in them, and I'm the one keeping you lot alive.", "No water. Right. Then nobody gets hurt until we find some, because I've got about two heals left in me.", "We're out of drinks. On a ward that's an incident report. Out here it's me running empty."]
+    },
+    "rosa_hunter": {
+      "drinking": ["Pole pole. I drink, then we move.", "Wait. Even a lion stops at the water."],
+      "dry": ["No water. In the bush you'd be dead by now. Out here my shots just get weaker.", "Who forgot the water? Sawa, sawa. Don't expect my tricks to keep coming.", "Empty bags. I've seen gazelles plan better than this."]
+    },
+    "marco_paladin": {
+      "drinking": ["Piano, piano. A drink, and then I stand in front again.", "Allora. One moment."],
+      "dry": ["No water, ragazzo. My light gets thin without it.", "The bags are empty. A good shop keeps stock. Tomorrow, we keep stock.", "No drink. I'll still stand at the front. I just won't be able to mend much."]
+    },
+    "sophia_mage": {
+      "drinking": ["Excuse me a moment. I need to drink before I cast again.", "One minute, please. I'm close to empty."],
+      "dry": ["There's no water left. I'm sorry, I should have checked. My fire won't last long like this.", "We forgot the drinks. In the booth we'd call this a gap in the supply. Here it's a gap in my spells.", "No water, so I'll be choosing my spells very carefully. Fewer of them."]
+    },
+    "ryan_warlock": {
+      "drinking": ["Hold the next trade, I'm topping up the account.", "Quick drink. Cheapest insurance there is."],
+      "dry": ["No water? That's a margin call on my mana, and I'm not liquid.", "Bags are empty. Who negotiated this supply chain? Not me. Well, possibly me.", "We're out of drinks. Price of the next pull just went up, and I'm paying it in spells."]
+    },
+    "carolina_shaman": {
+      "drinking": ["Calma. Even the river stops to fill up.", "Let me drink, meu bem. The current's run low."],
+      "dry": ["Nossa, no water? A pilot never leaves the dock without it. My spells are in the shallows now.", "We forgot the drinks. The river's low, and so am I.", "No water left. Don't ask me for big waves until we find some."]
+    },
+    "amber_druid": {
+      "drinking": ["Give me a minute. Even a marsh needs to fill back up.", "Drinking. Won't take a season."],
+      "dry": ["No water. That's a drought, and my spells dry out first.", "Bags are empty. Somebody plan better next time. My moonfire won't last.", "Out of water. Give it a few pulls and I'll be useless. That's not a five-year problem."]
+    },
+    "marcus_stormbringer": {
+      "drinking": ["Sorry, quick drink. Pressure's low.", "Two minutes. Front's coming in once I've had some water."],
+      "dry": ["No water? Sorry, but that's a dry spell, and I mean my storms.", "We're out of drinks. Forecast is clear skies, which for me is bad news.", "Nothing left to drink. Expect a light drizzle from me, not a storm."]
+    },
+    "asher_coleman": {
+      "drinking": ["Hold on now. Man's gotta drink before he can preach.", "Give me a minute, I'm runnin' on fumes."],
+      "dry": ["Lord, no water? The light's gettin' awful thin in me.", "Somebody forgot the drinks, and it sure wasn't the Almighty. I can't keep healin' on empty.", "Bags are bone dry. Pray we find a well before I run out of blessings."]
+    },
+    "owen_cultist": {
+      "drinking": ["Now then. A drink, and I'm tidy again.", "Half a minute, mind. I'm running low."],
+      "dry": ["No water. That's my fault, probably. I'll not last as long without it.", "Duw, the bags are empty. Long drive with no stops, this is.", "Out of drinks. I'll hold the front, but my dark won't come as easy."]
+    },
+    "mateo_starcaller": {
+      "drinking": ["Ya, ya, one moment. Drinking, then back to the stars.", "Give me a minute po. Can't call the moon on an empty tank."],
+      "dry": ["No water? Cachai, that's like a cloudy night. My moon goes dim.", "We forgot the drinks! At the observatory we'd never. Okay, we did once. My spells are fading.", "Nothing to drink. I'll keep healing as long as the light lasts, which isn't long."]
+    },
+    "pasang_primalist": {
+      "drinking": ["Bistarai. Drink first, then climb.", "Rest. Water. Then we go."],
+      "dry": ["No water. On the mountain, this is how people turn back. My strength will go the same way.", "The bags are empty. Next time, I'll carry it myself.", "No drink. I'll go slower now. So will my magic."]
+    },
+    "haruto_runemaster": {
+      "drinking": ["A moment. A tired hand makes careless lines.", "I'll drink now."],
+      "dry": ["There's no water. That was careless. My runes will come out thin.", "No drink. The ink is running dry.", "The bags are empty. I'll write fewer strokes until we find some."]
+    },
+    "liam_suncleric": {
+      "drinking": ["Quick drink, mate. Can't pour from an empty bucket.", "Give me a sec, I'm low. No worries."],
+      "dry": ["No water? Mate. Never roll out to a job without water. My heals are running on fumes.", "We're out of drinks. Too right I'm complaining. I can't keep the light on.", "Bags are dry. Next town, I'm stocking the truck properly."]
+    },
+    "marta_tinker": {
+      "drinking": ["Wait. Machine needs oil, I need water.", "Drinking. Don't touch anything."],
+      "dry": ["No water. Kurwa. My devices don't run on hope.", "Who forgot the drinks? Not me. I'm running out of charge.", "Bags are empty. No water, no power. Simple."]
+    },
+    "callum_venomancer": {
+      "drinking": ["Quick drink, mate. Even a croc's got to come up for air.", "Give us a sec, I'm running low. No worries."],
+      "dry": ["No water? Reckon that's a bit of a problem, mate. My venom's drying up.", "Bags are empty. Snakes can go weeks without a drink. I can't.", "Out of drinks. Bit dodgy, that. I'll be holding on with not much left."]
+    },
+    "bakyt_hunter": {
+      "drinking": ["Wait. Drink first. Then we go.", "Sit. We rest a little."],
+      "dry": ["No water. Not jakshy. Without it, my strength goes.", "The bags are empty. On the jailoo, no one forgets water.", "No drink. I'll do what I can. Less than before."]
+    },
+    "henrik_mage": {
+      "drinking": ["One moment. I'm below my safety margin.", "Drinking. I'll be ready in under a minute."],
+      "dry": ["There's no water. My frost is now outside tolerance.", "We forgot the drinks. That's a design flaw, and it's showing in my spells.", "No water left. I'd recommend fewer pulls until we've restocked."]
+    },
+    "anjali_druid": {
+      "drinking": ["Gently. Let me drink before the next one.", "A moment, please. Even a rose needs water to bloom."],
+      "dry": ["There's no water. That was not well done. My healing will wilt.", "We forgot the drinks. And what do you notice? A thirsty healer.", "No water left. Slowly, please. I haven't much more to give."]
+    },
+    "hana_shaman": {
+      "drinking": ["Hold up, mate. Hydrate or die-drate.", "Quick drink. Sweet as, back in a sec."],
+      "dry": ["No water? Mate. First rule of the beach is bring water. My heals are running dry.", "Bags are empty. Not sweet as. I can't keep pulling people out like this.", "Who forgot the drinks? I'll find out. Until then, don't drown on me."]
+    },
+    "junseo_reaper": {
+      "drinking": ["Wait. I drink.", "Short break. Easier than the factory."],
+      "dry": ["No water. Aigo. My power is going.", "Bags are empty. At the yard, they never ran out of water.", "No drink. Gwaenchana. But I'm running low."]
+    },
+    "minh_chronomancer": {
+      "drinking": ["Holding position. Drinking. Thirty seconds.", "Stand by. I'm refuelling."],
+      "dry": ["Say again? No water? Then I'm declaring low fuel.", "We forgot the drinks. My time spells are running on reserve.", "No water. Request we hold short of the next pull."]
+    },
+    "alonso_pyromancer": {
+      "drinking": ["Órale, a drink. The kiln needs to cool.", "One moment, mijo. Even fire needs fuel."],
+      "dry": ["No water? Ay. My fire will crack before it's fired.", "We forgot the drinks! Qué padre. My flames are on low heat now.", "Bags are empty. Don't ask me for a big firing until we find some."]
+    },
+    "delroy_witchdoctor": {
+      "drinking": ["Hold on, mi soon come. Drinking.", "Likkle drink first. Dough needs time to rise."],
+      "dry": ["No water? Then mi brew half-baked from here on.", "Bags empty, yuh know. Can't make the good stuff without water.", "Who forget the drinks? Mi heals going flat like bread with no yeast."]
+    },
+    "imelda_primalist": {
+      "drinking": ["Wait. Drinking. Then I punch again.", "Sige, one moment."],
+      "dry": ["Naku, no water. My hits won't heal anyone without it.", "Bags are empty. In the ring, you never go without water.", "No drink. Ay. I'll be swinging with nothing behind it."]
+    },
+    "driss_shaman": {
+      "drinking": ["Sit, sit. Water first. Always water first.", "A moment, my friend. Then yallah."],
+      "dry": ["No water. In the desert, this is how the foolish die. My storms will fade the same way.", "The bags are empty. The desert will teach us, inshallah, before my spells run out.", "Nothing to drink. I offered water to everyone I met for twenty-eight years, and today I have none."]
+    },
+    "marisol_priest": {
+      "drinking": ["I'm going to drink now. It'll take a minute. Tranquilo.", "Hold. I need to refill before I can help anyone."],
+      "dry": ["There's no water. I can't keep anyone stable without it.", "We forgot the drinks. That's a problem, mijo. A quiet one, for now.", "No water. My shadow will hold a little longer. Then it won't."]
+    },
+    "diego_tinker": {
+      "drinking": ["My friend, one minute, I'm recharging. Sure, sure.", "Quick drink! She's running on low battery."],
+      "dry": ["No water? Ay, my friend. My gadgets are at five percent.", "The bags are empty! Sure, sure, it happens. My machines are very sad about it.", "We forgot the drinks. Everything's going to die soon, my friend. The batteries, I mean."]
+    },
+    "freja_priest": {
+      "drinking": ["Drinking. Wait.", "Sit down. I need a minute."],
+      "dry": ["No water. Who packed? Not me. Now I can't shield anyone.", "Empty bags. That's stupid. My heals won't last.", "No drink left. For helvede. I'm running dry."]
+    },
+    "sondre_stormbringer": {
+      "drinking": ["Please wait. I'll drink, then we go.", "One moment. The wind's dropped."],
+      "dry": ["There's no water. My wind won't hold without it.", "We forgot the drinks. On the fjord, you check the boat before you sail.", "No water left. I'll be becalmed soon."]
+    },
+    "berat_tinker": {
+      "drinking": ["Abi, one minute, open wide for the water!", "Quick drink, canım. Then back to work."],
+      "dry": ["No water? Aman! That's like a dentist with no drill. My heals are empty.", "The bags are empty! Who did this? Okay, maybe me. My gadgets are drying up.", "We forgot the drinks. This will hurt a bit. Mostly me."]
+    },
+    "matias_reaper": {
+      "drinking": ["Wait. I drink.", "One minute."],
+      "dry": ["No water. My strength goes with it.", "The bags are empty. I'll still go in front. With less.", "No drink. Next stop, we buy."]
+    },
+    "giorgi_primalist": {
+      "drinking": ["Modi. Rest. Drink.", "Wait. The flock rests too."],
+      "dry": ["No water. Thin soil. My strength will not grow in it.", "The bags are empty. In the mountains, you carry water or you go home.", "No drink. Kargi, kargi. I'll do less."]
+    },
+    "orlando_witchdoctor": {
+      "drinking": ["Ay, mi amor, one second, I need a drink. With love.", "Hold on, nene, I'm getting a refill."],
+      "dry": ["No water? Ay bendito. The spirits don't work for free, and I'm out of tips.", "Who forgot the drinks? My voodoo's thirsty, nene.", "The bags are empty! Wepa. Not good. My magic's running out."]
+    },
+    "saoirse_starcaller": {
+      "drinking": ["Water break! Two minutes, lads.", "Hold on, I'm getting a drink. Grand."],
+      "dry": ["No water? Go way outta that. Who's the eejit, because the moon won't shine without it.", "The bags are empty! Lads, we're playing with no subs now. My light's fading.", "No drinks. Right so. Don't expect miracles from me next pull."]
+    },
+    "thiago_paladin": {
+      "drinking": ["Hey, hey, one minute. I'm drinking.", "Give me a moment, meu irmão. I need water first."],
+      "dry": ["No water? Uai. My light can't hold without it.", "Nossa, the bags are empty. I promised I'd keep you up. I'll need water to keep that promise.", "We forgot the drinks. I'll do what I can. It won't be as much."]
+    },
+    "skye_pyromancer": {
+      "drinking": ["Water break. Back in two.", "She'll be right after a drink."],
+      "dry": ["No water? Mate, you don't roll out to a fire with an empty tanker. My flames are running on fumes.", "Bags are dry. Bloody hell. Can't keep this burning.", "Who forgot the drinks? Reckon we'll find out next pull, when I fizzle."]
+    },
+    "khalid_hunter": {
+      "drinking": ["Drinking. Boring is the aim.", "Yalla, one moment. Even the falcon rests."],
+      "dry": ["No water. Astaghfirullah. My shots will be weaker for it.", "The bags are empty. Wallah, a logistics failure. My tricks will run out.", "We forgot the drinks. I'd file a report, but there's no one to file it with."]
+    },
+    "osvaldo_warlock": {
+      "drinking": ["Drinking.", "Wait, asere."],
+      "dry": ["No water. Coño. My fire's going out.", "Bags are empty. Chévere. Just chévere.", "No drink. Don't ask me for much."]
+    },
+    "elias_suncleric": {
+      "drinking": ["Sorry, hermano, I need a drink. Tranquilo.", "Give me a minute. Even a good engine needs fuel."],
+      "dry": ["No water? Hermano, the tank's empty. My light's sputtering.", "We forgot the drinks. Sorry, I'll check the bags next time. My shields won't last.", "The bags are empty. Qué lo qué. I'll hold, but I can't heal much."]
+    },
+    "rui_cultist": {
+      "drinking": ["Desculpa. I need to drink.", "Sorry. Just one minute."],
+      "dry": ["Sorry. There's no water. My healing will be weak.", "Desculpa, the bags are empty. Maybe it was me. I'm running low.", "No drink. Sorry. I'll try, but I don't have much left."]
+    },
+    "nizar_chronomancer": {
+      "drinking": ["If you would permit me, I'll drink before the next.", "A moment, please. I should like to restore my reserves."],
+      "dry": ["There's no water. That is not rigorous. My time spells will suffer.", "We forgot the drinks. Proof by exhaustion, I'm afraid.", "No water. I'd calculate how long I'll last, but the answer is not pleasant."]
+    },
+    "yusuf_venomancer": {
+      "drinking": ["Sit, sit. I drink, and then we go.", "A small dose of water, habibi. Then I'm ready."],
+      "dry": ["No water? Astaghfirullah. A pharmacist with no stock.", "The bags are empty, yaba. My poisons need strength behind them, and I'm running out.", "We forgot the drinks. I'll tell you the truth in doses: I can't last."]
+    },
+    "ramiro_primalist": {
+      "drinking": ["Listen. I drink, then we dig.", "Wait, compadre. Water first."],
+      "dry": ["No water. In the mine, that's when men collapse. My strength will go the same way.", "The bags are empty, pues. My earth won't answer much longer.", "No drink. Listen to me: we need to find some soon."]
+    },
+    "graham_warlock": {
+      "drinking": ["Give us a minute, love. Need a drink.", "Hang on, pet. Running on nowt."],
+      "dry": ["No water? That's summat to worry about, love. I can't keep the dark going.", "Bags are empty. On nights we always had a brew. Now I'm running dry.", "No drink left. I'll manage, pet, but not for long."]
+    },
+    "joaquin_suncleric": {
+      "drinking": ["Dale, one moment. I need water.", "Give me a minute, che."],
+      "dry": ["There's no water. My light won't last long without it.", "We forgot the drinks. A good teacher always has a bottle on the desk. I'll be running out.", "No water. I'll keep going, but with less to give."]
+    },
+    "astrid_starcaller": {
+      "drinking": ["Fika. Two minutes.", "Wait. Drinking. Then we go."],
+      "dry": ["No water. Lagom, they say. This is less than lagom, and my light's fading.", "The bags are empty. My moon is underexposed.", "No drinks. I'll keep shooting, but the frame's going dark."]
+    },
+    "luka_stormbringer": {
+      "drinking": ["Polako. A drink, then we sail.", "Wait. Calm water, then we go."],
+      "dry": ["No water. Ajme. My storms will blow themselves out.", "The bags are empty. A ferry never leaves without fresh water.", "No drink. The bura's dying down in me."]
+    },
+    "zofia_cultist": {
+      "drinking": ["Drinking. Don't talk to me.", "No, wait. One minute."],
+      "dry": ["No water. Kurwa. My power's going.", "The bags are empty. Babcia would never.", "No drink. I'm not saying it's your fault. I'm thinking it."]
+    },
+    "omar_venomancer": {
+      "drinking": ["Maalesh, a quick drink. Don't panic.", "Ya basha, one minute. Then we clear the next nest."],
+      "dry": ["No water? Khalas. My poisons are getting weak.", "The bags are empty. Don't panic. Well, panic a little.", "We forgot the drinks. Infestation's still there, but I'm running out of spray."]
+    },
+    "santiago_runemaster": {
+      "drinking": ["Parce, one minute. Drinking.", "Quick break. Even a good line needs ink."],
+      "dry": ["No water? Parce, my runes are coming out faded.", "The bags are empty. Bacano, no. Not bacano at all. I'm running out of ink.", "No drinks. I'll keep drawing, but the lines are getting thin."]
+    },
+    "emiliano_pyromancer": {
+      "drinking": ["¡Órale! Intermission. Drinking.", "Quick drink, carnal. Then the show goes on."],
+      "dry": ["No water? Carnal, a fire-breather needs his fuel. My flames are sputtering.", "The bags are empty! Bad for business. Worse for my fire.", "No drinks. The show must go on, but it's going to be a short show."]
+    },
+    "dale_reaper": {
+      "drinking": ["Well, I'll have a drink, then.", "Hold on, now. Gotta fill the tank."],
+      "dry": ["No water? Uff da. That's a dry year, and my power goes first.", "Bags are empty. Well, that's a deal. I'll be running low pretty soon.", "No drinks. Oh for cute. Didn't anybody check?"]
+    },
+    "mohammed_chronomancer": {
+      "drinking": ["Tfaddal, sit. I drink, and then we go.", "A moment, habibi. Water first, then time."],
+      "dry": ["No water? Ayb! A host always has water. My spells are running out.", "The bags are empty. At the guesthouse, there was always tea. Here, nothing, and my time's running short.", "We forgot the drinks. I dreamt about this once. It didn't end well for my mana either."]
+    },
+    "lucia_suncleric": {
+      "drinking": ["One minute, querida, I need a drink.", "Hold on, I'm getting a refill. Gossip after."],
+      "dry": ["No water? Ai, gente. My light's running out.", "The bags are empty. Who forgot? I won't tell anyone. My blessings are running dry.", "No drinks. A salon with no water. Imagine. I'm fading here."]
+    },
+    "hector_witchdoctor": {
+      "drinking": ["¡Órale! Time-out! El Relámpago needs a drink!", "Ándale, quick break, carnal."],
+      "dry": ["No water? The Silver Lightning is running out of thunder!", "The bags are empty, carnal. My spirits want a drink and so do I.", "No drinks! The crowd wants a show, and I'm running on empty."]
+    },
+    "tobias_paladin": {
+      "drinking": ["Mahlzeit. One drink, then I'm back.", "Wait. A drink, then we build."],
+      "dry": ["No water. Na ja. My light gets thin.", "The bags are empty. Shoddy planning. My heals won't hold.", "No drink. Genau. That's a problem."]
+    },
+    "camila_venomancer": {
+      "drinking": ["Stand still. I'm drinking.", "One minute. Ni modo."],
+      "dry": ["No water. Neta? My venom's drying up.", "The bags are empty. Ni modo. I'll be weak.", "No drinks. Stand still and don't get hurt."]
+    },
+    "enzo_cultist": {
+      "drinking": ["Jamme, a drink between bouts.", "One minute. Even a fencer catches his breath."],
+      "dry": ["No water? Mannaggia. My dark power's getting slow.", "The bags are empty. That's a touch against us.", "No drinks. I'll fence on, but my footwork will suffer."]
+    },
+    "mariana_priest": {
+      "drinking": ["A ver, I'm going to drink now. It'll take a minute.", "One moment, mija. Then I can help you."],
+      "dry": ["There's no water. My healing will run short.", "We forgot the drinks. A ver, I'll do what I can.", "No water. I'm going to have to save my strength."]
+    },
+    "valentina_starcaller": {
+      "drinking": ["Wait po, I'm drinking! Then the stars.", "Quick drink, cachai? One minute."],
+      "dry": ["No water? Ay po. My stars are fading.", "The bags are empty! In the Atacama, we'd be in trouble. Here too, my light's going.", "No drinks, cachai? Not bacán. I'm running dry."]
+    },
+    "alvaro_venomancer": {
+      "drinking": ["Tranquilo, a little drink, mijo.", "Ajá. One minute. The bees rest too."],
+      "dry": ["¡Ave María! No water? My poison's getting weak.", "The bags are empty, mijo. Bees need water for honey, and I need it for magic.", "No drinks. Tranquilo, tranquilo. I'm running low, though."]
+    },
+    "clara_primalist": {
+      "drinking": ["Moment. Drinking. Sorry.", "Ach, one minute. Water."],
+      "dry": ["No water. Ach. Sorry, but my strength is drying out like an old ring.", "The bags are empty. Genau. That's a problem. I'm running low.", "No drinks. A tree in a dry year grows a thin ring. So will I."]
+    },
+    "connor_shaman": {
+      "drinking": ["Right so, a drink. Two minutes.", "Hold on, a chara, I need to wet my whistle."],
+      "dry": ["No water? God love us. My storms are going dry.", "The bags are empty! Dia linn, that was close. My magic's running out.", "No drinks. A fisherman never leaves port without water. I'll be weak."]
+    },
+    "mauricio_reaper": {
+      "drinking": ["A sus órdenes. Just a moment, please. I'll drink.", "If you'll excuse me, mi amigo. A small refreshment."],
+      "dry": ["No water. Ni modo. My strength is draining.", "The bags are empty. Not how I'd arrange things. I'm running low.", "No drinks. I'll continue, but my power will be... reduced."]
+    },
+    "etienne_mage": {
+      "drinking": ["Water break, mon ami! Lâche pas.", "Two minutes, then back on the ice."],
+      "dry": ["No water? Tabarnouche! My frost is melting.", "The bags are empty. C'est pas beau. I'm running out of ice.", "No drinks. Lâche pas, but my spells are slowing down."]
+    },
+    "oliver_suncleric": {
+      "drinking": ["Sorry, just need a quick drink. Cheers.", "One moment, lovely. Then we're good."],
+      "dry": ["Sorry, there's no water. My light's getting dim.", "The bags are empty. Gert problem, that. I'm running low.", "No drinks, sorry. I'll do my best, but I can't heal forever."]
+    },
+    "isabela_mage": {
+      "drinking": ["Bora, quick drink! Then back to the furnace.", "One moment, tudo bem? I need water."],
+      "dry": ["Nossa, no water? My arcane is cooling down!", "The bags are empty! Que pena. My spells are running out.", "No drinks. A glass with no heat cracks, and so will I."]
+    },
+    "facundo_chronomancer": {
+      "drinking": ["Despacito. I'm drinking.", "Tranqui. One minute."],
+      "dry": ["No water. My time is running down.", "The bags are empty. A watch with no winding stops.", "No drinks. I'll keep the time going as long as I can."]
+    },
+    "yiannis_paladin": {
+      "drinking": ["Ela, a little water, a little rest, a little bread would be best!", "One minute, my friend. Then we go."],
+      "dry": ["Panagia mou, no water? My light goes low, like a boat with no oar.", "The bags are empty, re. Even the octopus needs the sea.", "No drinks. My friend, I'll heal you, but not for long."]
+    },
+    "leif_primalist": {
+      "drinking": ["Yep. Drinking.", "Hang on. Water."],
+      "dry": ["No water. Pretty much running on empty.", "Bags are empty. You bet that's a problem.", "No drinks. Tree without rain. Same thing."]
+    },
+    "pedro_witchdoctor": {
+      "drinking": ["Look, my friend, one moment. I need water for my brews.", "A little drink first. Everything works better with water."],
+      "dry": ["Look, my friend, no water means no brew. My magic is drying up.", "The bags are empty! At the market, I always had water.", "No drinks. Look, I'll do my best, but I'm running low."]
+    },
+    "nadim_pyromancer": {
+      "drinking": ["Yalla, quick drink! C'est bon in a minute.", "Habibi, one minute. Refuelling."],
+      "dry": ["No water? Habibi, my fire's going out.", "The bags are empty! Not c'est bon. I'm running low.", "No drinks. On the ward we'd never run out. Here, my flames will."]
+    },
+    "florian_runemaster": {
+      "drinking": ["Servus, one moment. Drinking.", "Quick break. The lock can wait."],
+      "dry": ["Na geh, no water? My runes are stuck.", "The bags are empty. Who forgot? My glyphs are running dry.", "No drinks. That's a lock I can't pick."]
+    },
+    "valeria_cultist": {
+      "drinking": ["Mira, a short break. We'll be right back after this.", "Venga, one drink. Stay on the line."],
+      "dry": ["No water. Hombre, por favor. Tonight's topic: casters running dry.", "The bags are empty. For our listeners, that means my power's fading.", "No drinks. And that's the end of tonight's show, unless someone finds water."]
+    },
+    "ines_druid": {
+      "drinking": ["Mira, cariño, a little water. Then we go.", "Ay, one minute. Even the orange trees need watering."],
+      "dry": ["No water? Ay, por favor. My plants are wilting, and so am I.", "The bags are empty, cariño. My healing won't grow without water.", "No drinks. A garden in August. That's me now."]
+    },
+    "lukas_starcaller": {
+      "drinking": ["Passt schon. A drink, then we go.", "Wait. Drinking."],
+      "dry": ["No water. The moon's going behind the cloud.", "The bags are empty. On the mountain, you check before you go up. My light's fading.", "No drinks. Passt schon. It isn't, but passt schon."]
+    },
+    "rafael_tinker": {
+      "drinking": ["Bah, tchê, pit stop! Quick drink.", "Hold on, refuelling! Beleza in a minute."],
+      "dry": ["No water? Bah, tchê! My drone's running on fumes.", "The bags are empty! No fuel, no race.", "No drinks. Not beleza. My gadgets are dying."]
+    },
+    "samir_stormbringer": {
+      "drinking": ["Holding. Drinking. Confirm: thirty seconds.", "Wait, please. Refuelling."],
+      "dry": ["No water. Repeat: no water. My wind is dropping.", "The bags are empty. Confirm: no water. I'm running low.", "No drinks. Inshallah we find some before I'm grounded."]
+    },
+    "ximena_primalist": {
+      "drinking": ["Wait. Water, then we climb.", "One minute. No one moves."],
+      "dry": ["No water. On Huascarán, that's when you turn back. My strength is going.", "The bags are empty. Stubborn won't fill them. I'm running low.", "No drinks. I'll keep going, but slower."]
+    }
+  }
+}
