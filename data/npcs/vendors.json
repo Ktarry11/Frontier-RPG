@@ -25843,6 +25843,39 @@
         "meal_ember_glazed_ribs",
         "drink_starfall_wine",
         "beast_lure_greater"
+      ],
+      "gone_after": [
+        "mq4_joels_stall"
+      ]
+    },
+    {
+      "vendor_id": "na_joel_coat",
+      "name": "Joel Varga",
+      "zone": "eclipsed_taurajo",
+      "x": 78,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 0,
+      "facing": "down",
+      "greeting": "Everything's at a fair price now, I've seen to that. Try the House Jerky, it's the stall's own recipe, and it's the best thing in camp. I don't eat it myself, I'm never hungry.",
+      "appears_after": [
+        "mq4_joels_stall"
+      ],
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "kit_field_repair",
+        "whetstone",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "beast_lure_greater",
+        "meal_house_jerky"
       ]
     }
   ]

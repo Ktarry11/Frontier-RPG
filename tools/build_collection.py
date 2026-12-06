@@ -632,6 +632,35 @@ add("keepsake_first_span_bolt", "A Bolt from the First Span", "keepsake", 0, "ep
     "col_keepsake_first_span_bolt" if (ROOT / "assets/icons/collection/col_keepsake_first_span_bolt.png").exists()
     else "qi_tablet")
 ITEMS[-1].update(found_only=True, source="cutscene:mulgore_across", art="col_keepsake_first_span_bolt")
+# MULGORE'S DEAD (docs/mulgore_act4_plan.md, Kyle's BK1): each of the five who fall taking Bloodhoof leaves something
+# behind, learned when the quest they fell in is turned in (world/quest_manager.turn_in_quest, source quest:<id>).
+# Keepsakes, never gear.
+for _kid, _name, _blurb, _from, _qid in (
+    ("ottavins_spanner", "Ottavin's Spanner",
+     "A well-worn brass spanner with a chip of pale-blue crystal in its head, polished bright from use. It was the only "
+     "one in camp that fitted the engine's bolts, and he made sure Hakan got it.",
+     "Engineer Ottavin Serrane, who blew Bloodhoof's gate", "mq4_the_breach"),
+    ("hakans_knife", "Hakan's Carving Knife",
+     "A small tauren knife with a bone handle, and the little wooden kodo he never finished, only the head and the front "
+     "legs carved. He was making it for somebody, and he never said who.",
+     "Brave-Captain Hakan Duskhorn, who held the breach", "mq4_the_breach"),
+    ("dannys_letter", "Danny's Letter",
+     "Pages and pages to his mom in a careful, comma-heavy hand, wrapped in oilskin and tied with string. The last page "
+     "is still folded over twice, and nobody has unfolded it.",
+     "Danny Whitlock, who went back into the market", "mq4_the_market"),
+    ("bertrands_book", "Bertrand's Prayer Book",
+     "A small battered prayer book bound in grey leather, with a silver sun on the cover. The ribbon marks the prayer "
+     "for those who keep watch through the night.",
+     "Brother Bertrand Ashford, who sat the night with the dying", "mq4_the_long_night"),
+    ("sashas_watch", "Sasha's Watch",
+     "A plain steel wristwatch with a cracked face and a worn leather strap. It stopped at half past three, Kharkiv "
+     "time, and nobody has wound it since.",
+     "Oleksandr Moroz, who sealed the rift under Bloodhoof", "mq4_under_bloodhoof"),
+):
+    add(f"keepsake_{_kid}", _name, "keepsake", 0, "epic", _blurb, {"from": _from},
+        f"col_keepsake_{_kid}" if (ROOT / "assets/icons/collection" / f"col_keepsake_{_kid}.png").exists()
+        else "qi_tablet")
+    ITEMS[-1].update(found_only=True, source=f"quest:{_qid}", art=f"col_keepsake_{_kid}")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",

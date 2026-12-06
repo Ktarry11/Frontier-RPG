@@ -23,7 +23,8 @@ the buildings and the special places: the camp, the pits, the orchard, the ledge
 Mulgore's (MG1, MG2) with the new MN1 tiles only where the place is its own: the camp, the pits, the orchard, the ledge.
 
 HARD CONTRACTS (world/portal_manager.py)
-  portals  The Quillboar Ground's Narache Road (4,118) <-> (196,140); the survivors' cave (66,166)
+  portals  The Quillboar Ground's Narache Road (4,118) <-> (196,140); the survivors' cave (66,166); the bridge's tip
+           (100,18) <-> the Bloodhoof Approach (80,126), open after mq3_across
 """
 import math
 
@@ -42,8 +43,9 @@ CE = "assets/tiles/cave_entrances/"
 
 CAVE_NAME = "The Survivors' Cave"
 CAVE_DOOR = (66, 166)
-PORTALS = {(196, 140): "The Quillboar Ground"}
-ARRIVALS = [(192, 140)]
+#: the bridge's tip (100,18) carries you over once Across is done (world/zone_gates.PORTAL_NEEDS_QUEST)
+PORTALS = {(196, 140): "The Quillboar Ground", (100, 18): "The Bloodhoof Approach"}
+ARRIVALS = [(192, 140), (102, 22)]
 START = (190, 140)
 
 # ------------------------------------------------------------------ the plan
@@ -311,7 +313,7 @@ def dress(L):
     G("na_old_well_great", WELL[0], WELL[1], 6, solid="core", nudge=1)
     G("na_great_pit", 150, 90, 8, solid=False, allow_overlap=True, road_ok=True, nudge=0)   # dressing on the floor
     G("na_orchard_heart", ORCHARD[0], ORCHARD[1] - 4, 10, solid="core", nudge=2)
-    G("na_engine_half", LEDGE[0] - 3, LEDGE[1] - 2, 9, solid="core", nudge=1)
+    G("na_engine_half", LEDGE[0] - 4, LEDGE[1] + 3, 9, solid="core", nudge=1)
     for lm in L.z.landmarks:                 # whole once the army is across (ui/tilemap_renderer._landmark_key)
         if lm["sprite_key"].endswith("na_engine_half.png"):
             lm["after_quest"] = "mq3_across"
@@ -375,7 +377,7 @@ def dress(L):
         N(n, x, y, 6 if n == "na_scaffold_tower" else 4, solid="core", nudge=2)
     N("na_half_span", LEDGE[0] + 5, LEDGE[1] + 4, 4, solid="core", nudge=2)
     N("na_engine_core", 96, 44, 4, solid="core", nudge=2)
-    N("na_anchor_rope", 112, 26, 3, solid="core", nudge=2)
+    N("na_anchor_rope", 108, 30, 3, solid="core", nudge=2)
     N("na_tool_table", 104, 46, 3, solid="core", nudge=2)
     N("na_barrel_brazier", 98, 48, 3, solid="core", nudge=2)
     # the war camp's own kit (MW1), reused: the army's line on the ledge

@@ -25,11 +25,12 @@ from tools import handbuilt_eclipsed_taurajo as ET  # noqa: E402
 from tools import handbuilt_mulgore_quillboar_ground as QG  # noqa: E402
 from tools import handbuilt_mulgore_narache as NA  # noqa: E402
 from tools import handbuilt_mulgore_survivors_cave as SC  # noqa: E402
+from tools import handbuilt_mulgore_bloodhoof as BH  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
-MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC}
+MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH}
 
 SERVICES = {"et_innkeeper": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
@@ -54,6 +55,10 @@ ART_OF = {
     "et_aldren": "au_first_speaker", "et_velanthe": "tl_sunreach_magister", "et_halyna": "dw_halyna",
     "et_rory": "wpl_pf_flamekeeper", "et_ingrid": "mg_sandvik", "et_eligor": "epl_lh_commander",
     "et_aelyra": "es_arch_druid", "et_banker": "org_banker", "et_joel": "na_joel",
+    # Act 4's bridgehead: the same people dug in at the bridge's end, drawing their own art
+    "bh_grenna": "et_grenna", "bh_torvah": "et_torvah", "bh_keiko": "et_keiko", "bh_ottavin": "et_ottavin",
+    "bh_hakan": "et_hakan", "bh_danny": "et_danny", "bh_bertrand": "et_bertrand", "bh_sasha": "qg_sasha",
+    "bh_caelith": "et_caelith",
 }
 
 #: SOME OF THE CAMP CAME WITH IT (Kyle, 2 Dec 2026: "Ensure camp T and eclipsed T have same named vendors when
@@ -75,8 +80,17 @@ VENDORS = {
                   "Everything's for sale, friend, and everything's in stock, which is more than Hela can say. Prices "
                   "are prices. You want cheap, go and queue behind forty grunts at the quartermaster's."),
 }
-#: vendor_id -> fields the tuple above doesn't carry
-VENDOR_EXTRA = {"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"]}}
+VENDORS["na_joel_coat"] = (
+    "camp", "Joel Varga", "human", M, 0, "down", 60, False,
+    ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone", "meal_ember_glazed_ribs",
+     "drink_starfall_wine", "beast_lure_greater", "meal_house_jerky"],
+    "Everything's at a fair price now, I've seen to that. Try the House Jerky, it's the stall's own recipe, and it's "
+    "the best thing in camp. I don't eat it myself, I'm never hungry.")
+#: vendor_id -> fields the tuple above doesn't carry. Act 4 (mq4_joels_stall, only if you took Joel): Rizzik's gone,
+#: and Joel has the stall, in Rizzik's coat (his own art, assets/npcs/leaders/na_joel_coat).
+VENDOR_EXTRA = {"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"],
+                              "gone_after": ["mq4_joels_stall"]},
+                "na_joel_coat": {"appears_after": ["mq4_joels_stall"]}}
 
 #: npc_id -> (map, name, race, gender, variant, facing, greeting)
 AMBIENT = {
@@ -249,6 +263,29 @@ AMBIENT = {
     "na_ledge_foreman": ("narache", "Foreman Kessa Brightrail", "aetherian", F, 4, "down",
                          "Ottavin's asleep on the drafting table, and if you wake him I'll throw you off the ledge "
                          "myself. The span's on schedule. Mind the winch cable, it bites."),
+    # Act 4's bridgehead (tools/handbuilt_mulgore_bloodhoof.py): the leaders' seconds dug in at the bridge's end
+    "bh_grenna": ("bloodhoof", "War-Captain Grenna Splitjaw", "orc", F, 0, "down",
+                  "We hold this end of the bridge, and in the morning we take the town. Get some sleep if you can."),
+    "bh_torvah": ("bloodhoof", "Torvah Gloomwalker", "tauren", M, 0, "up",
+                  "That's Bloodhoof up there, behind its own wall. I've waited a long time to see it from this close."),
+    "bh_keiko": ("bloodhoof", "Keiko Arai", "human", F, 0, "down",
+                 "I dreamt about these walls for a week before we got here, and they look exactly how I dreamt them."),
+    "bh_ottavin": ("bloodhoof", "Engineer Ottavin Serrane", "aetherian", M, 6, "up",
+                   "The engine walked itself over the bridge with the army. She's got one more job in her, and then "
+                   "she can rest."),
+    "bh_hakan": ("bloodhoof", "Brave-Captain Hakan Duskhorn", "tauren", M, 8, "up",
+                 "My grandmother was born in Bloodhoof. I'm going through that gate first, and nobody here is going to "
+                 "talk me out of it."),
+    "bh_danny": ("bloodhoof", "Danny Whitlock", "human", M, 2, "down",
+                 "The letter's up to page six now. I keep it in my pack, in the oilskin, in case the weather turns."),
+    "bh_bertrand": ("bloodhoof", "Brother Bertrand Ashford", "human", M, 3, "down",
+                    "The wounded tent's ready, and I've got more bandages than I'd like. Pray we don't need them all."),
+    "bh_sasha": ("bloodhoof", "Oleksandr Moroz", "human", M, 9, "up",
+                 "Every needle I've got is pointing at the middle of that town. There's something under it that's bigger "
+                 "than the pits."),
+    "bh_caelith": ("bloodhoof", "Magister Caelith Duskwane", "blood_elf", M, 0, "down",
+                   "The Grand Magister's door needs an anchor on this side, and the anchor needs that town quiet. I'd "
+                   "be grateful if you'd make it quiet."),
     # THE FIVE in the survivors' cave (tools/handbuilt_mulgore_survivors_cave.py; their own art, MW4). Completely gone,
     # harmless and talkative. Nobody says what's going on; the greetings are the suggestion.
     "na_ruth": ("cave", "Ruth Ekstrom", "human", F, 0, "down",
@@ -275,9 +312,18 @@ APPEARS_AFTER = {
     "et_keiko": ["mq_the_turn"], "et_sylvorin": ["mq_the_turn"], "et_torvah": ["mq2_hesk_thornmaw"],
     "et_joel": ["mq3_take_joel"], "na_ledge_foreman": ["mq3_steel_for_the_ledge"],
 }
+for _bh in ("bh_grenna", "bh_torvah", "bh_keiko", "bh_ottavin", "bh_hakan", "bh_danny", "bh_bertrand", "bh_sasha",
+            "bh_caelith"):
+    APPEARS_AFTER[_bh] = ["mq3_across"]
 #: npc_id -> the quests that take them out of the world (world/ambient_npc_manager gone_after): Joel leaves the cave
 #: when you take him
-GONE_AFTER = {"na_joel": ["mq3_take_joel"]}
+GONE_AFTER = {"na_joel": ["mq3_take_joel"], "et_joel": ["mq4_joels_stall"],
+              # THE FIVE DEATHS (docs/mulgore_act4_plan.md): gone from the camp and the bridgehead when they fall
+              "et_ottavin": ["mq4_ottavins_last_engine"], "bh_ottavin": ["mq4_ottavins_last_engine"],
+              "et_hakan": ["mq4_the_breach"], "bh_hakan": ["mq4_the_breach"],
+              "et_danny": ["mq4_the_market"], "bh_danny": ["mq4_the_market"],
+              "et_bertrand": ["mq4_the_long_night"], "bh_bertrand": ["mq4_the_long_night"],
+              "qg_sasha": ["mq4_under_bloodhoof"], "bh_sasha": ["mq4_under_bloodhoof"]}
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 

@@ -229,6 +229,7 @@ class PortalManager:
             "Eclipsed Taurajo": {
                 (94, 40): ("Camp Taurajo", 3, 25),
                 (1, 40): ("The Quillboar Ground", 213, 80),
+                (77, 35): ("The Bloodhoof Approach", 72, 65),        # Velanthe's door, lit at Act 4's end
             },
             "The Quillboar Ground": {
                 (216, 80): ("Eclipsed Taurajo", 4, 40),
@@ -238,6 +239,12 @@ class PortalManager:
             "Narache": {
                 (196, 140): ("The Quillboar Ground", 7, 118),
                 (66, 166): ("The Survivors' Cave", 45, 75),
+                (100, 18): ("The Bloodhoof Approach", 80, 122),      # Ottavin's bridge, after Across
+            },
+            # THE BLOODHOOF APPROACH (Mulgore Act 4, tools/handbuilt_mulgore_bloodhoof.py)
+            "The Bloodhoof Approach": {
+                (80, 126): ("Narache", 102, 22),
+                (72, 62): ("Eclipsed Taurajo", 77, 37),
             },
             "The Survivors' Cave": {
                 (45, 77): ("Narache", 66, 162),
