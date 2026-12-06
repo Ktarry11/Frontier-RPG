@@ -131,6 +131,8 @@ def choice_rewards(quest_id):
         r = budget_ratio(d)
         if r is not None and not 0.9 <= r <= 1.1:
             fit_to_curve(d)
+        from tools.curve_pass import fix_armour
+        fix_armour(d)
         bad = C.audit_item("quest", rid, d)
         assert not bad, bad
         d["required_level"] = 60
