@@ -129,13 +129,16 @@ player or a recruit.**
    who will die; the **scripted defence at the town wall**; the turn to the offensive, which leads into Act 2.
 2. **Act 2 (built 5 Dec 2026, docs/mulgore_act2_plan.md):** the other five allies (war-captain, apothecary, magister, scout, druid), Torvah's entrance and the
    Unbroken Horn's first quests, the view of the chasm, and the apothecary-versus-defector choice.
-3. **Act 3 (planned 5 Dec 2026, docs/mulgore_act3_plan.md, awaiting sign-off):** the Spawning Ground. Narache and the
+3. **Act 3 (built 5 Dec 2026, docs/mulgore_act3_plan.md):** the Spawning Ground. Narache and the
    gorge, the survivors' cave, Ottavin's engine across the gorge, two choices (Joel; use or seal the rift). A campaign,
    not a hub: **every earlier attempt failed because nobody took a forward base** (Kyle: they marched through
    Mulgore without rest to Thunder Bluff and were slaughtered, or worse), so this one takes Narache, then Bloodhoof.
    Eclipsed Taurajo is the only town until Bloodhoof is liberated.
-4. to 7. In outline: the Capture of Bloodhoof (the five deaths);
-   the Bastion (Bloodhoof's stages); the Siege Lines (the north); the Fifth Attempt (the horn, and the way up).
+4. to 7. (Kyle, 5 Dec 2026: "blood hoof reclimation is done in act 4 (reclaim town) , 5, and 6 (Gather / save people
+   in mulgore) Then Act 7 opens the access to fallen bluffs".)
+   - **Act 4:** reclaim Bloodhoof, the town itself (the capture, and the five deaths).
+   - **Acts 5 and 6:** gather and save people across Mulgore. Bloodhoof grows in its stages as they come in.
+   - **Act 7:** opens the way up to the Fallen Bluff (the raid).
 
 ## Guards
 - **The wish embargo:** nothing any leader, survivor or ally says may hint that the player caused the Integration.
