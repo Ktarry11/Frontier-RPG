@@ -40,6 +40,9 @@ Red Cloud Mesa, classic Narache's shape, under the eclipse. You come up from the
   it is a birthing ground now. **Torvah won't go into one longhouse** (young tauren trained here once; nobody says
   whose).
 - **The Spawning Pits**, east of the camp: where the eclipse makes its demons, out of what it takes.
+  **The pits are carved into the ground** (Kyle, 5 Dec 2026: "pits can be 'built' by similar stuff as glittervein to
+  show an indent in the world"): real sunken ground with walls, the way Glittervein's dips are built, and the pit props
+  (pods, iron frames, stake rings) dress their edges and floors. The Great Pit landmark marks the deepest one.
 - **The Hook Orchard**, north-east: what the demons hang up.
 - **The Old Well**: the camp's well, and something answers when you call down it.
 - **The survivors' cave** in the southern mountains: its own small cave map (the brief's "little more than a cave").
