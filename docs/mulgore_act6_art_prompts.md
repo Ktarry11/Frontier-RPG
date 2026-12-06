@@ -10,6 +10,9 @@ demons"). Already drawn:
 - **Tauren camp kit:** `mu_hide_frame`, `mu_pm_torn_tent`, `mu_overturned_cart`, and so on.
 - **The repaired palisade:** the war camp's (MW1).
 
+**Pits are land, not props** (Kyle, 6 Dec 2026): the Bael'dun shaft is sunk into the ground through the map's
+`elevation()`, the way Narache's pits are. The props only dress its rim.
+
 So the new art is five sheets:
 - **WM1:** Western Mulgore's places, plus the two choice swaps.
 - **WM2:** inside the Venture mine.
@@ -47,22 +50,22 @@ Setting: the western plains and mountains of a tauren homeland (tauren are huge 
 
 Row 1 - THE GOBLIN MINE: 1 a mine entrance cut into a rock face, a heavy timber frame, the opening barricaded with welded scrap plates and a slit to look through, a painted goblin trade-company crest of a coin and a pick above it; 2 a goblin shack of corrugated scrap and planks, a stovepipe smoking, crates stacked against it; 3 a mine cart on a short length of rail, heaped with dark ore and twisted scrap metal; 4 a tall rusted drilling rig with a small steam engine, pistons and pipes, still running, steam leaking from its joints.
 
-Row 2 - THE DWARVEN DIG: 5 a timber scaffold of ladders and walkways on the lip of a pit, dwarven rope and pulleys, crimson growth climbing its legs; 6 a broken dwarven winch crane, its iron chain running down into darkness and snapped; 7 a collapsed dwarven canvas tent, survey crates and brass instruments spilled out; 8 a great round dig shaft sunk into the ground, the timbers of its rim torn outward, crimson growth and pale bone-like ridges rising out of the dark.
+Row 2 - THE DWARVEN DIG: 5 a timber scaffold of ladders and walkways on the lip of a pit, dwarven rope and pulleys, crimson growth climbing its legs; 6 a broken dwarven winch crane, its iron chain running down into darkness and snapped; 7 a collapsed dwarven canvas tent, survey crates and brass instruments spilled out; 8 a heap of dug-out spoil, broken rock and dark ore, dwarven picks and shovels stuck in it, crimson growth creeping over the top.
 
 Row 3 - THE WELL AND THE PLAINS: 9 a tauren water well, a wide ring of fitted stone with a hide canopy on carved poles over it, a rope ladder down, small totems and water skins round the rim; 10 a tauren hide lean-to with a cookfire ring of stones and a drying rack; 11 a kodo pen of lashed logs, empty, old kodo bones wrapped in hide laid inside; 12 a wrecked kodo-drawn wagon on its side, wheels broken, crates and sacks spilled, iron hooks driven into its boards.
 
-Row 4 - THE RIDGE, AND WHAT THE CHOICES LEAVE: 13 a harpy aerie on top of a narrow rock spire, a huge nest of branches, feathers, bones and rusted chain; 14 a great flat-topped boulder carved with tauren hunting figures and kodo, deep crimson cracks splitting through the carvings; 15 a tall arcane doorway of white stone and gold set with a ring of floating crystal shards, burning very bright gold and red, its light much stronger than an ordinary portal; 16 a great round iron plate laid over a pit, a ring of heavy iron stakes hammered in round it, chains crossed over the top and padlocked, faint pale light in the seams.
+Row 4 - THE RIDGE, AND WHAT THE CHOICES LEAVE: 13 a harpy aerie on top of a narrow rock spire, a huge nest of branches, feathers, bones and rusted chain; 14 a great flat-topped boulder carved with tauren hunting figures and kodo, deep crimson cracks splitting through the carvings; 15 a tall arcane doorway of white stone and gold set with a ring of floating crystal shards, burning very bright gold and red, its light much stronger than an ordinary portal; 16 a single tall iron seal stake hammered into the ground, heavy chains hanging from its head and padlocked, small iron plates riveted round its foot, faint pale light in the seams.
 ```
 
 Slices (`assets/tiles/mulgore/props/`):
 - **The goblin mine:** `wm_mine_entrance`, `wm_scrap_shack`, `wm_ore_cart`, `wm_drill_rig`
-- **The dwarven dig:** `wm_dig_scaffold`, `wm_broken_winch`, `wm_dig_tent`, `wm_dig_shaft`
+- **The dwarven dig:** `wm_dig_scaffold`, `wm_broken_winch`, `wm_dig_tent`, `wm_spoil_heap`
 - **The well and the plains:** `wm_wildmane_well`, `wm_hide_lean_to`, `wm_kodo_pen`, `wm_ravaged_wagon`
 - **The ridge, and what the choices leave:**
   - `wm_harpy_aerie`, `wm_kodo_rock`.
   - `wm_door_burning`, the hand-over swap for Velanthe's door. Check it against `mw_sunreach_portal_lit`, and redo it if
     it reads as a different door.
-  - `wm_heart_sealed`, the bury swap for `wm_dig_shaft`.
+  - `wm_seal_stake`, the bury swap: a ring of them goes round the pit's rim (appears after the bury quest).
 
 ## SHEET WM2: 4 props, inside the Venture mine (MAGENTA KEY)
 

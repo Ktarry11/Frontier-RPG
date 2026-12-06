@@ -17,6 +17,7 @@ Classic western Mulgore's shape, under the eclipse:
 - **The Venture Co. Mine** (west, in the mountains). Goblins hold it, with Earthborn miners sheltering inside. The mine
   has a small interior (a "cave map", like the Gullet).
 - **Bael'dun Digsite** (north-west). Dead ground: the dwarves dug up something eclipse-touched, and it ate them.
+  The shaft is sunk into the land (`elevation()`, like Narache's pits), never a prop (Kyle, 6 Dec 2026).
 - **Windfury Ridge** (north). The harpy aeries.
 - **The Ravaged Caravan and Kodo Rock:** dressing and quest beats.
 - **Exits:** east to the Bloodhoof Approach. The north edge (toward Thunder Bluff) is shut until Act 7.
@@ -56,7 +57,7 @@ thing, a mine entrance and interior set, a dig-site set and a well camp.
    - **Caelith and the Conclave** want it for Velanthe's door: a Conclave quartermaster in Eclipsed T, selling
      enchanting materials and recipes. The door's landmark swaps to a brighter sprite (after_sprite).
    - **Halyna and the Liquidators** want it buried and sealed: a seal-crew vendor in Bloodhoof, selling consumables and
-     Liquidator recipes. A seal-stake prop marks the pit (after_sprite).
+     Liquidator recipes. A ring of seal stakes goes up round the pit's rim (rim landmarks with after_quest swaps); the pit itself stays land.
    - Every payoff uses existing systems: vendors (sells, barter, price_mult), appears_after, and landmark swaps.
 
 ## The two bosses
