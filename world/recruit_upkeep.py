@@ -45,43 +45,21 @@ NOTHING_TO_DRINK = (
     "We forgot the water, didn't we. Hope nobody needs a big spell soon.",
 )
 
-#: Their own words for it, for recruits who have them (Kyle: "Show some of my husband's complaint about no water etc").
-#: The five's four, in their voices (docs/recruits/*.md voice notes). Anyone not here uses the lines above.
-VOICED = {
-    "tarek_templar": {      # civil engineer, fourteen years of it water: pumps, pressure, pipes
-        "drinking": ("Give me a minute. When a pump runs dry, you stop and prime it.",
-                     "Sit down a moment. Drink something yourself too. Have you eaten?",
-                     "Pressure's low. Two minutes and I'm back to working order."),
-        "dry": ("Fourteen years keeping water running for a city, and I didn't pack one flask. The casters are running "
-                "dry, and it's my fault. Don't tell anyone.",
-                "We're out of water. No water, no spells. Next town, I'm buying enough for all of us, and counting it.",
-                "No water left, and the healer's pressure is dropping. I'll check the bags before we leave next time."),
-    },
-    "faris_shaman": {       # gentle, slow, talks to water as if it's a person
-        "drinking": ("A moment. Water first, then we go.",
-                     "Sit with me a little. The next ones will wait for us.",
-                     "Shh. Let me drink. The water's been patient with me, so I'll be patient too."),
-        "dry": ("The bags are dry, habibi, and so am I. My healing won't last. Next river we pass, I'll ask it nicely.",
-                "We forgot the water. It's alright. Inshallah the next town has a good well, before my spirits run out.",
-                "Nothing left to drink, and the spirits answer slower when I'm thirsty. Yalla, let's not take long."),
-    },
-    "kourosh_mage": {       # actuary: odds on everything, cheerfully
-        "drinking": ("Give me a minute. My odds improve considerably after a drink.",
-                     "Drinking. Each sip moves the next pull about four percent in our favour.",
-                     "One moment, jan. I'd rather not cast on credit."),
-        "dry": ("No water, and my mana's at a figure I'd rather not say. I'd put the next pull at sixty percent.",
-                "We've forgotten the water. Someone always does, statistically. My spellbook is taking it personally.",
-                "The bags are empty, jan. I'll be casting on hope, which has a poor track record."),
-    },
-    "kesten_the_catalogued": {   # exact numbers, slightly formal, never "about"
-        "drinking": ("One moment. I'm at thirty-one percent, and I'd like to be at a hundred.",
-                     "I'll be twenty seconds. Please don't pull anything.",
-                     "Drinking. I'll tell you when I'm ready, not before."),
-        "dry": ("There's no water in the bags. I counted twice. My runes will last nine more casts, perhaps ten.",
-                "We have no drink left. None. I've noted it for the next town, beside my mana, which is also low.",
-                "No water. I'd write it down, but I'd rather someone simply bought some before my glyphs go dark."),
-    },
-}
+#: Their own words for it, for recruits who have them: data/npcs/recruit_upkeep_lines.json (every mana user, from their
+#: voice notes; Kyle: "Write for mana users"). Anyone not there uses the lines above.
+def _load_voiced():
+    import json
+    import os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                        "data", "npcs", "recruit_upkeep_lines.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f).get("lines", {})
+    except (OSError, ValueError):
+        return {}
+
+
+VOICED = _load_voiced()
 
 
 def _line(member, kind):
