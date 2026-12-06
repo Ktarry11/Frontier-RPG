@@ -1,4 +1,4 @@
-# Mulgore, Act 4: Bloodhoof (a plan for Kyle to sign off)
+# Mulgore, Act 4: Bloodhoof (plan; Kyle's answers in, 5 Dec 2026)
 
 Agreed with Kyle on 5 Dec 2026:
 - **The shape of what's left** (Kyle: "blood hoof reclimation is done in act 4 (reclaim town) , 5, and 6 (Gather /
@@ -42,7 +42,7 @@ can't stand in for them, and one commander.
 
 ## The commander
 One new special demon holds Bloodhoof from the chieftain's longhouse.
-- **Working name: the Hearth-Taker.** It sits in the chieftain's seat wearing Bloodhoof's own regalia, and it keeps the
+- **The Hearth-Taker** (Kyle kept the name, 5 Dec 2026). It sits in the chieftain's seat wearing Bloodhoof's own regalia, and it keeps the
   town's fires lit. Nothing here says who sat in that seat before (Cairne stays under the Horn's ceiling).
 - It's a scripted quest fight like Hesk and the Midwife, and it's the act's boss: item level 70 rewards.
 - Its art is one sheet, the only new creature art Act 4 asks for.
@@ -86,8 +86,8 @@ One new special demon holds Bloodhoof from the chieftain's longhouse.
   - Neither choice can take an elite off it: the use path's breaches and the seal path's Pit-Warden are extra, never
     instead.
   - Prestige never resets it.
-- **Pays:** gold and the elites' own loot. Also open, for you to pick: Callboard Marks like the other boards, Unbroken
-  Horn standing up to its ceiling, or a Mulgore currency of its own.
+- **Pays:** gold, the elites' own loot, Callboard Marks, and Unbroken Horn standing up to the Horn's ceiling (Kyle,
+  5 Dec 2026). Past the ceiling, standing comes from raids only.
 
 ## How it plays
 - **Rewards:**
@@ -98,7 +98,10 @@ One new special demon holds Bloodhoof from the chieftain's longhouse.
 - **Sized with the sims**, like Acts 2 and 3.
 - **Prestige** never resets any of it.
 
+## Settled (Kyle, 5 Dec 2026)
+- The commander is the Hearth-Taker.
+- The board pays gold, loot, Marks, and Horn standing under its ceiling.
+- *The Long Night* is Bertrand's own quest.
+
 ## Open
-- The commander's name and look.
-- What the Mulgore board pays.
-- Whether *The Long Night* (Bertrand) is a quest of its own or a scene inside *The Market*.
+- The Hearth-Taker's look (its art prompt comes with the art pass).
