@@ -182,6 +182,10 @@ vendor, stealing his stuff, now selling it")
   choice, and the last Horn quest.
 - **The Unbroken Horn:** about 1,500 rep from 1, 17 and 18, well inside the ceiling (a quarter of the way into Honored
   across all acts).
+- **Every choice is hinted before you make it** (Kyle, 5 Dec 2026: "have them state in advance or hint at it").
+  Caelith says a portal fed by the pit would reach further and that "something might follow it through"; Sasha says
+  a sealed pit means quieter ground and that the Liquidators pay their debts. Joel says he's good at fixing stalls
+  and selling things, back home.
 - **The choices** each set a flag that later acts read, the way Act 2's does. Joel's changes dialogue and rewards; the
   rift's changes the world (the portal, the breaches, how busy Narache is). Both are kept through prestige.
 - **Sized with the sims**, like the Quillboar Ground: the demons for item level 66+, the two scripted fights.
