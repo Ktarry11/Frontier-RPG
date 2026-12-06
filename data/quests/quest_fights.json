@@ -5314,6 +5314,90 @@
       "won": "Joost Vos falls, and the lamp on his helmet goes out. In the rock where he stood, something's still beating.",
       "objective": "mq6_the_thing_under_baeldun",
       "where": "the bottom of Bael'dun"
+    },
+    "mq7_the_old_road": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        70
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Bluff-Fallen Brave",
+          "Hunter-Rise Stalker"
+        ],
+        [
+          "Spirit-Rise Wailer",
+          "Bluff-Fallen Brave"
+        ]
+      ],
+      "intro": "The army comes up the old road with its drums going, and everything at the foot hears it coming.",
+      "between": [
+        "The first rush breaks on the front rank, and the wailers come drifting down off the cliffs."
+      ],
+      "won": "The road's open to the foot, and the army's dug in at the top of it, very loudly.",
+      "objective": "mq7_the_old_road",
+      "where": "the top of the old road"
+    },
+    "mq7_taking_the_foot": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        54
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Bluff-Fallen Brave",
+          "Bluff-Fallen Brave",
+          "Rootflesh Creeper"
+        ],
+        [
+          "The Hornbreaker"
+        ]
+      ],
+      "intro": "Grenna plants her axe at the edge of the foot and says this ground is ours. Something at the lifts stands up.",
+      "between": [
+        "The dead fall back, and the Hornbreaker walks out from under the lifts, dragging its counterweight, straight at Grenna."
+      ],
+      "won": "The Hornbreaker goes down at the foot of the lifts. Grenna's still standing over the ground she promised you, and then she isn't.",
+      "objective": "mq7_taking_the_foot",
+      "where": "the foot of the bluffs"
+    },
+    "mq7_the_camp_holds": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        54
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Spirit-Rise Wailer",
+          "Hunter-Rise Stalker"
+        ],
+        [
+          "Rootflesh Creeper",
+          "Bluff-Fallen Brave"
+        ],
+        [
+          "Hunter-Rise Stalker",
+          "Hunter-Rise Stalker",
+          "Spirit-Rise Wailer"
+        ]
+      ],
+      "intro": "The first night at the foot, the rises send everything they've got down the cliffs at the camp.",
+      "between": [
+        "They break on the barricade and pull back, and then they come again from the other side.",
+        "The last of them come down in a rush, the hunting things first."
+      ],
+      "won": "Dawn comes up red over the rises, and the camp's still standing.",
+      "objective": "mq7_the_camp_holds",
+      "where": "the siege camp at the foot"
     }
   }
 }

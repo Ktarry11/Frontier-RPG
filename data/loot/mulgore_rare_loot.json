@@ -1645,5 +1645,66 @@
    "stat_template": "spi_healer",
    "item_id": "mb_cracked_lamp_coif"
   }
+ ],
+ "The Hornbreaker, Risen": [
+  {
+   "name": "Counterweight Maul",
+   "slot": "main_hand",
+   "item_level": 68,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "An iron weight on a lift's chain.",
+   "weapon_type": "mace_2h",
+   "primary_stats": {
+    "strength": 58,
+    "stamina": 72
+   },
+   "secondary_stats": {
+    "defense_rating": 44
+   },
+   "weapon_damage_min": 217,
+   "weapon_damage_max": 294,
+   "attack_speed": 3.6,
+   "stat_template": "str_physical",
+   "item_id": "mb_counterweight_maul"
+  },
+  {
+   "name": "Horn-Plated Pauldrons",
+   "slot": "shoulder",
+   "item_level": 68,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "Broken war-horns, grown into iron.",
+   "primary_stats": {
+    "stamina": 33
+   },
+   "secondary_stats": {
+    "defense_rating": 26,
+    "dodge_rating": 18
+   },
+   "armor_type": "plate",
+   "armor_value": 637,
+   "stat_template": "str_physical",
+   "item_id": "mb_horn_plated_pauldrons"
+  },
+  {
+   "name": "Grenna's Vengeance",
+   "slot": "main_hand",
+   "item_level": 68,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "An orc's axe, carried by somebody else.",
+   "weapon_type": "axe_1h",
+   "primary_stats": {
+    "strength": 33,
+    "agility": 33
+   },
+   "secondary_stats": {},
+   "weapon_damage_min": 161,
+   "weapon_damage_max": 218,
+   "attack_speed": 2.6,
+   "stat_template": "agi_physical",
+   "item_id": "mb_grenna_s_vengeance"
+  }
  ]
 }

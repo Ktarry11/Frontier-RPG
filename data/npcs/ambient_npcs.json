@@ -36231,6 +36231,9 @@
       "art_of": "et_grenna",
       "appears_after": [
         "mq4_the_count"
+      ],
+      "gone_after": [
+        "mq7_taking_the_foot"
       ]
     },
     {
@@ -37131,6 +37134,147 @@
       "facing": "down",
       "appears_after": [
         "mq6_a_full_town"
+      ]
+    },
+    {
+      "npc_id": "ft_torvah",
+      "name": "Torvah Gloomwalker",
+      "zone": "fallen_bluff_approach",
+      "x": 88,
+      "y": 58,
+      "greeting": "I've stood on this ground before, and I said I never would again. The bluffs haven't moved.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_torvah",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_thrall",
+      "name": "Thrall",
+      "zone": "fallen_bluff_approach",
+      "x": 96,
+      "y": 59,
+      "greeting": "Grenna held this ground so the rest of us could stand on it. I'll see it's worth what she paid.",
+      "gender": "male",
+      "race": "orc",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "org_thrall",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_keiko",
+      "name": "Keiko Arai",
+      "zone": "fallen_bluff_approach",
+      "x": 102,
+      "y": 55,
+      "greeting": "I haven't dreamt since we took the foot. I don't know whether that's a good sign.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_keiko",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_merrit",
+      "name": "Apothecary Merrit Vossel",
+      "zone": "fallen_bluff_approach",
+      "x": 76,
+      "y": 60,
+      "greeting": "Everything that dies up there gets back up. Professionally, I find that fascinating. Personally, I'd like a quieter night.",
+      "gender": "male",
+      "race": "forsaken",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_merrit",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_caelith",
+      "name": "Magister Caelith Duskwane",
+      "zone": "fallen_bluff_approach",
+      "x": 92,
+      "y": 63,
+      "greeting": "The wards round the camp are mine, and they'll hold. The rises are listening, and I can feel it.",
+      "gender": "male",
+      "race": "blood_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_caelith",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_sylvorin",
+      "name": "Sylvorin Mossmantle",
+      "zone": "fallen_bluff_approach",
+      "x": 84,
+      "y": 63,
+      "greeting": "The rises were mesas once, stone and grass. Whatever they've become, it's still growing.",
+      "gender": "male",
+      "race": "night_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_sylvorin",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_innkeeper",
+      "name": "Kauth's Cousin Hesh",
+      "zone": "fallen_bluff_approach",
+      "x": 106,
+      "y": 61,
+      "greeting": "Kauth sent me up with a cookpot and a stack of bedrolls. You can sleep here, if you can sleep this close to the bluffs.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq7_the_camp_holds"
+      ]
+    },
+    {
+      "npc_id": "ft_brave_1",
+      "name": "Brave Tohan",
+      "zone": "fallen_bluff_approach",
+      "x": 98,
+      "y": 50,
+      "greeting": "My father went up those lifts on the second attempt. I'm going up them on the last.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq7_taking_the_foot"
+      ]
+    },
+    {
+      "npc_id": "ft_brave_2",
+      "name": "Grunt Mak'gora",
+      "zone": "fallen_bluff_approach",
+      "x": 80,
+      "y": 49,
+      "greeting": "The War-Captain told me to hold this post, so I'm holding it. She'd have done the same.",
+      "gender": "female",
+      "race": "orc",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq7_taking_the_foot"
       ]
     },
     {

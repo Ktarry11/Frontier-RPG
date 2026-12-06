@@ -122733,6 +122733,272 @@
           "attack_power": 24
         }
       }
+    ],
+    "ft_hunter_rise_stalker": [
+      {
+        "name": "Ribbon-Hide Lunge",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pinned Mask",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": -160
+        }
+      },
+      {
+        "name": "Run It Down",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "ft_spirit_rise_wailer": [
+      {
+        "name": "Mourning Wail",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Grief",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      },
+      {
+        "name": "The Open Mouth",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "ft_rootflesh_creeper": [
+      {
+        "name": "Grasping Root",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Knot",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": -150
+        }
+      },
+      {
+        "name": "Swallowed Totem",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "absorb": 360,
+        "stat_mods": {}
+      }
+    ],
+    "ft_bluff_fallen_brave": [
+      {
+        "name": "Fused Spear",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Broken Horn",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -120
+        }
+      },
+      {
+        "name": "Last Charge",
+        "kind": "damage",
+        "amount": 290,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "ft_boss_hornbreaker": [
+      {
+        "name": "Counterweight",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shatter the Horn",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Every Horn Ever Blown",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -160,
+          "spell_power": -120
+        }
+      },
+      {
+        "name": "Down From the Rises",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Bluff-Fallen Brave",
+          "template": "humanoid_warrior",
+          "kit": "ft_bluff_fallen_brave",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "It Never Moved",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
+    ],
+    "mb_the_hornbreaker_risen": [
+      {
+        "name": "Counterweight",
+        "kind": "damage",
+        "amount": 340,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shatter the Horn",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Every Horn Ever Blown",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "attack_power": -160,
+          "spell_power": -120
+        }
+      },
+      {
+        "name": "Down From the Rises",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Bluff-Fallen Brave",
+          "template": "humanoid_warrior",
+          "kit": "ft_bluff_fallen_brave",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "It Never Moved",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
     ]
   }
 }

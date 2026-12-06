@@ -28,13 +28,14 @@ from tools import handbuilt_mulgore_survivors_cave as SC  # noqa: E402
 from tools import handbuilt_mulgore_bloodhoof as BH  # noqa: E402
 from tools import handbuilt_mulgore_west as WE  # noqa: E402
 from tools import handbuilt_mulgore_venture_mine as VM  # noqa: E402
+from tools import handbuilt_mulgore_north as NO  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
-MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH, "west": WE, "mine": VM}
+MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH, "west": WE, "mine": VM, "north": NO}
 
-SERVICES = {"et_innkeeper": ["inn"], "bt_kauth": ["inn"]}
+SERVICES = {"et_innkeeper": ["inn"], "bt_kauth": ["inn"], "ft_innkeeper": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
 #: trainers stand along the crafters' row, each at their own station (Kyle, 5 Dec 2026), in the pairs the rest of the
 #: game uses.
@@ -69,6 +70,9 @@ ART_OF = {
     # Act 5's hub: the same people again, moved into Bloodhoof's streets
     "bt_grenna": "et_grenna", "bt_torvah": "et_torvah", "bt_keiko": "et_keiko", "bt_caelith": "et_caelith",
     "bt_merrit": "et_merrit", "bt_sylvorin": "et_sylvorin", "bt_thrall": "org_thrall", "bt_halyna": "dw_halyna",
+    # Act 7's siege camp at the foot of the bluffs: the same people, the same art
+    "ft_torvah": "et_torvah", "ft_thrall": "org_thrall", "ft_keiko": "et_keiko", "ft_merrit": "et_merrit",
+    "ft_caelith": "et_caelith", "ft_sylvorin": "et_sylvorin",
 }
 
 #: SOME OF THE CAMP CAME WITH IT (Kyle, 2 Dec 2026: "Ensure camp T and eclipsed T have same named vendors when
@@ -132,7 +136,25 @@ VENDORS["et_conclave_qm"] = (
     "camp", "Quartermaster Ilyrel Dawnquill", "blood_elf", F, 2, "down", 60, False, SHELVES["et_conclave_qm"],
     "The heart is feeding the Grand Magister's door, and the Conclave is feeling generous. Formulae and dust, for "
     "anyone who can afford them.")
-VENDOR_EXTRA = {"bt_gazzik": {"appears_after": ["mq6_spare_gazzik"], "barter": BARTER["bt_gazzik"]},
+#: ACT 7 (docs/mulgore_act7_plan.md): which way up to the foot decides which stall the siege camp gets. Kyle, 6 Dec
+#: 2026: "Ensure whatever is sold is a fit for the game. We don't have Stealth mechanics". Both sell only goods the
+#: game already has and uses: the army's war consumables, or the Horn's hunting and trail goods.
+VENDORS["ft_siege_qm"] = (
+    "north", "Siege Quartermaster Drogga", "orc", F, 2, "down", 60, False,
+    ["alch_x16_might_60", "alch_x16_grace_60", "alch_x16_fury_60", "alch_x16_sorcery_60", "alch_x16_vigor_60",
+     "alch_x16_calm_60", "alch_x16_clarity_60", "alch_x16_mending_60", "bomb_arcanite", "healing_potion_sovereign",
+     "mana_potion_sovereign", "kit_field_repair", "high_table_feast"],
+    "The army came up the old road with everything it owns, and I'm selling what we can spare. Elixirs, charges and "
+    "potions, all of it priced for people about to climb a cliff.")
+VENDORS["ft_horn_scout"] = (
+    "north", "Horn Scout Lessa Windrunner", "tauren", F, 6, "down", 60, False,
+    ["starleaf_arrows", "starleaf_bolts", "shot_arcanite", "beast_lure_greater", "meal_ember_glazed_ribs",
+     "meal_house_jerky", "drink_starfall_wine", "drink_deepwell_cordial", "healing_potion_sovereign"],
+    "Torvah's path feeds a hunter better than the road ever fed the army. Arrows, shot, trail food and a lure or two "
+    "for whatever you'd rather it came to you.")
+VENDOR_EXTRA = {"ft_siege_qm": {"appears_after": ["mq7_the_old_road"]},
+                "ft_horn_scout": {"appears_after": ["mq7_torvahs_path"]},
+                "bt_gazzik": {"appears_after": ["mq6_spare_gazzik"], "barter": BARTER["bt_gazzik"]},
                 "bt_ines": {"appears_after": ["mq6_kill_gazzik"], "barter": BARTER["bt_ines"]},
                 "bt_seal_crew": {"appears_after": ["mq6_bury_the_heart"]},
                 "et_conclave_qm": {"appears_after": ["mq6_hand_over_the_heart"]},"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"],
@@ -552,6 +574,35 @@ GONE_AFTER = {"na_joel": ["mq3_take_joel"], "et_joel": ["mq4_joels_stall"],
               "qg_kauth": ["mq5_the_long_walk_home"], "qg_narm": ["mq5_let_go"], "na_osei": ["mq5_triage"]}
 for _bh in ("bh_grenna", "bh_torvah", "bh_keiko", "bh_caelith"):
     GONE_AFTER[_bh] = ["mq4_the_count"]
+# Act 7 (docs/mulgore_act7_plan.md): the siege camp at the foot of the bluffs. Grenna falls taking the foot
+# (mq7_taking_the_foot), so she's gone from Bloodhoof from then on, and never stands in the camp.
+AMBIENT.update({
+    "ft_torvah": ("north", "Torvah Gloomwalker", "tauren", M, 0, "down",
+                  "I've stood on this ground before, and I said I never would again. The bluffs haven't moved."),
+    "ft_thrall": ("north", "Thrall", "orc", M, 0, "down",
+                  "Grenna held this ground so the rest of us could stand on it. I'll see it's worth what she paid."),
+    "ft_keiko": ("north", "Keiko Arai", "human", F, 0, "down",
+                 "I haven't dreamt since we took the foot. I don't know whether that's a good sign."),
+    "ft_merrit": ("north", "Apothecary Merrit Vossel", "forsaken", M, 0, "down",
+                  "Everything that dies up there gets back up. Professionally, I find that fascinating. Personally, "
+                  "I'd like a quieter night."),
+    "ft_caelith": ("north", "Magister Caelith Duskwane", "blood_elf", M, 0, "down",
+                   "The wards round the camp are mine, and they'll hold. The rises are listening, and I can feel it."),
+    "ft_sylvorin": ("north", "Sylvorin Mossmantle", "night_elf", M, 0, "down",
+                    "The rises were mesas once, stone and grass. Whatever they've become, it's still growing."),
+    "ft_innkeeper": ("north", "Kauth's Cousin Hesh", "tauren", M, 4, "down",
+                     "Kauth sent me up with a cookpot and a stack of bedrolls. You can sleep here, if you can sleep "
+                     "this close to the bluffs."),
+    "ft_brave_1": ("north", "Brave Tohan", "tauren", M, 3, "down",
+                   "My father went up those lifts on the second attempt. I'm going up them on the last."),
+    "ft_brave_2": ("north", "Grunt Mak'gora", "orc", F, 2, "down",
+                   "The War-Captain told me to hold this post, so I'm holding it. She'd have done the same."),
+})
+for _f in ("ft_torvah", "ft_thrall", "ft_keiko", "ft_merrit", "ft_caelith", "ft_sylvorin", "ft_brave_1", "ft_brave_2"):
+    APPEARS_AFTER[_f] = ["mq7_taking_the_foot"]
+APPEARS_AFTER["ft_innkeeper"] = ["mq7_the_camp_holds"]
+GONE_AFTER["bt_grenna"] = ["mq7_taking_the_foot"]
+
 # Act 6 (docs/mulgore_act6_plan.md): who's out west from the start of the act, who comes home when, and who leaves
 for _w in ("wm_sinaya", "wm_well_folk_1", "wm_well_folk_2", "wm_well_folk_3", "wm_lookout_1", "wm_lookout_2",
            "vm_gazzik", "vm_goblin_1", "vm_goblin_2", "vm_goblin_3", "vm_ines", "vm_miner_1", "vm_miner_2",
