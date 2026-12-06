@@ -15,10 +15,10 @@ gore, painted in plain daylight colours. The raid's own sprites (`fb_*`) are not
 
 | Sheet | What | Image | Grid (cell) | Key |
 |---|---|---|---|---|
-| AD1 | the four new demons | 2048x2048 | 2 x 2 (1024 x 1024) | magenta |
-| AD2 | the Hornbreaker | 1024x1024 | 1 | magenta |
-| AP1 | 8 props: the broken lifts and Torvah's old camp | 2048x1024 | 4 x 2 (512 x 512) | magenta |
-| AK1 | two icons | 1024x512 | 2 x 1 (512 x 512) | magenta |
+| AD1 | the four new demons | 2048x2048 | 2 x 2 (1024 x 1024) | magenta, **delivered and sliced 6 Dec 2026** |
+| AD2 | the Hornbreaker | 1024x1024 | 1 | magenta, **delivered and sliced 6 Dec 2026** |
+| AP1 | 8 props: the broken lifts and Torvah's old camp | 2048x1024 | 4 x 2 (512 x 512) | magenta, **delivered and sliced 6 Dec 2026** |
+| AK1 | two icons | 1024x512 | 2 x 1 (512 x 512) | magenta, **delivered and sliced 6 Dec 2026** |
 
 **Style references (at most 3):**
 - **AD1 and AD2:** `assets/creatures/na_unfinished_hulk.png`, `assets/creatures/bh_boss_hearth_taker.png`,

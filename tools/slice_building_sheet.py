@@ -987,6 +987,15 @@ _set("mulgore_wm3", 1, 1, "assets/creatures", "wm_boss_windfury_matriarch")
 _set("mulgore_wm4", 1, 1, "assets/creatures", "wm_boss_the_thing_under_baeldun")
 _set("mulgore_wk1", 3, 1, "/tmp/wk1", "eclipse_scrap gazziks_ledger col_keepsake_miners_lamp")
 
+#: MULGORE ACT 7, the road north (docs/mulgore_act7_art_prompts.md, Kyle's AD1, AD2, AP1 and AK1, 6 Dec 2026)
+_set("mulgore_ad1", 2, 2, "assets/creatures",
+     "ft_hunter_rise_stalker ft_spirit_rise_wailer ft_rootflesh_creeper ft_bluff_fallen_brave")
+_set("mulgore_ad2", 1, 1, "assets/creatures", "ft_boss_hornbreaker")
+_set("mulgore_ap1", 4, 2, "assets/tiles/mulgore/props", """
+    ft_fallen_lift ft_lift_pad_sealed ft_counterweight ft_winch_house ft_torn_horn_banner ft_cold_lean_to ft_empty_rack
+    ft_broken_horns""")
+_set("mulgore_ak1", 2, 1, "/tmp/ak1", "col_keepsake_grennas_badge the_unbroken_horn")
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
