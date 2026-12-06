@@ -3,7 +3,8 @@
  "zones": {
   "quillboar_ground": "The Quillboar Ground",
   "narache": "Narache",
-  "bloodhoof_approach": "The Bloodhoof Approach"
+  "bloodhoof_approach": "The Bloodhoof Approach",
+  "western_mulgore": "Western Mulgore"
  },
  "quests": [
   {
@@ -377,6 +378,74 @@
     "group": true,
     "marks": 8
    }
+  },
+  {
+   "quest_id": "cbm_the_ridge_mother",
+   "title": "Bounty: The Ridge Mother",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice weighted down with a harpy's skull: with the Matriarch gone, the oldest shrieker on Windfury Ridge has taken the biggest aerie for herself, and she's calling the flock back together. Her scream carries across the plains at night. Keiko's scouts won't go near the ridge while she's singing. The Horn wants her quiet. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Ridge Mother",
+     "count": 1,
+     "zone": "western_mulgore",
+     "label": "Kill The Ridge Mother in Windfury Ridge"
+    }
+   ],
+   "accept_text": "She screams at anyone who casts, so get in close and keep her busy.",
+   "turn_in_text": "The ridge is quiet again, for now. Your pouch is under the board. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 16000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "western_mulgore",
+    "slot": 12,
+    "group": true,
+    "marks": 4
+   },
+   "requires_quests": [
+    "mq5_a_town_standing"
+   ]
+  },
+  {
+   "quest_id": "cbm_the_thing_under_bael_dun_risen",
+   "title": "Bounty: The Thing Under Bael'dun, Risen",
+   "giver_npc_id": "callboard",
+   "turn_in_npc_id": "callboard",
+   "zone": "western_mulgore",
+   "level_min": 60,
+   "level_max": 60,
+   "description": "A notice in Halyna's careful hand, pinned dead centre: the dig's given something back. Whatever was left of Joost Vos has climbed out of the rock again, lamp and all, and the stakes or the Conclave's wards haven't kept it down. The dead keep rising, and he was always going to be one of them. Put him to rest again, and bring a group. Signed, Tracker Hesta Windmane, for the Unbroken Horn.",
+   "objectives": [
+    {
+     "type": "kill_boss",
+     "target": "The Thing Under Bael'dun, Risen",
+     "count": 1,
+     "zone": "western_mulgore",
+     "label": "Kill The Thing Under Bael'dun, Risen in Bael'dun Digsite"
+    }
+   ],
+   "accept_text": "He fights like a rockfall and calls up the others from the ledger. Keep them off your healer.",
+   "turn_in_text": "He's down again, and the lamp's out. He'll get up again too, and the board will have him when he does. Signed, Windmane.",
+   "repeatable": true,
+   "reward_gold": 32000,
+   "reward_exp": 0,
+   "callboard": {
+    "tab": "bounty",
+    "zone": "western_mulgore",
+    "slot": 13,
+    "group": true,
+    "marks": 8
+   },
+   "requires_quests": [
+    "mq5_a_town_standing"
+   ]
   }
  ]
 }

@@ -1,0 +1,275 @@
+{
+  "_notes": "Mulgore Act 6's barter stalls (tools/mulgore_act6_shelves.py), written by tools/build_mulgore_act6_quests.py",
+  "items": {
+    "mw_gz_foremans_cleaver": {
+      "name": "Foreman's Cleaver",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 44,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23111,
+      "flavor_text": "Gazzik says it's for opening crates. It's very clean.",
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_axe_03",
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 2.6,
+      "block_value": 0
+    },
+    "mw_gz_sappers_bandolier": {
+      "name": "Sapper's Bandolier",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 44
+      },
+      "armor_value": 217,
+      "required_level": 60,
+      "sell_price": 13380,
+      "flavor_text": "Every loop filled, and none of them with anything you'd want to drop.",
+      "identity": "agility",
+      "icon_id": "gear_inv_belt_03"
+    },
+    "mw_gz_barricade_plate": {
+      "name": "Barricade Plate",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 29,
+        "dodge_rating": 20
+      },
+      "armor_value": 753,
+      "required_level": 60,
+      "sell_price": 24327,
+      "flavor_text": "Cut from the mine's own barricade. It held for three years.",
+      "identity": "tank_any",
+      "icon_id": "gear_inv_chest_plate08"
+    },
+    "mw_gz_ledger_keepers_cuffs": {
+      "name": "Ledger-Keeper's Cuffs",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 56
+      },
+      "armor_value": 108,
+      "required_level": 60,
+      "sell_price": 12163,
+      "flavor_text": "Ink-stained at the seams. Gazzik won't say whose ink.",
+      "identity": "arcane",
+      "icon_id": "gear_inv_bracer_09"
+    },
+    "mw_gz_overseers_goggles": {
+      "name": "Overseer's Goggles",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17
+      },
+      "secondary_stats": {
+        "attack_power": 46,
+        "hit_rating": 17
+      },
+      "armor_value": 424,
+      "required_level": 60,
+      "sell_price": 19462,
+      "flavor_text": "One lens cracked. He says he sees better that way.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_helmet_60"
+    },
+    "mw_gz_paymasters_mantle": {
+      "name": "Paymaster's Mantle",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "spell_power": 52
+      },
+      "armor_value": 132,
+      "required_level": 60,
+      "sell_price": 19462,
+      "flavor_text": "The clasp is the payroll seal, the same one at the bottom of every ledger page.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_shoulder_17"
+    },
+    "mw_in_welders_maul": {
+      "name": "Welder's Maul",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 47,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "attack_power": 118
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 30409,
+      "flavor_text": "Ines made it out of a drill bit and a grudge.",
+      "identity": "strength",
+      "icon_id": "gear_inv_hammer_04",
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.6,
+      "block_value": 0
+    },
+    "mw_in_gallery_wraps": {
+      "name": "Gallery Wraps",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 27,
+        "agility": 18
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_value": 217,
+      "required_level": 60,
+      "sell_price": 15813,
+      "flavor_text": "Stitched in the dark at the far end of the mine, by people counting bunks.",
+      "identity": "bear",
+      "icon_id": "gear_inv_gauntlets_13"
+    },
+    "mw_in_rivet_hauberk": {
+      "name": "Rivet Hauberk",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 75
+      },
+      "armor_value": 502,
+      "required_level": 60,
+      "sell_price": 24327,
+      "flavor_text": "Every rivet set by hand. She checked each one twice.",
+      "identity": "healer",
+      "icon_id": "gear_inv_chest_chain_05"
+    },
+    "mw_in_lamp_lit_cowl": {
+      "name": "Lamp-Lit Cowl",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 71,
+        "haste": 21
+      },
+      "armor_value": 132,
+      "required_level": 60,
+      "sell_price": 19462,
+      "flavor_text": "A miner's lamp worked into the brow, still faintly warm.",
+      "identity": "storm",
+      "icon_id": "gear_inv_helmet_40"
+    },
+    "mw_in_drift_greaves": {
+      "name": "Drift Greaves",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 20
+      },
+      "secondary_stats": {
+        "attack_power": 52,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 753,
+      "required_level": 60,
+      "sell_price": 24327,
+      "flavor_text": "Made for walking the side drift without making a sound.",
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_pants_12"
+    },
+    "mw_in_fourteen_stitch_cloak": {
+      "name": "Fourteen-Stitch Cloak",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 32
+      },
+      "armor_value": 96,
+      "required_level": 60,
+      "sell_price": 13380,
+      "flavor_text": "Fourteen stitches in the hem, one for each of them who walked out.",
+      "identity": "sturdy_caster",
+      "icon_id": "gear_inv_misc_cape_16"
+    }
+  }
+}

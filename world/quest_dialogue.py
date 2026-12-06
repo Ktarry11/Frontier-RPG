@@ -256,6 +256,7 @@ _ZONE_TOPIC_MODULES = (
     "mulgore_act3",
     "mulgore_act4",
     "mulgore_act5",
+    "mulgore_act6",
     "specialisations",
     "recruits",
     "world_chains",

@@ -5262,6 +5262,58 @@
       "won": "The door settles, and nothing else comes through tonight.",
       "objective": "mq5_hold_the_door",
       "where": "Velanthe's door in Bloodhoof"
+    },
+    "mq6_kill_gazzik": {
+      "zone": "The Venture Co. Mine",
+      "at": [
+        63,
+        37
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Venture Enforcer",
+          "Venture Enforcer"
+        ],
+        [
+          "Gazzik Sparkvein",
+          "Venture Enforcer"
+        ]
+      ],
+      "intro": "Gazzik sees the ledger in your hand and doesn't argue. He just nods to the two goblins by the door.",
+      "between": [
+        "The enforcers go down, and Gazzik comes round the desk himself, with the knife he keeps under it."
+      ],
+      "won": "Gazzik's dead on the floor of his office, between the desk and the ledger, and the mine's very quiet.",
+      "objective": "mq6_kill_gazzik",
+      "where": "Gazzik's office"
+    },
+    "mq6_the_thing_under_baeldun": {
+      "zone": "Western Mulgore",
+      "at": [
+        56,
+        46
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "One of the Paid",
+          "One of the Paid",
+          "Pitborn Wretch"
+        ],
+        [
+          "The Thing Under Bael'dun"
+        ]
+      ],
+      "intro": "At the bottom of the dig, the things that crawl out of the dark are wearing what's left of work boots and orange vests.",
+      "between": [
+        "The ground of the pit splits, and something huge climbs out of it with a miner's lamp still on its head."
+      ],
+      "won": "Joost Vos falls, and the lamp on his helmet goes out. In the rock where he stood, something's still beating.",
+      "objective": "mq6_the_thing_under_baeldun",
+      "where": "the bottom of Bael'dun"
     }
   }
 }

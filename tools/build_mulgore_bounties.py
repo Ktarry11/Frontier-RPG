@@ -45,7 +45,7 @@ ELITE_ILVL, RISEN_ILVL, RARE_ILVL = 66, 68, 66
 
 #: zone display name -> (zone key, map)
 ZONES = {"The Quillboar Ground": "quillboar_ground", "Narache": "narache",
-         "The Bloodhoof Approach": "bloodhoof_approach"}
+         "The Bloodhoof Approach": "bloodhoof_approach", "Western Mulgore": "western_mulgore"}
 
 # (name, slot, suffix, ("a", armour) | ("w", weapon) | None, flavour)
 #: THE BOUNTY ELITES: name -> (base creature, template, zone, subzone, level, boss multiplier, notice, accept, turn-in,
@@ -177,6 +177,29 @@ ELITES = {
         [("Hearth-Taker's Risen Poker", "main_hand", "of the Bear", ("w", "polearm"), "Hooked, and never cold."),
          ("Ember-Chest Vestments", "chest", "of the Sorcerer", ("a", "cloth"), "Warm over the heart, always."),
          ("False Chief's Headdress, Risen", "head", "of the Prophet", ("a", "leather"), "Feathers, ash and horn.")]),
+    # ---------------------------------------------------------------- Western Mulgore (Act 6, docs/mulgore_act6_plan.md)
+    "The Ridge Mother": (
+        "Windfury Shrieker", "humanoid_caster", "Western Mulgore", "Windfury Ridge", 61, 2.2,
+        "A notice weighted down with a harpy's skull: with the Matriarch gone, the oldest shrieker on Windfury Ridge "
+        "has taken the biggest aerie for herself, and she's calling the flock back together. Her scream carries "
+        "across the plains at night. Keiko's scouts won't go near the ridge while she's singing. The Horn wants her "
+        "quiet. " + SIGN,
+        "She screams at anyone who casts, so get in close and keep her busy.",
+        "The ridge is quiet again, for now. Your pouch is under the board.",
+        [("Ridge Mother's Talon-Wand", "ranged", "of the Sorcerer", ("w", "wand"), "Tipped with a black talon."),
+         ("Aerie-Feather Mantle", "shoulder", "of the Hunt", ("a", "mail"), "Every feather a different bird."),
+         ("Skull-Strung Girdle", "waist", "of the Owl", ("a", "cloth"), "Small skulls, very light, very many.")]),
+    "The Thing Under Bael'dun, Risen": (
+        "The Thing Under Bael'dun", "elemental_bruiser", "Western Mulgore", "Bael'dun Digsite", 62, 2.4,
+        "A notice in Halyna's careful hand, pinned dead centre: the dig's given something back. Whatever was left of "
+        "Joost Vos has climbed out of the rock again, lamp and all, and the stakes or the Conclave's wards haven't "
+        "kept it down. The dead keep rising, and he was always going to be one of them. Put him to rest again, and "
+        "bring a group. " + SIGN,
+        "He fights like a rockfall and calls up the others from the ledger. Keep them off your healer.",
+        "He's down again, and the lamp's out. He'll get up again too, and the board will have him when he does.",
+        [("Geologist's Risen Rock-Hammer", "main_hand", "of the Champion", ("w", "mace_2h"), "Still flecked with ore."),
+         ("Ore-Veined Breastplate", "chest", "of the Defender", ("a", "plate"), "The veins in it still glow, faintly."),
+         ("Cracked-Lamp Coif", "head", "of the Physician", ("a", "mail"), "There's a dead lamp at the brow.")]),
 }
 
 #: MULGORE'S RARES: every one gets its own table (before this, none of them dropped anything of their own)
@@ -226,6 +249,11 @@ RARES = {
         ("Threshold Silk Robe", "chest", "of the Invoker", ("a", "cloth"), "It shimmers like the door does."),
         ("Light-Hungry Grips", "hands", "of the Physician", ("a", "leather"), "They lean toward any lamp."),
         ("Conclave Doorwarden's Band", "ring", "of the Defender", None, "Paid out to whoever held the door.")],
+    "The Windfury Matriarch": [
+        ("Matriarch's Hooked Talon", "main_hand", "of the Tiger", ("w", "fist_weapon"), "Hooked iron, grown into bone."),
+        ("Carrion-Queen's Feathermail", "chest", "of the Hunt", ("a", "mail"), "Half the feathers have fallen out."),
+        ("Crown of Little Skulls", "head", "of the Sorcerer", ("a", "cloth"), "Bird skulls, strung on rusted chain."),
+        ("Windfury Aerie Pendant", "neck", "of the Owl", None, "A single black feather, bound in wire.")],
     "The Pit-Warden": [
         ("Pit-Warden's Seal-Breaker", "main_hand", "of the Bear", ("w", "mace_2h"), "It's been battered on iron."),
         ("Warden's Iron Cage-Plate", "chest", "of the Defender", ("a", "plate"), "Barred, like a cage."),
@@ -328,6 +356,9 @@ def build():
             "callboard": {"tab": TAB, "zone": zk, "slot": i, "group": True,
                           "marks": MARKS * (2 if name.endswith(", Risen") else 1)},
         })
+        # the west's notices wait for the west road (Act 6): nobody's sent where they can't go yet
+        if zk == "western_mulgore":
+            quests[-1]["requires_quests"] = ["mq5_a_town_standing"]
     OUT_QUESTS.write_text(json.dumps({
         "_about": "The Horn's bounty board at Bloodhoof (world/callboard.py tab 'bounty'). Built by "
                   "tools/build_mulgore_bounties.py; edit that, not this.",
@@ -381,6 +412,9 @@ TUNE = {
     "Gaunt Seam-Mother": {"health": 1.0, "damage": 62.97},
     "The Penitent Chief": {"health": 1.0, "damage": 20.86},
     "The Hearth-Taker, Risen": {"health": 1.0, "damage": 7.14},
+    # Act 6 (tools/tune_mulgore.py --bounties --only): fitted below
+    "The Ridge Mother": {"health": 1.0, "damage": 11.0},      # fitted 11.62 at 75%, eased to ~82%
+    "The Thing Under Bael'dun, Risen": {"health": 1.0, "damage": 32.0},   # fitted 36.24 at 69%, eased
 }
 
 #: for tools/sim_mulgore.py and tools/tune_mulgore.py --bounties: (template, levels, kit id, kit, extra)

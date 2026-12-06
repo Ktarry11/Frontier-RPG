@@ -1,0 +1,957 @@
+{
+  "quests": [
+    {
+      "quest_id": "mq6_west_of_the_lake",
+      "title": "West of the Lake",
+      "giver_npc_id": "bt_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The south's done, and Torvah's braves have opened the west road at last. Keiko counted more fires out west than anywhere else, and nobody's been past the lake in three years. I'm not sending a column out there blind. Walk the road to the plains and tell me what's waiting. If you see a fire, mark it, and if you see a demon, you know what to do.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 184,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Take the west road out of Bloodhoof"
+        },
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 110,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Reach the middle of the Golden Plains"
+        }
+      ],
+      "accept_text": "The plains are open ground, so you'll see them coming before they see you.",
+      "turn_in_text": "Red grass as far as the mountains, fires at the well and the mine, and something circling the ridge.\n\nThat's more than I hoped for and more than I wanted. Everyone in the square's already got a job for you. Start with Torvah, because he's been pacing since you left.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq5_a_town_standing"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_kodo_rock",
+      "title": "Kodo Rock",
+      "giver_npc_id": "bt_sylvorin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The tauren used to drive their herds past Kodo Rock every spring, and carve the year's hunt into its face. The herds still go there, what's left of them, Boneknit Kodo sewn together and walking the old route. Nobody's told them the spring's over. I'd like them to rest before Sinaya's people walk home past them. Put them down, and read me what's carved on the rock.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Boneknit Kodo",
+          "count": 6,
+          "zone": "western_mulgore"
+        },
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 164,
+          "target_y": 140,
+          "radius": 4,
+          "label": "Read the carvings on Kodo Rock"
+        }
+      ],
+      "accept_text": "They'll walk the route in a line, so take them from the back.",
+      "turn_in_text": "Forty years of hunts, carved one above the other, and the last one's three years old.\n\nSomeone cut a crack through the middle of it, and the crack is red. I'll mend what I can. The carvings I'll leave alone, because they're not mine to change.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_the_ravaged_caravan",
+      "title": "The Ravaged Caravan",
+      "giver_npc_id": "bt_merrit",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a supply caravan on its side out on the plains, three years old, and Keiko says something still moves in the wagons. The Seam Hounds have nested in it, so whatever's alive in there's very small or very clever. My curiosity's professional, I assure you. Clear the hounds away, and look inside the wagon for me. Whatever it is, bring me a description.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seam Hound",
+          "count": 5,
+          "zone": "western_mulgore"
+        },
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 126,
+          "target_y": 122,
+          "radius": 4,
+          "label": "Look inside the overturned wagon"
+        }
+      ],
+      "accept_text": "Mind the axle when you climb in. It's sharper than it looks.",
+      "turn_in_text": "A litter of plainstrider chicks, and a goblin's lucky boot.\n\nThat's very disappointing and very sweet. Somebody's been feeding the chicks, though, and that boot's goblin-sized. Someone out there knows how to keep things alive, and I'd very much like to know who.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_wildmane_well",
+      "title": "Wildmane Well",
+      "giver_npc_id": "bt_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a camp at the Wildmane well, and my wife's in it. Her name's Sinaya, and she thinks our daughter died a hero on the fourth attempt, because that's what my letter said. I can't go to her, not yet. The Penitent Braves have the well surrounded, so clear them away, and then tell her I'm alive. Don't tell her anything else, because you don't know anything else.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 46,
+          "target_y": 125,
+          "radius": 4,
+          "label": "Reach the camp at Wildmane Water Well"
+        },
+        {
+          "type": "kill",
+          "target": "Penitent Brave",
+          "count": 6,
+          "zone": "western_mulgore"
+        }
+      ],
+      "accept_text": "She'll ask you a lot of questions, and you'll want to answer them, but you mustn't.",
+      "turn_in_text": "You're the one they said was coming. Torvah's alive, then, and he sent you instead of walking out here himself.\n\nThat's very like him. Sit down, you look tired, and tell me how he looks. Don't lie to me about it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "wm_sinaya",
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_sinaya",
+      "title": "Sinaya",
+      "giver_npc_id": "wm_sinaya",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Thirty-one of us came out of that well, and we've been sitting by it since, deciding whether we believe you. Now we've made up our minds. Walk us home to Bloodhoof, the long way, past the rock, so the young ones see the herds lying down at last. When we get there, I'll find my own way to the hall. My husband's been hiding from me for three years, and he's run out of road.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 64,
+          "target_y": 50,
+          "radius": 4,
+          "label": "Walk the Wildmane camp home to Bloodhoof"
+        }
+      ],
+      "accept_text": "Keep the dead off the little ones, and walk slowly. Some of us haven't walked far in a long time.",
+      "turn_in_text": "We're home, all of us, and Kauth's already feeding the children.\n\nTorvah's in the hall, and he's sent word that he's very busy. I've waited three years, so I can wait until he's finished being busy. Come and find me, when you've time. There's something I'd like to show you.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bt_sinaya",
+      "requires_quests": [
+        "mq6_wildmane_well"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_neyanis_room",
+      "title": "Neyani's Room",
+      "giver_npc_id": "bt_sinaya",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This was our lodge, before, and that's Neyani's room at the back. Nobody touched it in three years, the demons least of all, which I don't understand. Her druid's things are still on the shelf, and her bed's still made. Torvah won't come in here, and I've stopped asking him to. Sit with me a while, and let me talk about her to someone who'll listen.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "her_room",
+            "the_letter",
+            "torvah"
+          ]
+        }
+      ],
+      "accept_text": "Sit on the bed, if you like. She wouldn't mind, and she was always the first to share.",
+      "turn_in_text": "Thank you, I needed that more than I'd have said.\n\nWhatever Torvah's carrying, he'll put it down when he's ready. He always does, in the end. Until then I'll keep her room the way it is.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_sinaya"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_the_venture_mine",
+      "title": "The Venture Mine",
+      "giver_npc_id": "bt_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The goblins in the Venture mine have had their barricade up for three years, and every scout I send gets turned away at the yard. Their foreman's called Gazzik, and he says everyone inside's alive. If that's true, it's the only pocket out west that is, and I'd like to know how. Walk in through the yard and see for yourself, all the way down to the Earthborn at the far end. Be polite, because they've been there longer than we have.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 26,
+          "target_y": 78,
+          "radius": 4,
+          "label": "Get past the lookouts in the mine yard"
+        },
+        {
+          "type": "explore",
+          "target": "venture_co._mine",
+          "target_x": 40,
+          "target_y": 46,
+          "radius": 4,
+          "label": "Reach the goblins' hall inside the mine"
+        },
+        {
+          "type": "explore",
+          "target": "venture_co._mine",
+          "target_x": 14,
+          "target_y": 22,
+          "radius": 4,
+          "label": "Follow the side drift down to the Earthborn miners"
+        }
+      ],
+      "accept_text": "His lookouts like coin and hate questions, so you'll want plenty of the first.",
+      "turn_in_text": "Fourteen bunks, and fourteen of us, so he's counted right again.\n\nHe always counts right. Sit down a minute. You came here from Bloodhoof, which means you can leave again, and that makes you the first person I've been able to talk to in three years.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "vm_ines",
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_the_ledger",
+      "title": "The Ledger",
+      "giver_npc_id": "vm_ines",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Twenty-seven of us came in here, and there are fourteen now. One of us goes through the iron door every new moon, and the demons leave the mine alone for another month. Gazzik picks who goes, and he writes it down, the name and the date and why. Every name in his book is one of us, and not one of them is a goblin. I took it off his desk while he slept. Show it to him, please, because I can't look at him.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "venture_co._mine",
+          "target_x": 63,
+          "target_y": 37,
+          "radius": 4,
+          "label": "Take Gazzik's ledger to his office"
+        }
+      ],
+      "accept_text": "Read the last page before you go, because Joost's the last name, and he was the best of us.",
+      "turn_in_text": "So you've read it, all of it. Most people stop after the first few.\n\nI'm not going to tell you it's not true. Every word's true, and every one of those names bought forty-four people another month. Ines wants me dead, and she's got every right. Before you decide, hear me out.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "vm_gazzik",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "mq6_gazziks_ledger",
+            "name": "Gazzik's Ledger",
+            "description": "A thick account book in Gazzik's tidy hand. Every page is a name, a date and a reason, and every page is signed at the bottom.",
+            "count": 1,
+            "icon_id": "gazziks_ledger"
+          }
+        ]
+      },
+      "requires_quests": [
+        "mq6_the_venture_mine"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_spare_gazzik",
+      "title": "Spare Gazzik",
+      "giver_npc_id": "vm_gazzik",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every other pocket out west died, and mine didn't, and that's the whole of my defence. I'm not asking you to like it. Let me walk my crew to Bloodhoof, and I'll open a stall in the market that takes the scrap out here for the best gear you'll find west of the lake. It's not cheap, because nothing I sell is cheap. Talk it through with me first, though, because I'd like you to understand what you're buying.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_deal",
+            "the_names",
+            "walking_out"
+          ]
+        }
+      ],
+      "accept_text": "The miners will come home either way, and they'll hate it. That's the price, and I'll pay it.",
+      "turn_in_text": "Then I walk out of here on my own feet, which is more than I'd have given me.\n\nMy stall's in Bloodhoof's market, and it takes scrap, at Gazzik's prices. The miners are packing. Ines won't look at you, and she's right not to.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_the_ledger"
+      ],
+      "excludes_quests": [
+        "mq6_kill_gazzik"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Gazzik's Spare Knife",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17
+          },
+          "secondary_stats": {
+            "attack_power": 43,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "The one he didn't keep under the desk.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_weapon_shortblade_09",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Barricade Warden's Helm",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 24,
+            "dodge_rating": 17
+          },
+          "armor_value": 637,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Worn by whoever stood at the slit in the barricade. Nobody got past them.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_helmet_50"
+        },
+        {
+          "name": "Scrap-Silk Robe",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 30
+          },
+          "secondary_stats": {
+            "fire_spell_power": 80
+          },
+          "armor_value": 156,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Woven from salvaged fuse cord. It smells faintly of blasting powder.",
+          "identity": "fire",
+          "icon_id": "gear_inv_chest_cloth_31"
+        },
+        {
+          "name": "Payroll Mail Leggings",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 20
+          },
+          "secondary_stats": {
+            "attack_power": 54,
+            "hit_rating": 20
+          },
+          "armor_value": 502,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Rings cut from old coin, every one of them counted.",
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq6_kill_gazzik",
+      "title": "Kill Gazzik",
+      "giver_npc_id": "vm_ines",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "He'll tell you everyone else died, and he's right, and he'll tell you it was arithmetic. Twenty-seven of us came in, and his arithmetic only ever came out one way. If you end him, the goblins scatter and we walk out free. I'll open a stall in Bloodhoof and make the scrap into something worth wearing, at what it costs, and the others will give you something of Joost's. Go and see him, please.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq6_kill_gazzik",
+          "count": 1,
+          "label": "Settle the ledger with Gazzik in his office"
+        }
+      ],
+      "accept_text": "He keeps a knife under the desk, and everyone in the mine knows it's there, because he wanted us to.",
+      "turn_in_text": "It's done, and the ledger's closed.\n\nWe're packing, all fourteen of us. Pavel wants you to have Joost's lamp, because he'd have liked you. My stall's in Bloodhoof's market as soon as we're home.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_the_ledger"
+      ],
+      "excludes_quests": [
+        "mq6_spare_gazzik"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": [
+        {
+          "name": "Joost's Survey Hammer",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 63
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "A geologist's hammer, worn smooth at the grip, with JV scratched into the head.",
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Side Drift Jerkin",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 64
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Patched at the elbows from three years of crawling the low tunnels.",
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Ledger-Burner's Gloves",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 56
+          },
+          "armor_value": 108,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Scorched at the fingertips. Ines burned the ledger in the mine's cookfire, page by page.",
+          "identity": "shadow",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Fourteen's Girdle",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14
+          },
+          "secondary_stats": {
+            "attack_power": 36,
+            "crit_chance_physical": 14
+          },
+          "armor_value": 521,
+          "required_level": 60,
+          "sell_price": 13380,
+          "flavor_text": "Forged on the way home, in a hurry, by people who could finally leave.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq6_the_miners_come_home",
+      "title": "The Miners Come Home",
+      "giver_npc_id": "bt_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The miners are coming home, fourteen of them, to a town they've never seen, whatever happened to Gazzik. Bloodhoof needs smiths and engineers and people who can build, and they've done nothing else for three years. Walk them out of the mine and across the plains, and keep them well away from the dig. When you get here, show them the ground by the gate, because that's where the crafters' row is going. I've already told Kauth to expect fourteen more for supper.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 66,
+          "target_y": 60,
+          "radius": 4,
+          "label": "Walk the miners to Bloodhoof's crafters' row"
+        }
+      ],
+      "accept_text": "Walk them quickly past Bael'dun. Nobody's going to say why, and you shouldn't ask.",
+      "turn_in_text": "A forge by the gate, an engineer's bench, and the tanner's already arguing with Kauth about leather.\n\nBloodhoof's got a crafters' row, and they've opened their doors to anyone who wants to learn. Theo's already patching the palisade. I've never heard this town so loud.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_the_ledger"
+      ],
+      "requires_any_quests": [
+        "mq6_spare_gazzik",
+        "mq6_kill_gazzik"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_the_matriarch",
+      "title": "The Matriarch",
+      "giver_npc_id": "bt_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The harpies on Windfury Ridge have been taking my scouts, two so far, snatched off the plains and carried up to the aeries. Last night I dreamt about their queen, half feathers and half bones, wearing a crown of little skulls. When I woke up, the scouts at the ridge told me they'd seen her. Clear the Windfury Carrion off the ridge, and then bring The Windfury Matriarch down. My scouts deserve that much.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Windfury Carrion",
+          "count": 6,
+          "zone": "western_mulgore"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Windfury Matriarch",
+          "count": 1,
+          "zone": "western_mulgore"
+        }
+      ],
+      "accept_text": "When she screams, everyone who casts stops casting, so hit her before she's got the chance.",
+      "turn_in_text": "She's down, and the flock's scattered.\n\nOne of my scouts was still alive in the biggest aerie, and she's on her way home. The other one wasn't. I'm going to sit on the lookout for a while, if that's all right.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_baeldun",
+      "title": "Bael'dun",
+      "giver_npc_id": "bt_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The dwarves were digging at Bael'dun when the eclipse came, and something at the bottom of their dig is drinking power the way Velanthe's door does. The Conclave would very much like to know what it is. Halyna would very much like it sealed, which is an argument for later. Clear the Pitborn Wretches off the rim, and go down the ramp to the bottom. Tell me what you find, and don't touch it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pitborn Wretch",
+          "count": 5,
+          "zone": "western_mulgore"
+        },
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 68,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Reach the ramp down into Bael'dun"
+        }
+      ],
+      "accept_text": "The ramp's the only way down, and the walls aren't climbable. Mind the edge.",
+      "turn_in_text": "Something's beating at the bottom of that dig, slow, like a heart.\n\nThe Conclave's never seen anything like it, and neither has Halyna, which is the only thing we agree on. She'd like a word with you, about the rest of what's down there.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_west_of_the_lake"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_the_thing_under_baeldun",
+      "title": "The Thing Under Bael'dun",
+      "giver_npc_id": "bt_halyna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The things the demons took from the mine didn't die, and Ines's ledger tells us where they went. They went down into Bael'dun, all thirteen of them, and something's been making them into something else. The last one was Joost Vos, a geologist, who'd know exactly what that heart is if he could still talk. Whatever he is now, he can't. Go down to the bottom of the pit and end it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq6_the_thing_under_baeldun",
+          "count": 1,
+          "label": "Go down to the bottom of Bael'dun"
+        }
+      ],
+      "accept_text": "They'll come at you wearing what they wore in the mine. Don't let that slow you down.",
+      "turn_in_text": "It's done, and Joost's lamp is out.\n\nThe heart's still beating in the rock where he stood, though. Caelith wants it, and I want it buried, and neither of us is going to give way. It's your call, because you went down there and we didn't.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_baeldun",
+        "mq6_the_ledger"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq6_hand_over_the_heart",
+      "title": "Hand Over the Heart",
+      "giver_npc_id": "bt_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That heart would hold Velanthe's door open for a century, and the door is how Bloodhoof eats. Give it to the Conclave, and the Grand Magister sends a quartermaster to Eclipsed Taurajo, with formulae nobody else on your planet sells. The door will burn brighter than you've ever seen it. Halyna says it'll draw more of what came out of Bael'dun, and she isn't wrong. Bring the heart to the door, and let's find out together.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 56,
+          "target_y": 46,
+          "radius": 4,
+          "label": "Cut the heart out of the rock at the bottom of Bael'dun"
+        },
+        {
+          "type": "explore",
+          "target": "bloodhoof_approach",
+          "target_x": 72,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Set the heart in Velanthe's door"
+        }
+      ],
+      "accept_text": "Carry it in both hands. It's warmer than you'd think, and it doesn't like being held.",
+      "turn_in_text": "Look at the door. I don't think it's ever burned like that.\n\nThe Conclave's quartermaster is in Eclipsed Taurajo already, by the Grand Magister's camp. Whatever comes through that door now, we'll be ready for it, and I'm grateful.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_the_thing_under_baeldun"
+      ],
+      "excludes_quests": [
+        "mq6_bury_the_heart"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Heartfire Staff",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 53
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 144
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30409,
+          "flavor_text": "A sliver of the heart is set in its head, warm and very slightly beating.",
+          "identity": "arcane",
+          "icon_id": "gear_inv_staff_27",
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 119,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Doorwarden's Vestments",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 17,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "healing_power": 75
+          },
+          "armor_value": 156,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Worn by the Conclave's door-wardens, cut gold and red to match the flame.",
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_cloth_12"
+        },
+        {
+          "name": "Conclave Ranger's Spaulders",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17
+          },
+          "secondary_stats": {
+            "attack_power": 44,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 265,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "The Conclave's sigil, worked in thread that glows when the door does.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Brightened Bulwark",
+          "slot": "off_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "block_value": 19
+          },
+          "armor_value": 975,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Polished so bright that the door's light comes off it like a second sun.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 113
+        }
+      ]
+    },
+    {
+      "quest_id": "mq6_bury_the_heart",
+      "title": "Bury the Heart",
+      "giver_npc_id": "bt_halyna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That heart's a rupture with a pulse, and I've buried ruptures before. Help me seal it where it lies, the way Sasha would have, with stakes round the rim and the pit closed over. Mykola's crew will set up in Bloodhoof with wards and potions and Sasha's enchanting notes, for anyone who stands near a rift. Caelith will sulk. Let him, because the dead out there will have one less thing to rise for.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 56,
+          "target_y": 46,
+          "radius": 4,
+          "label": "Drive the first seal stake at the bottom of Bael'dun"
+        },
+        {
+          "type": "explore",
+          "target": "western_mulgore",
+          "target_x": 68,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Help the crew ring the rim with stakes"
+        }
+      ],
+      "accept_text": "Mykola drives the stakes, and you hold them straight. That's the whole job.",
+      "turn_in_text": "It's sealed, and the stakes are holding.\n\nMykola's crew is setting up by the totem in Bloodhoof, and they'll sell to anyone who's going near a rift. Sasha would have been proud of you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_the_thing_under_baeldun"
+      ],
+      "excludes_quests": [
+        "mq6_hand_over_the_heart"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Seal-Driver's Maul",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 47,
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "attack_power": 118
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30409,
+          "flavor_text": "Mykola's spare, the one he says Sasha would have wanted you to have.",
+          "identity": "strength",
+          "icon_id": "gear_inv_hammer_06",
+          "weapon_damage_min": 217,
+          "weapon_damage_max": 294,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Liquidator's Stake-Belt",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 58,
+            "haste": 18
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 13380,
+          "flavor_text": "Loops for eight seal stakes, and room for a ninth if the ground's bad.",
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_04"
+        },
+        {
+          "name": "Rimwatch Hood",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 33,
+            "agility": 22
+          },
+          "secondary_stats": {
+            "dodge_rating": 17
+          },
+          "armor_value": 265,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Worn by whoever sits up on the rim at night, listening for anything beating.",
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_21"
+        },
+        {
+          "name": "Ward-Stitched Mantle",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 22,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "spell_power": 44
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Sasha's last ward, stitched round the collar by his crew.",
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_shoulder_11"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq6_a_full_town",
+      "title": "A Full Town",
+      "giver_npc_id": "bt_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Walk the palisade with me. The miners have patched every post of it, and there's a bank in the hall now, and the market's selling things I haven't seen since before. Sinaya's in Neyani's room most evenings, and I walk the long way round so I don't pass it. Every pocket we could reach is home. Sit on the wall with me, and tell me what you saw out west.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_wall",
+            "sinaya",
+            "north"
+          ]
+        }
+      ],
+      "accept_text": "Sit on the north side, where you can see the bluffs. I've been looking at them for a week.",
+      "turn_in_text": "That's the west done, and Bloodhoof's full.\n\nThere's nowhere left in Mulgore to bring anyone home from, except the bluffs. The road north is the only one left, and I'll walk it with you when you're ready.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_neyanis_room",
+        "mq6_the_matriarch",
+        "mq6_kodo_rock",
+        "mq6_the_ravaged_caravan",
+        "mq6_the_miners_come_home"
+      ],
+      "requires_any_quests": [
+        "mq6_hand_over_the_heart",
+        "mq6_bury_the_heart"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    }
+  ]
+}

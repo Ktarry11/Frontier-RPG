@@ -486,6 +486,7 @@ ZONE_BIOME = {
     "The Quillboar Ground": "savanna",
     "Narache": "savanna",
     "The Bloodhoof Approach": "savanna",
+    "Western Mulgore": "savanna",
 }
 
 # Dungeons key off a separate lookup since they're generated via

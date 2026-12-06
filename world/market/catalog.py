@@ -669,7 +669,7 @@ def _add_gear(out):
         pass
     secret_ids = set()
     for name in ("secret_uniques.json", "faction_rewards.json", "unnamed_rewards.json", "tabards.json",
-                 "heroic_rewards.json"):
+                 "heroic_rewards.json", "mulgore_rewards.json"):   # Mulgore's barter stalls (Act 6): bound too
         # heroic_rewards: the Frontier Quartermasters' gear and the heroic-only drops are bound to whoever earned them
         for iid, r in (_load(f"data/items/{name}").get("items") or {}).items():
             secret_ids.add(iid)

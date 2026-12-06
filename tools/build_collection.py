@@ -661,6 +661,15 @@ for _kid, _name, _blurb, _from, _qid in (
         f"col_keepsake_{_kid}" if (ROOT / "assets/icons/collection" / f"col_keepsake_{_kid}.png").exists()
         else "qi_tablet")
     ITEMS[-1].update(found_only=True, source=f"quest:{_qid}", art=f"col_keepsake_{_kid}")
+# MULGORE ACT 6 (docs/mulgore_act6_plan.md, Kyle's WK1): the kill path's keepsake, from the miners when the ledger's
+# settled (mq6_kill_gazzik). The spare path pays with Gazzik's stall instead; both sides pay a pick of four.
+add("keepsake_miners_lamp", "Joost's Lamp", "keepsake", 0, "epic",
+    "A dented work-helmet lamp with a cracked glass, tied with a loop of orange cloth from a high-visibility vest. It "
+    "was Joost Vos's, the geologist, and the miners say he'd have liked you because you asked about the rocks.",
+    {"from": "the fourteen Earthborn miners of the Venture Co. Mine"},
+    "col_keepsake_miners_lamp" if (ROOT / "assets/icons/collection/col_keepsake_miners_lamp.png").exists()
+    else "qi_tablet")
+ITEMS[-1].update(found_only=True, source="quest:mq6_kill_gazzik", art="col_keepsake_miners_lamp")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",

@@ -25930,6 +25930,159 @@
         "mana_potion_sovereign",
         "healing_potion_sovereign"
       ]
+    },
+    {
+      "vendor_id": "bt_gazzik",
+      "name": "Gazzik Sparkvein",
+      "zone": "bloodhoof_approach",
+      "x": 58,
+      "y": 54,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 1,
+      "facing": "down",
+      "greeting": "Scrap's the only coin worth anything out west, friend, and I've got the only shelf that takes it. Prices are what they are. Everyone who stood behind my barricade is alive, and that's not cheap either.",
+      "appears_after": [
+        "mq6_spare_gazzik"
+      ],
+      "barter": {
+        "currency": "eclipse_scrap",
+        "name": "Eclipse Scrap",
+        "default": 4,
+        "prices": {
+          "unique:mw_gz_foremans_cleaver": 40,
+          "unique:mw_gz_sappers_bandolier": 40,
+          "unique:mw_gz_barricade_plate": 40,
+          "unique:mw_gz_ledger_keepers_cuffs": 40,
+          "unique:mw_gz_overseers_goggles": 40,
+          "unique:mw_gz_paymasters_mantle": 40,
+          "bomb_dark_iron": 3,
+          "bomb_arcanite": 4
+        }
+      },
+      "sells": [
+        "unique:mw_gz_foremans_cleaver",
+        "unique:mw_gz_sappers_bandolier",
+        "unique:mw_gz_barricade_plate",
+        "unique:mw_gz_ledger_keepers_cuffs",
+        "unique:mw_gz_overseers_goggles",
+        "unique:mw_gz_paymasters_mantle",
+        "bomb_dark_iron",
+        "bomb_arcanite"
+      ]
+    },
+    {
+      "vendor_id": "bt_ines",
+      "name": "Ines Carvalho",
+      "zone": "bloodhoof_approach",
+      "x": 58,
+      "y": 54,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "Bring me scrap and I'll make you something worth wearing. I'm charging what it costs and not a copper more. We've all had enough of the other way.",
+      "appears_after": [
+        "mq6_kill_gazzik"
+      ],
+      "barter": {
+        "currency": "eclipse_scrap",
+        "name": "Eclipse Scrap",
+        "default": 2,
+        "prices": {
+          "unique:mw_in_welders_maul": 30,
+          "unique:mw_in_gallery_wraps": 30,
+          "unique:mw_in_rivet_hauberk": 30,
+          "unique:mw_in_lamp_lit_cowl": 30,
+          "unique:mw_in_drift_greaves": 30,
+          "unique:mw_in_fourteen_stitch_cloak": 30,
+          "whetstone": 1,
+          "flux_strong": 1
+        }
+      },
+      "sells": [
+        "unique:mw_in_welders_maul",
+        "unique:mw_in_gallery_wraps",
+        "unique:mw_in_rivet_hauberk",
+        "unique:mw_in_lamp_lit_cowl",
+        "unique:mw_in_drift_greaves",
+        "unique:mw_in_fourteen_stitch_cloak",
+        "whetstone",
+        "flux_strong"
+      ]
+    },
+    {
+      "vendor_id": "bt_seal_crew",
+      "name": "Mykola Hrytsenko",
+      "zone": "bloodhoof_approach",
+      "x": 104,
+      "y": 40,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 2,
+      "facing": "down",
+      "greeting": "Wards, potions, and a few of the chief's notes on enchanting, for anyone who'll stand near a rift. Sasha would have sold them cheaper, and I'm trying.",
+      "appears_after": [
+        "mq6_bury_the_heart"
+      ],
+      "sells": [
+        "alch_x16_fire_protection_55",
+        "alch_x16_frost_protection_55",
+        "alch_x16_nature_protection_55",
+        "alch_x16_shadow_protection_55",
+        "alch_x16_arcane_protection_55",
+        "flask_x16_chromatic",
+        "ench_cloak_major_warding",
+        "ench_weapon_major_valor",
+        "ench_2h_major_valor",
+        "ench_weapon_major_wildheart",
+        "ench_2h_major_wildheart",
+        "ench_gloves_major_healing"
+      ]
+    },
+    {
+      "vendor_id": "et_conclave_qm",
+      "name": "Quartermaster Ilyrel Dawnquill",
+      "zone": "eclipsed_taurajo",
+      "x": 67,
+      "y": 29,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "blood_elf",
+      "gender": "female",
+      "appearance_variant": 2,
+      "facing": "down",
+      "greeting": "The heart is feeding the Grand Magister's door, and the Conclave is feeling generous. Formulae and dust, for anyone who can afford them.",
+      "appears_after": [
+        "mq6_hand_over_the_heart"
+      ],
+      "sells": [
+        "ench_weapon_major_stormcaller",
+        "ench_boots_major_stormcaller",
+        "ench_weapon_major_spell_power",
+        "ench_2h_major_spell_power",
+        "ench_weapon_major_healing",
+        "ench_bracer_major_healing",
+        "ench_boots_major_vigor"
+      ]
     }
   ]
 }

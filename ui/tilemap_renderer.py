@@ -24,7 +24,17 @@ def _secret_door(zone_name, x, y):
 def _landmark_key(lm):
     """A landmark's sprite, or its "after" sprite once its quest is turned in: Mulgore's world changes (Kyle, 30 Nov
     2026, the one exception to "no quest-driven world changes"), e.g. Hakan's war totem cleansed. A landmark carries
-    {"after_quest": quest_id, "after_sprite": path}."""
+    {"after_quest": quest_id, "after_sprite": path}. A landmark that changes more than once carries "later":
+    [[quest_id, path], ...] too, checked last first (Act 6: Velanthe's door, lit, then burning with Bael'dun's heart)."""
+    for q, spr in reversed(lm.get("later") or ()):
+        try:
+            from world.quest import QuestStatus
+            from world.quest_manager import get_quest_manager
+            quest = get_quest_manager().quests.get(q)
+            if quest is not None and quest.status == QuestStatus.COMPLETED:
+                return spr
+        except Exception:
+            pass
     q = lm.get("after_quest")
     if q:
         try:
