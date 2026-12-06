@@ -408,11 +408,11 @@
     "zone": "western_mulgore",
     "slot": 12,
     "group": true,
-    "marks": 4
-   },
-   "requires_quests": [
-    "mq5_a_town_standing"
-   ]
+    "marks": 4,
+    "after": [
+     "mq5_a_town_standing"
+    ]
+   }
   },
   {
    "quest_id": "cbm_the_thing_under_bael_dun_risen",
@@ -442,11 +442,11 @@
     "zone": "western_mulgore",
     "slot": 13,
     "group": true,
-    "marks": 8
-   },
-   "requires_quests": [
-    "mq5_a_town_standing"
-   ]
+    "marks": 8,
+    "after": [
+     "mq5_a_town_standing"
+    ]
+   }
   },
   {
    "quest_id": "cbm_the_hornbreaker_risen",
@@ -476,11 +476,11 @@
     "zone": "the_fallen_bluff_approach",
     "slot": 14,
     "group": true,
-    "marks": 8
-   },
-   "requires_quests": [
-    "mq7_taking_the_foot"
-   ]
+    "marks": 8,
+    "after": [
+     "mq7_taking_the_foot"
+    ]
+   }
   }
  ]
 }

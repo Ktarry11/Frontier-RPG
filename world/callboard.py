@@ -188,8 +188,9 @@ def why_not(qm, quest):
     if quest.quest_id not in today(d):
         return "That isn't on the board today."
     from world.quest import QuestStatus
-    # a notice somewhere the story hasn't opened yet (Mulgore's west, before Act 6's road): requires_quests
-    for req in getattr(quest, "requires_quests", None) or ():
+    # a notice somewhere the story hasn't opened yet (Mulgore's west before Act 6's road, the foot before Act 7):
+    # its callboard "after" list
+    for req in (getattr(quest, "callboard", None) or {}).get("after") or ():
         other = qm.quests.get(req)
         if other is None or other.status != QuestStatus.COMPLETED:
             return "Nobody's been sent that far yet. The Horn will say when the road's open."

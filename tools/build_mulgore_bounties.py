@@ -369,10 +369,12 @@ def build():
                           "marks": MARKS * (2 if name.endswith(", Risen") else 1)},
         })
         # the west's notices wait for the west road (Act 6): nobody's sent where they can't go yet
+        # (on the notice, not the quest: the board shows the same notices to everyone; world/callboard.why_not says
+        # "not yet" to anyone the story hasn't sent that far)
         if zk == "western_mulgore":
-            quests[-1]["requires_quests"] = ["mq5_a_town_standing"]
+            quests[-1]["callboard"]["after"] = ["mq5_a_town_standing"]
         if zk == "the_fallen_bluff_approach":
-            quests[-1]["requires_quests"] = ["mq7_taking_the_foot"]
+            quests[-1]["callboard"]["after"] = ["mq7_taking_the_foot"]
     OUT_QUESTS.write_text(json.dumps({
         "_about": "The Horn's bounty board at Bloodhoof (world/callboard.py tab 'bounty'). Built by "
                   "tools/build_mulgore_bounties.py; edit that, not this.",
