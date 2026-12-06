@@ -48,21 +48,39 @@ Red Cloud Mesa, classic Narache's shape, under the eclipse. You come up from the
 - **Complete zone** (the rule): Mulgore's first T1 herbs, a rare or two, chests, secrets placed blind.
 
 ## The five survivors
-Earthborn from all over, alone together for three years. Harmless, talkative, and not all there. They serve nothing:
-no services, no respawn point.
-1. **Ruth Ekström** (62, retired schoolteacher, Uppsala): keeps the count. Tally marks for every death, hers and the
-   others', across the cave wall, in neat rows of five.
-2. **Dev Malhotra** (29, game developer, Hyderabad): is sure it's a simulation, because you respawn. He's looking for the
-   edge of the map. He marks where each of them came back.
-3. **Augustus "Augie" Pruitt** (57, deacon, Kentucky): thinks this is hell and they're being judged. He's very polite
-   about it.
-4. **Noor Rahimi** (41, ER nurse, Hamburg): still treats wounds that close on their own. Can't stop.
-5. **Joel Varga** (19, backpacker, Budapest): the youngest, and the only one who still asks about getting out. **He's
-   the one who begs to come with you.**
+Earthborn from all over, alone together for three years, murdered over and over and coming back as themselves. **They
+are completely gone** (Kyle, 5 Dec 2026: "these 5 must be batshit. thats important"). Harmless to the party, talkative,
+and wrong in every sentence. They serve nothing: no services, no respawn point.
+
+**THE CANNIBALISM IS STRONGLY SUGGESTED, NEVER SAID** (Kyle: "there will be canabalism strongly....suggested"). Three
+years, no food, and five people who come back after every death: they've been eating each other, and whoever was
+eaten gets up again. Nobody in the game says it. It's in the details: a cookfire with no animals anywhere near, the
+bones sorted by who they belonged to, Ruth's tallies kept in two columns, Noor dressing wounds that are bite-shaped,
+the way all five look at the party the first time you walk in. Merrit works it out and says nothing; Bertrand works it
+out and has to leave the cave. A player who catches it should feel sick; one who doesn't should still feel something
+is very wrong.
+
+1. **Ruth Ekström** (62, retired schoolteacher, Uppsala): keeps the count. Tally marks for every death across the cave
+   wall in neat rows of five, **in two columns**, and she won't say what the second one is. Takes the register when
+   you come in. Marks you present.
+2. **Dev Malhotra** (29, game developer, Hyderabad): it's a simulation, because you respawn. He's mapping the respawn
+   points and the edge of the world. He's very calm about "the hunger mechanic" and says it "resets when you die".
+3. **Augustus "Augie" Pruitt** (57, deacon, Kentucky): it's hell and they're being judged, so they say grace. Every
+   meal. He's very polite. He thanks whoever it is, by name.
+4. **Noor Rahimi** (41, ER nurse, Hamburg): still treats wounds that close on their own, all day. She dresses bites.
+   She tells you, kindly and clinically, that it doesn't hurt as much the second time, and that "the thigh comes back
+   first".
+5. **Joel Varga** (19, backpacker, Budapest): the youngest, and the closest to sane, which is worse. He still asks
+   about getting out, and he's terrified of the other four. **He's the one who begs to come with you.** He hasn't
+   eaten in a while. He says he isn't hungry. He's lying.
 
 **How the cave changes** (fixed, follows the story): in Act 3 all five are there. In Act 4 **Dev is gone**: he went
-looking for the edge. In Act 5 there's **a body, and it's Augie's**, and he doesn't get up. The first of them who
-stayed dead. Ruth adds no mark for it. Nobody explains it.
+looking for the edge. In Act 5 there's **a body, and it's Augie's**, and he doesn't get up: the first of them who
+stayed dead. Ruth adds no mark. The cookfire is lit. (If Joel was left behind, he's the one who won't look at you.)
+
+**Guards on this:** suggestion only, no gore described in dialogue or quest text, no one ever names it. The wish embargo
+holds: they talk about what happened to them, never why. The art shows the cave (the fire, the wall, the sorted
+bones) as supernatural horror, the way Mulgore's sheets already handle it.
 
 ## The demons (about 22, each hand-tuned like the Quillboar Ground's)
 Families, all eclipse-born: bound and stitched, hooks and chains, faces that were someone's once. Art prompts describe
@@ -91,11 +109,13 @@ it as supernatural organic corruption, the way Mulgore's sheets already do.
 **The cave**
 9. *Footprints in the South* (Keiko, for Ingrid): she's dreamt of human footprints in the southern mountains. Follow
    them. They lead to the survivors' cave.
-10. *The Count* (Ruth, in the cave): Ruth tells you the count. Talk to the other four. (Dialogue, all five.)
+10. *The Count* (Ruth, in the cave): Ruth takes the register and marks you present. Talk to the other four, and to the
+    fire. (Dialogue, all five. Nothing is said. Everything is there.)
 11. *What Doesn't Stay Dead* (Merrit, for Sylvanas): Merrit wants to know why the five come back as themselves.
     Bring him a stitched demon's heart to compare. He doesn't find out. (Lore-light: no answer, ever.)
-12. *Joel* (THE FIRST CHOICE, in the cave): Joel begs to come with you. **Take him** (he's at the Eclipsed Taurajo
-    pyres with Bertrand afterwards, and can't sleep; Pale Flame rep) or **leave him** (he stays in the cave and keeps
+12. *Joel* (THE FIRST CHOICE, in the cave): Joel begs to come with you, quietly, while the others are at the fire.
+    **Take him** (he's at the Eclipsed Taurajo pyres with Bertrand afterwards; he can't sleep, he won't eat meat, and
+    he hides bread; Pale Flame rep) or **leave him** (he stays in the cave and keeps
     asking; Ruth's line about him changes; Liquidator rep). Deaths stay fixed either way.
 
 **The pits**
