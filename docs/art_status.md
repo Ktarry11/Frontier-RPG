@@ -77,3 +77,17 @@ faction art, caelora start and canopy, and mulgore art.
 
 Where the sources live: Kyle's full sheets go to the `art-sources` branch (`tools/*_sheets/`, `assets/**/_src/`);
 everything sliced from them is on `main`, which is what the game loads.
+
+## Mulgore Act 3 (prompts written 5 Dec 2026, `docs/mulgore_act3_art_prompts.md`)
+| Sheet | What | Status |
+|---|---|---|
+| MN1 | 12 ground tiles: the mesa, camp, pits, ledge | prompt ready |
+| MN2 | 20 props: Camp Narache's ruins and the Old Well | prompt ready |
+| MN3 | 20 props: the Spawning Pits and the Hook Orchard | prompt ready |
+| MN4 | 20 props: Ottavin's engine and the survivors' cave | prompt ready |
+| MN5 | 6 landmarks | prompt ready |
+| MN6, MN7 | 24 demons (20 regulars, 4 rares) | prompt ready |
+| MN8 | the Midwife of Hooks | prompt ready |
+| MW4 | the five survivors, Joel in the coat, Rizzik | prompt ready |
+| MC1-4, MK1 | the cutscene *Across* and its keepsake | prompt ready |
+
