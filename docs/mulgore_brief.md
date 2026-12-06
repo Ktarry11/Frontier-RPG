@@ -43,7 +43,8 @@ his words where he gave them. Proposals not yet agreed are under Open, at the bo
    Bloodhoof; **the chasm is where the worlds ripped into each other**, and it cuts the direct road from the camp to
    Bloodhoof, so the way is south through the quillboar and Narache.
    - **The survivors' cave**, in southern Narache near the mountains, little more than a cave: **five Earth humans** who
-     landed in Mulgore in the Integration and spent three years there unknown to everyone. Insane. You can talk to
+     landed in Mulgore in the Integration and spent three years there unknown to everyone, **murdered over and over and
+     coming back as themselves each time** (Kyle, 5 Dec 2026), which is what broke them. Insane. You can talk to
      them; they're not dangerous; **they serve nothing** (no respawn, no services: "not everything needs to be a safe
      spot or reward"). **They change with the storyline**: someone vanishes, a body appears.
 5. **Bloodhoof** (town map, changes with the story). **Held by demons when you arrive; NOT a full town.** Carved out
@@ -128,7 +129,12 @@ player or a recruit.**
    who will die; the **scripted defence at the town wall**; the turn to the offensive, which leads into Act 2.
 2. **Act 2 (built 5 Dec 2026, docs/mulgore_act2_plan.md):** the other five allies (war-captain, apothecary, magister, scout, druid), Torvah's entrance and the
    Unbroken Horn's first quests, the view of the chasm, and the apothecary-versus-defector choice.
-3. to 7. In outline: the Spawning Ground (Narache, the gorge, the cave); the Capture of Bloodhoof (the five deaths);
+3. **Act 3 (planned 5 Dec 2026, docs/mulgore_act3_plan.md, awaiting sign-off):** the Spawning Ground. Narache and the
+   gorge, the survivors' cave, Ottavin's engine across the gorge, two choices (Joel; use or seal the rift). A campaign,
+   not a hub: **every earlier attempt failed because nobody took a forward base** (Kyle: they marched through
+   Mulgore without rest to Thunder Bluff and were slaughtered, or worse), so this one takes Narache, then Bloodhoof.
+   Eclipsed Taurajo is the only town until Bloodhoof is liberated.
+4. to 7. In outline: the Capture of Bloodhoof (the five deaths);
    the Bastion (Bloodhoof's stages); the Siege Lines (the north); the Fifth Attempt (the horn, and the way up).
 
 ## Guards
