@@ -1,0 +1,100 @@
+# Mulgore, Act 6: the West (approved 6 Dec 2026)
+
+Kyle's answers (6 Dec 2026):
+- The person tied to Torvah is **Neyani's mother**.
+- Act 6 has **two choices**: spare or kill a holdout, and what to do with Bael'dun.
+- The **Venture goblins** (mercenary) and **Earthborn miners** are holding out in the mine.
+- Two bosses, with new art for each: the **Windfury harpy matriarch** and **the thing under Bael'dun**.
+
+The act is level 60, for item level 66+ players, with about 14 quests from Bloodhoof. One new map, **Western Mulgore**, joins
+the Bloodhoof Approach's west edge. Ahead of Act 7 it opens the way north.
+
+## The map: Western Mulgore (about 200x170)
+
+Classic western Mulgore's shape, under the eclipse:
+- **The Golden Plains, red now:** the open middle, where the kodo herds and the dead roam.
+- **Wildmane Water Well** (south-west). A tauren camp has survived down the well and around it, and Neyani's mother is there.
+- **The Venture Co. Mine** (west, in the mountains). Goblins hold it, with Earthborn miners sheltering inside. The mine
+  has a small interior (a "cave map", like the Gullet).
+- **Bael'dun Digsite** (north-west). Dead ground: the dwarves dug up something eclipse-touched, and it ate them.
+- **Windfury Ridge** (north). The harpy aeries.
+- **The Ravaged Caravan and Kodo Rock:** dressing and quest beats.
+- **Exits:** east to the Bloodhoof Approach. The north edge (toward Thunder Bluff) is shut until Act 7.
+
+Props are reused: the BH1 set, Narache's and the quillboar ground's. **New art is only:** the harpy matriarch, the Bael'dun
+thing, a mine entrance and interior set, a dig-site set and a well camp.
+
+## The people
+
+- **Sinaya Gloomwalker, Torvah's wife (Neyani's mother).** She kept the Wildmane camp alive. She believes Neyani died a hero
+  on the fourth attempt, because that's what Torvah's letter said. Torvah won't go to her, so he sends you. When she
+  reaches Bloodhoof, he avoids her, and the town notices. **The secret stays shut**: she asks, he deflects, and nothing
+  goes past a quarter of Honored.
+- **The Venture goblins:** Foreman Gazzik Sparkvein's crew, 31 of them.
+- **The Earthborn miners:** 14 left (engineers, smiths, a welder), sheltering deep in the mine under Gazzik's
+  "protection". Their geologist was the last name in the ledger. They're the skills that fill Bloodhoof's crafters' row (stage 4).
+
+## The two choices
+
+1. **Gazzik (spare or kill).** Kyle, 6 Dec 2026: "that ledger is great". In the first week the demons came to the mine,
+   and Gazzik made a deal: one person every new moon, and they'd leave the mine alone. He kept 31 goblins and 14
+   Earthborn alive for three years, the only pocket in the west that never lost anyone to a raid. He picked who went,
+   and he wrote every name down, with the date and the reason ("coughing", "argued", "slow on the cart"). Every name is
+   Earthborn, and not one is a goblin. He'll swear that's chance. **Gazzik's ledger** is how you find out (the miners
+   tell you, then you find the book). Shown through the ledger, the empty bunks and what the miners say: never on
+   screen, the cave survivors' rule. Sparing him isn't mad (every other pocket died, the goblins back him, and one
+   miner quietly agrees), and killing him isn't either (the ledger). Both sides are said up front, and both pay an item
+   level 68 pick of four.
+   - **Spare him:** the goblins come home, and Gazzik opens a **barter shelf** in Bloodhoof (the existing barter system,
+     like Squeak's): item level 68 uniques and a few engineering recipes, paid in **Eclipse Scrap**, which drops across
+     Western Mulgore. His coin goods carry goblin prices (price_mult). The miners don't forgive you, but they still come.
+   - **Kill him:** the goblin crew scatters, and the miners' smith opens the barter shelf instead: the same scrap, a
+     different set of uniques, and blacksmithing recipes, at fair prices. The miners give you a keepsake.
+   - Either way, Scrap keeps the west farmable.
+2. **Bael'dun's heart (hand over or bury).** Killing the thing under Bael'dun leaves its heart. Both sides pay an item
+   level 68 pick, and each leaves a hook for Act 7.
+   - **Caelith and the Conclave** want it for Velanthe's door: a Conclave quartermaster in Eclipsed T, selling
+     enchanting materials and recipes. The door's landmark swaps to a brighter sprite (after_sprite).
+   - **Halyna and the Liquidators** want it buried and sealed: a seal-crew vendor in Bloodhoof, selling consumables and
+     Liquidator recipes. A seal-stake prop marks the pit (after_sprite).
+   - Every payoff uses existing systems: vendors (sells, barter, price_mult), appears_after, and landmark swaps.
+
+## The two bosses
+
+- **The Windfury matriarch** on Windfury Ridge: the harpies are warped, and the queen is half carrion. It's a quest
+  boss and also a farmable rare (bounty board).
+- **The thing under Bael'dun** in the dig pit: **Dr. Imke Vos, the geologist**, the last name in Gazzik's ledger,
+  remade by the demons into a twisted miner demon (Kyle: "we can have a twisted miner demon"). The dig is where the
+  demons took everyone Gazzik paid them. It's the act's big fight, with summons (the other names, remade smaller), and
+  it lingers as a bounty elite. Killing it is killing one of Gazzik's payments, so the two choices meet here.
+
+## Quest outline (about 14)
+
+1. **West of the lake** (Thrall or Grenna): cross to Western Mulgore, and Keiko's fires out west.
+2. **Kodo Rock** (Sylvorin): the herds, warped. Kill and collect.
+3. **The Ravaged Caravan** (Merrit): what the caravan carried, and who's still in it.
+4. **Wildmane Well** (Torvah): "go to my wife." Clear the well.
+5. **Sinaya** (Sinaya): bring the camp home (the stage 4 trigger, part 1).
+6. **Neyani's room** (Sinaya, in Bloodhoof): a dialogue. She asks about her daughter, and Torvah isn't there.
+7. **The Venture Mine** (Grenna): talk your way in past Gazzik.
+8. **Deep in the mine** (miner contact): find the Earthborn, and learn what Gazzik did.
+9. **CHOICE 1:** spare Gazzik or kill him.
+10. **The miners come home** (stage 4 trigger, part 2: the crafters' row, trainers and bank).
+11. **The Ridge** (Keiko): the harpies have been taking scouts. Kill the matriarch.
+12. **Bael'dun** (Caelith and Halyna): go down into the dig.
+13. **The thing under Bael'dun:** the boss.
+14. **CHOICE 2:** hand the heart to the Conclave or bury it.
+15. **A full town** (Torvah and Thrall): the capstone. Bloodhoof's palisade is repaired, and Torvah looks north.
+
+## Bloodhoof and Eclipsed T
+
+- **Bloodhoof, stage 4:** trainers, the crafters' row (miners), a bank, the palisade repaired, and the town full.
+- **Eclipsed T:** the market row fills (refugees and traders). The Conclave vendor arrives if you chose the hand-over.
+
+## Settled
+- Sinaya Gloomwalker and Gazzik Sparkvein keep their names (Kyle, 6 Dec 2026: "names are fine too").
+- Gazzik's crime is the ledger.
+- The Bael'dun boss is a twisted miner demon (the geologist).
+- Act 7's opening reads the heart choice; that's for later.
+
+Art: `docs/mulgore_act6_art_prompts.md`.
