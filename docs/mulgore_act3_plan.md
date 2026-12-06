@@ -122,9 +122,23 @@ it as supernatural organic corruption, the way Mulgore's sheets already do.
     what grows instead.
 14. *The Rift's Tap* (Caelith, for Velanthe): his anchor crystals at a Spawning Pit's edge, while the pit's awake.
 15. *Use It or Seal It* (THE SECOND CHOICE, at the pit): Caelith wants to anchor the portal on the pit's power. Sasha
-    wants it sealed. **Back Caelith** (Sunreach rep; the portal comes through stronger, and Caelith remembers you
-    backed him) or **back Sasha** (Liquidator rep; he gets one more good day. He seals the rift for good in Act 4 anyway,
-    and dies doing it). Deaths stay fixed: the choice changes dialogue, rewards, and who thanks you.
+    wants it sealed. You back one of them. **This choice changes the game, not just the dialogue** (Kyle, 5 Dec 2026:
+    "lets add different effects for use/seal rift"). Deaths stay fixed: Sasha seals the rift inside Bloodhoof in Act 4
+    and dies doing it, whichever you picked.
+    - **Back Caelith (use it):** Sunreach rep, and Caelith's reward.
+      - **A stronger portal.** When the Sunreach portal lights in Act 4 it reaches the Engine Ledge as well as
+        Bloodhoof and Eclipsed Taurajo, so Narache is one step from either end.
+      - **The rift keeps feeding it.** Bloodhoof gets **breaches**: now and then demons come through at the portal,
+        and the party holds it (a short repeatable fight with its own small reward). It's the price of the shortcut,
+        for as long as you play.
+      - Caelith remembers you backed him, and Halyna doesn't forget it either.
+    - **Back Sasha (seal it):** Liquidator rep, and Sasha's reward.
+      - **Narache goes quieter for good.** The Spawning Pits are sealed, so pit-born come up far less often around
+        Narache (Mulgore's world-change exception), and the pits' rare stops appearing.
+      - **The basic portal.** It links Bloodhoof and Eclipsed Taurajo only, as the brief always had it. No breaches.
+      - **Sasha's good day.** A scene that only exists on this path: one evening at the pyres before Act 4, him, his
+        crew and the watch on Kharkiv time. It makes Act 4 hurt more.
+    - Saved as a flag Acts 4 to 7 read, and kept through prestige like everything else in Mulgore.
 16. *The Midwife of Hooks* (Grenna): the act's boss fight, in the Spawning Pits.
 
 **The Unbroken Horn** (Torvah, lore-light, inside the Horn's ceiling)
@@ -143,7 +157,8 @@ it as supernatural organic corruption, the way Mulgore's sheets already do.
   choice, and the last Horn quest.
 - **The Unbroken Horn:** about 1,500 rep from 1, 17 and 18, well inside the ceiling (a quarter of the way into Honored
   across all acts).
-- **The choices** each set a flag that later acts read (Joel, and who you backed at the pit), the way Act 2's does.
+- **The choices** each set a flag that later acts read, the way Act 2's does. Joel's changes dialogue and rewards; the
+  rift's changes the world (the portal, the breaches, how busy Narache is). Both are kept through prestige.
 - **Sized with the sims**, like the Quillboar Ground: the demons for item level 66+, the two scripted fights.
 - **Prestige** never resets these.
 
