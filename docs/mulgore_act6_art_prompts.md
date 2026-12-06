@@ -25,11 +25,11 @@ gore. Plain daylight colours.
 
 | Sheet | What | Image | Grid (cell) | Key |
 |---|---|---|---|---|
-| WM1 | 16 places and props: Western Mulgore | 2048x2048 | 4 x 4 (512 x 512) | magenta |
-| WM2 | 4 props: inside the Venture mine | 1024x1024 | 2 x 2 (512 x 512) | magenta |
-| WM3 | the Windfury matriarch | 1024x1024 | 1 | magenta |
-| WM4 | the thing under Bael'dun | 1024x1024 | 1 | magenta |
-| WK1 | three icons | 1536x512 | 3 x 1 (512 x 512) | magenta |
+| WM1 | 16 places and props: Western Mulgore | 2048x2048 | 4 x 4 (512 x 512) | magenta, **delivered and sliced 6 Dec 2026** |
+| WM2 | 4 props: inside the Venture mine | 1024x1024 | 2 x 2 (512 x 512) | magenta, **delivered and sliced 6 Dec 2026** |
+| WM3 | the Windfury matriarch | 1024x1024 | 1 | magenta, **delivered and sliced 6 Dec 2026** |
+| WM4 | the thing under Bael'dun | 1024x1024 | 1 | magenta, **delivered and sliced 6 Dec 2026** |
+| WK1 | three icons | 1536x512 | 3 x 1 (512 x 512) | magenta, **delivered and sliced 6 Dec 2026** |
 
 **Style references (at most 3):**
 - **WM1:** `assets/tiles/mulgore/props/bh_grown_lodge.png`, `assets/tiles/mulgore/props/bh_seal_plate.png`,
@@ -108,6 +108,6 @@ Generate ONE image, 1536x512, a 3 columns x 1 row grid = 3 separate square item 
 ```
 
 Slices:
-- `assets/icons/items/eclipse_scrap.png`
-- `assets/icons/items/gazziks_ledger.png` (a quest item)
+- `assets/icons/materials/eclipse_scrap.png`
+- `assets/icons/quest_items/gazziks_ledger.png` (a quest item)
 - `assets/icons/collection/col_keepsake_miners_lamp.png`

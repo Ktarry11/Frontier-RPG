@@ -64,7 +64,7 @@ thing, a mine entrance and interior set, a dig-site set and a well camp.
 
 - **The Windfury matriarch** on Windfury Ridge: the harpies are warped, and the queen is half carrion. It's a quest
   boss and also a farmable rare (bounty board).
-- **The thing under Bael'dun** in the dig pit: **Dr. Imke Vos, the geologist**, the last name in Gazzik's ledger,
+- **The thing under Bael'dun** in the dig pit: **Dr. Joost Vos, the geologist**, the last name in Gazzik's ledger,
   remade by the demons into a twisted miner demon (Kyle: "we can have a twisted miner demon"). The dig is where the
   demons took everyone Gazzik paid them. It's the act's big fight, with summons (the other names, remade smaller), and
   it lingers as a bounty elite. Killing it is killing one of Gazzik's payments, so the two choices meet here.
@@ -95,7 +95,7 @@ thing, a mine entrance and interior set, a dig-site set and a well camp.
 ## Settled
 - Sinaya Gloomwalker and Gazzik Sparkvein keep their names (Kyle, 6 Dec 2026: "names are fine too").
 - Gazzik's crime is the ledger.
-- The Bael'dun boss is a twisted miner demon (the geologist).
+- The Bael'dun boss is a twisted miner demon (the geologist, Joost).
 - Act 7's opening reads the heart choice; that's for later.
 
 Art: `docs/mulgore_act6_art_prompts.md`.
