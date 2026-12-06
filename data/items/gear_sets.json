@@ -1,5 +1,5 @@
 {
- "_about": "Gear sets. BUILT by tools/build_t0_sets.py - edit that, not this. Shape: world/gear_sets.py. T0: eight pieces, required levels 53-59 with item level three above, one version per way a class gears, bonuses at 2 and 4 (6 and 8 not designed yet). Bracers, belts and legs come from tokens dropped in Khaz Varun and the Emberdeep (data/items/set_tokens.json); the other five slots have no drop source yet.",
+ "_about": "Gear sets. BUILT by tools/build_t0_sets.py - edit that, not this. Shape: world/gear_sets.py. T0: eight pieces, required levels 53-59 with item level three above, one version per way a class gears, bonuses at 2 and 4 (6 and 8 not designed yet). Bracers, belts and legs come from tokens dropped in Khaz Varun and the Emberdeep (data/items/set_tokens.json); the other five slots have no drop source yet. CHECK tools/BUILDERS.md BEFORE RE-RUNNING ANY BUILDER (5 Dec 2026): later passes changed this file after its builder wrote it, so a blind re-run can undo them; test with tools/dev/builder_drift.sh first.",
  "sets": {
   "t0_warrior": {
    "name": "Gatebreaker's Battlegear",
