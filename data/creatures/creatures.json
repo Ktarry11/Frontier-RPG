@@ -27701,6 +27701,282 @@
         "health": 0.9,
         "damage": 5.8
       }
+    },
+    "Gorehide Butcher-Chief": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_gorehide_butcher_chief",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Quillboar Ground",
+          "The Gorefields"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 26.0
+      }
+    },
+    "Mother Thornspit": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_mother_thornspit",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Quillboar Ground",
+          "Brambleblade Ravine"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 25.35
+      }
+    },
+    "Old Splithorn": {
+      "template": "beast_large",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_old_splithorn",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Quillboar Ground",
+          "Red Rocks"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 28.87
+      }
+    },
+    "Hesk Thornmaw, Risen": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.4,
+      "ability_kit": "mb_hesk_thornmaw_risen",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Quillboar Ground",
+          "The Line"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 11.62
+      }
+    },
+    "The Chain-Father": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_the_chain_father",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Narache",
+          "The Hook Orchard"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 28.87
+      }
+    },
+    "Cantor of the Last Hymn": {
+      "template": "demon_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_cantor_of_the_last_hymn",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Narache",
+          "The Hook Orchard"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 20.2
+      }
+    },
+    "The Kennel-Master": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_the_kennel_master",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Narache",
+          "Camp Narache"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 45.5
+      }
+    },
+    "The Stitch-Twins": {
+      "template": "undead_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_the_stitch_twins",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Narache",
+          "The Engine Ledge"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 22.26
+      }
+    },
+    "The Midwife, Risen": {
+      "template": "demon_caster",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.4,
+      "ability_kit": "mb_the_midwife_risen",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Narache",
+          "The Spawning Pits"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 6.0
+      }
+    },
+    "Gaunt Seam-Mother": {
+      "template": "demon_hound",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_gaunt_seam_mother",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Bloodhoof Approach",
+          "The Approach"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 62.97
+      }
+    },
+    "The Penitent Chief": {
+      "template": "undead_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_the_penitent_chief",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Bloodhoof Approach",
+          "The Approach"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 20.86
+      }
+    },
+    "The Hearth-Taker, Risen": {
+      "template": "demon_caster",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.4,
+      "ability_kit": "mb_the_hearth_taker_risen",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Bloodhoof Approach",
+          "The Approach"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 7.14
+      }
     }
   }
 }

@@ -38,6 +38,21 @@ GATHER_SHOWN = 4
 DUNGEON_SHOWN = 2
 TABS = (("zone", "Open World"), ("craft", "Crafting"), ("gather", "Gathering"), ("dungeon", "Heroics"),
         ("timewalk", "Timewalking"))
+#: A BOARD'S OWN TAB (Mulgore's Act 4; Kyle, 5 Dec 2026: "so special callboards here works"): shown only on the boards
+#: listed, after the shared five. The Horn's bounties at Bloodhoof: named elites that keep rising, BOUNTY_SHOWN a day,
+#: each once a day, all of them holdable at once (data/quests/callboard_mulgore.json, tools/build_mulgore_bounties.py).
+LOCAL_TABS = {"callboard_bloodhoof_approach": (("bounty", "Horn Bounties"),),
+              "callboard_bloodhoof": (("bounty", "Horn Bounties"),)}
+BOUNTY_SHOWN = 4
+#: daily repeats where a tab differs from REPEATS
+REPEATS_BY_TAB = {"bounty": 1}
+
+
+def tabs_for(npc_id):
+    """The tabs a board shows: the shared five, and its own."""
+    return tuple(TABS) + tuple(LOCAL_TABS.get(npc_id, ()))
+
+
 #: the tabs where you hold one daily at a time and are locked to the one you picked that day
 ONE_A_DAY = ("dungeon", "timewalk")
 MARK = "callboard_mark"
@@ -57,6 +72,14 @@ def data():
             _DATA = json.loads(_PATH.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             _DATA = {"quests": [], "zones": {}}
+        # a board's own notices live in their own files (callboard_<board>.json), built by their own tools
+        for extra in sorted(_PATH.parent.glob("callboard_*.json")):
+            try:
+                more = json.loads(extra.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            _DATA.setdefault("quests", []).extend(more.get("quests", []))
+            _DATA.setdefault("zones", {}).update(more.get("zones", {}))
     return _DATA
 
 
@@ -124,6 +147,9 @@ def today(on_day=None):
         bundles = [q["quest_id"] for q in rows if q["callboard"].get("bundle")]
         if bundles:
             out.add(rng.choice(bundles))
+    bounties = [q["quest_id"] for q in _by("bounty")]
+    out.update(random.Random(zlib.crc32(f"bounty:{d}".encode("utf-8"))).sample(bounties,
+                                                                                min(BOUNTY_SHOWN, len(bounties))))
     dungeon = [q["quest_id"] for q in _by("dungeon")]
     out.update(rng.sample(dungeon, min(DUNGEON_SHOWN, len(dungeon))))
     # TIMEWALKING: the day's two or three runs (world/timewalking.todays), the same ones every door offers
@@ -161,9 +187,12 @@ def why_not(qm, quest):
     d = day()
     if quest.quest_id not in today(d):
         return "That isn't on the board today."
-    if times_today(qm, quest.quest_id, d) >= REPEATS:
-        return f"You've done that one {REPEATS} times today. The board turns over at the next market day."
     tab = cb.get("tab")
+    cap = REPEATS_BY_TAB.get(tab, REPEATS)
+    if times_today(qm, quest.quest_id, d) >= cap:
+        if cap == 1:
+            return "You've done that one today. The board turns over at the next market day."
+        return f"You've done that one {cap} times today. The board turns over at the next market day."
     if tab == "zone":
         if _held(qm, lambda o: o.get("tab") == "zone" and o.get("zone") == cb.get("zone")
                  and o.get("slot") == cb.get("slot")):

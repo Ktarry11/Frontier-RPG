@@ -115,6 +115,13 @@ class CreatureManager:
         (after_quest_weights: {quest_id: {creature: factor}}). Mulgore's Act 3 (docs/mulgore_act3_plan.md): sealing
         the Spawning Pits sends the Unfinished away, brings the Pit-Warden, and makes the pit-born rare."""
         table = self._authored_table(zone_name, location_type, subzone_name)
+        # PLACED FROM THE CREATURE'S SIDE (rare_in: [[zone, subzone], ...]): the Horn's bounty elites
+        # (tools/build_mulgore_bounties.py) join a subzone's rares without any zone builder knowing about them
+        extra = self._rares_in(zone_name, subzone_name)
+        if extra:
+            table = dict(table or {})
+            for n in extra:
+                table.setdefault(n, 0)
         if not table or not self._story_aware(zone_name, table):
             return table
         done = self._completed_ids()
@@ -132,6 +139,18 @@ class CreatureManager:
                     if name in out:
                         out[name] = out[name] * f
         return out
+
+    def _rares_in(self, zone_name, subzone_name):
+        if not subzone_name:
+            return ()
+        idx = getattr(self, "_rare_in_index", None)
+        if idx is None:
+            idx = {}
+            for n, c in self.creatures.items():
+                for z, sub in c.get("rare_in") or ():
+                    idx.setdefault((z, sub), []).append(n)
+            self._rare_in_index = idx
+        return idx.get((zone_name, subzone_name), ())
 
     def _story_aware(self, zone_name, table):
         if self.encounters.get(zone_name, {}).get("after_quest_weights"):
