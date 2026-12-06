@@ -379,7 +379,7 @@ class QuestManager:
             return False
         if getattr(quest, "callboard", None):
             from world import callboard as _cb
-            why = _cb.why_not(self, quest)
+            why = _cb.why_not(self, quest) or _cb.not_yet(self, quest)
             if why:
                 self.last_error = why
                 return False
