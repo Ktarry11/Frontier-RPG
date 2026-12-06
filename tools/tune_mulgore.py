@@ -21,10 +21,14 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import sim_endgame as SE     # noqa: E402
-from build_mulgore_creatures import CREATURES, ZONE     # noqa: E402
+if "--act3" in sys.argv:          # Narache (tools/build_narache_creatures.py)
+    sys.argv.remove("--act3")
+    from build_narache_creatures import CREATURES, ZONE     # noqa: E402
+else:
+    from build_mulgore_creatures import CREATURES, ZONE     # noqa: E402
 import world.difficulty as D     # noqa: E402
 
-QUEST_ONLY = {"Chieftain Hesk Thornmaw"}
+QUEST_ONLY = {"Chieftain Hesk Thornmaw", "The Midwife of Hooks", "Pitborn Spawnling"}
 HEALTH = 1.6
 DEATHS_TARGET = 0.3
 RARE_WIN_TARGET = 0.82

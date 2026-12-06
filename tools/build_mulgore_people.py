@@ -23,11 +23,13 @@ sys.path.insert(0, str(ROOT))
 
 from tools import handbuilt_eclipsed_taurajo as ET  # noqa: E402
 from tools import handbuilt_mulgore_quillboar_ground as QG  # noqa: E402
+from tools import handbuilt_mulgore_narache as NA  # noqa: E402
+from tools import handbuilt_mulgore_survivors_cave as SC  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
-MAPS = {"camp": ET, "ground": QG}
+MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC}
 
 SERVICES = {"et_innkeeper": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
@@ -51,7 +53,7 @@ ART_OF = {
     "et_longtread": "taurajo_elder", "et_thrall": "org_thrall", "et_sylvanas": "uc_sylvanas",
     "et_aldren": "au_first_speaker", "et_velanthe": "tl_sunreach_magister", "et_halyna": "dw_halyna",
     "et_rory": "wpl_pf_flamekeeper", "et_ingrid": "mg_sandvik", "et_eligor": "epl_lh_commander",
-    "et_aelyra": "es_arch_druid", "et_banker": "org_banker",
+    "et_aelyra": "es_arch_druid", "et_banker": "org_banker", "et_joel": "na_joel",
 }
 
 #: SOME OF THE CAMP CAME WITH IT (Kyle, 2 Dec 2026: "Ensure camp T and eclipsed T have same named vendors when
@@ -65,7 +67,16 @@ VENDORS = {
                           "beast_lure_greater"],
                          "Every leader in this camp sends me a list, and I fill all of them. Potions, repairs and "
                          "food that keeps in the dark are on the shelf. If it isn't there, the line out west ate it."),
+    # Act 3 (docs/mulgore_act3_plan.md, Joel and the sutler): a goblin sutler who followed the army in, selling sundries
+    # at three times what they're worth (VENDOR_EXTRA price_mult). The soldiers hate him.
+    "et_rizzik": ("camp", "Rizzik Coinhook", "goblin", M, 0, "down", 60, False,
+                  ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone",
+                   "meal_ember_glazed_ribs", "drink_starfall_wine", "beast_lure_greater"],
+                  "Everything's for sale, friend, and everything's in stock, which is more than Hela can say. Prices "
+                  "are prices. You want cheap, go and queue behind forty grunts at the quartermaster's."),
 }
+#: vendor_id -> fields the tuple above doesn't carry
+VENDOR_EXTRA = {"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"]}}
 
 #: npc_id -> (map, name, race, gender, variant, facing, greeting)
 AMBIENT = {
@@ -229,6 +240,31 @@ AMBIENT = {
                       "I teach enchanting and runecrafting. The Conclave lent me to the camp while the Grand "
                       "Magister builds her door. Magic behaves strangely under the eclipse, which makes this the most "
                       "interesting place I've worked."),
+    # ---------------------------------------------------------------- Act 3 (docs/mulgore_act3_plan.md, 5 Dec 2026)
+    # Joel at the pyres, if you took him out of the cave (his own art, assets/npcs/leaders/na_joel)
+    "et_joel": ("camp", "Joel Varga", "human", M, 0, "down",
+                "Brother Bertrand lets me sleep by the fire. It's very loud here, with everyone breathing, but I'm "
+                "getting used to it. I'm not hungry, thanks, I've got bread in my pack."),
+    # Ottavin's crew foreman, the one person out on the mesa
+    "na_ledge_foreman": ("narache", "Foreman Kessa Brightrail", "aetherian", F, 4, "down",
+                         "Ottavin's asleep on the drafting table, and if you wake him I'll throw you off the ledge "
+                         "myself. The span's on schedule. Mind the winch cable, it bites."),
+    # THE FIVE in the survivors' cave (tools/handbuilt_mulgore_survivors_cave.py; their own art, MW4). Completely gone,
+    # harmless and talkative. Nobody says what's going on; the greetings are the suggestion.
+    "na_ruth": ("cave", "Ruth Ekstrom", "human", F, 0, "down",
+                "What's your name, dear? I'll need it for the register. Everyone's on the register, sooner or later."),
+    "na_dev": ("cave", "Dev Malhotra", "human", M, 0, "down",
+               "You're new, you haven't been reset yet, I can tell. Don't worry about the hunger meter, it goes back "
+               "to full when you respawn, and so does everything else."),
+    "na_augie": ("cave", "Augustus Pruitt", "human", M, 0, "down",
+                 "We'll say grace in a little while, and you're welcome to join us. I always give thanks for the meal "
+                 "by name. It's only right, when you know who you're thankful for."),
+    "na_noor": ("cave", "Noor Rahimi", "human", F, 0, "down",
+                "Let me see your hands. No, you're fine. It doesn't hurt as much the second time, whatever it is, and "
+                "the thigh always comes back first. I don't know why the thigh."),
+    "na_joel": ("cave", "Joel Varga", "human", M, 0, "down",
+                "Hi, sorry, are you real? My name's Joel. Don't eat anything they give you, please, and don't tell them I "
+                "said that."),
     "pt_et_cook": ("camp", "Cook Bear-Eats-Twice", "tauren", M, 9, "down",
                    "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
                    "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
@@ -237,7 +273,11 @@ AMBIENT = {
 APPEARS_AFTER = {
     "et_grenna": ["mq_the_turn"], "et_merrit": ["mq_the_turn"], "et_caelith": ["mq_the_turn"],
     "et_keiko": ["mq_the_turn"], "et_sylvorin": ["mq_the_turn"], "et_torvah": ["mq2_hesk_thornmaw"],
+    "et_joel": ["mq3_take_joel"], "na_ledge_foreman": ["mq3_steel_for_the_ledge"],
 }
+#: npc_id -> the quests that take them out of the world (world/ambient_npc_manager gone_after): Joel leaves the cave
+#: when you take him
+GONE_AFTER = {"na_joel": ["mq3_take_joel"]}
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 
@@ -281,6 +321,7 @@ def main():
         rec = dict(vendor_id=vid, name=name, zone=zone_key(mod.NAME), x=x, y=y, tile_sprite="npc",
                    buys_from_player=True, faction="neutral", gear_level=gl, sells_gear=gear, race=race,
                    gender=gender, appearance_variant=var, facing=facing, greeting=greet)
+        rec.update(VENDOR_EXTRA.get(vid, {}))
         if vid in vby:
             safe_update(vby[vid], rec)
         else:
@@ -296,6 +337,8 @@ def main():
             rec["art_of"] = ART_OF[nid]
         if nid in APPEARS_AFTER:
             rec["appears_after"] = list(APPEARS_AFTER[nid])
+        if nid in GONE_AFTER:
+            rec["gone_after"] = list(GONE_AFTER[nid])
         if nid in CLASS_TRAINERS:
             rec["trains_class"] = "*"
         if nid == "et_banker":

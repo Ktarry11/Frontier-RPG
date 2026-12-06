@@ -120701,6 +120701,820 @@
           "attack_power": 160
         }
       }
+    ],
+    "na_pitborn_wretch": [
+      {
+        "name": "Wet Claws",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Born Hungry",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "lifesteal": 0.3
+      },
+      {
+        "name": "Clutch",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -160
+        }
+      }
+    ],
+    "na_pitborn_crawler": [
+      {
+        "name": "Mouthparts",
+        "kind": "damage",
+        "amount": 215,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Afterbirth",
+        "kind": "dot",
+        "amount": 58,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3,
+        "dispel_type": "disease"
+      }
+    ],
+    "na_pitborn_spawnling": [
+      {
+        "name": "Nip",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cling",
+        "kind": "dot",
+        "amount": 40,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "na_unfinished_hulk": [
+      {
+        "name": "Too Many Arms",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Topple",
+        "kind": "damage",
+        "amount": 185,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Half-Made Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 22
+        }
+      }
+    ],
+    "na_hookwright": [
+      {
+        "name": "Hook",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hook and Drag",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Barbed Flesh",
+        "kind": "dot",
+        "amount": 62,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "authored_mechanic": "bleed"
+      }
+    ],
+    "na_hookwright_pilgrim": [
+      {
+        "name": "Pilgrim's Hook",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Penance",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Drag to the Altar",
+        "kind": "damage",
+        "amount": 190,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      }
+    ],
+    "na_chainwarden": [
+      {
+        "name": "Chain Lash",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sweep of Chains",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Chain Mail of Chains",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 240,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      }
+    ],
+    "na_iron_confessor": [
+      {
+        "name": "Confession",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Tell Me",
+        "kind": "dot",
+        "amount": 66,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3,
+        "dispel_type": "curse"
+      },
+      {
+        "name": "Absolution",
+        "kind": "heal",
+        "amount": 300,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "na_stitched_brute": [
+      {
+        "name": "Two Fists, Two Men",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Borrowed Strength",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 260,
+        "stat_mods": {
+          "armor": 200
+        },
+        "authored_mechanic": "shield"
+      }
+    ],
+    "na_stitched_pair": [
+      {
+        "name": "Both Arms",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Two Swings",
+        "kind": "damage",
+        "amount": 175,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Seams Split",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Seam Hound",
+          "template": "demon_hound",
+          "kit": "na_seam_hound",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 1,
+          "max_casts": 1
+        }
+      }
+    ],
+    "na_seam_hound": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn Seam",
+        "kind": "dot",
+        "amount": 58,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      },
+      {
+        "name": "Hunt Together",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 12
+        }
+      }
+    ],
+    "na_patchwork_kodo": [
+      {
+        "name": "Sewn Horns",
+        "kind": "damage",
+        "amount": 255,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stitched Stampede",
+        "kind": "damage",
+        "amount": 185,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Restitch",
+        "kind": "heal",
+        "amount": 340,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "shadow",
+        "self_only": true,
+        "hp_below": 0.5
+      }
+    ],
+    "na_choir_cantor": [
+      {
+        "name": "Dirge",
+        "kind": "damage",
+        "amount": 235,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Hush",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      }
+    ],
+    "na_choir_wailer": [
+      {
+        "name": "Wail",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Keening",
+        "kind": "damage",
+        "amount": 165,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      }
+    ],
+    "na_choir_lantern_bearer": [
+      {
+        "name": "Lantern Flare",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "fire"
+      },
+      {
+        "name": "Candle for the Choir",
+        "kind": "heal",
+        "amount": 300,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      }
+    ],
+    "na_choirmaster": [
+      {
+        "name": "The Last Note",
+        "kind": "damage",
+        "amount": 245,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Silence in the Orchard",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      },
+      {
+        "name": "Swell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "spell_power": 18
+        }
+      }
+    ],
+    "na_penitent_brave": [
+      {
+        "name": "Broken Spear",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Old War Stomp",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      }
+    ],
+    "na_leashed_penitent": [
+      {
+        "name": "Lunge on the Leash",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gnaw",
+        "kind": "dot",
+        "amount": 56,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "na_penitent_kodo": [
+      {
+        "name": "Bridled Horns",
+        "kind": "damage",
+        "amount": 250,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Dragging Charge",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "na_kennel_keeper": [
+      {
+        "name": "Goad",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slip the Leash",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Leashed Penitent",
+          "template": "undead_basic",
+          "kit": "na_leashed_penitent",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Crack the Whip",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 14
+        }
+      }
+    ],
+    "na_rare_well_thing": [
+      {
+        "name": "Up From the Dark",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cold Water",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "is_aoe": true
+      },
+      {
+        "name": "Pull Under",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "armor": 30
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "It Answers",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "na_rare_horned_hookwright": [
+      {
+        "name": "Hook",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drag by the Horn",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Gore With the Horn",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Wears It Proudly",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 22
+        }
+      }
+    ],
+    "na_rare_the_unfinished": [
+      {
+        "name": "Every Hand It Has",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fall Apart",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Shed",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Pitborn Spawnling",
+          "template": "vermin_swarm",
+          "kit": "na_pitborn_spawnling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Pull Itself Together",
+        "kind": "heal",
+        "amount": 420,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "shadow",
+        "self_only": true
+      }
+    ],
+    "na_rare_pit_warden": [
+      {
+        "name": "Warden's Hook",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Scrape at the Seal",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Iron Cage",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "absorb": 360,
+        "stat_mods": {},
+        "authored_mechanic": "shield"
+      },
+      {
+        "name": "Let Me Back In",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "na_boss_midwife_of_hooks": [
+      {
+        "name": "Delivering Hook",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Labour",
+        "kind": "damage",
+        "amount": 240,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Drawn Up From the Pit",
+        "kind": "damage",
+        "amount": 260,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "rider": {
+          "effect": "debuff",
+          "duration": 1,
+          "stat_mods": {
+            "attack_power": 20
+          },
+          "is_stun": true
+        },
+        "authored_mechanic": "stun"
+      },
+      {
+        "name": "Bring Them Forth",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 6,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Pitborn Spawnling",
+          "template": "vermin_swarm",
+          "kit": "na_pitborn_spawnling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "The Last Delivery",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
     ]
   }
 }

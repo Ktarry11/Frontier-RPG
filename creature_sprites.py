@@ -284,6 +284,32 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
+    # MULGORE, NARACHE (tools/build_narache_creatures.py; docs/mulgore_act3_art_prompts.md MN6 to MN8).
+    (r"^pitborn\ wretch$", "na_pitborn_wretch"),
+    (r"^pitborn\ crawler$", "na_pitborn_crawler"),
+    (r"^pitborn\ spawnling$", "na_pitborn_spawnling"),
+    (r"^unfinished\ hulk$", "na_unfinished_hulk"),
+    (r"^hookwright$", "na_hookwright"),
+    (r"^hookwright\ pilgrim$", "na_hookwright_pilgrim"),
+    (r"^chainwarden$", "na_chainwarden"),
+    (r"^iron\ confessor$", "na_iron_confessor"),
+    (r"^stitched\ brute$", "na_stitched_brute"),
+    (r"^stitched\ pair$", "na_stitched_pair"),
+    (r"^seam\ hound$", "na_seam_hound"),
+    (r"^patchwork\ kodo$", "na_patchwork_kodo"),
+    (r"^choir\ cantor$", "na_choir_cantor"),
+    (r"^choir\ wailer$", "na_choir_wailer"),
+    (r"^choir\ lantern\-bearer$", "na_choir_lantern_bearer"),
+    (r"^choirmaster$", "na_choirmaster"),
+    (r"^penitent\ brave$", "na_penitent_brave"),
+    (r"^leashed\ penitent$", "na_leashed_penitent"),
+    (r"^penitent\ kodo$", "na_penitent_kodo"),
+    (r"^kennel\-keeper$", "na_kennel_keeper"),
+    (r"^the\ well\-thing$", "na_rare_well_thing"),
+    (r"^the\ horned\ hookwright$", "na_rare_horned_hookwright"),
+    (r"^the\ never\-finished$", "na_rare_the_unfinished"),
+    (r"^the\ pit\-warden$", "na_rare_pit_warden"),
+    (r"^the\ midwife\ of\ hooks$", "na_boss_midwife_of_hooks"),
     # MULGORE, THE QUILLBOAR GROUND (tools/build_mulgore_creatures.py; docs/mulgore_art_prompts.md MG9 to MG11).
     (r"^gorehide\ brute$", "qg_gorehide_brute"),
     (r"^thornspitter$", "qg_thornspitter"),

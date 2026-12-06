@@ -1382,7 +1382,27 @@ EVERLOOK_SHEET.update({
 })
 WPL_SHEET = _plague_sheet(east=False)
 EPL_SHEET = _plague_sheet(east=True)
-ZONE_SHEETS = {"mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+#: NARACHE (tools/handbuilt_mulgore_narache.py, Mulgore Act 3): Mulgore's own ground, with Kyle's MN1 tiles only where
+#: the place is its own (Kyle, 5 Dec 2026: "we can use most of the tiles we have so dont go wild"). The camp is the plaza,
+#: its practice ground the lawn, the pits the corrupt, fel and satyr layers (ash, membrane, the walls' cracked earth),
+#: the Hook Orchard the burned and scorch layers, the Engine Ledge's planks the paving, the gorge's torn edge the beach.
+MULGORE_NARACHE_SHEET = dict(MULGORE_SHEET)
+MULGORE_NARACHE_SHEET.update({
+    "av_forest_grass":   _mu("na_mesa_grass"),
+    "av_rocky_ground":   _mu("na_mesa_clay"),
+    "av_plaza_stone":    _mu("na_camp_earth"),
+    "av_bluebell":       _mu("na_practice_sand"),
+    "av_corrupt_ground": _mu("na_pit_ash"),
+    "av_fel_earth":      _mu("na_pit_membrane"),
+    "av_satyr_earth":    _mu("na_pit_cracks"),
+    "av_burned_forest":  _mu("na_orchard_earth"),
+    "av_scorched":       _mu("na_chain_furrow"),
+    "av_elven_paving":   _mu("na_ledge_planks"),
+    "av_mossy_cobble":   _mu("na_ledge_planks"),
+    "av_beach":          _mu("na_gorge_plates"),
+})
+
+ZONE_SHEETS = {"mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
@@ -2021,7 +2041,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

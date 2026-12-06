@@ -12,7 +12,7 @@ REGIONAL = {
     "valley_of_trials": "orc_hide", "durotar": "orc_hide", "orgrimmar": "orc_hide", "razor_hill": "orc_hide",
     "splintertree_post": "orc_hide", "zeppelin_tower": "orc_hide", "undercity_zeppelin_tower": "undead_rusted",
     "echo_isles": "troll_tiki",
-    "central_barrens": "savannah", "northern_barrens": "savannah", "southern_barrens": "savannah", "camp_taurajo": "savannah", "eclipsed_taurajo": "savannah", "the_quillboar_ground": "savannah",
+    "central_barrens": "savannah", "northern_barrens": "savannah", "southern_barrens": "savannah", "camp_taurajo": "savannah", "eclipsed_taurajo": "savannah", "the_quillboar_ground": "savannah", "narache": "savannah",
     "crossroads": "savannah",
     "ratchet": "goblin_lockbox",
     "ashenvale_west": "moonwood", "ashenvale_east": "moonwood", "astranaar": "moonwood",

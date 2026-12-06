@@ -104,6 +104,7 @@ ZONES = {
     "worldtree_great_settlement": "tools.handbuilt_worldtree_great_settlement",
     "feralas_high_wilderness": "tools.handbuilt_feralas_high_wilderness",
     "mulgore_quillboar_ground": "tools.handbuilt_mulgore_quillboar_ground",
+    "mulgore_narache": "tools.handbuilt_mulgore_narache",
     "feralas_forgotten_coast": "tools.handbuilt_feralas_forgotten_coast",
     "feralas_twin_colossals": "tools.handbuilt_feralas_twin_colossals",
     "camp_mojache": "tools.handbuilt_camp_mojache",

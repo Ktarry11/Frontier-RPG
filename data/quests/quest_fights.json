@@ -4948,6 +4948,88 @@
       "won": "Hesk falls in his own den, and the bramble over him goes still for the first time since the eclipse.",
       "objective": "mq2_hesk_thornmaw",
       "where": "Hesk's den at the heart of Brambleblade Ravine"
+    },
+    "mq3_hold_the_ledge": {
+      "zone": "Narache",
+      "at": [
+        100,
+        40
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Stitched Brute",
+          "Seam Hound"
+        ],
+        [
+          "Stitched Pair",
+          "Seam Hound"
+        ],
+        [
+          "Patchwork Kodo",
+          "Stitched Brute"
+        ]
+      ],
+      "intro": "Ottavin's crew lower the first span out over the gorge, and the Stitched come up the ledge toward the noise.",
+      "between": [
+        "The first of them go down, and the crew cheer and get back to the winch. More are already coming up the ledge.",
+        "A Patchwork Kodo comes up the ledge at a run, with a Stitched Brute right behind it."
+      ],
+      "won": "The last of them falls at the engine's foot, and the first span locks into place over the gorge.",
+      "objective": "mq3_hold_the_ledge",
+      "where": "Ottavin's yard on the Engine Ledge"
+    },
+    "mq3_the_rifts_tap": {
+      "zone": "Narache",
+      "at": [
+        139,
+        91
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Crawler"
+        ]
+      ],
+      "intro": "Caelith's crystals light up along the Great Pit's lip, and the pit answers. Things start climbing out of it toward the light.",
+      "between": [
+        "The crystals flare again, brighter, and something bigger drags itself up the ramp."
+      ],
+      "won": "The pit goes quiet, and Caelith's crystals have drunk everything it gave off.",
+      "objective": "mq3_the_rifts_tap",
+      "where": "the Great Pit's lip, by Caelith's crystals"
+    },
+    "mq3_the_midwife_of_hooks": {
+      "zone": "Narache",
+      "at": [
+        150,
+        92
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "The Midwife of Hooks"
+        ]
+      ],
+      "intro": "The floor of the Great Pit is warm and soft underfoot, and the newest of the pit-born turn round to look at you.",
+      "between": [
+        "The Midwife of Hooks comes up through the floor of the pit with her hooks already out, and the pit-born crawl away from her."
+      ],
+      "won": "The Midwife of Hooks falls in her own pit, and for the first time since the eclipse nothing new climbs out of it.",
+      "objective": "mq3_the_midwife_of_hooks",
+      "where": "the floor of the Great Pit"
     }
   }
 }

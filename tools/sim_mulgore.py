@@ -26,9 +26,13 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
 
 import sim_endgame as SE     # noqa: E402  (sets up the engine, the party and the configs)
-from build_mulgore_creatures import CREATURES, ENCOUNTERS, ZONE     # noqa: E402
+if "--act3" in sys.argv:          # Narache (tools/build_narache_creatures.py)
+    sys.argv.remove("--act3")
+    from build_narache_creatures import CREATURES, ENCOUNTERS, ZONE     # noqa: E402
+else:
+    from build_mulgore_creatures import CREATURES, ENCOUNTERS, ZONE     # noqa: E402
 
-QUEST_ONLY = {"Chieftain Hesk Thornmaw"}
+QUEST_ONLY = {"Chieftain Hesk Thornmaw", "The Midwife of Hooks", "Pitborn Spawnling"}
 
 
 def main():

@@ -35930,6 +35930,100 @@
       "appears_after": [
         "mq2_hesk_thornmaw"
       ]
+    },
+    {
+      "npc_id": "et_joel",
+      "name": "Joel Varga",
+      "zone": "eclipsed_taurajo",
+      "x": 17,
+      "y": 46,
+      "greeting": "Brother Bertrand lets me sleep by the fire. It's very loud here, with everyone breathing, but I'm getting used to it. I'm not hungry, thanks, I've got bread in my pack.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "na_joel",
+      "appears_after": [
+        "mq3_take_joel"
+      ]
+    },
+    {
+      "npc_id": "na_ledge_foreman",
+      "name": "Foreman Kessa Brightrail",
+      "zone": "narache",
+      "x": 106,
+      "y": 36,
+      "greeting": "Ottavin's asleep on the drafting table, and if you wake him I'll throw you off the ledge myself. The span's on schedule. Mind the winch cable, it bites.",
+      "gender": "female",
+      "race": "aetherian",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq3_steel_for_the_ledge"
+      ]
+    },
+    {
+      "npc_id": "na_ruth",
+      "name": "Ruth Ekstrom",
+      "zone": "survivors_cave",
+      "x": 20,
+      "y": 39,
+      "greeting": "What's your name, dear? I'll need it for the register. Everyone's on the register, sooner or later.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down"
+    },
+    {
+      "npc_id": "na_dev",
+      "name": "Dev Malhotra",
+      "zone": "survivors_cave",
+      "x": 73,
+      "y": 19,
+      "greeting": "You're new, you haven't been reset yet, I can tell. Don't worry about the hunger meter, it goes back to full when you respawn, and so does everything else.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down"
+    },
+    {
+      "npc_id": "na_augie",
+      "name": "Augustus Pruitt",
+      "zone": "survivors_cave",
+      "x": 24,
+      "y": 19,
+      "greeting": "We'll say grace in a little while, and you're welcome to join us. I always give thanks for the meal by name. It's only right, when you know who you're thankful for.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down"
+    },
+    {
+      "npc_id": "na_noor",
+      "name": "Noor Rahimi",
+      "zone": "survivors_cave",
+      "x": 71,
+      "y": 47,
+      "greeting": "Let me see your hands. No, you're fine. It doesn't hurt as much the second time, whatever it is, and the thigh always comes back first. I don't know why the thigh.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down"
+    },
+    {
+      "npc_id": "na_joel",
+      "name": "Joel Varga",
+      "zone": "survivors_cave",
+      "x": 62,
+      "y": 64,
+      "greeting": "Hi, sorry, are you real? My name's Joel. Don't eat anything they give you, please, and don't tell them I said that.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "gone_after": [
+        "mq3_take_joel"
+      ]
     }
   ]
 }

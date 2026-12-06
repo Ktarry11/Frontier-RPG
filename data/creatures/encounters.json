@@ -9794,6 +9794,104 @@
           }
         }
       }
+    },
+    "Narache": {
+      "name": "Narache",
+      "open_zone": {
+        "name": "Narache",
+        "creatures": {
+          "Thornback Prairie Wolf": 2,
+          "Splithorn Kodo": 2,
+          "Hollowed Plainstrider": 2,
+          "Pitborn Wretch": 2,
+          "Seam Hound": 2,
+          "Penitent Brave": 1
+        }
+      },
+      "subzones": {
+        "Camp Narache": {
+          "name": "Camp Narache",
+          "creatures": {
+            "Penitent Brave": 4,
+            "Leashed Penitent": 3,
+            "Kennel-Keeper": 2,
+            "Penitent Kodo": 2,
+            "Hookwright": 2,
+            "The Well-Thing": 0
+          }
+        },
+        "The Spawning Pits": {
+          "name": "The Spawning Pits",
+          "creatures": {
+            "Pitborn Wretch": 4,
+            "Pitborn Crawler": 4,
+            "Unfinished Hulk": 2,
+            "Stitched Brute": 1,
+            "The Never-Finished": 0,
+            "The Pit-Warden": 0
+          }
+        },
+        "The Hook Orchard": {
+          "name": "The Hook Orchard",
+          "creatures": {
+            "Hookwright": 3,
+            "Hookwright Pilgrim": 2,
+            "Chainwarden": 2,
+            "Iron Confessor": 2,
+            "Choir Cantor": 3,
+            "Choir Wailer": 2,
+            "Choir Lantern-Bearer": 2,
+            "Choirmaster": 1,
+            "The Horned Hookwright": 0
+          }
+        },
+        "The Engine Ledge": {
+          "name": "The Engine Ledge",
+          "creatures": {
+            "Stitched Brute": 3,
+            "Stitched Pair": 2,
+            "Seam Hound": 3,
+            "Patchwork Kodo": 2
+          }
+        },
+        "The Gorge": {
+          "name": "The Gorge",
+          "creatures": {
+            "Riftlit Scavenger": 4,
+            "Hollowed Plainstrider": 2
+          }
+        },
+        "The March": {
+          "name": "The March",
+          "creatures": {
+            "Gorehide Brute": 2,
+            "Thornback Prairie Wolf": 2,
+            "Splithorn Kodo": 2,
+            "Pitborn Wretch": 1
+          }
+        },
+        "The Southern Shelf": {
+          "name": "The Southern Shelf",
+          "creatures": {
+            "Seam Hound": 2,
+            "Thornback Prairie Wolf": 2,
+            "Patchwork Kodo": 2,
+            "Pitborn Crawler": 1
+          }
+        },
+        "The Survivors' Cave": {
+          "name": "The Survivors' Cave",
+          "creatures": {},
+          "safe": true
+        }
+      },
+      "after_quest_weights": {
+        "mq3_seal_it": {
+          "Pitborn Wretch": 0.25,
+          "Pitborn Crawler": 0.25,
+          "Unfinished Hulk": 0.4
+        }
+      }
     }
   }
 }

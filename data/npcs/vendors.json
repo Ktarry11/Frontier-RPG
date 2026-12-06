@@ -25814,6 +25814,36 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "et_rizzik",
+      "name": "Rizzik Coinhook",
+      "zone": "eclipsed_taurajo",
+      "x": 78,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 0,
+      "facing": "down",
+      "greeting": "Everything's for sale, friend, and everything's in stock, which is more than Hela can say. Prices are prices. You want cheap, go and queue behind forty grunts at the quartermaster's.",
+      "price_mult": 3.0,
+      "appears_after": [
+        "mq3_the_horn_goes_first"
+      ],
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign",
+        "kit_field_repair",
+        "whetstone",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "beast_lure_greater"
+      ]
     }
   ]
 }
