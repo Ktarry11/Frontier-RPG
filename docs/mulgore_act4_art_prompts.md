@@ -18,9 +18,9 @@ crimson growth, never blood, wounds or gore, painted in plain daylight colours.
 
 | Sheet | What | Image | Grid (cell) | Key |
 |---|---|---|---|---|
-| BH1 | 16 buildings and props: Bloodhoof under the eclipse | 2048x2048 | 4 x 4 (512 x 512) | magenta |
-| BH2 | the Hearth-Taker | 1024x1024 | 1 | magenta |
-| BK1 | five keepsake icons | 2560x512 | 5 x 1 (512 x 512) | magenta |
+| BH1 | 16 buildings and props: Bloodhoof under the eclipse | 2048x2048 | 4 x 4 (512 x 512) | magenta, **delivered and sliced 5 Dec 2026** |
+| BH2 | the Hearth-Taker | 1024x1024 | 1 | magenta, **delivered and sliced 5 Dec 2026** |
+| BK1 | five keepsake icons | 2560x512 | 5 x 1 (512 x 512) | magenta, **delivered and sliced 5 Dec 2026** |
 
 **Style references (at most 3):**
 - **BH1:** `assets/buildings/tau_great_lodge.png`, `assets/tiles/mulgore/landmarks/na_the_longhouse.png`,

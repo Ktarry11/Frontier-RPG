@@ -105,3 +105,28 @@ One new special demon holds Bloodhoof from the chieftain's longhouse.
 
 ## Open
 - The Hearth-Taker's look (its art prompt comes with the art pass).
+
+## Built (5 Dec 2026)
+- **The map** (`tools/handbuilt_mulgore_bloodhoof.py`, 160x140, baked to `assets/tiles/mulgore/baked_bloodhoof`):
+  - The bridge lands at the south. The bridgehead is the war camp's kit, and nothing ever rolls there.
+  - Bloodhoof sits on its rise behind a palisade ring, with the gate to the south.
+  - **Stonebull Lake turned to blood** (Kyle: "keep in mind bloodhoof shape in classic wow, has water", "which in this
+    would have bloody water"). The horseshoe wraps the town on three sides, as in classic Mulgore. A plank bridge
+    crosses its north neck toward the bluffs (Act 7). The water is Mulgore's own, pushed to crimson
+    (`na_blood_shallow`, `na_blood_deep`).
+  - Kyle's BH1 dresses the town. The gate swaps to blown after *Ottavin's Last Engine*, and the door lights after
+    *The Door Opens*.
+- **Story gates on doors** (`world/zone_gates.PORTAL_NEEDS_QUEST`, new):
+  - Ottavin's bridge (Narache's ledge tip, 100,18) opens after *Across*.
+  - Velanthe's door (Eclipsed Taurajo 77,35 and Bloodhoof 72,62) opens after *The Door Opens*.
+- **Creatures** (`tools/build_bloodhoof_creatures.py`): every one reused except the Hearth-Taker (BH2).
+  - The Hearth-Taker is fitted with its fight: about 85% for an item level 66 party, about 19% for fresh 60s.
+  - House Jerky (`meal_house_jerky`) is on Joel's stall.
+- **12 quests** (`tools/mulgore_act4_quests.py`, `world/quest_dialogue_mulgore_act4.py`).
+  - The five die in Kyle's order, and each one leaves the camp and the bridgehead when they fall (`gone_after`).
+  - Their keepsakes (BK1) are learned when the quest is turned in (Collection source `quest:<id>`, new):
+    Ottavin's spanner and Hakan's knife after the breach, Danny's letter, Bertrand's book and Sasha's watch.
+  - The Hearth-Taker pays an item level 70 pick of four.
+  - **Joel's stall:** if you took Joel, *Fair Prices* swaps Rizzik for Joel in the coat, at fair prices and with House
+    Jerky, and Merrit buys a pound for study.
+- **Still to come:** the Mulgore callboard (the farming), and Act 5.

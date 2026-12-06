@@ -27686,6 +27686,21 @@
         "health": 1.0,
         "damage": 24.54
       }
+    },
+    "The Hearth-Taker": {
+      "template": "demon_caster",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "bh_boss_hearth_taker",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 3.0,
+      "tune": {
+        "health": 0.9,
+        "damage": 5.8
+      }
     }
   }
 }

@@ -200,6 +200,8 @@ SHEETS = {
                     'na_penitent_brave', 'na_leashed_penitent', 'na_penitent_kodo', 'na_kennel_keeper',
                     'na_rare_well_thing', 'na_rare_horned_hookwright', 'na_rare_the_unfinished', 'na_rare_pit_warden'],
     'mulgore_mn8': ['na_boss_midwife_of_hooks'],
+    # ---- MULGORE, Bloodhoof (docs/mulgore_act4_art_prompts.md BH2, 5 Dec 2026)
+    'mulgore_bh2': ['bh_boss_hearth_taker'],
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
 }
 
@@ -284,6 +286,7 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: FIRST MATCH WINS, so order matters - the specific sits above the general. Each entry is
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
+    (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
     # MULGORE, NARACHE (tools/build_narache_creatures.py; docs/mulgore_act3_art_prompts.md MN6 to MN8).
     (r"^pitborn\ wretch$", "na_pitborn_wretch"),
     (r"^pitborn\ crawler$", "na_pitborn_crawler"),

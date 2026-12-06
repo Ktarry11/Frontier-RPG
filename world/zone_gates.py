@@ -10,6 +10,7 @@ ZONE_MIN_LEVEL = {
     "Eclipsed Taurajo": 60,
     "The Quillboar Ground": 60,
     "Narache": 60,
+    "The Bloodhoof Approach": 60,
     "The Survivors' Cave": 60,
 }
 
@@ -18,6 +19,7 @@ ZONE_FALLBACK = {
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
     "Narache": ("Camp Taurajo", 3, 25),
+    "The Bloodhoof Approach": ("Camp Taurajo", 3, 25),
     "The Survivors' Cave": ("Camp Taurajo", 3, 25),
 }
 
@@ -38,6 +40,32 @@ def refusal(zone_name, player):
         return None
     text = _REFUSALS.get(zone_name, "You're not ready for {zone} yet. You'll need to be level {level} to go in.")
     return text.format(level=need, zone=zone_name)
+
+
+#: STORY GATES ON A DOOR, not a zone (Mulgore's Acts 3 and 4): (map, x, y) of the portal tile -> (the quest that opens
+#: it, what you're told until then). Ottavin's bridge carries you north once Across is done, and Velanthe's door links
+#: Eclipsed Taurajo and Bloodhoof once it's lit. Prestige never resets Mulgore's quests, so a door stays open.
+PORTAL_NEEDS_QUEST = {
+    ("Narache", 100, 18): ("mq3_across", "Ottavin's bridge isn't finished, and the crew won't let anyone onto it yet."),
+    ("Eclipsed Taurajo", 77, 35): ("mq4_the_door_opens",
+                                   "Velanthe's door is dark. The Grand Magister says it needs something to hold it "
+                                   "open on the far side first."),
+    ("The Bloodhoof Approach", 72, 62): ("mq4_the_door_opens", "Velanthe's door is dark, and the pad is cold."),
+}
+
+
+def door_refusal(zone_name, x, y):
+    """The message for a story-gated portal tile that hasn't opened yet, or None."""
+    gate = PORTAL_NEEDS_QUEST.get((zone_name, x, y))
+    if not gate:
+        return None
+    try:
+        from world.quest_manager import get_quest_manager
+        from world.quest import QuestStatus
+        q = get_quest_manager().quests.get(gate[0])
+    except Exception:
+        return None
+    return None if q is not None and q.status == QuestStatus.COMPLETED else gate[1]
 
 
 def fallback_for(zone_name):

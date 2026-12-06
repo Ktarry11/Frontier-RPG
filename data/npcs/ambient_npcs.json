@@ -32273,7 +32273,10 @@
       "gender": "male",
       "race": "tauren",
       "appearance_variant": 8,
-      "facing": "down"
+      "facing": "down",
+      "gone_after": [
+        "mq4_the_breach"
+      ]
     },
     {
       "npc_id": "et_ottavin",
@@ -32285,7 +32288,10 @@
       "gender": "male",
       "race": "aetherian",
       "appearance_variant": 6,
-      "facing": "left"
+      "facing": "left",
+      "gone_after": [
+        "mq4_ottavins_last_engine"
+      ]
     },
     {
       "npc_id": "et_bertrand",
@@ -32297,7 +32303,10 @@
       "gender": "male",
       "race": "human",
       "appearance_variant": 3,
-      "facing": "down"
+      "facing": "down",
+      "gone_after": [
+        "mq4_the_long_night"
+      ]
     },
     {
       "npc_id": "et_danny",
@@ -32309,7 +32318,10 @@
       "gender": "male",
       "race": "human",
       "appearance_variant": 2,
-      "facing": "down"
+      "facing": "down",
+      "gone_after": [
+        "mq4_the_market"
+      ]
     },
     {
       "npc_id": "qg_sasha",
@@ -32321,7 +32333,10 @@
       "gender": "male",
       "race": "human",
       "appearance_variant": 9,
-      "facing": "left"
+      "facing": "left",
+      "gone_after": [
+        "mq4_under_bloodhoof"
+      ]
     },
     {
       "npc_id": "et_gate_sergeant",
@@ -35945,6 +35960,9 @@
       "art_of": "na_joel",
       "appears_after": [
         "mq3_take_joel"
+      ],
+      "gone_after": [
+        "mq4_joels_stall"
       ]
     },
     {
@@ -36023,6 +36041,165 @@
       "facing": "down",
       "gone_after": [
         "mq3_take_joel"
+      ]
+    },
+    {
+      "npc_id": "bh_grenna",
+      "name": "War-Captain Grenna Splitjaw",
+      "zone": "bloodhoof_approach",
+      "x": 76,
+      "y": 104,
+      "greeting": "We hold this end of the bridge, and in the morning we take the town. Get some sleep if you can.",
+      "gender": "female",
+      "race": "orc",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_grenna",
+      "appears_after": [
+        "mq3_across"
+      ]
+    },
+    {
+      "npc_id": "bh_torvah",
+      "name": "Torvah Gloomwalker",
+      "zone": "bloodhoof_approach",
+      "x": 86,
+      "y": 104,
+      "greeting": "That's Bloodhoof up there, behind its own wall. I've waited a long time to see it from this close.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 0,
+      "facing": "up",
+      "art_of": "et_torvah",
+      "appears_after": [
+        "mq3_across"
+      ]
+    },
+    {
+      "npc_id": "bh_keiko",
+      "name": "Keiko Arai",
+      "zone": "bloodhoof_approach",
+      "x": 70,
+      "y": 108,
+      "greeting": "I dreamt about these walls for a week before we got here, and they look exactly how I dreamt them.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_keiko",
+      "appears_after": [
+        "mq3_across"
+      ]
+    },
+    {
+      "npc_id": "bh_ottavin",
+      "name": "Engineer Ottavin Serrane",
+      "zone": "bloodhoof_approach",
+      "x": 90,
+      "y": 110,
+      "greeting": "The engine walked itself over the bridge with the army. She's got one more job in her, and then she can rest.",
+      "gender": "male",
+      "race": "aetherian",
+      "appearance_variant": 6,
+      "facing": "up",
+      "art_of": "et_ottavin",
+      "appears_after": [
+        "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_ottavins_last_engine"
+      ]
+    },
+    {
+      "npc_id": "bh_hakan",
+      "name": "Brave-Captain Hakan Duskhorn",
+      "zone": "bloodhoof_approach",
+      "x": 84,
+      "y": 110,
+      "greeting": "My grandmother was born in Bloodhoof. I'm going through that gate first, and nobody here is going to talk me out of it.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 8,
+      "facing": "up",
+      "art_of": "et_hakan",
+      "appears_after": [
+        "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_breach"
+      ]
+    },
+    {
+      "npc_id": "bh_danny",
+      "name": "Danny Whitlock",
+      "zone": "bloodhoof_approach",
+      "x": 72,
+      "y": 109,
+      "greeting": "The letter's up to page six now. I keep it in my pack, in the oilskin, in case the weather turns.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "art_of": "et_danny",
+      "appears_after": [
+        "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_market"
+      ]
+    },
+    {
+      "npc_id": "bh_bertrand",
+      "name": "Brother Bertrand Ashford",
+      "zone": "bloodhoof_approach",
+      "x": 66,
+      "y": 108,
+      "greeting": "The wounded tent's ready, and I've got more bandages than I'd like. Pray we don't need them all.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 3,
+      "facing": "down",
+      "art_of": "et_bertrand",
+      "appears_after": [
+        "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_long_night"
+      ]
+    },
+    {
+      "npc_id": "bh_sasha",
+      "name": "Oleksandr Moroz",
+      "zone": "bloodhoof_approach",
+      "x": 92,
+      "y": 104,
+      "greeting": "Every needle I've got is pointing at the middle of that town. There's something under it that's bigger than the pits.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 9,
+      "facing": "up",
+      "art_of": "qg_sasha",
+      "appears_after": [
+        "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_under_bloodhoof"
+      ]
+    },
+    {
+      "npc_id": "bh_caelith",
+      "name": "Magister Caelith Duskwane",
+      "zone": "bloodhoof_approach",
+      "x": 64,
+      "y": 104,
+      "greeting": "The Grand Magister's door needs an anchor on this side, and the anchor needs that town quiet. I'd be grateful if you'd make it quiet.",
+      "gender": "male",
+      "race": "blood_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_caelith",
+      "appears_after": [
+        "mq3_across"
       ]
     }
   ]
