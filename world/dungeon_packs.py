@@ -48,14 +48,38 @@ def apply_packs(zones):
 PACK_SIZES = (4, 5)
 
 
+_BOSSES = None
+
+
+def _is_boss(name):
+    global _BOSSES
+    if _BOSSES is None:
+        try:
+            with open(os.path.join(os.path.dirname(PACKS_PATH), "..", "creatures", "creatures.json"),
+                      encoding="utf-8") as f:
+                cre = json.load(f)
+            cre = cre.get("creatures") or cre
+            _BOSSES = {n for n, d in cre.items() if isinstance(d, dict) and d.get("is_boss")}
+        except (OSError, ValueError):
+            _BOSSES = set()
+    return name in _BOSSES
+
+
 def pad_packs(zone, packs, avoid=(), sizes=PACK_SIZES):
     """Fill each authored pack to four or five (alternating), adding more of the pack's own kinds
     on open floor beside it. packs: [[(x, y, name, level), ...], ...]. avoid: tiles (portals,
-    bosses) nobody may stand within five of. Deterministic. Returns the padded packs."""
+    bosses) nobody may stand within five of. Deterministic. Returns the padded packs.
+
+    A PACK WITH A BOSS IN IT IS A BOSS FIGHT, left as authored (5 Dec 2026, the dungeon screen,
+    tools/sim_dungeon_runs.py): padding copies the pack's own members, so Gurbashi Arena's Rakjan the
+    Ribcracker and his handler became two Rakjans and two Jin'shas, and no party won it."""
     taken = {(x, y) for p in packs for (x, y, _n, _l) in p}
     out = []
     for i, pack in enumerate(packs):
         pack = list(pack)
+        if any(_is_boss(m[2]) for m in pack):
+            out.append(pack)
+            continue
         want = max(len(pack), sizes[i % len(sizes)])
         cx = round(sum(m[0] for m in pack) / len(pack))
         cy = round(sum(m[1] for m in pack) / len(pack))

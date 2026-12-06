@@ -33,14 +33,16 @@ DRINKING = (
     "Sit tight a second, I'm topping up.",
     "That one cost me. Drinking now.",
 )
+#: every one of these says, without saying "mana", what the water was for (Kyle: "Indicate that it's a mana issue too,
+#: subtly...since water/drinks are for mana")
 NOTHING_TO_DRINK = (
     "I'm nearly out of mana, and there's nothing in the bags to drink.",
-    "We're out of water. I can't keep this up for long.",
-    "No water left? Then don't expect much from me next pull.",
-    "Somebody buy water next time we're in town. I'm running dry.",
-    "I could've sworn I packed water. Apparently not.",
-    "Who was meant to bring the drinks? Because it wasn't me. ...Fine, it might've been me.",
-    "We forgot the water, didn't we.",
+    "We're out of water. My spells won't keep this up for long.",
+    "No water left? Then don't expect much magic from me next pull.",
+    "Somebody buy water next time we're in town. I'm casting on empty.",
+    "I could've sworn I packed water. My mana could've sworn it too.",
+    "Who was meant to bring the drinks? Because it wasn't me. ...Fine, it might've been me. Either way, I'm running dry.",
+    "We forgot the water, didn't we. Hope nobody needs a big spell soon.",
 )
 
 #: Their own words for it, for recruits who have them (Kyle: "Show some of my husband's complaint about no water etc").
@@ -50,33 +52,34 @@ VOICED = {
         "drinking": ("Give me a minute. When a pump runs dry, you stop and prime it.",
                      "Sit down a moment. Drink something yourself too. Have you eaten?",
                      "Pressure's low. Two minutes and I'm back to working order."),
-        "dry": ("Fourteen years keeping water running for a city, and I didn't pack one flask. Don't tell anyone.",
-                "We're out of water. Next town, I'm buying enough for all of us, and I'm counting it.",
-                "No water left. I'll check the bags before we leave next time. You check them too."),
+        "dry": ("Fourteen years keeping water running for a city, and I didn't pack one flask. The casters are running "
+                "dry, and it's my fault. Don't tell anyone.",
+                "We're out of water. No water, no spells. Next town, I'm buying enough for all of us, and counting it.",
+                "No water left, and the healer's pressure is dropping. I'll check the bags before we leave next time."),
     },
     "faris_shaman": {       # gentle, slow, talks to water as if it's a person
         "drinking": ("A moment. Water first, then we go.",
                      "Sit with me a little. The next ones will wait for us.",
                      "Shh. Let me drink. The water's been patient with me, so I'll be patient too."),
-        "dry": ("The bags are dry, habibi. Next river we pass, I'll ask it nicely for some.",
-                "We forgot the water. It's alright. Inshallah the next town has a good well.",
-                "Nothing left to drink. Yalla, then, let's not take long."),
+        "dry": ("The bags are dry, habibi, and so am I. My healing won't last. Next river we pass, I'll ask it nicely.",
+                "We forgot the water. It's alright. Inshallah the next town has a good well, before my spirits run out.",
+                "Nothing left to drink, and the spirits answer slower when I'm thirsty. Yalla, let's not take long."),
     },
     "kourosh_mage": {       # actuary: odds on everything, cheerfully
         "drinking": ("Give me a minute. My odds improve considerably after a drink.",
                      "Drinking. Each sip moves the next pull about four percent in our favour.",
                      "One moment, jan. I'd rather not cast on credit."),
-        "dry": ("No water. I'd put the next pull at sixty percent, and I'm being generous.",
-                "We've forgotten the water. Someone always does, statistically. I'd just hoped it wouldn't be all of us.",
+        "dry": ("No water, and my mana's at a figure I'd rather not say. I'd put the next pull at sixty percent.",
+                "We've forgotten the water. Someone always does, statistically. My spellbook is taking it personally.",
                 "The bags are empty, jan. I'll be casting on hope, which has a poor track record."),
     },
     "kesten_the_catalogued": {   # exact numbers, slightly formal, never "about"
         "drinking": ("One moment. I'm at thirty-one percent, and I'd like to be at a hundred.",
                      "I'll be twenty seconds. Please don't pull anything.",
                      "Drinking. I'll tell you when I'm ready, not before."),
-        "dry": ("There's no water in the bags. I counted twice.",
-                "We have no drink left. None. I've noted it for the next town.",
-                "No water. I'd write it down, but I'd rather someone simply bought some."),
+        "dry": ("There's no water in the bags. I counted twice. My runes will last nine more casts, perhaps ten.",
+                "We have no drink left. None. I've noted it for the next town, beside my mana, which is also low.",
+                "No water. I'd write it down, but I'd rather someone simply bought some before my glyphs go dark."),
     },
 }
 
