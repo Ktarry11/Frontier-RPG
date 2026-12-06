@@ -113,9 +113,26 @@ it as supernatural organic corruption, the way Mulgore's sheets already do.
 11. *What Doesn't Stay Dead* (Merrit, for Sylvanas): Merrit wants to know why the five come back as themselves.
     Bring him a stitched demon's heart to compare. He doesn't find out. (Lore-light: no answer, ever.)
 12. *Joel* (THE FIRST CHOICE, in the cave): Joel begs to come with you while the others are at the fire.
-    **Take him** (he's at the Eclipsed Taurajo pyres with Bertrand afterwards; he can't sleep, he won't eat meat, and
-    he hides bread; Pale Flame rep) or **leave him** (he stays in the cave and keeps
+    **Take him** (he's at the Eclipsed Taurajo pyres with Bertrand afterwards; he can't sleep and he hides bread;
+    Pale Flame rep; and see **Joel and the sutler** below) or **leave him** (he stays in the cave and keeps
     asking; Ruth's line about him changes; Liquidator rep). Deaths stay fixed either way.
+
+**Joel and the sutler** (only if you took Joel; Kyle, 5 Dec 2026: "if you save him....i want him to suggest eating a
+vendor, stealing his stuff, now selling it")
+- **Rizzik Coinhook**, a goblin sutler, follows the army into Eclipsed Taurajo in Act 3 and sets up a stall by the
+  supply wagons. He sells sundries, curios and odds and ends at three times what they're worth, and the soldiers hate
+  him. (He's there whichever way the choice went.)
+- **The suggestion** (a short talk with Joel at the pyres, late in Act 3): Joel's been watching Rizzik. He says nobody
+  in camp would miss him, and that he's the only thing in Eclipsed Taurajo that isn't skin and bone. He laughs, and
+  then he doesn't. Whatever you answer, he says "I'm joking" twice.
+- **Act 4, before Bloodhoof:** Rizzik is gone. Hela says he packed up for Ratchet in the night and didn't settle his
+  tab. Joel is at Rizzik's stall in Rizzik's coat, which is far too big for him, selling Rizzik's stock at fair
+  prices. He's also selling one thing Rizzik never had: **"House Jerky"**, the stall's own recipe, very good, and he
+  won't say what's in it. He sells it cheaply, and he never eats any himself.
+- Nobody says what happened. Hela thinks Rizzik ran out on his tab. Bertrand looks at the jerky for a long time and
+  doesn't buy any. Merrit buys some, for study.
+- **If you left Joel in the cave**, Rizzik keeps his stall and his prices for the rest of the zone.
+- Joel's stall moves to Bloodhoof once the bastion opens, if you took him.
 
 **The pits**
 13. *What Sylvorin Can't Heal* (Sylvorin, for Aelyra): the ground at the pits rejects the seed he plants. Bring back
