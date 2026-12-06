@@ -61,7 +61,9 @@ def main():
             loose = [m for m in flat if (m[0], m[1]) not in in_packs]
             if loose:
                 problems.append(f"{len(loose)} trash mobs outside any pack")
-            short = sorted(len(p) for p in packs if len(p) < smallest)
+            # a pack with a boss in it is a boss fight, left as authored (world/dungeon_packs.pad_packs, 5 Dec 2026)
+            from world.dungeon_packs import _is_boss
+            short = sorted(len(p) for p in packs if len(p) < smallest and not any(_is_boss(m[2]) for m in p))
             if len(short) > 1 or (short and short[0] < smallest - 1):
                 problems.append(f"packs under {smallest}: sizes {short}")
         if problems:

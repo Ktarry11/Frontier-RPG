@@ -990,7 +990,8 @@ class BrotherCorwinAshe(Encounter):
 @boss("Scarlet Commander Mograine")
 class ScarletCommanderMograine(Encounter):
     OWNS = ("Divine Shield", "Consecration")
-    NORMAL = {"cons": 0.06, "cons_every": 4}
+    # kit_health on normal for the pair (5 Dec 2026, the dungeon screen): with Whitemane at once, careless 0/8, smart 3/8
+    NORMAL = {"cons": 0.06, "cons_every": 4, "kit_health": 0.7, "kit_damage": 0.7}
     HEROIC = {"cons": 0.13, "cons_every": 3}
     ATLAS = (
         ('Divine Shield', 'At 50% health, takes no damage for 2 turns.'),
@@ -1029,7 +1030,7 @@ class ScarletCommanderMograine(Encounter):
 @boss("High Inquisitor Whitemane")
 class HighInquisitorWhitemane(Encounter):
     OWNS = ("Deep Sleep", "Arise, My Champion", "Scarlet Resurrection")
-    NORMAL = {"every": 5, "sleep": 1, "count": 2, "champ_hp": 0.25, "res": 0.15, "kit_damage": 0.85}
+    NORMAL = {"every": 5, "sleep": 1, "count": 2, "champ_hp": 0.25, "res": 0.15, "kit_damage": 0.65, "kit_health": 0.7}
     HEROIC = {"every": 5, "sleep": 1, "count": 5, "champ_hp": 0.3, "res": 0.2, "kit_damage": 0.75}
     ATLAS = (
         ('Deep Sleep', 'Every {v:every} turns, a 2-turn cast. Puts {v:count} party members to sleep for {turns:sleep}.'),

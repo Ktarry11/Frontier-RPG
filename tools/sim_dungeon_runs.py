@@ -15,9 +15,11 @@ tick_out_of_combat_regen, 0.1 s a tile). Between pulls the dead are raised at a 
 A wipe ends the run there.
 
 TWO PARTIES.
-  chain    walks straight into the next pull (recruits never eat or drink on their own).
-  rests    eats and drinks back to full whenever anyone is under 60% health or a mana user under 60% mana: what a
-           player does who feeds the party from the bags.
+  chain    walks straight into the next pull. Since 5 Dec 2026 recruits drink for themselves under 40% mana
+           (world/recruit_upkeep.py): the best vendor drink of their level, for only as long as the walk and the
+           looting take (LOOT_SECONDS), since the next pull breaks it. The player's character (the tank) doesn't.
+  rests    eats and drinks back to full whenever anyone is under 60% health or a mana user under 60% mana, and always
+           before a boss: what a player does who feeds the party from the bags (F and Q).
 Both play carelessly in the fight itself (sim_viability POLICY careless): this measures the dungeon, not the tactics.
 
 REPORTED per dungeon and party: runs cleared, where wipes happened, the healer's mana walking into each boss, and the
@@ -40,7 +42,15 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 SECONDS_PER_TILE = 0.1
-REST_BELOW = 0.6
+LOOT_SECONDS = 8.0
+RECRUIT_DRINK_BELOW = 0.40
+#: the vendor drinks (data/consumables), (level, mana restored, seconds): a recruit drinks the best of its level
+DRINKS = [(1, 420, 20), (10, 736, 22), (20, 1391, 24), (30, 2101, 26), (38, 2861, 30), (46, 3854, 34), (55, 5357, 38)]
+
+
+def drink_for(level):
+    return max((d for d in DRINKS if d[0] <= level), key=lambda d: d[0])
+REST_BELOW = float(os.environ.get("REST_BELOW", 0.6))
 RAISE_AT = 0.25
 
 
@@ -166,6 +176,17 @@ def main():
                             pass
                         carried[id(c)] = (c.current_health / max(1, c.health),
                                           c.current_mana / max(1, c.mana) if getattr(c, "mana", 0) else 1.0)
+                    if party_kind == "chain":
+                        _lv, amount, secs = drink_for(top)
+                        for c in chars[1:]:
+                            hp, mp = carried[id(c)]
+                            if hp > 0 and getattr(c, "mana", 0) and mp < RECRUIT_DRINK_BELOW:
+                                got = amount / secs * min(secs, tiles * SECONDS_PER_TILE + LOOT_SECONDS)
+                                carried[id(c)] = (hp, min(1.0, mp + got / c.mana))
+                    if party_kind == "rests" and sp.is_boss:
+                        for c in chars:
+                            if carried[id(c)][0] > 0:
+                                carried[id(c)] = (1.0, 1.0)
                     if party_kind == "rests":
                         def low(x):
                             hp, mp = carried[id(x)]

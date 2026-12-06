@@ -437,7 +437,9 @@ class TunnelKingRuzzak(B4):
 
 @boss("Royal Consort Zhir'ak")
 class RoyalConsortZhirak(B4):
-    KIT = (0.85, 1.4)
+    # kit_health on normal: fought together, the pair ran 36-42 actions each (Kyle's cap is 15-20, 5 Dec 2026)
+    NORMAL = {"kit_health": 0.42}
+    KIT = (1.0, 1.4)
     MECHS = [M("blow", "Consort's Verdict", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
                answer="defensive cooldown"),
              M("wall", "Living Wall", every=(6, 6), power=(-0.5, -0.5), turns=2)]
@@ -445,7 +447,9 @@ class RoyalConsortZhirak(B4):
 
 @boss("Hive-Mother Ahn'thera")
 class HiveMotherAhnthera(B4):
-    KIT = (0.6, 0.85)
+    # kit_health on normal: fought together, the pair ran 36-42 actions each (Kyle's cap is 15-20, 5 Dec 2026)
+    NORMAL = {"kit_health": 0.42}
+    KIT = (0.75, 0.85)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("\"Guard your queen!\" The royal guard pours out of the brood cells.",
                    "The hive's song rises to a scream. It will not end.")
