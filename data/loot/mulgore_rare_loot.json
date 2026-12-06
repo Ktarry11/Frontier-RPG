@@ -524,6 +524,156 @@
    "item_id": "mr_halfmade_pendant"
   }
  ],
+ "Kyle the Frenzied": [
+  {
+   "name": "Kyle's Collar",
+   "slot": "neck",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "Worn leather, with a little brass tag that still says KYLE.",
+   "primary_stats": {
+    "agility": 21,
+    "stamina": 21
+   },
+   "secondary_stats": {},
+   "stat_template": "agi_physical",
+   "item_id": "mr_kyle_s_collar"
+  },
+  {
+   "name": "Lakeshore Fetching Gloves",
+   "slot": "hands",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "Chewed at the fingertips, lovingly.",
+   "primary_stats": {
+    "agility": 19,
+    "intellect": 19
+   },
+   "secondary_stats": {
+    "attack_power": 21.6
+   },
+   "armor_type": "mail",
+   "armor_value": 309,
+   "stat_template": "agi_physical",
+   "item_id": "mr_lakeshore_fetching_gloves"
+  },
+  {
+   "name": "Ahab's Wide-Brimmed Hat",
+   "slot": "head",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "He waited by it for three years.",
+   "primary_stats": {
+    "intellect": 29,
+    "spirit": 29
+   },
+   "secondary_stats": {},
+   "armor_type": "leather",
+   "armor_value": 236,
+   "stat_template": "spi_healer",
+   "item_id": "mr_ahab_s_wide_brimmed_hat"
+  },
+  {
+   "name": "Good Boy's Chew-Stick",
+   "slot": "main_hand",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "It's a very big stick.",
+   "weapon_type": "mace_1h",
+   "primary_stats": {
+    "strength": 29,
+    "stamina": 29
+   },
+   "secondary_stats": {},
+   "weapon_damage_min": 144,
+   "weapon_damage_max": 195,
+   "attack_speed": 2.6,
+   "stat_template": "str_physical",
+   "item_id": "mr_good_boy_s_chew_stick"
+  }
+ ],
+ "The Breach-Born": [
+  {
+   "name": "Breach-Born Doorsplitter",
+   "slot": "main_hand",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "It came through the door with it.",
+   "weapon_type": "axe_2h",
+   "primary_stats": {
+    "strength": 50,
+    "stamina": 66
+   },
+   "secondary_stats": {
+    "defense_rating": 39
+   },
+   "weapon_damage_min": 195,
+   "weapon_damage_max": 263,
+   "attack_speed": 3.6,
+   "stat_template": "str_physical",
+   "item_id": "mr_breach_born_doorsplitter"
+  },
+  {
+   "name": "Threshold Silk Robe",
+   "slot": "chest",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "It shimmers like the door does.",
+   "primary_stats": {
+    "intellect": 34
+   },
+   "secondary_stats": {
+    "spell_power": 39.0,
+    "crit_chance_spell": 10.4
+   },
+   "armor_type": "cloth",
+   "armor_value": 139,
+   "stat_template": "int_caster",
+   "item_id": "mr_threshold_silk_robe"
+  },
+  {
+   "name": "Light-Hungry Grips",
+   "slot": "hands",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "They lean toward any lamp.",
+   "primary_stats": {
+    "stamina": 20,
+    "intellect": 20
+   },
+   "secondary_stats": {
+    "healing_power": 21.6
+   },
+   "armor_type": "leather",
+   "armor_value": 193,
+   "stat_template": "spi_healer",
+   "item_id": "mr_light_hungry_grips"
+  },
+  {
+   "name": "Conclave Doorwarden's Band",
+   "slot": "ring",
+   "item_level": 66,
+   "rarity": "rare",
+   "required_level": 60,
+   "flavor_text": "Paid out to whoever held the door.",
+   "primary_stats": {
+    "stamina": 27
+   },
+   "secondary_stats": {
+    "defense_rating": 11.5,
+    "dodge_rating": 7.9
+   },
+   "stat_template": "str_physical",
+   "item_id": "mr_conclave_doorwarden_s_band"
+  }
+ ],
  "The Pit-Warden": [
   {
    "name": "Pit-Warden's Seal-Breaker",

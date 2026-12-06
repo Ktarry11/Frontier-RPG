@@ -216,6 +216,16 @@ RARES = {
         ("Unfinished Flesh-Weave Robe", "chest", "of the Sorcerer", ("a", "cloth"), "Some threads aren't thread."),
         ("Pit-Grown Grips", "hands", "of the Monkey", ("a", "leather"), "There are too many fingers' worth."),
         ("Halfmade Pendant", "neck", "of the Physician", None, "Half a shape, and it won't finish.")],
+    "Kyle the Frenzied": [
+        ("Kyle's Collar", "neck", "of the Monkey", None, "Worn leather, with a little brass tag that still says KYLE."),
+        ("Lakeshore Fetching Gloves", "hands", "of the Hunt", ("a", "mail"), "Chewed at the fingertips, lovingly."),
+        ("Ahab's Wide-Brimmed Hat", "head", "of the Owl", ("a", "leather"), "He waited by it for three years."),
+        ("Good Boy's Chew-Stick", "main_hand", "of the Bear", ("w", "mace_1h"), "It's a very big stick.")],
+    "The Breach-Born": [
+        ("Breach-Born Doorsplitter", "main_hand", "of the Champion", ("w", "axe_2h"), "It came through the door with it."),
+        ("Threshold Silk Robe", "chest", "of the Invoker", ("a", "cloth"), "It shimmers like the door does."),
+        ("Light-Hungry Grips", "hands", "of the Physician", ("a", "leather"), "They lean toward any lamp."),
+        ("Conclave Doorwarden's Band", "ring", "of the Defender", None, "Paid out to whoever held the door.")],
     "The Pit-Warden": [
         ("Pit-Warden's Seal-Breaker", "main_hand", "of the Bear", ("w", "mace_2h"), "It's been battered on iron."),
         ("Warden's Iron Cage-Plate", "chest", "of the Defender", ("a", "plate"), "Barred, like a cage."),

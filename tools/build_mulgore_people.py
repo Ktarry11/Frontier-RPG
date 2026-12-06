@@ -32,7 +32,7 @@ from world.zone_keys import zone_key  # noqa: E402
 M, F = "male", "female"
 MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH}
 
-SERVICES = {"et_innkeeper": ["inn"]}
+SERVICES = {"et_innkeeper": ["inn"], "bt_kauth": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
 #: trainers stand along the crafters' row, each at their own station (Kyle, 5 Dec 2026), in the pairs the rest of the
 #: game uses.
@@ -59,6 +59,9 @@ ART_OF = {
     "bh_grenna": "et_grenna", "bh_torvah": "et_torvah", "bh_keiko": "et_keiko", "bh_ottavin": "et_ottavin",
     "bh_hakan": "et_hakan", "bh_danny": "et_danny", "bh_bertrand": "et_bertrand", "bh_sasha": "qg_sasha",
     "bh_caelith": "et_caelith",
+    # Act 5's hub: the same people again, moved into Bloodhoof's streets
+    "bt_grenna": "et_grenna", "bt_torvah": "et_torvah", "bt_keiko": "et_keiko", "bt_caelith": "et_caelith",
+    "bt_merrit": "et_merrit", "bt_sylvorin": "et_sylvorin", "bt_thrall": "org_thrall", "bt_halyna": "dw_halyna",
 }
 
 #: SOME OF THE CAMP CAME WITH IT (Kyle, 2 Dec 2026: "Ensure camp T and eclipsed T have same named vendors when
@@ -80,6 +83,17 @@ VENDORS = {
                   "Everything's for sale, friend, and everything's in stock, which is more than Hela can say. Prices "
                   "are prices. You want cheap, go and queue behind forty grunts at the quartermaster's."),
 }
+# Act 5's choice (docs/mulgore_act5_plan.md): whoever you reached brings their trade to Bloodhoof
+VENDORS["bt_well_elder"] = (
+    "bloodhoof", "Elder Maha Winterhoof", "tauren", F, 6, "down", 60, False,
+    ["beast_lure_greater", "meal_ember_glazed_ribs", "drink_starfall_wine", "healing_potion_sovereign"],
+    "The Winterhoof well kept us alive for three years, and you kept us alive for one more night. The young ones "
+    "tend the kodo now, and what we hunt, we sell fair.")
+VENDORS["bt_crew_foreman"] = (
+    "bloodhoof", "Foreman Dale Okonkwo", "human", M, 3, "down", 60, False,
+    ["kit_field_repair", "whetstone", "mana_potion_sovereign", "healing_potion_sovereign"],
+    "We built Ottavin's bridge, and now we're building this town, one beam at a time. If it's broken, bring it here, "
+    "and we'll fix it for less than the goblins charge.")
 VENDORS["na_joel_coat"] = (
     "camp", "Joel Varga", "human", M, 0, "down", 60, False,
     ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone", "meal_ember_glazed_ribs",
@@ -90,7 +104,9 @@ VENDORS["na_joel_coat"] = (
 #: and Joel has the stall, in Rizzik's coat (his own art, assets/npcs/leaders/na_joel_coat).
 VENDOR_EXTRA = {"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"],
                               "gone_after": ["mq4_joels_stall"]},
-                "na_joel_coat": {"appears_after": ["mq4_joels_stall"]}}
+                "na_joel_coat": {"appears_after": ["mq4_joels_stall"]},
+                "bt_well_elder": {"appears_after": ["mq5_the_well_fire"]},
+                "bt_crew_foreman": {"appears_after": ["mq5_the_ledge_fire"]}}
 
 #: npc_id -> (map, name, race, gender, variant, facing, greeting)
 AMBIENT = {
@@ -286,6 +302,89 @@ AMBIENT = {
     "bh_caelith": ("bloodhoof", "Magister Caelith Duskwane", "blood_elf", M, 0, "down",
                    "The Grand Magister's door needs an anchor on this side, and the anchor needs that town quiet. I'd "
                    "be grateful if you'd make it quiet."),
+    # ---------------------------------------------------------------- Act 5 (docs/mulgore_act5_plan.md)
+    # the hub: the leaders' seconds in Bloodhoof's streets once the count's been read
+    "bt_grenna": ("bloodhoof", "War-Captain Grenna Splitjaw", "orc", F, 0, "down",
+                  "This town's ours, and it's going to stay ours. Now we fill it with the people who should be in it."),
+    "bt_torvah": ("bloodhoof", "Torvah Gloomwalker", "tauren", M, 0, "down",
+                  "Every lodge that's lit tonight is one more than last night. Keep bringing them home."),
+    "bt_keiko": ("bloodhoof", "Keiko Arai", "human", F, 0, "down",
+                 "I dream about the fires now, every night, and every night there's one I don't reach in time."),
+    "bt_caelith": ("bloodhoof", "Magister Caelith Duskwane", "blood_elf", M, 0, "down",
+                   "The door's holding, and it's holding better than I promised. Moroz would have hated how smug I am."),
+    "bt_merrit": ("bloodhoof", "Apothecary Merrit Vossel", "forsaken", M, 0, "down",
+                  "The jerky was exactly what I feared. I've decided not to tell anyone, and I'd advise you to do the "
+                  "same."),
+    "bt_sylvorin": ("bloodhoof", "Sylvorin Mossmantle", "night_elf", M, 0, "down",
+                    "The grass inside the wall is coming back green. It's slow, and it's the best thing I've seen in "
+                    "Mulgore."),
+    "bt_thrall": ("bloodhoof", "Thrall", "orc", M, 0, "down",
+                  "Four armies came this way, and this is the first one that stopped to build something. That's what "
+                  "will take the bluffs."),
+    "bt_halyna": ("bloodhoof", "Chief Liquidator Halyna Bondar", "human", F, 4, "down",
+                  "My crew's down a chief, and I'm down the best man I ever hired. We keep working. He'd be furious "
+                  "if we didn't."),
+    # the people you bring home: where they're found, and where they settle
+    "qg_kauth": ("ground", "Innkeeper Kauth", "tauren", M, 5, "down",
+                 "Keep your voice down, the little ones are finally asleep. Three years I've fed them on whatever I "
+                 "could catch."),
+    "bt_kauth": ("bloodhoof", "Innkeeper Kauth", "tauren", M, 5, "down",
+                 "The west longhouse is an inn again, and the fire's lit. Sit down, eat something, and I'll find you "
+                 "a bed."),
+    "qg_narm": ("ground", "Narm Skychaser", "tauren", M, 7, "down",
+                "Don't touch the totem, and don't ask me to let go of it. If I let go, every grave at Red Rocks opens."),
+    "bt_narm": ("bloodhoof", "Narm Skychaser", "tauren", M, 7, "down",
+                "The spirits at Red Rocks are quiet, and my hands have stopped shaking. If you fall out there, they'll "
+                "send you back here to me."),
+    "na_osei": ("narache", "Dr. Amara Osei", "human", F, 2, "down",
+                "I was an emergency doctor in Accra, and I've done more surgery out of this wagon than I ever did "
+                "there. Hold this, please, and press hard."),
+    "et_osei": ("camp", "Dr. Amara Osei", "human", F, 2, "down",
+                "The field hospital's open, and it's never empty. Wash your hands before you come in, and don't touch "
+                "anything that's labelled."),
+    # Bloodhoof's townsfolk, by wave: the first when Kauth's inn opens, the second when the town's standing
+    "bt_folk_1": ("bloodhoof", "Mother Ashwind", "tauren", F, 1, "down",
+                  "My grandchildren slept under a roof last night for the first time in three years. They wouldn't "
+                  "stop talking about it."),
+    "bt_folk_2": ("bloodhoof", "Brave Tallgrass", "tauren", M, 2, "down",
+                  "I held a ridge for three years with four other braves. Now there's a wall at my back, and I can "
+                  "sleep."),
+    "bt_folk_3": ("bloodhoof", "Hirsi Stonebull", "tauren", F, 3, "down",
+                  "The lake was clear when I was a girl. Somebody will have to tell my children it was ever blue."),
+    "bt_folk_4": ("bloodhoof", "Old Rain-on-Stone", "tauren", M, 4, "down",
+                  "I'm too old to fight and too stubborn to die. They've given me a broom, and I'm using it."),
+    "bt_folk_5": ("bloodhoof", "Kesa Runningwater", "tauren", F, 5, "down",
+                  "We found the Wildmane well dry and walked to the Winterhoof one. It took us a year to walk four "
+                  "miles."),
+    "bt_folk_6": ("bloodhoof", "Marcus Hale", "human", M, 1, "down",
+                  "I was a postman in Leeds, and I'm a postman here now. Thrall's lot gave me a satchel and a list of "
+                  "names."),
+    "bt_folk_7": ("bloodhoof", "Little Fern", "tauren", F, 6, "down",
+                  "Mister Narm says the spirits are sleeping now, so I'm allowed to play outside the lodge."),
+    "bt_folk_8": ("bloodhoof", "Brave Highcloud", "tauren", M, 6, "down",
+                  "The Horn took me in the day I walked through the gate. I'll go up the bluffs when Torvah does."),
+    "bt_folk_9": ("bloodhoof", "Priya Nair", "human", F, 3, "down",
+                  "I taught maths in Pune. There are eleven children in this town now, and I've started a class in "
+                  "the old council lodge."),
+    "bt_folk_10": ("bloodhoof", "Tunka Earthsong", "tauren", M, 3, "down",
+                   "My hands remember how to carve, even if I forgot for a while. This town needs totems again."),
+    "bt_folk_11": ("bloodhoof", "Gwen Mallory", "human", F, 5, "down",
+                   "I came through the door yesterday from Taurajo. Somebody said there were beds here, and there are."),
+    # Eclipsed Taurajo's refugees, through Velanthe's door once Bloodhoof's streets are clear
+    "et_refugee_1": ("camp", "Weary Brave", "tauren", M, 2, "down",
+                     "I walked out of the Rolling Plains with nothing, and they gave me a blanket and a bowl. I'll "
+                     "carry a spear for anyone who asks."),
+    "et_refugee_2": ("camp", "Hoofless Mother", "tauren", F, 4, "down",
+                     "My son's at the hospital tent with a fever. The doctor says he'll live, and I believe her."),
+    "et_refugee_3": ("camp", "Tomasz Wrona", "human", M, 4, "down",
+                     "I drove a lorry in Gdansk, and now I drive a kodo cart between two camps. It's honestly not so "
+                     "different."),
+    "et_refugee_4": ("camp", "Sabra Longmane", "tauren", F, 1, "down",
+                     "We hid in the wells for three years. It's strange to see the whole sky again, even this one."),
+    "et_refugee_5": ("camp", "Quiet Elder", "tauren", M, 6, "down",
+                     "I don't talk much since the wells. I'm told it's normal, and that I'll talk again when I'm ready."),
+    "et_refugee_6": ("camp", "Bea Lindqvist", "human", F, 2, "down",
+                     "I'm a nurse from Gothenburg. Dr. Osei hired me the minute I came through the door."),
     # THE FIVE in the survivors' cave (tools/handbuilt_mulgore_survivors_cave.py; their own art, MW4). Completely gone,
     # harmless and talkative. Nobody says what's going on; the greetings are the suggestion.
     "na_ruth": ("cave", "Ruth Ekstrom", "human", F, 0, "down",
@@ -312,6 +411,20 @@ APPEARS_AFTER = {
     "et_keiko": ["mq_the_turn"], "et_sylvorin": ["mq_the_turn"], "et_torvah": ["mq2_hesk_thornmaw"],
     "et_joel": ["mq3_take_joel"], "na_ledge_foreman": ["mq3_steel_for_the_ledge"],
 }
+APPEARS_AFTER.update({
+    "qg_kauth": ["mq5_signal_fires"], "bt_kauth": ["mq5_the_long_walk_home"],
+    "qg_narm": ["mq5_signal_fires"], "bt_narm": ["mq5_let_go"],
+    "na_osei": ["mq5_signal_fires"], "et_osei": ["mq5_triage"],
+    "bt_halyna": ["mq4_the_count"],
+})
+for _bt in ("bt_grenna", "bt_torvah", "bt_keiko", "bt_caelith", "bt_merrit", "bt_sylvorin", "bt_thrall"):
+    APPEARS_AFTER[_bt] = ["mq4_the_count"]
+for _i in range(1, 6):
+    APPEARS_AFTER[f"bt_folk_{_i}"] = ["mq5_the_long_walk_home"]       # Bloodhoof, stage 2
+for _i in range(6, 12):
+    APPEARS_AFTER[f"bt_folk_{_i}"] = ["mq5_a_town_standing"]          # Bloodhoof, stage 3
+for _i in range(1, 7):
+    APPEARS_AFTER[f"et_refugee_{_i}"] = ["mq5_a_town_again"]          # Eclipsed Taurajo, stage 2
 for _bh in ("bh_grenna", "bh_torvah", "bh_keiko", "bh_ottavin", "bh_hakan", "bh_danny", "bh_bertrand", "bh_sasha",
             "bh_caelith"):
     APPEARS_AFTER[_bh] = ["mq3_across"]
@@ -323,7 +436,13 @@ GONE_AFTER = {"na_joel": ["mq3_take_joel"], "et_joel": ["mq4_joels_stall"],
               "et_hakan": ["mq4_the_breach"], "bh_hakan": ["mq4_the_breach"],
               "et_danny": ["mq4_the_market"], "bh_danny": ["mq4_the_market"],
               "et_bertrand": ["mq4_the_long_night"], "bh_bertrand": ["mq4_the_long_night"],
-              "qg_sasha": ["mq4_under_bloodhoof"], "bh_sasha": ["mq4_under_bloodhoof"]}
+              "qg_sasha": ["mq4_under_bloodhoof"], "bh_sasha": ["mq4_under_bloodhoof"],
+              # Act 5: Dev's gone from the cave the first time you go back; the bridgehead empties into the town;
+              # the people you bring home leave where you found them
+              "na_dev": ["mq4_the_count"],
+              "qg_kauth": ["mq5_the_long_walk_home"], "qg_narm": ["mq5_let_go"], "na_osei": ["mq5_triage"]}
+for _bh in ("bh_grenna", "bh_torvah", "bh_keiko", "bh_caelith"):
+    GONE_AFTER[_bh] = ["mq4_the_count"]
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 

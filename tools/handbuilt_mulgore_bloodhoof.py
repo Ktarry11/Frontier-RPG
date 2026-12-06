@@ -137,6 +137,14 @@ NPC_POSITIONS = {
     "bh_grenna": (76, 104), "bh_torvah": (86, 104), "bh_keiko": (70, 108), "bh_ottavin": (90, 110),
     "bh_hakan": (84, 110), "bh_danny": (72, 109), "bh_bertrand": (66, 108), "bh_sasha": (92, 104),
     "bh_caelith": (64, 104),
+    # ---- Act 5 (docs/mulgore_act5_plan.md): Bloodhoof is the hub. The leaders' seconds move into the town once the
+    # count's been read, the people you bring home take up their places, and the townsfolk come in by waves.
+    "bt_grenna": (70, 44), "bt_torvah": (76, 38), "bt_keiko": (84, 52), "bt_caelith": (90, 48),
+    "bt_merrit": (63, 48), "bt_sylvorin": (96, 44), "bt_thrall": (86, 38), "bt_halyna": (100, 50),
+    "bt_kauth": (66, 56), "bt_narm": (92, 56), "bt_well_elder": (80, 58), "bt_crew_foreman": (88, 62),
+    "bt_folk_1": (60, 42), "bt_folk_2": (78, 52), "bt_folk_3": (82, 44), "bt_folk_4": (94, 39), "bt_folk_5": (66, 36),
+    "bt_folk_6": (98, 58), "bt_folk_7": (74, 64), "bt_folk_8": (86, 65), "bt_folk_9": (62, 60),
+    "bt_folk_10": (104, 46), "bt_folk_11": (56, 50),
 }
 
 
@@ -278,6 +286,21 @@ def _palisade_ring():
     return out
 
 
+#: the quest that finishes each of Bloodhoof's stages (docs/mulgore_act5_plan.md)
+STAGES = {2: "mq5_the_long_walk_home", 3: "mq5_a_town_standing"}
+#: what each ruin is rebuilt as: the tauren town kit, reused
+REBUILT = {"bh_grown_lodge": BLD + "tau_hearth_lodge.png", "bh_burnt_yurt": BLD + "tau_yurt.png",
+           "bh_market_stall": BLD + "tau_trading_post.png"}
+
+
+def _rebuild(L, quest_id, sprite):
+    """The landmark just placed swaps to its rebuilt self once quest_id is done (ui/tilemap_renderer's after_quest)."""
+    lm = L.z.landmarks[-1] if L.z.landmarks else None
+    if lm is not None and not lm.get("after_quest"):
+        lm["after_quest"] = quest_id
+        lm["after_sprite"] = sprite
+
+
 def dress(L):
     def B(name, x, y, h, **kw):
         d, n = _bh(name)
@@ -304,12 +327,19 @@ def dress(L):
     for dx in (-6, 6):
         B("bh_fire_basket", HALL[0] + dx, HALL[1] + 8, 4, solid="core", nudge=2)
     # ---- the town: lodges and yurts round the middle, the market on the west side
-    for (x, y), n in zip([(64, 38), (96, 36), (100, 54), (60, 60), (98, 62), (70, 32), (92, 32)],
-                         ("bh_grown_lodge", "bh_grown_lodge", "bh_burnt_yurt", "bh_burnt_yurt", "bh_grown_lodge",
-                          "bh_burnt_yurt", "bh_burnt_yurt")):
-        B(n, x, y, 6, solid="core", nudge=3)
+    #      THE TOWN BUILDS UP (Kyle, 6 Dec 2026: "Keep in mind bloodhoof and Eclipsed T builds up as we do it";
+    #      docs/mulgore_act5_plan.md, The town stages). Each ruin is rebuilt as the tauren town kit we already have
+    #      (assets/buildings/tau_*, whole and clean) when its stage's quest is done: the west side when Kauth's inn
+    #      opens (stage 2), the east side and the market when the town's standing (stage 3).
+    for (x, y), n, stage in zip([(64, 38), (96, 36), (100, 54), (60, 60), (98, 62), (70, 32), (92, 32)],
+                                ("bh_grown_lodge", "bh_grown_lodge", "bh_burnt_yurt", "bh_burnt_yurt",
+                                 "bh_grown_lodge", "bh_burnt_yurt", "bh_burnt_yurt"),
+                                (2, 3, 3, 2, 3, 2, 3)):
+        if B(n, x, y, 6, solid="core", nudge=3):
+            _rebuild(L, STAGES[stage], REBUILT[n])
     for (x, y) in [(MARKET[0] - 4, MARKET[1] - 3), (MARKET[0] + 4, MARKET[1] - 3), (MARKET[0] - 4, MARKET[1] + 4)]:
-        B("bh_market_stall", x, y, 5, solid="core", nudge=2)
+        if B("bh_market_stall", x, y, 5, solid="core", nudge=2):
+            _rebuild(L, STAGES[3], REBUILT["bh_market_stall"])
     B("bh_market_cart", MARKET[0] + 5, MARKET[1] + 5, 4, solid="core", nudge=2)
     # ---- the totem, split, and the way down beside it
     B("bh_split_totem", TOTEM[0], TOTEM[1], 9, solid="core", nudge=1)

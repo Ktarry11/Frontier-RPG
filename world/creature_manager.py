@@ -107,7 +107,13 @@ class CreatureManager:
         if zone_name not in self.encounters or not subzone_name:
             return False
         sz = self.encounters[zone_name].get("subzones", {}).get(subzone_name)
-        return bool(sz and sz.get("safe"))
+        if not sz:
+            return False
+        if sz.get("safe"):
+            return True
+        # A PLACE THE STORY MAKES SAFE (Mulgore's Act 5: Bloodhoof's streets once the last demons are cleared out)
+        after = sz.get("safe_after_quest")
+        return bool(after and after in self._completed_ids())
 
     def get_encounter_table(self, zone_name, location_type="open_zone", subzone_name=None):
         """The table as authored (_authored_table), then THE WORLD AS THE STORY LEFT IT: a creature can wait on a

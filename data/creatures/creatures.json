@@ -27977,6 +27977,37 @@
         "health": 1.0,
         "damage": 7.14
       }
+    },
+    "Kyle the Frenzied": {
+      "template": "beast_fast",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "bh_rare_kyle_the_frenzied",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 19.0
+      }
+    },
+    "The Breach-Born": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "bh_rare_breach_born",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "needs_quest": "mq5_hold_the_door",
+      "tune": {
+        "health": 1.0,
+        "damage": 10.9
+      }
     }
   }
 }

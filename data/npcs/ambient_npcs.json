@@ -36002,7 +36002,10 @@
       "gender": "male",
       "race": "human",
       "appearance_variant": 0,
-      "facing": "down"
+      "facing": "down",
+      "gone_after": [
+        "mq4_the_count"
+      ]
     },
     {
       "npc_id": "na_augie",
@@ -36057,6 +36060,9 @@
       "art_of": "et_grenna",
       "appears_after": [
         "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_count"
       ]
     },
     {
@@ -36073,6 +36079,9 @@
       "art_of": "et_torvah",
       "appears_after": [
         "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_count"
       ]
     },
     {
@@ -36089,6 +36098,9 @@
       "art_of": "et_keiko",
       "appears_after": [
         "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_count"
       ]
     },
     {
@@ -36200,6 +36212,491 @@
       "art_of": "et_caelith",
       "appears_after": [
         "mq3_across"
+      ],
+      "gone_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_grenna",
+      "name": "War-Captain Grenna Splitjaw",
+      "zone": "bloodhoof_approach",
+      "x": 70,
+      "y": 44,
+      "greeting": "This town's ours, and it's going to stay ours. Now we fill it with the people who should be in it.",
+      "gender": "female",
+      "race": "orc",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_grenna",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_torvah",
+      "name": "Torvah Gloomwalker",
+      "zone": "bloodhoof_approach",
+      "x": 76,
+      "y": 38,
+      "greeting": "Every lodge that's lit tonight is one more than last night. Keep bringing them home.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_torvah",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_keiko",
+      "name": "Keiko Arai",
+      "zone": "bloodhoof_approach",
+      "x": 84,
+      "y": 52,
+      "greeting": "I dream about the fires now, every night, and every night there's one I don't reach in time.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_keiko",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_caelith",
+      "name": "Magister Caelith Duskwane",
+      "zone": "bloodhoof_approach",
+      "x": 90,
+      "y": 48,
+      "greeting": "The door's holding, and it's holding better than I promised. Moroz would have hated how smug I am.",
+      "gender": "male",
+      "race": "blood_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_caelith",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_merrit",
+      "name": "Apothecary Merrit Vossel",
+      "zone": "bloodhoof_approach",
+      "x": 63,
+      "y": 48,
+      "greeting": "The jerky was exactly what I feared. I've decided not to tell anyone, and I'd advise you to do the same.",
+      "gender": "male",
+      "race": "forsaken",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_merrit",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_sylvorin",
+      "name": "Sylvorin Mossmantle",
+      "zone": "bloodhoof_approach",
+      "x": 96,
+      "y": 44,
+      "greeting": "The grass inside the wall is coming back green. It's slow, and it's the best thing I've seen in Mulgore.",
+      "gender": "male",
+      "race": "night_elf",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "et_sylvorin",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_thrall",
+      "name": "Thrall",
+      "zone": "bloodhoof_approach",
+      "x": 86,
+      "y": 38,
+      "greeting": "Four armies came this way, and this is the first one that stopped to build something. That's what will take the bluffs.",
+      "gender": "male",
+      "race": "orc",
+      "appearance_variant": 0,
+      "facing": "down",
+      "art_of": "org_thrall",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "bt_halyna",
+      "name": "Chief Liquidator Halyna Bondar",
+      "zone": "bloodhoof_approach",
+      "x": 100,
+      "y": 50,
+      "greeting": "My crew's down a chief, and I'm down the best man I ever hired. We keep working. He'd be furious if we didn't.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 4,
+      "facing": "down",
+      "art_of": "dw_halyna",
+      "appears_after": [
+        "mq4_the_count"
+      ]
+    },
+    {
+      "npc_id": "qg_kauth",
+      "name": "Innkeeper Kauth",
+      "zone": "quillboar_ground",
+      "x": 111,
+      "y": 55,
+      "greeting": "Keep your voice down, the little ones are finally asleep. Three years I've fed them on whatever I could catch.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_signal_fires"
+      ],
+      "gone_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_kauth",
+      "name": "Innkeeper Kauth",
+      "zone": "bloodhoof_approach",
+      "x": 66,
+      "y": 56,
+      "greeting": "The west longhouse is an inn again, and the fire's lit. Sit down, eat something, and I'll find you a bed.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "qg_narm",
+      "name": "Narm Skychaser",
+      "zone": "quillboar_ground",
+      "x": 176,
+      "y": 47,
+      "greeting": "Don't touch the totem, and don't ask me to let go of it. If I let go, every grave at Red Rocks opens.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 7,
+      "facing": "down",
+      "appears_after": [
+        "mq5_signal_fires"
+      ],
+      "gone_after": [
+        "mq5_let_go"
+      ]
+    },
+    {
+      "npc_id": "bt_narm",
+      "name": "Narm Skychaser",
+      "zone": "bloodhoof_approach",
+      "x": 92,
+      "y": 56,
+      "greeting": "The spirits at Red Rocks are quiet, and my hands have stopped shaking. If you fall out there, they'll send you back here to me.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 7,
+      "facing": "down",
+      "appears_after": [
+        "mq5_let_go"
+      ]
+    },
+    {
+      "npc_id": "na_osei",
+      "name": "Dr. Amara Osei",
+      "zone": "narache",
+      "x": 168,
+      "y": 130,
+      "greeting": "I was an emergency doctor in Accra, and I've done more surgery out of this wagon than I ever did there. Hold this, please, and press hard.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_signal_fires"
+      ],
+      "gone_after": [
+        "mq5_triage"
+      ]
+    },
+    {
+      "npc_id": "et_osei",
+      "name": "Dr. Amara Osei",
+      "zone": "eclipsed_taurajo",
+      "x": 84,
+      "y": 40,
+      "greeting": "The field hospital's open, and it's never empty. Wash your hands before you come in, and don't touch anything that's labelled.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_triage"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_1",
+      "name": "Mother Ashwind",
+      "zone": "bloodhoof_approach",
+      "x": 60,
+      "y": 42,
+      "greeting": "My grandchildren slept under a roof last night for the first time in three years. They wouldn't stop talking about it.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 1,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_2",
+      "name": "Brave Tallgrass",
+      "zone": "bloodhoof_approach",
+      "x": 78,
+      "y": 52,
+      "greeting": "I held a ridge for three years with four other braves. Now there's a wall at my back, and I can sleep.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_3",
+      "name": "Hirsi Stonebull",
+      "zone": "bloodhoof_approach",
+      "x": 82,
+      "y": 44,
+      "greeting": "The lake was clear when I was a girl. Somebody will have to tell my children it was ever blue.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_4",
+      "name": "Old Rain-on-Stone",
+      "zone": "bloodhoof_approach",
+      "x": 94,
+      "y": 39,
+      "greeting": "I'm too old to fight and too stubborn to die. They've given me a broom, and I'm using it.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_5",
+      "name": "Kesa Runningwater",
+      "zone": "bloodhoof_approach",
+      "x": 66,
+      "y": 36,
+      "greeting": "We found the Wildmane well dry and walked to the Winterhoof one. It took us a year to walk four miles.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_the_long_walk_home"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_6",
+      "name": "Marcus Hale",
+      "zone": "bloodhoof_approach",
+      "x": 98,
+      "y": 58,
+      "greeting": "I was a postman in Leeds, and I'm a postman here now. Thrall's lot gave me a satchel and a list of names.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 1,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_7",
+      "name": "Little Fern",
+      "zone": "bloodhoof_approach",
+      "x": 74,
+      "y": 64,
+      "greeting": "Mister Narm says the spirits are sleeping now, so I'm allowed to play outside the lodge.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_8",
+      "name": "Brave Highcloud",
+      "zone": "bloodhoof_approach",
+      "x": 86,
+      "y": 65,
+      "greeting": "The Horn took me in the day I walked through the gate. I'll go up the bluffs when Torvah does.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_9",
+      "name": "Priya Nair",
+      "zone": "bloodhoof_approach",
+      "x": 62,
+      "y": 60,
+      "greeting": "I taught maths in Pune. There are eleven children in this town now, and I've started a class in the old council lodge.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_10",
+      "name": "Tunka Earthsong",
+      "zone": "bloodhoof_approach",
+      "x": 104,
+      "y": 46,
+      "greeting": "My hands remember how to carve, even if I forgot for a while. This town needs totems again.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "bt_folk_11",
+      "name": "Gwen Mallory",
+      "zone": "bloodhoof_approach",
+      "x": 56,
+      "y": 50,
+      "greeting": "I came through the door yesterday from Taurajo. Somebody said there were beds here, and there are.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_1",
+      "name": "Weary Brave",
+      "zone": "eclipsed_taurajo",
+      "x": 70,
+      "y": 36,
+      "greeting": "I walked out of the Rolling Plains with nothing, and they gave me a blanket and a bowl. I'll carry a spear for anyone who asks.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_2",
+      "name": "Hoofless Mother",
+      "zone": "eclipsed_taurajo",
+      "x": 74,
+      "y": 38,
+      "greeting": "My son's at the hospital tent with a fever. The doctor says he'll live, and I believe her.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_3",
+      "name": "Tomasz Wrona",
+      "zone": "eclipsed_taurajo",
+      "x": 83,
+      "y": 36,
+      "greeting": "I drove a lorry in Gdansk, and now I drive a kodo cart between two camps. It's honestly not so different.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_4",
+      "name": "Sabra Longmane",
+      "zone": "eclipsed_taurajo",
+      "x": 66,
+      "y": 40,
+      "greeting": "We hid in the wells for three years. It's strange to see the whole sky again, even this one.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 1,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_5",
+      "name": "Quiet Elder",
+      "zone": "eclipsed_taurajo",
+      "x": 70,
+      "y": 42,
+      "greeting": "I don't talk much since the wells. I'm told it's normal, and that I'll talk again when I'm ready.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
+      ]
+    },
+    {
+      "npc_id": "et_refugee_6",
+      "name": "Bea Lindqvist",
+      "zone": "eclipsed_taurajo",
+      "x": 88,
+      "y": 43,
+      "greeting": "I'm a nurse from Gothenburg. Dr. Osei hired me the minute I came through the door.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_again"
       ]
     },
     {
