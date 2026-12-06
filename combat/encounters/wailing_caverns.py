@@ -385,7 +385,10 @@ class VerdanEverliving(Encounter):
 @boss("Mutanus the Devourer")
 class MutanusDevourer(Encounter):
     OWNS = ('Nightmare Sleep', 'Thundercrack', 'Devour')
-    NORMAL = {"every": 5, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False}
+    # kit_health on normal (5 Dec 2026, Kyle's wipe: "almost 20k health, took a long time to whittle it down"): the
+    # last boss is level 24 in a dungeon people run at 18 to 22, and at 18,795 a level-21 party lost nine in ten after
+    # 60 to 99 turns. tools/sim_viability's careless five at 0.7: see the commit for the numbers.
+    NORMAL = {"every": 5, "sleep": 2, "crack": 0.12, "crack_every": 3, "devour": False, "kit_health": 0.7}
     HEROIC = {"every": 4, "sleep": 2, "crack": 0.25, "crack_every": 3, "devour": True, "devour_every": 6,
               "free": 0.08, "acid": 0.08}
     ATLAS = (
@@ -411,6 +414,10 @@ class MutanusDevourer(Encounter):
             for a in self.allies():
                 self.hit(a, self.set_damage(self.v("crack")), "nature")
             self.say("Thundercrack rolls through the whole party.")
+            # the crack IS his turn (5 Dec 2026, Kyle: "as soon as he killed my druid everyone died instantly"): it used
+            # to fall through to a full kit ability the same turn, Thundercrack on everyone plus a Whirlwind on the
+            # front row in one go, which wiped a party the moment its healer was down
+            return True
         if self.v("devour") and not self.removed and self.every(self.v("devour_every"), 4):
             tank = tank_of(self.engine)
             t = self.pick(exclude=(tank,) if tank else ())
