@@ -97,4 +97,4 @@ Changed on the way (Kyle, 29 Nov 2026: "crownlands looks to similar to lenswold"
 sandstone road, turquoise canals and gold palace stone instead of white marble, clipped lawns and silver trees; the
 avenue kept open and lined with gold pillars; no emblem tiles in the ground.
 
-Waiting on art: CS25 (24 creatures) and CB6 (8 backgrounds), `docs/caelora_crownlands_art_prompts.md`.
+Waiting on art: CS25 (24 creatures) and CB6 (8 backgrounds), `docs/archive/caelora_crownlands_art_prompts.md`.

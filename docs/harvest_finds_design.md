@@ -17,7 +17,7 @@ lands**.
 | Fishing mounts and titles | Collection entries in `tools/build_collection.py`, marked `found_only` |
 | Data | `data/gathering/harvest_finds.json`, `data/quests/harvest_finds.json` |
 | QA | `tools/qa_harvest_finds.py` |
-| Art | `docs/harvest_fishing_art_prompts.md` (sheets H1 and H2) |
+| Art | `docs/archive/harvest_fishing_art_prompts.md` (sheets H1 and H2) |
 
 ## The quest starters
 

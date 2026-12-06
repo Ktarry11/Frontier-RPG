@@ -3,7 +3,7 @@ Bake The Zukk'ash Hive (tools/handbuilt_zukkash_hive.py).
 
     PYTHONPATH=. python3 tools/bake_zukkash_hive.py [--preview DIR]
 
-Kyle's Zukk'ash Hive sheet (docs/feralas_art_prompts.md sheet 8, 19 Nov 2026, sliced to assets/tiles/feralas/
+Kyle's Zukk'ash Hive sheet (docs/archive/feralas_art_prompts.md sheet 8, 19 Nov 2026, sliced to assets/tiles/feralas/
 writhing_deep): root earth for the gallery near the forest floor, egg-strewn floors in the brood cells, amber resin in
 the Deep Mother's chamber, and the dug tunnel drying out to the Dry Deep's black sand at the far end. (Stonetalon's and
 the Broodspiral's materials stood in before it.)

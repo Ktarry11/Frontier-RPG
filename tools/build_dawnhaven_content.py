@@ -56,7 +56,7 @@ def B(level):
 
 
 #: name -> (template, lo, hi, rare/boss multiplier or None, sprite, kit shape, school, [ability names])
-#: The rares and bosses wear Kyle's FG1 figures (docs/sky_and_dawnhaven_figures_art_prompts.md, 21 Nov 2026).
+#: The rares and bosses wear Kyle's FG1 figures (docs/archive/sky_and_dawnhaven_figures_art_prompts.md, 21 Nov 2026).
 ROSTER = {
     # ================================================================ AMBERLEAF GLADE
     "Tideshell Crab":       ("beast_basic", 1, 2, None, "az_shore_crab", "beast", "physical",

@@ -126,5 +126,5 @@ Boss fights run long: heroics about 15 turns a character, top normals about 10.
 - Older QA that was already failing before this pass: `qa_dungeon_boss_turns` (two hidden skull-zone bosses),
   `qa_hidden_zones` (expects the hidden rows from before 27 Nov) and `qa_low_level_difficulty` (expects the band from
   before 26 Nov). Hidden tuning wasn't touched.
-- The eight new taunts need icons: sheet TT1, `docs/tank_taunt_icon_prompts.md`.
+- The eight new taunts need icons: sheet TT1, `docs/archive/tank_taunt_icon_prompts.md`.
 - Heroic-only spice bosses (Stage 3 of `docs/heroic_design.md`), and the raids, come after Kyle has played this.

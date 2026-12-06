@@ -1,6 +1,6 @@
 # Tariq Al-Jubouri
 
-Wave 1 profile, draft 1 (21 Nov 2026). Sheet 6's sky and tree recruits (`docs/recruit_art_prompts_sheet6.md`), written in full when they were placed (Kyle, 21 Nov 2026: "If they're in the game, they need it. Any and all recruits must have everything when added in the world."). Waves 2, 3 and 4 build on this page.
+Wave 1 profile, draft 1 (21 Nov 2026). Sheet 6's sky and tree recruits (`docs/archive/recruit_art_prompts_sheet6.md`), written in full when they were placed (Kyle, 21 Nov 2026: "If they're in the game, they need it. Any and all recruits must have everything when added in the world."). Waves 2, 3 and 4 build on this page.
 
 ## At a glance
 

@@ -19,7 +19,7 @@ the arm toward the coast.
 THE ART: built before Kyle's Feralas sheets (Kyle, 19 Nov 2026: "Build without art for now"). The ground paints from
 FERALAS_SHEET in tools/bake_ashenvale.py (Ashenvale's and Stonetalon's materials, greened), the giant trees are
 Ashenvale's canopy trees and Stonetalon's sequoias, and the entrances are the cave_entrances library. When the sheets
-come (docs/feralas_art_prompts.md), the sheet's stems and the props below swap over.
+come (docs/archive/feralas_art_prompts.md), the sheet's stems and the props below swap over.
 
 HARD CONTRACTS (world/portal_manager.py)
   portals  The Aspen Wilderness (216,80) <-> its west bench (2,152); Camp Mojache (160,86) <-> its gate;
@@ -152,7 +152,7 @@ SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win
     ("Gordunni Outpost", 20, 36, 42, 40, None),
 ]
 
-#: Kyle's Feralas nature sheet (docs/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant trees of the east arm.
+#: Kyle's Feralas nature sheet (docs/archive/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant trees of the east arm.
 FE = "assets/tiles/feralas/props/"
 TREES = {
     "big":   [(FE + "fe_giant_tree.png", 13), (FE + "fe_giant_tree_hollow.png", 13), (FE + "fe_vine_giant.png", 12)],

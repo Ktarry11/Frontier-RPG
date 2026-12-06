@@ -81,7 +81,7 @@ FIGHTS = {
 }
 
 #: the lookout's cutscene (world/cutscenes.py), played the first time you step on the ledge while The Lookout is open,
-#: and only once its frames exist (docs/mulgore_cutscene_prompts.md)
+#: and only once its frames exist (docs/archive/mulgore_cutscene_prompts.md)
 LOOKOUT_CUTSCENE = "mulgore_lookout"
 LOOKOUT_TILES = [(LOOKOUT[0] + dx, LOOKOUT[1] + dy) for dx in (-1, 0, 1) for dy in (0, 1)]
 

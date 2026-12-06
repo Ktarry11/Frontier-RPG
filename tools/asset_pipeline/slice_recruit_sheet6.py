@@ -7,13 +7,13 @@ sheets AE-M and AE-W (6x4 each).
     python3 tools/asset_pipeline/slice_recruit_sheet6.py blood_elves <men.png> <women.png>
     python3 tools/asset_pipeline/slice_recruit_sheet6.py sprites --sheet7 <sheet.png>   (and portraits)
 
-Sheet 7, the bears (docs/recruit_art_prompts_sheet7.md), is the same 4x4 sprite and portrait layout; --sheet7 reads it
+Sheet 7, the bears (docs/archive/recruit_art_prompts_sheet7.md), is the same 4x4 sprite and portrait layout; --sheet7 reads it
 in IDS7's order.
 
-The blood elf townsfolk (docs/blood_elf_npc_art_prompts.md, BE-M and BE-W, 21 Nov 2026) are the same 6x4 front-only
+The blood elf townsfolk (docs/archive/blood_elf_npc_art_prompts.md, BE-M and BE-W, 21 Nov 2026) are the same 6x4 front-only
 layout, sliced to assets/npcs/blood_elf/blood_elf_m1..m24 and blood_elf_w1..w24.
 
-docs/recruit_art_prompts_sheet6.md asks for one 4x4 sprite sheet, one 4x4 portrait sheet, and two 6x4 Aetherian sheets
+docs/archive/recruit_art_prompts_sheet6.md asks for one 4x4 sprite sheet, one 4x4 portrait sheet, and two 6x4 Aetherian sheets
 (front only, like the furbolgs), sliced to assets/npcs/aetherian/aetherian_m1..m24 and aetherian_w1..w24. Figure finding is
 slice_recruit_sheet2.figures(): label the non-magenta blobs, group into rows, read left to right, so it doesn't care
 about the grid. If the portraits come back as two 4x2 images, pass both and they're read in order.

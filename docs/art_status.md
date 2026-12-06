@@ -13,8 +13,15 @@ again. (RC1 was asked for a second time on 21 Nov off a stale 17 Nov note, thoug
 
 ## Delivered and in the game
 
+Every doc in this table now lives in `docs/archive/` (5 Dec 2026 cleanup, Kyle: "clean up old notes"), stamped ARCHIVED,
+except the ones a slicing tool reads by name, which stay in `docs/`: dawnhaven, worldtree, sky, enchanting recipes,
+faction art, caelora start and canopy, and mulgore art.
+
 | Doc | Sheets | Landed |
 |---|---|---|
+| `mulgore_cutscene_prompts.md` | ML1 to ML4: Mulgore's lookout cutscene (the ledge, the chasm, Bloodhoof's fires, the bluffs) | 5 Dec |
+| `mulgore_warcamp_art_prompts.md` | MW1 (the war camp's 24 buildings), MW2 (the Act 1 allies and the gate sergeant), MW3 (Torvah and the Act 2 allies) | 30 Nov to 5 Dec |
+| `t1_set_icon_prompts.md` | the 180 T1 set icons, ten sheets | 5 Dec |
 | `crafting_nov29_icon_prompts.md` | CX1: the 29 Nov crafting expansion's 18 families (portrait cards cropped square), on all 50 tiered items | 29 Nov |
 | `tank_taunt_icon_prompts.md` | TT1: the 8 new tank taunts (portrait cards cropped to a centred square, frame trimmed) | 29 Nov |
 | `caelora_lenswold_art_prompts.md` | CS19 (the Lenswold's and the Athenaeum's 36 creatures, cut by row and column gaps since the blob finder merged thin pieces) and CB3 (8 backgrounds) | 29 Nov |

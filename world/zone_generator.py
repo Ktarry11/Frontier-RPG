@@ -5581,7 +5581,7 @@ class ZoneGenerator:
 
 def _firstlight_spire(mod):
     """Firstlight Spire, with its light: a gold bloom off the spire and a few motes in the air
-    (docs/environment_effects_art_prompts.md)."""
+    (docs/archive/environment_effects_art_prompts.md)."""
     z = mod.generate_firstlight_spire()
     z.light = {"layer": "light_sun_bloom", "strength": 0.32, "breathe": 0.15}
     z.particles = {"sprites": ["p_mote_holy", "p_leaf_aspen", "p_leaf_maple"], "count": 8, "size": 0.45,

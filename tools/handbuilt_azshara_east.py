@@ -25,7 +25,7 @@ open sea down the whole east side:
     Temple of Zin-Malor .. the southern headland: a sea temple the naga have taken back
     The Jagged Reef ...... the rocks off the south-east coast
 
-THE ART is Kyle's Azshara sheets (docs/azshara_art_prompts.md): tools/bake_ashenvale.py azshara_east paints the ground
+THE ART is Kyle's Azshara sheets (docs/archive/azshara_art_prompts.md): tools/bake_ashenvale.py azshara_east paints the ground
 from sheet 1 (AZSHARA_EAST_SHEET: wet and barnacled marble for the paving, drowned mosaic in the temple and on the
 promenade, coral stone, tide-pool rock, and shell silt washing up from the shore through `satyr_field`), and the
 props are sheet 2's. Trees stop where the forest does.

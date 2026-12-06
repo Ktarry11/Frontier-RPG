@@ -1,6 +1,6 @@
 # Rhodri Evans
 
-Wave 1 profile, draft 1 (21 Nov 2026). Sheet 7's bears (`docs/recruit_art_prompts_sheet7.md`), written for Dawnhaven
+Wave 1 profile, draft 1 (21 Nov 2026). Sheet 7's bears (`docs/archive/recruit_art_prompts_sheet7.md`), written for Dawnhaven
 (Kyle, 21 Nov 2026: "Can you move one bear recruit to lower level so the island has 3 recruits"). Waves 2, 3 and 4 build
 on this page.
 

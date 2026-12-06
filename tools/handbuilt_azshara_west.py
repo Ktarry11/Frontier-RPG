@@ -19,7 +19,7 @@ furbolgs' caldera city) up the Ursolan pass in the northern mountains.
     Orgrimmar road ...... south edge (120,196): down to Orgrimmar's north gate
     East road ........... east edge (196,96): on into Central Azshara
 
-THE ART is Kyle's Azshara sheets (docs/azshara_art_prompts.md, 17 Nov 2026): tools/bake_ashenvale.py azshara_west
+THE ART is Kyle's Azshara sheets (docs/archive/azshara_art_prompts.md, 17 Nov 2026): tools/bake_ashenvale.py azshara_west
 paints the ground from sheet 1 (AZSHARA_SHEET), and the trees, ruins and salvage are sheet 2's.
 
 HARD CONTRACTS (world/portal_manager.py)
@@ -33,7 +33,7 @@ from tools import ashenvale_engine as E
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/azshara/baked_west"
-AZP = "assets/tiles/azshara/props/"      # Kyle's Azshara props sheet (docs/azshara_art_prompts.md sheet 2)
+AZP = "assets/tiles/azshara/props/"      # Kyle's Azshara props sheet (docs/archive/azshara_art_prompts.md sheet 2)
 W, H = 200, 200
 
 PORTALS = {(4, 104): "Ashenvale East", (120, 196): "Orgrimmar", (40, 150): "Talrendis Landing",

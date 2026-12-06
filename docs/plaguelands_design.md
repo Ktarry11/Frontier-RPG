@@ -96,7 +96,7 @@ flame, which is where the name comes from. They kill the mindless dead and leave
 and old scars, born in Cork and an ironworker in Boston until the Integration. He served beside the man who now leads
 Hearthglen, and he left the night the Crusade burned a transplant camp for "consorting with the dead".
 
-**Recruitable fighters (three, from recruit sheet 4, `docs/recruit_art_prompts_sheet4.md`):**
+**Recruitable fighters (three, from recruit sheet 4, `docs/archive/recruit_art_prompts_sheet4.md`):**
 - *Bruno*, a heavyweight fighter from Curitiba (Templar Zealot) who walked out of the Crusade beside Rory.
 - *Joaquín*, from Rosario, once a Scarlet interrogator (Sun Cleric Valkyrie); he carries what he did there.
 - *Isla*, a deer stalker from the Highlands (Witch Hunter Boltslinger) who joined after the Crusade years, never before.

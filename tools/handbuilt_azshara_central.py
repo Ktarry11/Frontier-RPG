@@ -20,7 +20,7 @@ already stand out in the bay, the first sign of Zin-Azshari coming up.
     Southridge Beach .... the south-east coast: wrecks, and the naga coming ashore
     East road ........... east edge (196,130): on to the East coast
 
-THE ART is Kyle's Azshara sheets (docs/azshara_art_prompts.md): tools/bake_ashenvale.py azshara_central paints the
+THE ART is Kyle's Azshara sheets (docs/archive/azshara_art_prompts.md): tools/bake_ashenvale.py azshara_central paints the
 ground from sheet 1 (AZSHARA_CENTRAL_SHEET: leyline grass round the Font, dig earth in the Eldarath dig, arcane water
 in the Font itself), and the props are sheet 2's and the Landing's salvage pieces from sheet 3.
 

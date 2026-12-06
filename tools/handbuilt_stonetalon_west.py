@@ -18,7 +18,7 @@ This is what stood behind the ridge and kept standing, and what the Venture Co. 
 THE FOREST IS THE WALL. Like Ashenvale, the dense redwood canopy is impassable and the paths are what's been cut or
 walked through it; the giants stand in groves in the open ground, trunks you walk round with the crown overhead.
 
-ART. Until Kyle's tree sheet lands (docs/stonetalon_art_prompts.md sheet 2) the giants are stand-ins from the
+ART. Until Kyle's tree sheet lands (docs/archive/stonetalon_art_prompts.md sheet 2) the giants are stand-ins from the
 Ashenvale canopy trees and the Aspen pines; st() asks for each Stonetalon sprite by name and falls back, so filing
 the sheet upgrades the map with no code change.
 

@@ -257,7 +257,7 @@ class CharacterCreationScreen(BaseScreen):
             hover = r.collidepoint(mouse) and sz.available
             self.renderer.draw_panel(screen, r, selected=(sz.start_id == chosen or hover), disabled=not sz.available)
             aw = r.width - 20
-            ah = aw * 3 // 4          # the paintings are 4:3 (docs/start_zone_art_prompts.md)
+            ah = aw * 3 // 4          # the paintings are 4:3 (docs/archive/start_zone_art_prompts.md)
             art = self._art(sz, (aw, ah))
             screen.blit(art, (r.x + 10, r.y + 10))
             if not sz.available:
@@ -563,7 +563,7 @@ class CharacterCreationScreen(BaseScreen):
         pygame.draw.rect(screen, (90, 90, 100), self.preview_rect, 2)
         if gender_option and gender_option.variants:
             base_path = sprite_base_path(self._current_race().race_id, gender_option.gender_id, self.selected_variant)
-            # by height, so the taller new looks (docs/player_sprite_prompts.md) fit the box instead of spilling out of it
+            # by height, so the taller new looks (docs/archive/player_sprite_prompts.md) fit the box instead of spilling out of it
             sprite = get_npc_sprite(base_path, "down", tile_height=self.preview_rect.height - 12)
             if sprite is not None:
                 sx = self.preview_rect.centerx - sprite.get_width() // 2

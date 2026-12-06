@@ -5,7 +5,7 @@
 
 docs/feralas_brief.md. Kyle, 19 Nov 2026: three maps, east arm first, and the peoples he kept: the Gordunni ogres, the
 Woodpaw gnolls, the naga of the coast, the giants of the Twin Colossals, plus the wildlife and the Grimtotem. Sprites
-are Kyle's Feralas creature sheet (docs/feralas_art_prompts.md sheet 7, the fe_* sprites), with Stonetalon's
+are Kyle's Feralas creature sheet (docs/archive/feralas_art_prompts.md sheet 7, the fe_* sprites), with Stonetalon's
 Grimtotem, the old sprite darter, stag, crocolisk and hyena art filling out the rest.
 
 WAITING ON THE ART AND THE MAPS: check() wants every sprite on disk and the three map modules

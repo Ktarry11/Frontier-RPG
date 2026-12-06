@@ -3,7 +3,7 @@
 
     PYTHONPATH=. python3 tools/asset_pipeline/slice_ability_icons.py SHEET.png --cols=6 --rows=6 --ids=a,b,c,...
 
-For the trait and Sworn skill sheets (docs/trait_and_sworn_icon_prompts.md). Those icons fill their square edge to
+For the trait and Sworn skill sheets (docs/archive/trait_and_sworn_icon_prompts.md). Those icons fill their square edge to
 edge, the way every ability icon in the game does (the quest-item slicer keys a magenta background out instead, which
 would eat these). Each cell is cut on an even grid, the black gutter round the art is trimmed off by finding where the
 picture starts, and what's left is squared and scaled to 64x64. Ids past the end of the list are skipped, so a sheet

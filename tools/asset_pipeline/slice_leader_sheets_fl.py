@@ -25,7 +25,7 @@ SHEETS = {
     "FL2": ["ce_keeper", "ff_last_magistrate", "ff_long_memory", "ce_golem_scholar",
             "af_old_warden", "af_keel_engineer", "ab_lancer_deserter", "ab_wreck_surgeon",
             "sc_warleader", "sc_envoy", "ce_tether_lead", "af_tilt_lead"],
-    # Mulgore's five allies and the gate sergeant (docs/mulgore_warcamp_art_prompts.md MW2, 1 Dec 2026), 2 x 3
+    # Mulgore's five allies and the gate sergeant (docs/archive/mulgore_warcamp_art_prompts.md MW2, 1 Dec 2026), 2 x 3
     "MW2": ["et_hakan", "et_ottavin", "et_bertrand", "et_danny", "qg_sasha", "et_gate_sergeant"],
     # Torvah Gloomwalker and the five Act 2 allies (MW3, 5 Dec 2026), 2 x 3
     "MW3": ["et_torvah", "et_grenna", "et_merrit", "et_caelith", "et_keiko", "et_sylvorin"],

@@ -31,7 +31,7 @@ ART = "assets/tiles/cave_entrances/"
 #: THE WAY OUT of a dungeon, by which dungeon. First match wins; each entry may list several
 #: looks, and a dungeon with more than one exit takes them in turn.
 OUT_OF = [
-    # Caelora (docs/caelora_gate_art_prompts.md, sheet CG1)
+    # Caelora (docs/archive/caelora_gate_art_prompts.md, sheet CG1)
     (r"Golem Vault|Storm-Well|^The Keel$", ["ent_exit_kharad_stair"]),
     (r"Ascendant Spire|Hanging Deep", ["ent_exit_ae_stair_up"]),
     (r"Gravity Foundry", ["ent_exit_foundry"]),

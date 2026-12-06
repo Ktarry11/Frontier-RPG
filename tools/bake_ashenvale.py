@@ -99,7 +99,7 @@ NORTH_SHEET = {
 }
 
 
-#: STONETALON (docs/stonetalon_brief.md). Kyle's Stonetalon tile sheet (docs/stonetalon_art_prompts.md sheet 1,
+#: STONETALON (docs/stonetalon_brief.md). Kyle's Stonetalon tile sheet (docs/archive/stonetalon_art_prompts.md sheet 1,
 #: sliced to assets/tiles/stonetalon/materials by tools/slice_tile_sheet.py stonetalon, 15 Nov 2026). Three palettes
 #: on the one painter: the East (the blast: grey ash, fireweed through it, splintered wood, pumice; the Rim's dead
 #: grass and black ground; the Grimtotem's trampled earth), the West (redwood duff, sorrel, ferns and moss in the
@@ -163,7 +163,7 @@ SUN_ROCK_SHEET.update({
     "av_rocky_ground":   _st("st_sandstone"),
 })
 #: THE PLAGUELANDS (docs/plaguelands_design.md). PROVISIONAL: painted from the undead farmland and haunted
-#: forest textures already in the library until Kyle's Plaguelands ground sheet (docs/plaguelands_art_prompts.md,
+#: forest textures already in the library until Kyle's Plaguelands ground sheet (docs/archive/plaguelands_art_prompts.md,
 #: sheet 1) is sliced into assets/tiles/plaguelands/ground/, at which point these entries point there instead.
 #: Sick olive grass and dead crop rows for the fields, grave dirt and black mud for the blight, burned ground for
 #: Andorhal, grey crypt stone for the hubs, and cold grey-blue water for Darrowmere.
@@ -202,7 +202,7 @@ def _plague_sheet(east):
     }
 
 
-#: AZSHARA (docs/azshara_brief.md). Kyle's Azshara ground sheet (docs/azshara_art_prompts.md sheet 1, sliced to
+#: AZSHARA (docs/azshara_brief.md). Kyle's Azshara ground sheet (docs/archive/azshara_art_prompts.md sheet 1, sliced to
 #: assets/tiles/azshara/ground by tools/slice_tile_sheet.py azshara, 17 Nov 2026): red and gold leaf floor, gold
 #: grass, crimson undergrowth under the woods, Highborne paving for the ruins, shell beach and teal sea on the coast.
 #: The sheet has no cliff face, so the cliffs stay Ashenvale's.
@@ -282,7 +282,7 @@ TIMBERMAW_HOLD_SHEET.update({
     "av_cliff_b":        _az("az_scree"),           # the deep mountain: grey scree (rock_hill's orange grass read as mush)
     "av_corrupt_ground": _az("az_felrot_soil"),
 })
-#: DEADWIND PASS (docs/deadwind_brief.md). Kyle's Deadwind ground sheet (docs/deadwind_art_prompts.md sheet 1, sliced to
+#: DEADWIND PASS (docs/deadwind_brief.md). Kyle's Deadwind ground sheet (docs/archive/deadwind_art_prompts.md sheet 1, sliced to
 #: assets/tiles/deadwind/ground, 18 Nov 2026). West is the dead forest: leaf rot and dead grass, grave flags at Morgan's
 #: Plot, the seep (the corrupt layer) glowing through cracks along the stream and in the tunnel. East is where time
 #: broke: the bluebell layer is shattered time, the moon pools are stopped water, the corrupt layer is slag and the
@@ -353,7 +353,7 @@ ARIDEN_SHEET.update({
     "av_forest_grass":   _dw("dw_dead_grass"),
 })
 #: MOONGLADE (tools/handbuilt_moonglade.py, docs/moonglade_brief.md). Kyle's Moonglade ground sheet
-#: (docs/moonglade_art_prompts.md sheet 1, sliced to assets/tiles/moonglade/ground, 18 Nov 2026): lush moonlit grass, moss
+#: (docs/archive/moonglade_art_prompts.md sheet 1, sliced to assets/tiles/moonglade/ground, 18 Nov 2026): lush moonlit grass, moss
 #: and star-flowers, moonstone flags for Nighthaven's streets, the lake's clear shallows over sand going down to luminous
 #: blue, the Dream's grass round the arch (the fel layer), bramble earth at the barrow door (the corrupt layer), the
 #: barrow hill's old earth (the satyr layer), the Wakened's garden beds (the scorch layer), fallen petals (burned).
@@ -397,7 +397,7 @@ MOONGLADE_SHEET = {
     "av_corrupt_ground": _mg("mg_bramble_earth"),
     "av_satyr_earth":    _mg("mg_barrow_earth"),
 }
-#: FERALAS (docs/feralas_brief.md). Kyle's Feralas ground sheet (docs/feralas_art_prompts.md sheet 1, sliced to
+#: FERALAS (docs/feralas_brief.md). Kyle's Feralas ground sheet (docs/archive/feralas_art_prompts.md sheet 1, sliced to
 #: assets/tiles/feralas/ground, 19 Nov 2026; until then the maps stood on Ashenvale's and Stonetalon's ground): the giant
 #: forest's moss, loam and ferns, the rivers and the Lower Wilds' marsh, granite and the highland meadow (the bluebell
 #: layer, its blue and yellow flowers), the Highborne marble at Dire Maul's gate, the Hive Fields' churned earth (the

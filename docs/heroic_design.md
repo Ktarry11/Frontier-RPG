@@ -79,7 +79,7 @@ type and weapon slot. We will have heroic sales and maybe some more expensive bu
 well organized and sleek and sexy. Make the more expensive blues higher ilvl", "Don't call them badge of honor. We are
 Frontier RPG", "quartermaster to sell will be in capital cities only. Org, UC, and Auerlion", "we should have an icon for
 them on the map, maybe use the frontier mark to indicate where they are". Built by `tools/build_heroic_rewards.py`;
-art is sheet HB1 (`docs/heroic_art_prompts.md`, `tools/slice_heroic_icons.py`).
+art is sheet HB1 (`docs/archive/heroic_art_prompts.md`, `tools/slice_heroic_icons.py`).
 
 - **The Frontier Mark.** Every boss killed on a heroic run drops one (both bosses of a pair fight each drop one). It's a
   material that stacks to 500, and it's what the quartermasters trade for.

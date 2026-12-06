@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice the Collection's icon sheet (Sheet D, docs/collection_art_prompts.md) into assets/icons/collection/.
+"""Slice the Collection's icon sheet (Sheet D, docs/archive/collection_art_prompts.md) into assets/icons/collection/.
 
     python3 tools/asset_pipeline/slice_collection_icons.py SHEET.png
 

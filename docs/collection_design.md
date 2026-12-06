@@ -90,7 +90,7 @@ Two of the approved extras came out slightly different from how I first wrote th
   bag screen. I'll make it a real slot if Kyle wants.
 - **Quick Study:** Apprentice Riding costs nothing at the riding trainer, rather than being handed out at 20.
 
-## Art still to come (`docs/collection_art_prompts.md`)
+## Art still to come (`docs/archive/collection_art_prompts.md`)
 
 1. **The six unique mounts**: delivered and sliced 18 Nov 2026.
 2. **Mount colourway art** if Kyle wants hand-made versions to replace the hue shifts ("I'll get art").

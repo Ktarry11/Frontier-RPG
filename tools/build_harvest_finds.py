@@ -11,7 +11,7 @@ Writes:
   data/gathering/harvest_finds.json    the starters, the Earth junk, the salvage, the fishing gear, mounts and titles
   data/quests/harvest_finds.json       32 quests: each starter's quest and the follow-up its turn-in gives
   stand-in icons for every new item that has no art yet (hue-shifted from a related icon, each one unique); the art
-  sheet's slices replace them (docs/harvest_fishing_art_prompts.md) and a stand-in never overwrites real art.
+  sheet's slices replace them (docs/archive/harvest_fishing_art_prompts.md) and a stand-in never overwrites real art.
 
 Holds every line to Kyle's voice rules, every giver to four quests, every NPC, map, subzone and material to existing,
 every explore point to walkable ground, and every icon to one item.

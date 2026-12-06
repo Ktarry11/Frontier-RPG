@@ -11,7 +11,7 @@ Arrieta, the player's pair of allies, were on it, and they're here now (their ow
 
 Halcyon Rest is the Expanse's town, on its own map since 22 Nov 2026 (Kyle's town rule; tools/handbuilt_worldtree_halcyon_rest.py):
 the inn, the mail and the zone's one flight path (the skiffs). Tethertown's Earthborn live on two rocks tied on below it,
-and the people who came up the river from the wreck lodge there. A person stands on whichever map lists them. Aetherian NPCs are men until the women's sheet lands (docs/recruit_art_prompts_sheet6.md, AE-W). The rules
+and the people who came up the river from the wreck lodge there. A person stands on whichever map lists them. Aetherian NPCs are men until the women's sheet lands (docs/archive/recruit_art_prompts_sheet6.md, AE-W). The rules
 hold: transplants are factionless, and nobody up here knows what the change was.
 
 Every person stands where the map's NPC_POSITIONS says; a person in one and not the other stops the script.
