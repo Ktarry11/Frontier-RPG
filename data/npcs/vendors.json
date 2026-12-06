@@ -25877,6 +25877,58 @@
         "beast_lure_greater",
         "meal_house_jerky"
       ]
+    },
+    {
+      "vendor_id": "bt_well_elder",
+      "name": "Elder Maha Winterhoof",
+      "zone": "bloodhoof_approach",
+      "x": 80,
+      "y": 58,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "tauren",
+      "gender": "female",
+      "appearance_variant": 6,
+      "facing": "down",
+      "greeting": "The Winterhoof well kept us alive for three years, and you kept us alive for one more night. The young ones tend the kodo now, and what we hunt, we sell fair.",
+      "appears_after": [
+        "mq5_the_well_fire"
+      ],
+      "sells": [
+        "beast_lure_greater",
+        "meal_ember_glazed_ribs",
+        "drink_starfall_wine",
+        "healing_potion_sovereign"
+      ]
+    },
+    {
+      "vendor_id": "bt_crew_foreman",
+      "name": "Foreman Dale Okonkwo",
+      "zone": "bloodhoof_approach",
+      "x": 88,
+      "y": 62,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "We built Ottavin's bridge, and now we're building this town, one beam at a time. If it's broken, bring it here, and we'll fix it for less than the goblins charge.",
+      "appears_after": [
+        "mq5_the_ledge_fire"
+      ],
+      "sells": [
+        "kit_field_repair",
+        "whetstone",
+        "mana_potion_sovereign",
+        "healing_potion_sovereign"
+      ]
     }
   ]
 }

@@ -122233,6 +122233,114 @@
           "attack_power": 24
         }
       }
+    ],
+    "bh_rare_kyle_the_frenzied": [
+      {
+        "name": "Fetch",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Who's a Good Boy",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "self_only": true,
+        "stat_mods": {
+          "attack_power": 16
+        }
+      },
+      {
+        "name": "Shake It Off",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "Won't Let Go",
+        "kind": "dot",
+        "amount": 70,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "authored_mechanic": "bleed"
+      },
+      {
+        "name": "Waited Too Long",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "bh_rare_breach_born": [
+      {
+        "name": "Through the Door",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Spill",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "is_aoe": true
+      },
+      {
+        "name": "Shed",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Pitborn Spawnling",
+          "template": "vermin_swarm",
+          "kit": "na_pitborn_spawnling",
+          "count": 2,
+          "level_offset": -1,
+          "max_alive": 3,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Hungry for the Light",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
     ]
   }
 }

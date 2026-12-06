@@ -150,7 +150,9 @@ SPEC = MulgoreSpec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DE
                    rim={}, rock_rim={"south": 7, "west": 6}, gaps=GAPS, fords=FORDS)
 
 #: Sasha's post on the chasm's lip (tools/build_mulgore_people.py)
-NPC_POSITIONS = {"qg_sasha": (202, 50)}
+#: Act 5 (docs/mulgore_act5_plan.md): Kauth at the cave under Palemane Rock, Narm holding his totem at Red Rocks,
+#: each until you walk them home
+NPC_POSITIONS = {"qg_sasha": (202, 50), "qg_kauth": (111, 55), "qg_narm": (176, 47)}
 
 
 def fields(gx, gy):
