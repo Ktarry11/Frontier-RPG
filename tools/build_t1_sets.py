@@ -410,7 +410,7 @@ V["Druid"] = [
      eff("Maul deals 20% more damage and threat.", ability_druid_maul_damage=0.2),
      many("Each dodge gives 5 Rage and has a 20% chance to make your next Swipe free.",
           [proc("on_dodge", grant_resource={"resource": "rage", "amount": 5}),
-           proc("on_dodge", 0.2, icd=1, empower=empower(["druid_swipe_cat"], "Swipe", cost_pct=1.0))])),
+           proc("on_dodge", 0.2, icd=1, empower=empower(["druid_swipe_bear"], "Swipe", cost_pct=1.0))])),
     ("restoration", "Restoration", "healer_intspi", "healer", "healer",
      eff("Rejuvenation lasts 1 turn longer.", ability_druid_rejuvenation_duration=1),
      one("Wild Growth has a 25% chance to also heal your lowest ally for 30% of its healing.",

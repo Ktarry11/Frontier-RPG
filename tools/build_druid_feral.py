@@ -67,7 +67,7 @@ from wotlk_tree_kit import Tree  # noqa: E402
 
 BEAR = ["bear", "dire_bear"]
 CAT = "cat"
-FEROCITY = ["druid_maul", "druid_swipe_cat", "druid_claw", "druid_rake",
+FEROCITY = ["druid_maul", "druid_swipe_cat", "druid_swipe_bear", "druid_claw", "druid_rake",
             "druid_mangle"]
 SAVAGE = ["druid_claw", "druid_rake", "druid_mangle", "druid_maul"]
 
@@ -102,7 +102,7 @@ T.node("feral_aggression", "Feral Aggression",
 T.node("feral_instinct", "Feral Instinct",
        "Increases the damage of your Swipe by 10% per rank.",
        1, -6, 3,
-       effects={"ability_druid_swipe_cat_damage": 0.10},
+       effects={"ability_druid_swipe_cat_damage": 0.10, "ability_druid_swipe_bear_damage": 0.10},
        connected_to=["ferocity"],
        source="WotLK row 1: 'Increases the damage done by your Swipe "
               "ability by 10%-30% and reduces the chance enemies have to "
