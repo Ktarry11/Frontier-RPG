@@ -18,7 +18,7 @@ THE STORY
     The braves on the ridge, the families in the wagons, and Kyle the Frenzied on the lake shore.
   TWO FIRES, ONE RELIEF PARTY (THE CHOICE). The Winterhoof elders (mq5_the_well_fire) or Ottavin's bridge crew
     (mq5_the_ledge_fire). The pocket you don't reach dies (Kyle, 6 Dec 2026). Each side says up front what it brings:
-    the elders a hunter's stall, the crew a repair shop, and both an item level 68 pick of four.
+    the elders a hunter's stall, the crew a hardware stall, and both an item level 68 pick of four.
   ACT 3'S LEFTOVERS. The use path holds Velanthe's door against what follows the power through (mq5_hold_the_door),
     which brings the Breach-Born rare. The seal path gets Sasha's seal-work from Halyna (mq5_sashas_seal_work).
   A TOWN STANDING (16). Thrall walks the town with you. Stage 3: the east side and the market rebuilt, more townsfolk.
@@ -269,12 +269,12 @@ def build():
         "Two fires, one relief party, and I dreamt about both of them. West of the bridge, on a ledge under the "
         "gorge's lip, there's the crew who helped Ottavin build his bridge. They went down to fix an anchor and "
         "couldn't climb back up. They're Earthborn, all of them, builders and welders and a plumber from Lagos, and "
-        "if we reach them, Bloodhoof gets a repair shop and somebody who can actually build. The well's fire is east. "
+        "if we reach them, Bloodhoof gets a hardware stall and somebody who can actually build. The well's fire is east. "
         "I'm asking you to go west.",
         [fight("mq5_the_ledge_fire", "Reach the bridge crew's ledge before its fire goes out")],
         "There's a rope down to them already. Keep the things off it, and they'll do the rest.",
         "Eleven of them, and every one of them climbed that rope with their tools on their backs.\n\nDale's already "
-        "opened a repair shop in the market, and he's charging less than the goblins ever did. The well's fire went "
+        "opened a hardware stall in the market, and he's charging less than the goblins ever did. The well's fire went "
         "out before dawn. Torvah won't talk to anybody, and I don't blame him.",
         requires_quests=["mq5_signal_fires", "mq5_the_long_walk_home"], excludes_quests=["mq5_the_well_fire"]))
 
