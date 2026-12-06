@@ -7,6 +7,10 @@ experience it took.
 
 The numbers come from GameStateManager.resolve_wipe (core/game_state.py), which has already charged the price and
 moved the party by the time this screen is up; this only shows it. Space, Enter, Escape or the button go back out.
+
+The fight that did it can be read back here (L, or the Combat log button): GameStateManager.last_combat, kept by the
+combat screen as the fight ended, shown by ui/combat_log_viewer.py (Kyle, 5 Dec 2026: "Does it not allow you to see it
+on a wipe").
 """
 import math
 import random
@@ -31,6 +35,8 @@ class SpiritRestScreen(BaseScreen):
         super().__init__(state_manager)
         self.t = 0.0
         self.button = pygame.Rect(0, 0, 160, 40)
+        self.log_button = pygame.Rect(0, 0, 160, 40)
+        self._viewer = None
         self._wisps = []
         self._veil = None
 
@@ -41,8 +47,26 @@ class SpiritRestScreen(BaseScreen):
                         random.uniform(-4, 4), random.uniform(-16, -6), random.uniform(1.5, 3.5),
                         random.uniform(0, 6.28)] for _ in range(36)]
 
+    def _log_viewer(self):
+        if self._viewer is None:
+            from ui.combat_log_viewer import CombatLogViewer
+            self._viewer = CombatLogViewer(self.renderer)
+        return self._viewer
+
+    def _open_log(self):
+        self._log_viewer().open(getattr(self.state_manager, "last_combat", None))
+
     def handle_event(self, event):
         if self.t < INPUT_DELAY:
+            return
+        if self._viewer is not None and self._viewer.is_open:
+            self._viewer.handle_event(event)       # L / Escape close it; nothing else leaves while reading
+            return
+        if event.type == pygame.KEYDOWN and event.key == pygame.K_l:
+            self._open_log()
+            return
+        if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and self.log_button.collidepoint(event.pos):
+            self._open_log()
             return
         if event.type == pygame.KEYDOWN and event.key in (pygame.K_SPACE, pygame.K_RETURN, pygame.K_KP_ENTER,
                                                           pygame.K_ESCAPE):
@@ -51,6 +75,8 @@ class SpiritRestScreen(BaseScreen):
             self._leave()
 
     def _leave(self):
+        if self._viewer is not None:
+            self._viewer.close()
         self.state_manager.last_wipe = None
         self.state_manager.transition_to(GameState.OVERWORLD)
 
@@ -105,15 +131,22 @@ class SpiritRestScreen(BaseScreen):
             r.draw_text(layer, name, (x, y), color=theme.TEXT, size="small")
             r.draw_text(layer, f"-{n} xp", (x + col_w - 70, y), color=theme.BAD, size="small")
         self.button.size = (160, 40)
-        self.button.center = (cx, h - 34)
+        self.log_button.size = (160, 40)
+        self.button.center = (cx - 90, h - 34)
+        self.log_button.center = (cx + 90, h - 34)
         r.draw_button(layer, self.button, "Rise")
+        r.draw_button(layer, self.log_button, "Combat log (L)")
         layer.set_alpha(int(255 * fade))
         screen.blit(layer, panel.topleft)
         # the button's rect in screen space, for clicks
         self.button = self.button.move(panel.x, panel.y)
-        if self.t >= INPUT_DELAY:
-            r.draw_text(screen, "Space to rise", (SCREEN_WIDTH // 2, panel.bottom + 10),
+        self.log_button = self.log_button.move(panel.x, panel.y)
+        reading = self._viewer is not None and self._viewer.is_open
+        if self.t >= INPUT_DELAY and not reading:
+            r.draw_text(screen, "Space to rise.  L to read the fight back.", (SCREEN_WIDTH // 2, panel.bottom + 10),
                         color=theme.TEXT_DIM, size="small", center=True)
+        if self._viewer is not None and self._viewer.is_open:
+            self._viewer.render(screen)
 
     def _draw_wisps(self, screen):
         dot = pygame.Surface((14, 14), pygame.SRCALPHA)

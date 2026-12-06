@@ -425,6 +425,8 @@ class CombatScreen(BaseScreen):
         self.message_log = []  # Clear old messages
         self.log_scroll = 0
         self.result_log_view = False
+        if getattr(self, "_log_viewer", None) is not None:
+            self._log_viewer.close()
 
         foes = enemy.name if len(enemies) <= 1 else f"{len(enemies)} enemies ({', '.join(e.name for e in enemies)})"
         if len(party.members) > 1:
@@ -556,16 +558,26 @@ class CombatScreen(BaseScreen):
             return
 
         if not self.combat_engine.is_active:
+            # THE WHOLE FIGHT'S LOG, full screen (ui/combat_log_viewer.py; Kyle, 5 Dec 2026, after a wipe: "Does it
+            # not allow you to see it on a wipe"). L or the button opens it; it scrolls, L or Escape closes it, and
+            # Space still moves on.
+            viewer = self._result_viewer()
+            if viewer.is_open:
+                if event.type == pygame.KEYDOWN and event.key == pygame.K_SPACE:
+                    viewer.close()
+                    self.result_log_view = False
+                elif viewer.handle_event(event):
+                    self.result_log_view = viewer.is_open
+                    return
             if event.type == pygame.KEYDOWN and event.key == pygame.K_l:
-                self.result_log_view = not self.result_log_view
+                self._toggle_result_log()
                 return
             if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1 and self._result_log_button is not None \
                     and self._result_log_button.collidepoint(event.pos):
-                self.result_log_view = not self.result_log_view
+                self._toggle_result_log()
                 return
-            if self.result_log_view and event.type == pygame.MOUSEBUTTONDOWN and (
-                    event.button in (4, 5) or (self._log_rect is not None and self._log_rect.collidepoint(event.pos))):
-                return          # reading the log: a click on it or a wheel turn is not "continue"
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button in (4, 5):
+                return          # a wheel turn is not "continue"
         if not self.combat_engine.is_active:
             # Combat over - click or Space to return. Space is the natural
             # "continue" key (same finger players are already using for
@@ -611,6 +623,8 @@ class CombatScreen(BaseScreen):
                 wiped = not engine.victory and not getattr(engine, "fled", False) and party.is_wiped()
                 if wiped:
                     self.state_manager.resolve_wipe()
+                # the fight's log outlives the fight: the spirit healer and anyone after can read it back
+                self.state_manager.last_combat = self._log_snapshot()
                 # Clear combat engine so next combat reinitializes
                 self.combat_engine = None
                 if next_wave:
@@ -754,6 +768,36 @@ class CombatScreen(BaseScreen):
         if actor is not None and self.combat_engine.is_ally(actor):
             return actor
         return None
+
+    # ------------------------------------------------------------ the fight's log, after it
+    def _result_viewer(self):
+        if getattr(self, "_log_viewer", None) is None:
+            from ui.combat_log_viewer import CombatLogViewer
+            self._log_viewer = CombatLogViewer(self.renderer)
+        return self._log_viewer
+
+    def _log_snapshot(self):
+        from ui.combat_log_viewer import snapshot
+        eng = self.combat_engine
+        allies = [c.name for c in list(getattr(eng, "allies", [])) + list(getattr(eng, "pets", []))]
+        enemies = [e.name for e in getattr(eng, "enemies", [])]
+        foes = list(dict.fromkeys(enemies))
+        if getattr(eng, "victory", False):
+            how = "Victory"
+        elif getattr(eng, "fled", False):
+            how = "Fled"
+        else:
+            how = "Defeat"
+        title = f"{how}: {', '.join(foes[:3])}{' and more' if len(foes) > 3 else ''}" if foes else how
+        return snapshot(self.message_log, allies, enemies, title)
+
+    def _toggle_result_log(self):
+        viewer = self._result_viewer()
+        if viewer.is_open:
+            viewer.close()
+        else:
+            viewer.open(self._log_snapshot())
+        self.result_log_view = viewer.is_open
 
     def _key_to_hotbar_slot(self, key, shift_held, ctrl_held=False):
         """
@@ -2333,12 +2377,11 @@ class CombatScreen(BaseScreen):
         # get their own boxed callout side by side, matching the mockup
         # instead of stacking bare text down the middle of the screen.
         if not self.combat_engine.is_active and self.result_log_view:
-            # The panel put away to read the log: a bar along the bottom says how to get it back or move on.
-            bar = pygame.Rect(0, SCREEN_HEIGHT - 44, SCREEN_WIDTH, 44)
-            self.renderer.draw_rect(screen, bar, (14, 14, 20))
-            msg = "Reading the combat log - scroll it with the mouse wheel.  L: back to the result.  Space: continue"
-            self.renderer.draw_text(screen, msg, (SCREEN_WIDTH // 2 - self.renderer.font_normal.size(msg)[0] // 2,
-                                                  bar.y + 11), color=(220, 200, 150))
+            # the whole fight's log, full screen (ui/combat_log_viewer.py)
+            self._result_viewer().render(screen)
+            msg = "Space: continue"
+            self.renderer.draw_text(screen, msg, (SCREEN_WIDTH // 2, SCREEN_HEIGHT - 30), size="small",
+                                    color=(220, 200, 150), center=True)
             self._result_log_button = None
         elif not self.combat_engine.is_active:
             # Dim the whole screen first. This overlay used to draw straight
