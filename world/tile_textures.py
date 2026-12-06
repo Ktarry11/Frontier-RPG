@@ -484,6 +484,7 @@ ZONE_BIOME = {
     "Camp Taurajo": "savanna",
     "Eclipsed Taurajo": "savanna",          # Camp T's ground, graded dark red by its own bake
     "The Quillboar Ground": "savanna",
+    "Narache": "savanna",
 }
 
 # Dungeons key off a separate lookup since they're generated via

@@ -66,6 +66,9 @@ class AmbientNPC:
         #: Someone who arrives with the story (Mulgore's Act 2, 5 Dec 2026: Torvah walks in after Hesk falls, the Act 2
         #: allies come down after the Turn): not in the world until every quest listed here is completed.
         self.appears_after = list(data.get("appears_after") or [])
+        #: Someone who leaves with the story (Mulgore's Act 3: Joel is gone from the survivors' cave once you take him):
+        #: out of the world as soon as ANY quest listed here is completed.
+        self.gone_after = list(data.get("gone_after") or [])
 
 
 class AmbientNPCManager:
@@ -140,8 +143,9 @@ class AmbientNPCManager:
 
     @staticmethod
     def _arrived(npc):
-        """False until the quests a story NPC arrives after are completed (AmbientNPC.appears_after)."""
-        if not npc.appears_after:
+        """False until the quests a story NPC arrives after are completed (AmbientNPC.appears_after), and again once
+        any quest they leave after is (AmbientNPC.gone_after)."""
+        if not npc.appears_after and not getattr(npc, "gone_after", None):
             return True
         try:
             from world.quest_manager import get_quest_manager
@@ -152,6 +156,10 @@ class AmbientNPCManager:
         for qid in npc.appears_after:
             q = qm.quests.get(qid)
             if q is None or q.status != QuestStatus.COMPLETED:
+                return False
+        for qid in getattr(npc, "gone_after", None) or ():
+            q = qm.quests.get(qid)
+            if q is not None and q.status == QuestStatus.COMPLETED:
                 return False
         return True
 

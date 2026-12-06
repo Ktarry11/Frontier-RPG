@@ -220,6 +220,12 @@ class VendorManager:
                 vendor.lines = vendor_def.get("lines")           # a shelf with lines (the Frontier Quartermasters': Heroic, Frontier)
                 vendor.line_by_id = vendor_def.get("line_by_id") or {}
                 vendor.shelf = vendor_def.get("shelf")
+                # A seller who comes and goes with the story (Mulgore's Act 3: Rizzik Coinhook follows the army in, and
+                # charges three times what anything's worth): appears_after / gone_after as AmbientNPC's, and price_mult
+                # on everything he sells for gold.
+                vendor.appears_after = list(vendor_def.get("appears_after") or [])
+                vendor.gone_after = list(vendor_def.get("gone_after") or [])
+                vendor.price_mult = float(vendor_def.get("price_mult", 1.0) or 1.0)
                 self.vendors[vendor.vendor_id] = vendor
                 
                 # Index by zone
@@ -265,8 +271,13 @@ class VendorManager:
         return _zk(zone)
 
     def get_vendors_in_zone(self, zone):
-        """Get all vendors in a specific zone (accepts display name or slug)."""
-        return self.vendors_by_zone.get(self._zone_key(zone), [])
+        """Get all vendors in a specific zone (accepts display name or slug), less any the story hasn't brought yet or
+        has taken away (appears_after / gone_after, read the same way as world/ambient_npc_manager's)."""
+        out = self.vendors_by_zone.get(self._zone_key(zone), [])
+        if not any(getattr(v, "appears_after", None) or getattr(v, "gone_after", None) for v in out):
+            return out
+        from world.ambient_npc_manager import AmbientNPCManager
+        return [v for v in out if AmbientNPCManager._arrived(v)]
     
     def get_vendor_at_location(self, zone, x, y):
         """Get vendor at a specific location (if any)."""

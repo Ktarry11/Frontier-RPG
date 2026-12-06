@@ -253,6 +253,7 @@ _ZONE_TOPIC_MODULES = (
     "tempest",
     "mulgore",
     "mulgore_act2",
+    "mulgore_act3",
     "specialisations",
     "recruits",
     "world_chains",

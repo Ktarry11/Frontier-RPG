@@ -9,12 +9,16 @@ both hearthstones, the teleport menu, and prestige, which drops a level 60 back 
 ZONE_MIN_LEVEL = {
     "Eclipsed Taurajo": 60,
     "The Quillboar Ground": 60,
+    "Narache": 60,
+    "The Survivors' Cave": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
 ZONE_FALLBACK = {
     "Eclipsed Taurajo": ("Camp Taurajo", 3, 25),
     "The Quillboar Ground": ("Camp Taurajo", 3, 25),
+    "Narache": ("Camp Taurajo", 3, 25),
+    "The Survivors' Cave": ("Camp Taurajo", 3, 25),
 }
 
 _REFUSALS = {

@@ -27329,6 +27329,363 @@
       "is_boss": true,
       "ability_kit": "lord_ixarath,_breaker_of_seals",
       "boss_multiplier": 2.8
+    },
+    "Pitborn Wretch": {
+      "template": "undead_basic",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_pitborn_wretch",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 28.87
+      }
+    },
+    "Pitborn Crawler": {
+      "template": "vermin_swarm",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_pitborn_crawler",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 14.59
+      }
+    },
+    "Pitborn Spawnling": {
+      "template": "vermin_swarm",
+      "level_range": [
+        59,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "na_pitborn_spawnling",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 14.59
+      }
+    },
+    "Unfinished Hulk": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_unfinished_hulk",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 21.55
+      }
+    },
+    "Hookwright": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_hookwright",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 16.62
+      }
+    },
+    "Hookwright Pilgrim": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_hookwright_pilgrim",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 21.55
+      }
+    },
+    "Chainwarden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_chainwarden",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 18.92
+      }
+    },
+    "Iron Confessor": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_iron_confessor",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 13.24
+      }
+    },
+    "Stitched Brute": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_stitched_brute",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 23.76
+      }
+    },
+    "Stitched Pair": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_stitched_pair",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 19.55
+      }
+    },
+    "Seam Hound": {
+      "template": "demon_hound",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_seam_hound",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 32.88
+      }
+    },
+    "Patchwork Kodo": {
+      "template": "undead_beast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_patchwork_kodo",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.4
+      }
+    },
+    "Choir Cantor": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_choir_cantor",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 15.57
+      }
+    },
+    "Choir Wailer": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_choir_wailer",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 6.48
+      }
+    },
+    "Choir Lantern-Bearer": {
+      "template": "undead_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_choir_lantern_bearer",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 8.68
+      }
+    },
+    "Choirmaster": {
+      "template": "demon_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_choirmaster",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 30.81
+      }
+    },
+    "Penitent Brave": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_penitent_brave",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 14.59
+      }
+    },
+    "Leashed Penitent": {
+      "template": "undead_basic",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_leashed_penitent",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 62.97
+      }
+    },
+    "Penitent Kodo": {
+      "template": "undead_beast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_penitent_kodo",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.4
+      }
+    },
+    "Kennel-Keeper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "na_kennel_keeper",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 60.96
+      }
+    },
+    "The Well-Thing": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "na_rare_well_thing",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 10.21
+      }
+    },
+    "The Horned Hookwright": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "na_rare_horned_hookwright",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "tune": {
+        "health": 1.0,
+        "damage": 15.57
+      }
+    },
+    "The Pit-Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "na_rare_pit_warden",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "needs_quest": "mq3_seal_it",
+      "tune": {
+        "health": 1.0,
+        "damage": 23.0
+      }
+    },
+    "The Midwife of Hooks": {
+      "template": "demon_caster",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "na_boss_midwife_of_hooks",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 3.0,
+      "tune": {
+        "health": 0.9,
+        "damage": 5.0
+      }
+    },
+    "The Never-Finished": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "na_rare_the_unfinished",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "gone_after_quest": "mq3_seal_it",
+      "tune": {
+        "health": 1.0,
+        "damage": 24.54
+      }
     }
   }
 }

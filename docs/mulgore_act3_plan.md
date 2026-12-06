@@ -203,3 +203,51 @@ vendor, stealing his stuff, now selling it")
 ## Open
 - The cutscene frames and the keepsake.
 - Where the survivors' cave sits exactly, and its size.
+
+## Built (5 Dec 2026)
+Kyle, 5 Dec 2026, before the build: "lets try to reuse demons and props when possible. we dont want to flood everything
+right. Buildings should be only new props or some special demons in here."
+
+- **The map** (`tools/handbuilt_mulgore_narache.py`, 200x180, baked to `assets/tiles/mulgore/baked_narache`). The
+  march comes up from the Quillboar Ground's Narache Road at the south-east (196,140). The camp is in the middle, the
+  Spawning Pits east, the Hook Orchard north-east, the Engine Ledge north over the gorge, and the cave door on the
+  Southern Shelf (66,166).
+  - **The three pits are carved into the ground** (Kyle's Glittervein note). Each has a sunken floor inside a wall you
+    can't climb and one ramp down. The relief light reads them as holes, and the walls paint as cracked pit earth.
+  - **Reuse first.** The open mesa's scatter is all the Quillboar Ground's props. Kyle's new props are placed by hand,
+    only at the camp's buildings, the pits, the Orchard, Ottavin's yard and the cave mouth. The camp's ring repeats
+    his ruins rather than asking for more. The ground is Mulgore's own, with the new tiles only where a place is its
+    own (`MULGORE_NARACHE_SHEET`).
+  - The engine stands half-built on the ledge, and swaps to the finished bridge once *Across* is done.
+- **The survivors' cave** (`tools/handbuilt_mulgore_survivors_cave.py`, 90x80). Its shape is THE GULLET: a throat in from
+  the door, the hearth, and the pockets the five keep (Ruth's wall, Noor's ward, the chapel, the larder, Dev's dead-end
+  tunnel, and Joel's corner by the way out). It's a safe map, so nothing ever rolls there. All of it is painted from
+  Mulgore's own ground.
+- **The creatures** (`tools/build_narache_creatures.py`): Kyle's 24 demons and the Midwife, each with its own kit and
+  its own fit (`tools/tune_mulgore.py --act3`, the Quillboar Ground's targets).
+  - The open mesa, the March and the Shelf are mostly the Quillboar Ground's creatures walking on up the road.
+  - The Midwife is fitted with her quest fight (`tools/sim_quest_fight.py`): an item level 66 party wins 81% at about a
+    death, fresh 60s 19%.
+  - **The pits' rare is "The Never-Finished"**, not "The Unfinished": that name already belongs to a level 36 creature.
+- **The rift choice changes the world now** (`world/creature_manager.get_encounter_table`):
+  - Sealing sends the Never-Finished away and brings the Pit-Warden.
+  - It also makes the pit-born a quarter as common.
+  - Using it keeps the pits as they are.
+  - The Act 4 halves (the portal's reach, the breaches, the Liquidators' recipe) come with Bloodhoof.
+- **The quests** (`tools/mulgore_act3_quests.py`, `world/quest_dialogue_mulgore_act3.py`): 24 quests, the plan's 19
+  beats.
+  - **Additions:** Dev's *The Edge*, and *Sasha's Good Day* (only on the seal path).
+  - **Changes from the plan:**
+    - The rift choice comes after the Midwife's dead, and both sides are set down on the Great Pit's floor.
+    - Leaving Joel is Ruth's quest, so it pays the Wakened, not the Liquidators.
+    - Taking Joel turns in to Bertrand at the pyres.
+  - **Rewards:** item level 68 picks of four on both sides of both choices and on *The Longhouse*, and item level 70 on
+    the Midwife.
+- **Joel and the sutler.** Rizzik Coinhook's stall stands by the supply crates once the march starts. He charges three
+  times the price (`vendors.json` price_mult, new). Joel is at the pyres if you took him (`appears_after`), and gone
+  from the cave (`gone_after`, new). His Rizzik talk opens after the Midwife.
+  - **Still to come in Act 4:** Rizzik gone, Joel in the coat, and House Jerky.
+- **Still to come:**
+  - Act 4's cave changes (Dev gone, then Augie).
+  - The Act 4 payoffs of both choices.
+  - The Bloodhoof map past the gorge (the *Across* portal off the ledge waits for it).

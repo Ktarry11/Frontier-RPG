@@ -138,6 +138,9 @@ NPC_POSITIONS = {
     # Torvah Gloomwalker alone at his burnt tent by the wall (arriving after Hesk falls)
     "et_grenna": (73, 25), "et_merrit": (27, 31), "et_caelith": (76, 35), "et_keiko": (75, 62),
     "et_sylvorin": (32, 61), "et_torvah": (13, 22),
+    # ---- Act 3 (docs/mulgore_act3_plan.md): Joel by the pyres with Bertrand, if you took him out of the cave, and
+    # Rizzik Coinhook's stall by the supply crates (he follows the army in whichever way that went)
+    "et_joel": (17, 46), "et_rizzik": (78, 46),
     # ---- the wall
     "et_gate_sergeant": (11, 37),
     # ---- the services, by the east gate
