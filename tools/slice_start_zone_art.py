@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice sheet SZ1 (docs/start_zone_art_prompts.md): a 2x2 of 4:3 paintings into the start zone cards.
+"""Slice sheet SZ1 (docs/archive/start_zone_art_prompts.md): a 2x2 of 4:3 paintings into the start zone cards.
 
     python3 tools/slice_start_zone_art.py tools/building_sheets/start_zones_sz1.png
 

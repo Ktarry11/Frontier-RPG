@@ -3,7 +3,7 @@ Bake the Exclusion Zone's three floors (tools/handbuilt_exclusion_zone.py).
 
     PYTHONPATH=. python3 tools/bake_exclusion_zone.py [shadow] [hall] [foot] [--preview DIR]
 
-Painted from Kyle's Exclusion Zone tile sheet (docs/deadwind_art_prompts.md sheet 6, assets/tiles/fallout_zone). The
+Painted from Kyle's Exclusion Zone tile sheet (docs/archive/deadwind_art_prompts.md sheet 6, assets/tiles/fallout_zone). The
 deeper you go, the less of Deadwind is left in it and the more of the copy.
 
 THE WHEEL'S SHADOW: gouged rock round the rim with seep-veined walls, each chamber its own ground.

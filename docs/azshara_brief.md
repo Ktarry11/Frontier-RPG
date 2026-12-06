@@ -132,7 +132,7 @@ Names for the two dungeons and their boss rosters are still to settle.
 ## Build state
 
 **17 Nov 2026, the first slice** (Kyle: "start working on it while I get the art bro", then all six sheets the same
-evening, sliced the same night; `docs/azshara_art_prompts.md` has the slice tables):
+evening, sliced the same night; `docs/archive/azshara_art_prompts.md` has the slice tables):
 - **West Azshara** (`tools/handbuilt_azshara_west.py`, 200x200, 52-55): painted from the Azshara ground sheet, the
   autumn trees and the Highborne ruins from sheet 2. Linked both ways to Ashenvale East (a new east road past the
   Twilight Barrow) and to **Orgrimmar's new north gate** (the canyon between the Magic Quarter and the Valley of
@@ -156,7 +156,7 @@ evening, sliced the same night; `docs/azshara_art_prompts.md` has the slice tabl
   - **The deep gate:** sealed in the basin floor, chained, with wardens on it. It's the fel rot dungeon's door, the
     way Ragefire opens in Orgrimmar.
   - **The services:** the inn, then the bank, mail and auction house together in the Market (Kyle: "an auction house,
-    a bank, and a mailbox close together"), on the new tauren bank and AH (`docs/bank_auction_art_prompts.md`). There's
+    a bank, and a mailbox close together"), on the new tauren bank and AH (`docs/archive/bank_auction_art_prompts.md`). There's
     a class trainer, four profession trainers, MerchantTusk and a goblin auctioneer. No flight point.
   - **The people:** 23 of the Hold's own, about 90% furbolg with an orc envoy, an Earth volunteer, a goblin and
     MerchantTusk (Kyle: "furbolgs though like 90%....but some orcs, some humans, some goblins").
@@ -255,6 +255,6 @@ evening, sliced the same night; `docs/azshara_art_prompts.md` has the slice tabl
   Chronomancer (Artificer, the one Chronomancer spec nobody had), level 56, by the inn door at Talrendis Landing. He
   ran a guesthouse in Aqaba with his sister and dreams the drowned street every night; here the dreams became seeing
   time. His sister **Layla** keeps the inn now (Kyle: "We never loose an innkeeper though for our hearth"), and gives
-  the inn's four quests, two of them about his dreams. His art is still to come (`docs/azshara_recruit_art_prompt.md`).
+  the inn's four quests, two of them about his dreams. His art is still to come (`docs/archive/azshara_recruit_art_prompt.md`).
 - **Next:** the hidden content.
 

@@ -19,7 +19,7 @@ and tools/ashenvale_engine.place_links lays them. Every flood-fill that asks "ca
 joined (tools/ashenvale_engine.seal_unreachable and reachable_report, tools/qa_links.py), or the islands only a link
 reaches would be sealed off as unreachable.
 
-THE KINDS (what the player reads; the art is docs/caelora_link_art_prompts.md, sheet LK1):
+THE KINDS (what the player reads; the art is docs/archive/caelora_link_art_prompts.md, sheet LK1):
   skipstone   the Aetherians' oldest links, older than Aurelion: round marble pads with a crystal at the heart
   wind        the sky's own currents: an updraft at one end, a landing at the other
   dusk_wind   the Firmament's currents, failing violet like everything there

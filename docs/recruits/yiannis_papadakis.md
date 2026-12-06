@@ -1,6 +1,6 @@
 # Yiannis Papadakis
 
-Wave 1 profile, draft 1 (21 Nov 2026). Sheet 7's bears (`docs/recruit_art_prompts_sheet7.md`), written for Dawnhaven,
+Wave 1 profile, draft 1 (21 Nov 2026). Sheet 7's bears (`docs/archive/recruit_art_prompts_sheet7.md`), written for Dawnhaven,
 the island's healer (Kyle: "We always want at least a Healer at the start of the game"). Waves 2, 3 and 4 build on this
 page.
 

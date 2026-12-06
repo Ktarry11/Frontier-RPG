@@ -5,7 +5,7 @@ assume, we will talk....especially with this". **Everything below is a decision 
 his words where he gave them. Proposals not yet agreed are under Open, at the bottom.
 
 **Built so far:** the Quillboar Ground (its map, art and 25 creatures), Eclipsed Taurajo (30 Nov 2026: `tools/handbuilt_eclipsed_taurajo.py`, art sheet MW1 in
-`docs/mulgore_warcamp_art_prompts.md`), Camp Taurajo's west gate into it, and the level 60 gate (`world/zone_gates.py`).
+`docs/archive/mulgore_warcamp_art_prompts.md`), Camp Taurajo's west gate into it, and the level 60 gate (`world/zone_gates.py`).
 
 ## The premise
 - The overall story is **reclaiming Thunder Bluff to save the chieftain** ("lmao"). Everyone fights to save Cairne;
@@ -23,8 +23,10 @@ his words where he gave them. Proposals not yet agreed are under Open, at the bo
 ## The maps, in order
 1. **Camp Taurajo** (Barrens, as it is). Canonically you just walk west; on the map, a **zone transition on the west
    side of Camp T**, level 60 required.
-2. **Eclipsed Taurajo** (town). Built like Camp T (same layout and buildings) but the frontier of the raid zone: dark,
-   red, the eclipse. **The war council** is here. Every service (inn and hearth, bank and mail, repair and supplies,
+2. **Eclipsed Taurajo** (town). First built as a copy of Camp T's layout; **rebuilt 5 Dec 2026 at 96x80** (Kyle: "too
+   clumped up... we don't have faction camps"): ten faction camps round the council fire (leader, general or ally, two
+   guards), a crafters' row, the services by the east gate, the wall and its pyres in the west. Dark, red, the
+   eclipse. **The war council** is here. Every service (inn and hearth, bank and mail, repair and supplies,
    trainers). No flight path in Mulgore. **Towns never have random fights**: the Act 1 defence on its west wall is
    scripted.
 3. **The quillboar ground** (map, **large, about 220x160**), out through the west gate. The "disgusting quillboar
@@ -75,7 +77,8 @@ planet". Earthborn characters say Earth freely.
 | The Emerald Reclamation | Aelyra Moonbough (from Felwood) |
 
 Each leader sends you to a second in command or ally. **Those allies can die**, with real conversations and dialogue
-choices before they're killed off. **Five allies come in Act 1 and five in Act 2.** Torvah arrives in Act 2.
+choices before they're killed off. **Five allies come in Act 1 and five in Act 2** (Grenna Splitjaw, Merrit Vossel, Caelith Duskwane, Keiko Arai, Sylvorin
+Mossmantle: none of them dies). Torvah arrives in Act 2.
 
 ## Who dies (fixed deaths, during the capture of Bloodhoof)
 Five, the same every time, all met in Act 1:
@@ -92,7 +95,10 @@ Kyle: "Lets have some real people dying as well as azerothians", and "Lets have 
 player or a recruit.**
 
 ## The Unbroken Horn (the new faction, in Bloodhoof)
-- **Pure raid faction**, like WoW's: **quests take you only to the start of Honored**; the rest comes from raiding.
+- **Pure raid faction**, like WoW's: **quests take you a quarter of the way into Honored and no further** (Kyle, 5 Dec
+  2026: "unbroken horn lore never goes past honored. Like quarter way through honored max. This forces raids"; standing
+  12,000, `quest_rep.cap_standing` in factions.json), and no quest carries Revered or Exalted lore. The rest comes
+  from raiding.
   Its quests start in Act 2. **Act 1's quests pay each leader's own faction.**
 - **Rewards up to item level 75**, and **4 or 5 end-game crafting recipes per profession** locked behind its rep.
   On the ladder: heroics and Revered rep 66, Exalted rep and T1 68, Cairne Unmade 71, the Unbroken Horn up to 75.
@@ -120,7 +126,7 @@ player or a recruit.**
 ## Story shape (seven acts)
 1. **Act 1**, revised: crossing the line; Eclipsed Taurajo; the war council (Torvah absent); jobs for the five allies
    who will die; the **scripted defence at the town wall**; the turn to the offensive, which leads into Act 2.
-2. **Act 2:** the other five allies (war-captain, apothecary, magister, scout, druid), Torvah's entrance and the
+2. **Act 2 (built 5 Dec 2026, docs/mulgore_act2_plan.md):** the other five allies (war-captain, apothecary, magister, scout, druid), Torvah's entrance and the
    Unbroken Horn's first quests, the view of the chasm, and the apothecary-versus-defector choice.
 3. to 7. In outline: the Spawning Ground (Narache, the gorge, the cave); the Capture of Bloodhoof (the five deaths);
    the Bastion (Bloodhoof's stages); the Siege Lines (the north); the Fifth Attempt (the horn, and the way up).
@@ -133,7 +139,7 @@ player or a recruit.**
 ## Open (to talk through with Kyle)
 - The beat-by-beat for each act past Act 1, and Narache's and the north's landmarks.
 - Bloodhoof's 3 or 4 stages in detail.
-- The leaders' plans (a first draft exists in the conversation) and the Act 2 allies' names.
+- The leaders' plans past Act 2. (Act 2's allies are named and built: docs/mulgore_act2_plan.md.)
 - The creature rosters for the other maps.
 - The Unbroken Horn's rewards and recipes.
 - Where the four herbs and the other first post-60 materials grow.

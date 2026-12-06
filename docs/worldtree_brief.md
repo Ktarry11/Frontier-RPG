@@ -267,7 +267,7 @@ is the sky finding the ground.
 
 **Kyle's call, 20 Nov 2026: the Aetherians.** "So we will open up an Aetherian start zone and blood elf one too
 eventually", and the playable races are to be "orcs, tauren, undead, aetherian, humans, and belfs". Their player looks
-are written with the others (`docs/player_sprite_prompts.md`, sheet P6). Still after.
+are written with the others (`docs/archive/player_sprite_prompts.md`, sheet P6). Still after.
 
 Why it's canon (Kyle, 20 Nov 2026): the sky arc ends with the Aetherians joining the Horde ("Twenty questions", 20),
 "This is what allows the Aether starting zone (cannonically)".
@@ -275,7 +275,7 @@ Why it's canon (Kyle, 20 Nov 2026): the sky arc ends with the Aetherians joining
 Where it goes (Kyle, 20 Nov 2026): "north of the capital city is the 'low level zones' where the lvl 21-24 zone connects
 into the city. It'll eventually have ways to UC and Org too once the game opens up". So the start zone's maps run down
 from the north to Aurelion's north gate, the last of them (21-24) opening straight into the city, and later the city's
-docks reach the Undercity and Orgrimmar. Its first recruits are already drawn up (`docs/recruit_art_prompts_sheet6.md`):
+docks reach the Undercity and Orgrimmar. Its first recruits are already drawn up (`docs/archive/recruit_art_prompts_sheet6.md`):
 four Earthborn, a healer in the first map (Kyle: "We need to ensure a Healer recruit in the start of the zone too"), then
 a tank, a melee and a ranged.
 

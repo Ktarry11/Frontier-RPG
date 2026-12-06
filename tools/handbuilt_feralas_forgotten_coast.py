@@ -169,7 +169,7 @@ SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win
     ("The Isle of Dread", 20, 164, 40, 30, None),
 ]
 
-#: Kyle's Feralas nature sheet (docs/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant forest. The coast
+#: Kyle's Feralas nature sheet (docs/archive/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant forest. The coast
 #: redwoods and cedars came over from our world, so they stand in the Fog Groves only (dress()); the spruce has spread.
 FE = "assets/tiles/feralas/props/"
 TREES = {

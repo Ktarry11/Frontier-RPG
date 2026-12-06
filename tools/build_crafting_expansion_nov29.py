@@ -31,7 +31,7 @@ member's turn. The sim's smart party, with consumables, uses the cures, barriers
 (tools/sim_viability._prepared_move).
 
 Skill is level x 5 less 5, as the 16 Nov expansion; half the recipes are taught and half drop. Icons are copies of the
-nearest existing art until Kyle's sheet lands (docs/crafting_nov29_icon_prompts.md).
+nearest existing art until Kyle's sheet lands (docs/archive/crafting_nov29_icon_prompts.md).
 """
 import json
 import shutil

@@ -13,7 +13,7 @@ blind and renaming by hand afterwards - is how you end up with a gauntlet
 icon called gear_epic_feet_plate_2.
 
 LAYOUT, NOT PER-SHEET MANIFEST. Unlike the background sheets, these are
-regular: the prompts in docs/epic_icon_prompts.md lay out sheet 1 as sixteen
+regular: the prompts in docs/archive/epic_icon_prompts.md lay out sheet 1 as sixteen
 weapon families of three and sheet 2 as twelve armour slots of four, both in
 reading order. So the manifest here is the ORDER, and the grid shape is
 derived from it. Pass --rows/--cols only if a sheet comes back laid out

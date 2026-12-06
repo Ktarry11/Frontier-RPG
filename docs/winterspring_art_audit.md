@@ -23,7 +23,7 @@ Kyle, 4 Dec 2026: "Use what we have before adding more art". This is what existi
 | Mazthoril (blue dragonflight) | Creatures: `az_blue_dragonspawn`, `az_blue_drake`, `az_blue_whelp`, mana wyrms, arcane and crystal elementals. Ice cave ground and walls from `underdark` |
 | Wildlife | Yetis (three), bears (ten), wolves (eight), elk (Roosevelt and giant), owls, chimaera and matriarch, mountain giants, stags, wisps |
 | Hyjal border (sealed) | Moonglade's thorn ward and Dreaming Arch, the highborne arch |
-| Weather | Snow, blizzard and the aurora event already exist (`docs/environment_effects_art_prompts.md`) |
+| Weather | Snow, blizzard and the aurora event already exist (`docs/archive/environment_effects_art_prompts.md`) |
 | Recruits | Wade and Ximena both have a portrait and a sprite |
 
 ## Already proven in the game

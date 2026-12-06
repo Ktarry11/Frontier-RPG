@@ -38,7 +38,7 @@ class StartZone:
     camp: str = ""
     #: the start's card in character creation (Kyle, 21 Nov 2026: "a more prominent 'Starting zone' thing you click on
     #: to pick it. It has actual lore about the location and an image too"): where it is, its levels, a paragraph of
-    #: lore, and its painting (docs/start_zone_art_prompts.md; a painted stand-in until the art lands)
+    #: lore, and its painting (docs/archive/start_zone_art_prompts.md; a painted stand-in until the art lands)
     region: str = ""
     levels: str = ""
     lore: str = ""

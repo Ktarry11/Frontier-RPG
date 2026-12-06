@@ -23,7 +23,7 @@ time). Lower levels in the north, higher in the south, Low Hoist between them.
       The Seam Heart (cave, 16-17), the finale                                    boss: The Seam-Eater
 
 SPRITES. The Gnawers and the mites keep the family art already drawn (CS13). Everything else stands in on borrowed art
-and names its own in docs/caelora_shardcut_art_prompts.md (CS24); sprite() takes it the moment it's on disk.
+and names its own in docs/archive/caelora_shardcut_art_prompts.md (CS24); sprite() takes it the moment it's on disk.
 
 THE NUMBERS are the start route's (tools/build_gilded_canopy_content.py): rares at x1.8, "Crowbar" Dunn x2.2, the
 Seam-Eater x2.4; ONE item per kill from four, item level the creature's level + 3 (+ 2 for the Old Workings, + 3 for

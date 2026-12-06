@@ -4,7 +4,7 @@
     PYTHONPATH=. python3 tools/qa_trait_icons.py
 
 Kyle, 29 Nov 2026: "bro none of the new characters have character trait icons??" Twelve recruits from the last two
-recruit batches shipped their kits without art (36 traits, sheet T5 in docs/trait_icons_t5_prompts.md). A trait's icon
+recruit batches shipped their kits without art (36 traits, sheet T5 in docs/archive/trait_icons_t5_prompts.md). A trait's icon
 is assets/icons/abilities/<ability_id>.png. A recruit added later with no art fails here instead of shipping as a blue
 square, and the output names the recruits so the next icon sheet is easy to write.
 """

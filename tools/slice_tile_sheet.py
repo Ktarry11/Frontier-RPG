@@ -122,7 +122,7 @@ _set("southern_needles", 8, 6, "tools/tile_sheets/southern_needles_tiles.png",
 
 
 # ---------------------------------------------------------------------------------------------------------
-# THE ASCENDANT BASTIONS' DUNGEONS (docs/bastions_art_prompts.md sheet AB4, Kyle 21 Nov 2026). 8x6, rows 4 to 6 left
+# THE ASCENDANT BASTIONS' DUNGEONS (docs/archive/bastions_art_prompts.md sheet AB4, Kyle 21 Nov 2026). 8x6, rows 4 to 6 left
 # grey by the prompt and dropped. ab_inlay_marble and ab_blue_carpet came back framed, like rugs, so they're for
 # small set pieces, never a field material.
 # ---------------------------------------------------------------------------------------------------------
@@ -268,7 +268,7 @@ _set("shimmering_flats", 8, 6, "tools/tile_sheets/shimmering_flats_tiles.png",
 
 
 # ---------------------------------------------------------------------------------------------------------
-# THE PLAGUELANDS (docs/plaguelands_art_prompts.md sheet 1, Kyle 16 Nov 2026). 8x6 = 48 seamless cells.
+# THE PLAGUELANDS (docs/archive/plaguelands_art_prompts.md sheet 1, Kyle 16 Nov 2026). 8x6 = 48 seamless cells.
 _set("plaguelands", 8, 6, "tools/tile_sheets/plaguelands_ground.png", "assets/tiles/plaguelands/ground", """
     pl_wpl_grass pl_wpl_grass_trod pl_wheat_stubble pl_farm_earth pl_grass_violet pl_cart_ruts pl_dead_clover pl_grass_ash
     pl_epl_grass pl_ash_soil pl_green_puddles pl_grey_moss pl_seep_cracks pl_bone_dirt pl_plaguewood_floor pl_terrordale_dust
@@ -288,7 +288,7 @@ _set("plaguelands_dungeon", 6, 6, "tools/tile_sheets/plaguelands_dungeon_ground.
     hg_cobble hg_square hg_gravel hg_chapel hg_barracks hg_mosaic
     mh_flag mh_throne_carpet mh_wall mh_kennel mh_library mh_burned""")
 
-# STONETALON (docs/stonetalon_art_prompts.md sheet 1, Kyle 15 Nov 2026). 8x6 = 48 cells: the redwood vale,
+# STONETALON (docs/archive/stonetalon_art_prompts.md sheet 1, Kyle 15 Nov 2026). 8x6 = 48 cells: the redwood vale,
 # the sequoia slopes, the Blowdown, the volcano, Sun Rock / the Grimtotem / the Mulgore Rim, and the inside of
 # the great sequoia. Rows MEASURED: 181/165/164/162/163/189 (the first and last run tall); columns even at 192.
 # ---------------------------------------------------------------------------------------------------------
@@ -301,7 +301,7 @@ _set("stonetalon", 8, 6, "tools/tile_sheets/stonetalon_tiles.png", "assets/tiles
     st_heartwood_floor st_ring_wall st_inner_bark_wall st_sap_pool st_beetle_galleries st_branch_walk st_canopy_floor st_sky_below
 """, rows_y=[0, 181, 346, 510, 672, 835, 1024])
 
-# Kyle's sheet 9 (17 Nov 2026), docs/plaguelands_secrets_art_prompts.md: tundra and ice, fen and barrows, an
+# Kyle's sheet 9 (17 Nov 2026), docs/archive/plaguelands_secrets_art_prompts.md: tundra and ice, fen and barrows, an
 # elven waystation and a Scourge breach. Painted for the Plaguelands' hidden maps and kept general (cl_ =
 # cold lands) because Winterspring will want the same snow and ice. Tiles sit apart on magenta gutters.
 _set("cold_lands", 6, 6, "tools/tile_sheets/cold_lands_tiles.png", "assets/tiles/cold_lands/ground", """
@@ -314,7 +314,7 @@ _set("cold_lands", 6, 6, "tools/tile_sheets/cold_lands_tiles.png", "assets/tiles
 """, gutters=True, seam="overlap")
 
 
-# AZSHARA (docs/azshara_art_prompts.md sheet 1, Kyle 17 Nov 2026). 8x6 = 48 cells on a 1254x1254 sheet, so the
+# AZSHARA (docs/archive/azshara_art_prompts.md sheet 1, Kyle 17 Nov 2026). 8x6 = 48 cells on a 1254x1254 sheet, so the
 # cells are taller than wide and are resized square. It came from the first version of the prompt, so cell 16 is a
 # snow-dusted rock and cell 40 a kelp-tangled floor (the rewrite asks for two walls there). Rows MEASURED (Kyle spotted
 # bad crops): 209/209/209/190/195/242, so even division put a strip of row 4 across the top of row 5 and a strip of
@@ -329,7 +329,7 @@ _set("azshara", 8, 6, "tools/tile_sheets/azshara_ground.png", "assets/tiles/azsh
 """, rows_y=[0, 209, 418, 627, 817, 1012, 1254])
 
 
-# DEADWIND PASS (docs/deadwind_art_prompts.md sheets 1 and 6, Kyle 18 Nov 2026). Both came back smaller than asked
+# DEADWIND PASS (docs/archive/deadwind_art_prompts.md sheets 1 and 6, Kyle 18 Nov 2026). Both came back smaller than asked
 # (1536x1024 and 1448x1086). The dungeon sheet is an even 8x6 grid. The ground sheet's columns are even but its
 # rows are not: measured on the seams, they fall at 187/365/512/662/835 against an even 171/341/512/683/853, and
 # cutting evenly left a strip of the next row along the top or bottom of most tiles.
@@ -352,7 +352,7 @@ _set("deadwind_dungeon", 8, 6, "tools/building_sheets/deadwind_dungeon_tiles.png
 
 
 
-# MOONGLADE (docs/moonglade_art_prompts.md sheet 1, Kyle 18 Nov 2026). 1536x1024, columns even, rows measured on the
+# MOONGLADE (docs/archive/moonglade_art_prompts.md sheet 1, Kyle 18 Nov 2026). 1536x1024, columns even, rows measured on the
 # seams (182/356/511/668/831): the same uneven rows the Deadwind sheet had.
 _set("moonglade", 8, 6, "tools/building_sheets/moonglade_ground.png", "assets/tiles/moonglade/ground", """
     mg_grass mg_grass_long mg_star_flowers mg_wildflowers mg_moss mg_glow_moss mg_clover mg_silver_meadow
@@ -363,7 +363,7 @@ _set("moonglade", 8, 6, "tools/building_sheets/moonglade_ground.png", "assets/ti
     mg_dream_grass mg_dream_flowers mg_barrow_earth mg_barrow_flags mg_root_floor mg_bramble_earth mg_island_sand mg_black_pool
 """, rows_y=[0, 182, 356, 511, 668, 831, 1024])
 
-# FERALAS (docs/feralas_art_prompts.md sheets 1 and 8, Kyle 19 Nov 2026). The ground sheet came back 1536x1024 with
+# FERALAS (docs/archive/feralas_art_prompts.md sheets 1 and 8, Kyle 19 Nov 2026). The ground sheet came back 1536x1024 with
 # uneven rows, measured on the seams (180/359/512/666/829); the Zukk'ash Hive's is 1448x1086 and even. The hive's
 # tiles keep the wd_ ids and folder the prompts named before the cave was renamed (the Writhing Deep is the
 # Plaguelands' spider cave; these are only file names).

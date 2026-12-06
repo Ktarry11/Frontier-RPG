@@ -885,7 +885,7 @@ class MapScreen(BaseScreen):
         known = set(getattr(player, "known_professions", []) or [])
         return known & set(self.TRACK_PROFESSION.values())
 
-    #: THE PAINTED MEDALLIONS (sheet MI1, docs/map_icon_art_prompts.md, 22 Nov 2026). Kyle: "Let's just get an art
+    #: THE PAINTED MEDALLIONS (sheet MI1, docs/archive/map_icon_art_prompts.md, 22 Nov 2026). Kyle: "Let's just get an art
     #: prompt for all the map icons bro." Every glyph has its painted medallion in assets/icons/map/<name>.png; the
     #: drawn ones below stay as the fallback if a file's missing. Size is the diameter at scale 1.
     MEDALLION_SIZE = {"town": 22, "hearth": 26, "rep": 24, "player": 22, "portal": 16, "boat": 16, "chest": 16, "poi": 16,

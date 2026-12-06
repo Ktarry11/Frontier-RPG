@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Sheet 7: the bears (docs/recruit_art_prompts_sheet7.md), written one at a time as each is placed.
+"""Sheet 7: the bears (docs/archive/recruit_art_prompts_sheet7.md), written one at a time as each is placed.
 
 Kyle, 20 Nov 2026: "gruff bears!... some 'real' looking men", sixteen Earth transplants built by real work. The art
 landed 21 Nov and is sliced. Kyle, 21 Nov 2026: "Can you move one bear recruit to lower level so the island has 3

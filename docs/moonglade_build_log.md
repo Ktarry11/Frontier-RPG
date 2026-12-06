@@ -1,6 +1,6 @@
 # Moonglade: what was built (18 Nov 2026)
 
-The vision is `docs/moonglade_brief.md` and the art `docs/moonglade_art_prompts.md`. This is what's in the game.
+The vision is `docs/moonglade_brief.md` and the art `docs/archive/moonglade_art_prompts.md`. This is what's in the game.
 
 Kyle, 18 Nov 2026: "moonglade can be quite a decent size but is still a town and hub. there will be an inn and a flight
 path. no monsters", "Get that mystical druid look for moonglade, we should have the lush tiles, trees, and brillian

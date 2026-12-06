@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice Kyle's creature-material icon sheet (docs/mob_material_icon_prompts.md) into
+"""Slice Kyle's creature-material icon sheet (docs/archive/mob_material_icon_prompts.md) into
 assets/gathering_nodes/mob_reagents/<material id>.png, 96x96, and delete the placeholders. Idempotent.
 
     PYTHONPATH=. python3 tools/slice_mob_reagents.py [tools/building_sheets/mob_reagents_sheet.png]

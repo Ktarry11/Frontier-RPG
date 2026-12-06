@@ -3,7 +3,7 @@
 
     python3 tools/slice_t1_set_icons.py
 
-Sheets are tools/icon_sheets/t1_sets_sheet<N>.png, laid out as docs/t1_set_icon_prompts.md asks (Kyle, 5 Dec 2026:
+Sheets are tools/icon_sheets/t1_sets_sheet<N>.png, laid out as docs/archive/t1_set_icon_prompts.md asks (Kyle, 5 Dec 2026:
 "batches of 20", done as 18 so a set never splits): one ROW per set, six icons left to right in
 tools/build_t1_sets.SLOTS order (head, shoulder, chest, hands, legs, feet). A sheet not yet here is skipped.
 
@@ -26,7 +26,7 @@ import slice_t0_set_icons as T0  # noqa: E402
 
 SLOTS = ["head", "shoulder", "chest", "hands", "legs", "feet"]
 
-#: sheet number -> the classes on it, top row first (docs/t1_set_icon_prompts.md)
+#: sheet number -> the classes on it, top row first (docs/archive/t1_set_icon_prompts.md)
 SHEETS = {
     1: ["Warrior", "Paladin", "Knight of Xoroth"],
     2: ["Guardian", "Cultist", "Starcaller"],

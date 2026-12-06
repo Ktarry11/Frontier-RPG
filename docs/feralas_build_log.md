@@ -1,7 +1,7 @@
 # Feralas: what was built (19-20 Nov 2026)
 
 The vision and Kyle's answers are `docs/feralas_brief.md`, the quest plan `docs/feralas_quest_plan.md`, the art
-`docs/feralas_art_prompts.md`. Kyle, 19 Nov 2026: "Let's build feralas first", then "Build without art for now".
+`docs/archive/feralas_art_prompts.md`. Kyle, 19 Nov 2026: "Let's build feralas first", then "Build without art for now".
 
 ## Built on art already in the game
 
@@ -79,7 +79,7 @@ recipes on their real level-60 ingredients. Rep: Feathermoon's people and the Se
 (225 a quest), Mojache's people pay Orgrimmar, the settlers pay nobody.
 
 ## Order to re-run after the art lands
-1. Slice the sheets (`docs/feralas_art_prompts.md` has the slice tables).
+1. Slice the sheets (`docs/archive/feralas_art_prompts.md` has the slice tables).
 2. Point `FERALAS_SHEET` / `FERALAS_COAST_SHEET` at the new ground and re-bake the three maps and two towns
    (`tools/bake_ashenvale.py feralas_*`, `tools/bake_ashenvale_towns.py camp_mojache feathermoon_stronghold`), the cave
    (`tools/bake_zukkash_hive.py`).

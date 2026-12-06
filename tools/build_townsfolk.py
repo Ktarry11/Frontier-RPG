@@ -105,7 +105,7 @@ AZEROTHIAN_TOWNS = {"southshore", "tarren_mill"}
 
 def _look(race, gender, nid, stem=None):
     """A look for a townsperson, stable across runs (a hash of the id). The townsfolk sheets (22 Nov 2026,
-    docs/townsfolk_npc_art_prompts.md) are working people drawn for exactly this, so a race that has them picks from
+    docs/archive/townsfolk_npc_art_prompts.md) are working people drawn for exactly this, so a race that has them picks from
     them: Earthborn looks for humans, Azerothian townsfolk looks in AZEROTHIAN_TOWNS. Other races pick from every drawn
     look, as before."""
     from world.race_registry import get_gender, look_is_missing, townsfolk_looks

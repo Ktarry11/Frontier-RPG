@@ -15,7 +15,7 @@ picked: the Venture Co., the Grimtotem, the Windshear harpies, and Earth beasts 
       Grimtotem Compound     the hardline clan                                            rare: Hargol Bloodhorn
       The Mulgore Rim        what used to be tauren, walking at the edge of the dark      rare: The Risen Hunter
 
-SPRITES are stand-ins until Kyle's Stonetalon creature sheet lands (docs/stonetalon_art_prompts.md sheet 4):
+SPRITES are stand-ins until Kyle's Stonetalon creature sheet lands (docs/archive/stonetalon_art_prompts.md sheet 4):
 goblin sappers and the overseer for the Venture Co., the tauren brave for the Grimtotem, panthers for cougars,
 the stag for elk, zombies and ghouls for the risen. The rules in creature_sprites.py swap to the st_ sprites
 when they're filed.

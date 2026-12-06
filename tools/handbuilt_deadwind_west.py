@@ -25,7 +25,7 @@ the tunnel, and it gets thicker the further east you go.
     Morgan's Plot ........ south-east: the old graveyard under the cliff, the great crypt, the dead who don't stay down
     East road ............ east edge (196,62): on into Deadwind East
 
-THE ART is Kyle's Deadwind sheets (docs/deadwind_art_prompts.md): tools/bake_ashenvale.py deadwind_west paints the
+THE ART is Kyle's Deadwind sheets (docs/archive/deadwind_art_prompts.md): tools/bake_ashenvale.py deadwind_west paints the
 ground from sheet 1 (DEADWIND_SHEET), and the trees, graves, ogres and fallout are sheets 2 and 3.
 
 HARD CONTRACTS (world/portal_manager.py)
@@ -38,7 +38,7 @@ from tools import ashenvale_engine as E
 from world.chunk_paths import exists as _chunk_exists  # noqa: E402  (.webp, .jpg or .png)
 
 BAKED_DIR = "assets/tiles/deadwind/baked_west"
-DWP = "assets/tiles/deadwind/props/"      # Kyle's Deadwind props sheets (docs/deadwind_art_prompts.md sheets 2 and 3)
+DWP = "assets/tiles/deadwind/props/"      # Kyle's Deadwind props sheets (docs/archive/deadwind_art_prompts.md sheets 2 and 3)
 BLD = "assets/buildings/"
 W, H = 200, 180
 NAME = "Deadwind West"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice Kyle's heroic sheet HB1 (docs/heroic_art_prompts.md, 21 Nov 2026) into the game's icon folders.
+"""Slice Kyle's heroic sheet HB1 (docs/archive/heroic_art_prompts.md, 21 Nov 2026) into the game's icon folders.
 
     python3 tools/slice_heroic_icons.py tools/building_sheets/heroic_hb1_icons.png
 

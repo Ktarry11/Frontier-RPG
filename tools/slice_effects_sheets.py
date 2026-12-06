@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice Kyle's ten environment-effect sheets (docs/environment_effects_art_prompts.md, EFX1 to EFX10).
+"""Slice Kyle's ten environment-effect sheets (docs/archive/environment_effects_art_prompts.md, EFX1 to EFX10).
 
     PYTHONPATH=. python3 tools/slice_effects_sheets.py
 

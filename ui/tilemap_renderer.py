@@ -1275,7 +1275,7 @@ class TilemapRenderer:
         # THE PATHFINDER'S LANTERN (world/pathfinder.py): carried, it lights the walkable ground two tiles round you,
         # over the rock or trees a hidden passage is drawn as
         self._draw_pathfinder_light(screen, camera, viewport_rect, tilemap, player_pos, player)
-        # ENVIRONMENT EFFECTS (docs/environment_effects_art_prompts.md): shade first (multiplied), then the scrolling
+        # ENVIRONMENT EFFECTS (docs/archive/environment_effects_art_prompts.md): shade first (multiplied), then the scrolling
         # weather and fog layers and the drifting particles, then light over everything
         _shade = getattr(tilemap, "shade", None)
         for _s in (_shade if isinstance(_shade, list) else [_shade] if _shade else ()):

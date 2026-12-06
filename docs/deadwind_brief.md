@@ -5,7 +5,7 @@ Pripyat's Ferris wheel. Then: "So we want deadwind to be a disgusting mix of mut
 it dark and disgusting". His picks: a fallout zone and broken time, and "ONLY pripyat as the entrance to the fallout
 zone dungeon (We need one more dungeon with our last T0 token - this is it)". Earth objects: "JUST the wheel". Levels:
 55-60. Contents: the open zone (one or two maps), an outpost, caves, creatures and bosses, and the Fallout Zone dungeon.
-Art: eight sheets (`docs/deadwind_art_prompts.md`).
+Art: eight sheets (`docs/archive/deadwind_art_prompts.md`).
 
 **Status:** built, 18 Nov 2026. What's in the game is `docs/deadwind_build_log.md`.
 
@@ -90,7 +90,7 @@ bruise purple, rust. The only warm colour in the pass is the outpost's pyre, and
 - **The dungeon is the Exclusion Zone.**
 - **The outpost is Ariden's Watch.**
 - **The liquidators get their own faction**, with an honored and revered shelf like the Sunreach Conclave's.
-- Four sheet-5 recruits are written for the camp (Taras, Wes, Mariana, Neil; `docs/recruit_art_prompts_sheet5.md`),
+- Four sheet-5 recruits are written for the camp (Taras, Wes, Mariana, Neil; `docs/archive/recruit_art_prompts_sheet5.md`),
   waiting for the map. Then Kyle: "Actually. Let's hold off on deadwind. I want something else first." Nothing is
   built yet.
 

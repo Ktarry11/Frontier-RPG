@@ -22,7 +22,7 @@ the top, one street straight down to the water, a cross row and piers. The Landi
     the Sunreach Conclave on the lakeshore west: the pavilion, the research tent, the field spire
     a jetty off the south-east for the orcs' longboat, and a short one off the west beach for the elves' skiff
 
-The buildings are Kyle's Landing sheet (docs/azshara_art_prompts.md sheet 3, the tl_ set) and the ruins his Azshara
+The buildings are Kyle's Landing sheet (docs/archive/azshara_art_prompts.md sheet 3, the tl_ set) and the ruins his Azshara
 props sheet (sheet 2). The ground is West Azshara's (tools/bake_ashenvale.py AZSHARA_SHEET).
 
 THE SUNREACH CONCLAVE'S PEOPLE ARE MOVABLE. Kyle: "Don't tie leader or anything to a quest so they can be moved" and

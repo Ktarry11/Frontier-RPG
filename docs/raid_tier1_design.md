@@ -18,7 +18,7 @@ shoulders, chest, hands, legs and feet.
 
 | Raid | Where | Bosses | What it is |
 |---|---|---|---|
-| **The Fallen Bluff** | Mulgore (Thunder Bluff) | 14 | Already designed and drawn (`docs/mulgore_raid_boss_prompt.md`, sprites `fb_`): the Central rise 5 with the final boss last, Hunter 3, Spirit 3, Elder 3. Cairne Unmade is its last boss. |
+| **The Fallen Bluff** | Mulgore (Thunder Bluff) | 14 | Already designed and drawn (`docs/archive/mulgore_raid_boss_prompt.md`, sprites `fb_`): the Central rise 5 with the final boss last, Hunter 3, Spirit 3, Elder 3. Cairne Unmade is its last boss. |
 | **The Celestial raid** (name to come) | the Celestial Expanse, on the Aetherian sky continent | about 7 | Kyle's "celestial advance". The Expanse holds the ancient aerial ruins older than anyone up there, with Kharad-age machinery waking in them (docs/worldtree_brief.md); a raid in their deepest ruin, or an Ascendancy advance, is the obvious pair. Kyle to say which. |
 | **The Tempest raid** (name to come) | rising from the coast of the Tempest Isles | 4 | The naga are summoning a water elemental god from the deep to wipe out the Eastern Kingdoms; the raid rises out of the sea off the isles. The god is our own, not a borrowed one. |
 | **The Underdark raid** (name to come) | the Crystalline Underdark, under Kael's Bastion | 3 | The Bastion dug too deep and broke into an ancient antechamber. A small raid: what's behind it stays for later. |

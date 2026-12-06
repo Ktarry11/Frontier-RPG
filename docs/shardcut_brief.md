@@ -107,5 +107,5 @@ Changed on the way (Kyle, 29 Nov 2026): every gorge edge reads as a drop (a lip 
 crystal depths dimmed to the Canopy's levels); the stepped ledge cliffs are gone, because they read as ghost strips, and
 the bridges and the gorge carry the map. The collapsed bridge is a quest stop, not a detour.
 
-Waiting on art: CS24 (36 creatures, `docs/caelora_shardcut_art_prompts.md`). Combat backgrounds borrow the crystal
+Waiting on art: CS24 (36 creatures, `docs/archive/caelora_shardcut_art_prompts.md`). Combat backgrounds borrow the crystal
 set until a CB sheet is written.
