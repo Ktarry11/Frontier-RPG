@@ -99,7 +99,25 @@ class Encounter:
         """Take the kit abilities this script OWNS out of the boss's rotation (attach() runs it before start())."""
         if not self.OWNS:
             return
-        keep = [ab for ab in getattr(self.boss, "abilities", []) if getattr(ab, "name", None) not in self.OWNS]
+        kit = list(getattr(self.boss, "abilities", []))
+        keep = [ab for ab in kit if getattr(ab, "name", None) not in self.OWNS]
+        # THE BASIC ATTACK STAYS (5 Dec 2026, Kyle's Mutanus wipe). A monster's first ability is its basic attack
+        # (Monster.choose_action), and 13 scripts own their boss's first ability (Mutanus's Devour, Ghamoo-ra's
+        # Trample...). Taking it out left a cooldown ability in the basic's seat, so whenever that was cooling down the
+        # boss had nothing to use and "hesitated", most of its turns. A plain hit of the same size stays instead.
+        if kit and keep and getattr(kit[0], "name", None) in self.OWNS:
+            import copy
+            basic = copy.copy(kit[0])
+            basic.name = "Attack"
+            basic.kind = "damage"
+            basic.cooldown = 0
+            for attr, none in (("rider", None), ("hp_below", None), ("summon", None), ("mechanics", None)):
+                if hasattr(basic, attr):
+                    setattr(basic, attr, none)
+            basic.is_aoe = False
+            basic.turns_remaining = 0
+            basic.mana_cost = 0
+            keep = [basic] + keep
         if keep:
             self.boss.abilities = keep
 
