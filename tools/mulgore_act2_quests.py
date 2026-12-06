@@ -192,8 +192,9 @@ def build():
         "Danny means well, and he's right that the brave was a person once, and I won't insult you by pretending "
         "otherwise. What walks in that cage now isn't the brave. Every unrested on these plains is a question, and this "
         "is the only one we've ever been able to sit down and ask. If I learn what calls them, the Dark Lady's people can "
-        "learn to answer it, and the next brave who dies out there might be allowed to stay dead. Give it to me, and I'll "
-        "treat it more carefully than anything I've ever studied. That's a promise, and I don't make many.",
+        "learn to answer it, and the next brave who dies out there might be allowed to stay dead. By the time this army "
+        "has a roof over it past the chasm, I expect to be brewing something that hurts them, and you'd have the "
+        "recipe before anyone. Give it to me, and I'll treat it more carefully than anything I've ever studied.",
         [story("Give the bound brave to Apothecary Merrit")],
         "Danny won't thank you for this. He'll forgive you, though, sooner than he'll forgive me, so don't worry too "
         "much about it.",
@@ -206,8 +207,9 @@ def build():
         "father, and the people at Red Rocks buried him with every rite they had, and he still can't rest. The Order "
         "puts down what can't think, quickly and kindly, and that's the whole reason I walked out of the Crusade. "
         "Putting him in a cage so somebody can watch him walk in circles isn't kind, whatever Merrit learns from it. "
-        "Let me do it, here, with the prayer said properly. You brought him back, so it's your call, and I'll stand by "
-        "whatever you decide.",
+        "Let me do it, here, with the prayer said properly. The Order looks after people who help it keep its word, and "
+        "once we've got a real camp on the far side, Rory will have oils and whetstones blessed for exactly this. You "
+        "brought him back, so it's your call, and I'll stand by whatever you decide.",
         [story("Let Danny give the bound brave a clean death")],
         "Thank you for even asking me. Back home nobody ever asked, they'd just do whatever they thought was best and "
         "tell me afterwards.",
