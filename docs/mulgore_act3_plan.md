@@ -1,0 +1,138 @@
+# Mulgore, Act 3: the Spawning Ground (a plan for Kyle to sign off)
+
+Agreed with Kyle on 5 Dec 2026:
+- **The demons are the eclipse's own.** Torturers born out of the eclipse and the rift, made from what died here. Not
+  the Burning Legion; nobody on Azeroth has a name for them. (The Mulgore vision: the Berserk eclipse, Hellraiser.)
+- **Ottavin's engine gets the army across the gorge.** He builds it over the act; it's the engine he overloads in Act 4.
+- **Two choices:** a survivor who begs to come with you, and whether to use the rift or seal it.
+- **The quest givers stay at Eclipsed Taurajo.** Narache has no camp: you go out, you come back.
+- **The survivors' cave** (Kyle, 5 Dec 2026, adding to the brief): five Earthborn who arrived in the Integration with
+  no idea what was happening, and were **murdered, over and over, and kept coming back**. That's what broke them.
+  Everything else that dies under the eclipse comes back as an abomination. These five come back as themselves. Nobody
+  knows why, and nobody in the game explains it (the wish embargo: they talk about what happened to them, never why).
+
+- **A full mission to reclaim Mulgore** (Kyle, 5 Dec 2026: "I want this to feel like a full mission to reclaim
+  mulgore, hence the town being Eclipsed T until bloodhoof is liberated which is HUGE for the 4th attempt"). Eclipsed
+  Taurajo is the only town until Bloodhoof is taken in Act 4. Act 3 plays as a campaign, not a quest hub:
+  - **The council orders each push.** Every stage opens and closes at the war council table, and the leaders argue
+    the next move (Thrall's march, Sylvanas's specimens, Velanthe's portal, Halyna's caution).
+  - **The front moves on the council's map.** A war map on the council table in Eclipsed Taurajo shows the army's
+    line: the Quillboar Ground, then Camp Narache's ridge, the Spawning Pits, the Engine Ledge, and across. It changes
+    as the stages are won. (Inside Mulgore's world-change exception; Narache itself stays as it is.)
+  - **Losses are counted.** Grenna reads out the dead after each stage, by name for the ones you met.
+  - **WHY A FORWARD BASE** (Kyle, 5 Dec 2026): "Each attempt failed since no one took a forward base before....they
+    went through the horrors of mulgore without rest until reaching thunder bluff where they were basically
+    slaughtered....or you know the fate of....others". This is the first attempt that stops to take ground. The
+    council says it plainly: the first three marched straight for the bluffs through everything Mulgore had, with no
+    rest and nowhere to fall back to, and died on the rises. This time Narache is taken and held, then Bloodhoof, and
+    only then the bluffs. The fourth attempt isn't spoken of (it's Torvah's, and it's raid lore); in Act 3 he only says
+    "you don't go up without somewhere to come back to", and won't say how he knows.
+  - **Torvah pushes hardest.** He wants Bloodhoof more than anyone, and he's impatient with every delay; the council
+    notices. Nobody is told why in Act 3. Bloodhoof's liberation in Act 4 is huge for the fourth attempt, and his
+    reaction there is a big beat (what it means to him stays inside the Horn's ceiling).
+
+**New in this plan, for you to approve or change:** the map's landmarks, the five survivors, the demon roster, the
+quests and where the two choices lead.
+
+## The map: Narache and the gorge (one map, about 200x180)
+Red Cloud Mesa, classic Narache's shape, under the eclipse. You come up from the Quillboar Ground in the south-east.
+- **Camp Narache**, the old tauren training camp in the middle: the longhouses, the well, the practice ground. Half of
+  it is a birthing ground now. **Torvah won't go into one longhouse** (young tauren trained here once; nobody says
+  whose).
+- **The Spawning Pits**, east of the camp: where the eclipse makes its demons, out of what it takes.
+- **The Hook Orchard**, north-east: what the demons hang up.
+- **The Old Well**: the camp's well, and something answers when you call down it.
+- **The survivors' cave** in the southern mountains: its own small cave map (the brief's "little more than a cave").
+- **The gorge** across the whole north: the chasm where the worlds tore into each other, between Narache and
+  Bloodhoof. **The Engine Ledge**, at the narrowest point, is where Ottavin builds the crossing.
+- **Complete zone** (the rule): Mulgore's first T1 herbs, a rare or two, chests, secrets placed blind.
+
+## The five survivors
+Earthborn from all over, alone together for three years. Harmless, talkative, and not all there. They serve nothing:
+no services, no respawn point.
+1. **Ruth Ekström** (62, retired schoolteacher, Uppsala): keeps the count. Tally marks for every death, hers and the
+   others', across the cave wall, in neat rows of five.
+2. **Dev Malhotra** (29, game developer, Hyderabad): is sure it's a simulation, because you respawn. He's looking for the
+   edge of the map. He marks where each of them came back.
+3. **Augustus "Augie" Pruitt** (57, deacon, Kentucky): thinks this is hell and they're being judged. He's very polite
+   about it.
+4. **Noor Rahimi** (41, ER nurse, Hamburg): still treats wounds that close on their own. Can't stop.
+5. **Joel Varga** (19, backpacker, Budapest): the youngest, and the only one who still asks about getting out. **He's
+   the one who begs to come with you.**
+
+**How the cave changes** (fixed, follows the story): in Act 3 all five are there. In Act 4 **Dev is gone**: he went
+looking for the edge. In Act 5 there's **a body, and it's Augie's**, and he doesn't get up. The first of them who
+stayed dead. Ruth adds no mark for it. Nobody explains it.
+
+## The demons (about 22, each hand-tuned like the Quillboar Ground's)
+Families, all eclipse-born: bound and stitched, hooks and chains, faces that were someone's once. Art prompts describe
+it as supernatural organic corruption, the way Mulgore's sheets already do.
+- **The Pit-born:** fresh out of the Spawning Pits, half-made, many.
+- **The Hookwrights:** the torturers. They pin, chain and drag (pulls a party member out of reach for a few turns).
+- **The Stitched:** made of more than one person. Tanky, and they split when they die.
+- **The Choir:** they sing at casters (silences), from the Hook Orchard.
+- **The Penitents:** risen tauren the demons keep as hounds.
+- **Rares (2):** the Well-Thing (the Old Well) and a Hookwright who wears a horn (a Horn quest).
+- **The act's boss fight:** **the Midwife of Hooks**, who runs the Spawning Pits. A scripted quest fight (like Hesk).
+
+## The quests (about 18)
+**The march in** (after *The Road South*, Act 2's last)
+1. *The Horn Goes First* (Torvah): walk in behind the Unbroken Horn's vanguard and take the ridge over Camp Narache.
+2. *What the Mesa Holds* (Hakan, for Longtread): scout Camp Narache's ruins. He grew up hearing about this place.
+3. *Readings in the Dark* (Sasha, for Halyna): his instruments at the Spawning Pits. "The numbers are wrong here."
+4. *Those Who Won't Lie Down* (Brother Bertrand, for Eligor): burn the Penitents at the Hook Orchard.
+5. *Letter, Page Four* (dialogue, Danny): Danny's letter to his mom, a little further on.
+
+**The engine**
+6. *Steel for the Ledge* (Ottavin, for Aldren): plates off the Stitched. They're tougher than kodo bone.
+7. *Hold the Ledge* (Grenna): keep the demons off Ottavin's crew while the first span goes in (a scripted fight, waves).
+8. *Sit with Ottavin* (dialogue): the engine, Hakan, and what an Aetherian thinks of the ground now.
+
+**The cave**
+9. *Footprints in the South* (Keiko, for Ingrid): she's dreamt of human footprints in the southern mountains. Follow
+   them. They lead to the survivors' cave.
+10. *The Count* (Ruth, in the cave): Ruth tells you the count. Talk to the other four. (Dialogue, all five.)
+11. *What Doesn't Stay Dead* (Merrit, for Sylvanas): Merrit wants to know why the five come back as themselves.
+    Bring him a stitched demon's heart to compare. He doesn't find out. (Lore-light: no answer, ever.)
+12. *Joel* (THE FIRST CHOICE, in the cave): Joel begs to come with you. **Take him** (he's at the Eclipsed Taurajo
+    pyres with Bertrand afterwards, and can't sleep; Pale Flame rep) or **leave him** (he stays in the cave and keeps
+    asking; Ruth's line about him changes; Liquidator rep). Deaths stay fixed either way.
+
+**The pits**
+13. *What Sylvorin Can't Heal* (Sylvorin, for Aelyra): the ground at the pits rejects the seed he plants. Bring back
+    what grows instead.
+14. *The Rift's Tap* (Caelith, for Velanthe): his anchor crystals at a Spawning Pit's edge, while the pit's awake.
+15. *Use It or Seal It* (THE SECOND CHOICE, at the pit): Caelith wants to anchor the portal on the pit's power. Sasha
+    wants it sealed. **Back Caelith** (Sunreach rep; the portal comes through stronger, and Caelith remembers you
+    backed him) or **back Sasha** (Liquidator rep; he gets one more good day. He seals the rift for good in Act 4 anyway,
+    and dies doing it). Deaths stay fixed: the choice changes dialogue, rewards, and who thanks you.
+16. *The Midwife of Hooks* (Grenna): the act's boss fight, in the Spawning Pits.
+
+**The Unbroken Horn** (Torvah, lore-light, inside the Horn's ceiling)
+17. *The Horned Hookwright* (Torvah): a demon is wearing a tauren's horn. Kill it and bring the horn back. He buries
+    it. He doesn't say whose.
+18. *The Longhouse* (Torvah): he sends you into the longhouse he won't enter, to bring out "whatever's still in there".
+    It's a child's training staff. He takes it without a word. (Only players who know will feel it.)
+
+**The crossing**
+19. *Across* (Thrall, the council): the engine's done. The army crosses the gorge at the Engine Ledge, and Bloodhoof
+    comes into view, held by demons. This leads into Act 4: the capture, and the five deaths.
+
+## How it plays
+- **Rewards:** experience, gold and faction standing; item level 66+ rewards on the boss fight, both sides of each
+  choice, and the last Horn quest.
+- **The Unbroken Horn:** about 1,500 rep from 1, 17 and 18, well inside the ceiling (a quarter of the way into Honored
+  across all acts).
+- **The choices** each set a flag that later acts read (Joel, and who you backed at the pit), the way Act 2's does.
+- **Sized with the sims**, like the Quillboar Ground: the demons for item level 66+, the two scripted fights.
+- **Prestige** never resets these.
+
+## What it needs
+- **Art, sheet MW4:** Narache's tiles and props (Red Cloud Mesa under the eclipse, the pits, the hook orchard, the
+  engine ledge), the survivors' cave.
+- **Art, sheet MW5:** the demons (about 22 plus the Midwife) and the five survivors.
+- **A cutscene** for *Across* (four frames, like the lookout), with its own keepsake.
+
+## Open
+- The cutscene frames and the keepsake.
+- Where the survivors' cave sits exactly, and its size.
