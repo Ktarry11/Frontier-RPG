@@ -5906,6 +5906,7 @@ def _build_all_zones():
     from tools import handbuilt_mulgore_quillboar_ground as dmqg
     from tools import handbuilt_mulgore_narache as dmna       # Mulgore Act 3 (docs/mulgore_act3_plan.md)
     from tools import handbuilt_mulgore_bloodhoof as dmbh     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
+    from tools import handbuilt_mulgore_west as dmwe          # Mulgore Act 6 (docs/mulgore_act6_plan.md)
     from tools import handbuilt_feathermoon_stronghold as dfms
     from tools.handbuilt_zukkash_hive import generate_zukkash_hive
     from tools import handbuilt_timbermaw_hold as dth
@@ -6145,6 +6146,7 @@ def _build_all_zones():
         "The Quillboar Ground": dmqg.generate_quillboar_ground(),    # west of the camp: the warped quillboar
         "Narache": dmna.generate_narache(),                           # Act 3: Red Cloud Mesa and the Spawning Pits
         "The Bloodhoof Approach": dmbh.generate_bloodhoof(),          # Act 4: over the gorge, and Bloodhoof
+        "Western Mulgore": dmwe.generate_west(),                       # Act 6: the west, the mine and Bael'dun
         "Feathermoon Stronghold": dfms.generate_feathermoon_stronghold(),  # the Sentinels' island, by boat
         "The Zukk'ash Hive": generate_zukkash_hive(),                 # the silithid cave; its tunnel reaches the Dry Deep
         # HAMMERFALL IS ITS OWN ZONE as of 7 Nov. It was nine props on the open moor
@@ -6384,6 +6386,8 @@ def _build_all_zones():
     zones[caclc.VAULTS] = caclc.generate_vaults()
     from tools import handbuilt_mulgore_survivors_cave as dmsc   # under Narache: the five survivors (Act 3)
     zones[dmsc.NAME] = dmsc.generate()
+    from tools import handbuilt_mulgore_venture_mine as dmvm     # under the western mountains: Gazzik's mine (Act 6)
+    zones[dmvm.NAME] = dmvm.generate()
     from tools import handbuilt_winterspring_caves as wscaves   # Winterspring's three caves
     for _cave in wscaves.CAVES:
         zones[_cave] = wscaves.generate(_cave)

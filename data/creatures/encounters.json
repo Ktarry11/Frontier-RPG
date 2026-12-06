@@ -9972,6 +9972,90 @@
           "safe": true
         }
       }
+    },
+    "Western Mulgore": {
+      "name": "Western Mulgore",
+      "open_zone": {
+        "name": "Western Mulgore",
+        "creatures": {
+          "Seam Hound": 2,
+          "Penitent Brave": 2,
+          "Patchwork Kodo": 2,
+          "Boneknit Kodo": 2,
+          "Hollowed Plainstrider": 2,
+          "Thornback Prairie Wolf": 2,
+          "Splithorn Kodo": 1
+        }
+      },
+      "subzones": {
+        "The East Road": {
+          "name": "The East Road",
+          "creatures": {
+            "Seam Hound": 2,
+            "Penitent Brave": 2,
+            "Hollowed Plainstrider": 2
+          }
+        },
+        "Windfury Ridge": {
+          "name": "Windfury Ridge",
+          "creatures": {
+            "Windfury Carrion": 4,
+            "Windfury Shrieker": 3,
+            "The Windfury Matriarch": 0
+          }
+        },
+        "Bael'dun Digsite": {
+          "name": "Bael'dun Digsite",
+          "creatures": {
+            "Pitborn Wretch": 3,
+            "Pitborn Crawler": 3,
+            "Unfinished Hulk": 1,
+            "One of the Paid": 2
+          }
+        },
+        "The Ravaged Caravan": {
+          "name": "The Ravaged Caravan",
+          "creatures": {
+            "Seam Hound": 3,
+            "Stitched Brute": 2
+          }
+        },
+        "Kodo Rock": {
+          "name": "Kodo Rock",
+          "creatures": {
+            "Boneknit Kodo": 3,
+            "Patchwork Kodo": 2,
+            "Splithorn Kodo": 2
+          }
+        },
+        "Wildmane Water Well": {
+          "name": "Wildmane Water Well",
+          "creatures": {
+            "Penitent Brave": 3,
+            "Seam Hound": 1
+          },
+          "safe_after_quest": "mq6_wildmane_well"
+        },
+        "The Venture Co. Mine": {
+          "name": "The Venture Co. Mine",
+          "creatures": {},
+          "safe": true
+        }
+      }
+    },
+    "The Venture Co. Mine": {
+      "name": "The Venture Co. Mine",
+      "open_zone": {
+        "name": "The Venture Co. Mine",
+        "creatures": {}
+      },
+      "subzones": {
+        "The Venture Co. Mine": {
+          "name": "The Venture Co. Mine",
+          "creatures": {},
+          "safe": true
+        }
+      }
     }
   }
 }

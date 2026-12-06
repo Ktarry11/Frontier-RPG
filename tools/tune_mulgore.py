@@ -24,6 +24,9 @@ import sim_endgame as SE     # noqa: E402
 if "--bounties" in sys.argv:      # the Horn's bounty elites (tools/build_mulgore_bounties.py)
     sys.argv.remove("--bounties")
     from build_mulgore_bounties import CREATURES, ZONE     # noqa: E402
+elif "--act6" in sys.argv:        # Western Mulgore (tools/build_west_mulgore_creatures.py)
+    sys.argv.remove("--act6")
+    from build_west_mulgore_creatures import CREATURES, ZONE     # noqa: E402
 elif "--act4" in sys.argv:        # the Bloodhoof Approach (tools/build_bloodhoof_creatures.py)
     sys.argv.remove("--act4")
     from build_bloodhoof_creatures import CREATURES, ZONE     # noqa: E402
@@ -62,7 +65,8 @@ def main():
         gen = LootGenerator()
     names = [n for n in CREATURES if n not in QUEST_ONLY]
     if args.only:
-        names = [n for n in names if n in {s.strip() for s in args.only.split(",")}]
+        sep = ";" if ";" in args.only else ","          # a risen boss's name has a comma in it
+        names = [n for n in names if n in {s.strip() for s in args.only.split(sep)}]
     out = {}
     for name in names:
         rare = bool(CREATURES[name][4].get("is_boss"))

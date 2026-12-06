@@ -39,7 +39,7 @@ def make_unique(unique_id):
         from pathlib import Path
         _UNIQUES = {}
         for name in ("secret_uniques.json", "faction_rewards.json", "unnamed_rewards.json", "tabards.json",
-                     "heroic_rewards.json"):       # the Frontier Quartermasters' gear (tools/build_heroic_rewards.py)
+                     "heroic_rewards.json", "mulgore_rewards.json"):       # the Frontier Quartermasters' gear (tools/build_heroic_rewards.py)
             path = Path(__file__).resolve().parent.parent / "data" / "items" / name
             try:
                 _UNIQUES.update(json.loads(path.read_text(encoding="utf-8")).get("items", {}))

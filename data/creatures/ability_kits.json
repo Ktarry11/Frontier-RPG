@@ -122341,6 +122341,398 @@
           "attack_power": 24
         }
       }
+    ],
+    "wm_windfury_carrion": [
+      {
+        "name": "Talon Rake",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pick the Bones",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "authored_mechanic": "bleed"
+      },
+      {
+        "name": "Dive",
+        "kind": "damage",
+        "amount": 270,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "wm_windfury_shrieker": [
+      {
+        "name": "Wind Lash",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shriek",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      },
+      {
+        "name": "Gale",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      }
+    ],
+    "wm_boss_windfury_matriarch": [
+      {
+        "name": "Hooked Talons",
+        "kind": "damage",
+        "amount": 300,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Call the Flock",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Queen's Scream",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      },
+      {
+        "name": "Down From the Aeries",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "Windfury Carrion",
+          "template": "beast_fast",
+          "kit": "wm_windfury_carrion",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "Carrion Fury",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "wm_one_of_the_paid": [
+      {
+        "name": "Grasping Hands",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Remember Me",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "stat_mods": {
+          "armor": -140
+        }
+      }
+    ],
+    "wm_boss_the_thing_under_baeldun": [
+      {
+        "name": "Rock Hammer",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fault Line",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Pick",
+        "kind": "dot",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "authored_mechanic": "bleed"
+      },
+      {
+        "name": "The Ledger's Names",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "One of the Paid",
+          "template": "undead_basic",
+          "kit": "wm_one_of_the_paid",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "What He Was",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      }
+    ],
+    "wm_gazzik_sparkvein": [
+      {
+        "name": "Knife Under the Desk",
+        "kind": "damage",
+        "amount": 280,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Sapper Charge",
+        "kind": "damage",
+        "amount": 210,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      },
+      {
+        "name": "Bought Time",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 2,
+        "self_only": true,
+        "absorb": 420,
+        "stat_mods": {}
+      },
+      {
+        "name": "Every Last Copper",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "wm_venture_enforcer": [
+      {
+        "name": "Wrench",
+        "kind": "damage",
+        "amount": 220,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Blasting Cap",
+        "kind": "damage",
+        "amount": 160,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire",
+        "is_aoe": true
+      }
+    ],
+    "mb_the_ridge_mother": [
+      {
+        "name": "Wind Lash",
+        "kind": "damage",
+        "amount": 225,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Shriek",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 1,
+        "stat_mods": {
+          "silenced": 1
+        }
+      },
+      {
+        "name": "Gale",
+        "kind": "damage",
+        "amount": 170,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature",
+        "is_aoe": true
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
+    ],
+    "mb_the_thing_under_bael_dun_risen": [
+      {
+        "name": "Rock Hammer",
+        "kind": "damage",
+        "amount": 330,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Fault Line",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "is_aoe": true
+      },
+      {
+        "name": "The Pick",
+        "kind": "dot",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "authored_mechanic": "bleed"
+      },
+      {
+        "name": "The Ledger's Names",
+        "kind": "summon",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 0,
+        "authored_mechanic": "summon",
+        "summon": {
+          "name": "One of the Paid",
+          "template": "undead_basic",
+          "kit": "wm_one_of_the_paid",
+          "count": 1,
+          "level_offset": -1,
+          "max_alive": 2,
+          "max_casts": 2
+        }
+      },
+      {
+        "name": "What He Was",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 28
+        }
+      },
+      {
+        "name": "Won't Stay Down",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 99,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 30,
+        "self_only": true,
+        "hp_below": 0.35,
+        "stat_mods": {
+          "attack_power": 24
+        }
+      }
     ]
   }
 }

@@ -289,6 +289,8 @@ ZONE_BACKGROUND = {
     "Narache": "st_mulgore_rim",
     "The Bloodhoof Approach": "st_mulgore_rim",
     "The Survivors' Cave": "cave_warm",
+    "Western Mulgore": "st_mulgore_rim",
+    "The Venture Co. Mine": "cave_warm",
     "Feathermoon Stronghold": "coast",            # the Sentinels' island
     "The Zukk'ash Hive": "hive",                  # the silithid dig
     "Timbermaw Hold": "mountain",                 # the Timbermaw's caldera

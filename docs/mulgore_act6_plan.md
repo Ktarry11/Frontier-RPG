@@ -1,4 +1,4 @@
-# Mulgore, Act 6: the West (approved 6 Dec 2026)
+# Mulgore, Act 6: the West (approved and built 6 Dec 2026)
 
 Kyle's answers (6 Dec 2026):
 - The person tied to Torvah is **Neyani's mother**.
@@ -99,3 +99,39 @@ thing, a mine entrance and interior set, a dig-site set and a well camp.
 - Act 7's opening reads the heart choice; that's for later.
 
 Art: `docs/mulgore_act6_art_prompts.md`.
+
+## As built (6 Dec 2026)
+
+- **Maps:** `tools/handbuilt_mulgore_west.py` (Western Mulgore, 200x170, baked to `baked_west`) and
+  `tools/handbuilt_mulgore_venture_mine.py` (the mine, 84x70, `tools/bake_mulgore_venture_mine.py`). Bael'dun's pit is
+  carved into the land through `elevation()`, the way Narache's pits are. The Bloodhoof Approach's west road now runs
+  out to (2,86), gated on `mq5_a_town_standing` (`world/zone_gates.PORTAL_NEEDS_QUEST`).
+- **Creatures:** `tools/build_west_mulgore_creatures.py`. The plains reuse the Quillboar Ground's and Narache's
+  creatures; new entries are the Windfury harpies (on existing harpy sprites), the Matriarch (WM3, a rare and Keiko's
+  quest boss), the Thing Under Bael'dun (WM4, Joost Vos) with One of the Paid, and Gazzik with his enforcers (the kill
+  path's fight only).
+- **Eclipse Scrap:** a material that drops from every creature that walks Western Mulgore, so those creatures drop it
+  wherever they walk. Both barter stalls take it.
+- **The barter stall, in Bloodhoof's market** (`tools/mulgore_act6_shelves.py`):
+  - **Spare Gazzik:** his shelf, six item level 68 uniques at 40 scrap each, plus bombs. A barter shelf can't take a
+    gold markup, so his markup is in scrap.
+  - **Kill Gazzik:** Ines's shelf, six different uniques at 30 scrap each, plus whetstones and flux.
+  - There were no unclaimed engineering or blacksmithing recipes at this tier, so neither shelf sells recipes.
+- **The heart:**
+  - **Hand over:** the Conclave's quartermaster in Eclipsed Taurajo sells seven enchanting recipes nobody else sells,
+    and Velanthe's door swaps to the burning sprite (a landmark's new `later` list).
+  - **Bury:** the seal crew in Bloodhoof sells the protection potions, a chromatic flask and six enchanting recipes,
+    and the dig's spoil heaps swap to seal stakes.
+- **Quests:** `tools/mulgore_act6_quests.py`, 17 of them. Every side of both choices pays an item level 68 pick of
+  four. The kill path also gives Joost's Lamp (a keepsake), and the ledger is a quest item.
+  - The miners and the capstone wait on either side of a choice through a new `requires_any_quests`.
+  - Two new bounty elites (the Ridge Mother, and the Thing Under Bael'dun, Risen) and the Matriarch's loot are in
+    `tools/build_mulgore_bounties.py`. The west's notices wait for the west road.
+- **Bloodhoof, stage 4:**
+  - On `mq6_a_full_town`: the palisade is patched (tau_palisade), there's a bank, and the market row in Eclipsed
+    Taurajo fills.
+  - The crafters' row and its trainers arrive when the miners come home.
+- **Fits** (sim_quest_fight, 6 Dec 2026):
+  - The Thing Under Bael'dun: 94% for an item level 66 party, 44% fresh.
+  - Gazzik: 100% and 90%.
+  - The Matriarch and the Ridge Mother are eased to about the rares' 82%.

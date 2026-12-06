@@ -202,6 +202,9 @@ SHEETS = {
     'mulgore_mn8': ['na_boss_midwife_of_hooks'],
     # ---- MULGORE, Bloodhoof (docs/mulgore_act4_art_prompts.md BH2, 5 Dec 2026)
     'mulgore_bh2': ['bh_boss_hearth_taker'],
+    # ---- MULGORE, the west (docs/mulgore_act6_art_prompts.md WM3 and WM4, 6 Dec 2026)
+    'mulgore_wm3': ['wm_boss_windfury_matriarch'],
+    'mulgore_wm4': ['wm_boss_the_thing_under_baeldun'],
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
 }
 
@@ -287,6 +290,17 @@ ALL_SPRITES = {s for v in SHEETS.values() for s in v}
 #: (compiled pattern on the creature NAME, sprite id).
 _RULES = [
     (r"^the\ hearth\-taker$", "bh_boss_hearth_taker"),
+    # MULGORE, THE WEST (tools/build_west_mulgore_creatures.py; Act 6). Two bosses of Kyle's own (WM3, WM4); the harpies,
+    # the Paid and Gazzik's crew wear sprites we already have (reuse first)
+    (r"^the\ windfury\ matriarch$", "wm_boss_windfury_matriarch"),
+    (r"^the\ thing\ under\ bael'dun$", "wm_boss_the_thing_under_baeldun"),
+    (r"^the\ thing\ under\ bael'dun,\ risen$", "wm_boss_the_thing_under_baeldun"),
+    (r"^the\ ridge\ mother$", "wt_harpy_windcaller"),
+    (r"^windfury\ carrion$", "wt_blighted_harpy"),
+    (r"^windfury\ shrieker$", "wt_harpy_windcaller"),
+    (r"^one\ of\ the\ paid$", "na_pitborn_wretch"),
+    (r"^gazzik\ sparkvein$", "st_venture_foreman"),
+    (r"^venture\ enforcer$", "st_venture_demolitionist"),
     (r"^kyle\ the\ frenzied$", "qg_palemane_howler"),     # Ahab's dog (Act 5), the howler's sprite
     (r"^the\ breach\-born$", "na_unfinished_hulk"),        # the use path's breaches (Act 5)     # Mulgore Act 4 (docs/mulgore_act4_plan.md)
     # MULGORE BOUNTY ELITES (tools/build_mulgore_bounties.py): each wears the sprite of what it's a named one of

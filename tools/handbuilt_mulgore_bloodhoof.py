@@ -41,8 +41,9 @@ MU = "assets/tiles/mulgore/props/"
 
 BRIDGE_END = (80, 126)
 DOOR = (72, 62)
-PORTALS = {BRIDGE_END: "Narache", DOOR: "Eclipsed Taurajo"}
-ARRIVALS = [(80, 122), (72, 65)]
+WEST_EXIT = (2, 86)               # Act 6: the west road out to Western Mulgore (tools/handbuilt_mulgore_west.py)
+PORTALS = {BRIDGE_END: "Narache", DOOR: "Eclipsed Taurajo", WEST_EXIT: "Western Mulgore"}
+ARRIVALS = [(80, 122), (72, 65), (6, 86)]
 START = (80, 120)
 
 CAMP = (80, 108)
@@ -70,7 +71,7 @@ ROADS = {
     # out the back of the town and over the lake's north bridge, toward the bluffs (Act 7)
     "north":    ([(80, 24), (80, 16), NORTH_BRIDGE, (80, 2)], 2.4),
     "east":     ([(81, 82), (104, 80), (128, 72)], 2.0),        # out onto the eastern plain
-    "west":     ([(79, 96), (52, 94), (30, 86)], 2.0),          # out onto the western plain
+    "west":     ([(79, 96), (52, 94), (30, 86), (14, 86), (2, 86)], 2.0),   # out onto the western plain, and west (Act 6)
 }
 #: two arms of the horseshoe with the bridge between them: a plank deck over a neck of ground (PAVED_PATCHES), so the
 #: crossing reads as a bridge and stays walkable
@@ -102,7 +103,7 @@ RIDGES = []
 WOODS = []
 BELTS = []
 CLEARINGS = [(CAMP[0], CAMP[1], 14, 9), (TOWN[0], TOWN[1], 26, 20), (80, 124, 6, 5)]
-GAPS = [("ell", BRIDGE_END[0], BRIDGE_END[1], 6, 6), ("ell", 80, 3, 5, 4)]
+GAPS = [("ell", BRIDGE_END[0], BRIDGE_END[1], 6, 6), ("ell", 80, 3, 5, 4), ("ell", 3, 86, 9, 5)]
 
 CORRUPT_PATCHES = [(TOWN[0], TOWN[1], 30, 24), (60, 84, 10, 8), (110, 86, 12, 8)]
 BURNED_PATCHES = [(MARKET[0], MARKET[1], 9, 7)]
@@ -145,6 +146,12 @@ NPC_POSITIONS = {
     "bt_folk_1": (60, 42), "bt_folk_2": (78, 52), "bt_folk_3": (82, 44), "bt_folk_4": (94, 39), "bt_folk_5": (66, 36),
     "bt_folk_6": (98, 58), "bt_folk_7": (74, 64), "bt_folk_8": (86, 65), "bt_folk_9": (62, 60),
     "bt_folk_10": (104, 46), "bt_folk_11": (56, 50),
+    # ---- Act 6 (docs/mulgore_act6_plan.md): Sinaya, the miners' crafters' row by the gate, the bank by the hall, the
+    # barter stall in the market (Gazzik's if you spared him, Ines's if you didn't: one stall, one of them), the seal
+    # crew by the totem on the bury path
+    "bt_sinaya": (74, 36), "bt_gazzik": (58, 54), "bt_ines": (58, 54), "bt_seal_crew": (104, 40),
+    "bt_banker": (84, 30), "pt_bt_smith": (68, 62), "pt_bt_engineer": (64, 63), "pt_bt_herbs": (102, 58),
+    "pt_bt_hide": (105, 51), "bt_miner_1": (70, 58), "bt_miner_2": (94, 62), "bt_goblin_1": (56, 46),
 }
 
 
@@ -287,7 +294,7 @@ def _palisade_ring():
 
 
 #: the quest that finishes each of Bloodhoof's stages (docs/mulgore_act5_plan.md)
-STAGES = {2: "mq5_the_long_walk_home", 3: "mq5_a_town_standing"}
+STAGES = {2: "mq5_the_long_walk_home", 3: "mq5_a_town_standing", 4: "mq6_a_full_town"}
 #: what each ruin is rebuilt as: the tauren town kit, reused
 REBUILT = {"bh_grown_lodge": BLD + "tau_hearth_lodge.png", "bh_burnt_yurt": BLD + "tau_yurt.png",
            "bh_market_stall": BLD + "tau_trading_post.png"}
@@ -316,8 +323,10 @@ def dress(L):
         d, n = _bh("bh_gate_blown")
         gate["after_sprite"] = f"{d}{n}.png"
     # ---- the palisade ring, a watchtower either side of the gate
+    #      stage 4 (Act 6, mq6_a_full_town): the palisade's patched, the demons' growth cut out of it (tau_palisade)
     for (x, y) in _palisade_ring():
-        B("bh_palisade", x, y, 4, solid="core", nudge=1)
+        if B("bh_palisade", x, y, 4, solid="core", nudge=1):
+            _rebuild(L, STAGES[4], BLD + "tau_palisade.png")
     B("bh_watchtower", GATE[0] - 8, GATE[1] - 1, 7, solid="core", nudge=2)
     B("bh_watchtower", GATE[0] + 8, GATE[1] - 1, 7, solid="core", nudge=2)
 
@@ -350,6 +359,8 @@ def dress(L):
     if door is not None:
         door["after_quest"] = "mq4_the_door_opens"
         door["after_sprite"] = BLD + "mw_sunreach_portal_lit.png"
+        # Act 6's hand-over path: Bael'dun's heart feeds the door, and it burns (Kyle's WM1)
+        door["later"] = [["mq6_hand_over_the_heart", MU + "wm_door_burning.png"]]
     # ---- the demons' iron through the town (Narache's props, reused)
     for (x, y), n in zip([(74, 42), (86, 60), (66, 46), (94, 42), (76, 54)],
                          ("na_hook_standard", "na_shackle_stake", "na_iron_cage", "na_chain_pillar", "na_mask_post")):

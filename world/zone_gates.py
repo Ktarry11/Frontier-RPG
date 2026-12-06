@@ -12,6 +12,8 @@ ZONE_MIN_LEVEL = {
     "Narache": 60,
     "The Bloodhoof Approach": 60,
     "The Survivors' Cave": 60,
+    "Western Mulgore": 60,
+    "The Venture Co. Mine": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -21,6 +23,8 @@ ZONE_FALLBACK = {
     "Narache": ("Camp Taurajo", 3, 25),
     "The Bloodhoof Approach": ("Camp Taurajo", 3, 25),
     "The Survivors' Cave": ("Camp Taurajo", 3, 25),
+    "Western Mulgore": ("Camp Taurajo", 3, 25),
+    "The Venture Co. Mine": ("Camp Taurajo", 3, 25),
 }
 
 _REFUSALS = {
@@ -51,6 +55,10 @@ PORTAL_NEEDS_QUEST = {
                                    "Velanthe's door is dark. The Grand Magister says it needs something to hold it "
                                    "open on the far side first."),
     ("The Bloodhoof Approach", 72, 62): ("mq4_the_door_opens", "Velanthe's door is dark, and the pad is cold."),
+    # Act 6: the west road opens once the south is done (docs/mulgore_act6_plan.md)
+    ("The Bloodhoof Approach", 2, 86): ("mq5_a_town_standing",
+                                        "Torvah's braves have the west road blocked. Thrall wants the south done "
+                                        "before anyone goes west."),
 }
 
 

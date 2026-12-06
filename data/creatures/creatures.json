@@ -28008,6 +28008,162 @@
         "health": 1.0,
         "damage": 10.9
       }
+    },
+    "Windfury Carrion": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "wm_windfury_carrion",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 14.13
+      }
+    },
+    "Windfury Shrieker": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "wm_windfury_shrieker",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 6.69
+      }
+    },
+    "The Windfury Matriarch": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "wm_boss_windfury_matriarch",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "rare_in": [
+        [
+          "Western Mulgore",
+          "Windfury Ridge"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 8.7
+      }
+    },
+    "One of the Paid": {
+      "template": "undead_basic",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "wm_one_of_the_paid",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.2,
+        "damage": 23.0
+      }
+    },
+    "The Thing Under Bael'dun": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "wm_boss_the_thing_under_baeldun",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 3.0,
+      "quest_only": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 19.0
+      }
+    },
+    "Gazzik Sparkvein": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "ability_kit": "wm_gazzik_sparkvein",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 2.2,
+      "quest_only": true,
+      "tune": {
+        "health": 1.0,
+        "damage": 3.0
+      }
+    },
+    "Venture Enforcer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": false,
+      "ability_kit": "wm_venture_enforcer",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "tune": {
+        "health": 1.2,
+        "damage": 3.0
+      }
+    },
+    "The Ridge Mother": {
+      "template": "humanoid_caster",
+      "level_range": [
+        61,
+        61
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.2,
+      "ability_kit": "mb_the_ridge_mother",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Western Mulgore",
+          "Windfury Ridge"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 11.0
+      }
+    },
+    "The Thing Under Bael'dun, Risen": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.4,
+      "ability_kit": "mb_the_thing_under_bael_dun_risen",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "Western Mulgore",
+          "Bael'dun Digsite"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 32.0
+      }
     }
   }
 }

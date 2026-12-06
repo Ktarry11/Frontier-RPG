@@ -36700,6 +36700,440 @@
       ]
     },
     {
+      "npc_id": "wm_sinaya",
+      "name": "Sinaya Gloomwalker",
+      "zone": "western_mulgore",
+      "x": 40,
+      "y": 134,
+      "greeting": "Someone said last night that Torvah's alive, and I've been sitting by this well since, waiting for him to walk out of the grass. He hasn't come yet.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 8,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_sinaya"
+      ]
+    },
+    {
+      "npc_id": "wm_well_folk_1",
+      "name": "Haloh Wildmane",
+      "zone": "western_mulgore",
+      "x": 51,
+      "y": 135,
+      "greeting": "We lived down the well for three years, so the open air's still strange to me. The children keep looking up.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_sinaya"
+      ]
+    },
+    {
+      "npc_id": "wm_well_folk_2",
+      "name": "Pema Runningstream",
+      "zone": "western_mulgore",
+      "x": 36,
+      "y": 129,
+      "greeting": "Sinaya kept us alive. She rationed the water, she buried our dead, and she never once cried where anyone could see.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_sinaya"
+      ]
+    },
+    {
+      "npc_id": "wm_well_folk_3",
+      "name": "Little Tahu",
+      "zone": "western_mulgore",
+      "x": 47,
+      "y": 139,
+      "greeting": "Are you from Bloodhoof? Mother says there's bread in Bloodhoof. I've never had bread.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_sinaya"
+      ]
+    },
+    {
+      "npc_id": "wm_lookout_1",
+      "name": "Lookout Spizz",
+      "zone": "western_mulgore",
+      "x": 34,
+      "y": 74,
+      "greeting": "Boss says nobody comes in without his say-so. You've got a lot of friends for somebody without his say-so.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "wm_lookout_2",
+      "name": "Lookout Nix",
+      "zone": "western_mulgore",
+      "x": 35,
+      "y": 82,
+      "greeting": "Three years and not one raid got through that barricade. Ask anyone in there, they'll tell you it's because of the boss.",
+      "gender": "female",
+      "race": "goblin",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_gazzik",
+      "name": "Foreman Gazzik Sparkvein",
+      "zone": "venture_co._mine",
+      "x": 64,
+      "y": 40,
+      "greeting": "Forty-five people in this mine, and every one of them breathing. You want to know how, you ask the demons. I wouldn't recommend it.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 1,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_spare_gazzik",
+        "mq6_kill_gazzik"
+      ]
+    },
+    {
+      "npc_id": "vm_goblin_1",
+      "name": "Scrapper Wizzle",
+      "zone": "venture_co._mine",
+      "x": 33,
+      "y": 47,
+      "greeting": "Don't touch the cart, it's sorted. Scrap on the left, ore on the right, and nothing in the middle.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_goblin_2",
+      "name": "Cook Fenna",
+      "zone": "venture_co._mine",
+      "x": 46,
+      "y": 41,
+      "greeting": "There's stew, there's always stew, and we stopped asking what's in it about two years back.",
+      "gender": "female",
+      "race": "goblin",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_goblin_3",
+      "name": "Old Grindle",
+      "zone": "venture_co._mine",
+      "x": 42,
+      "y": 50,
+      "greeting": "I've worked for the Venture Company for sixty years, and this is the first job where nobody died. Funny how it doesn't feel like it.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 8,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_ines",
+      "name": "Ines Carvalho",
+      "zone": "venture_co._mine",
+      "x": 17,
+      "y": 28,
+      "greeting": "I was a welder in Porto. Now I sleep at the far end of a goblin mine, and I count the bunks every morning.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_miner_1",
+      "name": "Theo Brandt",
+      "zone": "venture_co._mine",
+      "x": 11,
+      "y": 24,
+      "greeting": "I was an engineer in Munich. Don't ask me about the iron door, ask Ines, because she keeps count.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_miner_2",
+      "name": "Ama Boateng",
+      "zone": "venture_co._mine",
+      "x": 20,
+      "y": 25,
+      "greeting": "We're fourteen now. We were twenty-seven when we came in here.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "vm_miner_3",
+      "name": "Pavel Novak",
+      "zone": "venture_co._mine",
+      "x": 15,
+      "y": 31,
+      "greeting": "Joost would've liked you. He liked anyone who asked questions about rocks.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq5_a_town_standing"
+      ],
+      "gone_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "bt_sinaya",
+      "name": "Sinaya Gloomwalker",
+      "zone": "bloodhoof_approach",
+      "x": 74,
+      "y": 36,
+      "greeting": "Torvah's in the hall, and he's always in the hall when I come by. I'm a patient woman, but I didn't walk all this way to look at a door.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 8,
+      "facing": "down",
+      "appears_after": [
+        "mq6_sinaya"
+      ]
+    },
+    {
+      "npc_id": "bt_banker",
+      "name": "Banker Holds-the-Count",
+      "zone": "bloodhoof_approach",
+      "x": 84,
+      "y": 30,
+      "greeting": "Bloodhoof's vault is open again, and everything in it's where its owner left it. Yours will be too.",
+      "gender": "male",
+      "race": "tauren",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq6_a_full_town"
+      ],
+      "is_banker": true
+    },
+    {
+      "npc_id": "pt_bt_smith",
+      "name": "Smith Ama Boateng",
+      "zone": "bloodhoof_approach",
+      "x": 68,
+      "y": 62,
+      "greeting": "Mining, smithing and jewelcrafting. I learned the last two in a goblin mine, so I'm cheap and I don't complain about the heat.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "pt_bt_engineer",
+      "name": "Engineer Theo Brandt",
+      "zone": "bloodhoof_approach",
+      "x": 64,
+      "y": 63,
+      "greeting": "Engineering, the kind that holds a palisade up. I'll teach you if you promise not to blow up anything I've built.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 2,
+      "facing": "down",
+      "appears_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "pt_bt_herbs",
+      "name": "Herbalist Rain-on-Stone",
+      "zone": "bloodhoof_approach",
+      "x": 102,
+      "y": 58,
+      "greeting": "Herbalism and alchemy. Very little in Mulgore grows clean any more, so I'll teach you what's safe to pick and what to burn.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 7,
+      "facing": "down",
+      "appears_after": [
+        "mq6_a_full_town"
+      ]
+    },
+    {
+      "npc_id": "pt_bt_hide",
+      "name": "Tanner Pavel Novak",
+      "zone": "bloodhoof_approach",
+      "x": 105,
+      "y": 51,
+      "greeting": "Skinning, leatherworking and tailoring. I was a cobbler in Brno, and I've got more to teach than you'd expect.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "bt_miner_1",
+      "name": "Rui Ferreira",
+      "zone": "bloodhoof_approach",
+      "x": 70,
+      "y": 58,
+      "greeting": "First night in a real bed in three years. I didn't sleep, but I didn't care.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 1,
+      "facing": "down",
+      "appears_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "bt_miner_2",
+      "name": "Hanne Olsen",
+      "zone": "bloodhoof_approach",
+      "x": 94,
+      "y": 62,
+      "greeting": "We built the crafters' row in a week. Turns out you work faster when nobody's counting the bunks.",
+      "gender": "female",
+      "race": "human",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq6_the_miners_come_home"
+      ]
+    },
+    {
+      "npc_id": "bt_goblin_1",
+      "name": "Scrapper Wizzle",
+      "zone": "bloodhoof_approach",
+      "x": 56,
+      "y": 46,
+      "greeting": "The boss says we're townsfolk now. I've never been townsfolk. It's mostly being stared at.",
+      "gender": "male",
+      "race": "goblin",
+      "appearance_variant": 6,
+      "facing": "down",
+      "appears_after": [
+        "mq6_spare_gazzik"
+      ]
+    },
+    {
+      "npc_id": "et_market_1",
+      "name": "Trader Ossa Brightmane",
+      "zone": "eclipsed_taurajo",
+      "x": 60,
+      "y": 42,
+      "greeting": "Bloodhoof's buying, Eclipsed Taurajo's selling, and the road between them is almost safe. I haven't been this busy since before the eclipse.",
+      "gender": "female",
+      "race": "tauren",
+      "appearance_variant": 4,
+      "facing": "down",
+      "appears_after": [
+        "mq6_a_full_town"
+      ]
+    },
+    {
+      "npc_id": "et_market_2",
+      "name": "Kofi Mensah",
+      "zone": "eclipsed_taurajo",
+      "x": 62,
+      "y": 45,
+      "greeting": "I used to run a market stall in Kumasi, and now I run one under a dark sun. Same haggling, stranger customers.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 3,
+      "facing": "down",
+      "appears_after": [
+        "mq6_a_full_town"
+      ]
+    },
+    {
+      "npc_id": "et_market_3",
+      "name": "Grizzle Tinwhistle",
+      "zone": "eclipsed_taurajo",
+      "x": 56,
+      "y": 44,
+      "greeting": "I followed the money in from Ratchet. There's a lot of it, and almost nobody's shooting at it.",
+      "gender": "female",
+      "race": "goblin",
+      "appearance_variant": 5,
+      "facing": "down",
+      "appears_after": [
+        "mq6_a_full_town"
+      ]
+    },
+    {
       "npc_id": "callboard_bloodhoof",
       "name": "The Horn's Bounty Board",
       "zone": "bloodhoof_approach",
