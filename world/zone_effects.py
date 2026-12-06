@@ -294,6 +294,7 @@ ECLIPSE = {
 }
 ZONES["Eclipsed Taurajo"] = ECLIPSE
 ZONES["The Quillboar Ground"] = ECLIPSE
+ZONES["Narache"] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

@@ -110,6 +110,44 @@ class CreatureManager:
         return bool(sz and sz.get("safe"))
 
     def get_encounter_table(self, zone_name, location_type="open_zone", subzone_name=None):
+        """The table as authored (_authored_table), then THE WORLD AS THE STORY LEFT IT: a creature can wait on a
+        quest (needs_quest) or leave with one (gone_after_quest), and a zone can scale creatures once a quest is done
+        (after_quest_weights: {quest_id: {creature: factor}}). Mulgore's Act 3 (docs/mulgore_act3_plan.md): sealing
+        the Spawning Pits sends the Unfinished away, brings the Pit-Warden, and makes the pit-born rare."""
+        table = self._authored_table(zone_name, location_type, subzone_name)
+        if not table or not self._story_aware(zone_name, table):
+            return table
+        done = self._completed_ids()
+        out = {}
+        for name, w in table.items():
+            c = self.creatures.get(name, {})
+            if c.get("needs_quest") and c["needs_quest"] not in done:
+                continue
+            if c.get("gone_after_quest") and c["gone_after_quest"] in done:
+                continue
+            out[name] = w
+        for qid, scale in (self.encounters.get(zone_name, {}).get("after_quest_weights") or {}).items():
+            if qid in done:
+                for name, f in scale.items():
+                    if name in out:
+                        out[name] = out[name] * f
+        return out
+
+    def _story_aware(self, zone_name, table):
+        if self.encounters.get(zone_name, {}).get("after_quest_weights"):
+            return True
+        return any(self.creatures.get(n, {}).get("needs_quest") or self.creatures.get(n, {}).get("gone_after_quest")
+                   for n in table)
+
+    @staticmethod
+    def _completed_ids():
+        try:
+            from world.quest_manager import get_quest_manager
+            return {q.quest_id for q in get_quest_manager().get_completed_quests()}
+        except Exception:        # no quest manager (a tool, a sim): the world as it starts
+            return set()
+
+    def _authored_table(self, zone_name, location_type="open_zone", subzone_name=None):
         """Get encounter table for a zone/subzone/cave.
 
         For a subzone, this BLENDS the subzone's own creatures with the

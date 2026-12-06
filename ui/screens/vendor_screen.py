@@ -458,6 +458,7 @@ class VendorScreen(BaseScreen):
             # None (a recipe scroll) or 0: six planks and a feast were on sale for nothing.
             price = max(1, int((getattr(item, "sell_price", 0) or 0) * 4))
         # reputation with the town's faction (world/faction_manager.rep_price); barter above is not gold and stays
+        price = int(price * (getattr(self.vendor, "price_mult", 1.0) or 1.0))   # Rizzik's markup
         from world.faction_manager import rep_price
         return int(rep_price(int(price)))
 

@@ -1,0 +1,1282 @@
+{
+  "quests": [
+    {
+      "quest_id": "mq3_the_horn_goes_first",
+      "title": "The Horn Goes First",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The council's sent the army up onto the mesa, and the Horn walks in first, because I asked. Camp Narache is over the next rise, where the young braves used to come for their first hunt, and the demons have kept the tauren who died there. They stand on the rise like sentries now, and the scouts call them Penitent Braves. The army can't come up the road until they're gone. Walk up the march road with me, and clear the Penitents off the rise so the army can see where it's going.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 118,
+          "target_y": 112,
+          "radius": 4,
+          "label": "Reach the rise over Camp Narache"
+        },
+        {
+          "type": "kill",
+          "target": "Penitent Brave",
+          "count": 6,
+          "zone": "narache"
+        }
+      ],
+      "accept_text": "Don't look away from the Penitents because they were tauren once. They're not anymore, and they'll use the second you give them.",
+      "turn_in_text": "The army's coming up behind you now, and they can see the camp from the rise.\n\nYou don't go up without somewhere to come back to. Don't ask me how I know it. Just remember it when the others start talking about the bluffs, because they will.",
+      "next_quest_id": "mq3_the_horned_hookwright",
+      "requires_quests": [
+        "mq2_the_road_south"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_what_the_mesa_holds",
+      "title": "What the Mesa Holds",
+      "giver_npc_id": "et_hakan",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "When I was a calf, the elders told us about Camp Narache every night until we were old enough to be sent there. It's where the young braves learned the spear and the hunt, and every one of them drank from the Old Well before they went home grown. Elder Longtread trained there, and so did his father. The council needs to know what's still standing before we put an army in it, and I'd like to know for myself. Walk the burnt longhouses, the practice ground and the well, and tell me what the eclipse has done to it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 78,
+          "target_y": 104,
+          "radius": 4,
+          "label": "Walk the burnt longhouses"
+        },
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 108,
+          "target_y": 121,
+          "radius": 4,
+          "label": "Walk the practice ground"
+        },
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 104,
+          "target_y": 101,
+          "radius": 4,
+          "label": "Look down the Old Well"
+        }
+      ],
+      "accept_text": "If anything answers when you look down the well, keep walking. Longtread says it used to sing back, and it hasn't for years.",
+      "turn_in_text": "So the longhouses are burnt and the practice ground's full of hooks.\n\nI'd hoped the well would at least be clean, and it sounds like it isn't. Something down there answered you, and I'll tell Longtread myself, because it should come from a tauren. When this is over I'm going to drink from that well myself, the way my sister and I did, whatever it takes to clean it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_readings_in_the_dark",
+      "title": "Readings in the Dark",
+      "giver_npc_id": "qg_sasha",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Chief Bondar's had me reading the chasm for two months, and I'd got used to how it behaves. Then the army went up onto the mesa, and every needle I own swung south toward Narache and stayed there. The Spawning Pits are pulling harder than the chasm does, and that shouldn't be possible. I've got two instruments left that work, and I need them set on the floor of two pits, the big one and one of the small ones. In Kharkiv we measured things before we believed them, and I'd like to keep doing that, even here.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 150,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Set an instrument on the Great Pit's floor"
+        },
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 132,
+          "target_y": 141,
+          "radius": 4,
+          "label": "Set an instrument in the southern pit"
+        }
+      ],
+      "accept_text": "They walk down by the ramps. Don't try climbing down the sides, because the sides are softer than they look.",
+      "turn_in_text": "Both needles are pinned past the last mark, and they're still climbing.\n\nThese pits aren't holes in the ground. Something on the far side is breathing through them, and the numbers say it's getting stronger. I'll write it up for Bondar tonight. She'll want it sealed, and so do I, and Magister Duskwane is going to hate the pair of us.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_those_who_wont_lie_down",
+      "title": "Those Who Won't Lie Down",
+      "giver_npc_id": "et_bertrand",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The demons have kept the tauren who died at Narache, and they keep them the way a farmer keeps dogs, on leashes and chains, with Kennel-Keepers to whip them on. Commander Eligor asked me to see they get the rites they never had, and I've been praying over it since we came up the road. A prayer won't do it on its own, and I'm sorry to ask you for the rest. Put down the Leashed Penitents in the camp, and the Kennel-Keepers who hold their chains. When it's done, I'll walk through the camp and say the words over every one of them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Leashed Penitent",
+          "count": 6,
+          "zone": "narache"
+        },
+        {
+          "type": "kill",
+          "target": "Kennel-Keeper",
+          "count": 3,
+          "zone": "narache"
+        }
+      ],
+      "accept_text": "The keepers slip the leashes the moment they see you coming, so it's best to deal with the keepers first.",
+      "turn_in_text": "Then they're free of the leash, and I'll go up tonight with the oil and the book.\n\nDanny's asked to come with me, and I've said yes. He says it helps him to do something for the dead instead of just being afraid of them. It helps me too, if I'm honest, though I'd never say so in front of the Commander.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_letter_page_four",
+      "title": "Letter, Page Four",
+      "giver_npc_id": "et_danny",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Remember the letter to my mom? It's up to page four now, and page four's the hard one, because it's about Narache. I can't tell her what's up here, she'd never sleep again. So I keep writing about you and Brother Bertrand and the funny things the grunts say, and then I cross it all out because it sounds like I'm hiding something. Will you sit with me while I try again? It'd come out better, I think, if I was talking to somebody instead of the paper.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "page_four",
+            "the_kids",
+            "if_she_never_reads_it"
+          ]
+        }
+      ],
+      "accept_text": "I've got the ink and a dry rock to sit on. You don't have to say anything clever, just let me talk.",
+      "turn_in_text": "That's page four done, and it doesn't sound like I'm hiding anything anymore.\n\nI'm folding it in with the rest. Rory says the Order sends letters home with anyone who gets close to a portal, so maybe when the Grand Magister's door opens, it'll go through. Either way it's written now, and she'd want it written.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_steel_for_the_ledge",
+      "title": "Steel for the Ledge",
+      "giver_npc_id": "et_ottavin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The gorge is narrowest at the ledge north of the camp, and narrowest is still a hundred and forty paces of nothing. The engine can carry a span that far if the span's light enough and strong enough, and nothing we brought is both. The Stitched round the ledge are sewn together with plates harder than kodo bone and lighter than steel, and I've no idea where they came from, and I don't care. Bring me their plates, as many as you can carry. Lord Aldren has promised the council a crossing, and he promised it in my name.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq3_stitched_plate",
+          "count": 8
+        }
+      ],
+      "accept_text": "Cut round the wire, not through it. The plates crack if you pry them, and a cracked one's no use to me.",
+      "turn_in_text": "These will do, better than I hoped.\n\nThe first span will be framed by tomorrow night if the crew don't sleep, and they won't, because I won't. Grenna's already asking when she can stand on it. She'll be the second, after me, and she's not happy about that.",
+      "next_quest_id": "mq3_hold_the_ledge",
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_hold_the_ledge",
+      "title": "Hold the Ledge",
+      "giver_npc_id": "et_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ottavin's ready to swing the first span out over the gorge, and that winch makes more noise than a war drum. Every Stitched on the ledge is going to come to see what it is. The crew can't fight and lower a span at the same time, and if they let go of those ropes, we lose the span and probably the crew. You and I stand in front of the engine until that span locks in. Walk up to Ottavin's yard behind the engine when you're ready.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq3_hold_the_ledge",
+          "count": 1,
+          "label": "Hold the Engine Ledge while the first span goes in"
+        }
+      ],
+      "accept_text": "They'll come in threes and fours. Don't chase them down the ledge, just keep them off the crew.",
+      "turn_in_text": "The span's in, and it held when Ottavin jumped on it, which he did, the idiot.\n\nThat's a third of the way across. He wants to sit down with you before he starts the second, and I'd let him. He won't say it, but he's been scared for days.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_steel_for_the_ledge"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_sit_with_ottavin",
+      "title": "Sit with Ottavin",
+      "giver_npc_id": "et_ottavin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grenna says I should talk to someone, and since you were on the ledge too, it's going to be you. We're a third of the way across a gorge my people would never have tried to cross on foot. Where I come from, nobody builds down here, on the ground, and certainly not over a hole like that one. My hands won't stop shaking unless they've got something in them. Sit here and ask me whatever you like, and I'll answer while I work.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_engine",
+            "hakan",
+            "the_ground"
+          ]
+        }
+      ],
+      "accept_text": "Pass me that spanner when I ask for it. It's the only one we've got that fits the bolts.",
+      "turn_in_text": "My hands have stopped, thank you.\n\nI'll start the second span at first light. When this engine's done, it carries the army over in a day, and then I'd like a very long sleep somewhere that isn't ground. Hakan says he'll show me Bloodhoof when we get there, so I'll have to stay awake for that.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_hold_the_ledge"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_footprints_in_the_south",
+      "title": "Footprints in the South",
+      "giver_npc_id": "et_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "For three nights I've dreamt the same thing, and on Earth I'd have called it nerves. Here my dreams have been right every time. There are human footprints in the mountains south of the mesa, bare feet, going in and out of a cave, and they're fresh. Nobody from this army has been down there. Follow them for me, would you? If somebody's been alive out here all this time, Ingrid needs to know, and so do I.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 66,
+          "target_y": 160,
+          "radius": 4,
+          "label": "Follow the footprints to the cave on the Southern Shelf"
+        },
+        {
+          "type": "explore",
+          "target": "survivors_cave",
+          "target_x": 45,
+          "target_y": 48,
+          "radius": 4,
+          "label": "Go in to the fire"
+        }
+      ],
+      "accept_text": "In the dream they always stop at the cave mouth and go round in circles. I don't know what that means.",
+      "turn_in_text": "Oh, there you are. We've been expecting you for three years.\n\nCome in and get warm by the fire. I'm Ruth, and I keep the register, so you'll have to give me your name before you do anything else. The others will want to meet you. Mind the pot, it's hot.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "na_ruth",
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_count",
+      "title": "The Count",
+      "giver_npc_id": "na_ruth",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There, you're on the register now, in the first column, where you belong. We've five of us here, and I've kept the count for all five since the first day, every morning, because somebody has to. I taught eleven-year-olds in Uppsala for thirty years, and you don't let the register slip just because the school's gone. Sit by the fire and ask me whatever you like, and then go and say hello to the others. They don't get visitors, and they're terribly excited.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_register",
+            "the_second_column",
+            "the_others"
+          ]
+        }
+      ],
+      "accept_text": "Don't mind Joel if he stares. He's the youngest, and he gets ideas about visitors.",
+      "turn_in_text": "There, now you know all of us.\n\nYou're marked present for today, and I'll mark you again tomorrow if you're still here. Everyone's present every morning, you see, sooner or later. You'll stay for supper, won't you? Augie says grace, and it's very moving.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_footprints_in_the_south"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_edge",
+      "title": "The Edge",
+      "giver_npc_id": "na_dev",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You're new, and you haven't been reset yet, so I'll tell you what I've worked out. This is a simulation, a big one, and a badly made one. You die and you come back where you last slept, the hunger meter resets when you respawn, and none of the monsters ever run out. I've been digging toward the edge of the map for two years, and I'm close. Go to the end of my tunnel and tell me what you see, because my eyes have stopped being reliable.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "survivors_cave",
+          "target_x": 84,
+          "target_y": 6,
+          "radius": 4,
+          "label": "Go to the end of Dev's tunnel"
+        }
+      ],
+      "accept_text": "If the walls look wrong at the end, that's the edge. Don't touch it, it might kick you back to the start.",
+      "turn_in_text": "Rock, you say, and more rock behind it.\n\nThat's what it looks like from inside, of course, so it's a good sign. I'll keep going. When I find the edge, I'll come and get you first, before the others, because you listened. Ruth says I'm not to go too far, so don't tell her I said any of this.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_count"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_what_doesnt_stay_dead",
+      "title": "What Doesn't Stay Dead",
+      "giver_npc_id": "et_merrit",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keiko told me about the cave, and I went down there myself last night, and I've been sitting here since. Everything that dies under this eclipse gets up again as something else, and I've spent two acts of this war cataloguing what. Those five die and get up as themselves, every time, for three years. It's the most important thing I've ever seen, and I don't understand it at all. Bring me the hearts out of the Stitched round the ledge, so I've got something that came back wrong to set beside them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mq3_stitched_heart",
+          "count": 3
+        }
+      ],
+      "accept_text": "Don't ask the survivors what they eat. Trust me on that, and don't ask them.",
+      "turn_in_text": "Thank you.\n\nThey've been on the bench all evening, and they tell me everything about the Stitched and nothing at all about the five. Whatever brings them back isn't in the meat. The looking will go on, because it's my job, but I don't expect to find anything. For now, that may be the right answer.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_count"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_take_joel",
+      "title": "Take Me With You",
+      "giver_npc_id": "na_joel",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Please, while they're all at the fire, don't look round. I'm Joel, I'm from Budapest, I was backpacking, and I'm the only one in here who still knows this is wrong. They're going to start supper soon, and I can't sit through another supper. Take me back to your camp, I'll do anything. My hands are good, I used to fix up market stalls and sell things for my uncle, so I could be useful. The Pale Flame helps people who can still walk, the brother said so, and I can still walk.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "eclipsed_taurajo",
+          "target_x": 16,
+          "target_y": 46,
+          "radius": 4,
+          "label": "Walk Joel back to the pyres at Eclipsed Taurajo"
+        }
+      ],
+      "accept_text": "Don't say goodbye to them, they'll ask why. Just walk, and I'll catch up at the mouth.",
+      "turn_in_text": "You've brought someone out of that cave, and he walked all the way here on his own feet.\n\nHe can sleep by our fire, and the Order will feed him, though he says he isn't hungry. He keeps looking at the tents like he's counting them. Give him time, and he'll stop.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "et_bertrand",
+      "requires_quests": [
+        "mq3_the_count"
+      ],
+      "excludes_quests": [
+        "mq3_leave_joel"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Joel's Hostel Jacket",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 34
+          },
+          "secondary_stats": {
+            "spell_power": 62
+          },
+          "armor_value": 156,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Far too thin for Mulgore. He gave it to you anyway, and he wouldn't take it back.",
+          "identity": "spirit_caster",
+          "icon_id": "gear_inv_chest_cloth_29"
+        },
+        {
+          "name": "Wristwraps of the Walked-Out",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 217,
+          "required_level": 60,
+          "sell_price": 12163,
+          "flavor_text": "Rory gives these to anyone who brings somebody out who can still walk.",
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Pale Flame Pilgrim's Boots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Made for a long walk back to the fire, by somebody who'd done it.",
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Bertrand's Spare Mantle",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 19,
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "attack_power": 50
+          },
+          "armor_value": 637,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Brother Bertrand keeps a spare of everything, for whoever turns up next.",
+          "identity": "crusader",
+          "icon_id": "gear_inv_shoulder_21"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_leave_joel",
+      "title": "He's on the Register",
+      "giver_npc_id": "na_ruth",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Joel's been at you, hasn't he? I saw him whispering. He does it to every visitor, and every visitor's been you, so far. He's one of ours, dear, and he's on the register, and you don't take a child off the register because he's homesick. He'd only be back by morning, crying at the mouth, and you'd have walked him all that way for nothing. Tell him he's staying, gently, and then come and sit with me, and I'll have something for you.",
+      "objectives": [
+        {
+          "type": "story",
+          "label": "Tell Joel he's staying in the cave"
+        }
+      ],
+      "accept_text": "Be gentle with him, mind. He's a good boy, and he'll understand by morning. They always come round in the end.",
+      "turn_in_text": "Thank you, dear. He'll sulk for a day and then he'll be himself again.\n\nThere, that's for you, for being sensible. I'll put him down as present tomorrow, the same as always. If you come back, he'll be here, and so will we. We're always here.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_count"
+      ],
+      "excludes_quests": [
+        "mq3_take_joel"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Register-Keeper's Gloves",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 39,
+            "crit_chance_spell": 16
+          },
+          "armor_value": 108,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "There's chalk in the seams that won't brush out.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_gauntlets_08"
+        },
+        {
+          "name": "Cord of the Second Column",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 58,
+            "haste": 18
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 13380,
+          "flavor_text": "Ruth tied a knot in it for every mark. She wouldn't say which column they were from.",
+          "identity": "storm",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Cave-Warmed Spaulders",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "healing_power": 69
+          },
+          "armor_value": 637,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "They were warm when she took them off the hook, and they've stayed warm.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_shoulder_09"
+        },
+        {
+          "name": "Ladle of the Long Supper",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 21,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 53
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "It's stirred the pot every night for three years, and it's very well balanced.",
+          "identity": "bruiser",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 2.6,
+          "block_value": 0
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_joel_at_the_pyres",
+      "title": "Joel at the Pyres",
+      "giver_npc_id": "et_joel",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hey, can I talk to you? Brother Bertrand's lovely, and I sleep by the fire every night now, mostly. I've been watching the camp, though, because I can't stop watching things, and there's that goblin by the supply wagons. Rizzik, they call him. He charges three times what anything's worth, and nobody here likes him. Sit with me a minute, I've had an idea.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "rizzik",
+            "sleeping",
+            "the_idea"
+          ]
+        }
+      ],
+      "accept_text": "Bertrand thinks I'm doing better. I am, I think. Sit down, I'll tell you.",
+      "turn_in_text": "That was a joke, of course, I'm joking. Honestly, you should see your face, it was only a joke.\n\nBertrand's waiting for me at the pyres, and he likes having someone to talk to while he works. Rizzik's stall's still open if you need anything, though I wouldn't buy from him, at those prices.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_take_joel",
+        "mq3_the_midwife_of_hooks"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_what_sylvorin_cant_heal",
+      "title": "What Sylvorin Can't Heal",
+      "giver_npc_id": "et_sylvorin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've planted a seed in every place this eclipse has hurt, all the way from Red Rocks, and every one of them has taken. Something green comes up, small and stubborn, and it means the ground still remembers what it was. So I took one down into the southern pit last night, and it didn't take. Something else came up, out of the crawlers that live down there, and it looked like a flower. Plant this one for me, on the pit's floor, and then bring back what the crawlers grow instead.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 132,
+          "target_y": 141,
+          "radius": 4,
+          "label": "Plant Sylvorin's seed in the southern pit"
+        },
+        {
+          "type": "fetch",
+          "target": "mq3_pit_bloom",
+          "count": 5
+        }
+      ],
+      "accept_text": "Hold the seed in your fist on the way down. It'll know it's going somewhere bad, and it's better warm.",
+      "turn_in_text": "These are nearly flowers, and that's the worst part.\n\nThe ground in those pits isn't sick, it's been taught. Sick ground can be healed, and I've done it all my life, but I don't know how to unteach it. The Arch Druid will hear about it tonight. If she doesn't know, nobody does.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_rifts_tap",
+      "title": "The Rift's Tap",
+      "giver_npc_id": "et_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Liquidators' needles all point at the Great Pit, and for once Bondar's boy and I agree on what that means. There's power in that pit, more than the chasm gives off, and it's sitting there going to waste. The Grand Magister's door could drink it, and a door that drinks it would reach much further than the one we've got. Set my crystals on the pit's lip, and stand by them while they fill, because the pit doesn't like being tapped. If it works, I'll have something to show the council, and Sasha will have something to shout about.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq3_the_rifts_tap",
+          "count": 1,
+          "label": "Guard Caelith's crystals on the Great Pit's lip"
+        }
+      ],
+      "accept_text": "They glow when they're drinking. If they go dark, the pit's stopped giving, and you can walk away.",
+      "turn_in_text": "Look at them, full to the core, and that was one pit for an afternoon.\n\nThe door would reach the ledge, if it were fed like this. It might reach further than that. I'm taking these to the Grand Magister now, and I'll thank you to keep it from Sasha until I've finished telling her.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_readings_in_the_dark"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_midwife_of_hooks",
+      "title": "The Midwife of Hooks",
+      "giver_npc_id": "et_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every demon on this mesa comes out of the Great Pit, and Sasha's readings and Caelith's crystals agree on one thing, which is that something's down there doing the delivering. Hakan's scouts call it the Midwife of Hooks. They've seen it from the lip, pulling the new ones up out of the floor on its hooks, and two of the scouts didn't come back. Nothing gets built on this mesa while it's breeding an army under our feet. We go down the ramp together and kill it, and we do it before Ottavin finishes the engine.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq3_the_midwife_of_hooks",
+          "count": 1,
+          "label": "Kill the Midwife of Hooks on the Great Pit's floor"
+        }
+      ],
+      "accept_text": "The floor's soft and it gives underfoot. Keep your stance wide, and don't let her hooks drag you off it.",
+      "turn_in_text": "It's dead, and the pit's quiet, and my grunts can sleep tonight, some of them.\n\nNow Caelith and Sasha can finish the argument they've been having over my head for a week. Both of them want that pit, for different reasons, and the council's left it to you. Go and hear them both before you decide.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_rifts_tap",
+        "mq3_hold_the_ledge"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": [
+        {
+          "name": "The Midwife's Delivering Hook",
+          "slot": "main_hand",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "fist_weapon",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 21
+          },
+          "secondary_stats": {
+            "attack_power": 56,
+            "hit_rating": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 24561,
+          "flavor_text": "Shaped for drawing things up out of the ground, and very good at it.",
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_shortblade_03",
+          "weapon_damage_min": 180,
+          "weapon_damage_max": 243,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Cord of the Last Delivery",
+          "slot": "waist",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 63
+          },
+          "armor_value": 122,
+          "required_level": 60,
+          "sell_price": 14220,
+          "flavor_text": "Knotted from what she wore. Nothing climbed out of the pit after you took it.",
+          "identity": "shadow",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Pitborn Hide Jerkin",
+          "slot": "chest",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 19,
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "healing_power": 85
+          },
+          "armor_value": 564,
+          "required_level": 60,
+          "sell_price": 25854,
+          "flavor_text": "Stitched from the pit's floor, which was softer than it should have been.",
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Hookwright's Iron Apron",
+          "slot": "legs",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 49,
+            "strength": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 39
+          },
+          "armor_value": 846,
+          "required_level": 60,
+          "sell_price": 25854,
+          "flavor_text": "Heavy, scarred and hooked at the hem. It turns blades the way it turned everything else.",
+          "identity": "tank",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_use_it",
+      "title": "Use It",
+      "giver_npc_id": "et_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Midwife's dead and the pit's still full, which is exactly what we needed. If I anchor the Grand Magister's door on the Great Pit, the door won't stop at Bloodhoof. It'll reach the Engine Ledge and this camp as well, and the army will be one step from anywhere it needs to be. Something might follow the power through now and then, I won't lie to you, and you'd have to hold the door when it does. The Conclave pays well for people who'll do that, and you'd get first pick of what comes through. Set my anchor on the pit's floor, and let Sasha shout.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 150,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Set Caelith's anchor on the Great Pit's floor"
+        }
+      ],
+      "accept_text": "Push it in until it stops humming. If it's humming, it's not deep enough, whatever the boy says.",
+      "turn_in_text": "There, I can feel it from here, and so can the door.\n\nThe Grand Magister will be pleased, and Bondar won't, and I'll live with that. When the door lights at Bloodhoof, it'll reach this ledge too. Whatever follows it through, we'll be ready, and we'll be well paid for it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_midwife_of_hooks"
+      ],
+      "excludes_quests": [
+        "mq3_seal_it"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Anchor-Set Circlet",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 68
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Set with a chip of Caelith's crystal. It hums when the pit does.",
+          "identity": "arcane",
+          "icon_id": "gear_inv_helmet_60"
+        },
+        {
+          "name": "Riftfed Hide Leggings",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 39,
+            "agility": 26
+          },
+          "secondary_stats": {
+            "dodge_rating": 20
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Tanned over the anchor while it drank. They've been stiff and warm ever since.",
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Conclave Tapline Gauntlets",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "The Conclave issues these to whoever holds the door when something comes through.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_15"
+        },
+        {
+          "name": "Doorward Aegis",
+          "slot": "off_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "block_value": 19
+          },
+          "armor_value": 975,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "A Sunreach ward set in a shield, for a mage who expects to be standing in a doorway.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 113
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_seal_it",
+      "title": "Seal It",
+      "giver_npc_id": "qg_sasha",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Midwife's dead, and the pit's still open, and while it's open it's still pulling. If we seal it now, Narache goes quiet, properly quiet, and the pit-born stop coming up everywhere you walk. The Magister's door would be smaller, just Bloodhoof and the camp, the way it was always meant to be. Bondar says the Liquidators pay their debts, and she means it, there'll be something for you at Bloodhoof when we get there. Set my seal on the pit's floor, please, before Duskwane gets his anchor down.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 150,
+          "target_y": 92,
+          "radius": 4,
+          "label": "Drive Sasha's seal into the Great Pit's floor"
+        }
+      ],
+      "accept_text": "Drive every spike all the way in, because a seal with a gap in it won't hold anything back.",
+      "turn_in_text": "It's holding, the needles are falling, and they're still falling.\n\nYou'll hear it tonight, or you won't, because the mesa's going to be quiet for the first time in three years. Something will come scratching at the seal, it always does, and we'll deal with it. Duskwane's furious, and I'm trying very hard not to enjoy it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_midwife_of_hooks"
+      ],
+      "excludes_quests": [
+        "mq3_use_it"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Seal-Spike Bracers",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 521,
+          "required_level": 60,
+          "sell_price": 12163,
+          "flavor_text": "Cut from the spikes left over when the seal held. Bondar says there's always one too many.",
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_10"
+        },
+        {
+          "name": "Liquidator's Field Coat",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 20
+          },
+          "secondary_stats": {
+            "attack_power": 52,
+            "crit_chance_physical": 20
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Lead in the lining, and pockets for every instrument Halyna's ever handed out.",
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Kharkiv Watch Cap",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 63
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Sasha's crew all wear one. His is an hour ahead of everybody else's, somehow.",
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_13"
+        },
+        {
+          "name": "Sealing Crew's Hammer",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 36
+          },
+          "secondary_stats": {
+            "hit_rating": 15,
+            "defense_rating": 18
+          },
+          "armor_value": 220,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "The hammer that drove the last spike. It still rings if you tap it on stone.",
+          "identity": "tank_weapon",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 2.6,
+          "block_value": 0
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_sashas_good_day",
+      "title": "Sasha's Good Day",
+      "giver_npc_id": "qg_sasha",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The pit's sealed, the needles are flat, and Chief Bondar's given my crew the night off for the first time since we came west. We're having a party at the pyres, if you can call it that, with whatever the cook will spare and a bottle Mykola's been hiding since the summer. The watch keeps Kharkiv time tonight, which means we're an hour ahead of everybody and we don't care. Come and sit with us. You're the reason we've got anything to celebrate.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "half_past_three",
+            "the_party",
+            "after_bloodhoof"
+          ]
+        }
+      ],
+      "accept_text": "Jess sings when she's had a drink. She's terrible, and we'll make her sing anyway.",
+      "turn_in_text": "That's the best night I've had since the Integration, and I mean that.\n\nThe crew are asleep in a pile by the fire, and Jess is still humming. When we get to Bloodhoof I'll seal whatever's waiting for us there too, and then I'm going to sleep for a week. Thank you for tonight.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_seal_it"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_horned_hookwright",
+      "title": "The Horned Hookwright",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a Hookwright in the Orchard that the others step aside for, and it's wearing a tauren's horn on a hook at its shoulder. The scouts call it The Horned Hookwright. I've seen it from the ridge, and I knew the horn before I knew the demon. Kill it, and bring the horn back to me. Don't clean it, and don't ask me whose it was.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Horned Hookwright",
+          "count": 1,
+          "zone": "narache"
+        },
+        {
+          "type": "fetch",
+          "target": "mq3_tauren_horn",
+          "count": 1
+        }
+      ],
+      "accept_text": "It drags people by the horns, if they've got horns. If you haven't, it'll find something else to hook.",
+      "turn_in_text": "That's the horn.\n\nI'll bury it by the gate tonight, the old way, facing the bluffs. You can stand with me if you want, but you won't hear me say a name, so don't wait for one.",
+      "next_quest_id": "mq3_the_longhouse",
+      "requires_quests": [
+        "mq3_the_horn_goes_first"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq3_the_longhouse",
+      "title": "The Longhouse",
+      "giver_npc_id": "et_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "On the north side of Camp Narache there's one longhouse the fire didn't take, with a chain across the door. Young braves slept in it once, the ones who came up for their first hunt. I've stood in front of that door every night since we took the rise, and I can't go in. Go in for me, and bring out whatever's still in there. Don't tell me what you've found when you find it, just bring it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 84,
+          "target_y": 99,
+          "radius": 4,
+          "label": "Go into the longhouse Torvah won't enter"
+        }
+      ],
+      "accept_text": "The chain's rusted through. It's been holding the door shut out of habit, so just lift it off.",
+      "turn_in_text": "You found a training staff in there, a short one, cut for a calf.\n\nGive it here. That's all, you can go now. The Horn marches with the army when the engine's done, and you'll march at the front, where the Horn walks.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_the_horned_hookwright"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Gloomwalker Ritual Wraps",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 21
+          },
+          "secondary_stats": {
+            "nature_spell_power": 56
+          },
+          "armor_value": 217,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Torvah handed them over without looking at them. They were made for small hands, once.",
+          "identity": "nature",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Horn-Sworn Greaves",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 14
+          },
+          "secondary_stats": {
+            "attack_power": 37,
+            "hit_rating": 14
+          },
+          "armor_value": 521,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "The Horn's mark is burned into the heel, where a brave would see it when he kicked off.",
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_plate_01"
+        },
+        {
+          "name": "Mesa Runner's Longbow",
+          "slot": "ranged",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "hit_rating": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Narache's young braves learned the bow on the practice ground. This one waited for them.",
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 137,
+          "weapon_damage_max": 185,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Stave of the Old Camp",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 40,
+            "intellect": 40
+          },
+          "secondary_stats": {
+            "healing_power": 104
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30409,
+          "flavor_text": "Cut from the longhouse's ridgepole, which was the only thing in it the fire didn't want.",
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_staff_15",
+          "weapon_damage_min": 88,
+          "weapon_damage_max": 119,
+          "attack_speed": 3.2,
+          "block_value": 0
+        }
+      ]
+    },
+    {
+      "quest_id": "mq3_across",
+      "title": "Across",
+      "giver_npc_id": "et_thrall",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ottavin's last span went in at dawn, and he's been standing on the end of it ever since, looking north. Three armies came for the bluffs before this one, and every one of them marched straight through Mulgore with no rest and nowhere to fall back to, and died on the rises. This one stopped and took the mesa, and now it has somewhere behind it. The army crosses today, every one of us, and the Horn goes first. Walk out to the end of the Engine Ledge, and look at what's waiting on the far side.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "narache",
+          "target_x": 101,
+          "target_y": 28,
+          "radius": 4,
+          "label": "Cross the gorge at the Engine Ledge"
+        }
+      ],
+      "accept_text": "Don't run on the span. Ottavin's very proud of it, and it moves more than he says it does.",
+      "turn_in_text": "Then you've seen it, and so has the army.\n\nBloodhoof's walls are still standing, and the demons have done something to them that I won't describe in front of the council. We take it, we hold it, and we build on it, the way we built here. Rest tonight, all of you, because tomorrow we go in.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq3_sit_with_ottavin",
+        "mq3_the_midwife_of_hooks",
+        "mq3_the_longhouse",
+        "mq3_what_the_mesa_holds"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    }
+  ]
+}
