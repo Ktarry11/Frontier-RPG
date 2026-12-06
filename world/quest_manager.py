@@ -159,6 +159,9 @@ class QuestManager:
         # A CHOICE (Deadwind, 18 Nov 2026: the last egg goes to Morwen or to Halyna, never both). A quest listing
         # others under excludes_quests closes for good once any of them is taken, so picking one side locks the other.
         quest.excludes_quests = list(q_def.get("excludes_quests") or [])
+        # AFTER EITHER SIDE (Mulgore Act 6: the miners come home whether you spared Gazzik or not): at least one of
+        # requires_any_quests must be completed
+        quest.requires_any_quests = list(q_def.get("requires_any_quests") or [])
         # REPEATABLE TURN-INS (16 Nov 2026): Scourgestones at Light's Hope and Crusader's Insignia at Sorrow Hill,
         # handed in by the stack as often as you have them (Kyle: the Argent Dawn's rep comes from killing the
         # Scourge, the Pale Flame's from killing the Crusade). A repeatable quest goes back to NOT_STARTED when it's
@@ -291,6 +294,10 @@ class QuestManager:
                 other = self.quests.get(ex)
                 if other is not None and other.status != QuestStatus.NOT_STARTED:
                     return False
+            anyof = getattr(quest, "requires_any_quests", None) or ()
+            if anyof and not any((self.quests.get(r) is not None
+                                  and self.quests[r].status == QuestStatus.COMPLETED) for r in anyof):
+                return False
         # Faction standing gates. Authored in data/factions/factions.json under rewards.quests rather than
         # on the quest, so a faction owns its own unlock list in one place instead of scattering a
         # requires_standing field across other people's zone files.
@@ -917,7 +924,7 @@ class QuestManager:
 #: PRESTIGE NEVER RESETS THESE (docs/mulgore_brief.md; Kyle, 30 Nov 2026: prestige "restarts you to lvl 1 and
 #: refreshes each quest except here"). Prestige doesn't reset any quests yet; whatever builds that reset must skip
 #: every quest whose zone is in this set, and the scripted fights and world changes those quests left behind.
-PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach"})
+PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "Western Mulgore", "The Venture Co. Mine"})
 
 _quest_manager = None
 

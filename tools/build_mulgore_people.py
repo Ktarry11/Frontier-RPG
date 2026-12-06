@@ -26,11 +26,13 @@ from tools import handbuilt_mulgore_quillboar_ground as QG  # noqa: E402
 from tools import handbuilt_mulgore_narache as NA  # noqa: E402
 from tools import handbuilt_mulgore_survivors_cave as SC  # noqa: E402
 from tools import handbuilt_mulgore_bloodhoof as BH  # noqa: E402
+from tools import handbuilt_mulgore_west as WE  # noqa: E402
+from tools import handbuilt_mulgore_venture_mine as VM  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
 M, F = "male", "female"
-MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH}
+MAPS = {"camp": ET, "ground": QG, "narache": NA, "cave": SC, "bloodhoof": BH, "west": WE, "mine": VM}
 
 SERVICES = {"et_innkeeper": ["inn"], "bt_kauth": ["inn"]}
 #: No class trainer (Kyle, 1 Dec 2026: "we dont need class trainer since people must be lvl 60"). The profession
@@ -45,6 +47,11 @@ TRAINERS = {
     "pt_et_engineer": ["engineering"],
     "pt_et_enchant": ["enchanting", "runecrafting"],
     "pt_et_cook": ["cooking", "fishing"],
+    # Act 6: Bloodhoof's own crafters' row, the Earthborn miners and the town's own (docs/mulgore_act6_plan.md)
+    "pt_bt_smith": ["mining", "blacksmithing", "jewelcrafting"],
+    "pt_bt_engineer": ["engineering"],
+    "pt_bt_herbs": ["herbalism", "alchemy"],
+    "pt_bt_hide": ["skinning", "leatherworking", "tailoring"],
 }
 #: people this script once made and has since taken out (removed from the data on every run)
 REMOVED = ("ct_eclipsed",)
@@ -102,7 +109,33 @@ VENDORS["na_joel_coat"] = (
     "the best thing in camp. I don't eat it myself, I'm never hungry.")
 #: vendor_id -> fields the tuple above doesn't carry. Act 4 (mq4_joels_stall, only if you took Joel): Rizzik's gone,
 #: and Joel has the stall, in Rizzik's coat (his own art, assets/npcs/leaders/na_joel_coat).
-VENDOR_EXTRA = {"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"],
+#: ACT 6 (docs/mulgore_act6_plan.md). Both sides of Gazzik's choice open the same barter stall in Bloodhoof's market,
+#: paid in Eclipse Scrap (the barter system Squeak's cheese shelf uses): his if you spared him, dearer; Ines's if you
+#: didn't, fairer. The hand-over path brings the Conclave's quartermaster to Eclipsed Taurajo (enchanting recipes and
+#: the materials for them); the bury path brings the Liquidators' seal crew to Bloodhoof (wards and protection, and
+#: enchanting recipes of their own). Every side pays the same weight; the stock is in tools/build_mulgore_act6_quests.py
+#: (SHELVES), which writes the uniques both stalls sell.
+from tools.mulgore_act6_shelves import SHELVES, BARTER  # noqa: E402
+VENDORS["bt_gazzik"] = (
+    "bloodhoof", "Gazzik Sparkvein", "goblin", M, 1, "down", 60, False, SHELVES["bt_gazzik"],
+    "Scrap's the only coin worth anything out west, friend, and I've got the only shelf that takes it. Prices are what "
+    "they are. Everyone who stood behind my barricade is alive, and that's not cheap either.")
+VENDORS["bt_ines"] = (
+    "bloodhoof", "Ines Carvalho", "human", F, 3, "down", 60, False, SHELVES["bt_ines"],
+    "Bring me scrap and I'll make you something worth wearing. I'm charging what it costs and not a copper more. "
+    "We've all had enough of the other way.")
+VENDORS["bt_seal_crew"] = (
+    "bloodhoof", "Mykola Hrytsenko", "human", M, 2, "down", 60, False, SHELVES["bt_seal_crew"],
+    "Wards, potions, and a few of the chief's notes on enchanting, for anyone who'll stand near a rift. Sasha would "
+    "have sold them cheaper, and I'm trying.")
+VENDORS["et_conclave_qm"] = (
+    "camp", "Quartermaster Ilyrel Dawnquill", "blood_elf", F, 2, "down", 60, False, SHELVES["et_conclave_qm"],
+    "The heart is feeding the Grand Magister's door, and the Conclave is feeling generous. Formulae and dust, for "
+    "anyone who can afford them.")
+VENDOR_EXTRA = {"bt_gazzik": {"appears_after": ["mq6_spare_gazzik"], "barter": BARTER["bt_gazzik"]},
+                "bt_ines": {"appears_after": ["mq6_kill_gazzik"], "barter": BARTER["bt_ines"]},
+                "bt_seal_crew": {"appears_after": ["mq6_bury_the_heart"]},
+                "et_conclave_qm": {"appears_after": ["mq6_hand_over_the_heart"]},"et_rizzik": {"price_mult": 3.0, "appears_after": ["mq3_the_horn_goes_first"],
                               "gone_after": ["mq4_joels_stall"]},
                 "na_joel_coat": {"appears_after": ["mq4_joels_stall"]},
                 "bt_well_elder": {"appears_after": ["mq5_the_well_fire"]},
@@ -405,6 +438,82 @@ AMBIENT = {
                    "Cooking and fishing. Nothing out on the plains is safe to eat until I've had a go at it, and "
                    "even then I'd taste it first. The stream west of here still has fish in it, mostly."),
 }
+# ---------------------------------------------------------------- ACT 6, the west (docs/mulgore_act6_plan.md)
+AMBIENT.update({
+    # Wildmane Water Well, Western Mulgore: Sinaya's camp, until it walks home
+    "wm_sinaya": ("west", "Sinaya Gloomwalker", "tauren", F, 8, "down",
+                  "Someone said last night that Torvah's alive, and I've been sitting by this well since, waiting for "
+                  "him to walk out of the grass. He hasn't come yet."),
+    "wm_well_folk_1": ("west", "Haloh Wildmane", "tauren", M, 2, "down",
+                       "We lived down the well for three years, so the open air's still strange to me. The children "
+                       "keep looking up."),
+    "wm_well_folk_2": ("west", "Pema Runningstream", "tauren", F, 5, "down",
+                       "Sinaya kept us alive. She rationed the water, she buried our dead, and she never once cried "
+                       "where anyone could see."),
+    "wm_well_folk_3": ("west", "Little Tahu", "tauren", M, 3, "down",
+                       "Are you from Bloodhoof? Mother says there's bread in Bloodhoof. I've never had bread."),
+    # Gazzik's lookouts in the mine yard
+    "wm_lookout_1": ("west", "Lookout Spizz", "goblin", M, 4, "down",
+                     "Boss says nobody comes in without his say-so. You've got a lot of friends for somebody without "
+                     "his say-so."),
+    "wm_lookout_2": ("west", "Lookout Nix", "goblin", F, 2, "down",
+                     "Three years and not one raid got through that barricade. Ask anyone in there, they'll tell you "
+                     "it's because of the boss."),
+    # the Venture Co. Mine
+    "vm_gazzik": ("mine", "Foreman Gazzik Sparkvein", "goblin", M, 1, "down",
+                  "Forty-five people in this mine, and every one of them breathing. You want to know how, you ask "
+                  "the demons. I wouldn't recommend it."),
+    "vm_goblin_1": ("mine", "Scrapper Wizzle", "goblin", M, 6, "down",
+                    "Don't touch the cart, it's sorted. Scrap on the left, ore on the right, and nothing in the middle."),
+    "vm_goblin_2": ("mine", "Cook Fenna", "goblin", F, 3, "down",
+                    "There's stew, there's always stew, and we stopped asking what's in it about two years back."),
+    "vm_goblin_3": ("mine", "Old Grindle", "goblin", M, 8, "down",
+                    "I've worked for the Venture Company for sixty years, and this is the first job where nobody died. "
+                    "Funny how it doesn't feel like it."),
+    "vm_ines": ("mine", "Ines Carvalho", "human", F, 3, "down",
+                "I was a welder in Porto. Now I sleep at the far end of a goblin mine, and I count the bunks every "
+                "morning."),
+    "vm_miner_1": ("mine", "Theo Brandt", "human", M, 2, "down",
+                   "I was an engineer in Munich. Don't ask me about the iron door, ask Ines, because she keeps count."),
+    "vm_miner_2": ("mine", "Ama Boateng", "human", F, 4, "down",
+                   "We're fourteen now. We were twenty-seven when we came in here."),
+    "vm_miner_3": ("mine", "Pavel Novak", "human", M, 5, "down",
+                   "Joost would've liked you. He liked anyone who asked questions about rocks."),
+    # Bloodhoof, stage 4
+    "bt_sinaya": ("bloodhoof", "Sinaya Gloomwalker", "tauren", F, 8, "down",
+                  "Torvah's in the hall, and he's always in the hall when I come by. I'm a patient woman, but I didn't "
+                  "walk all this way to look at a door."),
+    "bt_banker": ("bloodhoof", "Banker Holds-the-Count", "tauren", M, 6, "down",
+                  "Bloodhoof's vault is open again, and everything in it's where its owner left it. Yours will be too."),
+    "pt_bt_smith": ("bloodhoof", "Smith Ama Boateng", "human", F, 4, "down",
+                    "Mining, smithing and jewelcrafting. I learned the last two in a goblin mine, so I'm cheap and I "
+                    "don't complain about the heat."),
+    "pt_bt_engineer": ("bloodhoof", "Engineer Theo Brandt", "human", M, 2, "down",
+                       "Engineering, the kind that holds a palisade up. I'll teach you if you promise not to blow up "
+                       "anything I've built."),
+    "pt_bt_herbs": ("bloodhoof", "Herbalist Rain-on-Stone", "tauren", F, 7, "down",
+                    "Herbalism and alchemy. Very little in Mulgore grows clean any more, so I'll teach you what's safe "
+                    "to pick and what to burn."),
+    "pt_bt_hide": ("bloodhoof", "Tanner Pavel Novak", "human", M, 5, "down",
+                   "Skinning, leatherworking and tailoring. I was a cobbler in Brno, and I've got more to teach than "
+                   "you'd expect."),
+    "bt_miner_1": ("bloodhoof", "Rui Ferreira", "human", M, 1, "down",
+                   "First night in a real bed in three years. I didn't sleep, but I didn't care."),
+    "bt_miner_2": ("bloodhoof", "Hanne Olsen", "human", F, 6, "down",
+                   "We built the crafters' row in a week. Turns out you work faster when nobody's counting the bunks."),
+    "bt_goblin_1": ("bloodhoof", "Scrapper Wizzle", "goblin", M, 6, "down",
+                    "The boss says we're townsfolk now. I've never been townsfolk. It's mostly being stared at."),
+    # Eclipsed Taurajo, stage 4: the market row fills
+    "et_market_1": ("camp", "Trader Ossa Brightmane", "tauren", F, 4, "down",
+                    "Bloodhoof's buying, Eclipsed Taurajo's selling, and the road between them is almost safe. I "
+                    "haven't been this busy since before the eclipse."),
+    "et_market_2": ("camp", "Kofi Mensah", "human", M, 3, "down",
+                    "I used to run a market stall in Kumasi, and now I run one under a dark sun. Same haggling, "
+                    "stranger customers."),
+    "et_market_3": ("camp", "Grizzle Tinwhistle", "goblin", F, 5, "down",
+                    "I followed the money in from Ratchet. There's a lot of it, and almost nobody's shooting at it."),
+})
+
 #: npc_id -> the quests that must be completed before they're in the camp (world/ambient_npc_manager appears_after)
 APPEARS_AFTER = {
     "et_grenna": ["mq_the_turn"], "et_merrit": ["mq_the_turn"], "et_caelith": ["mq_the_turn"],
@@ -443,6 +552,25 @@ GONE_AFTER = {"na_joel": ["mq3_take_joel"], "et_joel": ["mq4_joels_stall"],
               "qg_kauth": ["mq5_the_long_walk_home"], "qg_narm": ["mq5_let_go"], "na_osei": ["mq5_triage"]}
 for _bh in ("bh_grenna", "bh_torvah", "bh_keiko", "bh_caelith"):
     GONE_AFTER[_bh] = ["mq4_the_count"]
+# Act 6 (docs/mulgore_act6_plan.md): who's out west from the start of the act, who comes home when, and who leaves
+for _w in ("wm_sinaya", "wm_well_folk_1", "wm_well_folk_2", "wm_well_folk_3", "wm_lookout_1", "wm_lookout_2",
+           "vm_gazzik", "vm_goblin_1", "vm_goblin_2", "vm_goblin_3", "vm_ines", "vm_miner_1", "vm_miner_2",
+           "vm_miner_3"):
+    APPEARS_AFTER[_w] = ["mq5_a_town_standing"]
+for _w in ("wm_sinaya", "wm_well_folk_1", "wm_well_folk_2", "wm_well_folk_3"):
+    GONE_AFTER[_w] = ["mq6_sinaya"]
+GONE_AFTER["vm_gazzik"] = ["mq6_spare_gazzik", "mq6_kill_gazzik"]
+for _w in ("wm_lookout_1", "wm_lookout_2", "vm_goblin_1", "vm_goblin_2", "vm_goblin_3", "vm_ines", "vm_miner_1",
+           "vm_miner_2", "vm_miner_3"):
+    GONE_AFTER[_w] = ["mq6_the_miners_come_home"]
+APPEARS_AFTER.update({
+    "bt_sinaya": ["mq6_sinaya"], "bt_banker": ["mq6_a_full_town"],
+    "pt_bt_smith": ["mq6_the_miners_come_home"], "pt_bt_engineer": ["mq6_the_miners_come_home"],
+    "pt_bt_herbs": ["mq6_a_full_town"], "pt_bt_hide": ["mq6_the_miners_come_home"],
+    "bt_miner_1": ["mq6_the_miners_come_home"], "bt_miner_2": ["mq6_the_miners_come_home"],
+    "bt_goblin_1": ["mq6_spare_gazzik"],
+    "et_market_1": ["mq6_a_full_town"], "et_market_2": ["mq6_a_full_town"], "et_market_3": ["mq6_a_full_town"],
+})
 MAILBOX = ("mailbox_et_innkeeper", "camp", "Innkeeper Mahkra")
 
 
@@ -508,6 +636,8 @@ def main():
             rec["trains_class"] = "*"
         if nid == "et_banker":
             rec.update(is_banker=True, sprite_scale=2.0)
+        if nid == "bt_banker":                       # Act 6: Bloodhoof's own vault (stage 4)
+            rec.update(is_banker=True)
         if nid in aby:
             safe_update(aby[nid], rec)
         else:

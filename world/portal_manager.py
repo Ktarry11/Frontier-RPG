@@ -245,6 +245,15 @@ class PortalManager:
             "The Bloodhoof Approach": {
                 (80, 126): ("Narache", 102, 22),
                 (72, 62): ("Eclipsed Taurajo", 77, 37),
+                (2, 86): ("Western Mulgore", 192, 92),               # the west road (Act 6)
+            },
+            # WESTERN MULGORE (Mulgore Act 6, tools/handbuilt_mulgore_west.py) and the Venture Co. Mine under it
+            "Western Mulgore": {
+                (196, 92): ("The Bloodhoof Approach", 6, 86),
+                (14, 78): ("The Venture Co. Mine", 40, 66),
+            },
+            "The Venture Co. Mine": {
+                (40, 68): ("Western Mulgore", 18, 78),
             },
             "The Survivors' Cave": {
                 (45, 77): ("Narache", 66, 162),

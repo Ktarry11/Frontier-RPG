@@ -76,7 +76,7 @@ def _secret_names():
                 out.update(r.get("name") for r in rows if isinstance(r, dict))
     # and the Frontier Quartermasters' gear and the heroic-only drops (tools/build_heroic_rewards.py): bound to
     # whoever earned them
-    for name in ("secret_uniques.json", "unnamed_rewards.json", "heroic_rewards.json"):
+    for name in ("secret_uniques.json", "unnamed_rewards.json", "heroic_rewards.json", "mulgore_rewards.json"):
         try:
             doc = json.loads((root / "data/items" / name).read_text(encoding="utf-8"))
         except (OSError, ValueError):

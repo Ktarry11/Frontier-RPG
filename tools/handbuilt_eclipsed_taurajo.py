@@ -147,6 +147,8 @@ NPC_POSITIONS = {
     # ---- Act 5: the field hospital (Dr. Osei), and the refugees coming through Velanthe's door
     "et_osei": (84, 40), "et_refugee_1": (70, 36), "et_refugee_2": (74, 38), "et_refugee_3": (83, 36),
     "et_refugee_4": (66, 40), "et_refugee_5": (70, 42), "et_refugee_6": (88, 43),
+    # ---- Act 6: the Conclave's quartermaster by Velanthe's camp (the hand-over path), and the market row filling up
+    "et_conclave_qm": (67, 29), "et_market_1": (60, 42), "et_market_2": (62, 45), "et_market_3": (56, 44),
     # ---- the wall
     "et_gate_sergeant": (11, 37),
     # ---- the services, by the east gate

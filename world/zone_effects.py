@@ -296,6 +296,8 @@ ZONES["Eclipsed Taurajo"] = ECLIPSE
 ZONES["The Quillboar Ground"] = ECLIPSE
 ZONES["Narache"] = ECLIPSE
 ZONES["The Bloodhoof Approach"] = ECLIPSE
+ZONES["Western Mulgore"] = ECLIPSE
+ZONES["The Venture Co. Mine"] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

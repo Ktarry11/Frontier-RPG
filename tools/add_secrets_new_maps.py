@@ -26,7 +26,7 @@ SECRETS = ROOT / "data/world/secrets.json"
 CANDS = ROOT / "data/world/secret_candidates.json"
 LEVELS = ROOT / "data/zones/zone_levels.json"
 
-NEVER = ("Azshara", "The Undercroft", "The Quillboar Ground", "Eclipsed Taurajo", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "The Crossing",
+NEVER = ("Azshara", "The Undercroft", "The Quillboar Ground", "Eclipsed Taurajo", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "Western Mulgore", "The Venture Co. Mine", "The Crossing",
          "The Bloodsail Anchorage")
 
 FOUND = {
