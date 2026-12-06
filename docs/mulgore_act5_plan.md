@@ -58,7 +58,7 @@ Kyle, 6 Dec 2026: "Lol Kyle can be a rare boss", and "No ahab".
 - **The outcome:** the pocket you don't reach dies (Kyle, 6 Dec 2026: "The pocket you don't reach dies"). Both sides
   pay:
   - **The well:** the elders bring a hunter-trainer's knowledge and a stable.
-  - **The crew:** they bring a repair-and-engineering service, and they finish the bridge's handrails.
+  - **The crew:** they bring a hardware stall (whetstones, flux, field kits), and they finish the bridge's handrails.
   - Both sides give an item level 68 pick of four, and both givers say up front what each side brings.
 
 ## Act 3's leftovers that land here

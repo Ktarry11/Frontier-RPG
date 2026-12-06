@@ -7,7 +7,7 @@ services, and Sasha's post on the Quillboar Ground. Idempotent.
 docs/mulgore_brief.md and docs/mulgore_act1_plan.md. Kyle, 30 Nov 2026:
   - the ten leaders are SECOND COPIES ("Thrall is STILL in org....but something like 'Thrall_2' will be in Eclipsed
     Taurajo"): each copy here is its own NPC drawing the original's own art (art_of), and they give quests;
-  - the camp has every service: inn and hearth, bank and mail, repair and supplies, trainers. No flight path in
+  - the camp has every service: inn and hearth, bank and mail, supplies, trainers. No flight path in
     Mulgore;
   - Torvah Gloomwalker isn't here yet (Act 2).
 The leaders never say Earth (they say "your planet"); the Earthborn say it freely.
@@ -73,7 +73,7 @@ VENDORS = {
                          ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone",
                           "flux_strong", "high_table_feast", "meal_ember_glazed_ribs", "drink_starfall_wine",
                           "beast_lure_greater"],
-                         "Every leader in this camp sends me a list, and I fill all of them. Potions, repairs and "
+                         "Every leader in this camp sends me a list, and I fill all of them. Potions, field kits and "
                          "food that keeps in the dark are on the shelf. If it isn't there, the line out west ate it."),
     # Act 3 (docs/mulgore_act3_plan.md, Joel and the sutler): a goblin sutler who followed the army in, selling sundries
     # at three times what they're worth (VENDOR_EXTRA price_mult). The soldiers hate him.
@@ -91,9 +91,9 @@ VENDORS["bt_well_elder"] = (
     "tend the kodo now, and what we hunt, we sell fair.")
 VENDORS["bt_crew_foreman"] = (
     "bloodhoof", "Foreman Dale Okonkwo", "human", M, 3, "down", 60, False,
-    ["kit_field_repair", "whetstone", "mana_potion_sovereign", "healing_potion_sovereign"],
-    "We built Ottavin's bridge, and now we're building this town, one beam at a time. If it's broken, bring it here, "
-    "and we'll fix it for less than the goblins charge.")
+    ["kit_field_repair", "whetstone", "flux_strong", "mana_potion_sovereign", "healing_potion_sovereign"],
+    "We built Ottavin's bridge, and now we're building this town, one beam at a time. Whetstones, flux and field "
+    "kits are on the bench, and they're cheaper than anything the goblins sell.")
 VENDORS["na_joel_coat"] = (
     "camp", "Joel Varga", "human", M, 0, "down", 60, False,
     ["healing_potion_sovereign", "mana_potion_sovereign", "kit_field_repair", "whetstone", "meal_ember_glazed_ribs",
