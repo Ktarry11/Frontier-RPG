@@ -98,6 +98,11 @@ def tag(dispel):
 def kit_text(foe, ab):
     """WoWhead-style text for one MonsterAbility, with this boss's real numbers in this fight."""
     mult = getattr(foe, "damage_output_multiplier", 1.0)
+    # an everyday swing (cooldown 0) under enemy tempo is split once more (MonsterAbility.use, 5 Dec 2026)
+    tempo = max(1.0, getattr(foe, "_tempo", 1.0))
+    if not ab.cooldown and tempo > 1.0:
+        import math
+        mult /= math.ceil(tempo)
     power = getattr(foe, "ability_power_bonus", 0)
     aoe = getattr(ab, "is_aoe", False)
     who = "every party member" if aoe else "one party member"
