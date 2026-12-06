@@ -254,6 +254,7 @@ CLASS_ABILITY_TREE_OVERRIDES = {
     "druid_ferocious_bite": "druid_feral",
     "druid_ravage": "druid_feral",
     "druid_swipe_cat": "druid_feral",
+    "druid_swipe_bear": "druid_feral",
     "druid_maul": "druid_feral",
     "druid_bash": "druid_feral",
     "druid_enrage": "druid_feral",

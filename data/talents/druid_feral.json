@@ -25,6 +25,7 @@
       "effects": {
         "ability_druid_maul_cost": 1,
         "ability_druid_swipe_cat_cost": 1,
+        "ability_druid_swipe_bear_cost": 1,
         "ability_druid_claw_cost": 1,
         "ability_druid_rake_cost": 1,
         "ability_druid_mangle_cost": 1
@@ -59,7 +60,8 @@
       "hex_x": -6,
       "hex_y": -4,
       "effects": {
-        "ability_druid_swipe_cat_damage": 0.1
+        "ability_druid_swipe_cat_damage": 0.1,
+        "ability_druid_swipe_bear_damage": 0.1
       },
       "_source": "WotLK row 1: 'Increases the damage done by your Swipe ability by 10%-30% and reduces the chance enemies have to detect you while Prowling.' The Swipe half is VERBATIM. THERE IS NO STEALTH SYSTEM in this engine - no Prowl, no detection - which is the same gap that reshaped three Rogue Subtlety nodes earlier this session.",
       "connected_to": [
