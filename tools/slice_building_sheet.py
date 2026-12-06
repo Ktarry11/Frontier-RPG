@@ -976,6 +976,17 @@ for _k, _c, _r, _o in [("CS3", 6, 5, "assets/tiles/caelora/props"), ("CS4", 6, 5
                        ("CS15", 6, 5, "assets/tiles/caelora/props"), ("CS16", 6, 6, "assets/tiles/caelora/crowns")]:
     _set(f"caelora_{_k.lower()}", _c, _r, _o, " ".join(caelora_slice_names(_k)))
 
+#: MULGORE ACT 6, the west (docs/mulgore_act6_art_prompts.md, Kyle's WM1 to WM4 and WK1, 6 Dec 2026). The pit at
+#: Bael'dun is land (elevation), never a prop, so nothing here draws it.
+_set("mulgore_wm1", 4, 4, "assets/tiles/mulgore/props", """
+    wm_mine_entrance wm_scrap_shack wm_ore_cart wm_drill_rig wm_dig_scaffold wm_broken_winch wm_dig_tent wm_spoil_heap
+    wm_wildmane_well wm_hide_lean_to wm_kodo_pen wm_ravaged_wagon wm_harpy_aerie wm_kodo_rock wm_door_burning
+    wm_seal_stake""")
+_set("mulgore_wm2", 2, 2, "assets/tiles/mulgore/props", "wm_bunks wm_gazziks_desk wm_miners_corner wm_iron_door")
+_set("mulgore_wm3", 1, 1, "assets/creatures", "wm_boss_windfury_matriarch")
+_set("mulgore_wm4", 1, 1, "assets/creatures", "wm_boss_the_thing_under_baeldun")
+_set("mulgore_wk1", 3, 1, "/tmp/wk1", "eclipse_scrap gazziks_ledger col_keepsake_miners_lamp")
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
