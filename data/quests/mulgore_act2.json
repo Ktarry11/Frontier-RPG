@@ -206,7 +206,7 @@
       "zone": "eclipsed_taurajo",
       "level_min": 60,
       "level_max": 60,
-      "description": "Danny means well, and he's right that the brave was a person once, and I won't insult you by pretending otherwise. What walks in that cage now isn't the brave. Every unrested on these plains is a question, and this is the only one we've ever been able to sit down and ask. If I learn what calls them, the Dark Lady's people can learn to answer it, and the next brave who dies out there might be allowed to stay dead. Give it to me, and I'll treat it more carefully than anything I've ever studied. That's a promise, and I don't make many.",
+      "description": "Danny means well, and he's right that the brave was a person once, and I won't insult you by pretending otherwise. What walks in that cage now isn't the brave. Every unrested on these plains is a question, and this is the only one we've ever been able to sit down and ask. If I learn what calls them, the Dark Lady's people can learn to answer it, and the next brave who dies out there might be allowed to stay dead. By the time this army has a roof over it past the chasm, I expect to be brewing something that hurts them, and you'd have the recipe before anyone. Give it to me, and I'll treat it more carefully than anything I've ever studied.",
       "objectives": [
         {
           "type": "story",
@@ -224,7 +224,96 @@
       ],
       "reward_exp": 5800,
       "reward_gold": 24000,
-      "unique_item_defs": []
+      "unique_item_defs": [
+        {
+          "name": "Vossel's Dissecting Gloves",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 39,
+            "crit_chance_spell": 16
+          },
+          "armor_value": 108,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Stained at the fingertips with something that never quite washes out.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Specimen-Keeper's Cord",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12,
+            "spirit": 9
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 217,
+          "required_level": 60,
+          "sell_price": 13380,
+          "flavor_text": "Hung with labelled vials. Some of the labels are still blank.",
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_35"
+        },
+        {
+          "name": "Chainwraps of the Bound Brave",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 12163,
+          "flavor_text": "Cut from the blessed chains that held the brave. They're still cold.",
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Cage-Warden's Greaves",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 43,
+            "strength": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 35
+          },
+          "armor_value": 753,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Merrit had them made for whoever stands nearest the cage at feeding time.",
+          "identity": "tank",
+          "icon_id": "gear_inv_pants_11"
+        }
+      ]
     },
     {
       "quest_id": "mq2_a_clean_death",
@@ -233,7 +322,7 @@
       "zone": "eclipsed_taurajo",
       "level_min": 60,
       "level_max": 60,
-      "description": "Please hear me out before you give that thing to the apothecary. That was somebody's son, or somebody's father, and the people at Red Rocks buried him with every rite they had, and he still can't rest. The Order puts down what can't think, quickly and kindly, and that's the whole reason I walked out of the Crusade. Putting him in a cage so somebody can watch him walk in circles isn't kind, whatever Merrit learns from it. Let me do it, here, with the prayer said properly. You brought him back, so it's your call, and I'll stand by whatever you decide.",
+      "description": "Please hear me out before you give that thing to the apothecary. That was somebody's son, or somebody's father, and the people at Red Rocks buried him with every rite they had, and he still can't rest. The Order puts down what can't think, quickly and kindly, and that's the whole reason I walked out of the Crusade. Putting him in a cage so somebody can watch him walk in circles isn't kind, whatever Merrit learns from it. Let me do it, here, with the prayer said properly. The Order looks after people who help it keep its word, and once we've got a real camp on the far side, Rory will have oils and whetstones blessed for exactly this. You brought him back, so it's your call, and I'll stand by whatever you decide.",
       "objectives": [
         {
           "type": "story",
@@ -251,7 +340,99 @@
       ],
       "reward_exp": 5800,
       "reward_gold": 24000,
-      "unique_item_defs": []
+      "unique_item_defs": [
+        {
+          "name": "Mantle of the Westward Prayer",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 25
+          },
+          "secondary_stats": {
+            "spell_power": 56
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Danny says the prayer facing west, toward Red Rocks, every night since.",
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Wraps of the Last Rite",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 108,
+          "required_level": 60,
+          "sell_price": 12163,
+          "flavor_text": "The Order's rite is short. Danny made sure it was said all the way through.",
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Pale Flame Executioner's Grips",
+          "slot": "hands",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 521,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "The Order puts down what can't think, quickly. These were made for quickly.",
+          "identity": "bruiser",
+          "icon_id": "gear_inv_gauntlets_22"
+        },
+        {
+          "name": "Bulwark of the Clean Death",
+          "slot": "off_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "block_value": 19
+          },
+          "armor_value": 975,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "A Pale Flame shield, burned with the mark of a brave who finally got to lie down.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 113
+        }
+      ]
     },
     {
       "quest_id": "mq2_anchors_again",

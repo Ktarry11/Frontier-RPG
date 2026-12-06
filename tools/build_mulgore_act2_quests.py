@@ -92,6 +92,77 @@ def act2_audit(qs):
     return bad
 
 
+#: THE CHOICE PAYS ON BOTH SIDES (Kyle, 5 Dec 2026: "what do choices give" / "yes thats good. have them state in advance
+#: or hint at it"). Each side offers a pick of four, one for every kind of player (caster, healer, physical, tank), so
+#: nobody picks a side and walks away with nothing they can wear. Item level 68 rares. The later half (Merrit's
+#: draughts or the Pale Flame's oils at Bloodhoof) comes with the bastion; both givers hint at it in their offer.
+#: quest -> [(name, slot, kind, armour or weapon type, identity, flavour)]
+CHOICE_ILVL = 68
+CHOICE = {
+    "mq2_for_the_apothecary": [
+        ("Vossel's Dissecting Gloves", "hands", "armor", "cloth", "caster_crit",
+         "Stained at the fingertips with something that never quite washes out."),
+        ("Specimen-Keeper's Cord", "waist", "armor", "leather", "high_healer",
+         "Hung with labelled vials. Some of the labels are still blank."),
+        ("Chainwraps of the Bound Brave", "wrist", "armor", "mail", "agility",
+         "Cut from the blessed chains that held the brave. They're still cold."),
+        ("Cage-Warden's Greaves", "legs", "armor", "plate", "tank",
+         "Merrit had them made for whoever stands nearest the cage at feeding time."),
+    ],
+    "mq2_a_clean_death": [
+        ("Mantle of the Westward Prayer", "shoulder", "armor", "cloth", "caster",
+         "Danny says the prayer facing west, toward Red Rocks, every night since."),
+        ("Wraps of the Last Rite", "wrist", "armor", "cloth", "healer",
+         "The Order's rite is short. Danny made sure it was said all the way through."),
+        ("Pale Flame Executioner's Grips", "hands", "armor", "plate", "bruiser",
+         "The Order puts down what can't think, quickly. These were made for quickly."),
+        ("Bulwark of the Clean Death", "off_hand", "weapon", "shield", "shield_tank",
+         "A Pale Flame shield, burned with the mark of a brave who finally got to lie down."),
+    ],
+}
+
+
+def choice_rewards(quest_id):
+    rows = CHOICE.get(quest_id)
+    if not rows:
+        return []
+    import re as _re
+    import build_crafted_gear as C
+    from entities.item_budget import budget_ratio, fit_to_curve
+    from tools.reward_icons import unclash
+    out = []
+    for name, slot, kind, typ, ident, flavour in rows:
+        o = {"kind": kind, "slot": slot, "item_level": CHOICE_ILVL, "rarity": "rare",
+             "stat_template": C.IDENTITIES[ident][1]}
+        if kind == "weapon":
+            o["weapon_type"] = typ
+            ident = C.weapon_identity(typ, ident)
+        else:
+            o["armor_type"] = typ
+        rid = "mq2_" + _re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+        d = C.author(rid, {"name": name, "output": o}, ident, flavour)
+        r = budget_ratio(d)
+        if r is not None and not 0.9 <= r <= 1.1:
+            fit_to_curve(d)
+        bad = C.audit_item("quest", rid, d)
+        assert not bad, bad
+        d["required_level"] = 60
+        d["flavor_text"] = flavour
+        unclash(d)
+        # no two icons alike in one reward list: side by side in the picker, twins read as a bug
+        if d.get("icon_id") in {x.get("icon_id") for x in out}:
+            from entities.boss_loot import resolve_icon
+            from tools.reward_icons import epic_icons
+            for i in range(1, 80):
+                ic = resolve_icon(slot=d.get("slot"), armor_type=d.get("armor_type"), weapon_type=d.get("weapon_type"),
+                                  rarity=d.get("rarity"), seed=f"choice{i}:{name}", explicit=None)
+                if ic and ic not in epic_icons() and ic not in {x.get("icon_id") for x in out}:
+                    d["icon_id"] = ic
+                    break
+        out.append(d)
+    return out
+
+
 def main():
     qs = MQ2.build()
     by = {q["quest_id"]: q for q in qs}
@@ -131,7 +202,7 @@ def main():
                                                                      for o in q["objectives"]) else 1.0
         q["reward_exp"] = int(BM.XP * mult)
         q["reward_gold"] = int(BM.GOLD * mult)
-        q["unique_item_defs"] = []
+        q["unique_item_defs"] = choice_rewards(q["quest_id"])
     OUT.write_text(json.dumps({"quests": qs}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     dd = json.loads(B.DROPS.read_text(encoding="utf-8"))
