@@ -192,7 +192,7 @@ RARES = {
         ("Gorefield Crawler Leggings", "legs", "of the Hunt", ("a", "mail"), "The plates overlap like a shell."),
         ("Ring of the Brood", "ring", "of the Owl", None, "There's a tiny tooth set in it.")],
     "The Torn Elder": [
-        ("Torn Elder's Spirit-Totem", "off_hand", "of the Physician", ("w", "totem"), "It still answers to a name."),
+        ("Torn Elder's Spirit-Staff", "main_hand", "of the Physician", ("w", "staff"), "It still answers to a name."),
         ("Wrapping of the Torn Elder", "chest", "of the Owl", ("a", "leather"), "Burial wraps, unwrapped."),
         ("Torn Edge Spaulders", "shoulder", "of the Bear", ("a", "plate"), "Pulled off the chasm's lip."),
         ("Elder's Bone-Bead Necklace", "neck", "of the Sorcerer", None, "Each bead is a different bone.")],
@@ -253,6 +253,10 @@ def _items(rows, ilvl, prefix):
         r = budget_ratio(d)
         if r is not None and not 0.65 <= r <= 1.45:
             fit_to_curve(d)
+        # then onto the game's one curve, as tools/curve_pass.py holds every item (stats, armour, weapon damage)
+        import curve_pass as CP
+        CP.fit_stats(d)
+        CP.fix_armour(d)
         out.append(d)
     return out
 
