@@ -148,7 +148,8 @@ class UndeadPirateCaptain(Encounter):
 @boss("Ves'thalla the Shrinekeeper")
 class NagaShrineGuardian(Encounter):
     OWNS = ('Shrine Curse',)
-    NORMAL = {"every": 6, "heal": 0.03, "speaker_hp": 0.08, "curse": 0}
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"every": 6, "heal": 0.03, "speaker_hp": 0.08, "curse": 0, "kit_health": 0.87}
     HEROIC = {"every": 5, "heal": 0.05, "speaker_hp": 0.06, "curse": 0.5, "curse_every": 4, "curse_from": 0.7}
     ATLAS = (
         ('Coralspeaker', 'Every {v:every} turns, calls a Naga Coralspeaker to the shrine. While it sings, {boss} heals for {hp:heal} every turn.', {'seen': ('Coralspeaker',)}),

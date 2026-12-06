@@ -236,6 +236,8 @@ class TakingNotes(BossRule):
 # ====================================================================== KHAZ VARUN, THE BLACK HOLLOW
 @boss("Gatewarden Hrun")
 class GatewardenHrun(B4):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.69}
     KIT = (0.95, 1.4)
     MECHS = [M("wall", "Bar the Gate", every=(5, 5), power=(-0.6, -0.7), turns=2),
              M("blow", "Shield Crack", every=(4, 4), at="tank", turns=1, power=(0.4, 0.8),
@@ -471,12 +473,16 @@ class ThrassTheGeyserSpirit(B4):
 
 @boss("Basalt Guardian Vok")
 class BasaltGuardianVok(B4):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.7}
     MECHS = [M("wall", "Unbroken Stone", every=(5, 5), power=(-0.6, -0.7), turns=2),
              M("hold", "Rune Shock", every=(6, 6), count=(1, 2), turns=(1, 1))]
 
 
 @boss("The Molten Serpent")
 class TheMoltenSerpent(B4):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.72}
     MECHS = [M("remove", "Coil and Crush", every=(6, 6), first=3, turns=(2, 2), free=(0.05, 0.06), dot=(0.03, 0.05)),
              M("row", "Lava Wave", every=(5, 5), power=(0.3, 0.4), school="fire")]
 
@@ -491,6 +497,8 @@ class FlameOracleYsmel(B4):
 
 @boss("The Mountain's Heart")
 class TheMountainsHeart(B4):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.79}
     MECHS = [M("cast", "Heat of the Deep", every=(5, 4), power=(0.2, 0.45), school="fire"),
              M("blow", "Stone Through the Crack", every=(4, 4), at="tank", turns=2, power=(0.45, 0.9),
                answer="defensive cooldown")]
@@ -498,6 +506,8 @@ class TheMountainsHeart(B4):
 
 @boss("The Caldera")
 class TheCaldera(B4):
+    # kit_health on normal (5 Dec 2026, Kyle: "Boss fights should be everyone acts about 15-20 times max")
+    NORMAL = {"kit_health": 0.67}
     KIT = (0.65, 1.0)
     PHASES = (0.6, 0.25)
     PHASE_LINES = ("The mountain stirs. Lava lords rise out of the crater lake.",
