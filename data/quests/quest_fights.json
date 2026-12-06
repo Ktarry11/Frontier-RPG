@@ -4863,32 +4863,6 @@
       "where": "the peak above the High Glacier",
       "recruit": "ximena_primalist"
     },
-    "mq2_hesk_thornmaw": {
-      "zone": "The Quillboar Ground",
-      "at": [
-        46,
-        148
-      ],
-      "radius": 3,
-      "level": 62,
-      "waves": [
-        [
-          "Ravine Thornguard",
-          "Brambleblade Ravager"
-        ],
-        [
-          "Chieftain Hesk Thornmaw",
-          "Bramble Horror"
-        ]
-      ],
-      "intro": "Hesk's thornguard come out of the den to meet you, and behind them something huge is pulling itself free of the Great Bramble.",
-      "between": [
-        "The guard falls, and Chieftain Hesk Thornmaw steps out of the bramble with a Bramble Horror grown up around his shoulders like a cloak."
-      ],
-      "won": "Hesk falls in his own den, and the bramble over him goes still for the first time since the eclipse.",
-      "objective": "mq2_hesk_thornmaw",
-      "where": "Hesk's den at the heart of Brambleblade Ravine"
-    },
     "mq_readings_at_the_lip": {
       "zone": "The Quillboar Ground",
       "at": [
@@ -4948,6 +4922,32 @@
       "won": "The last of them falls at the gate, and the whole wall roars. Elder Longtread is waiting for you.",
       "objective": "mq_hold_the_wall",
       "where": "the west gate of Eclipsed Taurajo"
+    },
+    "mq2_hesk_thornmaw": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        46,
+        148
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Ravine Thornguard",
+          "Brambleblade Ravager"
+        ],
+        [
+          "Chieftain Hesk Thornmaw",
+          "Bramble Horror"
+        ]
+      ],
+      "intro": "Hesk's thornguard come out of the den to meet you, and behind them something huge is pulling itself free of the Great Bramble.",
+      "between": [
+        "The guard falls, and Chieftain Hesk Thornmaw steps out of the bramble with a Bramble Horror grown up around his shoulders like a cloak."
+      ],
+      "won": "Hesk falls in his own den, and the bramble over him goes still for the first time since the eclipse.",
+      "objective": "mq2_hesk_thornmaw",
+      "where": "Hesk's den at the heart of Brambleblade Ravine"
     }
   }
 }

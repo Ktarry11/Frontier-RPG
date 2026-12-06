@@ -69,6 +69,25 @@ Agreed with Kyle on 5 Dec 2026:
     it. The portal can't carry an army, so the army goes south through Narache, and the Unbroken Horn goes first.
     This leads into Act 3.
 
+## What the choice gives (Kyle, 5 Dec 2026: "what do choices give" / "have them state in advance or hint at it")
+Who dies never changes. Everything else does, and both sides are worth the same.
+- **Now (built):** each side's quest offers a pick of four item level 68 rares, one for every kind of player, so
+  nobody picks a side and gets nothing they can wear.
+  - **Merrit:** Vossel's Dissecting Gloves (cloth caster), Specimen-Keeper's Cord (leather healer), Chainwraps of the
+    Bound Brave (mail agility), Cage-Warden's Greaves (plate tank).
+  - **Danny:** Mantle of the Westward Prayer (cloth caster), Wraps of the Last Rite (cloth healer), Pale Flame
+    Executioner's Grips (plate strength), Bulwark of the Clean Death (tank shield).
+- **Hinted in advance:** Merrit says he expects to be brewing something that hurts the risen once the army has a
+  roof past the chasm, and you'd get the recipe first. Danny says the Order looks after people who help it keep its
+  word, and Rory will have blessed oils and whetstones on the far side.
+- **Later, at Bloodhoof (built with the bastion):**
+  - **Merrit's side:** his lab sells **Vossel's Draughts**, alchemy recipes for elixirs that hit the risen harder.
+  - **Danny's side:** the Pale Flame sells **consecrated oils and whetstones**, enchanting and blacksmithing recipes
+    that do the same job.
+  - Neither side loses access to anything; you get there through different professions.
+- **Danny's letter:** on Danny's side he finishes it, and after he dies in Act 4 someone delivers it. On Merrit's side
+  it's found on him unfinished.
+
 ## How it plays
 - **Rewards:** experience, gold and faction standing on every quest. Horn rep from 14-16 only, about 750 in all, so
   Act 2 starts the climb and the rest of the quest rep comes at Bloodhoof (to a quarter of the way into Honored).
