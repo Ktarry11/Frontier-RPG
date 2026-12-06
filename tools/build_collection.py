@@ -615,6 +615,16 @@ add("keepsake_mural_shard", "Mural Shard", "keepsake", 0, "epic",
     "col_keepsake_mural_shard" if (ROOT / "assets/icons/collection/col_keepsake_mural_shard.png").exists()
     else "qi_tablet", needs_art=True)
 ITEMS[-1].update(found_only=True, source="cutscene:crown")
+# Kyle, 5 Dec 2026: "when we finish playing the cutscene, we should get a collectable that lets us rewatch it. Similar
+# to the one at the top of the world tree". Mulgore's lookout (Act 2, The Lookout): the account learns it the first time
+# any character sees the cutscene. Its icon is cut from Kyle's own first frame (the eclipse over the ledge).
+add("keepsake_lookout_map", "Keiko's Map Page", "keepsake", 0, "epic",
+    "A page torn from Keiko's map of the plains, the ledge on the Torn Edge drawn in its corner in careful pencil. "
+    "Look at it long enough and you're standing out over the chasm again, watching Bloodhoof burn under the black sun.",
+    {"from": "the lookout over the chasm, on the Torn Edge", "cutscene": "mulgore_lookout"},
+    "col_keepsake_lookout_map" if (ROOT / "assets/icons/collection/col_keepsake_lookout_map.png").exists()
+    else "qi_tablet")
+ITEMS[-1].update(found_only=True, source="cutscene:mulgore_lookout", art="col_keepsake_lookout_map")
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
