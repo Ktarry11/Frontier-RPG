@@ -89,5 +89,6 @@ everything sliced from them is on `main`, which is what the game loads.
 | MN6, MN7 | 24 demons (20 regulars, 4 rares) | prompt ready |
 | MN8 | the Midwife of Hooks | prompt ready |
 | MW4 | the five survivors, Joel in the coat, Rizzik | prompt ready |
-| MC1-4, MK1 | the cutscene *Across* and its keepsake | prompt ready |
+| MC1-4 | the cutscene *Across* | **delivered 5 Dec 2026**, in `assets/ui/cutscenes/mulgore_across/`, registered as `mulgore_across` |
+| MK1 | the *Across* keepsake icon | prompt ready |
 
