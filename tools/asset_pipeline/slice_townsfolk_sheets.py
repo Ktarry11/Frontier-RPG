@@ -1,4 +1,4 @@
-"""Slice the twelve townsfolk sheets (docs/townsfolk_npc_art_prompts.md, 22 Nov 2026): 24 front-only figures each, the
+"""Slice the twelve townsfolk sheets (docs/archive/townsfolk_npc_art_prompts.md, 22 Nov 2026): 24 front-only figures each, the
 same 6x4 layout as the blood elf and Aetherian sheets, so the same figure finding (slice_recruit_sheet6).
 
     python3 tools/asset_pipeline/slice_townsfolk_sheets.py <sheet.png> <race> <gender> <prefix>

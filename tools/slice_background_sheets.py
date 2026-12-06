@@ -4,7 +4,7 @@
     PYTHONPATH=. python3 tools/slice_background_sheets.py SHEET... [--apply]
 
 Kyle generated eight 1408x768 sheets on 7 Nov against the prompts in
-docs/background_prompts.md - twenty backgrounds, which closes every thin
+docs/archive/background_prompts.md - twenty backgrounds, which closes every thin
 pack tools/qa_combat_backgrounds.py was reporting plus the coast pack that
 did not exist at all.
 

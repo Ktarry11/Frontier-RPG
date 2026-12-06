@@ -67,7 +67,7 @@ _HUMAN_MALE_VARIANTS = [f"male_{i}" for i in range(1, 15)]
 _HUMAN_FEMALE_VARIANTS = [f"female_{i}" for i in range(1, 15)]
 _ORC_VARIANTS = [f"orc_{i}" for i in range(1, 23)]
 
-# THE TOWNSFOLK SHEETS (docs/townsfolk_npc_art_prompts.md, landed 22 Nov 2026; tools/asset_pipeline/
+# THE TOWNSFOLK SHEETS (docs/archive/townsfolk_npc_art_prompts.md, landed 22 Nov 2026; tools/asset_pipeline/
 # slice_townsfolk_sheets.py). Kyle: "Should we build more sprite sheets? Like 24/24 male/female for different races...
 # (Especially humans!!!)", and on the Earthborn, "adapt to the world. But they can have some unique flavor. But not so
 # unique we can't reuse". Twelve sheets of 24 working people, front-only, so NPC looks: each pool appends them AFTER
@@ -86,7 +86,7 @@ _GOBLIN_VARIANTS = [f"goblin_{i}" for i in range(1, 25)]
 # Blood Elf - Horde-aligned in real WoW (since TBC), fits the current
 # all-Horde zone roster with no lore justification needed.
 _BLOOD_ELF_VARIANTS = [f"blood_elf_{i}" for i in range(1, 12)]
-# The townsfolk (docs/blood_elf_npc_art_prompts.md, sheets BE-M and BE-W, landed 21 Nov 2026): 24 men and 24 women,
+# The townsfolk (docs/archive/blood_elf_npc_art_prompts.md, sheets BE-M and BE-W, landed 21 Nov 2026): 24 men and 24 women,
 # front-only, so NPC looks and never offered at creation or the barber (offer= below keeps those to the eleven). They
 # come AFTER every look a save can hold, so every save keeps its face: the men's after the eleven and the five new
 # player looks (places 11-15, added by _add_new_male_looks below), the women's after the eleven. The men's places 16-39
@@ -249,8 +249,8 @@ RACE_OPTIONS = [
         race_id="aetherian",
         label="Aetherian",
         race_folder="aetherian",
-        # Kyle's P6 sheet (docs/player_sprite_prompts.md): five men, drawn as player looks (indices 0-4). Then the NPC
-        # sheets AE-M and AE-W (docs/recruit_art_prompts_sheet6.md, landed 20 Nov 2026): 24 men (indices 5-28, m1-m24
+        # Kyle's P6 sheet (docs/archive/player_sprite_prompts.md): five men, drawn as player looks (indices 0-4). Then the NPC
+        # sheets AE-M and AE-W (docs/archive/recruit_art_prompts_sheet6.md, landed 20 Nov 2026): 24 men (indices 5-28, m1-m24
         # in the sheet's order: scholar, archivist, guard, pilot, engineer, crystalsmith, merchant, councillor, healer,
         # dockworker, innkeeper, courier, astronomer, cook, refugee, gardener, magister, Ascendancy officer,
         # cartographer, musician, captain, sun-temple keeper, apprentice, noble) and 24 women (indices 0-23, w1-w24, the
@@ -535,7 +535,7 @@ def pick_random_race_for_zone(zone_key, rng=None):
 
 # ------------------------------------------------------------------ the new player looks
 # Kyle, 20 Nov 2026: "about 5 sprites from each race the player can pick from", male first, four facings, empty hands
-# (docs/player_sprite_prompts.md, sheets P1 to P5; tools/asset_pipeline/slice_player_sheet.py). They go on the END of
+# (docs/archive/player_sprite_prompts.md, sheets P1 to P5; tools/asset_pipeline/slice_player_sheet.py). They go on the END of
 # each race's male list, which is its own list now (male and female shared one for every race but humans), and the
 # creator and the barber offer only them. Women keep the old looks until theirs are drawn. The Aetherian (P6) and Veyr
 # (P7) looks are on disk for when those races are playable.
@@ -585,7 +585,7 @@ def look_is_missing(race_id, gender_id, variant_index):
 
 def pickable_looks(race_id, gender_id):
     """The places in this race and gender's list a player can pick: every look whose pictures are on disk. (When the
-    new player sprites land, the creator and the barber offer only those; see docs/player_sprite_prompts.md.)"""
+    new player sprites land, the creator and the barber offer only those; see docs/archive/player_sprite_prompts.md.)"""
     gender = get_gender(race_id, gender_id)
     if gender is None:
         return []

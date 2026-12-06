@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice Kyle's auction and mail icon sheet (docs/auction_house_art_prompts.md, part 3) into
+"""Slice Kyle's auction and mail icon sheet (docs/archive/auction_house_art_prompts.md, part 3) into
 assets/ui/auction/icons/<id>.png, 96x96. Idempotent.
 
     PYTHONPATH=. python3 tools/slice_auction_icons.py [tools/building_sheets/auction_mail_icons_sheet.png]

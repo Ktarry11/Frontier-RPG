@@ -16,7 +16,7 @@ road, so the camp lies north of it: the gate is on the south edge and the camp c
     the kodo pen and the hunters' ground in the north-east
 
 THE ART: built before Kyle's Feralas sheets (Kyle, 19 Nov 2026: "Build without art for now"), from the tauren pieces
-already in the game (Camp Taurajo's, Thunder Bluff's in Moonglade, the Aspen camp's). docs/feralas_art_prompts.md
+already in the game (Camp Taurajo's, Thunder Bluff's in Moonglade, the Aspen camp's). docs/archive/feralas_art_prompts.md
 sheet 3 is Mojache's own set.
 
 HARD CONTRACTS (world/portal_manager.py)
@@ -86,7 +86,7 @@ CHESTS = []
 
 
 def dress(L):
-    """Kyle's Camp Mojache sheet (docs/feralas_art_prompts.md sheet 3, 19 Nov 2026); Camp Taurajo's and Moonglade's
+    """Kyle's Camp Mojache sheet (docs/archive/feralas_art_prompts.md sheet 3, 19 Nov 2026); Camp Taurajo's and Moonglade's
     tauren pieces stood in before it. The collapsed lodge stays: it's the refugees' shelter."""
     A, B, V = L.p, L.b, L.v
     # ---- the gate and the travellers' ground

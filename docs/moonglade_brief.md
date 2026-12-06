@@ -9,7 +9,7 @@ beautiful water!" Then: "moonglade can be quite a decent size but is still a tow
 a flight path. no monsters"
 
 His picks, the same day:
-- **New art first.** Moonglade gets its own sheets (`docs/moonglade_art_prompts.md`) and is built once they're in.
+- **New art first.** Moonglade gets its own sheets (`docs/archive/moonglade_art_prompts.md`) and is built once they're in.
 - **Two factions in good standing:** the **Cenarion Circle**, true to lore, and **the Wakened**, transplant-led.
 - **"Moonglade looks similar but something else is waking up."**
 - **The way under the lake is an island in the middle**, there from the start and out of reach until its dungeon exists.

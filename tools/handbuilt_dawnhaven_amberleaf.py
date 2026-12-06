@@ -188,7 +188,7 @@ TREES = {
 
 #: gold light through the canopy (Kyle, 21 Nov 2026, on the sky's sunbeams: "They give a sense of depth")
 SCREEN_LIGHT = {"layer": "light_autumn_rays", "strength": 0.42, "breathe": 0.18}
-#: leaf shadow on the ground, and leaves coming down (docs/environment_effects_art_prompts.md)
+#: leaf shadow on the ground, and leaves coming down (docs/archive/environment_effects_art_prompts.md)
 SCREEN_SHADE = {"layer": "shade_canopy_dapple", "strength": 0.32, "tile": 11, "drift": (2.0, 0.5)}
 SCREEN_PARTICLES = {"sprites": ["p_leaf_maple", "p_leaf_aspen", "p_leaf_oak", "p_leaf_elven"], "count": 12,
                     "size": 0.55, "fall": 34, "wind": 14, "sway": 24, "spin": 80}

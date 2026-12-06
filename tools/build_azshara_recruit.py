@@ -14,7 +14,7 @@ and Mohammed dreams it clearest: the Promenade as it was ten thousand years ago,
 time. Every ability below quotes the line of his story it comes from and is built only from mechanics other recruit
 kits already use (tools/build_sheet4_recruits.py), with five ranks by tools/rank_kit_abilities.py's rule.
 
-ART comes later (docs/azshara_recruit_art_prompt.md): until his sprite and portrait are sliced, the map draws him as
+ART comes later (docs/archive/azshara_recruit_art_prompt.md): until his sprite and portrait are sliced, the map draws him as
 the generic human the Landing already drew him as (ui/tilemap_renderer.py's fallback).
 """
 import json

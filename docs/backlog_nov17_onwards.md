@@ -30,7 +30,7 @@ East road.
    - The hidden content ("Surprise me"). Never described.
    - Maybe a handful more quests out of the zone (the plan's Silvermoon and Undercity chains) to reach about 90.
 
-**Recruits, sheet 5** (18 Nov): 16 written, kitted and sliced (`docs/recruit_art_prompts_sheet5.md`). Eight are
+**Recruits, sheet 5** (18 Nov): 16 written, kitted and sliced (`docs/archive/recruit_art_prompts_sheet5.md`). Eight are
 in the game, and Deadwind's four and Moonglade's two have been placed since (18 Nov). Winterspring's two are still
 waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exists, and it places them.
 
@@ -41,7 +41,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 - **Pack Mule** is +12 backpack spaces, not a fifth bag slot; Kyle to say if he wants the real slot.
 
 ## 1c. Mulgore: The Fallen Bluff, the Thunder Bluff raid (boss art done, 18 Nov 2026)
-- `docs/mulgore_raid_boss_prompt.md`: Kyle's first raid. Bosses by rise (Central 5 with the final boss unlocking
+- `docs/archive/mulgore_raid_boss_prompt.md`: Kyle's first raid. Bosses by rise (Central 5 with the final boss unlocking
   last, Hunter 3, Spirit 3, Elder 3). Every boss is drawn (sheets A, B, C v2 and Cairne's phase 4 in
   `tools/building_sheets/mulgore_raid_*.png`), sliced 19 Nov to `assets/creatures/_src/mulgore/` (18 sprites, `fb_`).
   Still to do: build the raid.
@@ -54,7 +54,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 ## 1e. Filling 44 to 51: Feralas and the World Tree (Kyle, 19 Nov 2026)
 - **Feralas: built without art (Kyle, 19-20 Nov 2026), `docs/feralas_build_log.md`.** Three maps, Camp Mojache,
   Feathermoon Stronghold, the Zukk'ash Hive and its tunnel to the Dry Deep, 83 quests, the Feathermoon Sentinels.
-  Open: Kyle's nine art sheets (`docs/feralas_art_prompts.md`), then the swap-over in the build log's last section;
+  Open: Kyle's nine art sheets (`docs/archive/feralas_art_prompts.md`), then the swap-over in the build log's last section;
   Dire Maul at 55-60. (Names approved, Zukk'ash Hive included: Kyle, "Names are fine".)
 - **The World Tree and the Sky, 42 to 60 (started 19 Nov 2026): `docs/worldtree_brief.md`.** Kyle: boat from
   Grom'gol, the island 42-44, three tier maps 44-48 with a massive troll city (the Great Settlement, the Highbough
@@ -86,7 +86,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 
 ## 2. Banks, auction houses and mail (Kyle, 17 Nov 2026)
 - **Every bank, auction house and mailbox stands together** (Kyle: "generally we will want an auction house, a bank,
-  and a mailbox close together"), using the new grand buildings (`docs/bank_auction_art_prompts.md`, sliced to
+  and a mailbox close together"), using the new grand buildings (`docs/archive/bank_auction_art_prompts.md`, sliced to
   `bank_<style>` and `ah_<style>`: orc, Forsaken, tauren, blood elf, goblin, human), with MerchantTusk at the bank's
   door and the auctioneer at the AH's. Timbermaw Hold is done this way. Still to do: Orgrimmar, the Undercity,
   Freewind Post, Booty Bay, Ratchet and Steamwheedle Port (and any other town with a banker or an auctioneer), which
@@ -109,7 +109,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
   from its last boss.
 - **Stage 3:** one heroic-only trick per boss; now and then a heroic-only boss ("for spice").
 - **Master crafting, more of it** (built 18 Nov 2026, `docs/master_crafting.md`): the 71 showpieces wait for the raid's
-  materials; epic cloaks, belts and bracers; Alchemy and Enchanting at Master. **Art:** sheets M1 and M3 of `docs/master_crafting_icon_prompts.md` landed 18 Nov (56 icons); M2 (36: the
+  materials; epic cloaks, belts and bracers; Alchemy and Enchanting at Master. **Art:** sheets M1 and M3 of `docs/archive/master_crafting_icon_prompts.md` landed 18 Nov (56 icons); M2 (36: the
   Manticore-Scale mail, Chimera epics, Mending/Tidemail/Wildstalker/Brute pieces, the jewellery, Dreamsilk) is still
   to paste. Until then those pieces wear a shared or recoloured stand-in.
 - **Later:** the skull zone (68) and frontier zone (69) heroics; tuning the elite multipliers (health x1.3, damage
@@ -201,7 +201,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 - **The professions screen's own art**: tab art, frames and station art.
 - **Keepsake icons, 98**: landed 20 Nov (K1 to K3).
 - **Player sprites** (Kyle, 20 Nov 2026): five male looks for each playable race, four facings, empty hands
-  (`docs/player_sprite_prompts.md`, sheets P1 to P7, the Veyr's too; sliced by `tools/asset_pipeline/slice_player_sheet.py`). The
+  (`docs/archive/player_sprite_prompts.md`, sheets P1 to P7, the Veyr's too; sliced by `tools/asset_pipeline/slice_player_sheet.py`). The
   playable races are to be orcs, tauren, Forsaken, Aetherians, humans and blood elves; an Aetherian start zone and a
   blood elf one come later. When the sheets land, the new looks go on the END of each male list in
   `world/race_registry.py` (saves store a place in that list) and the creator offers only the new five. Women later.
@@ -210,7 +210,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 - **Mounts get no gait sheets** (Kyle, 20 Nov 2026: "nah, we have too many mounts"): the rider sits on the standing
   frame and the mount bobs while moving (`TilemapRenderer._ride_bob`).
 - **Walk cycles**: one sheet a race, drawn from that race's turnaround sheet as the single reference
-  (`docs/player_sprite_prompts.md`, "Walk cycles"; sliced by `tools/asset_pipeline/slice_walk_rows.py`).
+  (`docs/archive/player_sprite_prompts.md`, "Walk cycles"; sliced by `tools/asset_pipeline/slice_walk_rows.py`).
 - **The recoloured T0 set versions** are plain hue turns (some gold sets come out lime). Kyle's eye.
 
 ## 11. Tools
@@ -222,7 +222,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
   needs a before-and-after look at each of them.
 
 - **Environment effects** (Kyle, 21 Nov 2026: "We can add some of them in to old zones etc", then "whatever we don't
-  make now is backlogged and cleared later"). Ten sheets written (`docs/environment_effects_art_prompts.md`, EFX1 to
+  make now is backlogged and cleared later"). Ten sheets written (`docs/archive/environment_effects_art_prompts.md`, EFX1 to
   EFX10). The light overlay works (`tilemap.light`). Still to build as the sheets land: shade overlays (multiply),
   scrolling weather and fog layers, particles, ambient life and flyover shadows, sky events. Then a pass over the
   old zones with the doc's zone table.

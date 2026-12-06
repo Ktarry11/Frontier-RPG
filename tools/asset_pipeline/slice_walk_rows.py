@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Slice a race's walk sheet (docs/player_sprite_prompts.md, "Walk cycles") into the player look folders.
+"""Slice a race's walk sheet (docs/archive/player_sprite_prompts.md, "Walk cycles") into the player look folders.
 
     PYTHONPATH=. python3 tools/asset_pipeline/slice_walk_rows.py SHEET.png orc/orc_p1 orc/orc_p2 ... [--dry-run]
 

@@ -129,7 +129,7 @@ SUBZONES = [
     ("The Sentinels' Watch", 94, 174, 32, 26, None),
 ]
 
-#: Kyle's Feralas nature sheet (docs/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant forest's north coast.
+#: Kyle's Feralas nature sheet (docs/archive/feralas_art_prompts.md sheet 2, 19 Nov 2026): the giant forest's north coast.
 FE = "assets/tiles/feralas/props/"
 TREES = {
     "big":   [(FE + "fe_giant_tree.png", 13), (FE + "fe_vine_giant.png", 12), (FE + "fe_giant_tree_hollow.png", 13)],

@@ -35,6 +35,6 @@ their dungeon road.
 ## Not built yet
 
 - **Heroic mode** is built (stage 1, `docs/heroic_design.md`), so tabards and the past-Revered road are live.
-- **Tabard art** landed 18 Nov (sheet T1, `docs/tabard_art_prompts.md`).
+- **Tabard art** landed 18 Nov (sheet T1, `docs/archive/tabard_art_prompts.md`).
 
 QA: `tools/qa_tabards_and_dungeon_cap.py`.

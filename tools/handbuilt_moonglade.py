@@ -23,7 +23,7 @@ north-east (shut by snow and rockfall until Winterspring exists).
       last memories, with the reed beds below it.
     THE STORMRAGE BARROW DENS in the south-west hills, behind a living thorn ward with the Circle's wardens on it.
 
-The art is Kyle's Moonglade sheets (docs/moonglade_art_prompts.md, the mg_ set in assets/tiles/moonglade and
+The art is Kyle's Moonglade sheets (docs/archive/moonglade_art_prompts.md, the mg_ set in assets/tiles/moonglade and
 assets/buildings), the ground his Moonglade ground sheet (tools/bake_ashenvale.py MOONGLADE_SHEET).
 
 HARD CONTRACTS (world/portal_manager.py)

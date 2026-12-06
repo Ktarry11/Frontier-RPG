@@ -1,4 +1,4 @@
-"""Environment effects across Azeroth (docs/environment_effects_art_prompts.md, EFX1 to EFX10).
+"""Environment effects across Azeroth (docs/archive/environment_effects_art_prompts.md, EFX1 to EFX10).
 
 Kyle, 21 Nov 2026: "I gave you a shit load of visual effect art. You used it in the SC starting zone and also the sky
 zones. Can you start to incorporate it through azeroth too." And: "let's test it with ONE zone!" Eastern Tirisfal went

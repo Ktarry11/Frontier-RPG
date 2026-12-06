@@ -121,7 +121,7 @@ def build_zukkash_hive_baked():
 
 
 def dress(zone, L):
-    """Kyle's Zukk'ash Hive props (docs/feralas_art_prompts.md sheet 9, 19 Nov 2026); Stonetalon's stood in before."""
+    """Kyle's Zukk'ash Hive props (docs/archive/feralas_art_prompts.md sheet 9, 19 Nov 2026); Stonetalon's stood in before."""
     def P(name, x, y, h, where=WDP, **kw):
         p = _near_walkable(zone, x, y, rad=3)
         return L.prop(name, p[0], p[1], h, where=where, **kw) if p else L.skipped.append((name, x, y, "no floor"))

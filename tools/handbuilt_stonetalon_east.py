@@ -25,7 +25,7 @@ that line:
     The Mulgore Rim ......... south-east: where Mulgore's dark starts. A closed border. You look; you don't cross
     The Cutline ............. west edge (4,118): the Venture Co.'s road into the standing giants, Stonetalon West
 
-ART. Kyle's Stonetalon sheets (docs/stonetalon_art_prompts.md) aren't generated yet, so the ground is painted
+ART. Kyle's Stonetalon sheets (docs/archive/stonetalon_art_prompts.md) aren't generated yet, so the ground is painted
 from the Aspen materials (ash, char, fireweed, duff, granite) by tools/bake_ashenvale.py stonetalon_east, and the
 dressing uses Aspen's burned props. Every place that wants a Stonetalon sprite asks for it by name through st()
 and falls back to the Aspen stand-in, so dropping the sheets into assets/tiles/stonetalon/props/ upgrades the

@@ -1,6 +1,6 @@
 # The Plaguelands: build log
 
-Design: `docs/plaguelands_design.md`. Art prompts: `docs/plaguelands_art_prompts.md`.
+Design: `docs/plaguelands_design.md`. Art prompts: `docs/archive/plaguelands_art_prompts.md`.
 
 ## 16 Nov 2026: the four maps, wired and playable (placeholder art)
 
@@ -127,7 +127,7 @@ Kyle sent the ground, buildings and props sheets at 09:21. All three are filed, 
 - **NPCs under buildings:** the Bulwark gate and the Pale Flame hall were drawn over two NPCs; both moved.
 - **Eastern Tirisfal:** the Bulwark road's extension was rerouted a little north at its east end and the zone
   re-baked.
-- **Loot curve:** the rares are on the item curve (see `docs/item_curve_fix_2026_11_16.md`).
+- **Loot curve:** the rares are on the item curve (see `docs/archive/item_curve_fix_2026_11_16.md`).
 
 ### Still to do
 - Kyle's creature sheets (Scarlets and the Pale Flame, then the Scourge), then swap the placeholder sprites.
@@ -257,7 +257,7 @@ it is stays out of this log (the standing rule): counts only.
   by rule (seeded, so it comes out the same every run); a great tree can now lead to an open hidden map as well as
   a hidden level (`tools/build_secrets._placed_door_secrets`); `tools/build_hidden_content.py` keeps keys other
   builders add to a zone's registry entry (the fast exits) and has kit numbers for 55 and 60.
-- **Art:** built from tiles and props on disk; the backlog sheets are `docs/plaguelands_secrets_art_prompts.md`.
+- **Art:** built from tiles and props on disk; the backlog sheets are `docs/archive/plaguelands_secrets_art_prompts.md`.
 
 ## 16 Nov 2026 (later): the Plaguelands' caves
 

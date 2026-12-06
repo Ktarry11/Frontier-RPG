@@ -42,7 +42,7 @@ def _set(key, cols, rows, out, names):
     SETS[key] = (cols, rows, out, names)
 
 
-#: THE PLAGUELANDS (docs/plaguelands_art_prompts.md sheets 2 and 3, Kyle 16 Nov 2026).
+#: THE PLAGUELANDS (docs/archive/plaguelands_art_prompts.md sheets 2 and 3, Kyle 16 Nov 2026).
 _set("plaguelands_buildings", 6, 6, "assets/buildings", """
     pl_bulwark_gate pl_bulwark_apothecary pl_bulwark_palisade pl_bulwark_barracks pl_bulwark_bat_roost pl_bulwark_wagon_shed
     pf_keep pf_chapel pf_training_yard pf_hall pf_gate pf_stable
@@ -220,7 +220,7 @@ _set("side_gateposts", 6, 4, "assets/tiles/cave_entrances", """
     ent_side_whalerib_a ent_side_whalerib_b ent_side_sand_pylons_a ent_side_sand_pylons_b ent_side_tollgate_a ent_side_tollgate_b
     ent_side_stone_pillars_a ent_side_stone_pillars_b ent_side_charred_a ent_side_charred_b ent_side_bamboo_a ent_side_logs_a""")
 
-#: CAELORA'S GATES AND DOORS (docs/caelora_gate_art_prompts.md, sheet CG1, Kyle 22 Nov 2026): road gates, side posts,
+#: CAELORA'S GATES AND DOORS (docs/archive/caelora_gate_art_prompts.md, sheet CG1, Kyle 22 Nov 2026): road gates, side posts,
 #: the five Caelora towns' gates, skiff landings, and cave doors in and out.
 _set("caelora_gates", 6, 6, "assets/tiles/cave_entrances", """
     ent_gate_ae_marble_arch ent_gate_ae_marble_arch_b ent_gate_ae_crystal_pylons ent_gate_ascendancy ent_gate_firmament ent_gate_kharad
@@ -278,7 +278,7 @@ _set("felwood", 6, 6, "assets/tiles/felwood/_src", """
     fw_infernal_crater fw_fel_brazier fw_demon_portal fw_deadwood_hut fw_deadwood_totem fw_demon_bones
     fw_ashenvale_tree fw_half_cleansed_tree fw_highborne_column fw_fallen_statue fw_highborne_arch fw_moonflowers""")
 
-#: STONETALON (docs/stonetalon_art_prompts.md sheets 2 and 3, Kyle 15 Nov 2026). Both cut straight to the props
+#: STONETALON (docs/archive/stonetalon_art_prompts.md sheets 2 and 3, Kyle 15 Nov 2026). Both cut straight to the props
 #: folder; the two buildings (the bunkhouse and the lookout tower) are copied on to assets/buildings by
 #: tools/file_stonetalon_art.py.
 _set("stonetalon_creatures", 6, 6, "assets/creatures/_src/stonetalon", """
@@ -321,7 +321,7 @@ _set("dark_iron_dwarves", 6, 5, "assets/creatures/_src/dark_iron_dwarves", """
     did_chained did_ragged did_iron_mask did_crawler did_ash_cultist did_molten_brute
     did_thane did_warlord did_dark_seer did_gilded_engineer did_flame_lord did_elder""")
 
-#: Kyle's market sheets, 15 Nov 2026 (docs/market_town_art_prompts.md). The Forsaken had three buildings and the
+#: Kyle's market sheets, 15 Nov 2026 (docs/archive/market_town_art_prompts.md). The Forsaken had three buildings and the
 #: goblin ports fourteen; the props are the mailboxes by every inn and the market dressing.
 _set("forsaken_town", 6, 5, "assets/buildings", """
     forsaken_inn forsaken_bank forsaken_auction_house forsaken_post_office forsaken_apothecary forsaken_general_store
@@ -337,7 +337,7 @@ _set("goblin_town", 6, 5, "assets/buildings", """
     gob_warehouse_b gob_cargo_crane gob_dock_office gob_lighthouse gob_customs_house gob_barracks
     gob_racing_garage gob_salvage_yard gob_shredder_hangar gob_water_tower gob_fireworks_shop gob_town_gate""")
 
-#: AZSHARA (docs/azshara_art_prompts.md sheets 2 to 6, Kyle 17 Nov 2026). The Landing's and the Hold's sheets go
+#: AZSHARA (docs/archive/azshara_art_prompts.md sheets 2 to 6, Kyle 17 Nov 2026). The Landing's and the Hold's sheets go
 #: whole to assets/buildings (tl_ and tm_); sheet 6 goes whole to the Azshara creature folder and its 24 set pieces
 #: (the fr_ and vz_ props, not the bosses or the elite guard) are moved on by hand to assets/tiles/dungeon_props.
 _set("azshara_props", 6, 6, "assets/tiles/azshara/props", """
@@ -375,7 +375,7 @@ _set("azshara_dungeons", 6, 6, "assets/creatures/_src/azshara", """
     vz_vault_door vz_artifact_pedestal vz_water_mirror vz_treasure_pile vz_ancient_well vz_queens_throne
     fr_boss_mossjaw fr_boss_sporeheart fr_boss_kazthul fr_boss_thornblight fr_boss_xavras fr_elite_guard
     vz_boss_ssiriss vz_boss_vashjren vz_boss_chamberlain vz_boss_elaria vz_boss_revenant vz_boss_echo_queen""")
-#: DEADWIND PASS (docs/deadwind_art_prompts.md sheets 2-5, 7 and 8, Kyle 18 Nov 2026). Sheet 7's 24 set pieces (the fz_
+#: DEADWIND PASS (docs/archive/deadwind_art_prompts.md sheets 2-5, 7 and 8, Kyle 18 Nov 2026). Sheet 7's 24 set pieces (the fz_
 #: props, not the bosses) move on to assets/tiles/dungeon_props when the Exclusion Zone is built.
 _set("deadwind_props", 6, 6, "assets/tiles/deadwind/props", """
     dw_dead_tree dw_tumour_tree dw_dead_birches dw_fungus_log dw_thornbush dw_seep_boulder
@@ -417,7 +417,7 @@ _set("deadwind_landmarks", 3, 3, "assets/buildings", """
     dw_broken_bridge dw_ogre_gate dw_great_crypt
     dw_elder_tree dw_containment_spire dw_tunnel_mouth""")
 
-#: THE FALLEN BLUFF, the Thunder Bluff raid (docs/mulgore_raid_boss_prompt.md, Kyle 18 Nov 2026). Sliced 19 Nov, kept
+#: THE FALLEN BLUFF, the Thunder Bluff raid (docs/archive/mulgore_raid_boss_prompt.md, Kyle 18 Nov 2026). Sliced 19 Nov, kept
 #: in _src until the raid is built. Sheet C v2's fourth cell is the phase 4 Kyle sent back ("less like a giant
 #: armored Cairne"), so it's cut and discarded; phase 4 is its own image.
 _set("mulgore_raid_a", 4, 2, "assets/creatures/_src/mulgore", """
@@ -432,7 +432,7 @@ _set("mulgore_raid_c_v2", 2, 2, "assets/creatures/_src/mulgore", """
 _set("mulgore_raid_c_phase4", 1, 1, "assets/creatures/_src/mulgore", """
     fb_boss_cairne_unmade""")
 
-#: MOONGLADE (docs/moonglade_art_prompts.md sheets 2 and 3, Kyle 18 Nov 2026): the glade's nature, and Nighthaven's and
+#: MOONGLADE (docs/archive/moonglade_art_prompts.md sheets 2 and 3, Kyle 18 Nov 2026): the glade's nature, and Nighthaven's and
 #: the Wakened's buildings.
 _set("moonglade_nature", 6, 6, "assets/tiles/moonglade/props", """
     mg_ancient_oak mg_violet_tree mg_willow mg_silver_birch mg_pine mg_twisted_tree
@@ -453,7 +453,7 @@ _set("moonglade_landmarks", 3, 3, "assets/buildings", """
     mg_barrow_door mg_dreaming_arch mg_island
     mg_circle_hall mg_wakened_longhouse mg_falls""")
 
-#: THE BANKS AND AUCTION HOUSES (docs/bank_auction_art_prompts.md, Kyle 17 Nov 2026): one grand bank (MerchantTusk's
+#: THE BANKS AND AUCTION HOUSES (docs/archive/bank_auction_art_prompts.md, Kyle 17 Nov 2026): one grand bank (MerchantTusk's
 #: tusk-coin sign) and one grand auction house (the gavel and scales) in each of six styles.
 _set("bank_auction", 4, 3, "assets/buildings", """
     bank_orc ah_orc bank_forsaken ah_forsaken
@@ -754,7 +754,7 @@ def _preview(written, out_dir, path):
     print(f"preview -> {path}")
 
 
-#: FERALAS (docs/feralas_art_prompts.md sheets 2 to 7 and 9, Kyle 19 Nov 2026). Sheet 9 came twice; the first is used
+#: FERALAS (docs/archive/feralas_art_prompts.md sheets 2 to 7 and 9, Kyle 19 Nov 2026). Sheet 9 came twice; the first is used
 #: (tools/building_sheets/feralas_hive_props.png, the other kept as _alt).
 _set("feralas_nature", 6, 6, "assets/tiles/feralas/props", """
     fe_giant_tree fe_giant_tree_hollow fe_vine_giant fe_root_bridge_tree fe_moss_curtain_tree fe_fallen_giant
@@ -803,7 +803,7 @@ _set("feralas_hive_props", 6, 6, "assets/tiles/feralas/writhing_deep_props", """
     wd_tunnel_support wd_sand_drift wd_blue_mushrooms wd_violet_mushrooms wd_buried_block wd_scored_boulder
     wd_tunnel_mouth wd_sealed_passage wd_fungus_sand_mound wd_digging_limb wd_black_basin wd_fungus_bones""")
 
-#: THE ASCENDANT BASTIONS (docs/bastions_art_prompts.md, Kyle's sheets AB1 to AB5, 21 Nov 2026). AB1 is the citadel and
+#: THE ASCENDANT BASTIONS (docs/archive/bastions_art_prompts.md, Kyle's sheets AB1 to AB5, 21 Nov 2026). AB1 is the citadel and
 #: its two gates laid out free on the sheet, so it's cut as 3x2 and the empty cells are named _none.
 _set("bastions_ab1", 3, 2, "assets/buildings", """
     _none ab_citadel _none
@@ -828,7 +828,7 @@ _set("bastions_ab5", 4, 4, "assets/buildings", """
     ab_corner_tower ab_corner_tower_lit ab_gate_flat ab_gate_36""")
 
 
-#: LK1 (docs/caelora_link_art_prompts.md, 21 Nov 2026): Caelora's links. The diagonal ribbons run down to the right; their
+#: LK1 (docs/archive/caelora_link_art_prompts.md, 21 Nov 2026): Caelora's links. The diagonal ribbons run down to the right; their
 #: down-left twins are mirrored by mirror_link_ribbons().
 _set("caelora_lk1", 6, 4, "assets/tiles/sky/props", """
     lk_skipstone lk_skipstone_failing lk_skipstone_grand lk_skipstone_overgrown lk_skipstone_ascendancy lk_skipstone_marker
@@ -860,7 +860,7 @@ _dawnhaven_sets()
 SOFT |= {"dh_lightwell_lit", "dh_boat_stair", "dh_fountain"}
 
 
-# FG1 (docs/sky_and_dawnhaven_figures_art_prompts.md, 21 Nov 2026): fourteen figures that wore borrowed art.
+# FG1 (docs/archive/sky_and_dawnhaven_figures_art_prompts.md, 21 Nov 2026): fourteen figures that wore borrowed art.
 _set("fg1", 7, 2, "assets/creatures", """
     ae_guard_corvo ae_guard_lysse npc_ilaren_vey npc_leandro_arrieta dh_tidecaller_sszelith dh_seawitch_ilthessa
     dh_warden_isilien dh_archivist_lorethas dh_starved_light dh_old_saltspine dh_old_barnacle dh_goldmane dh_hollow_king

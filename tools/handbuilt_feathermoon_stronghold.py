@@ -16,7 +16,7 @@ ground in the middle, and the open sea is all round.
     the roost on the north rise, the garrison's archery ground on the south
 
 THE ART: built before Kyle's Feralas sheets (Kyle, 19 Nov 2026: "Build without art for now"), from the night elf pieces
-already in the game (Felwood's Sentinel hall and towers, Moonglade's houses, inn and moonwell). docs/feralas_art_prompts.md
+already in the game (Felwood's Sentinel hall and towers, Moonglade's houses, inn and moonwell). docs/archive/feralas_art_prompts.md
 sheet 4 is Feathermoon's own set.
 
 HARD CONTRACTS (world/portal_manager.py)
@@ -97,7 +97,7 @@ CHESTS = []
 
 
 def dress(L):
-    """Kyle's Feathermoon sheet (docs/feralas_art_prompts.md sheet 4, 19 Nov 2026); Felwood's Sentinel hall and
+    """Kyle's Feathermoon sheet (docs/archive/feralas_art_prompts.md sheet 4, 19 Nov 2026); Felwood's Sentinel hall and
     Moonglade's houses stood in before it."""
     A, B, V = L.p, L.b, L.v
     # ---- the harbour

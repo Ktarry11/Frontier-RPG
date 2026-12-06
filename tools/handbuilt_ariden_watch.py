@@ -18,7 +18,7 @@ BUILT ROUND THE PYRE. The camp is a working quarantine, so it's laid out the way
     the inn to the south, the quartermaster and the smithy south-east, and the bat roost on the far side
     the quarantine fence all the way round, inside the dead forest
 
-The buildings are Kyle's outpost sheet (docs/deadwind_art_prompts.md sheet 4, the dw_ set in assets/buildings) and
+The buildings are Kyle's outpost sheet (docs/archive/deadwind_art_prompts.md sheet 4, the dw_ set in assets/buildings) and
 the props his Deadwind props sheets. The ground is Deadwind's (tools/bake_ashenvale.py ARIDEN_SHEET).
 
 HARD CONTRACTS (world/portal_manager.py)

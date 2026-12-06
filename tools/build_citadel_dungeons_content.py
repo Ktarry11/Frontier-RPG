@@ -21,7 +21,7 @@ THE NUMBERS are the 54-60 band's (tools/build_plaguelands_dungeons_content.py): 
 4L - 10, boss health 2.5, 2.8 the last of a floor and 1.6 each for a pair. Every boss carries something dangerous
 (tools/qa_dungeon_boss_turns.py), and no fight shuts out a damage school.
 
-ART is Kyle's sheet AB2 (docs/bastions_art_prompts.md): eighteen bosses. The two guards of the Exarch weren't on it,
+ART is Kyle's sheet AB2 (docs/archive/bastions_art_prompts.md): eighteen bosses. The two guards of the Exarch weren't on it,
 so Corvo and Lysse wore stock art until Kyle's FG1 sheet drew them (21 Nov 2026).
 
 LOOT. Four items a boss, a pair's eight; item level = boss level + 3. The Warheart and the Exarch each roll two named

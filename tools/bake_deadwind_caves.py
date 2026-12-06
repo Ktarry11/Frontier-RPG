@@ -3,7 +3,7 @@ Bake Deadwind's two caves (tools/handbuilt_deadwind_caves.py).
 
     PYTHONPATH=. python3 tools/bake_deadwind_caves.py [widows_nest drowned_seep] [--preview DIR]
 
-Painted from Kyle's Deadwind ground sheet (docs/deadwind_art_prompts.md sheet 1), which has cave ground of its own:
+Painted from Kyle's Deadwind ground sheet (docs/archive/deadwind_art_prompts.md sheet 1), which has cave ground of its own:
 
   THE WIDOWS' NEST   silk over the Sheet, glowing egg floor in the alcoves and the brood, bare cave floor up the
                      Throat; black rock walls, with the seep glowing through them nearer the brood

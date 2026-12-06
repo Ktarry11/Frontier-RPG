@@ -1,4 +1,4 @@
-"""Draw a map's links (world/links.py) with Kyle's LK1 sheet (docs/caelora_link_art_prompts.md).
+"""Draw a map's links (world/links.py) with Kyle's LK1 sheet (docs/archive/caelora_link_art_prompts.md).
 
     from tools.link_art import dress_links
     dress_links(L.z, LINKS, pads={"skipstone": "lk_skipstone_failing"})

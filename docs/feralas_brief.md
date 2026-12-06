@@ -19,7 +19,7 @@ the silithids are digging....", and "Let's build feralas first" (before the Worl
 | The Zukk'ash Hive | **A hive cave with the tunnel at the back**, coming out in the Dry Deep |
 | Factions | **The Feathermoon Sentinels**, a new night elf faction; Mojache's quests give Orgrimmar reputation |
 | Recruits | **None for now** |
-| Art | **New sheets** (`docs/feralas_art_prompts.md`) |
+| Art | **New sheets** (`docs/archive/feralas_art_prompts.md`) |
 | Peoples | **Gordunni ogres, Woodpaw gnolls, naga on the coast, giants at the Twin Colossals**, plus the wildlife and the Grimtotem |
 
 **The cave's name.** Kyle asked for "the writhing deep in Feralas", but the Plaguelands already have a cave called The
@@ -92,7 +92,7 @@ Highlands, chimaeras on the Isle of Dread, sprite darters, wolves, stags, bears 
 - **Dire Maul.** The Gordunni at the gate, and what they're keeping people out of. Sets up the dungeon without opening it.
 
 ## Build order
-1. The art prompts go to Kyle (`docs/feralas_art_prompts.md`).
+1. The art prompts go to Kyle (`docs/archive/feralas_art_prompts.md`).
 2. While the art comes: the creatures, the encounter tables with subzones and rares, the towns' people, the Sentinels
    faction, the quests (Ashenvale is the bar: about 30 a map, about 70% from towns).
 3. When the art is in: slice it, build the three maps, the two towns and the Zukk'ash Hive, and wire the portals (the

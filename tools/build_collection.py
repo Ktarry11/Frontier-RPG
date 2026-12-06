@@ -18,7 +18,7 @@ FIELDS
     blurb       one line for the tooltip and the tab
     effect      what learning it does (world/collection.py reads it)
     icon_id     the bag icon. Stand-ins from the quest-item set until the Collection's own icon sheet lands
-                (docs/collection_art_prompts.md); `art` names what the real icon will be called.
+                (docs/archive/collection_art_prompts.md); `art` names what the real icon will be called.
     needs_art   mounts and forms can be learned before their art lands, but not used until it does
 """
 import json
@@ -321,7 +321,7 @@ for cid, title, how, _need in _HFC.TITLES:
     ITEMS[-1].update(found_only=True, source="fishing")
 
 # ---------------------------------------------------------------- auction house exclusives (sheet H4)
-# Kyle, 18 Nov 2026: "3 art prompts for mounts that are AH exclusive" (docs/ah_mount_art_prompts.md). Only ever put
+# Kyle, 18 Nov 2026: "3 art prompts for mounts that are AH exclusive" (docs/archive/ah_mount_art_prompts.md). Only ever put
 # up by the house's traders, like every collectable; these three have no other source at all, and are the dearest.
 AH_EXCLUSIVE = (
     ("bazaar_brute", "Bazaar Brute", "A walking marketplace: a great brute with a goblin stall lashed to its back."),
@@ -374,7 +374,7 @@ for cid, name, blurb in AH_FORMS:
 # All 4 angles. Some common and some rare!" and "throw some of these in the collection for alternative forms!").
 # A look changes how a class form walks the map (world/collection.class_form_path); it doesn't change the form.
 LOOK_PRICE = {"common": 40, "uncommon": 120, "rare": 400}
-# stand-ins until sheet I1 (docs/form_art_prompts.md) gives every look its own icon
+# stand-ins until sheet I1 (docs/archive/form_art_prompts.md) gives every look its own icon
 LOOK_ICON = {"bear": "col_charm_beast", "cat": "col_charm_beast", "moonkin": "col_charm_beast",
              "tree_of_life": "col_charm_plant", "spider": "col_charm_insect", "beetle": "col_charm_insect"}
 FORM_LOOKS = (
@@ -506,7 +506,7 @@ for _fid, _fmt in EXALTED_TITLES.items():
 # ---------------------------------------------------------------- wild mounts (sheets H9 and H10, 19 Nov 2026)
 # Kyle, 18 Nov 2026: "Hit me with as much as you can!" Twelve mounts for the wild: each drops, rarely, from one
 # open-world rare that fits it (world/collection.rare_drop, RARE_MOUNT_CHANCE a kill). FOUND ONLY: no trader lists
-# them. Their reins wear a stand-in icon until sheet I2 (docs/exalted_mount_art_prompts.md).
+# them. Their reins wear a stand-in icon until sheet I2 (docs/archive/exalted_mount_art_prompts.md).
 RARE_MOUNT_CHANCE = 0.05
 WILD_MOUNTS = (
     ("stormhide_thunder_lizard", "Stormhide Thunder Lizard", "Stormhide Patriarch",
@@ -629,7 +629,7 @@ ITEMS[-1].update(found_only=True, source="cutscene:mulgore_lookout", art="col_ke
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
                 "dread_elk_of_felwood": "elk", "sunreach_hawkstrider": "hawkstrider", "ashen_nightmare": "nightmare",
-                # the fishing mounts' reins, on the harvest finds sheet H1 (docs/harvest_fishing_art_prompts.md)
+                # the fishing mounts' reins, on the harvest finds sheet H1 (docs/archive/harvest_fishing_art_prompts.md)
                 "brine_crab": "brine_crab", "river_otter": "river_otter", "glimmer_frog": "glimmer_frog",
                 "rimefin_walrus": "rimefin_walrus", "cinder_salamander": "cinder_salamander",
                 "abyssal_lurker": "abyssal_lurker",

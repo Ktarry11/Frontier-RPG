@@ -343,7 +343,7 @@ def build(name):
     return zone, L
 
 
-#: each cave's air (docs/environment_effects_art_prompts.md): shade, light and what drifts in it
+#: each cave's air (docs/archive/environment_effects_art_prompts.md): shade, light and what drifts in it
 EFFECTS = {
     GROTTO: dict(shade={"layer": "shade_cave_vignette", "strength": 0.45},
                  light={"layer": "light_cave_skylight", "strength": 0.30, "breathe": 0.2},

@@ -580,7 +580,7 @@ cracks at the rims.
 bridges. Like a new system". A pair of pads on one map: stand on one, press interact, and you're beside the other, no
 loading. The map tooling and the reach checks treat a pair as joined. Kinds so far: skip-stones (the Aetherians' oldest,
 older than Aurelion), wind currents and the Firmament's dusk currents. Kyle's LK1 sheet (24 pieces) is the art
-(`docs/caelora_link_art_prompts.md`), the currents turned in 30-degree steps for any angle. The first two are on the
+(`docs/archive/caelora_link_art_prompts.md`), the currents turned in 30-degree steps for any angle. The first two are on the
 way up (Kyle: "1 or 2 before the ff zone so people see them a few times"): an overgrown skip-stone on the Anchorfields
 from the House of Measures' rock to the Listing Isle, and a grand one in Aurelion from the Bridgefoot to the Skydocks.
 The Firmament has four: skip-stones onto the Rim from each big mass (the Ascendancy refitted its own), and dusk currents

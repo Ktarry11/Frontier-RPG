@@ -98,6 +98,6 @@ checks plus Act 2's, writes `data/quests/mulgore_act2.json`). What came with it:
   day). Refitted on it (health 1.2, damage 2.0): with his Bramble Horror an item level 66 party wins 83%, fresh 60s
   17%. The whole Quillboar Ground was refitted at the same time (`tools/build_mulgore_creatures.TUNE`).
 - **The lookout's cutscene** is wired (`mulgore_lookout`), and plays only while The Lookout is open and only once its
-  four frames exist (`docs/mulgore_cutscene_prompts.md`). The quest completes on the ledge either way.
+  four frames exist (`docs/archive/mulgore_cutscene_prompts.md`). The quest completes on the ledge either way.
 - Changes from the plan: *Torvah Gloomwalker* is Longtread's sit-down about him (three topics), so Torvah gives only
   his three Horn quests; Merrit's specimen uses blessed chains on an Unrested Brave (about one in three binds).

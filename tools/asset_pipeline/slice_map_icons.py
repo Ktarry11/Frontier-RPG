@@ -1,4 +1,4 @@
-"""Slice sheet MI1 (docs/map_icon_art_prompts.md, 22 Nov 2026) into assets/icons/map/<name>.png.
+"""Slice sheet MI1 (docs/archive/map_icon_art_prompts.md, 22 Nov 2026) into assets/icons/map/<name>.png.
 
     python3 tools/asset_pipeline/slice_map_icons.py assets/icons/map/_src/sheet_MI1.png
 

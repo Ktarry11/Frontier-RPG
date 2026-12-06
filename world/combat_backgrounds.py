@@ -31,7 +31,7 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "mossy_forest", "fantasy_forest", "blighted", "crystal", "fungal", "sky", "hive", "salt_flat",
                 "keep", "arena", "abyssal_sands", "glittervein", "frozen_ruins",
                 "mossy_dungeon",
-                # Stonetalon (docs/stonetalon_background_prompts.md, Kyle's art 15 Nov 2026): one look per place
+                # Stonetalon (docs/archive/stonetalon_background_prompts.md, Kyle's art 15 Nov 2026): one look per place
                 "st_redwoods", "st_sequoia_slopes", "st_blowdown", "st_salvage_yard", "st_windshear_crag",
                 "st_mulgore_rim", "st_ashvent", "st_heartwood", "st_crown",
                 # the Caelora route (docs/caelora_canopy_art_prompts.md, CB1 and CB2, Kyle's art 28 Nov 2026)
@@ -89,7 +89,7 @@ BIOME_TO_BACKGROUND = {
     # holding both would have put the oasis on screen for half the fights
     # in the open Crossroads - the same category of wrongness as the desert
     # it replaced, just prettier. One image each for now, which is thin but
-    # honest; prompts for more are in docs/background_prompts.md.
+    # honest; prompts for more are in docs/archive/background_prompts.md.
     "savanna": "savanna",
     "savanna_bones": "savanna",
     "savanna_thornscrub": "savanna",
@@ -109,7 +109,7 @@ BIOME_TO_BACKGROUND = {
     # jungle - because no coast pack existed and `nautical` is the WRONG
     # answer for them: its three variants are a weather deck, a hold and
     # flooded ruins, so a beach would have been fought on a ship. Kyle
-    # generated the pack against docs/background_prompts.md; the four
+    # generated the pack against docs/archive/background_prompts.md; the four
     # climates in it are why one folder can serve Durotar's red rock and
     # Tirisfal's dead northern shore from the same table.
     "coast": "coast",

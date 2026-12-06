@@ -198,7 +198,7 @@ wired (rosters, kits, loot, floors, doors, one-way exits). Crown Guard Camp fold
 
 ## Sheet 4 recruits: sixteen more companions (art landed 17 Nov 2026)
 - **Done, 17 Nov 2026.** Kyle: "They can be spread out as per our previous discussions." The roster in
-  docs/recruit_art_prompts_sheet4.md, with the Plaguelands moves since it was written: Sorrow Hill is gone, so Bruno
+  docs/archive/recruit_art_prompts_sheet4.md, with the Plaguelands moves since it was written: Sorrow Hill is gone, so Bruno
   and Joaquín stand in the Bulwark; Crown Guard folded into Light's Hope, so Isla is there; Graham went to the Pale
   Watch and Dale to the Eastern Plaguelands so no town holds three.
 - Art: tools/asset_pipeline/slice_recruit_sheet4.py cut both 4x4 sheets into a sprite and a portrait each.

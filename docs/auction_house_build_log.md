@@ -10,7 +10,7 @@ The plan and every number: `docs/auction_house_design.md`. This is what was buil
   four hourglasses, star, magnifier, six letters, four mailboxes, two flags). The mailboxes reached across the row
   line, so icons are found as whole objects and assigned to the nearest grid slot; the hourglass glass and the lens
   show the key through, so they're de-spilled all over.
-- Three more sheets asked for (`docs/market_town_art_prompts.md`): a Forsaken town (the Forsaken had 3 buildings),
+- Three more sheets asked for (`docs/archive/market_town_art_prompts.md`): a Forsaken town (the Forsaken had 3 buildings),
   a goblin port town, and market and mail props (real mailboxes to replace the icons by the inns).
 
 ### The market (`world/market/`)

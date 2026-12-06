@@ -147,7 +147,7 @@ The Earth trees and Stonetalon's own great trees grow side by side, which should
 - **Lava tiles**, for the Ashvent.
 - **Creatures:** bears (six), fire elementals (four), earth elementals (two), harpies with a matriarch, goblin overseer and sappers, panthers (for recolour), a stag, a tauren brave.
 
-**What's missing** (prompts in `docs/stonetalon_art_prompts.md`):
+**What's missing** (prompts in `docs/archive/stonetalon_art_prompts.md`):
 - **Giant tree props, the zone's centrepiece:** redwoods and sequoias at several sizes, with trunk bases you walk between and crowns that canopy over paths.
 - **Tiles:**
   - redwood forest floor in fog (dark duff, sorrel, ferns);

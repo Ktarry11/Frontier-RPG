@@ -92,7 +92,7 @@ in. The Spire is built from DH3 and DH4; the woods keep a few of Azshara's trees
 **The faction card:** the Sunreach Conclave's home is Firstlight Spire now (`tools/build_sunreach_conclave.py`); its
 tabard, hawkstrider and exalted dragonhawk were already in. DH5 redraws the card's painting at the Spire (optional).
 
-**The air** (`docs/environment_effects_art_prompts.md`): autumn god rays, leaf shadow and falling leaves in the Glade;
+**The air** (`docs/archive/environment_effects_art_prompts.md`): autumn god rays, leaf shadow and falling leaves in the Glade;
 dusk light and red leaves in Duskfall; a gold bloom and motes in the Spire; bubbles, wisps and arcane motes in the caves.
 
 **Secrets:** four, placed blind (counts only). Chests on both open maps.

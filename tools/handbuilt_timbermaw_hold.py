@@ -32,7 +32,7 @@ ORIENTATION FOLLOWS THE OVERWORLD (Kyle, 17 Nov: "ensure the orientation is accu
     the south gate (120,198) <- West Azshara (62,4), the top of the Ursolan pass: you climb in from the south
     the west door (1,108)    <- the Timbermaw Tunnel's east passage (177,152): Felwood is west of Azshara
 
-Buildings and props are Kyle's Timbermaw Hold sheet (docs/azshara_art_prompts.md sheet 4, the tm_ set) with the
+Buildings and props are Kyle's Timbermaw Hold sheet (docs/archive/azshara_art_prompts.md sheet 4, the tm_ set) with the
 Timbermaw pieces from Felwood and Ashenvale; trees are the Azshara autumn set. The ground is the Azshara sheet
 (tools/bake_ashenvale.py TIMBERMAW_HOLD_SHEET).
 
@@ -192,7 +192,7 @@ def dress(L):
     A("tm_paw_stone", 202, 114, 5)
     # ---- THE MARKET, by the gate: the inn, then the bank and the auction house side by side with the mail between
     # them (Kyle, 17 Nov 2026: "an auction house, a bank, and a mailbox close together"; the bank and AH sheet's
-    # tauren pair, docs/bank_auction_art_prompts.md), and the stalls in front
+    # tauren pair, docs/archive/bank_auction_art_prompts.md), and the stalls in front
     B("tm_inn", 134, 156, 13)
     B("bank_tauren", 153, 156, 13)
     B("ah_tauren", 172, 156, 13)
