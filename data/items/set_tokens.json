@@ -1,5 +1,5 @@
 {
-  "_about": "T0 set tokens. BUILT by tools/build_tempest_loot.py and tools/build_plaguelands_dungeons_content.py - edit those, not this. Rolled and redeemed by world/set_tokens.py.",
+  "_about": "T0 set tokens. BUILT by tools/build_tempest_loot.py and tools/build_plaguelands_dungeons_content.py - edit those, not this. Rolled and redeemed by world/set_tokens.py. CHECK tools/BUILDERS.md BEFORE RE-RUNNING ANY BUILDER (5 Dec 2026): later passes changed this file after its builder wrote it, so a blind re-run can undo them; test with tools/dev/builder_drift.sh first.",
   "chance": 0.2,
   "tokens": {
     "t0_token_wrist_plate": {
