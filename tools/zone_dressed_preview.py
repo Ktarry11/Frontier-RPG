@@ -107,6 +107,7 @@ ZONES = {
     "mulgore_narache": "tools.handbuilt_mulgore_narache",
     "mulgore_bloodhoof": "tools.handbuilt_mulgore_bloodhoof",
     "mulgore_west": "tools.handbuilt_mulgore_west",
+    "mulgore_north": "tools.handbuilt_mulgore_north",
     "feralas_forgotten_coast": "tools.handbuilt_feralas_forgotten_coast",
     "feralas_twin_colossals": "tools.handbuilt_feralas_twin_colossals",
     "camp_mojache": "tools.handbuilt_camp_mojache",

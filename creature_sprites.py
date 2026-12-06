@@ -205,6 +205,9 @@ SHEETS = {
     # ---- MULGORE, the west (docs/mulgore_act6_art_prompts.md WM3 and WM4, 6 Dec 2026)
     'mulgore_wm3': ['wm_boss_windfury_matriarch'],
     'mulgore_wm4': ['wm_boss_the_thing_under_baeldun'],
+    # ---- MULGORE, the road north (docs/mulgore_act7_art_prompts.md AD1 and AD2, 6 Dec 2026)
+    'mulgore_ad1': ['ft_hunter_rise_stalker', 'ft_spirit_rise_wailer', 'ft_rootflesh_creeper', 'ft_bluff_fallen_brave'],
+    'mulgore_ad2': ['ft_boss_hornbreaker'],
     'caelora_cs25_26': ['cw_gilded_hart', 'cw_hunting_lynx', 'cw_sunwing_falcon', 'cw_runaway_topiary', 'cw_gilded_peafowl', 'cw_honeyguard_wasp', 'sa_flamingo', 'cw_menagerie_ape', 'cw_levy_assessor', 'cw_checkpoint_construct', 'cw_founder_statue', 'cw_monument_sentinel', 'cw_plinth_wisp', 'sa_salt_walker', 'cw_marble_hound', 'cw_valcrest_guard', 'cw_shell_crawler', 'cw_folly_wisp', 'cw_rare_emperor_stag', 'cw_rare_hedge_wyrm', 'sa_boss_mallku', 'cw_rare_tollmaster', 'cw_rare_first_founder', 'cw_rare_castellan', 'cw_rare_gate_captain', 'cw_boss_sovereign', 'cw_boss_kestrane', 'sa_boss_salt_memory'],  # CS25 and CS26 drawn as one 7 x 4 sheet (docs/archive/caelora_crownlands_art_prompts.md)
 }
 
@@ -296,6 +299,12 @@ _RULES = [
     (r"^the\ thing\ under\ bael'dun$", "wm_boss_the_thing_under_baeldun"),
     (r"^the\ thing\ under\ bael'dun,\ risen$", "wm_boss_the_thing_under_baeldun"),
     (r"^the\ ridge\ mother$", "wt_harpy_windcaller"),
+    # MULGORE, THE ROAD NORTH (tools/build_north_mulgore_creatures.py; Act 7): the rises' own, Kyle's AD1 and AD2
+    (r"^hunter\-rise\ stalker$", "ft_hunter_rise_stalker"),
+    (r"^spirit\-rise\ wailer$", "ft_spirit_rise_wailer"),
+    (r"^rootflesh\ creeper$", "ft_rootflesh_creeper"),
+    (r"^bluff\-fallen\ brave$", "ft_bluff_fallen_brave"),
+    (r"^the\ hornbreaker(,\ risen)?$", "ft_boss_hornbreaker"),
     (r"^windfury\ carrion$", "wt_blighted_harpy"),
     (r"^windfury\ shrieker$", "wt_harpy_windcaller"),
     (r"^one\ of\ the\ paid$", "na_pitborn_wretch"),

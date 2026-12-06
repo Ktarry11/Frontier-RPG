@@ -1,4 +1,4 @@
-# Mulgore, Act 7: the Road North (DRAFT for Kyle)
+# Mulgore, Act 7: the Road North (built 6 Dec 2026)
 
 Kyle's answers (6 Dec 2026):
 - The act ends at **a siege camp at the foot of the bluffs**, and Torvah gives you the horn there.
@@ -92,3 +92,30 @@ Prompts are in `docs/mulgore_act7_art_prompts.md`:
 - **AK1:** Grenna's keepsake and the horn.
 
 Everything else is reused.
+
+## As built (6 Dec 2026)
+
+- **Map:** `tools/handbuilt_mulgore_north.py` (the Fallen Bluff Approach, 180x200, baked to `baked_north`).
+  - The rises are a cliff wall with four mesas carved into the land (`elevation()`), never walkable.
+  - Torvah's path runs behind a ridge of rock along the west side, with its mouth at the south end and his old camp on
+    it (AP1).
+  - The broken lifts stand at the cliff's base; the pad (`ft_lift_pad_sealed`) is the raid's door, still dressing.
+  - The siege camp's spots start as rubble and swap to tents at stage 1 (`mq7_raising_the_camp`), then to towers, an
+    engine frame and a pyre at stage 2 (`mq7_the_camp_holds`).
+  - `ASHER_SPOT` (114,56) is kept clear for Asher.
+  - Bloodhoof's north bridge (80,2) opens on `mq6_a_full_town`.
+- **Creatures:** `tools/build_north_mulgore_creatures.py`: the rises' four (AD1) and the Hornbreaker (AD2). The
+  Hornbreaker's risen self is a bounty elite, and all of them drop Eclipse Scrap.
+- **Quests:** `tools/mulgore_act7_quests.py`, 12 of them.
+  - Act 7 opens once Act 6 is done and Kyle the Frenzied is down. Grenna dies in this act, and that was her last
+    optional job, so nobody loses it.
+  - Grenna leaves Bloodhoof on `mq7_taking_the_foot`. Thrall gives Grenna's Badge, and Torvah gives The Unbroken Horn
+    (both keepsakes).
+  - The choice pays an item level 68 pick on either side, and the Hornbreaker pays item level 70.
+  - The siege quartermaster (old road) and the Horn scout (Torvah's path) sell only existing goods. The camp gets an
+    inn after it holds its first night.
+- **Fits** (`sim_quest_fight`):
+  - Taking the Foot: 94% for an item level 66 party, 19% fresh.
+  - The old road and the camp's night: 94-100%.
+  - The rises' four are fitted by `tune_mulgore --act7`. The Creeper is held at 24 so no single grab spikes.
+- **Not built yet:** the Horn's quartermaster (Bloodhoof, once restored), which waits for the Horn's rewards.

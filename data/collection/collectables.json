@@ -9192,6 +9192,70 @@
       "needs_art": false
     },
     {
+      "id": "form_ft_bluff_fallen_brave",
+      "name": "Charm of the Bluff-Fallen Brave",
+      "kind": "form",
+      "price": 2830000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bluff-Fallen Brave.",
+      "effect": {
+        "form_id": "form_ft_bluff_fallen_brave",
+        "form_name": "Bluff-Fallen Brave",
+        "sprite": "assets/creatures/ft_bluff_fallen_brave.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ft_bluff_fallen_brave",
+      "needs_art": false
+    },
+    {
+      "id": "form_ft_hunter_rise_stalker",
+      "name": "Charm of the Hunter-Rise Stalker",
+      "kind": "form",
+      "price": 3480000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hunter-Rise Stalker.",
+      "effect": {
+        "form_id": "form_ft_hunter_rise_stalker",
+        "form_name": "Hunter-Rise Stalker",
+        "sprite": "assets/creatures/ft_hunter_rise_stalker.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_ft_hunter_rise_stalker",
+      "needs_art": false
+    },
+    {
+      "id": "form_ft_rootflesh_creeper",
+      "name": "Charm of the Rootflesh Creeper",
+      "kind": "form",
+      "price": 2460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Rootflesh Creeper.",
+      "effect": {
+        "form_id": "form_ft_rootflesh_creeper",
+        "form_name": "Rootflesh Creeper",
+        "sprite": "assets/creatures/ft_rootflesh_creeper.png"
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_ft_rootflesh_creeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_ft_spirit_rise_wailer",
+      "name": "Charm of the Spirit-Rise Wailer",
+      "kind": "form",
+      "price": 2550000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spirit-Rise Wailer.",
+      "effect": {
+        "form_id": "form_ft_spirit_rise_wailer",
+        "form_name": "Spirit-Rise Wailer",
+        "sprite": "assets/creatures/ft_spirit_rise_wailer.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_ft_spirit_rise_wailer",
+      "needs_art": false
+    },
+    {
       "id": "form_fw_blighted_wolf",
       "name": "Charm of the Blighted Wolf",
       "kind": "form",
@@ -26425,6 +26489,38 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:mq6_kill_gazzik"
+    },
+    {
+      "id": "keepsake_grennas_badge",
+      "name": "Grenna's Badge",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "War-Captain Grenna Splitjaw's badge of rank, cut from her armour after she held the foot of the bluffs with her last breath. Thrall gave it to the one who stood next to her.",
+      "effect": {
+        "from": "Thrall, at the foot of the bluffs"
+      },
+      "icon_id": "col_keepsake_grennas_badge",
+      "art": "col_keepsake_grennas_badge",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:mq7_thralls_watch"
+    },
+    {
+      "id": "keepsake_unbroken_horn",
+      "name": "The Unbroken Horn",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A tauren war-horn of carved bone banded in iron, carried up the lifts on the fourth attempt and carried back down, and never blown. Torvah Gloomwalker gave it to you at the foot of the bluffs. When the way up opens, you'll blow it, and the Horn will follow.",
+      "effect": {
+        "from": "Torvah Gloomwalker, at the siege camp"
+      },
+      "icon_id": "col_keepsake_unbroken_horn",
+      "art": "col_keepsake_unbroken_horn",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:mq7_the_horn"
     }
   ]
 }

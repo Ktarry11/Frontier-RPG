@@ -298,6 +298,7 @@ ZONES["Narache"] = ECLIPSE
 ZONES["The Bloodhoof Approach"] = ECLIPSE
 ZONES["Western Mulgore"] = ECLIPSE
 ZONES["The Venture Co. Mine"] = ECLIPSE
+ZONES["The Fallen Bluff Approach"] = ECLIPSE
 ZONES["Undercity"] = UNDERCITY
 
 # ---------------------------------------------------------------------------------------------- caves and dungeons

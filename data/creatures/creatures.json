@@ -28164,6 +28164,101 @@
         "health": 1.0,
         "damage": 32.0
       }
+    },
+    "Hunter-Rise Stalker": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "ft_hunter_rise_stalker",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 12.01
+      }
+    },
+    "Spirit-Rise Wailer": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "ft_spirit_rise_wailer",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 6.48
+      }
+    },
+    "Rootflesh Creeper": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "ft_rootflesh_creeper",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 24.0
+      }
+    },
+    "Bluff-Fallen Brave": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        61
+      ],
+      "is_boss": false,
+      "ability_kit": "ft_bluff_fallen_brave",
+      "zone_tag": "mulgore",
+      "tune": {
+        "health": 1.6,
+        "damage": 14.59
+      }
+    },
+    "The Hornbreaker": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "ability_kit": "ft_boss_hornbreaker",
+      "zone_tag": "mulgore",
+      "boss_multiplier": 3.0,
+      "quest_only": true,
+      "tune": {
+        "health": 1.1,
+        "damage": 19.0
+      }
+    },
+    "The Hornbreaker, Risen": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        62,
+        62
+      ],
+      "is_boss": true,
+      "boss_multiplier": 2.4,
+      "ability_kit": "mb_the_hornbreaker_risen",
+      "zone_tag": "mulgore",
+      "quest_only": true,
+      "bounty": true,
+      "rare_in": [
+        [
+          "The Fallen Bluff Approach",
+          "The Foot"
+        ]
+      ],
+      "tune": {
+        "health": 1.0,
+        "damage": 19.0
+      }
     }
   }
 }

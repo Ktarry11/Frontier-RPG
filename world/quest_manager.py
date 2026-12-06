@@ -924,7 +924,8 @@ class QuestManager:
 #: PRESTIGE NEVER RESETS THESE (docs/mulgore_brief.md; Kyle, 30 Nov 2026: prestige "restarts you to lvl 1 and
 #: refreshes each quest except here"). Prestige doesn't reset any quests yet; whatever builds that reset must skip
 #: every quest whose zone is in this set, and the scripted fights and world changes those quests left behind.
-PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "Western Mulgore", "The Venture Co. Mine"})
+PRESTIGE_KEEPS_ZONES = frozenset({"Eclipsed Taurajo", "The Quillboar Ground", "Narache", "The Survivors' Cave", "The Bloodhoof Approach", "Western Mulgore", "The Venture Co. Mine",
+                                    "The Fallen Bluff Approach"})
 
 _quest_manager = None
 

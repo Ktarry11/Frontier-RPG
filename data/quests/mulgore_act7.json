@@ -1,0 +1,701 @@
+{
+  "quests": [
+    {
+      "quest_id": "mq7_the_north_bridge",
+      "title": "The North Bridge",
+      "giver_npc_id": "bt_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every pocket we could reach is home, and the north bridge is the only road left in Mulgore. Four times I've crossed it, and once I came back down it. The old road runs from the bridge to the foot of the bluffs, and the dead of three attempts lie along it. Walk it with me as far as the middle and tell me what's changed. What hasn't changed, you can leave to me, because I remember all of it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 90,
+          "target_y": 164,
+          "radius": 4,
+          "label": "Cross the north bridge onto the Thunder Road"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 90,
+          "target_y": 124,
+          "radius": 4,
+          "label": "Walk the Thunder Road as far as the middle"
+        }
+      ],
+      "accept_text": "Look up once, and after that try not to, because the rises get worse the longer you're looking.",
+      "turn_in_text": "They've grown since the fourth attempt. The rises were stone when I came down, and now they're something else.\n\nKeiko's waiting for you. She saw a fire go out last night, and she won't say which one.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq6_a_full_town",
+        "mq5_kyle_the_frenzied"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_the_last_fire",
+      "title": "The Last Fire",
+      "giver_npc_id": "bt_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There was one fire left that I hadn't counted, at Thunderhorn Water Well, north-east of the road, and last night I watched it go out. I dreamt about it before I saw it, the way I always do, and in the dream nobody was cooking at it. Go to the well, please, and see who's there. If it's what I think, the Unrested Braves at the well will need putting down gently. They waited three years for us, and we were a day late.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 146,
+          "target_y": 104,
+          "radius": 4,
+          "label": "Reach the camp at Thunderhorn Water Well"
+        },
+        {
+          "type": "kill",
+          "target": "Unrested Brave",
+          "count": 6,
+          "zone": "the_fallen_bluff_approach"
+        }
+      ],
+      "accept_text": "Don't look at their faces if you can help it. I made that mistake at Red Rocks.",
+      "turn_in_text": "It's all of them, then, every one of them who'd lit that fire.\n\nThey were holding on, and then they couldn't, and I'll never know which night it was. Narm wants to sing them down. Take him their names, because I couldn't bear to.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_the_north_bridge"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_names_at_the_well",
+      "title": "Names at the Well",
+      "giver_npc_id": "bt_narm",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Keiko gave me the names from the well, eleven of them, carved into the stones round the rim by people who knew they might not be there when we came. I'll sing them down the way I sang Red Rocks. This time I'd like someone to sit with me who was there at the end. Sit with me, and tell me about the well. In return you'll hear who they were, every one of them.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_names",
+            "the_well",
+            "the_pocket_nobody_reached"
+          ]
+        }
+      ],
+      "accept_text": "I'll sing slowly. Some of the names are children's, and those take longest.",
+      "turn_in_text": "That's all eleven, and they're resting.\n\nI've sung more of the dead to rest in Mulgore than I ever sang living tauren into the world. When the bluffs are ours, I'm going to sing something else for a while.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_the_last_fire"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_the_roads_dead",
+      "title": "The Road's Dead",
+      "giver_npc_id": "bt_sylvorin",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The dead along the Thunder Road aren't the dead of this war. They're the braves of the first three attempts, grown half into the cliffs, and the rises send them back down every night. Bluff-Fallen Braves, the scouts call them, and the Penitent Braves walk with them. I'd like the road clear before the army walks it, and I'd like them to have some peace. Put them down, as many as you can find.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bluff-Fallen Brave",
+          "count": 6,
+          "zone": "the_fallen_bluff_approach"
+        },
+        {
+          "type": "kill",
+          "target": "Penitent Brave",
+          "count": 4,
+          "zone": "the_fallen_bluff_approach"
+        }
+      ],
+      "accept_text": "They still carry their horns. Leave the horns where they fall, because they're the road's now.",
+      "turn_in_text": "The road's clear as far as the foot, for tonight.\n\nI found a horn with a name carved on it, from the second attempt. I've given it to Torvah, and he hasn't said a word about it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_the_north_bridge"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_eyes_on_the_foot",
+      "title": "Eyes on the Foot",
+      "giver_npc_id": "bt_keiko",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Before anyone goes to the foot, I'd like to see it, and I'd like you to see it with me. There's open ground under the cliffs where the lifts came down, and something stands guard there that I keep dreaming about. Get close to the lifts and look, and clear the Spirit-Rise Wailers off the ground so we can come back. Don't go near whatever's standing at the bottom of them. If it notices you, we lose the only advantage we've got.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 90,
+          "target_y": 54,
+          "radius": 4,
+          "label": "Reach the open ground at the foot of the bluffs"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 90,
+          "target_y": 44,
+          "radius": 4,
+          "label": "Look at the broken lifts from close enough to count the chains"
+        },
+        {
+          "type": "kill",
+          "target": "Spirit-Rise Wailer",
+          "count": 4,
+          "zone": "the_fallen_bluff_approach"
+        }
+      ],
+      "accept_text": "If it moves, come back. It hasn't moved in three years, and I'd like to keep it that way until we're ready.",
+      "turn_in_text": "It's covered in horns. Every horn ever blown against the bluffs, broken, and grown into it.\n\nTorvah and Grenna are arguing about how to get the army up there. You'll want to hear both of them, because they don't agree.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_the_roads_dead",
+        "mq7_the_last_fire"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_the_old_road",
+      "title": "The Old Road",
+      "giver_npc_id": "bt_grenna",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The army goes up the old road, loud and fast, with every drum we've got, and the rises can watch us come. That's how the Horde takes ground, and it's how I'll take this. My quartermaster comes with the column, with elixirs and charges and potions enough for everyone at the camp. Torvah wants to creep up some goat track he won't explain. Walk at the front of the column with me, and we'll see who's right.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq7_the_old_road",
+          "count": 1,
+          "label": "March up the old road at the front of the column"
+        }
+      ],
+      "accept_text": "Keep up and stay in the front rank, because anything that runs at the drums runs into us first. That's the point.",
+      "turn_in_text": "We're at the top of the road, and nobody's going to say we crept.\n\nDrogga's setting up her stall as soon as there's ground to set it on. Tomorrow we take the foot.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_eyes_on_the_foot"
+      ],
+      "excludes_quests": [
+        "mq7_torvahs_path"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": [
+        {
+          "name": "Column Drummer's Mace",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 44,
+            "crit_chance_physical": 17
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 23111,
+          "flavor_text": "The drum's long gone. The stick's been put to better use.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 161,
+          "weapon_damage_max": 218,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Front Rank Shield",
+          "slot": "off_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "block_value": 19
+          },
+          "armor_value": 975,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Scored by everything that ran at the drums.",
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 113
+        },
+        {
+          "name": "Old Road Warboots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 58,
+            "haste": 18
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Every step of the old road worn into the soles.",
+          "identity": "storm",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Quartermaster's Ledger-Wraps",
+          "slot": "wrist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 108,
+          "required_level": 60,
+          "sell_price": 12163,
+          "flavor_text": "Drogga's spare cuffs, inked with supply counts.",
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq7_torvahs_path",
+      "title": "Torvah's Path",
+      "giver_npc_id": "bt_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a way to the foot along the western cliffs, behind the ridge, that the army doesn't know about. I came down it, the last time, and I swore I'd never walk it again. Come up it with me and keep quiet about what you see on the way. A Horn scout comes with us, a hunter, and she'll sell the camp arrows and trail food the road never could. The Hunter-Rise Stalkers hunt that path, so we'll go carefully. Walk it with me, please, and don't ask me about it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 34,
+          "target_y": 172,
+          "radius": 4,
+          "label": "Follow Torvah behind the western ridge"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 32,
+          "target_y": 96,
+          "radius": 4,
+          "label": "Pass the old camp under the cliffs"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 38,
+          "target_y": 66,
+          "radius": 4,
+          "label": "Reach the top of Torvah's path above the foot"
+        },
+        {
+          "type": "kill",
+          "target": "Hunter-Rise Stalker",
+          "count": 5,
+          "zone": "the_fallen_bluff_approach"
+        }
+      ],
+      "accept_text": "I'll walk past that camp without looking at it, and you'd best do the same.",
+      "turn_in_text": "We're above the foot, and the rises never saw us come.\n\nLessa's setting up her stall in the camp as soon as it's built. I'm going to sit here a while before we go down, and you don't need to sit with me.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "bt_torvah",
+      "requires_quests": [
+        "mq7_eyes_on_the_foot"
+      ],
+      "excludes_quests": [
+        "mq7_the_old_road"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": [
+        {
+          "name": "Path-Walker's Longbow",
+          "slot": "ranged",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 33,
+            "hit_rating": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Strung with Horn sinew, quiet on the draw.",
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_weapon_bow_04",
+          "weapon_damage_min": 137,
+          "weapon_damage_max": 185,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Cliff-Shadow Jerkin",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 64
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Dyed the colour of the western cliffs.",
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Ridge-Runner's Greaves",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 43
+          },
+          "secondary_stats": {
+            "defense_rating": 29,
+            "dodge_rating": 20
+          },
+          "armor_value": 753,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Lighter than they look, and they don't scrape on rock.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Old Camp Mantle",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "spirit": 29
+          },
+          "secondary_stats": {
+            "spell_power": 52
+          },
+          "armor_value": 132,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Torvah gave it to you without saying where he found it.",
+          "identity": "spirit_caster",
+          "icon_id": "gear_inv_shoulder_08"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq7_taking_the_foot",
+      "title": "Taking the Foot",
+      "giver_npc_id": "bt_thrall",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grenna will plant her axe on the foot of the bluffs tomorrow, and the army will hold the ground she plants it in. The thing at the lifts will come for her, because it comes for whoever leads. She knows, and so do I, and she won't hear of anyone else going first. Stand beside her. Whatever happens at the foot, I'd like you to be the one standing next to her.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq7_taking_the_foot",
+          "count": 1,
+          "label": "Stand beside Grenna and take the foot of the bluffs"
+        }
+      ],
+      "accept_text": "Its maul is a lift's counterweight on a chain. When it swings it, don't be where it lands.",
+      "turn_in_text": "She held it. She held it with her last breath, and the ground's ours.\n\nShe told me before we went up that if she fell, I was to make sure it was worth it. I'm going to sit with her for a while, if you'll come and find me after.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ft_thrall",
+      "requires_any_quests": [
+        "mq7_the_old_road",
+        "mq7_torvahs_path"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": [
+        {
+          "name": "Hornbreaker's Counterweight",
+          "slot": "main_hand",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 53,
+            "stamina": 29
+          },
+          "secondary_stats": {
+            "attack_power": 135
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 32317,
+          "flavor_text": "A lift's iron counterweight on a chain. It took two grunts to carry it back to camp.",
+          "identity": "strength",
+          "icon_id": "gear_inv_hammer_06",
+          "weapon_damage_min": 243,
+          "weapon_damage_max": 328,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Unbroken Horn-Plate",
+          "slot": "chest",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 49
+          },
+          "secondary_stats": {
+            "defense_rating": 32,
+            "dodge_rating": 22
+          },
+          "armor_value": 846,
+          "required_level": 60,
+          "sell_price": 25854,
+          "flavor_text": "Grown from the broken horns on its back, and somehow whole again.",
+          "identity": "tank_any",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Splitjaw's Last Stand",
+          "slot": "main_hand",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "axe_1h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 19
+          },
+          "secondary_stats": {
+            "attack_power": 49,
+            "crit_chance_physical": 19
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 24561,
+          "flavor_text": "Grenna planted it in the ground at the foot. Thrall says it's yours now.",
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_axe_23",
+          "weapon_damage_min": 180,
+          "weapon_damage_max": 243,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Mantle of the Held Ground",
+          "slot": "shoulder",
+          "item_level": 70,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "healing_power": 71
+          },
+          "armor_value": 298,
+          "required_level": 60,
+          "sell_price": 20683,
+          "flavor_text": "Worn by whoever held the foot when it mattered.",
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      ]
+    },
+    {
+      "quest_id": "mq7_thralls_watch",
+      "title": "Thrall's Watch",
+      "giver_npc_id": "ft_thrall",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grenna Splitjaw was my War-Captain for eleven years, and she never once told me what I wanted to hear. She was right more often than I was, and she made sure I knew it. I've kept watch over her since the fighting stopped, and I'd like company for the last of it. Sit with me a while, and let me talk about her. Then she's going home to Orgrimmar.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "grenna",
+            "the_foot",
+            "what_she_asked"
+          ]
+        }
+      ],
+      "accept_text": "Sit wherever you like. She'd have told us both to stop moping and go build something.",
+      "turn_in_text": "This is her badge, from her armour, and she'd want it to go to someone who was there.\n\nShe goes home tomorrow with an escort of every grunt in the camp. The rest of us have a camp to build, and she'd be furious if we didn't start.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_taking_the_foot"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_raising_the_camp",
+      "title": "Raising the Camp",
+      "giver_npc_id": "ft_merrit",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "We've got ground, and now we need a camp on it, and the Rootflesh Creepers keep crawling back over the rubble every time we clear it. They come down off the Elder Rise in the dark, slow and grabbing. I'd like them gone before we put up a single tent. Clear them, and help the crews stake out the camp's two ends. Grenna's grunts are doing the lifting, and they'd like to do it in peace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Rootflesh Creeper",
+          "count": 6,
+          "zone": "the_fallen_bluff_approach"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 78,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Stake out the camp's west end"
+        },
+        {
+          "type": "explore",
+          "target": "the_fallen_bluff_approach",
+          "target_x": 104,
+          "target_y": 58,
+          "radius": 4,
+          "label": "Stake out the camp's east end"
+        }
+      ],
+      "accept_text": "Their roots grab at ankles. Keep moving, and they'll grab at the grunts instead.",
+      "turn_in_text": "There are tents, braziers and a barricade on ground that was rubble this morning.\n\nIt's not Bloodhoof, but it's ours, and it's the closest anyone's ever camped to the bluffs. Caelith thinks the rises will try us tonight.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_taking_the_foot"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_the_camp_holds",
+      "title": "The Camp Holds",
+      "giver_npc_id": "ft_caelith",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The rises have been watching the camp go up all day, and I can feel them deciding something. Tonight they'll send everything down the cliffs at us, and my wards will only buy us so long. Every attempt before this one broke on its first night at the foot. I don't intend for ours to. Stand at the barricade with me, and we'll see the sun come up together.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "mq7_the_camp_holds",
+          "count": 1,
+          "label": "Hold the siege camp through its first night"
+        }
+      ],
+      "accept_text": "When they come from both sides, the wards hold the east, and you're holding the west.",
+      "turn_in_text": "It's dawn, and the camp's standing, and the rises have stopped trying for now.\n\nWe've got towers on both ends and Kauth's cousin's set up a cookpot and bedrolls. Torvah's been asking for you since first light.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_raising_the_camp"
+      ],
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "mq7_the_horn",
+      "title": "The Horn",
+      "giver_npc_id": "ft_torvah",
+      "zone": "eclipsed_taurajo",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Walk out to the edge of the camp with me, where you can see the lifts. On the fourth attempt this horn went up those lifts with me, and it came back down, and it's been wrapped in my pack ever since. Not once has it been blown. Every horn on that thing at the foot was blown and broken, and this one's still whole. Sit with me a while, because there's something I'd like to give you.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_lifts",
+            "the_fourth_attempt",
+            "the_horn"
+          ]
+        }
+      ],
+      "accept_text": "Sit on the counterweight, if you like. It's the only thing out here that's never moved.",
+      "turn_in_text": "Take it, it's yours. When the way up opens, you'll blow it at the foot of the lifts, and the Horn will follow you up.\n\nThat's all I'll say today. The rest of it's for when we're standing at the top.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "mq7_thralls_watch",
+        "mq7_the_camp_holds",
+        "mq7_names_at_the_well"
+      ],
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "unique_item_defs": []
+    }
+  ]
+}

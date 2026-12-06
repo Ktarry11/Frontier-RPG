@@ -24,6 +24,9 @@ import sim_endgame as SE     # noqa: E402
 if "--bounties" in sys.argv:      # the Horn's bounty elites (tools/build_mulgore_bounties.py)
     sys.argv.remove("--bounties")
     from build_mulgore_bounties import CREATURES, ZONE     # noqa: E402
+elif "--act7" in sys.argv:        # the Fallen Bluff Approach (tools/build_north_mulgore_creatures.py)
+    sys.argv.remove("--act7")
+    from build_north_mulgore_creatures import CREATURES, ZONE     # noqa: E402
 elif "--act6" in sys.argv:        # Western Mulgore (tools/build_west_mulgore_creatures.py)
     sys.argv.remove("--act6")
     from build_west_mulgore_creatures import CREATURES, ZONE     # noqa: E402

@@ -246,6 +246,11 @@ class PortalManager:
                 (80, 126): ("Narache", 102, 22),
                 (72, 62): ("Eclipsed Taurajo", 77, 37),
                 (2, 86): ("Western Mulgore", 192, 92),               # the west road (Act 6)
+                (80, 2): ("The Fallen Bluff Approach", 90, 193),     # the north bridge (Act 7)
+            },
+            # THE FALLEN BLUFF APPROACH (Mulgore Act 7, tools/handbuilt_mulgore_north.py)
+            "The Fallen Bluff Approach": {
+                (90, 197): ("The Bloodhoof Approach", 80, 6),
             },
             # WESTERN MULGORE (Mulgore Act 6, tools/handbuilt_mulgore_west.py) and the Venture Co. Mine under it
             "Western Mulgore": {

@@ -45,7 +45,8 @@ ELITE_ILVL, RISEN_ILVL, RARE_ILVL = 66, 68, 66
 
 #: zone display name -> (zone key, map)
 ZONES = {"The Quillboar Ground": "quillboar_ground", "Narache": "narache",
-         "The Bloodhoof Approach": "bloodhoof_approach", "Western Mulgore": "western_mulgore"}
+         "The Bloodhoof Approach": "bloodhoof_approach", "Western Mulgore": "western_mulgore",
+         "The Fallen Bluff Approach": "the_fallen_bluff_approach"}
 
 # (name, slot, suffix, ("a", armour) | ("w", weapon) | None, flavour)
 #: THE BOUNTY ELITES: name -> (base creature, template, zone, subzone, level, boss multiplier, notice, accept, turn-in,
@@ -200,6 +201,17 @@ ELITES = {
         [("Geologist's Risen Rock-Hammer", "main_hand", "of the Champion", ("w", "mace_2h"), "Still flecked with ore."),
          ("Ore-Veined Breastplate", "chest", "of the Defender", ("a", "plate"), "The veins in it still glow, faintly."),
          ("Cracked-Lamp Coif", "head", "of the Physician", ("a", "mail"), "There's a dead lamp at the brow.")]),
+    # ---------------------------------------------------------------- the Fallen Bluff Approach (Act 7)
+    "The Hornbreaker, Risen": (
+        "The Hornbreaker", "elemental_bruiser", "The Fallen Bluff Approach", "The Foot", 62, 2.4,
+        "A notice nailed through a broken horn: the thing that killed Grenna is standing at the foot of the lifts "
+        "again, on the same spot, as if it never fell. The braves won't sleep while it's out there. Thrall wants it "
+        "down again, and he wants it down every time it stands. Bring a group, and bring Grenna's name. " + SIGN,
+        "It hits like the counterweight it carries, and the dead come down off the cliffs to help it.",
+        "It's down again. It'll stand again too, and the board will have it when it does.",
+        [("Counterweight Maul", "main_hand", "of the Champion", ("w", "mace_2h"), "An iron weight on a lift's chain."),
+         ("Horn-Plated Pauldrons", "shoulder", "of the Defender", ("a", "plate"), "Broken war-horns, grown into iron."),
+         ("Grenna's Vengeance", "main_hand", "of the Tiger", ("w", "axe_1h"), "An orc's axe, carried by somebody else.")]),
 }
 
 #: MULGORE'S RARES: every one gets its own table (before this, none of them dropped anything of their own)
@@ -359,6 +371,8 @@ def build():
         # the west's notices wait for the west road (Act 6): nobody's sent where they can't go yet
         if zk == "western_mulgore":
             quests[-1]["requires_quests"] = ["mq5_a_town_standing"]
+        if zk == "the_fallen_bluff_approach":
+            quests[-1]["requires_quests"] = ["mq7_taking_the_foot"]
     OUT_QUESTS.write_text(json.dumps({
         "_about": "The Horn's bounty board at Bloodhoof (world/callboard.py tab 'bounty'). Built by "
                   "tools/build_mulgore_bounties.py; edit that, not this.",
@@ -414,7 +428,8 @@ TUNE = {
     "The Hearth-Taker, Risen": {"health": 1.0, "damage": 7.14},
     # Act 6 (tools/tune_mulgore.py --bounties --only): fitted below
     "The Ridge Mother": {"health": 1.0, "damage": 11.0},      # fitted 11.62 at 75%, eased to ~82%
-    "The Thing Under Bael'dun, Risen": {"health": 1.0, "damage": 32.0},   # fitted 36.24 at 69%, eased
+    "The Thing Under Bael'dun, Risen": {"health": 1.0, "damage": 32.0},
+    "The Hornbreaker, Risen": {"health": 1.0, "damage": 19.0},     # fitted 20.2, eased to ~82%   # fitted 36.24 at 69%, eased
 }
 
 #: for tools/sim_mulgore.py and tools/tune_mulgore.py --bounties: (template, levels, kit id, kit, extra)

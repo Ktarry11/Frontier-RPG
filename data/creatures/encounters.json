@@ -10056,6 +10056,53 @@
           "safe": true
         }
       }
+    },
+    "The Fallen Bluff Approach": {
+      "name": "The Fallen Bluff Approach",
+      "open_zone": {
+        "name": "The Fallen Bluff Approach",
+        "creatures": {
+          "Hunter-Rise Stalker": 3,
+          "Spirit-Rise Wailer": 2,
+          "Rootflesh Creeper": 2,
+          "Bluff-Fallen Brave": 2,
+          "Penitent Brave": 2,
+          "Seam Hound": 1
+        }
+      },
+      "subzones": {
+        "The North Bridge": {
+          "name": "The North Bridge",
+          "creatures": {
+            "Penitent Brave": 2,
+            "Seam Hound": 2,
+            "Hunter-Rise Stalker": 1
+          }
+        },
+        "Thunderhorn Water Well": {
+          "name": "Thunderhorn Water Well",
+          "creatures": {
+            "Unrested Brave": 4
+          },
+          "safe_after_quest": "mq7_names_at_the_well"
+        },
+        "Torvah's Path": {
+          "name": "Torvah's Path",
+          "creatures": {
+            "Hunter-Rise Stalker": 2,
+            "Rootflesh Creeper": 2
+          }
+        },
+        "The Foot": {
+          "name": "The Foot",
+          "creatures": {
+            "Bluff-Fallen Brave": 3,
+            "Spirit-Rise Wailer": 2,
+            "Rootflesh Creeper": 1
+          },
+          "safe_after_quest": "mq7_the_camp_holds"
+        }
+      }
     }
   }
 }
