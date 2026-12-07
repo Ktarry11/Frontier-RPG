@@ -17,7 +17,7 @@ What it is:
     big commission a day. Each is taken once a day. They pay Crafter Commendations, never more than WEEK_CAP a week,
     and a tabard sends each Commendation's worth of rep to its faction, as a heroic boss's kill does.
   * THE SHELF: every Frontier Quartermaster's Heroic line at the same prices, every T0 set token at a heroic piece's
-    price, and every T1 set token at a Frontier epic's price (a full T1 set is about four weeks of contracts).
+    price, and every T1 set token at three and a half heroic pieces (a full item level 75 T1 set is about six weeks of contracts).
 """
 import json
 import random
@@ -312,7 +312,10 @@ def desks(bad):
 def shelf():
     """[(sells id, price, line, tab)]."""
     sys.path.insert(0, str(ROOT / "tools"))
-    from build_heroic_rewards import HEROIC_PRICE, FRONTIER_PRICE
+    from build_heroic_rewards import HEROIC_PRICE
+    # Kyle, 7 Dec 2026: T1 went to item level 75, and "crafting reward should be hard earned and slow": a T1 token is
+    # three and a half heroic pieces, so a full set is about six weeks of contracts at the weekly cap
+    T1_PRICE = {k: int(round(v * 3.5)) for k, v in HEROIC_PRICE.items()}
     from world.vendor_stock import resolve_vendor_item
     vd = json.loads(VENDORS.read_text(encoding="utf-8"))["vendors"]
     fq = next(v for v in vd if v["vendor_id"] == "fq_orgrimmar")
@@ -330,7 +333,7 @@ def shelf():
     toks = json.loads((ROOT / "data/items/set_tokens.json").read_text(encoding="utf-8"))["tokens"]
     for tid, t in sorted(toks.items()):
         tier = t.get("tier", "T0").lower()
-        price = (FRONTIER_PRICE if tier == "t1" else HEROIC_PRICE).get(t["slot"], 20)
+        price = (T1_PRICE if tier == "t1" else HEROIC_PRICE).get(t["slot"], 20)
         rows.append((f"token:{tid}", price, tier, t["armor_type"]))
     return rows
 
