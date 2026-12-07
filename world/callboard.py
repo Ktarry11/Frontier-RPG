@@ -45,12 +45,63 @@ LOCAL_TABS = {"callboard_bloodhoof_approach": (("bounty", "Horn Bounties"),),
               "callboard_bloodhoof": (("bounty", "Horn Bounties"),)}
 BOUNTY_SHOWN = 4
 #: daily repeats where a tab differs from REPEATS
-REPEATS_BY_TAB = {"bounty": 1}
+REPEATS_BY_TAB = {"bounty": 1, "guild": 1}
+
+
+#: THE CRAFTERS' GUILD (Kyle, 7 Dec 2026: "crafting should be on par with raids", "we can have entire crafter paths for
+#: rep too....rather than heroic dungeon grinding", "tokens from crafting. Like crafter commendations", "We can have a
+#: crafter's guild too", and the hubs: Everlook, Booty Bay, the Undercity, Orgrimmar and Aurelion). A guild desk is a
+#: board (npc_id "callboard_guild_<town>") that shows only its own tab: the guild's contracts, which pay Crafter
+#: Commendations instead of marks, up to a week's worth (WEEK_CAP, about what a week of heroics pays in Frontier
+#: Marks), and send rep to whoever's tabard you wear, as a heroic boss does (REP_PER_COMMENDATION). Built by
+#: tools/build_crafters_guild.py into data/quests/callboard_guild.json.
+GUILD_PREFIX = "callboard_guild_"
+GUILD_TABS = (("guild", "Guild Contracts"),)
+GUILD_SHOWN = 5
+COMMENDATION = "crafter_commendation"
+WEEK_DAYS = 7
+WEEK_CAP = 75
+#: a heroic boss pays its dungeon's factions 75 (data/factions/factions.json dungeon_rep per_boss) and one Frontier
+#: Mark a head: a Commendation is the crafter's mark, so it's worth the same to a tabard
+REP_PER_COMMENDATION = 75
+
+
+def is_guild(npc_id):
+    return isinstance(npc_id, str) and npc_id.startswith(GUILD_PREFIX)
 
 
 def tabs_for(npc_id):
-    """The tabs a board shows: the shared five, and its own."""
+    """The tabs a board shows: the shared five, and its own. A guild desk shows only the guild's."""
+    if is_guild(npc_id):
+        return GUILD_TABS
     return tuple(TABS) + tuple(LOCAL_TABS.get(npc_id, ()))
+
+
+def posts_here(npc_id, quest):
+    """Whether this board shows (and takes in) this notice: a guild desk the guild's contracts and nothing else,
+    every other board everything but them."""
+    if not is_board(npc_id) or npc_id == GIVER:
+        return True
+    return (info(quest).get("tab") == "guild") == is_guild(npc_id)
+
+
+def repeats(tab):
+    return REPEATS_BY_TAB.get(tab, REPEATS)
+
+
+def week(on_day=None):
+    return (day() if on_day is None else on_day) // WEEK_DAYS
+
+
+def commendations_this_week(qm, on_day=None):
+    rec = getattr(qm, "commendations_week", None)
+    if isinstance(rec, (list, tuple)) and len(rec) == 2 and int(rec[0]) == week(on_day):
+        return int(rec[1])
+    return 0
+
+
+def commendations_left(qm, on_day=None):
+    return max(0, WEEK_CAP - commendations_this_week(qm, on_day))
 
 
 #: the tabs where you hold one daily at a time and are locked to the one you picked that day
@@ -147,6 +198,13 @@ def today(on_day=None):
         bundles = [q["quest_id"] for q in rows if q["callboard"].get("bundle")]
         if bundles:
             out.add(rng.choice(bundles))
+    guild = _by("guild")
+    grng = random.Random(zlib.crc32(f"guild:{d}".encode("utf-8")))
+    orders = sorted(q["quest_id"] for q in guild if not q["callboard"].get("bundle"))
+    out.update(grng.sample(orders, min(GUILD_SHOWN, len(orders))))
+    commissions = sorted(q["quest_id"] for q in guild if q["callboard"].get("bundle"))
+    if commissions:
+        out.add(grng.choice(commissions))
     bounties = [q["quest_id"] for q in _by("bounty")]
     out.update(random.Random(zlib.crc32(f"bounty:{d}".encode("utf-8"))).sample(bounties,
                                                                                 min(BOUNTY_SHOWN, len(bounties))))
@@ -188,6 +246,9 @@ def why_not(qm, quest):
     if quest.quest_id not in today(d):
         return "That isn't on the board today."
     tab = cb.get("tab")
+    if cb.get("commendations") and commendations_left(qm, d) <= 0:
+        return ("The guild's paid you a full week of Commendations already. Its ledger starts a new week in "
+                f"{WEEK_DAYS - d % WEEK_DAYS} day{'s' if WEEK_DAYS - d % WEEK_DAYS != 1 else ''}.")
     cap = REPEATS_BY_TAB.get(tab, REPEATS)
     if times_today(qm, quest.quest_id, d) >= cap:
         if cap == 1:
@@ -221,6 +282,38 @@ def on_turned_in(qm, quest, player):
         mat = mark(n)
         if mat is not None and hasattr(player, "add_material"):
             player.add_material(mat)
+    c = pay_commendations(qm, int(cb.get("commendations", 0)), player, d)
+    return n or c
+
+
+def pay_commendations(qm, n, player, on_day=None):
+    """Pay a guild contract: Commendations up to the week's cap, and rep to the faction of the tabard the party's
+    leader wears, as a heroic boss pays it. Returns what was paid."""
+    qm.guild_rep = None
+    if n <= 0:
+        return 0
+    d = day() if on_day is None else on_day
+    n = min(n, commendations_left(qm, d))
+    if n <= 0:
+        return 0
+    qm.commendations_week = [week(d), commendations_this_week(qm, d) + n]
+    if player is None:
+        return n
+    from world.gathering_manager import get_gathering_node_manager
+    mat = get_gathering_node_manager().make_material_instance(COMMENDATION)
+    if mat is not None and hasattr(player, "add_material"):
+        mat.quantity = n
+        player.add_material(mat)
+    try:
+        from world.tabards import worn_by
+        fid = worn_by(player)
+        from world.faction_manager import get_faction_manager
+        fm = get_faction_manager()
+        if fid and fid in fm.factions and not fm.factions[fid].secret:
+            gained, _up = fm.award(fid, n * REP_PER_COMMENDATION, reason="guild")
+            qm.guild_rep = (fm.factions[fid].name, gained)
+    except Exception:                                   # noqa: BLE001 - the pay is made whatever the rep does
+        pass
     return n
 
 

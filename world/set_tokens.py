@@ -33,6 +33,15 @@ def token(token_id):
     return data()["tokens"].get(token_id)
 
 
+def token_item(token_id):
+    """A set token as a bag item (the Crafters' Guild sells them), or None."""
+    t = token(token_id)
+    if t is None:
+        return None
+    from entities.loot_item import LootItem
+    return LootItem(token_id, t["name"], "material", t["description"], t.get("icon_id"), rarity="epic")
+
+
 def roll(boss_name, rng=random):
     """The token this boss drops on this kill, as a list of loot-item drop definitions (empty, or
     one). A boss marked guaranteed always drops one; any other rolls the shared chance. Which

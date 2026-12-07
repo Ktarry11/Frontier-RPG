@@ -35,22 +35,9 @@ Where it comes from:
 Trainer recipes: Umbrite smelting, Bolt of Mournweave, Bloodbark Plank, Prospect Umbrite, and 15 gem cuts (a shade
 over the level 60 cuts). Art: Kyle's T1M sheet, tools/slice_mulgore_t1_icons.py, WebP.
 
-## Crafting as a road to raid gear (Kyle, 7 Dec 2026, OPEN)
+## Crafting as a road to raid gear
 
-"crafting should be on par with raids and people don't need to raid to get raid gear if they can craft... some kind
-of 'crafting only' playstyle should be legitimate" and "we can have entire crafter paths for rep too....rather than
-heroic dungeon grinding".
-
-Proposed, waiting on Kyle's three answers before the Horn recipes are built:
-
-1. Crafted epics reach ilvl 75, the raid's. Crafted sets per armour type with 2/4 bonuses; the raid keeps class tier
-   sets, proc trinkets, weapons and keepsakes. (Kyle: sets yes/no?)
-2. A daily craft makes one rare core (the callboard's day); top pieces need cores plus rare open-world materials, so
-   crafters gear at a raider's pace. (Kyle: daily core yes/no?)
-3. Rep through supply contracts and crafted-goods orders on faction callboards, with a soft weekly cap, as an equal
-   road to dungeon rep. Not only the Horn.
-4. The roads feed each other: raiders' disenchanted epics give Eclipse Crystals; crafted epics sell on the AH.
-   (Kyle: raid bonus patterns yes/no?) No bind system exists, so everything trades.
+Built as the Crafters' Guild: docs/crafters_guild.md.
 
 ## Still to build
 

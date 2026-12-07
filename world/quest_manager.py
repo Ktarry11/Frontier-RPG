@@ -42,6 +42,7 @@ class QuestManager:
         self.departure_message = None
         #: callboard dailies done, quest_id -> the market day it was handed in (world/callboard.py)
         self.daily_done = {}
+        self.commendations_week = None    # [week, Commendations paid that week] (world/callboard.WEEK_CAP)
         self._load_quests()
 
     def _load_quests(self):
@@ -208,6 +209,7 @@ class QuestManager:
         if player_level is None and self.viewer is not None:
             player_level = getattr(self.viewer, "level", None)
         from world import callboard as _cb
+        board = npc_id
         npc_id = _cb.giver_key(npc_id)
         result = []
         for quest_id in self.quests_by_giver.get(npc_id, []):
@@ -219,6 +221,8 @@ class QuestManager:
                     continue
                 if getattr(quest, "callboard", None) and _cb.why_not(self, quest):
                     continue        # not on today's board, done today, or one like it already held
+                if getattr(quest, "callboard", None) and not _cb.posts_here(board, quest):
+                    continue        # a guild contract only at a guild desk, and a guild desk shows nothing else
                 result.append(quest)
         return result
 
@@ -236,10 +240,12 @@ class QuestManager:
         complete and are waiting for the player to talk to this NPC to
         collect the reward."""
         from world import callboard as _cb
+        board = npc_id
         npc_id = _cb.giver_key(npc_id)
         return [
             self.quests[qid] for qid in self.quests_by_collector.get(npc_id, [])
             if self.quests[qid].status == QuestStatus.READY_TO_TURN_IN
+            and (not getattr(self.quests[qid], "callboard", None) or _cb.posts_here(board, self.quests[qid]))
         ]
 
     def get_in_progress_dialogue_quests(self, npc_id):
@@ -543,7 +549,12 @@ class QuestManager:
         if getattr(quest, "callboard", None):
             from world import callboard as _cb
             n = _cb.on_turned_in(self, quest, player)
-            if n:
+            if n and _cb.info(quest).get("commendations"):
+                self.marks_message = f"You received {n} Crafter Commendation{'s' if n != 1 else ''}."
+                rep = getattr(self, "guild_rep", None)
+                if rep and rep[1]:
+                    self.marks_message += f" Your tabard earned {rep[1]} reputation with {rep[0]}."
+            elif n:
                 self.marks_message = f"You received {n} Waymark{'s' if n != 1 else ''}."
         if getattr(quest, "recruit", None):
             from world import recruit_quests as RQ
@@ -907,7 +918,8 @@ class QuestManager:
         return {"quest_states": [q.to_dict() for q in self.quests.values()
                                   if q.status != QuestStatus.NOT_STARTED],
                 "journal_sections": {tab: dict(v) for tab, v in getattr(self, "journal_sections", {}).items()},
-                "daily_done": {k: list(v) for k, v in (getattr(self, "daily_done", {}) or {}).items()}}
+                "daily_done": {k: list(v) for k, v in (getattr(self, "daily_done", {}) or {}).items()},
+                "commendations_week": list(getattr(self, "commendations_week", None) or [])}
 
     def load_from_dict(self, data):
         # which zone sections of the journal you opened or closed, per tab (ui/screens/quest_journal_screen.py)
@@ -915,6 +927,8 @@ class QuestManager:
                                  for tab, v in (data.get("journal_sections") or {}).items()}
         self.daily_done = {k: list(v) for k, v in (data.get("daily_done") or {}).items()
                            if isinstance(v, (list, tuple)) and len(v) == 2}
+        cw = data.get("commendations_week")
+        self.commendations_week = list(cw) if isinstance(cw, (list, tuple)) and len(cw) == 2 else None
         for q_state in data.get("quest_states", []):
             quest = self.quests.get(q_state["quest_id"])
             if quest:
