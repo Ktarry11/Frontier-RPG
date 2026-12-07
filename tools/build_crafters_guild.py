@@ -347,7 +347,7 @@ def write_currency():
         im = Image.open(ROOT / src).convert("RGBA")
         r, g, b, a = im.split()
         grey = Image.merge("RGB", (r, g, b)).convert("L")
-        # a stand-in until Kyle's seal lands: the Frontier Mark struck in verdigris brass
+        # only if Kyle's seal (tools/slice_crafters_guild_icons.py) is missing: the Frontier Mark in verdigris brass
         brass = Image.merge("RGB", (grey.point(lambda v: int(v * 0.78)), grey.point(lambda v: min(255, int(v * 1.0) + 6)),
                                     grey.point(lambda v: int(v * 0.72))))
         brass = ImageEnhance.Contrast(brass).enhance(1.12)
