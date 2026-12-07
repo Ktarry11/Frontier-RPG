@@ -92,6 +92,11 @@ PRE_60_BANDS = pre60_bands("cloth", backbone={"cloth_linen", "cloth_wool", "clot
 
 def _pick_material(level: int, rng, heroic: bool = False) -> str:
     pool: dict[str, float] = {}
+    from entities.material_tiers import mulgore_pool
+    mp = mulgore_pool("cloth", level)
+    if mp and not heroic:
+        # Mulgore's T1 (entities/material_tiers.MULGORE_POOLS): the heroic two and Mulgore's own
+        return rng.choices(list(mp), weights=list(mp.values()), k=1)[0]
     if heroic:
         # a heroic monster (world/heroic.py): the level-59 pool plus the two lowest top-tier cloths
         # (entities/material_tiers.HEROIC_TOP)

@@ -18092,6 +18092,536 @@
       "vendor_price": 0,
       "sell_price": 0,
       "icon_id": "eclipse_scrap"
+    },
+    "ore_umbrite": {
+      "name": "Umbrite Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "umbrite",
+      "description": "Near-black violet ore with crimson glints in the veins. It only grows where the eclipse has been longest, and Mulgore's had it for three years."
+    },
+    "bar_umbrite": {
+      "name": "Umbrite Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        320,
+        330,
+        340,
+        350
+      ],
+      "sell_price": 1250,
+      "stack_limit": 20,
+      "icon_id": "umbrite",
+      "description": "Smelted Umbrite, dark as the eclipse and twice as stubborn on the anvil."
+    },
+    "herb_bloodthistle": {
+      "name": "Bloodthistle",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        325,
+        335,
+        345
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "bloodthistle",
+      "description": "A thistle with red sap that grows thickest where the dead have walked."
+    },
+    "herb_nightcap": {
+      "name": "Nightcap",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        318,
+        328,
+        338,
+        348
+      ],
+      "sell_price": 460,
+      "stack_limit": 20,
+      "icon_id": "nightcap",
+      "description": "A pale mushroom that only opens in the eclipse's half-light."
+    },
+    "herb_wraithbloom": {
+      "name": "Wraithbloom",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "wraithbloom",
+      "description": "A grey flower that turns to face anyone who walks past it."
+    },
+    "herb_voidpetal": {
+      "name": "Voidpetal",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        335,
+        345,
+        355
+      ],
+      "sell_price": 900,
+      "stack_limit": 20,
+      "icon_id": "voidpetal",
+      "description": "Rare. Its petals are darker than the shadow it sits in."
+    },
+    "leather_gloamhide": {
+      "name": "Gloamhide",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 560,
+      "stack_limit": 20,
+      "icon_id": "leather_gloamhide",
+      "description": "Dark grey-violet hide with crimson veins, skinned from Mulgore's warped beasts."
+    },
+    "cloth_mournweave": {
+      "name": "Mournweave Cloth",
+      "material_type": "cloth",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 560,
+      "stack_limit": 20,
+      "icon_id": "cloth_mournweave",
+      "description": "Rough dark cloth threaded with dull red, taken from the risen and the warped of Mulgore."
+    },
+    "bolt_mournweave": {
+      "name": "Bolt of Mournweave",
+      "material_type": "bolt",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 1300,
+      "stack_limit": 20,
+      "icon_id": "bolt_mournweave",
+      "description": "Mournweave woven into a tight bolt, ready for tailoring."
+    },
+    "wood_bloodbark": {
+      "name": "Bloodbark Log",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 500,
+      "stack_limit": 20,
+      "icon_id": "bloodbark_tree",
+      "description": "Dark red wood that weeps sap when it's cut, and keeps weeping."
+    },
+    "plank_bloodbark": {
+      "name": "Bloodbark Plank",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 1050,
+      "stack_limit": 20,
+      "icon_id": "plank_bloodbark",
+      "description": "Cut and squared Bloodbark."
+    },
+    "gem_eclipse_garnet": {
+      "name": "Eclipse Garnet",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 3900,
+      "stack_limit": 20,
+      "icon_id": "eclipse_garnet",
+      "description": "Deep red with a dark core, like the sun during the eclipse. Found in Umbrite veins."
+    },
+    "gem_gloam_sapphire": {
+      "name": "Gloam Sapphire",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 3900,
+      "stack_limit": 20,
+      "icon_id": "gloam_sapphire",
+      "description": "Blue going to violet, and lit from somewhere inside. Found in Umbrite veins."
+    },
+    "gem_sunscar_topaz": {
+      "name": "Sunscar Topaz",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ],
+      "sell_price": 3900,
+      "stack_limit": 20,
+      "icon_id": "sunscar_topaz",
+      "description": "Amber gold with a dark scar through it. Found in Umbrite veins."
+    },
+    "gem_bloodmoon_diamond": {
+      "name": "Bloodmoon Diamond",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        335,
+        345,
+        355
+      ],
+      "sell_price": 9000,
+      "stack_limit": 20,
+      "icon_id": "bloodmoon_diamond",
+      "description": "Rare. A clear diamond with a crimson heart that beats very slowly. Found in Umbrite veins."
+    },
+    "umbral_dust": {
+      "name": "Umbral Dust",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "sell_price": 900,
+      "stack_limit": 20,
+      "icon_id": "umbral_dust",
+      "description": "Disenchanted from gear of item level 66 and up. Enchanters use it."
+    },
+    "eclipse_essence": {
+      "name": "Eclipse Essence",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "sell_price": 2200,
+      "stack_limit": 20,
+      "icon_id": "eclipse_essence",
+      "description": "Disenchanted from weapons of item level 66 and up."
+    },
+    "eclipse_shard": {
+      "name": "Eclipse Shard",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "sell_price": 4800,
+      "stack_limit": 20,
+      "icon_id": "eclipse_shard",
+      "description": "Disenchanted from blue gear of item level 66 and up."
+    },
+    "eclipse_crystal": {
+      "name": "Eclipse Crystal",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "sell_price": 16000,
+      "stack_limit": 20,
+      "icon_id": "eclipse_crystal",
+      "description": "Disenchanted from epic gear of item level 66 and up. Rare."
+    },
+    "meat_warped_kodo_flank": {
+      "name": "Warped Kodo Flank",
+      "material_type": "meat",
+      "profession": "cooking",
+      "tier": "endgame",
+      "sell_price": 300,
+      "stack_limit": 20,
+      "icon_id": "meat_warped_kodo_flank",
+      "description": "A heavy flank off one of Mulgore's beasts. Cooked long enough, it's the best meat in Kalimdor, and Kauth won't say how long that is."
+    },
+    "cut_bold_eclipse_garnet": {
+      "name": "Bold Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +13 Strength. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_delicate_eclipse_garnet": {
+      "name": "Delicate Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +13 Agility. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_runed_eclipse_garnet": {
+      "name": "Runed Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +20 Spell Power. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_teardrop_eclipse_garnet": {
+      "name": "Teardrop Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +27 Healing Power. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_bright_eclipse_garnet": {
+      "name": "Bright Eclipse Garnet",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut red gem: +27 Attack Power. Fits a red socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "eclipse_garnet",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_solid_gloam_sapphire": {
+      "name": "Solid Gloam Sapphire",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut blue gem: +13 Stamina. Fits a blue socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "gloam_sapphire",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_sparkling_gloam_sapphire": {
+      "name": "Sparkling Gloam Sapphire",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut blue gem: +13 Spirit. Fits a blue socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "gloam_sapphire",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_lustrous_gloam_sapphire": {
+      "name": "Lustrous Gloam Sapphire",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut blue gem: +5 Mana per 5. Fits a blue socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "gloam_sapphire",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_brilliant_sunscar_topaz": {
+      "name": "Brilliant Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +13 Intellect. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_smooth_sunscar_topaz": {
+      "name": "Smooth Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +13 Critical Strike Rating. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_gleaming_sunscar_topaz": {
+      "name": "Gleaming Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +13 Spell Critical Rating. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_rigid_sunscar_topaz": {
+      "name": "Rigid Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +13 Hit Rating. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_thick_sunscar_topaz": {
+      "name": "Thick Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +17 Defense Rating. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_quick_sunscar_topaz": {
+      "name": "Quick Sunscar Topaz",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut yellow gem: +11 Haste Rating. Fits a yellow socket.",
+      "stack_limit": 20,
+      "sell_price": 5800,
+      "icon_id": "sunscar_topaz",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
+    },
+    "cut_prismatic_bloodmoon_diamond": {
+      "name": "Bloodmoon Diamond",
+      "material_type": "cut_gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "description": "A cut prismatic gem: +4 Stamina, +4 Strength, +4 Agility, +4 Intellect, +4 Spirit. Fits any socket.",
+      "stack_limit": 20,
+      "sell_price": 12000,
+      "icon_id": "bloodmoon_diamond",
+      "skill_range": [
+        322,
+        332,
+        342,
+        352
+      ]
     }
   }
 }
