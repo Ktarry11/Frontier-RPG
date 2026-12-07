@@ -15,7 +15,7 @@ Kyle, 5 Dec 2026, all of which this file is (claude/t1_set_bonuses_DRAFT.md):
   * "anything that resets a CD ... actually targets a skill with a CD" (checked here against data/abilities),
     "Serpent fang should already heal", "Kill bonuses shouldn't be a thing as these are for Dungeons or raids";
   * "For stats it could be pretty standard for specs": T0's per-spec profiles (tools/build_t0_sets.PROFILES);
-  * names approved ("They're good"); item level 68, the T1 raid ladder (docs/backlog_nov17_onwards.md 3a).
+  * names approved ("They're good"); item level 68, the T1 raid ladder (docs/backlog_nov17_onwards.md 3a); 75 since 7 Dec 2026.
 
 No drop source yet: T1 tokens are in data/items/set_tokens.json for the Artifact Keepers, and the raids come later.
 
@@ -37,7 +37,9 @@ sys.path.insert(0, str(ROOT / "tools"))
 OUT = ROOT / "data" / "items" / "gear_sets.json"
 
 SLOTS = ["head", "shoulder", "chest", "hands", "legs", "feet"]
-ITEM_LEVEL, REQUIRED = 68, 60
+#: Kyle, 7 Dec 2026, asked whether the raid or the Horn's 75 should move: "Move it to 75....crafting reward should be
+#: hard earned and slow". T1 is item level 75, level with the Horn's Exalted and the Crafters' Guild's tokens.
+ITEM_LEVEL, REQUIRED = 75, 60
 
 SETS = {
     "Warrior": ("Bastion of the Broken Gate", "Broken Gate"),

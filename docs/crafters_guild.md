@@ -27,8 +27,9 @@ opens.
 * **Rep**: wear a faction's tabard and each Commendation sends 75 rep to that faction, what a heroic boss pays a
   tabard. Crafting is a full road to Exalted, alongside heroics.
 * **The shelf**: every Frontier Quartermaster Heroic line piece at the same price, every T0 set token at a heroic
-  piece's price, every T1 set token at a Frontier epic's price. A full six-piece T1 set is about 330 Commendations,
-  about four and a half weeks of contracts. Tokens redeem at an Artifact Keeper as dropped ones do.
+  piece's price, every T1 set token at three and a half heroic pieces. T1 is item level 75 since 7 Dec 2026 (Kyle: "Move it to
+  75....crafting reward should be hard earned and slow"), so a full six-piece set is about 460 Commendations, about
+  six weeks of contracts at the cap. Tokens redeem at an Artifact Keeper as dropped ones do.
 
 ## Still open
 * **Crafter-only things** (Kyle: "we can have some crafter only stuff"): not on the shelf yet. Ideas: a guild tabard,

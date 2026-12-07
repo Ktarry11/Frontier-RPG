@@ -23,7 +23,7 @@ CONFIGS (party gear and preparation; every config is level 60)
   fresh_full     the same gear, buffs on, the best elixir, food and oil for each role
   h66            rare item level 66 (heroic boss gear), buffs on
   h66_full       the same, with the full consumable loadout
-  t1             epic item level 68 (T1 sets), buffs, consumables and enchants
+  t1             epic item level 75 (T1 sets), buffs, consumables and enchants
   fresh_prepared fresh blues, buffs, consumables, every slot enchanted (the crafting-savvy fresh 60)
   h66_prepared   heroic gear, the same
 
@@ -60,7 +60,7 @@ import sim_viability as V     # noqa: E402
 M.GEAR.setdefault("fresh", ("rare", 0))
 M.GEAR.setdefault("green", ("uncommon", 0))
 M.GEAR.setdefault("h66", ("rare", 6))
-M.GEAR.setdefault("t1", ("epic", 8))
+M.GEAR.setdefault("t1", ("epic", 15))      # T1 is item level 75 since 7 Dec 2026
 
 CONFIGS = {
     # (gear tier, class buffs, consumables, enchants)
