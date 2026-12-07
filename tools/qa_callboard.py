@@ -135,7 +135,9 @@ def _play():
     b = {q.quest_id for q in qm.get_offerable_quests(boards[-1]["npc_id"], 60)}
     if a != b:
         bad.append("two boards show different dailies")
-    today = CB.today()
+    # the Crafters' Guild's contracts are on today's board too, but only a guild desk posts them
+    # (tools/qa_crafters_guild.py)
+    today = {i for i in CB.today() if qm.quests[i].callboard.get("tab") != "guild"}
     zones = {q["callboard"]["zone"] for q in data["quests"] if q["callboard"]["tab"] == "zone"}
     for z in zones:
         mine = [i for i in today if (qm.quests[i].callboard or {}).get("zone") == z]

@@ -1,0 +1,2856 @@
+{
+  "_about": "The Crafters' Guild's contracts (world/callboard.GUILD_*). Built by tools/build_crafters_guild.py; edit that, not this.",
+  "quests": [
+    {
+      "quest_id": "cg_blacksmithing_1",
+      "title": "Blacksmithing for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 1 Frostforged Bracers and 1 Frostforged Crusader Breastplate. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Bracers",
+          "count": 1,
+          "label": "Frostforged Bracers (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Crusader Breastplate",
+          "count": 1,
+          "label": "Frostforged Crusader Breastplate (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "blacksmithing",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_blacksmithing_2",
+      "title": "Stamped and Numbered: Blacksmithing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 2 Arcanite Mace and 1 Elementium Helm. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite Mace",
+          "count": 2,
+          "label": "Arcanite Mace (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Elementium Helm",
+          "count": 1,
+          "label": "Elementium Helm (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "blacksmithing",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_blacksmithing_3",
+      "title": "Wanted at the Guild: Blacksmithing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 2 Frostforged Gauntlets and 1 Stormcrown Gloves. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Gauntlets",
+          "count": 2,
+          "label": "Frostforged Gauntlets (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Stormcrown Gloves",
+          "count": 1,
+          "label": "Stormcrown Gloves (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "blacksmithing",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_blacksmithing_4",
+      "title": "Wanted at the Guild: Blacksmithing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 2 Unbroken Breastplate and 2 Unbroken Pauldrons. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Unbroken Breastplate",
+          "count": 2,
+          "label": "Unbroken Breastplate (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Unbroken Pauldrons",
+          "count": 2,
+          "label": "Unbroken Pauldrons (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "blacksmithing",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_blacksmithing_5",
+      "title": "Stamped and Numbered: Blacksmithing",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 1 Frostforged Helm and 1 Arcanite Girdle. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Helm",
+          "count": 1,
+          "label": "Frostforged Helm (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite Girdle",
+          "count": 1,
+          "label": "Arcanite Girdle (Blacksmithing)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "blacksmithing",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_leatherworking_1",
+      "title": "A Contract in Leatherworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 1 Manticore Hide Leggings and 1 Manticore Hide Tunic. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Manticore Hide Leggings",
+          "count": 1,
+          "label": "Manticore Hide Leggings (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore Hide Tunic",
+          "count": 1,
+          "label": "Manticore Hide Tunic (Leatherworking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "leatherworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_leatherworking_2",
+      "title": "A Guild Order for Leatherworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 2 Manticore-Scale Girdle and 1 Manticore Hide Boots. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Manticore-Scale Girdle",
+          "count": 2,
+          "label": "Manticore-Scale Girdle (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore Hide Boots",
+          "count": 1,
+          "label": "Manticore Hide Boots (Leatherworking)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "leatherworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_leatherworking_3",
+      "title": "A Guild Order for Leatherworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 1 Soulbrand Gloves and 1 Emberscale Spaulders. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Soulbrand Gloves",
+          "count": 1,
+          "label": "Soulbrand Gloves (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Emberscale Spaulders",
+          "count": 1,
+          "label": "Emberscale Spaulders (Leatherworking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "leatherworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_leatherworking_4",
+      "title": "Wanted at the Guild: Leatherworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 2 Manticore-Scale Legguards and 1 Manticore Wildstalker Jerkin. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Manticore-Scale Legguards",
+          "count": 2,
+          "label": "Manticore-Scale Legguards (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore Wildstalker Jerkin",
+          "count": 1,
+          "label": "Manticore Wildstalker Jerkin (Leatherworking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "leatherworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_leatherworking_5",
+      "title": "Stamped and Numbered: Leatherworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 1 Evergrove Tunic and 1 Manticore-Scale Sabatons. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Evergrove Tunic",
+          "count": 1,
+          "label": "Evergrove Tunic (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore-Scale Sabatons",
+          "count": 1,
+          "label": "Manticore-Scale Sabatons (Leatherworking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "leatherworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_tailoring_1",
+      "title": "Stamped and Numbered: Tailoring",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 1 Dreamsilk Cuffs and 2 Umbral Shadoweave Mantle. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Cuffs",
+          "count": 1,
+          "label": "Dreamsilk Cuffs (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Umbral Shadoweave Mantle",
+          "count": 2,
+          "label": "Umbral Shadoweave Mantle (Tailoring)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "tailoring",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_tailoring_2",
+      "title": "A Contract in Tailoring",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 1 Imperial Silk Sash and 1 Dreamsilk Mantle. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Imperial Silk Sash",
+          "count": 1,
+          "label": "Imperial Silk Sash (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Mantle",
+          "count": 1,
+          "label": "Dreamsilk Mantle (Tailoring)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "tailoring",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_tailoring_3",
+      "title": "Stamped and Numbered: Tailoring",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 2 Dreamsilk Robe and 5 Bolt of Chronoweave. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Robe",
+          "count": 2,
+          "label": "Dreamsilk Robe (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:bolt_chronoweave",
+          "count": 5,
+          "label": "Bolt of Chronoweave (Tailoring)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "tailoring",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_tailoring_4",
+      "title": "Wanted at the Guild: Tailoring",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 2 Dreamsilk Slippers and 2 Windwool Mantle. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Slippers",
+          "count": 2,
+          "label": "Dreamsilk Slippers (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Windwool Mantle",
+          "count": 2,
+          "label": "Windwool Mantle (Tailoring)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "tailoring",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_tailoring_5",
+      "title": "Wanted at the Guild: Tailoring",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 1 Voidweave Robe and 2 Dreamsilk Cuffs. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Voidweave Robe",
+          "count": 1,
+          "label": "Voidweave Robe (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Cuffs",
+          "count": 2,
+          "label": "Dreamsilk Cuffs (Tailoring)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "tailoring",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_alchemy_1",
+      "title": "A Contract in Alchemy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 5 Supreme Draught of Calm and 5 Flask of Distilled Might. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:alch_x16_calm_60",
+          "count": 5,
+          "label": "Supreme Draught of Calm (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:spc_flask_distilled_might",
+          "count": 5,
+          "label": "Flask of Distilled Might (Alchemy)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "alchemy",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_alchemy_2",
+      "title": "A Guild Order for Alchemy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 4 Transmute: Elementium and 6 Flask of Distilled Wisdom. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:bar_elementium",
+          "count": 4,
+          "label": "Transmute: Elementium (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:flask_x16_wisdom",
+          "count": 6,
+          "label": "Flask of Distilled Wisdom (Alchemy)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "alchemy",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_alchemy_3",
+      "title": "A Guild Order for Alchemy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 4 Greater Panacea and 4 Lotus-Heart Healing Potion. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:spc_cure_greater_panacea",
+          "count": 4,
+          "label": "Greater Panacea (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:healing_potion_lotus_heart",
+          "count": 4,
+          "label": "Lotus-Heart Healing Potion (Alchemy)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "alchemy",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_alchemy_4",
+      "title": "A Guild Order for Alchemy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 5 Supreme Draught of Calm and 4 Flask of the Wilds. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:alch_x16_calm_60",
+          "count": 5,
+          "label": "Supreme Draught of Calm (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:flask_x16_wilds",
+          "count": 4,
+          "label": "Flask of the Wilds (Alchemy)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "alchemy",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_alchemy_5",
+      "title": "Alchemy for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 5 Flask of the Wilds and 5 Supreme Tonic of Clarity. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:flask_x16_wilds",
+          "count": 5,
+          "label": "Flask of the Wilds (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:alch_x16_clarity_60",
+          "count": 5,
+          "label": "Supreme Tonic of Clarity (Alchemy)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "alchemy",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_engineering_1",
+      "title": "A Guild Order for Engineering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 3 Arcanite Round and 1 Arcanite-Lensed Lenses. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:shot_arcanite",
+          "count": 3,
+          "label": "Arcanite Round (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite-Lensed Lenses",
+          "count": 1,
+          "label": "Arcanite-Lensed Lenses (Engineering)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "engineering",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_engineering_2",
+      "title": "A Contract in Engineering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 2 Arcanite Longrifle and 3 Gnomish Overclocker. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite Longrifle",
+          "count": 2,
+          "label": "Arcanite Longrifle (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:spc_gadget_overclock",
+          "count": 3,
+          "label": "Gnomish Overclocker (Engineering)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "engineering",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_engineering_3",
+      "title": "Engineering for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 2 Frostforged Rifle and 2 Arcanite-Lensed Lenses. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Rifle",
+          "count": 2,
+          "label": "Frostforged Rifle (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite-Lensed Lenses",
+          "count": 2,
+          "label": "Arcanite-Lensed Lenses (Engineering)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "engineering",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_engineering_4",
+      "title": "A Guild Order for Engineering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 2 Arcanite Longrifle and 2 Frostforged Spellsight Goggles. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite Longrifle",
+          "count": 2,
+          "label": "Arcanite Longrifle (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Spellsight Goggles",
+          "count": 2,
+          "label": "Frostforged Spellsight Goggles (Engineering)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "engineering",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_engineering_5",
+      "title": "A Guild Order for Engineering",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 1 Frostforged Scout Goggles and 5 Goblin Demolition Charge. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Frostforged Scout Goggles",
+          "count": 1,
+          "label": "Frostforged Scout Goggles (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:spc_bomb_goblin_demolition",
+          "count": 5,
+          "label": "Goblin Demolition Charge (Engineering)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "engineering",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_woodworking_1",
+      "title": "Wanted at the Guild: Woodworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 1 Starleaf Staff and 2 Stormoak Stalker's Staff. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Starleaf Staff",
+          "count": 1,
+          "label": "Starleaf Staff (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Stormoak Stalker's Staff",
+          "count": 2,
+          "label": "Stormoak Stalker's Staff (Woodworking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "woodworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_woodworking_2",
+      "title": "Stamped and Numbered: Woodworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 3 Starleaf Bolts (5) and 1 Elderwood Spellstaff. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:starleaf_bolts",
+          "count": 3,
+          "label": "Starleaf Bolts (5) (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Elderwood Spellstaff",
+          "count": 1,
+          "label": "Elderwood Spellstaff (Woodworking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "woodworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_woodworking_3",
+      "title": "A Guild Order for Woodworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 2 Stormoak Wand and 2 Voidwood Staff. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Stormoak Wand",
+          "count": 2,
+          "label": "Stormoak Wand (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Voidwood Staff",
+          "count": 2,
+          "label": "Voidwood Staff (Woodworking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "woodworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_woodworking_4",
+      "title": "Wanted at the Guild: Woodworking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 5 Starleaf Arrows (5) and 2 Voidwood Totem. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:starleaf_arrows",
+          "count": 5,
+          "label": "Starleaf Arrows (5) (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Voidwood Totem",
+          "count": 2,
+          "label": "Voidwood Totem (Woodworking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "woodworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_woodworking_5",
+      "title": "Woodworking for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 2 Voidwood Totem and 2 Elderwood Warstaff. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Voidwood Totem",
+          "count": 2,
+          "label": "Voidwood Totem (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Elderwood Warstaff",
+          "count": 2,
+          "label": "Elderwood Warstaff (Woodworking)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "woodworking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_jewelcrafting_1",
+      "title": "A Guild Order for Jewelcrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 6 Solid Gloam Sapphire and 3 Bright Eclipse Garnet. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cut_solid_gloam_sapphire",
+          "count": 6,
+          "label": "Solid Gloam Sapphire (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cut_bright_eclipse_garnet",
+          "count": 3,
+          "label": "Bright Eclipse Garnet (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "jewelcrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_jewelcrafting_2",
+      "title": "Stamped and Numbered: Jewelcrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 6 Lustrous Gloam Sapphire and 2 Large Opal Loop. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cut_lustrous_gloam_sapphire",
+          "count": 6,
+          "label": "Lustrous Gloam Sapphire (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Large Opal Loop",
+          "count": 2,
+          "label": "Large Opal Loop (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "jewelcrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_jewelcrafting_3",
+      "title": "Wanted at the Guild: Jewelcrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 3 Brilliant Sunscar Topaz and 4 Solid Gloam Sapphire. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cut_brilliant_sunscar_topaz",
+          "count": 3,
+          "label": "Brilliant Sunscar Topaz (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cut_solid_gloam_sapphire",
+          "count": 4,
+          "label": "Solid Gloam Sapphire (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "jewelcrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_jewelcrafting_4",
+      "title": "A Guild Order for Jewelcrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 4 Delicate Eclipse Garnet and 3 Elementium Prism. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cut_delicate_eclipse_garnet",
+          "count": 4,
+          "label": "Delicate Eclipse Garnet (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cut_prismatic_elementium_prism",
+          "count": 3,
+          "label": "Elementium Prism (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "jewelcrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_jewelcrafting_5",
+      "title": "A Guild Order for Jewelcrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 1 Masterwork Signet of Oaths and 6 Flawless Waking Stone. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Masterwork Signet of Oaths",
+          "count": 1,
+          "label": "Masterwork Signet of Oaths (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:jewe_x29_waking_58",
+          "count": 6,
+          "label": "Flawless Waking Stone (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "jewelcrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_enchanting_1",
+      "title": "Wanted at the Guild: Enchanting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 5 Enchant 2H Weapon: Major Spirit and 6 Enchant Gloves: Major Agility. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_2h_major_spirit",
+          "count": 5,
+          "label": "Enchant 2H Weapon: Major Spirit (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_gloves_major_agility",
+          "count": 6,
+          "label": "Enchant Gloves: Major Agility (Enchanting)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "enchanting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_enchanting_2",
+      "title": "Enchanting for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 5 Enchant Weapon: Major Agility and 3 Enchant Shield: Major Intellect. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_weapon_major_agility",
+          "count": 5,
+          "label": "Enchant Weapon: Major Agility (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_shield_major_intellect",
+          "count": 3,
+          "label": "Enchant Shield: Major Intellect (Enchanting)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "enchanting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_enchanting_3",
+      "title": "Wanted at the Guild: Enchanting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 4 Enchant Shield: Major Blocking and 4 Enchant Weapon: Major Agility. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_shield_major_blocking",
+          "count": 4,
+          "label": "Enchant Shield: Major Blocking (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_weapon_major_agility",
+          "count": 4,
+          "label": "Enchant Weapon: Major Agility (Enchanting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "enchanting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_enchanting_4",
+      "title": "Stamped and Numbered: Enchanting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 6 Enchant Shield: Major Intellect and 3 Enchant 2H Weapon: Major Strength. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_shield_major_intellect",
+          "count": 6,
+          "label": "Enchant Shield: Major Intellect (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_2h_major_strength",
+          "count": 3,
+          "label": "Enchant 2H Weapon: Major Strength (Enchanting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "enchanting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_enchanting_5",
+      "title": "Wanted at the Guild: Enchanting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 6 Enchant 2H Weapon: Major Agility and 6 Enchant Shield: Major Blocking. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_2h_major_agility",
+          "count": 6,
+          "label": "Enchant 2H Weapon: Major Agility (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_shield_major_blocking",
+          "count": 6,
+          "label": "Enchant Shield: Major Blocking (Enchanting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "enchanting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_runecrafting_1",
+      "title": "A Contract in Runecrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 5 Greater Rune of the Steadfast and 6 Greater Rune of Reaping. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:rune_steadfast_3",
+          "count": 5,
+          "label": "Greater Rune of the Steadfast (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_reaping_3",
+          "count": 6,
+          "label": "Greater Rune of Reaping (Runecrafting)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "runecrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_runecrafting_2",
+      "title": "Wanted at the Guild: Runecrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 5 Greater Rune of the Halo and 5 Greater Rune of Piercing. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:rune_radiance_3",
+          "count": 5,
+          "label": "Greater Rune of the Halo (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_piercing_3",
+          "count": 5,
+          "label": "Greater Rune of Piercing (Runecrafting)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "runecrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_runecrafting_3",
+      "title": "Wanted at the Guild: Runecrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 4 Greater Rune of Reaping and 3 Greater Rune of the Halo. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:rune_reaping_3",
+          "count": 4,
+          "label": "Greater Rune of Reaping (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_radiance_3",
+          "count": 3,
+          "label": "Greater Rune of the Halo (Runecrafting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "runecrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_runecrafting_4",
+      "title": "A Contract in Runecrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 6 Greater Rune of the Halo and 4 Greater Rune of Piercing. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:rune_radiance_3",
+          "count": 6,
+          "label": "Greater Rune of the Halo (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_piercing_3",
+          "count": 4,
+          "label": "Greater Rune of Piercing (Runecrafting)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "runecrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_runecrafting_5",
+      "title": "Wanted at the Guild: Runecrafting",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 6 Greater Rune of Focus and 5 Greater Rune of Overload. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:rune_focus_3",
+          "count": 6,
+          "label": "Greater Rune of Focus (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_overload_3",
+          "count": 5,
+          "label": "Greater Rune of Overload (Runecrafting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "runecrafting",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_cooking_1",
+      "title": "Stamped and Numbered: Cooking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 6 Old Guard's Feast and 4 Grand Omelette. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_old_guard_s_feast",
+          "count": 6,
+          "label": "Old Guard's Feast (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_x16_omelette_59",
+          "count": 4,
+          "label": "Grand Omelette (Cooking)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "cooking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_cooking_2",
+      "title": "A Guild Order for Cooking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 5 Old Guard's Feast and 3 Charred Lightning Eel. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_old_guard_s_feast",
+          "count": 5,
+          "label": "Old Guard's Feast (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_charred_lightning_eel",
+          "count": 3,
+          "label": "Charred Lightning Eel (Cooking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "cooking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_cooking_3",
+      "title": "Cooking for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 3 Grand Fisher's Pie and 3 Charred Lightning Eel. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_x16_pie_59",
+          "count": 3,
+          "label": "Grand Fisher's Pie (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_charred_lightning_eel",
+          "count": 3,
+          "label": "Charred Lightning Eel (Cooking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "cooking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_cooking_4",
+      "title": "Cooking for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 5 Icecap Tea and 4 Grand Mead. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_tea_59",
+          "count": 5,
+          "label": "Icecap Tea (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_mead_59",
+          "count": 4,
+          "label": "Grand Mead (Cooking)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "cooking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_cooking_5",
+      "title": "A Contract in Cooking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 4 Grand Fisher's Pie and 4 Grand Mead. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_x16_pie_59",
+          "count": 4,
+          "label": "Grand Fisher's Pie (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_mead_59",
+          "count": 4,
+          "label": "Grand Mead (Cooking)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "order",
+        "trade": "cooking",
+        "commendations": 4
+      }
+    },
+    {
+      "quest_id": "cg_gather_1",
+      "title": "Raw Goods for the Guild",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 9 Sunthread Cloth and 11 Bloodbark Log. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cloth_sunthread",
+          "count": 9,
+          "label": "Sunthread Cloth (Cloth)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_bloodbark",
+          "count": 11,
+          "label": "Bloodbark Log (Woodcutting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_2",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 14 Frostforged Silver Ore and 8 Icecap. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:ore_frostforged_silver",
+          "count": 14,
+          "label": "Frostforged Silver Ore (Mining)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_icecap",
+          "count": 8,
+          "label": "Icecap (Herbalism)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_3",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 8 Bloodbark Log and 9 Voidweave Cloth. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_bloodbark",
+          "count": 8,
+          "label": "Bloodbark Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cloth_voidweave",
+          "count": 9,
+          "label": "Voidweave Cloth (Cloth)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_4",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 10 Frostscale Leather and 13 Voidweave Cloth. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:leather_frostscale",
+          "count": 10,
+          "label": "Frostscale Leather (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cloth_voidweave",
+          "count": 13,
+          "label": "Voidweave Cloth (Cloth)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_5",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 13 Nightcap and 12 Bloodtanned Leather. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:herb_nightcap",
+          "count": 13,
+          "label": "Nightcap (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_bloodtanned",
+          "count": 12,
+          "label": "Bloodtanned Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_6",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 13 Bloodbark Log and 11 Netherdrake Leather. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_bloodbark",
+          "count": 13,
+          "label": "Bloodbark Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_netherdrake",
+          "count": 11,
+          "label": "Netherdrake Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_7",
+      "title": "Off the Land for the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 12 Bloodbark Log and 9 Duskfang Leather. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_bloodbark",
+          "count": 12,
+          "label": "Bloodbark Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_duskfang",
+          "count": 9,
+          "label": "Duskfang Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_8",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 13 Umbrite Ore and 12 Elementium Ore. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:ore_umbrite",
+          "count": 13,
+          "label": "Umbrite Ore (Mining)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_elementium",
+          "count": 12,
+          "label": "Elementium Ore (Mining)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_9",
+      "title": "The Guild's Storeroom Is Short",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 9 Voidwood Log and 12 Wraithbloom. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_voidwood_tree",
+          "count": 9,
+          "label": "Voidwood Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_wraithbloom",
+          "count": 12,
+          "label": "Wraithbloom (Herbalism)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_10",
+      "title": "Raw Goods for the Guild",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Crafters' Guild has stamped this one twice, which means somebody important wants it: 9 Starweave Cloth and 12 Wraithbloom. It's level sixty work, and the guild won't take anything less than right. Hand the lot in at any guild desk. The guild pays in Commendations, and it keeps an honest ledger. Wear a tabard and the guild sends word of your work to its people too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cloth_starweave",
+          "count": 9,
+          "label": "Starweave Cloth (Cloth)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_wraithbloom",
+          "count": 12,
+          "label": "Wraithbloom (Herbalism)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_11",
+      "title": "The Guild's Storeroom Is Short",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 9 Sunheart Stump and 9 Bloodbark Log. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_sunheart_stump",
+          "count": 9,
+          "label": "Sunheart Stump (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_bloodbark",
+          "count": 9,
+          "label": "Bloodbark Log (Woodcutting)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_12",
+      "title": "The Guild's Storeroom Is Short",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 14 Felcloth and 9 Netherdrake Leather. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cloth_felcloth",
+          "count": 14,
+          "label": "Felcloth (Cloth)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_netherdrake",
+          "count": 9,
+          "label": "Netherdrake Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_13",
+      "title": "Stock for the Workshops",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This order came in from the guild's other halls, and it's been waiting a day already: 9 Frostscale Leather and 13 Manticore Leather. Nobody asks how you came by it, only that it's sound. Bring it to any guild desk. The Commendations are counted out on the spot. A tabard on your back means the guild puts in a good word with its faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:leather_frostscale",
+          "count": 9,
+          "label": "Frostscale Leather (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_manticore",
+          "count": 13,
+          "label": "Manticore Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Any guild desk will take this one. It comes out of your bags when you hand it in, so don't wear what you mean to deliver.",
+      "turn_in_text": "It's good work, and the halls will put it to use by tonight. Your Commendations are under the desk.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_14",
+      "title": "The Guild's Storeroom Is Short",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A clerk's neat hand lists exactly what the halls need: 14 Icecap and 10 Voidweave Cloth. The guild's workshops have run short, and the orders keep coming in. Any guild desk will take it. You'll be paid in Commendations the moment it's counted. If you're wearing a tabard, the guild makes sure its faction hears who did the work.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:herb_icecap",
+          "count": 14,
+          "label": "Icecap (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cloth_voidweave",
+          "count": 10,
+          "label": "Voidweave Cloth (Cloth)"
+        }
+      ],
+      "accept_text": "Make it or gather it, then bring it to any guild desk. The desk takes it out of your bags when you hand it in, so keep anything you're wearing well clear of it.",
+      "turn_in_text": "That's all of it, and the guild's clerk can't find a fault in it. Your Commendations are stamped and waiting.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_gather_15",
+      "title": "The Guild's Storeroom Is Short",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The guild's ledger shows a gap, and this notice is how it plans to fill it: 12 Dreamwillow Log and 11 Manticore Leather. It's the kind of work the halls trust only to a crafter who knows the trade. Any guild desk will take it in. The pay is Commendations, and the guild has never been late with them. Wear a tabard and its faction gets told about you too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_dreamwillow",
+          "count": 12,
+          "label": "Dreamwillow Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_manticore",
+          "count": 11,
+          "label": "Manticore Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Take your time with it, because the guild only pays for sound work. Any guild desk will count it in.",
+      "turn_in_text": "The guild's ledger is square again, and that's down to you. Here are your Commendations, counted twice.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "gather",
+        "trade": null,
+        "commendations": 3
+      }
+    },
+    {
+      "quest_id": "cg_commission_1",
+      "title": "A Commission from the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The halls have pooled their orders into one big contract: 6 Supreme Tonic of Clarity, 4 Greater Rune of the Pack, 10 Manticore Leather and 12 Sylvanite Ore. It's a week's worth of shortages, and the guild would rather one good crafter filled it than ten careless ones. Bring the whole bundle to any guild desk. The pay is the best on the board. Your tabard's faction will hear about it too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:alch_x16_clarity_60",
+          "count": 6,
+          "label": "Supreme Tonic of Clarity (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_pack_3",
+          "count": 4,
+          "label": "Greater Rune of the Pack (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_manticore",
+          "count": 10,
+          "label": "Manticore Leather (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_sylvanite",
+          "count": 12,
+          "label": "Sylvanite Ore (Mining)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_2",
+      "title": "A Guild Commission",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 2 Astral Sentinel's Breastplate, 1 Arcanite-Lensed Lenses, 8 Sunheart Stump and 14 Sylvanite Ore. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Astral Sentinel's Breastplate",
+          "count": 2,
+          "label": "Astral Sentinel's Breastplate (Blacksmithing)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Arcanite-Lensed Lenses",
+          "count": 1,
+          "label": "Arcanite-Lensed Lenses (Engineering)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_sunheart_stump",
+          "count": 8,
+          "label": "Sunheart Stump (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_sylvanite",
+          "count": 14,
+          "label": "Sylvanite Ore (Mining)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_3",
+      "title": "The Guildmaster's Order",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 6 Enchant Boots: Major Spirit, 2 Voidweave Robe, 12 Bloodtanned Leather and 12 Elementium Ore. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_boots_major_spirit",
+          "count": 6,
+          "label": "Enchant Boots: Major Spirit (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Voidweave Robe",
+          "count": 2,
+          "label": "Voidweave Robe (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_bloodtanned",
+          "count": 12,
+          "label": "Bloodtanned Leather (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_elementium",
+          "count": 12,
+          "label": "Elementium Ore (Mining)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_4",
+      "title": "The Big Contract",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The halls have pooled their orders into one big contract: 3 Lotus-Heart Healing Potion, 6 Grand Mead, 9 Gloamhide and 13 Nightcap. It's a week's worth of shortages, and the guild would rather one good crafter filled it than ten careless ones. Bring the whole bundle to any guild desk. The pay is the best on the board. Your tabard's faction will hear about it too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:healing_potion_lotus_heart",
+          "count": 3,
+          "label": "Lotus-Heart Healing Potion (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_mead_59",
+          "count": 6,
+          "label": "Grand Mead (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_gloamhide",
+          "count": 9,
+          "label": "Gloamhide (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_nightcap",
+          "count": 13,
+          "label": "Nightcap (Herbalism)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_5",
+      "title": "A Commission from the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 5 Starleaf Ironbound Shaft, 5 Enchant Cloak: Major Agility, 9 Icecap and 11 Duskfang Leather. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:stick_ironbound",
+          "count": 5,
+          "label": "Starleaf Ironbound Shaft (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:enchant_cloak_major_agility",
+          "count": 5,
+          "label": "Enchant Cloak: Major Agility (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_icecap",
+          "count": 9,
+          "label": "Icecap (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_duskfang",
+          "count": 11,
+          "label": "Duskfang Leather (Skinning)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_6",
+      "title": "A Guild Commission",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The halls have pooled their orders into one big contract: 2 Dreamsilk Robe, 3 Flask of the Wilds, 12 Gloamhide and 12 Nightcap. It's a week's worth of shortages, and the guild would rather one good crafter filled it than ten careless ones. Bring the whole bundle to any guild desk. The pay is the best on the board. Your tabard's faction will hear about it too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Robe",
+          "count": 2,
+          "label": "Dreamsilk Robe (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:flask_x16_wilds",
+          "count": 3,
+          "label": "Flask of the Wilds (Alchemy)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_gloamhide",
+          "count": 12,
+          "label": "Gloamhide (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_nightcap",
+          "count": 12,
+          "label": "Nightcap (Herbalism)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_7",
+      "title": "A Commission from the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 1 Manticore Hide Leggings, 1 Bloodhorn Cloak, 8 Nightcap and 8 Wraithbloom. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Manticore Hide Leggings",
+          "count": 1,
+          "label": "Manticore Hide Leggings (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Bloodhorn Cloak",
+          "count": 1,
+          "label": "Bloodhorn Cloak (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_nightcap",
+          "count": 8,
+          "label": "Nightcap (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_wraithbloom",
+          "count": 8,
+          "label": "Wraithbloom (Herbalism)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_8",
+      "title": "The Big Contract",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 6 Grand Mead, 1 Manticore-Scale Girdle, 11 Ebonthorn Stump and 10 Felcloth. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:drink_cooked_x16_mead_59",
+          "count": 6,
+          "label": "Grand Mead (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore-Scale Girdle",
+          "count": 1,
+          "label": "Manticore-Scale Girdle (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_ebonthorn_stump",
+          "count": 11,
+          "label": "Ebonthorn Stump (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cloth_felcloth",
+          "count": 10,
+          "label": "Felcloth (Cloth)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_9",
+      "title": "The Big Contract",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The halls have pooled their orders into one big contract: 6 Grand Omelette, 2 Dreamsilk Gloves, 10 Umbrite Ore and 10 Wraithbloom. It's a week's worth of shortages, and the guild would rather one good crafter filled it than ten careless ones. Bring the whole bundle to any guild desk. The pay is the best on the board. Your tabard's faction will hear about it too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:meal_cooked_x16_omelette_59",
+          "count": 6,
+          "label": "Grand Omelette (Cooking)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Dreamsilk Gloves",
+          "count": 2,
+          "label": "Dreamsilk Gloves (Tailoring)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_umbrite",
+          "count": 10,
+          "label": "Umbrite Ore (Mining)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_wraithbloom",
+          "count": 10,
+          "label": "Wraithbloom (Herbalism)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_10",
+      "title": "A Commission from the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The halls have pooled their orders into one big contract: 3 Starleaf Bolts (5), 3 Greater Rune of Second Wind, 9 Nightcap and 12 Voidweave Cloth. It's a week's worth of shortages, and the guild would rather one good crafter filled it than ten careless ones. Bring the whole bundle to any guild desk. The pay is the best on the board. Your tabard's faction will hear about it too.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:starleaf_bolts",
+          "count": 3,
+          "label": "Starleaf Bolts (5) (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:rune_second_wind_3",
+          "count": 3,
+          "label": "Greater Rune of Second Wind (Runecrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_nightcap",
+          "count": 9,
+          "label": "Nightcap (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cloth_voidweave",
+          "count": 12,
+          "label": "Voidweave Cloth (Cloth)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_11",
+      "title": "A Commission from the Halls",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 6 Runed Eclipse Garnet, 3 Starleaf Arrows (5), 8 Stormoak Log and 12 Icecap. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cut_runed_eclipse_garnet",
+          "count": 6,
+          "label": "Runed Eclipse Garnet (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "con:starleaf_arrows",
+          "count": 3,
+          "label": "Starleaf Arrows (5) (Woodworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_stormoak_tree",
+          "count": 8,
+          "label": "Stormoak Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_icecap",
+          "count": 12,
+          "label": "Icecap (Herbalism)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    },
+    {
+      "quest_id": "cg_commission_12",
+      "title": "The Guildmaster's Order",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "everlook",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A long commission with the guildmaster's own seal at the bottom: 6 Enchant Cloak: Major Agility, 1 Manticore-Scale Bracers, 13 Stormoak Log and 9 Frostscale Leather. Some of it's off the land and some of it's off a workbench, and the guild needs every piece. It goes in whole or not at all, at any guild desk. The Commendations on this one are well over the usual. A tabard sends word of it to that faction as well.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:enchant_cloak_major_agility",
+          "count": 6,
+          "label": "Enchant Cloak: Major Agility (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Manticore-Scale Bracers",
+          "count": 1,
+          "label": "Manticore-Scale Bracers (Leatherworking)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_stormoak_tree",
+          "count": 13,
+          "label": "Stormoak Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_frostscale",
+          "count": 9,
+          "label": "Frostscale Leather (Skinning)"
+        }
+      ],
+      "accept_text": "It's a big one, so it goes in whole or not at all. Any guild desk will take the bundle, and the desk takes it out of your bags when you do.",
+      "turn_in_text": "That's the whole commission, and it's right down to the last piece. The guildmaster will want to know your name. Your Commendations are waiting, and there are a lot of them.",
+      "repeatable": true,
+      "reward_gold": 48000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "guild",
+        "band": "commission",
+        "trade": null,
+        "commendations": 10,
+        "bundle": "commission"
+      }
+    }
+  ]
+}
