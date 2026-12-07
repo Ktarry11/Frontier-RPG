@@ -71,6 +71,12 @@ def lays_eggs(name):
 
 
 def _pick(level, rng, bands=None):
+    if bands is None:
+        # Mulgore's T1 (entities/material_tiers.MULGORE_POOLS): its beasts give the Warped Kodo Flank
+        from entities.material_tiers import mulgore_pool
+        mp = mulgore_pool("meat", level)
+        if mp:
+            return rng.choices(list(mp), weights=list(mp.values()), k=1)[0]
     pool = {}
     for lo, hi, weights in (bands or BANDS):
         if lo <= level <= hi:

@@ -424,6 +424,38 @@
       "tier": 51,
       "ore": "ore_dark_iron",
       "skill": 230
+    },
+    "gem_eclipse_garnet": {
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "ore": "ore_umbrite",
+      "skill": 322
+    },
+    "gem_gloam_sapphire": {
+      "color": "blue",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "ore": "ore_umbrite",
+      "skill": 322
+    },
+    "gem_sunscar_topaz": {
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "ore": "ore_umbrite",
+      "skill": 322
+    },
+    "gem_bloodmoon_diamond": {
+      "color": "prismatic",
+      "quality": "rare",
+      "level": 60,
+      "tier": 71,
+      "ore": "ore_umbrite",
+      "skill": 322
     }
   },
   "cut_gems": {
@@ -4026,6 +4058,190 @@
       },
       "raw": "gem_prismatic_shard",
       "cut": "Flawless Prismatic"
+    },
+    "cut_bold_eclipse_garnet": {
+      "name": "Bold Eclipse Garnet",
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "strength": 13
+      },
+      "raw": "gem_eclipse_garnet",
+      "cut": "Bold"
+    },
+    "cut_delicate_eclipse_garnet": {
+      "name": "Delicate Eclipse Garnet",
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "agility": 13
+      },
+      "raw": "gem_eclipse_garnet",
+      "cut": "Delicate"
+    },
+    "cut_runed_eclipse_garnet": {
+      "name": "Runed Eclipse Garnet",
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "spell_power": 20
+      },
+      "raw": "gem_eclipse_garnet",
+      "cut": "Runed"
+    },
+    "cut_teardrop_eclipse_garnet": {
+      "name": "Teardrop Eclipse Garnet",
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "healing_power": 27
+      },
+      "raw": "gem_eclipse_garnet",
+      "cut": "Teardrop"
+    },
+    "cut_bright_eclipse_garnet": {
+      "name": "Bright Eclipse Garnet",
+      "color": "red",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "attack_power": 27
+      },
+      "raw": "gem_eclipse_garnet",
+      "cut": "Bright"
+    },
+    "cut_solid_gloam_sapphire": {
+      "name": "Solid Gloam Sapphire",
+      "color": "blue",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "stamina": 13
+      },
+      "raw": "gem_gloam_sapphire",
+      "cut": "Solid"
+    },
+    "cut_sparkling_gloam_sapphire": {
+      "name": "Sparkling Gloam Sapphire",
+      "color": "blue",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "spirit": 13
+      },
+      "raw": "gem_gloam_sapphire",
+      "cut": "Sparkling"
+    },
+    "cut_lustrous_gloam_sapphire": {
+      "name": "Lustrous Gloam Sapphire",
+      "color": "blue",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "mp5": 5
+      },
+      "raw": "gem_gloam_sapphire",
+      "cut": "Lustrous"
+    },
+    "cut_brilliant_sunscar_topaz": {
+      "name": "Brilliant Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "intellect": 13
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Brilliant"
+    },
+    "cut_smooth_sunscar_topaz": {
+      "name": "Smooth Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "crit_chance_physical": 13
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Smooth"
+    },
+    "cut_gleaming_sunscar_topaz": {
+      "name": "Gleaming Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "crit_chance_spell": 13
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Gleaming"
+    },
+    "cut_rigid_sunscar_topaz": {
+      "name": "Rigid Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "hit_rating": 13
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Rigid"
+    },
+    "cut_thick_sunscar_topaz": {
+      "name": "Thick Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "defense_rating": 17
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Thick"
+    },
+    "cut_quick_sunscar_topaz": {
+      "name": "Quick Sunscar Topaz",
+      "color": "yellow",
+      "quality": "uncommon",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "haste": 11
+      },
+      "raw": "gem_sunscar_topaz",
+      "cut": "Quick"
+    },
+    "cut_prismatic_bloodmoon_diamond": {
+      "name": "Bloodmoon Diamond",
+      "color": "prismatic",
+      "quality": "rare",
+      "level": 60,
+      "tier": 71,
+      "stats": {
+        "stamina": 4,
+        "strength": 4,
+        "agility": 4,
+        "intellect": 4,
+        "spirit": 4
+      },
+      "raw": "gem_bloodmoon_diamond",
+      "cut": "Prismatic"
     }
   },
   "meta_gems": {
