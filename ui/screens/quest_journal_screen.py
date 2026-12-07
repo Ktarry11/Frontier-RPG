@@ -280,7 +280,7 @@ class QuestJournalScreen(BaseScreen):
         cb = getattr(q, "callboard", None) or {}
         if cb and cb.get("tab") != "zone":
             from world import callboard as _cb
-            return dict(_cb.tabs_for("callboard_bloodhoof")).get(cb.get("tab"), "Callboard")
+            return dict(_cb.tabs_for("callboard_bloodhoof") + _cb.GUILD_TABS).get(cb.get("tab"), "Callboard")
         if cb:
             from world import callboard as _cb
             return _cb.zone_name(cb.get("zone"))

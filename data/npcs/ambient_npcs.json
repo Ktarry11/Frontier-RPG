@@ -37291,6 +37291,66 @@
       "appears_after": [
         "mq4_the_count"
       ]
+    },
+    {
+      "npc_id": "callboard_guild_everlook",
+      "name": "Crafters' Guild Contracts",
+      "zone": "everlook",
+      "x": 113,
+      "y": 94,
+      "greeting": "The Crafters' Guild's contract board: work orders from every hall, stamped and numbered. Today's contracts are pinned along the front, and every guild desk shows the same. A goblin clerk has stamped every notice twice, once for the guild and once for the Cartel.",
+      "prop": "assets/buildings/cb_board_goblin.png",
+      "facing": "down",
+      "is_callboard": true,
+      "guild_board": true
+    },
+    {
+      "npc_id": "callboard_guild_booty_bay",
+      "name": "Crafters' Guild Contracts",
+      "zone": "booty_bay",
+      "x": 33,
+      "y": 24,
+      "greeting": "The Crafters' Guild's contract board: work orders from every hall, stamped and numbered. Today's contracts are pinned along the front, and every guild desk shows the same. The desk smells of tar and fish, and the notices are weighted down with a ship's lead.",
+      "prop": "assets/buildings/cb_board_goblin.png",
+      "facing": "down",
+      "is_callboard": true,
+      "guild_board": true
+    },
+    {
+      "npc_id": "callboard_guild_undercity",
+      "name": "Crafters' Guild Contracts",
+      "zone": "undercity",
+      "x": 81,
+      "y": 76,
+      "greeting": "The Crafters' Guild's contract board: work orders from every hall, stamped and numbered. Today's contracts are pinned along the front, and every guild desk shows the same. The ink on the oldest contracts has gone green in the damp, but the seals are still sharp.",
+      "prop": "assets/buildings/cb_board_forsaken.png",
+      "facing": "down",
+      "is_callboard": true,
+      "guild_board": true
+    },
+    {
+      "npc_id": "callboard_guild_orgrimmar",
+      "name": "Crafters' Guild Contracts",
+      "zone": "orgrimmar",
+      "x": 117,
+      "y": 83,
+      "greeting": "The Crafters' Guild's contract board: work orders from every hall, stamped and numbered. Today's contracts are pinned along the front, and every guild desk shows the same. Someone's nailed a worn smith's apron to the side, and nobody's dared take it down.",
+      "prop": "assets/buildings/cb_board_orc.png",
+      "facing": "down",
+      "is_callboard": true,
+      "guild_board": true
+    },
+    {
+      "npc_id": "callboard_guild_aurelion",
+      "name": "Crafters' Guild Contracts",
+      "zone": "aurelion",
+      "x": 41,
+      "y": 160,
+      "greeting": "The Crafters' Guild's contract board: work orders from every hall, stamped and numbered. Today's contracts are pinned along the front, and every guild desk shows the same. The contracts are pinned with gold tacks, and each one is signed by a house's steward.",
+      "prop": "assets/buildings/cb_board_aetherian.png",
+      "facing": "down",
+      "is_callboard": true,
+      "guild_board": true
     }
   ]
 }

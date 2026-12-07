@@ -113,7 +113,7 @@ class QuestDialogScreen(BaseScreen):
         # pick list, under Zones / Crafting / Dungeons tabs, the zone dailies grouped under each zone's name
         from world import callboard as _cb
         self.is_board = _cb.is_board(self.npc_id)
-        self.board_tab = "zone"
+        self.board_tab = _cb.tabs_for(self.npc_id)[0][0] if self.is_board else "zone"
         self.board_zone = None
         self.tab_rects = []
         self.zone_rects = []
@@ -319,7 +319,8 @@ class QuestDialogScreen(BaseScreen):
     # ------------------------------------------------------------------------------------------- the callboard
     _BLUE = (90, 170, 255)
     _TAB_ICONS = {"zone": "cb_tab_world", "craft": "cb_tab_craft", "gather": "cb_tab_gather",
-                  "dungeon": "cb_tab_heroic", "timewalk": "cb_tab_timewalk"}
+                  "dungeon": "cb_tab_heroic", "timewalk": "cb_tab_timewalk",
+                  "guild": "cb_tab_craft"}
     _tab_icon_cache = {}
 
     def _tab_icon(self, key):
@@ -447,9 +448,11 @@ class QuestDialogScreen(BaseScreen):
         self.renderer.draw_text(screen, foot, (x, rect.bottom - 40),
                                 color=(140, 200, 255) if state in ("offer", "ready") else theme.TEXT_DIM, font_size=13)
         done = _cb.times_today(self.quest_mgr, quest.quest_id)
-        self.renderer.draw_text(screen, f"{cb.get('marks', 0)} marks", (x, rect.bottom - 22),
+        pay = (f"{cb['commendations']} Commendations" if cb.get("commendations")
+               else f"{cb.get('marks', 0)} marks")
+        self.renderer.draw_text(screen, pay, (x, rect.bottom - 22),
                                 color=theme.TEXT_DISABLED if dim else theme.ACCENT, font_size=13)
-        t = f"{done}/{_cb.REPEATS} today"
+        t = f"{done}/{_cb.repeats(cb.get('tab'))} today"
         g = pygame.font.Font(theme.FONT_REGULAR, 13).render(t, True, theme.TEXT_DIM)
         screen.blit(g, (rect.right - 12 - g.get_width(), rect.bottom - 22))
 
