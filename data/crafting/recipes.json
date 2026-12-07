@@ -556,6 +556,24 @@
           },
           "source": "trainer",
           "staged_post_60": true
+        },
+        "plank_bloodbark": {
+          "name": "Bloodbark Plank",
+          "inputs": {
+            "wood_bloodbark": 1
+          },
+          "skill_required": 318,
+          "skill_range": [
+            318,
+            322,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "material",
+            "material_id": "plank_bloodbark"
+          }
         }
       },
       "_staging_note": "staged_post_60 marks a recipe whose input material is authored, has art, and is deliberately NOT gatherable yet. Kyle, 2026-10-31: 'the last 20-25 items in leather, cloth, ore, wood are all POST-60 game... try to keep it 15 or less gatherables up until lvl 60.' Woodcutting's ladder is 40 woods; the first 15 are live (skill 0-170) and the remaining 25 go live when 60+ zones exist to hold them. validate_content skips these rather than reporting them as broken, because 'not built yet' and 'broken' look identical to a checker that only asks whether the input can be obtained today."
@@ -16896,6 +16914,24 @@
           "source": "vendor",
           "faction": "everlook",
           "_rare_ingredients_todo": true
+        },
+        "t1_tail_bolt_mournweave": {
+          "name": "Bolt of Mournweave",
+          "inputs": {
+            "cloth_mournweave": 3
+          },
+          "skill_required": 318,
+          "skill_range": [
+            318,
+            322,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "output": {
+            "kind": "material",
+            "material_id": "bolt_mournweave"
+          }
         }
       }
     },

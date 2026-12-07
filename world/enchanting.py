@@ -218,6 +218,18 @@ def is_weapon(item):
 
 def outcomes(item):
     """[(material id, low, high, chance)] for what the item can break into."""
+    t1 = data().get("disenchant_t1")
+    if t1 and int(getattr(item, "item_level", 0) or 0) >= t1["min_item_level"]:
+        # MULGORE'S T1 (tools/build_mulgore_t1.py): item level 66 and up breaks into the eclipse's own
+        rarity = getattr(item, "rarity", "uncommon")
+        if rarity == "epic":
+            return [(t1["crystal"], 1, 2, 1.0)]
+        if rarity == "rare":
+            return [(t1["shard"], 1, 1, 0.99), (t1["crystal"], 1, 1, 0.01)]
+        dust = (t1["dust"], *t1["dust_count"])
+        ess = (t1["essence"], *t1["essence_count"])
+        main, other = (ess, dust) if is_weapon(item) else (dust, ess)
+        return [(*main, 0.75), (*other, 0.25)]
     row = band(item)
     rarity = getattr(item, "rarity", "uncommon")
     lvl = item_level(item)

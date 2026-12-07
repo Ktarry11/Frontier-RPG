@@ -106,6 +106,33 @@ HEROIC_TOP = LEVEL60_TOP
 HEROIC_TOP_WEIGHTS = (3, 2)
 
 
+#: MULGORE'S T1 (docs/mulgore_t1_tier_plan.md, Kyle 7 Dec 2026): "mulgore's T1 crafting should use the heroic stuff",
+#: "have T1 stuff more unique to mulgore", and "it wont go past 325 in T1". Mulgore's monsters roll the heroic two rungs
+#: and Mulgore's own material together (tools/build_mulgore_t1.py writes the materials; this is only who drops what).
+MULGORE_ZONES = ("the_quillboar_ground", "narache", "the_bloodhoof_approach", "western_mulgore",
+                 "the_fallen_bluff_approach", "the_survivors_cave", "the_venture_co._mine", "the_venture_co_mine")
+MULGORE_POOLS = {
+    "cloth": {"cloth_dreamsilk": 3, "cloth_chronoweave": 2, "cloth_mournweave": 3},
+    "leather": {"leather_manticore": 3, "leather_chimera": 2, "leather_gloamhide": 3},
+    "meat": {"meat_warped_kodo_flank": 3, "meat_aged": 1, "meat_select": 1},
+}
+
+
+def in_mulgore(zone_name=None):
+    z = zone_name if zone_name is not None else _ACTIVE_ZONE
+    if not z:
+        return False
+    from world.zone_keys import zone_key
+    return zone_key(z) in {zone_key(m) for m in MULGORE_ZONES}
+
+
+def mulgore_pool(kind, level, zone_name=None):
+    """{material id: weight} for a level 60 monster in Mulgore, or {} anywhere else."""
+    if int(level) < HIGH_TIER_FLOOR or not in_mulgore(zone_name):
+        return {}
+    return dict(MULGORE_POOLS.get(kind, {}))
+
+
 def first_top_tiers():
     """Every material level-60 content is allowed from the endgame ladders: the two per kind above."""
     return {m for ms in LEVEL60_TOP.values() for m in ms}
