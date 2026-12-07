@@ -320,7 +320,7 @@ class QuestDialogScreen(BaseScreen):
     _BLUE = (90, 170, 255)
     _TAB_ICONS = {"zone": "cb_tab_world", "craft": "cb_tab_craft", "gather": "cb_tab_gather",
                   "dungeon": "cb_tab_heroic", "timewalk": "cb_tab_timewalk",
-                  "guild": "cb_tab_craft"}
+                  "guild": "cb_tab_guild"}
     _tab_icon_cache = {}
 
     def _tab_icon(self, key):

@@ -13,8 +13,8 @@ opens.
 
 ## As built (tools/build_crafters_guild.py, tools/qa_crafters_guild.py)
 
-* **Crafter Commendation** (`crafter_commendation`): the guild's currency. Its icon is a stand-in (the Frontier Mark
-  struck in verdigris brass) until Kyle's art lands.
+* **Crafter Commendation** (`crafter_commendation`): the guild's currency. Its icon, the desk tab's, the guild tabard's and
+  keepsake's and the Horn's twelve raid consumables' come from Kyle's guild sheet (tools/slice_crafters_guild_icons.py).
 * **A desk and a quartermaster in each hall.** The desk is a board (`callboard_guild_<town>`) that shows only the
   guild's own tab, Guild Contracts; ordinary callboards never post them (world/callboard.posts_here).
 * **Contracts** (data/quests/callboard_guild.json, 77): five orders per crafting trade (level 60 trainer work, made
