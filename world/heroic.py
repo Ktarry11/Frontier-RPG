@@ -5,7 +5,7 @@ Kyle, 18 Nov 2026: every dungeon gets a level-60 heroic. His answers:
   * each heroic once per market day;
   * level-60 elites, one heroic-only trick per boss, and now and then a heroic-only boss (stage 3);
   * the same loot as normal with better stats, item level 66 (the level-60 ladder: Revered rep 66, Exalted 68,
-    T1 68, Cairne 71), plus a heroic-only item per dungeon and badges for a vendor (stage 2);
+    T1 75 since 7 Dec 2026, Cairne above it), plus a heroic-only item per dungeon and badges for a vendor (stage 2);
   * rep past Revered, and a faction's tabard takes the kill rep (world/faction_manager.award_for_kill).
   * The two special kinds of place get their own, higher heroics: skull zones 68 and frontier zones 69 (Kyle: "skull
     zones and frontier zones can be 68 and 69 heroics...so different"). Not built yet; SPECIAL_ITEM_LEVEL holds the

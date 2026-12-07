@@ -98,7 +98,7 @@ waiting: re-run `tools/build_sheet5_recruits.py --write` once Winterspring exist
 
 ## 3b. Tier 1: four raids (Kyle, 20 Nov 2026, `docs/raid_tier1_design.md`)
 - The Fallen Bluff (14), a Celestial raid in the sky's Expanse (about 7), a Tempest raid rising off the Tempest
-  Isles (4), an Underdark raid under Kael's Bastion (3). All drop item level 68; Cairne Unmade alone drops 71.
+  Isles (4), an Underdark raid under Kael's Bastion (3). All drop item level 75 (Kyle, 7 Dec 2026, was 68); Cairne Unmade alone drops higher.
 - Sets: one per class (30 x 6 = 180 pieces: head, shoulders, chest, hands, legs, feet), a version per spec with
   its own name, stats and 2/4/6 bonuses, swapped free at an Artifact Keeper like T0; icons shared per class.
 - Attunement chains to unlock each raid, kept on the character; a rare AH item makes an unlock account-wide.
