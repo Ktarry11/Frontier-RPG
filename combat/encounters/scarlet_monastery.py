@@ -301,7 +301,7 @@ class FallenChampion(Encounter):
 class BloodmageThalnos(Encounter):
     OWNS = ("Blood Curse", "Flame Nova", "The Blood Boils")
     NORMAL = {"curse_every": 4, "curse": 0.03, "nova": 0.2, "nova_every": 4, "boil": 0.03}
-    HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.45, "nova_every": 3, "boil": 0.06}
+    HEROIC = {"curse_every": 4, "curse": 0.05, "nova": 0.3, "nova_every": 4, "boil": 0.06, "kit_damage": 0.65}
     ATLAS = (
         ('Blood Curse', 'Curse. Every {v:curse_every} turns, stacks on two party members: deals {dmg:curse} Shadow damage every turn per stack, up to 3 stacks. Lasts 6 turns.'),
         ('Flame Nova', 'From 60% health: a 2-turn cast every {v:nova_every} turns. Deals {dmg:nova} Fire damage to every party member.'),
@@ -508,7 +508,7 @@ class ArchivistDanaMercer(Encounter):
 class CuratorHalbrecht(Encounter):
     OWNS = ("Under Glass",)
     NORMAL = {"every": 6, "turns": 2, "free": 0.06, "guard": 0}
-    HEROIC = {"every": 6, "turns": 2, "free": 0.05, "guard": -0.12, "kit_damage": 0.75}
+    HEROIC = {"every": 6, "turns": 2, "free": 0.05, "guard": -0.12, "kit_damage": 0.55}
     ATLAS = (
         ('Under Glass', 'Every {v:every} turns, seals a party member other than the tank under glass: out of the fight for {turns:turns}, or until {boss} takes {hp:free} damage.'),
         ('Gallery Guards', 'Each Scarlet Monk alive reduces the damage {boss} takes by {pct:guard}, up to 60%.', {'when': 'guard'}),

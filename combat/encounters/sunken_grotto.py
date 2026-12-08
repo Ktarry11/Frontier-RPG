@@ -53,7 +53,7 @@ class TheTide(BossRule):
 class GiantCrab(Encounter):
     OWNS = ('Shell Harden',)
     NORMAL = {"every": 5, "turns": 2, "shell": -0.75, "crush": 0}
-    HEROIC = {"every": 3, "turns": 2, "shell": -0.85, "crush": 1.7}
+    HEROIC = {"every": 4, "turns": 2, "shell": -0.75, "crush": 1.4}
     ATLAS = (
         ('Shell Harden', 'Every {v:every} turns, pulls into its shell for {turns:turns}: takes {pct:shell} less damage.', {'seen': ('Shell Up',)}),
         ('Pincer Crush', 'Bursts out of its shell with a crush on the tank for {dmg:crush} Physical damage.', {'when': 'crush', 'seen': ('Pincer Crush',)}),
