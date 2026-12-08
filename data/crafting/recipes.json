@@ -18825,17 +18825,16 @@
               "weapon_type": null,
               "stat_template": "str_int_hybrid",
               "primary_stats": {
-                "strength": 4,
-                "intellect": 4
+                "strength": 2
               },
               "secondary_stats": {
-                "attack_power": 7
+                "attack_power": 11
               },
               "armor_value": 67,
               "required_level": 18,
               "sell_price": 993,
               "flavor_text": "Ironbark plates laced over a leather cap.",
-              "identity": "earthen",
+              "identity": "crusader_crit",
               "icon_id": "gear_wow_head_116_1"
             }
           },
@@ -19992,16 +19991,17 @@
               "stat_template": "str_int_hybrid",
               "primary_stats": {
                 "strength": 15,
-                "intellect": 15
+                "intellect": 8
               },
               "secondary_stats": {
-                "attack_power": 42
+                "attack_power": 37,
+                "crit_chance_physical": 10
               },
               "armor_value": 0,
               "required_level": 34,
               "sell_price": 7998,
               "flavor_text": "Heavy enough to fight with, and blessed besides.",
-              "identity": "earthen",
+              "identity": "crusader_crit",
               "icon_id": "gear_inv_staff_28",
               "weapon_damage_min": 36,
               "weapon_damage_max": 49,
@@ -28009,17 +28009,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 23,
-                "stamina": 13
+                "strength": 23
               },
               "secondary_stats": {
-                "attack_power": 57
+                "attack_power": 62,
+                "haste": 19
               },
               "armor_value": 0,
               "required_level": 45,
               "sell_price": 14000,
               "flavor_text": "A long, heavy war-pike. Wood this good doesn't snap on armour.",
-              "identity": "bruiser",
+              "identity": "strength_haste",
               "icon_id": "gear_wow_polearm_halberd21",
               "weapon_damage_min": 113,
               "weapon_damage_max": 153,
@@ -28061,16 +28061,17 @@
               "stat_template": "str_int_hybrid",
               "primary_stats": {
                 "strength": 25,
-                "intellect": 25
+                "intellect": 12
               },
               "secondary_stats": {
-                "attack_power": 64
+                "attack_power": 59,
+                "crit_chance_physical": 16
               },
               "armor_value": 0,
               "required_level": 55,
               "sell_price": 20993,
               "flavor_text": "Heavy enough to fight with, and blessed besides.",
-              "identity": "earthen",
+              "identity": "crusader_crit",
               "icon_id": "gear_inv_weapon_halberd_05",
               "weapon_damage_min": 134,
               "weapon_damage_max": 182,
@@ -34378,17 +34379,17 @@
               "weapon_type": null,
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 5,
-                "stamina": 3
+                "strength": 5
               },
               "secondary_stats": {
-                "attack_power": 13
+                "attack_power": 14,
+                "haste": 5
               },
               "armor_value": 153,
               "required_level": 21,
               "sell_price": 1998,
               "flavor_text": "Heavy, scorched, and made for someone who works close to the fire.",
-              "identity": "bruiser",
+              "identity": "strength_haste",
               "icon_id": "gear_wow_head_140"
             }
           },
@@ -34978,17 +34979,17 @@
               "weapon_type": null,
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 4,
-                "stamina": 2
+                "strength": 5
               },
               "secondary_stats": {
-                "attack_power": 10
+                "attack_power": 9,
+                "haste": 6
               },
               "armor_value": 125,
               "required_level": 21,
               "sell_price": 1623,
               "flavor_text": "Heavy, scorched, and made for someone who works close to the fire.",
-              "identity": "bruiser",
+              "identity": "strength_haste",
               "icon_id": "gear_inv_gauntlets_14"
             }
           },

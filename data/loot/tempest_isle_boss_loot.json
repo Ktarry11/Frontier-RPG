@@ -63,17 +63,17 @@
       "required_level": 52,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 27,
-        "stamina": 15
+        "strength": 28
       },
       "secondary_stats": {
-        "attack_power": 69
+        "attack_power": 73,
+        "haste": 23
       },
       "weapon_damage_min": 130,
       "weapon_damage_max": 176,
       "attack_speed": 3.6,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -83,15 +83,15 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 5
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 25
+        "attack_power": 27,
+        "haste": 9
       },
       "armor_type": "plate",
       "armor_value": 299,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -277,15 +277,15 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 7
+        "strength": 14
       },
       "secondary_stats": {
-        "attack_power": 33
+        "attack_power": 35,
+        "haste": 11
       },
       "armor_type": "plate",
       "armor_value": 373,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -318,15 +318,15 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 8
+        "strength": 15
       },
       "secondary_stats": {
-        "attack_power": 37
+        "attack_power": 39,
+        "haste": 13
       },
       "armor_type": "plate",
       "armor_value": 448,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -676,17 +676,17 @@
       "required_level": 54,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 16,
-        "stamina": 7
+        "strength": 16
       },
       "secondary_stats": {
-        "attack_power": 30
+        "attack_power": 32,
+        "haste": 10
       },
       "weapon_damage_min": 99,
       "weapon_damage_max": 135,
       "attack_speed": 1.8,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

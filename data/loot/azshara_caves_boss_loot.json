@@ -8,17 +8,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 9
+        "strength": 16
       },
       "secondary_stats": {
-        "attack_power": 37
+        "attack_power": 40,
+        "haste": 13
       },
       "armor_type": "plate",
       "armor_value": 456,
       "stat_template": "str_physical",
       "item_id": "azc_hornlords_breastplate",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Rootwarren Stalkers",
@@ -149,16 +149,17 @@
       "required_level": 55,
       "primary_stats": {
         "strength": 9,
-        "intellect": 9
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 21,
+        "crit_chance_physical": 6
       },
       "armor_type": "plate",
       "armor_value": 316,
       "stat_template": "str_int_hybrid",
       "item_id": "azc_broken_fetter_girdle",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "Tide-Priestess Sel'thira": [

@@ -176,14 +176,15 @@
           "rarity": "uncommon",
           "required_level": 28,
           "primary_stats": {
-            "strength": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 8,
+            "haste": 7
           },
-          "label": "Necklace (AP/Str)",
+          "label": "Necklace (AP/Haste/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -1376,18 +1377,18 @@
           "required_level": 32,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 15,
-            "stamina": 9
+            "strength": 16
           },
           "secondary_stats": {
-            "attack_power": 40
+            "attack_power": 43,
+            "haste": 14
           },
           "weapon_damage_min": 83,
           "weapon_damage_max": 112,
           "attack_speed": 3.3,
-          "label": "Polearm (AP/Str/Sta)",
+          "label": "Polearm (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1585,18 +1586,18 @@
           "required_level": 33,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "haste": 6
           },
           "weapon_damage_min": 63,
           "weapon_damage_max": 85,
           "attack_speed": 2.6,
-          "label": "Mace (AP/Str/Sta)",
+          "label": "Mace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2051,16 +2052,16 @@
           "rarity": "uncommon",
           "required_level": 35,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 8
           },
           "armor_type": "leather",
           "armor_value": 87,
-          "label": "Leather Legs (AP/Str/Sta)",
+          "label": "Leather Legs (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "haste": 6
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2524,18 +2525,18 @@
           "required_level": 35,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 5
           },
           "weapon_damage_min": 49,
           "weapon_damage_max": 67,
           "attack_speed": 2.6,
-          "label": "Mace (AP/Str/Sta)",
+          "label": "Mace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -2620,18 +2621,18 @@
           "required_level": 36,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 18,
-            "stamina": 10
+            "strength": 18
           },
           "secondary_stats": {
-            "attack_power": 47
+            "attack_power": 50,
+            "haste": 16
           },
           "weapon_damage_min": 91,
           "weapon_damage_max": 124,
           "attack_speed": 3.3,
-          "label": "Polearm (AP/Str/Sta)",
+          "label": "Polearm (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

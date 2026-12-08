@@ -913,18 +913,18 @@
           "required_level": 35,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 3
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 16,
+            "haste": 5
           },
           "weapon_damage_min": 49,
           "weapon_damage_max": 67,
           "attack_speed": 2.6,
-          "label": "Mace (AP/Str/Sta)",
+          "label": "Mace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1667,16 +1667,16 @@
           "rarity": "uncommon",
           "required_level": 35,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 19,
+            "haste": 6
           },
           "armor_type": "mail",
           "armor_value": 140,
-          "label": "Mail Chest (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Chest (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2090,16 +2090,16 @@
           "rarity": "uncommon",
           "required_level": 37,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "haste": 5
           },
           "armor_type": "mail",
           "armor_value": 102,
-          "label": "Mail Gloves (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Gloves (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2200,16 +2200,16 @@
           "rarity": "uncommon",
           "required_level": 36,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 2
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 62,
-          "label": "Leather Bracers (AP/Str/Sta)",
+          "label": "Leather Bracers (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 13,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2303,16 +2303,16 @@
           "rarity": "uncommon",
           "required_level": 37,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_type": "plate",
           "armor_value": 222,
-          "label": "Plate Legs (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Legs (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2584,16 +2584,16 @@
           "rarity": "uncommon",
           "required_level": 35,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 2
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 27,
-          "label": "Leather Cloak (AP/Str/Sta)",
+          "label": "Leather Cloak (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 12,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2724,15 +2724,15 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 10,
+            "haste": 5
           },
-          "label": "Necklace (AP/Str/Sta)",
+          "label": "Necklace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

@@ -68,15 +68,15 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "armor_type": "mail",
           "armor_value": 58,
           "label": "Mail Boots (AP/Str)",
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -408,16 +408,15 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "intellect": 2,
-            "strength": 2
+            "strength": 3
           },
           "armor_type": "mail",
           "armor_value": 58,
-          "label": "Mail Gloves (AP/Int/Str)",
+          "label": "Mail Gloves (AP/Str)",
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 8
           },
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "stat_template": "str_int_hybrid"
         }
       ],
@@ -1351,18 +1350,18 @@
           "required_level": 21,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 2
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 11,
+            "haste": 6
           },
           "weapon_damage_min": 36,
           "weapon_damage_max": 49,
           "attack_speed": 2.6,
-          "label": "Axe 1H (AP/Str/Sta)",
+          "label": "Axe 1H (AP/Haste/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2060,15 +2059,15 @@
           "rarity": "uncommon",
           "required_level": 21,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "armor_type": "mail",
           "armor_value": 66,
           "label": "Mail Gloves (AP/Str)",
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2387,16 +2386,16 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 2
+            "strength": 5
           },
           "armor_type": "mail",
           "armor_value": 91,
-          "label": "Mail Helm (AP/Str/Sta)",
+          "label": "Mail Helm (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 13,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2475,18 +2474,18 @@
           "required_level": 20,
           "weapon_type": "dagger",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 9,
+            "haste": 6
           },
           "weapon_damage_min": 35,
           "weapon_damage_max": 47,
           "attack_speed": 1.7,
-          "label": "Dagger (AP/Str/Sta)",
+          "label": "Dagger (AP/Haste/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2710,18 +2709,18 @@
           "required_level": 23,
           "weapon_type": "axe_2h",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 28,
+            "haste": 9
           },
           "weapon_damage_min": 52,
           "weapon_damage_max": 70,
           "attack_speed": 3.6,
-          "label": "Axe 2H (AP/Str/Sta)",
+          "label": "Axe 2H (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2931,16 +2930,16 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 2
+            "strength": 4
           },
           "armor_type": "leather",
           "armor_value": 50,
-          "label": "Leather Gloves (AP/Str/Sta)",
+          "label": "Leather Gloves (AP/Haste/Str)",
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 11,
+            "haste": 6
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

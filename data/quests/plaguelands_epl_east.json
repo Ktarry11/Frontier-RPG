@@ -158,16 +158,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 237,
           "required_level": 56,
           "sell_price": 5598,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_bracer_05"
         },
         {
@@ -250,15 +250,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 197,
           "required_level": 57,
           "sell_price": 9290,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_shoulder_06"
         },
         {
@@ -366,16 +367,16 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 22,
-            "stamina": 13
+            "strength": 22
           },
           "secondary_stats": {
-            "attack_power": 56
+            "attack_power": 61,
+            "haste": 18
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 15046,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_hammer_07",
           "weapon_damage_min": 106,
           "weapon_damage_max": 143,
@@ -1291,15 +1292,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 10,
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 26,
+            "crit_chance_physical": 7
           },
           "armor_value": 355,
           "required_level": 58,
           "sell_price": 12037,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_chest_plate01"
         },
         {
@@ -2262,16 +2264,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 28,
+            "haste": 9
           },
           "armor_value": 0,
           "required_level": 57,
           "sell_price": 11435,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_mace_09",
           "weapon_damage_min": 78,
           "weapon_damage_max": 106,
@@ -2344,15 +2346,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 300,
           "required_level": 58,
           "sell_price": 9630,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_helmet_29"
         },
         {

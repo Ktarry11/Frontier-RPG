@@ -149,16 +149,16 @@
           "rarity": "uncommon",
           "required_level": 25,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "plate",
           "armor_value": 127,
-          "label": "Plate Helm (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Helm (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -492,16 +492,16 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 3
+            "strength": 6
           },
           "armor_type": "leather",
           "armor_value": 65,
-          "label": "Leather Chest (AP/Str/Sta)",
+          "label": "Leather Chest (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 14,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1258,16 +1258,16 @@
           "rarity": "uncommon",
           "required_level": 29,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 10,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 120,
-          "label": "Plate Gloves (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Gloves (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1642,16 +1642,16 @@
           "rarity": "rare",
           "required_level": 30,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 169,
-          "label": "Plate Boots (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Boots (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -1785,16 +1785,16 @@
           "rarity": "uncommon",
           "required_level": 29,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 147,
-          "label": "Plate Helm (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Helm (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

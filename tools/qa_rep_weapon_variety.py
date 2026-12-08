@@ -15,7 +15,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TWO_HANDED = {"axe_2h", "mace_2h", "sword_2h", "polearm"}
-STRENGTH = {"strength", "strength_crit", "strength_hit", "crusader", "bruiser", "earthen", "melee_starter"}
+STRENGTH = {"strength", "strength_crit", "strength_hit", "strength_haste", "crusader", "crusader_crit", "bruiser",
+            "earthen", "melee_starter"}
 
 
 def findings():

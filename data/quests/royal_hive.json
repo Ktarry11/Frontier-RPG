@@ -158,16 +158,16 @@
           "required_level": 54,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 28,
+            "haste": 9
           },
           "armor_type": "mail",
           "armor_value": 203,
-          "label": "Mail Belt (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Belt (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

@@ -247,16 +247,15 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "strength": 3,
-        "intellect": 4
+        "strength": 3
       },
       "secondary_stats": {
-        "attack_power": 8
+        "attack_power": 11
       },
       "stat_template": "str_int_hybrid",
       "item_id": "lzi_daces_requisition_seal",
       "armor_value": null,
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Confiscated Scholar's Staff",
@@ -286,17 +285,17 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 3
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 16
+        "attack_power": 15,
+        "haste": 5
       },
       "armor_type": "plate",
       "armor_value": 173,
       "stat_template": "str_physical",
       "item_id": "lzi_warden_line_greaves",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Requisitioner's Cloak",

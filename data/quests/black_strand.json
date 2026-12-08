@@ -361,15 +361,15 @@
           "required_level": 50,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 5
           },
-          "label": "Necklace (AP/Str/Sta)",
+          "label": "Necklace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1736,16 +1736,16 @@
           "required_level": 51,
           "flavor_text": "Company issue from before the gallery came down.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "armor_type": "leather",
           "armor_value": 110,
-          "label": "Leather Shoulders (AP/Str/Sta)",
+          "label": "Leather Shoulders (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 25,
+            "haste": 8
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1826,16 +1826,16 @@
           "required_level": 51,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 24,
+            "haste": 8
           },
           "armor_type": "plate",
           "armor_value": 265,
-          "label": "Plate Shoulders (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Shoulders (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2616,18 +2616,18 @@
           "flavor_text": "Hive carapace, trimmed and riveted. Lighter than plate and nearly as hard.",
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 24,
+            "haste": 8
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 2.6,
-          "label": "Axe (AP/Str/Sta)",
+          "label": "Axe (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

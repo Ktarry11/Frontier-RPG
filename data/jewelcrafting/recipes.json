@@ -4323,17 +4323,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3901,
           "flavor_text": "A heavy signet. It leaves a mark when it hits.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_jewelry_ring_01"
         }
       },

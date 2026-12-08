@@ -122,6 +122,11 @@ IDENTITIES = {
     "hunter_precise": ({"attack_power": 0.4, "agility": 0.3, "hit_rating": 0.3}, "agi_physical"),
     "hunter_crit": ({"attack_power": 0.4, "agility": 0.3, "crit_chance_physical": 0.3}, "agi_physical"),
     "bruiser": ({"attack_power": 0.45, "strength": 0.35, "stamina": 0.2}, "str_physical"),
+    # REAL VARIETY (Kyle, 8 Dec 2026: "just trying to ensure that not everything has the same style"): "bruiser" is
+    # the very same recipe as "strength", and "earthen" as "crusader", so tools/pass_leveling_variety.py offers these
+    "strength_haste": ({"attack_power": 0.4, "strength": 0.3, "haste": 0.3}, "str_physical"),
+    "crusader_crit": ({"attack_power": 0.35, "strength": 0.3, "intellect": 0.15, "crit_chance_physical": 0.2},
+                      "str_int_hybrid"),
     "earthen": ({"attack_power": 0.4, "strength": 0.3, "intellect": 0.3}, "str_int_hybrid"),
     "wildheart": ({"attack_power": 0.35, "agility": 0.35, "intellect": 0.3}, "agi_int_hybrid"),
     "bear": ({"stamina": 0.45, "agility": 0.3, "dodge_rating": 0.25}, "agi_physical"),

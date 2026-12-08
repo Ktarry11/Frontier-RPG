@@ -73,16 +73,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 239,
           "required_level": 45,
           "sell_price": 5973,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_shoulder_05"
         }
       ],
@@ -669,16 +669,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 4
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 17,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 46,
           "sell_price": 4480,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_jewelry_amulet_04"
         }
       ],
@@ -1127,15 +1127,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 6,
-            "intellect": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 130,
           "required_level": 46,
           "sell_price": 4853,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_32"
         }
       ],
@@ -1209,16 +1210,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26,
+            "haste": 9
           },
           "armor_value": 120,
           "required_level": 46,
           "sell_price": 7804,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_chest_leather_04"
         },
         {
@@ -1830,16 +1831,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 4
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 0,
           "required_level": 47,
           "sell_price": 7335,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_jewelry_ring_25"
         }
       ],
@@ -2116,16 +2117,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 19,
+            "haste": 6
           },
           "armor_value": 200,
           "required_level": 46,
           "sell_price": 5073,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_boots_plate_02"
         }
       ],
@@ -2319,16 +2320,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 47,
           "sell_price": 4683,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_jewelry_necklace_07"
         }
       ],

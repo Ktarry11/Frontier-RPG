@@ -49,17 +49,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "strength": 11
       },
       "secondary_stats": {
-        "attack_power": 26
+        "attack_power": 28,
+        "haste": 9
       },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
       "item_id": "cit_soot_stained_gauntlets",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Hound-Handler's Bracers",
@@ -90,16 +90,17 @@
       "required_level": 56,
       "primary_stats": {
         "strength": 9,
-        "intellect": 9
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 21,
+        "crit_chance_physical": 6
       },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
       "item_id": "cit_slagborn_greaves",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Cooling Crust Girdle",

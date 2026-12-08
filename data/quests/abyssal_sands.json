@@ -500,16 +500,16 @@
           "rarity": "uncommon",
           "required_level": 46,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26,
+            "haste": 9
           },
           "armor_type": "plate",
           "armor_value": 283,
-          "label": "Plate Legs (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Legs (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1044,16 +1044,16 @@
           "rarity": "uncommon",
           "required_level": 46,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 4
+            "strength": 7
           },
           "armor_type": "leather",
           "armor_value": 81,
-          "label": "Leather Boots (AP/Str/Sta)",
+          "label": "Leather Boots (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 18,
+            "haste": 6
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2179,18 +2179,18 @@
           "required_level": 46,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 24,
+            "haste": 7
           },
           "weapon_damage_min": 65,
           "weapon_damage_max": 88,
           "attack_speed": 2.6,
-          "label": "Mace (AP/Str/Sta)",
+          "label": "Mace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2813,16 +2813,16 @@
           "rarity": "uncommon",
           "required_level": 47,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 3
+            "strength": 7
           },
           "armor_type": "leather",
           "armor_value": 37,
-          "label": "Leather Cloak (AP/Str/Sta)",
+          "label": "Leather Cloak (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 17,
+            "haste": 6
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -3107,16 +3107,16 @@
           "required_level": 46,
           "flavor_text": "Somebody was wearing this on an ordinary afternoon.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 26,
+            "haste": 8
           },
           "armor_type": "plate",
           "armor_value": 283,
-          "label": "Plate Legs (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Legs (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -3215,16 +3215,16 @@
           "required_level": 46,
           "flavor_text": "Marked in a very small hand with a date and a bearing.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 26,
+            "haste": 8
           },
           "armor_type": "plate",
           "armor_value": 283,
-          "label": "Plate Chest (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Chest (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

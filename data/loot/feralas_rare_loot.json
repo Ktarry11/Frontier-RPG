@@ -231,16 +231,17 @@
       "required_level": 46,
       "primary_stats": {
         "strength": 8,
-        "intellect": 8
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 18,
+        "crit_chance_physical": 5
       },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_int_hybrid",
       "item_id": "fer_usurpers_plate_bracers",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "Gash'tok the Gatekeeper": [
@@ -252,11 +253,11 @@
       "required_level": 46,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 23,
-        "stamina": 14
+        "strength": 24
       },
       "secondary_stats": {
-        "attack_power": 61
+        "attack_power": 65,
+        "haste": 20
       },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
@@ -264,7 +265,7 @@
       "stat_template": "str_physical",
       "item_id": "fer_gatekeepers_cudgel",
       "armor_value": null,
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Looted Highborne Circlet",
@@ -530,17 +531,18 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 9
+        "strength": 10,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 26
+        "attack_power": 23,
+        "crit_chance_physical": 6
       },
       "armor_type": "plate",
       "armor_value": 339,
       "stat_template": "str_int_hybrid",
       "item_id": "fer_coral_studded_helm",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Tidelord's Pearl",
@@ -628,17 +630,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 7
+        "strength": 13
       },
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 35,
+        "haste": 11
       },
       "armor_type": "plate",
       "armor_value": 401,
       "stat_template": "str_physical",
       "item_id": "fer_dread_isle_greaves",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     }
   ],
   "Antilus the Soarer": [
@@ -708,16 +710,17 @@
       "required_level": 48,
       "primary_stats": {
         "strength": 11,
-        "intellect": 11
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 30
+        "attack_power": 26,
+        "crit_chance_physical": 8
       },
       "armor_type": "mail",
       "armor_value": 267,
       "stat_template": "str_int_hybrid",
       "item_id": "fer_skystalker_hauberk",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "The Old Walker": [
@@ -943,17 +946,18 @@
       "required_level": 49,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 9,
-        "intellect": 9
+        "strength": 8,
+        "intellect": 4
       },
       "armor_value": 318,
       "block_value": 37,
       "stat_template": "str_int_hybrid",
       "item_id": "fer_ravenwind_coral_shield",
       "secondary_stats": {
-        "attack_power": 21
+        "attack_power": 19,
+        "crit_chance_physical": 6
       },
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ]
 }
