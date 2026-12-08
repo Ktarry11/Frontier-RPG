@@ -24,7 +24,7 @@ standing and visible; "crafting reward should be hard earned and slow".
 
 **Reaching it**: Horn quest rep stops a quarter into Honored (12000). Past that there are two roads:
 * **the raid** (when it opens), the fast one;
-* **the Horn's tabard** (Friendly, 1 gold), the crafter's slow one (Kyle, 7 Dec 2026: "that tabard idea works, but
+* **the Horn's tabard** (Friendly, 10 gold), the crafter's slow one (Kyle, 7 Dec 2026: "that tabard idea works, but
   reduced rate etc. so its not faster than raids"). Worn while handing in Crafters' Guild contracts it sends the Horn a
   third of the usual tabard rate: 25 rep a Commendation, about 1,900 a week at the guild's cap, so about four months
   from 12000 to Exalted. It does nothing in a heroic (`guild_only`), so dungeons aren't a road to the Horn. Its icon is

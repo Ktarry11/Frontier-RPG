@@ -20,7 +20,7 @@ The older per-dungeon caps still apply on top. For example, the Scarlet Monaster
 at Honored. (`world/faction_manager.DUNGEON_CAP`, `FactionManager.award_for_kill`)
 
 **The tabards.** There's one per faction, 16 in all. The secret faction has none, because it's never advertised.
-- Each faction's quartermaster sells its tabard at Friendly for 1 gold. Like every quartermaster item, it never goes
+- Each faction's quartermaster sells its tabard at Friendly for 10 gold (raised from 1 on 8 Dec 2026: "1g? Nah i hate people. Do 10g"). Like every quartermaster item, it never goes
   on the auction house.
 - A tabard has no stats and goes in its own slot, under Ranged on the paper doll.
 - (`tools/build_tabards.py`, `data/items/tabards.json`, `world/tabards.py`)

@@ -9,7 +9,7 @@ that faction. Since no factions will gain rep in dungeons past revered unless th
 to get all factions to exalted and lets the player pick." His answers on the details: dungeon kills only (quest and
 zone rep never move), heroics only, and build it now with heroic mode next (docs/tabards_design.md).
 
-One tabard per faction, the secret one excepted. Each faction's quartermaster sells it at Friendly for 1 gold. No
+One tabard per faction, the secret one excepted. Each faction's quartermaster sells it at Friendly for 10 gold. No
 stats: it sits in its own slot (entities/equipment.py "tabard"). Its icon is sheet T1's (docs/archive/tabard_art_prompts.md); a
 new faction's tabard gets the guild tabard tinted to its colours until it has art.
 """
@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "items" / "tabards.json"
 FACTIONS = ROOT / "data" / "factions" / "factions.json"
 BASE_ICON = ROOT / "assets" / "icons" / "gear" / "gear_inv_shirt_guildtabard_01.png"
-PRICE = 10000   # 1 gold
+PRICE = 100000  # 10 gold (Kyle, 8 Dec 2026: "1g? Nah i hate people. Do 10g")
 
 #: the faction's colours, for the stand-in icon: (main, trim)
 COLOURS = {
