@@ -1322,7 +1322,8 @@ class VendorScreen(BaseScreen):
             for stat, val in item.secondary_stats.items():
                 lines.append(item_stat_line(stat, val))
             if item.weapon_damage_max:
-                lines.append(f"Damage: {item.weapon_damage_min}–{item.weapon_damage_max}")
+                from combat.weapon_damage import card_damage
+                lines.append("Damage: {}–{}".format(*card_damage(item)))
                 from combat.weapon_damage import speed_lines
                 lines.extend(speed_lines(item))
             from world.jewelcrafting import tooltip_lines as _socket_lines

@@ -1525,7 +1525,8 @@ class QuestDialogScreen(BaseScreen):
                 y += 22
             if getattr(item, "weapon_damage_max", None):
                 self.renderer.draw_text(
-                    screen, f"Damage: {item.weapon_damage_min}-{item.weapon_damage_max}",
+                    screen, "Damage: {}-{}".format(*__import__("combat.weapon_damage", fromlist=["card_damage"])
+                                                   .card_damage(item)),
                     (rect.x + 10, y), font_size=16)
                 y += 22
                 from combat.weapon_damage import speed_lines
