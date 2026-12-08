@@ -56,14 +56,15 @@
           "item_level": 21,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 5,
-            "intellect": 5,
-            "stamina": 4
+            "strength": 4,
+            "intellect": 4
           },
           "armor_value": 84,
           "secondary_stats": {
-            "spell_power": 4
-          }
+            "attack_power": 9
+          },
+          "identity": "crusader",
+          "stat_template": "str_int_hybrid"
         }
       ]
     },
@@ -96,13 +97,15 @@
           "item_level": 23,
           "rarity": "rare",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 10
+            "stamina": 11
           },
           "secondary_stats": {
+            "defense_rating": 6,
             "dodge_rating": 5
           },
-          "armor_value": 181
+          "armor_value": 181,
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -134,10 +137,14 @@
           "item_level": 20,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 2
+            "agility": 2
           },
-          "armor_value": 34
+          "armor_value": 34,
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         }
       ]
     },
@@ -175,13 +182,17 @@
           "rarity": "uncommon",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 22,
-            "stamina": 3
+            "agility": 9,
+            "stamina": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 23
+          },
           "weapon_damage_min": 45,
           "weapon_damage_max": 61,
-          "attack_speed": 3.3
+          "attack_speed": 3.3,
+          "armor_value": null,
+          "identity": "agility"
         }
       ]
     },
@@ -214,10 +225,15 @@
           "item_level": 24,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 9
+            "agility": 2
           },
-          "secondary_stats": {},
-          "armor_value": 41
+          "secondary_stats": {
+            "attack_power": 5,
+            "hit_rating": 5
+          },
+          "armor_value": 41,
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         }
       ],
       "reward_recipe": "lw_chitin_leather_helm"
@@ -302,13 +318,15 @@
           "item_level": 22,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 2
+            "strength": 3
           },
           "armor_value": 132,
           "secondary_stats": {
-            "crit_chance_physical": 5
-          }
+            "attack_power": 9,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -341,14 +359,15 @@
           "item_level": 22,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 8,
-            "mp5": 1,
-            "crit_chance_spell": 5
+            "healing_power": 15
           },
-          "armor_value": 30
+          "armor_value": 30,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ]
     },
@@ -406,16 +425,17 @@
           "item_level": 20,
           "rarity": "uncommon",
           "primary_stats": {
-            "stamina": 2,
-            "agility": 4
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 10
           },
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
           "stat_template": "agi_physical",
-          "attack_speed": 2.4
+          "attack_speed": 2.4,
+          "armor_value": null,
+          "identity": "agility"
         }
       ]
     },
@@ -449,15 +469,17 @@
           "rarity": "rare",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 21,
-            "spirit": 6
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 25,
+            "spell_hit_rating": 10
           },
           "weapon_damage_min": 25,
           "weapon_damage_max": 34,
-          "attack_speed": 3.2
+          "attack_speed": 3.2,
+          "armor_value": null,
+          "identity": "precise_caster"
         },
         {
           "name": "Silithid Queen's Carapace Band",
@@ -465,12 +487,15 @@
           "item_level": 23,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 3
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 5
-          }
+            "spell_power": 5,
+            "spell_hit_rating": 5
+          },
+          "armor_value": null,
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -502,12 +527,14 @@
           "item_level": 25,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 3
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 9
-          }
+            "spell_power": 11
+          },
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -538,9 +565,14 @@
           "item_level": 20,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 6
+            "agility": 2
           },
-          "secondary_stats": {}
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "armor_value": null,
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         }
       ]
     },

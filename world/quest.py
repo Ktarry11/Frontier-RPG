@@ -402,7 +402,7 @@ class Quest:
                 self.gear_choices = build_reward_gear_set(
                     loot_generator, self.gear_reward_gear_level,
                     slot=self.gear_reward_slot, rarity=self.gear_reward_rarity,
-                    choices_plan=self.gear_reward_choices_plan)
+                    choices_plan=self.gear_reward_choices_plan, seed=self.quest_id)
         return self.gear_choices
 
     def to_dict(self):
@@ -540,6 +540,35 @@ def build_unique_reward_set(item_defs):
     return choices
 
 
+#: VARIED PROCEDURAL SETS (Kyle, 8 Dec 2026, on leveling gear: "It's systemic"). Every procedural reward set offered
+#: the same four, cloth caster, leather agility, mail caster, plate strength; and sword, dagger, staff, mace. Each
+#: quest now picks, seeded on its id so the offer never changes, one of its armour type's mixes, or four weapons that
+#: still cover a strength, an agility and a caster pick.
+VARIED_ARMOR = {"cloth": ("int_caster", "spi_healer"), "leather": ("agi_physical", "agi_int_hybrid", "spi_healer"),
+                "mail": ("int_caster", "agi_int_hybrid", "spi_healer", "str_physical"),
+                "plate": ("str_physical", "str_int_hybrid")}
+VARIED_WEAPONS = {"str_physical": ("sword_1h", "axe_1h", "mace_1h", "sword_2h", "axe_2h", "mace_2h", "polearm"),
+                  "agi_physical": ("dagger", "fist_weapon", "sword_1h", "axe_1h", "polearm"),
+                  "int_caster": ("staff", "wand", "mace_1h", "dagger"),
+                  "spi_healer": ("staff", "mace_1h", "wand")}
+_LABEL = {"int_caster": "Int", "spi_healer": "Spi", "agi_physical": "Agi", "agi_int_hybrid": "Agi/Int",
+          "str_physical": "Str", "str_int_hybrid": "Str/Int"}
+
+
+def varied_plan(slot, seed):
+    import random as _r
+    rng = _r.Random(f"rewardplan:{seed}")
+    if slot == "weapon":
+        picks = [("str_physical", rng.choice(VARIED_WEAPONS["str_physical"])),
+                 ("agi_physical", rng.choice(VARIED_WEAPONS["agi_physical"])),
+                 ("int_caster", rng.choice(VARIED_WEAPONS["int_caster"])),
+                 rng.choice([("spi_healer", rng.choice(VARIED_WEAPONS["spi_healer"])),
+                             ("str_physical", rng.choice(VARIED_WEAPONS["str_physical"]))])]
+        return [(wt, tpl, f"{wt.replace('_', ' ').title()} ({_LABEL[tpl]})") for tpl, wt in picks]
+    return [(at, tpl, f"{at.title()} ({_LABEL[tpl]})") for at, opts in VARIED_ARMOR.items()
+            for tpl in [rng.choice(opts)]]
+
+
 def _reward_icon(item_def):
     """Stable icon for one authored quest reward, seeded on its name.
 
@@ -558,7 +587,8 @@ def _reward_icon(item_def):
         explicit=item_def.get("icon_id"))
 
 
-def build_reward_gear_set(loot_generator, item_level, slot="chest", rarity="uncommon", choices_plan=None):
+def build_reward_gear_set(loot_generator, item_level, slot="chest", rarity="uncommon", choices_plan=None,
+                          seed=None):
     """A fixed gear reward choice, generated ONCE per call (callers -
     Quest.get_gear_choices - cache the result so this never re-rolls on
     UI redraw). Not limited to exactly four options (Kyle: "We don't
@@ -601,6 +631,8 @@ def build_reward_gear_set(loot_generator, item_level, slot="chest", rarity="unco
         ("mace_1h", "str_physical", "Mace (Str)"),
     ]
 
+    if choices_plan is None and seed is not None:
+        choices_plan = varied_plan(slot, seed)
     if choices_plan is None:
         choices_plan = DEFAULT_WEAPON_PLAN if slot == "weapon" else DEFAULT_ARMOR_PLAN
 

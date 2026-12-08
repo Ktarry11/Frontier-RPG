@@ -187,6 +187,9 @@ def main():
     # (tools/qa_rep_weapon_variety.py)
     from qa_rep_weapon_variety import findings as variety_findings
     bad += [f"rep weapons: {x}" for x in variety_findings()]
+    # leveling gear at 20-59 isn't one roll under many names (tools/qa_leveling_variety.py)
+    from qa_leveling_variety import findings as leveling_findings
+    bad += [f"leveling gear: {x}" for x in leveling_findings()]
     # Timewalking: scaled down to the run and back, the day's cycle, the board (tools/qa_timewalking.py)
     from qa_timewalking import findings as timewalking_findings
     bad += [f"timewalking: {x}" for x in timewalking_findings()]

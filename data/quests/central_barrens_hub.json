@@ -725,14 +725,19 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 13
+            "strength": 8,
+            "stamina": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 20
+          },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Agi/Sta)"
+          "label": "Polearm (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Warbringer's Broken Pauldrons",
@@ -755,13 +760,15 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 2
           },
           "secondary_stats": {
-            "attack_power": 4
+            "attack_power": 7
           },
-          "label": "Ring (Agi/Sta)"
+          "label": "Ring (AP/Agi)",
+          "armor_value": null,
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Crossroads Defender's Mantle",
@@ -1508,16 +1515,19 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 6
+            "attack_power": 19
           },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.3,
-          "label": "Polearm (Agi/Sta)"
+          "label": "Polearm (AP/Agi/Int)",
+          "armor_value": null,
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Shrine-Keeper's Locket",
@@ -1526,13 +1536,16 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "intellect": 2
+            "intellect": 3,
+            "stamina": 3
           },
           "secondary_stats": {
-            "spell_power": 5,
-            "mp5": 1
+            "spell_power": 5
           },
-          "label": "Necklace (Int/Spi)"
+          "label": "Necklace (SP/Int/Sta)",
+          "armor_value": null,
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Cloak of the Still Water",
@@ -1542,12 +1555,13 @@
           "required_level": 17,
           "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 6,
-            "mp5": 1
+            "healing_power": 10
           },
           "armor_type": "cloth",
           "armor_value": 15,
-          "label": "Cloak (Int/Spi/MP5)"
+          "label": "Cloak (HP)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -1805,14 +1819,16 @@
           "required_level": 17,
           "primary_stats": {
             "agility": 4,
-            "stamina": 4
+            "stamina": 2
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 10
           },
           "armor_type": "leather",
           "armor_value": 50,
-          "label": "Leather Chest (Agi/Sta)"
+          "label": "Leather Chest (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Fusemaker's Flintlock",
@@ -1821,15 +1837,17 @@
           "rarity": "uncommon",
           "required_level": 17,
           "weapon_type": "gun",
-          "primary_stats": {
-            "agility": 2,
-            "stamina": 5
+          "primary_stats": {},
+          "secondary_stats": {
+            "attack_power": 8
           },
-          "secondary_stats": {},
           "weapon_damage_min": 26,
           "weapon_damage_max": 36,
           "attack_speed": 2.6,
-          "label": "Gun (Agi/Sta/Hit)"
+          "label": "Gun (AP)",
+          "armor_value": null,
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Smoke-Bomb Pouch",
@@ -1838,12 +1856,17 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 4,
-            "stamina": 5
+            "agility": 2,
+            "stamina": 2
           },
           "armor_type": "leather",
           "armor_value": 34,
-          "label": "Leather Belt (Agi/Int)"
+          "label": "Leather Belt (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -1897,13 +1920,19 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 19
+            "strength": 7,
+            "stamina": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 20
+          },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta)"
+          "label": "Polearm (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Waterline Amulet",
@@ -1912,10 +1941,15 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 4,
-            "intellect": 4
+            "agility": 2
           },
-          "label": "Necklace (Agi/Int)"
+          "label": "Necklace (AP/Agi)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -1954,12 +1988,16 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "agility": 7
+            "agility": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 8
+          },
           "armor_type": "cloth",
           "armor_value": 16,
-          "label": "Cloak (Agi/Crit)"
+          "label": "Cloak (AP/Agi)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Smuggler's Hidden Blade",
@@ -1969,16 +2007,19 @@
           "required_level": 18,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 4,
-            "stamina": 5
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 6
+            "attack_power": 4,
+            "crit_chance_physical": 5
           },
           "weapon_damage_min": 32,
           "weapon_damage_max": 44,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Sta)"
+          "label": "Dagger (Crit/AP/Agi)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Dogan's Merchant Seal",
@@ -1986,13 +2027,14 @@
           "item_level": 21,
           "rarity": "uncommon",
           "required_level": 18,
-          "primary_stats": {
-            "intellect": 4
-          },
+          "primary_stats": {},
           "secondary_stats": {
-            "spell_power": 6
+            "spell_power": 9
           },
-          "label": "Ring (Agi/Int/Crit)"
+          "label": "Ring (SP)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Caravan-Master's Cuirass",
@@ -2001,14 +2043,17 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 5,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 126,
-          "label": "Plate Chest (Sta/Def)"
+          "label": "Plate Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 21,
@@ -2485,14 +2530,18 @@
           "item_level": 20,
           "rarity": "uncommon",
           "required_level": 17,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
           "secondary_stats": {
-            "healing_power": 6,
-            "mp5": 1
+            "healing_power": 5
           },
           "armor_type": "cloth",
           "armor_value": 15,
-          "label": "Cloak (Int/Spi/MP5)"
+          "label": "Cloak (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Sow-Mother's Gorebanner",
@@ -2502,14 +2551,19 @@
           "required_level": 17,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 6
+          },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta)"
+          "label": "Polearm (AP/Str/Hit)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Brood-Tender's Girdle",
@@ -2532,13 +2586,15 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 2
           },
           "secondary_stats": {
-            "attack_power": 4
+            "attack_power": 7
           },
-          "label": "Ring (Agi/Sta)"
+          "label": "Ring (AP/Agi)",
+          "armor_value": null,
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -2810,16 +2866,15 @@
           "item_level": 20,
           "rarity": "uncommon",
           "required_level": 17,
-          "primary_stats": {
-            "intellect": 2,
-            "spirit": 2
-          },
+          "primary_stats": {},
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 10
           },
           "armor_type": "cloth",
           "armor_value": 17,
-          "label": "Cloth Gloves (Int/Spi)"
+          "label": "Cloth Gloves (HP)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Dew-Bead Pendant",
@@ -2840,12 +2895,16 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "agility": 4,
-            "spirit": 5
+            "agility": 4
           },
           "armor_type": "leather",
           "armor_value": 34,
-          "label": "Leather Boots (Agi/Spi)"
+          "label": "Leather Boots (AP/Agi)",
+          "secondary_stats": {
+            "attack_power": 6
+          },
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -2891,15 +2950,17 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 6
+            "strength": 3
           },
           "secondary_stats": {
-            "armor_penetration_pct": 5
+            "attack_power": 5,
+            "hit_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 71,
-          "label": "Mail Helm (Str/Sta)"
+          "label": "Mail Helm (AP/Hit/Str)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Initiate's Rootwand",
@@ -2908,14 +2969,19 @@
           "rarity": "uncommon",
           "required_level": 18,
           "weapon_type": "wand",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 3
+          },
           "secondary_stats": {
-            "nature_spell_power": 11
+            "spell_power": 8
           },
           "weapon_damage_min": 27,
           "weapon_damage_max": 37,
           "attack_speed": 1.9,
-          "label": "Wand"
+          "label": "Wand",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Fangbound Cloak",
@@ -2923,13 +2989,15 @@
           "item_level": 21,
           "rarity": "uncommon",
           "required_level": 18,
-          "primary_stats": {
-            "intellect": 4,
-            "stamina": 4
-          },
+          "primary_stats": {},
           "armor_type": "cloth",
           "armor_value": 16,
-          "label": "Cloak (Int/Sta)"
+          "label": "Cloak (SP)",
+          "secondary_stats": {
+            "spell_power": 9
+          },
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 21,
@@ -2970,16 +3038,17 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 7,
-            "mp5": 1,
-            "spell_penetration": 5
+            "spell_power": 10,
+            "spell_hit_rating": 5
           },
           "armor_type": "cloth",
           "armor_value": 27,
-          "label": "Cloth Chest (Int)"
+          "label": "Cloth Chest (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Anacondra's Sleep-Rod",
@@ -2988,15 +3057,19 @@
           "rarity": "uncommon",
           "required_level": 19,
           "weapon_type": "mace_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "intellect": 2
+          },
           "secondary_stats": {
-            "healing_power": 10,
-            "mp5": 1
+            "healing_power": 12
           },
           "weapon_damage_min": 33,
           "weapon_damage_max": 45,
           "attack_speed": 2.6,
-          "label": "Mace 1H"
+          "label": "Mace 1H",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Coiled Scale Legguards",
@@ -3005,12 +3078,17 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "strength": 7,
-            "agility": 7
+            "strength": 4
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Legs (Str/Agi)"
+          "label": "Leather Legs (AP/Hit/Str)",
+          "secondary_stats": {
+            "attack_power": 9,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 22,
@@ -3057,12 +3135,16 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "agility": 8
+            "agility": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 7
+          },
           "armor_type": "leather",
           "armor_value": 39,
-          "label": "Leather Gloves (Agi)"
+          "label": "Leather Gloves (AP/Agi)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Kresh's Shellguard",
@@ -3085,10 +3167,15 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 5
           },
-          "label": "Ring (Str/Sta)"
+          "label": "Ring (Str/AP)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 23,
@@ -3136,16 +3223,19 @@
           "required_level": 21,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 11
+            "intellect": 6,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 29
           },
           "weapon_damage_min": 19,
           "weapon_damage_max": 26,
           "attack_speed": 3.2,
-          "label": "Staff (Int/Spi)"
+          "label": "Staff (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Slumberproof Cowl",
@@ -3154,15 +3244,17 @@
           "rarity": "uncommon",
           "required_level": 21,
           "primary_stats": {
-            "intellect": 6,
-            "stamina": 6
+            "stamina": 4
           },
           "secondary_stats": {
-            "spell_power": 6
+            "spell_power": 7,
+            "crit_chance_spell": 5
           },
           "armor_type": "cloth",
           "armor_value": 25,
-          "label": "Cloth Helm (Int/Sta)"
+          "label": "Cloth Helm (SP/Crit/Sta)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Thunderhide Greaves",
@@ -3171,12 +3263,17 @@
           "rarity": "uncommon",
           "required_level": 21,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 8
+            "strength": 3
           },
           "armor_type": "leather",
           "armor_value": 60,
-          "label": "Leather Legs (Str/Sta)"
+          "label": "Leather Legs (AP/Hit/Str)",
+          "secondary_stats": {
+            "attack_power": 10,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 24,
@@ -3223,15 +3320,17 @@
           "rarity": "uncommon",
           "required_level": 22,
           "primary_stats": {
-            "stamina": 6
+            "stamina": 8
           },
           "secondary_stats": {
-            "parry_rating": 11,
-            "dodge_rating": 8
+            "defense_rating": 6,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 150,
-          "label": "Plate Chest"
+          "label": "Plate Chest",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Serpentis's Venom-Blade",
@@ -3241,14 +3340,19 @@
           "required_level": 22,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 8,
-            "agility": 6
+            "agility": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
           "weapon_damage_min": 37,
           "weapon_damage_max": 50,
           "attack_speed": 2.4,
-          "label": "Sword 1H (Str/Sta)"
+          "label": "Sword 1H (AP/Hit/Agi)",
+          "armor_value": null,
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Fang-Lord's Ring of Binding",
@@ -3256,11 +3360,15 @@
           "item_level": 25,
           "rarity": "uncommon",
           "required_level": 22,
-          "primary_stats": {
-            "intellect": 5,
-            "stamina": 5
+          "primary_stats": {},
+          "label": "Ring (SP/Crit)",
+          "armor_value": null,
+          "secondary_stats": {
+            "spell_power": 5,
+            "crit_chance_spell": 5
           },
-          "label": "Ring (Int/Sta)"
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 25,
@@ -3300,15 +3408,17 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "spirit": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 16
           },
           "armor_type": "cloth",
           "armor_value": 33,
-          "label": "Cloth Chest (Int/Spi)"
+          "label": "Cloth Chest (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Naralex's Memory-Blade",
@@ -3318,16 +3428,19 @@
           "required_level": 24,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 7,
-            "agility": 5
+            "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 5,
+            "hit_rating": 5
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 53,
           "attack_speed": 2.4,
-          "label": "Sword 1H (Str/Sta)"
+          "label": "Sword 1H (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Nightmare-Ender's Helm",
@@ -3377,13 +3490,16 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "strength": 5,
-            "agility": 5
+            "strength": 3
           },
           "armor_type": "leather",
           "armor_value": 38,
-          "label": "Leather Belt (Str/Agi)",
-          "secondary_stats": null
+          "label": "Leather Belt (AP/Str)",
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Python-Skin Bracers",
@@ -3392,12 +3508,17 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "agility": 5,
-            "intellect": 5
+            "agility": 2,
+            "intellect": 2
           },
           "armor_type": "leather",
           "armor_value": 38,
-          "label": "Leather Bracers (Agi/Int)"
+          "label": "Leather Bracers (AP/Agi/Int)",
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Slitted Eye Pendant",
@@ -3406,10 +3527,15 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "agility": 4,
-            "stamina": 4
+            "agility": 2
           },
-          "label": "Necklace (Agi/Sta)"
+          "label": "Necklace (AP/Agi)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 22,

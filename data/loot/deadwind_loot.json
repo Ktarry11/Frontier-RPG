@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 23,
-        "spirit": 23
+        "agility": 12,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_int_hybrid",
-      "item_id": "dw_coachmans_greatcoat"
+      "item_id": "dw_coachmans_greatcoat",
+      "identity": "hunter"
     },
     {
       "name": "Reins of the Crash",
@@ -24,14 +27,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
-      "item_id": "dw_reins_of_the_crash"
+      "item_id": "dw_reins_of_the_crash",
+      "identity": "strength_hit"
     },
     {
       "name": "Coachwhip",
@@ -41,15 +47,19 @@
       "required_level": 56,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 20,
-        "agility": 20
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 8
+      },
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
-      "item_id": "dw_coachwhip"
+      "item_id": "dw_coachwhip",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Driver's Lantern Hood",
@@ -58,16 +68,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "stamina": 14,
-        "intellect": 14
+        "spirit": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 24
+        "healing_power": 37
       },
       "armor_type": "cloth",
       "armor_value": 81,
       "stat_template": "spi_healer",
-      "item_id": "dw_drivers_lantern_hood"
+      "item_id": "dw_drivers_lantern_hood",
+      "identity": "healer"
     }
   ],
   "Mog'grak the Twice-Born": [

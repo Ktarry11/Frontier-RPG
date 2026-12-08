@@ -9,13 +9,18 @@
       "required_level": 50,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 10
+      },
       "weapon_damage_min": 93,
       "weapon_damage_max": 126,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Wage-Book Bulwark",
@@ -37,12 +42,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 22,
-        "stamina": 22
+        "agility": 12,
+        "stamina": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 36
+      },
       "armor_type": "leather",
-      "armor_value": 173
+      "armor_value": 173,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Evacuation-Order Band",
@@ -51,12 +60,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 26,
+        "haste": 6
+      },
       "armor_type": "cloth",
-      "armor_value": 60
+      "armor_value": 60,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Sump": [
@@ -68,15 +81,18 @@
       "required_level": 50,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 35
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 49,
-        "mp5": 5
+        "spell_power": 58,
+        "spell_hit_rating": 23
       },
       "weapon_damage_min": 51,
       "weapon_damage_max": 69,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pump-Chief's Plate Harness",
@@ -100,12 +116,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 14,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 35
+      },
       "armor_type": "mail",
-      "armor_value": 278
+      "armor_value": 278,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Standing-Water Cord",
@@ -114,14 +134,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "stamina": 11,
-        "intellect": 11
+        "spirit": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 24
       },
       "armor_type": "cloth",
-      "armor_value": 60
+      "armor_value": 60,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Glassmaw": [
@@ -133,14 +155,18 @@
       "required_level": 51,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 24
+        "stamina": 8
       },
       "secondary_stats": {
-        "hit_rating": 10
+        "attack_power": 31,
+        "hit_rating": 8
       },
       "weapon_damage_min": 95,
       "weapon_damage_max": 128,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Vug-Lined Shoulderguards",
@@ -149,12 +175,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "agility": 10,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "armor_type": "leather",
-      "armor_value": 149
+      "armor_value": 149,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Crystal-Cut Chain Vest",
@@ -163,12 +193,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 23,
-        "stamina": 23
+        "intellect": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 42,
+        "haste": 12
+      },
       "armor_type": "mail",
-      "armor_value": 283
+      "armor_value": 283,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Swallowed-Light Hood",
@@ -177,14 +211,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 12,
+        "stamina": 12
       },
       "secondary_stats": {
-        "spell_power": 17
+        "spell_power": 25
       },
       "armor_type": "cloth",
-      "armor_value": 74
+      "armor_value": 74,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Resonance": [
@@ -196,14 +232,18 @@
       "required_level": 52,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "intellect": 62
+        "intellect": 26
       },
       "secondary_stats": {
-        "spell_power": 28
+        "spell_power": 80,
+        "haste": 22
       },
       "weapon_damage_min": 130,
       "weapon_damage_max": 176,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Choir-Deaf Greatplate",
@@ -227,14 +267,16 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 10,
+        "stamina": 10
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 20
       },
       "armor_type": "cloth",
-      "armor_value": 62
+      "armor_value": 62,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pitch-Shattered Buckler",
@@ -260,13 +302,18 @@
       "required_level": 52,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "intellect": 19,
-        "stamina": 19
+        "stamina": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 22,
+        "crit_chance_spell": 12
+      },
       "weapon_damage_min": 96,
       "weapon_damage_max": 130,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Drawn-Dry Legplates",
@@ -290,12 +337,16 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "agility": 15,
-        "stamina": 15
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
-      "armor_value": 199
+      "armor_value": 199,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Running-Dry Charm",
@@ -336,13 +387,18 @@
       "required_level": 53,
       "weapon_type": "polearm",
       "primary_stats": {
-        "intellect": 43,
-        "stamina": 43
+        "intellect": 26
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 78,
+        "haste": 22
+      },
       "weapon_damage_min": 132,
       "weapon_damage_max": 179,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Upright-Water Vestments",
@@ -351,14 +407,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 14
+        "intellect": 10
       },
       "secondary_stats": {
         "spell_power": 36,
-        "mp5": 4
+        "crit_chance_spell": 15
       },
       "armor_type": "cloth",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Unbroken-Surface Boots",
@@ -367,12 +425,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "agility": 9,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "leather",
-      "armor_value": 127
+      "armor_value": 127,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Lattice-Bound Spaulders",
@@ -399,12 +461,15 @@
       "required_level": 54,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 14
+        "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 24,
-        "mp5": 3
-      }
+        "spell_power": 34,
+        "haste": 10
+      },
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Thirst-Denying Battleplate",
@@ -428,10 +493,15 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 9,
+        "stamina": 9
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 19
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Aquifer-Walker's Striders",
@@ -440,13 +510,16 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "agility": 19
+        "stamina": 7
       },
       "secondary_stats": {
-        "hit_rating": 9
+        "attack_power": 26,
+        "hit_rating": 7
       },
       "armor_type": "leather",
-      "armor_value": 129
+      "armor_value": 129,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ]
 }

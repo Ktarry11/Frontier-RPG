@@ -26,14 +26,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 12,
+        "strength": 5
       },
       "secondary_stats": {
-        "parry_rating": 13,
-        "dodge_rating": 10
+        "defense_rating": 10
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bulwark of Bael'dun",
@@ -55,12 +57,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 5
+      },
       "armor_type": "plate",
-      "armor_value": 147
+      "armor_value": 147,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     }
   ],
   "Hagg Taurenbane": [
@@ -72,14 +78,18 @@
       "required_level": 22,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "agility": 11
+        "agility": 5
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 12,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Trophy-Hunter's Hide Vest",
@@ -88,14 +98,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 7,
-        "intellect": 7
+        "agility": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 13
+        "attack_power": 16
       },
       "armor_type": "leather",
-      "armor_value": 82
+      "armor_value": 82,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Gauntlets of the Ridge-Stalker",
@@ -104,12 +116,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 7,
-        "agility": 7
+        "strength": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "crit_chance_physical": 5,
+        "attack_power": 8
+      },
       "armor_type": "mail",
-      "armor_value": 90
+      "armor_value": 90,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Taurenbane's Bone Signet",
@@ -118,12 +134,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 4
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 7
-      }
+        "attack_power": 6,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Brontus": [
@@ -135,12 +154,18 @@
       "required_level": 24,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "agility": 33
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 9
+      },
       "weapon_damage_min": 70,
       "weapon_damage_max": 95,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Earthshaker Greaves",
@@ -149,13 +174,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 17
+        "stamina": 14,
+        "strength": 4
       },
       "secondary_stats": {
-        "parry_rating": 6
+        "defense_rating": 7
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Pendant of the Thunderhoof",
@@ -164,10 +192,15 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 8,
-        "agility": 6
+        "agility": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Stampede-Hide Girdle",
@@ -176,12 +209,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "crit_chance_physical": 5
+      },
       "armor_type": "plate",
-      "armor_value": 147
+      "armor_value": 147,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ],
   "Dustmaw the Rift-Lurker": [
@@ -193,14 +230,18 @@
       "required_level": 20,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10
+        "stamina": 3
       },
       "secondary_stats": {
+        "attack_power": 12,
         "hit_rating": 5
       },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rift-Runner's Boots",
@@ -209,12 +250,16 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 4,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11
+      },
       "armor_type": "leather",
-      "armor_value": 52
+      "armor_value": 52,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Gravel-Ground Signet",
@@ -223,10 +268,15 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 6,
-        "intellect": 6
+        "agility": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     }
   ],
   "Thrumbone the Ancient": [
@@ -238,15 +288,18 @@
       "required_level": 21,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 35
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 35,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Robes of the Rattling Dirge",
@@ -255,12 +308,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 11
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 13,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 39
+      "armor_value": 39,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Giantbone Charm of Mending",
@@ -269,13 +326,15 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 2,
+        "spirit": 2,
         "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 5,
-        "crit_chance_spell": 5
-      }
+        "healing_power": 12
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Old Mother Longhorn": [
@@ -286,13 +345,16 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "stamina": 11
+        "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 153
+      "armor_value": 153,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Herd-Mother's Gavel",
@@ -302,13 +364,18 @@
       "required_level": 20,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 8,
-        "agility": 7
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Band of the Last Calf",
@@ -317,10 +384,15 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 6
+        "strength": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 5,
+        "crit_chance_physical": 5
+      },
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ],
   "Bramblequeen Durga": [
@@ -335,12 +407,15 @@
         "intellect": 12
       },
       "secondary_stats": {
-        "nature_spell_power": 42,
-        "spell_penetration": 7
+        "spell_power": 34,
+        "haste": 10
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 36,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Hood of the Bramble Court",
@@ -349,13 +424,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 8
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 12,
+        "spell_hit_rating": 5
       },
       "armor_type": "cloth",
-      "armor_value": 34
+      "armor_value": 34,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Briar-Binder's Bracers",
@@ -364,12 +442,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 7,
-        "spirit": 7
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 8,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 90
+      "armor_value": 90,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Skinwalker Garn": [
@@ -381,15 +463,18 @@
       "required_level": 21,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 10
+        "attack_power": 11,
+        "hit_rating": 5
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Skin-Stitched Leggings",
@@ -398,14 +483,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "agility": 7,
-        "intellect": 7
+        "agility": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 12
+        "attack_power": 15
       },
       "armor_type": "leather",
-      "armor_value": 78
+      "armor_value": 78,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Charm of Many Hides",
@@ -414,10 +501,15 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "agility": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 5,
+        "crit_chance_physical": 5
+      },
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Foreman Grubb Deepdelver": [
@@ -429,15 +521,18 @@
       "required_level": 21,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 7
+        "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 5,
+        "hit_rating": 5
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "tank_weapon",
+      "stat_template": "str_physical"
     },
     {
       "name": "Foreman's Hard-Hat Helm",
@@ -446,14 +541,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 7
+        "stamina": 9
       },
       "secondary_stats": {
-        "block_value": 6,
-        "parry_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 159
+      "armor_value": 159,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Quota-Keeper's Utility Belt",
@@ -462,12 +559,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "agility": 7,
-        "intellect": 7
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 87
+      "armor_value": 87,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     }
   ],
   "Sergeant Ironvein": [
@@ -491,14 +592,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "stamina": 4
+        "stamina": 8,
+        "strength": 3
       },
       "secondary_stats": {
-        "parry_rating": 11,
-        "dodge_rating": 8
+        "defense_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 141
+      "armor_value": 141,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Signet of the Iron Vein",
@@ -508,9 +611,14 @@
       "required_level": 23,
       "primary_stats": {
         "strength": 6,
-        "stamina": 6
+        "stamina": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "Razorbeak the Nestbreaker": [
@@ -522,15 +630,18 @@
       "required_level": 23,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 3,
-        "stamina": 4
+        "agility": 3
       },
       "secondary_stats": {
+        "attack_power": 8,
         "hit_rating": 5
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 58,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Nestbreaker's Scale Jerkin",
@@ -539,12 +650,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "strength": 11,
-        "agility": 11
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
-      "armor_value": 85
+      "armor_value": 85,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Cloak of the Stolen Egg",
@@ -553,12 +668,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 7,
+        "spell_hit_rating": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 26
+      "armor_value": 26,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Vexa the Tunnel-Queen": [
@@ -569,14 +688,19 @@
       "rarity": "rare",
       "required_level": 24,
       "weapon_type": "mace_1h",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 6,
+        "stamina": 6
+      },
       "secondary_stats": {
-        "spell_power": 20,
-        "spell_penetration": 5
+        "spell_power": 12
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Tunnel-Queen's Chitin Cowl",
@@ -585,13 +709,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "agility": 7,
-        "stamina": 7
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15
+      },
       "armor_type": "mail",
-      "armor_value": 119
+      "armor_value": 119,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hive-Amber Band",
@@ -599,11 +726,16 @@
       "item_level": 27,
       "rarity": "rare",
       "required_level": 24,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 3,
+        "intellect": 2
+      },
       "secondary_stats": {
-        "healing_power": 12,
-        "mp5": 1
-      }
+        "healing_power": 12
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Skyshriek Matron": [
@@ -615,15 +747,18 @@
       "required_level": 23,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 4
+        "intellect": 3
       },
       "secondary_stats": {
-        "nature_spell_power": 14,
-        "haste": 5
+        "spell_power": 8,
+        "crit_chance_spell": 5
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 58,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Matron's Feathered Mantle",
@@ -632,14 +767,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 13,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 36
+      "armor_value": 36,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Windspire Matron's Ring",
@@ -648,12 +785,15 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 4,
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 9,
-        "mp5": 1
-      }
+        "spell_power": 9
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ]
 }

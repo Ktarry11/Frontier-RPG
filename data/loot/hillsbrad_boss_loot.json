@@ -9,13 +9,18 @@
       "required_level": 24,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 10
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Marshal's Muster Tabard",
@@ -24,12 +29,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 6
+      },
       "armor_type": "cloth",
-      "armor_value": 44
+      "armor_value": 44,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Furrowed Oath-Ring",
@@ -38,12 +47,15 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 4,
-        "stamina": 4
+        "stamina": 3
       },
       "secondary_stats": {
+        "spell_power": 8,
         "crit_chance_spell": 5
-      }
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Militia Drill Gauntlets",
@@ -52,12 +64,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 4,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "armor_type": "leather",
-      "armor_value": 61
+      "armor_value": 61,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "Old Icehide": [
@@ -69,13 +85,18 @@
       "required_level": 24,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 44,
       "weapon_damage_max": 59,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Yeti-Tooth Gouger",
@@ -85,13 +106,18 @@
       "required_level": 24,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 10
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Pasture-Walker's Boots",
@@ -100,11 +126,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 12
+        "agility": 5,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12
+      },
       "armor_type": "leather",
-      "armor_value": 61
+      "armor_value": 61,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hoarfrost Charm",
@@ -128,13 +159,18 @@
       "required_level": 25,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 22,
-        "stamina": 22
+        "agility": 14,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 35
+      },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Bloodtide Scale Vest",
@@ -143,12 +179,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Daggerspine Siren's Sash",
@@ -157,12 +197,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 31
+      "armor_value": 31,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Strand-Drowned Pearl",
@@ -171,10 +215,15 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 5,
+        "stamina": 5
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Bosun Harlow": [
@@ -186,15 +235,18 @@
       "required_level": 26,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 10
+        "strength": 6,
+        "stamina": 4
       },
       "secondary_stats": {
-        "crit_chance_physical": 5
+        "attack_power": 18
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bosun's Storm Coat",
@@ -216,11 +268,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 13
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "mail",
-      "armor_value": 105
+      "armor_value": 105,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Harbourmaster's Signet",
@@ -229,10 +286,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "strength": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     }
   ],
   "The Tidewrack": [
@@ -244,12 +306,18 @@
       "required_level": 26,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 35
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 12
+      },
       "weapon_damage_min": 74,
       "weapon_damage_max": 101,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Barnacled Plate Guard",
@@ -258,12 +326,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 10
+        "strength": 7,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15
+      },
       "armor_type": "plate",
-      "armor_value": 193
+      "armor_value": 193,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Drowned Purgation Censer",
@@ -299,15 +371,18 @@
       "required_level": 25,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 10
+        "agility": 5
       },
       "secondary_stats": {
-        "haste": 5
+        "attack_power": 13,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Orchard Queen's Carapace",
@@ -316,11 +391,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 18
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14,
+        "crit_chance_physical": 6
+      },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hive-Warden's Veil",
@@ -329,12 +409,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 6,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 12
+      },
       "armor_type": "cloth",
-      "armor_value": 38
+      "armor_value": 38,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Royal Jelly Phial",
@@ -358,12 +442,18 @@
       "required_level": 26,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 35
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
       "weapon_damage_min": 74,
       "weapon_damage_max": 101,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Azurelode Mail Hauberk",
@@ -372,12 +462,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 7,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20
+      },
       "armor_type": "mail",
-      "armor_value": 152
+      "armor_value": 152,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sumpwater Signet",
@@ -386,10 +480,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Vein-Chaser's Lamp",
@@ -413,12 +512,18 @@
       "required_level": 25,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 15
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16
+      },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Boiler-Scalded Grips",
@@ -427,12 +532,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 63,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kobold Foreman's Candle",
@@ -441,10 +550,15 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "stamina": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 8,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pump-House Sparkrod",
@@ -454,13 +568,17 @@
       "required_level": 25,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 12
+      },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Deepmuck": [
@@ -484,12 +602,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Sump-Dweller's Fang",
@@ -499,12 +621,18 @@
       "required_level": 25,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 15
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 6
+      },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Silt-Bound Stave",
@@ -514,13 +642,17 @@
       "required_level": 25,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 22,
-        "spirit": 22
+        "intellect": 17
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 37
+      },
       "weapon_damage_min": 29,
       "weapon_damage_max": 39,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Chief Grik": [
@@ -532,12 +664,18 @@
       "required_level": 25,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 15
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16
+      },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hollow-Chief's Hide Mantle",
@@ -546,14 +684,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 10
+        "strength": 5
       },
       "secondary_stats": {
-        "haste": 5
+        "attack_power": 13,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 77
+      "armor_value": 77,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bone-Fetish Totem",
@@ -563,11 +703,16 @@
       "required_level": 25,
       "weapon_type": "totem",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 3
       },
-      "secondary_stats": {},
-      "attack_speed": 0.0
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
+      "attack_speed": 0.0,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pack-Runner's Treads",
@@ -576,11 +721,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 13
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 63,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Gavin the Fence": [
@@ -592,13 +742,18 @@
       "required_level": 26,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 10
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Naze Smuggler's Jerkin",
@@ -607,11 +762,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 19
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "armor_type": "leather",
-      "armor_value": 95
+      "armor_value": 95,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Stolen Dalaran Seal",
@@ -620,10 +780,14 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 5
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 13
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Fenced Dalaran Sash",
@@ -632,14 +796,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 11
       },
       "armor_type": "cloth",
-      "armor_value": 32
+      "armor_value": 32,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Warden Stillwater": [
@@ -651,13 +817,18 @@
       "required_level": 27,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 24
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32,
+        "hit_rating": 12
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stillwater's Breastplate",
@@ -666,12 +837,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 7,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20
+      },
       "armor_type": "plate",
-      "armor_value": 236
+      "armor_value": 236,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Keep-Warden's Gorget",
@@ -680,10 +855,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "stamina": 5
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Broken Garrison Band",
@@ -692,10 +872,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "Gorbash the Thick": [
@@ -707,12 +892,18 @@
       "required_level": 27,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 36
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 12
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Ogre-Hide Girdle",
@@ -721,12 +912,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 9
+        "strength": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thick-Skull Helm",
@@ -735,11 +930,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 17
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 133
+      "armor_value": 133,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Millstone Shard Charm",
@@ -778,12 +978,18 @@
       "required_level": 27,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 17
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Ironbeard's Garrison Plate",
@@ -792,12 +998,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "armor_type": "plate",
-      "armor_value": 236
+      "armor_value": 236,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Rifleman's Powder Horn",
@@ -818,12 +1028,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 109
+      "armor_value": 109,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ],
   "Gatewarden Brannic": [
@@ -835,12 +1049,18 @@
       "required_level": 26,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 16
+        "strength": 7,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16
+      },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Dun Garok Gate-Shield",
@@ -862,11 +1082,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 19
+        "strength": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "armor_type": "plate",
-      "armor_value": 228
+      "armor_value": 228,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stormpike Watch-Ring",
@@ -875,10 +1100,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "Rifle-Sergeant Dunmar": [
@@ -890,13 +1120,18 @@
       "required_level": 27,
       "weapon_type": "gun",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 48,
       "weapon_damage_max": 65,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rifle-Sergeant's Brigandine",
@@ -905,11 +1140,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 20
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 18,
+        "crit_chance_physical": 6
+      },
       "armor_type": "mail",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Marksman's Eye Glass",
@@ -930,12 +1170,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 10
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 109
+      "armor_value": 109,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     }
   ],
   "Shrine-Keeper Morgrin": [
@@ -947,13 +1191,18 @@
       "required_level": 27,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 14,
+        "spell_hit_rating": 6
+      },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Shrine-Keeper's Vestments",
@@ -962,12 +1211,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 7
+      },
       "armor_type": "cloth",
-      "armor_value": 49
+      "armor_value": 49,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Vault-Light Lantern",
@@ -988,10 +1241,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 10,
+        "spell_hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Thane Korrin Stonewatch": [
@@ -1003,12 +1261,18 @@
       "required_level": 28,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 38
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 12
+      },
       "weapon_damage_min": 79,
       "weapon_damage_max": 106,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thane's Hold-Plate",
@@ -1017,12 +1281,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "armor_type": "plate",
-      "armor_value": 244
+      "armor_value": 244,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Crypt-Warden's Crown",
@@ -1031,11 +1299,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 17
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14,
+        "crit_chance_physical": 5
+      },
       "armor_type": "plate",
-      "armor_value": 206
+      "armor_value": 206,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stonewatch Oathband",
@@ -1044,12 +1317,15 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
-      }
+        "spell_power": 11
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Sergeant-at-Arms Varth": [
@@ -1061,13 +1337,18 @@
       "required_level": 27,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 24
+        "strength": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 35,
+        "crit_chance_physical": 9
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Durnholde Gate-Guard Plate",
@@ -1076,12 +1357,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 7,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "plate",
-      "armor_value": 236
+      "armor_value": 236,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sergeant's Whistle",
@@ -1102,10 +1387,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 11,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "Houndmaster Sable": [
@@ -1117,13 +1407,18 @@
       "required_level": 28,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 10
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 58,
       "weapon_damage_max": 79,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Kennelmaster's Studded Hide",
@@ -1132,11 +1427,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "agility": 20
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 18,
+        "hit_rating": 6
+      },
       "armor_type": "leather",
-      "armor_value": 101
+      "armor_value": 101,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Sable's Houndhorn",
@@ -1157,10 +1457,15 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Magister Yvaine": [
@@ -1172,15 +1477,18 @@
       "required_level": 28,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 20,
-        "spirit": 20
+        "intellect": 9
       },
       "secondary_stats": {
-        "crit_chance_spell": 10
+        "spell_power": 34,
+        "crit_chance_spell": 14
       },
       "weapon_damage_min": 32,
       "weapon_damage_max": 43,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Syndicate Magister's Robes",
@@ -1189,12 +1497,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "intellect": 8,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 16
+      },
       "armor_type": "cloth",
-      "armor_value": 50
+      "armor_value": 50,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Binding Sigil Ring",
@@ -1203,12 +1515,15 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 8
-      }
+        "spell_power": 14,
+        "haste": 6
+      },
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Yvaine's Ledger Clasp",
@@ -1232,14 +1547,18 @@
       "required_level": 29,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 19
+        "strength": 6
       },
       "secondary_stats": {
-        "haste": 5
+        "attack_power": 16,
+        "crit_chance_physical": 6
       },
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Undercroft Warden's Shroud",
@@ -1273,10 +1592,15 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Baron Aliden Perenolde": [
@@ -1288,15 +1612,18 @@
       "required_level": 30,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 25
+        "strength": 16,
+        "stamina": 9
       },
       "secondary_stats": {
-        "crit_chance_physical": 6
+        "attack_power": 41
       },
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Baron's Treacherous Mantle",
@@ -1305,12 +1632,16 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 6,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "plate",
-      "armor_value": 219
+      "armor_value": 219,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Crown-Sold Signet",
@@ -1319,12 +1650,15 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
-      }
+        "spell_power": 11
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Lordaeron Betrayer's Gorget",
@@ -1333,9 +1667,15 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "strength": 13
+        "strength": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hillsbrad Millstone Fist",
@@ -1345,16 +1685,19 @@
       "required_level": 30,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 9
+        "stamina": 11,
+        "strength": 5
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 10
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 84,
       "attack_speed": 1.8,
-      "label": "Fist (Str)"
+      "label": "Fist (Sta/Def/Str)",
+      "armor_value": null,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ],
   "Wall-Watcher Teague": [
@@ -1366,13 +1709,18 @@
       "required_level": 27,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 24
+        "strength": 15,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Wall-Watcher's Hauberk",
@@ -1381,14 +1729,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 11
+        "strength": 6
       },
       "secondary_stats": {
-        "crit_chance_physical": 5
+        "attack_power": 17,
+        "hit_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thoradin Wall-Crossbow",
@@ -1399,14 +1749,17 @@
       "weapon_type": "crossbow",
       "primary_stats": {
         "agility": 5,
-        "stamina": 5
+        "stamina": 2
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 12
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 65,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Border Vigil Cloak",
@@ -1415,12 +1768,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 30
+      "armor_value": 30,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ]
 }

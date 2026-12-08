@@ -9,12 +9,18 @@
       "required_level": 17,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 11
+        "agility": 4,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11
+      },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Egg-Sac Sash",
@@ -23,12 +29,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 6,
-        "spirit": 6
+        "agility": 4,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9
+      },
       "armor_type": "leather",
-      "armor_value": 45
+      "armor_value": 45,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Web-Spun Mantle",
@@ -37,14 +47,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 4,
-        "spirit": 4
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 10
+        "healing_power": 12
       },
       "armor_type": "cloth",
-      "armor_value": 27
+      "armor_value": 27,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Broodmother's Hatchling Locket",
@@ -52,11 +64,15 @@
       "item_level": 20,
       "rarity": "rare",
       "required_level": 17,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 2
+      },
       "secondary_stats": {
-        "healing_power": 9,
-        "mp5": 1
-      }
+        "healing_power": 11
+      },
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Weaver Skitter": [
@@ -68,16 +84,18 @@
       "required_level": 18,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 3,
-        "stamina": 3
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 5,
-        "crit_chance_physical": 5
+        "attack_power": 9,
+        "hit_rating": 5
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Weaver's Chitin Greaves",
@@ -86,12 +104,16 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 110
+      "armor_value": 110,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Gossamer Cowl",
@@ -100,15 +122,16 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 7
+        "stamina": 5
       },
       "secondary_stats": {
-        "mp5": 1,
-        "haste": 5
+        "spell_power": 9,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 29
+      "armor_value": 29,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Venomfang Signet",
@@ -117,10 +140,14 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "strength": 5,
-        "agility": 5
+        "strength": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Matriarch Velaxis": [
@@ -132,15 +159,18 @@
       "required_level": 19,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 31,
+        "haste": 9
       },
       "weapon_damage_min": 24,
       "weapon_damage_max": 32,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Matriarch's Carapace Cuirass",
@@ -149,13 +179,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "stamina": 12
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 7,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 173
+      "armor_value": 173,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Spinneret Gloves",
@@ -164,15 +197,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 2,
-        "intellect": 2
+        "agility": 2
       },
       "secondary_stats": {
-        "attack_power": 5,
+        "attack_power": 7,
         "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 49
+      "armor_value": 49,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Shroud of Eight Eyes",
@@ -181,14 +215,15 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "intellect": 3,
-        "stamina": 3
+        "intellect": 4
       },
       "secondary_stats": {
-        "crit_chance_spell": 5
+        "spell_power": 10
       },
       "armor_type": "cloth",
-      "armor_value": 22
+      "armor_value": 22,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Magister Hawren": [
@@ -200,15 +235,17 @@
       "required_level": 22,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 14
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 27,
-        "crit_chance_spell": 7
+        "spell_power": 31
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 36,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Gallery-Warden's Hauberk",
@@ -232,13 +269,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 8
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 9
+        "spell_power": 13
       },
       "armor_type": "cloth",
-      "armor_value": 28
+      "armor_value": 28,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Quill of the Archivist",
@@ -248,16 +287,18 @@
       "required_level": 22,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 3,
         "stamina": 3
       },
       "secondary_stats": {
-        "spell_power": 4,
-        "spell_hit_rating": 5
+        "spell_power": 8,
+        "crit_chance_spell": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ],
   "Apothecary Helbrim": [
@@ -269,15 +310,18 @@
       "required_level": 23,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 6,
-        "intellect": 6
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 12
+        "healing_power": 14
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Alchemist's Splash-Apron",
@@ -285,13 +329,17 @@
       "item_level": 26,
       "rarity": "rare",
       "required_level": 23,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 5,
+        "intellect": 4
+      },
       "secondary_stats": {
-        "healing_power": 19,
-        "mp5": 2
+        "healing_power": 21
       },
       "armor_type": "leather",
-      "armor_value": 85
+      "armor_value": 85,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Reagent-Stained Gloves",
@@ -300,12 +348,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 8
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 10,
+        "spell_hit_rating": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 29
+      "armor_value": 29,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Alembic Signet",
@@ -315,11 +367,14 @@
       "required_level": 23,
       "primary_stats": {
         "strength": 4,
-        "agility": 4
+        "stamina": 2
       },
       "secondary_stats": {
-        "crit_chance_physical": 5
-      }
+        "attack_power": 12
+      },
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thornhide Gauntlet-Claw",
@@ -329,15 +384,19 @@
       "required_level": 18,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 5,
-        "agility": 5,
-        "stamina": 5
+        "strength": 4,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11
+      },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 1.8,
-      "label": "Fist (Str)"
+      "label": "Fist (AP/Str/Sta)",
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Archmage Atiesh": [
@@ -349,15 +408,17 @@
       "required_level": 23,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 19
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 23,
-        "mp5": 2
+        "spell_power": 34
       },
       "weapon_damage_min": 27,
       "weapon_damage_max": 37,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Observatory Star-Robes",
@@ -366,14 +427,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 16
+        "healing_power": 19
       },
       "armor_type": "cloth",
-      "armor_value": 42
+      "armor_value": 42,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Spellblade-Guard Tower Shield",
@@ -395,11 +458,15 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 4,
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 9
-      }
+        "spell_power": 10
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Rethilgore": [
@@ -411,13 +478,18 @@
       "required_level": 21,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 8,
-        "agility": 7
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "crit_chance_physical": 5
+      },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Kennel-Master's Hide Coat",
@@ -426,12 +498,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "agility": 10,
-        "spirit": 10
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 6
+      },
       "armor_type": "leather",
-      "armor_value": 78
+      "armor_value": 78,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Collar of the Lead Hound",
@@ -440,11 +516,15 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "strength": 5,
-        "agility": 5,
-        "stamina": 5
+        "strength": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 7,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hound-Warden's Gauntlets",
@@ -453,13 +533,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 7
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 130
+      "armor_value": 130,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "Razorclaw the Butcher": [
@@ -486,12 +569,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 11,
-        "agility": 11
+        "strength": 7,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17
+      },
       "armor_type": "leather",
-      "armor_value": 82
+      "armor_value": 82,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hooked Chain Belt",
@@ -500,13 +587,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 11
+        "strength": 4,
+        "stamina": 2
       },
       "secondary_stats": {
-        "armor_penetration_pct": 6
+        "attack_power": 11
       },
       "armor_type": "mail",
-      "armor_value": 90
+      "armor_value": 90,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Skinning-Knife Band",
@@ -515,9 +605,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 10
+        "stamina": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ],
   "Baron Silverlaine": [
@@ -529,15 +625,18 @@
       "required_level": 23,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "stamina": 6
+        "stamina": 10
       },
       "secondary_stats": {
-        "dodge_rating": 10,
-        "parry_rating": 6
+        "hit_rating": 5,
+        "defense_rating": 5
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "tank_weapon",
+      "stat_template": "str_physical"
     },
     {
       "name": "Baron's Moth-Eaten Mantle",
@@ -546,14 +645,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 18,
+        "haste": 5
       },
       "armor_type": "cloth",
-      "armor_value": 36
+      "armor_value": 36,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Hall-of-the-Damned Shield",
@@ -575,12 +676,14 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 5,
-        "crit_chance_spell": 5
-      }
+        "spell_power": 11
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Fenrus the Devourer": [
@@ -609,14 +712,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 15,
+        "hit_rating": 6
       },
       "armor_type": "leather",
-      "armor_value": 88
+      "armor_value": 88,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Devourer's Bone-Plate Greaves",
@@ -625,14 +730,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 12
       },
       "secondary_stats": {
-        "parry_rating": 13,
-        "dodge_rating": 10
+        "defense_rating": 8,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Mantle of the Hollow Pup",
@@ -640,13 +747,17 @@
       "item_level": 27,
       "rarity": "rare",
       "required_level": 24,
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 4
+      },
       "secondary_stats": {
-        "spell_power": 15,
-        "spell_penetration": 5
+        "spell_power": 7,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 27
+      "armor_value": 27,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ],
   "Archmage Arugal": [
@@ -658,15 +769,18 @@
       "required_level": 25,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 19
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 24,
-        "mp5": 3
+        "spell_power": 31,
+        "crit_chance_spell": 12
       },
       "weapon_damage_min": 29,
       "weapon_damage_max": 39,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Cloak of the Cursed Archmage",
@@ -675,14 +789,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 10,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 28
+      "armor_value": 28,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Arugal's Shadow-Silk Robes",
@@ -691,12 +807,15 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 13
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 20
+      },
       "armor_type": "cloth",
-      "armor_value": 45
+      "armor_value": 45,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Wolf-Fang Pendant of Arugal",
@@ -705,10 +824,15 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 7,
-        "spirit": 7
+        "stamina": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ]
 }

@@ -671,16 +671,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 2
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 7
           },
           "armor_value": 34,
           "required_level": 18,
           "sell_price": 807,
           "flavor_text": "Medium leather, oiled and supple, made for moving fast and hitting hard.",
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_gauntlets_15"
         }
       },
@@ -716,7 +716,7 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 2
+            "intellect": 2
           },
           "secondary_stats": {
             "healing_power": 10
@@ -725,7 +725,7 @@
           "required_level": 19,
           "sell_price": 688,
           "flavor_text": "Medium leather, oiled and supple, made for moving fast and hitting hard.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_bracer_13"
         }
       },
@@ -808,17 +808,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 9,
-            "crit_chance_physical": 5
+            "attack_power": 10,
+            "hit_rating": 5
           },
           "armor_value": 57,
           "required_level": 21,
           "sell_price": 1665,
           "flavor_text": "Medium leather, oiled and supple, made for moving fast and hitting hard.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_wow_chest_leather_23_1"
         }
       },
@@ -854,7 +854,7 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3
+            "stamina": 3
           },
           "secondary_stats": {
             "attack_power": 8,
@@ -864,7 +864,7 @@
           "required_level": 22,
           "sell_price": 1456,
           "flavor_text": "Medium leather, oiled and supple, made for moving fast and hitting hard.",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_wow_head_134"
         }
       },
@@ -1132,16 +1132,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 14,
+            "crit_chance_spell": 6
           },
           "armor_value": 80,
           "required_level": 30,
           "sell_price": 3331,
           "flavor_text": "Heavy hide boiled hard and laced with rings, the way hunters like it.",
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_chest_leather_25_1"
         }
       },
@@ -1308,17 +1309,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 5,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 5
+            "attack_power": 16
           },
           "armor_value": 74,
           "required_level": 31,
           "sell_price": 3464,
           "flavor_text": "Thick leather, tanned for days. A blade has to want it to get through.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_gauntlets_13"
         }
       },
@@ -1366,7 +1367,7 @@
           "required_level": 32,
           "sell_price": 2837,
           "flavor_text": "Cragscale, prised off basilisks. It's heavy and it doesn't dent.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_bracer_07"
         }
       },
@@ -1406,14 +1407,14 @@
             "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 8
+            "attack_power": 20,
+            "hit_rating": 8
           },
           "armor_value": 114,
           "required_level": 33,
           "sell_price": 6031,
           "flavor_text": "Thick leather, tanned for days. A blade has to want it to get through.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_wow_legs_leather_26"
         }
       },
@@ -1454,14 +1455,14 @@
             "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "crit_chance_physical": 8
+            "attack_power": 22,
+            "hit_rating": 8
           },
           "armor_value": 194,
           "required_level": 35,
           "sell_price": 6777,
           "flavor_text": "Stormscale crackles a little when it's dry.",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_chest_chain_14"
         }
       },
@@ -1495,19 +1496,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 6
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 17,
+            "hit_rating": 7
           },
           "armor_value": 168,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Stormscale crackles a little when it's dry.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_head_153"
         }
       },
@@ -1595,13 +1596,13 @@
           },
           "secondary_stats": {
             "attack_power": 14,
-            "crit_chance_physical": 6
+            "hit_rating": 6
           },
           "armor_value": 90,
           "required_level": 38,
           "sell_price": 5189,
           "flavor_text": "Rugged leather, the kind druids trust out in the wilds.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_inv_gauntlets_21"
         }
       },
@@ -1686,17 +1687,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 6
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 24,
+            "hit_rating": 9
           },
           "armor_value": 144,
           "required_level": 42,
           "sell_price": 9751,
           "flavor_text": "Stonebound hide, stiff as bark and made for standing in front.",
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_wow_chest_leather_12_1"
         }
       },
@@ -1769,17 +1770,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 7,
-            "intellect": 5
+            "spirit": 9,
+            "intellect": 9
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 26
           },
           "armor_value": 127,
           "required_level": 44,
           "sell_price": 8564,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shoulder_31"
         }
       },
@@ -1959,14 +1960,14 @@
             "agility": 13
           },
           "secondary_stats": {
-            "attack_power": 35,
-            "crit_chance_physical": 13
+            "attack_power": 37,
+            "hit_rating": 13
           },
           "armor_value": 216,
           "required_level": 49,
           "sell_price": 23046,
           "flavor_text": "Savage hide, still rough at the edges, like whoever wears it.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_epic_crafted_savage_leather_pants"
         }
       },
@@ -2050,19 +2051,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12
+            "agility": 13,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 31,
-            "crit_chance_physical": 12
+            "attack_power": 38
           },
           "armor_value": 310,
           "required_level": 52,
           "sell_price": 20788,
           "flavor_text": "Emberscale, off something that breathed fire. It's never quite cool.",
-          "identity": "hunter_crit",
+          "identity": "hunter",
           "icon_id": "gear_epic_crafted_emberscale_coif"
         }
       },
@@ -2149,14 +2150,14 @@
             "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "crit_chance_physical": 10
+            "attack_power": 29,
+            "hit_rating": 10
           },
           "armor_value": 167,
           "required_level": 55,
           "sell_price": 18921,
           "flavor_text": "Duskfang leather drinks the light, and whoever wears it goes unnoticed.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_epic_crafted_duskfang_leather_boots"
         }
       },
@@ -2423,8 +2424,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3,
-            "spirit": 2
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
             "healing_power": 14
@@ -2433,7 +2434,7 @@
           "required_level": 25,
           "sell_price": 1865,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_shoulder_18"
         }
       }
@@ -3583,16 +3584,16 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "strength": 5,
-            "stamina": 3
+            "stamina": 2
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 13
           },
           "armor_value": 57,
           "required_level": 21,
           "sell_price": 1665,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_wow_legs_leather_34"
         }
       }
@@ -3767,16 +3768,16 @@
           "stat_template": "spi_healer",
           "primary_stats": {
             "spirit": 3,
-            "intellect": 2
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 12
           },
           "armor_value": 55,
           "required_level": 20,
           "sell_price": 1516,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_wow_chest_leather_15_1"
         }
       }
@@ -3812,8 +3813,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 2
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
             "healing_power": 15
@@ -3822,7 +3823,7 @@
           "required_level": 22,
           "sell_price": 1820,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_legs_leather_21_1"
         }
       }
@@ -4095,13 +4096,14 @@
             "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 4,
+            "crit_chance_physical": 5
           },
           "armor_value": 72,
           "required_level": 24,
           "sell_price": 1400,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_wow_feet_desecrated_mailboots"
         }
       },
@@ -4184,8 +4186,8 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 3,
-            "intellect": 3
+            "intellect": 4,
+            "strength": 3
           },
           "secondary_stats": {
             "attack_power": 9
@@ -4194,7 +4196,7 @@
           "required_level": 26,
           "sell_price": 1636,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_gauntlets_17"
         }
       }
@@ -4230,17 +4232,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "intellect": 5,
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 12
           },
           "armor_value": 101,
           "required_level": 28,
           "sell_price": 2327,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_helmet_46"
         }
       }
@@ -4460,19 +4462,19 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 2
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 6,
+            "hit_rating": 5
           },
           "armor_value": 75,
           "required_level": 25,
           "sell_price": 1515,
           "flavor_text": "Hunter's mail, cut loose at the shoulder for drawing a bow.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_gauntlets_06"
         }
       },
@@ -4565,7 +4567,7 @@
           "required_level": 30,
           "sell_price": 3997,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_wow_head_118"
         }
       },
@@ -4649,8 +4651,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 22
@@ -4659,7 +4661,7 @@
           "required_level": 31,
           "sell_price": 4264,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_head_101"
         }
       }
@@ -4695,17 +4697,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "spirit": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 27
+            "healing_power": 23
           },
           "armor_value": 111,
           "required_level": 32,
           "sell_price": 5674,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_wow_chest_leather_11_1"
         }
       }
@@ -4741,17 +4743,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 15,
-            "hit_rating": 6
+            "attack_power": 19,
+            "hit_rating": 5
           },
           "armor_value": 91,
           "required_level": 31,
           "sell_price": 4264,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_wow_head_141"
         }
       }
@@ -4787,17 +4789,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "hit_rating": 8
+            "attack_power": 23,
+            "hit_rating": 6
           },
           "armor_value": 114,
           "required_level": 33,
           "sell_price": 6031,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_wow_chest_leather_21"
         }
       },
@@ -4882,16 +4884,16 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "strength": 11,
-            "stamina": 6
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 29
           },
           "armor_value": 147,
           "required_level": 43,
           "sell_price": 10223,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_wow_chest_leather_22"
         }
       }
@@ -4927,17 +4929,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 6
+            "spirit": 10,
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 36
+            "healing_power": 30
           },
           "armor_value": 150,
           "required_level": 44,
           "sell_price": 10706,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_wow_chest_leather_11_1"
         }
       },
@@ -5020,17 +5022,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 15
+            "intellect": 12
           },
           "secondary_stats": {
             "spell_power": 31,
-            "haste": 9
+            "crit_chance_spell": 5
           },
           "armor_value": 246,
           "required_level": 45,
           "sell_price": 11200,
           "flavor_text": "The rings chime faintly whenever a storm's coming.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_chest_mail_34"
         }
       }
@@ -5064,19 +5066,19 @@
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 2
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 6,
+            "crit_chance_physical": 5
           },
           "armor_value": 50,
           "required_level": 18,
           "sell_price": 1241,
           "flavor_text": "Heavy hide boiled hard and laced with rings, the way hunters like it.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_leather_05_1"
         }
       },
@@ -5158,17 +5160,16 @@
           "armor_type": "mail",
           "weapon_type": null,
           "stat_template": "int_caster",
-          "primary_stats": {
-            "intellect": 2
-          },
+          "primary_stats": {},
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 7,
+            "crit_chance_spell": 5
           },
           "armor_value": 67,
           "required_level": 18,
           "sell_price": 993,
           "flavor_text": "The rings chime faintly whenever a storm's coming.",
-          "identity": "haste_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_head_130"
         }
       },
@@ -5253,17 +5254,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4
+            "agility": 5,
+            "stamina": 2
           },
           "secondary_stats": {
-            "attack_power": 9,
-            "hit_rating": 5
+            "attack_power": 13
           },
           "armor_value": 29,
           "required_level": 27,
           "sell_price": 2235,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_wow_back_cape_20"
         }
       },
@@ -5300,17 +5301,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6
+            "agility": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 6
+            "attack_power": 19
           },
           "armor_value": 95,
           "required_level": 27,
           "sell_price": 4063,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_wow_legs_leather_03_1"
         }
       },
@@ -5346,19 +5347,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4,
-            "intellect": 3
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 11,
+            "hit_rating": 5
           },
           "armor_value": 101,
           "required_level": 26,
           "sell_price": 1887,
           "flavor_text": "Hunter's mail, cut loose at the shoulder for drawing a bow.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_bracer_16"
         }
       },
@@ -5395,17 +5396,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5,
-            "stamina": 3
+            "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 10,
+            "crit_chance_physical": 5
           },
           "armor_value": 63,
           "required_level": 21,
           "sell_price": 1998,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength_crit",
           "icon_id": "gear_wow_head_90"
         }
       },
@@ -5441,19 +5442,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_value": 126,
           "required_level": 22,
           "sell_price": 2731,
           "flavor_text": "Hunter's mail, cut loose at the shoulder for drawing a bow.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_mail_27"
         }
       },
@@ -5493,14 +5494,14 @@
             "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 7,
-            "hit_rating": 5
+            "attack_power": 6,
+            "crit_chance_physical": 5
           },
           "armor_value": 49,
           "required_level": 20,
           "sell_price": 1137,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_bracer_12"
         }
       },
@@ -5538,16 +5539,16 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "strength": 8,
-            "stamina": 5
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20
           },
           "armor_value": 99,
           "required_level": 34,
           "sell_price": 5119,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_inv_shoulder_11"
         }
       },
@@ -5729,17 +5730,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "haste": 5
+            "spell_power": 13,
+            "crit_chance_spell": 5
           },
           "armor_value": 116,
           "required_level": 30,
           "sell_price": 3247,
           "flavor_text": "The rings chime faintly whenever a storm's coming.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_inv_gauntlets_27"
         }
       },
@@ -5821,19 +5822,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 8
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 24,
+            "crit_chance_physical": 9
           },
           "armor_value": 231,
           "required_level": 42,
           "sell_price": 9751,
           "flavor_text": "Hunter's mail, cut loose at the shoulder for drawing a bow.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_mail_33"
         }
       },
@@ -5871,17 +5872,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 23,
-            "hit_rating": 9
+            "attack_power": 29,
+            "hit_rating": 6
           },
           "armor_value": 141,
           "required_level": 41,
           "sell_price": 9292,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_wow_legs_leather_07_1"
         }
       },
@@ -5969,13 +5970,13 @@
           },
           "secondary_stats": {
             "attack_power": 18,
-            "hit_rating": 7
+            "crit_chance_physical": 7
           },
           "armor_value": 105,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_shoulder_14"
         }
       },
@@ -6148,17 +6149,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 12,
-            "hit_rating": 5
+            "attack_power": 15
           },
           "armor_value": 69,
           "required_level": 23,
           "sell_price": 2380,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_shoulder_20"
         }
       },
@@ -6195,8 +6196,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 2
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
             "healing_power": 15
@@ -6205,7 +6206,7 @@
           "required_level": 26,
           "sell_price": 2013,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_head_130_1"
         }
       },
@@ -6242,17 +6243,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 4,
-            "intellect": 4
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 15
           },
           "armor_value": 61,
           "required_level": 27,
           "sell_price": 2167,
           "flavor_text": "Druid work. It smells faintly of moss and rain.",
-          "identity": "spirit_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_shoulder_04"
         }
       },
@@ -6388,14 +6389,14 @@
             "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "haste": 5
+            "spell_power": 14,
+            "crit_chance_spell": 5
           },
           "armor_value": 137,
           "required_level": 29,
           "sell_price": 3739,
           "flavor_text": "The rings chime faintly whenever a storm's coming.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_head_146"
         }
       },
@@ -6432,17 +6433,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "hit_rating": 5
+            "attack_power": 16
           },
           "armor_value": 120,
           "required_level": 28,
           "sell_price": 2909,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "strength_hit",
+          "identity": "bruiser",
           "icon_id": "gear_wow_chest_mail_07"
         }
       },
@@ -6524,19 +6525,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "intellect": 5
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 15,
+            "hit_rating": 6
           },
           "armor_value": 146,
           "required_level": 31,
           "sell_price": 4264,
           "flavor_text": "Hunter's mail, cut loose at the shoulder for drawing a bow.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_shoulder_27"
         }
       },
@@ -6573,17 +6574,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "attack_power": 17
           },
           "armor_value": 88,
           "required_level": 30,
           "sell_price": 3997,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_wow_head_109a"
         }
       },
@@ -6620,17 +6621,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5,
+            "strength": 6,
             "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 15
           },
           "armor_value": 77,
           "required_level": 32,
           "sell_price": 2837,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_inv_bracer_18"
         }
       },
@@ -6813,17 +6814,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "crit_chance_spell": 5
+            "spell_power": 25,
+            "haste": 6
           },
           "armor_value": 173,
           "required_level": 31,
           "sell_price": 5330,
           "flavor_text": "Heavy hide boiled hard and laced with rings, the way hunters like it.",
-          "identity": "mail_caster",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_chest_chain_05"
         }
       }
@@ -6905,16 +6906,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 19
           },
           "armor_value": 123,
           "required_level": 32,
           "sell_price": 3688,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_hands_desecrated_mailglove"
         }
       }
@@ -6995,16 +6997,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 28
           },
           "armor_value": 189,
           "required_level": 34,
           "sell_price": 6398,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_legs_mail_12_1"
         }
       }
@@ -7085,17 +7088,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 5
+            "attack_power": 14,
+            "crit_chance_physical": 5
           },
           "armor_value": 37,
           "required_level": 35,
           "sell_price": 3727,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "assassin",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_misc_cape_05"
         }
       }
@@ -7131,17 +7134,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 7
+            "attack_power": 23,
+            "hit_rating": 5
           },
           "armor_value": 105,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "rogue_crit",
+          "identity": "physical",
           "icon_id": "gear_wow_head_119"
         }
       }
@@ -7223,17 +7226,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 9
+            "attack_power": 23,
+            "crit_chance_physical": 8
           },
           "armor_value": 131,
           "required_level": 38,
           "sell_price": 7983,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "assassin",
+          "identity": "rogue_crit",
           "icon_id": "gear_wow_chest_leather_01_1"
         }
       }
@@ -7361,16 +7364,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 20
+            "spell_power": 17,
+            "spell_hit_rating": 7
           },
           "armor_value": 97,
           "required_level": 41,
           "sell_price": 5111,
           "flavor_text": "Thick leather, tanned for days. A blade has to want it to get through.",
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_belt_05"
         }
       }
@@ -7406,17 +7410,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9
+            "agility": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "crit_chance_physical": 9
+            "attack_power": 29
           },
           "armor_value": 144,
           "required_level": 42,
           "sell_price": 9751,
           "flavor_text": "Thick leather, tanned for days. A blade has to want it to get through.",
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_wow_legs_leather_08"
         }
       }
@@ -7498,17 +7502,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 8,
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "crit_chance_spell": 5
+            "spell_power": 17
           },
           "armor_value": 45,
           "required_level": 43,
           "sell_price": 5622,
           "flavor_text": "Hydra scale. Every plate's a little different, and every one is tough.",
-          "identity": "mail_caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_wow_back_cape_25"
         }
       }
@@ -7542,19 +7546,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 7
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 23,
+            "hit_rating": 8
           },
           "armor_value": 204,
           "required_level": 44,
           "sell_price": 8564,
           "flavor_text": "Hydra scale. Every plate's a little different, and every one is tough.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_head_97_2"
         }
       }
@@ -7588,19 +7592,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 8
+            "agility": 8,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "hit_rating": 8
+            "attack_power": 26
           },
           "armor_value": 208,
           "required_level": 45,
           "sell_price": 8960,
           "flavor_text": "Hydra scale. Every plate's a little different, and every one is tough.",
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_shoulder_12"
         }
       }
@@ -7636,17 +7640,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 12,
-            "stamina": 7
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 31
+            "attack_power": 31,
+            "hit_rating": 8
           },
           "armor_value": 154,
           "required_level": 45,
           "sell_price": 11200,
           "flavor_text": "Pristine leather without a single flaw. Somebody was very patient.",
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_wow_chest_leather_37"
         }
       }
@@ -7682,11 +7686,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 6
+            "agility": 10,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 18
           },
           "armor_value": 109,
           "required_level": 46,
@@ -7774,17 +7778,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 5
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 18,
+            "crit_chance_physical": 8
           },
           "armor_value": 113,
           "required_level": 48,
           "sell_price": 7015,
           "flavor_text": "Pristine leather without a single flaw. Somebody was very patient.",
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_belt_20"
         }
       }
@@ -7866,17 +7870,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "agility": 9,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 19,
-            "hit_rating": 8
+            "attack_power": 24
           },
           "armor_value": 115,
           "required_level": 49,
           "sell_price": 8642,
           "flavor_text": "Savage hide, still rough at the edges, like whoever wears it.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_wow_feet_leather_22_1"
         }
       }
@@ -7912,17 +7916,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 6
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 17,
+            "hit_rating": 7
           },
           "armor_value": 52,
           "required_level": 50,
           "sell_price": 7617,
           "flavor_text": "Savage hide, still rough at the edges, like whoever wears it.",
-          "identity": "feral",
+          "identity": "assassin",
           "icon_id": "gear_wow_back_cape_03"
         }
       }
@@ -8052,17 +8056,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 14
+            "stamina": 11
           },
           "secondary_stats": {
-            "attack_power": 38,
-            "hit_rating": 14
+            "attack_power": 45,
+            "hit_rating": 11
           },
           "armor_value": 229,
           "required_level": 52,
           "sell_price": 25985,
           "flavor_text": "Rugged leather, the kind druids trust out in the wilds.",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_epic_crafted_rugged_vest"
         }
       }
@@ -8146,17 +8150,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 7
+            "intellect": 9,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 38
+            "healing_power": 37
           },
           "armor_value": 164,
           "required_level": 54,
           "sell_price": 18231,
           "flavor_text": "Rugged leather, the kind druids trust out in the wilds.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_epic_crafted_rugged_gloves"
         }
       }
@@ -8203,7 +8207,7 @@
           "required_level": 54,
           "sell_price": 15426,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_epic_crafted_netherdrake_belt"
         }
       }
@@ -8249,7 +8253,7 @@
           "required_level": 55,
           "sell_price": 29110,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_epic_crafted_netherdrake_pants"
         }
       }
@@ -8381,14 +8385,14 @@
             "agility": 13
           },
           "secondary_stats": {
-            "attack_power": 35,
-            "hit_rating": 13
+            "attack_power": 34,
+            "crit_chance_physical": 13
           },
           "armor_value": 333,
           "required_level": 56,
           "sell_price": 24154,
           "flavor_text": "Emberscale, off something that breathed fire. It's never quite cool.",
-          "identity": "hunter_precise",
+          "identity": "hunter_crit",
           "icon_id": "gear_epic_crafted_emberscale_helm"
         }
       }
@@ -8425,17 +8429,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 15,
-            "intellect": 15
+            "strength": 14,
+            "intellect": 14
           },
           "secondary_stats": {
-            "attack_power": 37
+            "attack_power": 38
           },
           "armor_value": 339,
           "required_level": 57,
           "sell_price": 25037,
           "flavor_text": "Emberscale, off something that breathed fire. It's never quite cool.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_epic_crafted_emberscale_spaulders"
         }
       }
@@ -9610,19 +9614,19 @@
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 2
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 6,
+            "crit_chance_physical": 5
           },
           "armor_value": 50,
           "required_level": 18,
           "sell_price": 1241,
           "flavor_text": "Heavy hide boiled hard and laced with rings, the way hunters like it.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_leather_05_1"
         }
       },
@@ -9661,19 +9665,19 @@
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 2
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 6,
+            "crit_chance_physical": 5
           },
           "armor_value": 50,
           "required_level": 18,
           "sell_price": 1241,
           "flavor_text": "Heavy hide boiled hard and laced with rings, the way hunters like it.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_chest_leather_05_1"
         }
       },
@@ -9814,17 +9818,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 12,
-            "hit_rating": 5
+            "attack_power": 15
           },
           "armor_value": 69,
           "required_level": 23,
           "sell_price": 2380,
           "flavor_text": "Dark leather for work that's done quietly.",
-          "identity": "assassin",
+          "identity": "agility",
           "icon_id": "gear_inv_shoulder_20"
         }
       },
@@ -9915,17 +9919,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 7
+            "attack_power": 23,
+            "hit_rating": 5
           },
           "armor_value": 105,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "rogue_crit",
+          "identity": "physical",
           "icon_id": "gear_wow_head_119"
         }
       },
@@ -9963,19 +9967,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 6
+            "attack_power": 17
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_belt_22"
         }
       },
@@ -10013,19 +10017,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 6
+            "attack_power": 17
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_belt_22"
         }
       },
@@ -10159,17 +10163,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 9,
-            "crit_chance_physical": 5
+            "attack_power": 10,
+            "hit_rating": 5
           },
           "armor_value": 57,
           "required_level": 21,
           "sell_price": 1665,
           "flavor_text": "Medium leather, oiled and supple, made for moving fast and hitting hard.",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_wow_chest_leather_23_1"
         }
       },
@@ -10214,19 +10218,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 6
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13,
-            "hit_rating": 6
+            "attack_power": 17
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Dredged up from the deep and cured in salt. Shaman say the sea's still in it.",
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_belt_22"
         }
       },
@@ -10266,17 +10270,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 8,
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "crit_chance_spell": 5
+            "spell_power": 17
           },
           "armor_value": 45,
           "required_level": 43,
           "sell_price": 5622,
           "flavor_text": "Hydra scale. Every plate's a little different, and every one is tough.",
-          "identity": "mail_caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_wow_back_cape_25"
         }
       },
@@ -10316,17 +10320,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 7
+            "attack_power": 23,
+            "hit_rating": 5
           },
           "armor_value": 105,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "Fiendish hide. It's warm, and it shouldn't be.",
-          "identity": "rogue_crit",
+          "identity": "physical",
           "icon_id": "gear_wow_head_119"
         }
       },
@@ -10711,17 +10715,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 8,
-            "intellect": 7
+            "intellect": 9,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 38
+            "healing_power": 37
           },
           "armor_value": 164,
           "required_level": 54,
           "sell_price": 18231,
           "flavor_text": "Rugged leather, the kind druids trust out in the wilds.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_epic_crafted_rugged_gloves"
         }
       },
@@ -13252,19 +13256,19 @@
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 12,
+            "hit_rating": 5
           },
           "armor_value": 70,
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_chest_leather_22"
         }
       },
@@ -13352,19 +13356,19 @@
           "rarity": "uncommon",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4,
-            "intellect": 3
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 10,
+            "hit_rating": 5
           },
           "armor_value": 59,
           "required_level": 26,
           "sell_price": 2013,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_shoulder_15"
         }
       },
@@ -13506,10 +13510,10 @@
           "stat_template": "agi_int_hybrid",
           "primary_stats": {
             "agility": 9,
-            "intellect": 8
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 19
           },
           "armor_value": 105,
           "required_level": 36,
@@ -13703,19 +13707,19 @@
           "rarity": "rare",
           "armor_type": "leather",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 7
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 22,
+            "crit_chance_physical": 8
           },
           "armor_value": 133,
           "required_level": 46,
           "sell_price": 9365,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_head_116green"
         }
       },
@@ -14302,17 +14306,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 13,
-            "crit_chance_spell": 5
+            "spell_power": 16,
+            "haste": 6
           },
           "armor_value": 70,
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_legs_leather_12"
         }
       },
@@ -14352,16 +14356,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 12
+            "spell_power": 13,
+            "haste": 6
           },
           "armor_value": 59,
           "required_level": 26,
           "sell_price": 2013,
           "flavor_text": "",
-          "identity": "caster",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_head_136"
         }
       },
@@ -14402,17 +14407,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "stamina": 9
           },
           "secondary_stats": {
-            "spell_power": 23,
+            "spell_power": 20,
             "crit_chance_spell": 9
           },
           "armor_value": 124,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "battlemage",
           "icon_id": "gear_wow_legs_leather_02_2"
         }
       },
@@ -14452,16 +14457,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 22
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "armor_value": 105,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "",
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_head_161"
         }
       },
@@ -14501,17 +14507,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 13
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "crit_chance_spell": 11
+            "nature_spell_power": 40,
+            "haste": 13
           },
           "armor_value": 157,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "storm",
           "icon_id": "gear_wow_chest_leather_15_1"
         }
       },
@@ -15159,19 +15165,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 6
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 18,
+            "hit_rating": 7
           },
           "armor_value": 174,
           "required_level": 46,
           "sell_price": 7609,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_gauntlets_13"
         }
       },
@@ -15481,7 +15487,7 @@
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_wow_chest_leather_10"
         }
       },
@@ -15526,13 +15532,13 @@
             "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26
           },
           "armor_value": 124,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_wow_legs_leather_13_1"
         }
       },
@@ -15572,17 +15578,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 27,
+            "hit_rating": 10
           },
           "armor_value": 157,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "bruiser",
+          "identity": "strength_hit",
           "icon_id": "gear_wow_legs_leather_14"
         }
       },
@@ -15622,17 +15628,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 6
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 24,
+            "hit_rating": 9
           },
           "armor_value": 133,
           "required_level": 46,
           "sell_price": 9365,
           "flavor_text": "",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_wow_head_116_1"
         }
       },
@@ -15682,7 +15688,7 @@
           "required_level": 46,
           "sell_price": 7609,
           "flavor_text": "",
-          "identity": "bruiser",
+          "identity": "strength",
           "icon_id": "gear_wow_hands_desecrated_leatherglove"
         }
       },
@@ -16370,17 +16376,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "agility": 7
           },
           "secondary_stats": {
             "attack_power": 22,
-            "hit_rating": 8
+            "crit_chance_physical": 7
           },
           "armor_value": 199,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "hunter_precise",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_legs_mail_16"
         }
       },
@@ -16423,14 +16429,14 @@
             "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 26,
-            "crit_chance_physical": 10
+            "attack_power": 27,
+            "hit_rating": 10
           },
           "armor_value": 252,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_chest_mail_27"
         }
       },
@@ -16523,17 +16529,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 9
+            "intellect": 7,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 30
           },
           "armor_value": 124,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "spirit_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_legs_leather_06_1"
         }
       },
@@ -16934,19 +16940,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 10
+            "agility": 11,
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "crit_chance_physical": 10
+            "attack_power": 30
           },
           "armor_value": 244,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "hunter_crit",
+          "identity": "hunter",
           "icon_id": "gear_wow_head_100_2"
         }
       },
@@ -16986,19 +16992,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 7
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 22,
+            "hit_rating": 8
           },
           "armor_value": 199,
           "required_level": 53,
           "sell_price": 10127,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_feet_desecrated_mailboots"
         }
       },
@@ -17038,19 +17044,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 9
+            "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 25,
+            "crit_chance_physical": 10
           },
           "armor_value": 244,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_shoulder_17"
         }
       },
@@ -17405,17 +17411,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7
+            "agility": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 18,
-            "crit_chance_physical": 7
+            "attack_power": 22
           },
           "armor_value": 109,
           "required_level": 46,
           "sell_price": 7609,
           "flavor_text": "",
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_gauntlets_19"
         }
       },
@@ -17507,17 +17513,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 22,
+            "attack_power": 23,
             "hit_rating": 8
           },
           "armor_value": 124,
           "required_level": 53,
           "sell_price": 8569,
           "flavor_text": "",
-          "identity": "assassin",
+          "identity": "physical",
           "icon_id": "gear_inv_belt_18"
         }
       },
@@ -17984,14 +17990,14 @@
             "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "nature_resistance": 10
+            "attack_power": 24,
+            "nature_resistance": 8
           },
           "armor_value": 213,
           "required_level": 46,
           "sell_price": 9365,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_wow_head_130_1"
         }
       },
@@ -18090,13 +18096,13 @@
           },
           "secondary_stats": {
             "attack_power": 24,
-            "fire_resistance": 12
+            "fire_resistance": 10
           },
           "armor_value": 199,
           "required_level": 53,
           "sell_price": 10127,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_wow_feet_chain_03_1"
         }
       },

@@ -9,12 +9,18 @@
       "required_level": 28,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 38
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32,
+        "crit_chance_physical": 12
+      },
       "weapon_damage_min": 79,
       "weapon_damage_max": 106,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Horn-Plated Spaulders",
@@ -23,12 +29,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 10
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 137
+      "armor_value": 137,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Cloven-Hide Belt",
@@ -37,14 +47,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 6,
-        "agility": 6
+        "strength": 5,
+        "stamina": 3
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 14
       },
       "armor_type": "leather",
-      "armor_value": 70
+      "armor_value": 70,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Signet of the Ritual Hall",
@@ -53,10 +65,15 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "agility": 8,
-        "spirit": 8
+        "agility": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Void Handmaiden": [
@@ -67,14 +84,19 @@
       "rarity": "rare",
       "required_level": 29,
       "weapon_type": "wand",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 3
+      },
       "secondary_stats": {
-        "shadow_spell_power": 14,
-        "arcane_spell_power": 14
+        "spell_power": 11,
+        "spell_hit_rating": 5
       },
       "weapon_damage_min": 51,
       "weapon_damage_max": 69,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Veilweave Robes",
@@ -83,14 +105,15 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 21
       },
       "armor_type": "cloth",
-      "armor_value": 52
+      "armor_value": 52,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Gloves of Quiet Hunger",
@@ -98,12 +121,17 @@
       "item_level": 32,
       "rarity": "rare",
       "required_level": 29,
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 5
+      },
       "secondary_stats": {
-        "shadow_spell_power": 24
+        "spell_power": 11,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 36
+      "armor_value": 36,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Siphon Pendant",
@@ -112,12 +140,15 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 8
+        "intellect": 4
       },
       "secondary_stats": {
-        "mp5": 1
-      }
+        "spell_power": 12,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "Doomguard Sentinel": [
@@ -128,14 +159,16 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "stamina": 8
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "block_value": 8,
-        "hit_rating": 7
+        "defense_rating": 12
       },
       "armor_type": "plate",
-      "armor_value": 252
+      "armor_value": 252,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sentinel's Bulwark",
@@ -157,11 +190,16 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "strength": 14
+        "strength": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 116
+      "armor_value": 116,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Brand of the Doomguard",
@@ -170,11 +208,15 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "stamina": 11
+        "stamina": 8,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 5
-      }
+        "defense_rating": 7
+      },
+      "armor_value": null,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Grom's Rest Hand-Hook",
@@ -184,16 +226,19 @@
       "required_level": 29,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "stamina": 10
+        "stamina": 12
       },
       "secondary_stats": {
-        "dodge_rating": 10,
-        "parry_rating": 6
+        "defense_rating": 8,
+        "dodge_rating": 5
       },
       "weapon_damage_min": 60,
       "weapon_damage_max": 82,
       "attack_speed": 1.8,
-      "label": "Fist (Agi)"
+      "label": "Fist (Sta/Def/Dodge)",
+      "armor_value": null,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "Corrupted Ancient": [
@@ -204,13 +249,19 @@
       "rarity": "rare",
       "required_level": 30,
       "weapon_type": "staff",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 10
+      },
       "secondary_stats": {
-        "nature_spell_power": 73
+        "spell_power": 40,
+        "crit_chance_spell": 16
       },
       "weapon_damage_min": 33,
       "weapon_damage_max": 45,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Mantle of Twisted Boughs",
@@ -219,12 +270,16 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "agility": 12,
-        "intellect": 12
+        "agility": 6,
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Rotbark Cloak",
@@ -233,12 +288,15 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 14
+      },
       "armor_type": "cloth",
-      "armor_value": 33
+      "armor_value": 33,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Wardroot Circlet",
@@ -246,13 +304,17 @@
       "item_level": 33,
       "rarity": "rare",
       "required_level": 30,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 7,
+        "intellect": 7
+      },
       "secondary_stats": {
-        "healing_power": 21,
-        "mp5": 2
+        "healing_power": 18
       },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Felguard Overseer": [
@@ -264,15 +326,18 @@
       "required_level": 31,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 11
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 12
+        "hit_rating": 5,
+        "defense_rating": 7
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "tank_weapon",
+      "stat_template": "str_physical"
     },
     {
       "name": "Legion Warplate",
@@ -281,14 +346,16 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 12
+        "strength": 11,
+        "stamina": 5
       },
       "secondary_stats": {
-        "crit_chance_physical": 6
+        "attack_power": 20
       },
       "armor_type": "plate",
-      "armor_value": 267
+      "armor_value": 267,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sunderchain Girdle",
@@ -297,12 +364,16 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 9
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15
+      },
       "armor_type": "mail",
-      "armor_value": 123
+      "armor_value": 123,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Overseer's Collar",
@@ -311,11 +382,14 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 11
-      }
+        "spell_power": 14
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Lord Nightmare": [
@@ -326,14 +400,16 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "mp5": 2
+        "spell_power": 18,
+        "spell_hit_rating": 8
       },
       "armor_type": "cloth",
-      "armor_value": 48
+      "armor_value": 48,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Staff of Eldritch Hours",
@@ -343,15 +419,18 @@
       "required_level": 32,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 20,
-        "stamina": 24
+        "intellect": 18,
+        "stamina": 18
       },
       "secondary_stats": {
-        "spell_hit_rating": 12
+        "spell_power": 35
       },
       "weapon_damage_min": 35,
       "weapon_damage_max": 48,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Dreadweave Leggings",
@@ -359,12 +438,17 @@
       "item_level": 35,
       "rarity": "rare",
       "required_level": 32,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 5
+      },
       "secondary_stats": {
-        "shadow_spell_power": 38
+        "spell_power": 21,
+        "crit_chance_spell": 8
       },
       "armor_type": "cloth",
-      "armor_value": 57
+      "armor_value": 57,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Horror-Touched Dirk",
@@ -374,14 +458,18 @@
       "required_level": 32,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 17
+        "agility": 8,
+        "stamina": 5
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 20
       },
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     }
   ]
 }

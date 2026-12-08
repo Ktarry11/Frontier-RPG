@@ -193,15 +193,18 @@
       "required_level": 17,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 9
+        "attack_power": 8,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Cultist's Repeater",
@@ -211,13 +214,17 @@
       "required_level": 17,
       "weapon_type": "crossbow",
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 7
+      },
       "weapon_damage_min": 34,
       "weapon_damage_max": 47,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Shadowcrown Hood",
@@ -226,14 +233,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 11,
-        "mp5": 1
+        "spell_power": 9
       },
       "armor_type": "cloth",
-      "armor_value": 27
+      "armor_value": 27,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Bulwark of the Searing Throne",
@@ -256,14 +265,18 @@
       "required_level": 17,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 6
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11
+      },
       "weapon_damage_min": 32,
       "weapon_damage_max": 42,
       "attack_speed": 1.8,
-      "label": "Fist (Str)"
+      "label": "Fist (AP/Str)",
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "Grulgash the Pitbreaker": [

@@ -30,15 +30,17 @@
           "required_level": 55,
           "flavor_text": "There's a seam of amber resin set into it.",
           "primary_stats": {
-            "intellect": 12,
-            "spirit": 12
+            "spirit": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 31
           },
           "armor_type": "cloth",
           "armor_value": 80,
-          "label": "Cloth Helm (Int/Spi/HP)"
+          "label": "Cloth Helm (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Consort's Fists",
@@ -48,15 +50,17 @@
           "required_level": 55,
           "flavor_text": "There's a seam of amber resin set into it.",
           "primary_stats": {
-            "stamina": 20
+            "stamina": 17,
+            "strength": 7
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 14
           },
           "armor_type": "plate",
           "armor_value": 316,
-          "label": "Plate Gloves (Parry/Block/Dodge)"
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Hive Signet",
@@ -66,13 +70,16 @@
           "required_level": 55,
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "primary_stats": {
-            "intellect": 8
+            "stamina": 10
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "spell_hit_rating": 10
+            "spell_power": 18,
+            "crit_chance_spell": 10
           },
-          "label": "Ring (Int/Hit/SP)"
+          "label": "Ring (SP/Sta/Crit)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Hivebane Cord",
@@ -82,15 +89,17 @@
           "required_level": 55,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 18,
+            "strength": 7
           },
           "secondary_stats": {
-            "dodge_rating": 19,
-            "parry_rating": 11
+            "defense_rating": 14
           },
           "armor_type": "leather",
           "armor_value": 131,
-          "label": "Leather Belt (Dodge/Parry)"
+          "label": "Leather Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -132,12 +141,14 @@
             "stamina": 19
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "dodge_rating": 8,
+            "defense_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 305,
-          "label": "Plate Boots (Parry/Block/Dodge)"
+          "label": "Plate Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Broodward Belt",
@@ -148,14 +159,16 @@
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
             "strength": 10,
-            "stamina": 13
+            "stamina": 6
           },
           "secondary_stats": {
-            "crit_chance_physical": 9
+            "attack_power": 26
           },
           "armor_type": "mail",
           "armor_value": 203,
-          "label": "Mail Belt (Str/Sta/Crit)"
+          "label": "Mail Belt (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Hive Ring",
@@ -165,13 +178,16 @@
           "required_level": 54,
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 12
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 19,
+            "crit_chance_spell": 8
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Consort's Mantle",
@@ -181,15 +197,16 @@
           "required_level": 54,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 25,
-            "spell_hit_rating": 13
+            "spell_power": 35
           },
           "armor_type": "cloth",
           "armor_value": 77,
-          "label": "Cloth Shoulders (Int/SP/Hit)"
+          "label": "Cloth Shoulders (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -233,15 +250,17 @@
           "required_level": 55,
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "crit_chance_physical": 8
           },
           "armor_type": "leather",
           "armor_value": 129,
-          "label": "Leather Gloves (Agi/Int/AP)"
+          "label": "Leather Gloves (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Broodward Visor",
@@ -254,12 +273,14 @@
             "stamina": 21
           },
           "secondary_stats": {
-            "parry_rating": 19,
-            "dodge_rating": 15
+            "defense_rating": 15,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 379,
-          "label": "Plate Helm (Parry/Block/Dodge)"
+          "label": "Plate Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Hive Talisman",
@@ -269,13 +290,16 @@
           "required_level": 55,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "intellect": 8,
-            "spirit": 8
+            "intellect": 5,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 28
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Broodward Slippers",
@@ -285,15 +309,17 @@
           "required_level": 55,
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "primary_stats": {
-            "stamina": 11,
-            "intellect": 11
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 30
           },
           "armor_type": "cloth",
           "armor_value": 64,
-          "label": "Cloth Boots (Sta/Int/HP)"
+          "label": "Cloth Boots (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -328,15 +354,17 @@
           "required_level": 54,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 10
+            "intellect": 8,
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 16
           },
           "armor_type": "cloth",
           "armor_value": 47,
-          "label": "Cloth Gloves (Int/Sta/SP)"
+          "label": "Cloth Gloves (SP/Int/Sta)",
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Resin-Sealed Bracers",
@@ -346,13 +374,17 @@
           "required_level": 54,
           "flavor_text": "There's a seam of amber resin set into it.",
           "primary_stats": {
-            "strength": 10,
-            "agility": 10,
-            "stamina": 10
+            "strength": 8,
+            "stamina": 5
           },
           "armor_type": "leather",
           "armor_value": 95,
-          "label": "Leather Bracers (Str/Agi/Sta)"
+          "label": "Leather Bracers (AP/Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Hive Wand",
@@ -363,16 +395,19 @@
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 14,
-            "stamina": 14
+            "intellect": 10,
+            "stamina": 10
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 21
           },
           "weapon_damage_min": 62,
           "weapon_damage_max": 85,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/SP)"
+          "label": "Wand (SP/Int/Sta)",
+          "armor_value": null,
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -408,15 +443,17 @@
           "required_level": 54,
           "flavor_text": "There's a seam of amber resin set into it.",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "hit_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 129,
-          "label": "Leather Bracers (Agi/Int/AP)"
+          "label": "Leather Bracers (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Broodward Gloves",
@@ -426,15 +463,17 @@
           "required_level": 54,
           "flavor_text": "Forged in Onyxhollow from what the hive left behind.",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 14
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 3
+            "spell_power": 24,
+            "spell_hit_rating": 10
           },
           "armor_type": "cloth",
           "armor_value": 64,
-          "label": "Cloth Gloves (Int/Sta/MP5)"
+          "label": "Cloth Gloves (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Resin-Sealed Charm",
@@ -444,13 +483,16 @@
           "required_level": 54,
           "flavor_text": "Cut from silithid chitin and riveted in Onyxhollow.",
           "primary_stats": {
-            "stamina": 10,
-            "spirit": 10
+            "spirit": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 27
           },
-          "label": "Necklace (Sta/Spi/HP)"
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Royal-Hive Chain Belt",
@@ -460,15 +502,17 @@
           "required_level": 54,
           "flavor_text": "It came up out of the Royal Hive in someone's pack.",
           "primary_stats": {
-            "stamina": 19
+            "stamina": 17
           },
           "secondary_stats": {
             "defense_rating": 12,
-            "dodge_rating": 5
+            "dodge_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 207,
-          "label": "Mail Belt (Sta/Def/Dodge)"
+          "label": "Mail Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 57,

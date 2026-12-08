@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 19,
-        "stamina": 24
+        "strength": 15,
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 12
+        "attack_power": 37
       },
       "armor_type": "plate",
       "armor_value": 456,
       "stat_template": "str_physical",
-      "item_id": "azc_hornlords_breastplate"
+      "item_id": "azc_hornlords_breastplate",
+      "identity": "bruiser"
     },
     {
       "name": "Rootwarren Stalkers",
@@ -26,14 +27,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "leather",
       "armor_value": 131,
       "stat_template": "agi_physical",
-      "item_id": "azc_rootwarren_stalkers"
+      "item_id": "azc_rootwarren_stalkers",
+      "identity": "agility"
     },
     {
       "name": "Haldarr's Hooked Glaive",
@@ -43,15 +47,19 @@
       "required_level": 55,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 45,
-        "agility": 45
+        "stamina": 18
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 73,
+        "hit_rating": 18
+      },
       "weapon_damage_min": 136,
       "weapon_damage_max": 185,
       "attack_speed": 3.3,
       "stat_template": "agi_physical",
-      "item_id": "azc_haldarrs_hooked_glaive"
+      "item_id": "azc_haldarrs_hooked_glaive",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Cursed Bark Cloak",
@@ -60,14 +68,16 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 6,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 27
       },
       "stat_template": "spi_healer",
-      "item_id": "azc_cursed_bark_cloak"
+      "item_id": "azc_cursed_bark_cloak",
+      "armor_value": null,
+      "identity": "high_healer"
     }
   ],
   "The Bound Magister": [
@@ -78,16 +88,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 19,
-        "stamina": 19
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 21
+        "spell_power": 42,
+        "haste": 12
       },
       "armor_type": "cloth",
       "armor_value": 95,
       "stat_template": "int_caster",
-      "item_id": "azc_magisters_chained_robes"
+      "item_id": "azc_magisters_chained_robes",
+      "identity": "haste_caster"
     },
     {
       "name": "Leyshackle Gauntlets",
@@ -96,16 +107,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 20,
+        "hit_rating": 9
       },
       "armor_type": "mail",
       "armor_value": 210,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "azc_leyshackle_gauntlets"
+      "stat_template": "agi_physical",
+      "item_id": "azc_leyshackle_gauntlets",
+      "identity": "hunter_precise"
     },
     {
       "name": "Ten Thousand Year Rod",
@@ -115,17 +127,19 @@
       "required_level": 55,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 5
       },
       "secondary_stats": {
         "spell_power": 21,
-        "crit_chance_spell": 6
+        "spell_hit_rating": 8
       },
       "weapon_damage_min": 86,
       "weapon_damage_max": 116,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "azc_ten_thousand_year_rod"
+      "item_id": "azc_ten_thousand_year_rod",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Broken Fetter Girdle",
@@ -134,14 +148,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
       "armor_value": 316,
       "stat_template": "str_int_hybrid",
-      "item_id": "azc_broken_fetter_girdle"
+      "item_id": "azc_broken_fetter_girdle",
+      "identity": "earthen"
     }
   ],
   "Tide-Priestess Sel'thira": [
