@@ -6317,15 +6317,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 4
+            "stamina": 8,
+            "strength": 3
           },
           "secondary_stats": {
-            "block_value": 4,
-            "dodge_rating": 5
+            "defense_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 133,
-          "label": "Plate Bracers (Sta/Block/BV)"
+          "label": "Plate Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Violet-Stone Cuffs",
@@ -6334,14 +6336,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 7
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 5,
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 88,
-          "label": "Mail Bracers (Sta/Def/Dodge)"
+          "label": "Mail Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Colonnade Shortbow",
@@ -6351,17 +6356,19 @@
           "required_level": 32,
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 5,
-            "spell_hit_rating": 5
+            "attack_power": 7,
+            "hit_rating": 5
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 52,
           "attack_speed": 2.8,
-          "label": "Bow (Agi/Int/AP)"
+          "label": "Bow (AP/Hit/Agi)",
+          "armor_value": null,
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         }
       ]
     }

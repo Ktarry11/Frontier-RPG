@@ -9,15 +9,19 @@
       "required_level": 52,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 19,
-        "agility": 19
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 8
+      },
       "weapon_damage_min": 96,
       "weapon_damage_max": 130,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "afi_gardeners_crystal_shears"
+      "item_id": "afi_gardeners_crystal_shears",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Orchard-Keeper's Gloves",
@@ -26,16 +30,17 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "spirit": 7,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 24
+        "healing_power": 29
       },
       "armor_type": "cloth",
       "armor_value": 62,
       "stat_template": "spi_healer",
-      "item_id": "afi_orchard_keepers_gloves"
+      "item_id": "afi_orchard_keepers_gloves",
+      "identity": "healer"
     },
     {
       "name": "House Vaelith Greaves",
@@ -44,14 +49,17 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 14,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 35
+      },
       "armor_type": "plate",
       "armor_value": 433,
       "stat_template": "str_physical",
-      "item_id": "afi_house_vaelith_greaves"
+      "item_id": "afi_house_vaelith_greaves",
+      "identity": "strength"
     },
     {
       "name": "Grafted Silverbark Ring",
@@ -60,12 +68,16 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "agility": 13,
-        "spirit": 13
+        "agility": 7
       },
-      "secondary_stats": {},
-      "stat_template": "agi_int_hybrid",
-      "item_id": "afi_grafted_silverbark_ring"
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
+      "stat_template": "agi_physical",
+      "item_id": "afi_grafted_silverbark_ring",
+      "armor_value": null,
+      "identity": "hunter_crit"
     }
   ],
   "Starfall, the Burning Shard": [
@@ -92,16 +104,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 11
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 28,
-        "crit_chance_spell": 8
+        "spell_power": 24,
+        "crit_chance_spell": 11
       },
       "armor_type": "cloth",
       "armor_value": 77,
       "stat_template": "int_caster",
-      "item_id": "afi_star_scorched_mantle"
+      "item_id": "afi_star_scorched_mantle",
+      "identity": "battlemage"
     },
     {
       "name": "Fallen Light Hauberk",
@@ -110,14 +123,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 22,
-        "spirit": 22
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
       "armor_type": "mail",
       "armor_value": 294,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "afi_fallen_light_hauberk"
+      "stat_template": "agi_physical",
+      "item_id": "afi_fallen_light_hauberk",
+      "identity": "hunter_crit"
     },
     {
       "name": "Burning Shard Signet",
@@ -126,12 +142,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "afi_burning_shard_signet"
+      "item_id": "afi_burning_shard_signet",
+      "armor_value": null,
+      "identity": "earthen"
     }
   ],
   "Engine Seven": [
@@ -143,17 +163,19 @@
       "required_level": 53,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 33,
-        "stamina": 43
+        "strength": 22
       },
       "secondary_stats": {
-        "defense_rating": 25
+        "attack_power": 59,
+        "hit_rating": 22
       },
       "weapon_damage_min": 132,
       "weapon_damage_max": 179,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "afi_piston_driven_maul"
+      "item_id": "afi_piston_driven_maul",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Gearwork Breastplate",
@@ -162,14 +184,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 12
+      },
       "armor_type": "plate",
       "armor_value": 441,
       "stat_template": "str_physical",
-      "item_id": "afi_gearwork_breastplate"
+      "item_id": "afi_gearwork_breastplate",
+      "identity": "strength_hit"
     },
     {
       "name": "Coolant-Stained Jerkin",
@@ -178,14 +203,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 22,
-        "stamina": 22
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
       "armor_type": "leather",
       "armor_value": 183,
       "stat_template": "agi_physical",
-      "item_id": "afi_coolant_stained_jerkin"
+      "item_id": "afi_coolant_stained_jerkin",
+      "identity": "rogue_crit"
     },
     {
       "name": "Engine Seven's Governor",
@@ -211,17 +239,19 @@
       "required_level": 54,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 38,
-        "stamina": 38
+        "stamina": 26
       },
       "secondary_stats": {
-        "spell_power": 31
+        "spell_power": 52,
+        "crit_chance_spell": 26
       },
       "weapon_damage_min": 54,
       "weapon_damage_max": 74,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "afi_marshals_crystal_staff"
+      "item_id": "afi_marshals_crystal_staff",
+      "armor_value": null,
+      "identity": "battlemage"
     },
     {
       "name": "Seized Anchor Pauldrons",
@@ -230,14 +260,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 19,
-        "intellect": 19
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28
+      },
       "armor_type": "plate",
       "armor_value": 379,
       "stat_template": "str_int_hybrid",
-      "item_id": "afi_seized_anchor_pauldrons"
+      "item_id": "afi_seized_anchor_pauldrons",
+      "identity": "crusader"
     },
     {
       "name": "Ascendant Edict",
@@ -247,14 +280,16 @@
       "required_level": 54,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 28
+        "healing_power": 33
       },
       "stat_template": "spi_healer",
-      "item_id": "afi_ascendant_edict"
+      "item_id": "afi_ascendant_edict",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Sael's Command Belt",
@@ -263,14 +298,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
       "armor_type": "mail",
       "armor_value": 207,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "afi_saels_command_belt"
+      "stat_template": "agi_physical",
+      "item_id": "afi_saels_command_belt",
+      "identity": "hunter_crit"
     }
   ],
   "The Unmoored": [
@@ -281,16 +319,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "intellect": 13,
-        "stamina": 13
+        "stamina": 10
       },
       "secondary_stats": {
-        "spell_power": 14
+        "spell_power": 18,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 64,
       "stat_template": "int_caster",
-      "item_id": "afi_unmoored_wraps"
+      "item_id": "afi_unmoored_wraps",
+      "identity": "battlemage"
     },
     {
       "name": "Gravityless Treads",
@@ -299,14 +338,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "armor_type": "leather",
       "armor_value": 129,
       "stat_template": "agi_physical",
-      "item_id": "afi_gravityless_treads"
+      "item_id": "afi_gravityless_treads",
+      "identity": "assassin"
     },
     {
       "name": "Void-Hollowed Helm",
@@ -315,14 +357,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 19,
-        "stamina": 19
+        "strength": 12,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31
+      },
       "armor_type": "plate",
       "armor_value": 379,
       "stat_template": "str_physical",
-      "item_id": "afi_void_hollowed_helm"
+      "item_id": "afi_void_hollowed_helm",
+      "identity": "bruiser"
     },
     {
       "name": "Nothing-to-Hold Pendant",
@@ -331,14 +376,16 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 8,
+        "intellect": 8
       },
       "secondary_stats": {
         "healing_power": 22
       },
       "stat_template": "spi_healer",
-      "item_id": "afi_nothing_to_hold_pendant"
+      "item_id": "afi_nothing_to_hold_pendant",
+      "armor_value": null,
+      "identity": "spirit_healer"
     }
   ],
   "Old Ballast": [
@@ -350,12 +397,17 @@
       "required_level": 53,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 25
+        "strength": 7
       },
-      "armor_value": 571,
-      "block_value": 66,
+      "armor_value": 342,
+      "block_value": 39,
       "stat_template": "str_physical",
-      "item_id": "afi_ballast_stone_bulwark"
+      "item_id": "afi_ballast_stone_bulwark",
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit"
     },
     {
       "name": "Dropfield Salvager's Cloak",
@@ -364,12 +416,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 6
+      },
       "stat_template": "agi_physical",
-      "item_id": "afi_dropfield_salvagers_cloak"
+      "item_id": "afi_dropfield_salvagers_cloak",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Dead Weight Legguards",
@@ -378,14 +434,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 22,
-        "spirit": 22
+        "agility": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 12
+      },
       "armor_type": "mail",
       "armor_value": 294,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "afi_dead_weight_legguards"
+      "stat_template": "agi_physical",
+      "item_id": "afi_dead_weight_legguards",
+      "identity": "hunter_precise"
     },
     {
       "name": "Fallen Isle Robe",
@@ -394,16 +453,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "intellect": 9,
+        "spirit": 8
       },
       "secondary_stats": {
-        "healing_power": 35
+        "healing_power": 43
       },
       "armor_type": "cloth",
       "armor_value": 91,
       "stat_template": "spi_healer",
-      "item_id": "afi_fallen_isle_robe"
+      "item_id": "afi_fallen_isle_robe",
+      "identity": "high_healer"
     }
   ],
   "Old Hornback": [
@@ -415,15 +475,19 @@
       "required_level": 53,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "afi_hornbacks_horn_bow"
+      "item_id": "afi_hornbacks_horn_bow",
+      "armor_value": null,
+      "identity": "assassin"
     },
     {
       "name": "Tilt-Walker Boots",
@@ -432,14 +496,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 305,
       "stat_template": "str_physical",
-      "item_id": "afi_tilt_walker_boots"
+      "item_id": "afi_tilt_walker_boots",
+      "identity": "strength_crit"
     },
     {
       "name": "Stubborn Hide Vest",
@@ -448,14 +515,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 22,
-        "spirit": 22
+        "agility": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "crit_chance_physical": 11
+      },
       "armor_type": "leather",
       "armor_value": 183,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "afi_stubborn_hide_vest"
+      "stat_template": "agi_physical",
+      "item_id": "afi_stubborn_hide_vest",
+      "identity": "hunter_crit"
     },
     {
       "name": "Old Hornback's Charm",
@@ -464,14 +534,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "stamina": 9
       },
       "secondary_stats": {
-        "spell_power": 12
+        "spell_power": 16,
+        "crit_chance_spell": 9
       },
       "stat_template": "int_caster",
-      "item_id": "afi_old_hornbacks_charm"
+      "item_id": "afi_old_hornbacks_charm",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ]
 }

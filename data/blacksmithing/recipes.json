@@ -204,16 +204,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 15
           },
           "armor_value": 144,
           "required_level": 22,
           "sell_price": 1820,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_legs_plate_14"
         }
       },
@@ -385,10 +386,9 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 4
           },
           "secondary_stats": {
             "attack_power": 8
@@ -397,7 +397,7 @@
           "required_level": 20,
           "sell_price": 986,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_hands_desecrated_mailglove"
         }
       }
@@ -1053,16 +1053,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7
           },
           "armor_value": 87,
           "required_level": 19,
           "sell_price": 756,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_belt_01"
         }
       }
@@ -1098,16 +1098,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 7
           },
           "armor_value": 91,
           "required_level": 20,
           "sell_price": 986,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_gauntlets_26"
         }
       }
@@ -1147,14 +1147,14 @@
             "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 6,
-            "crit_chance_physical": 5
+            "attack_power": 7,
+            "hit_rating": 5
           },
           "armor_value": 117,
           "required_level": 21,
           "sell_price": 1332,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_crit",
+          "identity": "strength_hit",
           "icon_id": "gear_wow_head_114"
         }
       }
@@ -1190,17 +1190,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
+            "strength": 3,
             "stamina": 2
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 12
           },
           "armor_value": 122,
           "required_level": 22,
           "sell_price": 1456,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_wow_shoulder_87_1"
         }
       }
@@ -1245,7 +1245,7 @@
           "required_level": 23,
           "sell_price": 1289,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_wow_feet_plate_24_1"
         }
       }
@@ -1281,16 +1281,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3
+            "strength": 4,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 8
           },
           "armor_value": 108,
           "required_level": 24,
           "sell_price": 1077,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_bracer_12"
         }
       }
@@ -1330,13 +1331,13 @@
             "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7
           },
           "armor_value": 95,
           "required_level": 21,
           "sell_price": 916,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_belt_14"
         }
       }
@@ -1463,17 +1464,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 8,
+            "strength": 3
           },
           "secondary_stats": {
-            "defense_rating": 5,
-            "dodge_rating": 5
+            "defense_rating": 6
           },
           "armor_value": 132,
           "required_level": 24,
           "sell_price": 1723,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_shoulder_08"
         }
       }
@@ -1555,16 +1556,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
-            "healing_power": 14
+            "healing_power": 13
           },
           "armor_value": 122,
           "required_level": 22,
           "sell_price": 1456,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_head_171"
         }
       }
@@ -1600,16 +1602,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 11
+            "healing_power": 12
           },
           "armor_value": 104,
           "required_level": 23,
           "sell_price": 1289,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_hands_84"
         }
       }
@@ -1648,14 +1650,14 @@
             "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 12,
-            "crit_chance_physical": 5
+            "attack_power": 14,
+            "hit_rating": 5
           },
           "armor_value": 174,
           "required_level": 30,
           "sell_price": 2748,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_crit",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_belt_25"
         }
       }
@@ -1737,17 +1739,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "hit_rating": 5
+            "attack_power": 15
           },
           "armor_value": 185,
           "required_level": 32,
           "sell_price": 3688,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_gauntlets_16"
         }
       }
@@ -1793,7 +1795,7 @@
           "required_level": 33,
           "sell_price": 6031,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_wow_legs_plate_23_1"
         }
       }
@@ -1875,17 +1877,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_value": 246,
           "required_level": 35,
           "sell_price": 5422,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_shoulder_05"
         }
       }
@@ -1921,17 +1923,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 21,
-            "crit_chance_physical": 8
+            "attack_power": 26
           },
           "armor_value": 299,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_wow_chest_plate02"
         }
       },
@@ -2152,17 +2154,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 11,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 7,
-            "dodge_rating": 5
+            "defense_rating": 8
           },
           "armor_value": 185,
           "required_level": 32,
           "sell_price": 2837,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_wow_wrist_desecrated_platebracer"
         }
       }
@@ -2196,19 +2198,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_value": 112,
           "required_level": 29,
           "sell_price": 2571,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_belt_18"
         }
       }
@@ -2242,19 +2244,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_value": 116,
           "required_level": 30,
           "sell_price": 3247,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_wow_feet_chain_12_1"
         }
       }
@@ -2288,19 +2290,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 13,
+            "hit_rating": 5
           },
           "armor_value": 119,
           "required_level": 31,
           "sell_price": 3464,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_gauntlets_02"
         }
       }
@@ -2334,19 +2336,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 7
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 21,
+            "hit_rating": 7
           },
           "armor_value": 183,
           "required_level": 33,
           "sell_price": 6031,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_legs_desecrated_mailpants"
         }
       }
@@ -2426,19 +2428,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 7
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 22,
+            "hit_rating": 8
           },
           "armor_value": 199,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_chest_chain_15"
         }
       },
@@ -2475,17 +2477,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "haste": 6
+            "spell_power": 18,
+            "crit_chance_spell": 7
           },
           "armor_value": 168,
           "required_level": 30,
           "sell_price": 4996,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_legs_mail_35"
         }
       }
@@ -2521,17 +2523,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 25,
-            "haste": 7
+            "spell_power": 24,
+            "crit_chance_spell": 5
           },
           "armor_value": 194,
           "required_level": 35,
           "sell_price": 6777,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_chest_mail_28"
         }
       }
@@ -2768,13 +2770,14 @@
             "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 4,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 19,
           "sell_price": 1307,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_wow_dagger_shortblade_95",
           "weapon_damage_min": 32,
           "weapon_damage_max": 44,
@@ -2970,17 +2973,17 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 11
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 19,
+            "crit_chance_physical": 7
           },
           "armor_value": 0,
           "required_level": 22,
           "sell_price": 2276,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_sword_25",
           "weapon_damage_min": 48,
           "weapon_damage_max": 66,
@@ -3021,17 +3024,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 14,
-            "stamina": 12
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 21,
+            "hit_rating": 9
           },
           "armor_value": 0,
           "required_level": 24,
           "sell_price": 2692,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_axe_24",
           "weapon_damage_min": 52,
           "weapon_damage_max": 70,
@@ -3125,17 +3128,17 @@
           "weapon_type": "axe_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 17,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 31,
           "sell_price": 5063,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_axe_03",
           "weapon_damage_min": 61,
           "weapon_damage_max": 83,
@@ -3180,13 +3183,13 @@
             "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 19
           },
           "armor_value": 0,
           "required_level": 32,
           "sell_price": 5391,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_mace_14",
           "weapon_damage_min": 63,
           "weapon_damage_max": 85,
@@ -3229,11 +3232,11 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 8,
-            "strength": 3
+            "stamina": 6,
+            "strength": 2
           },
           "secondary_stats": {
-            "block_value": 7
+            "block_value": 8
           },
           "armor_value": 357,
           "required_level": 33,
@@ -3280,17 +3283,17 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 25,
-            "stamina": 21
+            "strength": 18,
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 44
           },
           "armor_value": 0,
           "required_level": 34,
           "sell_price": 7998,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_sword_12",
           "weapon_damage_min": 89,
           "weapon_damage_max": 121,
@@ -3400,17 +3403,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 3,
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
           "armor_value": 130,
           "required_level": 22,
           "sell_price": 1775,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_gauntlets_01"
         }
       },
@@ -3452,13 +3455,13 @@
           },
           "secondary_stats": {
             "attack_power": 10,
-            "hit_rating": 5
+            "crit_chance_physical": 5
           },
           "armor_value": 159,
           "required_level": 22,
           "sell_price": 2185,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_hit",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_shoulder_02"
         }
       },
@@ -3495,17 +3498,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 7,
-            "intellect": 7
+            "strength": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 19
           },
           "armor_value": 244,
           "required_level": 29,
           "sell_price": 4674,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_legs_plate_05_1"
         }
       },
@@ -3589,17 +3592,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "haste": 6
+            "spell_power": 17,
+            "crit_chance_spell": 5
           },
           "armor_value": 157,
           "required_level": 28,
           "sell_price": 4363,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_chest_mail_06_1"
         }
       },
@@ -3777,17 +3780,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "haste": 8
+            "spell_power": 23,
+            "crit_chance_spell": 9
           },
           "armor_value": 220,
           "required_level": 40,
           "sell_price": 8844,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_chest_chain_03"
         }
       },
@@ -3876,19 +3879,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_value": 124,
           "required_level": 26,
           "sell_price": 3020,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_shoulder_13"
         }
       },
@@ -3923,19 +3926,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4,
-            "intellect": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 11,
+            "crit_chance_physical": 5
           },
           "armor_value": 105,
           "required_level": 27,
           "sell_price": 2032,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_bracer_15"
         }
       },
@@ -4067,17 +4070,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 26,
-            "stamina": 22
+            "strength": 15
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 38,
+            "crit_chance_physical": 15
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 8959,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_axe_20",
           "weapon_damage_min": 94,
           "weapon_damage_max": 127,
@@ -4116,19 +4119,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 6
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_value": 159,
           "required_level": 34,
           "sell_price": 5119,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_helmet_57"
         }
       },
@@ -4165,17 +4168,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "haste": 6
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "armor_value": 178,
           "required_level": 32,
           "sell_price": 5674,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_wow_chest_mail_08_1"
         }
       },
@@ -4215,16 +4218,17 @@
           "weapon_type": "shield",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 16
           },
           "armor_value": 208,
           "required_level": 32,
           "sell_price": 4540,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "plate_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shield_13",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -4266,16 +4270,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 17
+            "healing_power": 16
           },
           "armor_value": 163,
           "required_level": 28,
           "sell_price": 2181,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_wrist_desecrated_platebracer"
         }
       },
@@ -4453,19 +4458,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "intellect": 5
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 15,
+            "hit_rating": 5
           },
           "armor_value": 138,
           "required_level": 36,
           "sell_price": 3584,
           "flavor_text": "Hunter's mail, light at the shoulder so the bow draws clean.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_bracer_15"
         }
       },
@@ -4502,17 +4507,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 15,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 10,
-            "dodge_rating": 7
+            "defense_rating": 12
           },
           "armor_value": 259,
           "required_level": 37,
           "sell_price": 6055,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_wow_head_132"
         }
       },
@@ -4550,17 +4555,17 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 26,
-            "intellect": 26
+            "strength": 18,
+            "intellect": 18
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 45
           },
           "armor_value": 0,
           "required_level": 38,
           "sell_price": 9978,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_sword_43",
           "weapon_damage_min": 98,
           "weapon_damage_max": 133,
@@ -4647,7 +4652,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
             "healing_power": 14
@@ -4656,7 +4662,7 @@
           "required_level": 24,
           "sell_price": 1723,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_shoulder_28"
         }
       },
@@ -4789,17 +4795,17 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 3,
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 8
           },
           "armor_value": 0,
           "required_level": 18,
           "sell_price": 1179,
           "flavor_text": "Mail for a shaman who fights up close.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_mace_11",
           "weapon_damage_min": 31,
           "weapon_damage_max": 42,
@@ -4840,17 +4846,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 9,
-            "haste": 5
+            "spell_power": 14
           },
           "armor_value": 91,
           "required_level": 25,
           "sell_price": 1865,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_inv_shoulder_25"
         }
       },
@@ -4887,17 +4892,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 2
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 16
           },
           "armor_value": 142,
           "required_level": 26,
           "sell_price": 2013,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "healer",
+          "identity": "plate_healer",
           "icon_id": "gear_wow_head_desecrated_platehelm"
         }
       },
@@ -4938,13 +4942,13 @@
             "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 24
           },
           "armor_value": 322,
           "required_level": 39,
           "sell_price": 8407,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_chest_plate04"
         }
       },
@@ -4981,17 +4985,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "haste": 8
+            "nature_spell_power": 32,
+            "haste": 9
           },
           "armor_value": 210,
           "required_level": 38,
           "sell_price": 7983,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "storm",
           "icon_id": "gear_wow_legs_mail_21"
         }
       },
@@ -5032,13 +5036,13 @@
             "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7
           },
           "armor_value": 61,
           "required_level": 20,
           "sell_price": 986,
           "flavor_text": "Mail for a shaman who fights up close.",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_wow_feet_mail_15"
         }
       },
@@ -5080,13 +5084,13 @@
             "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 9
           },
           "armor_value": 0,
           "required_level": 21,
           "sell_price": 1582,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_mace_14",
           "weapon_damage_min": 35,
           "weapon_damage_max": 47,
@@ -5127,17 +5131,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 24,
-            "haste": 6
+            "spell_power": 20,
+            "crit_chance_spell": 5
           },
           "armor_value": 173,
           "required_level": 31,
           "sell_price": 5330,
           "flavor_text": "Mail with runes cut into the rings, for a shaman's spells.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_chest_mail_08_1"
         }
       },
@@ -5177,17 +5181,17 @@
           "weapon_type": "shield",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 3
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 15
           },
           "armor_value": 201,
           "required_level": 31,
           "sell_price": 4264,
           "flavor_text": "Blessed plate, made for the one keeping everyone else alive.",
-          "identity": "high_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shield_06",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -5390,7 +5394,7 @@
           "required_level": 44,
           "sell_price": 4639,
           "flavor_text": "Mithril's light for its strength, so a defender can wear more of it.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_gauntlets_02"
         }
       },
@@ -5432,7 +5436,7 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "stamina": 8,
-            "strength": 3
+            "strength": 4
           },
           "secondary_stats": {
             "block_value": 8
@@ -5536,17 +5540,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11
+            "strength": 13,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "hit_rating": 11
+            "attack_power": 33
           },
           "armor_value": 393,
           "required_level": 48,
           "sell_price": 12754,
           "flavor_text": "Mithril's light for its strength, so a defender can wear more of it.",
-          "identity": "strength_hit",
+          "identity": "bruiser",
           "icon_id": "gear_wow_legs_plate_31"
         }
       },
@@ -6172,19 +6176,19 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 4,
-            "intellect": 3
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 4,
+            "hit_rating": 5
           },
           "armor_value": 67,
           "required_level": 18,
           "sell_price": 993,
           "flavor_text": "Bronze-veined scale, flexible and quiet in the brush.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_head_158"
         }
       }
@@ -6220,16 +6224,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 12
           },
           "armor_value": 71,
           "required_level": 19,
           "sell_price": 1100,
           "flavor_text": "Bronze-veined scale, flexible and quiet in the brush.",
-          "identity": "mail_caster",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_shoulder_79"
         }
       }
@@ -6309,19 +6313,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7
           },
           "armor_value": 63,
           "required_level": 21,
           "sell_price": 832,
           "flavor_text": "Bronze-veined scale, flexible and quiet in the brush.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_bracer_06"
         }
       }
@@ -6356,19 +6359,19 @@
           "rarity": "uncommon",
           "armor_type": null,
           "weapon_type": "sword_1h",
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3,
-            "intellect": 3
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 7,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 22,
           "sell_price": 1729,
           "flavor_text": "Bronze-veined scale, flexible and quiet in the brush.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_sword_07",
           "weapon_damage_min": 36,
           "weapon_damage_max": 49,
@@ -6477,7 +6480,7 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 2
+            "spirit": 2
           },
           "secondary_stats": {
             "healing_power": 11
@@ -6486,7 +6489,7 @@
           "required_level": 22,
           "sell_price": 1183,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_hands_84"
         }
       }
@@ -6567,16 +6570,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 15
           },
           "armor_value": 104,
           "required_level": 24,
           "sell_price": 2154,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_legs_mail_06_2"
         }
       }
@@ -6612,16 +6616,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 2,
+            "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 12
+            "healing_power": 11
           },
           "armor_value": 75,
           "required_level": 25,
           "sell_price": 1515,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_feet_chain_11"
         }
       }
@@ -6658,16 +6663,17 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 15
           },
           "armor_value": 0,
           "required_level": 26,
           "sell_price": 2390,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_mace_16",
           "weapon_damage_min": 41,
           "weapon_damage_max": 55,
@@ -6708,16 +6714,17 @@
           "weapon_type": "dagger",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 3,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 17
+            "healing_power": 15
           },
           "armor_value": 0,
           "required_level": 27,
           "sell_price": 2573,
           "flavor_text": "Living copper. It's warm, and it hums when someone nearby is hurt.",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_dagger_shortblade_98",
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
@@ -6775,16 +6782,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 15
           },
           "armor_value": 147,
           "required_level": 27,
           "sell_price": 2167,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_head_133_1"
         }
       }
@@ -6820,16 +6828,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 3,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 17
+            "healing_power": 15
           },
           "armor_value": 152,
           "required_level": 28,
           "sell_price": 2327,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_shoulder_17"
         }
       }
@@ -6910,16 +6919,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 17
           },
           "armor_value": 174,
           "required_level": 30,
           "sell_price": 2498,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_wrist_desecrated_platebracer"
         }
       }
@@ -6956,16 +6966,17 @@
           "weapon_type": "shield",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 17
           },
           "armor_value": 201,
           "required_level": 31,
           "sell_price": 4264,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_shield_10",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -7006,16 +7017,17 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 24
+            "healing_power": 22
           },
           "armor_value": 0,
           "required_level": 32,
           "sell_price": 5391,
           "flavor_text": "Frostveined tin with a blue sheen. Paladins say it keeps a clear head.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_mace_16",
           "weapon_damage_min": 63,
           "weapon_damage_max": 85,
@@ -7119,17 +7131,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "spirit": 8
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "crit_chance_spell": 5
+            "nature_spell_power": 22
           },
           "armor_value": 127,
           "required_level": 33,
           "sell_price": 3317,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "mail_caster",
+          "identity": "nature",
           "icon_id": "gear_inv_belt_25"
         }
       }
@@ -7166,17 +7177,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 24,
-            "haste": 7
+            "spell_power": 23,
+            "crit_chance_spell": 5
           },
           "armor_value": 189,
           "required_level": 34,
           "sell_price": 6398,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_legs_mail_16"
         }
       }
@@ -7212,17 +7223,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "haste": 5
+            "spell_power": 14,
+            "crit_chance_spell": 5
           },
           "armor_value": 134,
           "required_level": 35,
           "sell_price": 4405,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "haste_caster",
+          "identity": "mail_caster",
           "icon_id": "gear_wow_feet_mail_02_1"
         }
       }
@@ -7259,17 +7270,17 @@
           "weapon_type": "dagger",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 9,
+            "stamina": 9
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "haste": 5
+            "spell_power": 16
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 6809,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "haste_caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_wow_dagger_shortblade_62",
           "weapon_damage_min": 69,
           "weapon_damage_max": 94,
@@ -7310,17 +7321,17 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "haste": 5
+            "spell_power": 17,
+            "crit_chance_spell": 6
           },
           "armor_value": 238,
           "required_level": 37,
           "sell_price": 6055,
           "flavor_text": "Verdant iron, green with something that isn't rust.",
-          "identity": "haste_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_shield_20",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -7424,17 +7435,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7
+            "strength": 10,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 19,
-            "hit_rating": 7
+            "attack_power": 21
           },
           "armor_value": 266,
           "required_level": 38,
           "sell_price": 6386,
           "flavor_text": "Felslag, poured from what was left after the fel fires. It bites.",
-          "identity": "strength_hit",
+          "identity": "bruiser",
           "icon_id": "gear_inv_shoulder_10"
         }
       }
@@ -7564,17 +7575,17 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 20,
-            "crit_chance_physical": 8
+            "attack_power": 25
           },
           "armor_value": 0,
           "required_level": 41,
           "sell_price": 8827,
           "flavor_text": "Felslag, poured from what was left after the fel fires. It bites.",
-          "identity": "strength_crit",
+          "identity": "bruiser",
           "icon_id": "gear_wow_dagger_shortblade_38",
           "weapon_damage_min": 77,
           "weapon_damage_max": 104,
@@ -7615,17 +7626,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 38
+            "strength": 17
           },
           "secondary_stats": {
-            "attack_power": 27,
-            "crit_chance_physical": 10
+            "attack_power": 46,
+            "hit_rating": 17
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 12189,
           "flavor_text": "Felslag, poured from what was left after the fel fires. It bites.",
-          "identity": "strength_crit",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_axe_04",
           "weapon_damage_min": 106,
           "weapon_damage_max": 144,
@@ -7683,17 +7694,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 15,
+            "hit_rating": 6
           },
           "armor_value": 229,
           "required_level": 40,
           "sell_price": 5749,
           "flavor_text": "Bloodiron. Orc smiths quench it in something they won't name.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_gauntlets_26"
         }
       }
@@ -7729,17 +7740,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6
+            "strength": 8,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 17,
-            "crit_chance_physical": 6
+            "attack_power": 20
           },
           "armor_value": 234,
           "required_level": 41,
           "sell_price": 5111,
           "flavor_text": "Bloodiron. Orc smiths quench it in something they won't name.",
-          "identity": "strength_crit",
+          "identity": "bruiser",
           "icon_id": "gear_inv_belt_01"
         }
       }
@@ -7921,17 +7932,17 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 32,
-            "stamina": 26
+            "strength": 18
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 47,
+            "crit_chance_physical": 18
           },
           "armor_value": 0,
           "required_level": 45,
           "sell_price": 14000,
           "flavor_text": "Bloodiron. Orc smiths quench it in something they won't name.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_sword_28",
           "weapon_damage_min": 113,
           "weapon_damage_max": 153,
@@ -8034,19 +8045,19 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 7
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 22,
+            "crit_chance_physical": 7
           },
           "armor_value": 204,
           "required_level": 44,
           "sell_price": 8564,
           "flavor_text": "Deepearth scale, dark as a mine shaft and twice as tough.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_shoulder_18"
         }
       }
@@ -8224,19 +8235,19 @@
           "rarity": "rare",
           "armor_type": null,
           "weapon_type": "dagger",
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 8
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 25,
+            "hit_rating": 9
           },
           "armor_value": 0,
           "required_level": 48,
           "sell_price": 12117,
           "flavor_text": "Deepearth scale, dark as a mine shaft and twice as tough.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_dagger_shortblade_05",
           "weapon_damage_min": 88,
           "weapon_damage_max": 120,
@@ -8299,13 +8310,13 @@
           },
           "secondary_stats": {
             "attack_power": 18,
-            "hit_rating": 7
+            "crit_chance_physical": 7
           },
           "armor_value": 256,
           "required_level": 45,
           "sell_price": 7280,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "strength_hit",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_gauntlets_09"
         }
       }
@@ -8351,7 +8362,7 @@
           "required_level": 46,
           "sell_price": 6439,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_belt_26"
         }
       }
@@ -8433,17 +8444,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 7
+            "strength": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 21,
-            "hit_rating": 7
+            "attack_power": 24
           },
           "armor_value": 272,
           "required_level": 48,
           "sell_price": 8290,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_wow_feet_plate_34"
         }
       }
@@ -8480,17 +8491,17 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9
+            "strength": 12,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "hit_rating": 9
+            "attack_power": 27
           },
           "armor_value": 0,
           "required_level": 49,
           "sell_price": 12631,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "strength_hit",
+          "identity": "bruiser",
           "icon_id": "gear_wow_dagger_shortblade_60",
           "weapon_damage_min": 90,
           "weapon_damage_max": 122,
@@ -8531,17 +8542,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 46
+            "strength": 19
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "hit_rating": 12
+            "attack_power": 53,
+            "crit_chance_physical": 19
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 17312,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "strength_hit",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_axe_23",
           "weapon_damage_min": 124,
           "weapon_damage_max": 167,
@@ -8609,7 +8620,7 @@
           "required_level": 45,
           "sell_price": 8960,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_helmet_50"
         }
       }
@@ -8737,17 +8748,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 7,
-            "intellect": 7
+            "strength": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 21
           },
           "armor_value": 272,
           "required_level": 48,
           "sell_price": 6377,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_wrist_desecrated_platebracer"
         }
       },
@@ -8786,8 +8797,8 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 11,
-            "strength": 4
+            "stamina": 12,
+            "strength": 3
           },
           "secondary_stats": {
             "block_value": 10
@@ -8905,17 +8916,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 16
+            "stamina": 16,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 10,
-            "dodge_rating": 7
+            "defense_rating": 12
           },
           "armor_value": 272,
           "required_level": 48,
           "sell_price": 8290,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_gauntlets_22"
         }
       }
@@ -9008,7 +9019,7 @@
           "required_level": 50,
           "sell_price": 13849,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_legs_plate_18_1"
         }
       }
@@ -9044,17 +9055,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 19,
+            "hit_rating": 9
           },
           "armor_value": 289,
           "required_level": 51,
           "sell_price": 9369,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "bruiser",
+          "identity": "strength_hit",
           "icon_id": "gear_wow_feet_plate_26_1"
         }
       }
@@ -9091,17 +9102,17 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 45,
-            "stamina": 37
+            "strength": 32,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 48
+            "attack_power": 83
           },
           "armor_value": 0,
           "required_level": 52,
           "sell_price": 32482,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_epic_crafted_thorium_halberd",
           "weapon_damage_min": 166,
           "weapon_damage_max": 224,
@@ -9214,14 +9225,14 @@
             "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 9
+            "attack_power": 26,
+            "hit_rating": 9
           },
           "armor_value": 235,
           "required_level": 51,
           "sell_price": 11532,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_head_106"
         }
       }
@@ -9255,19 +9266,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 12
+            "agility": 12,
+            "intellect": 11
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "hit_rating": 12
+            "attack_power": 38
           },
           "armor_value": 310,
           "required_level": 52,
           "sell_price": 20788,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_epic_crafted_ashen_steel_spaulders"
         }
       }
@@ -9301,19 +9312,19 @@
           "rarity": "epic",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 15,
-            "intellect": 13
+            "agility": 15
           },
           "secondary_stats": {
-            "attack_power": 46
+            "attack_power": 39,
+            "hit_rating": 15
           },
           "armor_value": 373,
           "required_level": 53,
           "sell_price": 27006,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_epic_crafted_ashen_steel_hauberk"
         }
       }
@@ -9349,17 +9360,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 11
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 10
+            "attack_power": 26,
+            "hit_rating": 10
           },
           "armor_value": 263,
           "required_level": 54,
           "sell_price": 14024,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_epic_crafted_ashen_steel_wristguards"
         }
       }
@@ -9451,14 +9462,14 @@
             "agility": 13
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "crit_chance_physical": 13
+            "attack_power": 34,
+            "hit_rating": 13
           },
           "armor_value": 0,
           "required_level": 56,
           "sell_price": 28683,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_epic_crafted_ashen_steel_dirk",
           "weapon_damage_min": 131,
           "weapon_damage_max": 177,
@@ -9518,16 +9529,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 9,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 41
+            "healing_power": 38
           },
           "armor_value": 402,
           "required_level": 55,
           "sell_price": 18921,
           "flavor_text": "Arcanite, the finest a smith can work. Healers who wear it rarely fall.",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_epic_crafted_arcanite_gauntlets"
         }
       }
@@ -9564,16 +9576,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 42
+            "healing_power": 39
           },
           "armor_value": 409,
           "required_level": 56,
           "sell_price": 16606,
           "flavor_text": "Arcanite, the finest a smith can work. Healers who wear it rarely fall.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_epic_crafted_arcanite_girdle"
         }
       }
@@ -9610,16 +9623,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 14
+            "spirit": 13,
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 62
+            "healing_power": 58
           },
           "armor_value": 601,
           "required_level": 57,
           "sell_price": 31296,
           "flavor_text": "Arcanite, the finest a smith can work. Healers who wear it rarely fall.",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_epic_crafted_arcanite_legplates"
         }
       }
@@ -9818,17 +9832,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13
+            "strength": 16,
+            "stamina": 9
           },
           "secondary_stats": {
-            "attack_power": 33,
-            "crit_chance_physical": 13
+            "attack_power": 41
           },
           "armor_value": 508,
           "required_level": 57,
           "sell_price": 25037,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "strength_crit",
+          "identity": "bruiser",
           "icon_id": "gear_epic_crafted_elementium_helm"
         }
       }
@@ -10189,19 +10203,19 @@
           "rarity": "rare",
           "armor_type": null,
           "weapon_type": "axe_1h",
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 8
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 24,
+            "crit_chance_physical": 8
           },
           "armor_value": 0,
           "required_level": 48,
           "sell_price": 12117,
           "flavor_text": "Deepearth scale, dark as a mine shaft and twice as tough.",
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_throwingaxe_02",
           "weapon_damage_min": 88,
           "weapon_damage_max": 120,
@@ -10959,7 +10973,7 @@
           "required_level": 45,
           "sell_price": 8960,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_helmet_50"
         }
       },
@@ -11150,17 +11164,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 26,
-            "stamina": 22
+            "strength": 15
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 38,
+            "crit_chance_physical": 15
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 8959,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_axe_20",
           "weapon_damage_min": 94,
           "weapon_damage_max": 127,
@@ -11257,17 +11271,17 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 45,
-            "stamina": 37
+            "strength": 32,
+            "stamina": 18
           },
           "secondary_stats": {
-            "attack_power": 48
+            "attack_power": 83
           },
           "armor_value": 0,
           "required_level": 52,
           "sell_price": 32482,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_epic_crafted_thorium_halberd",
           "weapon_damage_min": 166,
           "weapon_damage_max": 224,
@@ -11414,11 +11428,11 @@
           "weapon_type": "shield",
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 8,
-            "strength": 3
+            "stamina": 5,
+            "strength": 2
           },
           "secondary_stats": {
-            "block_value": 7
+            "block_value": 8
           },
           "armor_value": 357,
           "required_level": 33,
@@ -11468,17 +11482,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5
+            "strength": 7,
+            "stamina": 2
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "hit_rating": 5
+            "attack_power": 14
           },
           "armor_value": 185,
           "required_level": 32,
           "sell_price": 3688,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength_hit",
+          "identity": "strength",
           "icon_id": "gear_inv_gauntlets_16"
         }
       },
@@ -11522,13 +11536,13 @@
             "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 24
           },
           "armor_value": 322,
           "required_level": 39,
           "sell_price": 8407,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_chest_plate04"
         }
       },
@@ -11623,17 +11637,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13
+            "strength": 16,
+            "stamina": 9
           },
           "secondary_stats": {
-            "attack_power": 33,
-            "crit_chance_physical": 13
+            "attack_power": 41
           },
           "armor_value": 508,
           "required_level": 57,
           "sell_price": 25037,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "strength_crit",
+          "identity": "bruiser",
           "icon_id": "gear_epic_crafted_elementium_helm"
         }
       },
@@ -11674,17 +11688,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 26,
-            "stamina": 22
+            "strength": 15
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 38,
+            "crit_chance_physical": 15
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 8959,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_axe_20",
           "weapon_damage_min": 94,
           "weapon_damage_max": 127,
@@ -11729,17 +11743,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 10
+            "agility": 11
           },
           "secondary_stats": {
-            "attack_power": 25,
-            "crit_chance_physical": 10
+            "attack_power": 26,
+            "hit_rating": 10
           },
           "armor_value": 263,
           "required_level": 54,
           "sell_price": 14024,
           "flavor_text": "Ashen steel, grey and cold, and every link of it is sharp.",
-          "identity": "hunter_crit",
+          "identity": "hunter_precise",
           "icon_id": "gear_epic_crafted_ashen_steel_wristguards"
         }
       },
@@ -14312,7 +14326,7 @@
           "required_level": 36,
           "sell_price": 4659,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_boots_plate_01"
         }
       },
@@ -14362,7 +14376,7 @@
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_wow_chest_plate11"
         }
       },
@@ -14406,13 +14420,13 @@
             "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 21
           },
           "armor_value": 261,
           "required_level": 46,
           "sell_price": 7609,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_wow_feet_plate_26_1"
         }
       },
@@ -15047,17 +15061,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 13,
-            "crit_chance_spell": 5
+            "spell_power": 16,
+            "haste": 6
           },
           "armor_value": 168,
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_chest_plate19"
         }
       },
@@ -15098,17 +15112,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 11,
-            "crit_chance_spell": 6
+            "spell_power": 15,
+            "spell_hit_rating": 5
           },
           "armor_value": 168,
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "battlemage",
+          "identity": "precise_caster",
           "icon_id": "gear_wow_legs_plate_23_1"
         }
       },
@@ -15148,16 +15162,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "stamina": 4
           },
           "secondary_stats": {
-            "spell_power": 12
+            "spell_power": 9,
+            "crit_chance_spell": 5
           },
           "armor_value": 142,
           "required_level": 26,
           "sell_price": 2013,
           "flavor_text": "",
-          "identity": "caster",
+          "identity": "battlemage",
           "icon_id": "gear_wow_head_106_1"
         }
       },
@@ -15197,17 +15212,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 10,
+            "stamina": 10
           },
           "secondary_stats": {
-            "spell_power": 23,
-            "crit_chance_spell": 9
+            "spell_power": 22
           },
           "armor_value": 299,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "sturdy_caster",
           "icon_id": "gear_inv_chest_plate11"
         }
       },
@@ -15247,17 +15262,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 10
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "crit_chance_spell": 10
+            "spell_power": 31,
+            "haste": 9
           },
           "armor_value": 299,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "battlemage",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_pants_08"
         }
       },
@@ -15297,16 +15312,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 22
+            "spell_power": 18,
+            "spell_hit_rating": 8
           },
           "armor_value": 253,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "",
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_wow_head_desecrated_platehelm"
         }
       },
@@ -15346,17 +15362,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 13,
+            "stamina": 13
           },
           "secondary_stats": {
-            "spell_power": 28,
-            "crit_chance_spell": 11
+            "spell_power": 26
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "sturdy_caster",
           "icon_id": "gear_wow_chest_plate09"
         }
       },
@@ -15396,17 +15412,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "stamina": 13
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 26,
-            "crit_chance_spell": 13
+            "spell_power": 31,
+            "spell_hit_rating": 12
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "battlemage",
+          "identity": "precise_caster",
           "icon_id": "gear_wow_legs_plate_05_1"
         }
       },
@@ -15917,19 +15933,19 @@
           "rarity": "rare",
           "armor_type": null,
           "weapon_type": "dagger",
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "intellect": 6
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "hit_rating": 7
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 6809,
           "flavor_text": "",
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_wow_dagger_shortblade_60",
           "weapon_damage_min": 69,
           "weapon_damage_max": 94,
@@ -16365,16 +16381,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 17
           },
           "armor_value": 112,
           "required_level": 26,
           "sell_price": 2516,
           "flavor_text": "",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_chest_mail_07"
         }
       },
@@ -16414,16 +16431,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "spirit": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 32
+            "healing_power": 29
           },
           "armor_value": 199,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_chest_mail_28"
         }
       },
@@ -16463,16 +16481,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 9,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 41
+            "healing_power": 38
           },
           "armor_value": 252,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_chest_mail_06_1"
         }
       },
@@ -16561,16 +16580,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 7
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 34
+            "healing_power": 31
           },
           "armor_value": 213,
           "required_level": 46,
           "sell_price": 9365,
           "flavor_text": "",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_head_164"
         }
       },
@@ -17294,16 +17314,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 5,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 27
+            "healing_power": 25
           },
           "armor_value": 253,
           "required_level": 36,
           "sell_price": 5734,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_head_169"
         }
       },
@@ -17343,16 +17364,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 22
+            "healing_power": 20
           },
           "armor_value": 207,
           "required_level": 36,
           "sell_price": 4659,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_gauntlets_07"
         }
       },
@@ -17441,16 +17463,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 41
+            "healing_power": 38
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_wow_legs_plate_10_1"
         }
       },
@@ -17942,17 +17965,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 22,
-            "strength": 9
+            "stamina": 22
           },
           "secondary_stats": {
-            "defense_rating": 17
+            "defense_rating": 15,
+            "dodge_rating": 10
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_wow_chest_plate_23"
         }
       },
@@ -17993,17 +18016,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 21,
+            "strength": 9
           },
           "secondary_stats": {
-            "defense_rating": 14,
-            "dodge_rating": 10
+            "defense_rating": 18
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_wow_legs_plate_09"
         }
       },
@@ -18102,17 +18125,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 21,
-            "strength": 8
+            "stamina": 18
           },
           "secondary_stats": {
-            "defense_rating": 17
+            "dodge_rating": 12,
+            "defense_rating": 16
           },
           "armor_value": 366,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_wow_head_142"
         }
       },
@@ -18204,17 +18227,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 17,
-            "strength": 7
+            "stamina": 17
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 12,
+            "dodge_rating": 8
           },
           "armor_value": 299,
           "required_level": 53,
           "sell_price": 10127,
           "flavor_text": "",
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_wow_feet_plate_34"
         }
       },
@@ -18529,17 +18552,17 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8
+            "strength": 11,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 22,
-            "crit_chance_physical": 8
+            "attack_power": 26
           },
           "armor_value": 0,
           "required_level": 46,
           "sell_price": 11121,
           "flavor_text": "",
-          "identity": "strength_crit",
+          "identity": "strength",
           "icon_id": "gear_inv_sword_45",
           "weapon_damage_min": 85,
           "weapon_damage_max": 115,
@@ -18643,17 +18666,17 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 33,
-            "stamina": 27
+            "strength": 19
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 50,
+            "hit_rating": 19
           },
           "armor_value": 0,
           "required_level": 46,
           "sell_price": 14633,
           "flavor_text": "",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_hammer_18",
           "weapon_damage_min": 115,
           "weapon_damage_max": 156,
@@ -18703,14 +18726,14 @@
             "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 24,
-            "crit_chance_physical": 10
+            "attack_power": 26,
+            "hit_rating": 10
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 14801,
           "flavor_text": "",
-          "identity": "rogue_crit",
+          "identity": "assassin",
           "icon_id": "gear_inv_sword_01",
           "weapon_damage_min": 96,
           "weapon_damage_max": 130,
@@ -18757,17 +18780,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 48
+            "strength": 26,
+            "stamina": 14
           },
           "secondary_stats": {
-            "attack_power": 32,
-            "crit_chance_physical": 13
+            "attack_power": 68
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 19476,
           "flavor_text": "",
-          "identity": "strength_crit",
+          "identity": "bruiser",
           "icon_id": "gear_inv_axe_01",
           "weapon_damage_min": 130,
           "weapon_damage_max": 176,
@@ -18814,17 +18837,17 @@
           "weapon_type": "fist_weapon",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 13,
-            "stamina": 7
+            "stamina": 8
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 33,
+            "hit_rating": 8
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 14801,
           "flavor_text": "",
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_inv_weapon_shortblade_03",
           "weapon_damage_min": 96,
           "weapon_damage_max": 130,
@@ -19159,17 +19182,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 11,
-            "intellect": 11
+            "strength": 14,
+            "intellect": 10
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 28
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "crusader",
+          "identity": "earthen",
           "icon_id": "gear_inv_chest_plate01"
         }
       },
@@ -19210,16 +19233,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 9,
+            "spirit": 7
           },
           "secondary_stats": {
-            "healing_power": 41
+            "healing_power": 38
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_pants_10"
         }
       },
@@ -19260,16 +19284,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "spirit": 9,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 41
+            "healing_power": 38
           },
           "armor_value": 252,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_chest_chain_10"
         }
       },
@@ -19310,16 +19335,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 9,
+            "spirit": 6
           },
           "secondary_stats": {
-            "healing_power": 39
+            "healing_power": 36
           },
           "armor_value": 366,
           "required_level": 53,
           "sell_price": 12464,
           "flavor_text": "",
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_wow_head_121_1"
         }
       },
@@ -19413,14 +19439,14 @@
             "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 41,
-            "crit_chance_spell": 7
+            "spell_power": 45,
+            "haste": 12
           },
           "armor_value": 288,
           "required_level": 53,
           "sell_price": 15580,
           "flavor_text": "",
-          "identity": "mail_caster",
+          "identity": "haste_caster",
           "icon_id": "gear_wow_legs_mail_12_1"
         }
       },

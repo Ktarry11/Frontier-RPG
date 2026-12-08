@@ -817,14 +817,16 @@
           "required_level": 25,
           "primary_stats": {
             "intellect": 5,
-            "stamina": 7
+            "stamina": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 9
           },
           "armor_type": "cloth",
           "armor_value": 27,
-          "label": "Cloth Helm (Int/Sta/MP5)"
+          "label": "Cloth Helm (SP/Int/Sta)",
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Long-Drop Coif",
@@ -833,15 +835,17 @@
           "rarity": "uncommon",
           "required_level": 25,
           "primary_stats": {
-            "agility": 5,
-            "stamina": 5
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 9,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Helm (Agi/Sta/AP)"
+          "label": "Leather Helm (AP/Hit/Agi)",
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Long-Drop Axe",
@@ -897,14 +901,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "stamina": 11
+            "stamina": 9,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 157,
-          "label": "Plate Helm (Sta/Def/Dodge)"
+          "label": "Plate Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Outrider Chaps",
@@ -913,13 +920,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 7,
-            "agility": 7,
-            "stamina": 7
+            "strength": 6,
+            "stamina": 3
           },
           "armor_type": "leather",
           "armor_value": 77,
-          "label": "Leather Legs (Str/Agi/Sta)"
+          "label": "Leather Legs (AP/Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 15
+          },
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Toll-Taker's Buckler",
@@ -966,14 +977,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 8,
+            "strength": 3
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 137,
-          "label": "Plate Boots (Sta/Def/Dodge)"
+          "label": "Plate Boots (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Longwalk Gloves",
@@ -982,15 +996,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "agility": 5,
-            "intellect": 5
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 9,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 57,
-          "label": "Leather Gloves (Agi/Int/AP)"
+          "label": "Leather Gloves (AP/Hit/Agi)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Moorfast Saber",
@@ -1000,16 +1016,19 @@
           "required_level": 33,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 10
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 47,
           "weapon_damage_max": 63,
           "attack_speed": 2.4,
-          "label": "Sword (Dodge/Parry)"
+          "label": "Sword (Sta/Hit/Def)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "turn_in_npc_id": "hammerfall_commander",

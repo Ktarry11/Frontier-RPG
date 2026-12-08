@@ -8,12 +8,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 4,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11
+      },
       "armor_type": "leather",
-      "armor_value": 56
+      "armor_value": 56,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Manaburnt Fang",
@@ -23,12 +27,18 @@
       "required_level": 22,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 14
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Houndmaster's Wristguards",
@@ -37,14 +47,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 8
+        "attack_power": 8,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
-      "armor_value": 90
+      "armor_value": 90,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Collar of the Demon Wastes",
@@ -53,12 +65,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "stamina": 3
       },
       "secondary_stats": {
-        "spell_power": 6
-      }
+        "spell_power": 7,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ],
   "Lord Malgan": [
@@ -70,16 +85,17 @@
       "required_level": 24,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 19,
-        "stamina": 19
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 11,
-        "haste": 7
+        "spell_power": 36
       },
       "weapon_damage_min": 28,
       "weapon_damage_max": 38,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Satyr-Lord's Mantle",
@@ -88,13 +104,15 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 16
       },
       "armor_type": "cloth",
-      "armor_value": 37
+      "armor_value": 37,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Cloven Stompers",
@@ -103,12 +121,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 5
+      },
       "armor_type": "plate",
-      "armor_value": 147
+      "armor_value": 147,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Horn of Satyr's Throne",
@@ -118,12 +140,15 @@
       "required_level": 24,
       "weapon_type": "idol",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 8
-      }
+        "healing_power": 16
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Twilight Overseer": [
@@ -135,14 +160,18 @@
       "required_level": 24,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 13
+        "strength": 5
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 13,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Barrow-Keeper's Breastplate",
@@ -151,14 +180,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 10
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "defense_rating": 8,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Twilight Barrow Hood",
@@ -167,12 +198,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 16,
+        "haste": 6
+      },
       "armor_type": "cloth",
-      "armor_value": 37
+      "armor_value": 37,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Barrow-Warden's Gauntlets",
@@ -181,12 +216,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "plate",
-      "armor_value": 147
+      "armor_value": 147,
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Pit Lord Emissary": [
@@ -198,14 +237,18 @@
       "required_level": 24,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 16,
-        "agility": 16,
-        "stamina": 16
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34
+      },
       "weapon_damage_min": 70,
       "weapon_damage_max": 95,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Wastes-Walker Leggings",
@@ -214,12 +257,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 141
+      "armor_value": 141,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Fel-Scorched Handwraps",
@@ -228,14 +275,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 10,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 30
+      "armor_value": 30,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pit-Iron Shoulderguards",
@@ -244,12 +293,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 9
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15
+      },
       "armor_type": "plate",
-      "armor_value": 179
+      "armor_value": 179,
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Elder Timberling": [
@@ -261,13 +314,18 @@
       "required_level": 25,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Barkhide Jerkin",
@@ -276,14 +334,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 5
       },
       "secondary_stats": {
-        "attack_power": 13
+        "attack_power": 16,
+        "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Timberling Root Sandals",
@@ -292,14 +352,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
+        "intellect": 4,
+        "spirit": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 16
       },
       "armor_type": "cloth",
-      "armor_value": 31
+      "armor_value": 31,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Mossgrown Bracers",
@@ -308,12 +370,16 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 8,
-        "spirit": 8
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 63,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Ursal the Mauler": [
@@ -325,16 +391,18 @@
       "required_level": 27,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 6,
+        "stamina": 4
       },
       "secondary_stats": {
-        "attack_power": 6,
-        "haste": 5
+        "attack_power": 16
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Ursal's Pelt",
@@ -343,12 +411,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 30
+      "armor_value": 30,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Highland Bearhide Leggings",
@@ -357,12 +429,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "leather",
-      "armor_value": 98
+      "armor_value": 98,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Ragged Highlands Coif",
@@ -371,12 +447,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 10,
-        "stamina": 12
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 133
+      "armor_value": 133,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Keeper Rustveil": [
@@ -388,15 +468,18 @@
       "required_level": 27,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 4
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 11,
-        "mp5": 1
+        "spell_power": 9
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 65,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Grovewarden's Chainmail",
@@ -405,12 +488,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
       "armor_type": "mail",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "mail_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Keeper's Antlered Helm",
@@ -419,14 +506,16 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "stamina": 7,
-        "intellect": 7
+        "spirit": 6,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 15
       },
       "armor_type": "leather",
-      "armor_value": 83
+      "armor_value": 83,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Moonwhisper Band",
@@ -435,12 +524,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "spirit": 7,
-        "intellect": 3
+        "intellect": 3,
+        "spirit": 2
       },
       "secondary_stats": {
-        "healing_power": 10
-      }
+        "healing_power": 15
+      },
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     }
   ]
 }

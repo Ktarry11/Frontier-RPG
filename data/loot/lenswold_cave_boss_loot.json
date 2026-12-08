@@ -9,12 +9,16 @@
       "required_level": 17,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "spirit": 4,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9
+      },
       "stat_template": "spi_healer",
-      "item_id": "lzb_ninth_specimens_spore_sac"
+      "item_id": "lzb_ninth_specimens_spore_sac",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Containment Breaker",
@@ -24,17 +28,19 @@
       "required_level": 17,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 15
+        "strength": 10,
+        "stamina": 6
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "attack_power": 25
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "lzb_containment_breaker"
+      "item_id": "lzb_containment_breaker",
+      "armor_value": null,
+      "identity": "strength"
     },
     {
       "name": "Vault-Keeper's Gloves",
@@ -43,16 +49,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 4,
-        "intellect": 4
+        "agility": 3,
+        "stamina": 2
       },
       "secondary_stats": {
-        "attack_power": 7
+        "attack_power": 9
       },
       "armor_type": "leather",
       "armor_value": 45,
       "stat_template": "agi_physical",
-      "item_id": "lzb_vault_keepers_gloves"
+      "item_id": "lzb_vault_keepers_gloves",
+      "identity": "agility"
     },
     {
       "name": "Glass-Lined Cowl",
@@ -61,13 +68,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 11
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 9,
+        "spell_hit_rating": 5
+      },
       "armor_type": "cloth",
       "armor_value": 27,
       "stat_template": "int_caster",
-      "item_id": "lzb_glass_lined_cowl"
+      "item_id": "lzb_glass_lined_cowl",
+      "identity": "precise_caster"
     }
   ],
   "The Meridian Engine": [
@@ -79,17 +90,19 @@
       "required_level": 20,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 11
       },
       "weapon_damage_min": 38,
       "weapon_damage_max": 52,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "lzb_meridian_needle"
+      "item_id": "lzb_meridian_needle",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Engine-Plate Hauberk",
@@ -98,14 +111,17 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "intellect": 9,
-        "stamina": 9
+        "strength": 5,
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "mail",
       "armor_value": 120,
       "stat_template": "str_int_hybrid",
-      "item_id": "lzb_engine_plate_hauberk"
+      "item_id": "lzb_engine_plate_hauberk",
+      "identity": "earthen"
     },
     {
       "name": "Calibrated Bracers",
@@ -114,14 +130,17 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 6,
-        "spirit": 6
+        "agility": 4,
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10
+      },
       "armor_type": "mail",
       "armor_value": 83,
       "stat_template": "agi_int_hybrid",
-      "item_id": "lzb_calibrated_bracers"
+      "item_id": "lzb_calibrated_bracers",
+      "identity": "hunter"
     },
     {
       "name": "Plumb-Line Pendant",
@@ -130,14 +149,15 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "stamina": 4,
-        "intellect": 4
+        "spirit": 2
       },
       "secondary_stats": {
-        "healing_power": 7
+        "healing_power": 12
       },
       "stat_template": "spi_healer",
-      "item_id": "lzb_plumb_line_pendant"
+      "item_id": "lzb_plumb_line_pendant",
+      "armor_value": null,
+      "identity": "healer"
     }
   ]
 }

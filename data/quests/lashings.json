@@ -38,15 +38,17 @@
           "rarity": "uncommon",
           "required_level": 44,
           "primary_stats": {
-            "agility": 9,
-            "intellect": 9
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 17,
+            "crit_chance_physical": 6
           },
           "armor_type": "leather",
           "armor_value": 95,
-          "label": "Leather Shoulders (Agi/Int/AP)"
+          "label": "Leather Shoulders (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Lashed Mantle",
@@ -55,15 +57,17 @@
           "rarity": "uncommon",
           "required_level": 44,
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
             "healing_power": 20
           },
           "armor_type": "cloth",
           "armor_value": 47,
-          "label": "Cloth Shoulders (Int/Spi/HP)"
+          "label": "Cloth Shoulders (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Cove-Taken Dagger",
@@ -73,15 +77,19 @@
           "required_level": 44,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 17
+            "agility": 6
           },
           "secondary_stats": {
-            "hit_rating": 5
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "weapon_damage_min": 61,
           "weapon_damage_max": 83,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Hit/Crit)"
+          "label": "Dagger (AP/Agi/Crit)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 45,
@@ -121,14 +129,17 @@
           "rarity": "uncommon",
           "required_level": 44,
           "primary_stats": {
-            "stamina": 13
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 127,
-          "label": "Mail Gloves (Sta/Def/Dodge)"
+          "label": "Mail Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Articles Boots",
@@ -137,15 +148,17 @@
           "rarity": "uncommon",
           "required_level": 44,
           "primary_stats": {
-            "stamina": 9
+            "stamina": 11,
+            "strength": 5
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 79,
-          "label": "Leather Boots (Dodge/Parry)"
+          "label": "Leather Boots (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Prize-Court Halberd",
@@ -155,16 +168,19 @@
           "required_level": 44,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 24,
-            "stamina": 27
+            "strength": 14
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 36,
+            "crit_chance_physical": 14
           },
           "weapon_damage_min": 85,
           "weapon_damage_max": 115,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta/Crit)"
+          "label": "Polearm (AP/Str/Crit)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 46,
@@ -205,15 +221,17 @@
           "rarity": "uncommon",
           "required_level": 45,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "mp5": 2
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "armor_type": "cloth",
           "armor_value": 48,
-          "label": "Cloth Shoulders (Int/SP/MP5)"
+          "label": "Cloth Shoulders (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Logged Sabatons",
@@ -222,15 +240,17 @@
           "rarity": "uncommon",
           "required_level": 45,
           "primary_stats": {
-            "stamina": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 19
           },
           "armor_type": "mail",
           "armor_value": 127,
-          "label": "Mail Boots (Sta/Spi/HP)"
+          "label": "Mail Boots (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Share-Out Pendant",
@@ -239,13 +259,16 @@
           "rarity": "uncommon",
           "required_level": 45,
           "primary_stats": {
-            "stamina": 6,
-            "spirit": 6
+            "intellect": 3,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 19
           },
-          "label": "Necklace (Sta/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 46,
@@ -285,15 +308,17 @@
           "rarity": "uncommon",
           "required_level": 45,
           "primary_stats": {
-            "intellect": 7
+            "stamina": 9
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "spell_hit_rating": 8
+            "spell_power": 18,
+            "crit_chance_spell": 9
           },
           "armor_type": "cloth",
           "armor_value": 57,
-          "label": "Cloth Legs (Int/SP/Hit)"
+          "label": "Cloth Legs (SP/Sta/Crit)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Nine-Hull Boots",
@@ -302,15 +327,17 @@
           "rarity": "uncommon",
           "required_level": 45,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 11
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 191,
-          "label": "Plate Boots (Str/Sta/Def)"
+          "label": "Plate Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Twenty-Year Dirk",
@@ -320,15 +347,19 @@
           "required_level": 45,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 17
+            "agility": 6
           },
           "secondary_stats": {
-            "hit_rating": 5
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "weapon_damage_min": 62,
           "weapon_damage_max": 85,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Hit/Crit)"
+          "label": "Dagger (AP/Agi/Crit)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 46,
@@ -369,15 +400,16 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "mp5": 2
+            "spell_power": 24
           },
           "armor_type": "cloth",
           "armor_value": 54,
-          "label": "Cloth Gloves (Int/SP/MP5)"
+          "label": "Cloth Gloves (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lashed Belt",
@@ -386,15 +418,17 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 12
           },
           "armor_type": "leather",
           "armor_value": 109,
-          "label": "Leather Belt (Dodge/Parry)"
+          "label": "Leather Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lashed Ring",
@@ -403,11 +437,16 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "label": "Ring (AP/Str/Crit)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Twenty-Year Shoulderguards",
@@ -416,15 +455,16 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "stamina": 12,
-            "spirit": 12
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 34
           },
           "armor_type": "mail",
           "armor_value": 213,
-          "label": "Mail Shoulders (Sta/Spi/HP)"
+          "label": "Mail Shoulders (HP/Int)",
+          "identity": "tide_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 48,
@@ -466,14 +506,16 @@
           "required_level": 46,
           "primary_stats": {
             "strength": 11,
-            "stamina": 13
+            "stamina": 6
           },
           "secondary_stats": {
-            "crit_chance_physical": 9
+            "attack_power": 27
           },
           "armor_type": "mail",
           "armor_value": 213,
-          "label": "Mail Helm (Str/Sta/Crit)"
+          "label": "Mail Helm (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Twenty-Year Coat",
@@ -482,15 +524,17 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 21
           },
           "secondary_stats": {
-            "dodge_rating": 23,
-            "parry_rating": 14
+            "defense_rating": 14,
+            "dodge_rating": 10
           },
           "armor_type": "leather",
           "armor_value": 157,
-          "label": "Leather Chest (Dodge/Parry)"
+          "label": "Leather Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cove-Taken Sword",
@@ -500,16 +544,19 @@
           "required_level": 46,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "stamina": 20
           },
           "secondary_stats": {
-            "defense_rating": 19
+            "hit_rating": 8,
+            "defense_rating": 10
           },
           "weapon_damage_min": 85,
           "weapon_damage_max": 115,
           "attack_speed": 2.4,
-          "label": "Sword (Str/Sta/Def)"
+          "label": "Sword (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Rafted Wraps",
@@ -518,15 +565,16 @@
           "rarity": "rare",
           "required_level": 46,
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 14
+            "intellect": 11
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 24
           },
           "armor_type": "cloth",
           "armor_value": 54,
-          "label": "Cloth Gloves (Int/Sta/MP5)"
+          "label": "Cloth Gloves (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 48,
@@ -566,16 +614,17 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "agility": 10,
-            "intellect": 10
+            "agility": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 10,
-            "spell_penetration": 8
+            "attack_power": 19
           },
           "armor_type": "leather",
           "armor_value": 49,
-          "label": "Leather Cloak (Agi/Int/AP)"
+          "label": "Leather Cloak (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Logged Vambraces",
@@ -587,11 +636,14 @@
             "stamina": 15
           },
           "secondary_stats": {
-            "defense_rating": 16
+            "defense_rating": 11,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 267,
-          "label": "Plate Bracers (Sta/Def/Dodge)"
+          "label": "Plate Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Fair-Shares Cleaver",
@@ -601,16 +653,19 @@
           "required_level": 47,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "stamina": 20
           },
           "secondary_stats": {
-            "defense_rating": 19
+            "hit_rating": 8,
+            "defense_rating": 10
           },
           "weapon_damage_min": 87,
           "weapon_damage_max": 117,
           "attack_speed": 2.6,
-          "label": "Axe (Str/Sta/Def)"
+          "label": "Axe (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Share-Out Wraps",
@@ -618,14 +673,18 @@
           "item_level": 49,
           "rarity": "rare",
           "required_level": 47,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
           "secondary_stats": {
-            "healing_power": 26,
-            "mp5": 2
+            "healing_power": 26
           },
           "armor_type": "cloth",
           "armor_value": 55,
-          "label": "Cloth Boots (HP/MP5)"
+          "label": "Cloth Boots (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 49,
@@ -664,14 +723,18 @@
           "item_level": 49,
           "rarity": "rare",
           "required_level": 47,
-          "primary_stats": {},
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
           "secondary_stats": {
-            "healing_power": 32,
-            "mp5": 3
+            "healing_power": 33
           },
           "armor_type": "cloth",
           "armor_value": 68,
-          "label": "Cloth Shoulders (HP/MP5)"
+          "label": "Cloth Shoulders (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Prize-Court Vambraces",
@@ -683,12 +746,14 @@
             "stamina": 15
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 267,
-          "label": "Plate Bracers (Parry/Block/Dodge)"
+          "label": "Plate Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Prize-Court Necklace",
@@ -697,11 +762,16 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
-          "label": "Necklace (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 6
+          },
+          "label": "Necklace (AP/Str/Hit)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Prize-Court Shoulderguards",
@@ -710,15 +780,17 @@
           "rarity": "rare",
           "required_level": 47,
           "primary_stats": {
-            "stamina": 20
+            "stamina": 18
           },
           "secondary_stats": {
             "defense_rating": 12,
-            "dodge_rating": 5
+            "dodge_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 217,
-          "label": "Mail Shoulders (Sta/Def/Dodge)"
+          "label": "Mail Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 49,
@@ -753,15 +825,17 @@
           "rarity": "uncommon",
           "required_level": 46,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "stamina": 14
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 244,
-          "label": "Plate Helm (Str/Sta/Def)"
+          "label": "Plate Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Logged Chaps",
@@ -770,15 +844,17 @@
           "rarity": "uncommon",
           "required_level": 46,
           "primary_stats": {
-            "agility": 11,
-            "stamina": 11
+            "agility": 10,
+            "stamina": 6
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 26
           },
           "armor_type": "leather",
           "armor_value": 120,
-          "label": "Leather Legs (Agi/Sta/AP)"
+          "label": "Leather Legs (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Share-Out Rod",
@@ -788,14 +864,19 @@
           "required_level": 46,
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 16
+            "intellect": 9
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "spell_power": 25,
+            "haste": 6
+          },
           "weapon_damage_min": 55,
           "weapon_damage_max": 75,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 48,
@@ -831,15 +912,17 @@
           "rarity": "rare",
           "required_level": 48,
           "primary_stats": {
-            "stamina": 27
+            "stamina": 22,
+            "strength": 9
           },
           "secondary_stats": {
-            "defense_rating": 12,
-            "dodge_rating": 5
+            "defense_rating": 17
           },
           "armor_type": "plate",
           "armor_value": 393,
-          "label": "Plate Legs (Sta/Def/Dodge)"
+          "label": "Plate Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cove-Taken Armguards",
@@ -848,15 +931,17 @@
           "rarity": "rare",
           "required_level": 48,
           "primary_stats": {
-            "stamina": 9,
-            "spirit": 9
+            "intellect": 5,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 26
           },
           "armor_type": "mail",
           "armor_value": 181,
-          "label": "Mail Bracers (Sta/Spi/HP)"
+          "label": "Mail Bracers (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Twenty-Year Targe",
@@ -879,15 +964,17 @@
           "rarity": "rare",
           "required_level": 48,
           "primary_stats": {
-            "agility": 12,
-            "intellect": 12
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 24,
+            "hit_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 138,
-          "label": "Leather Shoulders (Agi/Int/AP)"
+          "label": "Leather Shoulders (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 50,
@@ -931,13 +1018,17 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "strength": 12,
-            "stamina": 15
+            "strength": 9,
+            "stamina": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 22
+          },
           "armor_type": "mail",
           "armor_value": 166,
-          "label": "Mail Shoulders (Str/Sta/Crit)"
+          "label": "Mail Shoulders (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lashed Helm",
@@ -946,15 +1037,17 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 10
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 12
           },
           "armor_type": "plate",
           "armor_value": 249,
-          "label": "Plate Helm (Str/Sta/Def)"
+          "label": "Plate Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cove-Taken Signet",
@@ -963,13 +1056,16 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "stamina": 8,
-            "spirit": 8
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 19
           },
-          "label": "Ring (Sta/Spi/HP)"
+          "label": "Ring (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 49,
@@ -1010,14 +1106,17 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "stamina": 13
+            "stamina": 11,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 10
+            "defense_rating": 9
           },
           "armor_type": "mail",
           "armor_value": 136,
-          "label": "Mail Boots (Sta/Def/Dodge)"
+          "label": "Mail Boots (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Fair-Shares Chaps",
@@ -1026,13 +1125,17 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "strength": 11,
-            "agility": 11,
-            "stamina": 11
+            "strength": 8
           },
           "armor_type": "leather",
           "armor_value": 122,
-          "label": "Leather Legs (Str/Agi/Sta)"
+          "label": "Leather Legs (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 8
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Share-Out Stiletto",
@@ -1042,16 +1145,19 @@
           "required_level": 48,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 10,
-            "stamina": 10
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 16,
+            "crit_chance_physical": 8
           },
           "weapon_damage_min": 66,
           "weapon_damage_max": 90,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Sta/AP)"
+          "label": "Dagger (AP/Crit/Agi)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 49,

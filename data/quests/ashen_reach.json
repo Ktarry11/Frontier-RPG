@@ -35,15 +35,17 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 16
+            "stamina": 16,
+            "strength": 7
           },
           "secondary_stats": {
-            "block_value": 8,
-            "parry_rating": 11
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 285,
-          "label": "Plate Shoulders (Sta/Block/BV)"
+          "label": "Plate Shoulders (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Scourcoast Leggings",
@@ -53,15 +55,17 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 12,
-            "intellect": 12
+            "spirit": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 32
           },
           "armor_type": "cloth",
           "armor_value": 70,
-          "label": "Cloth Legs (Sta/Int/HP)"
+          "label": "Cloth Legs (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Brinebound Spear",
@@ -132,15 +136,17 @@
           "required_level": 56,
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "primary_stats": {
-            "intellect": 7
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "mp5": 2
+            "spell_power": 14,
+            "crit_chance_spell": 8
           },
           "armor_type": "cloth",
           "armor_value": 49,
-          "label": "Cloth Belt (Int/SP/MP5)"
+          "label": "Cloth Belt (SP/Sta/Crit)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Tide-Chart Breastplate",
@@ -150,15 +156,17 @@
           "required_level": 56,
           "flavor_text": "You can still see where the barnacles were.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 12
+            "stamina": 20
           },
           "secondary_stats": {
-            "defense_rating": 22
+            "defense_rating": 13,
+            "dodge_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 343,
-          "label": "Plate Chest (Str/Sta/Def)"
+          "label": "Plate Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wreck-Salvage Hammer",
@@ -169,16 +177,19 @@
           "flavor_text": "You can still see where the barnacles were.",
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 8
           },
           "secondary_stats": {
-            "crit_chance_physical": 10
+            "attack_power": 23,
+            "crit_chance_physical": 8
           },
           "weapon_damage_min": 76,
           "weapon_damage_max": 103,
           "attack_speed": 2.6,
-          "label": "Mace (Str/Sta/Crit)"
+          "label": "Mace (AP/Str/Crit)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -217,15 +228,17 @@
           "required_level": 57,
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 10
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 23
           },
           "armor_type": "leather",
           "armor_value": 59,
-          "label": "Leather Cloak (Agi/Int/AP)"
+          "label": "Leather Cloak (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Scourcoast Legguards",
@@ -235,15 +248,17 @@
           "required_level": 57,
           "flavor_text": "Salvage from a ship older than the Ashclaim.",
           "primary_stats": {
-            "intellect": 12
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 27,
-            "spell_hit_rating": 16
+            "nature_spell_power": 51,
+            "haste": 15
           },
           "armor_type": "mail",
           "armor_value": 309,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Barge-Timber Spear",
@@ -254,16 +269,19 @@
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 38,
-            "stamina": 42
+            "strength": 28,
+            "stamina": 16
           },
           "secondary_stats": {
-            "crit_chance_physical": 14
+            "attack_power": 73
           },
           "weapon_damage_min": 139,
           "weapon_damage_max": 188,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta/Crit)"
+          "label": "Polearm (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wreck-Salvage Spaulders",
@@ -276,12 +294,14 @@
             "stamina": 22
           },
           "secondary_stats": {
-            "parry_rating": 19,
-            "dodge_rating": 15
+            "defense_rating": 14,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 393,
-          "label": "Plate Shoulders (Parry/Block/Dodge)"
+          "label": "Plate Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 59,
@@ -320,14 +340,17 @@
           "required_level": 56,
           "flavor_text": "You can still see where the barnacles were.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 15,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 11
           },
           "armor_type": "mail",
           "armor_value": 158,
-          "label": "Mail Bracers (Sta/Def/Dodge)"
+          "label": "Mail Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wreck-Salvage Cuirass",
@@ -337,15 +360,17 @@
           "required_level": 56,
           "flavor_text": "Salvage from a ship older than the Ashclaim.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 18,
+            "strength": 8
           },
           "secondary_stats": {
-            "block_value": 13,
-            "parry_rating": 13
+            "defense_rating": 16
           },
           "armor_type": "plate",
           "armor_value": 343,
-          "label": "Plate Chest (Sta/Block/BV)"
+          "label": "Plate Chest (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Brinebound Pendant",
@@ -358,10 +383,13 @@
             "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "spell_hit_rating": 6
+            "spell_power": 21,
+            "haste": 5
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -407,14 +435,17 @@
           "required_level": 55,
           "flavor_text": "Salvage from a ship older than the Ashclaim.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 233,
-          "label": "Plate Bracers (Sta/Def/Dodge)"
+          "label": "Plate Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wreck-Salvage Belt",
@@ -424,14 +455,17 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 11
           },
           "armor_type": "mail",
           "armor_value": 155,
-          "label": "Mail Belt (Sta/Def/Dodge)"
+          "label": "Mail Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Tide-Chart Ring",
@@ -441,13 +475,16 @@
           "required_level": 55,
           "flavor_text": "You can still see where the barnacles were.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 21
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -482,15 +519,17 @@
           "required_level": 55,
           "flavor_text": "It smells of tar and salt water.",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "spell_hit_rating": 11
+            "spell_power": 26,
+            "crit_chance_spell": 11
           },
           "armor_type": "mail",
           "armor_value": 224,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Long-Tent Pants",
@@ -500,15 +539,17 @@
           "required_level": 55,
           "flavor_text": "Stitched by lamplight in the long tent.",
           "primary_stats": {
-            "agility": 12,
-            "stamina": 12
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 28,
+            "hit_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 140,
-          "label": "Leather Legs (Agi/Sta/AP)"
+          "label": "Leather Legs (AP/Sta/Hit)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Tidewalker's Charm",
@@ -518,13 +559,16 @@
           "required_level": 55,
           "flavor_text": "It smells of tar and salt water.",
           "primary_stats": {
-            "stamina": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 19
           },
-          "label": "Necklace (Sta/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -560,15 +604,17 @@
           "required_level": 55,
           "flavor_text": "Signed out of the Ashclaim stores in Cinderwharf.",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 9
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 11
           },
           "armor_type": "plate",
           "armor_value": 233,
-          "label": "Plate Gloves (Str/Sta/Def)"
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cinderwharf Shroud",
@@ -578,15 +624,17 @@
           "required_level": 55,
           "flavor_text": "Signed out of the Ashclaim stores in Cinderwharf.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 10
+            "stamina": 7
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 14,
+            "crit_chance_spell": 7
           },
           "armor_type": "cloth",
           "armor_value": 43,
-          "label": "Cloth Cloak (Int/Sta/SP)"
+          "label": "Cloth Cloak (SP/Sta/Crit)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Cinderwharf Charm",
@@ -596,13 +644,15 @@
           "required_level": 55,
           "flavor_text": "There's a weigh stamp inside from the Cinderwharf gate.",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 9
+            "intellect": 8
           },
           "secondary_stats": {
-            "mp5": 2
+            "fire_spell_power": 22
           },
-          "label": "Necklace (Int/Sta/MP5)"
+          "label": "Necklace (Fire/Int)",
+          "armor_value": null,
+          "identity": "fire",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -655,15 +705,17 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "strength": 6
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_type": "mail",
           "armor_value": 158,
-          "label": "Mail Boots (Str/Sta/Crit)"
+          "label": "Mail Boots (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Works-Yard Veil",
@@ -673,15 +725,17 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "intellect": 13,
-            "stamina": 13
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 13
+            "spell_power": 23,
+            "spell_hit_rating": 9
           },
           "armor_type": "cloth",
           "armor_value": 60,
-          "label": "Cloth Helm (Int/Sta/SP)"
+          "label": "Cloth Helm (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Cinder-Flat Charm",
@@ -691,13 +745,16 @@
           "required_level": 55,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 21
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -733,15 +790,17 @@
           "required_level": 56,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 11
+            "strength": 7
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 18,
+            "hit_rating": 7
           },
           "armor_type": "mail",
           "armor_value": 161,
-          "label": "Mail Gloves (Str/Sta/Crit)"
+          "label": "Mail Gloves (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Works-Yard Tunic",
@@ -751,15 +810,17 @@
           "required_level": 56,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "stamina": 14,
-            "intellect": 14
+            "spirit": 10,
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 29
           },
           "armor_type": "cloth",
           "armor_value": 72,
-          "label": "Cloth Chest (Sta/Int/HP)"
+          "label": "Cloth Chest (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Steamcrust Talisman",
@@ -769,13 +830,16 @@
           "required_level": 56,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 8,
-            "stamina": 10
+            "intellect": 4
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 16,
+            "spell_hit_rating": 7
           },
-          "label": "Necklace (Int/Sta/MP5)"
+          "label": "Necklace (SP/Hit/Int)",
+          "armor_value": null,
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -811,15 +875,16 @@
           "required_level": 57,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 13
+            "intellect": 10
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 24
           },
           "armor_type": "cloth",
           "armor_value": 59,
-          "label": "Cloth Cloak (Int/Sta/MP5)"
+          "label": "Cloth Cloak (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Cinder-Flat Cord",
@@ -829,15 +894,17 @@
           "required_level": 57,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "hit_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 134,
-          "label": "Leather Belt (Agi/Int/AP)"
+          "label": "Leather Belt (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Scoria Talisman",
@@ -847,13 +914,15 @@
           "required_level": 57,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 13
+            "intellect": 10
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 24
           },
-          "label": "Necklace (Int/Sta/MP5)"
+          "label": "Necklace (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Works-Yard Vambraces",
@@ -863,15 +932,17 @@
           "required_level": 57,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 18,
+            "strength": 7
           },
           "secondary_stats": {
-            "block_value": 12,
-            "parry_rating": 13
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 321,
-          "label": "Plate Bracers (Sta/Block/BV)"
+          "label": "Plate Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 59,
@@ -909,13 +980,17 @@
           "required_level": 55,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "strength": 9,
-            "agility": 9,
-            "stamina": 9
+            "strength": 7,
+            "stamina": 4
           },
           "armor_type": "leather",
           "armor_value": 43,
-          "label": "Leather Cloak (Str/Agi/Sta)"
+          "label": "Leather Cloak (AP/Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Scoria Treads",
@@ -926,14 +1001,16 @@
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
             "strength": 8,
-            "stamina": 10
+            "stamina": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 20
           },
           "armor_type": "plate",
           "armor_value": 233,
-          "label": "Plate Boots (Str/Sta/Crit)"
+          "label": "Plate Boots (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ventwalker's Longsword",
@@ -944,16 +1021,19 @@
           "flavor_text": "The brass has gone green from the air off the vents.",
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 17
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "hit_rating": 7,
+            "defense_rating": 8
           },
           "weapon_damage_min": 75,
           "weapon_damage_max": 101,
           "attack_speed": 2.4,
-          "label": "Sword (Dodge/Parry)"
+          "label": "Sword (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -988,15 +1068,17 @@
           "required_level": 56,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "stamina": 8,
-            "spirit": 8
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 22
           },
           "armor_type": "mail",
           "armor_value": 158,
-          "label": "Mail Boots (Sta/Spi/HP)"
+          "label": "Mail Boots (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Scoria Cap",
@@ -1006,15 +1088,17 @@
           "required_level": 56,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "agility": 10,
-            "intellect": 10
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 20,
+            "crit_chance_physical": 7
           },
           "armor_type": "leather",
           "armor_value": 121,
-          "label": "Leather Helm (Agi/Int/AP)"
+          "label": "Leather Helm (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Ventwalker's Signet",
@@ -1024,13 +1108,16 @@
           "required_level": 56,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 21
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -1066,14 +1153,17 @@
           "required_level": 56,
           "flavor_text": "It came over on the supply boat and has been repaired twice since.",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 15,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 15
+            "defense_rating": 11
           },
           "armor_type": "mail",
           "armor_value": 158,
-          "label": "Mail Gloves (Sta/Def/Dodge)"
+          "label": "Mail Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cinderwharf Pauldrons",
@@ -1083,15 +1173,17 @@
           "required_level": 56,
           "flavor_text": "There's a weigh stamp inside from the Cinderwharf gate.",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 18,
+            "strength": 7
           },
           "secondary_stats": {
-            "block_value": 12,
-            "parry_rating": 11
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 290,
-          "label": "Plate Shoulders (Sta/Block/BV)"
+          "label": "Plate Shoulders (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Berth-Fee Hunting Bow",
@@ -1102,14 +1194,19 @@
           "flavor_text": "It came over on the supply boat and has been repaired twice since.",
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 12,
-            "agility": 12,
-            "stamina": 12
+            "strength": 10,
+            "stamina": 6
           },
           "weapon_damage_min": 64,
           "weapon_damage_max": 87,
           "attack_speed": 2.8,
-          "label": "Bow (Str/Agi/Sta)"
+          "label": "Bow (AP/Str/Sta)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -1158,15 +1255,17 @@
           "required_level": 57,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 19
+            "stamina": 17,
+            "strength": 7
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 295,
-          "label": "Plate Helm (Parry/Block/Dodge)"
+          "label": "Plate Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Works-Yard Bracers",
@@ -1176,15 +1275,17 @@
           "required_level": 57,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 14
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 10,
+            "dodge_rating": 6
           },
           "armor_type": "leather",
           "armor_value": 100,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Works-Yard Necklace",
@@ -1194,13 +1295,16 @@
           "required_level": 57,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 4
           },
           "secondary_stats": {
             "spell_power": 16,
-            "spell_hit_rating": 6
+            "crit_chance_spell": 7
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -1236,15 +1340,17 @@
           "required_level": 57,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "stamina": 7
+            "stamina": 15
           },
           "secondary_stats": {
-            "block_value": 7,
-            "dodge_rating": 11
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 241,
-          "label": "Plate Boots (Sta/Block/BV)"
+          "label": "Plate Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Scoria Byrnie",
@@ -1254,15 +1360,17 @@
           "required_level": 57,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 15
+            "strength": 10
           },
           "secondary_stats": {
-            "crit_chance_physical": 12
+            "attack_power": 26,
+            "crit_chance_physical": 10
           },
           "armor_type": "mail",
           "armor_value": 232,
-          "label": "Mail Chest (Str/Sta/Crit)"
+          "label": "Mail Chest (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Steamcrust Wand",
@@ -1273,16 +1381,19 @@
           "flavor_text": "It stays slightly warm to the touch.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 13,
-            "stamina": 15
+            "stamina": 10
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 19,
+            "crit_chance_spell": 10
           },
           "weapon_damage_min": 65,
           "weapon_damage_max": 89,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Sta/Crit)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -1337,14 +1448,16 @@
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
             "strength": 10,
-            "stamina": 13
+            "stamina": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 10
+            "attack_power": 25
           },
           "armor_type": "plate",
           "armor_value": 290,
-          "label": "Plate Helm (Str/Sta/Crit)"
+          "label": "Plate Helm (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Works-Yard Vestments",
@@ -1354,15 +1467,17 @@
           "required_level": 56,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "intellect": 15,
-            "stamina": 15
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 26,
+            "crit_chance_spell": 10
           },
           "armor_type": "cloth",
           "armor_value": 71,
-          "label": "Cloth Chest (Int/Sta/SP)"
+          "label": "Cloth Chest (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Scoria Halberd",
@@ -1433,15 +1548,17 @@
           "required_level": 57,
           "flavor_text": "It stays slightly warm to the touch.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 9
           },
           "secondary_stats": {
-            "crit_chance_physical": 10
+            "attack_power": 23,
+            "hit_rating": 9
           },
           "armor_type": "mail",
           "armor_value": 197,
-          "label": "Mail Shoulders (Str/Sta/Crit)"
+          "label": "Mail Shoulders (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Steamcrust Sabatons",
@@ -1451,15 +1568,17 @@
           "required_level": 57,
           "flavor_text": "Works issue, patched with basilisk hide.",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "block_value": 6,
-            "hit_rating": 10
+            "defense_rating": 11
           },
           "armor_type": "plate",
           "armor_value": 241,
-          "label": "Plate Boots (Sta/Block/BV)"
+          "label": "Plate Boots (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Scoria Crook",
@@ -1470,16 +1589,18 @@
           "flavor_text": "Works issue, patched with basilisk hide.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 33
+            "intellect": 26
           },
           "secondary_stats": {
-            "spell_power": 39,
-            "mp5": 4
+            "spell_power": 58
           },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.2,
-          "label": "Staff (Int/SP/MP5)"
+          "label": "Staff (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -1635,15 +1756,17 @@
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 7
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "block_value": 7,
-            "defense_rating": 13
+            "defense_rating": 11
           },
           "armor_type": "plate",
           "armor_value": 237,
-          "label": "Plate Belt (Sta/Block/BV)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cinder-Flat Hauberk",
@@ -1653,15 +1776,17 @@
           "required_level": 56,
           "flavor_text": "Scorched along one edge by a vent that wasn't there the day before.",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "spell_hit_rating": 12
+            "spell_power": 30,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 228,
-          "label": "Mail Chest (Int/Hit/SP)"
+          "label": "Mail Chest (SP/Int/Crit)",
+          "identity": "mail_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Scoria Wand",
@@ -1672,16 +1797,19 @@
           "flavor_text": "Works issue, patched with basilisk hide.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 12,
-            "stamina": 15
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 23,
+            "crit_chance_spell": 9
           },
           "weapon_damage_min": 64,
           "weapon_damage_max": 87,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -1824,15 +1952,17 @@
           "required_level": 57,
           "flavor_text": "It was cooled in the Emberdeep's lake and it rings when you tap it.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 11
+            "stamina": 18,
+            "strength": 8
           },
           "secondary_stats": {
-            "defense_rating": 22
+            "defense_rating": 15
           },
           "armor_type": "plate",
           "armor_value": 349,
-          "label": "Plate Legs (Str/Sta/Def)"
+          "label": "Plate Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Emberdeep Wraps",
@@ -1842,15 +1972,17 @@
           "required_level": 57,
           "flavor_text": "It was cooled in the Emberdeep's lake and it rings when you tap it.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "mp5": 2
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "armor_type": "cloth",
           "armor_value": 50,
-          "label": "Cloth Gloves (Int/SP/MP5)"
+          "label": "Cloth Gloves (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lake-Born Charm",
@@ -1860,13 +1992,15 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 16,
-            "spell_hit_rating": 6
+            "spell_power": 20
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -1912,15 +2046,17 @@
           "required_level": 55,
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 8
+            "agility": 7,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 19
           },
           "armor_type": "leather",
           "armor_value": 97,
-          "label": "Leather Boots (Agi/Int/AP)"
+          "label": "Leather Boots (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Berth-Fee Treads",
@@ -1930,15 +2066,17 @@
           "required_level": 55,
           "flavor_text": "There's a weigh stamp inside from the Cinderwharf gate.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "strength": 6
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 18,
+            "crit_chance_physical": 6
           },
           "armor_type": "plate",
           "armor_value": 233,
-          "label": "Plate Boots (Str/Sta/Crit)"
+          "label": "Plate Boots (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cinderwharf Ring",
@@ -1948,13 +2086,16 @@
           "required_level": 55,
           "flavor_text": "There's a weigh stamp inside from the Cinderwharf gate.",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 9
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 19,
+            "haste": 5
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 56,
@@ -1990,15 +2131,17 @@
           "required_level": 56,
           "flavor_text": "Signed out of the Ashclaim stores in Cinderwharf.",
           "primary_stats": {
-            "agility": 12,
-            "intellect": 12
+            "agility": 9
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 22,
+            "crit_chance_physical": 9
           },
           "armor_type": "leather",
           "armor_value": 143,
-          "label": "Leather Chest (Agi/Int/AP)"
+          "label": "Leather Chest (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Berth-Fee Vambraces",
@@ -2009,14 +2152,16 @@
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "primary_stats": {
             "strength": 8,
-            "stamina": 10
+            "stamina": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 7
+            "attack_power": 20
           },
           "armor_type": "plate",
           "armor_value": 237,
-          "label": "Plate Bracers (Str/Sta/Crit)"
+          "label": "Plate Bracers (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Cinderwharf Mace",
@@ -2027,16 +2172,19 @@
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 17
           },
           "secondary_stats": {
-            "dodge_rating": 19,
-            "parry_rating": 11
+            "hit_rating": 7,
+            "defense_rating": 8
           },
           "weapon_damage_min": 76,
           "weapon_damage_max": 103,
           "attack_speed": 2.6,
-          "label": "Mace (Dodge/Parry)"
+          "label": "Mace (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 57,
@@ -2083,15 +2231,17 @@
           "required_level": 56,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 11,
+            "stamina": 11
           },
           "secondary_stats": {
-            "spell_power": 21,
-            "spell_hit_rating": 10
+            "spell_power": 22
           },
           "armor_type": "cloth",
           "armor_value": 65,
-          "label": "Cloth Boots (Int/SP/Hit)"
+          "label": "Cloth Boots (SP/Int/Sta)",
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Basalt-Shelf Bracers",
@@ -2119,16 +2269,19 @@
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 22
           },
           "secondary_stats": {
-            "dodge_rating": 23,
-            "parry_rating": 14
+            "hit_rating": 9,
+            "defense_rating": 11
           },
           "weapon_damage_min": 101,
           "weapon_damage_max": 137,
           "attack_speed": 2.6,
-          "label": "Mace (Dodge/Parry)"
+          "label": "Mace (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lake-Born Epaulets",
@@ -2138,15 +2291,17 @@
           "required_level": 56,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "agility": 14,
-            "stamina": 14
+            "agility": 10
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 26,
+            "crit_chance_physical": 10
           },
           "armor_type": "leather",
           "armor_value": 161,
-          "label": "Leather Shoulders (Agi/Sta/AP)"
+          "label": "Leather Shoulders (AP/Agi/Crit)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -2188,12 +2343,14 @@
             "stamina": 22
           },
           "secondary_stats": {
-            "parry_rating": 19,
-            "dodge_rating": 15
+            "defense_rating": 14,
+            "dodge_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 393,
-          "label": "Plate Helm (Parry/Block/Dodge)"
+          "label": "Plate Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Emberdeep Pauldrons",
@@ -2203,15 +2360,17 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "spell_hit_rating": 14
+            "spell_power": 37,
+            "haste": 10
           },
           "armor_type": "mail",
           "armor_value": 262,
-          "label": "Mail Shoulders (Int/Hit/SP)"
+          "label": "Mail Shoulders (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lake-Born Pike",
@@ -2241,15 +2400,17 @@
           "required_level": 57,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "stamina": 10
+            "stamina": 18,
+            "strength": 7
           },
           "secondary_stats": {
-            "dodge_rating": 19,
-            "parry_rating": 11
+            "defense_rating": 14
           },
           "armor_type": "leather",
           "armor_value": 134,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 59,
@@ -2287,15 +2448,17 @@
           "required_level": 57,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 17
           },
           "secondary_stats": {
-            "block_value": 9,
-            "dodge_rating": 10
+            "defense_rating": 11,
+            "dodge_rating": 8
           },
           "armor_type": "plate",
           "armor_value": 295,
-          "label": "Plate Shoulders (Sta/Block/BV)"
+          "label": "Plate Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lake-Born Mantle",
@@ -2305,15 +2468,17 @@
           "required_level": 57,
           "flavor_text": "Black glass from the caldera, set by the Cinderwharf smith.",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 8
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 44,
-          "label": "Leather Cloak (Agi/Int/AP)"
+          "label": "Leather Cloak (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Caldera Pike",
@@ -2324,16 +2489,19 @@
           "flavor_text": "There's a thin seam of red running through the metal.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 30,
-            "stamina": 33
+            "strength": 22,
+            "stamina": 13
           },
           "secondary_stats": {
-            "crit_chance_physical": 10
+            "attack_power": 56
           },
           "weapon_damage_min": 104,
           "weapon_damage_max": 141,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta/Crit)"
+          "label": "Polearm (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -2368,13 +2536,17 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "strength": 12,
-            "agility": 12,
-            "stamina": 12
+            "strength": 7
           },
           "armor_type": "leather",
           "armor_value": 123,
-          "label": "Leather Shoulders (Str/Agi/Sta)"
+          "label": "Leather Shoulders (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 7
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Basalt-Shelf Belt",
@@ -2384,15 +2556,17 @@
           "required_level": 57,
           "flavor_text": "There's a thin seam of red running through the metal.",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 8
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 16
+            "defense_rating": 11
           },
           "armor_type": "plate",
           "armor_value": 241,
-          "label": "Plate Belt (Str/Sta/Def)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lake-Born Dagger",
@@ -2403,16 +2577,19 @@
           "flavor_text": "The Doorwarden wrote it down in his book when it came out.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 16
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 12,
+            "dodge_rating": 8
           },
           "weapon_damage_min": 77,
           "weapon_damage_max": 104,
           "attack_speed": 1.7,
-          "label": "Dagger (Dodge/Parry)"
+          "label": "Dagger (Sta/Def/Dodge)",
+          "armor_value": null,
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 58,
@@ -2648,15 +2825,17 @@
           "required_level": 58,
           "flavor_text": "There's an Ashhold oath-mark stamped under the strap.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 14,
+            "strength": 6
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 11
           },
           "armor_type": "leather",
           "armor_value": 102,
-          "label": "Leather Gloves (Dodge/Parry)"
+          "label": "Leather Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gatewarden's Gauntlets",
@@ -2669,12 +2848,14 @@
             "stamina": 14
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 246,
-          "label": "Plate Gloves (Parry/Block/Dodge)"
+          "label": "Plate Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Black-Hollow Ring",
@@ -2684,13 +2865,16 @@
           "required_level": 58,
           "flavor_text": "There's an Ashhold oath-mark stamped under the strap.",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 22
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 59,
@@ -2740,15 +2924,17 @@
           "required_level": 55,
           "flavor_text": "It was under water for a long time and is still in good condition.",
           "primary_stats": {
-            "stamina": 21
+            "stamina": 19
           },
           "secondary_stats": {
             "defense_rating": 13,
-            "dodge_rating": 6
+            "dodge_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 337,
-          "label": "Plate Chest (Sta/Def/Dodge)"
+          "label": "Plate Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Tide-Chart Gloves",
@@ -2758,13 +2944,17 @@
           "required_level": 55,
           "flavor_text": "It has a berth number burned into it from Cinderwharf.",
           "primary_stats": {
-            "strength": 10,
-            "agility": 10,
-            "stamina": 10
+            "strength": 7
           },
           "armor_type": "leather",
           "armor_value": 97,
-          "label": "Leather Gloves (Str/Agi/Sta)"
+          "label": "Leather Gloves (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 7
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wreck-Salvage Buckler",
@@ -2816,15 +3006,17 @@
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 13,
+            "strength": 6
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 11
           },
           "armor_type": "leather",
           "armor_value": 99,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ventwalker's Shawl",
@@ -2834,15 +3026,17 @@
           "required_level": 56,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "stamina": 10,
-            "intellect": 10
+            "intellect": 6,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 27
           },
           "armor_type": "cloth",
           "armor_value": 60,
-          "label": "Cloth Shoulders (Sta/Int/HP)"
+          "label": "Cloth Shoulders (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Works-Yard Spear",

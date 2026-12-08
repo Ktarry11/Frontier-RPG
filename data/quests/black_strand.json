@@ -38,15 +38,17 @@
           "required_level": 50,
           "flavor_text": "Carried down a very long stair by somebody who meant to stay.",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 16,
-            "spell_hit_rating": 6
+            "nature_spell_power": 25,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 141,
-          "label": "Mail Belt (Int/Hit/SP)"
+          "label": "Mail Belt (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Bottom-Step Belt",
@@ -56,14 +58,17 @@
           "required_level": 50,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 21,
+            "haste": 5
           },
           "armor_type": "cloth",
           "armor_value": 44,
-          "label": "Cloth Belt (Int/SP/Hit)"
+          "label": "Cloth Belt (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Strandwalker's Axe",
@@ -74,16 +79,19 @@
           "flavor_text": "Worn smooth by something. The dwarves say sand; the geologist says water.",
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 16
           },
           "secondary_stats": {
-            "parry_rating": 9
+            "hit_rating": 6,
+            "defense_rating": 8
           },
           "weapon_damage_min": 69,
           "weapon_damage_max": 93,
           "attack_speed": 2.6,
-          "label": "Axe (Sta/Armor/Parry)",
-          "armor_value": 33
+          "label": "Axe (Sta/Def/Hit)",
+          "armor_value": 33,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 51,
@@ -136,13 +144,17 @@
           "required_level": 50,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
           "armor_type": "plate",
           "armor_value": 212,
-          "label": "Plate Bracers (Str/Sta/Crit)"
+          "label": "Plate Bracers (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Anvil-Road Cuffs",
@@ -152,15 +164,17 @@
           "required_level": 50,
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 12,
+            "strength": 5
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 88,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Banked-Fire Band",
@@ -170,13 +184,16 @@
           "required_level": 50,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 19
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 51,
@@ -211,13 +228,17 @@
           "required_level": 50,
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 6
+          },
           "armor_type": "mail",
           "armor_value": 141,
-          "label": "Mail Gloves (Str/Sta/Crit)"
+          "label": "Mail Gloves (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Banked-Fire Fists",
@@ -227,14 +248,17 @@
           "required_level": 50,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 12,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 11
+            "defense_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 212,
-          "label": "Plate Gloves (Sta/Def/Dodge)"
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gatewarden's Wand",
@@ -245,16 +269,19 @@
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 13
+            "intellect": 9
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 26,
+            "haste": 8
           },
           "weapon_damage_min": 58,
           "weapon_damage_max": 79,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 51,
@@ -297,13 +324,17 @@
           "required_level": 50,
           "flavor_text": "Worn smooth by something. The dwarves say sand; the geologist says water.",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
           "armor_type": "plate",
           "armor_value": 212,
-          "label": "Plate Boots (Str/Sta/Crit)"
+          "label": "Plate Boots (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ashdune Shoulderguards",
@@ -330,11 +361,16 @@
           "required_level": 50,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 6,
+            "stamina": 3
           },
-          "secondary_stats": {},
-          "label": "Necklace (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "label": "Necklace (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 51,
@@ -387,15 +423,17 @@
           "required_level": 50,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 21,
+            "crit_chance_physical": 7
           },
           "armor_type": "leather",
           "armor_value": 127,
-          "label": "Leather Chest (Agi/Int/AP)"
+          "label": "Leather Chest (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Banked-Fire Wand",
@@ -406,16 +444,19 @@
           "flavor_text": "Made on Forge Row by someone who signed it underneath.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 13
+            "intellect": 9
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 27,
+            "haste": 6
           },
           "weapon_damage_min": 58,
           "weapon_damage_max": 79,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 51,
@@ -451,15 +492,17 @@
           "required_level": 51,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 13
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 216,
-          "label": "Plate Gloves (Str/Sta/Def)"
+          "label": "Plate Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Banked-Fire Belt",
@@ -469,14 +512,17 @@
           "required_level": 51,
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "primary_stats": {
-            "agility": 15
+            "agility": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "hit_rating": 5
+            "attack_power": 18
           },
           "armor_type": "leather",
           "armor_value": 90,
-          "label": "Leather Belt (Agi/Hit/Crit)"
+          "label": "Leather Belt (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Forge-Row Dirk",
@@ -487,16 +533,19 @@
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 11
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 20,
+            "crit_chance_physical": 7
           },
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Sta/AP)"
+          "label": "Dagger (AP/Agi/Crit)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -535,12 +584,14 @@
             "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "spell_hit_rating": 6
+            "spell_power": 17,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 144,
-          "label": "Mail Bracers (Int/Hit/SP)"
+          "label": "Mail Bracers (SP/Int/Crit)",
+          "identity": "mail_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Anvil-Road Grips",
@@ -550,14 +601,17 @@
           "required_level": 51,
           "flavor_text": "Dark Iron work. Heavier than it looks and built to be repaired.",
           "primary_stats": {
-            "agility": 15
+            "stamina": 4
           },
           "secondary_stats": {
+            "attack_power": 19,
             "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 90,
-          "label": "Leather Gloves (Agi/Hit/Crit)"
+          "label": "Leather Gloves (AP/Hit/Sta)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Forge-Row Scepter",
@@ -568,15 +622,19 @@
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 9,
+            "stamina": 9
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 20
           },
           "weapon_damage_min": 59,
           "weapon_damage_max": 80,
           "attack_speed": 1.9,
-          "label": "Wand (Int/SP/Crit)"
+          "label": "Wand (SP/Int/Sta)",
+          "armor_value": null,
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -633,15 +691,17 @@
           "required_level": 50,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 88,
-          "label": "Leather Gloves (Agi/Sta/AP)"
+          "label": "Leather Gloves (AP/Agi/Crit)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Blacksand Waistguard",
@@ -651,15 +711,17 @@
           "required_level": 50,
           "flavor_text": "Worn smooth by something. The dwarves say sand; the geologist says water.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 12,
+            "strength": 5
           },
           "secondary_stats": {
-            "parry_rating": 11,
-            "dodge_rating": 8
+            "defense_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 212,
-          "label": "Plate Belt (Parry/Block/Dodge)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ashdune Spear",
@@ -723,15 +785,17 @@
           "required_level": 51,
           "flavor_text": "Worn smooth by something. The dwarves say sand; the geologist says water.",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 40,
-          "label": "Leather Cloak (Agi/Sta/AP)"
+          "label": "Leather Cloak (AP/Agi/Crit)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Strandwalker's Spaulders",
@@ -741,15 +805,17 @@
           "required_level": 51,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "stamina": 11,
-            "spirit": 11
+            "spirit": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 27
           },
           "armor_type": "mail",
           "armor_value": 176,
-          "label": "Mail Shoulders (Sta/Spi/HP)"
+          "label": "Mail Shoulders (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Blacksand Signet",
@@ -759,13 +825,16 @@
           "required_level": 51,
           "flavor_text": "There's black sand in every seam and there always will be.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "spell_hit_rating": 5
+            "spell_power": 15,
+            "crit_chance_spell": 6
           },
-          "label": "Ring (Int/Hit/SP)"
+          "label": "Ring (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -800,15 +869,17 @@
           "required_level": 51,
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 24,
-            "crit_chance_spell": 10
+            "spell_power": 25,
+            "spell_hit_rating": 10
           },
           "armor_type": "cloth",
           "armor_value": 65,
-          "label": "Cloth Chest (Int/SP/Crit)"
+          "label": "Cloth Chest (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Gloomcap Mantle",
@@ -818,14 +889,17 @@
           "required_level": 51,
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "primary_stats": {
-            "agility": 14
+            "agility": 6,
+            "stamina": 4
           },
           "secondary_stats": {
-            "hit_rating": 5
+            "attack_power": 18
           },
           "armor_type": "leather",
           "armor_value": 40,
-          "label": "Leather Cloak (Agi/Hit/Crit)"
+          "label": "Leather Cloak (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Lastwater Pendant",
@@ -835,13 +909,16 @@
           "required_level": 51,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 14
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -895,15 +972,17 @@
           "required_level": 52,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 22,
-            "spell_hit_rating": 11
+            "spell_power": 26,
+            "crit_chance_spell": 11
           },
           "armor_type": "mail",
           "armor_value": 212,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lantern-Wood Belt",
@@ -913,15 +992,17 @@
           "required_level": 52,
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 8
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 221,
-          "label": "Plate Belt (Str/Sta/Def)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gloomcap Pendant",
@@ -931,13 +1012,16 @@
           "required_level": 52,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 19
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -973,15 +1057,17 @@
           "required_level": 52,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "spell_hit_rating": 9
+            "nature_spell_power": 32,
+            "haste": 11
           },
           "armor_type": "mail",
           "armor_value": 180,
-          "label": "Mail Helm (Int/Hit/SP)"
+          "label": "Mail Helm (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Bottom-Step Breastplate",
@@ -991,15 +1077,17 @@
           "required_level": 52,
           "flavor_text": "Carried down a very long stair by somebody who meant to stay.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 9
           },
           "secondary_stats": {
-            "crit_chance_physical": 11
+            "attack_power": 24,
+            "crit_chance_physical": 9
           },
           "armor_type": "plate",
           "armor_value": 319,
-          "label": "Plate Chest (Str/Sta/Crit)"
+          "label": "Plate Chest (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ashdune Saber",
@@ -1010,16 +1098,19 @@
           "flavor_text": "Carried down a very long stair by somebody who meant to stay.",
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 16
           },
           "secondary_stats": {
-            "parry_rating": 10
+            "hit_rating": 6,
+            "defense_rating": 8
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 2.4,
-          "label": "Sword (Sta/Armor/Parry)",
-          "armor_value": 34
+          "label": "Sword (Sta/Def/Hit)",
+          "armor_value": 34,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -1065,15 +1156,17 @@
           "required_level": 51,
           "flavor_text": "Cut and stitched by lamplight that wasn't a lamp.",
           "primary_stats": {
-            "agility": 9,
-            "intellect": 9
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "hit_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 110,
-          "label": "Leather Shoulders (Agi/Int/AP)"
+          "label": "Leather Shoulders (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Capcutter's Girdle",
@@ -1086,12 +1179,14 @@
             "stamina": 13
           },
           "secondary_stats": {
-            "parry_rating": 11,
-            "dodge_rating": 8
+            "defense_rating": 8,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 216,
-          "label": "Plate Belt (Parry/Block/Dodge)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lantern-Wood Talisman",
@@ -1101,11 +1196,16 @@
           "required_level": 51,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 5
           },
-          "secondary_stats": {},
-          "label": "Necklace (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "label": "Necklace (AP/Str/Hit)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1146,15 +1246,17 @@
           "required_level": 51,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "stamina": 13
+            "stamina": 12,
+            "strength": 5
           },
           "secondary_stats": {
-            "parry_rating": 11,
-            "dodge_rating": 8
+            "defense_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 216,
-          "label": "Plate Belt (Parry/Block/Dodge)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Sporelit Cap",
@@ -1164,13 +1266,17 @@
           "required_level": 51,
           "flavor_text": "Cut and stitched by lamplight that wasn't a lamp.",
           "primary_stats": {
-            "strength": 11,
-            "agility": 11,
-            "stamina": 11
+            "strength": 8
           },
           "armor_type": "leather",
           "armor_value": 110,
-          "label": "Leather Helm (Str/Agi/Sta)"
+          "label": "Leather Helm (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 8
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Sporelit Loop",
@@ -1180,11 +1286,16 @@
           "required_level": 51,
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 5
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "label": "Ring (AP/Str/Hit)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1236,15 +1347,17 @@
           "required_level": 51,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "intellect": 9,
-            "stamina": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 16,
+            "spell_hit_rating": 6
           },
           "armor_type": "cloth",
           "armor_value": 40,
-          "label": "Cloth Cloak (Int/Sta/SP)"
+          "label": "Cloth Cloak (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lantern-Wood Bracers",
@@ -1254,15 +1367,16 @@
           "required_level": 51,
           "flavor_text": "Cut and stitched by lamplight that wasn't a lamp.",
           "primary_stats": {
-            "stamina": 8,
-            "spirit": 8
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 23
           },
           "armor_type": "mail",
           "armor_value": 144,
-          "label": "Mail Bracers (Sta/Spi/HP)"
+          "label": "Mail Bracers (HP/Int)",
+          "identity": "tide_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Capcutter's Axe",
@@ -1273,16 +1387,19 @@
           "flavor_text": "Smells of the Lantern Wood, which is to say of wet cellar.",
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 16
           },
           "secondary_stats": {
-            "defense_rating": 16
+            "hit_rating": 6,
+            "defense_rating": 7
           },
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
           "attack_speed": 2.6,
-          "label": "Axe (Str/Sta/Def)"
+          "label": "Axe (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1317,15 +1434,17 @@
           "required_level": 51,
           "flavor_text": "Made on Forge Row by someone who signed it underneath.",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 14
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 3
+            "spell_power": 24,
+            "crit_chance_spell": 10
           },
           "armor_type": "cloth",
           "armor_value": 65,
-          "label": "Cloth Legs (Int/Sta/MP5)"
+          "label": "Cloth Legs (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Anvil-Road Gauntlets",
@@ -1335,15 +1454,17 @@
           "required_level": 51,
           "flavor_text": "Dark Iron work. Heavier than it looks and built to be repaired.",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 8
+            "agility": 7,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 18
           },
           "armor_type": "leather",
           "armor_value": 90,
-          "label": "Leather Gloves (Agi/Sta/AP)"
+          "label": "Leather Gloves (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Onyxhollow Pike",
@@ -1354,16 +1475,19 @@
           "flavor_text": "Stamped with the Onyxhollow vault's weight mark.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 26,
-            "stamina": 30
+            "strength": 19,
+            "stamina": 11
           },
           "secondary_stats": {
-            "crit_chance_physical": 9
+            "attack_power": 50
           },
           "weapon_damage_min": 94,
           "weapon_damage_max": 128,
           "attack_speed": 3.3,
-          "label": "Polearm (Str/Sta/Crit)"
+          "label": "Polearm (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1407,14 +1531,17 @@
           "required_level": 52,
           "flavor_text": "Cut and stitched by lamplight that wasn't a lamp.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "mail",
           "armor_value": 147,
-          "label": "Mail Boots (Sta/Def/Dodge)"
+          "label": "Mail Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Lastwater Slippers",
@@ -1424,15 +1551,17 @@
           "required_level": 52,
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 22
           },
           "armor_type": "cloth",
           "armor_value": 46,
-          "label": "Cloth Boots (Int/Spi/HP)"
+          "label": "Cloth Boots (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Lastwater Wand",
@@ -1443,16 +1572,19 @@
           "flavor_text": "Sigrun says the stain is harmless. She says that about a lot of things.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 11,
-            "stamina": 13
+            "stamina": 8
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "weapon_damage_min": 60,
           "weapon_damage_max": 82,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/MP5)"
+          "label": "Wand (SP/Sta/Crit)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -1488,13 +1620,17 @@
           "required_level": 52,
           "flavor_text": "Cut and stitched by lamplight that wasn't a lamp.",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 13
+            "strength": 7,
+            "stamina": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 20
+          },
           "armor_type": "mail",
           "armor_value": 147,
-          "label": "Mail Boots (Str/Sta/Crit)"
+          "label": "Mail Boots (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gloomcap Wristguards",
@@ -1504,15 +1640,17 @@
           "required_level": 52,
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 12
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "leather",
           "armor_value": 92,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gloomcap Rod",
@@ -1523,15 +1661,19 @@
           "flavor_text": "It glows a little in the dark. That wears off in a week or so.",
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 17
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 21,
+            "crit_chance_spell": 8
           },
           "weapon_damage_min": 60,
           "weapon_damage_max": 82,
           "attack_speed": 1.9,
-          "label": "Wand (Int/SP/Crit)"
+          "label": "Wand (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -1594,13 +1736,17 @@
           "required_level": 51,
           "flavor_text": "Company issue from before the gallery came down.",
           "primary_stats": {
-            "strength": 11,
-            "agility": 11,
-            "stamina": 11
+            "strength": 9,
+            "stamina": 5
           },
           "armor_type": "leather",
           "armor_value": 110,
-          "label": "Leather Shoulders (Str/Agi/Sta)"
+          "label": "Leather Shoulders (AP/Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Castout's Charm",
@@ -1613,10 +1759,13 @@
             "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "spell_hit_rating": 5
+            "spell_power": 19,
+            "haste": 6
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1658,14 +1807,16 @@
           "required_level": 51,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 20
           },
           "armor_type": "cloth",
           "armor_value": 45,
-          "label": "Cloth Bracers (Int/SP/Crit)"
+          "label": "Cloth Bracers (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Struck-Name Spaulders",
@@ -1675,15 +1826,17 @@
           "required_level": 51,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 12
+            "strength": 9,
+            "stamina": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 8
+            "attack_power": 23
           },
           "armor_type": "plate",
           "armor_value": 265,
-          "label": "Plate Shoulders (Str/Sta/Crit)"
+          "label": "Plate Shoulders (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Castout's Mace",
@@ -1694,16 +1847,19 @@
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 22
+            "stamina": 16
           },
           "secondary_stats": {
-            "parry_rating": 10
+            "hit_rating": 6,
+            "defense_rating": 8
           },
           "weapon_damage_min": 70,
           "weapon_damage_max": 95,
           "attack_speed": 2.6,
-          "label": "Mace (Sta/Armor/Parry)",
-          "armor_value": 33
+          "label": "Mace (Sta/Def/Hit)",
+          "armor_value": 33,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 52,
@@ -1744,15 +1900,17 @@
           "required_level": 52,
           "flavor_text": "There's a shift tally scratched inside, in a careful hand.",
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "crit_chance_physical": 8
           },
           "armor_type": "leather",
           "armor_value": 133,
-          "label": "Leather Legs (Agi/Int/AP)"
+          "label": "Leather Legs (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Old-Diggings Leggings",
@@ -1780,16 +1938,19 @@
           "flavor_text": "Mended many times by someone with no forge to mend it at.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 16
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 1.7,
-          "label": "Dagger (Dodge/Parry)"
+          "label": "Dagger (Sta/Def/Dodge)",
+          "armor_value": null,
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -1842,15 +2003,17 @@
           "required_level": 52,
           "flavor_text": "Mended many times by someone with no forge to mend it at.",
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
             "healing_power": 18
           },
           "armor_type": "cloth",
           "armor_value": 46,
-          "label": "Cloth Gloves (Int/Spi/HP)"
+          "label": "Cloth Gloves (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Tally-Marked Charm",
@@ -1863,10 +2026,13 @@
             "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "spell_hit_rating": 5
+            "spell_power": 19,
+            "haste": 6
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Int/Haste)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -1913,15 +2079,17 @@
           "required_level": 53,
           "flavor_text": "Company issue from before the gallery came down.",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 15
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Cloak (Dodge/Parry)"
+          "label": "Leather Cloak (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Struck-Name Belt",
@@ -1931,15 +2099,17 @@
           "required_level": 53,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 16
           },
           "secondary_stats": {
-            "defense_rating": 19
+            "defense_rating": 11,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 299,
-          "label": "Plate Belt (Str/Sta/Def)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Castout's Halberd",
@@ -1969,15 +2139,17 @@
           "required_level": 53,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "intellect": 16,
-            "stamina": 16
+            "intellect": 12
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 35,
+            "haste": 10
           },
           "armor_type": "cloth",
           "armor_value": 76,
-          "label": "Cloth Shoulders (Int/Sta/SP)"
+          "label": "Cloth Shoulders (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -2021,14 +2193,17 @@
           "required_level": 52,
           "flavor_text": "The maker's mark has been filed off. You can still feel where it was.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "mail",
           "armor_value": 147,
-          "label": "Mail Gloves (Sta/Def/Dodge)"
+          "label": "Mail Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Old-Diggings Visor",
@@ -2038,15 +2213,17 @@
           "required_level": 52,
           "flavor_text": "Mended many times by someone with no forge to mend it at.",
           "primary_stats": {
-            "stamina": 9
+            "stamina": 17,
+            "strength": 7
           },
           "secondary_stats": {
-            "block_value": 9,
-            "dodge_rating": 11
+            "defense_rating": 13
           },
           "armor_type": "plate",
           "armor_value": 270,
-          "label": "Plate Helm (Sta/Block/BV)"
+          "label": "Plate Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Tally-Marked Signet",
@@ -2056,13 +2233,16 @@
           "required_level": 52,
           "flavor_text": "There's a shift tally scratched inside, in a careful hand.",
           "primary_stats": {
-            "stamina": 7,
-            "spirit": 7
+            "spirit": 5,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 19
           },
-          "label": "Ring (Sta/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -2098,15 +2278,17 @@
           "required_level": 52,
           "flavor_text": "Company issue from before the gallery came down.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 8
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 11
           },
           "armor_type": "plate",
           "armor_value": 221,
-          "label": "Plate Bracers (Str/Sta/Def)"
+          "label": "Plate Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Second-Shift Shroud",
@@ -2116,15 +2298,17 @@
           "required_level": 52,
           "flavor_text": "Mended many times by someone with no forge to mend it at.",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 9
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 19,
+            "haste": 5
           },
           "armor_type": "cloth",
           "armor_value": 40,
-          "label": "Cloth Cloak (Int/Sta/MP5)"
+          "label": "Cloth Cloak (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Second-Shift Dagger",
@@ -2135,15 +2319,19 @@
           "flavor_text": "There's a shift tally scratched inside, in a careful hand.",
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 18
+            "stamina": 6
           },
           "secondary_stats": {
-            "hit_rating": 7
+            "attack_power": 23,
+            "hit_rating": 6
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Hit/Crit)"
+          "label": "Dagger (AP/Sta/Hit)",
+          "armor_value": null,
+          "identity": "physical",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -2213,13 +2401,17 @@
           "required_level": 52,
           "flavor_text": "Taken off something that was digging toward the wall.",
           "primary_stats": {
-            "strength": 13,
-            "agility": 13,
-            "stamina": 13
+            "strength": 8
           },
           "armor_type": "leather",
           "armor_value": 133,
-          "label": "Leather Legs (Str/Agi/Sta)"
+          "label": "Leather Legs (AP/Str/Hit)",
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 8
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Chitin-Reach Buckler",
@@ -2288,15 +2480,17 @@
           "required_level": 52,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 13
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "dodge_rating": 6,
+            "defense_rating": 8
           },
           "armor_type": "leather",
           "armor_value": 92,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Cell Chausses",
@@ -2324,16 +2518,19 @@
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "stamina": 12
+            "stamina": 15
           },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "hit_rating": 7,
+            "defense_rating": 8
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 2.4,
-          "label": "Sword (Dodge/Parry)"
+          "label": "Sword (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -2378,15 +2575,17 @@
           "required_level": 52,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 8
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 221,
-          "label": "Plate Boots (Str/Sta/Def)"
+          "label": "Plate Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Resin-Set Shawl",
@@ -2396,15 +2595,17 @@
           "required_level": 52,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "crit_chance_spell": 8
+            "spell_power": 26,
+            "haste": 8
           },
           "armor_type": "cloth",
           "armor_value": 56,
-          "label": "Cloth Shoulders (Int/SP/Crit)"
+          "label": "Cloth Shoulders (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Hivebreaker's Axe",
@@ -2416,15 +2617,18 @@
           "weapon_type": "axe_1h",
           "primary_stats": {
             "strength": 9,
-            "stamina": 13
+            "stamina": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 9
+            "attack_power": 23
           },
           "weapon_damage_min": 71,
           "weapon_damage_max": 96,
           "attack_speed": 2.6,
-          "label": "Axe (Str/Sta/Crit)"
+          "label": "Axe (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -2465,15 +2669,17 @@
           "required_level": 52,
           "flavor_text": "It still hums faintly near the Reach.",
           "primary_stats": {
-            "stamina": 11
+            "stamina": 12
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 221,
-          "label": "Plate Gloves (Parry/Block/Dodge)"
+          "label": "Plate Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Resin-Set Gauntlets",
@@ -2483,15 +2689,17 @@
           "required_level": 52,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 8
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 19
           },
           "armor_type": "leather",
           "armor_value": 92,
-          "label": "Leather Gloves (Agi/Int/AP)"
+          "label": "Leather Gloves (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Hivebreaker's Loop",
@@ -2501,13 +2709,16 @@
           "required_level": 52,
           "flavor_text": "Taken off something that was digging toward the wall.",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 14,
-            "spell_hit_rating": 5
+            "spell_power": 15,
+            "crit_chance_spell": 6
           },
-          "label": "Ring (Int/Hit/SP)"
+          "label": "Ring (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 53,
@@ -2549,15 +2760,17 @@
           "required_level": 53,
           "flavor_text": "Hive carapace, trimmed and riveted. Lighter than plate and nearly as hard.",
           "primary_stats": {
-            "intellect": 10
+            "stamina": 11
           },
           "secondary_stats": {
             "spell_power": 23,
-            "spell_hit_rating": 11
+            "crit_chance_spell": 11
           },
           "armor_type": "cloth",
           "armor_value": 67,
-          "label": "Cloth Chest (Int/SP/Hit)"
+          "label": "Cloth Chest (SP/Sta/Crit)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Resin-Set Legplates",
@@ -2567,15 +2780,17 @@
           "required_level": 53,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "stamina": 21
+            "stamina": 17
           },
           "secondary_stats": {
-            "parry_rating": 13,
-            "dodge_rating": 10
+            "defense_rating": 13,
+            "dodge_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 325,
-          "label": "Plate Legs (Parry/Block/Dodge)"
+          "label": "Plate Legs (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Resin-Set Roundshield",
@@ -2626,15 +2841,17 @@
           "required_level": 53,
           "flavor_text": "Hive carapace, trimmed and riveted. Lighter than plate and nearly as hard.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 16
           },
           "secondary_stats": {
-            "defense_rating": 19
+            "dodge_rating": 8,
+            "defense_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 299,
-          "label": "Plate Belt (Str/Sta/Def)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Royal-Cell Legguards",
@@ -2644,15 +2861,17 @@
           "required_level": 53,
           "flavor_text": "The amber in it was soft when it was fitted and isn't now.",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 13
           },
           "secondary_stats": {
-            "spell_power": 25,
-            "spell_hit_rating": 15
+            "spell_power": 41,
+            "haste": 11
           },
           "armor_type": "mail",
           "armor_value": 288,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Resin-Set Walking Stick",
@@ -2662,15 +2881,20 @@
           "required_level": 53,
           "flavor_text": "It still hums faintly near the Reach.",
           "weapon_type": "staff",
-          "primary_stats": {},
+          "primary_stats": {
+            "intellect": 19,
+            "spirit": 15
+          },
           "secondary_stats": {
-            "healing_power": 79,
-            "mp5": 7
+            "healing_power": 82
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 71,
           "attack_speed": 3.2,
-          "label": "Staff (HP/MP5)"
+          "label": "Staff (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Hivebreaker's Jerkin",
@@ -2680,13 +2904,17 @@
           "required_level": 53,
           "flavor_text": "It still hums faintly near the Reach.",
           "primary_stats": {
-            "strength": 18,
-            "agility": 17,
-            "stamina": 17
+            "strength": 12
           },
           "armor_type": "leather",
           "armor_value": 180,
-          "label": "Leather Chest (Str/Agi/Sta)"
+          "label": "Leather Chest (AP/Str/Hit)",
+          "secondary_stats": {
+            "attack_power": 31,
+            "hit_rating": 12
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -2722,14 +2950,17 @@
           "required_level": 53,
           "flavor_text": "Carried down a very long stair by somebody who meant to stay.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 14
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 225,
-          "label": "Plate Bracers (Sta/Def/Dodge)"
+          "label": "Plate Bracers (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Ashdune Cape",
@@ -2739,15 +2970,17 @@
           "required_level": 53,
           "flavor_text": "There's black sand in every seam and there always will be.",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "agility": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 16
           },
           "armor_type": "leather",
           "armor_value": 41,
-          "label": "Leather Cloak (Agi/Sta/AP)"
+          "label": "Leather Cloak (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Tide-Mark Loop",
@@ -2757,13 +2990,16 @@
           "required_level": 53,
           "flavor_text": "It was pale once. Nothing stays pale down here.",
           "primary_stats": {
-            "stamina": 7,
-            "spirit": 7
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 15
           },
-          "label": "Ring (Sta/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 54,
@@ -2813,15 +3049,17 @@
           "required_level": 53,
           "flavor_text": "Made on Forge Row by someone who signed it underneath.",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 20,
-            "spell_hit_rating": 9
+            "spell_power": 28,
+            "haste": 8
           },
           "armor_type": "mail",
           "armor_value": 183,
-          "label": "Mail Helm (Int/Hit/SP)"
+          "label": "Mail Helm (SP/Int/Haste)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Onyxhollow Belt",
@@ -2831,15 +3069,17 @@
           "required_level": 53,
           "flavor_text": "Issued at the gate, and they'll want to know where it went.",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 13,
+            "strength": 5
           },
           "secondary_stats": {
-            "block_value": 6,
-            "defense_rating": 13
+            "defense_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 225,
-          "label": "Plate Belt (Sta/Block/BV)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Onyxhollow Walking Stick",
@@ -2850,16 +3090,19 @@
           "flavor_text": "Dark Iron work. Heavier than it looks and built to be repaired.",
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 23,
-            "spirit": 23
+            "spirit": 14,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 40
+            "healing_power": 62
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 54,
           "attack_speed": 3.2,
-          "label": "Staff (Int/Spi/HP)"
+          "label": "Staff (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 54,

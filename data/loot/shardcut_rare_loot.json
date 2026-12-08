@@ -356,12 +356,17 @@
       "required_level": 17,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 9
+        "strength": 3,
+        "stamina": 2
       },
-      "armor_value": 204,
-      "block_value": 23,
+      "armor_value": 122,
+      "block_value": 14,
       "stat_template": "str_physical",
-      "item_id": "sci_anchor_shard_bulwark"
+      "item_id": "sci_anchor_shard_bulwark",
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "identity": "strength"
     },
     {
       "name": "Hoistfall Windcloak",
@@ -370,14 +375,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "agility": 2
       },
       "secondary_stats": {
-        "attack_power": 6
+        "attack_power": 3,
+        "hit_rating": 5
       },
       "stat_template": "agi_physical",
-      "item_id": "sci_hoistfall_windcloak"
+      "item_id": "sci_hoistfall_windcloak",
+      "armor_value": null,
+      "identity": "assassin"
     },
     {
       "name": "Plummet Gauntlets",
@@ -386,14 +393,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "strength": 3,
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9
+      },
       "armor_type": "mail",
       "armor_value": 72,
       "stat_template": "str_int_hybrid",
-      "item_id": "sci_plummet_gauntlets"
+      "item_id": "sci_plummet_gauntlets",
+      "identity": "earthen"
     },
     {
       "name": "Still-Falling Orb",
@@ -403,14 +413,16 @@
       "required_level": 17,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "stamina": 3
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 7,
+        "crit_chance_spell": 5
       },
       "stat_template": "int_caster",
-      "item_id": "sci_still_falling_orb"
+      "item_id": "sci_still_falling_orb",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ]
 }

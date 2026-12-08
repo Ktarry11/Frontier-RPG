@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "strength": 19,
-        "stamina": 19
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 10
+      },
       "armor_type": "plate",
       "armor_value": 370,
       "stat_template": "str_physical",
-      "item_id": "khi_borer_chitin_breastplate"
+      "item_id": "khi_borer_chitin_breastplate",
+      "identity": "strength_hit"
     },
     {
       "name": "Gnawmother's Silk Leggings",
@@ -24,16 +27,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "intellect": 16,
-        "stamina": 16
+        "intellect": 13,
+        "stamina": 13
       },
       "secondary_stats": {
-        "spell_power": 17
+        "spell_power": 26
       },
       "armor_type": "cloth",
       "armor_value": 77,
       "stat_template": "int_caster",
-      "item_id": "khi_gnawmothers_silk_leggings"
+      "item_id": "khi_gnawmothers_silk_leggings",
+      "identity": "sturdy_caster"
     },
     {
       "name": "Bored-Through Bracers",
@@ -42,14 +46,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "agility": 13,
-        "spirit": 13
+        "agility": 7,
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "leather",
       "armor_value": 106,
       "stat_template": "agi_int_hybrid",
-      "item_id": "khi_bored_through_bracers"
+      "item_id": "khi_bored_through_bracers",
+      "identity": "hunter"
     },
     {
       "name": "Mandible Shiv",
@@ -59,15 +66,19 @@
       "required_level": 44,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 16,
-        "agility": 16
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
       "weapon_damage_min": 83,
       "weapon_damage_max": 113,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "khi_mandible_shiv"
+      "item_id": "khi_mandible_shiv",
+      "armor_value": null,
+      "identity": "rogue_crit"
     }
   ],
   "The Amber Glut": [
@@ -78,14 +89,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "strength": 19,
-        "intellect": 19
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28
+      },
       "armor_type": "mail",
       "armor_value": 246,
       "stat_template": "str_int_hybrid",
-      "item_id": "khi_amber_sealed_hauberk"
+      "item_id": "khi_amber_sealed_hauberk",
+      "identity": "crusader"
     },
     {
       "name": "Heartwood Staff",
@@ -95,17 +109,19 @@
       "required_level": 44,
       "weapon_type": "staff",
       "primary_stats": {
-        "stamina": 29,
-        "intellect": 29
+        "spirit": 16,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 34
+        "healing_power": 68
       },
       "weapon_damage_min": 46,
       "weapon_damage_max": 62,
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
-      "item_id": "khi_heartwood_staff"
+      "item_id": "khi_heartwood_staff",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Sap-Gilded Cowl",
@@ -114,16 +130,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 25
+        "healing_power": 23
       },
       "armor_type": "cloth",
       "armor_value": 65,
       "stat_template": "spi_healer",
-      "item_id": "khi_sap_gilded_cowl"
+      "item_id": "khi_sap_gilded_cowl",
+      "identity": "spirit_healer"
     },
     {
       "name": "Glut-Glazed Treads",
@@ -132,14 +149,17 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "leather",
       "armor_value": 106,
       "stat_template": "agi_physical",
-      "item_id": "khi_glut_glazed_treads"
+      "item_id": "khi_glut_glazed_treads",
+      "identity": "agility"
     }
   ]
 }

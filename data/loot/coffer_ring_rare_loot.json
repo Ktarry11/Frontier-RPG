@@ -8,12 +8,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "strength": 3,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 8
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "cri_squallmothers_pinion_cloak"
+      "item_id": "cri_squallmothers_pinion_cloak",
+      "armor_value": null,
+      "identity": "earthen"
     },
     {
       "name": "Storm-Laid Eggshell Charm",
@@ -22,12 +26,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
+        "spirit": 3,
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9
+      },
       "stat_template": "spi_healer",
-      "item_id": "cri_storm_laid_eggshell_charm"
+      "item_id": "cri_storm_laid_eggshell_charm",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Wrack-Feather Leggings",
@@ -36,14 +44,17 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 7,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "armor_type": "leather",
       "armor_value": 72,
       "stat_template": "agi_physical",
-      "item_id": "cri_wrack_feather_leggings"
+      "item_id": "cri_wrack_feather_leggings",
+      "identity": "agility"
     },
     {
       "name": "Thunderbeak Talon",
@@ -53,17 +64,19 @@
       "required_level": 19,
       "weapon_type": "dagger",
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 6
+        "nature_spell_power": 18,
+        "haste": 6
       },
       "weapon_damage_min": 44,
       "weapon_damage_max": 59,
       "attack_speed": 1.7,
       "stat_template": "int_caster",
-      "item_id": "cri_thunderbeak_talon"
+      "item_id": "cri_thunderbeak_talon",
+      "armor_value": null,
+      "identity": "storm"
     }
   ],
   "The Rim's Mouth": [
@@ -75,13 +88,16 @@
       "required_level": 20,
       "primary_stats": {
         "strength": 6,
-        "stamina": 6
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9
+      },
       "armor_type": "plate",
       "armor_value": 125,
       "stat_template": "str_physical",
-      "item_id": "cri_rim_chewed_greaves"
+      "item_id": "cri_rim_chewed_greaves",
+      "identity": "bruiser"
     },
     {
       "name": "Ring of Grinding Teeth",
@@ -90,12 +106,16 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 6,
-        "spirit": 6
+        "agility": 3
       },
-      "secondary_stats": {},
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cri_ring_of_grinding_teeth"
+      "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 5
+      },
+      "stat_template": "agi_physical",
+      "item_id": "cri_ring_of_grinding_teeth",
+      "armor_value": null,
+      "identity": "hunter_precise"
     },
     {
       "name": "Crystal-Dust Shroud",
@@ -104,13 +124,17 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "intellect": 15
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 14,
+        "spell_hit_rating": 5
+      },
       "armor_type": "cloth",
       "armor_value": 37,
       "stat_template": "int_caster",
-      "item_id": "cri_crystal_dust_shroud"
+      "item_id": "cri_crystal_dust_shroud",
+      "identity": "precise_caster"
     },
     {
       "name": "Gnawed Anchor Pick",
@@ -120,15 +144,19 @@
       "required_level": 20,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 18,
-        "agility": 18
+        "agility": 11,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "weapon_damage_min": 61,
       "weapon_damage_max": 83,
       "attack_speed": 3.3,
       "stat_template": "agi_physical",
-      "item_id": "cri_gnawed_anchor_pick"
+      "item_id": "cri_gnawed_anchor_pick",
+      "armor_value": null,
+      "identity": "agility"
     }
   ],
   "Tallymaster Benedek Penhallow": [
@@ -140,14 +168,16 @@
       "required_level": 21,
       "weapon_type": "tome",
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "intellect": 3,
+        "spirit": 2
       },
       "secondary_stats": {
-        "healing_power": 9
+        "healing_power": 14
       },
       "stat_template": "spi_healer",
-      "item_id": "cri_tallymasters_stamp"
+      "item_id": "cri_tallymasters_stamp",
+      "armor_value": null,
+      "identity": "high_healer"
     },
     {
       "name": "Bonded Clerk's Gloves",
@@ -156,16 +186,17 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "intellect": 4,
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 6
+        "spell_power": 9
       },
       "armor_type": "cloth",
       "armor_value": 27,
       "stat_template": "int_caster",
-      "item_id": "cri_bonded_clerks_gloves"
+      "item_id": "cri_bonded_clerks_gloves",
+      "identity": "sturdy_caster"
     },
     {
       "name": "Yard-Issue Hauberk",
@@ -174,14 +205,17 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 9
+        "strength": 6,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15
+      },
       "armor_type": "mail",
       "armor_value": 126,
       "stat_template": "str_physical",
-      "item_id": "cri_yard_issue_hauberk"
+      "item_id": "cri_yard_issue_hauberk",
+      "identity": "strength"
     },
     {
       "name": "Inventory Seal Ring",
@@ -190,12 +224,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "strength": 3,
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "cri_inventory_seal_ring"
+      "item_id": "cri_inventory_seal_ring",
+      "armor_value": null,
+      "identity": "crusader"
     }
   ],
   "Item Four Hundred and Six": [
@@ -206,14 +244,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 3
+        "intellect": 4,
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 7,
-        "crit_chance_spell": 5
+        "spell_power": 9
       },
       "stat_template": "int_caster",
-      "item_id": "cri_unlisted_lens"
+      "item_id": "cri_unlisted_lens",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Packing-Straw Wraps",
@@ -222,14 +262,17 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 8,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
       "armor_value": 54,
       "stat_template": "agi_physical",
-      "item_id": "cri_packing_straw_wraps"
+      "item_id": "cri_packing_straw_wraps",
+      "identity": "rogue_crit"
     },
     {
       "name": "Crate-Lid Bulwark",
@@ -239,12 +282,17 @@
       "required_level": 21,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 11
+        "strength": 4,
+        "stamina": 2
       },
-      "armor_value": 244,
-      "block_value": 28,
+      "armor_value": 146,
+      "block_value": 17,
       "stat_template": "str_physical",
-      "item_id": "cri_crate_lid_bulwark"
+      "item_id": "cri_crate_lid_bulwark",
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "identity": "bruiser"
     },
     {
       "name": "Do-Not-Open Mantle",
@@ -253,16 +301,17 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 16
       },
       "armor_type": "mail",
       "armor_value": 106,
       "stat_template": "spi_healer",
-      "item_id": "cri_do_not_open_mantle"
+      "item_id": "cri_do_not_open_mantle",
+      "identity": "healer"
     }
   ]
 }

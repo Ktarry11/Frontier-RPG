@@ -49,10 +49,13 @@
           "slot": "trinket",
           "item_level": 23,
           "rarity": "uncommon",
-          "primary_stats": {
-            "intellect": 7
+          "primary_stats": {},
+          "secondary_stats": {
+            "spell_power": 10
           },
-          "secondary_stats": null
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "_xp_factor": 0.706,
@@ -88,15 +91,17 @@
           "rarity": "rare",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 4
+            "strength": 6,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 16
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
-          "attack_speed": 1.8
+          "attack_speed": 1.8,
+          "armor_value": null,
+          "identity": "bruiser"
         }
       ],
       "_xp_factor": 1.263,
@@ -160,10 +165,15 @@
           "item_level": 26,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 11,
-            "stamina": 3
+            "agility": 6,
+            "stamina": 5
           },
-          "armor_value": 65
+          "armor_value": 65,
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         }
       ],
       "_xp_factor": 1.312,
@@ -223,15 +233,17 @@
           "rarity": "rare",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 26,
-            "spirit": 7
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 31,
+            "crit_chance_spell": 12
           },
           "weapon_damage_min": 29,
           "weapon_damage_max": 39,
-          "attack_speed": 3.2
+          "attack_speed": 3.2,
+          "armor_value": null,
+          "identity": "caster_crit"
         },
         {
           "name": "Grove Warden's Oath Ring",
@@ -239,12 +251,15 @@
           "item_level": 28,
           "rarity": "rare",
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 2
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
             "healing_power": 13
-          }
+          },
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         }
       ],
       "_xp_factor": 1.386,
@@ -301,9 +316,15 @@
           "item_level": 24,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 5
-          }
+            "agility": 2,
+            "intellect": 2
+          },
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         }
       ],
       "_xp_factor": 0.588,
@@ -385,10 +406,15 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 3
+            "agility": 3
           },
-          "armor_value": 78
+          "armor_value": 78,
+          "secondary_stats": {
+            "attack_power": 6,
+            "crit_chance_physical": 5
+          },
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "_xp_factor": 1.056,
@@ -449,15 +475,17 @@
           "rarity": "uncommon",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
+            "agility": 4,
             "stamina": 2
           },
           "secondary_stats": {
-            "crit_chance_physical": 5
+            "attack_power": 11
           },
           "weapon_damage_min": 36,
           "weapon_damage_max": 49,
-          "attack_speed": 1.7
+          "attack_speed": 1.7,
+          "armor_value": null,
+          "identity": "agility"
         }
       ],
       "_xp_factor": 1.211,
@@ -494,15 +522,16 @@
           "rarity": "uncommon",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 5,
-            "crit_chance_spell": 5
+            "spell_power": 13
           },
           "weapon_damage_min": 37,
           "weapon_damage_max": 50,
-          "attack_speed": 1.7
+          "attack_speed": 1.7,
+          "armor_value": null,
+          "identity": "caster"
         },
         {
           "name": "Satyr Lord's Warhide",
@@ -511,13 +540,15 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 8,
             "stamina": 3
           },
           "armor_value": 62,
           "secondary_stats": {
-            "crit_chance_physical": 5
-          }
+            "attack_power": 11,
+            "hit_rating": 5
+          },
+          "identity": "physical",
+          "stat_template": "agi_physical"
         }
       ],
       "_xp_factor": 1.455,
@@ -580,16 +611,17 @@
           "rarity": "rare",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 20,
-            "intellect": 16
+            "strength": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "spell_power": 13,
-            "spell_penetration": 7
+            "attack_power": 31
           },
           "weapon_damage_min": 26,
           "weapon_damage_max": 36,
-          "attack_speed": 3.2
+          "attack_speed": 3.2,
+          "armor_value": null,
+          "identity": "crusader"
         }
       ],
       "_xp_factor": 1.5,
@@ -625,14 +657,17 @@
           "rarity": "uncommon",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 22
+            "strength": 7
           },
           "secondary_stats": {
-            "crit_chance_physical": 5
+            "attack_power": 22,
+            "crit_chance_physical": 7
           },
           "weapon_damage_min": 50,
           "weapon_damage_max": 68,
-          "attack_speed": 3.6
+          "attack_speed": 3.6,
+          "armor_value": null,
+          "identity": "strength_crit"
         },
         {
           "name": "Pit Lord's Binding Seal",
@@ -640,13 +675,15 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 2,
-            "intellect": 2,
-            "stamina": 1
+            "strength": 3,
+            "intellect": 3
           },
           "secondary_stats": {
-            "hit_rating": 5
-          }
+            "attack_power": 6
+          },
+          "armor_value": null,
+          "identity": "earthen",
+          "stat_template": "str_int_hybrid"
         }
       ],
       "_xp_factor": 1.377,
@@ -725,11 +762,16 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 4
+            "agility": 3,
+            "stamina": 2
           },
           "armor_type": "leather",
-          "secondary_stats": null
+          "secondary_stats": {
+            "attack_power": 9
+          },
+          "armor_value": null,
+          "identity": "feral",
+          "stat_template": "agi_physical"
         }
       ]
     },
@@ -892,10 +934,16 @@
           "item_level": 27,
           "rarity": "uncommon",
           "primary_stats": {
-            "stamina": 8,
-            "strength": 4
+            "strength": 3
           },
-          "armor_type": "mail"
+          "armor_type": "mail",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 6,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -1036,10 +1084,14 @@
           "item_level": 24,
           "rarity": "uncommon",
           "primary_stats": {
-            "agility": 5,
-            "stamina": 4
+            "agility": 5
           },
-          "secondary_stats": null
+          "secondary_stats": {
+            "attack_power": 5
+          },
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ]
     },
@@ -1150,14 +1202,19 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 23,
-            "stamina": 4
+            "strength": 10,
+            "stamina": 6
           },
           "weapon_type": "mace_2h",
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 24
+          },
           "weapon_damage_min": 50,
           "weapon_damage_max": 68,
-          "attack_speed": 3.6
+          "attack_speed": 3.6,
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         }
       ],
       "reward_recipe": "lw_thick_leather_belt"
@@ -1253,11 +1310,15 @@
           "item_level": 23,
           "rarity": "uncommon",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 4
+            "stamina": 5
           },
           "armor_type": "cloth",
-          "secondary_stats": null
+          "secondary_stats": {
+            "spell_power": 7
+          },
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ]
     }

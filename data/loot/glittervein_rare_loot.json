@@ -9,14 +9,18 @@
       "required_level": 47,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 22
+        "agility": 10,
+        "stamina": 6
       },
       "secondary_stats": {
-        "hit_rating": 8
+        "attack_power": 27
       },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Lip-of-the-Hole Hauberk",
@@ -25,12 +29,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33,
+        "hit_rating": 8
+      },
       "armor_type": "mail",
-      "armor_value": 262
+      "armor_value": 262,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rimwatcher's Cowl",
@@ -39,12 +47,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 9
+      },
       "armor_type": "cloth",
-      "armor_value": 69
+      "armor_value": 69,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Dry Rim Pendant",
@@ -53,10 +65,15 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 18,
+        "crit_chance_spell": 7
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "Old Riser": [
@@ -68,13 +85,18 @@
       "required_level": 47,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 38,
-        "stamina": 38
+        "strength": 24,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 61
+      },
       "weapon_damage_min": 119,
       "weapon_damage_max": 162,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Terrace-Warden Greaves",
@@ -98,12 +120,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 11,
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33
+      },
       "armor_type": "leather",
-      "armor_value": 164
+      "armor_value": 164,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Old Riser's Tooth",
@@ -127,15 +153,17 @@
       "required_level": 48,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 19
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 15,
-        "mp5": 2
+        "spell_power": 29
       },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Split-Beam Mantle",
@@ -144,14 +172,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 22,
+        "crit_chance_spell": 11
       },
       "armor_type": "cloth",
-      "armor_value": 70
+      "armor_value": 70,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Gallery-Walker's Grips",
@@ -160,12 +190,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 15,
-        "stamina": 15
+        "agility": 8,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "leather",
-      "armor_value": 115
+      "armor_value": 115,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Refracted Scale Coif",
@@ -174,12 +208,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 18,
-        "stamina": 18
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 33,
+        "haste": 9
+      },
       "armor_type": "mail",
-      "armor_value": 226
+      "armor_value": 226,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Rootbound": [
@@ -191,13 +229,18 @@
       "required_level": 48,
       "weapon_type": "staff",
       "primary_stats": {
-        "strength": 39,
-        "stamina": 39
+        "strength": 24,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 63
+      },
       "weapon_damage_min": 49,
       "weapon_damage_max": 67,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Greenshelf Breastplate",
@@ -221,12 +264,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
-      "armor_value": 185
+      "armor_value": 185,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Fern-Shadow Slippers",
@@ -235,14 +282,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "stamina": 9,
-        "intellect": 9
+        "spirit": 8,
+        "intellect": 8
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 21
       },
       "armor_type": "cloth",
-      "armor_value": 57
+      "armor_value": 57,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Stillwater": [
@@ -254,13 +303,18 @@
       "required_level": 49,
       "weapon_type": "polearm",
       "primary_stats": {
-        "intellect": 40,
-        "stamina": 40
+        "intellect": 24
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 73,
+        "haste": 21
+      },
       "weapon_damage_min": 124,
       "weapon_damage_max": 167,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Waterline Scale Girdle",
@@ -269,12 +323,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "mail",
-      "armor_value": 189
+      "armor_value": 189,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Unmoving-Pool Guards",
@@ -283,12 +341,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 18,
-        "stamina": 18
+        "strength": 11,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "armor_type": "plate",
-      "armor_value": 346
+      "armor_value": 346,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Deep-Still Treads",
@@ -297,12 +359,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "stamina": 7,
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "leather",
-      "armor_value": 118
+      "armor_value": 118,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ]
 }

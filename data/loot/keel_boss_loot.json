@@ -9,17 +9,19 @@
       "required_level": 53,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 19
+        "strength": 10
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "attack_power": 25,
+        "hit_rating": 10
       },
       "weapon_damage_min": 98,
       "weapon_damage_max": 132,
       "attack_speed": 2.4,
       "stat_template": "str_physical",
-      "item_id": "kli_hales_warden_blade"
+      "item_id": "kli_hales_warden_blade",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Last Post Shoulderguards",
@@ -28,14 +30,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 10
+      },
       "armor_type": "mail",
       "armor_value": 248,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "kli_last_post_shoulderguards"
+      "stat_template": "agi_physical",
+      "item_id": "kli_last_post_shoulderguards",
+      "identity": "hunter_precise"
     },
     {
       "name": "Lost Warden's Cowl",
@@ -44,16 +49,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "spirit": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 30
+        "healing_power": 29
       },
       "armor_type": "cloth",
       "armor_value": 77,
       "stat_template": "spi_healer",
-      "item_id": "kli_lost_wardens_cowl"
+      "item_id": "kli_lost_wardens_cowl",
+      "identity": "spirit_healer"
     },
     {
       "name": "Unrelieved Watch Band",
@@ -62,12 +68,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 9,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "stat_template": "agi_physical",
-      "item_id": "kli_unrelieved_watch_band"
+      "item_id": "kli_unrelieved_watch_band",
+      "armor_value": null,
+      "identity": "agility"
     }
   ],
   "The Keel-Heart": [
@@ -94,14 +104,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 22,
-        "intellect": 22
+        "strength": 13,
+        "intellect": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
       "armor_value": 441,
       "stat_template": "str_int_hybrid",
-      "item_id": "kli_keel_forged_chestguard"
+      "item_id": "kli_keel_forged_chestguard",
+      "identity": "crusader"
     },
     {
       "name": "Cracked Keel Leggings",
@@ -110,14 +123,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 22,
-        "stamina": 22
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 11
+      },
       "armor_type": "leather",
       "armor_value": 183,
       "stat_template": "agi_physical",
-      "item_id": "kli_cracked_keel_leggings"
+      "item_id": "kli_cracked_keel_leggings",
+      "identity": "rogue_crit"
     },
     {
       "name": "Anchor-Light Wand",
@@ -127,17 +143,18 @@
       "required_level": 53,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 20,
-        "crit_chance_spell": 5
+        "spell_power": 22
       },
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "kli_anchor_light_wand"
+      "item_id": "kli_anchor_light_wand",
+      "armor_value": null,
+      "identity": "caster"
     }
   ]
 }

@@ -6210,16 +6210,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "stamina": 3
               },
               "secondary_stats": {
-                "spell_power": 9
+                "spell_power": 3,
+                "crit_chance_spell": 5
               },
               "armor_value": 21,
               "required_level": 23,
               "sell_price": 1091,
               "flavor_text": "Good silk. It takes a spell better than anything cheaper.",
-              "identity": "caster",
+              "identity": "battlemage",
               "icon_id": "gear_inv_belt_12"
             }
           },
@@ -6384,17 +6385,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6,
-                "stamina": 6
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 12,
+                "spell_hit_rating": 5
               },
               "armor_value": 35,
               "required_level": 26,
               "sell_price": 2516,
               "flavor_text": "Good silk. It takes a spell better than anything cheaper.",
-              "identity": "sturdy_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_chest_cloth_33"
             }
           },
@@ -7200,17 +7201,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 3
+                "intellect": 5,
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 8,
-                "crit_chance_spell": 5
+                "spell_power": 8
               },
               "armor_value": 25,
               "required_level": 18,
               "sell_price": 1241,
               "flavor_text": "Rough hempen weave, made for the road and not for looking at.",
-              "identity": "caster_crit",
+              "identity": "sturdy_caster",
               "icon_id": "gear_wow_chest_cloth_35_1"
             }
           },
@@ -7245,16 +7246,18 @@
               "armor_type": "cloth",
               "weapon_type": null,
               "stat_template": "int_caster",
-              "primary_stats": {},
+              "primary_stats": {
+                "intellect": 4,
+                "stamina": 4
+              },
               "secondary_stats": {
-                "spell_power": 7,
-                "spell_hit_rating": 5
+                "spell_power": 8
               },
               "armor_value": 22,
               "required_level": 19,
               "sell_price": 1100,
               "flavor_text": "Rough hempen weave, made for the road and not for looking at.",
-              "identity": "precise_caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_wow_head_121_1"
             }
           },
@@ -7861,16 +7864,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 9
+                "intellect": 5
               },
               "secondary_stats": {
-                "spell_power": 22
+                "spell_power": 19,
+                "crit_chance_spell": 7
               },
               "armor_value": 51,
               "required_level": 35,
               "sell_price": 5422,
               "flavor_text": "Dusk velvet, dyed the colour of the sky an hour after sunset.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_shoulder_05"
             }
           }
@@ -7906,17 +7910,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "stamina": 10
               },
               "secondary_stats": {
-                "spell_power": 22,
-                "haste": 6
+                "spell_power": 14,
+                "crit_chance_spell": 7
               },
               "armor_value": 52,
               "required_level": 36,
               "sell_price": 5734,
               "flavor_text": "Gossamer so thin you'd swear it couldn't hold a stitch.",
-              "identity": "haste_caster",
+              "identity": "battlemage",
               "icon_id": "gear_inv_helmet_59"
             }
           }
@@ -8182,17 +8186,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 8
               },
               "secondary_stats": {
-                "spell_power": 20,
-                "haste": 6
+                "spell_power": 16,
+                "spell_hit_rating": 6
               },
               "armor_value": 49,
               "required_level": 28,
               "sell_price": 4363,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "haste_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_inv_chest_cloth_03"
             }
           },
@@ -8230,16 +8234,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 4
               },
               "secondary_stats": {
-                "spell_power": 17
+                "spell_power": 14,
+                "spell_hit_rating": 6
               },
               "armor_value": 40,
               "required_level": 27,
               "sell_price": 3250,
               "flavor_text": "Dark cloth for dark work.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_inv_helmet_65"
             }
           },
@@ -8276,16 +8281,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 13
+                "intellect": 8
               },
               "secondary_stats": {
-                "spell_power": 29
+                "spell_power": 24,
+                "crit_chance_spell": 10
               },
               "armor_value": 68,
               "required_level": 40,
               "sell_price": 8844,
               "flavor_text": "Dark cloth for dark work.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_chest_cloth_06"
             }
           },
@@ -8322,16 +8328,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 9
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 20
+                "spell_power": 21,
+                "haste": 5
               },
               "armor_value": 47,
               "required_level": 40,
               "sell_price": 5749,
               "flavor_text": "Thistledown cloth, as light as the seed heads it's spun from.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_gauntlets_11"
             }
           },
@@ -8368,17 +8375,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 5,
-                "intellect": 4
+                "intellect": 7,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 19
+                "healing_power": 16
               },
               "armor_value": 41,
               "required_level": 28,
               "sell_price": 3490,
               "flavor_text": "Heavy wool that keeps the cold out and the caster on their feet.",
-              "identity": "healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_shoulder_96_2"
             }
           },
@@ -8419,13 +8426,13 @@
               },
               "secondary_stats": {
                 "spell_power": 19,
-                "crit_chance_spell": 8
+                "spell_hit_rating": 8
               },
               "armor_value": 54,
               "required_level": 31,
               "sell_price": 5330,
               "flavor_text": "Heavy wool that keeps the cold out and the caster on their feet.",
-              "identity": "caster_crit",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_chest_cloth_75"
             }
           },
@@ -8462,17 +8469,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 9
+                "stamina": 9
               },
               "secondary_stats": {
-                "spell_power": 27,
-                "haste": 7
+                "spell_power": 18,
+                "crit_chance_spell": 9
               },
               "armor_value": 63,
               "required_level": 37,
               "sell_price": 7569,
               "flavor_text": "Gossamer so thin you'd swear it couldn't hold a stitch.",
-              "identity": "haste_caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_legs_cloth_16_1"
             }
           },
@@ -8557,17 +8564,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 9
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 27,
-                "haste": 8
+                "spell_power": 21,
+                "crit_chance_spell": 9
               },
               "armor_value": 65,
               "required_level": 38,
               "sell_price": 7983,
               "flavor_text": "Gossamer so thin you'd swear it couldn't hold a stitch.",
-              "identity": "haste_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_shirt_16"
             }
           },
@@ -8605,17 +8612,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 3
+                "intellect": 6,
+                "stamina": 6
               },
               "secondary_stats": {
-                "spell_power": 12,
-                "spell_hit_rating": 5
+                "spell_power": 10
               },
               "armor_value": 31,
               "required_level": 23,
               "sell_price": 1983,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "precise_caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_inv_shirt_12"
             }
           },
@@ -8652,17 +8659,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 6,
-                "intellect": 5
+                "spirit": 8,
+                "intellect": 8
               },
               "secondary_stats": {
-                "healing_power": 27
+                "healing_power": 23
               },
               "armor_value": 55,
               "required_level": 32,
               "sell_price": 5674,
               "flavor_text": "Made for someone who keeps other people standing.",
-              "identity": "healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_chest_cloth_60"
             }
           },
@@ -8838,16 +8845,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 10,
+                "haste": 7
               },
               "armor_value": 25,
               "required_level": 18,
               "sell_price": 1241,
               "flavor_text": "Every stitch of it is a little too warm.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_chest_cloth_02"
             }
           },
@@ -9018,17 +9026,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6,
-                "stamina": 6
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 12
+                "spell_power": 15
               },
               "armor_value": 36,
               "required_level": 20,
               "sell_price": 2275,
               "flavor_text": "Heavy wool that keeps the cold out and the caster on their feet.",
-              "identity": "sturdy_caster",
+              "identity": "caster",
               "icon_id": "gear_wow_chest_cloth_13_2"
             }
           },
@@ -9065,16 +9072,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 5,
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 13
+                "spell_power": 11
               },
               "armor_value": 30,
               "required_level": 20,
               "sell_price": 1820,
               "flavor_text": "Heavy wool that keeps the cold out and the caster on their feet.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_inv_shoulder_07"
             }
           },
@@ -9205,16 +9213,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 5,
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 14
+                "spell_power": 12
               },
               "armor_value": 33,
               "required_level": 22,
               "sell_price": 2185,
               "flavor_text": "Mageweave hums a little when you hold it near a ley line.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_inv_shoulder_18"
             }
           },
@@ -9252,17 +9261,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 5,
-                "intellect": 5
+                "intellect": 4,
+                "spirit": 3
               },
               "secondary_stats": {
-                "healing_power": 13
+                "healing_power": 16
               },
               "armor_value": 34,
               "required_level": 19,
               "sell_price": 2063,
               "flavor_text": "A healer's robe, cut loose so it never gets in the way.",
-              "identity": "spirit_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_chest_cloth_11"
             }
           },
@@ -9346,16 +9355,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 11
+                "intellect": 5
               },
               "secondary_stats": {
-                "spell_power": 24
+                "spell_power": 21,
+                "crit_chance_spell": 9
               },
               "armor_value": 57,
               "required_level": 33,
               "sell_price": 6031,
               "flavor_text": "There's something green and growing woven through it.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_wow_chest_cloth_22_2"
             }
           },
@@ -9578,17 +9588,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 15,
-                "spell_hit_rating": 6
+                "spell_power": 19,
+                "haste": 6
               },
               "armor_value": 41,
               "required_level": 28,
               "sell_price": 3490,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "precise_caster",
+              "identity": "haste_caster",
               "icon_id": "gear_wow_head_129"
             }
           },
@@ -9625,16 +9635,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 12
+                "intellect": 11,
+                "stamina": 11
               },
               "secondary_stats": {
-                "spell_power": 28
+                "spell_power": 22
               },
               "armor_value": 65,
               "required_level": 38,
               "sell_price": 7983,
               "flavor_text": "Every stitch of it is a little too warm.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_inv_shirt_orange_01"
             }
           },
@@ -9717,17 +9728,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "stamina": 8
               },
               "secondary_stats": {
-                "spell_power": 24,
-                "haste": 6
+                "spell_power": 14,
+                "crit_chance_spell": 8
               },
               "armor_value": 54,
               "required_level": 37,
               "sell_price": 6055,
               "flavor_text": "Gossamer so thin you'd swear it couldn't hold a stitch.",
-              "identity": "haste_caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_head_121"
             }
           },
@@ -9764,17 +9775,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 4,
-                "spirit": 3
+                "spirit": 5,
+                "intellect": 5
               },
               "secondary_stats": {
-                "healing_power": 17
+                "healing_power": 14
               },
               "armor_value": 35,
               "required_level": 26,
               "sell_price": 2516,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "high_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_chest_cloth_83"
             }
           },
@@ -9904,17 +9915,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5,
-                "stamina": 5
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 12
+                "spell_power": 11,
+                "crit_chance_spell": 5
               },
               "armor_value": 32,
               "required_level": 24,
               "sell_price": 2154,
               "flavor_text": "Fel-stitched. The thread glows green in the dark.",
-              "identity": "sturdy_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_chest_cloth_22"
             }
           },
@@ -10485,17 +10496,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7,
-                "stamina": 7
+                "intellect": 8
               },
               "secondary_stats": {
-                "spell_power": 14
+                "spell_power": 18
               },
               "armor_value": 43,
               "required_level": 29,
               "sell_price": 3739,
               "flavor_text": "Netherweave is cold to the touch, and it stays that way.",
-              "identity": "sturdy_caster",
+              "identity": "caster",
               "icon_id": "gear_wow_head_144a"
             }
           }
@@ -10623,17 +10633,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6,
-                "stamina": 6
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 14
+                "spell_power": 14,
+                "spell_hit_rating": 6
               },
               "armor_value": 38,
               "required_level": 32,
               "sell_price": 2837,
               "flavor_text": "Netherweave is cold to the touch, and it stays that way.",
-              "identity": "sturdy_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_inv_bracer_03"
             }
           }
@@ -10760,17 +10770,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "stamina": 9
+                "intellect": 9
               },
               "secondary_stats": {
-                "spell_power": 17,
-                "crit_chance_spell": 9
+                "spell_power": 27,
+                "haste": 8
               },
               "armor_value": 59,
               "required_level": 34,
               "sell_price": 6398,
               "flavor_text": "Frostweave. There's always a little rime in the folds.",
-              "identity": "battlemage",
+              "identity": "haste_caster",
               "icon_id": "gear_wow_legs_cloth_08"
             }
           }
@@ -10809,13 +10819,13 @@
                 "intellect": 8
               },
               "secondary_stats": {
-                "spell_power": 18
+                "frost_spell_power": 22
               },
               "armor_value": 42,
               "required_level": 35,
               "sell_price": 4405,
               "flavor_text": "Frostweave. There's always a little rime in the folds.",
-              "identity": "caster",
+              "identity": "frost",
               "icon_id": "gear_wow_feet_cloth_01"
             }
           }
@@ -10851,16 +10861,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 16
+                "spell_power": 17,
+                "haste": 6
               },
               "armor_value": 37,
               "required_level": 35,
               "sell_price": 3727,
               "flavor_text": "Emberweave stays warm in the snow, and it smells of smoke.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_wow_back_cape_08"
             }
           }
@@ -11125,17 +11136,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 4
               },
               "secondary_stats": {
-                "spell_power": 20,
-                "haste": 5
+                "spell_power": 17,
+                "crit_chance_spell": 6
               },
               "armor_value": 47,
               "required_level": 40,
               "sell_price": 4864,
               "flavor_text": "Moonsilk's spun at night, and healers swear by it.",
-              "identity": "haste_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_belt_10"
             }
           }
@@ -11307,17 +11318,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "stamina": 10
+                "intellect": 13
               },
               "secondary_stats": {
-                "spell_power": 21,
-                "crit_chance_spell": 10
+                "shadow_spell_power": 35
               },
               "armor_value": 62,
               "required_level": 43,
               "sell_price": 8178,
               "flavor_text": "Shadowsilk drinks the light around it.",
-              "identity": "battlemage",
+              "identity": "shadow",
               "icon_id": "gear_wow_head_90green"
             }
           }
@@ -11354,16 +11364,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 12
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 27
+                "spell_power": 22,
+                "spell_hit_rating": 9
               },
               "armor_value": 63,
               "required_level": 44,
               "sell_price": 8564,
               "flavor_text": "Shadowsilk drinks the light around it.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_inv_shoulder_12"
             }
           }
@@ -11446,17 +11457,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 6,
-                "spirit": 5
+                "spirit": 8,
+                "intellect": 8
               },
               "secondary_stats": {
-                "healing_power": 25
+                "healing_power": 21
               },
               "armor_value": 53,
               "required_level": 45,
               "sell_price": 5600,
               "flavor_text": "Starweave. There are tiny points of light caught in the weave.",
-              "identity": "high_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_inv_bracer_02"
             }
           }
@@ -11538,17 +11549,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 20,
-                "crit_chance_spell": 8
+                "spell_power": 23
               },
               "armor_value": 55,
               "required_level": 47,
               "sell_price": 6723,
               "flavor_text": "Starweave. There are tiny points of light caught in the weave.",
-              "identity": "caster_crit",
+              "identity": "caster",
               "icon_id": "gear_inv_belt_33"
             }
           }
@@ -11629,16 +11639,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 11
+                "intellect": 5
               },
               "secondary_stats": {
-                "spell_power": 24
+                "spell_power": 20,
+                "spell_hit_rating": 8
               },
               "armor_value": 56,
               "required_level": 48,
               "sell_price": 8290,
               "flavor_text": "Bloodsilk's dyed in something the tailor won't name.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_feet_cloth_61"
             }
           }
@@ -11675,17 +11686,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 9,
-                "stamina": 9
+                "intellect": 5
               },
               "secondary_stats": {
-                "spell_power": 16
+                "spell_power": 18,
+                "spell_hit_rating": 8
               },
               "armor_value": 51,
               "required_level": 49,
               "sell_price": 7313,
               "flavor_text": "Bloodsilk's dyed in something the tailor won't name.",
-              "identity": "sturdy_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_back_cape_18"
             }
           }
@@ -11861,17 +11872,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 14
               },
               "secondary_stats": {
-                "spell_power": 29,
-                "crit_chance_spell": 11
+                "spell_power": 34
               },
               "armor_value": 80,
               "required_level": 53,
               "sell_price": 13503,
               "flavor_text": "Felcloth. Warlocks pay well for it and don't ask where it came from.",
-              "identity": "caster_crit",
+              "identity": "caster",
               "icon_id": "gear_epic_crafted_felcloth_cuffs"
             }
           }
@@ -11907,17 +11917,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 14,
-                "stamina": 14
+                "stamina": 13
               },
               "secondary_stats": {
-                "spell_power": 26
+                "spell_power": 24,
+                "crit_chance_spell": 13
               },
               "armor_value": 82,
               "required_level": 54,
               "sell_price": 18231,
               "flavor_text": "Felcloth. Warlocks pay well for it and don't ask where it came from.",
-              "identity": "sturdy_caster",
+              "identity": "battlemage",
               "icon_id": "gear_epic_crafted_felcloth_gloves"
             }
           }
@@ -11999,17 +12009,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "stamina": 17
+                "intellect": 21
               },
               "secondary_stats": {
-                "spell_power": 34,
-                "crit_chance_spell": 17
+                "spell_power": 48
               },
               "armor_value": 118,
               "required_level": 54,
               "sell_price": 28048,
               "flavor_text": "Soulcloth is cold, and on quiet nights it whispers.",
-              "identity": "battlemage",
+              "identity": "caster",
               "icon_id": "gear_epic_crafted_soulcloth_leggings"
             }
           }
@@ -12045,16 +12054,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 16
+                "intellect": 8
               },
               "secondary_stats": {
-                "spell_power": 34
+                "spell_power": 29,
+                "crit_chance_spell": 12
               },
               "armor_value": 83,
               "required_level": 55,
               "sell_price": 18921,
               "flavor_text": "Soulcloth is cold, and on quiet nights it whispers.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_epic_crafted_soulcloth_slippers"
             }
           }
@@ -12136,17 +12146,16 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 16
+                "intellect": 18
               },
               "secondary_stats": {
-                "spell_power": 42,
-                "haste": 12
+                "spell_power": 41
               },
               "armor_value": 102,
               "required_level": 55,
               "sell_price": 23288,
               "flavor_text": "Windwool never quite hangs still.",
-              "identity": "haste_caster",
+              "identity": "caster",
               "icon_id": "gear_epic_crafted_windwool_hood"
             }
           }
@@ -12182,17 +12191,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 10
+                "intellect": 15
               },
               "secondary_stats": {
-                "spell_power": 36,
-                "spell_hit_rating": 14
+                "spell_power": 45,
+                "haste": 13
               },
               "armor_value": 104,
               "required_level": 56,
               "sell_price": 24154,
               "flavor_text": "Windwool never quite hangs still.",
-              "identity": "precise_caster",
+              "identity": "haste_caster",
               "icon_id": "gear_epic_crafted_windwool_mantle"
             }
           }
@@ -12320,17 +12329,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 9,
-                "spirit": 8
+                "spirit": 12,
+                "intellect": 12
               },
               "secondary_stats": {
-                "healing_power": 39
+                "healing_power": 32
               },
               "armor_value": 86,
               "required_level": 57,
               "sell_price": 20342,
               "flavor_text": "Imperial silk, the best a healer can wear that a tailor can make.",
-              "identity": "high_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_epic_crafted_imperial_silk_gloves"
             }
           }
@@ -13001,16 +13010,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 10,
+                "haste": 7
               },
               "armor_value": 25,
               "required_level": 18,
               "sell_price": 1241,
               "flavor_text": "Every stitch of it is a little too warm.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_chest_cloth_02"
             }
           },
@@ -13100,16 +13110,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 10,
+                "haste": 7
               },
               "armor_value": 25,
               "required_level": 18,
               "sell_price": 1241,
               "flavor_text": "Every stitch of it is a little too warm.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_chest_cloth_02"
             }
           },
@@ -13200,17 +13211,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 4,
-                "spirit": 3
+                "spirit": 5,
+                "intellect": 5
               },
               "secondary_stats": {
-                "healing_power": 17
+                "healing_power": 14
               },
               "armor_value": 35,
               "required_level": 26,
               "sell_price": 2516,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "high_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_chest_cloth_83"
             }
           },
@@ -13342,17 +13353,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6,
-                "stamina": 6
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 12,
+                "spell_hit_rating": 5
               },
               "armor_value": 35,
               "required_level": 26,
               "sell_price": 2516,
               "flavor_text": "Good silk. It takes a spell better than anything cheaper.",
-              "identity": "sturdy_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_chest_cloth_33"
             }
           },
@@ -13599,17 +13610,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 4,
-                "spirit": 3
+                "spirit": 5,
+                "intellect": 5
               },
               "secondary_stats": {
-                "healing_power": 17
+                "healing_power": 14
               },
               "armor_value": 35,
               "required_level": 26,
               "sell_price": 2516,
               "flavor_text": "Spidersilk's light and tough, and it doesn't snag.",
-              "identity": "high_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_chest_cloth_83"
             }
           },
@@ -15280,17 +15291,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 9,
-                "intellect": 7
+                "spirit": 11,
+                "intellect": 11
               },
               "secondary_stats": {
-                "healing_power": 37
+                "healing_power": 31
               },
               "armor_value": 78,
               "required_level": 46,
               "sell_price": 11706,
               "flavor_text": "",
-              "identity": "healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_legs_cloth_08"
             }
           },
@@ -15382,8 +15393,8 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 9,
-                "intellect": 6
+                "intellect": 9,
+                "spirit": 6
               },
               "secondary_stats": {
                 "healing_power": 36
@@ -15392,7 +15403,7 @@
               "required_level": 53,
               "sell_price": 12464,
               "flavor_text": "",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_head_desecrated_clothhelm"
             }
           },
@@ -15433,17 +15444,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 7,
-                "spirit": 6
+                "spirit": 7,
+                "intellect": 6
               },
               "secondary_stats": {
-                "healing_power": 29
+                "healing_power": 28
               },
               "armor_value": 62,
               "required_level": 53,
               "sell_price": 10127,
               "flavor_text": "",
-              "identity": "high_healer",
+              "identity": "healer",
               "icon_id": "gear_wow_hands_desecrated_clothglove"
             }
           },
@@ -15484,17 +15495,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 9,
-                "intellect": 9
+                "intellect": 7,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 25
+                "healing_power": 30
               },
               "armor_value": 62,
               "required_level": 53,
               "sell_price": 10127,
               "flavor_text": "",
-              "identity": "spirit_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_feet_cloth_19_2"
             }
           },
@@ -18714,17 +18725,15 @@
               "armor_type": null,
               "weapon_type": "bow",
               "stat_template": "agi_physical",
-              "primary_stats": {
-                "agility": 2
-              },
+              "primary_stats": {},
               "secondary_stats": {
-                "attack_power": 7
+                "attack_power": 8
               },
               "armor_value": 0,
               "required_level": 18,
               "sell_price": 993,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_07",
               "weapon_damage_min": 26,
               "weapon_damage_max": 36,
@@ -18765,18 +18774,16 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "crossbow",
-              "stat_template": "agi_physical",
-              "primary_stats": {
-                "agility": 2
-              },
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {},
               "secondary_stats": {
-                "attack_power": 7
+                "attack_power": 8
               },
               "armor_value": 0,
               "required_level": 18,
               "sell_price": 993,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_precise",
+              "identity": "hunter",
               "icon_id": "gear_wow_crossbow_crossbow_13",
               "weapon_damage_min": 26,
               "weapon_damage_max": 36,
@@ -18888,16 +18895,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 3
+                "intellect": 3,
+                "stamina": 3
               },
               "secondary_stats": {
-                "spell_power": 9
+                "spell_power": 7
               },
               "armor_value": 0,
               "required_level": 19,
               "sell_price": 825,
               "flavor_text": "Ironbark's as hard as its name, and it holds a spell well.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_wow_tome_book_15",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -18986,13 +18994,13 @@
                 "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 22
+                "frost_spell_power": 26
               },
               "armor_value": 0,
               "required_level": 21,
               "sell_price": 2081,
               "flavor_text": "There's frost in the grain that never melts.",
-              "identity": "caster",
+              "identity": "frost",
               "icon_id": "gear_inv_staff_23",
               "weapon_damage_min": 19,
               "weapon_damage_max": 26,
@@ -19100,7 +19108,7 @@
               "required_level": 22,
               "sell_price": 1456,
               "flavor_text": "A wooden shield, carved with tide runes for a shaman's arm.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_shield_06",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -19198,16 +19206,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 7,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 23,
               "sell_price": 1190,
               "flavor_text": "There's frost in the grain that never melts.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_wow_tome_book_11",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -19249,16 +19258,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 12
+                "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 27
+                "spell_power": 29,
+                "haste": 8
               },
               "armor_value": 0,
               "required_level": 26,
               "sell_price": 3145,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_staff_01",
               "weapon_damage_min": 22,
               "weapon_damage_max": 30,
@@ -19299,19 +19309,19 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 3,
-                "intellect": 3
+                "agility": 3
               },
               "secondary_stats": {
-                "attack_power": 9
+                "attack_power": 4,
+                "hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 26,
               "sell_price": 2013,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_49",
               "weapon_damage_min": 34,
               "weapon_damage_max": 47,
@@ -19356,16 +19366,17 @@
               "weapon_type": "shield",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 3
+                "spirit": 3,
+                "intellect": 2
               },
               "secondary_stats": {
-                "healing_power": 13
+                "healing_power": 11
               },
               "armor_value": 131,
               "required_level": 26,
               "sell_price": 2013,
               "flavor_text": "A wooden shield, carved with tide runes for a shaman's arm.",
-              "identity": "tide_healer",
+              "identity": "healer",
               "icon_id": "gear_inv_shield_21",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -19457,16 +19468,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 5,
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 12
+                "spell_power": 8
               },
               "armor_value": 0,
               "required_level": 27,
               "sell_price": 1625,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_wow_tome_book_02",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -19827,17 +19839,17 @@
               "weapon_type": "staff",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 12,
-                "intellect": 10
+                "spirit": 17,
+                "intellect": 17
               },
               "secondary_stats": {
-                "healing_power": 53
+                "healing_power": 42
               },
               "armor_value": 0,
               "required_level": 33,
               "sell_price": 7538,
               "flavor_text": "Carved for a healer, smooth where the hand rests.",
-              "identity": "healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_inv_staff_24",
               "weapon_damage_min": 35,
               "weapon_damage_max": 48,
@@ -19979,17 +19991,17 @@
               "weapon_type": "staff",
               "stat_template": "str_int_hybrid",
               "primary_stats": {
-                "strength": 23,
-                "intellect": 23
+                "strength": 15,
+                "intellect": 15
               },
               "secondary_stats": {
-                "attack_power": 23
+                "attack_power": 42
               },
               "armor_value": 0,
               "required_level": 34,
               "sell_price": 7998,
               "flavor_text": "Heavy enough to fight with, and blessed besides.",
-              "identity": "crusader",
+              "identity": "earthen",
               "icon_id": "gear_inv_staff_28",
               "weapon_damage_min": 36,
               "weapon_damage_max": 49,
@@ -20530,16 +20542,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 23
+                "intellect": 12
               },
               "secondary_stats": {
-                "spell_power": 52
+                "spell_power": 45,
+                "crit_chance_spell": 18
               },
               "armor_value": 0,
               "required_level": 40,
               "sell_price": 11055,
               "flavor_text": "Burned dark, and the dark stayed in.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_staff_17",
               "weapon_damage_min": 41,
               "weapon_damage_max": 56,
@@ -20583,17 +20596,17 @@
               "weapon_type": "bow",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4
+                "agility": 3
               },
               "secondary_stats": {
                 "attack_power": 9,
-                "hit_rating": 5
+                "crit_chance_physical": 5
               },
               "armor_value": 0,
               "required_level": 27,
               "sell_price": 3250,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_precise",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_bow_bow_19",
               "weapon_damage_min": 47,
               "weapon_damage_max": 63,
@@ -20635,16 +20648,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 7,
+                "stamina": 7
               },
               "secondary_stats": {
-                "spell_power": 16
+                "spell_power": 12
               },
               "armor_value": 0,
               "required_level": 37,
               "sell_price": 6055,
               "flavor_text": "Burned dark, and the dark stayed in.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_wow_wand_draenei_a_03",
               "weapon_damage_min": 60,
               "weapon_damage_max": 81,
@@ -20686,17 +20700,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 25,
-                "stamina": 21
+                "strength": 14
               },
               "secondary_stats": {
-                "attack_power": 23
+                "attack_power": 39,
+                "hit_rating": 14
               },
               "armor_value": 0,
               "required_level": 34,
               "sell_price": 7998,
               "flavor_text": "Tusks bound to a heavy haft. It's made for swinging.",
-              "identity": "strength",
+              "identity": "strength_hit",
               "icon_id": "gear_wow_polearm_halberd_26",
               "weapon_damage_min": 89,
               "weapon_damage_max": 121,
@@ -20844,16 +20858,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "stamina": 6
               },
               "secondary_stats": {
-                "spell_power": 17
+                "spell_power": 12,
+                "crit_chance_spell": 6
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 6386,
               "flavor_text": "Burned dark, and the dark stayed in.",
-              "identity": "caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_wand_draenei_a_01_1",
               "weapon_damage_min": 61,
               "weapon_damage_max": 83,
@@ -21201,16 +21216,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 14
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 31
+                "spell_power": 27,
+                "crit_chance_spell": 10
               },
               "armor_value": 0,
               "required_level": 23,
               "sell_price": 3719,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_staff_03",
               "weapon_damage_min": 26,
               "weapon_damage_max": 36,
@@ -21254,17 +21270,17 @@
               "weapon_type": "bow",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 3
+                "agility": 2
               },
               "secondary_stats": {
-                "attack_power": 5,
-                "crit_chance_physical": 5
+                "attack_power": 7,
+                "hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 22,
               "sell_price": 2185,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_41",
               "weapon_damage_min": 40,
               "weapon_damage_max": 54,
@@ -21306,17 +21322,17 @@
               "weapon_type": "polearm",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 16,
-                "stamina": 14
+                "agility": 9
               },
               "secondary_stats": {
-                "attack_power": 17
+                "attack_power": 27,
+                "hit_rating": 9
               },
               "armor_value": 0,
               "required_level": 22,
               "sell_price": 3413,
               "flavor_text": "A long haft of good wood and a sharp point.",
-              "identity": "agility",
+              "identity": "assassin",
               "icon_id": "gear_wow_polearm_halberd19",
               "weapon_damage_min": 63,
               "weapon_damage_max": 86,
@@ -21358,16 +21374,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 10
+                "spell_power": 6,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 21,
               "sell_price": 1998,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_wand_04",
               "weapon_damage_min": 38,
               "weapon_damage_max": 52,
@@ -21409,16 +21426,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 10
+                "intellect": 8,
+                "stamina": 8
               },
               "secondary_stats": {
-                "spell_power": 19
+                "spell_power": 16
               },
               "armor_value": 0,
               "required_level": 18,
               "sell_price": 1552,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "sturdy_caster",
               "icon_id": "gear_inv_staff_07",
               "weapon_damage_min": 17,
               "weapon_damage_max": 23,
@@ -21616,17 +21634,17 @@
               "weapon_type": "staff",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 10,
-                "intellect": 8
+                "spirit": 14,
+                "intellect": 14
               },
               "secondary_stats": {
-                "healing_power": 46
+                "healing_power": 37
               },
               "armor_value": 0,
               "required_level": 28,
               "sell_price": 5454,
               "flavor_text": "Carved for a healer, smooth where the hand rests.",
-              "identity": "healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_inv_staff_goldfeathered_01",
               "weapon_damage_min": 31,
               "weapon_damage_max": 42,
@@ -21821,16 +21839,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "stamina": 3
               },
               "secondary_stats": {
-                "spell_power": 9
+                "spell_power": 3,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 26,
               "sell_price": 2013,
               "flavor_text": "Burned dark, and the dark stayed in.",
-              "identity": "caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_wand_draenei_a_03",
               "weapon_damage_min": 34,
               "weapon_damage_max": 47,
@@ -21977,16 +21996,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 6
               },
               "secondary_stats": {
-                "spell_power": 17
+                "spell_power": 18,
+                "haste": 6
               },
               "armor_value": 0,
               "required_level": 36,
               "sell_price": 5734,
               "flavor_text": "Burned dark, and the dark stayed in.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_wand_05",
               "weapon_damage_min": 59,
               "weapon_damage_max": 80,
@@ -22028,19 +22048,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 5,
-                "intellect": 4
+                "agility": 5
               },
               "secondary_stats": {
-                "attack_power": 13
+                "attack_power": 10,
+                "crit_chance_physical": 5
               },
               "armor_value": 0,
               "required_level": 31,
               "sell_price": 4264,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_bow_bow_40",
               "weapon_damage_min": 52,
               "weapon_damage_max": 70,
@@ -22217,11 +22237,10 @@
               "weapon_type": "bow",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 3
+                "agility": 4
               },
               "secondary_stats": {
-                "attack_power": 7,
-                "hit_rating": 5
+                "attack_power": 12
               },
               "armor_value": 0,
               "required_level": 30,
@@ -22269,17 +22288,17 @@
               "weapon_type": "staff",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 13,
-                "intellect": 13
+                "intellect": 9,
+                "spirit": 7
               },
               "secondary_stats": {
-                "healing_power": 27
+                "healing_power": 37
               },
               "armor_value": 0,
               "required_level": 30,
               "sell_price": 4163,
               "flavor_text": "Goldenleaf wood, warm to the hand. Healers favour it.",
-              "identity": "spirit_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_staff_03",
               "weapon_damage_min": 25,
               "weapon_damage_max": 34,
@@ -22320,19 +22339,19 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 3,
-                "intellect": 2
+                "agility": 3
               },
               "secondary_stats": {
-                "attack_power": 11
+                "attack_power": 7,
+                "hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 30,
               "sell_price": 2665,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_52",
               "weapon_damage_min": 39,
               "weapon_damage_max": 52,
@@ -22530,19 +22549,19 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 3
+                "agility": 4,
+                "intellect": 3
               },
               "secondary_stats": {
-                "attack_power": 8,
-                "crit_chance_physical": 5
+                "attack_power": 12
               },
               "armor_value": 0,
               "required_level": 33,
               "sell_price": 3216,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_wow_bow_bow_46",
               "weapon_damage_min": 42,
               "weapon_damage_max": 57,
@@ -22585,17 +22604,16 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 25
+                "intellect": 18
               },
               "secondary_stats": {
-                "spell_power": 31,
-                "haste": 9
+                "spell_power": 41
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 6652,
               "flavor_text": "Duskwood is black to the heart, and it's always a little cold.",
-              "identity": "haste_caster",
+              "identity": "caster",
               "icon_id": "gear_inv_staff_08",
               "weapon_damage_min": 30,
               "weapon_damage_max": 41,
@@ -22635,19 +22653,19 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4,
-                "intellect": 3
+                "agility": 4
               },
               "secondary_stats": {
-                "attack_power": 13
+                "attack_power": 10,
+                "crit_chance_physical": 5
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 4257,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_bow_bow_42",
               "weapon_damage_min": 47,
               "weapon_damage_max": 64,
@@ -24050,16 +24068,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 13
+                "spell_power": 12,
+                "spell_hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 29,
               "sell_price": 3739,
               "flavor_text": "Duskwood is black to the heart, and it's always a little cold.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_wand_draenei_a_01_1",
               "weapon_damage_min": 49,
               "weapon_damage_max": 67,
@@ -24202,17 +24221,17 @@
               "weapon_type": "polearm",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 30
+                "agility": 16,
+                "stamina": 9
               },
               "secondary_stats": {
-                "attack_power": 21,
-                "hit_rating": 8
+                "attack_power": 42
               },
               "armor_value": 0,
               "required_level": 32,
               "sell_price": 7093,
               "flavor_text": "A long haft of good wood and a sharp point.",
-              "identity": "assassin",
+              "identity": "agility",
               "icon_id": "gear_wow_polearm_halberd17",
               "weapon_damage_min": 85,
               "weapon_damage_max": 115,
@@ -24251,19 +24270,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "crossbow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 5
+                "agility": 5,
+                "intellect": 4
               },
               "secondary_stats": {
-                "attack_power": 12,
-                "hit_rating": 5
+                "attack_power": 15
               },
               "armor_value": 0,
               "required_level": 33,
               "sell_price": 4824,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_precise",
+              "identity": "hunter",
               "icon_id": "gear_wow_crossbow_crossbow_24",
               "weapon_damage_min": 55,
               "weapon_damage_max": 74,
@@ -24354,8 +24373,8 @@
               "weapon_type": "wand",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 4,
-                "intellect": 3
+                "intellect": 4,
+                "spirit": 3
               },
               "secondary_stats": {
                 "healing_power": 18
@@ -24364,7 +24383,7 @@
               "required_level": 35,
               "sell_price": 5422,
               "flavor_text": "Thornveil. The thorns come off, and the healing stays in.",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_wand_draenei_b_01",
               "weapon_damage_min": 57,
               "weapon_damage_max": 78,
@@ -24454,19 +24473,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 6,
-                "intellect": 4
+                "agility": 6
               },
               "secondary_stats": {
-                "attack_power": 16
+                "attack_power": 13,
+                "hit_rating": 6
               },
               "armor_value": 0,
               "required_level": 37,
               "sell_price": 6055,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_37",
               "weapon_damage_min": 60,
               "weapon_damage_max": 81,
@@ -24507,17 +24526,17 @@
               "weapon_type": "polearm",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 35
+                "agility": 19,
+                "stamina": 11
               },
               "secondary_stats": {
-                "attack_power": 25,
-                "crit_chance_physical": 9
+                "attack_power": 49
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 9978,
               "flavor_text": "A long haft of good wood and a sharp point.",
-              "identity": "rogue_crit",
+              "identity": "agility",
               "icon_id": "gear_wow_polearm_halberd_28",
               "weapon_damage_min": 98,
               "weapon_damage_max": 133,
@@ -24557,19 +24576,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "crossbow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 5
+                "agility": 6,
+                "intellect": 5
               },
               "secondary_stats": {
-                "attack_power": 14,
-                "crit_chance_physical": 5
+                "attack_power": 16
               },
               "armor_value": 0,
               "required_level": 39,
               "sell_price": 6726,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_wow_crossbow_crossbow_31",
               "weapon_damage_min": 63,
               "weapon_damage_max": 85,
@@ -24766,13 +24785,13 @@
               },
               "secondary_stats": {
                 "attack_power": 14,
-                "crit_chance_physical": 6
+                "hit_rating": 6
               },
               "armor_value": 0,
               "required_level": 43,
               "sell_price": 8178,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_bow_bow_13",
               "weapon_damage_min": 68,
               "weapon_damage_max": 92,
@@ -24862,19 +24881,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "crossbow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 6
+                "agility": 6,
+                "intellect": 6
               },
               "secondary_stats": {
-                "attack_power": 16,
-                "crit_chance_physical": 6
+                "attack_power": 19
               },
               "armor_value": 0,
               "required_level": 45,
               "sell_price": 8960,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_wow_crossbow_crossbow_33",
               "weapon_damage_min": 71,
               "weapon_damage_max": 96,
@@ -24966,17 +24985,16 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 9
               },
               "secondary_stats": {
-                "spell_power": 18,
-                "spell_hit_rating": 7
+                "spell_power": 20
               },
               "armor_value": 0,
               "required_level": 47,
               "sell_price": 9780,
               "flavor_text": "Moonpetal wood, pale as moonlight and blessed by it.",
-              "identity": "precise_caster",
+              "identity": "caster",
               "icon_id": "gear_inv_wand_10",
               "weapon_damage_min": 74,
               "weapon_damage_max": 100,
@@ -25018,16 +25036,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 28
+                "intellect": 22
               },
               "secondary_stats": {
-                "spell_power": 62
+                "spell_power": 67,
+                "haste": 19
               },
               "armor_value": 0,
               "required_level": 48,
               "sell_price": 15943,
               "flavor_text": "Moonpetal wood, pale as moonlight and blessed by it.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_staff_15",
               "weapon_damage_min": 48,
               "weapon_damage_max": 66,
@@ -25072,13 +25091,13 @@
               },
               "secondary_stats": {
                 "attack_power": 17,
-                "hit_rating": 7
+                "crit_chance_physical": 7
               },
               "armor_value": 0,
               "required_level": 49,
               "sell_price": 10637,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_precise",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_bow_bow_20",
               "weapon_damage_min": 76,
               "weapon_damage_max": 103,
@@ -25222,17 +25241,16 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 16
               },
               "secondary_stats": {
-                "spell_power": 31,
-                "crit_chance_spell": 13
+                "spell_power": 37
               },
               "armor_value": 0,
               "required_level": 53,
               "sell_price": 16204,
               "flavor_text": "Starleaf glitters like a clear night sky.",
-              "identity": "caster_crit",
+              "identity": "caster",
               "icon_id": "gear_epic_crafted_starleaf_codex",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -25273,17 +25291,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 11
+                "intellect": 9
               },
               "secondary_stats": {
-                "spell_power": 31,
-                "haste": 9
+                "spell_power": 24,
+                "crit_chance_spell": 10
               },
               "armor_value": 0,
               "required_level": 55,
               "sell_price": 23288,
               "flavor_text": "Stormoak grew where lightning struck, and it hasn't forgotten.",
-              "identity": "haste_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_epic_crafted_stormoak_wand",
               "weapon_damage_min": 109,
               "weapon_damage_max": 148,
@@ -25375,17 +25393,17 @@
               "weapon_type": "bow",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 9
+                "agility": 10
               },
               "secondary_stats": {
-                "attack_power": 24,
-                "crit_chance_physical": 9
+                "attack_power": 25,
+                "hit_rating": 9
               },
               "armor_value": 0,
               "required_level": 57,
               "sell_price": 25037,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_epic_crafted_stormoak_longbow",
               "weapon_damage_min": 113,
               "weapon_damage_max": 153,
@@ -25548,17 +25566,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 3
+                "stamina": 3
               },
               "secondary_stats": {
                 "spell_power": 7,
-                "spell_hit_rating": 5
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 29,
               "sell_price": 2493,
               "flavor_text": "Silverbark gleams faintly, even in the dark.",
-              "identity": "precise_caster",
+              "identity": "battlemage",
               "icon_id": "gear_inv_wand_07",
               "weapon_damage_min": 38,
               "weapon_damage_max": 51,
@@ -25599,17 +25617,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 4
               },
               "secondary_stats": {
                 "spell_power": 11,
-                "haste": 5
+                "spell_hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 30,
               "sell_price": 1998,
               "flavor_text": "Silverbark gleams faintly, even in the dark.",
-              "identity": "haste_caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_tome_book_04",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -25650,16 +25668,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 14
+                "spell_power": 11,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 32,
               "sell_price": 2270,
               "flavor_text": "Goldenleaf wood, warm to the hand. Healers favour it.",
-              "identity": "caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_tome_book_09",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -25700,8 +25719,8 @@
               "weapon_type": "wand",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 3,
-                "intellect": 2
+                "intellect": 3,
+                "spirit": 2
               },
               "secondary_stats": {
                 "healing_power": 14
@@ -25710,7 +25729,7 @@
               "required_level": 34,
               "sell_price": 3412,
               "flavor_text": "Sapglow still weeps a little light where it was cut.",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_wand_draenei_b_01",
               "weapon_damage_min": 43,
               "weapon_damage_max": 58,
@@ -25751,17 +25770,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 3
+                "stamina": 5
               },
               "secondary_stats": {
-                "spell_power": 10,
-                "spell_hit_rating": 5
+                "spell_power": 9,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 35,
               "sell_price": 3614,
               "flavor_text": "Redbark smoulders if you work it too fast.",
-              "identity": "precise_caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_wand_draenei_a_02",
               "weapon_damage_min": 44,
               "weapon_damage_max": 59,
@@ -25802,17 +25821,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 10
+                "intellect": 4
               },
               "secondary_stats": {
-                "spell_power": 18,
-                "haste": 6
+                "spell_power": 17,
+                "crit_chance_spell": 7
               },
               "armor_value": 0,
               "required_level": 36,
               "sell_price": 4300,
               "flavor_text": "Redbark smoulders if you work it too fast.",
-              "identity": "haste_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_wow_tome_book_10",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -25853,17 +25872,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8
+                "intellect": 4
               },
               "secondary_stats": {
-                "spell_power": 11,
-                "haste": 5
+                "spell_power": 12,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 4257,
               "flavor_text": "Marshwillow, soaked and supple, and as cold as the bog it grew in.",
-              "identity": "haste_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_wand_05",
               "weapon_damage_min": 47,
               "weapon_damage_max": 64,
@@ -25954,17 +25973,16 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 20,
-                "spell_hit_rating": 8
+                "spell_power": 24
               },
               "armor_value": 0,
               "required_level": 42,
               "sell_price": 5851,
               "flavor_text": "Bloodwood. Necromancers swear it remembers every death near its roots.",
-              "identity": "precise_caster",
+              "identity": "caster",
               "icon_id": "gear_wow_tome_book_10",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -26005,17 +26023,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 8,
-                "stamina": 8
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 15
+                "spell_power": 21,
+                "haste": 5
               },
               "armor_value": 0,
               "required_level": 44,
               "sell_price": 8564,
               "flavor_text": "Felbark, twisted by the fel and humming with it.",
-              "identity": "sturdy_caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_wand_02",
               "weapon_damage_min": 70,
               "weapon_damage_max": 94,
@@ -26160,13 +26178,13 @@
                 "intellect": 28
               },
               "secondary_stats": {
-                "spell_power": 63
+                "fire_spell_power": 76
               },
               "armor_value": 0,
               "required_level": 49,
               "sell_price": 16620,
               "flavor_text": "Emberwood's always warm, and it crackles when it casts.",
-              "identity": "caster",
+              "identity": "fire",
               "icon_id": "gear_inv_staff_18",
               "weapon_damage_min": 49,
               "weapon_damage_max": 67,
@@ -26207,16 +26225,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 10
+                "intellect": 5
               },
               "secondary_stats": {
-                "spell_power": 22
+                "spell_power": 18,
+                "spell_hit_rating": 8
               },
               "armor_value": 0,
               "required_level": 50,
               "sell_price": 11079,
               "flavor_text": "Emberwood's always warm, and it crackles when it casts.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_inv_wand_09",
               "weapon_damage_min": 78,
               "weapon_damage_max": 105,
@@ -26260,13 +26279,13 @@
                 "intellect": 12
               },
               "secondary_stats": {
-                "spell_power": 28
+                "fire_spell_power": 34
               },
               "armor_value": 0,
               "required_level": 50,
               "sell_price": 8310,
               "flavor_text": "Emberwood's always warm, and it crackles when it casts.",
-              "identity": "caster",
+              "identity": "fire",
               "icon_id": "gear_wow_tome_book_06",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -26357,17 +26376,16 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 19,
-                "spell_hit_rating": 8
+                "frost_spell_power": 28
               },
               "armor_value": 0,
               "required_level": 51,
               "sell_price": 11532,
               "flavor_text": "Frostheart. The core of the trunk never thaws, even in a fire.",
-              "identity": "precise_caster",
+              "identity": "frost",
               "icon_id": "gear_wow_wand_draenei_a_02_1",
               "weapon_damage_min": 79,
               "weapon_damage_max": 107,
@@ -26411,14 +26429,13 @@
                 "intellect": 13
               },
               "secondary_stats": {
-                "spell_power": 28,
-                "haste": 8
+                "frost_spell_power": 35
               },
               "armor_value": 0,
               "required_level": 52,
               "sell_price": 8995,
               "flavor_text": "Frostheart. The core of the trunk never thaws, even in a fire.",
-              "identity": "haste_caster",
+              "identity": "frost",
               "icon_id": "gear_wow_tome_book_04",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -26662,16 +26679,17 @@
               "weapon_type": "wand",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 11
+                "intellect": 4
               },
               "secondary_stats": {
-                "spell_power": 24
+                "spell_power": 22,
+                "crit_chance_spell": 9
               },
               "armor_value": 0,
               "required_level": 55,
               "sell_price": 13435,
               "flavor_text": "Starleaf glitters like a clear night sky.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_inv_wand_10",
               "weapon_damage_min": 84,
               "weapon_damage_max": 114,
@@ -26712,8 +26730,8 @@
               "weapon_type": "tome",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 8,
-                "intellect": 6
+                "intellect": 8,
+                "spirit": 6
               },
               "secondary_stats": {
                 "healing_power": 36
@@ -26722,7 +26740,7 @@
               "required_level": 57,
               "sell_price": 10833,
               "flavor_text": "Stormoak grew where lightning struck, and it hasn't forgotten.",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_tome_book_11",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -27531,14 +27549,14 @@
                 "agility": 7
               },
               "secondary_stats": {
-                "attack_power": 17,
-                "crit_chance_physical": 7
+                "attack_power": 18,
+                "hit_rating": 7
               },
               "armor_value": 0,
               "required_level": 50,
               "sell_price": 11079,
               "flavor_text": "Strung tight and true. It won't miss for want of a good bow.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_crossbow_crossbow_17",
               "weapon_damage_min": 78,
               "weapon_damage_max": 105,
@@ -27631,17 +27649,17 @@
               "weapon_type": "polearm",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 49
+                "agility": 22
               },
               "secondary_stats": {
-                "attack_power": 34,
-                "crit_chance_physical": 13
+                "attack_power": 60,
+                "hit_rating": 22
               },
               "armor_value": 0,
               "required_level": 54,
               "sell_price": 20227,
               "flavor_text": "A long haft of good wood and a sharp point.",
-              "identity": "rogue_crit",
+              "identity": "assassin",
               "icon_id": "gear_wow_polearm_halberd20",
               "weapon_damage_min": 132,
               "weapon_damage_max": 179,
@@ -27889,17 +27907,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 19,
-                "stamina": 16
+                "strength": 12
               },
               "secondary_stats": {
-                "attack_power": 20
+                "attack_power": 29,
+                "hit_rating": 12
               },
               "armor_value": 0,
               "required_level": 34,
               "sell_price": 5332,
               "flavor_text": "A long, heavy war-pike. Wood this good doesn't snap on armour.",
-              "identity": "strength",
+              "identity": "strength_hit",
               "icon_id": "gear_wow_polearm_halberd_31",
               "weapon_damage_min": 68,
               "weapon_damage_max": 92,
@@ -27991,17 +28009,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 32,
-                "stamina": 26
+                "strength": 23,
+                "stamina": 13
               },
               "secondary_stats": {
-                "attack_power": 32
+                "attack_power": 57
               },
               "armor_value": 0,
               "required_level": 45,
               "sell_price": 14000,
               "flavor_text": "A long, heavy war-pike. Wood this good doesn't snap on armour.",
-              "identity": "strength",
+              "identity": "bruiser",
               "icon_id": "gear_wow_polearm_halberd21",
               "weapon_damage_min": 113,
               "weapon_damage_max": 153,
@@ -28042,17 +28060,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_int_hybrid",
               "primary_stats": {
-                "strength": 36,
-                "intellect": 36
+                "strength": 25,
+                "intellect": 25
               },
               "secondary_stats": {
-                "attack_power": 35
+                "attack_power": 64
               },
               "armor_value": 0,
               "required_level": 55,
               "sell_price": 20993,
               "flavor_text": "Heavy enough to fight with, and blessed besides.",
-              "identity": "crusader",
+              "identity": "earthen",
               "icon_id": "gear_inv_weapon_halberd_05",
               "weapon_damage_min": 134,
               "weapon_damage_max": 182,
@@ -28093,17 +28111,17 @@
               "weapon_type": "polearm",
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 39,
-                "stamina": 32
+                "strength": 22
               },
               "secondary_stats": {
-                "attack_power": 39
+                "attack_power": 59,
+                "crit_chance_physical": 22
               },
               "armor_value": 0,
               "required_level": 56,
               "sell_price": 21773,
               "flavor_text": "A long, heavy war-pike. Wood this good doesn't snap on armour.",
-              "identity": "strength",
+              "identity": "strength_crit",
               "icon_id": "gear_wow_polearm_halberd18",
               "weapon_damage_min": 136,
               "weapon_damage_max": 185,
@@ -28144,16 +28162,17 @@
               "weapon_type": "shield",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 3
+                "spirit": 4,
+                "intellect": 4
               },
               "secondary_stats": {
-                "healing_power": 16
+                "healing_power": 12
               },
               "armor_value": 159,
               "required_level": 32,
               "sell_price": 3026,
               "flavor_text": "A wooden shield, carved with tide runes for a shaman's arm.",
-              "identity": "tide_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_inv_shield_20",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -28194,16 +28213,17 @@
               "weapon_type": "shield",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 5
+                "spirit": 5,
+                "intellect": 4
               },
               "secondary_stats": {
-                "healing_power": 22
+                "healing_power": 20
               },
               "armor_value": 232,
               "required_level": 36,
               "sell_price": 5734,
               "flavor_text": "A wooden shield, carved with tide runes for a shaman's arm.",
-              "identity": "tide_healer",
+              "identity": "healer",
               "icon_id": "gear_inv_shield_21",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -28244,17 +28264,17 @@
               "weapon_type": "shield",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 7
               },
               "secondary_stats": {
-                "spell_power": 21,
-                "haste": 5
+                "nature_spell_power": 24,
+                "haste": 7
               },
               "armor_value": 250,
               "required_level": 39,
               "sell_price": 6726,
               "flavor_text": "A wooden shield with a copper boss. Lightning likes it.",
-              "identity": "haste_caster",
+              "identity": "storm",
               "icon_id": "gear_inv_shield_10",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -28296,16 +28316,17 @@
               "weapon_type": "shield",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 6,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 29
+                "healing_power": 27
               },
               "armor_value": 299,
               "required_level": 47,
               "sell_price": 9780,
               "flavor_text": "A wooden shield, carved with tide runes for a shaman's arm.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_shield_06",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -28400,14 +28421,14 @@
                 "intellect": 9
               },
               "secondary_stats": {
-                "spell_power": 28,
-                "haste": 8
+                "nature_spell_power": 34,
+                "haste": 9
               },
               "armor_value": 361,
               "required_level": 57,
               "sell_price": 14444,
               "flavor_text": "A wooden shield with a copper boss. Lightning likes it.",
-              "identity": "haste_caster",
+              "identity": "storm",
               "icon_id": "gear_inv_shield_10",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -29856,13 +29877,13 @@
                 "intellect": 9
               },
               "secondary_stats": {
-                "attack_power": 25
+                "attack_power": 24
               },
               "armor_value": 213,
               "required_level": 46,
               "sell_price": 9365,
               "flavor_text": "Felbark plates over a mail coif. The green glow is the wood, not you.",
-              "identity": "earthen",
+              "identity": "crusader",
               "icon_id": "gear_wow_head_137"
             }
           },
@@ -30561,16 +30582,17 @@
               "weapon_type": "staff",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 12
+                "intellect": 10
               },
               "secondary_stats": {
-                "spell_power": 27
+                "spell_power": 29,
+                "haste": 8
               },
               "armor_value": 0,
               "required_level": 26,
               "sell_price": 3145,
               "flavor_text": "Green wood, still alive in places.",
-              "identity": "caster",
+              "identity": "haste_caster",
               "icon_id": "gear_inv_staff_01",
               "weapon_damage_min": 22,
               "weapon_damage_max": 30,
@@ -30725,16 +30747,17 @@
               "weapon_type": "tome",
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 11
+                "spell_power": 7,
+                "crit_chance_spell": 5
               },
               "armor_value": 0,
               "required_level": 23,
               "sell_price": 1190,
               "flavor_text": "There's frost in the grain that never melts.",
-              "identity": "caster",
+              "identity": "caster_crit",
               "icon_id": "gear_wow_tome_book_11",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -31705,19 +31728,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "bow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 6
+                "agility": 4,
+                "intellect": 4
               },
               "secondary_stats": {
-                "attack_power": 16,
-                "crit_chance_physical": 6
+                "attack_power": 22
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 9365,
               "flavor_text": "",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_wow_bow_bow_13",
               "weapon_damage_min": 72,
               "weapon_damage_max": 98,
@@ -31821,17 +31844,17 @@
               "weapon_type": "polearm",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 43
+                "agility": 18
               },
               "secondary_stats": {
-                "attack_power": 29,
-                "hit_rating": 11
+                "attack_power": 49,
+                "crit_chance_physical": 18
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 14633,
               "flavor_text": "",
-              "identity": "assassin",
+              "identity": "rogue_crit",
               "icon_id": "gear_wow_polearm_halberd20",
               "weapon_damage_min": 115,
               "weapon_damage_max": 156,
@@ -31935,19 +31958,19 @@
               "rarity": "rare",
               "armor_type": null,
               "weapon_type": "crossbow",
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 7
+                "agility": 7,
+                "intellect": 7
               },
               "secondary_stats": {
-                "attack_power": 19,
-                "crit_chance_physical": 7
+                "attack_power": 23
               },
               "armor_value": 0,
               "required_level": 53,
               "sell_price": 12464,
               "flavor_text": "",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_wow_crossbow_crossbow_15",
               "weapon_damage_min": 82,
               "weapon_damage_max": 111,
@@ -32346,17 +32369,17 @@
               "weapon_type": "tome",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 6,
-                "intellect": 5
+                "intellect": 6,
+                "spirit": 6
               },
               "secondary_stats": {
-                "healing_power": 29
+                "healing_power": 28
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 7024,
               "flavor_text": "",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_tome_book_06",
               "weapon_damage_min": 0,
               "weapon_damage_max": 0,
@@ -32403,8 +32426,8 @@
               "weapon_type": "staff",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 19,
-                "spirit": 15
+                "spirit": 19,
+                "intellect": 15
               },
               "secondary_stats": {
                 "healing_power": 83
@@ -32413,7 +32436,7 @@
               "required_level": 53,
               "sell_price": 19476,
               "flavor_text": "",
-              "identity": "high_healer",
+              "identity": "healer",
               "icon_id": "gear_inv_staff_05",
               "weapon_damage_min": 53,
               "weapon_damage_max": 71,
@@ -33878,16 +33901,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 3
+                "intellect": 3,
+                "spirit": 2
               },
               "secondary_stats": {
-                "healing_power": 13
+                "healing_power": 11
               },
               "armor_value": 0,
               "required_level": 23,
               "sell_price": 2380,
               "flavor_text": "Loaded with medicine rounds. Point it at a friend and pull the trigger.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_gun_rifle_18",
               "weapon_damage_min": 41,
               "weapon_damage_max": 56,
@@ -33931,17 +33955,17 @@
               "weapon_type": "gun",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4,
-                "stamina": 2
+                "agility": 3
               },
               "secondary_stats": {
-                "attack_power": 11
+                "attack_power": 9,
+                "hit_rating": 5
               },
               "armor_value": 0,
               "required_level": 25,
               "sell_price": 2798,
               "flavor_text": "It's loud, it kicks, and it hits what it's pointed at.",
-              "identity": "agility",
+              "identity": "assassin",
               "icon_id": "gear_wow_gun_rifle_38",
               "weapon_damage_min": 44,
               "weapon_damage_max": 59,
@@ -33985,17 +34009,17 @@
               "weapon_type": "gun",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4
+                "agility": 3
               },
               "secondary_stats": {
                 "attack_power": 10,
-                "hit_rating": 5
+                "crit_chance_physical": 5
               },
               "armor_value": 0,
               "required_level": 28,
               "sell_price": 3490,
               "flavor_text": "The voidglass scope sees a little further than it should.",
-              "identity": "hunter_precise",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_gun_rifle_13",
               "weapon_damage_min": 48,
               "weapon_damage_max": 65,
@@ -34364,7 +34388,7 @@
               "required_level": 21,
               "sell_price": 1998,
               "flavor_text": "Heavy, scorched, and made for someone who works close to the fire.",
-              "identity": "strength",
+              "identity": "bruiser",
               "icon_id": "gear_wow_head_140"
             }
           },
@@ -34404,16 +34428,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 15
+                "spell_power": 13,
+                "spell_hit_rating": 5
               },
               "armor_value": 36,
               "required_level": 24,
               "sell_price": 2584,
               "flavor_text": "Lenses of fired glass. Everything looks a little warmer through them.",
-              "identity": "caster",
+              "identity": "precise_caster",
               "icon_id": "gear_wow_head_116black"
             }
           },
@@ -34452,19 +34477,19 @@
               "rarity": "rare",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 5
+                "agility": 6,
+                "intellect": 5
               },
               "secondary_stats": {
-                "attack_power": 14,
-                "hit_rating": 5
+                "attack_power": 15
               },
               "armor_value": 133,
               "required_level": 28,
               "sell_price": 3490,
               "flavor_text": "A dial on the side clicks off the range to whatever you're aiming at.",
-              "identity": "hunter_precise",
+              "identity": "hunter",
               "icon_id": "gear_inv_helmet_56"
             }
           },
@@ -34963,7 +34988,7 @@
               "required_level": 21,
               "sell_price": 1623,
               "flavor_text": "Heavy, scorched, and made for someone who works close to the fire.",
-              "identity": "strength",
+              "identity": "bruiser",
               "icon_id": "gear_inv_gauntlets_14"
             }
           },
@@ -35719,19 +35744,19 @@
               "rarity": "uncommon",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 5,
-                "intellect": 4
+                "agility": 5
               },
               "secondary_stats": {
-                "attack_power": 15
+                "attack_power": 12,
+                "crit_chance_physical": 5
               },
               "armor_value": 115,
               "required_level": 32,
               "sell_price": 3026,
               "flavor_text": "Marksman's lenses with a little brass sight on the rim.",
-              "identity": "hunter",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_head_168"
             }
           },
@@ -35871,16 +35896,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 6,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 30
+                "healing_power": 28
               },
               "armor_value": 186,
               "required_level": 40,
               "sell_price": 7075,
               "flavor_text": "A field engineer's goggles, with a lens that shows who's bleeding.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_helmet_29"
             }
           }
@@ -35981,16 +36007,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 5,
+                "spirit": 4
               },
               "secondary_stats": {
-                "healing_power": 25
+                "healing_power": 23
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 9365,
               "flavor_text": "Loaded with medicine rounds. Point it at a friend and pull the trigger.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_gun_rifle_28",
               "weapon_damage_min": 72,
               "weapon_damage_max": 98,
@@ -36128,19 +36155,19 @@
               "rarity": "epic",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 12
+                "agility": 13,
+                "intellect": 11
               },
               "secondary_stats": {
-                "attack_power": 32,
-                "crit_chance_physical": 12
+                "attack_power": 39
               },
               "armor_value": 316,
               "required_level": 53,
               "sell_price": 21605,
               "flavor_text": "A spinning gyroscope keeps the lens steady, however fast you move.",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_epic_crafted_thorium_gyro_visor"
             }
           }
@@ -36931,16 +36958,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 7
+                "intellect": 6,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 30
+                "healing_power": 28
               },
               "armor_value": 186,
               "required_level": 40,
               "sell_price": 7075,
               "flavor_text": "A field engineer's goggles, with a lens that shows who's bleeding.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_helmet_29"
             }
           },
@@ -37049,16 +37077,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 3
+                "intellect": 3,
+                "spirit": 2
               },
               "secondary_stats": {
-                "healing_power": 13
+                "healing_power": 11
               },
               "armor_value": 0,
               "required_level": 23,
               "sell_price": 2380,
               "flavor_text": "Loaded with medicine rounds. Point it at a friend and pull the trigger.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_gun_rifle_18",
               "weapon_damage_min": 41,
               "weapon_damage_max": 56,
@@ -37156,19 +37185,19 @@
               "rarity": "uncommon",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 5,
-                "intellect": 4
+                "agility": 5
               },
               "secondary_stats": {
-                "attack_power": 15
+                "attack_power": 12,
+                "crit_chance_physical": 5
               },
               "armor_value": 115,
               "required_level": 32,
               "sell_price": 3026,
               "flavor_text": "Marksman's lenses with a little brass sight on the rim.",
-              "identity": "hunter",
+              "identity": "hunter_crit",
               "icon_id": "gear_wow_head_168"
             }
           },
@@ -37363,16 +37392,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 5
+                "intellect": 5,
+                "spirit": 4
               },
               "secondary_stats": {
-                "healing_power": 25
+                "healing_power": 23
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 9365,
               "flavor_text": "Loaded with medicine rounds. Point it at a friend and pull the trigger.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_gun_rifle_28",
               "weapon_damage_min": 72,
               "weapon_damage_max": 98,
@@ -37415,19 +37445,19 @@
               "rarity": "epic",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 12
+                "agility": 13,
+                "intellect": 11
               },
               "secondary_stats": {
-                "attack_power": 32,
-                "crit_chance_physical": 12
+                "attack_power": 39
               },
               "armor_value": 316,
               "required_level": 53,
               "sell_price": 21605,
               "flavor_text": "A spinning gyroscope keeps the lens steady, however fast you move.",
-              "identity": "hunter_crit",
+              "identity": "hunter",
               "icon_id": "gear_epic_crafted_thorium_gyro_visor"
             }
           },
@@ -38397,17 +38427,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "stamina": 9
               },
               "secondary_stats": {
-                "spell_power": 22,
-                "spell_hit_rating": 9
+                "spell_power": 19,
+                "crit_chance_spell": 9
               },
               "armor_value": 61,
               "required_level": 42,
               "sell_price": 7801,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "precise_caster",
+              "identity": "battlemage",
               "icon_id": "gear_wow_head_goggles_cloth_42"
             }
           },
@@ -38677,17 +38707,17 @@
               "weapon_type": null,
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 5
+                "agility": 6,
+                "stamina": 3
               },
               "secondary_stats": {
-                "attack_power": 13,
-                "crit_chance_physical": 5
+                "attack_power": 16
               },
               "armor_value": 74,
               "required_level": 33,
               "sell_price": 3216,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "rogue_crit",
+              "identity": "agility",
               "icon_id": "gear_wow_head_goggles_leather_33"
             }
           },
@@ -38724,16 +38754,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 7
+                "spirit": 9,
+                "intellect": 9
               },
               "secondary_stats": {
-                "healing_power": 32
+                "healing_power": 25
               },
               "armor_value": 122,
               "required_level": 42,
               "sell_price": 7801,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "tide_healer",
+              "identity": "spirit_healer",
               "icon_id": "gear_wow_head_goggles_leather_42"
             }
           },
@@ -38770,17 +38801,17 @@
               "weapon_type": null,
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 9
+                "stamina": 7
               },
               "secondary_stats": {
-                "attack_power": 26,
-                "hit_rating": 9
+                "attack_power": 30,
+                "hit_rating": 7
               },
               "armor_value": 147,
               "required_level": 51,
               "sell_price": 11532,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "assassin",
+              "identity": "physical",
               "icon_id": "gear_wow_head_goggles_leather_51"
             }
           },
@@ -38954,17 +38985,17 @@
               "weapon_type": null,
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4
+                "agility": 3
               },
               "secondary_stats": {
-                "attack_power": 8,
-                "crit_chance_physical": 5
+                "attack_power": 9,
+                "hit_rating": 5
               },
               "armor_value": 88,
               "required_level": 24,
               "sell_price": 1723,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_wow_head_goggles_mail_24"
             }
           },
@@ -39001,17 +39032,17 @@
               "weapon_type": null,
               "stat_template": "int_caster",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 3
               },
               "secondary_stats": {
-                "spell_power": 14,
-                "crit_chance_spell": 5
+                "spell_power": 15,
+                "crit_chance_spell": 6
               },
               "armor_value": 118,
               "required_level": 33,
               "sell_price": 3216,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "mail_caster",
+              "identity": "caster_crit",
               "icon_id": "gear_wow_head_goggles_mail_33"
             }
           },
@@ -39046,19 +39077,19 @@
               "rarity": "rare",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_physical",
+              "stat_template": "agi_int_hybrid",
               "primary_stats": {
-                "agility": 8
+                "agility": 8,
+                "intellect": 7
               },
               "secondary_stats": {
-                "attack_power": 21,
-                "hit_rating": 8
+                "attack_power": 25
               },
               "armor_value": 195,
               "required_level": 42,
               "sell_price": 7801,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter_precise",
+              "identity": "hunter",
               "icon_id": "gear_wow_head_goggles_mail_42"
             }
           },
@@ -39105,7 +39136,7 @@
               "required_level": 51,
               "sell_price": 11532,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "earthen",
+              "identity": "crusader",
               "icon_id": "gear_wow_head_goggles_mail_51"
             }
           },
@@ -39280,7 +39311,8 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 4
+                "intellect": 3,
+                "spirit": 2
               },
               "secondary_stats": {
                 "healing_power": 14
@@ -39289,7 +39321,7 @@
               "required_level": 24,
               "sell_price": 1723,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "plate_healer",
+              "identity": "high_healer",
               "icon_id": "gear_wow_head_goggles_plate_24"
             }
           },
@@ -39330,13 +39362,13 @@
               },
               "secondary_stats": {
                 "attack_power": 13,
-                "crit_chance_physical": 5
+                "hit_rating": 5
               },
               "armor_value": 178,
               "required_level": 33,
               "sell_price": 3216,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "strength_crit",
+              "identity": "strength_hit",
               "icon_id": "gear_wow_head_goggles_plate_33"
             }
           },
@@ -39616,17 +39648,17 @@
               "weapon_type": "gun",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4
+                "agility": 3
               },
               "secondary_stats": {
                 "attack_power": 9,
-                "hit_rating": 5
+                "crit_chance_physical": 5
               },
               "armor_value": 0,
               "required_level": 34,
               "sell_price": 3412,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter_precise",
+              "identity": "hunter_crit",
               "icon_id": "gear_inv_weapon_rifle_09",
               "weapon_damage_min": 43,
               "weapon_damage_max": 58,
@@ -39668,17 +39700,17 @@
               "weapon_type": "gun",
               "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 6
+                "agility": 7,
+                "stamina": 4
               },
               "secondary_stats": {
-                "attack_power": 16,
-                "crit_chance_physical": 6
+                "attack_power": 20
               },
               "armor_value": 0,
               "required_level": 46,
               "sell_price": 9365,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "rogue_crit",
+              "identity": "agility",
               "icon_id": "gear_inv_weapon_rifle_08",
               "weapon_damage_min": 72,
               "weapon_damage_max": 98,
@@ -39723,14 +39755,14 @@
                 "agility": 8
               },
               "secondary_stats": {
-                "attack_power": 19,
-                "crit_chance_physical": 8
+                "attack_power": 21,
+                "hit_rating": 8
               },
               "armor_value": 0,
               "required_level": 56,
               "sell_price": 13935,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter_crit",
+              "identity": "hunter_precise",
               "icon_id": "gear_inv_weapon_rifle_09",
               "weapon_damage_min": 86,
               "weapon_damage_max": 116,
@@ -40080,17 +40112,15 @@
               "armor_type": null,
               "weapon_type": "gun",
               "stat_template": "spi_healer",
-              "primary_stats": {
-                "intellect": 2
-              },
+              "primary_stats": {},
               "secondary_stats": {
-                "healing_power": 9
+                "healing_power": 10
               },
               "armor_value": 0,
               "required_level": 20,
               "sell_price": 1213,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_weapon_rifle_08",
               "weapon_damage_min": 28,
               "weapon_damage_max": 38,
@@ -40132,17 +40162,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 3,
-                "intellect": 2
+                "intellect": 3,
+                "spirit": 3
               },
               "secondary_stats": {
-                "healing_power": 16
+                "healing_power": 15
               },
               "armor_value": 0,
               "required_level": 38,
               "sell_price": 4257,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_weapon_rifle_05",
               "weapon_damage_min": 47,
               "weapon_damage_max": 64,
@@ -40184,16 +40214,17 @@
               "weapon_type": "gun",
               "stat_template": "spi_healer",
               "primary_stats": {
-                "intellect": 6
+                "intellect": 6,
+                "spirit": 5
               },
               "secondary_stats": {
-                "healing_power": 29
+                "healing_power": 27
               },
               "armor_value": 0,
               "required_level": 54,
               "sell_price": 12945,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "tide_healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_weapon_rifle_01",
               "weapon_damage_min": 83,
               "weapon_damage_max": 112,
@@ -40233,19 +40264,18 @@
               "rarity": "uncommon",
               "armor_type": null,
               "weapon_type": "gun",
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 3,
-                "intellect": 2
+                "agility": 5
               },
               "secondary_stats": {
-                "attack_power": 10
+                "attack_power": 9
               },
               "armor_value": 0,
               "required_level": 28,
               "sell_price": 2327,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter",
+              "identity": "hunter_crit",
               "icon_id": "gear_inv_weapon_rifle_02",
               "weapon_damage_min": 37,
               "weapon_damage_max": 50,
@@ -40383,19 +40413,19 @@
               "rarity": "uncommon",
               "armor_type": "mail",
               "weapon_type": null,
-              "stat_template": "agi_int_hybrid",
+              "stat_template": "agi_physical",
               "primary_stats": {
-                "agility": 4,
-                "intellect": 3
+                "agility": 4
               },
               "secondary_stats": {
-                "attack_power": 11
+                "attack_power": 9,
+                "hit_rating": 5
               },
               "armor_value": 88,
               "required_level": 30,
               "sell_price": 1665,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "hunter",
+              "identity": "hunter_precise",
               "icon_id": "gear_inv_bracer_07"
             }
           },
@@ -40431,17 +40461,17 @@
               "weapon_type": null,
               "stat_template": "str_physical",
               "primary_stats": {
-                "strength": 8,
-                "stamina": 5
+                "strength": 6
               },
               "secondary_stats": {
-                "attack_power": 19
+                "attack_power": 17,
+                "hit_rating": 6
               },
               "armor_value": 239,
               "required_level": 42,
               "sell_price": 4876,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "strength",
+              "identity": "strength_hit",
               "icon_id": "gear_inv_bracer_07"
             }
           },
@@ -40480,13 +40510,13 @@
                 "intellect": 12
               },
               "secondary_stats": {
-                "spell_power": 27
+                "arcane_spell_power": 33
               },
               "armor_value": 63,
               "required_level": 54,
               "sell_price": 8091,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "caster",
+              "identity": "arcane",
               "icon_id": "gear_inv_bracer_07"
             }
           },
@@ -40526,13 +40556,13 @@
                 "intellect": 3
               },
               "secondary_stats": {
-                "attack_power": 8
+                "attack_power": 7
               },
               "armor_value": 61,
               "required_level": 20,
               "sell_price": 758,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "earthen",
+              "identity": "crusader",
               "icon_id": "gear_inv_bracer_07"
             }
           },
@@ -40614,17 +40644,17 @@
               "weapon_type": null,
               "stat_template": "spi_healer",
               "primary_stats": {
-                "spirit": 3,
-                "intellect": 2
+                "intellect": 3,
+                "spirit": 3
               },
               "secondary_stats": {
-                "healing_power": 16
+                "healing_power": 15
               },
               "armor_value": 31,
               "required_level": 34,
               "sell_price": 2133,
               "flavor_text": "Clever, a little loud, and better than it looks.",
-              "identity": "healer",
+              "identity": "high_healer",
               "icon_id": "gear_inv_bracer_15"
             }
           },

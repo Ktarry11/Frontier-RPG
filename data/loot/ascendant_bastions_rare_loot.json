@@ -78,14 +78,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 23,
-        "intellect": 23
+        "strength": 13,
+        "intellect": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 35
+      },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_int_hybrid",
-      "item_id": "abi_unlaunched_keel_plate"
+      "item_id": "abi_unlaunched_keel_plate",
+      "identity": "crusader"
     },
     {
       "name": "Broadside Gauntlets",
@@ -94,14 +97,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "crit_chance_physical": 8
+      },
       "armor_type": "leather",
       "armor_value": 134,
       "stat_template": "agi_physical",
-      "item_id": "abi_broadside_gauntlets"
+      "item_id": "abi_broadside_gauntlets",
+      "identity": "rogue_crit"
     },
     {
       "name": "Hull-Rivet Signet",
@@ -110,14 +116,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 10,
+        "stamina": 10
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 19
       },
       "stat_template": "int_caster",
-      "item_id": "abi_hull_rivet_signet"
+      "item_id": "abi_hull_rivet_signet",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Slipway Shipwright's Hammer",
@@ -127,17 +135,19 @@
       "required_level": 56,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 35,
-        "stamina": 45
+        "strength": 23
       },
       "secondary_stats": {
-        "defense_rating": 26
+        "attack_power": 63,
+        "hit_rating": 23
       },
       "weapon_damage_min": 139,
       "weapon_damage_max": 188,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "abi_slipway_shipwrights_hammer"
+      "item_id": "abi_slipway_shipwrights_hammer",
+      "armor_value": null,
+      "identity": "strength_hit"
     }
   ],
   "Lance-Master Varro Dain": [
@@ -149,15 +159,19 @@
       "required_level": 56,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 46,
-        "stamina": 46
+        "agility": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 60,
+        "crit_chance_physical": 23
+      },
       "weapon_damage_min": 139,
       "weapon_damage_max": 188,
       "attack_speed": 3.3,
       "stat_template": "agi_physical",
-      "item_id": "abi_lance_masters_crystal_spear"
+      "item_id": "abi_lance_masters_crystal_spear",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Never-Unseated Greaves",
@@ -166,14 +180,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 23,
-        "stamina": 23
+        "strength": 15,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37
+      },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_physical",
-      "item_id": "abi_never_unseated_greaves"
+      "item_id": "abi_never_unseated_greaves",
+      "identity": "strength"
     },
     {
       "name": "Proving Grounds Spaulders",
@@ -182,14 +199,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "mail",
       "armor_value": 262,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "abi_proving_grounds_spaulders"
+      "stat_template": "agi_physical",
+      "item_id": "abi_proving_grounds_spaulders",
+      "identity": "hunter_precise"
     },
     {
       "name": "Rider's Crystal Pendant",
@@ -198,12 +218,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "abi_riders_crystal_pendant"
+      "item_id": "abi_riders_crystal_pendant",
+      "armor_value": null,
+      "identity": "earthen"
     }
   ],
   "High Censor Ilsabet Morn": [
@@ -215,17 +239,19 @@
       "required_level": 56,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 13,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 32
+        "healing_power": 31
       },
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
       "attack_speed": 2.6,
       "stat_template": "spi_healer",
-      "item_id": "abi_censors_redacting_rod"
+      "item_id": "abi_censors_redacting_rod",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Robe of the Unwritten",
@@ -234,16 +260,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 20,
-        "stamina": 20
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 21
+        "spell_power": 35,
+        "crit_chance_spell": 14
       },
       "armor_type": "cloth",
       "armor_value": 96,
       "stat_template": "int_caster",
-      "item_id": "abi_robe_of_the_unwritten"
+      "item_id": "abi_robe_of_the_unwritten",
+      "identity": "caster_crit"
     },
     {
       "name": "Ash-Stained Bindings",
@@ -252,16 +279,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 26
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 67,
       "stat_template": "spi_healer",
-      "item_id": "abi_ash_stained_bindings"
+      "item_id": "abi_ash_stained_bindings",
+      "identity": "high_healer"
     },
     {
       "name": "Burned Index",
@@ -271,14 +299,15 @@
       "required_level": 56,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 11
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 27,
-        "crit_chance_spell": 7
+        "fire_spell_power": 37
       },
       "stat_template": "int_caster",
-      "item_id": "abi_burned_index"
+      "item_id": "abi_burned_index",
+      "armor_value": null,
+      "identity": "fire"
     }
   ],
   "Battery-Master Ormund Krell": [
@@ -429,16 +458,16 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 17
+        "fire_spell_power": 42
       },
       "armor_type": "cloth",
       "armor_value": 80,
       "stat_template": "int_caster",
-      "item_id": "abi_ash_mothers_veil"
+      "item_id": "abi_ash_mothers_veil",
+      "identity": "fire"
     },
     {
       "name": "Smother-Hide Leggings",
@@ -447,14 +476,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 23,
-        "stamina": 23
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37,
+        "hit_rating": 9
+      },
       "armor_type": "leather",
       "armor_value": 190,
       "stat_template": "agi_physical",
-      "item_id": "abi_smother_hide_leggings"
+      "item_id": "abi_smother_hide_leggings",
+      "identity": "physical"
     },
     {
       "name": "Ashwake Bulwark",
@@ -464,12 +496,17 @@
       "required_level": 55,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 26
+        "strength": 10,
+        "stamina": 6
       },
-      "armor_value": 591,
-      "block_value": 69,
+      "armor_value": 354,
+      "block_value": 41,
       "stat_template": "str_physical",
-      "item_id": "abi_ashwake_bulwark"
+      "item_id": "abi_ashwake_bulwark",
+      "secondary_stats": {
+        "attack_power": 26
+      },
+      "identity": "bruiser"
     },
     {
       "name": "Drowned-in-Ash Band",
@@ -478,14 +515,16 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 21
       },
       "stat_template": "spi_healer",
-      "item_id": "abi_drowned_in_ash_band"
+      "item_id": "abi_drowned_in_ash_band",
+      "armor_value": null,
+      "identity": "spirit_healer"
     }
   ]
 }

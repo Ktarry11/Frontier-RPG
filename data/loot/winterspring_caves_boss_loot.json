@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 23,
-        "stamina": 23
+        "stamina": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37,
+        "hit_rating": 8
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_physical",
-      "item_id": "wsc_steam_mad_pelt"
+      "item_id": "wsc_steam_mad_pelt",
+      "identity": "physical"
     },
     {
       "name": "Ragepaw's Boiled Knuckles",
@@ -24,14 +27,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 11,
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
-      "item_id": "wsc_ragepaws_boiled_knuckles"
+      "item_id": "wsc_ragepaws_boiled_knuckles",
+      "identity": "bruiser"
     },
     {
       "name": "Hotspring Shaman's Stave",
@@ -41,17 +47,19 @@
       "required_level": 56,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 32,
-        "spirit": 32
+        "spirit": 19,
+        "intellect": 16
       },
       "secondary_stats": {
-        "healing_power": 57
+        "healing_power": 87
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 76,
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
-      "item_id": "wsc_hotspring_shamans_stave"
+      "item_id": "wsc_hotspring_shamans_stave",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Scalded Mail Coif",
@@ -60,16 +68,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 14,
-        "intellect": 14
+        "agility": 10
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 28,
+        "hit_rating": 10
       },
       "armor_type": "mail",
       "armor_value": 262,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "wsc_scalded_mail_coif"
+      "stat_template": "agi_physical",
+      "item_id": "wsc_scalded_mail_coif",
+      "identity": "hunter_precise"
     }
   ],
   "The Scalding Spring": [
@@ -80,16 +89,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 14,
+        "stamina": 14
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 27
       },
       "armor_type": "cloth",
       "armor_value": 81,
       "stat_template": "int_caster",
-      "item_id": "wsc_mineral_crust_mantle"
+      "item_id": "wsc_mineral_crust_mantle",
+      "identity": "sturdy_caster"
     },
     {
       "name": "Boiling Wellspring Girdle",
@@ -98,14 +108,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "intellect": 7,
+        "spirit": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 30
+      },
       "armor_type": "mail",
       "armor_value": 214,
       "stat_template": "spi_healer",
-      "item_id": "wsc_boiling_wellspring_girdle"
+      "item_id": "wsc_boiling_wellspring_girdle",
+      "identity": "high_healer"
     },
     {
       "name": "Vent-Tempered Greaves",
@@ -114,14 +127,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "intellect": 9,
+        "strength": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
-      "item_id": "wsc_vent_tempered_greaves"
+      "item_id": "wsc_vent_tempered_greaves",
+      "identity": "earthen"
     },
     {
       "name": "Steamheart Cloak",
@@ -130,12 +146,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 14,
-        "agility": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "stat_template": "agi_physical",
-      "item_id": "wsc_steamheart_cloak"
+      "item_id": "wsc_steamheart_cloak",
+      "armor_value": null,
+      "identity": "assassin"
     }
   ],
   "Matriarch Icemaw": [

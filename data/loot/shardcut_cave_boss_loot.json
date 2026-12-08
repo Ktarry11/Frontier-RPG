@@ -79,17 +79,19 @@
       "required_level": 17,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "spirit": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 19
+        "healing_power": 24
       },
       "weapon_damage_min": 22,
       "weapon_damage_max": 30,
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
-      "item_id": "scb_heart_of_the_seam_staff"
+      "item_id": "scb_heart_of_the_seam_staff",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Seam-Eater's Tooth",
@@ -99,17 +101,19 @@
       "required_level": 17,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 6
+        "strength": 3
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "attack_power": 9,
+        "hit_rating": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
       "attack_speed": 2.4,
       "stat_template": "str_physical",
-      "item_id": "scb_seam_eaters_tooth"
+      "item_id": "scb_seam_eaters_tooth",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Geode-Lined Jerkin",
@@ -118,14 +122,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 8,
-        "spirit": 8
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
       "armor_value": 65,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "scb_geode_lined_jerkin"
+      "stat_template": "agi_physical",
+      "item_id": "scb_geode_lined_jerkin",
+      "identity": "hunter_crit"
     },
     {
       "name": "Brightvein Diadem",
@@ -134,16 +141,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 3
+        "stamina": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 9,
-        "crit_chance_spell": 5
+        "spell_power": 8
       },
       "armor_type": "cloth",
       "armor_value": 27,
       "stat_template": "int_caster",
-      "item_id": "scb_brightvein_diadem"
+      "item_id": "scb_brightvein_diadem",
+      "identity": "sturdy_caster"
     }
   ]
 }

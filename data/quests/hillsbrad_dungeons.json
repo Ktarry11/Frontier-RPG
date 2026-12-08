@@ -43,14 +43,17 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "intellect": 6
+            "stamina": 3
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 7,
+            "crit_chance_spell": 5
           },
           "armor_type": "cloth",
           "armor_value": 24,
-          "label": "Cloth Helm (Int/SP/Crit)"
+          "label": "Cloth Helm (SP/Crit/Sta)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lamp-Lit Band",
@@ -59,13 +62,15 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "intellect": 1
+            "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 1,
-            "spell_hit_rating": 5
+            "spell_power": 9
           },
-          "label": "Ring (Int/Hit/SP)"
+          "label": "Ring (SP/Int)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -100,14 +105,17 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 8
+            "spell_power": 8,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 81,
-          "label": "Mail Helm (Int/Hit/SP)"
+          "label": "Mail Helm (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Azurelode Mantle",
@@ -133,13 +141,16 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "intellect": 2,
-            "spirit": 2
+            "spirit": 3,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 7
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ]
     },
@@ -220,15 +231,19 @@
           "required_level": 24,
           "weapon_type": "thrown",
           "primary_stats": {
-            "strength": 5,
-            "agility": 5,
-            "stamina": 5
+            "strength": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 11
+          },
           "weapon_damage_min": 44,
           "weapon_damage_max": 59,
           "attack_speed": 1.8,
-          "label": "Thrown (Str)"
+          "label": "Thrown (AP/Str/Sta)",
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -261,15 +276,16 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "strength": 2,
-            "stamina": 2
+            "strength": 4
           },
           "secondary_stats": {
-            "crit_chance_physical": 5
+            "attack_power": 9
           },
           "armor_type": "plate",
           "armor_value": 100,
-          "label": "Plate Bracers (Str/Sta/Def)"
+          "label": "Plate Bracers (AP/Str)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Silver-Seam Shoes",
@@ -278,12 +294,17 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "agility": 9
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 5,
+            "hit_rating": 5
+          },
           "armor_type": "leather",
           "armor_value": 41,
-          "label": "Leather Boots (Agi/Hit/Crit)"
+          "label": "Leather Boots (AP/Hit/Sta)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Azurelode Charm",
@@ -292,12 +313,15 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "intellect": 5
+            "intellect": 2
           },
           "secondary_stats": {
-            "spell_power": 6
+            "spell_power": 9
           },
-          "label": "Necklace (Int/Hit/SP)"
+          "label": "Necklace (SP/Int)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "requires_quests": [
@@ -333,15 +357,16 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "stamina": 6,
-            "spirit": 6
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 17
           },
           "armor_type": "mail",
           "armor_value": 115,
-          "label": "Mail Shoulders (Sta/Spi/HP)"
+          "label": "Mail Shoulders (HP/Int)",
+          "identity": "tide_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Lamp-Lit Bracers",
@@ -350,13 +375,17 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 5,
+            "stamina": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 13
+          },
           "armor_type": "plate",
           "armor_value": 141,
-          "label": "Plate Bracers (Str/Sta/Crit)"
+          "label": "Plate Bracers (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Pump-House Glaive",
@@ -382,14 +411,17 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 14,
+            "crit_chance_spell": 6
           },
           "armor_type": "cloth",
           "armor_value": 42,
-          "label": "Cloth Chest (Int/SP/Crit)"
+          "label": "Cloth Chest (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -422,15 +454,17 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "intellect": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 5,
+            "spell_power": 10,
             "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 94,
-          "label": "Mail Bracers (Int/Hit/SP)"
+          "label": "Mail Bracers (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Pump-House Vestments",
@@ -439,14 +473,16 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 8
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 16
           },
           "armor_type": "cloth",
           "armor_value": 42,
-          "label": "Cloth Chest (Int/SP/Hit)"
+          "label": "Cloth Chest (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Silver-Seam Walking Stick",
@@ -456,16 +492,18 @@
           "required_level": 25,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 16
+            "intellect": 15
           },
           "secondary_stats": {
-            "spell_power": 25,
-            "crit_chance_spell": 8
+            "spell_power": 33
           },
           "weapon_damage_min": 27,
           "weapon_damage_max": 37,
           "attack_speed": 3.2,
-          "label": "Staff (Int/SP/Crit)"
+          "label": "Staff (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Pump-House Pants",
@@ -474,15 +512,17 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "agility": 8,
-            "intellect": 8
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 19
           },
           "armor_type": "leather",
           "armor_value": 85,
-          "label": "Leather Legs (Agi/Int/AP)"
+          "label": "Leather Legs (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         }
       ],
       "requires_quests": [
@@ -518,13 +558,17 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 7
+            "strength": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
           "armor_type": "plate",
           "armor_value": 108,
-          "label": "Plate Belt (Str/Sta/Def)"
+          "label": "Plate Belt (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stormpike Sandals",
@@ -533,15 +577,17 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 5
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "nature_spell_power": 11,
+            "haste": 8
           },
           "armor_type": "cloth",
           "armor_value": 22,
-          "label": "Cloth Boots (Int/Sta/MP5)"
+          "label": "Cloth Boots (Nature/Haste/Int)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Hold-Cut Scepter",
@@ -551,17 +597,18 @@
           "required_level": 26,
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 2,
-            "stamina": 2
+            "stamina": 5
           },
           "secondary_stats": {
-            "spell_power": 3,
-            "crit_chance_spell": 5
+            "spell_power": 7
           },
           "weapon_damage_min": 32,
           "weapon_damage_max": 44,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/SP)"
+          "label": "Wand (SP/Sta)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -594,15 +641,17 @@
           "rarity": "rare",
           "required_level": 26,
           "primary_stats": {
-            "stamina": 7
+            "stamina": 10
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 74,
-          "label": "Leather Shoulders (Dodge/Parry)"
+          "label": "Leather Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gate-Warden's Leggings",
@@ -646,14 +695,17 @@
           "rarity": "rare",
           "required_level": 26,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 5,
+            "stamina": 5
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 10
           },
           "armor_type": "cloth",
           "armor_value": 30,
-          "label": "Cloth Bracers (Int/SP/Crit)"
+          "label": "Cloth Bracers (SP/Int/Sta)",
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -686,15 +738,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 14
           },
           "armor_type": "cloth",
           "armor_value": 38,
-          "label": "Cloth Helm (Int/Spi/HP)"
+          "label": "Cloth Helm (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Hold-Cut Epaulets",
@@ -703,13 +757,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "strength": 8,
-            "agility": 8,
-            "stamina": 8
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 77,
-          "label": "Leather Shoulders (Str/Agi/Sta)"
+          "label": "Leather Shoulders (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gate-Warden's Cleaver",
@@ -718,15 +776,20 @@
           "rarity": "rare",
           "required_level": 27,
           "weapon_type": "axe_1h",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 12
+          },
           "secondary_stats": {
-            "dodge_rating": 14,
-            "parry_rating": 8
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
           "attack_speed": 2.6,
-          "label": "Axe (Dodge/Parry)"
+          "label": "Axe (Sta/Hit/Def)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Dun Garok Vambraces",
@@ -735,13 +798,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 5,
+            "stamina": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 13
+          },
           "armor_type": "plate",
           "armor_value": 152,
-          "label": "Plate Bracers (Str/Sta/Def)"
+          "label": "Plate Bracers (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -774,14 +841,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "stamina": 11
+            "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 6,
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 101,
-          "label": "Mail Boots (Sta/Def/Dodge)"
+          "label": "Mail Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Mountaineer's Cuffs",
@@ -790,15 +860,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 5
+            "intellect": 3
           },
           "secondary_stats": {
             "spell_power": 11,
-            "mp5": 1
+            "spell_hit_rating": 5
           },
           "armor_type": "cloth",
           "armor_value": 31,
-          "label": "Cloth Bracers (Int/SP/MP5)"
+          "label": "Cloth Bracers (SP/Hit/Int)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Stormpike Dagger",
@@ -808,16 +880,19 @@
           "required_level": 27,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 16,
+            "hit_rating": 5
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Sta/AP)"
+          "label": "Dagger (AP/Hit/Sta)",
+          "armor_value": null,
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Gate-Warden's Sabatons",
@@ -826,13 +901,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "strength": 5,
+            "stamina": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 13
+          },
           "armor_type": "plate",
           "armor_value": 152,
-          "label": "Plate Boots (Str/Sta/Def)"
+          "label": "Plate Boots (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         }
       ],
       "requires_quests": [
@@ -871,12 +950,14 @@
             "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 17,
-            "spell_hit_rating": 5
+            "nature_spell_power": 26,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 152,
-          "label": "Mail Chest (Int/Hit/SP)"
+          "label": "Mail Chest (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Gate-Warden's Bindings",
@@ -885,15 +966,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 12
           },
           "armor_type": "cloth",
           "armor_value": 32,
-          "label": "Cloth Bracers (Int/Spi/HP)"
+          "label": "Cloth Bracers (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Stormpike Necklace",
@@ -902,13 +985,16 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "intellect": 5,
-            "stamina": 7
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 12,
+            "haste": 7
           },
-          "label": "Necklace (Int/Sta/MP5)"
+          "label": "Necklace (SP/Haste/Int)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Mountaineer's Bracers",
@@ -917,15 +1003,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "stamina": 4
+            "stamina": 9,
+            "strength": 4
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 65,
-          "label": "Leather Bracers (Dodge/Parry)"
+          "label": "Leather Bracers (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         }
       ],
       "requires_quests": [
@@ -961,15 +1049,17 @@
           "rarity": "uncommon",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 12
           },
           "armor_type": "cloth",
           "armor_value": 33,
-          "label": "Cloth Chest (Int/Spi/HP)"
+          "label": "Cloth Chest (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Alterac Legguards",
@@ -978,14 +1068,17 @@
           "rarity": "uncommon",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 11,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 108,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Undercroft Signet",
@@ -994,11 +1087,15 @@
           "rarity": "uncommon",
           "required_level": 27,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 6
+            "strength": 5
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 7
+          },
+          "label": "Ring (AP/Str)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ]
     },
@@ -1031,14 +1128,16 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 15
           },
           "armor_type": "mail",
           "armor_value": 101,
-          "label": "Mail Boots (Int/Hit/SP)"
+          "label": "Mail Boots (SP/Int)",
+          "identity": "mail_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Undercroft Chestguard",
@@ -1047,13 +1146,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 13
+            "strength": 6
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 6
+          },
           "armor_type": "plate",
           "armor_value": 220,
-          "label": "Plate Chest (Str/Sta/Crit)"
+          "label": "Plate Chest (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Keep-Warden's Saber",
@@ -1063,16 +1166,19 @@
           "required_level": 27,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 9
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
           "attack_speed": 2.4,
-          "label": "Sword (Str/Sta/Def)"
+          "label": "Sword (Sta/Hit/Def)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Alterac Sandals",
@@ -1081,14 +1187,17 @@
           "rarity": "rare",
           "required_level": 27,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 14,
+            "haste": 6
           },
           "armor_type": "cloth",
           "armor_value": 31,
-          "label": "Cloth Boots (Int/SP/Hit)"
+          "label": "Cloth Boots (SP/Haste/Int)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ]
     },
@@ -1121,15 +1230,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "intellect": 7
+            "stamina": 8
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "mp5": 2
+            "spell_power": 14,
+            "crit_chance_spell": 8
           },
           "armor_type": "cloth",
           "armor_value": 47,
-          "label": "Cloth Chest (Int/SP/MP5)"
+          "label": "Cloth Chest (SP/Sta/Crit)",
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         },
         {
           "name": "Undercroft Chainmail",
@@ -1138,15 +1249,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 11
+            "strength": 6
           },
           "secondary_stats": {
-            "crit_chance_physical": 5
+            "attack_power": 16,
+            "hit_rating": 6
           },
           "armor_type": "mail",
           "armor_value": 152,
-          "label": "Mail Chest (Str/Sta/Crit)"
+          "label": "Mail Chest (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Syndicate Sword",
@@ -1156,16 +1269,19 @@
           "required_level": 28,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 10
+            "strength": 5
           },
           "secondary_stats": {
-            "crit_chance_physical": 5
+            "attack_power": 15,
+            "hit_rating": 5
           },
           "weapon_damage_min": 55,
           "weapon_damage_max": 74,
           "attack_speed": 2.4,
-          "label": "Sword (Str/Sta/Crit)"
+          "label": "Sword (AP/Str/Hit)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Undercroft Chaps",
@@ -1174,14 +1290,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "agility": 17
+            "stamina": 5
           },
           "secondary_stats": {
+            "attack_power": 20,
             "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 95,
-          "label": "Leather Legs (Agi/Hit/Crit)"
+          "label": "Leather Legs (AP/Sta/Hit)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         }
       ]
     },
@@ -1214,13 +1333,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "strength": 9,
-            "stamina": 11
+            "strength": 6,
+            "stamina": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 16
+          },
           "armor_type": "plate",
           "armor_value": 193,
-          "label": "Plate Shoulders (Str/Sta/Crit)"
+          "label": "Plate Shoulders (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Keep-Warden's Shoes",
@@ -1229,15 +1352,17 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "stamina": 4
+            "stamina": 8
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 6,
+            "dodge_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 65,
-          "label": "Leather Boots (Dodge/Parry)"
+          "label": "Leather Boots (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Durnholde Dirk",
@@ -1247,16 +1372,19 @@
           "required_level": 28,
           "weapon_type": "dagger",
           "primary_stats": {
-            "stamina": 8
+            "stamina": 11
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "weapon_damage_min": 55,
           "weapon_damage_max": 74,
           "attack_speed": 1.7,
-          "label": "Dagger (Dodge/Parry)"
+          "label": "Dagger (Sta/Def/Dodge)",
+          "armor_value": null,
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Undercroft Shoulderguards",
@@ -1304,14 +1432,18 @@
           "item_level": 30,
           "rarity": "rare",
           "required_level": 29,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
           "secondary_stats": {
-            "healing_power": 18,
-            "mp5": 2
+            "healing_power": 16
           },
           "armor_type": "cloth",
           "armor_value": 41,
-          "label": "Cloth Shoulders (HP/MP5)"
+          "label": "Cloth Shoulders (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Alterac Greaves",
@@ -1320,14 +1452,17 @@
           "rarity": "rare",
           "required_level": 29,
           "primary_stats": {
-            "stamina": 16
+            "stamina": 13,
+            "strength": 6
           },
           "secondary_stats": {
             "defense_rating": 10
           },
           "armor_type": "plate",
           "armor_value": 236,
-          "label": "Plate Legs (Sta/Def/Dodge)"
+          "label": "Plate Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Alterac Cudgel",
@@ -1337,16 +1472,19 @@
           "required_level": 29,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 16
+            "stamina": 12
           },
           "secondary_stats": {
-            "parry_rating": 6
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 56,
           "weapon_damage_max": 77,
           "attack_speed": 2.6,
-          "label": "Mace (Sta/Armor/Parry)",
-          "armor_value": 29
+          "label": "Mace (Sta/Hit/Def)",
+          "armor_value": 29,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         },
         {
           "name": "Alterac Leggings",
@@ -1355,15 +1493,17 @@
           "rarity": "rare",
           "required_level": 29,
           "primary_stats": {
-            "stamina": 8,
-            "spirit": 8
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 22
           },
           "armor_type": "mail",
           "armor_value": 157,
-          "label": "Mail Legs (Sta/Spi/HP)"
+          "label": "Mail Legs (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "requires_quests": [
@@ -1399,15 +1539,17 @@
           "rarity": "rare",
           "required_level": 30,
           "primary_stats": {
-            "agility": 6,
-            "stamina": 6
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 70,
-          "label": "Leather Gloves (Agi/Sta/AP)"
+          "label": "Leather Gloves (AP/Crit/Agi)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Keep-Warden's Veil",
@@ -1415,14 +1557,18 @@
           "item_level": 31,
           "rarity": "rare",
           "required_level": 30,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
           "secondary_stats": {
-            "healing_power": 19,
-            "mp5": 2
+            "healing_power": 21
           },
           "armor_type": "cloth",
           "armor_value": 43,
-          "label": "Cloth Helm (HP/MP5)"
+          "label": "Cloth Helm (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Alterac Crook",
@@ -1431,15 +1577,20 @@
           "rarity": "rare",
           "required_level": 30,
           "weapon_type": "staff",
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
           "secondary_stats": {
-            "healing_power": 46,
-            "mp5": 3
+            "healing_power": 44
           },
           "weapon_damage_min": 32,
           "weapon_damage_max": 43,
           "attack_speed": 3.2,
-          "label": "Staff (HP/MP5)"
+          "label": "Staff (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Alterac Gloves",
@@ -1448,15 +1599,17 @@
           "rarity": "rare",
           "required_level": 30,
           "primary_stats": {
-            "stamina": 6,
-            "spirit": 6
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 15
           },
           "armor_type": "mail",
           "armor_value": 112,
-          "label": "Mail Gloves (Sta/Spi/HP)"
+          "label": "Mail Gloves (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "requires_quests": [

@@ -9,17 +9,19 @@
       "required_level": 50,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 19
+        "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "attack_power": 27,
+        "hit_rating": 9
       },
       "weapon_damage_min": 93,
       "weapon_damage_max": 126,
       "attack_speed": 2.4,
       "stat_template": "str_physical",
-      "item_id": "gvi_thanes_oathblade"
+      "item_id": "gvi_thanes_oathblade",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Vault-Warden's Shield",
@@ -29,12 +31,17 @@
       "required_level": 50,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 24
+        "strength": 8
       },
-      "armor_value": 540,
-      "block_value": 63,
+      "armor_value": 324,
+      "block_value": 37,
       "stat_template": "str_physical",
-      "item_id": "gvi_vault_wardens_shield"
+      "item_id": "gvi_vault_wardens_shield",
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 8
+      },
+      "identity": "strength_hit"
     },
     {
       "name": "Sleeper's Stone Mantle",
@@ -43,14 +50,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 18,
-        "intellect": 18
+        "strength": 10,
+        "intellect": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "armor_type": "plate",
       "armor_value": 353,
       "stat_template": "str_int_hybrid",
-      "item_id": "gvi_sleepers_stone_mantle"
+      "item_id": "gvi_sleepers_stone_mantle",
+      "identity": "crusader"
     },
     {
       "name": "Knotwork Bracers",
@@ -59,14 +69,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "leather",
       "armor_value": 120,
       "stat_template": "agi_physical",
-      "item_id": "gvi_knotwork_bracers"
+      "item_id": "gvi_knotwork_bracers",
+      "identity": "assassin"
     }
   ],
   "Stormwright Yrvald": [
@@ -78,17 +91,19 @@
       "required_level": 50,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 35,
-        "stamina": 35
+        "intellect": 26
       },
       "secondary_stats": {
-        "spell_power": 29
+        "nature_spell_power": 86,
+        "haste": 26
       },
       "weapon_damage_min": 51,
       "weapon_damage_max": 69,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "gvi_yrvalds_storm_staff"
+      "item_id": "gvi_yrvalds_storm_staff",
+      "armor_value": null,
+      "identity": "storm"
     },
     {
       "name": "Core-Binder's Robe",
@@ -97,16 +112,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "intellect": 11,
+        "spirit": 10
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 38
       },
       "armor_type": "cloth",
       "armor_value": 86,
       "stat_template": "spi_healer",
-      "item_id": "gvi_core_binders_robe"
+      "item_id": "gvi_core_binders_robe",
+      "identity": "spirit_healer"
     },
     {
       "name": "Thunder-Rune Hauberk",
@@ -115,14 +131,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 21,
-        "spirit": 21
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "crit_chance_physical": 11
+      },
       "armor_type": "mail",
       "armor_value": 278,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "gvi_thunder_rune_hauberk"
+      "stat_template": "agi_physical",
+      "item_id": "gvi_thunder_rune_hauberk",
+      "identity": "hunter_crit"
     },
     {
       "name": "Bound Storm Talisman",
@@ -131,14 +150,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "intellect": 8
+        "stamina": 7
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "crit_chance_spell": 5
+        "spell_power": 16,
+        "crit_chance_spell": 7
       },
       "stat_template": "int_caster",
-      "item_id": "gvi_bound_storm_talisman"
+      "item_id": "gvi_bound_storm_talisman",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ]
 }

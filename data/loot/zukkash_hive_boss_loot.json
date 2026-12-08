@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
       "armor_value": 401,
       "stat_template": "str_physical",
-      "item_id": "zkh_brood_queens_carapace"
+      "item_id": "zkh_brood_queens_carapace",
+      "identity": "bruiser"
     },
     {
       "name": "Hive-Silk Robe",
@@ -24,16 +27,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 14,
+        "stamina": 14
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 27
       },
       "armor_type": "cloth",
       "armor_value": 83,
       "stat_template": "int_caster",
-      "item_id": "zkh_hive_silk_robe"
+      "item_id": "zkh_hive_silk_robe",
+      "identity": "sturdy_caster"
     },
     {
       "name": "Resin-Sealed Leggings",
@@ -42,14 +46,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 10
+      },
       "armor_type": "leather",
       "armor_value": 167,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "zkh_resin_sealed_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "zkh_resin_sealed_leggings",
+      "identity": "hunter_crit"
     },
     {
       "name": "Mother's Ovipositor Spike",
@@ -59,17 +66,19 @@
       "required_level": 48,
       "weapon_type": "dagger",
       "primary_stats": {
-        "stamina": 14,
-        "intellect": 14
+        "spirit": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 17
+        "healing_power": 26
       },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
       "attack_speed": 1.7,
       "stat_template": "spi_healer",
-      "item_id": "zkh_mothers_ovipositor_spike"
+      "item_id": "zkh_mothers_ovipositor_spike",
+      "armor_value": null,
+      "identity": "spirit_healer"
     }
   ],
   "Tunnelmaster Zix'tal": [
@@ -81,15 +90,19 @@
       "required_level": 48,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "agility": 11,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
-      "item_id": "zkh_zixtals_digging_claw"
+      "item_id": "zkh_zixtals_digging_claw",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Undermined Mail Girdle",
@@ -98,14 +111,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "strength": 8,
+        "intellect": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "mail",
       "armor_value": 185,
       "stat_template": "str_int_hybrid",
-      "item_id": "zkh_undermined_mail_girdle"
+      "item_id": "zkh_undermined_mail_girdle",
+      "identity": "crusader"
     },
     {
       "name": "Tunnel-Dust Cowl",
@@ -114,16 +130,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 27
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 70,
       "stat_template": "spi_healer",
-      "item_id": "zkh_tunnel_dust_cowl"
+      "item_id": "zkh_tunnel_dust_cowl",
+      "identity": "healer"
     },
     {
       "name": "Chitin-Plated Sabatons",
@@ -132,14 +149,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 14,
-        "agility": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "mail",
       "armor_value": 185,
       "stat_template": "agi_physical",
-      "item_id": "zkh_chitin_plated_sabatons"
+      "item_id": "zkh_chitin_plated_sabatons",
+      "identity": "assassin"
     }
   ]
 }

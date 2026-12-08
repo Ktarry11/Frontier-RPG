@@ -10,15 +10,18 @@
       "flavor_text": "A wand of fused bone. The cult said it never cooled.",
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 5
+        "spell_power": 10,
+        "crit_chance_spell": 5
       },
       "weapon_damage_min": 38,
       "weapon_damage_max": 52,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Cassock of the Inner Kiln",
@@ -27,12 +30,17 @@
       "rarity": "rare",
       "required_level": 16,
       "flavor_text": "Stitched from robes that went into the well and came back.",
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 5
+      },
       "secondary_stats": {
-        "fire_spell_power": 25
+        "spell_power": 12,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 37
+      "armor_value": 37,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Tithe-Taker's Grips",
@@ -43,10 +51,15 @@
       "flavor_text": "Every finger is scarred where the coins were hot.",
       "primary_stats": {
         "strength": 6,
-        "agility": 6
+        "stamina": 2
       },
       "armor_type": "leather",
-      "armor_value": 52
+      "armor_value": 52,
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Smoke-Stained Cord",
@@ -56,11 +69,16 @@
       "required_level": 16,
       "flavor_text": "It smells of the deep vents no matter how long it's aired.",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 4
       },
       "armor_type": "mail",
-      "armor_value": 83
+      "armor_value": 83,
+      "secondary_stats": {
+        "nature_spell_power": 12,
+        "haste": 7
+      },
+      "identity": "storm",
+      "stat_template": "int_caster"
     }
   ],
   "The Furnace Heart": [
@@ -73,12 +91,18 @@
       "flavor_text": "It's warm. It's always going to be warm.",
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 19,
-        "stamina": 19
+        "strength": 10
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 86,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 10
+      },
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kilnplate Pauldrons",
@@ -88,14 +112,16 @@
       "required_level": 17,
       "flavor_text": "Hammered out over the well itself.",
       "primary_stats": {
-        "strength": 6,
         "stamina": 7
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 159
+      "armor_value": 159,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Cinder-Walker's Boots",
@@ -105,11 +131,16 @@
       "required_level": 17,
       "flavor_text": "The soles are glass.",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 4,
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 54
+      "armor_value": 54,
+      "secondary_stats": {
+        "attack_power": 11
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Ember of the Well",
@@ -119,12 +150,15 @@
       "required_level": 17,
       "flavor_text": "A coal on a chain that has never gone out.",
       "primary_stats": {
-        "intellect": 3
+        "intellect": 2
       },
       "secondary_stats": {
         "spell_power": 7,
-        "crit_chance_spell": 5
-      }
+        "spell_hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Furnace-Born Bulwark",
@@ -151,15 +185,18 @@
       "flavor_text": "Root, knotted round a pearl that dreams.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "spirit": 13,
+        "intellect": 13
       },
       "secondary_stats": {
-        "healing_power": 29
+        "healing_power": 36
       },
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Dreamwalker Leggings",
@@ -169,11 +206,16 @@
       "required_level": 23,
       "flavor_text": "Worn by someone who walked a long way without waking.",
       "primary_stats": {
-        "agility": 12,
-        "spirit": 12
+        "stamina": 5
       },
       "armor_type": "leather",
-      "armor_value": 98
+      "armor_value": 98,
+      "secondary_stats": {
+        "attack_power": 19,
+        "hit_rating": 5
+      },
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Thornbed Hauberk",
@@ -183,14 +225,16 @@
       "required_level": 23,
       "flavor_text": "The thorns are on the inside. They don't hurt. That's worse.",
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 7,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 19
       },
       "armor_type": "mail",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Somnus Band",
@@ -200,9 +244,15 @@
       "required_level": 23,
       "flavor_text": "You feel rested wearing it, and you shouldn't.",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
-      }
+        "intellect": 5,
+        "stamina": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 9
+      },
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Pool-Drinker's Bracers",
@@ -212,11 +262,16 @@
       "required_level": 23,
       "flavor_text": "Stained a green that won't wash out.",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 4
       },
       "armor_type": "plate",
-      "armor_value": 163
+      "armor_value": 163,
+      "secondary_stats": {
+        "attack_power": 12,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ],
   "Gnasher, the Bone-Fed": [
@@ -229,12 +284,18 @@
       "flavor_text": "Notched where it caught on something it didn't cut.",
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 11,
-        "agility": 11
+        "strength": 5
       },
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kennelmaster's Hide",
@@ -244,11 +305,16 @@
       "required_level": 25,
       "flavor_text": "Whoever kept him here wore this. It didn't help.",
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 7,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 105
+      "armor_value": 105,
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Gnawed Greaves",
@@ -258,14 +324,16 @@
       "required_level": 25,
       "flavor_text": "Tooth-marks a finger deep.",
       "primary_stats": {
-        "strength": 11,
-        "stamina": 13
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "defense_rating": 7
+        "defense_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 252
+      "armor_value": 252,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Collar of the Bone-Fed",
@@ -275,9 +343,15 @@
       "required_level": 25,
       "flavor_text": "Too big for any dog.",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
-      }
+        "strength": 5,
+        "stamina": 3
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "The Archmage's Shade": [
@@ -290,15 +364,18 @@
       "flavor_text": "A staff that still remembers the words.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 21,
-        "stamina": 25
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_hit_rating": 8
+        "spell_power": 47,
+        "haste": 13
       },
       "weapon_damage_min": 33,
       "weapon_damage_max": 45,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Mantle of the Unquiet Mage",
@@ -307,12 +384,16 @@
       "rarity": "rare",
       "required_level": 26,
       "flavor_text": "Cold to the touch even in summer.",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 9
+      },
       "secondary_stats": {
-        "shadow_spell_power": 31
+        "spell_power": 20
       },
       "armor_type": "cloth",
-      "armor_value": 45
+      "armor_value": 45,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Ossuary Warden's Coif",
@@ -322,11 +403,16 @@
       "required_level": 26,
       "flavor_text": "Taken off a guard who never left his post.",
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 7
       },
       "armor_type": "mail",
-      "armor_value": 146
+      "armor_value": 146,
+      "secondary_stats": {
+        "nature_spell_power": 24,
+        "haste": 7
+      },
+      "identity": "storm",
+      "stat_template": "int_caster"
     },
     {
       "name": "Signet of the Pale Study",
@@ -336,12 +422,15 @@
       "required_level": 26,
       "flavor_text": "Engraved on the inside: 'for my children'.",
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "intellect": 6,
+        "stamina": 6
       },
       "secondary_stats": {
-        "spell_power": 7
-      }
+        "spell_power": 10
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Grave-Cold Cuffs",
@@ -351,14 +440,16 @@
       "required_level": 26,
       "flavor_text": "They keep a wound from bleeding. They keep a lot of things.",
       "primary_stats": {
-        "stamina": 6,
-        "intellect": 6
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 11
+        "healing_power": 16
       },
       "armor_type": "leather",
-      "armor_value": 74
+      "armor_value": 74,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Ul'gotha, Mother of the Deep": [
@@ -369,11 +460,16 @@
       "rarity": "epic",
       "required_level": 29,
       "flavor_text": "It closes when you sleep. Only then.",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 4
+      },
       "secondary_stats": {
-        "shadow_spell_power": 19,
-        "arcane_spell_power": 19
-      }
+        "spell_power": 17,
+        "spell_hit_rating": 6
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Tidecrush Trident",
@@ -384,15 +480,18 @@
       "flavor_text": "Pulled from the mother's mantle, still wet.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 36
+        "strength": 18,
+        "stamina": 10
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "hit_rating": 7
+        "attack_power": 44
       },
       "weapon_damage_min": 89,
       "weapon_damage_max": 121,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Robes of the Lightless Choir",
@@ -402,14 +501,15 @@
       "required_level": 29,
       "flavor_text": "The drowned sang in these.",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 21,
-        "crit_chance_spell": 6
+        "spell_power": 24
       },
       "armor_type": "cloth",
-      "armor_value": 59
+      "armor_value": 59,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Deepcoil Spaulders",
@@ -419,14 +519,16 @@
       "required_level": 29,
       "flavor_text": "Shell, ground smooth by water that never saw light.",
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 15,
+        "hit_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 159
+      "armor_value": 159,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Lurker-Skin Gloves",
@@ -436,14 +538,16 @@
       "required_level": 29,
       "flavor_text": "Cold, slick, and they never slip.",
       "primary_stats": {
-        "agility": 8
+        "agility": 5
       },
       "secondary_stats": {
-        "hit_rating": 6,
-        "crit_chance_physical": 6
+        "attack_power": 17,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 81
+      "armor_value": 81,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Ja'kesh the Unchained": [
@@ -456,15 +560,18 @@
       "flavor_text": "He wore it for forty years and then he didn't.",
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 13
+        "strength": 10
       },
       "secondary_stats": {
-        "hit_rating": 10,
-        "crit_chance_physical": 10
+        "attack_power": 25,
+        "crit_chance_physical": 9
       },
       "weapon_damage_min": 102,
       "weapon_damage_max": 138,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Pitfighter's Harness",
@@ -474,11 +581,16 @@
       "required_level": 37,
       "flavor_text": "Older than the arena above.",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "strength": 10,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 144
+      "armor_value": 144,
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Shacklebreaker Gauntlets",
@@ -488,13 +600,16 @@
       "required_level": 37,
       "flavor_text": "One link still dangles from each wrist.",
       "primary_stats": {
-        "stamina": 20
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "parry_rating": 5
+        "defense_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 239
+      "armor_value": 239,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Crowd-Roar Band",
@@ -504,12 +619,15 @@
       "required_level": 37,
       "flavor_text": "You can almost hear them.",
       "primary_stats": {
-        "strength": 7
+        "strength": 7,
+        "stamina": 4
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "hit_rating": 6
-      }
+        "attack_power": 19
+      },
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bloodcaller's Loincloth",
@@ -519,14 +637,16 @@
       "required_level": 37,
       "flavor_text": "Dyed the colour of the pit floor.",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 28
+        "healing_power": 33
       },
       "armor_type": "cloth",
-      "armor_value": 72
+      "armor_value": 72,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Skrell, Mother of Ravagers": [
@@ -538,10 +658,15 @@
       "required_level": 38,
       "flavor_text": "Three eggs on a cord. They never hatched.",
       "primary_stats": {
-        "strength": 12,
-        "agility": 11,
-        "stamina": 11
-      }
+        "strength": 7
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 18,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Ravager-Bone Glaive",
@@ -552,15 +677,18 @@
       "flavor_text": "Her own spine, sharpened.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 44
+        "strength": 21,
+        "stamina": 12
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "hit_rating": 9
+        "attack_power": 55
       },
       "weapon_damage_min": 109,
       "weapon_damage_max": 147,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Mothershell Mantle",
@@ -574,10 +702,12 @@
       },
       "secondary_stats": {
         "defense_rating": 11,
-        "dodge_rating": 7
+        "dodge_rating": 8
       },
       "armor_type": "mail",
-      "armor_value": 199
+      "armor_value": 199,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Den-Stalker Treads",
@@ -587,14 +717,16 @@
       "required_level": 38,
       "flavor_text": "You walk softer in them. So did she.",
       "primary_stats": {
-        "agility": 10
+        "stamina": 5
       },
       "secondary_stats": {
-        "hit_rating": 7,
-        "crit_chance_physical": 7
+        "attack_power": 22,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 102
+      "armor_value": 102,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Pit-Priest's Wraps",
@@ -604,14 +736,16 @@
       "required_level": 38,
       "flavor_text": "Wound tight against the heat of the blood-fires.",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 18,
-        "crit_chance_spell": 5
+        "spell_power": 21,
+        "haste": 7
       },
       "armor_type": "cloth",
-      "armor_value": 51
+      "armor_value": 51,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Marginalia": [
@@ -624,12 +758,14 @@
       "flavor_text": "It writes on its own if you let it.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 16
-      }
+        "spell_power": 31
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Annotated Mantle",
@@ -639,11 +775,16 @@
       "required_level": 39,
       "flavor_text": "Notes in a hand nobody recognises cover every inch.",
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "intellect": 9
       },
       "armor_type": "cloth",
-      "armor_value": 63
+      "armor_value": 63,
+      "secondary_stats": {
+        "spell_power": 28,
+        "haste": 8
+      },
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Scribe's Fingerless Gloves",
@@ -653,11 +794,16 @@
       "required_level": 39,
       "flavor_text": "Inkstains that move when you aren't looking.",
       "primary_stats": {
-        "agility": 13,
-        "intellect": 13
+        "agility": 7,
+        "intellect": 6
       },
       "armor_type": "leather",
-      "armor_value": 104
+      "armor_value": 104,
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Margin-Ruled Bracers",
@@ -674,7 +820,9 @@
         "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 250
+      "armor_value": 250,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "The First Draft": [
@@ -687,15 +835,18 @@
       "flavor_text": "A staff of pressed fungus-paper, and whatever it says, it means.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 40
+        "intellect": 30,
+        "stamina": 30
       },
       "secondary_stats": {
-        "spell_power": 55,
-        "crit_chance_spell": 15
+        "spell_power": 58
       },
       "weapon_damage_min": 59,
       "weapon_damage_max": 80,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Bound Volume Breastplate",
@@ -705,14 +856,16 @@
       "required_level": 40,
       "flavor_text": "Pages hammered flat into plate. Some of them are still legible.",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 19
+        "stamina": 20
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "defense_rating": 14,
+        "dodge_rating": 10
       },
       "armor_type": "plate",
-      "armor_value": 370
+      "armor_value": 370,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Archivist's Spore-Hood",
@@ -722,14 +875,16 @@
       "required_level": 40,
       "flavor_text": "Grows back if you cut it.",
       "primary_stats": {
-        "stamina": 11,
-        "intellect": 11
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 19
+        "healing_power": 29
       },
       "armor_type": "mail",
-      "armor_value": 208
+      "armor_value": 208,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Errata Loop",
@@ -739,12 +894,15 @@
       "required_level": 40,
       "flavor_text": "Corrected. Then corrected again.",
       "primary_stats": {
-        "agility": 9
+        "stamina": 5
       },
       "secondary_stats": {
-        "hit_rating": 7,
-        "crit_chance_physical": 7
-      }
+        "attack_power": 21,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Stackwalker's Slippers",
@@ -754,14 +912,16 @@
       "required_level": 40,
       "flavor_text": "Made for long nights between the shelves.",
       "primary_stats": {
-        "spirit": 12,
+        "spirit": 6,
         "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 18
+        "healing_power": 25
       },
       "armor_type": "cloth",
-      "armor_value": 53
+      "armor_value": 53,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Brine King": [
@@ -773,14 +933,16 @@
       "required_level": 39,
       "flavor_text": "Salt-crusted gold. It still fits somebody.",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 19
+        "stamina": 21
       },
       "secondary_stats": {
-        "defense_rating": 11
+        "defense_rating": 14,
+        "dodge_rating": 10
       },
       "armor_type": "plate",
-      "armor_value": 396
+      "armor_value": 396,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Barrow-King's Bane",
@@ -791,15 +953,18 @@
       "flavor_text": "Buried with him so nobody else could have it.",
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 45
+        "strength": 22,
+        "stamina": 12
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "hit_rating": 9
+        "attack_power": 56
       },
       "weapon_damage_min": 111,
       "weapon_damage_max": 150,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Saltgrave Shroud",
@@ -809,9 +974,15 @@
       "required_level": 39,
       "flavor_text": "Grey wool, and never once dry.",
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
-      }
+        "intellect": 7,
+        "stamina": 7
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Lantern-Keeper's Wraps",
@@ -821,14 +992,16 @@
       "required_level": 39,
       "flavor_text": "Warm, which is the strangest thing about them.",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 5
       },
       "secondary_stats": {
         "spell_power": 19,
-        "crit_chance_spell": 5
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
-      "armor_value": 52
+      "armor_value": 52,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Tidewalker's Treads",
@@ -838,11 +1011,16 @@
       "required_level": 39,
       "flavor_text": "Sand runs out of them forever.",
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 7,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 104
+      "armor_value": 104,
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "Gullmother Shrike": [
@@ -854,9 +1032,15 @@
       "required_level": 37,
       "flavor_text": "Grey and white, and it moves in a wind you can't feel.",
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
-      }
+        "agility": 6,
+        "intellect": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Talon-Hook Knife",
@@ -867,15 +1051,18 @@
       "flavor_text": "One of her claws, fitted with a grip.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10
+        "agility": 8
       },
       "secondary_stats": {
-        "hit_rating": 8,
-        "crit_chance_physical": 8
+        "attack_power": 20,
+        "hit_rating": 8
       },
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Gull-Bone Wristguards",
@@ -885,11 +1072,16 @@
       "required_level": 37,
       "flavor_text": "Light as anything and harder than they look.",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 7,
+        "stamina": 4
       },
       "armor_type": "plate",
-      "armor_value": 239
+      "armor_value": 239,
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "Old Blister": [
@@ -902,12 +1094,18 @@
       "flavor_text": "Half tooth, half glass. Sharper than either.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 8,
-        "agility": 8
+        "strength": 3
       },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 10,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Glasswalker's Jerkin",
@@ -917,11 +1115,16 @@
       "required_level": 16,
       "flavor_text": "Basilisk hide that turns a blade.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5,
+        "stamina": 4
       },
       "armor_type": "leather",
-      "armor_value": 75
+      "armor_value": 75,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Kiln-Fired Gauntlets",
@@ -932,10 +1135,15 @@
       "flavor_text": "Hammered out on a hot stone in the canyon.",
       "primary_stats": {
         "strength": 6,
-        "stamina": 6
+        "stamina": 2
       },
       "armor_type": "plate",
-      "armor_value": 125
+      "armor_value": 125,
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Shard of the Glasswaste",
@@ -945,12 +1153,15 @@
       "required_level": 16,
       "flavor_text": "It holds the heat of a fire nobody lit.",
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 5
-      }
+        "spell_power": 6,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Ashfoot's Hauberk",
@@ -960,14 +1171,16 @@
       "required_level": 16,
       "flavor_text": "Durek's old mail, from before he stopped going out.",
       "primary_stats": {
-        "agility": 6,
-        "intellect": 6
+        "agility": 5
       },
       "secondary_stats": {
-        "attack_power": 11
+        "attack_power": 12,
+        "hit_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 120
+      "armor_value": 120,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     }
   ],
   "Cindermaw": [
@@ -979,9 +1192,15 @@
       "required_level": 15,
       "flavor_text": "Still smells of smoke.",
       "primary_stats": {
-        "strength": 5,
-        "agility": 5
-      }
+        "strength": 2
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 4,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Scorchhide Leggings",
@@ -991,11 +1210,16 @@
       "required_level": 15,
       "flavor_text": "Singed, but they hold.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5,
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 72
+      "armor_value": 72,
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Ember-Sworn Wraps",
@@ -1005,14 +1229,15 @@
       "required_level": 15,
       "flavor_text": "Warm whatever the weather.",
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 6
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 5
+        "spell_power": 11
       },
       "armor_type": "cloth",
-      "armor_value": 24
+      "armor_value": 24,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Widow of the Mere": [
@@ -1024,11 +1249,16 @@
       "required_level": 18,
       "flavor_text": "Black lace, soaked through and never dripping.",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 5
       },
       "armor_type": "cloth",
-      "armor_value": 34
+      "armor_value": 34,
+      "secondary_stats": {
+        "spell_power": 14,
+        "haste": 6
+      },
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Mere-Drowned Longbow",
@@ -1039,15 +1269,18 @@
       "flavor_text": "Strung with something that isn't gut.",
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 4,
-        "intellect": 4
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 7
+        "attack_power": 6,
+        "crit_chance_physical": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Mourning Band",
@@ -1057,12 +1290,15 @@
       "required_level": 18,
       "flavor_text": "Inside it says 'until the water's still'.",
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 7
-      }
+        "healing_power": 12
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Pinewalker's Leggings",
@@ -1072,11 +1308,16 @@
       "required_level": 18,
       "flavor_text": "They make no noise at all.",
       "primary_stats": {
-        "agility": 10,
-        "spirit": 10
+        "agility": 6,
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 82
+      "armor_value": 82,
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Stillwater Girdle",
@@ -1086,14 +1327,16 @@
       "required_level": 18,
       "flavor_text": "Rusted, and stronger for it.",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 6
+        "stamina": 7,
+        "strength": 3
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 136
+      "armor_value": 136,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ],
   "Old Hollowbark": [
@@ -1119,11 +1362,16 @@
       "required_level": 17,
       "flavor_text": "Sticky with something that smells like rain.",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "intellect": 3
       },
       "armor_type": "cloth",
-      "armor_value": 27
+      "armor_value": 27,
+      "secondary_stats": {
+        "spell_power": 9,
+        "crit_chance_spell": 5
+      },
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Mosswalker Boots",
@@ -1133,14 +1381,16 @@
       "required_level": 17,
       "flavor_text": "Soft soled, made for dead ground.",
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 8
+        "attack_power": 8,
+        "hit_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 87
+      "armor_value": 87,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     }
   ],
   "Grandfather Mangrove": [
@@ -1153,15 +1403,18 @@
       "flavor_text": "A living branch. It still puts out leaves in spring.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 21
+        "healing_power": 26
       },
       "weapon_damage_min": 24,
       "weapon_damage_max": 32,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Barkweave Jerkin",
@@ -1171,11 +1424,16 @@
       "required_level": 15,
       "flavor_text": "Grown, not stitched.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5,
+        "stamina": 4
       },
       "armor_type": "leather",
-      "armor_value": 72
+      "armor_value": 72,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Shoalwalker Boots",
@@ -1185,11 +1443,16 @@
       "required_level": 15,
       "flavor_text": "They grip wet roots like they were made for it.",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 6
+        "strength": 4,
+        "stamina": 2
       },
       "armor_type": "mail",
-      "armor_value": 79
+      "armor_value": 79,
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Seed of the Old Wood",
@@ -1198,10 +1461,14 @@
       "rarity": "rare",
       "required_level": 15,
       "flavor_text": "It's warm, and it's growing. Slowly.",
-      "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
-      }
+      "primary_stats": {},
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 7,
+        "spell_hit_rating": 5
+      },
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Old Snag-Jaw": [
@@ -1214,12 +1481,18 @@
       "flavor_text": "One of his teeth. He has plenty more.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 8,
-        "agility": 8
+        "strength": 5,
+        "stamina": 3
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Crocscale Bracers",
@@ -1229,14 +1502,15 @@
       "required_level": 14,
       "flavor_text": "Tough enough to turn a bite.",
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "stamina": 8
       },
       "secondary_stats": {
         "defense_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 76
+      "armor_value": 76,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Swamp-Lurker's Cord",
@@ -1246,11 +1520,15 @@
       "required_level": 14,
       "flavor_text": "Smells of the shallows forever.",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 4
       },
       "armor_type": "cloth",
-      "armor_value": 23
+      "armor_value": 23,
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Gnarl the Unburied": [
@@ -1263,12 +1541,18 @@
       "flavor_text": "Pulled out of him. He didn't miss it.",
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 26,
-        "stamina": 26
+        "strength": 16,
+        "stamina": 10
       },
       "weapon_damage_min": 91,
       "weapon_damage_max": 123,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 42
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Unburied Mantle",
@@ -1278,11 +1562,16 @@
       "required_level": 17,
       "flavor_text": "Moss grows on it even in a bag.",
       "primary_stats": {
-        "agility": 9,
-        "spirit": 9
+        "agility": 6,
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 74
+      "armor_value": 74,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rootknot Ring",
@@ -1292,12 +1581,15 @@
       "required_level": 17,
       "flavor_text": "A ring of living root. It tightens when you're hurt.",
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 8
-      }
+        "healing_power": 13
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Amberheart, the Sap-Mother": [
@@ -1309,12 +1601,14 @@
       "required_level": 18,
       "flavor_text": "A drop of amber with a flower in it that hasn't grown anywhere for ten thousand years.",
       "primary_stats": {
-        "intellect": 5
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 13,
-        "crit_chance_spell": 5
-      }
+        "spell_power": 16
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Amber-Sealed Aegis",
@@ -1338,14 +1632,16 @@
       "required_level": 18,
       "flavor_text": "Sticky. Worth it.",
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "stamina": 7
       },
       "secondary_stats": {
-        "spell_power": 10
+        "spell_power": 14,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
-      "armor_value": 45
+      "armor_value": 45,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Amberplate Greaves",
@@ -1355,14 +1651,16 @@
       "required_level": 18,
       "flavor_text": "Plate set in amber, and the amber doesn't crack.",
       "primary_stats": {
-        "strength": 9,
-        "stamina": 11
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 8,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 220
+      "armor_value": 220,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Heartwood Grips",
@@ -1372,14 +1670,16 @@
       "required_level": 18,
       "flavor_text": "Carved from the inside of the tree.",
       "primary_stats": {
-        "agility": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "hit_rating": 5,
-        "crit_chance_physical": 5
+        "attack_power": 10,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 63,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "The Root-Father": [
@@ -1392,15 +1692,17 @@
       "flavor_text": "A staff cut from the root of the oldest tree in the world. It cut back.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 25
+        "intellect": 20
       },
       "secondary_stats": {
-        "spell_power": 34,
-        "crit_chance_spell": 9
+        "spell_power": 47
       },
       "weapon_damage_min": 39,
       "weapon_damage_max": 53,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Root-Father's Reach",
@@ -1411,15 +1713,18 @@
       "flavor_text": "A spear of root as hard as iron and twice as patient.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 17
+        "strength": 18,
+        "stamina": 10
       },
       "secondary_stats": {
-        "attack_power": 34,
-        "hit_rating": 15
+        "attack_power": 44
       },
       "weapon_damage_min": 96,
       "weapon_damage_max": 130,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bark of the First Tree",
@@ -1436,7 +1741,9 @@
         "dodge_rating": 7
       },
       "armor_type": "plate",
-      "armor_value": 295
+      "armor_value": 295,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Crown of Living Wood",
@@ -1446,14 +1753,16 @@
       "required_level": 19,
       "flavor_text": "Small white flowers open on it at dawn.",
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "spirit": 6,
+        "intellect": 6
       },
       "secondary_stats": {
         "healing_power": 16
       },
       "armor_type": "cloth",
-      "armor_value": 40
+      "armor_value": 40,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Treewalker's Hauberk",
@@ -1463,14 +1772,16 @@
       "required_level": 19,
       "flavor_text": "Rings of bark, linked like mail.",
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 14,
+        "hit_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 152
+      "armor_value": 152,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hollow-Stalker Leggings",
@@ -1480,11 +1791,16 @@
       "required_level": 19,
       "flavor_text": "You don't make a sound in them.",
       "primary_stats": {
-        "agility": 11,
-        "stamina": 11
+        "agility": 6,
+        "stamina": 5
       },
       "armor_type": "leather",
-      "armor_value": 95
+      "armor_value": 95,
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "Idol-Keeper Zun'jal": [
@@ -1495,11 +1811,16 @@
       "rarity": "epic",
       "required_level": 34,
       "flavor_text": "A jade eye on a cord of hair. It blinks.",
-      "primary_stats": {},
+      "primary_stats": {
+        "stamina": 8
+      },
       "secondary_stats": {
-        "shadow_spell_power": 23,
-        "arcane_spell_power": 23
-      }
+        "spell_power": 16,
+        "crit_chance_spell": 8
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Zun'jal's Hexing Rod",
@@ -1510,15 +1831,18 @@
       "flavor_text": "Carved from an idol's finger.",
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 14
+        "stamina": 9
       },
       "secondary_stats": {
-        "spell_hit_rating": 5
+        "spell_power": 17,
+        "crit_chance_spell": 9
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Waterlogged Ritual Robes",
@@ -1528,14 +1852,16 @@
       "required_level": 34,
       "flavor_text": "They never dry, and they never rot.",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 7,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 26
+        "healing_power": 32
       },
       "armor_type": "cloth",
-      "armor_value": 67
+      "armor_value": 67,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Idol-Breaker's Pauldrons",
@@ -1545,14 +1871,16 @@
       "required_level": 34,
       "flavor_text": "Hammered from the bronze of a drowned god.",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 14
+        "stamina": 15
       },
       "secondary_stats": {
-        "defense_rating": 7
+        "defense_rating": 11,
+        "dodge_rating": 7
       },
       "armor_type": "plate",
-      "armor_value": 273
+      "armor_value": 273,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Lagoon-Stalker's Boots",
@@ -1562,14 +1890,16 @@
       "required_level": 34,
       "flavor_text": "Silent on wet stone.",
       "primary_stats": {
-        "agility": 8
+        "agility": 5
       },
       "secondary_stats": {
-        "hit_rating": 6,
-        "crit_chance_physical": 6
+        "attack_power": 16,
+        "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 93
+      "armor_value": 93,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Mother Mire": [
@@ -1582,12 +1912,18 @@
       "flavor_text": "Big enough for her. They'll do for you.",
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 14,
-        "agility": 14
+        "strength": 7
       },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Silverback Mantle",
@@ -1597,12 +1933,16 @@
       "required_level": 33,
       "flavor_text": "Grey fur over hard hide.",
       "primary_stats": {
-        "strength": 11,
-        "agility": 11,
-        "stamina": 11
+        "strength": 9,
+        "stamina": 5
       },
       "armor_type": "mail",
-      "armor_value": 177
+      "armor_value": 177,
+      "secondary_stats": {
+        "attack_power": 24
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Mudslick Gloves",
@@ -1612,11 +1952,16 @@
       "required_level": 33,
       "flavor_text": "You'll never drop anything again.",
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 7,
+        "stamina": 7
       },
       "armor_type": "cloth",
-      "armor_value": 45
+      "armor_value": 45,
+      "secondary_stats": {
+        "spell_power": 15
+      },
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Last Caravan Master": [
@@ -1629,12 +1974,15 @@
       "flavor_text": "Every debt ever owed this caravan, in a hand that never shook.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 18
-      }
+        "spell_power": 29,
+        "spell_hit_rating": 12
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Caravan-Breaker",
@@ -1645,15 +1993,18 @@
       "flavor_text": "A wagon axle, sharpened. He wasn't picky.",
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 35
+        "strength": 26
       },
       "secondary_stats": {
-        "hit_rating": 27,
-        "crit_chance_physical": 27
+        "attack_power": 69,
+        "hit_rating": 26
       },
       "weapon_damage_min": 160,
       "weapon_damage_max": 217,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Dune-Buried Breastplate",
@@ -1663,14 +2014,16 @@
       "required_level": 45,
       "flavor_text": "Sand pours out of it for a week.",
       "primary_stats": {
-        "stamina": 23
+        "stamina": 22
       },
       "secondary_stats": {
         "defense_rating": 15,
-        "dodge_rating": 10
+        "dodge_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 409
+      "armor_value": 409,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Teamster's Duster",
@@ -1680,14 +2033,16 @@
       "required_level": 45,
       "flavor_text": "Sun-faded, sand-scoured, still waterproof.",
       "primary_stats": {
-        "agility": 14,
-        "intellect": 14
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 25
+        "attack_power": 26,
+        "crit_chance_physical": 11
       },
       "armor_type": "mail",
-      "armor_value": 273
+      "armor_value": 273,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Silk of the Lost Market",
@@ -1697,14 +2052,16 @@
       "required_level": 45,
       "flavor_text": "The finest thing the caravan carried.",
       "primary_stats": {
-        "intellect": 12
+        "intellect": 13,
+        "stamina": 13
       },
       "secondary_stats": {
-        "spell_power": 31,
-        "crit_chance_spell": 8
+        "spell_power": 28
       },
       "armor_type": "cloth",
-      "armor_value": 85
+      "armor_value": 85,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Old Stinger": [
@@ -1717,15 +2074,18 @@
       "flavor_text": "Still wet at the tip. Don't lick it.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 12
+        "agility": 9
       },
       "secondary_stats": {
-        "hit_rating": 9,
-        "crit_chance_physical": 9
+        "attack_power": 23,
+        "hit_rating": 9
       },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Chitin Pauldrons",
@@ -1735,13 +2095,16 @@
       "required_level": 44,
       "flavor_text": "Plates off the oldest scorpid in the desert.",
       "primary_stats": {
-        "stamina": 27
+        "stamina": 18,
+        "strength": 8
       },
       "secondary_stats": {
-        "parry_rating": 7
+        "defense_rating": 14
       },
       "armor_type": "plate",
-      "armor_value": 339
+      "armor_value": 339,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sand-Shed Wraps",
@@ -1751,11 +2114,15 @@
       "required_level": 44,
       "flavor_text": "Light as a moult.",
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 10
       },
       "armor_type": "cloth",
-      "armor_value": 57
+      "armor_value": 57,
+      "secondary_stats": {
+        "spell_power": 24
+      },
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Thorn-Mother's Echo": [
@@ -1768,15 +2135,18 @@
       "flavor_text": "A thorn staff that still flowers when it's angry.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 26
+        "healing_power": 32
       },
       "weapon_damage_min": 28,
       "weapon_damage_max": 38,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Kraal-Queen's Mantle",
@@ -1786,11 +2156,16 @@
       "required_level": 20,
       "flavor_text": "Quills, every one of them sharp.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5,
+        "stamina": 4
       },
       "armor_type": "leather",
-      "armor_value": 74
+      "armor_value": 74,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Sinkhole Greaves",
@@ -1800,14 +2175,16 @@
       "required_level": 20,
       "flavor_text": "Stained red by the pit.",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 11
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 8,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Echo of the Kraal",
@@ -1817,12 +2194,15 @@
       "required_level": 20,
       "flavor_text": "You can hear the drums in it.",
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 6
-      }
+        "spell_power": 8,
+        "spell_hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Gutripper": [
@@ -1835,12 +2215,18 @@
       "flavor_text": "Still sharp. Still warm.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 9,
-        "agility": 9
+        "strength": 6,
+        "stamina": 3
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Boarhide Hauberk",
@@ -1850,14 +2236,16 @@
       "required_level": 19,
       "flavor_text": "Bristles on the outside, for the look of it.",
       "primary_stats": {
-        "agility": 7,
-        "intellect": 7
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 12
+        "attack_power": 12,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
-      "armor_value": 136
+      "armor_value": 136,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Pit-Fighter's Wraps",
@@ -1867,11 +2255,16 @@
       "required_level": 19,
       "flavor_text": "They've seen a lot of fights.",
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "intellect": 6
       },
       "armor_type": "cloth",
-      "armor_value": 29
+      "armor_value": 29,
+      "secondary_stats": {
+        "spell_power": 11,
+        "haste": 7
+      },
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Unlit Priestess": [
@@ -1884,15 +2277,18 @@
       "flavor_text": "A sentinel's glaive that has never once caught the moonlight.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 34
+        "agility": 13
       },
       "secondary_stats": {
-        "hit_rating": 7,
-        "crit_chance_physical": 7
+        "attack_power": 36,
+        "hit_rating": 13
       },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Robes of the Unlit Temple",
@@ -1902,14 +2298,16 @@
       "required_level": 27,
       "flavor_text": "Silver thread gone black.",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 8,
+        "intellect": 8
       },
       "secondary_stats": {
         "healing_power": 21
       },
       "armor_type": "cloth",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Vigil-Keeper's Helm",
@@ -1919,14 +2317,16 @@
       "required_level": 27,
       "flavor_text": "The eyes are blindfolded on the inside.",
       "primary_stats": {
-        "stamina": 13
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "defense_rating": 8,
-        "dodge_rating": 6
+        "defense_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 226
+      "armor_value": 226,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Shard of a Dead Moon",
@@ -1936,9 +2336,15 @@
       "required_level": 27,
       "flavor_text": "Cold enough to frost the skin.",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
-      }
+        "intellect": 4
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 11,
+        "spell_hit_rating": 5
+      },
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Old Gnarlhorn": [
@@ -1951,12 +2357,18 @@
       "flavor_text": "Hooked, cruel and heavy.",
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 25,
-        "stamina": 25
+        "strength": 15,
+        "stamina": 9
       },
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Satyr-Hide Boots",
@@ -1966,11 +2378,16 @@
       "required_level": 26,
       "flavor_text": "Cloven, if you look closely.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5,
+        "stamina": 4
       },
       "armor_type": "leather",
-      "armor_value": 74
+      "armor_value": 74,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Thornhex Band",
@@ -1980,12 +2397,15 @@
       "required_level": 26,
       "flavor_text": "It pricks when you lie.",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 7
+        "intellect": 3
       },
       "secondary_stats": {
+        "spell_power": 12,
         "spell_hit_rating": 5
-      }
+      },
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Calling Stone": [
@@ -1997,12 +2417,15 @@
       "required_level": 37,
       "flavor_text": "It hums before every storm.",
       "primary_stats": {
-        "intellect": 8
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 21,
-        "crit_chance_spell": 6
-      }
+        "spell_power": 17,
+        "crit_chance_spell": 8
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Stormcaller's Mace",
@@ -2013,15 +2436,18 @@
       "flavor_text": "Lightning-scarred, and lighter than it should be.",
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 13,
-        "stamina": 13
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 23,
+        "spell_hit_rating": 9
       },
       "weapon_damage_min": 79,
       "weapon_damage_max": 107,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Crag-Rider's Hauberk",
@@ -2031,14 +2457,16 @@
       "required_level": 37,
       "flavor_text": "Rings of iron, every one fused by a strike.",
       "primary_stats": {
-        "agility": 12,
-        "intellect": 12
+        "agility": 10,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 21
+        "attack_power": 27
       },
       "armor_type": "mail",
-      "armor_value": 231
+      "armor_value": 231,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Standing-Stone Pauldrons",
@@ -2048,13 +2476,16 @@
       "required_level": 37,
       "flavor_text": "Cut from a stone that fell over.",
       "primary_stats": {
-        "stamina": 24
+        "stamina": 16,
+        "strength": 7
       },
       "secondary_stats": {
-        "parry_rating": 6
+        "defense_rating": 14
       },
       "armor_type": "plate",
-      "armor_value": 293
+      "armor_value": 293,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thunderwool Leggings",
@@ -2064,11 +2495,16 @@
       "required_level": 37,
       "flavor_text": "They crackle when you walk.",
       "primary_stats": {
-        "agility": 17,
-        "spirit": 17
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 144
+      "armor_value": 144,
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 6
+      },
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ],
   "Skyrender": [
@@ -2081,15 +2517,18 @@
       "flavor_text": "Hooked and wicked.",
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 13
+        "agility": 8
       },
       "secondary_stats": {
-        "hit_rating": 7,
-        "crit_chance_physical": 7
+        "attack_power": 20,
+        "hit_rating": 8
       },
       "weapon_damage_min": 77,
       "weapon_damage_max": 104,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Harpy-Feather Mantle",
@@ -2099,11 +2538,16 @@
       "required_level": 36,
       "flavor_text": "Light as wind.",
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 5
       },
       "armor_type": "cloth",
-      "armor_value": 59
+      "armor_value": 59,
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 8
+      },
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Gale-Walker Boots",
@@ -2113,11 +2557,16 @@
       "required_level": 36,
       "flavor_text": "You never lose your footing in them.",
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 97
+      "armor_value": 97,
+      "secondary_stats": {
+        "attack_power": 19
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "Old Bramley": [
@@ -2239,14 +2688,16 @@
       "required_level": 33,
       "flavor_text": "It draws a little blood, every day, to stay alive.",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 28
+        "healing_power": 33
       },
       "armor_type": "cloth",
-      "armor_value": 71
+      "armor_value": 71,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Heartroot Spear",
@@ -2257,15 +2708,18 @@
       "flavor_text": "Cut from the root the warren grew round.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 39
+        "strength": 15
       },
       "secondary_stats": {
-        "attack_power": 19,
-        "hit_rating": 8
+        "attack_power": 41,
+        "crit_chance_physical": 15
       },
       "weapon_damage_min": 98,
       "weapon_damage_max": 133,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bristleback Hauberk",
@@ -2275,14 +2729,16 @@
       "required_level": 33,
       "flavor_text": "Quills on the shoulders, iron underneath.",
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 20,
+        "hit_rating": 9
       },
       "armor_type": "mail",
-      "armor_value": 210
+      "armor_value": 210,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Thornweave Leggings",
@@ -2292,14 +2748,16 @@
       "required_level": 33,
       "flavor_text": "Bramble fibres, woven tight.",
       "primary_stats": {
-        "agility": 12
+        "agility": 8
       },
       "secondary_stats": {
-        "hit_rating": 9,
-        "crit_chance_physical": 9
+        "attack_power": 23,
+        "crit_chance_physical": 8
       },
       "armor_type": "leather",
-      "armor_value": 131
+      "armor_value": 131,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Warren-Warden Gauntlets",
@@ -2309,14 +2767,16 @@
       "required_level": 33,
       "flavor_text": "Spiked at the knuckles.",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 10
+        "stamina": 11
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 8,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 218
+      "armor_value": 218,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "The Erased": [
@@ -2327,11 +2787,16 @@
       "rarity": "epic",
       "required_level": 43,
       "flavor_text": "Whoever wore it is gone. So is their name.",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 12,
+        "stamina": 12
+      },
       "secondary_stats": {
-        "shadow_spell_power": 30,
-        "arcane_spell_power": 30
-      }
+        "spell_power": 23
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Blank-Page Wraps",
@@ -2341,14 +2806,16 @@
       "required_level": 43,
       "flavor_text": "Nothing written on them. Yet.",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 6
+        "spell_power": 21,
+        "spell_hit_rating": 9
       },
       "armor_type": "cloth",
-      "armor_value": 60
+      "armor_value": 60,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Forgotten Greaves",
@@ -2358,14 +2825,16 @@
       "required_level": 43,
       "flavor_text": "You'll forget you're wearing them.",
       "primary_stats": {
-        "stamina": 24
+        "stamina": 23,
+        "strength": 10
       },
       "secondary_stats": {
-        "defense_rating": 15,
-        "dodge_rating": 10
+        "defense_rating": 18
       },
       "armor_type": "plate",
-      "armor_value": 417
+      "armor_value": 417,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ],
   "The Last Editor": [
@@ -2378,12 +2847,15 @@
       "flavor_text": "Every mark it makes is final.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 19
-      }
+        "spell_power": 37,
+        "haste": 11
+      },
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Editor's Cutting Blade",
@@ -2394,15 +2866,18 @@
       "flavor_text": "For cutting what doesn't belong.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 17
+        "agility": 11
       },
       "secondary_stats": {
-        "hit_rating": 12,
-        "crit_chance_physical": 12
+        "attack_power": 31,
+        "crit_chance_physical": 11
       },
       "weapon_damage_min": 123,
       "weapon_damage_max": 166,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Vellum Robes",
@@ -2412,14 +2887,16 @@
       "required_level": 44,
       "flavor_text": "Scraped clean and written over, more than once.",
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "spirit": 13,
+        "intellect": 13
       },
       "secondary_stats": {
         "healing_power": 34
       },
       "armor_type": "cloth",
-      "armor_value": 88
+      "armor_value": 88,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Margin-Guard Pauldrons",
@@ -2429,14 +2906,16 @@
       "required_level": 44,
       "flavor_text": "Ruled lines, hammered into steel.",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 18
+        "stamina": 20
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "defense_rating": 13,
+        "dodge_rating": 9
       },
       "armor_type": "plate",
-      "armor_value": 359
+      "armor_value": 359,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Scribe-Stalker's Jerkin",
@@ -2446,11 +2925,16 @@
       "required_level": 44,
       "flavor_text": "Soft as old paper.",
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 11,
+        "stamina": 10
       },
       "armor_type": "leather",
-      "armor_value": 177
+      "armor_value": 177,
+      "secondary_stats": {
+        "attack_power": 34
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "The Keeper of the First Page": [
@@ -2462,12 +2946,15 @@
       "required_level": 45,
       "flavor_text": "The oldest thing anyone has ever written, on a chain.",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 12,
+        "stamina": 12
       },
       "secondary_stats": {
-        "spell_power": 26,
-        "mp5": 3
-      }
+        "spell_power": 25
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Keeper's Lexicon Staff",
@@ -2478,15 +2965,17 @@
       "flavor_text": "Every word it knows is a spell.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 47
+        "intellect": 39
       },
       "secondary_stats": {
-        "spell_power": 64,
-        "crit_chance_spell": 17
+        "spell_power": 88
       },
       "weapon_damage_min": 68,
       "weapon_damage_max": 93,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Bindings of the Vault",
@@ -2496,13 +2985,16 @@
       "required_level": 45,
       "flavor_text": "Iron bands that held the oldest books shut.",
       "primary_stats": {
-        "stamina": 43
+        "stamina": 29
       },
       "secondary_stats": {
-        "parry_rating": 13
+        "defense_rating": 20,
+        "dodge_rating": 14
       },
       "armor_type": "plate",
-      "armor_value": 560
+      "armor_value": 560,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Ink-Black Hauberk",
@@ -2512,14 +3004,16 @@
       "required_level": 45,
       "flavor_text": "Dyed in the vault's own ink.",
       "primary_stats": {
-        "agility": 15,
-        "intellect": 15
+        "agility": 11,
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 26
+        "attack_power": 35
       },
       "armor_type": "mail",
-      "armor_value": 288
+      "armor_value": 288,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Archivist's Hood",
@@ -2529,14 +3023,16 @@
       "required_level": 45,
       "flavor_text": "It whispers the catalogue.",
       "primary_stats": {
-        "stamina": 13,
-        "intellect": 13
+        "intellect": 8,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 22
+        "healing_power": 34
       },
       "armor_type": "leather",
-      "armor_value": 152
+      "armor_value": 152,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "First-Edition Leggings",
@@ -2546,11 +3042,16 @@
       "required_level": 45,
       "flavor_text": "Rare. Very rare.",
       "primary_stats": {
-        "intellect": 22,
-        "spirit": 22
+        "intellect": 9
       },
       "armor_type": "cloth",
-      "armor_value": 90
+      "armor_value": 90,
+      "secondary_stats": {
+        "spell_power": 31,
+        "spell_hit_rating": 13
+      },
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Old Thunder, the Herd Bull": [
@@ -2562,14 +3063,16 @@
       "required_level": 31,
       "flavor_text": "Bison wool and horn, braided by someone who loved him.",
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 26
       },
       "armor_type": "mail",
-      "armor_value": 218
+      "armor_value": 218,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Hide of the Herd Bull",
@@ -2583,10 +3086,12 @@
       },
       "secondary_stats": {
         "defense_rating": 11,
-        "dodge_rating": 7
+        "dodge_rating": 8
       },
       "armor_type": "leather",
-      "armor_value": 124
+      "armor_value": 124,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Thunderhoof Greaves",
@@ -2596,14 +3101,16 @@
       "required_level": 31,
       "flavor_text": "The ground used to shake when he walked. Now it's you.",
       "primary_stats": {
-        "strength": 13,
-        "stamina": 16
+        "stamina": 17
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
-      "armor_value": 299
+      "armor_value": 299,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stampede Splitter",
@@ -2614,12 +3121,18 @@
       "flavor_text": "Heavy enough to turn a herd.",
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 29,
-        "agility": 29
+        "strength": 15
       },
       "weapon_damage_min": 94,
       "weapon_damage_max": 127,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Herd-Bell on a Thong",
@@ -2629,12 +3142,15 @@
       "required_level": 31,
       "flavor_text": "A cowbell, and somebody tied it round his neck once.",
       "primary_stats": {
-        "stamina": 7,
-        "intellect": 7
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 11
-      }
+        "healing_power": 15
+      },
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Clockwork": [
@@ -2647,15 +3163,18 @@
       "flavor_text": "Hot at one end, always. Nobody knows which end it'll be.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 33
+        "intellect": 24,
+        "stamina": 24
       },
       "secondary_stats": {
-        "spell_power": 44,
-        "crit_chance_spell": 12
+        "spell_power": 48
       },
       "weapon_damage_min": 49,
       "weapon_damage_max": 67,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Scalding Mantle",
@@ -2665,14 +3184,15 @@
       "required_level": 31,
       "flavor_text": "The steam never quite leaves the cloth.",
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 19
       },
       "armor_type": "cloth",
-      "armor_value": 52
+      "armor_value": 52,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Sinter-Crusted Bulwark",
@@ -2696,11 +3216,16 @@
       "required_level": 31,
       "flavor_text": "Sealed at the cuff. You can put your hands in a spring.",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 7
       },
       "armor_type": "mail",
-      "armor_value": 138
+      "armor_value": 138,
+      "secondary_stats": {
+        "nature_spell_power": 20,
+        "haste": 7
+      },
+      "identity": "storm",
+      "stat_template": "int_caster"
     },
     {
       "name": "Boilwalker Boots",
@@ -2710,11 +3235,16 @@
       "required_level": 31,
       "flavor_text": "Soled for walking on the crust where it's thinnest.",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 10
+        "agility": 6,
+        "stamina": 5
       },
       "armor_type": "leather",
-      "armor_value": 86
+      "armor_value": 86,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Every-Hour Band",
@@ -2724,9 +3254,15 @@
       "required_level": 31,
       "flavor_text": "It warms on the hour and cools on the half.",
       "primary_stats": {
-        "agility": 9,
-        "spirit": 9
-      }
+        "agility": 6,
+        "stamina": 3
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     }
   ],
   "The Thousand-Leg": [
@@ -2741,11 +3277,13 @@
         "stamina": 22
       },
       "secondary_stats": {
-        "defense_rating": 15,
+        "defense_rating": 16,
         "dodge_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 428
+      "armor_value": 428,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Segment-Plated Leggings",
@@ -2755,11 +3293,16 @@
       "required_level": 32,
       "flavor_text": "It flexes in a way leather shouldn't.",
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "agility": 9,
+        "stamina": 7
       },
       "armor_type": "leather",
-      "armor_value": 137
+      "armor_value": 137,
+      "secondary_stats": {
+        "attack_power": 28
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Mandible Glaive",
@@ -2770,15 +3313,18 @@
       "flavor_text": "One jaw, set on a haft. The other one's still out there.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 43
+        "agility": 16
       },
       "secondary_stats": {
-        "hit_rating": 8,
-        "crit_chance_physical": 8
+        "attack_power": 44,
+        "crit_chance_physical": 16
       },
       "weapon_damage_min": 102,
       "weapon_damage_max": 138,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Chitin Ward",
@@ -2802,12 +3348,15 @@
       "required_level": 32,
       "flavor_text": "Pressed out of the seam it was guarding.",
       "primary_stats": {
-        "stamina": 7,
-        "intellect": 7
+        "intellect": 4,
+        "spirit": 3
       },
       "secondary_stats": {
-        "healing_power": 12
-      }
+        "healing_power": 19
+      },
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Gulpmaw": [
@@ -2819,11 +3368,16 @@
       "required_level": 32,
       "flavor_text": "Thick as a door and never quite dry.",
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 11,
+        "stamina": 10
       },
       "armor_type": "leather",
-      "armor_value": 178
+      "armor_value": 178,
+      "secondary_stats": {
+        "attack_power": 34
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Black-Water Scale Coif",
@@ -2833,11 +3387,16 @@
       "required_level": 32,
       "flavor_text": "Every scale is the size of a palm.",
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 8
       },
       "armor_type": "mail",
-      "armor_value": 186
+      "armor_value": 186,
+      "secondary_stats": {
+        "spell_power": 23,
+        "crit_chance_spell": 5
+      },
+      "identity": "mail_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Tooth of the First Jaw",
@@ -2848,12 +3407,18 @@
       "flavor_text": "A tooth as long as your forearm, set in a grip.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 15,
-        "agility": 15
+        "strength": 7
       },
       "weapon_damage_min": 76,
       "weapon_damage_max": 102,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bog-Iron Girdle",
@@ -2863,14 +3428,16 @@
       "required_level": 32,
       "flavor_text": "Fished out of its stomach, with a buckle still on.",
       "primary_stats": {
-        "stamina": 11
+        "stamina": 11,
+        "strength": 5
       },
       "secondary_stats": {
-        "defense_rating": 8,
-        "dodge_rating": 6
+        "defense_rating": 10
       },
       "armor_type": "plate",
-      "armor_value": 229
+      "armor_value": 229,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "The Drowned Hymnal",
@@ -2881,12 +3448,15 @@
       "flavor_text": "The pages fused together under the water. It still glows a little.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 6,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 20
-      }
+        "healing_power": 25
+      },
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Green Before": [
@@ -2899,15 +3469,18 @@
       "flavor_text": "A staff grown, not cut. It puts out a new frond in the spring.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 27,
-        "spirit": 27
+        "intellect": 17,
+        "spirit": 14
       },
       "secondary_stats": {
-        "healing_power": 52
+        "healing_power": 75
       },
       "weapon_damage_min": 54,
       "weapon_damage_max": 73,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Fern-Crown of the First Forest",
@@ -2917,11 +3490,16 @@
       "required_level": 32,
       "flavor_text": "Older than every tree you've ever seen.",
       "primary_stats": {
-        "agility": 18,
-        "spirit": 18
+        "agility": 11,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 150
+      "armor_value": 150,
+      "secondary_stats": {
+        "attack_power": 29
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Spore-Cloud Robes",
@@ -2934,11 +3512,13 @@
         "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 25,
-        "crit_chance_spell": 7
+        "spell_power": 31,
+        "haste": 9
       },
       "armor_type": "cloth",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Before-Bark Hauberk",
@@ -2948,14 +3528,16 @@
       "required_level": 32,
       "flavor_text": "Scales of bark from a tree that was never a tree.",
       "primary_stats": {
-        "agility": 12,
-        "intellect": 12
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 24,
+        "hit_rating": 9
       },
       "armor_type": "mail",
-      "armor_value": 220
+      "armor_value": 220,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Scale-Tree Longbow",
@@ -2966,15 +3548,18 @@
       "flavor_text": "The grain runs in diamonds.",
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 7
+        "agility": 6
       },
       "secondary_stats": {
         "attack_power": 14,
-        "hit_rating": 6
+        "crit_chance_physical": 6
       },
       "weapon_damage_min": 64,
       "weapon_damage_max": 87,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Greaves of Deep Time",
@@ -2984,14 +3569,16 @@
       "required_level": 32,
       "flavor_text": "Heavy. Heavier than plate should be. Older.",
       "primary_stats": {
-        "strength": 14,
-        "stamina": 17
+        "stamina": 18
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "defense_rating": 13,
+        "dodge_rating": 9
       },
       "armor_type": "plate",
-      "armor_value": 330
+      "armor_value": 330,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "The Lamplighter": [
@@ -3603,9 +4190,15 @@
       "required_level": 45,
       "flavor_text": "Every toad in the Raincatch wants it, and none of them can say why.",
       "primary_stats": {
-        "strength": 13,
-        "agility": 13
-      }
+        "strength": 7
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Lilypad Slippers",
@@ -3615,11 +4208,16 @@
       "required_level": 45,
       "flavor_text": "You can stand on a lily in them, if it's a big lily.",
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7,
+        "stamina": 6
       },
       "armor_type": "leather",
-      "armor_value": 118
+      "armor_value": 118,
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Toadskin Hauberk",
@@ -3629,14 +4227,16 @@
       "required_level": 45,
       "flavor_text": "Warty, waterproof, and it smells of the pool.",
       "primary_stats": {
-        "agility": 14,
-        "intellect": 14
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 25
+        "attack_power": 27,
+        "hit_rating": 11
       },
       "armor_type": "mail",
-      "armor_value": 273
+      "armor_value": 273,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Pondweed Wraps",
@@ -3646,11 +4246,16 @@
       "required_level": 45,
       "flavor_text": "Green and soft and always a little damp.",
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "stamina": 8
       },
       "armor_type": "cloth",
-      "armor_value": 59
+      "armor_value": 59,
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 8
+      },
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Belly-Flop Greaves",
@@ -3660,14 +4265,16 @@
       "required_level": 45,
       "flavor_text": "Dented in a shape you'd rather not think about.",
       "primary_stats": {
-        "strength": 17,
-        "stamina": 21
+        "stamina": 23,
+        "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 11
+        "defense_rating": 18
       },
       "armor_type": "plate",
-      "armor_value": 409
+      "armor_value": 409,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ],
   "The Drowned Rain-Priest": [
@@ -3680,15 +4287,18 @@
       "flavor_text": "They asked for rain. It never stopped.",
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "intellect": 10,
+        "spirit": 8
       },
       "secondary_stats": {
-        "healing_power": 36
+        "healing_power": 43
       },
       "weapon_damage_min": 118,
       "weapon_damage_max": 160,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Drowned Shrine Vestments",
@@ -3701,11 +4311,13 @@
         "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 31,
-        "crit_chance_spell": 8
+        "spell_power": 37,
+        "haste": 10
       },
       "armor_type": "cloth",
-      "armor_value": 85
+      "armor_value": 85,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Moss-Grown Pauldrons",
@@ -3715,14 +4327,16 @@
       "required_level": 45,
       "flavor_text": "The moss is still alive, and it likes you.",
       "primary_stats": {
-        "stamina": 16
+        "stamina": 18
       },
       "secondary_stats": {
-        "defense_rating": 13,
-        "dodge_rating": 9
+        "defense_rating": 11,
+        "dodge_rating": 8
       },
       "armor_type": "plate",
-      "armor_value": 346
+      "armor_value": 346,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Rainspeaker's Hood",
@@ -3732,14 +4346,16 @@
       "required_level": 45,
       "flavor_text": "You can hear the rain coming an hour before it does.",
       "primary_stats": {
-        "stamina": 12,
-        "intellect": 12
+        "intellect": 7,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 21
+        "healing_power": 33
       },
       "armor_type": "leather",
-      "armor_value": 144
+      "armor_value": 144,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Raincatch Ring",
@@ -3749,12 +4365,15 @@
       "required_level": 45,
       "flavor_text": "A drop of the pool, held in a band of bark.",
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 11
-      }
+        "spell_power": 15,
+        "crit_chance_spell": 8
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ],
   "Boiuna": [
@@ -3780,14 +4399,16 @@
       "required_level": 47,
       "flavor_text": "The river rises every year. These have never once been dry.",
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "spirit": 13,
+        "intellect": 13
       },
       "secondary_stats": {
         "healing_power": 36
       },
       "armor_type": "cloth",
-      "armor_value": 93
+      "armor_value": 93,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Igapo Wader's Leggings",
@@ -3797,11 +4418,16 @@
       "required_level": 47,
       "flavor_text": "Made for the flooded forest, where the river walks through the trees.",
       "primary_stats": {
-        "agility": 22,
-        "stamina": 22
+        "agility": 12,
+        "stamina": 10
       },
       "armor_type": "leather",
-      "armor_value": 187
+      "armor_value": 187,
+      "secondary_stats": {
+        "attack_power": 36
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Coil-Crushed Girdle",
@@ -3811,14 +4437,16 @@
       "required_level": 47,
       "flavor_text": "Bent in a shape nothing should have survived.",
       "primary_stats": {
-        "strength": 13,
-        "stamina": 16
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "defense_rating": 8
+        "defense_rating": 14
       },
       "armor_type": "plate",
-      "armor_value": 310
+      "armor_value": 310,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "River-Mother's Eye",
@@ -3828,12 +4456,14 @@
       "required_level": 47,
       "flavor_text": "It still watches the water.",
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 12
-      }
+        "spell_power": 24
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Old Jaguar": [
@@ -3845,14 +4475,16 @@
       "required_level": 47,
       "flavor_text": "Gold with black rosettes, every one a little different.",
       "primary_stats": {
-        "agility": 18
+        "agility": 12
       },
       "secondary_stats": {
-        "hit_rating": 13,
-        "crit_chance_physical": 13
+        "attack_power": 34,
+        "hit_rating": 12
       },
       "armor_type": "leather",
-      "armor_value": 204
+      "armor_value": 204,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Emergent Hunter's Hauberk",
@@ -3862,14 +4494,16 @@
       "required_level": 47,
       "flavor_text": "Made for the top of the tallest tree, where nothing hunts you.",
       "primary_stats": {
-        "agility": 16,
-        "intellect": 16
+        "agility": 12,
+        "intellect": 11
       },
       "secondary_stats": {
-        "attack_power": 27
+        "attack_power": 37
       },
       "armor_type": "mail",
-      "armor_value": 299
+      "armor_value": 299,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Claw of the Old Jaguar",
@@ -3880,12 +4514,18 @@
       "flavor_text": "It's killed a caiman with one blow. It'll kill whatever you point it at.",
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 20,
-        "agility": 20
+        "strength": 13,
+        "stamina": 7
       },
       "weapon_damage_min": 99,
       "weapon_damage_max": 135,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 32
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kapok-Silk Wraps",
@@ -3895,14 +4535,16 @@
       "required_level": 47,
       "flavor_text": "Spun from the fluff in the kapok's pods, soft as a cloud.",
       "primary_stats": {
-        "stamina": 11,
-        "intellect": 11
+        "spirit": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 19
+        "healing_power": 24
       },
       "armor_type": "cloth",
-      "armor_value": 64
+      "armor_value": 64,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Ring of the Long Afternoon Rain",
@@ -3912,9 +4554,15 @@
       "required_level": 47,
       "flavor_text": "It's always raining a little inside it.",
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
-      }
+        "strength": 9,
+        "stamina": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "The Thunder-Mother": [
@@ -3926,9 +4574,15 @@
       "required_level": 50,
       "flavor_text": "One flight feather as long as your arm. It crackles in dry weather.",
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
-      }
+        "agility": 9,
+        "stamina": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Clutch-Guard Hauberk",
@@ -3938,14 +4592,16 @@
       "required_level": 50,
       "flavor_text": "Riveted over where the eggs sat, and it's still warm.",
       "primary_stats": {
-        "strength": 19,
-        "stamina": 23
+        "stamina": 25
       },
       "secondary_stats": {
-        "defense_rating": 12
+        "defense_rating": 16,
+        "dodge_rating": 12
       },
       "armor_type": "plate",
-      "armor_value": 448
+      "armor_value": 448,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stormwing Leggings",
@@ -3955,14 +4611,16 @@
       "required_level": 50,
       "flavor_text": "Grey and blue, the colours of the cloud she dived out of.",
       "primary_stats": {
-        "agility": 16,
-        "intellect": 16
+        "agility": 12,
+        "intellect": 11
       },
       "secondary_stats": {
-        "attack_power": 27
+        "attack_power": 37
       },
       "armor_type": "mail",
-      "armor_value": 299
+      "armor_value": 299,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Static-Charged Talon",
@@ -3973,12 +4631,18 @@
       "flavor_text": "Your hair stands up when you hold it.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 24,
-        "agility": 24
+        "strength": 12
       },
       "weapon_damage_min": 129,
       "weapon_damage_max": 174,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 32,
+        "crit_chance_physical": 12
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Eggshell Bracelets",
@@ -3988,11 +4652,15 @@
       "required_level": 50,
       "flavor_text": "Thin as paper and stronger than they look.",
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "intellect": 12
       },
       "armor_type": "cloth",
-      "armor_value": 64
+      "armor_value": 64,
+      "secondary_stats": {
+        "spell_power": 27
+      },
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Last Stormcaller": [
@@ -4005,15 +4673,18 @@
       "flavor_text": "Carved with a song in a notation nobody up here can read.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 49
+        "intellect": 21
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "crit_chance_spell": 18
+        "spell_power": 77,
+        "spell_hit_rating": 31
       },
       "weapon_damage_min": 71,
       "weapon_damage_max": 96,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Stormcaller's Mantle",
@@ -4023,14 +4694,16 @@
       "required_level": 50,
       "flavor_text": "Feathers sewn over feathers, every one a different storm.",
       "primary_stats": {
-        "intellect": 16,
-        "stamina": 16
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 17
+        "spell_power": 27,
+        "spell_hit_rating": 11
       },
       "armor_type": "cloth",
-      "armor_value": 79
+      "armor_value": 79,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Thunderhead Helm",
@@ -4040,14 +4713,16 @@
       "required_level": 50,
       "flavor_text": "The rain runs off it and the lightning goes round.",
       "primary_stats": {
-        "stamina": 21
+        "stamina": 20,
+        "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 14,
-        "dodge_rating": 9
+        "defense_rating": 16
       },
       "armor_type": "plate",
-      "armor_value": 379
+      "armor_value": 379,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Song-Worn Jerkin",
@@ -4057,14 +4732,16 @@
       "required_level": 50,
       "flavor_text": "It hums under your breath when you're nervous.",
       "primary_stats": {
-        "agility": 16
+        "agility": 12
       },
       "secondary_stats": {
-        "hit_rating": 13,
-        "crit_chance_physical": 13
+        "attack_power": 31,
+        "crit_chance_physical": 12
       },
       "armor_type": "leather",
-      "armor_value": 187
+      "armor_value": 187,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Ring of the Unmoving Storm",
@@ -4074,12 +4751,15 @@
       "required_level": 50,
       "flavor_text": "There's a tiny cloud inside the stone, and it hasn't moved either.",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 8,
+        "intellect": 8
       },
       "secondary_stats": {
         "healing_power": 22
-      }
+      },
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "The Orrery-Keeper": [
@@ -4750,11 +5430,16 @@
       "required_level": 13,
       "flavor_text": "Gold silk gone hard as wire. It doesn't fray.",
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "intellect": 4,
+        "stamina": 4
       },
       "armor_type": "cloth",
-      "armor_value": 22
+      "armor_value": 22,
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Sap-Webbed Jerkin",
@@ -4764,11 +5449,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 4,
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 65
+      "armor_value": 65,
+      "secondary_stats": {
+        "attack_power": 14
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Amberglass Coif",
@@ -4778,14 +5468,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 8
+        "attack_power": 7,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
-      "armor_value": 88
+      "armor_value": 88,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Web-Cutter's Gauntlets",
@@ -4795,14 +5487,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "stamina": 6,
+        "strength": 3
       },
       "secondary_stats": {
         "defense_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 109
+      "armor_value": 109,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Fang of the Golden Spinner",
@@ -4813,12 +5507,18 @@
       "flavor_text": "Still sticky at the tip.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 7,
-        "agility": 7
+        "strength": 4,
+        "stamina": 2
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "The First Thing Caught": [
@@ -4829,13 +5529,13 @@
       "rarity": "rare",
       "required_level": 13,
       "flavor_text": "There's a seed inside it older than the Aetherians.",
-      "primary_stats": {
-        "intellect": 4,
-        "stamina": 5
-      },
+      "primary_stats": {},
       "secondary_stats": {
-        "spell_power": 4
-      }
+        "spell_power": 12
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Heartwood Maul",
@@ -4864,11 +5564,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 8,
-        "spirit": 8
+        "stamina": 3
       },
       "armor_type": "leather",
-      "armor_value": 65
+      "armor_value": 65,
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 5
+      },
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Robe of the Thousand Years",
@@ -4878,14 +5583,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 6,
-        "intellect": 6
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 10
+        "healing_power": 15
       },
       "armor_type": "cloth",
-      "armor_value": 32
+      "armor_value": 32,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Crust-Plated Spaulders",
@@ -4895,14 +5602,16 @@
       "required_level": 13,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 7
+        "stamina": 5
       },
       "secondary_stats": {
-        "defense_rating": 5,
+        "defense_rating": 6,
         "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 133
+      "armor_value": 133,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "The Whole Light": [
@@ -4915,12 +5624,14 @@
       "flavor_text": "Everything through it looks a little brighter than it is.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 6
-      }
+        "spell_power": 12
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Sunsplit Mantle",
@@ -4930,14 +5641,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 4,
-        "spirit": 4
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 11
+        "healing_power": 13
       },
       "armor_type": "cloth",
-      "armor_value": 29
+      "armor_value": 29,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Prismweave Vest",
@@ -4947,14 +5660,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 6
+        "agility": 6,
+        "stamina": 3
       },
       "secondary_stats": {
-        "hit_rating": 5,
-        "crit_chance_physical": 5
+        "attack_power": 15
       },
       "armor_type": "leather",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Noonday Breastplate",
@@ -4964,14 +5679,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 8
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 165
+      "armor_value": 165,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Six-Colour Band",
@@ -4980,10 +5697,14 @@
       "rarity": "rare",
       "required_level": 14,
       "flavor_text": "The stone's a different colour every time you look.",
-      "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
-      }
+      "primary_stats": {},
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 5
+      },
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "The Dark Between": [
@@ -4996,15 +5717,18 @@
       "flavor_text": "A crystal with the colour drained out of it.",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 15
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "crit_chance_spell": 5
+        "spell_power": 22,
+        "spell_hit_rating": 9
       },
       "weapon_damage_min": 23,
       "weapon_damage_max": 31,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Colourless Wraps",
@@ -5014,14 +5738,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 4,
+        "spirit": 4,
         "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 7
+        "healing_power": 8
       },
       "armor_type": "cloth",
-      "armor_value": 23
+      "armor_value": 23,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Shadowline Leggings",
@@ -5031,14 +5757,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 6,
-        "intellect": 6
+        "agility": 5
       },
       "secondary_stats": {
-        "attack_power": 10
+        "attack_power": 11,
+        "hit_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 110
+      "armor_value": 110,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Lightless Greaves",
@@ -5048,14 +5776,16 @@
       "required_level": 14,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 8
+        "stamina": 9,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 6,
-        "dodge_rating": 5
+        "defense_rating": 7
       },
       "armor_type": "plate",
-      "armor_value": 165
+      "armor_value": 165,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Eclipse-Cut Blade",
@@ -5066,12 +5796,18 @@
       "flavor_text": "",
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "agility": 7
+        "strength": 4
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 8,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ],
   "The Coil-Maker": [
@@ -5083,9 +5819,14 @@
       "required_level": 18,
       "flavor_text": "Pearl on the inside, plain on the outside, like the shell.",
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
-      }
+        "intellect": 4
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Siphuncle Rod",
@@ -5096,15 +5837,18 @@
       "flavor_text": "",
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 8
+        "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 8,
-        "crit_chance_spell": 5
+        "spell_power": 13,
+        "spell_hit_rating": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Whorl-Plated Hauberk",
@@ -5114,14 +5858,16 @@
       "required_level": 18,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 7,
-        "intellect": 7
+        "agility": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 12
+        "attack_power": 15
       },
       "armor_type": "mail",
-      "armor_value": 131
+      "armor_value": 131,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Tentacle-Grip Gloves",
@@ -5134,10 +5880,13 @@
         "agility": 4
       },
       "secondary_stats": {
-        "crit_chance_physical": 6
+        "attack_power": 8,
+        "crit_chance_physical": 5
       },
       "armor_type": "leather",
-      "armor_value": 56
+      "armor_value": 56,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Chamberstone Helm",
@@ -5147,14 +5896,16 @@
       "required_level": 18,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 8
+        "stamina": 9
       },
       "secondary_stats": {
-        "defense_rating": 6,
-        "dodge_rating": 5
+        "dodge_rating": 5,
+        "defense_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 166
+      "armor_value": 166,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     }
   ],
   "Fellow Aldric Penmore, Who Walled It": [
@@ -5167,12 +5918,15 @@
       "flavor_text": "Every page is blank. He made sure of it.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 12
-      }
+        "healing_power": 14
+      },
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Founding Fellow's Robe",
@@ -5182,14 +5936,16 @@
       "required_level": 18,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 9,
-        "stamina": 9
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 9
+        "spell_power": 12,
+        "crit_chance_spell": 7
       },
       "armor_type": "cloth",
-      "armor_value": 41
+      "armor_value": 41,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Wall-Builder's Girdle",
@@ -5199,14 +5955,16 @@
       "required_level": 18,
       "flavor_text": "",
       "primary_stats": {
-        "strength": 6,
         "stamina": 7
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 136
+      "armor_value": 136,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Silencer's Boots",
@@ -5216,11 +5974,16 @@
       "required_level": 18,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "agility": 4,
+        "stamina": 2
       },
       "armor_type": "leather",
-      "armor_value": 56
+      "armor_value": 56,
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Charter-Seal Ring",
@@ -5230,12 +5993,15 @@
       "required_level": 18,
       "flavor_text": "The seal's been ground off.",
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 7
-      }
+        "healing_power": 10
+      },
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Mallku": [
@@ -5247,11 +6013,15 @@
       "required_level": 20,
       "flavor_text": "One flight feather from a condor the size of a skiff.",
       "primary_stats": {
-        "agility": 9,
-        "stamina": 9
+        "agility": 5
       },
       "armor_value": 39,
-      "secondary_stats": null
+      "secondary_stats": {
+        "attack_power": 12,
+        "hit_rating": 5
+      },
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Thin-Air Hauberk",
@@ -5261,14 +6031,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 15,
+        "hit_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Cactus-Island Wraps",
@@ -5278,11 +6050,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "stamina": 5
       },
       "armor_type": "cloth",
-      "armor_value": 34
+      "armor_value": 34,
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Altiplano Stompers",
@@ -5292,14 +6069,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 8
+        "stamina": 9,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 8
       },
       "armor_type": "plate",
-      "armor_value": 163
+      "armor_value": 163,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Condor-Hook Knife",
@@ -5310,12 +6089,18 @@
       "flavor_text": "",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 11,
-        "agility": 11
+        "strength": 5
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ],
   "The Salt That Remembers": [
@@ -5327,12 +6112,15 @@
       "required_level": 20,
       "flavor_text": "A drop of salt water that never dries. It's warm.",
       "primary_stats": {
-        "stamina": 7,
-        "intellect": 7
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 11
-      }
+        "healing_power": 18
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Crust-Plate Greaves",
@@ -5342,14 +6130,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "stamina": 11
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 9,
+        "defense_rating": 8,
         "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 236
+      "armor_value": 236,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Mirror-Salt Robe",
@@ -5359,14 +6149,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 8,
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 16
       },
       "armor_type": "cloth",
-      "armor_value": 49
+      "armor_value": 49,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Geyser-Steamed Leggings",
@@ -5376,14 +6168,16 @@
       "required_level": 20,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 9
+        "agility": 7
       },
       "secondary_stats": {
-        "hit_rating": 7,
+        "attack_power": 16,
         "crit_chance_physical": 7
       },
       "armor_type": "leather",
-      "armor_value": 98
+      "armor_value": 98,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Old-Lake Staff",
@@ -5394,15 +6188,18 @@
       "flavor_text": "",
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 22
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 27,
-        "crit_chance_spell": 7
+        "spell_power": 33,
+        "crit_chance_spell": 13
       },
       "weapon_damage_min": 31,
       "weapon_damage_max": 42,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     }
   ],
   "The Hedge-King": [
@@ -5414,14 +6211,16 @@
       "required_level": 21,
       "flavor_text": "Someone clipped it into shape once.",
       "primary_stats": {
-        "strength": 8,
-        "stamina": 9
+        "stamina": 10
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "defense_rating": 7,
+        "dodge_rating": 5
       },
       "armor_type": "plate",
-      "armor_value": 186
+      "armor_value": 186,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Topiarist's Shears",
@@ -5432,12 +6231,18 @@
       "flavor_text": "Two blades on a pivot, sharp enough for anything.",
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 9,
-        "agility": 9
+        "strength": 6,
+        "stamina": 3
       },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hedgerow Leggings",
@@ -5447,11 +6252,16 @@
       "required_level": 21,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 11,
-        "spirit": 11
+        "agility": 5
       },
       "armor_type": "leather",
-      "armor_value": 91
+      "armor_value": 91,
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Boxwood Bracers",
@@ -5461,14 +6271,16 @@
       "required_level": 21,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 9
+        "attack_power": 10,
+        "hit_rating": 5
       },
       "armor_type": "mail",
-      "armor_value": 101
+      "armor_value": 101,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Green-Heart Wand",
@@ -5479,15 +6291,18 @@
       "flavor_text": "",
       "weapon_type": "wand",
       "primary_stats": {
-        "stamina": 8,
-        "intellect": 8
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 8
+        "healing_power": 18
       },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Lady Imelda Delacorte, Who Planted It": [
@@ -5500,12 +6315,15 @@
       "flavor_text": "Every name on it is crossed out but one.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 5,
-        "spirit": 5
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
         "healing_power": 14
-      }
+      },
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Ballroom Gloves",
@@ -5515,14 +6333,16 @@
       "required_level": 21,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 7
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 7
+        "spell_power": 9,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 31
+      "armor_value": 31,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Delacorte Signet",
@@ -5532,9 +6352,15 @@
       "required_level": 21,
       "flavor_text": "The house's rose, worn almost smooth.",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
-      }
+        "agility": 3
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 8,
+        "crit_chance_physical": 5
+      },
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Mourning-Silk Shawl",
@@ -5544,9 +6370,14 @@
       "required_level": 21,
       "flavor_text": "",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
-      }
+        "intellect": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Waltz-Step Boots",
@@ -5556,14 +6387,16 @@
       "required_level": 21,
       "flavor_text": "",
       "primary_stats": {
-        "agility": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "hit_rating": 5,
-        "crit_chance_physical": 5
+        "attack_power": 10,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 63
+      "armor_value": 63,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Shirra, First of the Sabers": [

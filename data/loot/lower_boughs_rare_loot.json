@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 19,
-        "stamina": 19
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 157,
       "stat_template": "agi_physical",
-      "item_id": "lbi_sunscale_hide_vest"
+      "item_id": "lbi_sunscale_hide_vest",
+      "identity": "assassin"
     },
     {
       "name": "Coiled Python Girdle",
@@ -24,14 +27,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "plate",
       "armor_value": 261,
       "stat_template": "str_int_hybrid",
-      "item_id": "lbi_coiled_python_girdle"
+      "item_id": "lbi_coiled_python_girdle",
+      "identity": "earthen"
     },
     {
       "name": "Basking Stone Pendant",
@@ -40,12 +46,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 6,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23
+      },
       "stat_template": "spi_healer",
-      "item_id": "lbi_basking_stone_pendant"
+      "item_id": "lbi_basking_stone_pendant",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Sunscale Fang",
@@ -55,15 +65,19 @@
       "required_level": 45,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "hit_rating": 8
+      },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "lbi_sunscale_fang"
+      "item_id": "lbi_sunscale_fang",
+      "armor_value": null,
+      "identity": "assassin"
     }
   ],
   "Old Goldtooth": [
@@ -74,14 +88,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 261,
       "stat_template": "str_physical",
-      "item_id": "lbi_goldtooths_knuckle_wraps"
+      "item_id": "lbi_goldtooths_knuckle_wraps",
+      "identity": "strength_crit"
     },
     {
       "name": "Silverback Mantle",
@@ -90,14 +107,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "agility": 9,
+        "intellect": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "mail",
       "armor_value": 213,
       "stat_template": "agi_int_hybrid",
-      "item_id": "lbi_silverback_mantle"
+      "item_id": "lbi_silverback_mantle",
+      "identity": "hunter"
     },
     {
       "name": "Sap-Matted Hood",
@@ -106,16 +126,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 14,
-        "stamina": 14
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 14
+        "spell_power": 31,
+        "haste": 9
       },
       "armor_type": "cloth",
       "armor_value": 66,
       "stat_template": "int_caster",
-      "item_id": "lbi_sap_matted_hood"
+      "item_id": "lbi_sap_matted_hood",
+      "identity": "haste_caster"
     },
     {
       "name": "Bough-Breaker Maul",
@@ -125,17 +146,19 @@
       "required_level": 45,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 29,
-        "stamina": 37
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 22
+        "attack_power": 52,
+        "hit_rating": 19
       },
       "weapon_damage_min": 115,
       "weapon_damage_max": 156,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "lbi_bough_breaker_maul"
+      "item_id": "lbi_bough_breaker_maul",
+      "armor_value": null,
+      "identity": "strength_hit"
     }
   ],
   "Mother Lattice": [
@@ -146,16 +169,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "intellect": 9,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 30
+        "healing_power": 37
       },
       "armor_type": "cloth",
       "armor_value": 78,
       "stat_template": "spi_healer",
-      "item_id": "lbi_lattice_silk_robe"
+      "item_id": "lbi_lattice_silk_robe",
+      "identity": "high_healer"
     },
     {
       "name": "Webwalker Boots",
@@ -164,14 +188,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "leather",
       "armor_value": 109,
       "stat_template": "agi_physical",
-      "item_id": "lbi_webwalker_boots"
+      "item_id": "lbi_webwalker_boots",
+      "identity": "agility"
     },
     {
       "name": "Silkwood Spaulders",
@@ -180,14 +207,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "mail",
       "armor_value": 213,
       "stat_template": "str_int_hybrid",
-      "item_id": "lbi_silkwood_spaulders"
+      "item_id": "lbi_silkwood_spaulders",
+      "identity": "crusader"
     },
     {
       "name": "Mother's Spinneret Wand",
@@ -197,17 +227,19 @@
       "required_level": 45,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 7
+        "stamina": 7
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "crit_chance_spell": 5
+        "spell_power": 13,
+        "crit_chance_spell": 7
       },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "lbi_mothers_spinneret_wand"
+      "item_id": "lbi_mothers_spinneret_wand",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ],
   "Ropemaster Vaz'jin": [
@@ -219,15 +251,19 @@
       "required_level": 45,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 8
+      },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "lbi_vazjins_rope_knife"
+      "item_id": "lbi_vazjins_rope_knife",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Climber's Hide Leggings",
@@ -236,14 +272,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 157,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "lbi_climbers_hide_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "lbi_climbers_hide_leggings",
+      "identity": "hunter_precise"
     },
     {
       "name": "Bloodscalp Bone Bracers",
@@ -252,14 +291,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 261,
       "stat_template": "str_physical",
-      "item_id": "lbi_bloodscalp_bone_bracers"
+      "item_id": "lbi_bloodscalp_bone_bracers",
+      "identity": "strength_crit"
     },
     {
       "name": "Hexer's Shrunken Head",
@@ -269,14 +311,15 @@
       "required_level": 45,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 13,
-        "stamina": 13
+        "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 26
       },
       "stat_template": "int_caster",
-      "item_id": "lbi_hexers_shrunken_head"
+      "item_id": "lbi_hexers_shrunken_head",
+      "armor_value": null,
+      "identity": "caster"
     }
   ]
 }

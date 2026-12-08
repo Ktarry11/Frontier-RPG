@@ -9,12 +9,18 @@
       "required_level": 24,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 15
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rimeplate Hauberk",
@@ -23,12 +29,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 11
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Winterwalker Legguards",
@@ -37,15 +47,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 9,
-        "intellect": 9
+        "agility": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "spell_penetration": 5
+        "attack_power": 18
       },
       "armor_type": "leather",
-      "armor_value": 88
+      "armor_value": 88,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Horn-Call Longbow",
@@ -55,13 +66,18 @@
       "required_level": 24,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 6,
-        "stamina": 8
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 7,
+        "crit_chance_physical": 5
+      },
       "weapon_damage_min": 44,
       "weapon_damage_max": 59,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Wintermaw the Howling": [
@@ -73,9 +89,14 @@
       "required_level": 23,
       "primary_stats": {
         "agility": 6,
-        "spirit": 6
+        "stamina": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 9
+      },
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Rimefur Cloak",
@@ -84,12 +105,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 4,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 8
+      },
       "armor_type": "cloth",
-      "armor_value": 26
+      "armor_value": 26,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Houndkeeper's Gauntlets",
@@ -98,14 +123,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "stamina": 4
+        "stamina": 8,
+        "strength": 3
       },
       "secondary_stats": {
-        "block_value": 4,
-        "hit_rating": 5
+        "defense_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 94
+      "armor_value": 94,
+      "identity": "tank",
+      "stat_template": "str_physical"
     }
   ]
 }
