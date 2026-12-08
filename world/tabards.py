@@ -32,3 +32,24 @@ def worn_by(character):
     eq = getattr(character, "equipment", None)
     slots = getattr(eq, "slots", None) or {}
     return faction_of(slots.get("tabard"))
+
+
+#: A GUILD-ONLY TABARD (the Unbroken Horn's; Kyle, 7 Dec 2026: "that tabard idea works, but reduced rate etc. so its not
+#: faster than raids"): it does nothing in a heroic, and the Crafters' Guild's contracts pay its faction at its
+#: guild_rate (world/callboard.pay_commendations) instead of the full rate.
+@lru_cache(maxsize=1)
+def _by_faction():
+    try:
+        items = json.loads((ROOT / "data/items/tabards.json").read_text(encoding="utf-8")).get("items") or {}
+    except (OSError, ValueError):
+        items = {}
+    return {d["tabard_of"]: d for d in items.values()}
+
+
+def guild_only(faction_id):
+    return bool((_by_faction().get(faction_id) or {}).get("guild_only"))
+
+
+def guild_rate(faction_id):
+    """What share of a Commendation's rep a contract pays this tabard's faction (1.0 for every ordinary tabard)."""
+    return float((_by_faction().get(faction_id) or {}).get("guild_rate", 1.0))

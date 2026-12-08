@@ -114,6 +114,33 @@ def findings():
             bad.append("at Exalted the Exalted stock isn't sold")
     finally:
         f.standing = saved
+    # the tabard: sold at Friendly, a third of a tabard's guild rate, nothing in a heroic
+    from world import tabards as T
+    from world import callboard as CB
+    if "unique:tabard_unbroken_horn" not in stock.get("friendly", []):
+        bad.append("the Horn's tabard isn't on the Friendly shelf")
+    item = resolve_vendor_item("unique:tabard_unbroken_horn")
+    if item is None or T.faction_of(item) != H.FID or not T.guild_only(H.FID):
+        bad.append("the Horn's tabard doesn't champion the Horn for the guild only")
+    else:
+        class _Q:
+            commendations_week = None
+        hero = type("_Hero", (), {"equipment": type("_E", (), {"slots": {"tabard": item}})(),
+                                  "add_material": lambda self, m: None})()
+        saved = f.standing
+        try:
+            f.standing = 12000
+            CB.pay_commendations(_Q(), 4, hero)
+            if f.standing - 12000 != round(4 * CB.REP_PER_COMMENDATION * T.guild_rate(H.FID)) or \
+                    f.standing - 12000 >= 4 * CB.REP_PER_COMMENDATION:
+                bad.append(f"4 Commendations in the Horn's tabard paid {f.standing - 12000} rep")
+            f.standing = 12000
+            fm.award_for_kill("nobody", zone=next(iter(fm.factions["orgrimmar"].dungeons)), is_boss=True,
+                              heroic=True, tabard=H.FID)
+            if f.standing != 12000:
+                bad.append("the Horn's tabard moved a heroic kill's rep")
+        finally:
+            f.standing = saved
     return bad
 
 
