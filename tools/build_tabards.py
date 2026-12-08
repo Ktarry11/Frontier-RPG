@@ -47,7 +47,11 @@ COLOURS = {
     "feathermoon_sentinels": ((80, 55, 140), (205, 205, 225)),
     "highbough_tribes": ((30, 120, 120), (200, 70, 40)),
     "aetherians": ((235, 235, 245), (205, 160, 50)),
+    "everlook": ((70, 120, 175), (225, 230, 240)),           # Everlook's frost blue with snow-white trim
+    "unbroken_horn": ((90, 30, 110), (160, 30, 40)),
 }
+#: keys a tabard's own builder sets that this one must keep (the Horn's is guild-only, tools/build_unbroken_horn.py)
+KEEP = ("guild_only", "guild_rate", "flavor_text", "name")
 
 
 def factions():
@@ -60,6 +64,10 @@ def tabard_id(fid):
 
 def build():
     items, plan = {}, {}
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8")).get("items") or {}
+    except (OSError, ValueError):
+        old = {}
     for fid, f in factions().items():
         if f.get("secret") or fid == "the_unnamed":
             continue                       # the secret faction has no tabard: it's never advertised
@@ -74,6 +82,10 @@ def build():
             "flavor_text": f"Worn in a heroic dungeon, it sends what you earn there to {f['name']}.",
             "icon_id": tabard_id(fid), "price": PRICE, "faction": fid, "tabard_of": fid,
         }
+        if old.get(tabard_id(fid), {}).get("guild_only"):
+            for k in KEEP:
+                if k in old[tabard_id(fid)]:
+                    items[tabard_id(fid)][k] = old[tabard_id(fid)][k]
         plan[fid] = qms[0]
     return items, plan
 
