@@ -1113,16 +1113,16 @@
           "rarity": "uncommon",
           "required_level": 22,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 10,
+            "haste": 6
           },
           "armor_type": "plate",
           "armor_value": 126,
-          "label": "Plate Chest (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Chest (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1179,16 +1179,16 @@
           "rarity": "uncommon",
           "required_level": 22,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "mail",
           "armor_value": 88,
-          "label": "Mail Legs (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Legs (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2551,15 +2551,15 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
           "armor_type": "plate",
           "armor_value": 95,
           "label": "Plate Bracers (AP/Str)",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

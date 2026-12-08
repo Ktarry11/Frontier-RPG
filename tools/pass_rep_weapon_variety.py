@@ -31,7 +31,7 @@ CHANGES = {
     "pf_callahans_rivet_maul": ("mace_2h", "crusader", None),
     "tm_maul_of_the_elders": ("mace_2h", "feral", None),
     "hbt_bough_breaker_greataxe": ("axe_1h", "strength_crit", "Bough-Breaker Hatchet"),
-    "ev_avalanche_cleaver": ("axe_1h", "bruiser", None),
+    "ev_avalanche_cleaver": ("axe_1h", "strength_haste", None),
     "liq_liquidators_shovel": ("polearm", "strength", None),
     "horn_unbroken_greataxe": ("axe_2h", "strength_hit", None),
     # hunter-crit bows: five down to two

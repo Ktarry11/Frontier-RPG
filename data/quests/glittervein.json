@@ -136,16 +136,16 @@
           "rarity": "uncommon",
           "required_level": 46,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 27,
+            "haste": 9
           },
           "armor_type": "plate",
           "armor_value": 283,
-          "label": "Plate Legs (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Legs (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1445,18 +1445,18 @@
           "required_level": 50,
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "weapon_damage_min": 58,
           "weapon_damage_max": 79,
           "attack_speed": 2.8,
-          "label": "Bow (AP/Str/Sta)",
+          "label": "Bow (AP/Str/Haste)",
           "armor_value": null,
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 25,
+            "haste": 8
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2653,16 +2653,16 @@
           "rarity": "uncommon",
           "required_level": 51,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 30,
+            "haste": 8
           },
           "armor_type": "plate",
           "armor_value": 319,
-          "label": "Plate Chest (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Chest (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

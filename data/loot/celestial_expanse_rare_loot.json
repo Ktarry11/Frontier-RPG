@@ -260,17 +260,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 27,
+        "haste": 9
       },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "str_physical",
       "item_id": "cei_citadel_stone_treads",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Bell-Bronze Hauberk",
@@ -399,11 +399,11 @@
       "required_level": 51,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 11,
-        "stamina": 6
+        "strength": 12
       },
       "secondary_stats": {
-        "attack_power": 30
+        "attack_power": 31,
+        "haste": 10
       },
       "weapon_damage_min": 95,
       "weapon_damage_max": 128,
@@ -411,7 +411,7 @@
       "stat_template": "str_physical",
       "item_id": "cei_spire_captains_saber",
       "armor_value": null,
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Ascendant Officer's Coat",
@@ -523,17 +523,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 7
+        "strength": 14
       },
       "secondary_stats": {
-        "attack_power": 34
+        "attack_power": 36,
+        "haste": 12
       },
       "armor_type": "plate",
       "armor_value": 425,
       "stat_template": "str_physical",
       "item_id": "cei_undertow_greaves",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Drowned Light Pendant",

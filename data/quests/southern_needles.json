@@ -850,14 +850,15 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "strength": 6
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 8,
+            "haste": 7
           },
-          "label": "Ring (AP/Str)",
+          "label": "Ring (AP/Haste/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -1290,16 +1291,16 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "mail",
           "armor_value": 86,
-          "label": "Mail Bracers (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Bracers (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

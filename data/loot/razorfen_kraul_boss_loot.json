@@ -275,17 +275,17 @@
       "required_level": 32,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 17,
-        "stamina": 10
+        "strength": 17
       },
       "secondary_stats": {
-        "attack_power": 43
+        "attack_power": 47,
+        "haste": 15
       },
       "weapon_damage_min": 87,
       "weapon_damage_max": 118,
       "attack_speed": 3.6,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -603,18 +603,18 @@
       "required_level": 31,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 20,
+        "haste": 6
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 86,
       "attack_speed": 1.8,
-      "label": "Fist (AP/Str/Sta)",
+      "label": "Fist (AP/Str/Haste)",
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -645,17 +645,17 @@
       "required_level": 31,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 21,
+        "haste": 7
       },
       "weapon_damage_min": 63,
       "weapon_damage_max": 85,
       "attack_speed": 1.8,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

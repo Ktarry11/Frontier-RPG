@@ -50,15 +50,15 @@
       "required_level": 16,
       "flavor_text": "Every finger is scarred where the coins were hot.",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 2
+        "strength": 4
       },
       "armor_type": "leather",
       "armor_value": 52,
       "secondary_stats": {
-        "attack_power": 9
+        "attack_power": 11,
+        "haste": 6
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -343,14 +343,14 @@
       "required_level": 25,
       "flavor_text": "Too big for any dog.",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 3
+        "strength": 5
       },
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 13
+        "attack_power": 14,
+        "haste": 5
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -480,17 +480,17 @@
       "flavor_text": "Pulled from the mother's mantle, still wet.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 18,
-        "stamina": 10
+        "strength": 17
       },
       "secondary_stats": {
-        "attack_power": 44
+        "attack_power": 49,
+        "haste": 14
       },
       "weapon_damage_min": 89,
       "weapon_damage_max": 121,
       "attack_speed": 3.3,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -619,14 +619,14 @@
       "required_level": 37,
       "flavor_text": "You can almost hear them.",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 20,
+        "haste": 6
       },
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -677,17 +677,17 @@
       "flavor_text": "Her own spine, sharpened.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 21,
-        "stamina": 12
+        "strength": 22
       },
       "secondary_stats": {
-        "attack_power": 55
+        "attack_power": 58,
+        "haste": 18
       },
       "weapon_damage_min": 109,
       "weapon_damage_max": 147,
       "attack_speed": 3.3,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -953,17 +953,17 @@
       "flavor_text": "Buried with him so nobody else could have it.",
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 22,
-        "stamina": 12
+        "strength": 22
       },
       "secondary_stats": {
-        "attack_power": 56
+        "attack_power": 60,
+        "haste": 18
       },
       "weapon_damage_min": 111,
       "weapon_damage_max": 150,
       "attack_speed": 3.4,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -1072,15 +1072,15 @@
       "required_level": 37,
       "flavor_text": "Light as anything and harder than they look.",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 8
       },
       "armor_type": "plate",
       "armor_value": 239,
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 21,
+        "haste": 7
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -1481,17 +1481,17 @@
       "flavor_text": "One of his teeth. He has plenty more.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 3
+        "strength": 5
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 1.7,
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 12
+        "attack_power": 13,
+        "haste": 5
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -1713,17 +1713,17 @@
       "flavor_text": "A spear of root as hard as iron and twice as patient.",
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 18,
-        "stamina": 10
+        "strength": 17
       },
       "secondary_stats": {
-        "attack_power": 44
+        "attack_power": 49,
+        "haste": 14
       },
       "weapon_damage_min": 96,
       "weapon_damage_max": 130,
       "attack_speed": 3.3,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -1933,15 +1933,15 @@
       "required_level": 33,
       "flavor_text": "Grey fur over hard hide.",
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 10
       },
       "armor_type": "mail",
       "armor_value": 177,
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 25,
+        "haste": 8
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -2215,17 +2215,17 @@
       "flavor_text": "Still sharp. Still warm.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 3
+        "strength": 6
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
       "attack_speed": 1.7,
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 16,
+        "haste": 5
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -2357,17 +2357,17 @@
       "flavor_text": "Hooked, cruel and heavy.",
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 9
+        "strength": 17
       },
       "weapon_damage_min": 83,
       "weapon_damage_max": 112,
       "attack_speed": 3.6,
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 41
+        "attack_power": 43,
+        "haste": 14
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -4514,17 +4514,17 @@
       "flavor_text": "It's killed a caiman with one blow. It'll kill whatever you point it at.",
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 13,
-        "stamina": 7
+        "strength": 13
       },
       "weapon_damage_min": 99,
       "weapon_damage_max": 135,
       "attack_speed": 1.8,
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 32
+        "attack_power": 35,
+        "haste": 11
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -4554,14 +4554,14 @@
       "required_level": 47,
       "flavor_text": "It's always raining a little inside it.",
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 10
       },
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 24,
+        "haste": 8
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -6231,17 +6231,17 @@
       "flavor_text": "Two blades on a pivot, sharp enough for anything.",
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 3
+        "strength": 6
       },
       "weapon_damage_min": 53,
       "weapon_damage_max": 72,
       "attack_speed": 2.4,
       "armor_value": null,
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 16,
+        "haste": 5
       },
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

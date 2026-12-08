@@ -9,17 +9,17 @@
       "required_level": 37,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 20,
-        "stamina": 11
+        "strength": 21
       },
       "secondary_stats": {
-        "attack_power": 51
+        "attack_power": 55,
+        "haste": 18
       },
-      "weapon_damage_min": 80,
-      "weapon_damage_max": 152,
+      "weapon_damage_min": 99,
+      "weapon_damage_max": 133,
       "attack_speed": 3.3,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -164,8 +164,8 @@
         "attack_power": 15,
         "crit_chance_physical": 5
       },
-      "weapon_damage_min": 57,
-      "weapon_damage_max": 98,
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
       "attack_speed": 2.6,
       "armor_value": null,
       "identity": "rogue_crit",
@@ -456,8 +456,8 @@
       "secondary_stats": {
         "attack_power": 46
       },
-      "weapon_damage_min": 71,
-      "weapon_damage_max": 141,
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
       "attack_speed": 3.6,
       "armor_value": null,
       "identity": "strength",
@@ -596,8 +596,8 @@
         "attack_power": 13,
         "crit_chance_physical": 5
       },
-      "weapon_damage_min": 58,
-      "weapon_damage_max": 97,
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
       "attack_speed": 2.4,
       "armor_value": null,
       "identity": "rogue_crit",
@@ -666,17 +666,17 @@
       "required_level": 34,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 20,
+        "haste": 6
       },
-      "weapon_damage_min": 60,
-      "weapon_damage_max": 100,
+      "weapon_damage_min": 68,
+      "weapon_damage_max": 92,
       "attack_speed": 2.4,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -749,8 +749,8 @@
         "attack_power": 44,
         "hit_rating": 16
       },
-      "weapon_damage_min": 77,
-      "weapon_damage_max": 154,
+      "weapon_damage_min": 98,
+      "weapon_damage_max": 133,
       "attack_speed": 3.6,
       "armor_value": null,
       "identity": "strength_hit",
@@ -826,8 +826,8 @@
         "attack_power": 15,
         "hit_rating": 5
       },
-      "weapon_damage_min": 56,
-      "weapon_damage_max": 99,
+      "weapon_damage_min": 66,
+      "weapon_damage_max": 89,
       "attack_speed": 2.8,
       "armor_value": null,
       "identity": "assassin",
@@ -899,8 +899,8 @@
         "attack_power": 14,
         "crit_chance_physical": 6
       },
-      "weapon_damage_min": 58,
-      "weapon_damage_max": 99,
+      "weapon_damage_min": 67,
+      "weapon_damage_max": 90,
       "attack_speed": 2.6,
       "armor_value": null,
       "identity": "strength_crit",
@@ -914,14 +914,14 @@
       "required_level": 33,
       "armor_type": "mail",
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 9
       },
       "secondary_stats": {
-        "attack_power": 22
+        "attack_power": 24,
+        "haste": 8
       },
       "armor_value": 189,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -975,8 +975,8 @@
         "attack_power": 19,
         "hit_rating": 7
       },
-      "weapon_damage_min": 66,
-      "weapon_damage_max": 113,
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
       "attack_speed": 2.6,
       "armor_value": null,
       "identity": "strength_hit",
@@ -1177,16 +1177,17 @@
       "weapon_type": "sword_1h",
       "primary_stats": {
         "strength": 8,
-        "intellect": 8
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 19,
+        "crit_chance_physical": 6
       },
-      "weapon_damage_min": 69,
-      "weapon_damage_max": 114,
+      "weapon_damage_min": 78,
+      "weapon_damage_max": 105,
       "attack_speed": 2.4,
       "armor_value": null,
-      "identity": "earthen",
+      "identity": "crusader_crit",
       "stat_template": "str_int_hybrid"
     },
     {
@@ -1232,13 +1233,14 @@
       "required_level": 40,
       "primary_stats": {
         "strength": 7,
-        "intellect": 7
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 16
+        "attack_power": 15,
+        "crit_chance_physical": 5
       },
       "armor_value": null,
-      "identity": "earthen",
+      "identity": "crusader_crit",
       "stat_template": "str_int_hybrid"
     }
   ],
@@ -1400,8 +1402,8 @@
         "spell_power": 55,
         "haste": 15
       },
-      "weapon_damage_min": 33,
-      "weapon_damage_max": 61,
+      "weapon_damage_min": 40,
+      "weapon_damage_max": 54,
       "attack_speed": 3.2,
       "armor_value": null,
       "identity": "haste_caster",
@@ -1476,8 +1478,8 @@
       "secondary_stats": {
         "attack_power": 50
       },
-      "weapon_damage_min": 82,
-      "weapon_damage_max": 164,
+      "weapon_damage_min": 105,
+      "weapon_damage_max": 141,
       "attack_speed": 3.6,
       "armor_value": null,
       "identity": "crusader",
@@ -1622,8 +1624,8 @@
         "spell_power": 38,
         "crit_chance_spell": 20
       },
-      "weapon_damage_min": 35,
-      "weapon_damage_max": 65,
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
       "attack_speed": 3.2,
       "armor_value": null,
       "identity": "battlemage",
@@ -1698,8 +1700,8 @@
       "secondary_stats": {
         "attack_power": 50
       },
-      "weapon_damage_min": 84,
-      "weapon_damage_max": 162,
+      "weapon_damage_min": 105,
+      "weapon_damage_max": 141,
       "attack_speed": 3.4,
       "armor_value": null,
       "identity": "crusader",

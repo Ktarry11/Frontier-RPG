@@ -91,17 +91,17 @@
           "rarity": "rare",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 5
           },
           "weapon_damage_min": 53,
           "weapon_damage_max": 72,
           "attack_speed": 1.8,
           "armor_value": null,
-          "identity": "bruiser"
+          "identity": "strength_haste"
         }
       ],
       "_xp_factor": 1.263,
@@ -675,14 +675,13 @@
           "item_level": 25,
           "rarity": "uncommon",
           "primary_stats": {
-            "strength": 3,
-            "intellect": 3
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 6
+            "attack_power": 9
           },
           "armor_value": null,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "stat_template": "str_int_hybrid"
         }
       ],

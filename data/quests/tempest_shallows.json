@@ -449,15 +449,15 @@
           "required_level": 53,
           "flavor_text": "Salt has got into the buckles and it isn't coming out.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 19,
+            "haste": 6
           },
-          "label": "Necklace (AP/Str/Sta)",
+          "label": "Necklace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1878,15 +1878,15 @@
           "required_level": 54,
           "flavor_text": "It came over on the supply boat and has been repaired twice since.",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 19,
+            "haste": 6
           },
-          "label": "Necklace (AP/Str/Sta)",
+          "label": "Necklace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

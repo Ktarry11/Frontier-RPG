@@ -44,8 +44,8 @@ ROLES = {
     "agility": ["agility", "rogue_crit", "assassin", "physical"],
     "feral": ["feral"],
     "hunter": ["hunter", "hunter_crit", "hunter_precise"],
-    "strength": ["strength", "strength_crit", "strength_hit", "bruiser"],
-    "crusader": ["crusader", "earthen"],
+    "strength": ["strength", "strength_crit", "strength_hit", "strength_haste"],
+    "crusader": ["crusader", "crusader_crit"],
     "tank": ["tank", "tank_any"],
     "bear": ["bear"],
     "wildheart": ["wildheart"],
@@ -58,8 +58,8 @@ ROLE_OF = {"caster": "caster", "int_caster": "caster", "sturdy_caster": "caster"
            "agility": "agility", "agi_physical": "agility", "rogue_crit": "agility", "assassin": "agility",
            "physical": "agility", "feral": "feral", "hunter": "hunter", "agi_int_hybrid": "hunter",
            "hunter_crit": "hunter", "hunter_precise": "hunter", "strength": "strength", "str_physical": "strength",
-           "strength_crit": "strength", "strength_hit": "strength", "bruiser": "strength", "crusader": "crusader",
-           "str_int_hybrid": "crusader", "earthen": "crusader", "tank": "tank", "tank_any": "tank", "bear": "bear",
+           "strength_crit": "strength", "strength_hit": "strength", "bruiser": "strength", "strength_haste": "strength",
+           "crusader": "crusader", "str_int_hybrid": "crusader", "earthen": "crusader", "crusader_crit": "crusader", "tank": "tank", "tank_any": "tank", "bear": "bear",
            "wildheart": "wildheart"}
 #: a school only when the name asks for it
 SCHOOLS = {"fire": r"\b(ember|flame|fire|blaze|cinder|ash|burn|scorch|magma|inferno|pyre|sun)", "frost":
@@ -269,6 +269,15 @@ def main():
             fmts.setdefault(path, doc)
             if owner.startswith("recipe:"):
                 overrides[owner[len("recipe:"):]] = new
+    # A WEAPON'S HITS SWING ABOUT 15% EITHER SIDE OF ITS AVERAGE. A handful were authored at 1:2 (84-162); the
+    # average stays, the swing comes in.
+    for path, doc, owner, it in items:
+        lo, hi = it.get("weapon_damage_min") or 0, it.get("weapon_damage_max") or 0
+        if MIN_LEVEL <= int(it.get("item_level") or 0) <= MAX_LEVEL and lo > 0 and hi / lo > 1.6:
+            avg = (lo + hi) / 2
+            it["weapon_damage_min"], it["weapon_damage_max"] = int(round(avg * 0.85)), int(round(avg * 1.15))
+            changed["damage"] += 1
+            fmts.setdefault(path, doc)
     # NO TWO NAMES WITH ONE ROLL: within a slot, armour or weapon and level, a piece that still matches another's
     # stats exactly leans its mix a little (the first keeps its roll)
     groups = collections.defaultdict(list)

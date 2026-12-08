@@ -246,13 +246,13 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "strength": 3
+        "strength": 2
       },
       "secondary_stats": {
-        "attack_power": 9
+        "attack_power": 10
       },
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -475,17 +475,17 @@
       "required_level": 18,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 5,
-        "stamina": 2
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 11
+        "attack_power": 10,
+        "haste": 6
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 2.6,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {
@@ -914,17 +914,17 @@
       "required_level": 20,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 11,
-        "stamina": 6
+        "strength": 12
       },
       "secondary_stats": {
-        "attack_power": 30
+        "attack_power": 31,
+        "haste": 10
       },
       "weapon_damage_min": 61,
       "weapon_damage_max": 83,
       "attack_speed": 3.4,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

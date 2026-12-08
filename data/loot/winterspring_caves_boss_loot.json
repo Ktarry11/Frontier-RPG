@@ -27,17 +27,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 9
+        "strength": 11
       },
       "secondary_stats": {
-        "attack_power": 22
+        "attack_power": 27,
+        "haste": 9
       },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
       "item_id": "wsc_ragepaws_boiled_knuckles",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Hotspring Shaman's Stave",
@@ -127,17 +127,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 9,
-        "strength": 9
+        "strength": 8,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 21,
+        "crit_chance_physical": 7
       },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
       "item_id": "wsc_vent_tempered_greaves",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Steamheart Cloak",

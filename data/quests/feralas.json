@@ -1603,16 +1603,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 6
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 26,
+            "haste": 8
           },
           "armor_value": 277,
           "required_level": 44,
           "sell_price": 7137,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_pants_08"
         }
       ],
@@ -1693,15 +1693,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 6,
-            "intellect": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 127,
           "required_level": 44,
           "sell_price": 4639,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_16"
         }
       ],
@@ -1770,16 +1771,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 6
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 26,
+            "haste": 8
           },
           "armor_value": 115,
           "required_level": 45,
           "sell_price": 7137,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_chest_leather_08"
         },
         {
@@ -3935,16 +3936,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 244,
           "required_level": 47,
           "sell_price": 6243,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_shoulder_12"
         }
       ],
@@ -4891,16 +4892,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26,
+            "haste": 9
           },
           "armor_value": 289,
           "required_level": 46,
           "sell_price": 7804,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_pants_05"
         }
       ],
@@ -7078,16 +7079,16 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 18,
-            "stamina": 10
+            "strength": 18
           },
           "secondary_stats": {
-            "attack_power": 46
+            "attack_power": 49,
+            "haste": 16
           },
           "armor_value": 0,
           "required_level": 45,
           "sell_price": 9333,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_spear_02",
           "weapon_damage_min": 86,
           "weapon_damage_max": 117,
@@ -7218,16 +7219,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 239,
           "required_level": 45,
           "sell_price": 5973,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_shoulder_29"
         }
       ],

@@ -142,16 +142,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 8,
-        "intellect": 8
+        "strength": 9,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 22
+        "attack_power": 20,
+        "crit_chance_physical": 5
       },
       "stat_template": "str_int_hybrid",
       "item_id": "afi_burning_shard_signet",
       "armor_value": null,
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "Engine Seven": [
@@ -357,17 +358,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 6
+        "strength": 13
       },
       "secondary_stats": {
-        "attack_power": 31
+        "attack_power": 32,
+        "haste": 11
       },
       "armor_type": "plate",
       "armor_value": 379,
       "stat_template": "str_physical",
       "item_id": "afi_void_hollowed_helm",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Nothing-to-Hold Pendant",

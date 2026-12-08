@@ -610,14 +610,14 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 2
+        "strength": 4
       },
       "secondary_stats": {
-        "attack_power": 9
+        "attack_power": 11,
+        "haste": 6
       },
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -709,15 +709,15 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 3
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 16,
+        "haste": 5
       },
       "armor_type": "mail",
       "armor_value": 119,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

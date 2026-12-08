@@ -218,16 +218,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 8,
-        "intellect": 8
+        "strength": 9,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 22
+        "attack_power": 20,
+        "crit_chance_physical": 5
       },
       "stat_template": "str_int_hybrid",
       "item_id": "abi_riders_crystal_pendant",
       "armor_value": null,
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "High Censor Ilsabet Morn": [
@@ -496,17 +497,17 @@
       "required_level": 55,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "strength": 11
       },
       "armor_value": 354,
       "block_value": 41,
       "stat_template": "str_physical",
       "item_id": "abi_ashwake_bulwark",
       "secondary_stats": {
-        "attack_power": 26
+        "attack_power": 28,
+        "haste": 9
       },
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Drowned-in-Ash Band",

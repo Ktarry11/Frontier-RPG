@@ -113,16 +113,16 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "plate",
           "armor_value": 126,
-          "label": "Plate Chest (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Chest (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -805,18 +805,18 @@
           "required_level": 23,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 6
+            "strength": 13
           },
           "secondary_stats": {
-            "attack_power": 31
+            "attack_power": 32,
+            "haste": 11
           },
           "weapon_damage_min": 63,
           "weapon_damage_max": 86,
           "attack_speed": 3.3,
-          "label": "Polearm (AP/Str/Sta)",
+          "label": "Polearm (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -826,16 +826,16 @@
           "rarity": "rare",
           "required_level": 23,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 159,
-          "label": "Plate Helm (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Helm (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -1165,18 +1165,18 @@
           "required_level": 23,
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 25,
+            "haste": 8
           },
           "weapon_damage_min": 48,
           "weapon_damage_max": 66,
           "attack_speed": 3.3,
-          "label": "Polearm (AP/Str/Sta)",
+          "label": "Polearm (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1317,15 +1317,15 @@
           "rarity": "uncommon",
           "required_level": 22,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
           "armor_type": "plate",
           "armor_value": 95,
           "label": "Plate Boots (AP/Str)",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1958,14 +1958,14 @@
           "rarity": "uncommon",
           "required_level": 23,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
           "label": "Ring (AP/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2243,16 +2243,16 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 10,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 122,
-          "label": "Plate Helm (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Helm (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -3308,15 +3308,16 @@
           "rarity": "uncommon",
           "required_level": 27,
           "primary_stats": {
-            "strength": 3
+            "strength": 6
           },
           "armor_type": "leather",
           "armor_value": 20,
-          "label": "Leather Cloak (AP/Str)",
+          "label": "Leather Cloak (Haste/Str/AP)",
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 6,
+            "haste": 7
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -3599,14 +3600,15 @@
           "rarity": "uncommon",
           "required_level": 24,
           "primary_stats": {
-            "strength": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 6,
+            "haste": 8
           },
-          "label": "Ring (AP/Str)",
+          "label": "Ring (Haste/AP/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]
@@ -4186,16 +4188,16 @@
           "rarity": "uncommon",
           "required_level": 25,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "mail",
           "armor_value": 84,
-          "label": "Mail Shoulders (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Shoulders (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -4462,14 +4464,15 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "strength": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 6,
+            "haste": 7
           },
-          "label": "Ring (AP/Str)",
+          "label": "Ring (Haste/Str/AP)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ]

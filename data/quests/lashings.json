@@ -1018,16 +1018,16 @@
           "rarity": "uncommon",
           "required_level": 48,
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 24,
+            "haste": 8
           },
           "armor_type": "mail",
           "armor_value": 166,
-          "label": "Mail Shoulders (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Shoulders (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
