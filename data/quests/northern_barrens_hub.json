@@ -652,15 +652,16 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "strength": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 8,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 67,
-          "label": "Mail Helm (AP/Str)",
-          "identity": "bruiser",
+          "label": "Mail Helm (AP/Haste/Str)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -813,15 +814,15 @@
           "rarity": "uncommon",
           "required_level": 19,
           "primary_stats": {
-            "strength": 4
+            "strength": 3
           },
           "armor_type": "leather",
           "armor_value": 38,
           "label": "Leather Belt (AP/Str)",
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 9
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1467,18 +1468,18 @@
           "required_level": 17,
           "weapon_type": "axe_2h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 21,
+            "haste": 7
           },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.6,
-          "label": "Axe 2H (AP/Str/Sta)",
+          "label": "Axe 2H (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1530,16 +1531,16 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 50,
-          "label": "Leather Chest (AP/Str/Sta)",
+          "label": "Leather Chest (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 10,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1550,18 +1551,18 @@
           "required_level": 17,
           "weapon_type": "mace_2h",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 4
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 21,
+            "haste": 7
           },
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
           "attack_speed": 3.6,
-          "label": "Mace 2H (AP/Str/Sta)",
+          "label": "Mace 2H (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1620,15 +1621,15 @@
           "rarity": "uncommon",
           "required_level": 18,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "armor_type": "leather",
           "armor_value": 36,
           "label": "Leather Gloves (AP/Str)",
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 10
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1667,7 +1668,7 @@
           },
           "label": "Ring (AP/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1819,18 +1820,18 @@
           "required_level": 18,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 8,
+            "haste": 7
           },
           "weapon_damage_min": 32,
           "weapon_damage_max": 44,
           "attack_speed": 2.6,
-          "label": "Mace 1H (AP/Str/Sta)",
+          "label": "Mace 1H (AP/Haste/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2654,14 +2655,14 @@
           "rarity": "uncommon",
           "required_level": 17,
           "primary_stats": {
-            "strength": 4
+            "strength": 2
           },
           "label": "Ring (AP/Str)",
           "armor_value": null,
           "secondary_stats": {
-            "attack_power": 5
+            "attack_power": 7
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2920,14 +2921,14 @@
           "rarity": "uncommon",
           "required_level": 20,
           "primary_stats": {
-            "strength": 3
+            "strength": 2
           },
           "secondary_stats": {
             "attack_power": 9
           },
           "label": "Necklace (AP/Str)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

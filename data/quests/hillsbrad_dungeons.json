@@ -375,16 +375,16 @@
           "rarity": "rare",
           "required_level": 25,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 14,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 141,
-          "label": "Plate Bracers (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Bracers (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -558,16 +558,16 @@
           "rarity": "uncommon",
           "required_level": 26,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 8,
+            "haste": 7
           },
           "armor_type": "plate",
           "armor_value": 108,
-          "label": "Plate Belt (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Belt (AP/Haste/Str)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1333,16 +1333,16 @@
           "rarity": "rare",
           "required_level": 28,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 5
           },
           "armor_type": "plate",
           "armor_value": 193,
-          "label": "Plate Shoulders (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Shoulders (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

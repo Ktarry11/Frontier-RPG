@@ -10,16 +10,16 @@
       "weapon_type": "mace_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 17
+        "attack_power": 19,
+        "haste": 6
       },
       "armor_value": 0,
       "required_level": 30,
       "sell_price": 4746,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "icon_id": "gear_inv_mace_13",
       "weapon_damage_min": 60,
       "weapon_damage_max": 81,
@@ -317,16 +317,16 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 3
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 16,
+        "haste": 5
       },
       "armor_value": 77,
       "required_level": 32,
       "sell_price": 3121,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "icon_id": "gear_inv_belt_12",
       "item_id": "st_cinder_woven_belt"
     },
@@ -723,15 +723,16 @@
       "stat_template": "str_int_hybrid",
       "primary_stats": {
         "strength": 5,
-        "intellect": 5
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 12,
+        "crit_chance_physical": 5
       },
       "armor_value": 185,
       "required_level": 32,
       "sell_price": 3688,
-      "identity": "earthen",
+      "identity": "crusader_crit",
       "icon_id": "gear_inv_boots_02",
       "item_id": "st_sticky_sabatons"
     }

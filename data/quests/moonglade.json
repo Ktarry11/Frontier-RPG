@@ -293,16 +293,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 11,
-            "stamina": 6
+            "strength": 12
           },
           "secondary_stats": {
-            "attack_power": 29
+            "attack_power": 30,
+            "haste": 10
           },
           "armor_value": 337,
           "required_level": 55,
           "sell_price": 10788,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_pants_06"
         }
       ],
@@ -382,15 +382,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 7,
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 17,
+            "crit_chance_physical": 5
           },
           "armor_value": 158,
           "required_level": 56,
           "sell_price": 7277,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_17"
         }
       ],
@@ -1071,16 +1072,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 20,
+            "haste": 6
           },
           "armor_value": 0,
           "required_level": 58,
           "sell_price": 7222,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_jewelry_ring_24"
         }
       ],
@@ -2001,16 +2002,17 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "intellect": 9,
-            "strength": 7
+            "strength": 8,
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_value": 158,
           "required_level": 56,
           "sell_price": 7277,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_11"
         }
       ],
@@ -2086,16 +2088,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 5
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 33,
+            "haste": 9
           },
           "armor_value": 145,
           "required_level": 57,
           "sell_price": 11613,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_chest_leather_02"
         },
         {

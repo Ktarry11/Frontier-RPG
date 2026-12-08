@@ -1000,16 +1000,16 @@
           "required_level": 55,
           "flavor_text": "The brass has gone green from the air off the vents.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_type": "plate",
           "armor_value": 233,
-          "label": "Plate Boots (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Boots (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1194,18 +1194,18 @@
           "flavor_text": "It came over on the supply boat and has been repaired twice since.",
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "weapon_damage_min": 64,
           "weapon_damage_max": 87,
           "attack_speed": 2.8,
-          "label": "Bow (AP/Str/Sta)",
+          "label": "Bow (AP/Str/Haste)",
           "armor_value": null,
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26,
+            "haste": 9
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2151,16 +2151,16 @@
           "required_level": 56,
           "flavor_text": "Ashclaim issue, made by a dwarf smith and sold by a goblin.",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_type": "plate",
           "armor_value": 237,
-          "label": "Plate Bracers (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Bracers (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -2489,18 +2489,18 @@
           "flavor_text": "There's a thin seam of red running through the metal.",
           "weapon_type": "polearm",
           "primary_stats": {
-            "strength": 22,
-            "stamina": 13
+            "strength": 22
           },
           "secondary_stats": {
-            "attack_power": 56
+            "attack_power": 61,
+            "haste": 18
           },
           "weapon_damage_min": 104,
           "weapon_damage_max": 141,
           "attack_speed": 3.3,
-          "label": "Polearm (AP/Str/Sta)",
+          "label": "Polearm (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],

@@ -3537,17 +3537,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_value": 55,
           "required_level": 20,
           "sell_price": 1516,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_chest_leather_07_2"
         }
       }
@@ -4140,17 +4140,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 13
           },
           "armor_value": 75,
           "required_level": 25,
           "sell_price": 1282,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_belt_26"
         }
       }
@@ -4324,17 +4323,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 12
           },
           "armor_value": 72,
           "required_level": 24,
           "sell_price": 1400,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_feet_mail_13_1"
         }
       },
@@ -4372,16 +4370,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 4,
-            "intellect": 4
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 7,
+            "crit_chance_physical": 5
           },
           "armor_value": 98,
           "required_level": 27,
           "sell_price": 2167,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_head_122_1"
         }
       }
@@ -4418,16 +4417,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 5,
-            "intellect": 5
+            "intellect": 2
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 12,
+            "crit_chance_physical": 5
           },
           "armor_value": 120,
           "required_level": 28,
           "sell_price": 2909,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_chest_mail_34"
         }
       },
@@ -4605,17 +4605,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 24,
+            "haste": 8
           },
           "armor_value": 111,
           "required_level": 32,
           "sell_price": 5674,
           "flavor_text": "Thick, heavy leather cut for someone who swings big.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_chest_leather_25_1"
         }
       }
@@ -6433,17 +6433,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 5
           },
           "armor_value": 120,
           "required_level": 28,
           "sell_price": 2909,
           "flavor_text": "Mail for a shaman who'd rather be in the middle of the fight.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_chest_mail_07"
         }
       },
@@ -8290,16 +8290,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 11,
-            "intellect": 11
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 31
+            "attack_power": 27,
+            "crit_chance_physical": 8
           },
           "armor_value": 272,
           "required_level": 56,
           "sell_price": 19625,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_epic_crafted_netherdrake_boots"
         }
       }
@@ -8336,16 +8337,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 10,
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 77,
           "required_level": 57,
           "sell_price": 17213,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_epic_crafted_netherdrake_cloak"
         }
       }
@@ -10616,16 +10618,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 10,
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 77,
           "required_level": 57,
           "sell_price": 17213,
           "flavor_text": "Netherdrake scale. It shifts colour when you aren't looking at it.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_epic_crafted_netherdrake_cloak"
         }
       },
@@ -15528,17 +15531,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 28,
+            "haste": 9
           },
           "armor_value": 124,
           "required_level": 36,
           "sell_price": 7167,
           "flavor_text": "",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_legs_leather_13_1"
         }
       },

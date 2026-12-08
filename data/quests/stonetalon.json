@@ -1108,16 +1108,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 7,
+            "crit_chance_physical": 5
           },
           "armor_value": 80,
           "required_level": 28,
           "sell_price": 1354,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_bracer_17"
         }
       ],
@@ -1205,15 +1205,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 5,
-            "intellect": 5
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 10,
+            "crit_chance_physical": 5
           },
           "armor_value": 169,
           "required_level": 28,
           "sell_price": 3038,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_30"
         },
         {
@@ -2060,15 +2061,16 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 5,
-            "intellect": 5
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 10,
+            "crit_chance_physical": 5
           },
           "armor_value": 112,
           "required_level": 26,
           "sell_price": 2516,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_chest_chain_08"
         },
         {
@@ -3905,16 +3907,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "intellect": 5,
             "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 9,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 27,
           "sell_price": 2573,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_mace_09",
           "weapon_damage_min": 42,
           "weapon_damage_max": 57,
@@ -5215,16 +5217,16 @@
           "weapon_type": "axe_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 15,
+            "haste": 5
           },
           "armor_value": 0,
           "required_level": 30,
           "sell_price": 3164,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_axe_19",
           "weapon_damage_min": 45,
           "weapon_damage_max": 62,
@@ -5316,16 +5318,16 @@
           "weapon_type": "mace_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 13
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 34,
+            "haste": 11
           },
           "armor_value": 0,
           "required_level": 31,
           "sell_price": 4441,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_hammer_12",
           "weapon_damage_min": 63,
           "weapon_damage_max": 86,
@@ -6742,16 +6744,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 4,
-            "intellect": 4
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 8,
+            "crit_chance_physical": 5
           },
           "armor_value": 91,
           "required_level": 32,
           "sell_price": 2310,
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_13"
         }
       ],

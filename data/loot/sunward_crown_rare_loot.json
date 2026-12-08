@@ -64,17 +64,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 24,
+        "haste": 8
       },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
       "item_id": "sci_herd_kings_hooves",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     }
   ],
   "The Dewdrinker": [
@@ -182,17 +182,18 @@
       "required_level": 49,
       "weapon_type": "shield",
       "primary_stats": {
-        "intellect": 9,
-        "strength": 6
+        "strength": 9,
+        "intellect": 4
       },
       "armor_value": 318,
       "block_value": 37,
       "stat_template": "str_int_hybrid",
       "item_id": "sci_line_holders_shield",
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 20,
+        "crit_chance_physical": 5
       },
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Ascendancy Officer's Gladius",
@@ -202,11 +203,11 @@
       "required_level": 49,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 11,
-        "stamina": 6
+        "strength": 12
       },
       "secondary_stats": {
-        "attack_power": 28
+        "attack_power": 29,
+        "haste": 10
       },
       "weapon_damage_min": 91,
       "weapon_damage_max": 124,
@@ -214,7 +215,7 @@
       "stat_template": "str_physical",
       "item_id": "sci_ascendancy_officers_gladius",
       "armor_value": null,
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Orders in Crystal",
@@ -323,17 +324,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 24,
+        "haste": 8
       },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
       "item_id": "sci_seal_wardens_girdle",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Kharad Runestone",
@@ -361,17 +362,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 8,
-        "intellect": 8
+        "strength": 9,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 22
+        "attack_power": 20,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
       "armor_value": 189,
       "stat_template": "str_int_hybrid",
       "item_id": "sci_stone_woken_gauntlets",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Ring-Carved Maul",
@@ -381,11 +383,11 @@
       "required_level": 49,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 25,
-        "stamina": 14
+        "strength": 25
       },
       "secondary_stats": {
-        "attack_power": 64
+        "attack_power": 69,
+        "haste": 21
       },
       "weapon_damage_min": 124,
       "weapon_damage_max": 167,
@@ -393,7 +395,7 @@
       "stat_template": "str_physical",
       "item_id": "sci_ring_carved_maul",
       "armor_value": null,
-      "identity": "bruiser"
+      "identity": "strength_haste"
     }
   ],
   "The Hollow Storm": [

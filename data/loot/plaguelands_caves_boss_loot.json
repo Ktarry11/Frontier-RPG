@@ -8,17 +8,17 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 8
+        "strength": 15
       },
       "secondary_stats": {
-        "attack_power": 38
+        "attack_power": 41,
+        "haste": 13
       },
       "armor_type": "plate",
       "armor_value": 448,
       "stat_template": "str_physical",
       "item_id": "plc_szaraks_carapace",
-      "identity": "bruiser"
+      "identity": "strength_haste"
     },
     {
       "name": "Burrowlord's Grips",
@@ -148,16 +148,17 @@
       "required_level": 54,
       "primary_stats": {
         "strength": 9,
-        "intellect": 9
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 21,
+        "crit_chance_physical": 6
       },
       "armor_type": "plate",
       "armor_value": 310,
       "stat_template": "str_int_hybrid",
       "item_id": "plc_silk_bound_girdle",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     }
   ],
   "The Weeper": [

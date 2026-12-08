@@ -265,17 +265,18 @@
       "required_level": 17,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 3
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 11
+        "attack_power": 8,
+        "haste": 7
       },
       "weapon_damage_min": 32,
       "weapon_damage_max": 42,
       "attack_speed": 1.8,
-      "label": "Fist (AP/Str)",
+      "label": "Fist (AP/Haste/Str)",
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],

@@ -314,16 +314,16 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 2
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Belt (AP/Str/Sta)",
+          "label": "Leather Belt (AP/Str/Haste)",
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 12,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -803,18 +803,18 @@
           "required_level": 32,
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 5
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 52,
           "attack_speed": 2.8,
-          "label": "Bow (AP/Str/Sta)",
+          "label": "Bow (AP/Haste/Str)",
           "armor_value": null,
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 11,
+            "haste": 6
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -949,16 +949,16 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "strength": 4,
-            "stamina": 2
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_type": "plate",
           "armor_value": 133,
-          "label": "Plate Belt (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Plate Belt (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {

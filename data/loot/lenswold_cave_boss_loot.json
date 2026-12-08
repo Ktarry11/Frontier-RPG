@@ -112,16 +112,17 @@
       "required_level": 20,
       "primary_stats": {
         "strength": 5,
-        "intellect": 5
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 13
+        "attack_power": 10,
+        "crit_chance_physical": 5
       },
       "armor_type": "mail",
       "armor_value": 120,
       "stat_template": "str_int_hybrid",
       "item_id": "lzb_engine_plate_hauberk",
-      "identity": "earthen"
+      "identity": "crusader_crit"
     },
     {
       "name": "Calibrated Bracers",

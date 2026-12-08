@@ -292,15 +292,15 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 17
+        "attack_power": 19,
+        "haste": 6
       },
       "armor_type": "plate",
       "armor_value": 218,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     }
   ],
@@ -313,17 +313,17 @@
       "required_level": 40,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 9,
-        "stamina": 5
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 24,
+        "haste": 8
       },
       "weapon_damage_min": 77,
       "weapon_damage_max": 104,
       "attack_speed": 1.8,
       "armor_value": null,
-      "identity": "bruiser",
+      "identity": "strength_haste",
       "stat_template": "str_physical"
     },
     {

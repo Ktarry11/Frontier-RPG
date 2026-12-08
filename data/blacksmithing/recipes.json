@@ -1190,17 +1190,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 3,
-            "stamina": 2
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 11,
+            "haste": 6
           },
           "armor_value": 122,
           "required_level": 22,
           "sell_price": 1456,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_shoulder_87_1"
         }
       }
@@ -1281,17 +1281,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7,
+            "haste": 7
           },
           "armor_value": 108,
           "required_level": 24,
           "sell_price": 1077,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_bracer_12"
         }
       }
@@ -1327,17 +1327,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 3,
-            "intellect": 3
+            "strength": 2
           },
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 10
           },
           "armor_value": 95,
           "required_level": 21,
           "sell_price": 916,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_belt_14"
         }
       }
@@ -1785,17 +1784,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 10
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 24,
+            "haste": 8
           },
           "armor_value": 275,
           "required_level": 33,
           "sell_price": 6031,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_legs_plate_23_1"
         }
       }
@@ -2870,17 +2869,17 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 9,
+            "haste": 6
           },
           "armor_value": 0,
           "required_level": 21,
           "sell_price": 1582,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_mace_11",
           "weapon_damage_min": 35,
           "weapon_damage_max": 47,
@@ -3180,16 +3179,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 7,
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 17,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 32,
           "sell_price": 5391,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_mace_14",
           "weapon_damage_min": 63,
           "weapon_damage_max": 85,
@@ -3283,17 +3283,17 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 18,
-            "stamina": 10
+            "strength": 17
           },
           "secondary_stats": {
-            "attack_power": 44
+            "attack_power": 49,
+            "haste": 14
           },
           "armor_value": 0,
           "required_level": 34,
           "sell_price": 7998,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_sword_12",
           "weapon_damage_min": 89,
           "weapon_damage_max": 121,
@@ -3403,17 +3403,16 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 3,
-            "intellect": 3
+            "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 12
           },
           "armor_value": 130,
           "required_level": 22,
           "sell_price": 1775,
           "flavor_text": "Bronze, the first plate a warrior can really trust.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_01"
         }
       },
@@ -3499,16 +3498,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 8,
-            "intellect": 8
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 18,
+            "crit_chance_physical": 5
           },
           "armor_value": 244,
           "required_level": 29,
           "sell_price": 4674,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_legs_plate_05_1"
         }
       },
@@ -4318,16 +4318,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 6,
-            "intellect": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 128,
           "required_level": 27,
           "sell_price": 3250,
           "flavor_text": "Mail for a shaman who fights up close.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_head_126_1"
         }
       },
@@ -4556,16 +4557,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 18,
-            "intellect": 18
+            "intellect": 9
           },
           "secondary_stats": {
-            "attack_power": 45
+            "attack_power": 41,
+            "crit_chance_physical": 12
           },
           "armor_value": 0,
           "required_level": 38,
           "sell_price": 9978,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_sword_43",
           "weapon_damage_min": 98,
           "weapon_damage_max": 133,
@@ -4939,16 +4941,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 322,
           "required_level": 39,
           "sell_price": 8407,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_chest_plate04"
         }
       },
@@ -5080,17 +5083,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 3,
-            "intellect": 3
+            "strength": 3
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 11
           },
           "armor_value": 0,
           "required_level": 21,
           "sell_price": 1582,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_mace_14",
           "weapon_damage_min": 35,
           "weapon_damage_max": 47,
@@ -5290,16 +5292,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 7,
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_value": 149,
           "required_level": 42,
           "sell_price": 5201,
           "flavor_text": "Mithril's light for its strength, so a defender can wear more of it.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_head_136"
         }
       },
@@ -5385,16 +5388,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 6,
-            "intellect": 6
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 191,
           "required_level": 44,
           "sell_price": 4639,
           "flavor_text": "Mithril's light for its strength, so a defender can wear more of it.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_gauntlets_02"
         }
       },
@@ -5540,17 +5544,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 13,
-            "stamina": 7
+            "strength": 14
           },
           "secondary_stats": {
-            "attack_power": 33
+            "attack_power": 35,
+            "haste": 11
           },
           "armor_value": 393,
           "required_level": 48,
           "sell_price": 12754,
           "flavor_text": "Mithril's light for its strength, so a defender can wear more of it.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_legs_plate_31"
         }
       },
@@ -7435,17 +7439,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 5
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 266,
           "required_level": 38,
           "sell_price": 6386,
           "flavor_text": "Felslag, poured from what was left after the fel fires. It bites.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_shoulder_10"
         }
       }
@@ -7575,17 +7579,17 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 11
           },
           "secondary_stats": {
-            "attack_power": 25
+            "attack_power": 26,
+            "haste": 9
           },
           "armor_value": 0,
           "required_level": 41,
           "sell_price": 8827,
           "flavor_text": "Felslag, poured from what was left after the fel fires. It bites.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_dagger_shortblade_38",
           "weapon_damage_min": 77,
           "weapon_damage_max": 104,
@@ -7740,17 +7744,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 4
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 22,
+            "haste": 7
           },
           "armor_value": 234,
           "required_level": 41,
           "sell_price": 5111,
           "flavor_text": "Bloodiron. Orc smiths quench it in something they won't name.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_belt_01"
         }
       }
@@ -8352,17 +8356,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 22
+            "attack_power": 24,
+            "haste": 8
           },
           "armor_value": 261,
           "required_level": 46,
           "sell_price": 6439,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_belt_26"
         }
       }
@@ -8491,17 +8495,17 @@
           "weapon_type": "sword_1h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 12,
-            "stamina": 7
+            "strength": 12
           },
           "secondary_stats": {
-            "attack_power": 27
+            "attack_power": 30,
+            "haste": 10
           },
           "armor_value": 0,
           "required_level": 49,
           "sell_price": 12631,
           "flavor_text": "Dark iron, forged hot and true. It doesn't miss what it's swung at.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_wow_dagger_shortblade_60",
           "weapon_damage_min": 90,
           "weapon_damage_max": 122,
@@ -8611,16 +8615,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 313,
           "required_level": 45,
           "sell_price": 8960,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_helmet_50"
         }
       }
@@ -8749,16 +8754,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 8,
-            "intellect": 8
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 19,
+            "crit_chance_physical": 5
           },
           "armor_value": 272,
           "required_level": 48,
           "sell_price": 6377,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_wrist_desecrated_platebracer"
         }
       },
@@ -9010,16 +9016,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 12,
-            "intellect": 12
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 32
+            "attack_power": 30,
+            "crit_chance_physical": 8
           },
           "armor_value": 409,
           "required_level": 50,
           "sell_price": 13849,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_legs_plate_18_1"
         }
       }
@@ -9102,17 +9109,17 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 32,
-            "stamina": 18
+            "strength": 33
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 89,
+            "haste": 27
           },
           "armor_value": 0,
           "required_level": 52,
           "sell_price": 32482,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_epic_crafted_thorium_halberd",
           "weapon_damage_min": 166,
           "weapon_damage_max": 224,
@@ -9832,17 +9839,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 16,
-            "stamina": 9
+            "strength": 17
           },
           "secondary_stats": {
-            "attack_power": 41
+            "attack_power": 44,
+            "haste": 14
           },
           "armor_value": 508,
           "required_level": 57,
           "sell_price": 25037,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_epic_crafted_elementium_helm"
         }
       }
@@ -10964,16 +10971,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 313,
           "required_level": 45,
           "sell_price": 8960,
           "flavor_text": "Truesilver, for a paladin who heals with one hand and hits with the other.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_helmet_50"
         }
       },
@@ -11271,17 +11279,17 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 32,
-            "stamina": 18
+            "strength": 33
           },
           "secondary_stats": {
-            "attack_power": 83
+            "attack_power": 89,
+            "haste": 27
           },
           "armor_value": 0,
           "required_level": 52,
           "sell_price": 32482,
           "flavor_text": "Thorium plate. It's heavy, and nothing gets through it easily.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_epic_crafted_thorium_halberd",
           "weapon_damage_min": 166,
           "weapon_damage_max": 224,
@@ -11533,16 +11541,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 9,
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 21,
+            "crit_chance_physical": 6
           },
           "armor_value": 322,
           "required_level": 39,
           "sell_price": 8407,
           "flavor_text": "Crusader's work: plate for a fighter who also prays.",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_chest_plate04"
         }
       },
@@ -11637,17 +11646,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 16,
-            "stamina": 9
+            "strength": 17
           },
           "secondary_stats": {
-            "attack_power": 41
+            "attack_power": 44,
+            "haste": 14
           },
           "armor_value": 508,
           "required_level": 57,
           "sell_price": 25037,
           "flavor_text": "Elementium. It's the best metal there is, and it hits like it.",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_epic_crafted_elementium_helm"
         }
       },
@@ -14367,16 +14376,17 @@
           "stat_template": "str_int_hybrid",
           "primary_stats": {
             "strength": 11,
-            "intellect": 11
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 30
+            "attack_power": 26,
+            "crit_chance_physical": 8
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_wow_chest_plate11"
         }
       },
@@ -18780,17 +18790,17 @@
           "weapon_type": "axe_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 26,
-            "stamina": 14
+            "strength": 27
           },
           "secondary_stats": {
-            "attack_power": 68
+            "attack_power": 72,
+            "haste": 22
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 19476,
           "flavor_text": "",
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "icon_id": "gear_inv_axe_01",
           "weapon_damage_min": 130,
           "weapon_damage_max": 176,
@@ -19182,17 +19192,18 @@
           "weapon_type": null,
           "stat_template": "str_int_hybrid",
           "primary_stats": {
-            "strength": 14,
-            "intellect": 10
+            "strength": 13,
+            "intellect": 7
           },
           "secondary_stats": {
-            "attack_power": 28
+            "attack_power": 24,
+            "crit_chance_physical": 7
           },
           "armor_value": 378,
           "required_level": 46,
           "sell_price": 11706,
           "flavor_text": "",
-          "identity": "earthen",
+          "identity": "crusader_crit",
           "icon_id": "gear_inv_chest_plate01"
         }
       },

@@ -930,16 +930,16 @@
           "rarity": "uncommon",
           "required_level": 41,
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "secondary_stats": {
-            "attack_power": 15
+            "attack_power": 16,
+            "haste": 5
           },
           "armor_type": "mail",
           "armor_value": 113,
-          "label": "Mail Gloves (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Gloves (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -1282,16 +1282,16 @@
           "rarity": "uncommon",
           "required_level": 40,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 18,
+            "haste": 6
           },
           "armor_type": "mail",
           "armor_value": 135,
-          "label": "Mail Shoulders (AP/Str/Sta)",
-          "identity": "bruiser",
+          "label": "Mail Shoulders (AP/Str/Haste)",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         },
         {
@@ -1938,18 +1938,18 @@
           "required_level": 40,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 4
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 20,
+            "haste": 6
           },
           "weapon_damage_min": 55,
           "weapon_damage_max": 75,
           "attack_speed": 2.6,
-          "label": "Mace (AP/Str/Sta)",
+          "label": "Mace (AP/Str/Haste)",
           "armor_value": null,
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
@@ -2125,18 +2125,18 @@
           "required_level": 41,
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 6
           },
           "weapon_damage_min": 48,
           "weapon_damage_max": 65,
           "attack_speed": 2.8,
-          "label": "Bow (AP/Str/Sta)",
+          "label": "Bow (AP/Str/Haste)",
           "armor_value": null,
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 15,
+            "haste": 5
           },
-          "identity": "bruiser",
+          "identity": "strength_haste",
           "stat_template": "str_physical"
         }
       ],
