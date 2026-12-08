@@ -85,10 +85,11 @@ def main():
     check(len(equipped) >= 6, f"rig: only {len(equipped)} slots equipped")
     check(len(scr.inventory_rects) >= 10, "rig: bag grid has no rects")
 
-    def card_alone(item, pos, sell):
+    def card_alone(item, pos, sell, compare=None):
         blank = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT))
         blank.fill((20, 20, 20))
-        scr._draw_item_tooltip(blank, item, pos, show_sell_price=sell)
+        texts.clear()
+        scr._draw_item_tooltip(blank, item, pos, show_sell_price=sell, compare_to=compare)
         return blank
 
     def same_pixels(rect, other):
@@ -117,14 +118,17 @@ def main():
         if not check(card is not None, f"hovering bag item {item.name} draws no card"):
             continue
         n += 1
-        check(same_pixels(card, card_alone(item, rect.center, True)),
-              f"bag item {item.name}: something is drawn through or over its card")
+        compare = list(scr._equipped_to_compare(item))[:1]
+        for other in getattr(scr, "last_compare_rects", []) or []:
+            check(not card.colliderect(other), f"bag item {item.name}: the Currently Equipped card overlaps it")
+        alone = card_alone(item, rect.center, True, compare)
+        own = list(texts)                       # the hovered card's own lines, in the order it drew them
+        check(same_pixels(card, alone), f"bag item {item.name}: something is drawn through or over its card")
         price_lines = [t for t in seen if t.startswith("Sell Price")]
         if item.sell_price > 0:
             want = f"Sell Price: {format_coins(item.sell_price)}"
             check(price_lines == [want], f"{item.name} should end with {want!r}; card shows {price_lines}")
-            check(seen and seen[-1] == want or want in seen[-3:],
-                  f"{item.name}: the sell price is not at the foot of the card")
+            check(own and own[-1] == want, f"{item.name}: the sell price is not at the foot of the card")
         else:
             check(not price_lines, f"{item.name} is worth nothing and still shows {price_lines}")
 

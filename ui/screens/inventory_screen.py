@@ -1154,15 +1154,21 @@ class InventoryScreen(BaseScreen):
 
         if hovered_item and self.pending_destroy_item is None:
             in_bag = any(hovered_item is it for it in bag.inventory)
-            self._draw_item_tooltip(screen, hovered_item, mouse_pos, show_sell_price=in_bag)
+            worn_now = list(self._equipped_to_compare(hovered_item)) if in_bag else []
+            self._draw_item_tooltip(screen, hovered_item, mouse_pos, show_sell_price=in_bag,
+                                    compare_to=worn_now[:1])
             # WHAT IT WOULD REPLACE (Kyle, 23 Nov 2026: "when hovering over gear in backpack, it should also show
             # 'currently equiped'"): the worn item's card beside the bag item's, both rings or trinkets for a pair.
+            # The hovered item's card stays last_tooltip_rect; the worn ones are last_compare_rects.
+            self.last_compare_rects = []
             if in_bag:
                 main, prev = self.last_tooltip_rect, None
-                for worn in self._equipped_to_compare(hovered_item):
+                for worn in worn_now:
                     self._draw_item_tooltip(screen, worn, mouse_pos, heading="Currently Equipped",
                                             beside=main, below=prev)
                     prev = self.last_tooltip_rect
+                    self.last_compare_rects.append(prev)
+                self.last_tooltip_rect = main
 
         if self.pending_destroy_item is not None:
             self._render_destroy_confirmation(screen)
@@ -1637,7 +1643,7 @@ class InventoryScreen(BaseScreen):
         return [w for w in (eq.get_equipped(sl) for sl in slots) if w is not None and w is not item]
 
     def _draw_item_tooltip(self, screen, item, mouse_pos, show_sell_price=False, heading=None, beside=None,
-                           below=None):
+                           below=None, compare_to=None):
         """The item's card at the mouse. With beside (a card already drawn), it goes next to that card instead,
         and heading is a grey line above the name: "Currently Equipped" (Kyle, 23 Nov 2026)."""
         if not getattr(item, "is_gear", True):
@@ -1826,6 +1832,19 @@ class InventoryScreen(BaseScreen):
                 flavour_lines.add(len(lines))
                 lines.append(wrapped)
 
+        # IF YOU EQUIP THIS (Kyle, 8 Dec 2026: "fix it up so it looks professional"): what changes against what's worn,
+        # gains in green and losses in red, the way WoW's comparison reads. Only on a bag item with something to replace.
+        delta_colors = {}
+        if compare_to:
+            deltas = _stat_deltas(item, compare_to)
+            if deltas:
+                lines.append("")
+                delta_colors[len(lines)] = (150, 150, 160)
+                lines.append("If you equip this:")
+                for text, gain in deltas:
+                    delta_colors[len(lines)] = (30, 255, 0) if gain else (230, 70, 60)
+                    lines.append(text)
+
         # Equip eligibility. Without this an item a class can't wear looked
         # completely normal in the tooltip and clicking it simply did nothing,
         # which reads as a broken UI rather than a rule. Checked against the
@@ -1891,6 +1910,8 @@ class InventoryScreen(BaseScreen):
                 color = socket_colors[i]
             elif i in flavour_lines:
                 color = (255, 209, 0)
+            elif i in delta_colors:
+                color = delta_colors[i]
             elif i >= first_warning:
                 kind = warning_lines[i - first_warning][0]
                 color = (220, 70, 70) if kind == "blocked" else (220, 180, 70)
@@ -1901,3 +1922,49 @@ class InventoryScreen(BaseScreen):
         if sell_line:
             self.renderer.draw_text(screen, sell_line, (x + 10, ty), color=COLOR_GOLD)
         self.last_tooltip_rect = rect
+
+
+
+def _item_totals(item):
+    out = {}
+    for group in ("primary_stats", "secondary_stats"):
+        for k, v in (getattr(item, group, None) or {}).items():
+            if isinstance(v, (int, float)) and v:
+                out[k] = out.get(k, 0) + v
+    for g in getattr(item, "sockets", []) or []:
+        for k, v in (getattr(g, "stats", None) or (g.get("stats") if isinstance(g, dict) else {}) or {}).items():
+            if isinstance(v, (int, float)):
+                out[k] = out.get(k, 0) + v
+    if getattr(item, "armor_value", 0):
+        out["armor"] = out.get("armor", 0) + item.armor_value
+    if (getattr(item, "weapon_damage_max", 0) or 0) > 0:
+        from combat.weapon_damage import card_damage, speed_of
+        lo, hi = card_damage(item)
+        s = speed_of(item)
+        if s:
+            out["_dps"] = round((lo + hi) / 2.0 / s, 1)
+    return out
+
+
+def _stat_deltas(item, worn):
+    """[(text, gain)] for what equipping `item` in place of `worn` (a list, the first is replaced) changes."""
+    from entities.power_scale import item_stat_line
+    new = _item_totals(item)
+    old = _item_totals(worn[0]) if worn else {}
+    out = []
+    order = ["_dps", "armor", "strength", "agility", "stamina", "intellect", "spirit"]
+    keys = sorted(set(new) | set(old), key=lambda k: (order.index(k) if k in order else len(order), k))
+    for k in keys:
+        d = round(new.get(k, 0) - old.get(k, 0), 1)
+        if not d:
+            continue
+        if k == "_dps":
+            text = f"{d:+.1f} Damage per Second"
+        elif k == "armor":
+            text = f"{int(d):+d} Armor"
+        else:
+            v = int(d) if float(d).is_integer() else d
+            text = item_stat_line(k, abs(v))
+            text = ("+" if d > 0 else "-") + text[1:]
+        out.append((text, d > 0))
+    return out
