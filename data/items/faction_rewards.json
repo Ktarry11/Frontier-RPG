@@ -1331,22 +1331,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "sword_1h",
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 21
+        "stamina": 24
       },
       "secondary_stats": {
-        "attack_power": 54,
-        "crit_chance_physical": 21
+        "spell_power": 51,
+        "crit_chance_spell": 24
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 368750,
       "flavor_text": "Sunstrider steel. It was made to cut spells, and it hasn't forgotten how.",
-      "identity": "rogue_crit",
+      "identity": "battlemage",
       "icon_id": "gear_epic_sword_1h_2",
       "weapon_damage_min": 208,
-      "weapon_damage_max": 280,
+      "weapon_damage_max": 282,
       "attack_speed": 2.4,
       "block_value": 0,
       "price": 2950000,
@@ -1499,22 +1499,21 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42,
-        "spirit": 35
+        "intellect": 79
       },
       "secondary_stats": {
-        "healing_power": 188
+        "shadow_spell_power": 176
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 406250,
       "flavor_text": "The spirits don't take orders. They do take requests, if you ask politely.",
-      "identity": "high_healer",
+      "identity": "hex",
       "icon_id": "gear_epic_staff_2",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 3250000,
@@ -1554,24 +1553,24 @@
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "bow",
+      "weapon_type": "crossbow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 15
+        "agility": 16
       },
       "secondary_stats": {
         "attack_power": 40,
-        "crit_chance_physical": 15
+        "hit_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "The string sighs when you draw it. The target never hears it.",
-      "identity": "hunter_crit",
-      "icon_id": "gear_epic_bow_2",
-      "weapon_damage_min": 176,
-      "weapon_damage_max": 238,
-      "attack_speed": 2.8,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_weapon_crossbow_08",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 2.4,
       "block_value": 0,
       "price": 3000000,
       "faction": "the_forsaken"
@@ -1583,22 +1582,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "dagger",
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "agility": 21
+        "intellect": 27
       },
       "secondary_stats": {
-        "attack_power": 54,
-        "crit_chance_physical": 21
+        "shadow_spell_power": 88,
+        "haste": 27
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "Taken from the Scourge by the first of the dead to wake. It never went back.",
-      "identity": "rogue_crit",
+      "identity": "dark_haste",
       "icon_id": "gear_epic_dagger_3",
       "weapon_damage_min": 208,
-      "weapon_damage_max": 280,
+      "weapon_damage_max": 282,
       "attack_speed": 1.7,
       "block_value": 0,
       "price": 2900000,
@@ -1667,24 +1666,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 25,
-        "strength": 10
+        "intellect": 21
       },
       "secondary_stats": {
-        "block_value": 23
+        "nature_spell_power": 73,
+        "haste": 21
       },
-      "armor_value": 1262,
+      "armor_value": 757,
       "required_level": 60,
       "sell_price": 350000,
       "flavor_text": "The Cartel's terms are painted on the front. Breaking them costs extra.",
-      "identity": "shield_tank",
+      "identity": "storm",
       "icon_id": "gear_epic_shield_2",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 147,
+      "block_value": 88,
       "price": 2800000,
       "faction": "steamwheedle_cartel"
     },
@@ -1718,23 +1717,23 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 97,
-        "stamina": 77
+        "intellect": 45
       },
       "secondary_stats": {
-        "dodge_rating": 16
+        "healing_power": 167,
+        "mp5": 9
       },
-      "armor_value": 183,
+      "armor_value": 0,
       "required_level": 60,
       "sell_price": 425000,
       "flavor_text": "If you can hold them, I can heal you - R",
-      "identity": "bear_weapon",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_crafted_spire_warden_s_staff",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
-      "attack_speed": 3.6,
+      "weapon_damage_max": 155,
+      "attack_speed": 3.2,
       "block_value": 0,
       "price": 3400000,
       "faction": "thunder_bluff"
@@ -1982,20 +1981,20 @@
       "weapon_type": "polearm",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 79,
-        "stamina": 64
+        "stamina": 38
       },
       "secondary_stats": {
-        "attack_power": 84
+        "attack_power": 149,
+        "hit_rating": 38
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 412500,
       "flavor_text": "The Fel Line moves north a little every week. This is why.",
-      "identity": "agility",
+      "identity": "physical",
       "icon_id": "gear_epic_polearm_1",
-      "weapon_damage_min": 279,
-      "weapon_damage_max": 379,
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
       "attack_speed": 3.3,
       "block_value": 0,
       "price": 3300000,
@@ -2010,16 +2009,16 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 29
+        "spirit": 28
       },
       "secondary_stats": {
-        "spell_power": 63
+        "nature_spell_power": 78
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 337500,
       "flavor_text": "Every spring, leaves grow out of the spine. The Timbermaw say it's listening.",
-      "identity": "caster",
+      "identity": "nature",
       "icon_id": "gear_epic_tome_2",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -2177,22 +2176,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "mace_2h",
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 79,
-        "stamina": 64
+        "strength": 51,
+        "intellect": 51
       },
       "secondary_stats": {
-        "attack_power": 84
+        "attack_power": 141
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 425000,
       "flavor_text": "Rory Callahan forged it from the rivets of a Crusade gate he helped tear down.",
-      "identity": "strength",
+      "identity": "crusader",
       "icon_id": "gear_epic_mace_2h_3",
-      "weapon_damage_min": 279,
-      "weapon_damage_max": 379,
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
       "attack_speed": 3.6,
       "block_value": 0,
       "price": 3400000,
@@ -2205,24 +2204,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 25,
-        "strength": 10
+        "intellect": 16
       },
       "secondary_stats": {
-        "block_value": 23
+        "healing_power": 60,
+        "mp5": 4
       },
-      "armor_value": 1262,
+      "armor_value": 757,
       "required_level": 60,
       "sell_price": 368750,
       "flavor_text": "Carried out of the Crusade the night the Order left, and never repainted.",
-      "identity": "shield_tank",
+      "identity": "plate_healer",
       "icon_id": "gear_epic_shield_2",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 147,
+      "block_value": 88,
       "price": 2950000,
       "faction": "pale_flame"
     },
@@ -2235,20 +2234,20 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 42,
-        "spirit": 35
+        "spirit": 40,
+        "intellect": 32
       },
       "secondary_stats": {
-        "healing_power": 188
+        "healing_power": 176
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 387500,
       "flavor_text": "A white flame burns at the head of it, and it has never once burned anyone.",
-      "identity": "high_healer",
+      "identity": "healer",
       "icon_id": "gear_epic_staff_2",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 3100000,
@@ -2404,22 +2403,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "bow",
-      "stat_template": "agi_physical",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 15
+        "agility": 16,
+        "intellect": 13
       },
       "secondary_stats": {
-        "attack_power": 40,
-        "crit_chance_physical": 15
+        "attack_power": 48
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "Strung with silvered gut. The Dawn's archers say the dead can hear it coming.",
-      "identity": "hunter_crit",
+      "identity": "hunter",
       "icon_id": "gear_epic_bow_2",
-      "weapon_damage_min": 176,
-      "weapon_damage_max": 238,
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
       "attack_speed": 2.8,
       "block_value": 0,
       "price": 3000000,
@@ -2432,22 +2431,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "sword_1h",
-      "stat_template": "agi_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "agility": 21
+        "strength": 23,
+        "intellect": 23
       },
       "secondary_stats": {
-        "attack_power": 54,
-        "crit_chance_physical": 21
+        "attack_power": 63
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "Light, quick and silvered. It was made for the ones who go over the wall at night.",
-      "identity": "rogue_crit",
+      "identity": "crusader",
       "icon_id": "gear_epic_sword_1h_2",
       "weapon_damage_min": 208,
-      "weapon_damage_max": 280,
+      "weapon_damage_max": 282,
       "attack_speed": 2.4,
       "block_value": 0,
       "price": 2900000,
@@ -2606,22 +2605,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "mace_2h",
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 79,
-        "stamina": 64
+        "agility": 49,
+        "stamina": 42
       },
       "secondary_stats": {
-        "attack_power": 84
+        "attack_power": 149
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 412500,
       "flavor_text": "A totem pole's top, cut off and hafted. The Elders say the bear on it was a real one.",
-      "identity": "strength",
+      "identity": "feral",
       "icon_id": "gear_epic_mace_2h_2",
-      "weapon_damage_min": 279,
-      "weapon_damage_max": 379,
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
       "attack_speed": 3.6,
       "block_value": 0,
       "price": 3300000,
@@ -2636,20 +2635,20 @@
       "weapon_type": "staff",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 97,
-        "stamina": 77
+        "agility": 102,
+        "stamina": 61
       },
       "secondary_stats": {
-        "dodge_rating": 16
+        "dodge_rating": 36
       },
-      "armor_value": 183,
+      "armor_value": 142,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "Honeywood, iron-shod at the foot. It's for whoever stands in the tunnel when the Deadwood come.",
       "identity": "bear_weapon",
       "icon_id": "gear_epic_staff_1",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.6,
       "block_value": 0,
       "price": 3000000,
@@ -2857,19 +2856,20 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 68
+        "intellect": 36
       },
       "secondary_stats": {
-        "spell_power": 154
+        "arcane_spell_power": 163,
+        "crit_chance_spell": 54
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 400000,
       "flavor_text": "Cut from the top of a spire that fell into the sea, and carried out of Quel'Thalas by the Grand Magister herself.",
-      "identity": "caster",
+      "identity": "arcane_crit",
       "icon_id": "gear_epic_staff_1",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 3200000,
@@ -2910,19 +2910,18 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "tome",
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 17,
-        "spirit": 13
+        "intellect": 28
       },
       "secondary_stats": {
-        "healing_power": 71
+        "holy_spell_power": 78
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 343750,
       "flavor_text": "Highborne court records the dig brought up, rebound in Conclave red. The magisters still argue about what's in it.",
-      "identity": "high_healer",
+      "identity": "holy",
       "icon_id": "gear_epic_tome_3",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -3105,20 +3104,20 @@
       "weapon_type": "staff",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 42,
-        "spirit": 35
+        "spirit": 53,
+        "intellect": 53
       },
       "secondary_stats": {
-        "healing_power": 188
+        "healing_power": 144
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "Cut from a dead Deadwind oak and capped with Seep-glass. It glows when the wound is close, so you'll know.",
-      "identity": "high_healer",
+      "identity": "spirit_healer",
       "icon_id": "gear_epic_staff_3",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 3000000,
@@ -3130,24 +3129,24 @@
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "axe_2h",
+      "weapon_type": "polearm",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 100
+        "strength": 58,
+        "stamina": 33
       },
       "secondary_stats": {
-        "attack_power": 75,
-        "crit_chance_physical": 29
+        "attack_power": 149
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 400000,
       "flavor_text": "The men on the reactor roof cleared the graphite with spades, ninety seconds at a time. This one's for the pass.",
-      "identity": "strength_crit",
-      "icon_id": "gear_epic_axe_2h_3",
-      "weapon_damage_min": 279,
-      "weapon_damage_max": 379,
-      "attack_speed": 3.6,
+      "identity": "strength",
+      "icon_id": "gear_epic_polearm_3",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.3,
       "block_value": 0,
       "price": 3200000,
       "faction": "the_liquidators"
@@ -3164,17 +3163,17 @@
         "agility": 21
       },
       "secondary_stats": {
-        "attack_power": 54,
-        "crit_chance_physical": 21
+        "attack_power": 57,
+        "hit_rating": 21
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "Ray Delgado's, from before he came over. He won't say what he used it for in Utah, only that it was legal.",
-      "identity": "rogue_crit",
+      "identity": "assassin",
       "icon_id": "gear_epic_dagger_3",
       "weapon_damage_min": 208,
-      "weapon_damage_max": 280,
+      "weapon_damage_max": 282,
       "attack_speed": 1.7,
       "block_value": 0,
       "price": 2900000,
@@ -3413,20 +3412,20 @@
       "weapon_type": "bow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 15
+        "agility": 16
       },
       "secondary_stats": {
         "attack_power": 40,
-        "crit_chance_physical": 15
+        "hit_rating": 16
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "Strung with moonwell-soaked gut. The Circle's wardens have never once missed a shot at night with one.",
-      "identity": "hunter_crit",
-      "icon_id": "gear_inv_weapon_bow_12",
-      "weapon_damage_min": 176,
-      "weapon_damage_max": 238,
+      "identity": "hunter_precise",
+      "icon_id": "gear_epic_bow_1",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
       "attack_speed": 2.8,
       "block_value": 0,
       "price": 2900000,
@@ -3664,22 +3663,22 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "sword_1h",
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "agility": 21
+        "strength": 21
       },
       "secondary_stats": {
-        "attack_power": 54,
-        "crit_chance_physical": 21
+        "attack_power": 58,
+        "hit_rating": 21
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "For the ones who keep the night watch. It's light enough to hold all night and sharp enough to matter.",
-      "identity": "rogue_crit",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_sword_1h_3",
       "weapon_damage_min": 208,
-      "weapon_damage_max": 280,
+      "weapon_damage_max": 282,
       "attack_speed": 2.4,
       "block_value": 0,
       "price": 3000000,
@@ -3881,28 +3880,28 @@
     },
     "fms_crescent_glaive": {
       "name": "Crescent Moonblade",
-      "slot": "main_hand",
+      "slot": "ranged",
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "sword_1h",
+      "weapon_type": "thrown",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 21
+        "agility": 15
       },
       "secondary_stats": {
-        "attack_power": 53,
-        "crit_chance_physical": 21
+        "attack_power": 39,
+        "crit_chance_physical": 15
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "A curved Sentinel blade, light enough to throw and balanced to come back to the hand that knows it.",
       "identity": "rogue_crit",
-      "icon_id": "gear_inv_sword_47",
-      "weapon_damage_min": 208,
-      "weapon_damage_max": 282,
-      "attack_speed": 2.4,
+      "icon_id": "gear_inv_throwingaxe_04",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 1.8,
       "block_value": 0,
       "price": 2900000,
       "faction": "feathermoon_sentinels"
@@ -3914,22 +3913,21 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "staff",
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 42,
-        "spirit": 34
+        "intellect": 69
       },
       "secondary_stats": {
-        "healing_power": 189
+        "holy_spell_power": 190
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 387500,
       "flavor_text": "Kindal Moonweaver's own staff, or one cut to the same pattern. It hums when the tide turns.",
-      "identity": "high_healer",
+      "identity": "holy",
       "icon_id": "gear_epic_staff_3",
       "weapon_damage_min": 114,
-      "weapon_damage_max": 154,
+      "weapon_damage_max": 155,
       "attack_speed": 3.2,
       "block_value": 0,
       "price": 3100000,
@@ -4130,29 +4128,29 @@
       "faction": "highbough_tribes"
     },
     "hbt_bough_breaker_greataxe": {
-      "name": "Bough-Breaker Greataxe",
+      "name": "Bough-Breaker Hatchet",
       "slot": "main_hand",
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "axe_2h",
+      "weapon_type": "axe_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 78,
-        "stamina": 65
+        "strength": 20
       },
       "secondary_stats": {
-        "attack_power": 86
+        "attack_power": 56,
+        "crit_chance_physical": 20
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 400000,
       "flavor_text": "A troll war-axe with a haft of heartwood, made for the Highbough's champions and never once used on the tree.",
-      "identity": "strength",
-      "icon_id": "gear_inv_axe_11",
-      "weapon_damage_min": 280,
-      "weapon_damage_max": 381,
-      "attack_speed": 3.6,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_axe_1h_3",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.6,
       "block_value": 0,
       "price": 3200000,
       "faction": "highbough_tribes"
@@ -4166,16 +4164,16 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 28
+        "intellect": 32
       },
       "secondary_stats": {
-        "spell_power": 64
+        "shadow_spell_power": 71
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 350000,
       "flavor_text": "A bundle of bone, feather and painted bark that the shadow hunters of the Settlement carry into the dark.",
-      "identity": "caster",
+      "identity": "hex",
       "icon_id": "gear_epic_tome_3",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -4385,19 +4383,19 @@
       "weapon_type": "mace_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 78,
-        "stamina": 65
+        "strength": 47
       },
       "secondary_stats": {
-        "attack_power": 86
+        "attack_power": 130,
+        "hit_rating": 47
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 400000,
       "flavor_text": "A gold-bound maul of Spire stone. The keepers say the head was quarried from the same rock the palace stands on.",
-      "identity": "strength",
-      "icon_id": "gear_inv_hammer_18",
-      "weapon_damage_min": 280,
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_mace_2h_1",
+      "weapon_damage_min": 281,
       "weapon_damage_max": 381,
       "attack_speed": 3.6,
       "block_value": 0,
@@ -4411,24 +4409,24 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 25,
-        "strength": 10
+        "intellect": 20
       },
       "secondary_stats": {
-        "block_value": 23
+        "spell_power": 62,
+        "haste": 17
       },
-      "armor_value": 1262,
+      "armor_value": 757,
       "required_level": 60,
       "sell_price": 350000,
       "flavor_text": "A round shield of white crystal with the city's rings cut into its face, warm in the hand and very hard to break.",
-      "identity": "shield_tank",
+      "identity": "haste_caster",
       "icon_id": "gear_epic_shield_3",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
-      "block_value": 147,
+      "block_value": 88,
       "price": 2800000,
       "faction": "aetherians"
     },
@@ -4662,24 +4660,24 @@
       "item_level": 68,
       "rarity": "epic",
       "armor_type": null,
-      "weapon_type": "axe_2h",
+      "weapon_type": "axe_1h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 100
+        "strength": 26,
+        "stamina": 15
       },
       "secondary_stats": {
-        "attack_power": 74,
-        "crit_chance_physical": 29
+        "attack_power": 66
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 387500,
       "flavor_text": "Forged in the Works from ore out of Mazthoril's foothills, and heavy enough to start the thing it's named for.",
-      "identity": "strength_crit",
-      "icon_id": "gear_epic_axe_2h_1",
-      "weapon_damage_min": 280,
-      "weapon_damage_max": 381,
-      "attack_speed": 3.6,
+      "identity": "bruiser",
+      "icon_id": "gear_epic_axe_1h_1",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.6,
       "block_value": 0,
       "price": 3100000,
       "faction": "everlook"
@@ -5075,17 +5073,17 @@
       "weapon_type": "axe_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 70
+        "strength": 72
       },
       "secondary_stats": {
-        "attack_power": 185,
-        "crit_chance_physical": 70
+        "attack_power": 190,
+        "hit_rating": 72
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 525000,
       "flavor_text": "Forged from the Hornbreaker's own blade, and it hasn't chipped since.",
-      "identity": "strength_crit",
+      "identity": "strength_hit",
       "icon_id": "gear_epic_axe_2h_3",
       "weapon_damage_min": 415,
       "weapon_damage_max": 562,

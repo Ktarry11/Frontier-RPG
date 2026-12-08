@@ -183,6 +183,10 @@ def main():
     # The Unbroken Horn's quartermaster, 70/72/75 shelf and patterns (tools/qa_unbroken_horn.py)
     from qa_unbroken_horn import findings as horn_findings
     bad += [f"unbroken horn: {x}" for x in horn_findings()]
+    # rep shelves don't sell one weapon under twenty names, and every faction has a tabard
+    # (tools/qa_rep_weapon_variety.py)
+    from qa_rep_weapon_variety import findings as variety_findings
+    bad += [f"rep weapons: {x}" for x in variety_findings()]
     # Timewalking: scaled down to the run and back, the day's cycle, the board (tools/qa_timewalking.py)
     from qa_timewalking import findings as timewalking_findings
     bad += [f"timewalking: {x}" for x in timewalking_findings()]
