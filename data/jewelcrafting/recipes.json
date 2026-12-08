@@ -8396,6 +8396,219 @@
         335
       ],
       "source": "trainer"
+    },
+    "rep_horn_eclipse_garnet_band": {
+      "name": "Eclipse Garnet Band",
+      "inputs": {
+        "bar_umbrite": 4,
+        "gem_eclipse_garnet": 2,
+        "gem_gloam_sapphire": 1,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "caster",
+        "flavor": "The garnet's dark core pulses in time with the wearer's heart.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Eclipse Garnet Band",
+          "slot": "ring",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "spell_power": 64
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "The garnet's dark core pulses in time with the wearer's heart.",
+          "identity": "caster",
+          "icon_id": "gear_epic_ring_4"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_sunscar_pendant": {
+      "name": "Sunscar Pendant",
+      "inputs": {
+        "bar_umbrite": 4,
+        "gem_eclipse_garnet": 2,
+        "gem_gloam_sapphire": 1,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "agility",
+        "flavor": "A topaz with a dark scar through it, set the way the eclipse set the sky.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Sunscar Pendant",
+          "slot": "neck",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 23,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 62
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 28527,
+          "flavor_text": "A topaz with a dark scar through it, set the way the eclipse set the sky.",
+          "identity": "agility",
+          "icon_id": "gear_epic_neck_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_bloodmoon_signet": {
+      "name": "Bloodmoon Signet",
+      "inputs": {
+        "bar_umbrite": 6,
+        "gem_bloodmoon_diamond": 1,
+        "gem_sunscar_topaz": 2,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "The diamond's crimson heart beats very slowly, and a little faster in a fight.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Bloodmoon Signet",
+          "slot": "ring",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 28,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "attack_power": 72
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 31080,
+          "flavor_text": "The diamond's crimson heart beats very slowly, and a little faster in a fight.",
+          "identity": "strength",
+          "icon_id": "gear_epic_ring_4"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_gloam_choker": {
+      "name": "Gloam Sapphire Choker",
+      "inputs": {
+        "bar_umbrite": 6,
+        "gem_bloodmoon_diamond": 1,
+        "gem_sunscar_topaz": 2,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "healer",
+        "flavor": "Blue going to violet, and it glows brightest when someone near it is hurt.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Gloam Sapphire Choker",
+          "slot": "neck",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 86
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 31080,
+          "flavor_text": "Blue going to violet, and it glows brightest when someone near it is hurt.",
+          "identity": "healer",
+          "icon_id": "gear_epic_neck_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
     }
   }
 }

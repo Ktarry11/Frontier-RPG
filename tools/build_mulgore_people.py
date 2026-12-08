@@ -152,6 +152,13 @@ VENDORS["ft_horn_scout"] = (
      "meal_house_jerky", "drink_starfall_wine", "drink_deepwell_cordial", "healing_potion_sovereign"],
     "Torvah's path feeds a hunter better than the road ever fed the army. Arrows, shot, trail food and a lure or two "
     "for whatever you'd rather it came to you.")
+#: THE HORN'S QUARTERMASTER (Kyle, 6 Dec 2026: "the horn quartermaster will be in bloodhoof once fully restored"):
+#: the shelf is the faction's (tools/build_unbroken_horn.py writes vendor_stock); what he always has is the army's stores
+VENDORS["bt_horn_qm"] = (
+    "bloodhoof", "Quartermaster Tahsa Ironmane", "tauren", F, 4, "down", 60, False,
+    ["healing_potion_sovereign", "mana_potion_sovereign"],
+    "The Horn's stores are open to anyone who's stood with us, and the deeper stock is for the ones who've stood "
+    "longest. You can see all of it from here. Earn it and it's yours.")
 VENDOR_EXTRA = {"ft_siege_qm": {"appears_after": ["mq7_the_old_road"]},
                 "ft_horn_scout": {"appears_after": ["mq7_torvahs_path"]},
                 "bt_gazzik": {"appears_after": ["mq6_spare_gazzik"], "barter": BARTER["bt_gazzik"]},
@@ -161,7 +168,8 @@ VENDOR_EXTRA = {"ft_siege_qm": {"appears_after": ["mq7_the_old_road"]},
                               "gone_after": ["mq4_joels_stall"]},
                 "na_joel_coat": {"appears_after": ["mq4_joels_stall"]},
                 "bt_well_elder": {"appears_after": ["mq5_the_well_fire"]},
-                "bt_crew_foreman": {"appears_after": ["mq5_the_ledge_fire"]}}
+                "bt_crew_foreman": {"appears_after": ["mq5_the_ledge_fire"]},
+                "bt_horn_qm": {"appears_after": ["mq6_a_full_town"]}}
 
 #: npc_id -> (map, name, race, gender, variant, facing, greeting)
 AMBIENT = {

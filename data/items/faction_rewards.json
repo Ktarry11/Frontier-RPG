@@ -4683,6 +4683,555 @@
       "block_value": 0,
       "price": 3100000,
       "faction": "everlook"
+    },
+    "horn_braves_torc": {
+      "name": "Brave's Torc of the Horn",
+      "slot": "neck",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "defense_rating": 20,
+        "dodge_rating": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Every brave who stood at the west wall got one, hammered out of a broken spearhead.",
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_amulet_05",
+      "price": 700000,
+      "faction": "unbroken_horn"
+    },
+    "horn_lookout_band": {
+      "name": "Lookout's Band",
+      "slot": "ring",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 46
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Worn by the watchers on Bloodhoof's roofs, who never once looked away.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "price": 700000,
+      "faction": "unbroken_horn"
+    },
+    "horn_kodohide_drape": {
+      "name": "Kodohide Drape",
+      "slot": "back",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 44
+      },
+      "armor_value": 108,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Stitched from the hide of a kodo that carried the wounded out of Narache.",
+      "identity": "agility",
+      "icon_id": "gear_inv_misc_cape_11",
+      "price": 700000,
+      "faction": "unbroken_horn"
+    },
+    "horn_menders_cuffs": {
+      "name": "Mender's Cuffs",
+      "slot": "wrist",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 13,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 58
+      },
+      "armor_value": 122,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Ramona's stitch, on cuffs that have been washed a hundred times and never come clean.",
+      "identity": "healer",
+      "icon_id": "gear_inv_bracer_16",
+      "price": 640000,
+      "faction": "unbroken_horn"
+    },
+    "horn_stalkers_sash": {
+      "name": "Stalker's Sash",
+      "slot": "waist",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 49
+      },
+      "armor_value": 244,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "The scouts tie their knives to it. The scouts tie everything to it.",
+      "identity": "agility",
+      "icon_id": "gear_inv_belt_35",
+      "price": 640000,
+      "faction": "unbroken_horn"
+    },
+    "horn_trail_greaves": {
+      "name": "Trail-Runner's Greaves",
+      "slot": "feet",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 50
+      },
+      "armor_value": 390,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "Lessa's own pattern. They've walked Torvah's path more times than Torvah has.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_boots_plate_01",
+      "price": 700000,
+      "faction": "unbroken_horn"
+    },
+    "horn_breachers_grips": {
+      "name": "Breacher's Grips",
+      "slot": "hands",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "attack_power": 49
+      },
+      "armor_value": 585,
+      "required_level": 60,
+      "sell_price": 87500,
+      "flavor_text": "The plates on the knuckles are from the first gate the Horn knocked down.",
+      "identity": "strength",
+      "icon_id": "gear_inv_gauntlets_30",
+      "price": 700000,
+      "faction": "unbroken_horn"
+    },
+    "horn_shamans_wristwraps": {
+      "name": "Wristwraps of the Well",
+      "slot": "wrist",
+      "item_level": 70,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 63
+      },
+      "armor_value": 390,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Blessed at the Thunderhorn well the night it ran clean again.",
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_bracer_08",
+      "price": 640000,
+      "faction": "unbroken_horn"
+    },
+    "horn_eclipse_mantle": {
+      "name": "Mantle of the Waning Sun",
+      "slot": "shoulder",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 76,
+        "crit_chance_spell": 30
+      },
+      "armor_value": 216,
+      "required_level": 60,
+      "sell_price": 175000,
+      "flavor_text": "Dyed in the eclipse's own light, which turns out to be the colour of a bruise.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "price": 1400000,
+      "faction": "unbroken_horn"
+    },
+    "horn_war_chiefs_crest": {
+      "name": "War Chief's Crest",
+      "slot": "head",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 56,
+        "strength": 22
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "armor_value": 1041,
+      "required_level": 60,
+      "sell_price": 187500,
+      "flavor_text": "A copy of the helm Torvah wore up the bluff the fourth time. He won't say what happened to his.",
+      "identity": "tank",
+      "icon_id": "gear_epic_head_plate_1",
+      "price": 1500000,
+      "faction": "unbroken_horn"
+    },
+    "horn_bluffstalker_legs": {
+      "name": "Bluffstalker Leggings",
+      "slot": "legs",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 33,
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "attack_power": 100
+      },
+      "armor_value": 512,
+      "required_level": 60,
+      "sell_price": 187500,
+      "flavor_text": "Cut for climbing, with patches where the rock wore through.",
+      "identity": "feral",
+      "icon_id": "gear_epic_legs_leather_1",
+      "price": 1500000,
+      "faction": "unbroken_horn"
+    },
+    "horn_storm_hauberk": {
+      "name": "Hauberk of the Rising Storm",
+      "slot": "chest",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "spell_power": 102,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 820,
+      "required_level": 60,
+      "sell_price": 187500,
+      "flavor_text": "The rings hum when the sky's about to break, which up here is most of the time.",
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_chest_mail_1",
+      "price": 1500000,
+      "faction": "unbroken_horn"
+    },
+    "horn_vigil_signet": {
+      "name": "Signet of the Long Vigil",
+      "slot": "ring",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 72
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 162500,
+      "flavor_text": "Every healer who kept a brave alive through a night on the line wears one.",
+      "identity": "healer",
+      "icon_id": "gear_epic_ring_2",
+      "price": 1300000,
+      "faction": "unbroken_horn"
+    },
+    "horn_siegebreaker_cape": {
+      "name": "Siegebreaker's Cape",
+      "slot": "back",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 62
+      },
+      "armor_value": 157,
+      "required_level": 60,
+      "sell_price": 162500,
+      "flavor_text": "Torn at the hem by every wall it's gone over.",
+      "identity": "strength",
+      "icon_id": "gear_epic_back_cloth_1",
+      "price": 1300000,
+      "faction": "unbroken_horn"
+    },
+    "horn_lightkeepers_girdle": {
+      "name": "Lightkeeper's Girdle",
+      "slot": "waist",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 77,
+        "mp5": 4
+      },
+      "armor_value": 851,
+      "required_level": 60,
+      "sell_price": 162500,
+      "flavor_text": "Its buckle holds a sliver of the old totem's wood.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_waist_plate_1",
+      "price": 1300000,
+      "faction": "unbroken_horn"
+    },
+    "horn_shadowhide_vest": {
+      "name": "Shadowhide Vest",
+      "slot": "chest",
+      "item_level": 72,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 30
+      },
+      "secondary_stats": {
+        "attack_power": 83,
+        "crit_chance_physical": 30
+      },
+      "armor_value": 512,
+      "required_level": 60,
+      "sell_price": 187500,
+      "flavor_text": "Skinned from something that came off the rises. Nobody asks what.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_chest_leather_1",
+      "price": 1500000,
+      "faction": "unbroken_horn"
+    },
+    "horn_unbroken_greataxe": {
+      "name": "The Unbroken Edge",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 70
+      },
+      "secondary_stats": {
+        "attack_power": 185,
+        "crit_chance_physical": 70
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 525000,
+      "flavor_text": "Forged from the Hornbreaker's own blade, and it hasn't chipped since.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_axe_2h_3",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 4200000,
+      "faction": "unbroken_horn"
+    },
+    "horn_gloomwalkers_staff": {
+      "name": "Gloomwalker's Staff",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 105
+      },
+      "secondary_stats": {
+        "spell_power": 235
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 525000,
+      "flavor_text": "Torvah carved it in the years he wouldn't talk to anyone. It's the only thing he made.",
+      "identity": "caster",
+      "icon_id": "gear_epic_staff_2",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "price": 4200000,
+      "faction": "unbroken_horn"
+    },
+    "horn_mothers_mace": {
+      "name": "Thunderhorn Mother's Mace",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 27,
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "healing_power": 117
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 475000,
+      "flavor_text": "The well-keepers' mace, carried in front of every healer who goes up the bluff.",
+      "identity": "healer",
+      "icon_id": "gear_epic_mace_1h_2",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "price": 3800000,
+      "faction": "unbroken_horn"
+    },
+    "horn_rise_bow": {
+      "name": "Bow of the Four Rises",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 60,
+        "crit_chance_physical": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 500000,
+      "flavor_text": "Strung with sinew from all four rises, and it pulls toward the one you aim at.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_bow_1",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "price": 4000000,
+      "faction": "unbroken_horn"
+    },
+    "horn_scouts_fang": {
+      "name": "Fang of the Last Scout",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 32
+      },
+      "secondary_stats": {
+        "attack_power": 86,
+        "hit_rating": 32
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 475000,
+      "flavor_text": "It belonged to a scout who never came back down. Lessa found it at the foot.",
+      "identity": "assassin",
+      "icon_id": "gear_epic_dagger_3",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "price": 3800000,
+      "faction": "unbroken_horn"
+    },
+    "horn_bulwark_blade": {
+      "name": "Blade of the West Wall",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 69
+      },
+      "secondary_stats": {
+        "hit_rating": 28,
+        "defense_rating": 33
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 475000,
+      "flavor_text": "Held the west wall for one whole night by itself, according to the braves who tell it.",
+      "identity": "tank_weapon",
+      "icon_id": "gear_epic_sword_1h_1",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.4,
+      "block_value": 0,
+      "price": 3800000,
+      "faction": "unbroken_horn"
     }
   }
 }
