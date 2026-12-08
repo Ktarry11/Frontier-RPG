@@ -918,6 +918,10 @@ class CombatEngine:
                 # the spell's cast speed decides when this caster's next turn comes (abilities.CAST_SPEEDS)
                 from combat.abilities import MEDIUM_SPEED
                 actor._cast_speed = getattr(ability, "cast_speed", MEDIUM_SPEED) or MEDIUM_SPEED
+                if hasattr(ability, "is_basic_attack") and ability.is_basic_attack(actor):
+                    # WEAPON SPEED: the white swing comes back as fast as its weapon (combat/weapon_damage.py)
+                    from combat import weapon_damage as _WDS
+                    actor._cast_speed = _WDS.swing_cost(actor, _WDS.mode_for(ability, actor) == "ranged")
                 self._end_turn(actor)
         
         return success, message

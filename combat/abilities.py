@@ -1613,6 +1613,8 @@ class Ability:
                     # a white swing's off hand rolls its own (dual-wield) hit chance
                     avg -= oh * (1.0 - max(0.0, min(100.0, getattr(caster, "hit_chance_off_hand", 100.0))) / 100.0)
                 v = _WD.strike(self, caster, avg, ranged=ranged)
+                if self.is_basic_attack(caster):
+                    v *= _WD.swing_ratio(caster, ranged)        # weapon speed: a slow weapon's swing lands harder
                 mult = self._damage_multiplier(caster, "physical")
                 v *= mult * aoe
                 if oh > 0 and mode == "main" and et == "damage":
@@ -5070,6 +5072,13 @@ class Ability:
                     ap = caster.attack_power
                 # THE PIPELINE (combat/weapon_damage.py): the weapon carries its share of the whole strike
                 base_damage = int(_WD.strike(self, caster, weapon_dmg, ranged=_ranged))
+                # WEAPON SPEED (combat/weapon_damage.py): a white swing lands as hard as its weapon is slow, and
+                # spends the turn meter the same way (CombatEngine), so damage per bar spent doesn't move
+                _swing = _WD.swing_ratio(caster, _ranged) if self.is_basic_attack(caster) else 1.0
+                if _swing != 1.0:
+                    base_damage = int(base_damage * _swing)
+                    if hasattr(caster, "_last_offhand_part") and caster._last_offhand_part:
+                        caster._last_offhand_part = int(caster._last_offhand_part * _swing)
                 _phys_mult = self._damage_multiplier(caster, "physical", recipient=target) * aoe_mult
                 base_damage = int(base_damage * _phys_mult)
                 # the two hands, for the log and for a white swing whose main hand misses
