@@ -9,15 +9,19 @@
       "required_level": 46,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "weapon_damage_min": 87,
       "weapon_damage_max": 117,
       "attack_speed": 2.6,
       "stat_template": "str_physical",
-      "item_id": "fer_grimfangs_spiked_club"
+      "item_id": "fer_grimfangs_spiked_club",
+      "armor_value": null,
+      "identity": "strength"
     },
     {
       "name": "Woodpaw Pelt Jerkin",
@@ -26,14 +30,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 19,
-        "stamina": 19
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 8
+      },
       "armor_type": "leather",
       "armor_value": 160,
       "stat_template": "agi_physical",
-      "item_id": "fer_woodpaw_pelt_jerkin"
+      "item_id": "fer_woodpaw_pelt_jerkin",
+      "identity": "physical"
     },
     {
       "name": "Mystic's Bone Fetish",
@@ -43,14 +50,16 @@
       "required_level": 46,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "spirit": 7,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 24
+        "healing_power": 29
       },
       "stat_template": "spi_healer",
-      "item_id": "fer_mystics_bone_fetish"
+      "item_id": "fer_mystics_bone_fetish",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Alpha's Fang Necklace",
@@ -59,12 +68,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 12,
-        "agility": 12
+        "agility": 7,
+        "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20
+      },
       "stat_template": "agi_physical",
-      "item_id": "fer_alphas_fang_necklace"
+      "item_id": "fer_alphas_fang_necklace",
+      "armor_value": null,
+      "identity": "agility"
     }
   ],
   "Old Grizzlegut": [
@@ -75,14 +88,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "agility": 11,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "leather",
       "armor_value": 160,
       "stat_template": "agi_int_hybrid",
-      "item_id": "fer_grizzlegut_hide_leggings"
+      "item_id": "fer_grizzlegut_hide_leggings",
+      "identity": "hunter"
     },
     {
       "name": "Ironfur Shoulderguards",
@@ -91,14 +107,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "mail",
       "armor_value": 217,
       "stat_template": "str_physical",
-      "item_id": "fer_ironfur_shoulderguards"
+      "item_id": "fer_ironfur_shoulderguards",
+      "identity": "strength"
     },
     {
       "name": "Riverbank Waders",
@@ -107,16 +126,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "stamina": 9,
-        "intellect": 9
+        "intellect": 5,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 16
+        "healing_power": 24
       },
       "armor_type": "cloth",
       "armor_value": 55,
       "stat_template": "spi_healer",
-      "item_id": "fer_riverbank_waders"
+      "item_id": "fer_riverbank_waders",
+      "identity": "high_healer"
     },
     {
       "name": "Old Grizzlegut's Claw",
@@ -126,15 +146,19 @@
       "required_level": 46,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "weapon_damage_min": 87,
       "weapon_damage_max": 117,
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
-      "item_id": "fer_old_grizzleguts_claw"
+      "item_id": "fer_old_grizzleguts_claw",
+      "armor_value": null,
+      "identity": "agility"
     }
   ],
   "Pathfinder Harrok": [
@@ -146,12 +170,17 @@
       "required_level": 46,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 22
+        "spirit": 6,
+        "intellect": 5
       },
-      "armor_value": 499,
-      "block_value": 58,
+      "armor_value": 299,
+      "block_value": 34,
       "stat_template": "spi_healer",
-      "item_id": "fer_harroks_painted_hide_shield"
+      "item_id": "fer_harroks_painted_hide_shield",
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "identity": "healer"
     },
     {
       "name": "Pathfinder's Spear",
@@ -161,17 +190,19 @@
       "required_level": 46,
       "weapon_type": "polearm",
       "primary_stats": {
-        "agility": 26,
-        "intellect": 26
+        "agility": 24,
+        "stamina": 14
       },
       "secondary_stats": {
-        "attack_power": 47
+        "attack_power": 61
       },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
       "attack_speed": 3.3,
       "stat_template": "agi_physical",
-      "item_id": "fer_pathfinders_spear"
+      "item_id": "fer_pathfinders_spear",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Grimtotem Earthbinder Belt",
@@ -180,16 +211,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 12
+        "nature_spell_power": 30,
+        "haste": 9
       },
       "armor_type": "mail",
       "armor_value": 178,
       "stat_template": "int_caster",
-      "item_id": "fer_grimtotem_earthbinder_belt"
+      "item_id": "fer_grimtotem_earthbinder_belt",
+      "identity": "storm"
     },
     {
       "name": "Usurper's Plate Bracers",
@@ -198,14 +230,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_int_hybrid",
-      "item_id": "fer_usurpers_plate_bracers"
+      "item_id": "fer_usurpers_plate_bracers",
+      "identity": "earthen"
     }
   ],
   "Gash'tok the Gatekeeper": [
@@ -217,17 +252,19 @@
       "required_level": 46,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 28,
-        "stamina": 38
+        "strength": 23,
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 22
+        "attack_power": 61
       },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "fer_gatekeepers_cudgel"
+      "item_id": "fer_gatekeepers_cudgel",
+      "armor_value": null,
+      "identity": "bruiser"
     },
     {
       "name": "Looted Highborne Circlet",
@@ -236,16 +273,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 25,
-        "crit_chance_spell": 7
+        "spell_power": 28
       },
       "armor_type": "cloth",
       "armor_value": 68,
       "stat_template": "int_caster",
-      "item_id": "fer_looted_highborne_circlet"
+      "item_id": "fer_looted_highborne_circlet",
+      "identity": "caster"
     },
     {
       "name": "Gate-Chain Girdle",
@@ -254,14 +291,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_physical",
-      "item_id": "fer_gate_chain_girdle"
+      "item_id": "fer_gate_chain_girdle",
+      "identity": "strength_crit"
     },
     {
       "name": "Dire Maul Key-Ring",
@@ -270,12 +310,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 6,
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23
+      },
       "stat_template": "spi_healer",
-      "item_id": "fer_dire_maul_key_ring"
+      "item_id": "fer_dire_maul_key_ring",
+      "armor_value": null,
+      "identity": "healer"
     }
   ],
   "Old Seven-Point": [
@@ -287,15 +331,19 @@
       "required_level": 47,
       "weapon_type": "staff",
       "primary_stats": {
-        "agility": 38,
-        "spirit": 38
+        "agility": 24,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 61
+      },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
       "attack_speed": 3.2,
       "stat_template": "agi_physical",
-      "item_id": "fer_seven_point_antler_staff"
+      "item_id": "fer_seven_point_antler_staff",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Fog-Damp Cedar Bracers",
@@ -304,8 +352,8 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 8,
+        "intellect": 8
       },
       "secondary_stats": {
         "healing_power": 22
@@ -313,7 +361,8 @@
       "armor_type": "leather",
       "armor_value": 113,
       "stat_template": "spi_healer",
-      "item_id": "fer_fog_damp_cedar_bracers"
+      "item_id": "fer_fog_damp_cedar_bracers",
+      "identity": "spirit_healer"
     },
     {
       "name": "Bullhide Gauntlets",
@@ -322,14 +371,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "mail",
       "armor_value": 181,
       "stat_template": "str_physical",
-      "item_id": "fer_bullhide_gauntlets"
+      "item_id": "fer_bullhide_gauntlets",
+      "identity": "strength_hit"
     },
     {
       "name": "Velvet Antler Charm",
@@ -357,15 +409,19 @@
       "required_level": 47,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
       "attack_speed": 2.6,
       "stat_template": "agi_physical",
-      "item_id": "fer_murgs_trophy_axe"
+      "item_id": "fer_murgs_trophy_axe",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Skull-Strung Pauldrons",
@@ -374,16 +430,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 17
+        "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "attack_power": 23,
+        "hit_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 333,
       "stat_template": "str_physical",
-      "item_id": "fer_skull_strung_pauldrons"
+      "item_id": "fer_skull_strung_pauldrons",
+      "identity": "strength_hit"
     },
     {
       "name": "Isildien Dome-Dust Robe",
@@ -392,16 +449,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "stamina": 13
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 24,
+        "crit_chance_spell": 13
       },
       "armor_type": "cloth",
       "armor_value": 82,
       "stat_template": "int_caster",
-      "item_id": "fer_isildien_dome_dust_robe"
+      "item_id": "fer_isildien_dome_dust_robe",
+      "identity": "battlemage"
     },
     {
       "name": "Head-Taker's Boots",
@@ -410,14 +468,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 6,
+        "spirit": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 27
+      },
       "armor_type": "mail",
       "armor_value": 181,
       "stat_template": "spi_healer",
-      "item_id": "fer_head_takers_boots"
+      "item_id": "fer_head_takers_boots",
+      "identity": "high_healer"
     }
   ],
   "Tidelord Ssaravel": [
@@ -429,17 +490,19 @@
       "required_level": 48,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 37
+        "intellect": 23
       },
       "secondary_stats": {
-        "spell_power": 46,
-        "crit_chance_spell": 12
+        "spell_power": 70,
+        "haste": 20
       },
       "weapon_damage_min": 49,
       "weapon_damage_max": 67,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "fer_ssaravels_tide_staff"
+      "item_id": "fer_ssaravels_tide_staff",
+      "armor_value": null,
+      "identity": "haste_caster"
     },
     {
       "name": "Sardor Scale Leggings",
@@ -448,16 +511,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 14,
-        "intellect": 14
+        "agility": 13,
+        "stamina": 7
       },
       "secondary_stats": {
-        "attack_power": 24
+        "attack_power": 32
       },
       "armor_type": "mail",
       "armor_value": 267,
       "stat_template": "agi_physical",
-      "item_id": "fer_sardor_scale_leggings"
+      "item_id": "fer_sardor_scale_leggings",
+      "identity": "agility"
     },
     {
       "name": "Coral-Studded Helm",
@@ -466,14 +530,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 17,
-        "intellect": 17
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "plate",
       "armor_value": 339,
       "stat_template": "str_int_hybrid",
-      "item_id": "fer_coral_studded_helm"
+      "item_id": "fer_coral_studded_helm",
+      "identity": "earthen"
     },
     {
       "name": "Tidelord's Pearl",
@@ -482,14 +549,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "stamina": 9,
-        "intellect": 9
+        "spirit": 7,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 15
+        "healing_power": 20
       },
       "stat_template": "spi_healer",
-      "item_id": "fer_tidelords_pearl"
+      "item_id": "fer_tidelords_pearl",
+      "armor_value": null,
+      "identity": "spirit_healer"
     }
   ],
   "The Dread Matriarch": [
@@ -501,17 +570,19 @@
       "required_level": 48,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 9,
-        "intellect": 9
+        "agility": 8,
+        "stamina": 5
       },
       "secondary_stats": {
-        "attack_power": 15
+        "attack_power": 20
       },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "fer_matriarchs_horn_bow"
+      "item_id": "fer_matriarchs_horn_bow",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Chimaera-Hide Vest",
@@ -520,14 +591,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 167,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "fer_chimaera_hide_vest"
+      "stat_template": "agi_physical",
+      "item_id": "fer_chimaera_hide_vest",
+      "identity": "hunter_precise"
     },
     {
       "name": "Acid-Etched Gloves",
@@ -536,16 +610,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 25
       },
       "armor_type": "cloth",
       "armor_value": 57,
       "stat_template": "int_caster",
-      "item_id": "fer_acid_etched_gloves"
+      "item_id": "fer_acid_etched_gloves",
+      "identity": "caster"
     },
     {
       "name": "Dread Isle Greaves",
@@ -554,14 +628,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
       "armor_value": 401,
       "stat_template": "str_physical",
-      "item_id": "fer_dread_isle_greaves"
+      "item_id": "fer_dread_isle_greaves",
+      "identity": "bruiser"
     }
   ],
   "Antilus the Soarer": [
@@ -572,12 +649,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "stat_template": "agi_physical",
-      "item_id": "fer_antiluss_pinion_cloak"
+      "item_id": "fer_antiluss_pinion_cloak",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Soarer's Feathered Mantle",
@@ -586,16 +667,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 8,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 27
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 70,
       "stat_template": "spi_healer",
-      "item_id": "fer_soarers_feathered_mantle"
+      "item_id": "fer_soarers_feathered_mantle",
+      "identity": "high_healer"
     },
     {
       "name": "Highland Talon Dagger",
@@ -605,17 +687,18 @@
       "required_level": 48,
       "weapon_type": "dagger",
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 30
       },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
       "attack_speed": 1.7,
       "stat_template": "int_caster",
-      "item_id": "fer_highland_talon_dagger"
+      "item_id": "fer_highland_talon_dagger",
+      "armor_value": null,
+      "identity": "caster"
     },
     {
       "name": "Skystalker Hauberk",
@@ -624,14 +707,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 20,
-        "intellect": 20
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "mail",
       "armor_value": 267,
       "stat_template": "str_int_hybrid",
-      "item_id": "fer_skystalker_hauberk"
+      "item_id": "fer_skystalker_hauberk",
+      "identity": "earthen"
     }
   ],
   "The Old Walker": [
@@ -656,16 +742,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 43
       },
       "armor_type": "plate",
       "armor_value": 409,
       "stat_template": "spi_healer",
-      "item_id": "fer_moss_grown_breastplate"
+      "item_id": "fer_moss_grown_breastplate",
+      "identity": "plate_healer"
     },
     {
       "name": "Colossal Stone Maul",
@@ -675,17 +761,19 @@
       "required_level": 49,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 30,
-        "stamina": 41
+        "strength": 25,
+        "stamina": 14
       },
       "secondary_stats": {
-        "defense_rating": 23
+        "attack_power": 65
       },
       "weapon_damage_min": 124,
       "weapon_damage_max": 167,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "fer_colossal_stone_maul"
+      "item_id": "fer_colossal_stone_maul",
+      "armor_value": null,
+      "identity": "strength"
     },
     {
       "name": "Walker's Lichen Wraps",
@@ -694,14 +782,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 14,
-        "spirit": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "leather",
       "armor_value": 118,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "fer_walkers_lichen_wraps"
+      "stat_template": "agi_physical",
+      "item_id": "fer_walkers_lichen_wraps",
+      "identity": "hunter_precise"
     }
   ],
   "Rage Scar Old Bull": [
@@ -712,14 +803,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "agi_physical",
-      "item_id": "fer_old_bulls_shaggy_hood"
+      "item_id": "fer_old_bulls_shaggy_hood",
+      "identity": "agility"
     },
     {
       "name": "Rage Scar Hide Boots",
@@ -728,14 +822,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "mail",
       "armor_value": 189,
       "stat_template": "str_physical",
-      "item_id": "fer_rage_scar_hide_boots"
+      "item_id": "fer_rage_scar_hide_boots",
+      "identity": "strength_hit"
     },
     {
       "name": "Yeti-Bone Wand",
@@ -745,17 +842,19 @@
       "required_level": 49,
       "weapon_type": "wand",
       "primary_stats": {
-        "stamina": 9,
-        "intellect": 9
+        "intellect": 5,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 15
+        "healing_power": 23
       },
       "weapon_damage_min": 78,
       "weapon_damage_max": 105,
       "attack_speed": 1.9,
       "stat_template": "spi_healer",
-      "item_id": "fer_yeti_bone_wand"
+      "item_id": "fer_yeti_bone_wand",
+      "armor_value": null,
+      "identity": "high_healer"
     },
     {
       "name": "Bellowing Signet",
@@ -764,14 +863,15 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 22
       },
       "stat_template": "int_caster",
-      "item_id": "fer_bellowing_signet"
+      "item_id": "fer_bellowing_signet",
+      "armor_value": null,
+      "identity": "caster"
     }
   ],
   "Lady Szaressa": [
@@ -783,17 +883,19 @@
       "required_level": 49,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 16
+        "spell_power": 22,
+        "crit_chance_spell": 11
       },
       "weapon_damage_min": 91,
       "weapon_damage_max": 124,
       "attack_speed": 2.6,
       "stat_template": "int_caster",
-      "item_id": "fer_szaressas_coral_scepter"
+      "item_id": "fer_szaressas_coral_scepter",
+      "armor_value": null,
+      "identity": "battlemage"
     },
     {
       "name": "Ravenwind Sea-Silk Leggings",
@@ -802,16 +904,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "stamina": 14,
-        "intellect": 14
+        "spirit": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 25
+        "healing_power": 31
       },
       "armor_type": "cloth",
       "armor_value": 85,
       "stat_template": "spi_healer",
-      "item_id": "fer_ravenwind_sea_silk_leggings"
+      "item_id": "fer_ravenwind_sea_silk_leggings",
+      "identity": "spirit_healer"
     },
     {
       "name": "Drowning-Grip Gauntlets",
@@ -820,14 +923,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "agility": 14
+        "agility": 9,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
-      "item_id": "fer_drowning_grip_gauntlets"
+      "item_id": "fer_drowning_grip_gauntlets",
+      "identity": "agility"
     },
     {
       "name": "Ravenwind Coral Shield",
@@ -837,12 +943,17 @@
       "required_level": 49,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 23
+        "strength": 9,
+        "intellect": 9
       },
-      "armor_value": 530,
-      "block_value": 61,
+      "armor_value": 318,
+      "block_value": 37,
       "stat_template": "str_int_hybrid",
-      "item_id": "fer_ravenwind_coral_shield"
+      "item_id": "fer_ravenwind_coral_shield",
+      "secondary_stats": {
+        "attack_power": 21
+      },
+      "identity": "earthen"
     }
   ]
 }

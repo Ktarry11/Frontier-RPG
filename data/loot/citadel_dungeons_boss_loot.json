@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 23,
-        "stamina": 23
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 37,
+        "hit_rating": 9
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_physical",
-      "item_id": "cit_intake_wardens_coat"
+      "item_id": "cit_intake_wardens_coat",
+      "identity": "physical"
     },
     {
       "name": "Rod of the South Gate",
@@ -25,17 +28,19 @@
       "required_level": 56,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "stamina": 13
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 24,
+        "crit_chance_spell": 13
       },
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
       "attack_speed": 2.6,
       "stat_template": "int_caster",
-      "item_id": "cit_rod_of_the_south_gate"
+      "item_id": "cit_rod_of_the_south_gate",
+      "armor_value": null,
+      "identity": "battlemage"
     },
     {
       "name": "Soot-Stained Gauntlets",
@@ -44,14 +49,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_physical",
-      "item_id": "cit_soot_stained_gauntlets"
+      "item_id": "cit_soot_stained_gauntlets",
+      "identity": "bruiser"
     },
     {
       "name": "Hound-Handler's Bracers",
@@ -60,14 +68,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "armor_type": "mail",
       "armor_value": 214,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cit_hound_handlers_bracers"
+      "stat_template": "agi_physical",
+      "item_id": "cit_hound_handlers_bracers",
+      "identity": "hunter_precise"
     }
   ],
   "The Slag Colossus": [
@@ -78,14 +89,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
-      "item_id": "cit_slagborn_greaves"
+      "item_id": "cit_slagborn_greaves",
+      "identity": "earthen"
     },
     {
       "name": "Cooling Crust Girdle",
@@ -94,14 +108,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "agility": 16
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "leather",
       "armor_value": 134,
       "stat_template": "agi_physical",
-      "item_id": "cit_cooling_crust_girdle"
+      "item_id": "cit_cooling_crust_girdle",
+      "identity": "agility"
     },
     {
       "name": "Heart of the Pour",
@@ -110,14 +127,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "spirit": 9,
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 24
       },
       "stat_template": "spi_healer",
-      "item_id": "cit_heart_of_the_pour"
+      "item_id": "cit_heart_of_the_pour",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Slag-Crusted Maul",
@@ -127,17 +146,19 @@
       "required_level": 56,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 35,
-        "stamina": 45
+        "strength": 23
       },
       "secondary_stats": {
-        "defense_rating": 26
+        "attack_power": 61,
+        "crit_chance_physical": 23
       },
       "weapon_damage_min": 139,
       "weapon_damage_max": 188,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "cit_slag_crusted_maul"
+      "item_id": "cit_slag_crusted_maul",
+      "armor_value": null,
+      "identity": "strength_crit"
     }
   ],
   "Pourmaster Ilka": [

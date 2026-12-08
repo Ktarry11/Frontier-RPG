@@ -3692,16 +3692,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 7
           },
           "armor_value": 0,
           "required_level": 23,
           "sell_price": 1190,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_jewelry_ring_32"
         }
       },
@@ -3739,16 +3739,18 @@
           "armor_type": "accessory",
           "weapon_type": null,
           "stat_template": "int_caster",
-          "primary_stats": {},
+          "primary_stats": {
+            "intellect": 4,
+            "stamina": 4
+          },
           "secondary_stats": {
-            "spell_power": 5,
-            "spell_hit_rating": 5
+            "spell_power": 6
           },
           "armor_value": 0,
           "required_level": 24,
           "sell_price": 1292,
           "flavor_text": "A plain loop of metal and one clean stone.",
-          "identity": "precise_caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_inv_jewelry_ring_33"
         }
       },
@@ -3883,16 +3885,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 3
+            "stamina": 6
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 6
           },
           "armor_value": 0,
           "required_level": 23,
           "sell_price": 1190,
           "flavor_text": "The stone sits at the throat, close to where the words come from.",
-          "identity": "caster",
+          "identity": "battlemage",
           "icon_id": "gear_inv_jewelry_necklace_05"
         }
       },
@@ -3979,17 +3981,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 4,
-            "stamina": 3
+            "strength": 4
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 9,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 34,
           "sell_price": 2559,
           "flavor_text": "A heavy signet. It leaves a mark when it hits.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_jewelry_ring_25"
         }
       },
@@ -4028,17 +4030,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "stamina": 2
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 12
+            "attack_power": 9,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 35,
           "sell_price": 2711,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_jewelry_ring_01"
         }
       },
@@ -4077,17 +4079,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 3
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 11,
-            "spell_hit_rating": 5
+            "spell_power": 14
           },
           "armor_value": 0,
           "required_level": 36,
           "sell_price": 2867,
           "flavor_text": "A plain loop of metal and one clean stone.",
-          "identity": "precise_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_ring_33"
         }
       },
@@ -4224,16 +4225,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 13
+            "spell_power": 11,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 35,
           "sell_price": 2711,
           "flavor_text": "The stone sits at the throat, close to where the words come from.",
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_jewelry_amulet_03"
         }
       },
@@ -4272,8 +4274,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 3,
-            "intellect": 2
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
             "healing_power": 15
@@ -4282,7 +4284,7 @@
           "required_level": 36,
           "sell_price": 2867,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_jewelry_amulet_04"
         }
       },
@@ -4331,7 +4333,7 @@
           "required_level": 42,
           "sell_price": 3901,
           "flavor_text": "A heavy signet. It leaves a mark when it hits.",
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_jewelry_ring_01"
         }
       },
@@ -4370,17 +4372,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 3
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 12,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 4089,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_jewelry_ring_16"
         }
       },
@@ -4468,16 +4470,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 14
           },
           "armor_value": 0,
           "required_level": 45,
           "sell_price": 4480,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "tide_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -4565,16 +4568,17 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 13,
+            "spell_hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 4089,
           "flavor_text": "The stone sits at the throat, close to where the words come from.",
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_jewelry_amulet_03"
         }
       },
@@ -4662,17 +4666,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 8,
-            "stamina": 5
+            "strength": 7
           },
           "secondary_stats": {
-            "attack_power": 21
+            "attack_power": 18,
+            "hit_rating": 7
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 8310,
           "flavor_text": "A heavy signet. It leaves a mark when it hits.",
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_jewelry_ring_15"
         }
       },
@@ -4711,17 +4715,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "crit_chance_physical": 5
+            "attack_power": 16
           },
           "armor_value": 0,
           "required_level": 51,
           "sell_price": 5766,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_jewelry_ring_27"
         }
       },
@@ -4763,13 +4767,13 @@
           },
           "secondary_stats": {
             "spell_power": 15,
-            "spell_hit_rating": 6
+            "crit_chance_spell": 6
           },
           "armor_value": 0,
           "required_level": 52,
           "sell_price": 5997,
           "flavor_text": "A plain loop of metal and one clean stone.",
-          "identity": "precise_caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_jewelry_ring_19"
         }
       },
@@ -4808,17 +4812,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "spirit": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 26
+            "healing_power": 22
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 9348,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -4857,17 +4861,17 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 14,
-            "strength": 6
+            "stamina": 14
           },
           "secondary_stats": {
-            "defense_rating": 12
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_value": 0,
           "required_level": 50,
           "sell_price": 8310,
           "flavor_text": "A solid pendant on a short chain, made to sit under armour.",
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_jewelry_necklace_06"
         }
       },
@@ -5050,11 +5054,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "crit_chance_physical": 6
+            "attack_power": 16,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 57,
@@ -5242,10 +5246,10 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 20
+            "spell_power": 22
           },
           "armor_value": 0,
           "required_level": 57,
@@ -6006,16 +6010,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 3
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 7
           },
           "armor_value": 0,
           "required_level": 23,
           "sell_price": 1190,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_jewelry_ring_32"
         }
       },
@@ -6108,16 +6112,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 14
           },
           "armor_value": 0,
           "required_level": 45,
           "sell_price": 4480,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "tide_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -6159,17 +6164,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "spirit": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 26
+            "healing_power": 22
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 9348,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -6211,16 +6216,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 19
+            "healing_power": 14
           },
           "armor_value": 0,
           "required_level": 45,
           "sell_price": 4480,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "tide_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -6262,17 +6268,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 5
+            "spirit": 8,
+            "intellect": 8
           },
           "secondary_stats": {
-            "healing_power": 26
+            "healing_power": 22
           },
           "armor_value": 0,
           "required_level": 53,
           "sell_price": 9348,
           "flavor_text": "Cool to the touch, and it settles a healer's hands.",
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_29"
         }
       },
@@ -6314,17 +6320,17 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "crit_chance_physical": 5
+            "attack_power": 16
           },
           "armor_value": 0,
           "required_level": 51,
           "sell_price": 5766,
           "flavor_text": "A thin band that never catches on a grip.",
-          "identity": "rogue_crit",
+          "identity": "agility",
           "icon_id": "gear_inv_jewelry_ring_27"
         }
       },
@@ -7406,17 +7412,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 18,
-            "crit_chance_spell": 7
+            "spell_power": 20
           },
           "armor_value": 0,
           "required_level": 46,
           "sell_price": 7024,
           "flavor_text": "",
-          "identity": "caster_crit",
+          "identity": "caster",
           "icon_id": "gear_inv_jewelry_ring_23"
         }
       },
@@ -7510,17 +7515,17 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 4
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 19
           },
           "armor_value": 0,
           "required_level": 46,
           "sell_price": 7024,
           "flavor_text": "",
-          "identity": "high_healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_jewelry_ring_04"
         }
       },

@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 28
+        "healing_power": 33
       },
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "spi_healer",
-      "item_id": "sci_sunantler_crown"
+      "item_id": "sci_sunantler_crown",
+      "identity": "healer"
     },
     {
       "name": "Gold-Velvet Cloak",
@@ -26,14 +27,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 19,
+        "spell_hit_rating": 8
       },
       "stat_template": "int_caster",
-      "item_id": "sci_gold_velvet_cloak"
+      "item_id": "sci_gold_velvet_cloak",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Stag-Hide Leggings",
@@ -42,14 +45,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "leather",
       "armor_value": 170,
       "stat_template": "agi_physical",
-      "item_id": "sci_stag_hide_leggings"
+      "item_id": "sci_stag_hide_leggings",
+      "identity": "agility"
     },
     {
       "name": "Herd King's Hooves",
@@ -58,14 +64,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 9,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
-      "item_id": "sci_herd_kings_hooves"
+      "item_id": "sci_herd_kings_hooves",
+      "identity": "bruiser"
     }
   ],
   "The Dewdrinker": [
@@ -76,14 +85,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 14,
-        "spirit": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "mail",
       "armor_value": 189,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "sci_dewdrinkers_coils"
+      "stat_template": "agi_physical",
+      "item_id": "sci_dewdrinkers_coils",
+      "identity": "hunter_precise"
     },
     {
       "name": "Falls-Wet Robe",
@@ -92,16 +104,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 85,
       "stat_template": "spi_healer",
-      "item_id": "sci_falls_wet_robe"
+      "item_id": "sci_falls_wet_robe",
+      "identity": "spirit_healer"
     },
     {
       "name": "Eelskin Gloves",
@@ -110,14 +123,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "agility": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
-      "item_id": "sci_eelskin_gloves"
+      "item_id": "sci_eelskin_gloves",
+      "identity": "rogue_crit"
     },
     {
       "name": "Held-Under Band",
@@ -126,14 +142,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 8
+        "stamina": 7
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "crit_chance_spell": 5
+        "spell_power": 16,
+        "crit_chance_spell": 7
       },
       "stat_template": "int_caster",
-      "item_id": "sci_held_under_band"
+      "item_id": "sci_held_under_band",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ],
   "Centurion Valeth Krane": [
@@ -144,14 +162,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 17,
-        "stamina": 17
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "armor_type": "plate",
       "armor_value": 346,
       "stat_template": "str_physical",
-      "item_id": "sci_centurions_crested_helm"
+      "item_id": "sci_centurions_crested_helm",
+      "identity": "strength"
     },
     {
       "name": "Line-Holder's Shield",
@@ -161,12 +182,17 @@
       "required_level": 49,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 23
+        "intellect": 9,
+        "strength": 6
       },
-      "armor_value": 530,
-      "block_value": 61,
+      "armor_value": 318,
+      "block_value": 37,
       "stat_template": "str_int_hybrid",
-      "item_id": "sci_line_holders_shield"
+      "item_id": "sci_line_holders_shield",
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "earthen"
     },
     {
       "name": "Ascendancy Officer's Gladius",
@@ -176,17 +202,19 @@
       "required_level": 49,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 14,
-        "stamina": 18
+        "strength": 11,
+        "stamina": 6
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "attack_power": 28
       },
       "weapon_damage_min": 91,
       "weapon_damage_max": 124,
       "attack_speed": 2.4,
       "stat_template": "str_physical",
-      "item_id": "sci_ascendancy_officers_gladius"
+      "item_id": "sci_ascendancy_officers_gladius",
+      "armor_value": null,
+      "identity": "bruiser"
     },
     {
       "name": "Orders in Crystal",
@@ -195,14 +223,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 19,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
-      "item_id": "sci_orders_in_crystal"
+      "item_id": "sci_orders_in_crystal",
+      "armor_value": null,
+      "identity": "caster_crit"
     }
   ],
   "Lance-Captain Varos Thale": [
@@ -214,17 +244,19 @@
       "required_level": 49,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 30,
-        "stamina": 41
+        "strength": 21
       },
       "secondary_stats": {
-        "defense_rating": 23
+        "attack_power": 56,
+        "hit_rating": 21
       },
       "weapon_damage_min": 124,
       "weapon_damage_max": 167,
       "attack_speed": 3.3,
       "stat_template": "str_physical",
-      "item_id": "sci_chainhold_lance"
+      "item_id": "sci_chainhold_lance",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Lance-Captain's Pauldrons",
@@ -233,14 +265,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 17,
-        "spirit": 17
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 8
+      },
       "armor_type": "mail",
       "armor_value": 231,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "sci_lance_captains_pauldrons"
+      "stat_template": "agi_physical",
+      "item_id": "sci_lance_captains_pauldrons",
+      "identity": "hunter_crit"
     },
     {
       "name": "Rider's Crystal Bracers",
@@ -249,14 +284,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
-      "item_id": "sci_riders_crystal_bracers"
+      "item_id": "sci_riders_crystal_bracers",
+      "identity": "rogue_crit"
     },
     {
       "name": "Captain's Signet",
@@ -265,14 +303,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "intellect": 6,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 25
       },
       "stat_template": "spi_healer",
-      "item_id": "sci_captains_signet"
+      "item_id": "sci_captains_signet",
+      "armor_value": null,
+      "identity": "high_healer"
     }
   ],
   "The Stone That Woke": [
@@ -283,14 +323,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 9,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
-      "item_id": "sci_seal_wardens_girdle"
+      "item_id": "sci_seal_wardens_girdle",
+      "identity": "bruiser"
     },
     {
       "name": "Kharad Runestone",
@@ -300,14 +343,16 @@
       "required_level": 49,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 24,
-        "crit_chance_spell": 6
+        "spell_power": 22,
+        "spell_hit_rating": 9
       },
       "stat_template": "int_caster",
-      "item_id": "sci_kharad_runestone"
+      "item_id": "sci_kharad_runestone",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Stone-Woken Gauntlets",
@@ -316,14 +361,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "mail",
       "armor_value": 189,
       "stat_template": "str_int_hybrid",
-      "item_id": "sci_stone_woken_gauntlets"
+      "item_id": "sci_stone_woken_gauntlets",
+      "identity": "earthen"
     },
     {
       "name": "Ring-Carved Maul",
@@ -333,15 +381,19 @@
       "required_level": 49,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 40,
-        "stamina": 40
+        "strength": 25,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 64
+      },
       "weapon_damage_min": 124,
       "weapon_damage_max": 167,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "sci_ring_carved_maul"
+      "item_id": "sci_ring_carved_maul",
+      "armor_value": null,
+      "identity": "bruiser"
     }
   ],
   "The Hollow Storm": [
@@ -368,16 +420,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 28
+        "healing_power": 27
       },
       "armor_type": "cloth",
       "armor_value": 72,
       "stat_template": "spi_healer",
-      "item_id": "sci_stormbank_shroud"
+      "item_id": "sci_stormbank_shroud",
+      "identity": "spirit_healer"
     },
     {
       "name": "Thunderstruck Vest",
@@ -386,14 +439,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 170,
       "stat_template": "agi_physical",
-      "item_id": "sci_thunderstruck_vest"
+      "item_id": "sci_thunderstruck_vest",
+      "identity": "assassin"
     },
     {
       "name": "Charged Chain Leggings",
@@ -402,14 +458,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "mail",
       "armor_value": 273,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "sci_charged_chain_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "sci_charged_chain_leggings",
+      "identity": "hunter_precise"
     }
   ],
   "Mother Greatfin": [
@@ -420,12 +479,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
       "stat_template": "str_physical",
-      "item_id": "sci_greatfin_mantle"
+      "item_id": "sci_greatfin_mantle",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Song of the Deep Sky",
@@ -434,14 +497,16 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 25
       },
       "stat_template": "spi_healer",
-      "item_id": "sci_song_of_the_deep_sky"
+      "item_id": "sci_song_of_the_deep_sky",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Whalebone Staff",
@@ -451,17 +516,19 @@
       "required_level": 49,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 35,
-        "stamina": 35
+        "intellect": 27,
+        "stamina": 27
       },
       "secondary_stats": {
-        "spell_power": 28
+        "spell_power": 52
       },
       "weapon_damage_min": 50,
       "weapon_damage_max": 68,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "sci_whalebone_staff"
+      "item_id": "sci_whalebone_staff",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Cloudskin Boots",
@@ -470,14 +537,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "hit_rating": 7
+      },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
-      "item_id": "sci_cloudskin_boots"
+      "item_id": "sci_cloudskin_boots",
+      "identity": "assassin"
     }
   ]
 }

@@ -69,15 +69,17 @@
           "required_level": 54,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "stamina": 20
+            "stamina": 15,
+            "strength": 7
           },
           "secondary_stats": {
-            "dodge_rating": 7,
-            "parry_rating": 6
+            "defense_rating": 13
           },
           "armor_type": "mail",
           "armor_value": 186,
-          "label": "Mail Helm (Sta/Dodge/Parry)"
+          "label": "Mail Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Oakpelt Hood",
@@ -87,15 +89,17 @@
           "required_level": 54,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 16
           },
           "secondary_stats": {
-            "dodge_rating": 13,
-            "parry_rating": 11
+            "defense_rating": 10,
+            "dodge_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 116,
-          "label": "Leather Helm (Dodge/Parry)"
+          "label": "Leather Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Totem-Carved Pendant",
@@ -105,13 +109,16 @@
           "required_level": 54,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "intellect": 6
+            "intellect": 4
           },
           "secondary_stats": {
             "spell_power": 14,
-            "spell_hit_rating": 5
+            "spell_hit_rating": 6
           },
-          "label": "Necklace (Int/SP/spell_hit_rating)"
+          "label": "Necklace (SP/Hit/Int)",
+          "armor_value": null,
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -146,15 +153,17 @@
           "required_level": 54,
           "flavor_text": "The furbolgs say it's lucky. They say that about most things.",
           "primary_stats": {
-            "stamina": 6
+            "stamina": 13,
+            "strength": 4
           },
           "secondary_stats": {
-            "block_rating": 6,
-            "block_value": 6
+            "defense_rating": 12
           },
           "armor_type": "plate",
           "armor_value": 229,
-          "label": "Plate Gloves (Sta/Block/BV)"
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Honey-Wood Gloves",
@@ -164,15 +173,17 @@
           "required_level": 54,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 8
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 15,
+            "hit_rating": 7
           },
           "armor_type": "leather",
           "armor_value": 95,
-          "label": "Leather Gloves (Agi/Sta/AP)"
+          "label": "Leather Gloves (AP/Hit/Agi)",
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Honey-Wood Shortbow",
@@ -183,16 +194,19 @@
           "flavor_text": "The furbolgs say it's lucky. They say that about most things.",
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 12,
-            "stamina": 14
+            "agility": 9,
+            "stamina": 6
           },
           "secondary_stats": {
-            "hit_rating": 5
+            "attack_power": 24
           },
           "weapon_damage_min": 62,
           "weapon_damage_max": 85,
           "attack_speed": 2.8,
-          "label": "Bow (Agi/Sta/Hit)"
+          "label": "Bow (AP/Agi/Sta)",
+          "armor_value": null,
+          "identity": "agility",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -227,15 +241,18 @@
           "rarity": "uncommon",
           "required_level": 54,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 14
+          },
           "secondary_stats": {
-            "parry_rating": 5,
-            "block_rating": 9,
-            "dodge_rating": 5
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 229,
-          "label": "Plate Belt (Parry/Block/Dodge)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Honey-Wood Veil",
@@ -245,15 +262,17 @@
           "required_level": 54,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "intellect": 10,
-            "stamina": 13
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 20,
+            "crit_chance_spell": 8
           },
           "armor_type": "cloth",
           "armor_value": 58,
-          "label": "Cloth Helm (Int/Sta/MP5)"
+          "label": "Cloth Helm (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Honey-Wood Talisman",
@@ -263,13 +282,16 @@
           "required_level": 54,
           "flavor_text": "The furbolgs say it's lucky. They say that about most things.",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 16
+            "healing_power": 19
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 55,
@@ -310,15 +332,17 @@
           "required_level": 54,
           "flavor_text": "It's been rubbed with beeswax until it shines.",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 19,
-            "spell_hit_rating": 7
+            "nature_spell_power": 29,
+            "haste": 10
           },
           "armor_type": "mail",
           "armor_value": 186,
-          "label": "Mail Shoulders (Int/SP/spell_hit_rating)"
+          "label": "Mail Shoulders (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Lodge Cap",
@@ -328,15 +352,17 @@
           "required_level": 54,
           "flavor_text": "There's a bear's paw burned into it near the edge.",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 15,
+            "strength": 7
           },
           "secondary_stats": {
-            "dodge_rating": 13,
-            "parry_rating": 11
+            "defense_rating": 13
           },
           "armor_type": "leather",
           "armor_value": 116,
-          "label": "Leather Helm (Dodge/Parry)"
+          "label": "Leather Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Honey-Wood Band",
@@ -346,13 +372,16 @@
           "required_level": 54,
           "flavor_text": "Timbermaw work, heavy and honest.",
           "primary_stats": {
-            "intellect": 7,
-            "stamina": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "mp5": 2
+            "spell_power": 15,
+            "spell_hit_rating": 6
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Hit/Int)",
+          "armor_value": null,
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 55,

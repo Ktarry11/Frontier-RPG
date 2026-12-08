@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 17,
-        "spirit": 17
+        "agility": 9,
+        "intellect": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28
+      },
       "armor_type": "mail",
       "armor_value": 226,
       "stat_template": "agi_int_hybrid",
-      "item_id": "ubi_stormcrest_scale_mantle"
+      "item_id": "ubi_stormcrest_scale_mantle",
+      "identity": "hunter"
     },
     {
       "name": "Crest-Bone Band",
@@ -24,12 +27,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "stat_template": "str_physical",
-      "item_id": "ubi_crest_bone_band"
+      "item_id": "ubi_crest_bone_band",
+      "armor_value": null,
+      "identity": "strength_crit"
     },
     {
       "name": "Cloudtop Rider's Gloves",
@@ -38,14 +45,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 115,
       "stat_template": "agi_physical",
-      "item_id": "ubi_cloudtop_riders_gloves"
+      "item_id": "ubi_cloudtop_riders_gloves",
+      "identity": "rogue_crit"
     },
     {
       "name": "Wyvern-Sting Wand",
@@ -55,17 +65,19 @@
       "required_level": 48,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 19,
-        "crit_chance_spell": 5
+        "spell_power": 18,
+        "crit_chance_spell": 7
       },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "ubi_wyvern_sting_wand"
+      "item_id": "ubi_wyvern_sting_wand",
+      "armor_value": null,
+      "identity": "caster_crit"
     }
   ],
   "The Lightning-Eater": [
@@ -76,16 +88,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 35
       },
       "armor_type": "cloth",
       "armor_value": 83,
       "stat_template": "int_caster",
-      "item_id": "ubi_bolt_swallowers_robe"
+      "item_id": "ubi_bolt_swallowers_robe",
+      "identity": "caster"
     },
     {
       "name": "Grounded Greaves",
@@ -94,14 +106,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 10
+      },
       "armor_type": "plate",
       "armor_value": 401,
       "stat_template": "str_physical",
-      "item_id": "ubi_grounded_greaves"
+      "item_id": "ubi_grounded_greaves",
+      "identity": "strength_crit"
     },
     {
       "name": "Stormstruck Bracers",
@@ -110,16 +125,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 22
+        "healing_power": 27
       },
       "armor_type": "leather",
       "armor_value": 115,
       "stat_template": "spi_healer",
-      "item_id": "ubi_stormstruck_bracers"
+      "item_id": "ubi_stormstruck_bracers",
+      "identity": "healer"
     },
     {
       "name": "Thunderclap Maul",
@@ -129,17 +145,19 @@
       "required_level": 48,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 31,
-        "stamina": 39
+        "strength": 20
       },
       "secondary_stats": {
-        "defense_rating": 23
+        "attack_power": 52,
+        "crit_chance_physical": 20
       },
       "weapon_damage_min": 121,
       "weapon_damage_max": 164,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "ubi_thunderclap_maul"
+      "item_id": "ubi_thunderclap_maul",
+      "armor_value": null,
+      "identity": "strength_crit"
     }
   ],
   "Gale Queen Skirra": [
@@ -150,16 +168,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 8,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 27
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 70,
       "stat_template": "spi_healer",
-      "item_id": "ubi_gale_queens_plume"
+      "item_id": "ubi_gale_queens_plume",
+      "identity": "high_healer"
     },
     {
       "name": "Windrider's Leggings",
@@ -168,14 +187,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 12,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33
+      },
       "armor_type": "leather",
       "armor_value": 167,
       "stat_template": "agi_physical",
-      "item_id": "ubi_windriders_leggings"
+      "item_id": "ubi_windriders_leggings",
+      "identity": "agility"
     },
     {
       "name": "Queen's Talon",
@@ -185,15 +207,19 @@
       "required_level": 48,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 18,
-        "agility": 18
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 7
+      },
       "weapon_damage_min": 90,
       "weapon_damage_max": 122,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "ubi_queens_talon"
+      "item_id": "ubi_queens_talon",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Squall-Chain Belt",
@@ -202,14 +228,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "mail",
       "armor_value": 185,
       "stat_template": "str_int_hybrid",
-      "item_id": "ubi_squall_chain_belt"
+      "item_id": "ubi_squall_chain_belt",
+      "identity": "earthen"
     }
   ],
   "Old Thunderbeak": [
@@ -220,12 +249,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 12,
-        "spirit": 12
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 6
+      },
       "stat_template": "agi_physical",
-      "item_id": "ubi_thunderbeak_cloak"
+      "item_id": "ubi_thunderbeak_cloak",
+      "armor_value": null,
+      "identity": "assassin"
     },
     {
       "name": "Storm-Feather Shoulderpads",
@@ -234,16 +267,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 26,
+        "spell_hit_rating": 10
       },
       "armor_type": "cloth",
       "armor_value": 70,
       "stat_template": "int_caster",
-      "item_id": "ubi_storm_feather_shoulderpads"
+      "item_id": "ubi_storm_feather_shoulderpads",
+      "identity": "precise_caster"
     },
     {
       "name": "Hawk-Eye Longbow",
@@ -253,15 +287,19 @@
       "required_level": 48,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 103,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "ubi_hawk_eye_longbow"
+      "item_id": "ubi_hawk_eye_longbow",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Thunder-Hide Boots",
@@ -270,14 +308,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 278,
       "stat_template": "str_physical",
-      "item_id": "ubi_thunder_hide_boots"
+      "item_id": "ubi_thunder_hide_boots",
+      "identity": "strength_crit"
     }
   ],
   "The Skiff Warden": [
@@ -289,14 +330,16 @@
       "required_level": 48,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 23,
-        "crit_chance_spell": 6
+        "spell_power": 22,
+        "spell_hit_rating": 9
       },
       "stat_template": "int_caster",
-      "item_id": "ubi_wardens_crystal_focus"
+      "item_id": "ubi_wardens_crystal_focus",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Skiff-Plate Breastplate",
@@ -305,14 +348,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 20,
-        "intellect": 20
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "plate",
       "armor_value": 401,
       "stat_template": "str_int_hybrid",
-      "item_id": "ubi_skiff_plate_breastplate"
+      "item_id": "ubi_skiff_plate_breastplate",
+      "identity": "crusader"
     },
     {
       "name": "Brass-Bound Helm",
@@ -321,14 +367,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 17,
-        "spirit": 17
+        "agility": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "hit_rating": 8
+      },
       "armor_type": "mail",
       "armor_value": 226,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "ubi_brass_bound_helm"
+      "stat_template": "agi_physical",
+      "item_id": "ubi_brass_bound_helm",
+      "identity": "hunter_precise"
     },
     {
       "name": "Crystal-Lens Ring",
@@ -337,14 +386,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "spirit": 5,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 23
       },
       "stat_template": "spi_healer",
-      "item_id": "ubi_crystal_lens_ring"
+      "item_id": "ubi_crystal_lens_ring",
+      "armor_value": null,
+      "identity": "healer"
     }
   ]
 }

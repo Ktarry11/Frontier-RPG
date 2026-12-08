@@ -9,14 +9,18 @@
       "required_level": 45,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 12,
-        "agility": 12,
-        "stamina": 12
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25
+      },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Bosun's Tarred Jerkin",
@@ -25,12 +29,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 11,
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33
+      },
       "armor_type": "leather",
-      "armor_value": 157
+      "armor_value": 157,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Deck-Caller's Gorget",
@@ -39,10 +47,15 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 12,
-        "stamina": 12
+        "strength": 7,
+        "stamina": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hulk-Walker's Boots",
@@ -51,12 +64,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "mail",
-      "armor_value": 174
+      "armor_value": 174,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     }
   ],
   "Sailmaker Oona Flay": [
@@ -68,14 +85,18 @@
       "required_level": 45,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 23
+        "agility": 9
       },
       "secondary_stats": {
-        "hit_rating": 9
+        "attack_power": 24,
+        "crit_chance_physical": 9
       },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Stitched-Canvas Hauberk",
@@ -84,12 +105,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 20,
-        "stamina": 20
+        "intellect": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "nature_spell_power": 43,
+        "haste": 13
+      },
       "armor_type": "mail",
-      "armor_value": 252
+      "armor_value": 252,
+      "identity": "storm",
+      "stat_template": "int_caster"
     },
     {
       "name": "Sailmaker's Palm",
@@ -98,13 +123,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 10,
-        "agility": 10,
-        "stamina": 10
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
-      "armor_value": 109
+      "armor_value": 109,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Unfurled Mantle",
@@ -113,14 +141,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 28,
+        "haste": 8
       },
       "armor_type": "cloth",
-      "armor_value": 66
+      "armor_value": 66,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Powder-Master Juss Wick": [
@@ -132,15 +162,18 @@
       "required_level": 46,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 31
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 45,
-        "mp5": 5
+        "spell_power": 53,
+        "spell_hit_rating": 21
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Powder-Hulk Breastplate",
@@ -149,12 +182,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "plate",
-      "armor_value": 385
+      "armor_value": 385,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Slow-Match Bracers",
@@ -163,13 +200,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 11,
-        "agility": 11,
-        "stamina": 11
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 18,
+        "crit_chance_physical": 8
+      },
       "armor_type": "leather",
-      "armor_value": 111
+      "armor_value": 111,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Charge-Counter's Cap",
@@ -178,12 +218,15 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "intellect": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 27
+      },
       "armor_type": "cloth",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Quartermaster Nadd Kell": [
@@ -195,14 +238,18 @@
       "required_level": 46,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "agility": 21
+        "agility": 8
       },
       "secondary_stats": {
-        "hit_rating": 9
+        "attack_power": 24,
+        "crit_chance_physical": 8
       },
       "weapon_damage_min": 87,
       "weapon_damage_max": 117,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Prize-Court Legguards",
@@ -211,12 +258,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 21,
-        "stamina": 21
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "crit_chance_physical": 11
+      },
       "armor_type": "plate",
-      "armor_value": 385
+      "armor_value": 385,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Ledger-Keeper's Grips",
@@ -225,12 +276,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 21,
+        "spell_hit_rating": 8
+      },
       "armor_type": "cloth",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Fair-Shares Girdle",
@@ -239,12 +294,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
-      "armor_value": 178
+      "armor_value": 178,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Captain Ardessa Rake": [
@@ -256,13 +315,18 @@
       "required_level": 48,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 39,
-        "stamina": 39
+        "strength": 24,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 63
+      },
       "weapon_damage_min": 121,
       "weapon_damage_max": 164,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Captain's Rated Plate",
@@ -271,12 +335,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "crit_chance_physical": 11
+      },
       "armor_type": "plate",
-      "armor_value": 401
+      "armor_value": 401,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Twenty-Years-at-Anchor Spaulders",
@@ -285,12 +353,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "agility": 9,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "leather",
-      "armor_value": 141
+      "armor_value": 141,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Articles of the Southsea",

@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 19,
-        "stamina": 19
+        "strength": 12,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31
+      },
       "armor_type": "plate",
       "armor_value": 386,
       "stat_template": "str_physical",
-      "item_id": "rrd_mossjaws_burial_mantle"
+      "item_id": "rrd_mossjaws_burial_mantle",
+      "identity": "strength"
     },
     {
       "name": "Bier-Bearer's Leggings",
@@ -24,14 +27,17 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 23,
-        "stamina": 23
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31,
+        "crit_chance_physical": 11
+      },
       "armor_type": "leather",
       "armor_value": 190,
       "stat_template": "agi_physical",
-      "item_id": "rrd_bier_bearers_leggings"
+      "item_id": "rrd_bier_bearers_leggings",
+      "identity": "rogue_crit"
     },
     {
       "name": "Chieftain's Grave Totem",
@@ -57,14 +63,15 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 13
+        "spell_power": 25
       },
       "stat_template": "int_caster",
-      "item_id": "rrd_clan_ring_of_the_hold"
+      "item_id": "rrd_clan_ring_of_the_hold",
+      "armor_value": null,
+      "identity": "caster"
     }
   ],
   "Mother Sporeheart": [
@@ -75,14 +82,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 20,
-        "spirit": 20
+        "spirit": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32
+      },
       "armor_type": "cloth",
       "armor_value": 81,
       "stat_template": "spi_healer",
-      "item_id": "rrd_sporehearts_cap"
+      "item_id": "rrd_sporehearts_cap",
+      "identity": "spirit_healer"
     },
     {
       "name": "Mycelium Wraps",
@@ -91,14 +101,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 6
+      },
       "armor_type": "mail",
       "armor_value": 214,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "rrd_mycelium_wraps"
+      "stat_template": "agi_physical",
+      "item_id": "rrd_mycelium_wraps",
+      "identity": "hunter_precise"
     },
     {
       "name": "Fungal Bloom Staff",
@@ -108,17 +121,19 @@
       "required_level": 56,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 39,
-        "stamina": 39
+        "intellect": 30,
+        "stamina": 30
       },
       "secondary_stats": {
-        "spell_power": 32
+        "spell_power": 59
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 76,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "rrd_fungal_bloom_staff"
+      "item_id": "rrd_fungal_bloom_staff",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Gardener's Rot-Boots",
@@ -127,14 +142,17 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "intellect": 12,
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22
+      },
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
-      "item_id": "rrd_gardeners_rot_boots"
+      "item_id": "rrd_gardeners_rot_boots",
+      "identity": "crusader"
     }
   ],
   "Rotwarden Kaz'thul": [

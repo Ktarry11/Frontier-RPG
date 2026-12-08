@@ -8,12 +8,16 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 5
+      },
       "stat_template": "agi_physical",
-      "item_id": "cei_goldmane_pelt_cloak"
+      "item_id": "cei_goldmane_pelt_cloak",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Pride-King's Helm",
@@ -22,14 +26,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 18,
-        "stamina": 18
+        "strength": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 9
+      },
       "armor_type": "plate",
       "armor_value": 353,
       "stat_template": "str_physical",
-      "item_id": "cei_pride_kings_helm"
+      "item_id": "cei_pride_kings_helm",
+      "identity": "strength_crit"
     },
     {
       "name": "Lionheart Leggings",
@@ -38,14 +45,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 21,
-        "spirit": 21
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "crit_chance_physical": 11
+      },
       "armor_type": "mail",
       "armor_value": 278,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cei_lionheart_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "cei_lionheart_leggings",
+      "identity": "hunter_crit"
     },
     {
       "name": "Sunlit Mane Wraps",
@@ -54,16 +64,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 9
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 29
       },
       "armor_type": "cloth",
       "armor_value": 60,
       "stat_template": "spi_healer",
-      "item_id": "cei_sunlit_mane_wraps"
+      "item_id": "cei_sunlit_mane_wraps",
+      "identity": "healer"
     }
   ],
   "The Unbound Core": [
@@ -90,14 +101,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 21,
-        "intellect": 21
+        "strength": 12,
+        "intellect": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31
+      },
       "armor_type": "plate",
       "armor_value": 417,
       "stat_template": "str_int_hybrid",
-      "item_id": "cei_golem_plate_breastplate"
+      "item_id": "cei_golem_plate_breastplate",
+      "identity": "crusader"
     },
     {
       "name": "Field-Wired Gauntlets",
@@ -106,14 +120,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 6
+      },
       "armor_type": "leather",
       "armor_value": 120,
       "stat_template": "agi_physical",
-      "item_id": "cei_field_wired_gauntlets"
+      "item_id": "cei_field_wired_gauntlets",
+      "identity": "physical"
     },
     {
       "name": "Core-Lit Robe",
@@ -122,16 +139,17 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 33
+        "healing_power": 35
       },
       "armor_type": "cloth",
       "armor_value": 86,
       "stat_template": "spi_healer",
-      "item_id": "cei_core_lit_robe"
+      "item_id": "cei_core_lit_robe",
+      "identity": "spirit_healer"
     }
   ],
   "Forge-Elder Ommun": [
@@ -143,17 +161,19 @@
       "required_level": 51,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 33,
-        "stamina": 41
+        "strength": 22
       },
       "secondary_stats": {
-        "defense_rating": 24
+        "attack_power": 58,
+        "hit_rating": 22
       },
       "weapon_damage_min": 128,
       "weapon_damage_max": 173,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "cei_ommuns_forge_hammer"
+      "item_id": "cei_ommuns_forge_hammer",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "First Fire Mantle",
@@ -162,16 +182,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 16
+        "spell_power": 26,
+        "crit_chance_spell": 11
       },
       "armor_type": "cloth",
       "armor_value": 74,
       "stat_template": "int_caster",
-      "item_id": "cei_first_fire_mantle"
+      "item_id": "cei_first_fire_mantle",
+      "identity": "caster_crit"
     },
     {
       "name": "Anvil-Struck Girdle",
@@ -180,14 +201,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "str_physical",
-      "item_id": "cei_anvil_struck_girdle"
+      "item_id": "cei_anvil_struck_girdle",
+      "identity": "strength"
     },
     {
       "name": "Smith's Ember Signet",
@@ -196,14 +220,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 8
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 20,
-        "crit_chance_spell": 5
+        "spell_power": 15,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
-      "item_id": "cei_smiths_ember_signet"
+      "item_id": "cei_smiths_ember_signet",
+      "armor_value": null,
+      "identity": "battlemage"
     }
   ],
   "Ringwarden Kozh": [
@@ -215,12 +241,17 @@
       "required_level": 51,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 24
+        "strength": 8,
+        "intellect": 8
       },
-      "armor_value": 550,
-      "block_value": 64,
+      "armor_value": 330,
+      "block_value": 38,
       "stat_template": "str_int_hybrid",
-      "item_id": "cei_ringwardens_bulwark"
+      "item_id": "cei_ringwardens_bulwark",
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "crusader"
     },
     {
       "name": "Citadel Stone Treads",
@@ -229,14 +260,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "str_physical",
-      "item_id": "cei_citadel_stone_treads"
+      "item_id": "cei_citadel_stone_treads",
+      "identity": "bruiser"
     },
     {
       "name": "Bell-Bronze Hauberk",
@@ -245,14 +279,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 21,
-        "spirit": 21
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 11
+      },
       "armor_type": "mail",
       "armor_value": 283,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cei_bell_bronze_hauberk"
+      "stat_template": "agi_physical",
+      "item_id": "cei_bell_bronze_hauberk",
+      "identity": "hunter_precise"
     },
     {
       "name": "Orbit-Turned Band",
@@ -261,12 +298,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 5
+      },
       "stat_template": "agi_physical",
-      "item_id": "cei_orbit_turned_band"
+      "item_id": "cei_orbit_turned_band",
+      "armor_value": null,
+      "identity": "physical"
     }
   ],
   "The Pale Serpent": [
@@ -278,15 +319,19 @@
       "required_level": 51,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 19,
-        "agility": 19
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24,
+        "crit_chance_physical": 10
+      },
       "weapon_damage_min": 95,
       "weapon_damage_max": 128,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "cei_pale_serpent_fang"
+      "item_id": "cei_pale_serpent_fang",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Cloudscale Leggings",
@@ -295,14 +340,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34
+      },
       "armor_type": "leather",
       "armor_value": 177,
       "stat_template": "agi_physical",
-      "item_id": "cei_cloudscale_leggings"
+      "item_id": "cei_cloudscale_leggings",
+      "identity": "agility"
     },
     {
       "name": "Serpent-Cold Circlet",
@@ -311,16 +359,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "spirit": 12,
+        "intellect": 12
       },
       "secondary_stats": {
-        "healing_power": 29
+        "healing_power": 28
       },
       "armor_type": "cloth",
       "armor_value": 74,
       "stat_template": "spi_healer",
-      "item_id": "cei_serpent_cold_circlet"
+      "item_id": "cei_serpent_cold_circlet",
+      "identity": "spirit_healer"
     },
     {
       "name": "Coil of the White",
@@ -329,14 +378,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 12
+        "spell_power": 19,
+        "crit_chance_spell": 8
       },
       "stat_template": "int_caster",
-      "item_id": "cei_coil_of_the_white"
+      "item_id": "cei_coil_of_the_white",
+      "armor_value": null,
+      "identity": "caster_crit"
     }
   ],
   "Spire-Captain Alun Vesk": [
@@ -348,17 +399,19 @@
       "required_level": 51,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 18
+        "strength": 11,
+        "stamina": 6
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "attack_power": 30
       },
       "weapon_damage_min": 95,
       "weapon_damage_max": 128,
       "attack_speed": 2.4,
       "stat_template": "str_physical",
-      "item_id": "cei_spire_captains_saber"
+      "item_id": "cei_spire_captains_saber",
+      "armor_value": null,
+      "identity": "bruiser"
     },
     {
       "name": "Ascendant Officer's Coat",
@@ -367,16 +420,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 18,
-        "stamina": 18
+        "intellect": 15,
+        "stamina": 15
       },
       "secondary_stats": {
-        "spell_power": 19
+        "spell_power": 28
       },
       "armor_type": "cloth",
       "armor_value": 88,
       "stat_template": "int_caster",
-      "item_id": "cei_ascendant_officers_coat"
+      "item_id": "cei_ascendant_officers_coat",
+      "identity": "sturdy_caster"
     },
     {
       "name": "Perch-Watch Spaulders",
@@ -385,14 +439,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 18,
-        "spirit": 18
+        "agility": 10,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "armor_type": "mail",
       "armor_value": 239,
       "stat_template": "agi_int_hybrid",
-      "item_id": "cei_perch_watch_spaulders"
+      "item_id": "cei_perch_watch_spaulders",
+      "identity": "hunter"
     },
     {
       "name": "Vesk's Crystal Longbow",
@@ -402,15 +459,19 @@
       "required_level": 51,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
       "weapon_damage_min": 80,
       "weapon_damage_max": 109,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "cei_vesks_crystal_longbow"
+      "item_id": "cei_vesks_crystal_longbow",
+      "armor_value": null,
+      "identity": "assassin"
     }
   ],
   "Old Mouth of the Spill": [
@@ -422,17 +483,19 @@
       "required_level": 51,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 29,
-        "spirit": 29
+        "spirit": 23,
+        "intellect": 23
       },
       "secondary_stats": {
-        "healing_power": 52
+        "healing_power": 65
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
-      "item_id": "cei_spill_dark_staff"
+      "item_id": "cei_spill_dark_staff",
+      "armor_value": null,
+      "identity": "spirit_healer"
     },
     {
       "name": "Crawler-Hide Jerkin",
@@ -441,14 +504,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 11
+      },
       "armor_type": "leather",
       "armor_value": 177,
       "stat_template": "agi_physical",
-      "item_id": "cei_crawler_hide_jerkin"
+      "item_id": "cei_crawler_hide_jerkin",
+      "identity": "assassin"
     },
     {
       "name": "Undertow Greaves",
@@ -457,14 +523,17 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 21,
-        "stamina": 21
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34
+      },
       "armor_type": "plate",
       "armor_value": 425,
       "stat_template": "str_physical",
-      "item_id": "cei_undertow_greaves"
+      "item_id": "cei_undertow_greaves",
+      "identity": "bruiser"
     },
     {
       "name": "Drowned Light Pendant",
@@ -473,14 +542,16 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "intellect": 8
+        "intellect": 5
       },
       "secondary_stats": {
-        "spell_power": 20,
-        "crit_chance_spell": 5
+        "spell_power": 18,
+        "spell_hit_rating": 8
       },
       "stat_template": "int_caster",
-      "item_id": "cei_drowned_light_pendant"
+      "item_id": "cei_drowned_light_pendant",
+      "armor_value": null,
+      "identity": "precise_caster"
     }
   ]
 }

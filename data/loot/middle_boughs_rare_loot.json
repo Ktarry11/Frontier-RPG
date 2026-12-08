@@ -8,12 +8,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "agility": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
       "stat_template": "agi_physical",
-      "item_id": "mbi_hushwing_feather_cloak"
+      "item_id": "mbi_hushwing_feather_cloak",
+      "armor_value": null,
+      "identity": "rogue_crit"
     },
     {
       "name": "Silent Hunter's Wraps",
@@ -22,16 +26,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "intellect": 11
       },
       "secondary_stats": {
-        "spell_power": 12
+        "spell_power": 24
       },
       "armor_type": "cloth",
       "armor_value": 55,
       "stat_template": "int_caster",
-      "item_id": "mbi_silent_hunters_wraps"
+      "item_id": "mbi_silent_hunters_wraps",
+      "identity": "caster"
     },
     {
       "name": "Owl-Talon Gauntlets",
@@ -40,14 +44,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_physical",
-      "item_id": "mbi_owl_talon_gauntlets"
+      "item_id": "mbi_owl_talon_gauntlets",
+      "identity": "bruiser"
     },
     {
       "name": "Mistfeather Mantle",
@@ -56,16 +63,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 26
+        "healing_power": 32
       },
       "armor_type": "leather",
       "armor_value": 136,
       "stat_template": "spi_healer",
-      "item_id": "mbi_mistfeather_mantle"
+      "item_id": "mbi_mistfeather_mantle",
+      "identity": "high_healer"
     }
   ],
   "The Wakened Surveyor": [
@@ -77,14 +85,16 @@
       "required_level": 46,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9
+        "stamina": 9
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 6
+        "spell_power": 17,
+        "crit_chance_spell": 9
       },
       "stat_template": "int_caster",
-      "item_id": "mbi_surveyors_lens"
+      "item_id": "mbi_surveyors_lens",
+      "armor_value": null,
+      "identity": "battlemage"
     },
     {
       "name": "Bronze-Plated Vambraces",
@@ -93,14 +103,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "intellect": 8,
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20
+      },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_int_hybrid",
-      "item_id": "mbi_bronze_plated_vambraces"
+      "item_id": "mbi_bronze_plated_vambraces",
+      "identity": "crusader"
     },
     {
       "name": "Arc-Wired Chain Leggings",
@@ -109,14 +122,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "agility": 11,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "mail",
       "armor_value": 257,
       "stat_template": "agi_int_hybrid",
-      "item_id": "mbi_arc_wired_chain_leggings"
+      "item_id": "mbi_arc_wired_chain_leggings",
+      "identity": "hunter"
     },
     {
       "name": "Overcharged Coil Ring",
@@ -125,14 +141,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 18,
+        "crit_chance_spell": 7
       },
       "stat_template": "int_caster",
-      "item_id": "mbi_overcharged_coil_ring"
+      "item_id": "mbi_overcharged_coil_ring",
+      "armor_value": null,
+      "identity": "caster_crit"
     }
   ],
   "Old Barkrot": [
@@ -143,14 +161,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 113,
       "stat_template": "agi_physical",
-      "item_id": "mbi_barkrot_bracers"
+      "item_id": "mbi_barkrot_bracers",
+      "identity": "rogue_crit"
     },
     {
       "name": "Rot-Root Staff",
@@ -160,17 +181,19 @@
       "required_level": 47,
       "weapon_type": "staff",
       "primary_stats": {
-        "stamina": 31,
-        "intellect": 31
+        "spirit": 16,
+        "intellect": 13
       },
       "secondary_stats": {
-        "healing_power": 36
+        "healing_power": 73
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
       "attack_speed": 3.2,
       "stat_template": "spi_healer",
-      "item_id": "mbi_rot_root_staff"
+      "item_id": "mbi_rot_root_staff",
+      "armor_value": null,
+      "identity": "healer"
     },
     {
       "name": "Mouldered Heartwood Greaves",
@@ -179,14 +202,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
       "armor_value": 393,
       "stat_template": "str_physical",
-      "item_id": "mbi_mouldered_heartwood_greaves"
+      "item_id": "mbi_mouldered_heartwood_greaves",
+      "identity": "bruiser"
     },
     {
       "name": "Sporecap Hood",
@@ -195,16 +221,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 14,
-        "stamina": 14
+        "stamina": 10
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 21,
+        "crit_chance_spell": 10
       },
       "armor_type": "cloth",
       "armor_value": 69,
       "stat_template": "int_caster",
-      "item_id": "mbi_sporecap_hood"
+      "item_id": "mbi_sporecap_hood",
+      "identity": "battlemage"
     }
   ],
   "Old Raggedwing": [
@@ -216,15 +243,19 @@
       "required_level": 47,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27
+      },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
-      "item_id": "mbi_raggedwings_talon"
+      "item_id": "mbi_raggedwings_talon",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Flock-Elder's Shoulderguards",
@@ -233,14 +264,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 17,
-        "intellect": 17
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "mail",
       "armor_value": 222,
       "stat_template": "str_int_hybrid",
-      "item_id": "mbi_flock_elders_shoulderguards"
+      "item_id": "mbi_flock_elders_shoulderguards",
+      "identity": "crusader"
     },
     {
       "name": "Plucked-Feather Sandals",
@@ -249,16 +283,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 22
+        "healing_power": 27
       },
       "armor_type": "cloth",
       "armor_value": 56,
       "stat_template": "spi_healer",
-      "item_id": "mbi_plucked_feather_sandals"
+      "item_id": "mbi_plucked_feather_sandals",
+      "identity": "healer"
     },
     {
       "name": "Hollow-Roost Jerkin",
@@ -267,14 +302,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 164,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "mbi_hollow_roost_jerkin"
+      "stat_template": "agi_physical",
+      "item_id": "mbi_hollow_roost_jerkin",
+      "identity": "hunter_precise"
     }
   ]
 }

@@ -8,12 +8,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 9
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "hit_rating": 5
+      },
       "armor_type": "plate",
-      "armor_value": 158
+      "armor_value": 158,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Carapace of the Old Snapper",
@@ -35,12 +39,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 5
+      },
       "armor_type": "mail",
-      "armor_value": 105
+      "armor_value": 105,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Snapjaw Hide Boots",
@@ -49,12 +57,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 4,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "armor_type": "leather",
-      "armor_value": 65
+      "armor_value": 65,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     }
   ],
   "Lady Sarevess": [
@@ -66,15 +78,18 @@
       "required_level": 26,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 6
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 5,
+        "attack_power": 9,
         "hit_rating": 5
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 63,
-      "attack_speed": 2.8
+      "attack_speed": 2.8,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Coilscale Hauberk",
@@ -83,14 +98,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 15,
+        "hit_rating": 6
       },
       "armor_type": "mail",
-      "armor_value": 152
+      "armor_value": 152,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Sea-Witch's Circlet",
@@ -99,14 +116,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "stamina": 6
       },
       "secondary_stats": {
-        "spell_power": 9
+        "spell_power": 11,
+        "crit_chance_spell": 6
       },
       "armor_type": "cloth",
-      "armor_value": 40
+      "armor_value": 40,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Band of the Drowned Shrine",
@@ -115,12 +134,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 8
-      }
+        "attack_power": 9,
+        "hit_rating": 5
+      },
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     }
   ],
   "Gelihast": [
@@ -132,15 +154,18 @@
       "required_level": 26,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "spirit": 6,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 15
+        "healing_power": 14
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Reef-Scale Gauntlets",
@@ -149,12 +174,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 11,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 105
+      "armor_value": 105,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Murk-Silt Leggings",
@@ -163,15 +192,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "stamina": 10,
-        "intellect": 10
+        "spirit": 7,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 11,
-        "haste": 5
+        "healing_power": 19
       },
       "armor_type": "leather",
-      "armor_value": 95
+      "armor_value": 95,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Oracle's Fin Cloak",
@@ -180,14 +210,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 6
+        "intellect": 3
       },
       "secondary_stats": {
-        "mp5": 1
+        "spell_power": 9,
+        "spell_hit_rating": 5
       },
       "armor_type": "cloth",
-      "armor_value": 29
+      "armor_value": 29,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Lorgus Jett": [
@@ -199,14 +231,18 @@
       "required_level": 26,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 33
+        "strength": 14,
+        "stamina": 8
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 36
       },
       "weapon_damage_min": 74,
       "weapon_damage_max": 101,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Stormcaller's Mantle",
@@ -215,14 +251,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "spirit": 9,
-        "intellect": 4
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 20
       },
       "armor_type": "mail",
-      "armor_value": 128
+      "armor_value": 128,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Hammerbound Bracers",
@@ -231,14 +269,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 6
+        "strength": 5,
+        "stamina": 3
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 14
       },
       "armor_type": "plate",
-      "armor_value": 158
+      "armor_value": 158,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Twilight Litany",
@@ -248,11 +288,15 @@
       "required_level": 26,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 9
+        "intellect": 6,
+        "stamina": 6
       },
       "secondary_stats": {
-        "spell_power": 13
-      }
+        "spell_power": 12
+      },
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     }
   ],
   "Old Serra'kis": [
@@ -264,14 +308,18 @@
       "required_level": 26,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 14
+        "agility": 6,
+        "stamina": 4
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 18
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Serra'kis Hide Tunic",
@@ -280,14 +328,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "agility": 7,
+        "stamina": 4
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 19
       },
       "armor_type": "leather",
-      "armor_value": 95
+      "armor_value": 95,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Deepwater Legguards",
@@ -296,14 +346,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 10
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
         "defense_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 228
+      "armor_value": 228,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Fishbone Pendant",
@@ -312,12 +364,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 3
       },
       "secondary_stats": {
+        "attack_power": 9,
         "crit_chance_physical": 5
-      }
+      },
+      "armor_value": null,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Twilight Lord Kelris": [
@@ -328,13 +383,19 @@
       "rarity": "rare",
       "required_level": 26,
       "weapon_type": "staff",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 10
+      },
       "secondary_stats": {
-        "shadow_spell_power": 64
+        "spell_power": 34,
+        "spell_hit_rating": 14
       },
       "weapon_damage_min": 30,
       "weapon_damage_max": 41,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Gaze-Dreamer's Robes",
@@ -343,14 +404,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 8,
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "mp5": 2
+        "spell_power": 16
       },
       "armor_type": "cloth",
-      "armor_value": 47
+      "armor_value": 47,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Kelris's Dreamweave Gloves",
@@ -359,12 +422,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 8,
-        "spirit": 8
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 10,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 32
+      "armor_value": 32,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Twilight Lord's Blade",
@@ -374,15 +441,18 @@
       "required_level": 26,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 9
+        "hit_rating": 5,
+        "defense_rating": 5
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "armor_value": null,
+      "identity": "tank_weapon",
+      "stat_template": "str_physical"
     }
   ],
   "Aku'mai": [
@@ -394,14 +464,18 @@
       "required_level": 26,
       "weapon_type": "sword_2h",
       "primary_stats": {
-        "strength": 18,
-        "agility": 17,
-        "stamina": 17
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 12
+      },
       "weapon_damage_min": 74,
       "weapon_damage_max": 101,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Moss Cinch",
@@ -410,12 +484,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 8,
-        "spirit": 8
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 65
+      "armor_value": 65,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Leech-Silk Trousers",
@@ -424,14 +502,15 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "crit_chance_spell": 5
+        "spell_power": 20
       },
       "armor_type": "cloth",
-      "armor_value": 47
+      "armor_value": 47,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Three-Crowned Helm",
@@ -440,14 +519,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 8,
-        "stamina": 8
+        "strength": 5
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 13,
+        "crit_chance_physical": 5
       },
       "armor_type": "plate",
-      "armor_value": 193
+      "armor_value": 193,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ]
 }

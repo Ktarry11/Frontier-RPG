@@ -9,13 +9,18 @@
       "required_level": 46,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 37,
-        "stamina": 37
+        "strength": 19
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 19
+      },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Harness-Scarred Breastplate",
@@ -24,12 +29,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
-      "armor_value": 385
+      "armor_value": 385,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Drover's Last Wraps",
@@ -38,12 +47,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "leather",
-      "armor_value": 111
+      "armor_value": 111,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Three-Year Pendant",
@@ -52,10 +65,14 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "intellect": 9
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 20
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Axleback": [
@@ -67,13 +84,18 @@
       "required_level": 46,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 37,
-        "stamina": 37
+        "strength": 19
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 19
+      },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Cartfall Hide Jerkin",
@@ -82,12 +104,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 11,
+        "stamina": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33
+      },
       "armor_type": "leather",
-      "armor_value": 160
+      "armor_value": 160,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Teamster's Scaled Boots",
@@ -96,12 +122,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "mail",
-      "armor_value": 178
+      "armor_value": 178,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Spoil-Ring Circlet",
@@ -110,14 +140,15 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 14,
-        "stamina": 14
+        "intellect": 13
       },
       "secondary_stats": {
-        "spell_power": 15
+        "spell_power": 29
       },
       "armor_type": "cloth",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Wide Sink Mother": [
@@ -129,14 +160,18 @@
       "required_level": 47,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 22
+        "agility": 8
       },
       "secondary_stats": {
+        "attack_power": 24,
         "hit_rating": 8
       },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
-      "attack_speed": 1.8
+      "attack_speed": 1.8,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hollowed Carapace Guard",
@@ -145,12 +180,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "armor_type": "plate",
-      "armor_value": 333
+      "armor_value": 333,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Sink-Mother's Veil",
@@ -159,14 +198,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 10
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 26,
-        "mp5": 3
+        "spell_power": 23,
+        "crit_chance_spell": 11
       },
       "armor_type": "cloth",
-      "armor_value": 69
+      "armor_value": 69,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Crawler-Scale Bracers",
@@ -175,12 +216,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 14
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
-      "armor_value": 181
+      "armor_value": 181,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Glasswall Warden": [
@@ -192,15 +237,18 @@
       "required_level": 47,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 16,
-        "stamina": 16
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 9
+        "spell_power": 24,
+        "spell_hit_rating": 10
       },
       "weapon_damage_min": 75,
       "weapon_damage_max": 102,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Glasswall Plate",
@@ -209,12 +257,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 13,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 32
+      },
       "armor_type": "plate",
-      "armor_value": 393
+      "armor_value": 393,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Fused-Face Leggings",
@@ -223,12 +275,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 21,
-        "stamina": 21
+        "agility": 11,
+        "stamina": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 34
+      },
       "armor_type": "leather",
-      "armor_value": 164
+      "armor_value": 164,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Annealing Band",
@@ -240,11 +296,13 @@
         "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 21,
-        "mp5": 2
+        "spell_power": 26,
+        "haste": 8
       },
       "armor_type": "cloth",
-      "armor_value": 56
+      "armor_value": 56,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     }
   ],
   "The Thing in the Throat": [
@@ -256,15 +314,18 @@
       "required_level": 47,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 25,
-        "mp5": 3
+        "spell_power": 26,
+        "spell_hit_rating": 10
       },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Remembered-Water Mantle",
@@ -273,14 +334,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "stamina": 12,
-        "intellect": 12
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 26
       },
       "armor_type": "cloth",
-      "armor_value": 69
+      "armor_value": 69,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Deep-Throat Scale Vest",
@@ -289,12 +352,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "mail",
-      "armor_value": 262
+      "armor_value": 262,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Undertow Treads",
@@ -303,13 +370,16 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 18
+        "agility": 7
       },
       "secondary_stats": {
-        "hit_rating": 7
+        "attack_power": 20,
+        "crit_chance_physical": 7
       },
       "armor_type": "leather",
-      "armor_value": 113
+      "armor_value": 113,
+      "identity": "rogue_crit",
+      "stat_template": "agi_physical"
     }
   ],
   "Longcollapse": [
@@ -321,13 +391,18 @@
       "required_level": 48,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 39,
-        "stamina": 39
+        "strength": 24,
+        "stamina": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 63
+      },
       "weapon_damage_min": 121,
       "weapon_damage_max": 164,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Nothing-Left-Standing Girdle",
@@ -336,12 +411,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
-      "armor_value": 278
+      "armor_value": 278,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Collapse-Walker's Leggings",
@@ -350,12 +429,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "strength": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 12
+      },
       "armor_type": "mail",
-      "armor_value": 267
+      "armor_value": 267,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Fallen-Ground Charm",
@@ -379,15 +462,18 @@
       "required_level": 48,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 33
+        "intellect": 15
       },
       "secondary_stats": {
-        "spell_power": 47,
-        "mp5": 5
+        "spell_power": 55,
+        "spell_hit_rating": 22
       },
       "weapon_damage_min": 49,
       "weapon_damage_max": 67,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Glow-Touched Robes",
@@ -396,14 +482,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "intellect": 15,
-        "stamina": 15
+        "intellect": 12
       },
       "secondary_stats": {
-        "spell_power": 19
+        "spell_power": 34,
+        "haste": 10
       },
       "armor_type": "cloth",
-      "armor_value": 83
+      "armor_value": 83,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Drawn-Downward Spaulders",
@@ -412,12 +500,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "agility": 10,
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "armor_type": "leather",
-      "armor_value": 141
+      "armor_value": 141,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Deep-Shine Gauntlets",
@@ -426,13 +518,16 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 10,
-        "agility": 10,
-        "stamina": 10
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "mail",
-      "armor_value": 185
+      "armor_value": 185,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     }
   ]
 }

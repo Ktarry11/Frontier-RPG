@@ -62,15 +62,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 18,
+            "haste": 6
           },
           "armor_value": 37,
           "required_level": 42,
           "sell_price": 4026,
-          "identity": "caster",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_boots_07"
         },
         {
@@ -154,15 +155,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 23
           },
           "armor_value": 149,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "tide_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_helmet_23"
         },
         {
@@ -174,15 +176,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 24
+            "spell_power": 21,
+            "crit_chance_spell": 9
           },
           "armor_value": 55,
           "required_level": 42,
           "sell_price": 6501,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_pants_09"
         }
       ],
@@ -256,16 +259,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 18
           },
           "armor_value": 93,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shoulder_24"
         },
         {
@@ -324,8 +327,8 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 20
@@ -333,7 +336,7 @@
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3901,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_tome_1",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -349,16 +352,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 11,
-            "strength": 4
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_value": 183,
           "required_level": 42,
           "sell_price": 4226,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_gauntlets_05"
         },
         {
@@ -368,18 +371,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 14,
+            "crit_chance_physical": 5
           },
           "armor_value": 122,
           "required_level": 42,
           "sell_price": 3576,
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_belt_17"
         }
       ],
@@ -417,16 +420,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 18
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 5885,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_mace_05",
           "weapon_damage_min": 59,
           "weapon_damage_max": 80,
@@ -463,16 +466,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 5,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 14
+            "attack_power": 11,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3717,
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_jewelry_amulet_05"
         }
       ],
@@ -509,16 +512,16 @@
           "weapon_type": "sword_2h",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 17,
-            "stamina": 9
+            "strength": 13
           },
           "secondary_stats": {
-            "attack_power": 43
+            "attack_power": 35,
+            "crit_chance_physical": 13
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 8126,
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_sword_36",
           "weapon_damage_min": 81,
           "weapon_damage_max": 110,
@@ -534,16 +537,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 3
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 17,
+            "hit_rating": 5
           },
           "armor_value": 76,
           "required_level": 42,
           "sell_price": 3250,
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_inv_bracer_12"
         },
         {
@@ -555,15 +558,15 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "spirit": 9
           },
           "secondary_stats": {
-            "spell_power": 21
+            "nature_spell_power": 25
           },
           "armor_value": 46,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "caster",
+          "identity": "nature",
           "icon_id": "gear_inv_helmet_60"
         }
       ],
@@ -599,18 +602,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "intellect": 7
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 19,
+            "crit_chance_physical": 7
           },
           "armor_value": 176,
           "required_level": 42,
           "sell_price": 6501,
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_chest_chain"
         },
         {
@@ -642,16 +645,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 11,
-            "strength": 4
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_value": 183,
           "required_level": 42,
           "sell_price": 4226,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_boots_plate_03"
         }
       ],
@@ -716,15 +719,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 23
           },
           "armor_value": 152,
           "required_level": 43,
           "sell_price": 5452,
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_shoulder_28"
         },
         {
@@ -736,15 +740,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 13,
+            "crit_chance_spell": 5
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 4089,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_jewelry_amulet_01"
         }
       ],
@@ -781,16 +786,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 4
+            "agility": 5,
+            "stamina": 3
           },
           "secondary_stats": {
-            "attack_power": 14,
-            "hit_rating": 5
+            "attack_power": 16
           },
           "armor_value": 33,
           "required_level": 42,
           "sell_price": 3576,
-          "identity": "physical",
+          "identity": "agility",
           "icon_id": "gear_inv_misc_cape_20"
         },
         {
@@ -893,8 +898,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 4,
-            "intellect": 3
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
             "healing_power": 16
@@ -902,7 +907,7 @@
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3901,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_jewelry_ring_01"
         },
         {
@@ -923,7 +928,7 @@
           "armor_value": 122,
           "required_level": 42,
           "sell_price": 4226,
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_gauntlets_08"
         }
       ],
@@ -961,15 +966,16 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 19
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 43
+            "spell_power": 36,
+            "spell_hit_rating": 15
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 8519,
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_staff_32",
           "weapon_damage_min": 33,
           "weapon_damage_max": 45,
@@ -985,16 +991,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
-            "stamina": 5
+            "strength": 8
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 18,
+            "hit_rating": 8
           },
           "armor_value": 112,
           "required_level": 42,
           "sell_price": 6815,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_chest_leather_02"
         },
         {
@@ -1006,15 +1012,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 4
+            "intellect": 4,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 21
+            "healing_power": 19
           },
           "armor_value": 187,
           "required_level": 42,
           "sell_price": 3748,
-          "identity": "plate_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_belt_33"
         }
       ],
@@ -1051,15 +1058,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 20
+            "spell_power": 18,
+            "spell_hit_rating": 7
           },
           "armor_value": 47,
           "required_level": 43,
           "sell_price": 5452,
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_shoulder_07"
         },
         {
@@ -1071,16 +1079,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 5
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 18,
+            "hit_rating": 8
           },
           "armor_value": 112,
           "required_level": 43,
           "sell_price": 6815,
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_pants_09"
         },
         {
@@ -1141,16 +1149,16 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 3
           },
           "secondary_stats": {
             "spell_power": 15,
-            "haste": 5
+            "spell_hit_rating": 5
           },
           "armor_value": 205,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "haste_caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_shield_06",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -1164,18 +1172,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 14,
+            "crit_chance_physical": 5
           },
           "armor_value": 122,
           "required_level": 42,
           "sell_price": 4226,
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_boots_06"
         },
         {
@@ -1187,16 +1195,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 9,
-            "intellect": 9
+            "intellect": 7,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 24
+            "healing_power": 29
           },
           "armor_value": 55,
           "required_level": 42,
           "sell_price": 6501,
-          "identity": "spirit_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_chest_cloth_38"
         }
       ],
@@ -1338,15 +1346,15 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "strength": 17,
-            "stamina": 9
+            "stamina": 10
           },
           "secondary_stats": {
-            "attack_power": 45
+            "attack_power": 44
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 8519,
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_spear_05",
           "weapon_damage_min": 83,
           "weapon_damage_max": 112,
@@ -1454,15 +1462,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "stamina": 7
           },
           "secondary_stats": {
-            "spell_power": 20
+            "spell_power": 14,
+            "crit_chance_spell": 7
           },
           "armor_value": 46,
           "required_level": 44,
           "sell_price": 5888,
-          "identity": "caster",
+          "identity": "battlemage",
           "icon_id": "gear_inv_misc_cape_03"
         },
         {
@@ -1474,16 +1483,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 10,
-            "stamina": 6
+            "strength": 9
           },
           "secondary_stats": {
-            "attack_power": 26
+            "attack_power": 22,
+            "hit_rating": 9
           },
           "armor_value": 306,
           "required_level": 44,
           "sell_price": 8564,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_shoulder_27"
         }
       ],
@@ -1527,16 +1536,16 @@
           "weapon_type": "staff",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 17,
-            "stamina": 9
+            "stamina": 11
           },
           "secondary_stats": {
-            "attack_power": 43
+            "attack_power": 43,
+            "hit_rating": 11
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 8126,
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_inv_staff_05",
           "weapon_damage_min": 33,
           "weapon_damage_max": 45,
@@ -1552,16 +1561,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 3
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 14,
+            "crit_chance_physical": 5
           },
           "armor_value": 76,
           "required_level": 42,
           "sell_price": 3576,
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_belt_27"
         },
         {
@@ -1573,16 +1582,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 11,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3901,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_jewelry_ring_18"
         }
       ],
@@ -1623,15 +1632,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 8,
+            "spirit": 6
           },
           "secondary_stats": {
-            "healing_power": 39
+            "healing_power": 36
           },
           "armor_value": 362,
           "required_level": 44,
           "sell_price": 10706,
-          "identity": "plate_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_chest_plate11"
         },
         {
@@ -1643,15 +1653,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 22
+            "spell_power": 18,
+            "crit_chance_spell": 8
           },
           "armor_value": 52,
           "required_level": 44,
           "sell_price": 6959,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_boots_plate_02"
         },
         {
@@ -1719,18 +1730,18 @@
           "rarity": "uncommon",
           "armor_type": null,
           "weapon_type": "bow",
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 10,
+            "crit_chance_physical": 5
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_weapon_bow_03",
           "weapon_damage_min": 51,
           "weapon_damage_max": 69,
@@ -1766,15 +1777,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 11
+            "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 24
+            "spell_power": 26,
+            "haste": 8
           },
           "armor_value": 55,
           "required_level": 42,
           "sell_price": 6501,
-          "identity": "caster",
+          "identity": "haste_caster",
           "icon_id": "gear_inv_pants_11"
         }
       ],
@@ -1812,16 +1824,16 @@
           "weapon_type": "dagger",
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 4
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 20
+            "attack_power": 17,
+            "crit_chance_physical": 6
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 6176,
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_weapon_shortblade_14",
           "weapon_damage_min": 60,
           "weapon_damage_max": 81,
@@ -1837,16 +1849,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 9,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 17
           },
           "armor_value": 93,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_shoulder_18"
         },
         {
@@ -1858,11 +1870,11 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 7,
+            "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 14
           },
           "armor_value": 183,
           "required_level": 42,
@@ -1905,16 +1917,16 @@
           "weapon_type": "tome",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 21
+            "healing_power": 19
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 4089,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_tome_4",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -1930,16 +1942,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 11,
-            "strength": 4
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 9
+            "defense_rating": 8,
+            "dodge_rating": 5
           },
           "armor_value": 187,
           "required_level": 42,
           "sell_price": 4430,
-          "identity": "tank",
+          "identity": "tank_any",
           "icon_id": "gear_inv_gauntlets_14"
         },
         {
@@ -1949,18 +1961,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 6
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 13,
+            "hit_rating": 6
           },
           "armor_value": 125,
           "required_level": 42,
           "sell_price": 3748,
-          "identity": "hunter",
+          "identity": "hunter_precise",
           "icon_id": "gear_inv_belt_26"
         }
       ],
@@ -2000,16 +2012,16 @@
           "weapon_type": "mace_1h",
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 18
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 6176,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_mace_15",
           "weapon_damage_min": 60,
           "weapon_damage_max": 81,
@@ -2046,16 +2058,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 3
+            "strength": 5
           },
           "secondary_stats": {
-            "attack_power": 13
+            "attack_power": 11,
+            "hit_rating": 5
           },
           "armor_value": 0,
           "required_level": 42,
           "sell_price": 3901,
-          "identity": "strength",
+          "identity": "strength_hit",
           "icon_id": "gear_inv_jewelry_necklace_05"
         }
       ],
@@ -2108,7 +2120,7 @@
           "stat_template": "str_physical",
           "primary_stats": {
             "strength": 17,
-            "stamina": 9
+            "stamina": 10
           },
           "secondary_stats": {
             "attack_power": 43
@@ -2116,7 +2128,7 @@
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 8126,
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_sword_31",
           "weapon_damage_min": 81,
           "weapon_damage_max": 110,
@@ -2132,16 +2144,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 3
+            "stamina": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 16,
+            "hit_rating": 5
           },
           "armor_value": 76,
           "required_level": 43,
           "sell_price": 3250,
-          "identity": "agility",
+          "identity": "physical",
           "icon_id": "gear_inv_bracer_12"
         },
         {
@@ -2156,12 +2168,12 @@
             "intellect": 9
           },
           "secondary_stats": {
-            "spell_power": 21
+            "arcane_spell_power": 25
           },
           "armor_value": 46,
           "required_level": 43,
           "sell_price": 5201,
-          "identity": "caster",
+          "identity": "arcane",
           "icon_id": "gear_inv_helmet_21"
         }
       ],
@@ -2230,15 +2242,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 17
+            "spell_power": 14,
+            "spell_hit_rating": 6
           },
           "armor_value": 38,
           "required_level": 42,
           "sell_price": 3576,
-          "identity": "caster",
+          "identity": "precise_caster",
           "icon_id": "gear_inv_belt_33"
         },
         {
@@ -2305,16 +2318,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 7,
-            "stamina": 3
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 13,
+            "hit_rating": 5
           },
           "armor_value": 78,
           "required_level": 43,
           "sell_price": 4430,
-          "identity": "agility",
+          "identity": "assassin",
           "icon_id": "gear_inv_gauntlets_26"
         },
         {
@@ -2326,15 +2339,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 5
+            "intellect": 6,
+            "spirit": 5
           },
           "secondary_stats": {
-            "healing_power": 25
+            "healing_power": 22
           },
           "armor_value": 152,
           "required_level": 43,
           "sell_price": 5452,
-          "identity": "tide_healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_shoulder_13"
         },
         {
@@ -2346,15 +2360,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6,
+            "stamina": 6
           },
           "secondary_stats": {
-            "spell_power": 15
+            "spell_power": 12
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 4089,
-          "identity": "caster",
+          "identity": "sturdy_caster",
           "icon_id": "gear_inv_jewelry_necklace_05"
         }
       ],
@@ -2398,16 +2413,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 14,
+            "attack_power": 13,
             "hit_rating": 5
           },
           "armor_value": 34,
           "required_level": 43,
           "sell_price": 3748,
-          "identity": "physical",
+          "identity": "assassin",
           "icon_id": "gear_inv_misc_cape_04"
         },
         {
@@ -2419,16 +2434,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 4,
-            "intellect": 3
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
-            "healing_power": 20
+            "healing_power": 15
           },
           "armor_value": 39,
           "required_level": 43,
           "sell_price": 3408,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_bracer_18"
         },
         {
@@ -2449,7 +2464,7 @@
           "armor_value": 271,
           "required_level": 43,
           "sell_price": 6815,
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_pants_07"
         }
       ],
@@ -2508,8 +2523,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 5,
-            "intellect": 4
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
             "healing_power": 23
@@ -2517,7 +2532,7 @@
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 6423,
-          "identity": "healer",
+          "identity": "high_healer",
           "icon_id": "gear_inv_jewelry_ring_14"
         },
         {
@@ -2533,12 +2548,12 @@
             "intellect": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20
           },
           "armor_value": 167,
           "required_level": 44,
           "sell_price": 6959,
-          "identity": "earthen",
+          "identity": "crusader",
           "icon_id": "gear_inv_gauntlets_22"
         }
       ],
@@ -2577,15 +2592,16 @@
           "weapon_type": "staff",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 19
+            "intellect": 10
           },
           "secondary_stats": {
-            "spell_power": 43
+            "spell_power": 37,
+            "crit_chance_spell": 15
           },
           "armor_value": 0,
           "required_level": 43,
           "sell_price": 8519,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_staff_17",
           "weapon_damage_min": 33,
           "weapon_damage_max": 45,
@@ -2601,16 +2617,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 9,
+            "strength": 10,
             "stamina": 5
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 22
           },
           "armor_value": 112,
           "required_level": 43,
           "sell_price": 6815,
-          "identity": "strength",
+          "identity": "bruiser",
           "icon_id": "gear_inv_chest_leather_05"
         },
         {
@@ -2676,15 +2692,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 4
           },
           "secondary_stats": {
-            "spell_power": 21
+            "spell_power": 18,
+            "crit_chance_spell": 7
           },
           "armor_value": 46,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "caster",
+          "identity": "caster_crit",
           "icon_id": "gear_inv_shoulder_11"
         },
         {
@@ -2696,16 +2713,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 9,
-            "stamina": 5
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 23
+            "attack_power": 18,
+            "crit_chance_physical": 8
           },
           "armor_value": 110,
           "required_level": 42,
           "sell_price": 6501,
-          "identity": "agility",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_pants_04"
         },
         {
@@ -2763,16 +2780,15 @@
           "weapon_type": "shield",
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 8
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "haste": 5
+            "spell_power": 17
           },
           "armor_value": 205,
           "required_level": 42,
           "sell_price": 5201,
-          "identity": "haste_caster",
+          "identity": "caster",
           "icon_id": "gear_inv_shield_06",
           "weapon_damage_min": 0,
           "weapon_damage_max": 0,
@@ -2786,18 +2802,18 @@
           "rarity": "uncommon",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_int_hybrid",
+          "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 5,
-            "intellect": 4
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 122,
           "required_level": 42,
           "sell_price": 4226,
-          "identity": "hunter",
+          "identity": "hunter_crit",
           "icon_id": "gear_inv_boots_plate_07"
         },
         {
@@ -2966,16 +2982,16 @@
           "weapon_type": "polearm",
           "stat_template": "str_physical",
           "primary_stats": {
-            "strength": 17,
-            "stamina": 9
+            "strength": 14
           },
           "secondary_stats": {
-            "attack_power": 45
+            "attack_power": 37,
+            "crit_chance_physical": 14
           },
           "armor_value": 0,
           "required_level": 44,
           "sell_price": 8519,
-          "identity": "strength",
+          "identity": "strength_crit",
           "icon_id": "gear_inv_weapon_halberd_04",
           "weapon_damage_min": 83,
           "weapon_damage_max": 112,
@@ -2991,16 +3007,16 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "spirit": 6,
-            "intellect": 4
+            "spirit": 7,
+            "intellect": 7
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 19
           },
           "armor_value": 47,
           "required_level": 44,
           "sell_price": 5452,
-          "identity": "healer",
+          "identity": "spirit_healer",
           "icon_id": "gear_inv_helmet_44"
         },
         {

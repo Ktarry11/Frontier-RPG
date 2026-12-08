@@ -9,13 +9,18 @@
       "required_level": 17,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 16
+        "strength": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25
+      },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Warlord's Reef-Scale Hauberk",
@@ -25,12 +30,15 @@
       "required_level": 17,
       "primary_stats": {
         "strength": 6,
-        "agility": 7,
-        "stamina": 7
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "armor_type": "mail",
-      "armor_value": 105
+      "armor_value": 105,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Cloak of the Forgotten Pools",
@@ -38,13 +46,16 @@
       "item_level": 20,
       "rarity": "rare",
       "required_level": 17,
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 2
+      },
       "secondary_stats": {
-        "healing_power": 9,
-        "mp5": 1
+        "healing_power": 11
       },
       "armor_type": "cloth",
-      "armor_value": 20
+      "armor_value": 20,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Mudscale Tide-Shield",
@@ -68,13 +79,18 @@
       "rarity": "rare",
       "required_level": 17,
       "weapon_type": "staff",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 13
+      },
       "secondary_stats": {
-        "shadow_spell_power": 44
+        "spell_power": 27
       },
       "weapon_damage_min": 22,
       "weapon_damage_max": 30,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Dreadmist Cultmaster's Robes",
@@ -83,12 +99,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 7,
-        "stamina": 10
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 12,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 32
+      "armor_value": 32,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Seal-Cutter's Knife",
@@ -98,12 +118,18 @@
       "required_level": 17,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 11
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Signet of the Seed",
@@ -112,12 +138,15 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "intellect": 4,
-        "stamina": 4
+        "stamina": 2
       },
       "secondary_stats": {
-        "spell_power": 4
-      }
+        "spell_power": 3,
+        "crit_chance_spell": 5
+      },
+      "armor_value": null,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ],
   "Xelnaz": [
@@ -129,16 +158,18 @@
       "required_level": 17,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "stamina": 3
       },
       "secondary_stats": {
-        "attack_power": 5,
-        "haste": 5
+        "attack_power": 9,
+        "hit_rating": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Felhide Stalker's Leggings",
@@ -147,14 +178,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 10
+        "attack_power": 11,
+        "hit_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 65
+      "armor_value": 65,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hound-Master's Chain Belt",
@@ -163,12 +196,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 6,
-        "intellect": 6
+        "agility": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 6,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 72
+      "armor_value": 72,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Brand of the Hound-Lord",
@@ -176,11 +213,14 @@
       "item_level": 20,
       "rarity": "rare",
       "required_level": 17,
-      "primary_stats": {
-        "strength": 5,
-        "agility": 5
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 5,
+        "hit_rating": 5
       },
-      "secondary_stats": {}
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     }
   ],
   "Old Sunhide": [
@@ -487,13 +527,18 @@
       "required_level": 17,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 15,
-        "stamina": 16
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "weapon_damage_min": 55,
       "weapon_damage_max": 74,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "armor_value": null,
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kolkar Warlord's Hauberk",
@@ -502,12 +547,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "strength": 8,
-        "agility": 8
+        "strength": 5,
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13
+      },
       "armor_type": "mail",
-      "armor_value": 105
+      "armor_value": 105,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     },
     {
       "name": "Helm of the Hoofed Horde",
@@ -516,14 +565,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "stamina": 4
+        "stamina": 7,
+        "strength": 3
       },
       "secondary_stats": {
-        "block_value": 4,
-        "defense_rating": 5
+        "defense_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 133
+      "armor_value": 133,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Warbringer's Rallying Band",
@@ -532,12 +583,15 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 4,
-        "intellect": 4
+        "agility": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 6
-      }
+        "attack_power": 9
+      },
+      "armor_value": null,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     }
   ],
   "Silas Quickfinger": [
@@ -549,12 +603,18 @@
       "required_level": 18,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 12
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Gloves of Light Pockets",
@@ -563,12 +623,16 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "agility": 3,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10
+      },
       "armor_type": "leather",
-      "armor_value": 47
+      "armor_value": 47,
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Quickfinger's Smuggled Pistol",
@@ -578,13 +642,17 @@
       "required_level": 18,
       "weapon_type": "gun",
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10
+      },
       "weapon_damage_min": 36,
       "weapon_damage_max": 49,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Charm of the Third Pocket",
@@ -593,13 +661,15 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "agility": 3,
+        "stamina": 2
       },
       "secondary_stats": {
-        "attack_power": 4,
-        "armor_penetration_pct": 5
-      }
+        "attack_power": 9
+      },
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     }
   ],
   "Wardchief Thulg": [
@@ -654,14 +724,19 @@
       "rarity": "rare",
       "required_level": 17,
       "weapon_type": "mace_1h",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 3
+      },
       "secondary_stats": {
-        "spell_power": 15,
-        "spell_penetration": 5
+        "spell_power": 9,
+        "spell_hit_rating": 5
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 55,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Bristle-Woven Bracers",
@@ -670,12 +745,16 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 6,
-        "spirit": 6
+        "agility": 4,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 9
+      },
       "armor_type": "leather",
-      "armor_value": 45
+      "armor_value": 45,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Mantle of the Brood-Mother",
@@ -683,13 +762,16 @@
       "item_level": 20,
       "rarity": "rare",
       "required_level": 17,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 2
+      },
       "secondary_stats": {
-        "healing_power": 9,
-        "mp5": 1
+        "healing_power": 11
       },
       "armor_type": "cloth",
-      "armor_value": 20
+      "armor_value": 20,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Voidcaller Veshra": [

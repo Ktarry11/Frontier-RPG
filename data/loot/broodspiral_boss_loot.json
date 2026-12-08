@@ -8,11 +8,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 12
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 10,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 61
+      "armor_value": 61,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Warden's Chitin Bands",
@@ -21,14 +26,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "intellect": 4
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 9,
-        "mp5": 1
+        "spell_power": 6,
+        "crit_chance_spell": 5
       },
       "armor_type": "cloth",
-      "armor_value": 24
+      "armor_value": 24,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     },
     {
       "name": "Burrower's Girdle",
@@ -37,12 +44,16 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 6,
-        "intellect": 6
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 6,
+        "crit_chance_physical": 5
+      },
       "armor_type": "mail",
-      "armor_value": 79
+      "armor_value": 79,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Carapace-Splitter",
@@ -52,13 +63,18 @@
       "required_level": 19,
       "weapon_type": "axe_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 8
+        "strength": 5,
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 12
+      },
       "weapon_damage_min": 44,
       "weapon_damage_max": 59,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "bruiser",
+      "stat_template": "str_physical"
     }
   ],
   "The Broodkeeper": [
@@ -69,14 +85,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "stamina": 7,
-        "intellect": 7
+        "spirit": 5,
+        "intellect": 3
       },
       "secondary_stats": {
-        "healing_power": 13
+        "healing_power": 19
       },
       "armor_type": "cloth",
-      "armor_value": 39
+      "armor_value": 39,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Caustic-Woven Leggings",
@@ -85,14 +103,16 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "strength": 8,
-        "agility": 8
+        "strength": 7,
+        "stamina": 4
       },
       "secondary_stats": {
-        "crit_chance_physical": 5
+        "attack_power": 16
       },
       "armor_type": "leather",
-      "armor_value": 78
+      "armor_value": 78,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Chitinguard Gauntlets",
@@ -115,15 +135,18 @@
       "required_level": 21,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 13,
-        "spirit": 13
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 29
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 35,
-      "attack_speed": 3.2
+      "attack_speed": 3.2,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Larval Broodguard": [
@@ -135,15 +158,18 @@
       "required_level": 22,
       "weapon_type": "gun",
       "primary_stats": {
-        "stamina": 5,
-        "intellect": 5
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
         "healing_power": 8
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Screenwarden's Helm",
@@ -152,13 +178,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 12
+        "stamina": 10,
+        "strength": 4
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 8
       },
       "armor_type": "mail",
-      "armor_value": 111
+      "armor_value": 111,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Broodguard's Signet",
@@ -166,11 +195,16 @@
       "item_level": 25,
       "rarity": "rare",
       "required_level": 22,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 3,
+        "intellect": 2
+      },
       "secondary_stats": {
-        "healing_power": 13,
-        "mp5": 1
-      }
+        "healing_power": 13
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Larval Shell Buckler",
@@ -194,14 +228,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 10
+        "stamina": 11
       },
       "secondary_stats": {
-        "parry_rating": 13,
-        "dodge_rating": 10
+        "defense_rating": 10,
+        "dodge_rating": 6
       },
       "armor_type": "plate",
-      "armor_value": 212
+      "armor_value": 212,
+      "identity": "tank_any",
+      "stat_template": "str_physical"
     },
     {
       "name": "Hivemind Legguards",
@@ -210,14 +246,16 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 11
+        "nature_spell_power": 22,
+        "haste": 7
       },
       "armor_type": "mail",
-      "armor_value": 141
+      "armor_value": 141,
+      "identity": "storm",
+      "stat_template": "int_caster"
     },
     {
       "name": "Queenmother's Mace",
@@ -227,15 +265,18 @@
       "required_level": 24,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 7,
-        "stamina": 9
+        "stamina": 11
       },
       "secondary_stats": {
-        "defense_rating": 7
+        "hit_rating": 5,
+        "defense_rating": 5
       },
       "weapon_damage_min": 52,
       "weapon_damage_max": 70,
-      "attack_speed": 2.6
+      "attack_speed": 2.6,
+      "armor_value": null,
+      "identity": "tank_weapon",
+      "stat_template": "str_physical"
     },
     {
       "name": "Broodspiral Cloak",
@@ -243,13 +284,17 @@
       "item_level": 27,
       "rarity": "rare",
       "required_level": 24,
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 4,
+        "intellect": 4
+      },
       "secondary_stats": {
-        "healing_power": 12,
-        "mp5": 1
+        "healing_power": 10
       },
       "armor_type": "cloth",
-      "armor_value": 27
+      "armor_value": 27,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     }
   ],
   "Mother Amberwing": [
@@ -260,12 +305,16 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 7,
-        "spirit": 7
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 8,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
-      "armor_value": 83
+      "armor_value": 83,
+      "identity": "assassin",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Amber-Drop Pendant",
@@ -287,14 +336,18 @@
       "required_level": 20,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 10
+        "stamina": 3
       },
       "secondary_stats": {
+        "attack_power": 12,
         "hit_rating": 5
       },
       "weapon_damage_min": 45,
       "weapon_damage_max": 61,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "identity": "physical",
+      "stat_template": "agi_physical"
     }
   ],
   "Gnash the Hollow-Maw": [
@@ -306,14 +359,18 @@
       "required_level": 22,
       "weapon_type": "axe_2h",
       "primary_stats": {
-        "strength": 28
+        "strength": 10
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 25,
+        "crit_chance_physical": 10
       },
       "weapon_damage_min": 66,
       "weapon_damage_max": 89,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Maw-Hide Jerkin",
@@ -322,12 +379,16 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 11
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "leather",
-      "armor_value": 82
+      "armor_value": 82,
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Marrow-Cracker Band",
@@ -336,10 +397,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 7
+        "strength": 4,
+        "stamina": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "attack_power": 10
+      },
+      "armor_value": null,
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Treatise on Unhelpful Doors",
@@ -349,14 +415,17 @@
       "required_level": 22,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 6
+        "intellect": 5,
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 11,
-        "mp5": 1
+        "spell_power": 11
       },
-      "label": "Tome (Int)",
-      "attack_speed": 0.0
+      "label": "Tome (SP/Int/Sta)",
+      "attack_speed": 0.0,
+      "armor_value": null,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Brood-Barbed Dart",
@@ -366,15 +435,19 @@
       "required_level": 22,
       "weapon_type": "thrown",
       "primary_stats": {
-        "agility": 6
+        "agility": 4,
+        "stamina": 2
       },
       "secondary_stats": {
-        "hit_rating": 5
+        "attack_power": 10
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 57,
       "attack_speed": 1.8,
-      "label": "Thrown (Agi)"
+      "label": "Thrown (AP/Agi/Sta)",
+      "armor_value": null,
+      "identity": "agility",
+      "stat_template": "agi_physical"
     }
   ],
   "Chitterlord Skrix": [
@@ -385,13 +458,19 @@
       "rarity": "rare",
       "required_level": 23,
       "weapon_type": "wand",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 6
+      },
       "secondary_stats": {
-        "nature_spell_power": 18
+        "spell_power": 10,
+        "haste": 7
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 58,
-      "attack_speed": 1.9
+      "attack_speed": 1.9,
+      "armor_value": null,
+      "identity": "haste_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Swarm-Lord's Mantle",
@@ -400,14 +479,15 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 8,
-        "stamina": 8
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 8
+        "spell_power": 17
       },
       "armor_type": "cloth",
-      "armor_value": 36
+      "armor_value": 36,
+      "identity": "caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Veil of a Thousand Legs",
@@ -416,12 +496,16 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "stamina": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 6,
+        "crit_chance_spell": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 26
+      "armor_value": 26,
+      "identity": "battlemage",
+      "stat_template": "int_caster"
     }
   ]
 }

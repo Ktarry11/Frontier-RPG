@@ -2438,14 +2438,18 @@
           "item_level": 20,
           "rarity": "rare",
           "required_level": 20,
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 7
+          },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 5,
+            "dodge_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Helm (Dodge/Parry)"
+          "label": "Leather Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Den-Cured Ring",
@@ -2454,11 +2458,15 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 5
+            "strength": 4
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 8
+          },
+          "label": "Ring (AP/Str)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Moonlit Tunic",
@@ -2467,15 +2475,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "intellect": 5
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 13,
-            "mp5": 1
+            "spell_power": 11,
+            "crit_chance_spell": 5
           },
           "armor_type": "cloth",
           "armor_value": 32,
-          "label": "Cloth Chest (Int/SP/MP5)"
+          "label": "Cloth Chest (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -2736,14 +2746,17 @@
           "item_level": 20,
           "rarity": "rare",
           "required_level": 20,
-          "primary_stats": {},
+          "primary_stats": {
+            "stamina": 10
+          },
           "secondary_stats": {
-            "dodge_rating": 7,
-            "defense_rating": 7
+            "defense_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 133,
-          "label": "Plate Shoulders (Parry/Block/Dodge)"
+          "label": "Plate Shoulders (Sta/Def)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Border-Held Leggings",
@@ -2752,15 +2765,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "agility": 5,
-            "stamina": 5
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 11,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 65,
-          "label": "Leather Legs (Agi/Sta/AP)"
+          "label": "Leather Legs (AP/Hit/Agi)",
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Gate-Watch Blade",
@@ -2770,14 +2785,19 @@
           "required_level": 20,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 8
+            "strength": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 7,
+            "crit_chance_physical": 5
+          },
           "weapon_damage_min": 41,
           "weapon_damage_max": 55,
           "attack_speed": 2.4,
-          "label": "Sword (Str/Sta/Def)"
+          "label": "Sword (AP/Crit/Str)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Wall-Sworn Chausses",
@@ -2786,14 +2806,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "stamina": 12
+            "stamina": 9,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 105,
-          "label": "Mail Legs (Sta/Def/Dodge)"
+          "label": "Mail Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 20,
@@ -3063,13 +3086,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 7
+            "strength": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 9
+          },
           "armor_type": "plate",
           "armor_value": 109,
-          "label": "Plate Gloves (Str/Sta/Def)"
+          "label": "Plate Gloves (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Orsolo's Sabatons",
@@ -3078,15 +3105,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "intellect": 2,
+            "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 11
           },
           "armor_type": "mail",
           "armor_value": 72,
-          "label": "Mail Boots (Sta/Spi/HP)"
+          "label": "Mail Boots (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Dalaran-Cut Shortbow",
@@ -3096,15 +3125,18 @@
           "required_level": 20,
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 4,
-            "agility": 4,
-            "stamina": 4
+            "strength": 3
           },
           "weapon_damage_min": 34,
           "weapon_damage_max": 47,
           "attack_speed": 2.8,
-          "label": "Bow (Str/Agi/Sta)",
-          "secondary_stats": null
+          "label": "Bow (AP/Str)",
+          "secondary_stats": {
+            "attack_power": 10
+          },
+          "armor_value": null,
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Waygate-Lit Cap",
@@ -3113,15 +3145,17 @@
           "rarity": "rare",
           "required_level": 20,
           "primary_stats": {
-            "agility": 5,
-            "intellect": 5
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 7,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Helm (Agi/Int/AP)"
+          "label": "Leather Helm (AP/Crit/Agi)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 20,

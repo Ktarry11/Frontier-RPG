@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "spirit": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 31
+        "healing_power": 33
       },
       "armor_type": "cloth",
       "armor_value": 80,
       "stat_template": "spi_healer",
-      "item_id": "shi_matrons_blighted_plumage"
+      "item_id": "shi_matrons_blighted_plumage",
+      "identity": "spirit_healer"
     },
     {
       "name": "Vyssa's Raking Claw",
@@ -27,15 +28,19 @@
       "required_level": 46,
       "weapon_type": "fist_weapon",
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 6
+      },
       "weapon_damage_min": 87,
       "weapon_damage_max": 117,
       "attack_speed": 1.8,
       "stat_template": "agi_physical",
-      "item_id": "shi_vyssas_raking_claw"
+      "item_id": "shi_vyssas_raking_claw",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Eyrie-Guard Pauldrons",
@@ -44,14 +49,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 16,
-        "stamina": 16
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "hit_rating": 8
+      },
       "armor_type": "plate",
       "armor_value": 326,
       "stat_template": "str_physical",
-      "item_id": "shi_eyrie_guard_pauldrons"
+      "item_id": "shi_eyrie_guard_pauldrons",
+      "identity": "strength_hit"
     },
     {
       "name": "Screaming Wind Band",
@@ -60,14 +68,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 8,
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 16
       },
       "stat_template": "int_caster",
-      "item_id": "shi_screaming_wind_band"
+      "item_id": "shi_screaming_wind_band",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     }
   ],
   "Old Splinterheart": [
@@ -78,14 +88,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 19,
-        "intellect": 19
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28
+      },
       "armor_type": "mail",
       "armor_value": 257,
       "stat_template": "str_int_hybrid",
-      "item_id": "shi_splinterheart_bark_mail"
+      "item_id": "shi_splinterheart_bark_mail",
+      "identity": "earthen"
     },
     {
       "name": "Rotdark Sabatons",
@@ -94,14 +107,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "plate",
       "armor_value": 267,
       "stat_template": "str_physical",
-      "item_id": "shi_rotdark_sabatons"
+      "item_id": "shi_rotdark_sabatons",
+      "identity": "strength"
     },
     {
       "name": "Heartrot Branch",
@@ -111,17 +127,19 @@
       "required_level": 46,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 35
+        "intellect": 14
       },
       "secondary_stats": {
-        "spell_power": 44,
-        "crit_chance_spell": 12
+        "spell_power": 53,
+        "spell_hit_rating": 21
       },
       "weapon_damage_min": 47,
       "weapon_damage_max": 64,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "shi_heartrot_branch"
+      "item_id": "shi_heartrot_branch",
+      "armor_value": null,
+      "identity": "precise_caster"
     },
     {
       "name": "Grubhide Gloves",
@@ -130,14 +148,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 8,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21
+      },
       "armor_type": "leather",
       "armor_value": 111,
       "stat_template": "agi_physical",
-      "item_id": "shi_grubhide_gloves"
+      "item_id": "shi_grubhide_gloves",
+      "identity": "agility"
     }
   ]
 }

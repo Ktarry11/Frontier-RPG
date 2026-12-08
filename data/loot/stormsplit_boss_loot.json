@@ -8,14 +8,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "stamina": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 27,
+        "crit_chance_physical": 10
+      },
       "armor_type": "leather",
       "armor_value": 164,
       "stat_template": "agi_physical",
-      "item_id": "ssi_charwings_scorched_hide"
+      "item_id": "ssi_charwings_scorched_hide",
+      "identity": "rogue_crit"
     },
     {
       "name": "Nest-Burned Gauntlets",
@@ -24,14 +27,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 14,
-        "stamina": 14
+        "strength": 9,
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 23
+      },
       "armor_type": "plate",
       "armor_value": 272,
       "stat_template": "str_physical",
-      "item_id": "ssi_nest_burned_gauntlets"
+      "item_id": "ssi_nest_burned_gauntlets",
+      "identity": "bruiser"
     },
     {
       "name": "Sting of the Old Mother",
@@ -41,15 +47,19 @@
       "required_level": 47,
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "agility": 12,
+        "stamina": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 25
+      },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "ssi_sting_of_the_old_mother"
+      "item_id": "ssi_sting_of_the_old_mother",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Ash-Feather Mantle",
@@ -58,16 +68,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 11,
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 27
+        "healing_power": 26
       },
       "armor_type": "cloth",
       "armor_value": 69,
       "stat_template": "spi_healer",
-      "item_id": "ssi_ash_feather_mantle"
+      "item_id": "ssi_ash_feather_mantle",
+      "identity": "spirit_healer"
     }
   ],
   "The Caught Storm": [
@@ -79,17 +90,19 @@
       "required_level": 47,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 33,
-        "stamina": 33
+        "intellect": 25,
+        "stamina": 25
       },
       "secondary_stats": {
-        "spell_power": 27
+        "spell_power": 51
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "ssi_heart_of_the_caught_storm"
+      "item_id": "ssi_heart_of_the_caught_storm",
+      "armor_value": null,
+      "identity": "sturdy_caster"
     },
     {
       "name": "Thunder Hall Hauberk",
@@ -98,14 +111,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 20,
-        "intellect": 20
+        "strength": 11,
+        "intellect": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30
+      },
       "armor_type": "mail",
       "armor_value": 262,
       "stat_template": "str_int_hybrid",
-      "item_id": "ssi_thunder_hall_hauberk"
+      "item_id": "ssi_thunder_hall_hauberk",
+      "identity": "crusader"
     },
     {
       "name": "Lightning-Split Legplates",
@@ -114,14 +130,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "plate",
       "armor_value": 393,
       "stat_template": "str_physical",
-      "item_id": "ssi_lightning_split_legplates"
+      "item_id": "ssi_lightning_split_legplates",
+      "identity": "strength_hit"
     },
     {
       "name": "Static-Charged Leggings",
@@ -130,14 +149,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 28,
+        "hit_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 164,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "ssi_static_charged_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "ssi_static_charged_leggings",
+      "identity": "hunter_precise"
     }
   ]
 }

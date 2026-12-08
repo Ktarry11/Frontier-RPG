@@ -35,12 +35,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "agility": 11
+            "stamina": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
           "armor_type": "leather",
           "armor_value": 52,
-          "label": "Leather Belt (Agi/Hit/Crit)"
+          "label": "Leather Belt (AP/Hit/Sta)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Airborne Bracers",
@@ -49,14 +54,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 8
+            "spell_power": 9,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 83,
-          "label": "Mail Bracers (Int/Hit/SP)"
+          "label": "Mail Bracers (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Signed-For Longbow",
@@ -66,14 +74,19 @@
           "required_level": 30,
           "weapon_type": "bow",
           "primary_stats": {
-            "agility": 6,
-            "stamina": 6
+            "agility": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 6,
+            "crit_chance_physical": 5
+          },
           "weapon_damage_min": 37,
           "weapon_damage_max": 50,
           "attack_speed": 2.8,
-          "label": "Bow (Agi/Sta/Hit)"
+          "label": "Bow (AP/Crit/Agi)",
+          "armor_value": null,
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 30,
@@ -116,12 +129,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "agility": 11
+            "agility": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 11
+          },
           "armor_type": "leather",
           "armor_value": 52,
-          "label": "Leather Boots (Agi/Hit/Crit)"
+          "label": "Leather Boots (AP/Agi/Sta)",
+          "identity": "agility",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Grom'gol Pauldrons",
@@ -130,15 +148,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "stamina": 6
+            "stamina": 9,
+            "strength": 4
           },
           "secondary_stats": {
-            "parry_rating": 11,
-            "dodge_rating": 8
+            "defense_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 152,
-          "label": "Plate Shoulders (Parry/Block/Dodge)"
+          "label": "Plate Shoulders (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Camp-Cut Signet",
@@ -147,13 +167,16 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 4
+            "spirit": 4,
+            "intellect": 4
           },
           "secondary_stats": {
             "healing_power": 9
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 30,
@@ -193,13 +216,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 7
+            "strength": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 12
+          },
           "armor_type": "plate",
           "armor_value": 129,
-          "label": "Plate Boots (Str/Sta/Crit)"
+          "label": "Plate Boots (AP/Str/Sta)",
+          "identity": "strength",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stairwarden Shoulderguards",
@@ -208,14 +235,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "stamina": 11
+            "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 6,
+            "dodge_rating": 5
           },
           "armor_type": "mail",
           "armor_value": 105,
-          "label": "Mail Shoulders (Sta/Def/Dodge)"
+          "label": "Mail Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Zul'Marosh Spear",
@@ -284,13 +314,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "strength": 7,
-            "agility": 5,
-            "stamina": 5
+            "strength": 5,
+            "stamina": 2
           },
           "armor_type": "leather",
           "armor_value": 55,
-          "label": "Leather Belt (Str/Agi/Sta)"
+          "label": "Leather Belt (AP/Str/Sta)",
+          "secondary_stats": {
+            "attack_power": 12
+          },
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stairkeeper's Handguards",
@@ -299,14 +333,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 10,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 88,
-          "label": "Mail Gloves (Int/Hit/SP)"
+          "label": "Mail Gloves (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Stairkeeper's Cleaver",
@@ -316,16 +353,19 @@
           "required_level": 32,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 7,
-            "stamina": 8
+            "stamina": 10
           },
           "secondary_stats": {
-            "defense_rating": 7
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 45,
           "weapon_damage_max": 62,
           "attack_speed": 2.6,
-          "label": "Axe (Str/Sta/Def)"
+          "label": "Axe (Sta/Hit/Def)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -365,13 +405,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "strength": 5,
-            "agility": 5,
-            "stamina": 5
+            "strength": 3
           },
           "armor_type": "leather",
           "armor_value": 52,
-          "label": "Leather Belt (Str/Agi/Sta)"
+          "label": "Leather Belt (AP/Hit/Str)",
+          "secondary_stats": {
+            "attack_power": 8,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Brackwater Handguards",
@@ -380,15 +424,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "stamina": 5,
-            "spirit": 5
+            "spirit": 3,
+            "intellect": 2
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 13
           },
           "armor_type": "mail",
           "armor_value": 83,
-          "label": "Mail Gloves (Sta/Spi/HP)"
+          "label": "Mail Gloves (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Stiltstalker Spear",
@@ -449,15 +495,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "stamina": 6,
-            "intellect": 6
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 12
           },
           "armor_type": "cloth",
           "armor_value": 32,
-          "label": "Cloth Shoulders (Sta/Int/HP)"
+          "label": "Cloth Shoulders (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Longjaw Leggings",
@@ -466,13 +514,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 7,
-            "agility": 7,
-            "stamina": 7
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 77,
-          "label": "Leather Legs (Str/Agi/Sta)"
+          "label": "Leather Legs (AP/Str/Crit)",
+          "secondary_stats": {
+            "attack_power": 12,
+            "crit_chance_physical": 5
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Mangrove-Cut Staff",
@@ -482,16 +534,19 @@
           "required_level": 31,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 10
+            "intellect": 11,
+            "stamina": 11
           },
           "secondary_stats": {
-            "spell_power": 26,
-            "crit_chance_spell": 7
+            "spell_power": 24
           },
           "weapon_damage_min": 24,
           "weapon_damage_max": 33,
           "attack_speed": 3.2,
-          "label": "Staff (Int/SP/Crit)"
+          "label": "Staff (SP/Int/Sta)",
+          "armor_value": null,
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 31,
@@ -534,12 +589,14 @@
             "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "spell_hit_rating": 5
+            "spell_power": 16,
+            "crit_chance_spell": 5
           },
           "armor_type": "mail",
           "armor_value": 124,
-          "label": "Mail Chest (Int/Hit/SP)"
+          "label": "Mail Chest (SP/Int/Crit)",
+          "identity": "mail_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Brackwater Spaulders",
@@ -548,15 +605,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "agility": 6,
-            "intellect": 6
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 10
+            "attack_power": 11,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 65,
-          "label": "Leather Shoulders (Agi/Int/AP)"
+          "label": "Leather Shoulders (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Longjaw Ring",
@@ -565,11 +624,16 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 7
+            "strength": 3
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "label": "Ring (AP/Crit/Str)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 31,
@@ -614,15 +678,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "agility": 4,
-            "intellect": 4
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 7
+            "attack_power": 5,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 23,
-          "label": "Leather Cloak (Agi/Int/AP)"
+          "label": "Leather Cloak (AP/Crit/Agi)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Five-Faced Cuisses",
@@ -631,13 +697,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 9,
-            "stamina": 12
+            "strength": 5
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 15,
+            "hit_rating": 5
+          },
           "armor_type": "plate",
           "armor_value": 186,
-          "label": "Plate Legs (Str/Sta/Crit)"
+          "label": "Plate Legs (AP/Str/Hit)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Zul'Marosh Pike",
@@ -694,14 +764,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 14
+            "stamina": 12
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 8,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 192,
-          "label": "Plate Legs (Sta/Def/Dodge)"
+          "label": "Plate Legs (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stairwarden Pants",
@@ -710,15 +783,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 9
+            "stamina": 11,
+            "strength": 5
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 80,
-          "label": "Leather Legs (Dodge/Parry)"
+          "label": "Leather Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Five-Faced Shortbow",
@@ -728,14 +803,19 @@
           "required_level": 32,
           "weapon_type": "bow",
           "primary_stats": {
-            "strength": 5,
-            "agility": 5,
-            "stamina": 5
+            "strength": 4,
+            "stamina": 2
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 52,
           "attack_speed": 2.8,
-          "label": "Bow (Str/Agi/Sta)"
+          "label": "Bow (AP/Str/Sta)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 11
+          },
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -775,15 +855,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 9
+            "stamina": 11,
+            "strength": 5
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 9
           },
           "armor_type": "leather",
           "armor_value": 80,
-          "label": "Leather Chest (Dodge/Parry)"
+          "label": "Leather Chest (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Course-Cut Coif",
@@ -792,14 +874,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 12
+            "stamina": 10,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 8
           },
           "armor_type": "mail",
           "armor_value": 108,
-          "label": "Mail Helm (Sta/Def/Dodge)"
+          "label": "Mail Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stairwarden Rod",
@@ -809,15 +894,19 @@
           "required_level": 32,
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 5
+            "stamina": 3
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 5,
+            "crit_chance_spell": 5
           },
           "weapon_damage_min": 39,
           "weapon_damage_max": 52,
           "attack_speed": 1.9,
-          "label": "Wand (Int/SP/Crit)"
+          "label": "Wand (SP/Crit/Sta)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -860,13 +949,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 7
+            "strength": 4,
+            "stamina": 2
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 12
+          },
           "armor_type": "plate",
           "armor_value": 133,
-          "label": "Plate Belt (Str/Sta/Crit)"
+          "label": "Plate Belt (AP/Str/Sta)",
+          "identity": "bruiser",
+          "stat_template": "str_physical"
         },
         {
           "name": "Gaslit Hood",
@@ -874,14 +967,18 @@
           "item_level": 32,
           "rarity": "uncommon",
           "required_level": 32,
-          "primary_stats": {},
+          "primary_stats": {
+            "intellect": 4,
+            "spirit": 4
+          },
           "secondary_stats": {
-            "healing_power": 16,
-            "mp5": 1
+            "healing_power": 15
           },
           "armor_type": "cloth",
           "armor_value": 33,
-          "label": "Cloth Helm (HP/MP5)"
+          "label": "Cloth Helm (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Sourwater Pendant",
@@ -890,13 +987,16 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 4,
-            "spirit": 4
+            "spirit": 4,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 9
           },
-          "label": "Necklace (Sta/Spi/HP)"
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -936,15 +1036,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 6
+            "stamina": 9
           },
           "secondary_stats": {
-            "dodge_rating": 10,
-            "parry_rating": 6
+            "defense_rating": 7,
+            "dodge_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 70,
-          "label": "Leather Helm (Dodge/Parry)"
+          "label": "Leather Helm (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Causeway Cuffs",
@@ -953,15 +1055,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 5,
+            "spirit": 5,
             "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 9
           },
           "armor_type": "cloth",
           "armor_value": 28,
-          "label": "Cloth Bracers (Sta/Int/HP)"
+          "label": "Cloth Bracers (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Fenrot Mace",
@@ -971,16 +1075,19 @@
           "required_level": 33,
           "weapon_type": "mace_1h",
           "primary_stats": {
-            "stamina": 14
+            "stamina": 10
           },
           "secondary_stats": {
-            "parry_rating": 5
+            "hit_rating": 5,
+            "defense_rating": 5
           },
           "weapon_damage_min": 47,
           "weapon_damage_max": 63,
           "attack_speed": 2.6,
-          "label": "Mace (Sta/Armor/Parry)",
-          "armor_value": 25
+          "label": "Mace (Sta/Hit/Def)",
+          "armor_value": 25,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1019,14 +1126,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "agility": 15
+            "stamina": 4
           },
           "secondary_stats": {
+            "attack_power": 19,
             "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 82,
-          "label": "Leather Chest (Agi/Hit/Crit)"
+          "label": "Leather Chest (AP/Hit/Sta)",
+          "identity": "physical",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Rootmaw Wraps",
@@ -1035,14 +1145,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 3
           },
           "secondary_stats": {
-            "spell_power": 11
+            "spell_power": 11,
+            "crit_chance_spell": 5
           },
           "armor_type": "cloth",
           "armor_value": 28,
-          "label": "Cloth Gloves (Int/SP/Hit)"
+          "label": "Cloth Gloves (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Rootmaw Roundshield",
@@ -1113,15 +1226,17 @@
           "rarity": "rare",
           "required_level": 33,
           "primary_stats": {
-            "strength": 7,
-            "stamina": 9
+            "stamina": 11,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 185,
-          "label": "Plate Gloves (Str/Sta/Def)"
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Sump-Found Loop",
@@ -1130,13 +1245,16 @@
           "rarity": "rare",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 4
+            "spirit": 5,
+            "intellect": 4
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 15
           },
-          "label": "Ring (Int/Spi/HP)"
+          "label": "Ring (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Sump-Found Bindings",
@@ -1145,15 +1263,17 @@
           "rarity": "rare",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 7,
-            "intellect": 7
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 17
           },
           "armor_type": "cloth",
           "armor_value": 38,
-          "label": "Cloth Bracers (Sta/Int/HP)"
+          "label": "Cloth Bracers (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 34,
@@ -1191,15 +1311,17 @@
           "rarity": "rare",
           "required_level": 34,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 18
           },
           "armor_type": "cloth",
           "armor_value": 38,
-          "label": "Cloth Boots (Int/Spi/HP)"
+          "label": "Cloth Boots (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Cistern Spaulders",
@@ -1208,14 +1330,17 @@
           "rarity": "rare",
           "required_level": 34,
           "primary_stats": {
-            "stamina": 14
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 11
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 226,
-          "label": "Plate Shoulders (Sta/Def/Dodge)"
+          "label": "Plate Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Rootmaw Signet",
@@ -1224,11 +1349,16 @@
           "rarity": "rare",
           "required_level": 34,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "strength": 5
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
+          "label": "Ring (AP/Str/Crit)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Drowned Legguards",
@@ -1237,15 +1367,17 @@
           "rarity": "rare",
           "required_level": 34,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 12
+            "strength": 7
           },
           "secondary_stats": {
-            "crit_chance_physical": 6
+            "attack_power": 18,
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 178,
-          "label": "Mail Legs (Str/Sta/Crit)"
+          "label": "Mail Legs (AP/Str/Crit)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 34,
@@ -1280,15 +1412,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "intellect": 6
+            "intellect": 4
           },
           "secondary_stats": {
             "spell_power": 14,
-            "spell_hit_rating": 5
+            "crit_chance_spell": 6
           },
           "armor_type": "mail",
           "armor_value": 120,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (SP/Crit/Int)",
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
         },
         {
           "name": "Berth-Issue Spaulders",
@@ -1297,12 +1431,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "agility": 13
+            "agility": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 11,
+            "crit_chance_physical": 5
+          },
           "armor_type": "leather",
           "armor_value": 63,
-          "label": "Leather Shoulders (Agi/Hit/Crit)"
+          "label": "Leather Shoulders (AP/Crit/Agi)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Airborne Axe",
@@ -1312,16 +1451,19 @@
           "required_level": 30,
           "weapon_type": "axe_1h",
           "primary_stats": {
-            "strength": 6,
-            "stamina": 7
+            "stamina": 8
           },
           "secondary_stats": {
+            "hit_rating": 5,
             "defense_rating": 6
           },
           "weapon_damage_min": 43,
           "weapon_damage_max": 58,
           "attack_speed": 2.6,
-          "label": "Axe (Str/Sta/Def)"
+          "label": "Axe (Sta/Def/Hit)",
+          "armor_value": null,
+          "identity": "tank_weapon",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 30,
@@ -1361,15 +1503,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "intellect": 5,
-            "spirit": 5
+            "intellect": 4,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 15
+            "healing_power": 18
           },
           "armor_type": "cloth",
           "armor_value": 37,
-          "label": "Cloth Legs (Int/Spi/HP)"
+          "label": "Cloth Legs (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Airborne Hauberk",
@@ -1378,15 +1522,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "stamina": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 19
           },
           "armor_type": "mail",
           "armor_value": 120,
-          "label": "Mail Chest (Sta/Spi/HP)"
+          "label": "Mail Chest (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Grom'gol Roundshield",
@@ -1443,13 +1589,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 8
+            "strength": 3
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 10,
+            "hit_rating": 5
+          },
           "armor_type": "plate",
           "armor_value": 137,
-          "label": "Plate Bracers (Str/Sta/Def)"
+          "label": "Plate Bracers (AP/Hit/Str)",
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Berth-Issue Wraps",
@@ -1458,15 +1608,16 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 6,
-            "stamina": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 12
           },
           "armor_type": "cloth",
           "armor_value": 28,
-          "label": "Cloth Gloves (Int/Sta/MP5)"
+          "label": "Cloth Gloves (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Airborne Wand",
@@ -1476,15 +1627,19 @@
           "required_level": 33,
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 10,
+            "haste": 7
           },
           "weapon_damage_min": 40,
           "weapon_damage_max": 54,
           "attack_speed": 1.9,
-          "label": "Wand (Int/SP/Crit)"
+          "label": "Wand (SP/Haste/Int)",
+          "armor_value": null,
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1524,14 +1679,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 8,
+            "strength": 3
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 7
           },
           "armor_type": "mail",
           "armor_value": 91,
-          "label": "Mail Gloves (Sta/Def/Dodge)"
+          "label": "Mail Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Tower-Lit Girdle",
@@ -1540,15 +1698,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "agility": 5,
-            "intellect": 5
+            "agility": 4,
+            "intellect": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 11
           },
           "armor_type": "leather",
           "armor_value": 57,
-          "label": "Leather Belt (Agi/Int/AP)"
+          "label": "Leather Belt (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Long-Haul Loop",
@@ -1557,13 +1717,15 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 10
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1601,14 +1763,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "stamina": 10
+            "stamina": 8,
+            "strength": 3
           },
           "secondary_stats": {
-            "defense_rating": 5
+            "defense_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 137,
-          "label": "Plate Belt (Sta/Def/Dodge)"
+          "label": "Plate Belt (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Relay Wraps",
@@ -1617,15 +1782,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 4
+            "spirit": 5,
+            "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 11
           },
           "armor_type": "cloth",
           "armor_value": 28,
-          "label": "Cloth Boots (Int/Spi/HP)"
+          "label": "Cloth Boots (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Long-Haul Scepter",
@@ -1635,16 +1802,18 @@
           "required_level": 33,
           "weapon_type": "wand",
           "primary_stats": {
-            "intellect": 5,
-            "stamina": 5
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 6
+            "spell_power": 10
           },
           "weapon_damage_min": 40,
           "weapon_damage_max": 54,
           "attack_speed": 1.9,
-          "label": "Wand (Int/Sta/SP)"
+          "label": "Wand (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1698,15 +1867,16 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 6,
-            "stamina": 6
+            "intellect": 6
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 11
           },
           "armor_type": "cloth",
           "armor_value": 28,
-          "label": "Cloth Gloves (Int/Sta/MP5)"
+          "label": "Cloth Gloves (SP/Int)",
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Long-Haul Hood",
@@ -1715,13 +1885,17 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "strength": 7,
-            "agility": 7,
-            "stamina": 7
+            "strength": 5
           },
           "armor_type": "leather",
           "armor_value": 70,
-          "label": "Leather Helm (Str/Agi/Sta)"
+          "label": "Leather Helm (AP/Str/Hit)",
+          "secondary_stats": {
+            "attack_power": 13,
+            "hit_rating": 5
+          },
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Open-Water Charm",
@@ -1730,13 +1904,16 @@
           "rarity": "uncommon",
           "required_level": 33,
           "primary_stats": {
-            "intellect": 4,
-            "spirit": 4
+            "intellect": 3,
+            "spirit": 2
           },
           "secondary_stats": {
-            "healing_power": 10
+            "healing_power": 12
           },
-          "label": "Necklace (Int/Spi/HP)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1782,14 +1959,17 @@
           "rarity": "uncommon",
           "required_level": 34,
           "primary_stats": {
-            "stamina": 14
+            "stamina": 12,
+            "strength": 5
           },
           "secondary_stats": {
-            "defense_rating": 8
+            "defense_rating": 9
           },
           "armor_type": "mail",
           "armor_value": 132,
-          "label": "Mail Legs (Sta/Def/Dodge)"
+          "label": "Mail Legs (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Relay Helm",
@@ -1798,15 +1978,17 @@
           "rarity": "uncommon",
           "required_level": 34,
           "primary_stats": {
-            "stamina": 5
+            "stamina": 10,
+            "strength": 4
           },
           "secondary_stats": {
-            "block_value": 5,
-            "hit_rating": 5
+            "defense_rating": 7
           },
           "armor_type": "plate",
           "armor_value": 168,
-          "label": "Plate Helm (Sta/Block/BV)"
+          "label": "Plate Helm (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Long-Haul Knife",
@@ -1816,15 +1998,19 @@
           "required_level": 34,
           "weapon_type": "dagger",
           "primary_stats": {
-            "agility": 11
+            "agility": 5
           },
           "secondary_stats": {
+            "attack_power": 13,
             "hit_rating": 5
           },
           "weapon_damage_min": 47,
           "weapon_damage_max": 63,
           "attack_speed": 1.7,
-          "label": "Dagger (Agi/Hit/Crit)"
+          "label": "Dagger (AP/Agi/Hit)",
+          "armor_value": null,
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         }
       ],
       "gear_reward_gear_level": 33,
@@ -1878,15 +2064,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "stamina": 5,
+            "spirit": 5,
             "intellect": 5
           },
           "secondary_stats": {
-            "healing_power": 8
+            "healing_power": 9
           },
           "armor_type": "cloth",
           "armor_value": 26,
-          "label": "Cloth Belt (Sta/Int/HP)"
+          "label": "Cloth Belt (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Palisade Spaulders",
@@ -1895,15 +2083,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "agility": 6,
-            "intellect": 6
+            "agility": 4
           },
           "secondary_stats": {
-            "attack_power": 9
+            "attack_power": 12,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 63,
-          "label": "Leather Shoulders (Agi/Int/AP)"
+          "label": "Leather Shoulders (AP/Hit/Agi)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Third-Direction Ring",
@@ -1912,11 +2102,16 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 7
+            "strength": 3
           },
-          "secondary_stats": {},
-          "label": "Ring (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 6,
+            "hit_rating": 5
+          },
+          "label": "Ring (AP/Hit/Str)",
+          "armor_value": null,
+          "identity": "strength_hit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 30,
@@ -1956,15 +2151,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "stamina": 7,
-            "intellect": 7
+            "spirit": 5,
+            "intellect": 3
           },
           "secondary_stats": {
-            "healing_power": 13
+            "healing_power": 19
           },
           "armor_type": "cloth",
           "armor_value": 38,
-          "label": "Cloth Legs (Sta/Int/HP)"
+          "label": "Cloth Legs (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Drill-Ground Shoulderplates",
@@ -1973,14 +2170,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "stamina": 11
+            "stamina": 8
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 6,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 157,
-          "label": "Plate Shoulders (Sta/Def/Dodge)"
+          "label": "Plate Shoulders (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Third-Direction Necklace",
@@ -1989,11 +2189,16 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "strength": 5,
-            "stamina": 7
+            "strength": 3
           },
-          "secondary_stats": {},
-          "label": "Necklace (Str/Sta/Crit)"
+          "secondary_stats": {
+            "attack_power": 5,
+            "crit_chance_physical": 5
+          },
+          "label": "Necklace (AP/Crit/Str)",
+          "armor_value": null,
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         }
       ],
       "gear_reward_gear_level": 31,
@@ -2034,13 +2239,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 9
+            "strength": 4
           },
-          "secondary_stats": {},
+          "secondary_stats": {
+            "attack_power": 10,
+            "crit_chance_physical": 5
+          },
           "armor_type": "plate",
           "armor_value": 152,
-          "label": "Plate Helm (Str/Sta/Crit)"
+          "label": "Plate Helm (AP/Crit/Str)",
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Pen-Side Coat",
@@ -2049,15 +2258,17 @@
           "rarity": "uncommon",
           "required_level": 30,
           "primary_stats": {
-            "agility": 7,
-            "stamina": 7
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 11
+            "attack_power": 14,
+            "hit_rating": 5
           },
           "armor_type": "leather",
           "armor_value": 75,
-          "label": "Leather Chest (Agi/Sta/AP)"
+          "label": "Leather Chest (AP/Agi/Hit)",
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Haunch-Cut Staff",
@@ -2067,16 +2278,19 @@
           "required_level": 30,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 13,
-            "spirit": 13
+            "spirit": 10,
+            "intellect": 10
           },
           "secondary_stats": {
-            "healing_power": 23
+            "healing_power": 29
           },
           "weapon_damage_min": 23,
           "weapon_damage_max": 32,
           "attack_speed": 3.2,
-          "label": "Staff (Int/Spi/HP)"
+          "label": "Staff (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 30,
@@ -2113,14 +2327,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "intellect": 8
+            "intellect": 5
           },
           "secondary_stats": {
-            "spell_power": 9
+            "spell_power": 12,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 88,
-          "label": "Mail Gloves (Int/Hit/SP)"
+          "label": "Mail Gloves (SP/Haste/Int)",
+          "identity": "haste_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Pen-Side Mantle",
@@ -2128,15 +2345,16 @@
           "item_level": 32,
           "rarity": "uncommon",
           "required_level": 32,
-          "primary_stats": {
-            "intellect": 6
-          },
+          "primary_stats": {},
           "secondary_stats": {
-            "spell_power": 9
+            "spell_hit_rating": 6,
+            "spell_power": 6
           },
           "armor_type": "cloth",
           "armor_value": 24,
-          "label": "Cloth Cloak (Int/SP/Hit)"
+          "label": "Cloth Cloak (Hit/SP)",
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Feeding-Hour Signet",
@@ -2145,13 +2363,15 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 6
+            "intellect": 5
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 10
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -2186,15 +2406,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "intellect": 6
+            "intellect": 7
           },
           "secondary_stats": {
-            "spell_power": 15,
-            "spell_hit_rating": 5
+            "nature_spell_power": 22,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 124,
-          "label": "Mail Legs (Int/Hit/SP)"
+          "label": "Mail Legs (Nature/Int/Haste)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Camp-Cut Treads",
@@ -2289,14 +2511,18 @@
           "item_level": 32,
           "rarity": "uncommon",
           "required_level": 32,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
           "secondary_stats": {
-            "healing_power": 20,
-            "mp5": 1
+            "healing_power": 16
           },
           "armor_type": "cloth",
           "armor_value": 40,
-          "label": "Cloth Legs (HP/MP5)"
+          "label": "Cloth Legs (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Gaslit Crook",
@@ -2305,15 +2531,20 @@
           "rarity": "uncommon",
           "required_level": 32,
           "weapon_type": "staff",
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
           "secondary_stats": {
-            "healing_power": 35,
-            "mp5": 3
+            "healing_power": 28
           },
           "weapon_damage_min": 25,
           "weapon_damage_max": 34,
           "attack_speed": 3.2,
-          "label": "Staff (HP/MP5)"
+          "label": "Staff (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "gear_reward_gear_level": 32,
@@ -2357,14 +2588,17 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "intellect": 7
+            "intellect": 6
           },
           "secondary_stats": {
-            "spell_power": 9
+            "nature_spell_power": 12,
+            "haste": 7
           },
           "armor_type": "mail",
           "armor_value": 86,
-          "label": "Mail Bracers (Int/Hit/SP)"
+          "label": "Mail Bracers (Nature/Haste/Int)",
+          "identity": "storm",
+          "stat_template": "int_caster"
         },
         {
           "name": "Airborne Circlet",
@@ -2372,14 +2606,18 @@
           "item_level": 31,
           "rarity": "uncommon",
           "required_level": 31,
-          "primary_stats": {},
+          "primary_stats": {
+            "spirit": 3,
+            "intellect": 3
+          },
           "secondary_stats": {
-            "healing_power": 16,
-            "mp5": 1
+            "healing_power": 15
           },
           "armor_type": "cloth",
           "armor_value": 32,
-          "label": "Cloth Helm (HP/MP5)"
+          "label": "Cloth Helm (HP/Spi/Int)",
+          "identity": "healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Grom'gol Signet",
@@ -2388,13 +2626,16 @@
           "rarity": "uncommon",
           "required_level": 31,
           "primary_stats": {
-            "intellect": 4,
-            "stamina": 6
+            "stamina": 3
           },
           "secondary_stats": {
-            "mp5": 1
+            "spell_power": 7,
+            "crit_chance_spell": 5
           },
-          "label": "Ring (Int/Sta/MP5)"
+          "label": "Ring (SP/Crit/Sta)",
+          "armor_value": null,
+          "identity": "battlemage",
+          "stat_template": "int_caster"
         }
       ],
       "gear_reward_gear_level": 31,
@@ -2450,14 +2691,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "stamina": 12
+            "stamina": 10,
+            "strength": 4
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 8
           },
           "armor_type": "plate",
           "armor_value": 163,
-          "label": "Plate Shoulders (Sta/Def/Dodge)"
+          "label": "Plate Shoulders (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Stairkeeper's Cape",
@@ -2466,15 +2710,17 @@
           "rarity": "uncommon",
           "required_level": 32,
           "primary_stats": {
-            "agility": 4,
-            "stamina": 4
+            "agility": 3
           },
           "secondary_stats": {
-            "attack_power": 8
+            "attack_power": 6,
+            "crit_chance_physical": 5
           },
           "armor_type": "leather",
           "armor_value": 24,
-          "label": "Leather Cloak (Agi/Sta/AP)"
+          "label": "Leather Cloak (AP/Crit/Agi)",
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Zul'Marosh Roundshield",
