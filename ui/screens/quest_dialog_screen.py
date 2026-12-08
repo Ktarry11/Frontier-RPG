@@ -1528,6 +1528,10 @@ class QuestDialogScreen(BaseScreen):
                     screen, f"Damage: {item.weapon_damage_min}-{item.weapon_damage_max}",
                     (rect.x + 10, y), font_size=16)
                 y += 22
+                from combat.weapon_damage import speed_lines
+                for text in speed_lines(item):
+                    self.renderer.draw_text(screen, text, (rect.x + 10, y), font_size=14, color=(190, 190, 200))
+                    y += 20
             for text in self._stat_lines(item):
                 self.renderer.draw_text(screen, text, (rect.x + 10, y), font_size=16)
                 y += 22
