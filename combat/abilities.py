@@ -1612,7 +1612,7 @@ class Ability:
                 if oh > 0 and self.is_basic_attack(caster):
                     # a white swing's off hand rolls its own (dual-wield) hit chance
                     avg -= oh * (1.0 - max(0.0, min(100.0, getattr(caster, "hit_chance_off_hand", 100.0))) / 100.0)
-                v = _WD.strike(self, caster, avg, ranged=ranged)
+                v = _WD.strike(self, caster, avg * _WD.special_ratio(self, caster, ranged), ranged=ranged)
                 if self.is_basic_attack(caster):
                     v *= _WD.swing_ratio(caster, ranged)        # weapon speed: a slow weapon's swing lands harder
                 mult = self._damage_multiplier(caster, "physical")
@@ -5070,6 +5070,9 @@ class Ability:
                         include_offhand=_both, offhand_hit_chance=off_chance)
                         if hasattr(caster, "get_weapon_damage_roll") else 0)
                     ap = caster.attack_power
+                # WEAPON SPEED ON SPECIALS (combat/weapon_damage.special_ratio): a slow weapon's Stormstrike rolls bigger
+                # and its bar cost grows with it (CombatEngine), a fast one's smaller and sooner
+                weapon_dmg = weapon_dmg * _WD.special_ratio(self, caster, _ranged)
                 # THE PIPELINE (combat/weapon_damage.py): the weapon carries its share of the whole strike
                 base_damage = int(_WD.strike(self, caster, weapon_dmg, ranged=_ranged))
                 # WEAPON SPEED (combat/weapon_damage.py): a white swing lands as hard as its weapon is slow, and

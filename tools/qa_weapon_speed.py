@@ -6,7 +6,8 @@ Through the real engine and the real Attack ability:
   1. every weapon type with damage has a speed, and a dagger is faster than a one-hander, a one-hander faster than a
      greataxe;
   2. a white swing spends the turn meter by its weapon: a dagger's swing comes back at about a short cast, a
-     one-hander's at a medium, a greataxe's at about a long; a special keeps its own cast speed whatever the weapon;
+     one-hander's at a medium, a greataxe's at about a long; a weapon special's cost moves with its weapon on the
+     weapon's share of the strike, and lands harder or lighter to match;
   3. a slow weapon's swing lands harder in proportion, so damage per bar spent stays within 5% across weapon speeds;
   4. weapon cards (bags, quest rewards, vendors, recipes) show the speed and damage per second.
 """
@@ -92,26 +93,48 @@ def findings():
     for wt, v in per_bar.items():
         if abs(v / ref - 1) > 0.05:
             bad.append(f"a {wt} deals {v / ref:.0%} of a one-hander's damage per bar spent")
-    # a special keeps its own speed
-    with contextlib.redirect_stdout(io.StringIO()):
-        c = Character("QA", "Warrior", 40)
-        c.equipment.slots["main_hand"] = _weapon("axe_2h", 85, 115)
-        m = Monster("Mottled Boar", "beast_basic", level=40)
-        m.max_health = m.current_health = 10 ** 7
-        eng = CombatEngine(c, m, party=Party(c), enemies=[m])
-        eng.current_actor = c
-        c.current_rage = 100
+    # 3b. a special feels the weapon too (Kyle: "a 2H swing with stormstrike that is a fast weapon vs a slow weapon
+    # should be different"): Heroic Strike with a dagger lands lighter and comes back sooner than with a greataxe,
+    # and its damage per bar spent holds
+    spec = {}
+    for wt in ("dagger", "axe_2h"):
+        with contextlib.redirect_stdout(io.StringIO()):
+            c = Character("QA", "Warrior", 40)
+            c.equipment.slots["main_hand"] = _weapon(wt, 85, 115)
         hs = c.ability_book.get_ability("warrior_heroic_strike")
-        if hs is not None:
-            hs.is_learned = True
-            seen = {}
-            real = eng._end_turn
-            eng._end_turn = lambda actor, *a, **k: seen.setdefault("speed", getattr(actor, "_cast_speed", None))
-            eng.execute_ability(c, "warrior_heroic_strike", m)
-            eng._end_turn = real
-            if seen.get("speed") is not None and abs(seen["speed"] - hs.cast_speed) > 1e-6:
-                bad.append(f"Heroic Strike with a greataxe spent {seen['speed']} of the bar, not its own "
-                           f"{hs.cast_speed}")
+        if hs is None:
+            break
+        hs.is_learned = True
+        dmg, cost = [], []
+        random.seed(11)
+        for _ in range(160):
+            with contextlib.redirect_stdout(io.StringIO()):
+                m = Monster("Mottled Boar", "beast_basic", level=40)
+                m.max_health = m.current_health = 10 ** 7
+                m.armor = 0
+                eng = CombatEngine(c, m, party=Party(c), enemies=[m])
+                eng.current_actor = c
+                c.current_rage = 100
+                seen = {}
+                eng._end_turn = lambda actor, *a, **k: seen.setdefault("speed", getattr(actor, "_cast_speed", None))
+                before = m.current_health
+                eng.execute_ability(c, "warrior_heroic_strike", m)
+            if before - m.current_health > 0:
+                dmg.append(before - m.current_health)
+            cost.append(seen.get("speed") or 0)
+        if len(dmg) < 100:
+            bad.append(f"rig: only {len(dmg)} Heroic Strikes landed with a {wt}")
+            continue
+        spec[wt] = (statistics.mean(dmg), statistics.mean(cost))
+    if len(spec) == 2:
+        (dd, dc), (ad, ac) = spec["dagger"], spec["axe_2h"]
+        if not (dd < ad and dc < ac):
+            bad.append(f"Heroic Strike: a dagger's {dd:.0f} over {dc:.2f} of the bar, a greataxe's {ad:.0f} over "
+                       f"{ac:.2f}: the slow weapon should hit harder and come back later")
+        if abs((dd / dc) / (ad / ac) - 1) > 0.06:
+            bad.append(f"Heroic Strike's damage per bar: dagger {dd / dc:.0f}, greataxe {ad / ac:.0f}")
+        if os.environ.get("QA_VERBOSE"):
+            print("heroic strike", spec)
     # 4. the cards
     lines = W.speed_lines({"weapon_type": "axe_2h", "weapon_damage_min": 85, "weapon_damage_max": 115})
     if len(lines) != 2 or "Speed 3.60" not in lines[0] or "damage per second" not in lines[1]:
