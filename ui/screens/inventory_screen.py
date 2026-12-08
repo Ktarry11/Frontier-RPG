@@ -1745,7 +1745,9 @@ class InventoryScreen(BaseScreen):
             # otherwise it would read as if it applied twice.
             from world.attachment_manager import attachment_label
             fitted = attachment_label(item)
-            dmg = f"Damage: {item.weapon_damage_min} - {item.weapon_damage_max}"
+            from combat.weapon_damage import card_damage
+            _lo, _hi = card_damage(item)
+            dmg = f"Damage: {_lo} - {_hi}"
             lines.append(f"{dmg}   ({fitted})" if fitted else dmg)
             from combat.weapon_damage import speed_lines
             lines.extend(speed_lines(item))         # weapon speed (Kyle, 8 Dec 2026)
