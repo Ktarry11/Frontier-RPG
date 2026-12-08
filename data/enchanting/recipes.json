@@ -5029,6 +5029,125 @@
       },
       "source": "drop",
       "count": 2
+    },
+    "rep_horn_oil_umbral": {
+      "name": "Umbral Weapon Oil",
+      "inputs": {
+        "umbral_dust": 3,
+        "herb_nightcap": 2,
+        "vial_crystal": 1
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "consumable",
+        "consumable_id": "horn_oil_umbral",
+        "count": 1
+      },
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_ench_weapon_eclipse_might": {
+      "name": "Enchant Weapon: Eclipse Might",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 4,
+        "eclipse_shard": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_eclipse_might"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_ench_weapon_gloam_sorcery": {
+      "name": "Enchant Weapon: Gloam Sorcery",
+      "inputs": {
+        "umbral_dust": 10,
+        "eclipse_essence": 4,
+        "eclipse_shard": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_gloam_sorcery"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_ench_2h_eclipse": {
+      "name": "Enchant 2H Weapon: Eclipse",
+      "inputs": {
+        "umbral_dust": 16,
+        "eclipse_essence": 6,
+        "eclipse_shard": 3,
+        "eclipse_crystal": 1
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_eclipse"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_ench_chest_unbroken": {
+      "name": "Enchant Chest: Unbroken",
+      "inputs": {
+        "umbral_dust": 14,
+        "eclipse_essence": 5,
+        "eclipse_crystal": 1
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_unbroken"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
     }
   }
 }

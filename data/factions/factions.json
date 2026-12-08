@@ -4443,7 +4443,90 @@
         ]
       },
       "rewards": {
-        "quests": {}
+        "quests": {},
+        "vendor_stock": {
+          "bt_horn_qm": {
+            "friendly": [
+              "healing_potion_sovereign",
+              "mana_potion_sovereign",
+              "high_table_feast",
+              "kit_field_repair"
+            ],
+            "honored": [
+              "unique:horn_braves_torc",
+              "unique:horn_lookout_band",
+              "unique:horn_kodohide_drape",
+              "unique:horn_menders_cuffs",
+              "unique:horn_stalkers_sash",
+              "unique:horn_trail_greaves",
+              "unique:horn_breachers_grips",
+              "unique:horn_shamans_wristwraps",
+              "rep_horn_potion_wraithbloom",
+              "rep_horn_potion_nightcap",
+              "rep_horn_elixir_bloodthistle",
+              "rep_horn_bomb_umbrite",
+              "rep_horn_oil_umbral",
+              "rep_horn_ribs",
+              "rep_horn_drink_wraithbloom"
+            ],
+            "revered": [
+              "unique:horn_eclipse_mantle",
+              "unique:horn_war_chiefs_crest",
+              "unique:horn_bluffstalker_legs",
+              "unique:horn_storm_hauberk",
+              "unique:horn_vigil_signet",
+              "unique:horn_siegebreaker_cape",
+              "unique:horn_lightkeepers_girdle",
+              "unique:horn_shadowhide_vest",
+              "rep_horn_umbrite_breastplate",
+              "rep_horn_umbrite_legplates",
+              "rep_horn_gloamhide_tunic",
+              "rep_horn_gloamscale_leggings",
+              "rep_horn_mournweave_robe",
+              "rep_horn_mournweave_trousers",
+              "rep_horn_eclipse_goggles",
+              "rep_horn_umbrite_handcannon",
+              "rep_horn_bloodbark_staff",
+              "rep_horn_bloodbark_longbow",
+              "rep_horn_eclipse_garnet_band",
+              "rep_horn_sunscar_pendant",
+              "rep_horn_elixir_voidpetal",
+              "rep_horn_flask_eclipse",
+              "rep_horn_flask_gloam",
+              "rep_horn_kodo_steak",
+              "rep_horn_ench_weapon_eclipse_might",
+              "rep_horn_ench_weapon_gloam_sorcery"
+            ],
+            "exalted": [
+              "unique:horn_unbroken_greataxe",
+              "unique:horn_gloomwalkers_staff",
+              "unique:horn_mothers_mace",
+              "unique:horn_rise_bow",
+              "unique:horn_scouts_fang",
+              "unique:horn_bulwark_blade",
+              "rep_horn_eclipsed_crown",
+              "rep_horn_bluffbreaker",
+              "rep_horn_wildheart_grips",
+              "rep_horn_well_tenders_hauberk",
+              "rep_horn_veil_of_the_waning_sun",
+              "rep_horn_spellbinders_gloves",
+              "rep_horn_stalkers_lenses",
+              "rep_horn_siege_repeater",
+              "rep_horn_elders_rootstaff",
+              "rep_horn_bloodbark_spear",
+              "rep_horn_bloodmoon_signet",
+              "rep_horn_gloam_choker",
+              "rep_horn_flask_unbroken",
+              "rep_horn_kodo_feast",
+              "rep_horn_ench_2h_eclipse",
+              "rep_horn_ench_chest_unbroken"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "The Horn's shelf (tools/build_unbroken_horn.py, 7 Dec 2026): friendly the army's stores, honored item level 70 blues and the Horn's everyday recipes, revered 72 epics and recipes, exalted 75 epics and recipes. Quest rep stops a quarter into Honored; the rest waits on the raid, and shows locked."
+        ]
       }
     }
   }

@@ -154,6 +154,8 @@ NPC_POSITIONS = {
     "bt_sinaya": (74, 36), "bt_gazzik": (58, 54), "bt_ines": (58, 54), "bt_seal_crew": (104, 40),
     "bt_banker": (84, 30), "pt_bt_smith": (68, 62), "pt_bt_engineer": (64, 63), "pt_bt_herbs": (102, 58),
     "pt_bt_hide": (105, 51), "bt_miner_1": (70, 58), "bt_miner_2": (94, 62), "bt_goblin_1": (56, 46),
+    # ---- the Horn's quartermaster (tools/build_unbroken_horn.py), between Torvah and Thrall, once the town is whole
+    "bt_horn_qm": (80, 40),
 }
 
 

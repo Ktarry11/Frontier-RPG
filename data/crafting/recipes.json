@@ -5179,6 +5179,166 @@
           "source": "drop",
           "specialisation": "transmuter",
           "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)"
+        },
+        "rep_horn_potion_wraithbloom": {
+          "name": "Wraithbloom Healing Potion",
+          "inputs": {
+            "herb_wraithbloom": 2,
+            "herb_bloodthistle": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_potion_wraithbloom",
+            "count": 1
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_potion_nightcap": {
+          "name": "Nightcap Mana Potion",
+          "inputs": {
+            "herb_nightcap": 2,
+            "herb_bloodthistle": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_potion_nightcap",
+            "count": 1
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_elixir_bloodthistle": {
+          "name": "Bloodthistle Battle Elixir",
+          "inputs": {
+            "herb_bloodthistle": 3,
+            "herb_nightcap": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 318,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_elixir_bloodthistle",
+            "count": 1
+          },
+          "skill_range": [
+            318,
+            323,
+            328,
+            333
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_elixir_voidpetal": {
+          "name": "Voidpetal Guardian Elixir",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_wraithbloom": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_elixir_voidpetal",
+            "count": 1
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_flask_eclipse": {
+          "name": "Flask of the Eclipse",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_bloodthistle": 4,
+            "herb_nightcap": 2,
+            "eclipse_scrap": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_flask_eclipse",
+            "count": 1
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_flask_gloam": {
+          "name": "Flask of the Gloam",
+          "inputs": {
+            "herb_voidpetal": 1,
+            "herb_nightcap": 4,
+            "herb_wraithbloom": 2,
+            "eclipse_scrap": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_flask_gloam",
+            "count": 1
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_flask_unbroken": {
+          "name": "Flask of the Unbroken",
+          "inputs": {
+            "herb_voidpetal": 2,
+            "herb_wraithbloom": 4,
+            "herb_bloodthistle": 2,
+            "eclipse_scrap": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_flask_unbroken",
+            "count": 1
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
         }
       }
     },
@@ -16932,6 +17092,214 @@
             "kind": "material",
             "material_id": "bolt_mournweave"
           }
+        },
+        "rep_horn_mournweave_robe": {
+          "name": "Mournweave Robe",
+          "inputs": {
+            "bolt_mournweave": 10,
+            "bolt_chronoweave": 3,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "Dark cloth with dull red thread, sewn for the ones who sing the dead back down.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Mournweave Robe",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 47
+              },
+              "secondary_stats": {
+                "spell_power": 104
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Dark cloth with dull red thread, sewn for the ones who sing the dead back down.",
+              "identity": "caster",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_mournweave_trousers": {
+          "name": "Mournweave Trousers",
+          "inputs": {
+            "bolt_mournweave": 10,
+            "bolt_chronoweave": 3,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Comfortable enough to kneel in all night, and the Horn's healers do.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Mournweave Trousers",
+              "slot": "legs",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 26,
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "healing_power": 118
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Comfortable enough to kneel in all night, and the Horn's healers do.",
+              "identity": "healer",
+              "icon_id": "gear_epic_legs_cloth_1"
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_veil_of_the_waning_sun": {
+          "name": "Veil of the Waning Sun",
+          "inputs": {
+            "bolt_mournweave": 15,
+            "bolt_chronoweave": 5,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "Woven in the eclipse's light. It hides the wearer's face and nothing else.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Veil of the Waning Sun",
+              "slot": "head",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 47
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 127
+              },
+              "armor_value": 258,
+              "required_level": 60,
+              "sell_price": 41440,
+              "flavor_text": "Woven in the eclipse's light. It hides the wearer's face and nothing else.",
+              "identity": "shadow",
+              "icon_id": "gear_epic_head_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_spellbinders_gloves": {
+          "name": "Spellbinder's Gloves of the Horn",
+          "inputs": {
+            "bolt_mournweave": 15,
+            "bolt_chronoweave": 5,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "arcane_crit",
+            "flavor": "Each finger is stitched with a different ward. Nobody remembers which is which.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Spellbinder's Gloves of the Horn",
+              "slot": "hands",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 89,
+                "crit_chance_spell": 30
+              },
+              "armor_value": 211,
+              "required_level": 60,
+              "sell_price": 33670,
+              "flavor_text": "Each finger is stitched with a different ward. Nobody remembers which is which.",
+              "identity": "arcane_crit",
+              "icon_id": "gear_epic_hands_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
         }
       }
     },
@@ -32553,6 +32921,231 @@
             "kind": "material",
             "material_id": "upgrade_kit_voidwood"
           }
+        },
+        "rep_horn_bloodbark_staff": {
+          "name": "Bloodbark Staff",
+          "inputs": {
+            "plank_bloodbark": 12,
+            "plank_voidwood": 4,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "caster",
+            "flavor": "The wood still weeps sap when it's cast through.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Bloodbark Staff",
+              "slot": "main_hand",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 88
+              },
+              "secondary_stats": {
+                "spell_power": 198
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 59431,
+              "flavor_text": "The wood still weeps sap when it's cast through.",
+              "identity": "caster",
+              "icon_id": "gear_epic_staff_1",
+              "weapon_damage_min": 143,
+              "weapon_damage_max": 193,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_bloodbark_longbow": {
+          "name": "Bloodbark Longbow",
+          "inputs": {
+            "plank_bloodbark": 12,
+            "plank_voidwood": 4,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "hunter",
+            "flavor": "Strung tight enough to put an arrow over the bluff's lip.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Bloodbark Longbow",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 20,
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "attack_power": 61
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Strung tight enough to put an arrow over the bluff's lip.",
+              "identity": "hunter",
+              "icon_id": "gear_epic_bow_3",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 2.8,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_elders_rootstaff": {
+          "name": "Elder's Rootstaff",
+          "inputs": {
+            "plank_bloodbark": 18,
+            "plank_voidwood": 6,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "Carved from the last living root on Elder Rise. It grew back in the shape of a staff.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Elder's Rootstaff",
+              "slot": "main_hand",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 60,
+                "intellect": 48
+              },
+              "secondary_stats": {
+                "healing_power": 265
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 64750,
+              "flavor_text": "Carved from the last living root on Elder Rise. It grew back in the shape of a staff.",
+              "identity": "healer",
+              "icon_id": "gear_epic_staff_1",
+              "weapon_damage_min": 169,
+              "weapon_damage_max": 229,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_bloodbark_spear": {
+          "name": "Bloodbark War-Spear",
+          "inputs": {
+            "plank_bloodbark": 18,
+            "plank_voidwood": 6,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "str_physical",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "dreamwillow",
+            "identity": "strength_crit",
+            "flavor": "Long enough to keep the rises at a distance, which isn't far enough.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "polearm",
+            "item": {
+              "name": "Bloodbark War-Spear",
+              "slot": "main_hand",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 70
+              },
+              "secondary_stats": {
+                "attack_power": 185,
+                "crit_chance_physical": 70
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 64750,
+              "flavor_text": "Long enough to keep the rises at a distance, which isn't far enough.",
+              "identity": "strength_crit",
+              "icon_id": "gear_epic_polearm_3",
+              "weapon_damage_min": 415,
+              "weapon_damage_max": 562,
+              "attack_speed": 3.3,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
         }
       }
     },
@@ -40882,6 +41475,250 @@
           "source": "vendor",
           "faction": "everlook",
           "_rare_ingredients_todo": true
+        },
+        "rep_horn_eclipse_goggles": {
+          "name": "Eclipse Goggles",
+          "inputs": {
+            "bar_umbrite": 8,
+            "bar_sylvanite": 4,
+            "part_gear_assembly": 4,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "mail_caster",
+            "flavor": "Smoked lenses so you can look straight at the dark sun. Not that anyone wants to.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "mail",
+            "item": {
+              "name": "Eclipse Goggles",
+              "slot": "head",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "mail",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 31
+              },
+              "secondary_stats": {
+                "spell_power": 86,
+                "crit_chance_spell": 16
+              },
+              "armor_value": 694,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "Smoked lenses so you can look straight at the dark sun. Not that anyone wants to.",
+              "identity": "mail_caster",
+              "icon_id": "gear_epic_head_mail_1"
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_umbrite_handcannon": {
+          "name": "Umbrite Handcannon",
+          "inputs": {
+            "bar_umbrite": 8,
+            "bar_sylvanite": 4,
+            "part_gear_assembly": 4,
+            "eclipse_scrap": 6
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "hunter",
+            "flavor": "It kicks like a kodo and it's loud enough to wake the rises.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Umbrite Handcannon",
+              "slot": "ranged",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 20,
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "attack_power": 61
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 38036,
+              "flavor_text": "It kicks like a kodo and it's loud enough to wake the rises.",
+              "identity": "hunter",
+              "icon_id": "gear_epic_gun_3",
+              "weapon_damage_min": 221,
+              "weapon_damage_max": 299,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_stalkers_lenses": {
+          "name": "Stalker's Lenses",
+          "inputs": {
+            "bar_umbrite": 12,
+            "bar_sylvanite": 6,
+            "part_gear_assembly": 6,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "agility",
+            "flavor": "One lens finds the target, the other finds the gap in its armour.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Stalker's Lenses",
+              "slot": "head",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 39,
+                "stamina": 23
+              },
+              "secondary_stats": {
+                "attack_power": 99
+              },
+              "armor_value": 516,
+              "required_level": 60,
+              "sell_price": 41440,
+              "flavor_text": "One lens finds the target, the other finds the gap in its armour.",
+              "identity": "agility",
+              "icon_id": "gear_epic_head_leather_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_siege_repeater": {
+          "name": "Siege Repeater",
+          "inputs": {
+            "bar_umbrite": 12,
+            "bar_sylvanite": 6,
+            "part_gear_assembly": 6,
+            "eclipse_crystal": 2,
+            "eclipse_scrap": 10
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 75,
+            "rarity": "epic",
+            "material_tier": "sylvanite",
+            "identity": "hunter_crit",
+            "flavor": "Three barrels and a crank. Drogga wanted forty for the climb and got six.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Siege Repeater",
+              "slot": "ranged",
+              "item_level": 75,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 22
+              },
+              "secondary_stats": {
+                "attack_power": 60,
+                "crit_chance_physical": 22
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 41440,
+              "flavor_text": "Three barrels and a crank. Drogga wanted forty for the climb and got six.",
+              "identity": "hunter_crit",
+              "icon_id": "gear_epic_gun_2",
+              "weapon_damage_min": 261,
+              "weapon_damage_max": 353,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_bomb_umbrite": {
+          "name": "Umbrite Bomb",
+          "inputs": {
+            "bar_umbrite": 2,
+            "part_unstable_trigger": 1,
+            "eclipse_scrap": 1
+          },
+          "skill_required": 318,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_bomb_umbrite",
+            "count": 2
+          },
+          "skill_range": [
+            318,
+            323,
+            328,
+            333
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
         }
       }
     },
@@ -44777,6 +45614,96 @@
             "consumable_id": "meal_cooked_x29_arcane_55"
           },
           "source": "drop"
+        },
+        "rep_horn_ribs": {
+          "name": "Bloodthistle-Rubbed Ribs",
+          "inputs": {
+            "meat_warped_kodo_flank": 2,
+            "herb_bloodthistle": 1,
+            "salt": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_meal_bloodthistle_ribs",
+            "count": 2
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_drink_wraithbloom": {
+          "name": "Wraithbloom Spirit Draught",
+          "inputs": {
+            "herb_wraithbloom": 2,
+            "herb_nightcap": 1,
+            "salt": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_drink_wraithbloom",
+            "count": 2
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_kodo_steak": {
+          "name": "Eclipse-Seared Kodo Steak",
+          "inputs": {
+            "meat_warped_kodo_flank": 3,
+            "herb_bloodthistle": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_meal_eclipse_kodo_steak",
+            "count": 2
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
+        },
+        "rep_horn_kodo_feast": {
+          "name": "Warped Kodo Feast",
+          "inputs": {
+            "meat_warped_kodo_flank": 8,
+            "herb_bloodthistle": 3,
+            "herb_wraithbloom": 2,
+            "herb_voidpetal": 1,
+            "cook_spice": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "horn_feast_warped_kodo",
+            "count": 5
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "vendor",
+          "faction": "unbroken_horn"
         }
       }
     }

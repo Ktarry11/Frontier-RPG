@@ -19782,6 +19782,220 @@
       "source": "vendor",
       "faction": "everlook",
       "_rare_ingredients_todo": true
+    },
+    "rep_horn_umbrite_breastplate": {
+      "name": "Umbrite Breastplate",
+      "inputs": {
+        "bar_umbrite": 12,
+        "bar_sylvanite": 4,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "Hammered in Bloodhoof's own forge, from ore that only grows where the eclipse has been longest.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Umbrite Breastplate",
+          "slot": "chest",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 66,
+            "strength": 26
+          },
+          "secondary_stats": {
+            "defense_rating": 53
+          },
+          "armor_value": 1230,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Hammered in Bloodhoof's own forge, from ore that only grows where the eclipse has been longest.",
+          "identity": "tank",
+          "icon_id": "gear_epic_chest_plate_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_umbrite_legplates": {
+      "name": "Umbrite Legplates",
+      "inputs": {
+        "bar_umbrite": 12,
+        "bar_sylvanite": 4,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "Heavy enough that the braves call them the second wall.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Umbrite Legplates",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 39,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 1230,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Heavy enough that the braves call them the second wall.",
+          "identity": "strength",
+          "icon_id": "gear_epic_legs_plate_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_eclipsed_crown": {
+      "name": "Eclipsed Crown",
+      "inputs": {
+        "bar_umbrite": 18,
+        "bar_sylvanite": 6,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "spi_healer",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "A dark sun set in a dark ring, and it gives off more light than it should.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Eclipsed Crown",
+          "slot": "head",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 31
+          },
+          "secondary_stats": {
+            "healing_power": 110,
+            "mp5": 6
+          },
+          "armor_value": 1240,
+          "required_level": 60,
+          "sell_price": 41440,
+          "flavor_text": "A dark sun set in a dark ring, and it gives off more light than it should.",
+          "identity": "plate_healer",
+          "icon_id": "gear_epic_head_plate_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_bluffbreaker": {
+      "name": "Bluffbreaker",
+      "inputs": {
+        "bar_umbrite": 18,
+        "bar_sylvanite": 6,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "Made to knock rock off the bluff. It does the same to whatever stands on it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "mace_2h",
+        "item": {
+          "name": "Bluffbreaker",
+          "slot": "main_hand",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 87,
+            "stamina": 50
+          },
+          "secondary_stats": {
+            "attack_power": 223
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 64750,
+          "flavor_text": "Made to knock rock off the bluff. It does the same to whatever stands on it.",
+          "identity": "strength",
+          "icon_id": "gear_epic_mace_2h_2",
+          "weapon_damage_min": 415,
+          "weapon_damage_max": 562,
+          "attack_speed": 3.6,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
     }
   }
 }
