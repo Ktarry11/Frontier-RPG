@@ -365,6 +365,10 @@ class FactionManager:
             if amt:
                 owed.append((fid, amt))
         champion = self.factions.get(tabard) if tabard else None
+        if champion is not None:
+            from world.tabards import guild_only
+            if guild_only(tabard):
+                champion = None              # the Horn's tabard is for the Crafters' Guild's contracts, not heroics
         if heroic and in_dungeon and champion is not None and not champion.secret:
             # the tabard's faction takes the kill: the most any faction would have had, and nobody else gets any.
             # A secret faction's rep never moves: it isn't advertised, so no tabard can point at it or take it.

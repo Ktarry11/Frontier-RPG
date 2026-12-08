@@ -310,7 +310,8 @@ def pay_commendations(qm, n, player, on_day=None):
         from world.faction_manager import get_faction_manager
         fm = get_faction_manager()
         if fid and fid in fm.factions and not fm.factions[fid].secret:
-            gained, _up = fm.award(fid, n * REP_PER_COMMENDATION, reason="guild")
+            from world.tabards import guild_rate
+            gained, _up = fm.award(fid, int(round(n * REP_PER_COMMENDATION * guild_rate(fid))), reason="guild")
             qm.guild_rep = (fm.factions[fid].name, gained)
     except Exception:                                   # noqa: BLE001 - the pay is made whatever the rep does
         pass

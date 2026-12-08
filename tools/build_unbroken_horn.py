@@ -97,7 +97,20 @@ EXALTED = [
      "Held the west wall for one whole night by itself, according to the braves who tell it."),
 ]
 #: Friendly: what the Horn's army runs on, from the stores (tools/build_mulgore_people's siege stock)
-FRIENDLY = ["healing_potion_sovereign", "mana_potion_sovereign", "high_table_feast", "kit_field_repair"]
+FRIENDLY = ["healing_potion_sovereign", "mana_potion_sovereign", "high_table_feast", "kit_field_repair",
+            "unique:tabard_unbroken_horn"]
+#: THE HORN'S TABARD (Kyle, 7 Dec 2026: "that tabard idea works, but reduced rate etc. so its not faster than raids").
+#: Quest rep stops a quarter into Honored and the rest is the raid's; this is the crafter's slower road. Worn while
+#: handing in Crafters' Guild contracts it sends the Horn a third of what a tabard usually would (25 rep a
+#: Commendation, so about 1,900 a week at the guild's cap and four months from there to Exalted). It does nothing in a
+#: heroic (guild_only): the dungeons aren't a road to the Horn.
+TABARD = {"name": "Tabard of the Unbroken Horn", "slot": "tabard", "item_level": 1, "rarity": "common",
+          "armor_type": None, "weapon_type": None, "primary_stats": {}, "secondary_stats": {}, "armor_value": 0,
+          "required_level": 1, "sell_price": 2500,
+          "flavor_text": "Worn while you fill the Crafters' Guild's contracts, it sends word of your work to the Horn. "
+                         "It does nothing in a dungeon.",
+          "icon_id": "tabard_unbroken_horn", "price": 10000, "faction": FID, "tabard_of": FID,
+          "guild_only": True, "guild_rate": 1 / 3}
 
 # ----------------------------------------------------------------------------------------------------- consumables
 #: (category, record): Kyle's guild sheet drew them (assets/icons/consumables/<id>.png)
@@ -432,6 +445,31 @@ def build(bad):
     return fr, cd, en, mats, docs, picks, fd, stock
 
 
+def write_tabard():
+    tb = load("data/items/tabards.json")
+    tb["items"]["tabard_unbroken_horn"] = dict(TABARD)
+    save("data/items/tabards.json", tb)
+    icon = ROOT / "assets/icons/gear/tabard_unbroken_horn.png"
+    if icon.exists():
+        return
+    # a stand-in until Kyle's own: Thunder Bluff's tabard with its cloth dyed eclipse violet, the totem left gold
+    import colorsys
+    from PIL import Image
+    im = Image.open(ROOT / "assets/icons/gear/tabard_thunder_bluff.png").convert("RGBA")
+    px = im.load()
+    for y in range(im.size[1]):
+        for x in range(im.size[0]):
+            r, g, b, a = px[x, y]
+            if not a:
+                continue
+            h, s_, v = colorsys.rgb_to_hsv(r / 255, g / 255, b / 255)
+            if v < 0.62:
+                h, s_, v = (0.80 + (h - 0.07) * 0.5) % 1.0, min(1.0, s_ * 1.1), v * 0.85
+            r2, g2, b2 = colorsys.hsv_to_rgb(h, s_, v)
+            px[x, y] = (int(r2 * 255), int(g2 * 255), int(b2 * 255), a)
+    im.save(icon)
+
+
 def write_icon_alias():
     p = ROOT / "entities/consumable_icons.py"
     s = p.read_text(encoding="utf-8")
@@ -479,6 +517,7 @@ def main():
     for path, d in docs.items():
         path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_icon_alias()
+    write_tabard()
     print("written")
     return 0
 
