@@ -139,7 +139,7 @@ class Broodkeeper(Encounter):
 @boss("Larval Broodguard")
 class LarvalBroodguard(Encounter):
     NORMAL = {"every": 4, "count": 2, "cut": 50, "hp": 0.025}
-    HEROIC = {"every": 3, "count": 3, "cut": 65, "hp": 0.025}
+    HEROIC = {"every": 4, "count": 3, "cut": 65, "hp": 0.025}
     ATLAS = (
         ('Larval Screen', 'Hides behind {v:count} Gorged Larva: takes {pctp:cut} less damage while any of them live. The screen returns after it has stood bare for {v:every} of its turns.', {'seen': ('writhing screen',)}),
     )
@@ -244,7 +244,7 @@ class BroodspiralQueen(Encounter):
 @boss("Mother Amberwing")
 class MotherAmberwing(Encounter):
     NORMAL = {"every": 4, "turns": 2}
-    HEROIC = {"every": 5, "turns": 1, "kit_damage": 0.8}
+    HEROIC = {"every": 5, "turns": 1, "kit_damage": 0.65}
     ATLAS = (
         ('Sticky Web', 'Poison. Every {v:every} turns, wraps a party member other than the tank: stunned for {turns:turns}.'),
     )

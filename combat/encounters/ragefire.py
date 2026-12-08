@@ -63,7 +63,7 @@ class SearingBlade(BossRule):
 class Oggleflint(Encounter):
     OWNS = ('Crushing Roar',)
     NORMAL = {"every": 5, "count": 2, "hp": 0.05, "roar": 0}
-    HEROIC = {"every": 4, "count": 2, "hp": 0.04, "roar": 0.35, "roar_every": 4}
+    HEROIC = {"every": 4, "count": 2, "hp": 0.04, "roar": 0.25, "roar_every": 5, "kit_damage": 0.6}
     ATLAS = (
         ('Warband Bellow', 'Every {v:every} turns, {v:count} Ragefire Troggs come running.', {'seen': ('Warband Bellow',)}),
         ('Crushing Roar', 'Below 50% health, every {v:roar_every} turns: after a 2-turn warning, deals {dmg:roar} Physical damage to every party member.', {'when': 'roar'}),
