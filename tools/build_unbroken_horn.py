@@ -106,10 +106,10 @@ FRIENDLY = ["healing_potion_sovereign", "mana_potion_sovereign", "high_table_fea
 #: heroic (guild_only): the dungeons aren't a road to the Horn.
 TABARD = {"name": "Tabard of the Unbroken Horn", "slot": "tabard", "item_level": 1, "rarity": "common",
           "armor_type": None, "weapon_type": None, "primary_stats": {}, "secondary_stats": {}, "armor_value": 0,
-          "required_level": 1, "sell_price": 2500,
+          "required_level": 1, "sell_price": 25000,
           "flavor_text": "Worn while you fill the Crafters' Guild's contracts, it sends word of your work to the Horn. "
                          "It does nothing in a dungeon.",
-          "icon_id": "tabard_unbroken_horn", "price": 10000, "faction": FID, "tabard_of": FID,
+          "icon_id": "tabard_unbroken_horn", "price": 100000, "faction": FID, "tabard_of": FID,
           "guild_only": True, "guild_rate": 1 / 3}
 
 # ----------------------------------------------------------------------------------------------------- consumables
