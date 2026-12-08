@@ -1,0 +1,138 @@
+"""
+QA: weapon speed is real (Kyle, 8 Dec 2026: "could we actually implement a speed in this game?" ... "lets start to
+build these systems"; combat/weapon_damage.py WEAPON SPEED).
+
+Through the real engine and the real Attack ability:
+  1. every weapon type with damage has a speed, and a dagger is faster than a one-hander, a one-hander faster than a
+     greataxe;
+  2. a white swing spends the turn meter by its weapon: a dagger's swing comes back at about a short cast, a
+     one-hander's at a medium, a greataxe's at about a long; a special keeps its own cast speed whatever the weapon;
+  3. a slow weapon's swing lands harder in proportion, so damage per bar spent stays within 5% across weapon speeds;
+  4. weapon cards (bags, quest rewards, vendors, recipes) show the speed and damage per second.
+"""
+import contextlib
+import io
+import os
+import random
+import statistics
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
+os.chdir(ROOT)
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+
+
+def _weapon(wt, lo, hi, slot="main_hand"):
+    from entities.item import Item
+    return Item(item_id=f"qa_{wt}", name=f"QA {wt}", slot=slot, item_level=40, rarity="rare", armor_type=None,
+                weapon_type=wt, stat_template=None, primary_stats={}, secondary_stats={}, armor_value=0,
+                weapon_damage_min=lo, weapon_damage_max=hi, attack_speed=0, block_value=0, required_level=1,
+                sell_price=1, flavor_text="")
+
+
+def findings():
+    bad = []
+    with contextlib.redirect_stdout(io.StringIO()):
+        from combat import weapon_damage as W
+        from combat.abilities import MEDIUM_SPEED
+        from combat.combat_engine import CombatEngine
+        from entities.character import Character
+        from entities.monster import Monster
+        from entities.party import Party
+    sp = {wt: W.speed_of({"weapon_type": wt}) for wt in ("dagger", "sword_1h", "axe_2h", "bow")}
+    if not (0 < sp["dagger"] < sp["sword_1h"] < sp["axe_2h"]):
+        bad.append(f"weapon speeds out of order: {sp}")
+    # 2 and 3: the same warrior, the same average weapon roll per bar, three weapons
+    per_bar = {}
+    for wt, base in (("dagger", 100), ("sword_1h", 100), ("axe_2h", 100)):
+        with contextlib.redirect_stdout(io.StringIO()):
+            c = Character("QA", "Warrior", 40)
+            c.equipment.slots["main_hand"] = _weapon(wt, int(base * 0.85), int(base * 1.15))
+            if hasattr(c, "_recalculate_derived_stats"):
+                c._recalculate_derived_stats()
+        ab = c.ability_book.get_ability("warrior_attack")
+        if ab is None:
+            return bad + ["rig: a warrior has no warrior_attack"]
+        ab.is_learned = True
+        dmg, costs = [], []
+        random.seed(7)
+        for _ in range(160):
+            with contextlib.redirect_stdout(io.StringIO()):
+                m = Monster("Mottled Boar", "beast_basic", level=40)
+                m.max_health = m.current_health = 10 ** 7
+                m.armor = 0
+                eng = CombatEngine(c, m, party=Party(c), enemies=[m])
+                eng.current_actor = c
+                before = m.current_health
+                seen = {}
+                eng._end_turn = lambda actor, *a, **k: seen.setdefault("speed", getattr(actor, "_cast_speed", None))
+                eng.execute_ability(c, "warrior_attack", m)
+            got = before - m.current_health
+            if got > 0:
+                dmg.append(got)
+            costs.append(seen.get("speed") or 0.0)      # what the engine really charged the bar
+        cost = statistics.mean(costs)
+        want = MEDIUM_SPEED * W.speed_ratio(sp.get(wt) or W.speed_of({"weapon_type": wt}))
+        if abs(cost - want) > 1e-6:
+            bad.append(f"a {wt} swing costs {cost:.2f} of the bar, not {want:.2f}")
+        if len(dmg) < 100:
+            bad.append(f"rig: only {len(dmg)} of 160 {wt} swings landed")
+        per_bar[wt] = statistics.mean(dmg) / cost if dmg and cost else 0
+    if not W.speed_ratio(sp["dagger"]) * MEDIUM_SPEED < 0.6:
+        bad.append("a dagger's swing doesn't come back near a short cast")
+    if W.speed_ratio(sp["axe_2h"]) * MEDIUM_SPEED < 0.95:
+        bad.append("a greataxe's swing doesn't come back near a long cast")
+    if os.environ.get("QA_VERBOSE"):
+        print(per_bar)
+    ref = per_bar.get("sword_1h") or 1
+    for wt, v in per_bar.items():
+        if abs(v / ref - 1) > 0.05:
+            bad.append(f"a {wt} deals {v / ref:.0%} of a one-hander's damage per bar spent")
+    # a special keeps its own speed
+    with contextlib.redirect_stdout(io.StringIO()):
+        c = Character("QA", "Warrior", 40)
+        c.equipment.slots["main_hand"] = _weapon("axe_2h", 85, 115)
+        m = Monster("Mottled Boar", "beast_basic", level=40)
+        m.max_health = m.current_health = 10 ** 7
+        eng = CombatEngine(c, m, party=Party(c), enemies=[m])
+        eng.current_actor = c
+        c.current_rage = 100
+        hs = c.ability_book.get_ability("warrior_heroic_strike")
+        if hs is not None:
+            hs.is_learned = True
+            seen = {}
+            real = eng._end_turn
+            eng._end_turn = lambda actor, *a, **k: seen.setdefault("speed", getattr(actor, "_cast_speed", None))
+            eng.execute_ability(c, "warrior_heroic_strike", m)
+            eng._end_turn = real
+            if seen.get("speed") is not None and abs(seen["speed"] - hs.cast_speed) > 1e-6:
+                bad.append(f"Heroic Strike with a greataxe spent {seen['speed']} of the bar, not its own "
+                           f"{hs.cast_speed}")
+    # 4. the cards
+    lines = W.speed_lines({"weapon_type": "axe_2h", "weapon_damage_min": 85, "weapon_damage_max": 115})
+    if len(lines) != 2 or "Speed 3.60" not in lines[0] or "damage per second" not in lines[1]:
+        bad.append(f"a weapon card's speed lines read {lines}")
+    for f in ("ui/screens/inventory_screen.py", "ui/screens/quest_dialog_screen.py", "ui/screens/vendor_screen.py",
+              "ui/recipe_tooltip.py"):
+        if "speed_lines" not in (ROOT / f).read_text(encoding="utf-8"):
+            bad.append(f"{f} doesn't show a weapon's speed")
+    return bad
+
+
+def main():
+    bad = findings()
+    if bad:
+        print(f"FAILED ({len(bad)}):")
+        for b in bad:
+            print("  -", b)
+        return 1
+    print("weapon speed OK: swings spend the bar by weapon, slow weapons hit harder, damage per bar holds, cards show it")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

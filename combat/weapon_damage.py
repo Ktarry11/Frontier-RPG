@@ -157,3 +157,87 @@ def is_melee_weapon_strike(ability, caster):
     if mode_for(ability, caster) == "ranged":
         return False
     return weapon_share(ability) > 0
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# WEAPON SPEED (Kyle, 8 Dec 2026: "could we actually implement a speed in this game?", then "lets start to build these
+# systems"). Every weapon always had an attack speed (data/items/weapon_types.json base_attack_speed: a dagger 1.7, a
+# one-hander 2.4-2.6, a greataxe 3.6) and nothing read it. Now the WHITE SWING (the basic Attack) runs on it:
+#   * how long until your next turn: a swing spends MEDIUM x speed / REF_SPEED of the turn meter, so a dagger's comes
+#     back at about a short cast (0.49 of the bar) and a greataxe's at about a long one (1.04);
+#   * how hard it lands: the swing's damage is scaled by the same ratio, so a slow weapon hits bigger and a fast one
+#     lands more often, and damage per bar spent is what it always was. Nobody's weapon got better or worse, only
+#     faster or slower.
+# Specials keep their own cast speed and roll the weapon unscaled (Classic's normalised weapon damage), so a slow
+# two-hander doesn't sneak a bonus into every Mortal Strike.
+REF_SPEED = 2.6               # a one-hander's speed: the swing that costs exactly a medium turn
+SPEED_RATIO_MIN, SPEED_RATIO_MAX = 0.6, 1.45
+
+
+def speed_of(item):
+    """A weapon's attack speed: its own, or its type's (data/items/weapon_types.json). 0 for no weapon."""
+    if item is None:
+        return 0.0
+    get = item.get if isinstance(item, dict) else (lambda k, d=None: getattr(item, k, d))
+    s = get("attack_speed", 0) or 0
+    if s:
+        return float(s)
+    wt = get("weapon_type", None)
+    if not wt:
+        return 0.0
+    return float(_base_speeds().get(wt, 0.0))
+
+
+_BASE = None
+
+
+def _base_speeds():
+    global _BASE
+    if _BASE is None:
+        import json
+        from pathlib import Path
+        try:
+            wt = json.loads((Path(__file__).resolve().parent.parent / "data/items/weapon_types.json")
+                            .read_text(encoding="utf-8"))["weapon_types"]
+            _BASE = {k: v.get("base_attack_speed", 0.0) or 0.0 for k, v in wt.items()}
+        except (OSError, ValueError, KeyError):
+            _BASE = {}
+    return _BASE
+
+
+def speed_ratio(speed):
+    if not speed:
+        return 1.0
+    return max(SPEED_RATIO_MIN, min(SPEED_RATIO_MAX, float(speed) / REF_SPEED))
+
+
+def swing_weapon(caster, ranged=False):
+    eq = getattr(caster, "equipment", None)
+    if eq is None:
+        return None
+    w = eq.get_ranged_weapon() if ranged else eq.get_main_hand_weapon()
+    if w is None or not (getattr(w, "weapon_damage_max", 0) or 0):
+        return None
+    return w
+
+
+def swing_ratio(caster, ranged=False):
+    """How much of a medium turn the caster's white swing spends, and how much harder (or softer) it lands."""
+    return speed_ratio(speed_of(swing_weapon(caster, ranged)))
+
+
+def swing_cost(caster, ranged=False):
+    from combat.abilities import MEDIUM_SPEED
+    return MEDIUM_SPEED * swing_ratio(caster, ranged)
+
+
+def speed_lines(item):
+    """The item card's speed and damage-per-second lines for a weapon, or []."""
+    lo = (item.get("weapon_damage_min") if isinstance(item, dict) else getattr(item, "weapon_damage_min", 0)) or 0
+    hi = (item.get("weapon_damage_max") if isinstance(item, dict) else getattr(item, "weapon_damage_max", 0)) or 0
+    s = speed_of(item)
+    if not hi or not s:
+        return []
+    from combat.abilities import MEDIUM_SPEED, cast_speed_label
+    word = cast_speed_label(MEDIUM_SPEED * speed_ratio(s)).replace(" cast", " swing")
+    return [f"Speed {s:.2f}  ({word})", f"({(lo + hi) / 2.0 / s:.1f} damage per second)"]

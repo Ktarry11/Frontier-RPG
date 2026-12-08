@@ -190,6 +190,9 @@ def main():
     # leveling gear at 20-59 isn't one roll under many names (tools/qa_leveling_variety.py)
     from qa_leveling_variety import findings as leveling_findings
     bad += [f"leveling gear: {x}" for x in leveling_findings()]
+    # weapon speed: swings spend the bar by weapon, damage per bar holds (tools/qa_weapon_speed.py)
+    from qa_weapon_speed import findings as speed_findings
+    bad += [f"weapon speed: {x}" for x in speed_findings()]
     # Timewalking: scaled down to the run and back, the day's cycle, the board (tools/qa_timewalking.py)
     from qa_timewalking import findings as timewalking_findings
     bad += [f"timewalking: {x}" for x in timewalking_findings()]

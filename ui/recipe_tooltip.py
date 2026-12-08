@@ -44,6 +44,9 @@ def _effect_lines(out):
         lines.append((" ".join(w for w in what if w), GOLD))
         if item.get("weapon_damage_max"):
             lines.append((f"Damage: {item['weapon_damage_min']}-{item['weapon_damage_max']}", GREY))
+            from combat.weapon_damage import speed_lines
+            lines.extend((t, GREY) for t in speed_lines(dict(item, weapon_type=out.get("weapon_type") or
+                                                             item.get("weapon_type"))))
         if item.get("armor_value"):
             lines.append((f"Armor: {item['armor_value']}", GREY))
         from entities.power_scale import item_stat_line

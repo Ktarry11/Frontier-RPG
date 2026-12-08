@@ -1747,6 +1747,8 @@ class InventoryScreen(BaseScreen):
             fitted = attachment_label(item)
             dmg = f"Damage: {item.weapon_damage_min} - {item.weapon_damage_max}"
             lines.append(f"{dmg}   ({fitted})" if fitted else dmg)
+            from combat.weapon_damage import speed_lines
+            lines.extend(speed_lines(item))         # weapon speed (Kyle, 8 Dec 2026)
         if item.block_value > 0:
             lines.append(f"Block Value: {item.block_value}")
         for stat, value in item.primary_stats.items():
