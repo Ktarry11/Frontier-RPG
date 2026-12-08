@@ -922,6 +922,10 @@ class CombatEngine:
                     # WEAPON SPEED: the white swing comes back as fast as its weapon (combat/weapon_damage.py)
                     from combat import weapon_damage as _WDS
                     actor._cast_speed = _WDS.swing_cost(actor, _WDS.mode_for(ability, actor) == "ranged")
+                else:
+                    # a weapon special's bar cost moves with its weapon's speed, on the weapon's share of the strike
+                    from combat import weapon_damage as _WDS
+                    actor._cast_speed *= _WDS.special_cost_factor(ability, actor)
                 self._end_turn(actor)
         
         return success, message
