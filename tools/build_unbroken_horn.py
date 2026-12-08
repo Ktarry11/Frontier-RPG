@@ -83,7 +83,7 @@ REVERED = [
      "Skinned from something that came off the rises. Nobody asks what."),
 ]
 EXALTED = [
-    ("horn_unbroken_greataxe", "The Unbroken Edge", "main_hand", "weapon", "axe_2h", "strength_crit", 420,
+    ("horn_unbroken_greataxe", "The Unbroken Edge", "main_hand", "weapon", "axe_2h", "strength_hit", 420,
      "Forged from the Hornbreaker's own blade, and it hasn't chipped since."),
     ("horn_gloomwalkers_staff", "Gloomwalker's Staff", "main_hand", "weapon", "staff", "caster", 420,
      "Torvah carved it in the years he wouldn't talk to anyone. It's the only thing he made."),
