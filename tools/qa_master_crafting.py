@@ -125,6 +125,8 @@ def main():
         if not rid.startswith("rep_"):
             continue
         check(not r.get("_rare_ingredients_todo"), f"{rid}: still on stand-in ingredients")
+        if (r.get("output") or {}).get("kind") not in ("armor", "weapon", "fixed"):
+            continue        # a rep pattern for a potion or a scroll (the Unbroken Horn's) isn't gear
         it = (r.get("output") or {}).get("item") or r.get("output") or {}
         hi = [i for i in (r.get("inputs") or {}) if skill_of(i) > PRE_60_SKILL_CEILING]
         if it.get("rarity") == "epic":

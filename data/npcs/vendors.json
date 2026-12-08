@@ -43129,6 +43129,30 @@
           "token:t1_token_shoulder_plate": 70
         }
       }
+    },
+    {
+      "vendor_id": "bt_horn_qm",
+      "name": "Quartermaster Tahsa Ironmane",
+      "zone": "bloodhoof_approach",
+      "x": 80,
+      "y": 40,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "tauren",
+      "gender": "female",
+      "appearance_variant": 4,
+      "facing": "down",
+      "greeting": "The Horn's stores are open to anyone who's stood with us, and the deeper stock is for the ones who've stood longest. You can see all of it from here. Earn it and it's yours.",
+      "appears_after": [
+        "mq6_a_full_town"
+      ],
+      "sells": [
+        "healing_potion_sovereign",
+        "mana_potion_sovereign"
+      ]
     }
   ]
 }

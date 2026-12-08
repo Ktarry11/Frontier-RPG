@@ -18705,6 +18705,216 @@
       "source": "vendor",
       "faction": "everlook",
       "_rare_ingredients_todo": true
+    },
+    "rep_horn_gloamhide_tunic": {
+      "name": "Gloamhide Tunic",
+      "inputs": {
+        "leather_gloamhide": 14,
+        "leather_chimera": 4,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Gloamhide holds the dark the way other leather holds the rain.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Gloamhide Tunic",
+          "slot": "chest",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 39,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 512,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Gloamhide holds the dark the way other leather holds the rain.",
+          "identity": "agility",
+          "icon_id": "gear_epic_chest_leather_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_gloamscale_leggings": {
+      "name": "Gloamscale Leggings",
+      "inputs": {
+        "leather_gloamhide": 14,
+        "leather_chimera": 4,
+        "eclipse_scrap": 6
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Scaled over with hide from the rises, and quiet as the night they were cut in.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Gloamscale Leggings",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 33,
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "attack_power": 100
+          },
+          "armor_value": 820,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Scaled over with hide from the rises, and quiet as the night they were cut in.",
+          "identity": "hunter",
+          "icon_id": "gear_epic_legs_mail_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_wildheart_grips": {
+      "name": "Wildheart Grips of the Horn",
+      "inputs": {
+        "leather_gloamhide": 20,
+        "leather_chimera": 6,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "The druids who went up the fourth time wore these. They're the reason anyone came down.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Wildheart Grips of the Horn",
+          "slot": "hands",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 27,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 82
+          },
+          "armor_value": 422,
+          "required_level": 60,
+          "sell_price": 33670,
+          "flavor_text": "The druids who went up the fourth time wore these. They're the reason anyone came down.",
+          "identity": "feral",
+          "icon_id": "gear_epic_hands_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
+    },
+    "rep_horn_well_tenders_hauberk": {
+      "name": "Well-Tender's Hauberk",
+      "inputs": {
+        "leather_gloamhide": 20,
+        "leather_chimera": 6,
+        "eclipse_crystal": 2,
+        "eclipse_scrap": 10
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 75,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "The Thunderhorn well's keepers wove water-charms into every scale.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Well-Tender's Hauberk",
+          "slot": "chest",
+          "item_level": 75,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 36
+          },
+          "secondary_stats": {
+            "healing_power": 132,
+            "mp5": 7
+          },
+          "armor_value": 977,
+          "required_level": 60,
+          "sell_price": 51800,
+          "flavor_text": "The Thunderhorn well's keepers wove water-charms into every scale.",
+          "identity": "tide_healer",
+          "icon_id": "gear_epic_chest_mail_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "vendor",
+      "faction": "unbroken_horn"
     }
   }
 }

@@ -291,6 +291,21 @@
       "buff_category": null,
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 7400
+    },
+    {
+      "consumable_id": "horn_potion_wraithbloom",
+      "name": "Wraithbloom Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "A grey flower steeped until the water stops being grey. It brings you back faster than anything Lotus-Heart ever did.",
+      "effect_value": 2000,
+      "effect_duration": 0,
+      "level_multiplier": 2.4,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 900,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -585,6 +600,21 @@
       "buff_category": null,
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 7400
+    },
+    {
+      "consumable_id": "horn_potion_nightcap",
+      "name": "Nightcap Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "Pressed from the mushrooms that only open in the eclipse's half-light.",
+      "effect_value": 2000,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 900,
+      "buff_category": null
     }
   ],
   "elixirs": [
@@ -4050,6 +4080,103 @@
       "stat_bonuses": {
         "stamina": 25
       }
+    },
+    {
+      "consumable_id": "horn_elixir_bloodthistle",
+      "name": "Bloodthistle Battle Elixir",
+      "consumable_type": "elixir",
+      "description": "+22 Strength and +22 Agility for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 260,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 22,
+        "agility": 22
+      }
+    },
+    {
+      "consumable_id": "horn_elixir_voidpetal",
+      "name": "Voidpetal Guardian Elixir",
+      "consumable_type": "elixir",
+      "description": "+36 Stamina and +14 Defense Rating for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 260,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 36,
+        "defense_rating": 14
+      }
+    },
+    {
+      "consumable_id": "horn_flask_eclipse",
+      "name": "Flask of the Eclipse",
+      "consumable_type": "elixir",
+      "description": "+90 Attack Power and +12 Strength and +12 Agility for 30 minutes. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2600,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "attack_power": 90,
+        "strength": 12,
+        "agility": 12
+      }
+    },
+    {
+      "consumable_id": "horn_flask_gloam",
+      "name": "Flask of the Gloam",
+      "consumable_type": "elixir",
+      "description": "+90 Spell Power and +90 Healing and +12 Intellect for 30 minutes. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2600,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "spell_power": 90,
+        "healing_power": 90,
+        "intellect": 12
+      }
+    },
+    {
+      "consumable_id": "horn_flask_unbroken",
+      "name": "Flask of the Unbroken",
+      "consumable_type": "elixir",
+      "description": "+60 Stamina and +22 Defense Rating for 30 minutes. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2600,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 60,
+        "defense_rating": 22
+      }
     }
   ],
   "food": [
@@ -5106,6 +5233,21 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 0
+    },
+    {
+      "consumable_id": "horn_bomb_umbrite",
+      "name": "Umbrite Bomb",
+      "consumable_type": "explosive",
+      "description": "Umbrite cracks when it's hot, and so does whatever it's thrown at. Hits every enemy for 800 shadow damage. Uses your turn.",
+      "effect_value": 800,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 1800,
+      "damage_school": "shadow"
     }
   ],
   "gadgets": [
@@ -9371,6 +9513,68 @@
         "stamina": 11
       },
       "_source": "29 Nov 2026 crafting expansion (tools/build_crafting_expansion_nov29.py)"
+    },
+    {
+      "consumable_id": "horn_feast_warped_kodo",
+      "name": "Warped Kodo Feast",
+      "consumable_type": "meal",
+      "description": "Enough for the whole line. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility, +22 Intellect, +22 Spirit, +22 Stamina) for 30 minutes.",
+      "effect_value": 2800,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 160,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 22,
+        "agility": 22,
+        "intellect": 22,
+        "spirit": 22,
+        "stamina": 22
+      }
+    },
+    {
+      "consumable_id": "horn_meal_eclipse_kodo_steak",
+      "name": "Eclipse-Seared Kodo Steak",
+      "consumable_type": "meal",
+      "description": "Seared black on the outside and red all the way through. Restores health over 30 seconds while you rest, and leaves you well fed (+28 Stamina, +14 Strength, +14 Agility, +14 Intellect) for 30 minutes.",
+      "effect_value": 2400,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 28,
+        "strength": 14,
+        "agility": 14,
+        "intellect": 14
+      }
+    },
+    {
+      "consumable_id": "horn_meal_bloodthistle_ribs",
+      "name": "Bloodthistle-Rubbed Ribs",
+      "consumable_type": "meal",
+      "description": "Kauth's own rub, and he won't say what's in it besides the thistle. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility) for 30 minutes.",
+      "effect_value": 2400,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 120,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 22,
+        "agility": 22
+      }
     }
   ],
   "lures": [
@@ -9601,6 +9805,25 @@
       "stat_bonuses": {
         "strength": 8,
         "healing_power": 17
+      }
+    },
+    {
+      "consumable_id": "horn_oil_umbral",
+      "name": "Umbral Weapon Oil",
+      "consumable_type": "elixir",
+      "description": "Rub it on your weapon: +36 Attack Power, +24 Spell Power for 30 minutes. One weapon oil at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 420,
+      "buff_category": "oil",
+      "stat_bonuses": {
+        "attack_power": 36,
+        "spell_power": 24
       }
     }
   ],
@@ -11036,6 +11259,25 @@
         "healing_power": 44
       },
       "_source": "16 Nov 2026 crafting expansion (tools/build_crafting_expansion_nov16.py)"
+    },
+    {
+      "consumable_id": "horn_drink_wraithbloom",
+      "name": "Wraithbloom Spirit Draught",
+      "consumable_type": "drink",
+      "description": "Cold, grey and faintly floral. Restores mana over 36 seconds while you rest, and leaves you refreshed (+16 Spirit, +6 Mana per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2600,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spirit": 16,
+        "mp5": 6
+      }
     }
   ],
   "curios": [
