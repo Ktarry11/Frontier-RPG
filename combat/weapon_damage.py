@@ -241,3 +241,32 @@ def speed_lines(item):
     from combat.abilities import MEDIUM_SPEED, cast_speed_label
     word = cast_speed_label(MEDIUM_SPEED * speed_ratio(s)).replace(" cast", " swing")
     return [f"Speed {s:.2f}  ({word})", f"({(lo + hi) / 2.0 / s:.1f} damage per second)"]
+
+
+# SPECIALS FEEL THE WEAPON TOO (Kyle, 8 Dec 2026: "we need to ensure weapon speed impacts attacks too etc. For
+# example....a 2H swing with stormstrike that is a fast weapon vs a slow weapon should be different"). A weapon special
+# (any physical strike that rolls the weapon, the basic Attack aside) now rolls its weapon scaled by the weapon's speed,
+# and spends the bar scaled by the same amount on the weapon's SHARE of the strike (weapon_share above):
+#     damage factor  ~  (1 - W) + W x ratio        bar factor  =  (1 - W) + W x ratio
+# so a Stormstrike with a slow two-hander lands a bigger hit and your next turn comes later, a fast one hits lighter
+# and comes back sooner, and damage per bar spent doesn't move. A free action (is_instant: shocks, stings, throws
+# that don't end your turn) stays normalised, or a slow weapon would be a free bonus on them.
+def special_ratio(ability, caster, ranged=False):
+    """How much a special's weapon roll is scaled by its weapon's speed (1.0 for the basic Attack and free actions)."""
+    if getattr(ability, "is_instant", False):
+        return 1.0
+    if hasattr(ability, "is_basic_attack") and ability.is_basic_attack(caster):
+        return 1.0
+    return swing_ratio(caster, ranged)
+
+
+def special_cost_factor(ability, caster):
+    """How much a weapon special's bar cost is scaled by its weapon's speed."""
+    if getattr(ability, "effect_type", None) not in ("damage", "ranged_damage"):
+        return 1.0
+    ranged = mode_for(ability, caster) == "ranged"
+    r = special_ratio(ability, caster, ranged)
+    if r == 1.0:
+        return 1.0
+    w = weapon_share(ability)
+    return (1.0 - w) + w * r
