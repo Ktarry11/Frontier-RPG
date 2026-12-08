@@ -43,7 +43,9 @@ def _effect_lines(out):
         what.append(str(out.get("slot", "")).replace("_", " ").title())
         lines.append((" ".join(w for w in what if w), GOLD))
         if item.get("weapon_damage_max"):
-            lines.append((f"Damage: {item['weapon_damage_min']}-{item['weapon_damage_max']}", GREY))
+            from combat.weapon_damage import card_damage
+            lines.append(("Damage: {}-{}".format(*card_damage(dict(item, weapon_type=out.get("weapon_type") or
+                                                                    item.get("weapon_type")))), GREY))
             from combat.weapon_damage import speed_lines
             lines.extend((t, GREY) for t in speed_lines(dict(item, weapon_type=out.get("weapon_type") or
                                                              item.get("weapon_type"))))

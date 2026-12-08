@@ -478,6 +478,12 @@ class LootGenerator:
         weapon_damage_min = 0
         weapon_damage_max = 0
         attack_speed = weapon_data.get("base_attack_speed", 0.0)
+        # A WEAPON'S OWN SPEED, somewhere in its type's band (combat/weapon_damage.SPEED_BANDS, Kyle 8 Dec 2026: "we
+        # want variety"): a rolled greataxe can be a 3.3 or a 3.8
+        from combat.weapon_damage import SPEED_BANDS
+        if weapon_type in SPEED_BANDS:
+            lo, hi = SPEED_BANDS[weapon_type]
+            attack_speed = round(random.uniform(lo, hi), 1)
 
         if weapon_type == "shield":
             # SHIELD_ARMOR_K AND SHIELD_BLOCK_K, not 1.2 and 1.5. Both were

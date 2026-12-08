@@ -221,9 +221,35 @@ def swing_weapon(caster, ranged=False):
     return w
 
 
+def hand_ratio(caster, both=True, ranged=False):
+    """The speed ratio of what the caster swings: the ranged weapon, the main hand, or (dual-wielding, `both`) the
+    two hands weighed by how much of the swing each one carries.
+
+    DUAL WIELDING (Kyle, 8 Dec 2026: "We also need to ensure we deal with dual wielding properly"). A white swing (and a
+    both-weapons special like Stormstrike) swings both hands at once. Each hand's part is its average roll (the off
+    hand's at the off-hand penalty and its talents), and the swing's ratio is those parts' speeds weighed by size, so a
+    slow main hand with a fast off hand lands and comes back in between, and damage per bar still holds."""
+    if ranged:
+        return speed_ratio(speed_of(swing_weapon(caster, True)))
+    mh = swing_weapon(caster, False)
+    r_mh = speed_ratio(speed_of(mh))
+    oh = caster._offhand_weapon() if (both and hasattr(caster, "_offhand_weapon")) else None
+    if oh is None:
+        return r_mh
+    lo, hi = _rng(mh) if mh else unarmed_range(getattr(caster, "level", 1))
+    olo, ohi = _rng(oh)
+    bonus = caster._offhand_bonus() if hasattr(caster, "_offhand_bonus") else 1.0
+    p_mh = (lo + hi) / 2.0
+    p_oh = (olo + ohi) / 2.0 * OFFHAND_PENALTY * bonus
+    if p_mh + p_oh <= 0:
+        return r_mh
+    return (p_mh * r_mh + p_oh * speed_ratio(speed_of(oh))) / (p_mh + p_oh)
+
+
 def swing_ratio(caster, ranged=False):
-    """How much of a medium turn the caster's white swing spends, and how much harder (or softer) it lands."""
-    return speed_ratio(speed_of(swing_weapon(caster, ranged)))
+    """How much of a medium turn the caster's white swing spends, and how much harder (or softer) it lands: both
+    hands, if dual-wielding (hand_ratio)."""
+    return hand_ratio(caster, both=True, ranged=ranged)
 
 
 def swing_cost(caster, ranged=False):
@@ -240,7 +266,8 @@ def speed_lines(item):
         return []
     from combat.abilities import MEDIUM_SPEED, cast_speed_label
     word = cast_speed_label(MEDIUM_SPEED * speed_ratio(s)).replace(" cast", " swing")
-    return [f"Speed {s:.2f}  ({word})", f"({(lo + hi) / 2.0 / s:.1f} damage per second)"]
+    clo, chi = card_damage(item)
+    return [f"Speed {s:.2f}  ({word})", f"({(clo + chi) / 2.0 / s:.1f} damage per second)"]
 
 
 # SPECIALS FEEL THE WEAPON TOO (Kyle, 8 Dec 2026: "we need to ensure weapon speed impacts attacks too etc. For
@@ -257,7 +284,7 @@ def special_ratio(ability, caster, ranged=False):
         return 1.0
     if hasattr(ability, "is_basic_attack") and ability.is_basic_attack(caster):
         return 1.0
-    return swing_ratio(caster, ranged)
+    return hand_ratio(caster, both=bool(getattr(ability, "strikes_both_weapons", False)), ranged=ranged)
 
 
 def special_cost_factor(ability, caster):
@@ -270,3 +297,37 @@ def special_cost_factor(ability, caster):
         return 1.0
     w = weapon_share(ability)
     return (1.0 - w) + w * r
+
+
+
+def card_damage(item):
+    """What one swing of this weapon really lands for (its roll at its speed): the item card's Damage line. A weapon's
+    stored range is its roll at the reference speed; combat scales a swing by the weapon's speed (above), so the card
+    says what the hit is."""
+    get = item.get if isinstance(item, dict) else (lambda k, d=None: getattr(item, k, d))
+    lo, hi = get("weapon_damage_min", 0) or 0, get("weapon_damage_max", 0) or 0
+    s = speed_of(item)
+    if not s or not hi:
+        return lo, hi
+    r = speed_ratio(s)
+    return max(1, int(round(lo * r))), max(1, int(round(hi * r)))
+
+
+#: SPEEDS WITHIN A TYPE (Kyle, 8 Dec 2026: "Since i know we want variety"): every weapon type swings across a band, so
+#: two greataxes can be a 3.3 and a 3.8. (low, high), in tenths; inside the bands combat reads (REF_SPEED x the
+#: SPEED_RATIO clamp), and each type stays in its own swing word: daggers short, two-handers long.
+SPEED_BANDS = {"dagger": (1.6, 1.9), "fist_weapon": (1.7, 2.1), "sword_1h": (2.2, 2.8), "axe_1h": (2.4, 2.9),
+               "mace_1h": (2.4, 2.9), "sword_2h": (3.1, 3.6), "axe_2h": (3.3, 3.8), "mace_2h": (3.3, 3.8),
+               "polearm": (3.0, 3.6), "staff": (2.9, 3.4), "bow": (2.5, 3.0), "gun": (2.4, 2.9),
+               "crossbow": (2.6, 3.2), "wand": (1.6, 2.1), "thrown": (1.6, 2.0)}
+
+
+def banded_speed(weapon_type, seed):
+    """A weapon's own speed in its type's band, seeded (a name) so it never moves."""
+    import zlib
+    band = SPEED_BANDS.get(weapon_type)
+    if not band:
+        return 0.0
+    lo, hi = band
+    steps = int(round((hi - lo) * 10))
+    return round(lo + (zlib.crc32(str(seed).encode("utf-8")) % (steps + 1)) / 10.0, 1)

@@ -135,6 +135,87 @@ def findings():
             bad.append(f"Heroic Strike's damage per bar: dagger {dd / dc:.0f}, greataxe {ad / ac:.0f}")
         if os.environ.get("QA_VERBOSE"):
             print("heroic strike", spec)
+    # 5. DUAL WIELDING (Kyle: "we deal with dual wielding properly"): a white swing with a slow main hand and a fast
+    # off hand comes back in between the two, and its damage per bar matches two reference-speed hands
+    dw = {}
+    for name, mh_s, oh_s in (("even", 2.6, 2.6), ("slow+fast", 3.6, 1.6)):
+        with contextlib.redirect_stdout(io.StringIO()):
+            c = Character("QA", "Rogue", 40)
+            mh = _weapon("sword_1h", 85, 115)
+            mh.attack_speed = mh_s
+            oh = _weapon("dagger", 85, 115, slot="off_hand")
+            oh.attack_speed = oh_s
+            c.equipment.slots["main_hand"], c.equipment.slots["off_hand"] = mh, oh
+        ab = c.ability_book.get_ability("rogue_attack")
+        if ab is None:
+            bad.append("rig: a rogue has no rogue_attack")
+            break
+        ab.is_learned = True
+        dmg, cost = [], []
+        random.seed(5)
+        for _ in range(200):
+            with contextlib.redirect_stdout(io.StringIO()):
+                m = Monster("Mottled Boar", "beast_basic", level=40)
+                m.max_health = m.current_health = 10 ** 7
+                m.armor = 0
+                eng = CombatEngine(c, m, party=Party(c), enemies=[m])
+                eng.current_actor = c
+                seen = {}
+                eng._end_turn = lambda actor, *a, **k: seen.setdefault("speed", getattr(actor, "_cast_speed", None))
+                before = m.current_health
+                eng.execute_ability(c, "rogue_attack", m)
+            dmg.append(max(0, before - m.current_health))
+            cost.append(seen.get("speed") or 0)
+        dw[name] = (statistics.mean(dmg), statistics.mean(cost))
+    if len(dw) == 2:
+        (ed, ec), (sd, sc) = dw["even"], dw["slow+fast"]
+        mh_only = MEDIUM_SPEED * W.speed_ratio(3.6)
+        oh_only = MEDIUM_SPEED * W.speed_ratio(1.6)
+        if not (oh_only < sc < mh_only):
+            bad.append(f"a 3.6 main hand with a 1.6 off hand spends {sc:.2f} of the bar, not between {oh_only:.2f} "
+                       f"and {mh_only:.2f}")
+        if abs((sd / sc) / (ed / ec) - 1) > 0.06:
+            bad.append(f"dual wield damage per bar: slow+fast {sd / sc:.0f}, even {ed / ec:.0f}")
+        if os.environ.get("QA_VERBOSE"):
+            print("dual wield", dw)
+    # 6. VARIETY: authored weapons swing across their type's band, and the generator rolls inside it
+    import pass_weapon_speeds as PW
+    by_type = {}
+
+    def walk(o):
+        if isinstance(o, dict):
+            if o.get("weapon_type") in W.SPEED_BANDS and (o.get("weapon_damage_max") or 0) > 0:
+                by_type.setdefault(o["weapon_type"], set()).add(float(o.get("attack_speed") or 0))
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    import json as _json
+    for p in PW.files():
+        walk(_json.loads(p.read_text(encoding="utf-8")))
+    for wt in ("dagger", "sword_1h", "axe_2h", "mace_2h", "staff", "bow"):
+        if len(by_type.get(wt, ())) < 4:
+            bad.append(f"authored {wt}s come in only {sorted(by_type.get(wt, ()))}")
+    with contextlib.redirect_stdout(io.StringIO()):
+        from entities.loot_generator import LootGenerator
+        gen = LootGenerator()
+    rolled = set()
+    for _ in range(40):
+        it = gen.generate_weapon(slot="main_hand", weapon_type="axe_2h", stat_template="str_physical",
+                                 item_level=40, rarity="rare")
+        lo, hi = W.SPEED_BANDS["axe_2h"]
+        if not lo <= it.attack_speed <= hi:
+            bad.append(f"a rolled greataxe swings at {it.attack_speed}, outside {lo}-{hi}")
+            break
+        rolled.add(it.attack_speed)
+    if len(rolled) < 3:
+        bad.append(f"rolled greataxes all swing at {sorted(rolled)}")
+    # the card says what a swing lands for
+    clo, chi = W.card_damage({"weapon_type": "axe_2h", "attack_speed": 3.6, "weapon_damage_min": 85,
+                              "weapon_damage_max": 115})
+    if (clo, chi) != (round(85 * 3.6 / W.REF_SPEED), round(115 * 3.6 / W.REF_SPEED)):
+        bad.append(f"a 3.6 greataxe's card reads {clo}-{chi}")
     # 4. the cards
     lines = W.speed_lines({"weapon_type": "axe_2h", "weapon_damage_min": 85, "weapon_damage_max": 115})
     if len(lines) != 2 or "Speed 3.60" not in lines[0] or "damage per second" not in lines[1]:

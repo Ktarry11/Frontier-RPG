@@ -1,1710 +1,1710 @@
 {
- "_notes": "Mulgore's rares and the Horn's bounty elites (tools/build_mulgore_bounties.py). Kyle, 5 Dec 2026: 'keep in mind players are loot whores'. Hand-crafted, three or four each, item level 66 (the risen story bosses 68).",
- "Gorefather Trask": [
-  {
-   "name": "Gorefather's Tusk-Axe",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Two tusks, and a lot of iron.",
-   "weapon_type": "axe_2h",
-   "primary_stats": {
-    "strength": 66,
-    "stamina": 66
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mr_gorefather_s_tusk_axe"
-  },
-  {
-   "name": "Trask's Gorefield Brigandine",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's been patched with hide.",
-   "primary_stats": {
-    "agility": 34,
-    "stamina": 34
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 279,
-   "stat_template": "agi_physical",
-   "item_id": "mr_trask_s_gorefield_brigandine"
-  },
-  {
-   "name": "Brood-Father's Gauntlets",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Too big, and that's the point.",
-   "primary_stats": {
-    "stamina": 30
-   },
-   "secondary_stats": {
-    "defense_rating": 13.0,
-    "dodge_rating": 8.8
-   },
-   "armor_type": "plate",
-   "armor_value": 464,
-   "stat_template": "str_physical",
-   "item_id": "mr_brood_father_s_gauntlets"
-  },
-  {
-   "name": "Gorefield Fetish",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "A carved bone on a cord of bramble.",
-   "primary_stats": {
-    "intellect": 19,
-    "stamina": 19
-   },
-   "secondary_stats": {
-    "spell_power": 14.4
-   },
-   "stat_template": "int_caster",
-   "item_id": "mr_gorefield_fetish"
-  }
- ],
- "Broodmother Vashka": [
-  {
-   "name": "Vashka's Brood-Staff",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It wriggles, very faintly.",
-   "weapon_type": "staff",
-   "primary_stats": {
-    "intellect": 40
-   },
-   "secondary_stats": {
-    "spell_power": 99.8,
-    "crit_chance_spell": 27
-   },
-   "weapon_damage_min": 79,
-   "weapon_damage_max": 107,
-   "attack_speed": 3.2,
-   "stat_template": "int_caster",
-   "item_id": "mr_vashka_s_brood_staff"
-  },
-  {
-   "name": "Broodmother's Shawl",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Woven from something's hair.",
-   "primary_stats": {
-    "intellect": 21,
-    "spirit": 21
-   },
-   "secondary_stats": {
-    "healing_power": 35.2
-   },
-   "armor_type": "cloth",
-   "armor_value": 118,
-   "stat_template": "spi_healer",
-   "item_id": "mr_broodmother_s_shawl"
-  },
-  {
-   "name": "Gorefield Crawler Leggings",
-   "slot": "legs",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "The plates overlap like a shell.",
-   "primary_stats": {
-    "agility": 28,
-    "intellect": 28
-   },
-   "secondary_stats": {
-    "attack_power": 31.2
-   },
-   "armor_type": "mail",
-   "armor_value": 446,
-   "stat_template": "agi_physical",
-   "item_id": "mr_gorefield_crawler_leggings"
-  },
-  {
-   "name": "Ring of the Brood",
-   "slot": "ring",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There's a tiny tooth set in it.",
-   "primary_stats": {
-    "intellect": 21,
-    "spirit": 21
-   },
-   "secondary_stats": {},
-   "stat_template": "spi_healer",
-   "item_id": "mr_ring_of_the_brood"
-  }
- ],
- "The Torn Elder": [
-  {
-   "name": "Torn Elder's Spirit-Staff",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It still answers to a name.",
-   "weapon_type": "staff",
-   "primary_stats": {
-    "stamina": 48,
-    "intellect": 48
-   },
-   "secondary_stats": {
-    "healing_power": 80.8
-   },
-   "weapon_damage_min": 79,
-   "weapon_damage_max": 107,
-   "attack_speed": 3.2,
-   "stat_template": "spi_healer",
-   "item_id": "mr_torn_elder_s_spirit_staff"
-  },
-  {
-   "name": "Wrapping of the Torn Elder",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Burial wraps, unwrapped.",
-   "primary_stats": {
-    "intellect": 34,
-    "spirit": 34
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 279,
-   "stat_template": "spi_healer",
-   "item_id": "mr_wrapping_of_the_torn_elder"
-  },
-  {
-   "name": "Torn Edge Spaulders",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Pulled off the chasm's lip.",
-   "primary_stats": {
-    "strength": 29,
-    "stamina": 29
-   },
-   "secondary_stats": {},
-   "armor_type": "plate",
-   "armor_value": 567,
-   "stat_template": "str_physical",
-   "item_id": "mr_torn_edge_spaulders"
-  },
-  {
-   "name": "Elder's Bone-Bead Necklace",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Each bead is a different bone.",
-   "primary_stats": {
-    "intellect": 19,
-    "stamina": 19
-   },
-   "secondary_stats": {
-    "spell_power": 14.4
-   },
-   "stat_template": "int_caster",
-   "item_id": "mr_elder_s_bone_bead_necklace"
-  }
- ],
- "Old Palemane": [
-  {
-   "name": "Palemane's Ritual Knife",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Ivory, and very old.",
-   "weapon_type": "dagger",
-   "primary_stats": {
-    "agility": 32
-   },
-   "secondary_stats": {
-    "hit_rating": 11.2,
-    "crit_chance_physical": 11.2
-   },
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 1.7,
-   "stat_template": "agi_physical",
-   "item_id": "mr_palemane_s_ritual_knife"
-  },
-  {
-   "name": "Pale Mane Cloak-Wraps",
-   "slot": "back",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "White fur, and none of it clean.",
-   "primary_stats": {
-    "agility": 21,
-    "stamina": 21
-   },
-   "secondary_stats": {},
-   "stat_template": "agi_physical",
-   "item_id": "mr_pale_mane_cloak_wraps"
-  },
-  {
-   "name": "Palemane Rock Greaves",
-   "slot": "feet",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Scuffed by a lot of climbing.",
-   "primary_stats": {
-    "strength": 21,
-    "stamina": 24
-   },
-   "secondary_stats": {
-    "defense_rating": 9.6
-   },
-   "armor_type": "plate",
-   "armor_value": 464,
-   "stat_template": "str_physical",
-   "item_id": "mr_palemane_rock_greaves"
-  },
-  {
-   "name": "Howler-Hide Gloves",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "They hum when the moon's up.",
-   "primary_stats": {
-    "intellect": 17,
-    "spirit": 17
-   },
-   "secondary_stats": {
-    "healing_power": 28.8
-   },
-   "armor_type": "mail",
-   "armor_value": 309,
-   "stat_template": "spi_healer",
-   "item_id": "mr_howler_hide_gloves"
-  }
- ],
- "The Well-Thing": [
-  {
-   "name": "Old Well Bucket-Chain",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It went down. Something came up.",
-   "primary_stats": {
-    "strength": 24,
-    "stamina": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "plate",
-   "armor_value": 464,
-   "stat_template": "str_physical",
-   "item_id": "mr_old_well_bucket_chain"
-  },
-  {
-   "name": "Well-Water Robe",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's damp, and it doesn't dry.",
-   "primary_stats": {
-    "intellect": 25,
-    "spirit": 25
-   },
-   "secondary_stats": {
-    "healing_power": 41.6
-   },
-   "armor_type": "cloth",
-   "armor_value": 139,
-   "stat_template": "spi_healer",
-   "item_id": "mr_well_water_robe"
-  },
-  {
-   "name": "Drowned Brave's Spear",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Found at the bottom of the well.",
-   "weapon_type": "polearm",
-   "primary_stats": {
-    "agility": 46,
-    "intellect": 46
-   },
-   "secondary_stats": {
-    "attack_power": 80.5
-   },
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.3,
-   "stat_template": "agi_physical",
-   "item_id": "mr_drowned_brave_s_spear"
-  },
-  {
-   "name": "Narache Well-Stone",
-   "slot": "ring",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Cut from the well's lip.",
-   "primary_stats": {
-    "intellect": 19,
-    "stamina": 19
-   },
-   "secondary_stats": {
-    "spell_power": 14.4
-   },
-   "stat_template": "int_caster",
-   "item_id": "mr_narache_well_stone"
-  }
- ],
- "The Horned Hookwright": [
-  {
-   "name": "Horned Hookwright's Hook",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Hooked, and carved at the hilt.",
-   "weapon_type": "sword_1h",
-   "primary_stats": {
-    "strength": 29,
-    "agility": 29
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.4,
-   "stat_template": "agi_physical",
-   "item_id": "mr_horned_hookwright_s_hook"
-  },
-  {
-   "name": "Hook-Hung Shoulderplates",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There's a hook on each.",
-   "primary_stats": {
-    "stamina": 36
-   },
-   "secondary_stats": {
-    "defense_rating": 15.8,
-    "dodge_rating": 10.8
-   },
-   "armor_type": "plate",
-   "armor_value": 567,
-   "stat_template": "str_physical",
-   "item_id": "mr_hook_hung_shoulderplates"
-  },
-  {
-   "name": "Orchard-Hide Leggings",
-   "slot": "legs",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Taken from the Orchard's racks.",
-   "primary_stats": {
-    "intellect": 34,
-    "spirit": 34
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 279,
-   "stat_template": "spi_healer",
-   "item_id": "mr_orchard_hide_leggings"
-  },
-  {
-   "name": "Hookwright's Iron Charm",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "A small hook, worn round the neck.",
-   "primary_stats": {
-    "agility": 21,
-    "stamina": 21
-   },
-   "secondary_stats": {},
-   "stat_template": "agi_physical",
-   "item_id": "mr_hookwright_s_iron_charm"
-  }
- ],
- "The Never-Finished": [
-  {
-   "name": "Never-Finished Hand-Axe",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It grew out of something.",
-   "weapon_type": "axe_1h",
-   "primary_stats": {
-    "strength": 25,
-    "stamina": 30
-   },
-   "secondary_stats": {
-    "defense_rating": 11.7
-   },
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.6,
-   "stat_template": "str_physical",
-   "item_id": "mr_never_finished_hand_axe"
-  },
-  {
-   "name": "Unfinished Flesh-Weave Robe",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Some threads aren't thread.",
-   "primary_stats": {
-    "intellect": 30,
-    "stamina": 30
-   },
-   "secondary_stats": {
-    "spell_power": 23.4
-   },
-   "armor_type": "cloth",
-   "armor_value": 139,
-   "stat_template": "int_caster",
-   "item_id": "mr_unfinished_flesh_weave_robe"
-  },
-  {
-   "name": "Pit-Grown Grips",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There are too many fingers' worth.",
-   "primary_stats": {
-    "agility": 24,
-    "stamina": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 193,
-   "stat_template": "agi_physical",
-   "item_id": "mr_pit_grown_grips"
-  },
-  {
-   "name": "Halfmade Pendant",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Half a shape, and it won't finish.",
-   "primary_stats": {
-    "stamina": 18,
-    "intellect": 18
-   },
-   "secondary_stats": {
-    "healing_power": 19.2
-   },
-   "stat_template": "spi_healer",
-   "item_id": "mr_halfmade_pendant"
-  }
- ],
- "Kyle the Frenzied": [
-  {
-   "name": "Kyle's Collar",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Worn leather, with a little brass tag that still says KYLE.",
-   "primary_stats": {
-    "agility": 21,
-    "stamina": 21
-   },
-   "secondary_stats": {},
-   "stat_template": "agi_physical",
-   "item_id": "mr_kyle_s_collar"
-  },
-  {
-   "name": "Lakeshore Fetching Gloves",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Chewed at the fingertips, lovingly.",
-   "primary_stats": {
-    "agility": 19,
-    "intellect": 19
-   },
-   "secondary_stats": {
-    "attack_power": 21.6
-   },
-   "armor_type": "mail",
-   "armor_value": 309,
-   "stat_template": "agi_physical",
-   "item_id": "mr_lakeshore_fetching_gloves"
-  },
-  {
-   "name": "Ahab's Wide-Brimmed Hat",
-   "slot": "head",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "He waited by it for three years.",
-   "primary_stats": {
-    "intellect": 29,
-    "spirit": 29
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 236,
-   "stat_template": "spi_healer",
-   "item_id": "mr_ahab_s_wide_brimmed_hat"
-  },
-  {
-   "name": "Good Boy's Chew-Stick",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's a very big stick.",
-   "weapon_type": "mace_1h",
-   "primary_stats": {
-    "strength": 29,
-    "stamina": 29
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.6,
-   "stat_template": "str_physical",
-   "item_id": "mr_good_boy_s_chew_stick"
-  }
- ],
- "The Breach-Born": [
-  {
-   "name": "Breach-Born Doorsplitter",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It came through the door with it.",
-   "weapon_type": "axe_2h",
-   "primary_stats": {
-    "strength": 50,
-    "stamina": 66
-   },
-   "secondary_stats": {
-    "defense_rating": 39
-   },
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mr_breach_born_doorsplitter"
-  },
-  {
-   "name": "Threshold Silk Robe",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It shimmers like the door does.",
-   "primary_stats": {
-    "intellect": 34
-   },
-   "secondary_stats": {
-    "spell_power": 39.0,
-    "crit_chance_spell": 10.4
-   },
-   "armor_type": "cloth",
-   "armor_value": 139,
-   "stat_template": "int_caster",
-   "item_id": "mr_threshold_silk_robe"
-  },
-  {
-   "name": "Light-Hungry Grips",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "They lean toward any lamp.",
-   "primary_stats": {
-    "stamina": 20,
-    "intellect": 20
-   },
-   "secondary_stats": {
-    "healing_power": 21.6
-   },
-   "armor_type": "leather",
-   "armor_value": 193,
-   "stat_template": "spi_healer",
-   "item_id": "mr_light_hungry_grips"
-  },
-  {
-   "name": "Conclave Doorwarden's Band",
-   "slot": "ring",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Paid out to whoever held the door.",
-   "primary_stats": {
-    "stamina": 27
-   },
-   "secondary_stats": {
-    "defense_rating": 11.5,
-    "dodge_rating": 7.9
-   },
-   "stat_template": "str_physical",
-   "item_id": "mr_conclave_doorwarden_s_band"
-  }
- ],
- "The Windfury Matriarch": [
-  {
-   "name": "Matriarch's Hooked Talon",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Hooked iron, grown into bone.",
-   "weapon_type": "fist_weapon",
-   "primary_stats": {
-    "strength": 29,
-    "agility": 29
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 1.8,
-   "stat_template": "agi_physical",
-   "item_id": "mr_matriarch_s_hooked_talon"
-  },
-  {
-   "name": "Carrion-Queen's Feathermail",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Half the feathers have fallen out.",
-   "primary_stats": {
-    "agility": 28,
-    "intellect": 28
-   },
-   "secondary_stats": {
-    "attack_power": 31.2
-   },
-   "armor_type": "mail",
-   "armor_value": 446,
-   "stat_template": "agi_physical",
-   "item_id": "mr_carrion_queen_s_feathermail"
-  },
-  {
-   "name": "Crown of Little Skulls",
-   "slot": "head",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Bird skulls, strung on rusted chain.",
-   "primary_stats": {
-    "intellect": 26,
-    "stamina": 26
-   },
-   "secondary_stats": {
-    "spell_power": 19.8
-   },
-   "armor_type": "cloth",
-   "armor_value": 118,
-   "stat_template": "int_caster",
-   "item_id": "mr_crown_of_little_skulls"
-  },
-  {
-   "name": "Windfury Aerie Pendant",
-   "slot": "neck",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "A single black feather, bound in wire.",
-   "primary_stats": {
-    "intellect": 21,
-    "spirit": 21
-   },
-   "secondary_stats": {},
-   "stat_template": "spi_healer",
-   "item_id": "mr_windfury_aerie_pendant"
-  }
- ],
- "The Pit-Warden": [
-  {
-   "name": "Pit-Warden's Seal-Breaker",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's been battered on iron.",
-   "weapon_type": "mace_2h",
-   "primary_stats": {
-    "strength": 66,
-    "stamina": 66
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mr_pit_warden_s_seal_breaker"
-  },
-  {
-   "name": "Warden's Iron Cage-Plate",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Barred, like a cage.",
-   "primary_stats": {
-    "stamina": 43
-   },
-   "secondary_stats": {
-    "defense_rating": 18.7,
-    "dodge_rating": 12.8
-   },
-   "armor_type": "plate",
-   "armor_value": 670,
-   "stat_template": "str_physical",
-   "item_id": "mr_warden_s_iron_cage_plate"
-  },
-  {
-   "name": "Seal-Scraped Wristguards",
-   "slot": "wrist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Scraped raw against the seal.",
-   "primary_stats": {
-    "intellect": 17,
-    "spirit": 17
-   },
-   "secondary_stats": {
-    "healing_power": 28.8
-   },
-   "armor_type": "mail",
-   "armor_value": 309,
-   "stat_template": "spi_healer",
-   "item_id": "mr_seal_scraped_wristguards"
-  },
-  {
-   "name": "Liquidator's Lost Signet",
-   "slot": "ring",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "A Liquidator crew mark, very worn.",
-   "primary_stats": {
-    "intellect": 19,
-    "stamina": 19
-   },
-   "secondary_stats": {
-    "spell_power": 14.4
-   },
-   "stat_template": "int_caster",
-   "item_id": "mr_liquidator_s_lost_signet"
-  }
- ],
- "Gorehide Butcher-Chief": [
-  {
-   "name": "Butcher-Chief's Cleaver",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's been sharpened on bone.",
-   "weapon_type": "axe_1h",
-   "primary_stats": {
-    "strength": 29,
-    "stamina": 29
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.6,
-   "stat_template": "str_physical",
-   "item_id": "mb_butcher_chief_s_cleaver"
-  },
-  {
-   "name": "Gorefield Fence-Wire Belt",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Barbed, and wound round twice.",
-   "primary_stats": {
-    "agility": 24,
-    "stamina": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 193,
-   "stat_template": "agi_physical",
-   "item_id": "mb_gorefield_fence_wire_belt"
-  },
-  {
-   "name": "Hog-Hide Hauberk",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Thick, rank and very hard to cut.",
-   "primary_stats": {
-    "intellect": 25,
-    "spirit": 25
-   },
-   "secondary_stats": {
-    "healing_power": 41.6
-   },
-   "armor_type": "mail",
-   "armor_value": 446,
-   "stat_template": "spi_healer",
-   "item_id": "mb_hog_hide_hauberk"
-  }
- ],
- "Mother Thornspit": [
-  {
-   "name": "Mother Thornspit's Longbow",
-   "slot": "ranged",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Strung with something that sings.",
-   "weapon_type": "bow",
-   "primary_stats": {
-    "agility": 17,
-    "intellect": 17
-   },
-   "secondary_stats": {
-    "attack_power": 19.2
-   },
-   "weapon_damage_min": 122,
-   "weapon_damage_max": 166,
-   "attack_speed": 2.8,
-   "stat_template": "agi_physical",
-   "item_id": "mb_mother_thornspit_s_longbow"
-  },
-  {
-   "name": "Bramble-Ravine Stalker Hood",
-   "slot": "head",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It smells of sap and old blood.",
-   "primary_stats": {
-    "strength": 29,
-    "agility": 29
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 236,
-   "stat_template": "agi_physical",
-   "item_id": "mb_bramble_ravine_stalker_hood"
-  },
-  {
-   "name": "Thornspit Sash",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Every thorn in it points outward.",
-   "primary_stats": {
-    "intellect": 21,
-    "stamina": 21
-   },
-   "secondary_stats": {
-    "spell_power": 16.2
-   },
-   "armor_type": "cloth",
-   "armor_value": 96,
-   "stat_template": "int_caster",
-   "item_id": "mb_thornspit_sash"
-  }
- ],
- "Old Splithorn": [
-  {
-   "name": "Split Herd-Horn Maul",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Half a horn, bound to a haft.",
-   "weapon_type": "mace_2h",
-   "primary_stats": {
-    "strength": 50,
-    "stamina": 66
-   },
-   "secondary_stats": {
-    "defense_rating": 39
-   },
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mb_split_herd_horn_maul"
-  },
-  {
-   "name": "Red Rocks Herd-Hide Boots",
-   "slot": "feet",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Worn soft by a long, long walk.",
-   "primary_stats": {
-    "intellect": 24,
-    "spirit": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "mail",
-   "armor_value": 309,
-   "stat_template": "spi_healer",
-   "item_id": "mb_red_rocks_herd_hide_boots"
-  },
-  {
-   "name": "Old Bull's Shoulderguards",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Heavy as the bull was.",
-   "primary_stats": {
-    "stamina": 36
-   },
-   "secondary_stats": {
-    "defense_rating": 15.8,
-    "dodge_rating": 10.8
-   },
-   "armor_type": "plate",
-   "armor_value": 567,
-   "stat_template": "str_physical",
-   "item_id": "mb_old_bull_s_shoulderguards"
-  }
- ],
- "Hesk Thornmaw, Risen": [
-  {
-   "name": "Thornmaw's Risen War-Tusk",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Brambles grow from the haft.",
-   "weapon_type": "polearm",
-   "primary_stats": {
-    "strength": 74,
-    "stamina": 74
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 217,
-   "weapon_damage_max": 294,
-   "attack_speed": 3.3,
-   "stat_template": "str_physical",
-   "item_id": "mb_thornmaw_s_risen_war_tusk"
-  },
-  {
-   "name": "Bramble-Grown Legguards",
-   "slot": "legs",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "The thorns grow back every night.",
-   "primary_stats": {
-    "agility": 38,
-    "stamina": 38
-   },
-   "secondary_stats": {},
-   "armor_type": "mail",
-   "armor_value": 502,
-   "stat_template": "agi_physical",
-   "item_id": "mb_bramble_grown_legguards"
-  },
-  {
-   "name": "Twice-Fallen Chieftain's Crown",
-   "slot": "head",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It was his. It is again.",
-   "primary_stats": {
-    "stamina": 28,
-    "intellect": 28
-   },
-   "secondary_stats": {
-    "healing_power": 27.2
-   },
-   "armor_type": "plate",
-   "armor_value": 637,
-   "stat_template": "spi_healer",
-   "item_id": "mb_twice_fallen_chieftain_s_crown"
-  }
- ],
- "The Chain-Father": [
-  {
-   "name": "Chain-Father's Flail",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Three chains, and no handle left.",
-   "weapon_type": "mace_1h",
-   "primary_stats": {
-    "strength": 25,
-    "stamina": 30
-   },
-   "secondary_stats": {
-    "defense_rating": 11.7
-   },
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.6,
-   "stat_template": "str_physical",
-   "item_id": "mb_chain_father_s_flail"
-  },
-  {
-   "name": "Links of the Chain-Father",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Every link is a different iron.",
-   "primary_stats": {
-    "stamina": 30
-   },
-   "secondary_stats": {
-    "defense_rating": 13.0,
-    "dodge_rating": 8.8
-   },
-   "armor_type": "plate",
-   "armor_value": 464,
-   "stat_template": "str_physical",
-   "item_id": "mb_links_of_the_chain_father"
-  },
-  {
-   "name": "Orchard-Iron Bracers",
-   "slot": "wrist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Cold, and they stay cold.",
-   "primary_stats": {
-    "agility": 19,
-    "intellect": 19
-   },
-   "secondary_stats": {
-    "attack_power": 21.6
-   },
-   "armor_type": "mail",
-   "armor_value": 309,
-   "stat_template": "agi_physical",
-   "item_id": "mb_orchard_iron_bracers"
-  }
- ],
- "Cantor of the Last Hymn": [
-  {
-   "name": "Last Hymn's Dirge-Staff",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It hums the note, very faintly.",
-   "weapon_type": "staff",
-   "primary_stats": {
-    "intellect": 40
-   },
-   "secondary_stats": {
-    "spell_power": 99.8,
-    "crit_chance_spell": 27
-   },
-   "weapon_damage_min": 79,
-   "weapon_damage_max": 107,
-   "attack_speed": 3.2,
-   "stat_template": "int_caster",
-   "item_id": "mb_last_hymn_s_dirge_staff"
-  },
-  {
-   "name": "Cantor's Choir-Robe",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Stitched with lines of music.",
-   "primary_stats": {
-    "intellect": 25,
-    "spirit": 25
-   },
-   "secondary_stats": {
-    "healing_power": 41.6
-   },
-   "armor_type": "cloth",
-   "armor_value": 139,
-   "stat_template": "spi_healer",
-   "item_id": "mb_cantor_s_choir_robe"
-  },
-  {
-   "name": "Hymn-Hushed Gloves",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Your fingers feel very quiet.",
-   "primary_stats": {
-    "intellect": 21,
-    "stamina": 21
-   },
-   "secondary_stats": {
-    "spell_power": 16.2
-   },
-   "armor_type": "leather",
-   "armor_value": 193,
-   "stat_template": "int_caster",
-   "item_id": "mb_hymn_hushed_gloves"
-  }
- ],
- "The Kennel-Master": [
-  {
-   "name": "Kennel-Master's Goad",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Barbed, and well used.",
-   "weapon_type": "polearm",
-   "primary_stats": {
-    "agility": 66,
-    "stamina": 66
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.3,
-   "stat_template": "agi_physical",
-   "item_id": "mb_kennel_master_s_goad"
-  },
-  {
-   "name": "Leash-Cut Gauntlets",
-   "slot": "hands",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There's a cut leash still knotted to one.",
-   "primary_stats": {
-    "strength": 24,
-    "stamina": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "plate",
-   "armor_value": 464,
-   "stat_template": "str_physical",
-   "item_id": "mb_leash_cut_gauntlets"
-  },
-  {
-   "name": "Keeper's Hide Mantle",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Too many hides, sewn too close.",
-   "primary_stats": {
-    "intellect": 29,
-    "spirit": 29
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 236,
-   "stat_template": "spi_healer",
-   "item_id": "mb_keeper_s_hide_mantle"
-  }
- ],
- "The Stitch-Twins": [
-  {
-   "name": "Twin-Stitched Cleavers",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Sewn at the pommel, once.",
-   "weapon_type": "sword_1h",
-   "primary_stats": {
-    "strength": 29,
-    "agility": 29
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 2.4,
-   "stat_template": "agi_physical",
-   "item_id": "mb_twin_stitched_cleavers"
-  },
-  {
-   "name": "Back-to-Back Breastplate",
-   "slot": "chest",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There's a second one on the back.",
-   "primary_stats": {
-    "stamina": 43
-   },
-   "secondary_stats": {
-    "defense_rating": 18.7,
-    "dodge_rating": 12.8
-   },
-   "armor_type": "plate",
-   "armor_value": 670,
-   "stat_template": "str_physical",
-   "item_id": "mb_back_to_back_breastplate"
-  },
-  {
-   "name": "Seamwire Cord",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It's still threaded with iron wire.",
-   "primary_stats": {
-    "intellect": 24
-   },
-   "secondary_stats": {
-    "spell_power": 27.0,
-    "crit_chance_spell": 7.2
-   },
-   "armor_type": "cloth",
-   "armor_value": 96,
-   "stat_template": "int_caster",
-   "item_id": "mb_seamwire_cord"
-  }
- ],
- "The Midwife, Risen": [
-  {
-   "name": "Delivering Hook, Risen",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Shaped to draw up.",
-   "weapon_type": "fist_weapon",
-   "primary_stats": {
-    "agility": 23
-   },
-   "secondary_stats": {
-    "hit_rating": 18,
-    "crit_chance_physical": 18
-   },
-   "weapon_damage_min": 161,
-   "weapon_damage_max": 218,
-   "attack_speed": 1.8,
-   "stat_template": "agi_physical",
-   "item_id": "mb_delivering_hook_risen"
-  },
-  {
-   "name": "Pit-Born Swaddling Wraps",
-   "slot": "legs",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Far too soft for what they held.",
-   "primary_stats": {
-    "intellect": 31,
-    "stamina": 31
-   },
-   "secondary_stats": {
-    "spell_power": 39.1
-   },
-   "armor_type": "cloth",
-   "armor_value": 156,
-   "stat_template": "int_caster",
-   "item_id": "mb_pit_born_swaddling_wraps"
-  },
-  {
-   "name": "Midwife's Iron Apron",
-   "slot": "chest",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Hooked at the hem, and heavy.",
-   "primary_stats": {
-    "agility": 38,
-    "stamina": 38
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 313,
-   "stat_template": "agi_physical",
-   "item_id": "mb_midwife_s_iron_apron"
-  }
- ],
- "Gaunt Seam-Mother": [
-  {
-   "name": "Seam-Mother's Fang",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Still sharp at the seam.",
-   "weapon_type": "dagger",
-   "primary_stats": {
-    "agility": 32
-   },
-   "secondary_stats": {
-    "hit_rating": 11.2,
-    "crit_chance_physical": 11.2
-   },
-   "weapon_damage_min": 144,
-   "weapon_damage_max": 195,
-   "attack_speed": 1.7,
-   "stat_template": "agi_physical",
-   "item_id": "mb_seam_mother_s_fang"
-  },
-  {
-   "name": "Gaunt-Hide Leggings",
-   "slot": "legs",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Stitched up the middle, like her.",
-   "primary_stats": {
-    "agility": 34,
-    "spirit": 34
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 279,
-   "stat_template": "agi_int_hybrid",
-   "item_id": "mb_gaunt_hide_leggings"
-  },
-  {
-   "name": "Pack-Mother's Hood",
-   "slot": "head",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It hears what you can't.",
-   "primary_stats": {
-    "stamina": 24,
-    "intellect": 24
-   },
-   "secondary_stats": {
-    "healing_power": 26.4
-   },
-   "armor_type": "mail",
-   "armor_value": 378,
-   "stat_template": "spi_healer",
-   "item_id": "mb_pack_mother_s_hood"
-  }
- ],
- "The Penitent Chief": [
-  {
-   "name": "Penitent Chief's Spear",
-   "slot": "main_hand",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Its feathers are still bright.",
-   "weapon_type": "polearm",
-   "primary_stats": {
-    "strength": 50,
-    "stamina": 66
-   },
-   "secondary_stats": {
-    "defense_rating": 39
-   },
-   "weapon_damage_min": 195,
-   "weapon_damage_max": 263,
-   "attack_speed": 3.3,
-   "stat_template": "str_physical",
-   "item_id": "mb_penitent_chief_s_spear"
-  },
-  {
-   "name": "Chief's Painted Bracers",
-   "slot": "wrist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "The paint won't come off.",
-   "primary_stats": {
-    "intellect": 24,
-    "spirit": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "leather",
-   "armor_value": 193,
-   "stat_template": "spi_healer",
-   "item_id": "mb_chief_s_painted_bracers"
-  },
-  {
-   "name": "Bloodhoof War-Mantle",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "It was made for a great chief.",
-   "primary_stats": {
-    "strength": 29,
-    "stamina": 29
-   },
-   "secondary_stats": {},
-   "armor_type": "mail",
-   "armor_value": 378,
-   "stat_template": "str_physical",
-   "item_id": "mb_bloodhoof_war_mantle"
-  }
- ],
- "The Hearth-Taker, Risen": [
-  {
-   "name": "Hearth-Taker's Risen Poker",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Hooked, and never cold.",
-   "weapon_type": "polearm",
-   "primary_stats": {
-    "strength": 74,
-    "stamina": 74
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 217,
-   "weapon_damage_max": 294,
-   "attack_speed": 3.3,
-   "stat_template": "str_physical",
-   "item_id": "mb_hearth_taker_s_risen_poker"
-  },
-  {
-   "name": "Ember-Chest Vestments",
-   "slot": "chest",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Warm over the heart, always.",
-   "primary_stats": {
-    "intellect": 31,
-    "stamina": 31
-   },
-   "secondary_stats": {
-    "spell_power": 39.1
-   },
-   "armor_type": "cloth",
-   "armor_value": 156,
-   "stat_template": "int_caster",
-   "item_id": "mb_ember_chest_vestments"
-  },
-  {
-   "name": "False Chief's Headdress, Risen",
-   "slot": "head",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Feathers, ash and horn.",
-   "primary_stats": {
-    "intellect": 25,
-    "spirit": 25
-   },
-   "secondary_stats": {
-    "healing_power": 36.3
-   },
-   "armor_type": "leather",
-   "armor_value": 265,
-   "stat_template": "spi_healer",
-   "item_id": "mb_false_chief_s_headdress_risen"
-  }
- ],
- "The Ridge Mother": [
-  {
-   "name": "Ridge Mother's Talon-Wand",
-   "slot": "ranged",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Tipped with a black talon.",
-   "weapon_type": "wand",
-   "primary_stats": {
-    "intellect": 19,
-    "stamina": 19
-   },
-   "secondary_stats": {
-    "spell_power": 14.4
-   },
-   "weapon_damage_min": 122,
-   "weapon_damage_max": 166,
-   "attack_speed": 1.9,
-   "stat_template": "int_caster",
-   "item_id": "mb_ridge_mother_s_talon_wand"
-  },
-  {
-   "name": "Aerie-Feather Mantle",
-   "slot": "shoulder",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Every feather a different bird.",
-   "primary_stats": {
-    "agility": 23,
-    "intellect": 23
-   },
-   "secondary_stats": {
-    "attack_power": 26.4
-   },
-   "armor_type": "mail",
-   "armor_value": 378,
-   "stat_template": "agi_physical",
-   "item_id": "mb_aerie_feather_mantle"
-  },
-  {
-   "name": "Skull-Strung Girdle",
-   "slot": "waist",
-   "item_level": 66,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Small skulls, very light, very many.",
-   "primary_stats": {
-    "intellect": 24,
-    "spirit": 24
-   },
-   "secondary_stats": {},
-   "armor_type": "cloth",
-   "armor_value": 96,
-   "stat_template": "spi_healer",
-   "item_id": "mb_skull_strung_girdle"
-  }
- ],
- "The Thing Under Bael'dun, Risen": [
-  {
-   "name": "Geologist's Risen Rock-Hammer",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Still flecked with ore.",
-   "weapon_type": "mace_2h",
-   "primary_stats": {
-    "strength": 58,
-    "stamina": 72
-   },
-   "secondary_stats": {
-    "defense_rating": 44
-   },
-   "weapon_damage_min": 217,
-   "weapon_damage_max": 294,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mb_geologist_s_risen_rock_hammer"
-  },
-  {
-   "name": "Ore-Veined Breastplate",
-   "slot": "chest",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "The veins in it still glow, faintly.",
-   "primary_stats": {
-    "stamina": 39
-   },
-   "secondary_stats": {
-    "defense_rating": 30,
-    "dodge_rating": 21
-   },
-   "armor_type": "plate",
-   "armor_value": 753,
-   "stat_template": "str_physical",
-   "item_id": "mb_ore_veined_breastplate"
-  },
-  {
-   "name": "Cracked-Lamp Coif",
-   "slot": "head",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "There's a dead lamp at the brow.",
-   "primary_stats": {
-    "stamina": 28,
-    "intellect": 28
-   },
-   "secondary_stats": {
-    "healing_power": 27.2
-   },
-   "armor_type": "mail",
-   "armor_value": 424,
-   "stat_template": "spi_healer",
-   "item_id": "mb_cracked_lamp_coif"
-  }
- ],
- "The Hornbreaker, Risen": [
-  {
-   "name": "Counterweight Maul",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "An iron weight on a lift's chain.",
-   "weapon_type": "mace_2h",
-   "primary_stats": {
-    "strength": 58,
-    "stamina": 72
-   },
-   "secondary_stats": {
-    "defense_rating": 44
-   },
-   "weapon_damage_min": 217,
-   "weapon_damage_max": 294,
-   "attack_speed": 3.6,
-   "stat_template": "str_physical",
-   "item_id": "mb_counterweight_maul"
-  },
-  {
-   "name": "Horn-Plated Pauldrons",
-   "slot": "shoulder",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "Broken war-horns, grown into iron.",
-   "primary_stats": {
-    "stamina": 33
-   },
-   "secondary_stats": {
-    "defense_rating": 26,
-    "dodge_rating": 18
-   },
-   "armor_type": "plate",
-   "armor_value": 637,
-   "stat_template": "str_physical",
-   "item_id": "mb_horn_plated_pauldrons"
-  },
-  {
-   "name": "Grenna's Vengeance",
-   "slot": "main_hand",
-   "item_level": 68,
-   "rarity": "rare",
-   "required_level": 60,
-   "flavor_text": "An orc's axe, carried by somebody else.",
-   "weapon_type": "axe_1h",
-   "primary_stats": {
-    "strength": 33,
-    "agility": 33
-   },
-   "secondary_stats": {},
-   "weapon_damage_min": 161,
-   "weapon_damage_max": 218,
-   "attack_speed": 2.6,
-   "stat_template": "agi_physical",
-   "item_id": "mb_grenna_s_vengeance"
-  }
- ]
+  "_notes": "Mulgore's rares and the Horn's bounty elites (tools/build_mulgore_bounties.py). Kyle, 5 Dec 2026: 'keep in mind players are loot whores'. Hand-crafted, three or four each, item level 66 (the risen story bosses 68).",
+  "Gorefather Trask": [
+    {
+      "name": "Gorefather's Tusk-Axe",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Two tusks, and a lot of iron.",
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 66,
+        "stamina": 66
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.7,
+      "stat_template": "str_physical",
+      "item_id": "mr_gorefather_s_tusk_axe"
+    },
+    {
+      "name": "Trask's Gorefield Brigandine",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's been patched with hide.",
+      "primary_stats": {
+        "agility": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "agi_physical",
+      "item_id": "mr_trask_s_gorefield_brigandine"
+    },
+    {
+      "name": "Brood-Father's Gauntlets",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Too big, and that's the point.",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 13.0,
+        "dodge_rating": 8.8
+      },
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "mr_brood_father_s_gauntlets"
+    },
+    {
+      "name": "Gorefield Fetish",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "A carved bone on a cord of bramble.",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 14.4
+      },
+      "stat_template": "int_caster",
+      "item_id": "mr_gorefield_fetish"
+    }
+  ],
+  "Broodmother Vashka": [
+    {
+      "name": "Vashka's Brood-Staff",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It wriggles, very faintly.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 40
+      },
+      "secondary_stats": {
+        "spell_power": 99.8,
+        "crit_chance_spell": 27
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 3.3,
+      "stat_template": "int_caster",
+      "item_id": "mr_vashka_s_brood_staff"
+    },
+    {
+      "name": "Broodmother's Shawl",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Woven from something's hair.",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "healing_power": 35.2
+      },
+      "armor_type": "cloth",
+      "armor_value": 118,
+      "stat_template": "spi_healer",
+      "item_id": "mr_broodmother_s_shawl"
+    },
+    {
+      "name": "Gorefield Crawler Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "The plates overlap like a shell.",
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "attack_power": 31.2
+      },
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "agi_physical",
+      "item_id": "mr_gorefield_crawler_leggings"
+    },
+    {
+      "name": "Ring of the Brood",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There's a tiny tooth set in it.",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "mr_ring_of_the_brood"
+    }
+  ],
+  "The Torn Elder": [
+    {
+      "name": "Torn Elder's Spirit-Staff",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It still answers to a name.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "stamina": 48,
+        "intellect": 48
+      },
+      "secondary_stats": {
+        "healing_power": 80.8
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 3.1,
+      "stat_template": "spi_healer",
+      "item_id": "mr_torn_elder_s_spirit_staff"
+    },
+    {
+      "name": "Wrapping of the Torn Elder",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Burial wraps, unwrapped.",
+      "primary_stats": {
+        "intellect": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "spi_healer",
+      "item_id": "mr_wrapping_of_the_torn_elder"
+    },
+    {
+      "name": "Torn Edge Spaulders",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Pulled off the chasm's lip.",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 567,
+      "stat_template": "str_physical",
+      "item_id": "mr_torn_edge_spaulders"
+    },
+    {
+      "name": "Elder's Bone-Bead Necklace",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Each bead is a different bone.",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 14.4
+      },
+      "stat_template": "int_caster",
+      "item_id": "mr_elder_s_bone_bead_necklace"
+    }
+  ],
+  "Old Palemane": [
+    {
+      "name": "Palemane's Ritual Knife",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Ivory, and very old.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 32
+      },
+      "secondary_stats": {
+        "hit_rating": 11.2,
+        "crit_chance_physical": 11.2
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.9,
+      "stat_template": "agi_physical",
+      "item_id": "mr_palemane_s_ritual_knife"
+    },
+    {
+      "name": "Pale Mane Cloak-Wraps",
+      "slot": "back",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "White fur, and none of it clean.",
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "mr_pale_mane_cloak_wraps"
+    },
+    {
+      "name": "Palemane Rock Greaves",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Scuffed by a lot of climbing.",
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 9.6
+      },
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "mr_palemane_rock_greaves"
+    },
+    {
+      "name": "Howler-Hide Gloves",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "They hum when the moon's up.",
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 28.8
+      },
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "spi_healer",
+      "item_id": "mr_howler_hide_gloves"
+    }
+  ],
+  "The Well-Thing": [
+    {
+      "name": "Old Well Bucket-Chain",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It went down. Something came up.",
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "mr_old_well_bucket_chain"
+    },
+    {
+      "name": "Well-Water Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's damp, and it doesn't dry.",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 41.6
+      },
+      "armor_type": "cloth",
+      "armor_value": 139,
+      "stat_template": "spi_healer",
+      "item_id": "mr_well_water_robe"
+    },
+    {
+      "name": "Drowned Brave's Spear",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Found at the bottom of the well.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 46,
+        "intellect": 46
+      },
+      "secondary_stats": {
+        "attack_power": 80.5
+      },
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.0,
+      "stat_template": "agi_physical",
+      "item_id": "mr_drowned_brave_s_spear"
+    },
+    {
+      "name": "Narache Well-Stone",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Cut from the well's lip.",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 14.4
+      },
+      "stat_template": "int_caster",
+      "item_id": "mr_narache_well_stone"
+    }
+  ],
+  "The Horned Hookwright": [
+    {
+      "name": "Horned Hookwright's Hook",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Hooked, and carved at the hilt.",
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.3,
+      "stat_template": "agi_physical",
+      "item_id": "mr_horned_hookwright_s_hook"
+    },
+    {
+      "name": "Hook-Hung Shoulderplates",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There's a hook on each.",
+      "primary_stats": {
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "defense_rating": 15.8,
+        "dodge_rating": 10.8
+      },
+      "armor_type": "plate",
+      "armor_value": 567,
+      "stat_template": "str_physical",
+      "item_id": "mr_hook_hung_shoulderplates"
+    },
+    {
+      "name": "Orchard-Hide Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Taken from the Orchard's racks.",
+      "primary_stats": {
+        "intellect": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "spi_healer",
+      "item_id": "mr_orchard_hide_leggings"
+    },
+    {
+      "name": "Hookwright's Iron Charm",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "A small hook, worn round the neck.",
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "mr_hookwright_s_iron_charm"
+    }
+  ],
+  "The Never-Finished": [
+    {
+      "name": "Never-Finished Hand-Axe",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It grew out of something.",
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 11.7
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.7,
+      "stat_template": "str_physical",
+      "item_id": "mr_never_finished_hand_axe"
+    },
+    {
+      "name": "Unfinished Flesh-Weave Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Some threads aren't thread.",
+      "primary_stats": {
+        "intellect": 30,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "spell_power": 23.4
+      },
+      "armor_type": "cloth",
+      "armor_value": 139,
+      "stat_template": "int_caster",
+      "item_id": "mr_unfinished_flesh_weave_robe"
+    },
+    {
+      "name": "Pit-Grown Grips",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There are too many fingers' worth.",
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "agi_physical",
+      "item_id": "mr_pit_grown_grips"
+    },
+    {
+      "name": "Halfmade Pendant",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Half a shape, and it won't finish.",
+      "primary_stats": {
+        "stamina": 18,
+        "intellect": 18
+      },
+      "secondary_stats": {
+        "healing_power": 19.2
+      },
+      "stat_template": "spi_healer",
+      "item_id": "mr_halfmade_pendant"
+    }
+  ],
+  "Kyle the Frenzied": [
+    {
+      "name": "Kyle's Collar",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Worn leather, with a little brass tag that still says KYLE.",
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "mr_kyle_s_collar"
+    },
+    {
+      "name": "Lakeshore Fetching Gloves",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Chewed at the fingertips, lovingly.",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 21.6
+      },
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "agi_physical",
+      "item_id": "mr_lakeshore_fetching_gloves"
+    },
+    {
+      "name": "Ahab's Wide-Brimmed Hat",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "He waited by it for three years.",
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 236,
+      "stat_template": "spi_healer",
+      "item_id": "mr_ahab_s_wide_brimmed_hat"
+    },
+    {
+      "name": "Good Boy's Chew-Stick",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's a very big stick.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.4,
+      "stat_template": "str_physical",
+      "item_id": "mr_good_boy_s_chew_stick"
+    }
+  ],
+  "The Breach-Born": [
+    {
+      "name": "Breach-Born Doorsplitter",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It came through the door with it.",
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 66
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.4,
+      "stat_template": "str_physical",
+      "item_id": "mr_breach_born_doorsplitter"
+    },
+    {
+      "name": "Threshold Silk Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It shimmers like the door does.",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "spell_power": 39.0,
+        "crit_chance_spell": 10.4
+      },
+      "armor_type": "cloth",
+      "armor_value": 139,
+      "stat_template": "int_caster",
+      "item_id": "mr_threshold_silk_robe"
+    },
+    {
+      "name": "Light-Hungry Grips",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "They lean toward any lamp.",
+      "primary_stats": {
+        "stamina": 20,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "healing_power": 21.6
+      },
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "spi_healer",
+      "item_id": "mr_light_hungry_grips"
+    },
+    {
+      "name": "Conclave Doorwarden's Band",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Paid out to whoever held the door.",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 11.5,
+        "dodge_rating": 7.9
+      },
+      "stat_template": "str_physical",
+      "item_id": "mr_conclave_doorwarden_s_band"
+    }
+  ],
+  "The Windfury Matriarch": [
+    {
+      "name": "Matriarch's Hooked Talon",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Hooked iron, grown into bone.",
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "mr_matriarch_s_hooked_talon"
+    },
+    {
+      "name": "Carrion-Queen's Feathermail",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Half the feathers have fallen out.",
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "attack_power": 31.2
+      },
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "agi_physical",
+      "item_id": "mr_carrion_queen_s_feathermail"
+    },
+    {
+      "name": "Crown of Little Skulls",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Bird skulls, strung on rusted chain.",
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 19.8
+      },
+      "armor_type": "cloth",
+      "armor_value": 118,
+      "stat_template": "int_caster",
+      "item_id": "mr_crown_of_little_skulls"
+    },
+    {
+      "name": "Windfury Aerie Pendant",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "A single black feather, bound in wire.",
+      "primary_stats": {
+        "intellect": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "mr_windfury_aerie_pendant"
+    }
+  ],
+  "The Pit-Warden": [
+    {
+      "name": "Pit-Warden's Seal-Breaker",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's been battered on iron.",
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 66,
+        "stamina": 66
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.8,
+      "stat_template": "str_physical",
+      "item_id": "mr_pit_warden_s_seal_breaker"
+    },
+    {
+      "name": "Warden's Iron Cage-Plate",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Barred, like a cage.",
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 18.7,
+        "dodge_rating": 12.8
+      },
+      "armor_type": "plate",
+      "armor_value": 670,
+      "stat_template": "str_physical",
+      "item_id": "mr_warden_s_iron_cage_plate"
+    },
+    {
+      "name": "Seal-Scraped Wristguards",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Scraped raw against the seal.",
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 28.8
+      },
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "spi_healer",
+      "item_id": "mr_seal_scraped_wristguards"
+    },
+    {
+      "name": "Liquidator's Lost Signet",
+      "slot": "ring",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "A Liquidator crew mark, very worn.",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 14.4
+      },
+      "stat_template": "int_caster",
+      "item_id": "mr_liquidator_s_lost_signet"
+    }
+  ],
+  "Gorehide Butcher-Chief": [
+    {
+      "name": "Butcher-Chief's Cleaver",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's been sharpened on bone.",
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.8,
+      "stat_template": "str_physical",
+      "item_id": "mb_butcher_chief_s_cleaver"
+    },
+    {
+      "name": "Gorefield Fence-Wire Belt",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Barbed, and wound round twice.",
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "agi_physical",
+      "item_id": "mb_gorefield_fence_wire_belt"
+    },
+    {
+      "name": "Hog-Hide Hauberk",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Thick, rank and very hard to cut.",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 41.6
+      },
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "spi_healer",
+      "item_id": "mb_hog_hide_hauberk"
+    }
+  ],
+  "Mother Thornspit": [
+    {
+      "name": "Mother Thornspit's Longbow",
+      "slot": "ranged",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Strung with something that sings.",
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "attack_power": 19.2
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "mb_mother_thornspit_s_longbow"
+    },
+    {
+      "name": "Bramble-Ravine Stalker Hood",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It smells of sap and old blood.",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 236,
+      "stat_template": "agi_physical",
+      "item_id": "mb_bramble_ravine_stalker_hood"
+    },
+    {
+      "name": "Thornspit Sash",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Every thorn in it points outward.",
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 16.2
+      },
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "int_caster",
+      "item_id": "mb_thornspit_sash"
+    }
+  ],
+  "Old Splithorn": [
+    {
+      "name": "Split Herd-Horn Maul",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Half a horn, bound to a haft.",
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 66
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.8,
+      "stat_template": "str_physical",
+      "item_id": "mb_split_herd_horn_maul"
+    },
+    {
+      "name": "Red Rocks Herd-Hide Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Worn soft by a long, long walk.",
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "spi_healer",
+      "item_id": "mb_red_rocks_herd_hide_boots"
+    },
+    {
+      "name": "Old Bull's Shoulderguards",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Heavy as the bull was.",
+      "primary_stats": {
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "defense_rating": 15.8,
+        "dodge_rating": 10.8
+      },
+      "armor_type": "plate",
+      "armor_value": 567,
+      "stat_template": "str_physical",
+      "item_id": "mb_old_bull_s_shoulderguards"
+    }
+  ],
+  "Hesk Thornmaw, Risen": [
+    {
+      "name": "Thornmaw's Risen War-Tusk",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Brambles grow from the haft.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 74,
+        "stamina": 74
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.5,
+      "stat_template": "str_physical",
+      "item_id": "mb_thornmaw_s_risen_war_tusk"
+    },
+    {
+      "name": "Bramble-Grown Legguards",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "The thorns grow back every night.",
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "agi_physical",
+      "item_id": "mb_bramble_grown_legguards"
+    },
+    {
+      "name": "Twice-Fallen Chieftain's Crown",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It was his. It is again.",
+      "primary_stats": {
+        "stamina": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "healing_power": 27.2
+      },
+      "armor_type": "plate",
+      "armor_value": 637,
+      "stat_template": "spi_healer",
+      "item_id": "mb_twice_fallen_chieftain_s_crown"
+    }
+  ],
+  "The Chain-Father": [
+    {
+      "name": "Chain-Father's Flail",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Three chains, and no handle left.",
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 11.7
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.8,
+      "stat_template": "str_physical",
+      "item_id": "mb_chain_father_s_flail"
+    },
+    {
+      "name": "Links of the Chain-Father",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Every link is a different iron.",
+      "primary_stats": {
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 13.0,
+        "dodge_rating": 8.8
+      },
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "mb_links_of_the_chain_father"
+    },
+    {
+      "name": "Orchard-Iron Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Cold, and they stay cold.",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 21.6
+      },
+      "armor_type": "mail",
+      "armor_value": 309,
+      "stat_template": "agi_physical",
+      "item_id": "mb_orchard_iron_bracers"
+    }
+  ],
+  "Cantor of the Last Hymn": [
+    {
+      "name": "Last Hymn's Dirge-Staff",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It hums the note, very faintly.",
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 40
+      },
+      "secondary_stats": {
+        "spell_power": 99.8,
+        "crit_chance_spell": 27
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 3.4,
+      "stat_template": "int_caster",
+      "item_id": "mb_last_hymn_s_dirge_staff"
+    },
+    {
+      "name": "Cantor's Choir-Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Stitched with lines of music.",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 41.6
+      },
+      "armor_type": "cloth",
+      "armor_value": 139,
+      "stat_template": "spi_healer",
+      "item_id": "mb_cantor_s_choir_robe"
+    },
+    {
+      "name": "Hymn-Hushed Gloves",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Your fingers feel very quiet.",
+      "primary_stats": {
+        "intellect": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {
+        "spell_power": 16.2
+      },
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "int_caster",
+      "item_id": "mb_hymn_hushed_gloves"
+    }
+  ],
+  "The Kennel-Master": [
+    {
+      "name": "Kennel-Master's Goad",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Barbed, and well used.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "agility": 66,
+        "stamina": 66
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.0,
+      "stat_template": "agi_physical",
+      "item_id": "mb_kennel_master_s_goad"
+    },
+    {
+      "name": "Leash-Cut Gauntlets",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There's a cut leash still knotted to one.",
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "mb_leash_cut_gauntlets"
+    },
+    {
+      "name": "Keeper's Hide Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Too many hides, sewn too close.",
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 236,
+      "stat_template": "spi_healer",
+      "item_id": "mb_keeper_s_hide_mantle"
+    }
+  ],
+  "The Stitch-Twins": [
+    {
+      "name": "Twin-Stitched Cleavers",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Sewn at the pommel, once.",
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "mb_twin_stitched_cleavers"
+    },
+    {
+      "name": "Back-to-Back Breastplate",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There's a second one on the back.",
+      "primary_stats": {
+        "stamina": 43
+      },
+      "secondary_stats": {
+        "defense_rating": 18.7,
+        "dodge_rating": 12.8
+      },
+      "armor_type": "plate",
+      "armor_value": 670,
+      "stat_template": "str_physical",
+      "item_id": "mb_back_to_back_breastplate"
+    },
+    {
+      "name": "Seamwire Cord",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It's still threaded with iron wire.",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 27.0,
+        "crit_chance_spell": 7.2
+      },
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "int_caster",
+      "item_id": "mb_seamwire_cord"
+    }
+  ],
+  "The Midwife, Risen": [
+    {
+      "name": "Delivering Hook, Risen",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Shaped to draw up.",
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "hit_rating": 18,
+        "crit_chance_physical": 18
+      },
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "mb_delivering_hook_risen"
+    },
+    {
+      "name": "Pit-Born Swaddling Wraps",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Far too soft for what they held.",
+      "primary_stats": {
+        "intellect": 31,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "spell_power": 39.1
+      },
+      "armor_type": "cloth",
+      "armor_value": 156,
+      "stat_template": "int_caster",
+      "item_id": "mb_pit_born_swaddling_wraps"
+    },
+    {
+      "name": "Midwife's Iron Apron",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Hooked at the hem, and heavy.",
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 313,
+      "stat_template": "agi_physical",
+      "item_id": "mb_midwife_s_iron_apron"
+    }
+  ],
+  "Gaunt Seam-Mother": [
+    {
+      "name": "Seam-Mother's Fang",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Still sharp at the seam.",
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 32
+      },
+      "secondary_stats": {
+        "hit_rating": 11.2,
+        "crit_chance_physical": 11.2
+      },
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "mb_seam_mother_s_fang"
+    },
+    {
+      "name": "Gaunt-Hide Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Stitched up the middle, like her.",
+      "primary_stats": {
+        "agility": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "mb_gaunt_hide_leggings"
+    },
+    {
+      "name": "Pack-Mother's Hood",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It hears what you can't.",
+      "primary_stats": {
+        "stamina": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 26.4
+      },
+      "armor_type": "mail",
+      "armor_value": 378,
+      "stat_template": "spi_healer",
+      "item_id": "mb_pack_mother_s_hood"
+    }
+  ],
+  "The Penitent Chief": [
+    {
+      "name": "Penitent Chief's Spear",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Its feathers are still bright.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 66
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "mb_penitent_chief_s_spear"
+    },
+    {
+      "name": "Chief's Painted Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "The paint won't come off.",
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "spi_healer",
+      "item_id": "mb_chief_s_painted_bracers"
+    },
+    {
+      "name": "Bloodhoof War-Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "It was made for a great chief.",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 378,
+      "stat_template": "str_physical",
+      "item_id": "mb_bloodhoof_war_mantle"
+    }
+  ],
+  "The Hearth-Taker, Risen": [
+    {
+      "name": "Hearth-Taker's Risen Poker",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Hooked, and never cold.",
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 74,
+        "stamina": 74
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.1,
+      "stat_template": "str_physical",
+      "item_id": "mb_hearth_taker_s_risen_poker"
+    },
+    {
+      "name": "Ember-Chest Vestments",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Warm over the heart, always.",
+      "primary_stats": {
+        "intellect": 31,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "spell_power": 39.1
+      },
+      "armor_type": "cloth",
+      "armor_value": 156,
+      "stat_template": "int_caster",
+      "item_id": "mb_ember_chest_vestments"
+    },
+    {
+      "name": "False Chief's Headdress, Risen",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Feathers, ash and horn.",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 36.3
+      },
+      "armor_type": "leather",
+      "armor_value": 265,
+      "stat_template": "spi_healer",
+      "item_id": "mb_false_chief_s_headdress_risen"
+    }
+  ],
+  "The Ridge Mother": [
+    {
+      "name": "Ridge Mother's Talon-Wand",
+      "slot": "ranged",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Tipped with a black talon.",
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "spell_power": 14.4
+      },
+      "weapon_damage_min": 122,
+      "weapon_damage_max": 166,
+      "attack_speed": 1.8,
+      "stat_template": "int_caster",
+      "item_id": "mb_ridge_mother_s_talon_wand"
+    },
+    {
+      "name": "Aerie-Feather Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Every feather a different bird.",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "attack_power": 26.4
+      },
+      "armor_type": "mail",
+      "armor_value": 378,
+      "stat_template": "agi_physical",
+      "item_id": "mb_aerie_feather_mantle"
+    },
+    {
+      "name": "Skull-Strung Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Small skulls, very light, very many.",
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "spi_healer",
+      "item_id": "mb_skull_strung_girdle"
+    }
+  ],
+  "The Thing Under Bael'dun, Risen": [
+    {
+      "name": "Geologist's Risen Rock-Hammer",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Still flecked with ore.",
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 58,
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "mb_geologist_s_risen_rock_hammer"
+    },
+    {
+      "name": "Ore-Veined Breastplate",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "The veins in it still glow, faintly.",
+      "primary_stats": {
+        "stamina": 39
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 21
+      },
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_physical",
+      "item_id": "mb_ore_veined_breastplate"
+    },
+    {
+      "name": "Cracked-Lamp Coif",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "There's a dead lamp at the brow.",
+      "primary_stats": {
+        "stamina": 28,
+        "intellect": 28
+      },
+      "secondary_stats": {
+        "healing_power": 27.2
+      },
+      "armor_type": "mail",
+      "armor_value": 424,
+      "stat_template": "spi_healer",
+      "item_id": "mb_cracked_lamp_coif"
+    }
+  ],
+  "The Hornbreaker, Risen": [
+    {
+      "name": "Counterweight Maul",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "An iron weight on a lift's chain.",
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 58,
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "mb_counterweight_maul"
+    },
+    {
+      "name": "Horn-Plated Pauldrons",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "Broken war-horns, grown into iron.",
+      "primary_stats": {
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "defense_rating": 26,
+        "dodge_rating": 18
+      },
+      "armor_type": "plate",
+      "armor_value": 637,
+      "stat_template": "str_physical",
+      "item_id": "mb_horn_plated_pauldrons"
+    },
+    {
+      "name": "Grenna's Vengeance",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "flavor_text": "An orc's axe, carried by somebody else.",
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 33,
+        "agility": 33
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "mb_grenna_s_vengeance"
+    }
+  ]
 }
