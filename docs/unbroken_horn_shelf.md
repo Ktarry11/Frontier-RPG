@@ -22,6 +22,10 @@ standing and visible; "crafting reward should be hard earned and slow".
 * **Art**: the consumables are Kyle's guild sheet (`tools/slice_crafters_guild_icons.py`); the ribs reuse Kauth's ember
   glazed ribs; the scrolls reuse the greater enchant scrolls.
 
-**Reaching it**: Horn quest rep stops a quarter into Honored (12000), so today a player reaches the Honored shelf and
-patterns; Revered and Exalted show locked and wait on the raid. Open question for Kyle: whether the Crafters' Guild
-should be a road past that too (a Horn tabard would do it), or whether the Horn stays raid-only past Honored.
+**Reaching it**: Horn quest rep stops a quarter into Honored (12000). Past that there are two roads:
+* **the raid** (when it opens), the fast one;
+* **the Horn's tabard** (Friendly, 1 gold), the crafter's slow one (Kyle, 7 Dec 2026: "that tabard idea works, but
+  reduced rate etc. so its not faster than raids"). Worn while handing in Crafters' Guild contracts it sends the Horn a
+  third of the usual tabard rate: 25 rep a Commendation, about 1,900 a week at the guild's cap, so about four months
+  from 12000 to Exalted. It does nothing in a heroic (`guild_only`), so dungeons aren't a road to the Horn. Its icon is
+  a stand-in (Thunder Bluff's tabard dyed eclipse violet) until Kyle's art lands.
