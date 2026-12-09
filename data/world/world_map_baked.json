@@ -2816,8 +2816,8 @@
      "w": 200,
      "h": 170,
      "levels": [
-      1,
-      1
+      35,
+      41
      ],
      "thumb": "badlands_north.png",
      "ways": [
@@ -2860,8 +2860,8 @@
      "w": 200,
      "h": 170,
      "levels": [
-      1,
-      1
+      41,
+      47
      ],
      "thumb": "badlands_south.png",
      "ways": [
@@ -2880,11 +2880,87 @@
      ],
      "next": [
       {
+       "to": "The Gorge Rim",
+       "x": 2,
+       "y": 150,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Badlands North",
        "x": 2,
        "y": 60,
        "continent": "eastern_kingdoms",
        "via": "Kargath"
+      }
+     ]
+    },
+    "The Gorge Rim": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      44,
+      48
+     ],
+     "thumb": "the_gorge_rim.png",
+     "ways": [
+      {
+       "to": "Thorium Point",
+       "x": 60,
+       "y": 168,
+       "kind": "town"
+      },
+      {
+       "to": "The Slave Tunnels",
+       "x": 172,
+       "y": 18,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Badlands South",
+       "x": 198,
+       "y": 124,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The Cauldron",
+       "x": 60,
+       "y": 168,
+       "continent": "eastern_kingdoms",
+       "via": "Thorium Point"
+      }
+     ]
+    },
+    "The Cauldron": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      48,
+      52
+     ],
+     "thumb": "the_cauldron.png",
+     "ways": [
+      {
+       "to": "Thorium Point",
+       "x": 100,
+       "y": 2,
+       "kind": "town"
+      },
+      {
+       "to": "The Seam Below",
+       "x": 184,
+       "y": 120,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Gorge Rim",
+       "x": 100,
+       "y": 2,
+       "continent": "eastern_kingdoms",
+       "via": "Thorium Point"
       }
      ]
     },
@@ -4186,6 +4262,18 @@
    "y": 30,
    "continent": "eastern_kingdoms"
   },
+  "Thorium Point": {
+   "zone": "The Cauldron",
+   "x": 100,
+   "y": 2,
+   "continent": "eastern_kingdoms"
+  },
+  "The Seam Below": {
+   "zone": "The Cauldron",
+   "x": 184,
+   "y": 120,
+   "continent": "eastern_kingdoms"
+  },
   "The Golem Vault": {
    "zone": "The Celestial Expanse",
    "x": 90,
@@ -4281,6 +4369,12 @@
    "x": 98,
    "y": 58,
    "continent": "caelora"
+  },
+  "The Slave Tunnels": {
+   "zone": "The Gorge Rim",
+   "x": 172,
+   "y": 18,
+   "continent": "eastern_kingdoms"
   },
   "Camp Mojache": {
    "zone": "The High Wilderness",
