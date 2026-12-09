@@ -24687,6 +24687,38 @@
       "source": "quest:wc_gt_writ"
     },
     {
+      "id": "title_wc_gorzas_guide",
+      "name": "Title: the Inspector",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You the Inspector. Earned inspecting every inn in the world for Gorza's Guide.",
+      "effect": {
+        "title": "{name} the Inspector"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_gorzas_guide",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_gr_reviews"
+    },
+    {
+      "id": "title_wc_the_eighths_bells",
+      "name": "Title: Bellbringer of the Eighth",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Bellbringer of the Eighth. Earned bringing the Eighth Ring's bells home.",
+      "effect": {
+        "title": "{name}, Bellbringer of the Eighth"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_eighths_bells",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_eb_rung"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

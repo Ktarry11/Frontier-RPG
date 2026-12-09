@@ -31120,6 +31120,29 @@
       "ability_kit": "ashcrown_raven",
       "quest_only": true,
       "world_chain": "the_goat"
+    },
+    "Drownbell Wrecker": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        56,
+        57
+      ],
+      "is_boss": false,
+      "ability_kit": "drownbell_deckhand",
+      "quest_only": true,
+      "world_chain": "the_eighths_bells"
+    },
+    "Captain Hesper Vane": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "captain_orlee_vantch",
+      "quest_only": true,
+      "world_chain": "the_eighths_bells",
+      "boss_multiplier": 2.0
     }
   }
 }
