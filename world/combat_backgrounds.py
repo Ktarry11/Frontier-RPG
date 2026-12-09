@@ -311,6 +311,7 @@ ZONE_BACKGROUND = {
     "Kargath": "mountain",
     "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Badlands South": "mountain",
+    "Thorium Point": "st_blowdown",
     "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set                 # hoodoos, the Scar and the keepers' field
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
     "Dustbelch Grotto": "dark_dungeon",             # the ogres' warren under the mounds

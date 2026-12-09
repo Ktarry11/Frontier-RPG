@@ -5230,6 +5230,258 @@
       "block_value": 0,
       "price": 3800000,
       "faction": "unbroken_horn"
+    },
+    "tp_seamwatch_pendant": {
+      "name": "Seamwatch Pendant",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "attack_power": 35
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "A thorium disc on a chain, hammered thin enough to warm in your hand. The lookouts wear them so the Seam never catches them cold.",
+      "identity": "strength",
+      "icon_id": "gear_inv_jewelry_necklace_08",
+      "price": 400000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_bath_house_robe": {
+      "name": "Bath House Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 20,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "healing_power": 54
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Icelandic wool, Dark Iron thread, and a hood for when the steam gets in your eyes.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "price": 640000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_driller_s_gloves": {
+      "name": "Driller's Thermal Gloves",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 35,
+        "crit_chance_spell": 14
+      },
+      "armor_value": 96,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Gunnar's own pattern. He's held a drill bit fresh out of the ground in them, and still has all his fingers.",
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_gauntlets_23",
+      "price": 520000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_lava_walker_boots": {
+      "name": "Lava-Walker Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Lava hound hide, soled with pumice. They'll take you across cooling rock that would melt anything else.",
+      "identity": "agility",
+      "icon_id": "gear_inv_boots_08",
+      "price": 520000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_seam_survey_coif": {
+      "name": "Seam-Survey Coif",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "armor_value": 378,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "Dr. Bjarnadottir's field helm, with a slot over the brow for her measuring glass.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_helmet_61",
+      "price": 580000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_forge_clan_breastplate": {
+      "name": "Forge-Clan Breastplate",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 39,
+        "strength": 15
+      },
+      "secondary_stats": {
+        "defense_rating": 31
+      },
+      "armor_value": 670,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Forged on the terrace from the first thorium the clan dug after they walked out.",
+      "identity": "tank",
+      "icon_id": "gear_inv_chest_plate12",
+      "price": 640000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_quench_tempered_bracers": {
+      "name": "Quench-Tempered Vambraces",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 15,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "attack_power": 38
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Quenched in the hot spring, which the forgemaster swears is better than any oil.",
+      "identity": "strength",
+      "icon_id": "gear_inv_bracer_01",
+      "price": 520000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_krafla_drillstaff": {
+      "name": "Krafla Drill-Staff",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 43,
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 188
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "A drill rod from the well that started it all, bound in thorium and still warm at the tip.",
+      "identity": "healer",
+      "icon_id": "gear_epic_staff_1",
+      "weapon_damage_min": 114,
+      "weapon_damage_max": 155,
+      "attack_speed": 3.0,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_seam_venting_rifle": {
+      "name": "Seam-Venting Rifle",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "Built by the Brotherhood's engineers to crack pressure pockets from a safe distance. It works on most things.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_gun_1",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 2.4,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "thorium_brotherhood"
+    },
+    "tp_coalbeards_hammer": {
+      "name": "Coalbeard's Hammer of Walking Out",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 20
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "The Thane's own forge hammer, the one she carried up out of the Cauldron. She'll lend the pattern to a friend.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_mace_1h_3",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "thorium_brotherhood"
     }
   }
 }

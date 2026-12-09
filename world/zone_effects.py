@@ -284,7 +284,7 @@ for _p, _maps, _towns in (
     (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ()),
     (STORM, ("Tempest Shallows",), ()),
     (EMBERS, ("The Ashen Reach",), ("Cinderwharf",)),
-    (GORGE_RIM, ("The Gorge Rim",), ()),
+    (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
 ):
     for _n in _maps:
         ZONES[_n] = _p

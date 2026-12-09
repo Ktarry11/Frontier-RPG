@@ -20033,6 +20033,112 @@
       ],
       "source": "vendor",
       "faction": "unbroken_horn"
+    },
+    "rep_tp_thorium_seam_plate": {
+      "name": "Thorium Seam-Plate",
+      "inputs": {
+        "bar_elementium": 12,
+        "flux_strong": 2,
+        "whetstone": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "elementium",
+        "identity": "tank",
+        "flavor": "The Brotherhood's best: thorium folded with the Gorge's black iron. Durn Blackanvil teaches it to nobody but friends of the Thane.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Thorium Seam-Plate",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 56,
+            "strength": 22
+          },
+          "secondary_stats": {
+            "defense_rating": 45
+          },
+          "armor_value": 974,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "The Brotherhood's best: thorium folded with the Gorge's black iron. Durn Blackanvil teaches it to nobody but friends of the Thane.",
+          "identity": "tank",
+          "icon_id": "gear_epic_chest_plate_1"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "thorium_brotherhood",
+      "_rare_ingredients_todo": true
+    },
+    "rep_tp_dark_iron_bracers": {
+      "name": "Dark Iron Forge-Bracers",
+      "inputs": {
+        "bar_elementium": 12,
+        "flux_strong": 2,
+        "whetstone": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "elementium",
+        "identity": "strength",
+        "flavor": "The first pattern every Brotherhood apprentice learns, and the last one they forget.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Dark Iron Forge-Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 464,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "The first pattern every Brotherhood apprentice learns, and the last one they forget.",
+          "identity": "strength",
+          "icon_id": "gear_inv_bracer_07"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "thorium_brotherhood",
+      "_rare_ingredients_todo": true
     }
   }
 }

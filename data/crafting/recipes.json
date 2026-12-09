@@ -41750,6 +41750,116 @@
           ],
           "source": "vendor",
           "faction": "unbroken_horn"
+        },
+        "rep_tp_pressure_bolt_launcher": {
+          "name": "Pressure-Bolt Launcher",
+          "inputs": {
+            "bar_elementium": 10,
+            "bar_arcanite": 4,
+            "part_gear_assembly": 4
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "elementium",
+            "identity": "hunter",
+            "flavor": "Gunnar's design, built to drive anchor bolts into hot rock. The Brotherhood found other uses.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Pressure-Bolt Launcher",
+              "slot": "ranged",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 16,
+                "intellect": 13
+              },
+              "secondary_stats": {
+                "attack_power": 48
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "Gunnar's design, built to drive anchor bolts into hot rock. The Brotherhood found other uses.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_weapon_crossbow_10",
+              "weapon_damage_min": 177,
+              "weapon_damage_max": 239,
+              "attack_speed": 2.8,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "thorium_brotherhood",
+          "_rare_ingredients_todo": true
+        },
+        "rep_tp_vent_gauge_goggles": {
+          "name": "Vent-Gauge Goggles",
+          "inputs": {
+            "bar_elementium": 10,
+            "bar_arcanite": 4,
+            "part_gear_assembly": 4
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "elementium",
+            "identity": "agility",
+            "flavor": "Dr. Hallsdottir's crew wear them to read the pressure in a vent before they go near it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Vent-Gauge Goggles",
+              "slot": "head",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 19,
+                "stamina": 10
+              },
+              "secondary_stats": {
+                "attack_power": 48
+              },
+              "armor_value": 236,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "Dr. Hallsdottir's crew wear them to read the pressure in a vent before they go near it.",
+              "identity": "agility",
+              "icon_id": "gear_inv_helmet_25"
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "thorium_brotherhood",
+          "_rare_ingredients_todo": true
         }
       }
     },
