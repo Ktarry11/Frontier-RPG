@@ -24831,6 +24831,38 @@
       "source": "quest:wc_dg_ale"
     },
     {
+      "id": "title_wc_the_last_crossing",
+      "name": "Title: Who Paid the Ferryman",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Paid the Ferryman. Earned paying the last fare on the Fenris ferry.",
+      "effect": {
+        "title": "{name}, Who Paid the Ferryman"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_last_crossing",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_fy_late"
+    },
+    {
+      "id": "title_wc_relief_of_the_watch",
+      "name": "Title: Who Relieved the Watch",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Relieved the Watch. Earned relieving Arathor's coast watch after three thousand years.",
+      "effect": {
+        "title": "{name}, Who Relieved the Watch"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_relief_of_the_watch",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_rw_relief"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",
