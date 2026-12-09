@@ -1,0 +1,422 @@
+{
+  "_notes": "Boss loot for the Wetlands' two caves (31-37). ONE item per kill from the boss's four; item_level = boss level + 2. Hand-authored in tools/build_wetlands_content.py.",
+  "The Mother of Ooze": [
+    {
+      "name": "Ooze-Mother's Ichor Staff",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 34
+      },
+      "weapon_damage_min": 35,
+      "weapon_damage_max": 48,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "wetc_ooze_mothers_ichor_staff"
+    },
+    {
+      "name": "Corroded Plate Gauntlets",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 7,
+        "stamina": 9
+      },
+      "secondary_stats": {
+        "defense_rating": 5
+      },
+      "armor_type": "plate",
+      "armor_value": 190,
+      "stat_template": "str_physical",
+      "item_id": "wetc_corroded_plate_gauntlets"
+    },
+    {
+      "name": "Wellspring Slicker",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 114,
+      "stat_template": "agi_physical",
+      "item_id": "wetc_wellspring_slicker"
+    },
+    {
+      "name": "Gelatin-Set Band",
+      "slot": "ring",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 7,
+        "stamina": 7
+      },
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "stat_template": "int_caster",
+      "item_id": "wetc_gelatin_set_band"
+    }
+  ],
+  "Foreman Grisk": [
+    {
+      "name": "Grisk's Blasting Pick",
+      "slot": "main_hand",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "weapon_type": "axe_1h",
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 64,
+      "weapon_damage_max": 87,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "wetc_grisks_blasting_pick"
+    },
+    {
+      "name": "Dig Foreman's Helm",
+      "slot": "head",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 233,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wetc_dig_foremans_helm"
+    },
+    {
+      "name": "Grisk's Powder-Burned Gloves",
+      "slot": "hands",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 12
+      },
+      "armor_type": "mail",
+      "armor_value": 127,
+      "stat_template": "agi_physical",
+      "item_id": "wetc_grisks_powder_burned_gloves"
+    },
+    {
+      "name": "Lamp-Oil Robe",
+      "slot": "chest",
+      "item_level": 35,
+      "rarity": "rare",
+      "required_level": 32,
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 21,
+        "crit_chance_spell": 6
+      },
+      "armor_type": "cloth",
+      "armor_value": 57,
+      "stat_template": "int_caster",
+      "item_id": "wetc_lamp_oil_robe"
+    }
+  ],
+  "The Slime-Glutted Lurker": [
+    {
+      "name": "Lurker-Hide Boots",
+      "slot": "feet",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "agility": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 77,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wetc_lurker_hide_boots"
+    },
+    {
+      "name": "Slime-Slick Leggings",
+      "slot": "legs",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "stamina": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "wetc_slime_slick_leggings"
+    },
+    {
+      "name": "Glutted Maw Shield",
+      "slot": "off_hand",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 15
+      },
+      "armor_value": 346,
+      "block_value": 40,
+      "stat_template": "str_physical",
+      "item_id": "wetc_glutted_maw_shield"
+    },
+    {
+      "name": "Pit-Diver's Cloak",
+      "slot": "back",
+      "item_level": 34,
+      "rarity": "rare",
+      "required_level": 31,
+      "primary_stats": {
+        "strength": 8,
+        "agility": 8
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "wetc_pit_divers_cloak"
+    }
+  ],
+  "Kaelthrasa the Unchained": [
+    {
+      "name": "Kaelthrasa's Broken Chain",
+      "slot": "main_hand",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 23,
+        "stamina": 30
+      },
+      "secondary_stats": {
+        "defense_rating": 17
+      },
+      "weapon_damage_min": 96,
+      "weapon_damage_max": 130,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "wetc_kaelthrasas_broken_chain"
+    },
+    {
+      "name": "Brood Mother's Scale Vest",
+      "slot": "chest",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "agility": 15,
+        "spirit": 15
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 204,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wetc_brood_mothers_scale_vest"
+    },
+    {
+      "name": "Flame-on-Water Mantle",
+      "slot": "shoulder",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 11,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "spell_power": 12
+      },
+      "armor_type": "cloth",
+      "armor_value": 54,
+      "stat_template": "int_caster",
+      "item_id": "wetc_flame_on_water_mantle"
+    },
+    {
+      "name": "Unbound Heart Pendant",
+      "slot": "neck",
+      "item_level": 39,
+      "rarity": "rare",
+      "required_level": 36,
+      "primary_stats": {
+        "intellect": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "wetc_unbound_heart_pendant"
+    }
+  ],
+  "Pen-Master Grukhar": [
+    {
+      "name": "Pen-Master's Cleaver",
+      "slot": "main_hand",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 69,
+      "weapon_damage_max": 94,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "wetc_pen_masters_cleaver"
+    },
+    {
+      "name": "Handler's Chain Girdle",
+      "slot": "waist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 207,
+      "stat_template": "str_physical",
+      "item_id": "wetc_handlers_chain_girdle"
+    },
+    {
+      "name": "Grukhar's Whipcord Gloves",
+      "slot": "hands",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 86,
+      "stat_template": "agi_physical",
+      "item_id": "wetc_grukhars_whipcord_gloves"
+    },
+    {
+      "name": "Brand-Keeper's Wand",
+      "slot": "ranged",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 6
+      },
+      "secondary_stats": {
+        "spell_power": 14,
+        "crit_chance_spell": 4
+      },
+      "weapon_damage_min": 59,
+      "weapon_damage_max": 80,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "wetc_brand_keepers_wand"
+    }
+  ],
+  "Chainscale": [
+    {
+      "name": "Chainscale Bracers",
+      "slot": "wrist",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "strength": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 207,
+      "stat_template": "str_int_hybrid",
+      "item_id": "wetc_chainscale_bracers"
+    },
+    {
+      "name": "Drake-Fire Cowl",
+      "slot": "head",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 52,
+      "stat_template": "spi_healer",
+      "item_id": "wetc_drake_fire_cowl"
+    },
+    {
+      "name": "Last Cell's Leggings",
+      "slot": "legs",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 18
+      },
+      "armor_type": "leather",
+      "armor_value": 124,
+      "stat_template": "agi_physical",
+      "item_id": "wetc_last_cells_leggings"
+    },
+    {
+      "name": "Snapped-Link Ring",
+      "slot": "ring",
+      "item_level": 38,
+      "rarity": "rare",
+      "required_level": 35,
+      "primary_stats": {
+        "agility": 9,
+        "spirit": 9
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "wetc_snapped_link_ring"
+    }
+  ]
+}
