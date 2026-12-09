@@ -2,7 +2,10 @@
 """
 The underwater zone's depth, as layers of sea floor below you (claude/underwater_zone_brief.md, "The look").
 
-    PYTHONPATH=. python3 tools/make_sea_backdrop.py [--preview OUT_DIR]
+    PYTHONPATH=. python3 tools/make_sea_backdrop.py [--preview OUT_DIR] [--placeholders]
+
+Writes the haze layers and the caustics. The far/mid/near layers are Kyle's art now (tools/slice_sea_backdrops.py);
+this only writes those where none exist, or over them with --placeholders.
 
 Kyle, 9 Dec 2026: "lets look how gilded canopy is done, i want that style of depth". The Gilded Canopy sells its drop
 with layers of its own trees far below (tools/make_canopy_backdrop.py), each scrolled at its own parallax by
@@ -188,10 +191,13 @@ def caustics():
 
 def main(preview_dir=None):
     made = {}
+    placeholders = "--placeholders" in sys.argv
     for tier in TIERS:
         for layer in LAYERS:
             im = make_layer(tier, layer)
-            im.save(OUT / f"sea_{tier}_{layer}.png")
+            # Kyle's real layers (tools/slice_sea_backdrops.py) are never overwritten unless asked
+            if placeholders or not (OUT / f"sea_{tier}_{layer}.png").exists():
+                im.save(OUT / f"sea_{tier}_{layer}.png")
             made[(tier, layer)] = im
         h = make_haze(tier)
         h.save(OUT / f"sea_{tier}_haze.png")
