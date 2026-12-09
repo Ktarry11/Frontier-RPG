@@ -503,6 +503,17 @@ for _fid, _fmt in EXALTED_TITLES.items():
         {"title": _fmt}, "col_title_rare")
     ITEMS[-1].update(found_only=True, source=f"exalted:{_fid}")
 
+# ---------------------------------------------------------------- world chain titles
+# The long chains that cross the endgame zones (Kyle, 9 Dec 2026: "massive quests that unlock rare items, special
+# things") each end in a title, learned when the last step is handed in. tools/build_world_chains.py writes them into
+# data/quests/world_chains.json; FOUND ONLY, like every earned title.
+for _t in json.loads((ROOT / "data/quests/world_chains.json").read_text(encoding="utf-8")).get("titles", []):
+    _shown = _t["format"].replace("{name}", "").lstrip(", ").strip()
+    add(_t["id"], f"Title: {_shown}", "title", 750, "epic",
+        f"Shown with your name: {_t['format'].replace('{name}', 'You')}. {_t['blurb']}", {"title": _t["format"]},
+        "col_title_rare")
+    ITEMS[-1].update(found_only=True, source=f"quest:{_t['quest']}")
+
 # ---------------------------------------------------------------- wild mounts (sheets H9 and H10, 19 Nov 2026)
 # Kyle, 18 Nov 2026: "Hit me with as much as you can!" Twelve mounts for the wild: each drops, rarely, from one
 # open-world rare that fits it (world/collection.rare_drop, RARE_MOUNT_CHANCE a kill). FOUND ONLY: no trader lists

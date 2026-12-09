@@ -275,8 +275,8 @@
       "accept_text": "Sit down, please. I need to say this to somebody who isn't a ledger, and you'll do very well.",
       "turn_in_text": "Ovid Thane, the caravan master at Tarren Mill, pays the porters at the top of the road. He'll have spoken to forty-one more than any of us ever did. I've written to him, and I'd like you to carry it. Forgive me, I'm not used to asking for people.",
       "next_quest_id": "wc_porter_letter",
-      "reward_exp": 2560,
-      "reward_gold": 10200,
+      "reward_exp": 2500,
+      "reward_gold": 10050,
       "world_chain": "porter_forty_one"
     },
     {
@@ -299,8 +299,8 @@
       "accept_text": "Up the Descent, out at the Naze, down the road to the Mill. Hand it to Ovid himself, please, not the gate. I've asked him a question I should have asked a year ago.",
       "turn_in_text": "Forty-one, the letter calls him? You mean Davie, Davie Rennie, from Glasgow, a postman before all this, and the only porter who ever asked after my wife. Is that really what they call him down there? Sit down, I've a few things to say about that.",
       "next_quest_id": "wc_porter_davie",
-      "reward_exp": 2560,
-      "reward_gold": 10200,
+      "reward_exp": 2500,
+      "reward_gold": 10050,
       "world_chain": "porter_forty_one",
       "grant_items": {
         "on_accept": [
@@ -405,18 +405,18 @@
           "rarity": "rare",
           "armor_type": "mail",
           "weapon_type": null,
-          "stat_template": "agi_physical",
+          "stat_template": "agi_int_hybrid",
           "primary_stats": {
-            "agility": 5
+            "agility": 6,
+            "intellect": 5
           },
           "secondary_stats": {
-            "attack_power": 16,
-            "hit_rating": 5
+            "attack_power": 18
           },
           "armor_value": 141,
           "required_level": 37,
           "sell_price": 4920,
-          "identity": "hunter_precise",
+          "identity": "hunter",
           "icon_id": "gear_inv_boots_04"
         },
         {
@@ -428,16 +428,16 @@
           "weapon_type": null,
           "stat_template": "str_physical",
           "primary_stats": {
-            "stamina": 15
+            "stamina": 15,
+            "strength": 6
           },
           "secondary_stats": {
-            "defense_rating": 10,
-            "dodge_rating": 7
+            "defense_rating": 12
           },
           "armor_value": 259,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "tank_any",
+          "identity": "tank",
           "icon_id": "gear_inv_shoulder_03"
         },
         {
@@ -449,8 +449,8 @@
           "weapon_type": null,
           "stat_template": "spi_healer",
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 5
+            "spirit": 6,
+            "intellect": 5
           },
           "secondary_stats": {
             "healing_power": 26
@@ -458,7 +458,7 @@
           "armor_value": 54,
           "required_level": 37,
           "sell_price": 6055,
-          "identity": "high_healer",
+          "identity": "healer",
           "icon_id": "gear_inv_helmet_53"
         }
       ]
@@ -647,16 +647,16 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "stamina": 4
+            "agility": 5
           },
           "secondary_stats": {
-            "attack_power": 15,
-            "hit_rating": 5
+            "attack_power": 13,
+            "crit_chance_physical": 5
           },
           "armor_value": 75,
           "required_level": 21,
           "sell_price": 2497,
-          "identity": "physical",
+          "identity": "rogue_crit",
           "icon_id": "gear_inv_pants_03"
         },
         {
@@ -825,8 +825,8 @@
       "accept_text": "Forty-four names, and every one of them has been said through as dead at Freewind for three years. Take it to Longtread. He'll know what to do with the rest.",
       "turn_in_text": "Forty-four from Brann, and with Hamuul's list beside them, another eleven. Fifty-five people that the Rememberer has been mourning. I'll keep a copy with the seat. Elder Mahala at Moonglade has raised one totem for those who were carried out, and this belongs beside it. When you're ready to go up the mountain, I'll have sent word ahead.",
       "next_quest_id": null,
-      "reward_exp": 5220,
-      "reward_gold": 20700,
+      "reward_exp": 5340,
+      "reward_gold": 21150,
       "world_chain": "crossed_off_page",
       "grant_items": {
         "on_accept": [
@@ -869,11 +869,11 @@
           "weapon_type": null,
           "stat_template": "agi_physical",
           "primary_stats": {
-            "agility": 8,
-            "stamina": 5
+            "agility": 7,
+            "stamina": 7
           },
           "secondary_stats": {
-            "attack_power": 24
+            "attack_power": 23
           },
           "armor_value": 113,
           "required_level": 48,
@@ -890,16 +890,16 @@
           "weapon_type": null,
           "stat_template": "int_caster",
           "primary_stats": {
-            "intellect": 9
+            "intellect": 8
           },
           "secondary_stats": {
-            "nature_spell_power": 30,
-            "haste": 9
+            "spell_power": 23,
+            "crit_chance_spell": 5
           },
           "armor_value": 181,
           "required_level": 48,
           "sell_price": 6377,
-          "identity": "storm",
+          "identity": "mail_caster",
           "icon_id": "gear_inv_bracer_11"
         }
       ]
@@ -927,8 +927,8 @@
       "accept_text": "Sit by the totem with me. I haven't slept, and I don't want to yet. Ask me anything.",
       "turn_in_text": "The book's bound, with the red lines kept in, because they matter. Carry it to Freewind for me. It's his roll before it's anybody's, and he should be the first to hold all of it.",
       "next_quest_id": "wc_one_freewind",
-      "reward_exp": 4200,
-      "reward_gold": 16500,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
       "world_chain": "one_roll",
       "requires_quests": [
         "wc_roll_longtread",
@@ -955,8 +955,8 @@
       "accept_text": "Go gently with him. He'll want to read every red line before he says a word to you.",
       "turn_in_text": "I said fifty-five living people through as dead, every season, for three years, and every one of them was somewhere, eating and sleeping and missing someone. Give me a little while. I'd like to read their names as living before I do anything else.",
       "next_quest_id": "wc_one_season",
-      "reward_exp": 4200,
-      "reward_gold": 16500,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
       "world_chain": "one_roll",
       "grant_items": {
         "on_accept": [
@@ -1058,6 +1058,1128 @@
           "sell_price": 18704,
           "identity": "hunter",
           "icon_id": "gear_inv_chest_leather_06"
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_count_counter",
+      "title": "A Counter From Slavutych",
+      "giver_npc_id": "item:wc_hnatiuk_dosimeter",
+      "turn_in_npc_id": "dw_halyna",
+      "zone": "eastern_plaguelands_east",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "The ghoul had it on a cord round what was left of its neck, the way a man wears something he's afraid of losing. It's a dosimeter, an old one in green-painted steel, and the needle is stuck at the bottom of the dial. Somebody has scratched two words into the back in Cyrillic, and under them the same words again in careful Latin letters: Hnatiuk, Slavutych. Ariden's Watch in Deadwind Pass is the only place you know where people carry these on purpose. Chief Liquidator Halyna Bondar came from Slavutych, and she'll know what this is.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_hnatiuk_dosimeter",
+          "count": 1,
+          "label": "Take the dosimeter to Halyna Bondar at Ariden's Watch"
+        }
+      ],
+      "accept_text": "The leather is warm from the ghoul's chest and it smells of the Plaguelands. Whoever wore this wore it every day for years, until the case took the shape of his hand. Halyna Bondar keeps the board of names by the pyre at Ariden's Watch.",
+      "turn_in_text": "Where did you get this? No, tell me after, give me a minute first. It's a DP-5, the same as my father's, and that's Uncle Petro's name on the back, scratched with the same nail he used to clean his pipe. He sat at our kitchen table every Sunday of my life.",
+      "next_quest_id": "wc_count_petro",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_long_count",
+      "requires_quests": [
+        "dw_the_board_of_names",
+        "ple_the_ossifier"
+      ]
+    },
+    {
+      "quest_id": "wc_count_petro",
+      "title": "Uncle Petro",
+      "giver_npc_id": "dw_halyna",
+      "turn_in_npc_id": "dw_halyna",
+      "zone": "aridens_watch",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "The dosimeter you took off a ghoul in Darrowshire belonged to Petro Hnatiuk, who worked the same shifts as Halyna Bondar's father at Chernobyl in 1986 and lived two doors down from them in Slavutych. Halyna hasn't sat down since you handed it over. She keeps opening the case to look at the needle, as if it might tell her something. She'd like to talk about him, and she'd like to work out whether the ghoul that wore it was him. Sit with her and listen.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "who_petro",
+            "the_counter",
+            "where_he_went"
+          ],
+          "label": "Hear Halyna Bondar out about Petro Hnatiuk"
+        }
+      ],
+      "accept_text": "Sit, please, there's tea in the pot and it's even hot. I need to say his name out loud to somebody who'll listen, and the crew all knew my father, so they'll only look at me. Ask me anything you like.",
+      "turn_in_text": "I can't leave the Watch, not with the pyre and the wheel and the readings to take. Luiz has offered to write to the Dawn for me, because my hands won't hold a pen steady this morning. Go and see him before he changes his mind about my handwriting.",
+      "next_quest_id": "wc_count_letter",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_long_count"
+    },
+    {
+      "quest_id": "wc_count_letter",
+      "title": "A Letter to the Dawn",
+      "giver_npc_id": "dw_luiz",
+      "turn_in_npc_id": "lhc_tf_highelf_scribe",
+      "zone": "aridens_watch",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "Luiz Ferreira has written out a letter for Halyna Bondar, describing Petro Hnatiuk as she remembers him: a tall old man with a white moustache, a bad left knee and a dosimeter he'd never take off. It's addressed to the keeper of the great book at Light's Hope Chapel, where the Argent Dawn writes down every soul it buries or takes in. Halyna signed it herself. Luiz knows the road east, and he knows what the Plaguelands do to old men, and he isn't hopeful. He'd like you to carry it all the same.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_count_halyna_letter",
+          "count": 1,
+          "label": "Take Halyna's letter to Scribe Elandria Sunfall at Light's Hope Chapel"
+        }
+      ],
+      "accept_text": "In Goiania, after the powder, my family spent a year writing to hospitals to find out who'd been taken where. Most of the answers were bad, and every one of them was better than not knowing. Take it to the scribe at Light's Hope, and wait while she reads the book.",
+      "turn_in_text": "A man from Earth with a counter round his neck and a bad knee. I don't need the book for that one, because I remember him, though I'll find his line all the same. He gave the nurses a dreadful time.",
+      "next_quest_id": "wc_count_book",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_long_count",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_count_halyna_letter",
+            "name": "Halyna's Letter to the Dawn",
+            "description": "Two pages in Luiz Ferreira's neat hand describing Petro Hnatiuk from his white moustache to his bad left knee. Halyna Bondar signed the bottom so hard that the pen went through the paper.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_count_book",
+      "title": "The Fourth Volume",
+      "giver_npc_id": "lhc_tf_highelf_scribe",
+      "turn_in_npc_id": "lhc_tf_highelf_scribe",
+      "zone": "lights_hope_chapel",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "Scribe Elandria Sunfall keeps the great book at Light's Hope, where every soul the Dawn lays to rest or takes in gets a line. She remembers Petro Hnatiuk without looking, and she's found his line anyway, in the fourth volume, from the end of last winter. It isn't a burial. He came into the field hospital with plague fever and walked out of it against the nurses' advice. Ask her what the book says and what she remembers.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_entry",
+            "the_hospital",
+            "darrowshire"
+          ],
+          "label": "Ask Scribe Elandria what the book says about Petro"
+        }
+      ],
+      "accept_text": "The fourth volume's on the stand, and I've marked the page with a ribbon. Sit down, the book isn't going anywhere and neither are you.",
+      "turn_in_text": "Go and find Hannah, she'll be glad somebody's asking after him. She was fond of him, I think, though she'd never have said so to his face.",
+      "next_quest_id": "wc_count_numbers",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_long_count"
+    },
+    {
+      "quest_id": "wc_count_numbers",
+      "title": "What He Was Counting",
+      "giver_npc_id": "lhc_tf_earth_nurse",
+      "turn_in_npc_id": "lhc_tf_earth_nurse",
+      "zone": "lights_hope_chapel",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "Hannah Schulz nursed Petro Hnatiuk through the plague fever last winter, and he told her his plan the night before he walked out. He meant to set up in Darrowshire, where the ghouls are thickest, and take a reading off every one of them until the needle moved. She'd like to know whether he's still out there, and she can't go herself, because she's the only nurse on nights. The ghouls round the old town keep its streets full. Thin them out and look for an old man's camp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Darrowshire Ghoul",
+          "count": 10,
+          "zone": "eastern_plaguelands_east",
+          "label": "Kill ghouls in the streets of Darrowshire"
+        },
+        {
+          "type": "explore",
+          "target": "eastern_plaguelands_east",
+          "radius": 8,
+          "count": 1,
+          "label": "Search Darrowshire for Petro's camp",
+          "target_x": 35,
+          "target_y": 123
+        }
+      ],
+      "accept_text": "Twenty years nursing in Hamburg, and I never had a patient argue with me about physics at three in the morning. He made me promise not to tell Sergeant Reyes where he was going, and I kept it, which I've been sorry for ever since. Darrowshire's south of the lake road, past the ruined farms.",
+      "turn_in_text": "Under the old chapel, you say, with a tarp and a little stove? That's him, he told me he wanted a roof the Light had blessed once. But you didn't find him, and the ghouls have been through his things, and I don't like that at all.",
+      "next_quest_id": "wc_count_camp",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_long_count"
+    },
+    {
+      "quest_id": "wc_count_camp",
+      "title": "The Camp Under the Chapel",
+      "giver_npc_id": "lhc_tf_earth_nurse",
+      "turn_in_npc_id": "wc_petro_hnatiuk",
+      "zone": "lights_hope_chapel",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Petro Hnatiuk's camp is in the cellar under Darrowshire's old chapel, and the ghouls have been in and out of it since he left. Hannah Schulz wants it cleared and searched properly, because he'd never have left his notebook behind on purpose. If he's down there, she'd rather know, and she'd rather it was somebody kind who found him. Go back to Darrowshire and clear the chapel cellar. Whatever you find there, follow it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_count_darrowshire",
+          "count": 1,
+          "label": "Clear the camp under Darrowshire's chapel"
+        }
+      ],
+      "accept_text": "If you find out where he went, don't come back here to tell me first. Go straight to him, and send word with the hawks after, and I'll sleep for the first time in a week. What I can't bear is another night of not knowing.",
+      "turn_in_text": "You've got my notebook, so you've been in my cellar, and you've got the face of somebody who expected to find me dead in it. Sit down, I'm not dead, I'm counting. The ghouls came in one night and I went out the back with nothing but my knees, and I've been sitting by these pyres for a month with no counter, which is like a priest without a book.",
+      "next_quest_id": "wc_count_smoke",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_count"
+    },
+    {
+      "quest_id": "wc_count_smoke",
+      "title": "Counting the Smoke",
+      "giver_npc_id": "wc_petro_hnatiuk",
+      "turn_in_npc_id": "wc_petro_hnatiuk",
+      "zone": "bulwark",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Petro Hnatiuk is alive, seventy-four, and sitting on a crate by the Forsaken's pyre in the Bulwark with a pencil and no counter. He worked the roof at Chernobyl in 1986 beside Halyna Bondar's father, and he's spent three years walking into places where the dead are, because nobody ever told him to stop. He's read his own notebook back to front twice since you gave it to him. He wants to know about Halyna, and he's got something to say about the numbers. Sit with him by the fire.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "halyna",
+            "the_readings",
+            "why_not_go"
+          ],
+          "label": "Sit with Petro Hnatiuk by the pyre"
+        }
+      ],
+      "accept_text": "Sit on that crate, it's the dry one. The Forsaken don't mind me here, and I think they like that somebody watches the smoke with them.",
+      "turn_in_text": "Then that's settled, and I'm glad it was you who came and not a letter. Give me a minute to write in the front of the book. My hand's not what it was, and Halya always complained about it.",
+      "next_quest_id": "wc_count_home",
+      "reward_exp": 5800,
+      "reward_gold": 24000,
+      "world_chain": "the_long_count"
+    },
+    {
+      "quest_id": "wc_count_home",
+      "title": "Gone West",
+      "giver_npc_id": "wc_petro_hnatiuk",
+      "turn_in_npc_id": "dw_halyna",
+      "zone": "bulwark",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Petro Hnatiuk has given you his notebook, every reading from Light's Hope to Darrowshire to the pyres at the Bulwark, and inside the front cover he's written a letter to Halyna Bondar in Ukrainian. The numbers say the plague isn't the Seep's cousin, and nobody from Ariden's Watch need ever walk north to check. He isn't coming with it. He's walking west to look for his wife, one town at a time, and he means to write. Carry his book home to Halyna in Deadwind Pass.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_count_notebook",
+          "count": 1,
+          "label": "Take Petro's notebook to Halyna Bondar at Ariden's Watch"
+        }
+      ],
+      "accept_text": "Tell her I'm sorry I wasn't at the table that last Sunday, when the world came apart. And tell her the knee's fine. It isn't, but tell her anyway.",
+      "turn_in_text": "He's alive, and he's walking to the sea with no counter and a bad knee, of course he is. Read me the last page, please, I can't see it properly just now. I'm going to put his book on the board by the pyre, open, so everybody who comes into this camp knows they don't have to walk north. Thank you for bringing a living name home for once.",
+      "next_quest_id": null,
+      "reward_exp": 8700,
+      "reward_gold": 36000,
+      "world_chain": "the_long_count",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_count_notebook",
+            "name": "Petro's Notebook",
+            "description": "A cheap notebook in oilcloth, every page ruled into columns of date, place and reading, and every reading a zero. Inside the front cover is a letter in Ukrainian, written small to fit.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Hnatiuk's Roof Coat",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 40,
+            "agility": 27
+          },
+          "secondary_stats": {
+            "dodge_rating": 20
+          },
+          "armor_value": 321,
+          "required_level": 60,
+          "sell_price": 37126,
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_03",
+          "flavor_text": "A liquidator's canvas coat lined with sheet lead, worn thin at the shoulder where the strap of a counter rubbed for thirty years."
+        },
+        {
+          "name": "Ninety-Second Gauntlets",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13
+          },
+          "secondary_stats": {
+            "attack_power": 37,
+            "crit_chance_physical": 13
+          },
+          "armor_value": 534,
+          "required_level": 60,
+          "sell_price": 24132,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_gauntlets_26",
+          "flavor_text": "Work gloves cased in thorium plate, made at Ariden's Watch for the stopped gallery, where nobody stays longer than a minute and a half."
+        },
+        {
+          "name": "The Needle at Zero",
+          "slot": "ranged",
+          "item_level": 64,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 35,
+            "crit_chance_spell": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 29701,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_wand_01",
+          "weapon_damage_min": 142,
+          "weapon_damage_max": 192,
+          "attack_speed": 1.7,
+          "block_value": 0,
+          "flavor_text": "A rod of seep-glass bound in a dosimeter's steel housing. The needle in its window never moves, and the liquidators say that's the point."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_ash_totem",
+      "title": "A Totem in Timbermaw Style",
+      "giver_npc_id": "item:wc_ashpaw_totem",
+      "turn_in_npc_id": "th_carver",
+      "zone": "winterspring_west",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "The Winterfall you took it from had it tied to a staff, the way their mystics carry a fetish, but it isn't a Winterfall fetish. It's a Timbermaw totem in pale birch, with a bear's face at the top and a paw mark burned into the base, and the black sap smeared into its cuts can't hide how carefully it was made. The paw mark isn't the Hold's sign, it's a family's. Carver Bennik Ashpaw carves most of the totems Timbermaw Hold gives away. He'll know whose paw this is.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_ashpaw_totem",
+          "count": 1,
+          "label": "Take the totem to Carver Bennik Ashpaw in Timbermaw Hold"
+        }
+      ],
+      "accept_text": "The sap's still tacky, and it stains your fingers grey. Wrap it in something before it goes in your pack. Bennik works in the Carvers' Quarter of Timbermaw Hold, in Azshara.",
+      "turn_in_text": "That's my paw on the base, that's my mark, I burned it in with a nail when I was young enough to think a carver needed a sign. I carved this for my brother Dellik, the winter he went north to the Winterfall. Where did you get it? Tell me slowly.",
+      "next_quest_id": "wc_ash_dellik",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_last_face",
+      "requires_quests": [
+        "az_open_the_deep_gate",
+        "fw_the_unbound"
+      ]
+    },
+    {
+      "quest_id": "wc_ash_dellik",
+      "title": "Dellik Ashpaw",
+      "giver_npc_id": "th_carver",
+      "turn_in_npc_id": "th_carver",
+      "zone": "timbermaw_hold",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Carver Bennik Ashpaw made the totem you took off the Winterfall for his younger brother, Dellik, the winter Dellik went north to trade with them. That was before the rot came up, and before the world changed and the tunnel's north mouth fell in and cut the Hold off from Winterspring. Bennik hasn't heard a word of him since. He's put his chisel down for the first time anyone in the Carvers' Quarter can remember. Hear him out.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "dellik",
+            "the_north",
+            "the_sap"
+          ],
+          "label": "Hear Carver Bennik out about his brother"
+        }
+      ],
+      "accept_text": "Sit on the bench and mind the shavings. I've had a chisel in my hand since I was a cub, and I find I can't pick it up this morning. Ask me what you like about him.",
+      "turn_in_text": "If anything in the world can tell me whether my brother's still my brother, it's moonwell water. The night elves in Moonglade say it shows a thing as it truly is. I'd go myself, but the Elders want the yard totem finished, and my hands aren't any use to anybody today.",
+      "next_quest_id": "wc_ash_moonwell",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_last_face"
+    },
+    {
+      "quest_id": "wc_ash_moonwell",
+      "title": "Moonwell Water",
+      "giver_npc_id": "th_carver",
+      "turn_in_npc_id": "mg_moonwell_keeper",
+      "zone": "timbermaw_hold",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Carver Bennik Ashpaw wants his brother's totem washed in Moonglade's great moonwell. The night elves say the water shows a thing as it truly is, and a carving keeps something of the hands that held it last. If Dellik went over to the rot, the water will say so, and if he didn't, it'll say that too. Bennik has wrapped the totem in clean wool and tied it with the Ashpaw cord. Take it to Moonwell Keeper Aedris Silverbrook in Moonglade.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_ashpaw_totem_wrapped",
+          "count": 1,
+          "label": "Take Dellik's totem to Moonwell Keeper Aedris in Moonglade"
+        }
+      ],
+      "accept_text": "Hold it upright, the way you'd carry a sleeping cub. I've tied it with the family cord, so the Keeper will know it's sent with leave. Whatever the water says, I want to hear it from you and not from a letter.",
+      "turn_in_text": "A Timbermaw carving with Winterfall sap in the cuts and a family cord round it. Set it on the stone by the water, gently, and don't touch it again until I say. Furbolgs don't often ask the well anything, and when they do it's because they're afraid of the answer.",
+      "next_quest_id": "wc_ash_answer",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_last_face",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_ashpaw_totem_wrapped",
+            "name": "Dellik's Totem, Wrapped",
+            "description": "Bennik's birch totem for his brother, black sap still in the cuts, wrapped in clean wool and tied with a braided cord in the Ashpaw family's colours.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_ash_answer",
+      "title": "What the Water Showed",
+      "giver_npc_id": "mg_moonwell_keeper",
+      "turn_in_npc_id": "mg_moonwell_keeper",
+      "zone": "moonglade",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Moonwell Keeper Aedris Silverbrook laid Dellik Ashpaw's totem in the shallows of the great moonwell and kept watch over it all night. By morning the black sap had lifted out of the cuts and floated off like oil, and the birch underneath was clean. The well showed her something more, and she's written it down in the book where she keeps the nights the water runs over. She'd like to tell you what she saw before you carry anything back to Timbermaw Hold. Ask her about the night.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_washing",
+            "the_hands",
+            "winterfall_village"
+          ],
+          "label": "Ask Moonwell Keeper Aedris what the water showed"
+        }
+      ],
+      "accept_text": "Come and stand by the water with me. It's settled now, and it'll stay quiet for an hour or two before it starts climbing again.",
+      "turn_in_text": "Then you'll go to Winterfall Village. I'll leave the totem in the well while you're gone, and send it south to the Hold with the next druid who goes that way. Go carefully, because the Winterfall are frightened, and frightened people bite.",
+      "next_quest_id": "wc_ash_village",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_last_face"
+    },
+    {
+      "quest_id": "wc_ash_village",
+      "title": "Winterfall Village",
+      "giver_npc_id": "mg_moonwell_keeper",
+      "turn_in_npc_id": "th_carver",
+      "zone": "moonglade",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Moonwell Keeper Aedris Silverbrook felt snow, a fence and a lot of frightened voices in the water, and the Winterfall village on the creek in eastern Winterspring is the only place that fits. The Winterfall have been taking captives since the black sap came up through the roots. If Dellik Ashpaw is still alive, he's behind their fence. Go to Winterfall Village and get through it. Whatever you find there, Bennik should hear it from you, at the Hold.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_ash_village",
+          "count": 1,
+          "label": "Break into the pen behind Winterfall Village"
+        }
+      ],
+      "accept_text": "I won't tell you what to hope for, because I don't know what to hope for myself. Bring Bennik the truth, and let him do with it what he can. Furbolgs are better at grief than we are, I think, because they carve it.",
+      "turn_in_text": "Sit down, you're shaking, or I am. Give me the little carving first. Yes, that's my face, he's even got the scar on my lip that he gave me when we were cubs. He was carving me at the end, the fool, to keep from forgetting who he was.",
+      "next_quest_id": "wc_ash_face",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_last_face"
+    },
+    {
+      "quest_id": "wc_ash_face",
+      "title": "The Last Face",
+      "giver_npc_id": "th_totemkeeper",
+      "turn_in_npc_id": "th_totemkeeper",
+      "zone": "timbermaw_hold",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "The totem in the Carvers' Yard has waited a year for its last face while the Elders argued over whose it should be. Totemkeeper Ungar Ashbrow took them Dellik Ashpaw's story last night: the totem in the Winterfall's hands, the clean water in Moonglade and the half-carved face in the pen. They didn't argue for long. Bennik has a chisel in his hand again, and Ungar wants you there when he starts. Go to the yard and hear what was decided.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_elders",
+            "the_face",
+            "bennik"
+          ],
+          "label": "Stand with Totemkeeper Ungar in the Carvers' Yard"
+        }
+      ],
+      "accept_text": "Stand here by me at the edge of the yard. The first cut's the one that matters, and he'll want to know somebody outside the family saw it.",
+      "turn_in_text": "There, the first cut's in, and he didn't stop to look at us. That's the Ashpaw way, I'm told: you carve the grief until it's a face, and then you can look at it. Take these with the family's thanks, and come back in a month to see him finished.",
+      "next_quest_id": null,
+      "reward_exp": 6420,
+      "reward_gold": 25200,
+      "world_chain": "the_last_face",
+      "unique_item_defs": [
+        {
+          "name": "Ashpaw Birch Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 36,
+            "intellect": 36
+          },
+          "secondary_stats": {
+            "healing_power": 91
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 41957,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_staff_26",
+          "weapon_damage_min": 78,
+          "weapon_damage_max": 106,
+          "attack_speed": 3.0,
+          "block_value": 0,
+          "flavor_text": "A long staff of pale Winterspring birch with a bear's face at the head, cut from the same tree as a totem a carver once made for his brother."
+        },
+        {
+          "name": "Dellik's Carving Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14
+          },
+          "secondary_stats": {
+            "attack_power": 38,
+            "hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 31887,
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_shortblade_04",
+          "weapon_damage_min": 142,
+          "weapon_damage_max": 193,
+          "attack_speed": 1.8,
+          "block_value": 0,
+          "flavor_text": "A short furbolg knife worn thin by three winters of whittling in a pen, its edge kept bright by somebody who wouldn't stop."
+        },
+        {
+          "name": "Mantle of the Two Brothers",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 365,
+          "required_level": 57,
+          "sell_price": 26852,
+          "identity": "hunter",
+          "icon_id": "gear_inv_shoulder_18",
+          "flavor_text": "Timbermaw mail shoulders with two bear faces worked into the plates, one old and patient and one young and laughing."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_post_canister",
+      "title": "A Canister From the Sky",
+      "giver_npc_id": "item:wc_sky_canister",
+      "turn_in_npc_id": "cw_claims_clerk",
+      "zone": "tempest_shallows",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "The murloc had it wedged under one arm like the best thing it had ever found, and it may have been right. It's a brass canister sealed with tar and stamped with Aetherian sigils, the kind the sky people drop to read the wind, and there's a letter inside it in English, folded small. The letter is to somebody called Lindiwe, and it's signed by a man called Sipho, from a place called Lastlight. Cinderwharf's claims office keeps a register of every Earthborn who's turned up on Tempest Isle. Adjuster Priya Raman will want to see this.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_sky_canister",
+          "count": 1,
+          "label": "Take the canister to Adjuster Priya Raman in Cinderwharf"
+        }
+      ],
+      "accept_text": "The tar's cracked at one end, and the letter's damp at the corners. Whoever wrote it pressed hard and wrote small, to fit as much as he could on one page. Priya Raman works out of the Underwriter's office in Cinderwharf.",
+      "turn_in_text": "Oh, not another one. No, I'm glad you brought it, it's only that I've got six of these in my drawer already, every one from the same man to the same girl. I thought they were somebody's cargo manifests until I opened one.",
+      "next_quest_id": "wc_post_drawer",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "wrong_days",
+      "requires_quests": [
+        "tmp_the_mountains_heart",
+        "afq_the_unmoored"
+      ]
+    },
+    {
+      "quest_id": "wc_post_drawer",
+      "title": "Six Letters in a Drawer",
+      "giver_npc_id": "cw_claims_clerk",
+      "turn_in_npc_id": "cw_claims_clerk",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Adjuster Priya Raman has been keeping letters in her desk drawer for most of a year. They come ashore in brass canisters with Aetherian stamps, the murlocs of the Tempest Shallows hoard them, and the salvage men bring them to her because the claims office pays for anything that looks like paperwork. Every one is from a man called Sipho Ndlovu, written from a place called Lastlight, to his daughter Lindiwe. Priya has read them all, and she can't stop. Ask her about them.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_letters",
+            "the_register",
+            "the_canisters"
+          ],
+          "label": "Ask Adjuster Priya Raman about the letters in her drawer"
+        }
+      ],
+      "accept_text": "Pull that chair over, the other one's got a short leg. I've never told anybody about the drawer, because it felt like reading somebody's diary, and it still does.",
+      "turn_in_text": "If the murlocs have been hoarding them, the rest are in the wreckers' nests along the shore. I want every one of them before the sea gets them. Then I want to do something I should have done months ago.",
+      "next_quest_id": "wc_post_hoard",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "wrong_days"
+    },
+    {
+      "quest_id": "wc_post_hoard",
+      "title": "The Murlocs' Treasure",
+      "giver_npc_id": "cw_claims_clerk",
+      "turn_in_npc_id": "cw_claims_clerk",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Sipho Ndlovu's letters come down from the sky in brass canisters and drift ashore on the Tempest Shallows, and the Wreckpicker murlocs hoard them in their nests like treasure. Adjuster Priya Raman has six. She wants the rest, every one, before the sea or the murlocs ruin them. The biggest nest is out on the shallows, where the old wrecks lie in the surf. Clear the nest and bring back whatever letters are in it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_post_hoard",
+          "count": 1,
+          "label": "Clear the wreckpickers' nest on the Tempest Shallows"
+        }
+      ],
+      "accept_text": "Don't open them on the beach, they're soft enough as it is. Keep them dry under your arm, and if any of them are past reading, bring them anyway.",
+      "turn_in_text": "Fourteen more, and two of them dated by his own count of the days. That's twenty letters, nearly a year of them. Help me sort them by date, and then I'll tell you what I want to do.",
+      "next_quest_id": "wc_post_up",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "wrong_days"
+    },
+    {
+      "quest_id": "wc_post_up",
+      "title": "Letters Going Up",
+      "giver_npc_id": "cw_claims_clerk",
+      "turn_in_npc_id": "af_tilt_surveyor",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Adjuster Priya Raman has sorted twenty of Sipho Ndlovu's letters into order and written one of her own to go with them. She wants him to know where his letters have been landing, that somebody has kept them safe, and that Lindiwe isn't on Tempest Isle. She can't send any of it up herself. The skiff crews say an Earthborn surveyor on the Anchorfields measures everything up there that moves, and Priya thinks he's the man to work out where a falling letter comes down. Take the packet to Bartosz Wierzbicki at Keelstone.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_post_packet",
+          "count": 1,
+          "label": "Take Priya's packet to Bartosz Wierzbicki at Keelstone"
+        }
+      ],
+      "accept_text": "The skiff men say he's measured the tilt of his island every morning for two years, a Polish surveyor, very serious. A man like that can tell you where a falling thing will land. Ask him to work out which days Sipho should drop his letters if he wants them found.",
+      "turn_in_text": "Letters dropped off the Firmament, landing on Tempest Isle, and an insurer kept them in a drawer? This is the best problem anybody's brought me since I came up here. Leave them with me, because I need to know which way the high winds turned on twenty different days.",
+      "next_quest_id": "wc_post_wind",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "wrong_days",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_post_packet",
+            "name": "Priya's Packet",
+            "description": "Twenty damp letters from Sipho Ndlovu to his daughter, sorted by date and tied in oilskin, with a note from Adjuster Priya Raman folded on top in a neat insurer's hand.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_post_wind",
+      "title": "Reading the High Winds",
+      "giver_npc_id": "af_tilt_surveyor",
+      "turn_in_npc_id": "af_tilt_surveyor",
+      "zone": "anchorfields",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Bartosz Wierzbicki thinks he can work out where a canister dropped off the Fading Firmament comes down, if he knows how the high winds turned on the days Sipho Ndlovu dropped his letters. The Chain-Wind elementals that coil round the anchors are made of those winds, and when they break they leave a twist of the current behind that Bartosz can read like a weather vane. He also needs a reading from the Dropfield, where the Aetherians test what falls. Break the elementals and stand at the Dropfield. Then take what you've learned back to him at Keelstone.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Chain-Wind Elemental",
+          "count": 6,
+          "zone": "anchorfields",
+          "label": "Break Chain-Wind elementals by the anchor chains"
+        },
+        {
+          "type": "explore",
+          "target": "anchorfields",
+          "radius": 8,
+          "count": 1,
+          "label": "Stand at the Dropfield for Bartosz's reading",
+          "target_x": 51,
+          "target_y": 213
+        }
+      ],
+      "accept_text": "Six of the wind elementals should do it, the big ones by the anchor chains. Then go and stand in the Dropfield while I time you from here with a mirror. Yes, a mirror, because surveyors are very old-fashioned people.",
+      "turn_in_text": "There it is, the drift table. When the wind's from the north, a canister off the Firmament comes down in the sea off Tempest Isle, and that's every one of his letters. On the days it backs west, it would carry on past the isle to the mainland coasts, where there are far more Earthborn to find them. He's been dropping them on the wrong days.",
+      "next_quest_id": "wc_post_table",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "wrong_days"
+    },
+    {
+      "quest_id": "wc_post_table",
+      "title": "The Drift Table",
+      "giver_npc_id": "af_tilt_surveyor",
+      "turn_in_npc_id": "ff_salvager",
+      "zone": "anchorfields",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Bartosz Wierzbicki has worked out a drift table for Sipho Ndlovu's letters: which way the wind has to blow off the Fading Firmament for a canister to come down on the mainland coasts instead of in the sea off Tempest Isle. He's written it out on one card and tied it to Priya Raman's packet. None of it brings Lindiwe any closer, and Bartosz knows it. But it means the next letter has a far better chance of reaching somebody who knows her. Take it all to Sipho at Lastlight, in the Fading Firmament.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_post_table_item",
+          "count": 1,
+          "label": "Take the drift table and the letters to Sipho Ndlovu at Lastlight"
+        }
+      ],
+      "accept_text": "Tell him the table's good for about a season, because the winds change in winter. And tell him from me that I measure my island every morning because I can't measure anything that matters. Writing to her is the same thing, and he'll understand.",
+      "turn_in_text": "Those are my letters, look at them, twenty of them in one place, kept dry by somebody I've never met. Sit down, please, before I fall over. I've been dropping these off the edge for a year and talking to nobody.",
+      "next_quest_id": "wc_post_answer",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "wrong_days",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_post_table_item",
+            "name": "The Drift Table",
+            "description": "A surveyor's card ruled into neat columns of wind, day and landfall, tied on top of an oilskin packet of twenty letters and a note from Cinderwharf.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_post_answer",
+      "title": "Wrong Days",
+      "giver_npc_id": "ff_salvager",
+      "turn_in_npc_id": "ff_salvager",
+      "zone": "fading_firmament",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Sipho Ndlovu ran a scrapyard in Durban for twenty years before he woke up in the sky, and he's spent a year sealing letters to his daughter in Aetherian wind canisters and dropping them off the edge of the Fading Firmament. You've brought twenty of them back to him, with a note from the woman who kept them and a table that says he's been dropping them on the wrong days. Lindiwe still isn't found. He's holding his own letters in his lap and reading them as if somebody else wrote them. Sit with him at Lastlight.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "lindiwe",
+            "the_letters_back",
+            "the_table"
+          ],
+          "label": "Sit with Sipho Ndlovu while he reads his letters"
+        }
+      ],
+      "accept_text": "Sit, sit, push the engine casing off that crate, it won't mind. I need to read these with somebody next to me, because I've never read my own letters before.",
+      "turn_in_text": "I'll write the next one tonight and wait for the wind. Take one of these, I made them out of the best of what fell this year, and the Aetherians say they're better than anything in their shops. You've earned better, but this is what a scrap man has.",
+      "next_quest_id": null,
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "world_chain": "wrong_days",
+      "unique_item_defs": [
+        {
+          "name": "Scrapper's Gauntlets of Lastlight",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 27,
+            "strength": 11
+          },
+          "secondary_stats": {
+            "defense_rating": 22
+          },
+          "armor_value": 475,
+          "required_level": 58,
+          "sell_price": 22575,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_06",
+          "flavor_text": "Plate gauntlets hammered out of a fallen sky-engine's casing by a man from Durban who says there's no such thing as scrap."
+        },
+        {
+          "name": "Windreader's Mantle",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 55
+          },
+          "armor_value": 121,
+          "required_level": 58,
+          "sell_price": 27785,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_24",
+          "flavor_text": "A cloth mantle sewn from the silk of a burst wind canister, still faintly stamped with Aetherian sigils along the hem."
+        },
+        {
+          "name": "Canister-Brass Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 20839,
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_28",
+          "flavor_text": "A ring cut from the brass of a sky canister that carried a letter to the ground and back again."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_coal_head",
+      "title": "A Hammer-Head With a Maker's Mark",
+      "giver_npc_id": "item:wc_coal_hammerhead",
+      "turn_in_npc_id": "tp_forgemaster",
+      "zone": "cauldron",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "The Dark Iron overseer carried it on his belt like a trophy, and from the look of the face he'd used it on the slaves at the Slag Works. It's the head of a forging hammer in dark thorium, broken off its haft, and stamped into the cheek is a maker's mark: an anvil with a single coal on it. Every smith at Thorium Point stamps their work. The Brotherhood's forgemaster, Durn Blackanvil, will know whose mark this is. He works the big forge on the Forge Terrace.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_coal_hammerhead",
+          "count": 1,
+          "label": "Take the hammer-head to Forgemaster Durn Blackanvil at Thorium Point"
+        }
+      ],
+      "accept_text": "It's heavier than it looks, and it's still warm on one side, though it can't have been near a fire for days. Thorium Point is at the top of the Thorium Descent.",
+      "turn_in_text": "Put it on the anvil. No, gently, put it down like it's sleeping. That's my father's mark, Torvin Blackanvil's coal, and this is the head of the Coalfather, and I watched them break it in front of him.",
+      "next_quest_id": "wc_coal_torvin",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather",
+      "requires_quests": [
+        "sgq_the_firelords_camp",
+        "bsq_warlord_krull"
+      ]
+    },
+    {
+      "quest_id": "wc_coal_torvin",
+      "title": "The Coalfather",
+      "giver_npc_id": "tp_forgemaster",
+      "turn_in_npc_id": "tp_forgemaster",
+      "zone": "thorium_point",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Forgemaster Durn Blackanvil's father, Torvin, made the Coalfather, the hammer every Blackanvil smith used under the Firelord's priests. When the Brotherhood walked out of the Dark Iron forges, the overseers caught Torvin at the gate and broke the hammer in front of him before they let him go. He died the next winter at Thorium Point without lifting another. Durn hasn't talked about it in years. He wants to now.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "torvin",
+            "the_breaking",
+            "the_pieces"
+          ],
+          "label": "Hear Forgemaster Durn out about the Coalfather"
+        }
+      ],
+      "accept_text": "Sit on the quench barrel, it's cold today. I've a story I haven't told since the funeral, and I'd like it told to somebody who brought me a piece of him.",
+      "turn_in_text": "I'll put the head in the forge's coals tonight, where he'd want it, and keep it warm. If you can find the haft, I'll find the rest. Flame Crest is east across the Steppes, and Ganbold keeps the herders' yard there.",
+      "next_quest_id": "wc_coal_haft",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather"
+    },
+    {
+      "quest_id": "wc_coal_haft",
+      "title": "Tribute at Dreadmaul Rock",
+      "giver_npc_id": "fc_herd_master",
+      "turn_in_npc_id": "tp_forgemaster",
+      "zone": "flame_crest",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Herd-Master Ganbold has watched Dreadmaul Rock from the Flame Crest walls since the Banners came to the Steppes, and he knows what the ogres keep up there. Their chief sits on a pile of Dark Iron tribute, and the pole holding up his tent is a long thorium haft wrapped in iron bands, with an anvil and a coal stamped into its foot. The ogres have taken three of Ganbold's remounts this month. He'd like them thinned, and he'd like the Dark Iron's gift taken back off them. Go up Dreadmaul Rock and bring the haft to Durn Blackanvil.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dreadmaul Mauler",
+          "alt_targets": [
+            "Dreadmaul Brute",
+            "Dreadmaul Warhound"
+          ],
+          "count": 10,
+          "zone": "east_steppes",
+          "label": "Thin out the Dreadmaul at Dreadmaul Rock"
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Take the thorium haft from the chief's tent",
+          "target_x": 169,
+          "target_y": 30
+        }
+      ],
+      "accept_text": "A dwarf's tent pole, yes, I've watched it through the glass a hundred times, and the ogres' chief scratches his back on it. In my grandfather's country a man who stole a neighbour's horse had to walk it home in front of everybody. I'd settle for the haft.",
+      "turn_in_text": "That's the haft, with my father's coal on the foot, and an ogre's been using it to hold up his tent. Somebody is going to pay for that. Leave me to be angry for a minute, and then go and see the Thane, because she kept a list of everything they took off us at the gate.",
+      "next_quest_id": "wc_coal_plate",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather"
+    },
+    {
+      "quest_id": "wc_coal_plate",
+      "title": "Sold South",
+      "giver_npc_id": "tp_thane",
+      "turn_in_npc_id": "cw_salvage_broker",
+      "zone": "thorium_point",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Thane Hagra Coalbeard led the Brotherhood out of the Dark Iron forges, and she keeps a tally of everything the overseers took from her people on the way. The Coalfather's rune-plate is on it. Her traders tell her it went south with a goblin dealer who buys Dark Iron work for collectors, and turned up last spring on Tempest Isle in the shop of a broker called Tazz Hookfinger. She's written Tazz a letter under the Brotherhood's seal. Take it to him at Cinderwharf.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_coal_letter",
+          "count": 1,
+          "label": "Take Hagra's letter to Broker Tazz Hookfinger in Cinderwharf"
+        }
+      ],
+      "accept_text": "I've told him the plate was stolen off a free smith at a slaver's gate, and that the Brotherhood remembers the names of the people who buy such things. Goblins listen to that kind of letter. If he wants paying, pay him in work and not in gold, because it'll mean more.",
+      "turn_in_text": "A Brotherhood seal, which is never good news for a man in my trade. Yes, I've got the plate, it's in the back, the prettiest bit of Dark Iron rune-work that's ever come through my door. The Thane writes a very persuasive letter, I'll say that for her.",
+      "next_quest_id": "wc_coal_debt",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_coal_letter",
+            "name": "Hagra's Letter Under Seal",
+            "description": "A letter in thick dwarven script under the Thorium Brotherhood's seal, addressed to a goblin broker in Cinderwharf and folded very sharply, as if it were angry.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_coal_debt",
+      "title": "Paid in Work",
+      "giver_npc_id": "cw_salvage_broker",
+      "turn_in_npc_id": "cw_salvage_broker",
+      "zone": "cinderwharf",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Broker Tazz Hookfinger will give up the Coalfather's rune-plate, mostly because Thane Hagra's letter frightens him. But he paid for it, and he'd like something back, and he'd rather it was work than gold. The Gate-Squatters camped outside Khaz Varun's gate on the Tempest Shallows rob his salvage carts on the trunk road every week. Thin them out so his wagons get through. Then he'll hand over the plate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gate-Squatter Brawler",
+          "alt_targets": [
+            "Gate-Squatter Ashpreacher"
+          ],
+          "count": 10,
+          "zone": "tempest_shallows",
+          "label": "Drive the Gate-Squatters off the trunk road"
+        }
+      ],
+      "accept_text": "I'm not a monster, I'm a businessman, which I grant you looks similar from some angles. Ten of the squatters ought to teach the rest to rob somebody else's carts. Come back and the plate's yours, wrapped.",
+      "turn_in_text": "Two carts came through yesterday without a scratch, and the drivers bought me a drink, which has never happened before. The plate's wrapped in velvet, because I'm not a savage. Take it straight back to the dwarf, and tell the Thane I behaved.",
+      "next_quest_id": "wc_coal_home",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather"
+    },
+    {
+      "quest_id": "wc_coal_home",
+      "title": "The Rune-Plate",
+      "giver_npc_id": "cw_salvage_broker",
+      "turn_in_npc_id": "tp_forgemaster",
+      "zone": "cinderwharf",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Broker Tazz Hookfinger has handed over the Coalfather's rune-plate, wrapped in velvet, with a note that says he behaved. It's a band of dark thorium the length of a hand, cut with Dark Iron runes and stamped with Torvin Blackanvil's anvil and coal, and it binds the hammer's head to its haft. Durn Blackanvil has the head in his coals and the haft by his anvil. With this he'll have all three pieces for the first time since the gate. Take it back to Thorium Point.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_coal_runeplate",
+          "count": 1,
+          "label": "Take the rune-plate to Forgemaster Durn Blackanvil at Thorium Point"
+        }
+      ],
+      "accept_text": "The velvet's yours too, no charge, call it goodwill. The Brotherhood buys a lot of steel, and I'd like them to buy it from somebody who isn't on the Thane's list.",
+      "turn_in_text": "All three on one anvil, for the first time since the gate. Look at the runes, look how he cut them, every line the same depth. I'm going to fire the forge tonight, and I don't want to be alone when I do it.",
+      "next_quest_id": "wc_coal_whole",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_coalfather",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_coal_runeplate",
+            "name": "The Coalfather's Rune-Plate",
+            "description": "A hand-long band of dark thorium cut with Dark Iron runes and stamped with an anvil and a single coal, wrapped in a goblin's best velvet.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_coal_whole",
+      "title": "The Coalfather Made Whole",
+      "giver_npc_id": "tp_forgemaster",
+      "turn_in_npc_id": "tp_forgemaster",
+      "zone": "thorium_point",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Forgemaster Durn Blackanvil worked through the night with the Coalfather's head, haft and rune-plate on his anvil, and by dawn the hammer his father made was whole again. Half of Thorium Point came to watch. Durn hasn't put it down since, and he hasn't used it yet either. He's been back at the forge since breakfast, working the thorium he cut away from the cracks into something new. Ask him about the night.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_reforging",
+            "the_leftover",
+            "using_it"
+          ],
+          "label": "Ask Forgemaster Durn about the night at the forge"
+        }
+      ],
+      "accept_text": "Come up to the anvil and mind the slack tub. I haven't slept and I'm not sorry, and I'd like to tell you about it while it's still warm.",
+      "turn_in_text": "There, it's done, and it's the best work I've ever put out of this forge, because his hammer did half of it. Choose, and carry it well. When anybody asks who made it, tell them it was the Coalfather.",
+      "next_quest_id": null,
+      "reward_exp": 6420,
+      "reward_gold": 25200,
+      "world_chain": "the_coalfather",
+      "unique_item_defs": [
+        {
+          "name": "The Coalfather's Second Son",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 38,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 41957,
+          "identity": "strength",
+          "icon_id": "gear_inv_hammer_17",
+          "weapon_damage_min": 192,
+          "weapon_damage_max": 260,
+          "attack_speed": 3.8,
+          "block_value": 0,
+          "flavor_text": "A thorium maul drawn from the metal cut away when Torvin Blackanvil's hammer was made whole, and struck by that hammer from first blow to last."
+        },
+        {
+          "name": "Blackanvil Fold-Blade",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "sword_1h",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 44
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 31887,
+          "identity": "agility",
+          "icon_id": "gear_inv_sword_22",
+          "weapon_damage_min": 142,
+          "weapon_damage_max": 193,
+          "attack_speed": 2.8,
+          "block_value": 0,
+          "flavor_text": "A light thorium blade folded forty times on the Forge Terrace, with a single coal stamped where the edge meets the guard."
+        },
+        {
+          "name": "Gate-Stone Sceptre",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 52
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 31887,
+          "identity": "healer",
+          "icon_id": "gear_inv_hammer_23",
+          "weapon_damage_min": 142,
+          "weapon_damage_max": 193,
+          "attack_speed": 2.9,
+          "block_value": 0,
+          "flavor_text": "A thorium sceptre set with a chip of the gate stone where the Coalfather was broken, so the stone has to carry something whole for once."
         }
       ]
     }
@@ -1188,6 +2310,172 @@
         "label": "What will you do with the book?",
         "response": "Keep it, and keep it open, so anybody who walks up the ramp can find their line in it. Every list in the world that's got a tauren name in it should end up in here, Brann's, Longtread's, Hamuul's, whatever comes next. When the High Chieftain comes home, it's the first thing he'll read, Longtread says. I'd like it to be complete by then."
       }
+    },
+    "wc_count_petro": {
+      "who_petro": {
+        "label": "Who was Petro Hnatiuk?",
+        "response": "He was my father's partner on the roof shifts in eighty-six, when they cleared the graphite by hand, ninety seconds at a time. After that they lived two doors apart in Slavutych for thirty years, and he came for tea every Sunday and lost to Mykola at chess on purpose. When my father died, Petro carried the coffin at the front on the left, and he wouldn't let anybody take his place. He was seventy-one the last time I saw him, and he still walked to the river every morning."
+      },
+      "the_counter": {
+        "label": "Why would he still carry a dosimeter?",
+        "response": "Every man who worked the roof kept his counter, because the state never told them what they'd taken in and the counter was the only thing that knew. My father kept his on the shelf, but Petro wore his every day, even to church. He said if it ever moved he wanted to be the first to know. So if a ghoul had it round its neck, either it took it off him or it was him, and I can't stop thinking about which."
+      },
+      "where_he_went": {
+        "label": "Where would he have gone?",
+        "response": "If he came through, he'd have gone where the dead are, because that's what we were trained to do and he never stopped. The Plaguelands are full of the dead, so of course he walked into them with a counter round his neck. The Argent Dawn keeps a book at Light's Hope of every soul they bury or take in, and the Earthborn there all know each other. If his name is written anywhere, it's in that book."
+      }
+    },
+    "wc_count_book": {
+      "the_entry": {
+        "label": "What does his line say?",
+        "response": "Petro Hnatiuk, Earthborn, of a town called Slavutych, brought in from the road with the fever. Underneath it, in Sergeant Reyes's hand, it says he left against advice. There's no line after that, which in this book is good news, because the dead get two lines and the living get one. Whatever the ghoul in Darrowshire was, the book says it wasn't him when he walked out of here."
+      },
+      "the_hospital": {
+        "label": "What was he like in the hospital?",
+        "response": "He argued with everyone, in three languages, none of them Thalassian. He wanted to know why nobody here measured the plague, and he wouldn't believe that it can't be measured the way his poison could. Hannah Schulz nursed him, and she says he held his counter up to every patient on the ward and wrote the numbers in a little notebook. The numbers were all zero, and that made him angrier."
+      },
+      "darrowshire": {
+        "label": "Where did he go when he left?",
+        "response": "Hannah would know better than I would, because she was the one he talked to at night. She told me he'd decided Darrowshire was hot, which was his word for it, and that he'd go there and prove the plague and his poison were cousins. The Dawn doesn't let anybody walk to Darrowshire alone, and he went anyway. Hannah's at the far end of the infirmary, changing dressings."
+      }
+    },
+    "wc_count_smoke": {
+      "halyna": {
+        "label": "Halyna's alive, and she's looking for you.",
+        "response": "Little Halya, running a crew, of course she is, she ordered her father about when she was six. And Mykola with her, I suppose? No, I can see it on your face, so don't tell me yet. When I didn't know if they were alive I'd have walked to the end of the world to find them, and now I find I'm frightened to. It's a stupid thing for an old man to be frightened of."
+      },
+      "the_readings": {
+        "label": "What do the numbers say?",
+        "response": "They say zero on every page, from Light's Hope to Darrowshire to these fires here. The plague isn't our poison, not a cousin and not a neighbour, and a counter can't see it any more than it can see a cold. That matters, because Halya's people will hear about the Plaguelands, and some brave fool will walk north with a counter to check. My book says they don't need to, and I'd like her to have it."
+      },
+      "why_not_go": {
+        "label": "Why not go to Deadwind yourself?",
+        "response": "Because I did one of those already, in eighty-six, and I'm not doing two. Halya's built herself a second Chernobyl in a mountain pass and she's standing in the middle of it, and I'd sit at her table and see her father in every corner. My Oksana is somewhere west of here, I think, if she came through at all, and I'm walking toward the sea one town at a time. Tell Halya I'll write, and that I mean it."
+      }
+    },
+    "wc_ash_dellik": {
+      "dellik": {
+        "label": "Tell me about Dellik.",
+        "response": "He's the younger one, the one who talks, and the Hold was never loud enough for him. He carried word and honey and carvings up and down the tunnel for the Elders, and he liked the Winterfall better than most of us, because they laughed more. He used to say I carved like an old furbolg and he lived like a young one. I told him one of us had to be the old one."
+      },
+      "the_north": {
+        "label": "Why did he go north?",
+        "response": "Trade, he said, and a Winterfall girl called Selu, which he didn't say, but I've got eyes. He went up the tunnel with a pack of my carvings to swap for furs, and he meant to be back by the thaw. The thaw came and the world changed with it, and the north mouth of the tunnel fell in. After that there was no road to Winterspring a furbolg could walk in a season."
+      },
+      "the_sap": {
+        "label": "Could he have taken the sap?",
+        "response": "You've seen what the rot does, you went down the deep gate with the Elder's blessing. If the Winterfall drank black sap, Dellik drank it with them, because he'd never sit apart from a fire he'd been welcomed at. But a mystic was carrying my totem, not wearing it, and that sticks in me. Dellik wouldn't have given it away, not even rotten."
+      }
+    },
+    "wc_ash_answer": {
+      "the_washing": {
+        "label": "What happened to the totem?",
+        "response": "The sap came out of it in the first hour, all of it, which it doesn't do from a thing that's rotten all the way through. The water only lifts what doesn't belong. Whatever this totem has been through, the birch was never part of it. Bennik's carving is as clean as the day he finished it."
+      },
+      "the_hands": {
+        "label": "Did it show you who carried it?",
+        "response": "It showed me two pairs of hands, which is more than I've ever had from a carving. One pair is Bennik's, old and patient. The other is younger and shaking, and it kept carving after the totem was finished, small marks round the base, over and over, the way you'd scratch a name into a wall to keep from forgetting it. Those hands had the sap in them, and they fought it."
+      },
+      "winterfall_village": {
+        "label": "Where is he now?",
+        "response": "The water doesn't give places, it gives feelings, and I felt snow and a fence and a great many voices. The Winterfall keep their village in the east of Winterspring, on the creek, and they've been taking captives since the rot came up. If Dellik's anywhere, he's there, and if he's alive he isn't himself. I'd want somebody to go and see before Bennik does."
+      }
+    },
+    "wc_ash_face": {
+      "the_elders": {
+        "label": "What did the Elders decide?",
+        "response": "That the last face on the yard totem goes to the first of us who went north and the last of us to come home, even if he came home as a story. Dellik wasn't an Elder and never would have been, because he laughed in the wrong places. But he fought the rot with a chisel for three years, alone, in a pen, and not one of the Elders could say they'd have lasted a season. It was the shortest vote I've ever sat through."
+      },
+      "the_face": {
+        "label": "Whose face will Bennik carve?",
+        "response": "Dellik's, from memory, which is the only way Bennik's ever carved anything. Under it, small, he's going to set the half-finished bear his brother was making, the one with Bennik's scar on its lip. So the totem will carry both of them, the old one and the young one, the way Dellik used to say it. I think that's the right way round."
+      },
+      "bennik": {
+        "label": "How is Bennik?",
+        "response": "Carving, which is how he's well and how he's sick, both at once. He hasn't said much since you came back, but he sharpened every chisel in the quarter last night, and that's a good sign in a carver. He asked me to give you something from the Ashpaw stores, because he couldn't bear to do it himself. Don't refuse it, it would hurt him."
+      }
+    },
+    "wc_post_drawer": {
+      "the_letters": {
+        "label": "What do the letters say?",
+        "response": "He tells her what he's eaten and what the weather's doing and what broke that day, because he fixes things, or sorts them, I can't quite tell which. He asks if she finished her thesis, which was something about kelp. In every single letter he tells her to eat properly and to stop worrying about him. He never once says he's worried about her, which is how I know he's terrified."
+      },
+      "the_register": {
+        "label": "Is Lindiwe on your register?",
+        "response": "No, and I've looked a dozen times. My register has two hundred and eleven Earthborn on Tempest Isle, and there's no Lindiwe, no Ndlovu and no Dube, which is the name he writes under hers in brackets, so she must have married. I wrote her name on every callboard between the wharf and the landing in the spring. Not one person has answered."
+      },
+      "the_canisters": {
+        "label": "Where do the canisters come from?",
+        "response": "The Aetherians drop them off their islands to read the winds, and the salvagers up there use the empty ones for whatever they like. This man has been sealing letters in them and dropping them off the edge, hoping. They come down in the sea off this coast and drift in on the tide, and the murlocs think they're treasure. There must be more of them out there than the ones I've got."
+      }
+    },
+    "wc_post_answer": {
+      "lindiwe": {
+        "label": "Tell me about Lindiwe.",
+        "response": "She's twenty-six, and she was doing her doctorate in Cape Town on kelp forests, which I never understood and always bragged about. She married a boy called Themba Dube last year, a good boy, a teacher, and I gave a speech at the wedding that made her cry for the wrong reasons. The last time I spoke to her was the night before, on the phone, and she told me to eat properly. I tell her the same thing in every letter, so she knows it's me."
+      },
+      "the_letters_back": {
+        "label": "How does it feel to have them back?",
+        "response": "Like being handed my own voice in a box. Part of me wants to throw them all off the edge again, and part of me wants to keep them, because somebody in a harbour I've never seen read every one and dried it out. Mrs Raman's note says she kept them in a drawer because it felt like reading a diary. That woman is going to get a letter from me too, a long one."
+      },
+      "the_table": {
+        "label": "Will you use the drift table?",
+        "response": "Every day the wind backs west, yes, and I'll write twice as many on those days. The surveyor is right that it doesn't bring her closer, it only means somebody who might know her could open the next one. That's more than I had this morning. In my yard we used to say there's no such thing as scrap, only parts nobody's found a use for yet."
+      }
+    },
+    "wc_coal_torvin": {
+      "torvin": {
+        "label": "Who was Torvin Blackanvil?",
+        "response": "The best smith the Dark Iron ever had under a whip, and he'd tell you so, loudly, at the wrong moment. He made weapons for the Firelord's priests for sixty years and hated every one, and he made the Coalfather for himself, to make the rest with. When Hagra said we were walking out, he was the first to pick up his tools. He was also the slowest walker in the clan, which is how they caught him."
+      },
+      "the_breaking": {
+        "label": "What happened at the gate?",
+        "response": "The overseers held him down and broke the Coalfather in three across the gate stone, the head and the haft and the rune-plate that bound them, so he'd hear each one go. Then they let him walk, because a broken smith frightens the others more than a dead one. He never picked up a hammer again, and the cold didn't have to work very hard. It only finished what the gate started."
+      },
+      "the_pieces": {
+        "label": "Where did the pieces go?",
+        "response": "The head stayed with the overseers, and you've just pulled it off one of them. The haft went to the ogres at Dreadmaul Rock in the Steppes as tribute, because the Dark Iron paid the Dreadmaul to raid the Banners for them. The rune-plate was the only piece worth real money, so it went to the goblins, and the goblins sell everything somewhere. Herd-Master Ganbold at Flame Crest watches that rock for the Banners, so start with him."
+      }
+    },
+    "wc_coal_whole": {
+      "the_reforging": {
+        "label": "How did the reforging go?",
+        "response": "Slowly and properly, which is the only way my father ever let me do anything. The head had to be drawn out where it cracked, the haft re-banded and the plate set again in the old channels, and every blow had to land where his used to. Hagra held the tongs for me at the end, and she hasn't held tongs since she was a thane-in-waiting. Nobody spoke the whole night, and nobody left."
+      },
+      "the_leftover": {
+        "label": "What are you making now?",
+        "response": "Something from the thorium I cut away from the cracks, and there's more of it than you'd think. My father would never have let good metal go to the slag heap, he'd have had my ears for it. So I'm making something for the one who brought him home, and you can choose what. It's the first thing anybody's made with his hammer since the gate."
+      },
+      "using_it": {
+        "label": "Will you use the Coalfather?",
+        "response": "Every day, from tomorrow. He didn't make it to hang on a wall, he made it to make the rest with, and that's what it's going to do. Every blade and shield the Brotherhood sends out of here will have been struck by it. That's the only answer I've got for what they did to him at the gate."
+      }
     }
-  }
+  },
+  "titles": [
+    {
+      "id": "title_wc_the_long_count",
+      "format": "{name} of the Long Count",
+      "blurb": "Earned carrying Petro Hnatiuk's notebook home to Ariden's Watch.",
+      "quest": "wc_count_home"
+    },
+    {
+      "id": "title_wc_the_last_face",
+      "format": "{name}, Friend of the Ashpaw",
+      "blurb": "Earned bringing Dellik Ashpaw's story home to Timbermaw Hold.",
+      "quest": "wc_ash_face"
+    },
+    {
+      "id": "title_wc_wrong_days",
+      "format": "{name}, Bearer of Letters",
+      "blurb": "Earned carrying Sipho Ndlovu's letters home to Lastlight.",
+      "quest": "wc_post_answer"
+    },
+    {
+      "id": "title_wc_the_coalfather",
+      "format": "{name}, Friend of the Coalfather",
+      "blurb": "Earned bringing the Coalfather home to Thorium Point in three pieces.",
+      "quest": "wc_coal_whole"
+    }
+  ]
 }

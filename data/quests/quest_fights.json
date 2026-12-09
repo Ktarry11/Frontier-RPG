@@ -1,108 +1,6 @@
 {
   "_about": "Scripted quest fights (world/quest_fights.py): fight id -> zone, at, radius, waves, level, intro, between, won, objective, where.",
   "fights": {
-    "wc_kolkar_landing": {
-      "zone": "Northern Barrens",
-      "at": [
-        232,
-        223
-      ],
-      "radius": 3,
-      "level": 15,
-      "scales": false,
-      "waves": [
-        [
-          "Southsea Brigand",
-          "Southsea Brigand"
-        ],
-        [
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ],
-        [
-          "Kolkar Raider",
-          "Southsea Cannoneer",
-          "Southsea Brigand"
-        ]
-      ],
-      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
-      "between": [
-        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
-        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
-      ],
-      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
-      "objective": "wc_kolkar_landing",
-      "where": "the Southsea landing on the Merchant Coast",
-      "chain": "who_paid_the_kolkar"
-    },
-    "wc_porter_hall": {
-      "zone": "Arathi Central",
-      "at": [
-        42,
-        43
-      ],
-      "radius": 3,
-      "level": 36,
-      "scales": false,
-      "waves": [
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ],
-        [
-          "Boulderfist Mauler",
-          "Boulderfist Shaman",
-          "Boulderfist Mauler"
-        ]
-      ],
-      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
-      "between": [
-        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
-        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
-      ],
-      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
-      "objective": "wc_porter_hall",
-      "where": "the crates in the lee of Boulderfist Hall",
-      "chain": "porter_forty_one"
-    },
-    "wc_crown_tithe": {
-      "zone": "The Coffer Ring",
-      "at": [
-        108,
-        161
-      ],
-      "radius": 3,
-      "level": 20,
-      "scales": false,
-      "waves": [
-        [
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ],
-        [
-          "Tithe Yard Legionary",
-          "Yard Gravity Binder"
-        ],
-        [
-          "Tithe Yard Inquisitor",
-          "Tithe Yard Legionary",
-          "Cargo Lifter Construct"
-        ]
-      ],
-      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
-      "between": [
-        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
-        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
-      ],
-      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
-      "objective": "wc_crown_tithe",
-      "where": "the tally-master's desk in the Tithe Yards",
-      "chain": "crown_and_lance"
-    },
     "mq_readings_at_the_lip": {
       "zone": "The Quillboar Ground",
       "at": [
@@ -5670,6 +5568,213 @@
       "objective": "rq_saif_burn_line",
       "where": "the far side of the burn line, where Aigerim's eagle went down",
       "recruit": "saif_hunter"
+    },
+    "wc_kolkar_landing": {
+      "zone": "Northern Barrens",
+      "at": [
+        232,
+        223
+      ],
+      "radius": 3,
+      "level": 15,
+      "scales": false,
+      "waves": [
+        [
+          "Southsea Brigand",
+          "Southsea Brigand"
+        ],
+        [
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ],
+        [
+          "Kolkar Raider",
+          "Southsea Cannoneer",
+          "Southsea Brigand"
+        ]
+      ],
+      "intro": "A longboat grinds onto the sand of the Merchant Coast after dark, and Southsea hands start rolling crates up the beach by lantern light. Musket stocks stick out of the straw in the open ones. They see you a moment after you see them.",
+      "between": [
+        "The brigands fall back behind the crates and a cannoneer drags a swivel gun round to face the dunes. Somebody on the boat is shouting at them to hurry.",
+        "Hooves on the dunes: the Kolkar have come down to collect their guns, right on time, and they don't like what they find on the beach."
+      ],
+      "won": "The beach is quiet again, the longboat drifting off empty on the tide. Among the musket crates is a smaller one, packed in oilcloth, and inside it are Darkspear spirit masks, a dozen of them, wrapped one by one like something precious.",
+      "objective": "wc_kolkar_landing",
+      "where": "the Southsea landing on the Merchant Coast",
+      "chain": "who_paid_the_kolkar"
+    },
+    "wc_porter_hall": {
+      "zone": "Arathi Central",
+      "at": [
+        42,
+        43
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ],
+        [
+          "Boulderfist Mauler",
+          "Boulderfist Shaman",
+          "Boulderfist Mauler"
+        ]
+      ],
+      "intro": "Davie's three crates are where he said they'd be, stacked in the lee of Boulderfist Hall, lids off. A shaman is holding a shard of Underdark crystal up to the light and grinning at it. The ogres round the crates turn as one when you come over the rise.",
+      "between": [
+        "The shaman barks something and the maulers spread out round the crates, as if they've learned exactly what the crystal is worth.",
+        "More of them come out of the hall, dragging clubs. One of them has a Codex shipping tag tied round its wrist like a bracelet."
+      ],
+      "won": "The ogres are down and the crates are still there, two of them full and the third half empty. Each one has the Codex's stencil on the side and a number in chalk underneath, in a postman's tidy hand.",
+      "objective": "wc_porter_hall",
+      "where": "the crates in the lee of Boulderfist Hall",
+      "chain": "porter_forty_one"
+    },
+    "wc_crown_tithe": {
+      "zone": "The Coffer Ring",
+      "at": [
+        108,
+        161
+      ],
+      "radius": 3,
+      "level": 20,
+      "scales": false,
+      "waves": [
+        [
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ],
+        [
+          "Tithe Yard Legionary",
+          "Yard Gravity Binder"
+        ],
+        [
+          "Tithe Yard Inquisitor",
+          "Tithe Yard Legionary",
+          "Cargo Lifter Construct"
+        ]
+      ],
+      "intro": "A cart is being unloaded in the Tithe Yards as you come in, crystal still rough from the cut, and a brass tag swinging from its trace. The tally-master's desk is under an awning at the yard's end, the book open on it. The legionaries on the gate move to stop you.",
+      "between": [
+        "The constructs lumber round the stacked crates and a binder starts to pull at the ground under your feet. Somebody is shouting for the inquisitor.",
+        "The inquisitor comes out of the yard office with a hand already raised. Behind him the tally-master has grabbed the book and is looking for somewhere to hide it."
+      ],
+      "won": "The yard's quiet, the cart half unloaded and the tally-master gone over the back wall without his book. It's on the desk under the awning, open at today's date, and every line on the page carries the crown and the lance.",
+      "objective": "wc_crown_tithe",
+      "where": "the tally-master's desk in the Tithe Yards",
+      "chain": "crown_and_lance"
+    },
+    "wc_count_darrowshire": {
+      "zone": "Eastern Plaguelands East",
+      "at": [
+        35,
+        123
+      ],
+      "radius": 3,
+      "level": 60,
+      "scales": false,
+      "waves": [
+        [
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ],
+        [
+          "Carrion Bat",
+          "Darrowshire Ghoul",
+          "Carrion Bat"
+        ],
+        [
+          "Plague-Rotted Bear",
+          "Darrowshire Ghoul",
+          "Darrowshire Ghoul"
+        ]
+      ],
+      "intro": "The cellar door under Darrowshire's old chapel hangs open, and a tarp is stretched across the stairs to keep the rain out. Somebody has lived down there, with a camp stove, a cot and a row of tins lined up by size. The ghouls in the street have smelled the same thing you have, and they're coming back for the rest of it.",
+      "between": [
+        "The ghouls drag at the tarp and the stove goes over with a clang. Bats come down out of the chapel roof to see what the noise is.",
+        "A plague-rotted bear shoulders in through the chapel door, too big for it, and two more ghouls come down the stairs behind it."
+      ],
+      "won": "The cellar's quiet again. There's no body on the cot and no bones under it. Tucked behind a loose stone by the stove is a notebook wrapped in oilcloth, every page ruled into columns of date, place and reading, and every reading a zero. The last page isn't a reading. It's a note in Ukrainian with careful English underneath, saying he's gone west to the Bulwark because the Forsaken burn their dead there and somebody ought to count the smoke.",
+      "objective": "wc_count_darrowshire",
+      "where": "the camp under Darrowshire's chapel",
+      "chain": "the_long_count"
+    },
+    "wc_ash_village": {
+      "zone": "Winterspring East",
+      "at": [
+        150,
+        41
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Winterfall Runner",
+          "Winterfall Ravager"
+        ],
+        [
+          "Winterfall Mystic",
+          "Winterfall Ravager",
+          "Winterfall Runner"
+        ],
+        [
+          "Winterfall Rot-Tender",
+          "Winterfall Ravager",
+          "Winterfall Mystic"
+        ]
+      ],
+      "intro": "The Winterfall village sits low by the creek behind a fence of sharpened birch, and there's a pen at the back with a roof of hides. The fire in the middle is burning black, and the furbolgs round it are passing a pot of sap from hand to hand. They see you at the fence, and they don't wait to ask why you've come.",
+      "between": [
+        "The runners go down and a mystic starts shrieking at the fire, and more Winterfall come out of the huts with their eyes gone dark.",
+        "A rot-tender comes out of the pen at the back carrying a clay pot, and the last of the village closes round you."
+      ],
+      "won": "The village is quiet except for the creek. In the pen at the back, under the hide roof, a Timbermaw lies curled on his side in the straw, a long time dead, his fur grey with sap. He's holding a carving in both paws, a small bear's face, half finished, with a scar cut across its lip. Round the base, over and over, he's scratched the same Timbermaw sign, and the sign is his own name.",
+      "objective": "wc_ash_village",
+      "where": "the pen behind Winterfall Village",
+      "chain": "the_last_face"
+    },
+    "wc_post_hoard": {
+      "zone": "Tempest Shallows",
+      "at": [
+        183,
+        104
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Wreckpicker Murloc",
+          "Wreckpicker Murloc"
+        ],
+        [
+          "Shallows Snapper",
+          "Wreckpicker Murloc",
+          "Wreckpicker Murloc"
+        ],
+        [
+          "Bargebreaker Crab",
+          "Wreckpicker Murloc",
+          "Shallows Snapper"
+        ]
+      ],
+      "intro": "The nest is built into the ribs of an old wreck in the surf, and it glitters with bottle glass, buckles and a ship's bell. There's a heap of brass canisters stacked up in the middle of it like eggs. The murlocs guarding it start burbling before you're halfway across the sand.",
+      "between": [
+        "The first of the wreckpickers go down in the shallows, and the snappers that feed off their leavings come up out of the water to see what's dead.",
+        "Something huge shifts under the wreck's hull, and a bargebreaker crab drags itself out of the surf with the last of the murlocs behind it."
+      ],
+      "won": "The nest is yours. Fourteen canisters are stacked in the middle of it, and most of them are still sealed. One has been opened and pecked at, and the letter inside is too wet to read except for its first line, which is the same as all the others.",
+      "objective": "wc_post_hoard",
+      "where": "the wreckpickers' nest on the Tempest Shallows",
+      "chain": "wrong_days"
     }
   }
 }
