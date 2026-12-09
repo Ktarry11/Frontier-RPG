@@ -6157,6 +6157,75 @@
       "objective": "wc_gt_quay",
       "where": "the East Quay of Booty Bay",
       "chain": "the_goat"
+    },
+    "wc_gr_brawl": {
+      "zone": "Booty Bay",
+      "at": [
+        19,
+        36
+      ],
+      "radius": 3,
+      "level": 48,
+      "scales": false,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Cannoneer",
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Cannoneer"
+        ]
+      ],
+      "intro": "Gorza's review of the Booty Bay inn deck says, in full, stabbed twice, would stay again. You've barely sat down with your notebook when a Bloodsail swab reads it over your shoulder, decides he's one of the stabbings, and takes offence. The whole deck stands up. Somebody throws a chair, and the quay bookie starts taking bets.",
+      "between": [
+        "The first of them go over the rail into the harbour. The bookie shortens your odds.",
+        "The Bloodsail send for their bosun, who's been drinking since noon and is very angry about it. Somebody has started a song."
+      ],
+      "won": "The deck is quiet, apart from the dripping. The swabs are in the harbour, the bosun is under a table, and the barmaid has already started sweeping up the glass as if this happens every night, which it does. You write one word in the notebook, and the word is accurate.",
+      "objective": "wc_gr_brawl",
+      "where": "the inn deck at Booty Bay",
+      "chain": "gorzas_guide"
+    },
+    "wc_eb_ship": {
+      "zone": "Southern Stranglethorn",
+      "at": [
+        89,
+        149
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab",
+          "Bloodsail Cannoneer"
+        ],
+        [
+          "Bloodsail Bosun",
+          "Bloodsail Swab",
+          "Bloodsail Cannoneer"
+        ],
+        [
+          "Captain Hesper Vane",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper Vane stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you coming before you're out of the trees.",
+      "between": [
+        "The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of them come running down the beach.",
+        "Captain Vane drops off the stern into the water with a cutlass in each hand. She doesn't look angry, she looks curious."
+      ],
+      "won": "Captain Vane is down, and her crew are swimming for the reef. The bell is still swinging on its post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the name of a street that isn't there any more.",
+      "objective": "wc_eb_ship",
+      "where": "the Bloodsail Shallows",
+      "chain": "the_eighths_bells"
     }
   }
 }

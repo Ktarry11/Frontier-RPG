@@ -5216,7 +5216,7 @@
           "label": "Sit with Ambrose on the pier"
         }
       ],
-      "accept_text": "Sit down, sha, both feet on the boards. It's night, and I'm on the end of the pier, and I'm not scared. Do you know how long it's been since I could say that?",
+      "accept_text": "Ambrose is on the end of the pier, where he always is. Take him the basket, and sit with him, and keep both feet on the boards.",
       "turn_in_text": "Here, take these, they came out of the drowned court, and Aelis sent them on with a note that says nobody in the Conclave will touch them. I'll touch them. I'm seventy-six and I've had my name sung by a dead elf. Nothing frightens me now except the price of crawfish.",
       "next_quest_id": null,
       "reward_exp": 8502,
@@ -5350,7 +5350,7 @@
           "label": "Ask Wind-Rider Ghulrak what he was shouting about"
         }
       ],
-      "accept_text": "Mind the roost steps, they're worn. If you're asking about that goat, I'll tell you about that goat, and then I'm going to have a lie down.",
+      "accept_text": "Ghulrak's at the roost on the hill, and he's in a temper. Ask him nicely about his wyvern, and don't mention goats until he does.",
       "turn_in_text": "The chute runners in the Aspen Wilderness will know where she is, they run every ledge on that rim. Tell the farmer his goat's flown further than most orcs I know. Then go, because I don't want her coming back here.",
       "next_quest_id": "wc_gt_lift",
       "reward_exp": 2120,
@@ -5522,7 +5522,7 @@
           "label": "Ask Liftmaster Cobb Ainsley about the goat on his lift"
         }
       ],
-      "accept_text": "Mind the edge of the pit, it doesn't stop where you think it does. If you're here about the goat, I've got a lot to say, and most of it's admiring.",
+      "accept_text": "Cobb runs the lifts at Low Hoist, and he talks about that goat to anyone who'll listen. Mind the edge of the pit when you find him.",
       "turn_in_text": "Go up to the ledges and get those crows off her. When she's done with the ledges, Jory's skiffs are the only thing higher, and I think she knows it.",
       "next_quest_id": "wc_gt_crows",
       "reward_exp": 2520,
@@ -5583,7 +5583,7 @@
           "label": "Ask Bridge-Keeper Oda what the elders decided"
         }
       ],
-      "accept_text": "She's out on the third span now, in the middle, where the wind's worst, and she's never looked happier. Sit with me at the end of the span and I'll tell you.",
+      "accept_text": "Oda sent word down on the last barge, and she says the elders have met. Go back to Freewind, because I think she wants to tell you herself.",
       "turn_in_text": "Take him the writ, and tell him she checks my ropes, and that I'll feed her cabbage. Tell him the middle of the third span is the best view in Kalimdor, and that she found it herself.",
       "next_quest_id": "wc_gt_writ",
       "reward_exp": 2600,
@@ -5702,6 +5702,779 @@
           "identity": "tank",
           "icon_id": "gear_inv_jewelry_necklace_08",
           "flavor_text": "A little brass goat bell on a leather strap, with a dent where it met a slate wagon. It rings on its own whenever there's somewhere higher to go."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_gr_guide",
+      "title": "Gorza's Guide to Not Dying Out There",
+      "giver_npc_id": "kg_general",
+      "turn_in_npc_id": "kg_general",
+      "zone": "kargath",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Gorza the Trader sells water to travellers at Kargath, and she's buried enough customers to have opinions about how people die out there. Most of them, she says, die tired, hungry and badly rested, and an inn is the difference. So she's writing a book. It rates every inn in the world out of five water skins, and she needs an inspector who travels. Ask her about the Guide.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_guide",
+            "the_scale",
+            "the_inspector"
+          ],
+          "label": "Ask Gorza about her Guide"
+        }
+      ],
+      "accept_text": "Buy some water first, I'm not having my own inspector die of thirst. Then sit on that barrel and I'll tell you what I'm doing.",
+      "turn_in_text": "Here are my notes, and here's a pencil, and here's a second pencil for when you break the first one on Shagra. She's across the yard at the Last Water. Tell her the review stands.",
+      "next_quest_id": "wc_gr_shagra",
+      "reward_exp": 3240,
+      "reward_gold": 12900,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_shagra",
+      "title": "Four Water Skins",
+      "giver_npc_id": "kg_general",
+      "turn_in_npc_id": "kg_innkeeper",
+      "zone": "kargath",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Innkeeper Shagra runs the Last Water across the yard from her sister Gorza's stall, and Gorza's Guide gave it four water skins out of five. Gorza took one off for the soup, which is their mother's recipe, and which Gorza says Shagra makes wrong. Shagra says the soup is right and the recipe's wrong, because their mother never had crag lizard to work with. She wants a proper pot of it made for the inspector. Bring her lizard from the Badlands road, then taste the soup and decide.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crag Lizard",
+          "count": 8,
+          "zone": "badlands_north",
+          "label": "Bring Shagra crag lizard from the Badlands road"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_soup",
+            "the_sister",
+            "the_verdict"
+          ],
+          "label": "Taste Shagra's soup and hear her side"
+        }
+      ],
+      "accept_text": "Shagra will make you inspect it properly, so bring her lizards before you sit down. They're on the road out of town, and they're the only thing round here that doesn't need water.",
+      "turn_in_text": "Five skins, underlined. She'll say you were bribed with soup, and you were, and it was worth it. Next on her list is the dwarves at Thorium Point, who've got baths. Gorza's never had a bath in her life, so her review should be interesting.",
+      "next_quest_id": "wc_gr_quench",
+      "reward_exp": 3240,
+      "reward_gold": 12900,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_quench",
+      "title": "The Quench Pool",
+      "giver_npc_id": "kg_innkeeper",
+      "turn_in_npc_id": "tp_tf_dwarf_brewer",
+      "zone": "kargath",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "Gorza's Guide reviews the Quench Pool at Thorium Point in one line, which reads, hot water, no thank you, three skins. Innkeeper Durga Soothbrew has heard about it, and she's furious, because the baths are the best thing between the Badlands and the Steppes. The trouble is the magma hounds. They've been coming up the hot-spring channels from the Cauldron, and a guest got bitten in the deep pool. Clear the hounds so the inspector can take the waters, then ask Brewer Holga about a house drink for the Guide.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Magma Hound",
+          "count": 6,
+          "zone": "cauldron",
+          "label": "Drive the magma hounds back from the Quench Pool's channels"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_baths",
+            "the_black_spirit",
+            "attempt_thirty"
+          ],
+          "label": "Ask Brewer Holga about a house drink"
+        }
+      ],
+      "accept_text": "Durga's at the Quench Pool counting towels, and she says the review can stand if the inspector gets in the water. Clear the channels first, and then get in. My sister never did.",
+      "turn_in_text": "There's a woman in Steamwheedle Port with a kitchen on the quay, a ground-walker, who rates everything out of ten and has never given a ten. I want her opinion. Take her the bottle, and tell her it's for the Guide, so she has to be honest.",
+      "next_quest_id": "wc_gr_ornella",
+      "reward_exp": 3400,
+      "reward_gold": 13500,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_ornella",
+      "title": "A Second Opinion",
+      "giver_npc_id": "tp_tf_dwarf_brewer",
+      "turn_in_npc_id": "rq_ornella_ferri",
+      "zone": "thorium_point",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "Brewer Holga Kettlecrown has made thirty-one attempts at the Icelanders' caraway spirit, and attempt thirty-one hums. She wants an honest opinion from somebody who knows food, and the most honest palate she's heard of belongs to Ornella Ferri, who runs a kitchen on the quay at Steamwheedle Port. Ornella rates everything out of ten and has never given a ten in her life. Gorza's Guide has a review of her kitchen too. Take her the bottle, and ask her about both.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_gr_bottle",
+          "count": 1,
+          "label": "Take Holga's bottle to Ornella Ferri at Steamwheedle Port"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_bottle",
+            "the_scale",
+            "the_coffee"
+          ],
+          "label": "Ask Ornella for her opinion"
+        }
+      ],
+      "accept_text": "Wrap it in something, it's warm, and I don't trust warm. If she says it's good, she's lying, and if she says it's bad, believe every word.",
+      "turn_in_text": "I'm going to write my own review of this Gorza, and you're going to take it to her. First, though, she's sent you to Booty Bay. I've read what she said about the inn deck, and I'd like to hear if it's still true.",
+      "next_quest_id": "wc_gr_brawl",
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "world_chain": "gorzas_guide",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_gr_bottle",
+            "name": "A Bottle of Holga's Black Spirit",
+            "description": "Brewer Holga Kettlecrown's latest try at the Icelanders' caraway liquor, corked with wax and labelled Attempt Thirty-One. The cork is warm, and the bottle hums very faintly.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_gr_brawl",
+      "title": "Stabbed Twice, Would Stay Again",
+      "giver_npc_id": "rq_ornella_ferri",
+      "turn_in_npc_id": "bootybay_quay_bookie",
+      "zone": "steamwheedle_port",
+      "level_min": 48,
+      "level_max": 48,
+      "description": "Gorza's Guide reviews the inn deck at Booty Bay in six words, which are stabbed twice, would stay again. Ornella Ferri wants to know if it's still true, and so does everybody who's read it, because the Guide's notes have been passed round the docks. Go to Booty Bay, sit on the inn deck with your notebook, and see what happens. Somebody will almost certainly read it over your shoulder. The quay bookie is already taking bets.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_gr_brawl",
+          "count": 1,
+          "label": "Survive an evening on the inn deck at Booty Bay"
+        }
+      ],
+      "accept_text": "Eat before you go, because you won't get to eat there. If you're stabbed, don't let them do it twice, or she'll say she was right.",
+      "turn_in_text": "Three to one against you lasting the night, and you lasted, and I'm ruined. Well, I'm not ruined, because I bet on you as well, quietly. Write it down that the review's accurate. I'll have it framed beside Ornella's.",
+      "next_quest_id": "wc_gr_halcyon",
+      "reward_exp": 3560,
+      "reward_gold": 14100,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_halcyon",
+      "title": "Never Been Reviewed",
+      "giver_npc_id": "bootybay_baron",
+      "turn_in_npc_id": "hr_innkeeper",
+      "zone": "booty_bay",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "The next name in Gorza's notes is the Guest Hall at Halcyon Rest, far up the river in the sky, and the review is blank. Gorza's never been, and she's heard the beds are soft and the bells are loud. Innkeeper Sela Marrin has had twelve beds and a roof the wind can't lift for twenty years, and she's never once been reviewed. The pavilions where the refugees sleep have been overrun with crashfall scuttlers off the cliffs. Clear them, then sit down with Sela.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crashfall Scuttler",
+          "count": 8,
+          "zone": "celestial_expanse",
+          "label": "Clear the crashfall scuttlers from below the Rest"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_hall",
+            "the_pavilions",
+            "the_review"
+          ],
+          "label": "Sit down with Innkeeper Sela Marrin"
+        }
+      ],
+      "accept_text": "Halcyon Rest is a long way up for a review, but my bookie wants a line on it before the season. Go and see if the beds are as soft as they say.",
+      "turn_in_text": "Five skins, from the Guide? I'll write to her myself, and I'll tell her about the bell. Low Hoist is next on her list, isn't it, the quarry mess. Be kind to Arno, he knows his cooking is a disgrace.",
+      "next_quest_id": "wc_gr_arno",
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_arno",
+      "title": "The Worst Mess in the Sky",
+      "giver_npc_id": "hr_innkeeper",
+      "turn_in_npc_id": "sc_innkeeper",
+      "zone": "halcyon_rest",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "Gorza's Guide reviews the quarry mess at Low Hoist in two words that the builder of the Guide wouldn't let her print, so the page just says one water skin, see me. Messkeeper Arno Tilby has heard about the Guide all the way up in the sky, and he's been dreading the inspector for a week. He knows his cooking's a disgrace. He feeds sixty quarrymen at dawn and dusk on dust and sky-goat, and nobody's ever complained to his face. Go to Low Hoist and let him explain himself.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "low_hoist",
+          "radius": 8,
+          "count": 1,
+          "label": "Eat a meal at the Low Hoist mess",
+          "target_x": 70,
+          "target_y": 45
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_food",
+            "the_crews",
+            "the_secret"
+          ],
+          "label": "Let Messkeeper Arno Tilby explain himself"
+        }
+      ],
+      "accept_text": "Arno will make you eat all of it before he'll say a word, and you should let him. Everybody eats it, and they're all still alive.",
+      "turn_in_text": "I'm going to write her a review of her water, and so's everyone, you know, we've been writing to each other. Tamu at Freewind's collecting them. Go and see him, and take a bun for the road, they're terrible.",
+      "next_quest_id": "wc_gr_tamu",
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_tamu",
+      "title": "The Innkeepers Write Back",
+      "giver_npc_id": "sc_innkeeper",
+      "turn_in_npc_id": "fw_innkeeper",
+      "zone": "low_hoist",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Every innkeeper in Gorza's Guide has heard about it, and they've been writing to each other, from Kargath to the sky. Innkeeper Tamu at Freewind Post has been collecting the letters. They've decided that if Gorza can review their inns, they can review her water stall. Arno Tilby says Tamu has the whole bundle, tied with string, ready for the inspector. Go to Freewind and ask Tamu what they wrote.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_letters",
+            "the_wind",
+            "the_verdict"
+          ],
+          "label": "Ask Innkeeper Tamu what the innkeepers wrote"
+        }
+      ],
+      "accept_text": "Tamu has the letters in a drawer with the spare rope. Mind the floor when you get there, because it moves, and he says that's normal.",
+      "turn_in_text": "There, all seven, tied with string. Read Shagra's last, I think it's the nicest, and I don't think she wants anyone to know.",
+      "next_quest_id": "wc_gr_reviews",
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "world_chain": "gorzas_guide"
+    },
+    {
+      "quest_id": "wc_gr_reviews",
+      "title": "Five Water Skins",
+      "giver_npc_id": "fw_innkeeper",
+      "turn_in_npc_id": "kg_general",
+      "zone": "freewind_post",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Every innkeeper Gorza reviewed has written her a review back, of her water stall at Kargath, using her own scale. Innkeeper Tamu at Freewind has tied them together with string. They add up to five water skins exactly, if you're generous with Arno's thumbprint. Shagra's is at the bottom, and Tamu thinks it's the nicest. Take the bundle back to Gorza at Kargath and read them to her.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_gr_reviews",
+          "count": 1,
+          "label": "Take the innkeepers' reviews to Gorza at Kargath"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_reviews",
+            "shagras",
+            "the_book"
+          ],
+          "label": "Read the reviews to Gorza"
+        }
+      ],
+      "accept_text": "Don't open them on the way, she'll know if you have. I'd guess they're the first letters anyone's sent her in this world.",
+      "turn_in_text": "You've done good work, inspector, the best I've had, and the only. Take something from the back of the stall. I've been keeping it for somebody who came back alive, and so far that's you.",
+      "next_quest_id": null,
+      "reward_exp": 5580,
+      "reward_gold": 22050,
+      "world_chain": "gorzas_guide",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_gr_reviews",
+            "name": "A Bundle of Reviews",
+            "description": "Seven letters tied with string, one from every innkeeper Gorza reviewed, and every one of them is a review of Gorza's water stall at Kargath. Most of them are written in a very firm hand.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Gorza's Water-Skin Bandolier",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 158,
+          "required_level": 50,
+          "sell_price": 14292,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_01",
+          "flavor_text": "Five water skins on a belt of Kargath leather. Never let any of them run dry, because she'll know."
+        },
+        {
+          "name": "The Inspector's Spectacles",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 40
+          },
+          "armor_value": 97,
+          "required_level": 50,
+          "sell_price": 20788,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_36",
+          "flavor_text": "Brass spectacles and a felt cap with a pencil behind the ear. Innkeepers tell the wearer the truth, and then regret it."
+        },
+        {
+          "name": "Shagra's Soup Ring",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 16
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 15591,
+          "identity": "tank",
+          "icon_id": "gear_inv_jewelry_ring_15",
+          "flavor_text": "A plain copper ring that once held a ladle to its hook at the Last Water. It smells faintly of lizard, and faintly of goat."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_eb_songs",
+      "title": "Songs Without Bells",
+      "giver_npc_id": "au_tf_rest_musician",
+      "turn_in_npc_id": "au_tf_rest_musician",
+      "zone": "aurelion",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Fiddler Ansel Moor plays the old Eighth Ring songs every evening by the soup pot at the Eighth's Rest, so somebody remembers how they go. The young ones sing them off key, and it isn't their fault. Every song was tuned to the bells on the Eighth's streets, eight of them, one to a street, and the children have never heard a single one. Ansel has been thinking about the bells for forty years. Ask him about them.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_songs",
+            "the_bells",
+            "where_they_went"
+          ],
+          "label": "Ask Fiddler Ansel Moor about the bells"
+        }
+      ],
+      "accept_text": "Sit by the pot, they'll feed you, they feed everybody. I'll play while I talk, so you hear what the songs should sound like and don't.",
+      "turn_in_text": "If they're still somewhere, I'd like to know where, before I go. That's all I want, just to know. I've had forty years of not knowing.",
+      "next_quest_id": "wc_eb_ledger",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_ledger",
+      "title": "Every Word the Council Wrote",
+      "giver_npc_id": "au_tf_rest_musician",
+      "turn_in_npc_id": "au_tf_council_clerk",
+      "zone": "aurelion",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "The Eighth Ring's eight street bells came down twenty years before the ring fell, and the council took them, and told the Eighth they'd be cleaned and hung again. They never came back. Fiddler Ansel Moor has waited forty years to find out why. Clerk Ennis Varrow has every word the council has ever written, in his notes, and he'll show anyone who asks. Ask him what happened to the bells.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_minutes",
+            "the_sale",
+            "the_shame"
+          ],
+          "label": "Ask Clerk Ennis Varrow what happened to the bells"
+        }
+      ],
+      "accept_text": "Ennis has been reading those books since he was a boy, and nobody ever asks him anything. He'll be glad of you.",
+      "turn_in_text": "The Cartel keeps every ledger it's ever written, because it never forgets a debt. Their strongbox-keeper at Steamwheedle Port will know who bought the bells after them. Tell her the council sent you, because for once it has.",
+      "next_quest_id": "wc_eb_receipt",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_receipt",
+      "title": "The Cartel Never Forgets",
+      "giver_npc_id": "au_tf_council_clerk",
+      "turn_in_npc_id": "stw_banker",
+      "zone": "aurelion",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Forty years ago the council of Aurelion sold the Eighth Ring's eight bells to the Steamwheedle Cartel to pay the surveyors measuring the ring's cracks. Clerk Ennis Varrow has given you the council's copy of the bill of sale. The Cartel keeps every ledger it's ever written, because it never forgets a debt, and Strongbox-Keeper Pell at Steamwheedle Port holds them. She'll know where the bells went after that. Take her the bill and ask.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_eb_receipt",
+          "count": 1,
+          "label": "Take the bill of sale to Strongbox-Keeper Pell at Steamwheedle Port"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_ledger",
+            "the_four",
+            "the_melted"
+          ],
+          "label": "Ask Pell where the bells went"
+        }
+      ],
+      "accept_text": "Keep that bill flat and dry, it's the only copy the council has. The Cartel keeps its own, and I'd like to know if the two agree.",
+      "turn_in_text": "Start with the lighthouse, it's just at the end of the pier. Lamp-Tender Wick will say no, because he says no to everything, but he'll mean maybe.",
+      "next_quest_id": "wc_eb_fog",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_eighths_bells",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_eb_receipt",
+            "name": "The Council's Bill of Sale",
+            "description": "A copy of a forty-year-old bill of sale from the council of Aurelion to the Steamwheedle Cartel, for eight bronze bells, one from each street of the Eighth Ring. The price is written very small, and so is the reason, which is to pay the surveyors measuring the cracks.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_eb_fog",
+      "title": "The Fog Bell",
+      "giver_npc_id": "stw_banker",
+      "turn_in_npc_id": "swp_tf_lighthouse_keeper",
+      "zone": "steamwheedle_port",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "One of the Eighth Ring's bells hangs as the fog bell on Steamwheedle Port's lighthouse, and Lamp-Tender Wick rings it when the sea fog comes in off the Drownbell Shore. Strongbox-Keeper Pell says he'll say no, and mean maybe. Lately a crew of wreckers has been out on the Drownbell Shore, ringing false bells in the fog to bring ships onto the rocks. Wick can't leave his lamp to deal with them. Put the wreckers down, then ask Wick about his bell.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drownbell Wrecker",
+          "count": 6,
+          "zone": "northern_tanaris",
+          "label": "Put down the wreckers ringing false bells on the Drownbell Shore"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_fog_bell",
+            "the_wreckers",
+            "the_trade"
+          ],
+          "label": "Ask Lamp-Tender Wick about his fog bell"
+        }
+      ],
+      "accept_text": "Wick's at the end of the pier, under the lamp, and the cartel won't pay for a guard on his shore. Deal with the wreckers first, and he'll listen to anything.",
+      "turn_in_text": "Take it down carefully, it's heavier than it looks, and so am I. Everlook's goblin cook has another of them, Cookie, and he's more stubborn than me. Tell him Wick sent you, and he'll laugh.",
+      "next_quest_id": "wc_eb_kitchen",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_kitchen",
+      "title": "The Dinner Bell",
+      "giver_npc_id": "swp_tf_lighthouse_keeper",
+      "turn_in_npc_id": "ev_cook",
+      "zone": "steamwheedle_port",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Lamp-Tender Wick has given up Blue Door Lane's bell from the lighthouse at Steamwheedle Port, now the wreckers on the Drownbell Shore are finished. Another of the Eighth Ring's bells went north to Everlook forty years ago with a goblin cook. Cookie Grubsnout has used it as his dinner bell ever since, and everything on his stove has been boiling since the Integration. Wick says Cookie's more stubborn than he is. Go to Everlook and ask about the bell.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_dinner_bell",
+            "the_town",
+            "the_song"
+          ],
+          "label": "Ask Cookie Grubsnout about his dinner bell"
+        }
+      ],
+      "accept_text": "Cookie will make you eat before he talks, that's his rule. Take a spoon of your own, his are all bent.",
+      "turn_in_text": "Wick sent you, did he, the old fog-horn, I owe him a crate of chillies. Lantern Row goes home. The next one's a tougher job, because the Bloodsail have it, and they ring it before they kill people. The Baron at Booty Bay knows the one I mean.",
+      "next_quest_id": "wc_eb_ship",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_ship",
+      "title": "Ringing Before the Raid",
+      "giver_npc_id": "ev_cook",
+      "turn_in_npc_id": "bootybay_baron",
+      "zone": "everlook",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "The fourth of the Eighth Ring's bells went on a cartel barge to Booty Bay forty years ago and never arrived, and the Cartel's ledger says Bloodsail in the margin, underlined. The Bloodsail have it hanging on the stern of a launch, and they ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. The launch is beached in the Bloodsail Shallows for careening. Take the bell back from Captain Hesper Vane's crew. Then tell the Baron at Booty Bay, who's always known exactly where it was.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_eb_ship",
+          "count": 1,
+          "label": "Take the bell from Captain Vane's launch in the Bloodsail Shallows"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_barge",
+            "the_bell_ringing",
+            "the_baron"
+          ],
+          "label": "Tell Baron Revilgaz you have the bell"
+        }
+      ],
+      "accept_text": "Eat that, it's hot, and then go south. If you see the Bloodsail careening, they're upside down and they're angry about it.",
+      "turn_in_text": "Three bells from the four that were sold on, and the Baron's name on one of them. The last one's up the river in the sky at Halcyon Rest, on the gate. I've heard about that family. I think you'll find it's the hardest one.",
+      "next_quest_id": "wc_eb_gate",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_gate",
+      "title": "The Gate Bell",
+      "giver_npc_id": "bootybay_baron",
+      "turn_in_npc_id": "hr_tf_bell_keeper",
+      "zone": "booty_bay",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "The last of the Eighth Ring's bells that was sold whole hangs on the gate at Halcyon Rest, where Bell-Keeper Anwen Sorrel rings it every time a traveller comes off the gangway. Her mother rang it, and her grandmother bought it from the Cartel forty years ago. The refugees from the Eighth sleep in the pavilions at the Rest because they'd rather hear it than sleep indoors. Go up the river and ask Anwen about her bell. The Baron thinks it will be the hardest of them all.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_gate",
+            "the_refugees",
+            "the_answer"
+          ],
+          "label": "Ask Bell-Keeper Anwen Sorrel about the gate bell"
+        }
+      ],
+      "accept_text": "Go up the river and stand by her gate a while before you ask. You'll see what that bell does to people before she tells you.",
+      "turn_in_text": "There, wrapped in blue, because the Eighth's doors were blue. Four bells were melted, the goblin said, and four could be cast new, if somebody in Aurelion has the skill. Take it to the forgemaster.",
+      "next_quest_id": "wc_eb_filing",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_eighths_bells"
+    },
+    {
+      "quest_id": "wc_eb_filing",
+      "title": "A Piece of the Market Steps",
+      "giver_npc_id": "hr_tf_bell_keeper",
+      "turn_in_npc_id": "au_smith",
+      "zone": "halcyon_rest",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Four of the Eighth Ring's bells were melted for cannon shot forty years ago, and Halcyon Rest's gate bell is staying where it is, ringing for the Eighth's people where they sleep. Bell-Keeper Anwen Sorrel has filed a curl of bronze off its lip so that new bells can carry a piece of the old. Forgemaster Aurek Dannor has worked the same anvils in Aurelion for six hundred years, and his house cast the first bells. Take him the filing, and ask if he'll cast four more. The patterns are still in his loft.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_eb_filing",
+          "count": 1,
+          "label": "Take the filing to Forgemaster Aurek Dannor in Aurelion"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_casting",
+            "the_old_bells",
+            "the_crystal"
+          ],
+          "label": "Ask Forgemaster Aurek to cast the bells"
+        }
+      ],
+      "accept_text": "Wrap it again, in the blue, the Eighth's colour. It'll ring in his ear before you're through his door.",
+      "turn_in_text": "Go to the Silent Forge, and I'll fire the furnace tonight. I haven't looked forward to a casting like this since I was a boy.",
+      "next_quest_id": "wc_eb_cast",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_eighths_bells",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_eb_filing",
+            "name": "A Filing of the Gate Bell",
+            "description": "A curl of old bronze filed from the lip of Halcyon Rest's gate bell by Bell-Keeper Anwen Sorrel, wrapped in a scrap of blue cloth. It rings very faintly when it's moved.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_eb_cast",
+      "title": "Tuning Crystal",
+      "giver_npc_id": "au_smith",
+      "turn_in_npc_id": "au_eighth_elder",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Forgemaster Aurek Dannor's house cast the Eighth Ring's first bells nine hundred years ago, and he'll cast four new ones, each with a curl of the Market Steps bell inside it. He needs tuning crystal from the Silent Forge out in the Celestial Expanse, where the old smithy's fires still grow it and its guardians still keep it. Bring him the crystal, and he'll crate the new bells with Lantern Row, Blue Door Lane and the Bloodsail's bell. Then take all seven to Elder Corrin Ashlane at the Eighth's Rest. The Eighth hasn't heard them for forty years.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Molten Crystal Elemental",
+          "alt_targets": [
+            "Forge Guardian"
+          ],
+          "count": 8,
+          "zone": "celestial_expanse",
+          "label": "Take tuning crystal from the Silent Forge's keepers"
+        },
+        {
+          "type": "deliver",
+          "target": "wc_eb_bells",
+          "count": 1,
+          "label": "Take the crate of bells to Elder Corrin Ashlane"
+        }
+      ],
+      "accept_text": "Crystal from the deep fires, the clear kind, not the cloudy, the cloudy rings flat. Bring me that, and I'll do the rest.",
+      "turn_in_text": "Seven bells, here, at the Rest, after forty years. I'm an old man, and I don't cry, and I'm not crying. Give me a moment before you open the crate.",
+      "next_quest_id": "wc_eb_rung",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_eighths_bells",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_eb_bells",
+            "name": "The Eighth Ring's Bells",
+            "description": "Three old bronze bells and four new ones, crated together in straw, each with its street's name cast or cut into the lip. The new ones are brighter than the old, and all seven hum the same note when the crate is knocked.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_eb_rung",
+      "title": "The Children Ring Them",
+      "giver_npc_id": "au_eighth_elder",
+      "turn_in_npc_id": "au_tf_rest_children",
+      "zone": "aurelion",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Seven bells have come home to the Eighth's Rest after forty years, three old and four new, each with a piece of the Market Steps bell inside it. The eighth is ringing on the gate at Halcyon Rest, where the Eighth's people sleep to hear it. Elder Corrin Ashlane has decided that the children should ring them, because the children have never heard them. Fiddler Ansel has tuned his fiddle. Go and stand with Lio Ashlane while they ring.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_first_note",
+            "the_song",
+            "the_door"
+          ],
+          "label": "Stand with Lio Ashlane while the children ring the bells"
+        }
+      ],
+      "accept_text": "Go and stand with the children, at the front, where you can hear. Lio's been waiting all afternoon, and he's saved you a place.",
+      "turn_in_text": "Elder Corrin says you're to have something from the Rest, and he says you're to take it, and not argue, because the Eighth always paid its debts. I think he means you're one of us now.",
+      "next_quest_id": null,
+      "reward_exp": 6540,
+      "reward_gold": 25650,
+      "world_chain": "the_eighths_bells",
+      "unique_item_defs": [
+        {
+          "name": "Bellcaster's Hammer",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 13,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 55
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 32995,
+          "identity": "healer",
+          "icon_id": "gear_inv_hammer_02",
+          "weapon_damage_min": 150,
+          "weapon_damage_max": 203,
+          "attack_speed": 2.7,
+          "block_value": 0,
+          "flavor_text": "A light bronze tuning hammer from the Dannor loft, used to true the Eighth Ring's bells for nine hundred years. It strikes a clean note on anything it hits."
+        },
+        {
+          "name": "Bell-Rope of Lantern Row",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "armor_value": 88,
+          "required_level": 58,
+          "sell_price": 19102,
+          "identity": "strength",
+          "icon_id": "gear_inv_misc_cape_17",
+          "flavor_text": "A heavy cloak of braided bell-rope, worn smooth by forty years of Everlook dinner calls. It hangs straight in any wind."
+        },
+        {
+          "name": "Gauntlets of the Market Steps",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "block_value": 16
+          },
+          "armor_value": 475,
+          "required_level": 58,
+          "sell_price": 22575,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_gauntlets_17",
+          "flavor_text": "Bronze-backed plate gauntlets set with a curl of the Market Steps bell. They ring very faintly whenever the wearer stands between someone and harm."
         }
       ]
     }
@@ -6588,6 +7361,244 @@
         "label": "Will you go and see her?",
         "response": "I will, in the spring, on a wyvern, if Ghulrak's beast will have me, which I doubt. I'll stand at the end of that bridge and she'll look at me the way she always did. Then she'll eat my coat, and I'll know she remembers me. That's all I wanted, really, to know where she was."
       }
+    },
+    "wc_gr_guide": {
+      "the_guide": {
+        "label": "What's the Guide?",
+        "response": "Gorza's Guide to Not Dying Out There, in one volume, with pictures, if I can find somebody who draws. Every inn from here to the sky, what the beds are like, whether the soup's honest, whether anybody will stab you. People read it, they sleep somewhere decent, they live long enough to buy more water from me. It's not kindness, it's business, and it's also kindness."
+      },
+      "the_scale": {
+        "label": "How do you rate them?",
+        "response": "Out of five water skins, because water's the only thing that matters out here. My sister Shagra's inn across the yard got four, which is a very good score from me, and she's not speaking to me. I took one off for the soup. It's our mother's recipe, and she makes it wrong."
+      },
+      "the_inspector": {
+        "label": "Why did you pick me?",
+        "response": "Because you travel, and you've got a face that innkeepers tell things to, and you're not my sister. I'll give you my notes and you'll check every review is still true. Some of them I wrote from memory, and some of them I wrote from very bad memory. Start with Shagra, and duck."
+      }
+    },
+    "wc_gr_shagra": {
+      "the_soup": {
+        "label": "What's wrong with the soup?",
+        "response": "Nothing's wrong with the soup, that's the point. Our mother made it with goat, because we had goats, and out here we've got lizard, so I make it with lizard. Gorza wants it made with goat, in a desert, by a woman with no goats. Taste it and tell me it isn't good."
+      },
+      "the_sister": {
+        "label": "Do you two always argue?",
+        "response": "Since the day she was born, and she was born second, which she's never forgiven. She sells water on one side of the yard and I sell beds on the other, and neither of us will move. When she was sick last winter I took her soup every day. She said it needed goat, every day."
+      },
+      "the_verdict": {
+        "label": "The soup's very good.",
+        "response": "Of course it's good, I've made it every night for nine years. Write that down, inspector, in your neat hand, and give it to her with my compliments. Put five water skins, and underline the five. Then go and inspect somebody else, before she comes over here to argue about it."
+      }
+    },
+    "wc_gr_quench": {
+      "the_baths": {
+        "label": "Have you been in the baths?",
+        "response": "Every night, up to my beard, with a cold ale on the edge. Durga's baths are the only place on this ledge where nothing's on fire on purpose. Your orc lady gave them three skins without getting in, which is like reviewing an ale by smelling the barrel. I hope you went in."
+      },
+      "the_black_spirit": {
+        "label": "What's this black liquor?",
+        "response": "The Icelanders brought a bottle of it through, a clear spirit made with caraway that they call black death, and they say it with love. It tastes of caraway and regret, and they drink it at midwinter with rotten shark. I've been trying to brew it for a month, because if dwarves can make anything, we can make this. The Icelanders say I'm getting closer, and then they cough."
+      },
+      "attempt_thirty": {
+        "label": "How close are you?",
+        "response": "Attempt thirty took the varnish off a table, so the Icelanders said it was nearly right. Attempt thirty-one is in this bottle, and it hums, which I don't think it's supposed to. I'm not the judge of it, and neither are the Icelanders, because they're homesick. I want somebody who knows food to taste it, somebody honest."
+      }
+    },
+    "wc_gr_ornella": {
+      "the_bottle": {
+        "label": "What do you think of Holga's spirit?",
+        "response": "It's a three, and that's generous, and I'm only being generous because she tried thirty-one times. In Bologna my uncle made grappa in the shed, and it was a three as well, and he went blind in one eye. Tell her less caraway and more patience. Tell her to stop when it hums."
+      },
+      "the_scale": {
+        "label": "What do you think of Gorza's scale?",
+        "response": "Water skins, who reviews a kitchen in water skins? She gave me two, and said the coffee was the only wet thing in the building. I've been cooking for thirty years and I've never had a review like it. I've framed it, and it's on the wall by the door."
+      },
+      "the_coffee": {
+        "label": "How is the coffee?",
+        "response": "A six, the same as yesterday and the same as tomorrow, because the beans come off a goblin boat that's been at sea too long. My husband says it's an eight, and my husband is wrong, as usual. Gorza was right about the coffee, and I'll never tell her. You'll never tell her either."
+      }
+    },
+    "wc_gr_halcyon": {
+      "the_hall": {
+        "label": "Tell me about the Guest Hall.",
+        "response": "Twelve beds, a stove that's never gone out, and a roof my grandmother pegged down against the wind with her own hands. I change the sheets every morning whether anybody's slept in them or not, because you never know who's coming off the gangway. For twenty years it was nobody. Now it's everybody, and I'm happier than I've ever been."
+      },
+      "the_pavilions": {
+        "label": "Why do the refugees sleep outside?",
+        "response": "Because the gate bell rings all night when travellers come in, and they'd rather hear it than sleep. Most of them are from the Eighth Ring, and they had bells on every street before it fell. I offered them the hall for nothing, and they said thank you, and they stayed in the pavilions. I take them breakfast instead."
+      },
+      "the_review": {
+        "label": "What should I write?",
+        "response": "Write that the beds are soft, and the stove's warm, and the bell's loud, and that's the truth. Don't write that I cried when you said you were an inspector, because I didn't. I've never had a review before. I've never had anybody come all this way to see if I'm good."
+      }
+    },
+    "wc_gr_arno": {
+      "the_food": {
+        "label": "Why is the food so bad?",
+        "response": "Because everything up here tastes of quarry dust, and so does everything I cook, and so do I. The sky-goat's tough and the bread comes up the lift dry and the water tastes of crystal. I've tried everything, and I've stopped trying. Now I just make it hot and make a lot of it."
+      },
+      "the_crews": {
+        "label": "Do the crews complain?",
+        "response": "Never once, not in eleven years, and I've waited. They come in white with dust, they eat whatever I put in front of them, and they say thanks, Arno, every one of them. Two of them proposed to their wives at that table, over my stew. One of them named his daughter after my bread, and I still don't know if it was a joke."
+      },
+      "the_secret": {
+        "label": "What's the secret of this place?",
+        "response": "There isn't a secret, it's just the only warm room in the pit. Men come off the ledges half dead with cold and fear, and there's a fire and a bowl and somebody who knows their name. That's all a mess is. Tell your orc lady she can have the food for one skin, and the room for five."
+      }
+    },
+    "wc_gr_tamu": {
+      "the_letters": {
+        "label": "What have they written?",
+        "response": "Reviews of her water stall, every one of them, and they've used her scale. Shagra gave her four skins and took one off for the attitude. Durga gave her three, for never having had a bath. Ornella gave her a six out of ten, and then crossed it out and wrote two skins, to be fair."
+      },
+      "the_wind": {
+        "label": "What did you give her?",
+        "response": "I've never met her, so I reviewed her review of my inn, which says first night nobody sleeps. That's true, and I've said it myself, so I gave her five skins for honesty. The wind comes under the floor and you lie there doing arithmetic about rope. Second night you sleep fine, and so will she, if she ever comes."
+      },
+      "the_verdict": {
+        "label": "What do they add up to?",
+        "response": "I added them, because somebody had to, and it comes to five skins exactly, on average, if you count Arno's as a five. Arno's says the room's warm and the water's honest. He wrote it with his thumb, because his pencil broke. Take them to her, inspector, and read them out loud."
+      }
+    },
+    "wc_gr_reviews": {
+      "the_reviews": {
+        "label": "They've reviewed your stall.",
+        "response": "They've what, all of them, with my skins? Three from the dwarf, for never having a bath, I'll give her that one. Two from the cook who's never had a ten, which means she likes me. One from the bookie at Booty Bay, who says I owe him money, and I do."
+      },
+      "shagras": {
+        "label": "Read me Shagra's review.",
+        "response": "Read it out, then, I can't, my eyes are full of sand. Four skins, takes one off for the attitude, and then underneath, in small letters, she'd be a five if she came over for soup. She's written it with goat, see, she's spelled out the word goat. That's the first joke she's made since our mother died."
+      },
+      "the_book": {
+        "label": "Will you finish the Guide?",
+        "response": "I'll finish it, and I'll put their reviews at the back, every one, so travellers know what the innkeepers think of me. That's honest, and honest is the only thing that keeps people alive out here. Then I'm going across the yard for some soup. It still needs goat."
+      }
+    },
+    "wc_eb_songs": {
+      "the_songs": {
+        "label": "Why do the children sing off key?",
+        "response": "Because there's nothing to sing to. On the Eighth, every song started on your street's bell, and you learned the note before you learned your name. Lantern Row sang low and Blue Door Lane sang high, and a choir from both ends of the ring made a chord. The children sing to my fiddle, and my fiddle's a liar."
+      },
+      "the_bells": {
+        "label": "What were the bells like?",
+        "response": "Bronze, old, about the size of a barrel, one on a post at the end of every street. They rang for births and deaths and dinner and for no reason on summer evenings. My mother said the ring was built round them, and not the other way round. I was nineteen when I last heard them all at once."
+      },
+      "where_they_went": {
+        "label": "Did they fall with the ring?",
+        "response": "No, and that's what nobody up here says out loud. The bells came down twenty years before the ring did, and the council took them, and nobody told us why. We were told they'd be cleaned and hung again. Clerk Varrow has every word the council ever wrote, if you can stand to ask him."
+      }
+    },
+    "wc_eb_ledger": {
+      "the_minutes": {
+        "label": "Do you have the minutes?",
+        "response": "Forty years back, the session of the long winter, nine days on one question. The Eighth was cracking, and the council wanted surveyors to measure the cracks, and surveyors cost money. The houses wouldn't pay. On the ninth day someone said the Eighth had bells."
+      },
+      "the_sale": {
+        "label": "They sold them?",
+        "response": "To the Steamwheedle Cartel, all eight, for a sum written so small I needed a lens. The surveyors were paid, and they measured the cracks for twenty years, and the ring fell anyway. The bill of sale is in the Cartel's ledger at Steamwheedle Port, and I've got the council's copy. Take it, it's been in this drawer long enough."
+      },
+      "the_shame": {
+        "label": "Did nobody object?",
+        "response": "One councillor, the House of Long Memory's member, and the minutes say she was out of order. Then the clerk before me wrote a line in the margin, very small, which says I'm sorry. I didn't know what he meant until today. I've read every word in these books, and that's the only one anybody ever meant."
+      }
+    },
+    "wc_eb_receipt": {
+      "the_ledger": {
+        "label": "Does the Cartel have a record?",
+        "response": "Ledger nine hundred and twelve, the long winter, eight bells, bronze, from the sky. I can tell you who bought every one of them and what they paid, because that's what I'm for. It's all in here, in the hand of a goblin who's been dead thirty years. He wrote nice clear numbers."
+      },
+      "the_four": {
+        "label": "Where are they?",
+        "response": "Four sold on whole. One to a family at Halcyon Rest for their gate, one to a goblin cook going up to Everlook, and one to our own lighthouse here, for a fog bell. The fourth went on a barge to Booty Bay and never arrived, and the margin says Bloodsail, underlined. Four bells whole, out of eight, and that's better than the Cartel usually does by anything."
+      },
+      "the_melted": {
+        "label": "And the other four?",
+        "response": "Melted for cannon shot in the Cartel foundry, the same winter. I'm sorry, I can see from your face that's not what you wanted. The ledger says they rang lovely when they went into the pot. Some clerk wrote that down, and I don't know why, and I'm glad he did."
+      }
+    },
+    "wc_eb_fog": {
+      "the_fog_bell": {
+        "label": "Is that one of the Eighth's bells?",
+        "response": "Says Blue Door Lane round the lip, in a script I can't read, and it's the best bell on this coast. It's got a note that goes through fog like a knife through cake. Ships hear it two miles out and steer by it. I've been ringing it for thirty years, and I've never lost a ship."
+      },
+      "the_wreckers": {
+        "label": "What were the wreckers doing?",
+        "response": "Ringing tin bells on the rocks in the fog, so captains would think they were hearing mine and steer straight onto the reef. Three ships this year. My bell's the only one on the coast with that note, so the captains who knew it turned away, and the new ones didn't. You've saved some lives out there."
+      },
+      "the_trade": {
+        "label": "Would you give it up?",
+        "response": "No, and then yes, because the wreckers are done and my lamp's bright enough on its own now. I made the gas mix stronger last spring, and it's only exploded once. There's a family up in the sky that's been singing to nothing for forty years. Blue Door Lane can go home."
+      }
+    },
+    "wc_eb_kitchen": {
+      "the_dinner_bell": {
+        "label": "Is your dinner bell from the sky?",
+        "response": "Lantern Row, it says, I had it read by an elf, and it's the deepest bell in Winterspring. My grandfather bought it from the Cartel for a sack of copper, because he wanted a bell you could hear through a blizzard. You can hear it through two blizzards and a wall. When it rings, all of Everlook comes running with a bowl."
+      },
+      "the_town": {
+        "label": "What would Everlook do without it?",
+        "response": "Starve, probably, or wander about in the snow sniffing. No, I'm joking, they'd come anyway, they come when they smell it, they always have. The bell's just how they know I mean it. I could bang a pot, and they'd come."
+      },
+      "the_song": {
+        "label": "There's a song that starts on it.",
+        "response": "Is there, now, a song that starts on my bell? Hum it, then, go on, I'm listening. That's sad, that is, and that's lovely, and I've never heard it, and I've rung the note it starts on ten thousand times. Take the bell, and I'll bang a pot."
+      }
+    },
+    "wc_eb_ship": {
+      "the_barge": {
+        "label": "You knew the Bloodsail had it?",
+        "response": "Of course I knew, I know where every crate that was ever meant for this cove ended up. The barge was mine, and the bell was mine, and Vane took both the year she got her first ship. I never went after it, because it was only a bell. Then she started ringing it before raids, and I found I minded."
+      },
+      "the_bell_ringing": {
+        "label": "Why did it bother you?",
+        "response": "Because it rang before every raid on my road for twenty years, and every merchant in the cove learned to run when they heard it. Children here are frightened of that note. Somebody's going to teach them a song that starts on it, and I'd like to hear that. I'd like that very much."
+      },
+      "the_baron": {
+        "label": "Will you let it go?",
+        "response": "Nothing leaves this cove without my name on it, so give it to me, and I'll sign it there on the lip. I've never once signed anything away for nothing, and it feels very strange. It's left the cove, with my blessing, which nobody's ever had. Don't tell anyone."
+      }
+    },
+    "wc_eb_gate": {
+      "the_gate": {
+        "label": "Is your bell from the Eighth?",
+        "response": "Market Steps, it says round the lip, and I've always known. My grandmother bought it from the goblins because she said a bell that good shouldn't be melted. She hung it on the gate and rang it for every traveller, and so did my mother, and so do I. Four times this morning, more than all last season."
+      },
+      "the_refugees": {
+        "label": "Why do the refugees listen to it?",
+        "response": "Because it's the Market Steps bell, and half of them lived on the Market Steps. The first night they came down the river, I rang it for them coming off the gangway, and an old woman sat down on the planks and wept. They sleep in the pavilions to hear it. I ring it at night now even when there's nobody coming."
+      },
+      "the_answer": {
+        "label": "Will you give it back?",
+        "response": "No, and I don't think they'd let me, if I tried. It's home, you see, it's already home, it's where they are, and it's ringing for them. But you can have a piece of it. I'll file a curl off the lip, and every new bell they cast can carry a bit of the Market Steps inside it."
+      }
+    },
+    "wc_eb_filing": {
+      "the_casting": {
+        "label": "Can you cast four bells?",
+        "response": "My house cast the first eight, nine hundred years ago, and the patterns are still in our loft, wrapped in oilcloth. Nobody's asked for them in forty years. I can cast four, with this filing in each, if I've the bronze and the crystal for the tuning. I'll be honest, I've been hoping somebody would ask."
+      },
+      "the_old_bells": {
+        "label": "Why did nobody ask before?",
+        "response": "Because the council sold them, and everybody knew, and nobody said. The Eighth thought the council would put it right, and the council thought the Eighth had forgotten. My father wanted to cast them again and wasn't allowed. I'm not asking anybody's permission."
+      },
+      "the_crystal": {
+        "label": "What do you need?",
+        "response": "Tuning crystal from the Silent Forge, out in the Expanse, where the crystal grows in the old smithy's fires. The guardians there won't hand it over, and the elementals won't either. Bring me enough of it and I'll have four bells in the cooling pit by tomorrow's dusk. Bring the others here, and I'll crate them together."
+      }
+    },
+    "wc_eb_rung": {
+      "the_first_note": {
+        "label": "What did it sound like?",
+        "response": "Like grandmother said, exactly like she said, and I never believed her. Mira rang Lantern Row and it went right down through my feet. Then everybody rang at once, all seven, and old Marta sat down on the ground. Fiddler Ansel stopped playing, because he said his fiddle was finally telling the truth."
+      },
+      "the_song": {
+        "label": "Did they sing?",
+        "response": "We sang the Blue Door song, the one grandmother sings at bedtime, and it started on the right note for the first time ever. The grown-ups were crying, all of them, and Elder Corrin pretended he had smoke in his eye. There isn't any smoke. I sang it right, and I could tell I was singing it right."
+      },
+      "the_door": {
+        "label": "What will you do now?",
+        "response": "Ring Blue Door Lane every evening, because that's our street, and I'm the oldest Ashlane child, so it's my job. Grandmother says one day there'll be a street to hang it on again. Mason Thorne's drawn the plans, and the council keeps saying next year. I'm going to ring it every evening till they mean it."
+      }
     }
   },
   "titles": [
@@ -6662,6 +7673,18 @@
       "format": "{name}, Friend of Myfanwy",
       "blurb": "Earned chasing a Welsh mountain goat across three continents.",
       "quest": "wc_gt_writ"
+    },
+    {
+      "id": "title_wc_gorzas_guide",
+      "format": "{name} the Inspector",
+      "blurb": "Earned inspecting every inn in the world for Gorza's Guide.",
+      "quest": "wc_gr_reviews"
+    },
+    {
+      "id": "title_wc_the_eighths_bells",
+      "format": "{name}, Bellbringer of the Eighth",
+      "blurb": "Earned bringing the Eighth Ring's bells home.",
+      "quest": "wc_eb_rung"
     }
   ]
 }
