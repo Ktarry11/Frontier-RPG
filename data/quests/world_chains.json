@@ -7658,6 +7658,276 @@
           "flavor_text": "A silver ring with twelve tiny notches round the band, made by a watchmaker in La Chaux-de-Fonds for a granddaughter going away to Zurich."
         }
       ]
+    },
+    {
+      "quest_id": "wc_kt_kite",
+      "title": "Is There Anybody Down There",
+      "giver_npc_id": "item:wc_kt_kite",
+      "turn_in_npc_id": "taurajo_young_calf",
+      "zone": "southern_barrens",
+      "level_min": 18,
+      "level_max": 18,
+      "description": "The creature had it tangled in its claws, a diamond kite of blue silk and sky-reed with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, there's a letter. It asks if there's anybody down there and what it's like, and it asks whoever finds it to write an answer, pass it on to somebody far away, and send it home when it's full. It's signed Tilly, Ardenhall, in the sky. The nearest child is at Camp Taurajo.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_kt_kite",
+          "count": 1,
+          "label": "Take the kite to Little Rundu at Camp Taurajo"
+        }
+      ],
+      "accept_text": "The silk is soft and smells of somewhere colder. A letter like this wants a child to answer it, and Camp Taurajo has a small one who wants to be tall.",
+      "turn_in_text": "From the sky, from a girl in the sky, she's asking if anybody's down here! Grandmother, there's a girl in the sky! I'm going to write that we're here, and that I'm going to be as tall as the totem pole.",
+      "next_quest_id": "wc_kt_rundu",
+      "reward_exp": 1160,
+      "reward_gold": 4350,
+      "world_chain": "the_kite"
+    },
+    {
+      "quest_id": "wc_kt_rundu",
+      "title": "As Tall as the Totem",
+      "giver_npc_id": "taurajo_drum_keeper",
+      "turn_in_npc_id": "hbw_ss_child_pip",
+      "zone": "camp_taurajo",
+      "level_min": 20,
+      "level_max": 20,
+      "description": "Little Rundu has written his line on Tilly's kite, in charcoal, very large, and it says that there are tauren down here and he's going to be as tall as the totem pole. Drum-Keeper Rohan says the letter asks for it to go to somebody far away, and the farthest place he can think of is across the sea, where the humans are. There's a boy in Southshore the sailors talk about, who asks every orc off the boats if they really eat people. Take the kite to Pip Corwin in Southshore. Rundu wants to know what he writes.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_kt_kite",
+          "count": 1,
+          "label": "Take the kite to Pip Corwin in Southshore"
+        },
+        {
+          "type": "fight",
+          "target": "wc_kt_orchard",
+          "count": 1,
+          "label": "Get the kite back out of the orchard tree"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_letter",
+            "pips_line",
+            "far_away"
+          ],
+          "label": "Ask Pip Corwin what he'll write"
+        }
+      ],
+      "accept_text": "Fly it over the sea, if the wind's right. If it's not, take a boat like a sensible person, the wind can't be trusted with a letter like that.",
+      "turn_in_text": "I wrote it, look, I wrote it really neat. Can you tell her I'm eight, and that I'm going to be a sailor? Write it on the end bit, I've run out of room.",
+      "next_quest_id": "wc_kt_varg",
+      "reward_exp": 1300,
+      "reward_gold": 4850,
+      "world_chain": "the_kite",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_kt_kite",
+            "name": "A Kite With a Letter",
+            "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_kt_varg",
+      "title": "Pip Isn't Scared",
+      "giver_npc_id": "hbw_ss_farmer_holloway",
+      "turn_in_npc_id": "sp_tf_barracks_youth",
+      "zone": "southshore",
+      "level_min": 22,
+      "level_max": 22,
+      "description": "Pip Corwin has written his line on Tilly's kite, that there are sheep and fish and orcs down here, and the orcs don't eat people, because he asked one. Farmer Tom Holloway says the boy won't rest until it goes to an orc his own age. The Warsong have a logging post in Ashenvale, Splintertree, and there's a young orc in the barracks who's never met a human. Take the kite across the sea to Young Varg at Splintertree Post. Tell him Pip said hello, and isn't scared.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_kt_kite",
+          "count": 1,
+          "label": "Take the kite to Young Varg at Splintertree Post"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "pip",
+            "vargs_line",
+            "up"
+          ],
+          "label": "Ask Young Varg what he'll write"
+        }
+      ],
+      "accept_text": "Pip asked me to say he'll be watching for a boat coming back, and I told him it might be a while. Mind the kite on the crossing, the sea wind's rough.",
+      "turn_in_text": "There, done, orcish and trade tongue both, and I've drawn a boar at the bottom so she knows what we eat. It's full, all of it. It has to go up now.",
+      "next_quest_id": "wc_kt_gardens",
+      "reward_exp": 1560,
+      "reward_gold": 5400,
+      "world_chain": "the_kite",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_kt_kite",
+            "name": "A Kite With a Letter",
+            "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_kt_gardens",
+      "title": "The Wind Off the Drop",
+      "giver_npc_id": "pt_splintertree_hide",
+      "turn_in_npc_id": "ad_skiffmaster",
+      "zone": "splintertree_post",
+      "level_min": 23,
+      "level_max": 23,
+      "description": "Tilly's kite has a line from a tauren boy in the Barrens, a human boy in Southshore and an orc boy in Ashenvale, and every ribbon on its tail is full. Her letter says to send it home when it's full. Tanner Skarn at Splintertree says the skiffs that go up the great tree to the sky will carry it on, as far as the Crownlands. Ardenhall sits on the far side of the Hanging Gardens, and the wind off the drop is strong. Take it up, and hold on to it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_kt_gardens",
+          "count": 1,
+          "label": "Get the kite back from the Hanging Gardens"
+        },
+        {
+          "type": "deliver",
+          "target": "wc_kt_kite",
+          "count": 1,
+          "label": "Bring the kite to Skiffmaster Wren Castellane at Ardenhall"
+        }
+      ],
+      "accept_text": "Varg's been impossible since he wrote his line, he thinks he's a scholar now. Take the thing up to the sky before he asks to add a postscript.",
+      "turn_in_text": "That's Tilly's kite, I'd know it anywhere, she flew it off my terrace edge with half the meadow watching. Elder Tomas said it'd never come back. She's in the meadow, she's always in the meadow, looking down.",
+      "next_quest_id": "wc_kt_home",
+      "reward_exp": 1710,
+      "reward_gold": 7200,
+      "world_chain": "the_kite",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_kt_kite",
+            "name": "A Kite With a Letter",
+            "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_kt_home",
+      "title": "Full",
+      "giver_npc_id": "ad_skiffmaster",
+      "turn_in_npc_id": "wc_tilly_marchbank",
+      "zone": "ardenhall",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "Tilly Marchbank's kite has come home to Ardenhall, muddy and full, with a line on every ribbon from three children on the ground who had never heard of the sky. Tilly is nine and three quarters, and she's from Lowmere, an island that isn't there any more. Nobody she knows has ever been down to the ground. She's in the refugees' meadow, looking down over the edge, where she's waited every day since she flew it. Give her the kite.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_kt_kite",
+          "count": 1,
+          "label": "Give Tilly Marchbank her kite"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_lines",
+            "down_there",
+            "the_next_kite"
+          ],
+          "label": "Read the kite with Tilly"
+        }
+      ],
+      "accept_text": "She'll cry, I warn you, and so will half the meadow, and so might I. Give it to her yourself, you've carried it the whole way.",
+      "turn_in_text": "Elder Tomas says you're to have something from the house, because I haven't got anything, and he says the Matriarch agreed. I've tied a ribbon on each one. They're blue, because that's the colour of my kite.",
+      "next_quest_id": null,
+      "reward_exp": 2700,
+      "reward_gold": 10800,
+      "world_chain": "the_kite",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_kt_kite",
+            "name": "A Kite With a Letter",
+            "description": "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, Ardenhall, in the sky.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Tilly's Kite Tail",
+          "slot": "back",
+          "item_level": 28,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "armor_value": 36,
+          "required_level": 24,
+          "sell_price": 3598,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_18",
+          "flavor_text": "A cloak of blue silk ribbons, every one written on in a different child's hand. It lifts a little in any wind, as if it would like to fly."
+        },
+        {
+          "name": "Rundu's Drumstick",
+          "slot": "main_hand",
+          "item_level": 28,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 24,
+          "sell_price": 6215,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 94,
+          "attack_speed": 2.8,
+          "block_value": 0,
+          "flavor_text": "A tauren drumstick of kodo bone, borrowed from Drum-Keeper Rohan and never given back. It keeps time with the wearer's heartbeat."
+        },
+        {
+          "name": "Varg's Barracks Belt",
+          "slot": "waist",
+          "item_level": 28,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_value": 82,
+          "required_level": 24,
+          "sell_price": 3598,
+          "identity": "strength",
+          "icon_id": "gear_inv_belt_32",
+          "flavor_text": "A young orc's first belt, cut too long and punched with extra holes for growing into. Somebody has scratched a small boar on the buckle."
+        }
+      ]
     }
   ],
   "topics": {
@@ -9144,6 +9414,48 @@
         "label": "The hands have stopped at the top.",
         "response": "It's at zero, look, all the hands at the top, and now it's going forwards, listen to it. It's never gone forwards in its life, Opa built it not to. I think it's finished, I think it's done what he made it for. I'm home, as much as I'll ever be, and it knows."
       }
+    },
+    "wc_kt_rundu": {
+      "the_letter": {
+        "label": "This kite came from the sky.",
+        "response": "From the sky, really, from a girl who lives in the sky? And a tauren wrote on it too, look, it's huge writing. My mum says tauren are as big as houses and eat grass. Is that true, do they really eat grass?"
+      },
+      "pips_line": {
+        "label": "What will you write?",
+        "response": "That down here there are sheep, and fish, and orcs, and the orcs don't eat people, because I asked one and he laughed. I'm going to write that I flew her kite higher than the chapel. I'm going to write that I'm sorry about the wasps. I'm not going to write about crying."
+      },
+      "far_away": {
+        "label": "Where should it go next?",
+        "response": "To an orc, a real one, a boy, so he can write that he doesn't eat people either and then she'll believe it. My mum says the orcs are in the forest over the sea, cutting trees. Send it to one of them. Tell him Pip said hello and isn't scared."
+      }
+    },
+    "wc_kt_varg": {
+      "pip": {
+        "label": "A human boy says hello, and he isn't scared.",
+        "response": "A human boy, Pip, eight, he wants to be a sailor, and he thought orcs eat people? I've never met a human, not one, I've only seen them on the far side of the river. They look like skinny pink elves. Tell him orcs don't eat people, we eat boar, three a day in the mess."
+      },
+      "vargs_line": {
+        "label": "What will you write?",
+        "response": "That I'm old enough to swing an axe, and the trees here watch you back, and the night elves walk like cats. That I've never seen the sea, and Pip's lucky. I'm going to write it in orcish and then in the trade tongue underneath, in case the girl in the sky can't read orcish. I don't think anybody up there can."
+      },
+      "up": {
+        "label": "Where should it go next?",
+        "response": "Home, it says, send it home when it's full, and it's full now, look, there's no ribbon left. The goblins at the Crossroads say there's a skiff that goes up to the sky from the big tree. Take it up there, back to her. Tell her an orc wrote it, and that he's sorry his writing's bad."
+      }
+    },
+    "wc_kt_home": {
+      "the_lines": {
+        "label": "Read the lines.",
+        "response": "There's a tauren who's going to be as tall as a totem pole, and I don't know what a totem pole is, but it sounds very tall. There's a boy called Pip who's eight and wants to be a sailor, and he says orcs don't eat people. Then there's an orc who says they eat boar, and he's drawn one, and it's got a very sad face. I love it."
+      },
+      "down_there": {
+        "label": "What do you think of the ground?",
+        "response": "Elder Tomas always said the ground was empty, or full of monsters, and nobody knew which. It isn't either, it's full of children. They've got sheep and fish and forests that watch you and a whole sea, and they don't know about the sky either. They're just like us, except they've got more floor."
+      },
+      "the_next_kite": {
+        "label": "Will you send another?",
+        "response": "Tomorrow, with three ribbons, one for each of them, and I'll write back what it's like up here. I'll tell Pip about the skiffs and Rundu about the tallest tower in the Crownlands. I'll tell Varg that we've never had a boar. Mender Leila says she'll sew me a bigger one, so it can carry more."
+      }
     }
   },
   "titles": [
@@ -9254,6 +9566,12 @@
       "format": "{name}, Keeper of the Backwards Watch",
       "blurb": "Earned carrying a watch home the long way round.",
       "quest": "wc_wb_lotte"
+    },
+    {
+      "id": "title_wc_the_kite",
+      "format": "{name}, Who Carried the Kite",
+      "blurb": "Earned carrying a child's kite round the world and home again.",
+      "quest": "wc_kt_home"
     }
   ]
 }

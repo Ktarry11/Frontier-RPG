@@ -4615,3 +4615,210 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # THE KITE (18-24), uplifting: the Southern Barrens and Camp Taurajo, Southshore and the Hillsbrad orchards,
+    # Splintertree Post, Ardenhall in the Crownlands. Tilly Marchbank is nine, a refugee from the fallen islands of
+    # Lowmere living in Ardenhall's meadow, and nobody up there has ever been down. She flew a kite off the terrace's edge
+    # with a letter on its tail: is there anybody down there, what's it like, write your answer and pass it on to
+    # somebody far away, and send it home when it's full. It comes down in the Barrens. A tauren boy, a Southshore boy
+    # who thinks orcs eat people, and an orc boy who's never met a human each write a line, and you carry it home.
+    # =================================================================================================================
+    CHAINS["the_kite"] = dict(
+        title=("{name}, Who Carried the Kite", "Earned carrying a child's kite round the world and home again."),
+        people=[
+            ("wc_tilly_marchbank", "Tilly Marchbank", "Ardenhall", "The Refugees' Meadow", None, "aetherian", "female",
+             1, "I'm nine and three quarters, and I'm from Lowmere, which isn't there any more. I sent a kite down to the "
+                "ground, and I'm waiting for it to come back, and Elder Tomas says kites don't do that."),
+        ],
+        creatures={},
+        items={
+            "wc_kt_kite": (
+                "A Kite With a Letter",
+                "A diamond kite of blue silk and sky-reed, torn at one corner, with a long tail of knotted ribbons. On the "
+                "widest ribbon, in a child's careful hand, it says, is there anybody down there, what is it like, write "
+                "your answer and pass it on to somebody far away, and send it home when it's full, love from Tilly, "
+                "Ardenhall, in the sky."),
+        },
+        fights={
+            "wc_kt_orchard": dict(
+                zone="Western Hillsbrad", sub="Hillsbrad Orchard", level=21, scales=False,
+                waves=[["Orchard Wasp", "Orchard Wasp"],
+                       ["Giant Spider", "Orchard Wasp", "Orchard Wasp"],
+                       ["Orchard Wasp", "Giant Spider", "Orchard Wasp"]],
+                intro=("Pip flew the kite off the hill above the orchard to show it really flies, and the wind took it and "
+                       "dropped it into the top of the oldest apple tree, right beside the wasps' nest. The wasps aren't "
+                       "pleased. Pip is standing at the bottom of the tree in tears, saying he's sorry, over and over, to "
+                       "the kite."),
+                between=["The first of the wasps fall in the grass. The nest is humming like a kettle, and more are coming "
+                         "out.",
+                         "Something with too many legs comes down the trunk toward the kite, interested in the ribbons."],
+                won=("The orchard is quiet, apart from Pip, who has stopped crying and started cheering. You climb up and "
+                     "unhook the kite, and it's barely torn, just one more ribbon frayed. Pip says that one can be his, "
+                     "because he flew it highest."),
+                where="the Hillsbrad orchard"),
+            "wc_kt_gardens": dict(
+                zone="The Crownlands", sub="The Hanging Gardens", level=23, scales=False,
+                waves=[["Runaway Topiary", "Gilded Peafowl"],
+                       ["Menagerie Ape", "Runaway Topiary"],
+                       ["Runaway Topiary", "Menagerie Ape", "Gilded Peafowl"]],
+                intro=("The skiff comes in over the Crownlands, and the wind off the drop snatches the kite out of your hands "
+                       "and carries it into the Hanging Gardens. It comes down on a hedge clipped into the shape of a swan, "
+                       "which turns its head to look at it. All over the garden, the topiary is waking up, and the menagerie "
+                       "ape has seen the ribbons."),
+                between=["The first hedge-beast goes down in a shower of clippings. The ape has the kite's tail in one fist.",
+                         "The peafowl are screaming, the topiary swan is advancing, and the ape is trying to eat a ribbon."],
+                won=("The gardens are still. The ape has dropped the kite and gone up a tree to sulk, and the swan hedge has "
+                     "gone back to being a hedge. The kite is muddy and every ribbon on its tail is full of writing, and "
+                     "Ardenhall's meadow is just across the bridge."),
+                where="the Hanging Gardens of the Crownlands"),
+        },
+        quests=[
+            dict(id="wc_kt_kite", title="Is There Anybody Down There", giver="item:wc_kt_kite",
+                 turn_in="taurajo_young_calf", zone="Southern Barrens", level=18,
+                 starter=dict(item="wc_kt_kite", drops={"Windspire Harpy": 0.05, "Rift Cliffhawk": 0.04}),
+                 desc=("The creature had it tangled in its claws, a diamond kite of blue silk and sky-reed with a long tail "
+                       "of knotted ribbons. On the widest ribbon, in a child's careful hand, there's a letter. It asks if "
+                       "there's anybody down there and what it's like, and it asks whoever finds it to write an answer, pass "
+                       "it on to somebody far away, and send it home when it's full. It's signed Tilly, Ardenhall, in the "
+                       "sky. The nearest child is at Camp Taurajo."),
+                 objectives=[{"type": "deliver", "target": "wc_kt_kite", "count": 1,
+                              "label": "Take the kite to Little Rundu at Camp Taurajo"}],
+                 accept=("The silk is soft and smells of somewhere colder. A letter like this wants a child to answer it, "
+                         "and Camp Taurajo has a small one who wants to be tall."),
+                 done=("From the sky, from a girl in the sky, she's asking if anybody's down here! Grandmother, there's a "
+                       "girl in the sky! I'm going to write that we're here, and that I'm going to be as tall as the totem "
+                       "pole.")),
+            dict(id="wc_kt_rundu", title="As Tall as the Totem", giver="taurajo_drum_keeper",
+                 turn_in="hbw_ss_child_pip", zone="Camp Taurajo", level=20, grant=["wc_kt_kite"],
+                 desc=("Little Rundu has written his line on Tilly's kite, in charcoal, very large, and it says that there are "
+                       "tauren down here and he's going to be as tall as the totem pole. Drum-Keeper Rohan says the letter "
+                       "asks for it to go to somebody far away, and the farthest place he can think of is across the sea, "
+                       "where the humans are. There's a boy in Southshore the sailors talk about, who asks every orc off "
+                       "the boats if they really eat people. Take the kite to Pip Corwin in Southshore. Rundu wants to know what he writes."),
+                 objectives=[{"type": "deliver", "target": "wc_kt_kite", "count": 1,
+                              "label": "Take the kite to Pip Corwin in Southshore"},
+                             {"type": "fight", "target": "wc_kt_orchard", "count": 1,
+                              "label": "Get the kite back out of the orchard tree"},
+                             {"type": "dialogue", "topics": ["the_letter", "pips_line", "far_away"],
+                              "label": "Ask Pip Corwin what he'll write"}],
+                 topics={
+                     "the_letter": T(
+                         "This kite came from the sky.",
+                         "From the sky, really, from a girl who lives in the sky? And a tauren wrote on it too, look, it's "
+                         "huge writing. My mum says tauren are as big as houses and eat grass. Is that true, do they really "
+                         "eat grass?"),
+                     "pips_line": T(
+                         "What will you write?",
+                         "That down here there are sheep, and fish, and orcs, and the orcs don't eat people, because I asked "
+                         "one and he laughed. I'm going to write that I flew her kite higher than the chapel. I'm going to "
+                         "write that I'm sorry about the wasps. I'm not going to write about crying."),
+                     "far_away": T(
+                         "Where should it go next?",
+                         "To an orc, a real one, a boy, so he can write that he doesn't eat people either and then she'll "
+                         "believe it. My mum says the orcs are in the forest over the sea, cutting trees. Send it to one of "
+                         "them. Tell him Pip said hello and isn't scared."),
+                 },
+                 accept=("Fly it over the sea, if the wind's right. If it's not, take a boat like a sensible person, the "
+                         "wind can't be trusted with a letter like that."),
+                 done=("I wrote it, look, I wrote it really neat. Can you tell her I'm eight, and that I'm going to be a "
+                       "sailor? Write it on the end bit, I've run out of room.")),
+            dict(id="wc_kt_varg", title="Pip Isn't Scared", giver="hbw_ss_farmer_holloway",
+                 turn_in="sp_tf_barracks_youth", zone="Southshore", level=22, grant=["wc_kt_kite"],
+                 desc=("Pip Corwin has written his line on Tilly's kite, that there are sheep and fish and orcs down here, and "
+                       "the orcs don't eat people, because he asked one. Farmer Tom Holloway says the boy won't rest until it "
+                       "goes to an orc his own age. The Warsong have a logging post in Ashenvale, Splintertree, and there's "
+                       "a young orc in the barracks who's never met a human. Take the kite across the sea to Young Varg at "
+                       "Splintertree Post. Tell him Pip said hello, and isn't scared."),
+                 objectives=[{"type": "deliver", "target": "wc_kt_kite", "count": 1,
+                              "label": "Take the kite to Young Varg at Splintertree Post"},
+                             {"type": "dialogue", "topics": ["pip", "vargs_line", "up"],
+                              "label": "Ask Young Varg what he'll write"}],
+                 topics={
+                     "pip": T(
+                         "A human boy says hello, and he isn't scared.",
+                         "A human boy, Pip, eight, he wants to be a sailor, and he thought orcs eat people? I've never met a "
+                         "human, not one, I've only seen them on the far side of the river. They look like skinny pink elves. "
+                         "Tell him orcs don't eat people, we eat boar, three a day in the mess."),
+                     "vargs_line": T(
+                         "What will you write?",
+                         "That I'm old enough to swing an axe, and the trees here watch you back, and the night elves walk "
+                         "like cats. That I've never seen the sea, and Pip's lucky. I'm going to write it in orcish and then "
+                         "in the trade tongue underneath, in case the girl in the sky can't read orcish. I don't think "
+                         "anybody up there can."),
+                     "up": T(
+                         "Where should it go next?",
+                         "Home, it says, send it home when it's full, and it's full now, look, there's no ribbon left. The "
+                         "goblins at the Crossroads say there's a skiff that goes up to the sky from the big tree. Take it up "
+                         "there, back to her. Tell her an orc wrote it, and that he's sorry his writing's bad."),
+                 },
+                 accept=("Pip asked me to say he'll be watching for a boat coming back, and I told him it might be a while. "
+                         "Mind the kite on the crossing, the sea wind's rough."),
+                 done=("There, done, orcish and trade tongue both, and I've drawn a boar at the bottom so she knows what we "
+                       "eat. It's full, all of it. It has to go up now.")),
+            dict(id="wc_kt_gardens", title="The Wind Off the Drop", giver="pt_splintertree_hide",
+                 turn_in="ad_skiffmaster", zone="Splintertree Post", level=23, grant=["wc_kt_kite"],
+                 desc=("Tilly's kite has a line from a tauren boy in the Barrens, a human boy in Southshore and an orc boy in "
+                       "Ashenvale, and every ribbon on its tail is full. Her letter says to send it home when it's full. "
+                       "Tanner Skarn at Splintertree says the skiffs that go up the great tree to the sky will carry it on, "
+                       "as far as the Crownlands. Ardenhall sits on the far side of the Hanging Gardens, and the wind off the "
+                       "drop is strong. Take it up, and hold on to it."),
+                 objectives=[{"type": "fight", "target": "wc_kt_gardens", "count": 1,
+                              "label": "Get the kite back from the Hanging Gardens"},
+                             {"type": "deliver", "target": "wc_kt_kite", "count": 1,
+                              "label": "Bring the kite to Skiffmaster Wren Castellane at Ardenhall"}],
+                 accept=("Varg's been impossible since he wrote his line, he thinks he's a scholar now. Take the thing up "
+                         "to the sky before he asks to add a postscript."),
+                 done=("That's Tilly's kite, I'd know it anywhere, she flew it off my terrace edge with half the meadow "
+                       "watching. Elder Tomas said it'd never come back. She's in the meadow, she's always in the meadow, "
+                       "looking down.")),
+            dict(id="wc_kt_home", title="Full", giver="ad_skiffmaster", turn_in="wc_tilly_marchbank",
+                 zone="Ardenhall", level=24, grant=["wc_kt_kite"],
+                 desc=("Tilly Marchbank's kite has come home to Ardenhall, muddy and full, with a line on every ribbon from "
+                       "three children on the ground who had never heard of the sky. Tilly is nine and three quarters, and "
+                       "she's from Lowmere, an island that isn't there any more. Nobody she knows has ever been down to the "
+                       "ground. She's in the refugees' meadow, looking down over the edge, where she's waited every day since "
+                       "she flew it. Give her the kite."),
+                 objectives=[{"type": "deliver", "target": "wc_kt_kite", "count": 1,
+                              "label": "Give Tilly Marchbank her kite"},
+                             {"type": "dialogue", "topics": ["the_lines", "down_there", "the_next_kite"],
+                              "label": "Read the kite with Tilly"}],
+                 topics={
+                     "the_lines": T(
+                         "Read the lines.",
+                         "There's a tauren who's going to be as tall as a totem pole, and I don't know what a totem pole is, "
+                         "but it sounds very tall. There's a boy called Pip who's eight and wants to be a sailor, and he says "
+                         "orcs don't eat people. Then there's an orc who says they eat boar, and he's drawn one, and it's got "
+                         "a very sad face. I love it."),
+                     "down_there": T(
+                         "What do you think of the ground?",
+                         "Elder Tomas always said the ground was empty, or full of monsters, and nobody knew which. It isn't "
+                         "either, it's full of children. They've got sheep and fish and forests that watch you and a whole sea, "
+                         "and they don't know about the sky either. They're just like us, except they've got more floor."),
+                     "the_next_kite": T(
+                         "Will you send another?",
+                         "Tomorrow, with three ribbons, one for each of them, and I'll write back what it's like up here. I'll "
+                         "tell Pip about the skiffs and Rundu about the tallest tower in the Crownlands. I'll tell Varg that "
+                         "we've never had a boar. Mender Leila says she'll sew me a bigger one, so it can carry more."),
+                 },
+                 accept=("She'll cry, I warn you, and so will half the meadow, and so might I. Give it to her yourself, "
+                         "you've carried it the whole way."),
+                 done=("Elder Tomas says you're to have something from the house, because I haven't got anything, and he "
+                       "says the Matriarch agreed. I've tied a ribbon on each one. They're blue, because that's the colour "
+                       "of my kite."),
+                 rewards=[
+                     dict(slot="back", kind="armor", type=None, ident="caster", name="Tilly's Kite Tail",
+                          icon="gear_inv_misc_cape_18",
+                          flavour="A cloak of blue silk ribbons, every one written on in a different child's hand. It "
+                                  "lifts a little in any wind, as if it would like to fly."),
+                     dict(slot="mace_1h", kind="weapon", type="mace_1h", ident="healer", name="Rundu's Drumstick",
+                          icon="gear_inv_mace_05",
+                          flavour="A tauren drumstick of kodo bone, borrowed from Drum-Keeper Rohan and never given back. "
+                                  "It keeps time with the wearer's heartbeat."),
+                     dict(slot="waist", kind="armor", type="leather", ident="strength", name="Varg's Barracks Belt",
+                          icon="gear_inv_belt_32",
+                          flavour="A young orc's first belt, cut too long and punched with extra holes for growing into. "
+                                  "Somebody has scratched a small boar on the buckle."),
+                 ]),
+        ],
+    )

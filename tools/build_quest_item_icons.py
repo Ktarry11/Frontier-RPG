@@ -65,7 +65,7 @@ GROUPS = {
     "qi_horn": "sentinel_signal_horn hunters_horn_shard",
     "qi_lantern": "sps_miner_lamp oil_pressure_gauge",
     "qi_harpoon": "fen_harpoon_head",
-    "qi_pennant": "kolkar_warpennant",
+    "qi_pennant": "kolkar_warpennant wc_kt_kite",
     "qi_totem": "hexed_darkspear_totem kolkar_windseer_totem witchwing_hex_totem corrupted_furbolg_totem fang_totem_shard wc_ashpaw_totem wc_ashpaw_totem_wrapped",
     "qi_trophy_cord": "eel_hide_cord skinner_trophy_cord sps_alpha_tooth wc_l7_hardhat",
     "qi_gold_thread": "spun_gold_thread",
