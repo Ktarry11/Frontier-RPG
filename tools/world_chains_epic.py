@@ -532,3 +532,954 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # RETURN TO SENDER (56-58), horror: the Plaguelands, the Undercity, Brill, Deadwind, Winterspring, the Fading
+    # Firmament, and back to Brill. Letters keep coming to Widow Rowena Ash in Brill from her husband Elias, nine years
+    # in the ground. They know things only he knew, they're postmarked from places he never went, and each one is
+    # closer. Something collects the words of the dead off pyres and out of graves and posts them to the living. Its
+    # couriers walk wherever the letters came from, only while you carry them (quest hunts), and the Postman himself
+    # walks the Tirisfal fields at level 58 for the last hunt. In his satchel is the one letter Elias really wrote.
+    # =================================================================================================================
+    CHAINS["return_to_sender"] = dict(
+        title=("{name} of the Dead Letter Office", "Earned returning Elias Ash's last letter to the one it was for."),
+        people=[],
+        creatures={
+            "Grey Courier": dict(template="undead_caster", level=(57, 58), kit="spectral_servant",
+                                 sprite="dw_spectral_servant",
+                                 zones=["Deadwind East", "Winterspring North", "The Fading Firmament"],
+                                 subs=None, chance=0.3),
+            "The Postman": dict(template="undead_caster", level=(58, 58), kit="archivist_nine",
+                                sprite="fz_boss_archivist", zones=["Eastern Tirisfal", "Western Tirisfal"],
+                                subs=None, chance=0.35, boss=True, mult=2.0),
+        },
+        items={
+            "wc_rts_letter": (
+                "A Letter Gone Grey",
+                "A letter folded in four, the paper grey and soft as old linen, addressed in a careful hand to Rowena "
+                "Ash, Brill. It's sealed with wax the colour of a bruise, and it's cold, colder than the hand that "
+                "carried it."),
+            "wc_rts_bundle": (
+                "Thirty-One Grey Letters",
+                "Every letter the Undercity's dead-letter desk has had for Rowena Ash, tied with black ribbon. They're "
+                "all cold, and they're all a little colder at the bottom of the pile."),
+            "wc_rts_warning": (
+                "Ivette's Copy of the Last Postmark",
+                "A page copied out of Lastlight's rolls in a neat Aetherian hand. At the bottom, copied exactly, is a "
+                "postmark: Brill, and a date that hasn't happened yet."),
+        },
+        fights={},
+        quests=[
+            dict(id="wc_rts_letter", title="A Letter Gone Grey", giver="item:wc_rts_letter",
+                 turn_in="ucf_tf_royal_clerk", zone="Western Plaguelands North", level=56,
+                 requires=["pln_the_weeper", "pls_the_mother_of_the_haunt"],
+                 starter=dict(item="wc_rts_letter", drops={"Skeletal Wanderer": 0.07, "Riverbank Ghoul": 0.04}),
+                 desc=("The skeleton was carrying it in its ribs, where a heart would go, and it was the only thing on "
+                       "the body that wasn't rotten. It's a letter, addressed to Rowena Ash in Brill, sealed with wax the "
+                       "colour of a bruise. The paper is grey and soft and very cold. Somebody has written a postmark in "
+                       "the corner by hand, which isn't how postmarks work, and it says the Stopped Places, Deadwind. "
+                       "The Undercity keeps a desk for letters to the dead, and the clerk there will know what to do."),
+                 objectives=[{"type": "deliver", "target": "wc_rts_letter", "count": 1,
+                              "label": "Take the grey letter to Clerk Barnaby Shroud in the Undercity"}],
+                 accept=("It's cold enough to ache, and you'd swear it got colder when you picked it up. The dead-letter "
+                         "desk is in the Royal Quarter, with the Dark Lady's clerks."),
+                 done=("Rowena Ash, Brill, and the bruise-coloured wax. Oh, not again. Sit down, please, and don't "
+                       "open it. I've got thirty of these in a box under my desk, and I've stopped opening them, because "
+                       "every one of them is from her husband, and her husband has been in the ground for nine years.")),
+            dict(id="wc_rts_desk", title="The Dead-Letter Desk", giver="ucf_tf_royal_clerk",
+                 turn_in="ucf_tf_royal_clerk", zone="Undercity", level=56,
+                 desc=("Clerk Barnaby Shroud handles the Undercity's complaints and its letters to the dead, which he "
+                       "says are much the same thing. For a year now, grey letters have been arriving at his desk "
+                       "addressed to Widow Rowena Ash of Brill, every one signed by her husband, Elias, who died in the "
+                       "plague and stayed dead. Barnaby has thirty of them in a box under his desk. He's stopped opening "
+                       "them, and he hasn't stopped thinking about them. Ask him about the letters."),
+                 objectives=[{"type": "dialogue", "topics": ["the_letters", "the_hand", "the_postmarks"],
+                              "label": "Ask Clerk Barnaby Shroud about the grey letters"}],
+                 topics={
+                     "the_letters": T(
+                         "What are the letters?",
+                         "Love letters, mostly, the kind a man writes when he's been away a long time. He tells her about "
+                         "where he's been and what he's eaten and how he misses her cooking, and he says he's coming "
+                         "home. They arrive with the ordinary post, in the ordinary sack, and nobody ever remembers "
+                         "putting them in. I've asked the couriers. They go a bit quiet when I ask."),
+                     "the_hand": T(
+                         "Is it really his handwriting?",
+                         "I took the first one to the records hall and laid it beside the will Elias Ash signed the week "
+                         "before he died. It's his hand, every loop of it, even the way he crossed his sevens like a "
+                         "foreigner. A dead man can't write, not even down here. Whatever's writing these has seen his "
+                         "hand, and studied it, and got it right."),
+                     "the_postmarks": T(
+                         "Where are they posted from?",
+                         "Everywhere, and they're getting closer. The first was the Firmament, up in the sky, which Elias "
+                         "never saw in his life. Then Winterspring, then the Stopped Places in Deadwind, and now the "
+                         "Plaguelands, a day's walk from here. I keep a map. I'd rather not look at it any more."),
+                 },
+                 accept=("Shut the door, would you, and keep your voice down. The Dark Lady's clerks think I'm "
+                         "overworked. I'd like them to go on thinking it."),
+                 done=("There's a man in the Undercity who'll tell you what the paper's made of, if you ask her. Darius "
+                       "Okafor, the undertaker from Earth, a living man down here by choice. Take him the box. I'd like it "
+                       "off my floor, and I'd like somebody who isn't me to touch it.")),
+            dict(id="wc_rts_paper", title="What the Paper Is", giver="ucf_tf_royal_clerk", turn_in="ucf_tf_earth_mortician",
+                 zone="Undercity", level=56,
+                 desc=("Clerk Barnaby Shroud wants the box of grey letters off his floor and into the hands of somebody "
+                       "who knows about the dead's materials. Darius Okafor was an undertaker in Atlanta for twenty-five "
+                       "years, and now he lives in the Undercity by choice, which the Forsaken find very funny. He knows "
+                       "linen and wax and grave dirt better than anybody down here. Barnaby would like to know what the "
+                       "letters are made of. Carry the box across to Darius and ask him."),
+                 objectives=[{"type": "dialogue", "topics": ["the_paper", "the_ink", "the_seal"],
+                              "label": "Ask Darius Okafor what the letters are made of"}],
+                 topics={
+                     "the_paper": T(
+                         "What's the paper made of?",
+                         "Linen, old linen, pulped and pressed thin. Burial linen, I'd bet my licence on it, the shrouds "
+                         "they wrap the plague dead in up top. I've handled ten thousand shrouds and I know the weave. "
+                         "Somebody's been taking the cloth off the dead and making paper out of it."),
+                     "the_ink": T(
+                         "And the ink?",
+                         "Grave dirt and water, mostly, and something that binds it that I can't name and won't taste. "
+                         "It's darker where the pen pressed hard, which means the hand was steady and the pen was real. "
+                         "And here's the thing that's going to keep me up tonight. On the last few letters, the dirt's "
+                         "from Brill."),
+                     "the_seal": T(
+                         "What about the wax?",
+                         "Not wax at all, once you look at it close. It's tallow, rendered down, the kind they burn on "
+                         "pyres in Deadwind. In Atlanta we'd call that a chain of custody. Something has been going from "
+                         "the dead to the dead, picking up what it needs at every stop, and it's been coming this way."),
+                 },
+                 accept=("Barnaby's sent his box over, has he? Put it on the slab, mind the drain. I'll tell you what "
+                         "I see, and then I'm going to wash my hands for a very long time."),
+                 done=("I've read one of them, I'm sorry, I couldn't not. It calls her Ro. My wife was the only person "
+                       "who ever called me D, and I'd know in a second if a stranger tried it. Take them to the widow in "
+                       "Brill. She ought to have them, whatever they are, and she ought to hear all of this from "
+                       "somebody who's alive.")),
+            dict(id="wc_rts_widow", title="Thirty-One Letters", giver="ucf_tf_earth_mortician",
+                 turn_in="br_tf_grave_visitor", zone="Undercity", level=56, grant=["wc_rts_bundle"],
+                 desc=("Darius Okafor has tied the grey letters in black ribbon, thirty-one of them, burial linen and "
+                       "grave dirt and pyre tallow, every one signed by Elias Ash. They're addressed to his widow, "
+                       "Rowena, who sits by his grave in Brill every evening and tells him about her day. She's Forsaken "
+                       "now, and he isn't. Nobody has told her the letters exist. Take them to Brill and give them to "
+                       "her, gently."),
+                 objectives=[{"type": "deliver", "target": "wc_rts_bundle", "count": 1,
+                              "label": "Give the letters to Widow Rowena Ash at Brill's graveyard"}],
+                 accept=("Don't let her read them all at once, if you can help it. And watch her face at the word Ro. "
+                         "I'd like to know I'm right about that."),
+                 done=("Elias wrote to me. Elias wrote to me, thirty-one times, and some fool of a clerk kept them in a "
+                       "box. Give them here. Give them here. Oh, that's his hand, those are his sevens, he always crossed "
+                       "them like a Gilnean.")),
+            dict(id="wc_rts_ro", title="He Never Called Me Ro", giver="br_tf_grave_visitor",
+                 turn_in="br_tf_grave_visitor", zone="Brill", level=57,
+                 desc=("Widow Rowena Ash has read every one of her husband's letters, sitting on the grass by his stone "
+                       "in Brill's graveyard, and she's read some of them twice. She laughed at the first few. She went "
+                       "very still at the tenth. Elias Ash has been in the ground for nine years, and she was the one who "
+                       "put him there, and she knows something about these letters that Darius only guessed. Sit with "
+                       "her by the grave and hear it."),
+                 objectives=[{"type": "dialogue", "topics": ["elias", "the_letters", "ro"],
+                              "label": "Sit with Rowena Ash by her husband's grave"}],
+                 topics={
+                     "elias": T(
+                         "Tell me about Elias.",
+                         "He mended carts on the Brill road and he was a terrible listener, and he snored like a cart "
+                         "with a bad axle. He caught the plague from a sack of grain the same week I did. I rose and he "
+                         "didn't, and I buried him myself, the proper way, with a stone. I've sat with him every evening "
+                         "since, and he's a much better listener now."),
+                     "the_letters": T(
+                         "Are they really from him?",
+                         "They know things only Elias knew, the name of our first horse, the song he sang badly at our "
+                         "wedding, where he hid the good knife. They have his hand and his sevens and his spelling, which "
+                         "was terrible. I wanted them to be from him so much that I read twenty of them before I noticed. "
+                         "Then I noticed."),
+                     "ro": T(
+                         "What did you notice?",
+                         "He calls me Ro, in every one of them. Elias never once called me Ro in thirty years of marriage. "
+                         "He called me Wena, because my mother called me Ro and he couldn't stand my mother. Whatever's "
+                         "writing these knows everything about him except the one thing nobody wrote down."),
+                 },
+                 accept=("Sit on the grass, not the stone, he wouldn't like that. I'll tell you about my husband, and "
+                         "then I'll tell you what's wrong with his letters."),
+                 done=("Something's walking from place to place, from the dead to the dead, taking what it needs, and "
+                       "it's coming here, to him. I won't have it. Go where the first postmarks came from and find out "
+                       "what's carrying them. Start with Deadwind, because the old Forsaken there talks to the dead while "
+                       "he burns them, and the dead talk back.")),
+            dict(id="wc_rts_deadwind", title="The Stopped Places", giver="br_tf_grave_visitor", turn_in="dw_tobiah",
+                 zone="Brill", level=57,
+                 desc=("One of Elias Ash's grey letters is postmarked the Stopped Places, in Deadwind, where time has "
+                       "pooled and gone still. Rowena Ash wants to know what's carrying the letters, and she thinks the "
+                       "trail starts where the dead are thickest. Old Tobiah at Ariden's Watch burns everything that "
+                       "dies near the wheel, and he talks to it while it goes. If something has been taking words off "
+                       "his pyres, he'll have seen it. Walk the Stopped Places, and if anything grey with a satchel walks "
+                       "with you, put it down. Then tell Tobiah what you saw."),
+                 objectives=[{"type": "explore", "target": "Deadwind East", "sub": "The Stopped Places", "radius": 8,
+                              "count": 1, "label": "Walk the Stopped Places"},
+                             {"type": "kill", "target": "Grey Courier", "count": 1, "zone": "Deadwind East",
+                              "label": "Put down the grey thing that walks Deadwind with a satchel"}],
+                 accept=("Take the letters with you, all of them. Whatever it is, it wants them back, and I'd rather it "
+                         "came for you than for him."),
+                 done=("A grey thing with a satchel, yes, I know it. It stands at the edge of the pyre smoke with its "
+                       "head on one side, and when I talk to the dead as they burn, it writes. I thought it was one of "
+                       "ours, a Forsaken with a habit. I'm very sorry, I'd have burned it with the others if I'd known.")),
+            dict(id="wc_rts_everlook", title="A Letter Up the Mountain", giver="dw_tobiah", turn_in="ev_postmaster",
+                 zone="Ariden's Watch", level=57,
+                 desc=("The thing Old Tobiah saw at his pyres was writing down what the dead said as they burned, and the "
+                       "letters to Rowena Ash say Winterspring before they say Deadwind. Postmaster Quill Sparkfeather in "
+                       "Everlook carries the mail up and down the mountain, half of it addressed to places that aren't "
+                       "there any more. If a grey courier has been through her sacks, she'll have noticed. The glacier in "
+                       "the north spits up the old dead, and that's where it would go. Put down whatever's walking up "
+                       "there, and ask Quill."),
+                 objectives=[{"type": "kill", "target": "Grey Courier", "count": 1, "zone": "Winterspring North",
+                              "label": "Put down the grey courier walking Winterspring North"},
+                             {"type": "dialogue", "topics": ["the_sack", "the_grey_man", "the_names"],
+                              "label": "Ask Postmaster Quill about the grey courier"}],
+                 topics={
+                     "the_sack": T(
+                         "Have you had grey letters in your sack?",
+                         "Seven of them, all for a Rowena Ash in a place called Brill, which I'd never heard of. I sent "
+                         "them south with the regular post and forgot about them, because I forget about most things that "
+                         "aren't mine. Then they kept coming, always cold, always in the bottom of the sack where nobody "
+                         "put them. I started taking the sack to bed with me, and they still came."),
+                     "the_grey_man": T(
+                         "Did you ever see who brought them?",
+                         "Once, from the post office window, late, out by the glacier road. Tall and thin and grey all "
+                         "over, like a man drawn in pencil, with a satchel on its hip. It was standing by the revenants "
+                         "that walk out of the ice, the old dead the glacier spits up, and it had its head on one side "
+                         "like it was listening. I drew the curtain and I didn't sleep."),
+                     "the_names": T(
+                         "What did the glacier's dead say to it?",
+                         "Names, I think. The trappers say the revenants mutter names when they walk, the names of people "
+                         "they knew, over and over. I'd say it was collecting them. Goblins collect things too, but we pay "
+                         "for them, and we put them on shelves, and we don't post them to widows."),
+                 },
+                 accept=("Quill's in the post office by the zeppelin tower. Tell her I sent you, and tell her the dead "
+                         "here have stopped talking to me since that thing left. I miss them."),
+                 done=("You killed one. There's more than one? Of course there's more than one, there's always more "
+                       "than one, that's how post works. My dog musher friend runs a trail to every camp in the north, "
+                       "and she says the first letter in the trail's sack came down from the sky. Talk to Karin.")),
+            dict(id="wc_rts_firmament", title="Posted From the Sky", giver="ev_karin", turn_in="ll_tf_clerk",
+                 zone="Everlook", level=58,
+                 desc=("Karin Sorli runs a dog-sled mail trail from Everlook to every camp in the north, and the first "
+                       "grey letter she ever carried came down out of the sky on a skiff from the Fading Firmament. The "
+                       "Firmament is the dying edge of the sky, where the last of its people keep their names in the "
+                       "magistrate's rolls at Lastlight. If something is collecting names, that's where it would have "
+                       "started. Go up to the Firmament, walk the Emptied Quarter where the dead are thickest, and put "
+                       "down whatever grey thing walks there. Clerk Ivette Rane keeps the rolls, and she'll have noticed "
+                       "someone reading them."),
+                 objectives=[{"type": "explore", "target": "The Fading Firmament", "sub": "The Emptied Quarter",
+                              "radius": 8, "count": 1, "label": "Walk the Emptied Quarter"},
+                             {"type": "kill", "target": "Grey Courier", "count": 1, "zone": "The Fading Firmament",
+                              "label": "Put down the grey courier on the Firmament"},
+                             {"type": "dialogue", "topics": ["the_rolls", "the_reader", "the_last_postmark"],
+                              "label": "Ask Clerk Ivette Rane about the rolls"}],
+                 topics={
+                     "the_rolls": T(
+                         "What are the rolls?",
+                         "The names of everyone still living on the Firmament, copied fresh each month so nothing ever "
+                         "looks crossed out. When I was a girl it took three books, and now it takes two pages. The dead "
+                         "go into the back of the book, in a separate column. That column is very long now."),
+                     "the_reader": T(
+                         "Has anyone been reading them?",
+                         "Something grey, at night, when the lamp's low. I thought it was one of the Emptied Quarter's "
+                         "ghosts at first, because we have a great many of those. But ghosts don't turn pages, and this "
+                         "one turned the back pages, the dead column, slowly, one name at a time, and its lips moved. "
+                         "When I stood up it was gone, and there was grey dust on the book."),
+                     "the_last_postmark": T(
+                         "Did it leave anything behind?",
+                         "This morning there was a postmark inked on the inside of the cover, in a hand that wasn't "
+                         "mine, and I've copied it out for you exactly. It says Brill, and a date. The date is three "
+                         "days from now. I don't know what Brill is, but if somebody you love is there, you should go."),
+                 },
+                 accept=("The skiffs out of Everlook's tower fly up to the sky when the weather's kind. Take a coat, "
+                         "the Firmament's colder than here, and it's a sadder sort of cold."),
+                 done=("Take my copy of the postmark and go, please, go now. Whatever it is, it's finished collecting. "
+                       "It's going to deliver.")),
+            dict(id="wc_rts_warning", title="Three Days From Now", giver="ll_tf_clerk", turn_in="br_tf_grave_visitor",
+                 zone="Lastlight", level=58, grant=["wc_rts_warning"],
+                 desc=("Something grey with a satchel has been reading the dead column of Lastlight's rolls by night, "
+                       "and this morning it left a postmark inked inside the book's cover: Brill, and a date three days "
+                       "away. Clerk Ivette Rane has copied it out for you exactly. Every letter to Rowena Ash came closer "
+                       "than the last, and now the postmark is her own town. Whatever has been collecting Elias Ash's "
+                       "words is coming to deliver them in person. Get back to Brill before it does."),
+                 objectives=[{"type": "deliver", "target": "wc_rts_warning", "count": 1,
+                              "label": "Take Ivette's copy of the postmark to Rowena Ash in Brill"}],
+                 accept=("I'll keep the lamp up all night, every night, until I hear from you. Whatever you find, write "
+                         "and tell me. I'd like to put something in the rolls that isn't sad."),
+                 done=("Three days, and today's the third. I've been sitting here since noon, and I'll be sitting here "
+                       "when it comes. I'm not afraid of it, I'm dead already. But it isn't going to stand on his grave "
+                       "and read his words to me in the wrong voice.")),
+            dict(id="wc_rts_postman", title="The Postman", giver="br_tf_grave_visitor",
+                 turn_in="br_tf_grave_visitor", zone="Brill", level=58,
+                 desc=("Tonight's the night on the postmark, and the thing that has been collecting Elias Ash's words is "
+                       "coming to Brill to deliver them. It isn't a courier any more. Clerk Barnaby says the Dark Lady's "
+                       "deathguards have seen a tall grey figure on the Tirisfal roads at dusk, walking toward Brill, "
+                       "with a satchel so full it drags. It's far too strong for anything that should be walking those "
+                       "fields. Find it in the Tirisfal Glades before it reaches the graveyard, and stop it. Rowena isn't "
+                       "leaving the grave."),
+                 objectives=[{"type": "kill", "target": "The Postman", "count": 1, "zone": "Eastern Tirisfal",
+                              "label": "Stop the Postman in the Tirisfal Glades before he reaches Brill"}],
+                 accept=("Go out into the fields, and keep the letters on you, because they're what it follows. I'll be "
+                         "here with Elias. If it gets past you, I'll be the last thing it delivers to."),
+                 done=("You're back, and the letters are back, and there's grey dust all over your coat. Did it say "
+                       "anything? No, don't tell me, I don't want its voice in my head. What's that in your hand? That's "
+                       "not grey paper. That's his paper, that's our paper, from the drawer by the bed.")),
+            dict(id="wc_rts_last_letter", title="The Last Letter", giver="br_tf_grave_visitor",
+                 turn_in="br_tf_grave_visitor", zone="Brill", level=58,
+                 desc=("At the bottom of the Postman's satchel, under thirty-one grey letters' worth of shroud linen and "
+                       "grave dirt, there was one letter on ordinary paper. It's from the drawer by Rowena Ash's bed, "
+                       "and it's in Elias's hand, and it's nine years old. He wrote it the night he knew he wasn't going "
+                       "to rise, and he never got to give it to her. The Postman found it, and learned his hand from it, "
+                       "and kept it. Rowena has read it once. Sit with her while she decides what to do."),
+                 objectives=[{"type": "dialogue", "topics": ["the_letter", "wena", "the_rest"],
+                              "label": "Sit with Rowena while she reads Elias's real letter"}],
+                 topics={
+                     "the_letter": T(
+                         "What does it say?",
+                         "It says the grain sack was his fault and he's sorry, and that the good knife is under the third "
+                         "floorboard, and that I should marry the cooper if the cooper asks, because the cooper's a decent "
+                         "man and doesn't snore. It's the most sensible thing he ever wrote. It's also the only thing he "
+                         "ever wrote, apart from his will. He hated writing."),
+                     "wena": T(
+                         "Does he call you Ro?",
+                         "He calls me Wena, every time, all the way down the page. I read it out loud to the stone, the "
+                         "whole thing, and I swear the grass moved. That's the wind, I know. I'm choosing to think it "
+                         "wasn't."),
+                     "the_rest": T(
+                         "What will you do with the grey letters?",
+                         "Burn them, here, on the path, with a bit of pyre tallow from Deadwind so they go back where they "
+                         "came from. Then I'll put this one in the ground with him, where it belongs, under the stone. And "
+                         "then I'm going to go and find out whether that cooper's still in Brill, because Elias said so, "
+                         "and I've never once done what he told me. I think he'd find that very funny."),
+                 },
+                 accept=("Sit on the grass, not the stone. I want to read it again with somebody next to me, and then I "
+                         "want to tell you what I'm going to do."),
+                 done=("There, they're burning, and they're burning grey, and the smoke's going straight up for once. "
+                       "Take these, they were Elias's, or they're things I bought him that he never wore. He'd want them "
+                       "used. And if you see a grey man with a satchel ever again, don't read what he gives you."),
+                 rewards=[
+                     dict(slot="back", kind="armor", type=None, ident="shadow", name="Shroud-Linen Cloak",
+                          icon="gear_inv_misc_cape_06",
+                          flavour="A long grey cloak woven from linen that was never made into letters. It's cold to "
+                                  "the touch, and it stays cold."),
+                     dict(slot="hands", kind="armor", type="leather", ident="rogue_crit", name="Grave-Dirt Gloves",
+                          icon="gear_inv_gauntlets_20",
+                          flavour="Soft gloves stained to the wrist with Brill's grave dirt. Rowena Ash wore them to "
+                                  "bury her husband, and she says she won't need them again."),
+                     dict(slot="ring", kind="armor", type=None, ident="healer", name="Wena's Ring",
+                          icon="gear_inv_jewelry_ring_16",
+                          flavour="A plain ring a cart-mender bought for his wife and lost the week of the wedding. It "
+                                  "was under the third floorboard, with the good knife."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE RELEASE (55-58), uplifting: the West Steppes, Kargath and the Badlands buttes, the Celestial Expanse, the
+    # Aspen Wilderness, and back. Aigerim's golden eagle has hunted with her for twelve years. By the eagle hunters' old
+    # custom, a spring comes when you take her up a mountain, leave her a fat sheep and let her go to find a mate. Every
+    # mountain near the Banners is on fire. The Badlands buttes are too near the black drakes, the sky isn't her
+    # country, and the Rocky Mountains that came through as the Aspen Wilderness are golden eagle country, with a widowed
+    # male calling alone on Blackneedle Rise. You carry a hooded eagle across the world in a basket.
+    # =================================================================================================================
+    CHAINS["the_release"] = dict(
+        title=("{name}, Who Carried the Eagle", "Earned carrying Aigerim's eagle to the mountains and letting her go."),
+        people=[],
+        creatures={
+            "Scar Brood-Drake": dict(template="beast_large", level=(55, 56), kit="scorch_drake", sprite="black_drake",
+                                     zones=["Badlands North"], subs=["The Buttes"], chance=0.35),
+            "Old Clawback": dict(template="beast_fast", level=(56, 56), kit="ridge_cougar", sprite="st_cougar",
+                                 zones=["The Aspen Wilderness"], subs=["Blackneedle Rise"], chance=0.4, boss=True,
+                                 mult=1.8),
+        },
+        items={
+            "wc_rel_map": (
+                "Sani's Map of the Eyrie",
+                "A tauren hunter's map on a scrap of elk hide, with Blackneedle Rise drawn as a row of sharp marks and "
+                "a single feather drawn above the highest of them."),
+            "wc_rel_basket": (
+                "A Hooded Eagle in a Basket",
+                "A wicker travelling basket lined with felt, and in it a golden eagle in a tooled leather hood, sitting "
+                "very still and very heavy. She shifts her feet when you walk and grips the perch when you stop."),
+        },
+        fights={
+            "wc_rel_last_hunt": dict(
+                zone="The West Steppes", sub="The Golden Edge", level=57, scales=False,
+                waves=[["Golden Edge Wolf", "Golden Edge Wolf"],
+                       ["Grassland Kite", "Golden Edge Wolf", "Grassland Kite"],
+                       ["Golden Edge Wolf", "Golden Edge Wolf", "Golden Edge Wolf"]],
+                intro=("Aigerim rides out onto the Golden Edge at first light with the eagle on her fist, and you ride "
+                       "beside her. She pulls the hood and the eagle goes up in three beats, higher than you'd believe, "
+                       "a speck, and then she stoops. A wolf breaks from the grass, and then the whole pack does."),
+                between=["The eagle is on the first wolf before it's taken four strides, and the pack turns on you "
+                         "instead. Kites come in low over the grass for whatever's left.",
+                         "The pack's old leader comes out of the long grass, grey to the muzzle, and he's brought every "
+                         "wolf he has."],
+                won=("The Golden Edge is quiet, and the eagle comes down to Aigerim's fist out of an empty sky and "
+                     "sits there, breathing hard and very pleased with herself. Aigerim doesn't say anything for a long "
+                     "time. Then she says it was a good last hunt, and that her grandfather would have been jealous."),
+                where="the Golden Edge"),
+        },
+        quests=[
+            dict(id="wc_rel_spring", title="The Twelfth Spring", giver="ws_kurgan_keeper", turn_in="ws_aigerim",
+                 zone="The West Steppes", level=55, requires=["bsq_the_burners", "bdq_ashvex"],
+                 desc=("Aigerim's golden eagle has hunted with her for twelve years, which is a long life for a hunting "
+                       "eagle and a longer partnership. Grandmother Zhanar says it's time, by the old custom, and Aigerim "
+                       "knows it and hasn't said so. When an eagle hunter's bird has given her years, you take her up a "
+                       "mountain in spring, leave her a fat sheep and let her go to find a mate. Every mountain near the "
+                       "Banners is burning. Go and sit with Aigerim, and let her tell you."),
+                 objectives=[{"type": "dialogue", "topics": ["the_eagle", "the_custom", "the_mountains"],
+                              "label": "Sit with Aigerim and her eagle"}],
+                 topics={
+                     "the_eagle": T(
+                         "Tell me about your eagle.",
+                         "I took her from the nest as an eyas when I was nineteen, from a cliff in the Altai my "
+                         "grandfather showed me. Twelve winters she's flown from my fist, foxes and hares and once a wolf "
+                         "that should have been too big for her. She came through the Integration on my arm, hooded, and "
+                         "never moved. She's the bravest thing I own, and I don't own her at all."),
+                     "the_custom": T(
+                         "What's the custom?",
+                         "When she's given you her best years, you give her the rest. In spring you ride her up into the "
+                         "mountains, you leave a sheep on a high rock so she won't go hungry the first days, you take off "
+                         "the hood and you say the words. Then you ride home without looking back. My grandfather let "
+                         "four go, and he cried every time, and he said a hunter who doesn't cry has kept a slave."),
+                     "the_mountains": T(
+                         "Why haven't you done it yet?",
+                         "Because every mountain I can see is on fire. The black dragonflight hunts the high rocks here, "
+                         "and their whelps would tear her out of the sky before she found a mate. She needs eagle country, "
+                         "cold and high and full of marmots, with no dragons. I don't know where to find that any more. The "
+                         "world got bigger and I stayed on my horse."),
+                 },
+                 accept=("She's on the perch by Aigerim's ger, with her hood on. Aigerim's sitting next to her doing "
+                         "nothing, which she never does. Go and sit with them both."),
+                 done=("Daulet rides further than any of us. He says the wyvern riders at Kargath fly over every rock in "
+                       "the Badlands, and that there are buttes there taller than any kurgan. Go and ask them, please. I "
+                       "can't leave the Banners, and I'm not ready to look.")),
+            dict(id="wc_rel_buttes", title="The Badlands Buttes", giver="ws_burn_rider", turn_in="kg_wind_rider",
+                 zone="The West Steppes", level=55,
+                 desc=("Rider Daulet rides the burn line every day, and he's ridden further than that, east into the "
+                       "Badlands where the rock stands up in towers. He thinks the buttes past Kargath might be high "
+                       "enough and empty enough for Aigerim's eagle. The wyvern riders at Kargath fly over every one of "
+                       "them. Wind Rider Kesh will know whether anything else is nesting up there. Ride to Kargath and ask "
+                       "her about the buttes."),
+                 objectives=[{"type": "dialogue", "topics": ["the_buttes", "the_eagles", "the_drakes"],
+                              "label": "Ask Wind Rider Kesh about the Badlands buttes"}],
+                 topics={
+                     "the_buttes": T(
+                         "What are the buttes like?",
+                         "Tall, flat on top and red all the way down, and nothing climbs them but lizards and goblins "
+                         "with something to prove. From the air they look like the stumps of trees a giant cut down. "
+                         "There's good hunting at the foot of them, hares and rock rats and the odd young basilisk. An "
+                         "eagle could do worse."),
+                     "the_eagles": T(
+                         "Are there eagles there already?",
+                         "There were, the first winter, a big brown pair on the tallest butte. My wyvern used to race "
+                         "them. They've gone now, and so have their eggs, and I know what took them because I've seen it "
+                         "circling. The Scar's dragons aren't done with us just because Ashvex is."),
+                     "the_drakes": T(
+                         "What took them?",
+                         "Brood-drakes out of the Scar, young black ones, coming up to the buttes to learn to hunt. "
+                         "They're not on the cliffs every day, only when something's worth hunting. A new eagle would be "
+                         "worth hunting, believe me. If you want to see for yourself, go up and stand on the buttes, and "
+                         "they'll come to you."),
+                 },
+                 accept=("Kargath's south-east across the Badlands from the Steppes. Kesh is on the Wyvern Ledge, and "
+                         "she'll be in a bad mood, because she always is."),
+                 done=("I don't like saying no to the Banners, they've been good neighbours. But I'd like you to look "
+                       "before I say it. Go up on the buttes and stand where an eagle would nest, and see what comes.")),
+            dict(id="wc_rel_drakes", title="What Comes to the Buttes", giver="kg_wind_rider", turn_in="kg_dr_ayer",
+                 zone="Kargath", level=56,
+                 desc=("Wind Rider Kesh thinks the Badlands buttes are no place for Aigerim's eagle, because the Scar's "
+                       "young brood-drakes come up to hunt them whenever there's something worth hunting. She'd rather "
+                       "you saw it for yourself than took her word for it. Go up onto the buttes north of Kargath and stand "
+                       "where an eagle would nest. If brood-drakes come, put them down. Dr. Lena Ayer has been mapping "
+                       "the buttes' rock, and she'll want to hear what you saw."),
+                 objectives=[{"type": "explore", "target": "Badlands North", "sub": "The Buttes", "radius": 8,
+                              "count": 1, "label": "Stand on the buttes where an eagle would nest"},
+                             {"type": "kill", "target": "Scar Brood-Drake", "count": 3, "zone": "Badlands North",
+                              "label": "Put down the brood-drakes that come to the buttes"}],
+                 accept=("Watch the south. They come up out of the Scar low, along the washes, and they only climb when "
+                         "they're close. By the time you see them, they've seen you."),
+                 done=("Three of them, in one afternoon, coming to see what you were. Kesh is right, I'm sorry to say. An "
+                       "eagle on those buttes would last a week. But I'll tell you something, as a geologist, that "
+                       "nobody else in Kargath would think of.")),
+            dict(id="wc_rel_sky", title="Eagles in the Sky", giver="kg_dr_ayer", turn_in="ce_whale_watcher",
+                 zone="Kargath", level=56,
+                 desc=("Dr. Lena Ayer mapped rock in Moab for twenty years, and she has a geologist's way of thinking "
+                       "about places that came through the Integration. If the Altai didn't come through, she says, maybe "
+                       "somewhere higher did. The sky islands above Caelora are higher than any mountain, and an Earthborn "
+                       "biologist named Ana Kealoha counts the animals there for a living. Lena thinks it's worth asking. "
+                       "Go up to the Celestial Expanse and find Dr. Kealoha at the Whale Shallows."),
+                 objectives=[{"type": "dialogue", "topics": ["the_birds", "the_hawks", "not_her_country"],
+                              "label": "Ask Dr. Ana Kealoha about eagles in the sky"}],
+                 topics={
+                     "the_birds": T(
+                         "What birds live up here?",
+                         "Gale hawks, mostly, and they're magnificent, and they're vicious, and they hunt in gangs. There "
+                         "are things up here bigger than eagles that I don't have names for yet, and a few that are "
+                         "probably mine to name, which is the most exciting thing that's happened to me since Maui. But "
+                         "nothing I'd call an eagle. Nothing that hunts alone."),
+                     "the_hawks": T(
+                         "Would the gale hawks leave her alone?",
+                         "No, and that's being kind. A gale hawk gang will take on anything that flies through their sky, "
+                         "and they work together. An eagle is stronger than any one of them and weaker than six. She'd "
+                         "spend every day fighting, and a bird that fights every day doesn't lay eggs."),
+                     "not_her_country": T(
+                         "So the sky is no good for her?",
+                         "It's not her country, and that's the real answer. A golden eagle wants cold rock and long "
+                         "winters and marmots, and up here there's no ground to hunt on, only cloud. If you want eagle "
+                         "country, you want the Rockies, I'd have said, back home. And the Earthborn up here keep telling "
+                         "me the Rockies are on the ground now, south of the Barrens, aspen and all."),
+                 },
+                 accept=("Lena wrote to me, which was kind, she says you've got an eagle problem. The whales are "
+                         "calving this week, so talk to me while I count."),
+                 done=("Go and ask in the Aspen Wilderness, that's what they call it now. I've had two Earthborn from "
+                       "Colorado up here this year, and both of them cried when I said it. If anybody knows where the "
+                       "eagles are, it's whoever hunts that mountain.")),
+            dict(id="wc_rel_aspen", title="Eagle Country", giver="ce_whale_watcher", turn_in="asp_camp_hunter",
+                 zone="The Celestial Expanse", level=56,
+                 desc=("Dr. Ana Kealoha says what Aigerim's eagle needs is the Rockies: cold rock, long winters and "
+                       "marmots. The Rockies came through the Integration and lie over Thousand Needles now, and the tauren "
+                       "call them the Aspen Wilderness. Hunter Sani Quietstep hunts elk on that mountain and knows every "
+                       "cliff on it. If there are golden eagles nesting anywhere on the new mountain, she'll have seen "
+                       "them. Go down to the Aspen Wilderness and ask her."),
+                 objectives=[{"type": "dialogue", "topics": ["the_eagles", "the_male", "the_cliff"],
+                              "label": "Ask Hunter Sani Quietstep about eagles on the mountain"}],
+                 topics={
+                     "the_eagles": T(
+                         "Are there eagles on this mountain?",
+                         "Golden ones, big as a kodo calf with their wings out, nesting on the high cliffs above the "
+                         "timber. They came through with the mountain, I think, because nobody on the plain ever saw one "
+                         "before. They hunt the marmots on the rock fields and the hares in the meadow. I watch them the "
+                         "way I watch the elk, for the pleasure of it."),
+                     "the_male": T(
+                         "Is there room for one more?",
+                         "There's a male on Blackneedle Rise who lost his mate two springs ago. He calls every morning, "
+                         "one long whistle and then nothing, and nobody answers. Last spring he built the nest up again "
+                         "anyway, alone, stick by stick. I've stopped watching him, because it's too sad to watch."),
+                     "the_cliff": T(
+                         "What took his mate?",
+                         "A cougar the trappers call Old Clawback, an old tom with one ear gone, who's learned to climb "
+                         "where no cat should climb. He takes eggs and he takes nestlings, and two springs ago he took the "
+                         "female off her eggs in the night. If you bring a new bird to that rise, he'll come for her too. "
+                         "He only comes when there's something on the cliff worth taking."),
+                 },
+                 accept=("The skiffs go down the World Tree and the zeppelins cross to Kalimdor. The Aspen Wilderness is "
+                         "the mountain north of Freewind Post, and Sani hunts the meadows below the rise."),
+                 done=("An eagle from the other side of the world, for an eagle who lost his mate. If my grandmother "
+                       "heard this story she'd say the mountain was waiting for it. But nothing's going on that rise until "
+                       "Old Clawback is dead.")),
+            dict(id="wc_rel_clawback", title="Old Clawback", giver="asp_camp_hunter", turn_in="asp_camp_hunter",
+                 zone="The Aspen Wilderness", level=57,
+                 desc=("Old Clawback is a one-eared tom cougar who climbs where no cat should climb, and two springs ago "
+                       "he took a golden eagle off her eggs on Blackneedle Rise. Her mate still calls every morning. "
+                       "Hunter Sani Quietstep won't let Aigerim's eagle anywhere near that rise while the cat's alive, and "
+                       "she's right. He only comes onto the cliff when there's something there worth taking. Go up on "
+                       "Blackneedle Rise and give him a reason."),
+                 objectives=[{"type": "explore", "target": "The Aspen Wilderness", "sub": "Blackneedle Rise",
+                              "radius": 8, "count": 1, "label": "Climb onto Blackneedle Rise below the eyrie"},
+                             {"type": "kill", "target": "Old Clawback", "count": 1, "zone": "The Aspen Wilderness",
+                              "label": "Kill Old Clawback on Blackneedle Rise"}],
+                 accept=("Go up at dusk and make a lot of noise near the nest, like something that's hurt. He'll come, he always does. "
+                         "He comes from above, never below, so keep your back to the rock."),
+                 done=("Old Clawback, with the one ear. I'll take his hide and lay it at the foot of the rise, so the "
+                       "other cats know. The male was calling while you climbed down, did you hear him? He's called every "
+                       "morning for two years, and he's never called at dusk before.")),
+            dict(id="wc_rel_map", title="A Map on Elk Hide", giver="asp_camp_hunter", turn_in="ws_aigerim",
+                 zone="The Aspen Wilderness", level=57, grant=["wc_rel_map"],
+                 desc=("Old Clawback is dead, Blackneedle Rise is safe, and a widowed golden eagle is calling from an "
+                       "empty nest at the top of it. Hunter Sani Quietstep has drawn the rise on a scrap of elk hide, with "
+                       "the eyrie marked by a single feather, so Aigerim will know where she's taking her bird. Sani would "
+                       "like to meet Aigerim one day and talk about hunting. Today, the map is enough. Carry it back to the "
+                       "Burning Steppes."),
+                 objectives=[{"type": "deliver", "target": "wc_rel_map", "count": 1,
+                              "label": "Take Sani's map to Aigerim in the West Steppes"}],
+                 accept=("Tell her the marmots are fat this year, and the snow stays on the rise until midsummer. Tell "
+                         "her the male builds a good nest, for a widower. She'll want to know that, I think."),
+                 done=("A widower with a good nest. Grandmother says that's how I'll know the place, because the mountain "
+                       "will already have somebody waiting. Before she goes, I want to give her one more hunt, a proper "
+                       "one, out on the Golden Edge, with you riding beside us.")),
+            dict(id="wc_rel_hunt", title="The Last Hunt", giver="ws_banners_shaman", turn_in="ws_aigerim",
+                 zone="The West Steppes", level=57,
+                 desc=("Before Aigerim's eagle goes to her mountain, Aigerim wants her to have one more hunt on the Golden "
+                       "Edge, a proper one, with the Banners watching from the ridge. Shaman Enkhjin has tied a blue scarf "
+                       "to the cairn and asked the sky for wolves, and the sky, she says, was listening. The pack on the "
+                       "Golden Edge is the biggest on the steppe. Ride out beside Aigerim at first light. The eagle will "
+                       "take the first one, and the rest are yours."),
+                 objectives=[{"type": "fight", "target": "wc_rel_last_hunt", "count": 1,
+                              "label": "Ride out beside Aigerim for the last hunt on the Golden Edge"}],
+                 accept=("Don't watch the eagle when she stoops, watch the wolves. Everybody watches the eagle the first "
+                         "time, and the wolves know it."),
+                 done=("That was a hunt they'll talk about in the Banners for twenty years, and she knows it. Look at "
+                       "her, she's preening. Grandmother is packing the basket. I can't take her, I can't leave the "
+                       "Banners, not with the fire where it is. You'll have to carry her.")),
+            dict(id="wc_rel_basket", title="A Hooded Eagle in a Basket", giver="ws_kurgan_keeper",
+                 turn_in="asp_camp_hunter", zone="The West Steppes", level=58, grant=["wc_rel_basket"],
+                 desc=("Grandmother Zhanar has lined a wicker basket with felt, and in it sits Aigerim's golden eagle in "
+                       "her tooled leather hood, still and heavy and quite calm. Aigerim can't leave the Banners with the "
+                       "burn line where it is, and so, by a custom that has never quite had to deal with three continents, "
+                       "a friend carries the bird. The eagle goes to the Aspen Wilderness, to Blackneedle Rise, where a "
+                       "widower is waiting. Carry her there. Don't take the hood off until the top."),
+                 objectives=[{"type": "deliver", "target": "wc_rel_basket", "count": 1,
+                              "label": "Carry Aigerim's eagle to Hunter Sani Quietstep in the Aspen Wilderness"}],
+                 accept=("Talk to her on the road, she likes a voice. Aigerim sings to her, but Aigerim sings very badly, "
+                         "so anything you do will be an improvement. And she'll want the sheep at the top, so don't eat "
+                         "it."),
+                 done=("She's beautiful, oh, look at her, she's bigger than the male. I've had a sheep on the high rock "
+                       "since yesterday, the fattest in the herders' pens at Freewind. Come up with me. It's your hood "
+                       "to take off.")),
+            dict(id="wc_rel_release", title="The Release", giver="asp_camp_hunter", turn_in="asp_camp_hunter",
+                 zone="The Aspen Wilderness", level=58,
+                 desc=("At the top of Blackneedle Rise, in a wind that smells of snow and aspen, there's a fat sheep on a "
+                       "flat rock and a widowed golden eagle watching it from his nest. Aigerim's eagle sits on your fist "
+                       "in her hood, feeling the wind through the leather. Aigerim told you the words before you left the "
+                       "steppe, and made you say them back to her three times. Hunter Sani Quietstep is standing well back, "
+                       "with her hands over her mouth. Take off the hood."),
+                 objectives=[{"type": "dialogue", "topics": ["the_hood", "the_words", "the_answer"],
+                              "label": "Take off the hood and let her go"}],
+                 topics={
+                     "the_hood": T(
+                         "Take off the hood.",
+                         "The eagle blinks in the light and looks at you, once, the way she looked at Aigerim every morning "
+                         "for twelve years. Then she looks past you, at the mountain. She grips your glove so hard that "
+                         "you feel it through the leather. And then she sees the male on the nest, and her grip changes."),
+                     "the_words": T(
+                         "Say Aigerim's words.",
+                         "You say them the way Aigerim taught you, in Kazakh, badly, with the wind taking half of them: go, "
+                         "my sister, the sky is yours, find your mate and raise your young and never come back to my fist. "
+                         "Sani is crying. The eagle doesn't move. Then she goes, three beats and gone, and your arm is "
+                         "light and empty."),
+                     "the_answer": T(
+                         "Watch the sky.",
+                         "She circles once over the rise, very high, a speck. The male on the nest calls his one long "
+                         "whistle that nobody has answered in two years, and this time she answers him. Then there are two "
+                         "specks, circling together over Blackneedle Rise, getting smaller, until you can't tell which one "
+                         "you carried. You stand there until your arm stops remembering her weight."),
+                 },
+                 accept=("Go on, take it off. Don't look back at me, I'm a mess. Look at her, and then look at the sky."),
+                 done=("Two years he called, and she answered the first time. I'm going to write to Aigerim tonight and "
+                       "tell her every word, and I'm going to tell her you said hers properly, which isn't true, and she'll "
+                       "know it isn't, and she'll love you for it. Take these with you, they're from the Banners, and from me, and "
+                       "I think from the mountain as well."),
+                 rewards=[
+                     dict(slot="bow", kind="weapon", type="bow", ident="hunter", name="Berkutchi's Longbow",
+                          icon="gear_inv_weapon_bow_06",
+                          flavour="A horn and birch bow strung with eagle-hunters' sinew, made by the Nine Banners for a "
+                                  "friend who carried a bird across the world and didn't look back."),
+                     dict(slot="hands", kind="armor", type="leather", ident="feral", name="The Eagle-Hunter's Glove",
+                          icon="gear_inv_gauntlets_21",
+                          flavour="A thick leather gauntlet scarred by twelve years of talons. The marks of her grip are "
+                                  "still in it, and they'll never come out."),
+                     dict(slot="back", kind="armor", type=None, ident="spirit_healer", name="Blue Scarf of the Cairn",
+                          icon="gear_inv_misc_cape_16",
+                          flavour="A long blue scarf of the kind the Banners tie to the cairn each morning to ask the sky "
+                                  "for something. This one was tied there the morning she flew."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE WORST TREASURE MAP IN THE WORLD (55-57), comedy: Tanaris, Steamwheedle Port, Tempest Isle, the Anchorfields,
+    # and Booty Bay. Captain Three-Fingers Moll buried her hoard before the Integration, and the only one who knew where
+    # was her first mate, Admiral Squawks, a seagull who believes with his whole heart that he is a parrot. He drew the map
+    # himself, with his feet. Every dig turns up junk and a worse clue, a gull follows you across three continents
+    # heckling, and the treasure turns out to belong, by law, to the bird.
+    # =================================================================================================================
+    CHAINS["the_worst_map"] = dict(
+        title=("{name} the Gullible", "Earned following a map drawn by a seagull across three continents."),
+        people=[],
+        creatures={
+            "Admiral Squawks": dict(template="beast_fast", level=(57, 57), kit="stormcrest_gull",
+                                    sprite="cs_stormcrest_gull", zones=["Booty Bay"], subs=None, chance=0.05,
+                                    boss=True, mult=1.6),
+        },
+        items={
+            "wc_tm_map": (
+                "A Map Drawn by a Bird",
+                "A treasure map on a stained square of sailcloth, drawn in squid ink by something with webbed feet. "
+                "There are eleven X's on it, a drawing of the sun looking angry, and what is either a palm tree or a "
+                "very frightened goblin."),
+            "wc_tm_note": (
+                "The Third Chest's Note",
+                "A note from the chest on the balloon, in a bird's careful footprints, that says BAK WER U STARTID. "
+                "Underneath is a drawing of Booty Bay, and a gull, smiling."),
+        },
+        fights={
+            "wc_tm_squawks": dict(
+                zone="Booty Bay", sub="The Harbour Ring", level=57, scales=False,
+                waves=[["Stormcrest Gull", "Stormcrest Gull"],
+                       ["Admiral Squawks", "Stormcrest Gull"],
+                       ["Admiral Squawks", "Stormcrest Gull", "Stormcrest Gull"]],
+                intro=("Admiral Squawks is standing on the harbour ring's highest piling with his chest out and a "
+                       "goblin's thimble on his head like a hat. When he sees you he screams the only word he knows, "
+                       "which is a very rude one, and the gulls of Booty Bay come down on you like a squall."),
+                between=["The gulls scatter, and the Admiral drops off his piling and comes at you himself, beak "
+                         "first, still screaming the word.",
+                         "He retreats to the piling, calls his whole crew down again and comes back in for one last "
+                         "pass, with his thimble crooked and his dignity intact."],
+                won=("The Admiral gives up all at once, the way gulls do, and stands on a barrel looking at you as if "
+                     "none of this ever happened. Then he hops along the harbour rail to the Baron's balcony, taps the "
+                     "rail three times with his beak and looks back at you, waiting."),
+                where="the harbour ring at Booty Bay"),
+        },
+        quests=[
+            dict(id="wc_tm_map", title="A Map Drawn by a Bird", giver="item:wc_tm_map",
+                 turn_in="bootybay_quay_bookie", zone="Northern Tanaris", level=55,
+                 requires=["tan_cove_vaile", "tmp_the_wreck_captain"],
+                 starter=dict(item="wc_tm_map", drops={"Drownbell Deckhand": 0.07, "Drownbell Powdermonkey": 0.05}),
+                 desc=("The deckhand was carrying it folded in his hat, which is where pirates keep the things they "
+                       "can't read. It's a treasure map, without a doubt, with eleven X's on it, a sun with an angry face and "
+                       "something that's either a palm tree or a goblin having a very bad day. It's drawn in squid ink, "
+                       "and every line of it's made of tiny webbed footprints. In the corner it's signed with a feather "
+                       "and the words ADMIRL SKWAWKS. Booty Bay has a bookmaker called Lucky Fen who'll take a bet on "
+                       "anything, and he'll know who that is."),
+                 objectives=[{"type": "deliver", "target": "wc_tm_map", "count": 1,
+                              "label": "Show the map to Lucky Fen at Booty Bay"}],
+                 accept=("You count the X's again and there are still eleven. One of them has a smaller X inside it, "
+                         "which seems important. Lucky Fen takes bets on the Booty Bay quay."),
+                 done=("Oh, no, oh, that's Squawks's work, I'd know those feet anywhere. You've got the map to Three-Fingers "
+                       "Moll's hoard, and you've got it the way everybody gets it, which is too late and in the wrong "
+                       "hat. Sit down on that crate, because I'm going to open a book on you.")),
+            dict(id="wc_tm_odds", title="Lucky Fen Opens a Book", giver="bootybay_quay_bookie",
+                 turn_in="bootybay_quay_bookie", zone="Booty Bay", level=55,
+                 desc=("Lucky Fen will bet on anything on the Booty Bay quay, from the tide to the Baron's temper, and "
+                       "he's just opened a book on whether you'll find Three-Fingers Moll's treasure. The odds are very long "
+                       "and not in your favour. Moll was the most feared goblin captain on the coast before the "
+                       "Integration, and nobody has ever found her hoard, because the only one who knew where it was is "
+                       "the one who drew the map. Fen would love to explain. Ask him about the map."),
+                 objectives=[{"type": "dialogue", "topics": ["the_captain", "the_admiral", "the_odds"],
+                              "label": "Ask Lucky Fen about the map"}],
+                 topics={
+                     "the_captain": T(
+                         "Who was Three-Fingers Moll?",
+                         "The meanest goblin who ever sailed this coast, and she lost two fingers in a bet with a shark, "
+                         "and she won the bet. She took more ships than the Bloodsail and never once paid a fee to the "
+                         "Baron, and he still goes red when you mention her. She buried her hoard the week before the "
+                         "world changed, and then she choked on a fishbone at her own victory dinner. Nobody in Booty Bay "
+                         "has ever told that story without laughing, and nobody's ever found the hoard."),
+                     "the_admiral": T(
+                         "Who is Admiral Squawks?",
+                         "Moll's first mate, her only friend and her most trusted officer, and he's a seagull. He thinks he's "
+                         "a parrot, and Moll never had the heart to tell him, so she gave him a rank and a thimble to wear as "
+                         "a hat. He's the only one who saw where she buried it, and he drew that map himself, with his feet. "
+                         "He's still around, you know. He'll be watching you now."),
+                     "the_odds": T(
+                         "What are my odds?",
+                         "Forty to one against, and that's me being generous, because I like your face. Every treasure "
+                         "hunter on this coast has had a copy of that map at some point, and every one of them dug where it "
+                         "said and found a boot. The book's open, and I'll take bets from anybody, including you. I'll take "
+                         "bets from the gull, if he's got coin."),
+                 },
+                 accept=("Sit on the crate, mind the fish. I love this part, the part where somebody still thinks they "
+                         "can win."),
+                 done=("The angry sun is the Tanaris coast, everybody knows that, and the first X is on the Drownbell "
+                       "shore. Old Mazzic at Steamwheedle Port sailed with Moll before he got sensible. Dig on the shore, "
+                       "and then go and ask him, and give him my regards, and tell him he still owes me six silver.")),
+            dict(id="wc_tm_boot", title="The First X", giver="bootybay_quay_bookie", turn_in="stw_old_gadgetzan",
+                 zone="Booty Bay", level=55,
+                 desc=("The angry sun on Admiral Squawks's map is the Tanaris coast, and the first X is on the Drownbell "
+                       "Shore, where Captain Vaile Drownbell's deckhands now dig for it themselves whenever they're bored. "
+                       "Lucky Fen says the first X has been dug up a hundred times, and every time it's had something in "
+                       "it. Clear the deckhands off the shore first. Then dig at the X. Then take whatever you find to Old Mazzic at "
+                       "Steamwheedle Port, who sailed with Moll before he got sensible."),
+                 objectives=[{"type": "kill", "target": "Drownbell Deckhand", "alt_targets": ["Drownbell Powdermonkey"],
+                              "count": 6, "zone": "Northern Tanaris", "label": "Clear the deckhands off the Drownbell Shore"},
+                             {"type": "explore", "target": "Northern Tanaris", "sub": "The Drownbell Shore", "radius": 8,
+                              "count": 1, "label": "Dig at the first X on the Drownbell Shore"},
+                             {"type": "dialogue", "topics": ["the_boot", "moll", "the_clue"],
+                              "label": "Ask Old Mazzic what you dug up"}],
+                 topics={
+                     "the_boot": T(
+                         "I dug up a boot.",
+                         "Of course you did, it's Moll's left boot, and everybody digs up Moll's left boot. The deckhands "
+                         "put it back every time so the next idiot can find it, because it's the funniest thing on the coast. "
+                         "I've dug it up myself, twice, in my younger days. Turn it over and look inside the heel."),
+                     "moll": T(
+                         "You sailed with Moll?",
+                         "I was her cook for six years, and I didn't leave her service, I was carried out of it on a door "
+                         "after she found out what was in the stew. She was a terrible person and a wonderful captain, and "
+                         "she loved that gull more than any living thing. She used to read him the shipping news at night. "
+                         "He'd fall asleep on her shoulder during the cargo prices."),
+                     "the_clue": T(
+                         "There's something written in the heel.",
+                         "Squawks's feet again, you see the little webs. It says WER THE WATER IZ ON FIER, which nobody's "
+                         "ever been able to read, because when Moll buried this there wasn't anywhere the water was on fire. "
+                         "There is now, mind. They say the sea round Tempest Isle boils where the mountain runs into it. I'd "
+                         "go there, if I were you, which thank the tides I'm not."),
+                 },
+                 accept=("The shore's west of the port along the coast, and the deckhands will be there, digging, "
+                         "because they're always digging. They've dug that X so many times there's a pond in it now."),
+                 done=("You'll want the second X, then, the one where the water's on fire, and you'll want to know that "
+                       "the murlocs on Tempest Isle collect boots. Moll had two feet, as far as I know. Go on, before the "
+                       "gull gets there first.")),
+            dict(id="wc_tm_fire", title="Where the Water Is on Fire", giver="stw_old_gadgetzan",
+                 turn_in="ts_landing_bosun", zone="Steamwheedle Port", level=56,
+                 desc=("The heel of Three-Fingers Moll's left boot says WER THE WATER IZ ON FIER, in a seagull's "
+                       "footprints. When Moll buried her hoard there was nowhere on the coast like that, and now there is: "
+                       "the sea round Tempest Isle boils where the mountain runs into it. Old Mazzic says the murlocs on "
+                       "the Tempest Shallows collect boots, and Moll had two feet. Go to the Shallows, take the second boot "
+                       "back off the murlocs and dig where the steam comes up. Bosun Grekka at Ashclaim Landing will tell "
+                       "you whether the gull's been seen."),
+                 objectives=[{"type": "kill", "target": "Wreckpicker Murloc", "count": 6, "zone": "Tempest Shallows",
+                              "label": "Take Moll's right boot back off the Wreckpicker murlocs"},
+                             {"type": "explore", "target": "Tempest Shallows", "sub": "The Scoured Slope", "radius": 8,
+                              "count": 1, "label": "Dig where the water steams on the Scoured Slope"}],
+                 accept=("Watch your own boots on the slope, the ground's hot. And if you see a gull with a thimble on "
+                         "his head, don't feed him, it only encourages him."),
+                 done=("Moll's right boot? I've had a murloc in my jetty for a month trying to sell me a boot. And a gull "
+                       "with a thimble on his head has been sitting on my mooring post all week, laughing at me. I didn't "
+                       "know gulls could laugh. What was in the hole?")),
+            dict(id="wc_tm_balloon", title="Higher Than a Gull Should Go", giver="ts_landing_bosun",
+                 turn_in="af_skiffmaster", zone="Tempest Shallows", level=56,
+                 desc=("Under the steam on the Scoured Slope there was a hole, and in the hole there was a rope, and the "
+                       "rope went straight up. Bosun Grekka has worked it out, and she can't stop laughing. Moll tied her "
+                       "third chest to a goblin weather balloon so nobody could dig it up, and the balloon got loose in the "
+                       "Integration and went somewhere very high. The skiffmen say there's a chest snagged on the Listing "
+                       "Isle in the Anchorfields, up in the sky, with a balloon on it and hawks nesting in it. Go up and "
+                       "get it."),
+                 objectives=[{"type": "kill", "target": "Carrion Gale Hawk", "count": 5, "zone": "The Anchorfields",
+                              "label": "Clear the gale hawks nesting in Moll's chest"},
+                             {"type": "explore", "target": "The Anchorfields", "sub": "The Listing Isle", "radius": 8,
+                              "count": 1, "label": "Find the chest snagged on the Listing Isle"}],
+                 accept=("A balloon, she tied it to a balloon, that's the most goblin thing I've ever heard and I've met "
+                         "the Baron. Skiffmaster Jorun Kell at Keelstone will know the Listing Isle. Bring me back a hawk "
+                         "feather, I've got a bet on with Fen."),
+                 done=("That's the chest off the Listing Isle, it's been hanging there for three years with a goblin "
+                       "balloon on it and nobody would touch it, because the hawks. What's in it, then, buttons? It's a "
+                       "chest full of brass buttons, and a note.")),
+            dict(id="wc_tm_note", title="Back Where You Started", giver="af_skiffmaster",
+                 turn_in="bootybay_quay_bookie", zone="The Anchorfields", level=56, grant=["wc_tm_note"],
+                 desc=("Three-Fingers Moll's third chest, three years on a balloon at the top of the sky, held a great "
+                       "many brass buttons and one note in a seagull's footprints. It says BAK WER U STARTID, with a "
+                       "drawing of Booty Bay and a gull, smiling. Skiffmaster Jorun Kell says a gull with a thimble on its "
+                       "head rode his skiff all the way up and all the way back, sitting on the prow, and wouldn't get off. "
+                       "Take the note back to Lucky Fen. The buttons, he says, you can keep."),
+                 objectives=[{"type": "deliver", "target": "wc_tm_note", "count": 1,
+                              "label": "Take the note back to Lucky Fen at Booty Bay"}],
+                 accept=("The gull got off my skiff at the bottom of the tree and flew south, towards the sea, very fast, "
+                         "like somebody who'd remembered an appointment. I'd hurry, if I were you."),
+                 done=("Back where you started. Back where you started! Do you know how many treasure hunters have read "
+                       "that note? None, because none of them got this far, and the gull knew the whole time. The odds "
+                       "just moved, and I don't like the way they moved.")),
+            dict(id="wc_tm_book", title="The Odds Have Moved", giver="bootybay_quay_bookie",
+                 turn_in="bootybay_quay_bookie", zone="Booty Bay", level=57,
+                 desc=("Admiral Squawks's map has taken you from Tanaris to Tempest Isle to the top of the sky and back to "
+                       "Booty Bay, where you started, exactly as the note said. Lucky Fen has been watching the betting book "
+                       "all week, and somebody has been placing very large bets on you finding the hoard, through an agent, "
+                       "anonymously. Fen thinks he knows who. He also thinks the Admiral is sitting on the harbour ring right "
+                       "now, wearing a thimble. Ask Fen what he's worked out."),
+                 objectives=[{"type": "dialogue", "topics": ["the_book", "the_agent", "the_admiral_now"],
+                              "label": "Ask Lucky Fen what he's worked out"}],
+                 topics={
+                     "the_book": T(
+                         "Who's betting on me?",
+                         "Half of Booty Bay, against you, and one punter for you, a very large sum, all of it in old Southsea "
+                         "gold that nobody's spent since before the Integration. Old gold with a three-fingered handprint "
+                         "stamped on every coin. I've only ever seen those coins once, in Moll's own purse. I nearly fainted "
+                         "into my own ledger."),
+                     "the_agent": T(
+                         "Who's placing the bets?",
+                         "Velvet Pike, the smuggler, who says she isn't here and that I didn't see her. She brings the bets "
+                         "in a sack and she won't say who they're from. But the sack's always got a white feather in it, and "
+                         "it smells very strongly of fish. I can do sums, I'm a bookmaker."),
+                     "the_admiral_now": T(
+                         "Where's Squawks now?",
+                         "On the highest piling of the harbour ring, with his thimble on, looking at the Baron's balcony like "
+                         "it owes him money. If anybody in Booty Bay knows where the hoard is, he does, and he's decided "
+                         "you're the one he'll show. But he's a gull, and gulls don't give anything away for free. Pike will "
+                         "know how to talk to him."),
+                 },
+                 accept=("Sit down, I've had a terrible week. Forty to one against, and somebody's betting on you with a "
+                         "dead woman's money."),
+                 done=("Go and see Pike. She's on the quay, pretending to be somebody taller, and she'll tell you how to "
+                       "get the Admiral to talk. I've got a feeling I'm about to lose a great deal of money, and a worse "
+                       "feeling I'm going to enjoy it.")),
+            dict(id="wc_tm_squawks", title="Admiral Squawks", giver="bootybay_smuggler", turn_in="bootybay_smuggler",
+                 zone="Booty Bay", level=57,
+                 desc=("Velvet Pike isn't here and you didn't see her, but if you did, she'd tell you this: Admiral Squawks "
+                       "only respects a captain who's beaten him in a fair fight. Moll beat him once, on the day they met, and "
+                       "he followed her for twenty years. He's on the highest piling of the harbour ring right now with his "
+                       "whole crew of gulls. Go up and challenge him. Pike would very much like to watch, from somewhere he "
+                       "can't see her."),
+                 objectives=[{"type": "fight", "target": "wc_tm_squawks", "count": 1,
+                              "label": "Beat Admiral Squawks in a fair fight on the harbour ring"}],
+                 accept=("Don't hurt him, much. He's the only one who knows, and he's also the client. Yes, the client, "
+                         "don't look at me like that, his money spends the same as anybody's."),
+                 done=("He tapped the Baron's rail three times and looked back at you? Then you've won, and that's where it "
+                       "is. Under the Baron's chair. Moll's been sitting under the Baron's chair the whole time, and he's "
+                       "never known, and I'm going to be there when he finds out.")),
+            dict(id="wc_tm_chair", title="Under the Baron's Chair", giver="bootybay_smuggler",
+                 turn_in="bootybay_baron", zone="Booty Bay", level=57,
+                 desc=("Admiral Squawks has shown you where Three-Fingers Moll's hoard is, by tapping on Baron Revilgaz's "
+                       "balcony rail three times and looking very pleased with himself. It's under the Baron's chair, the "
+                       "big one, the one he's sat in every day for twenty years. Velvet Pike has decided to come with you, "
+                       "which she says she isn't doing. The Baron is going to take this badly. Go up and tell him."),
+                 objectives=[{"type": "dialogue", "topics": ["moll", "the_floor", "the_will"],
+                              "label": "Tell Baron Revilgaz what's under his chair"}],
+                 topics={
+                     "moll": T(
+                         "Did you know Three-Fingers Moll?",
+                         "Did I know her? She never paid a fee to this port in eleven years, she called me Revvy in front of the "
+                         "Cartel, and she proposed marriage to me twice, both times as a way of avoiding a fine. I said no "
+                         "both times. I may have been wrong the second time. She was the most infuriating goblin who ever "
+                         "lived."),
+                     "the_floor": T(
+                         "Her hoard is under your chair.",
+                         "Under my chair? Under my CHAIR? Lift it, then, lift it, all of you, and if there's nothing under "
+                         "there I'm having the lot of you thrown in the bay. There's a hatch. There's a hatch in my own "
+                         "floor that I've never seen, and that woman put it there."),
+                     "the_will": T(
+                         "There's a strongbox, and a will.",
+                         "Read it out, I can't, my hands are shaking. It says, I leave everything I own, every coin and every "
+                         "jewel, to my first mate and dearest friend, Admiral Squawks, and to Revvy I leave the chair, "
+                         "because he never once got up out of it to come and find me. And there's a rubber duck in the box, "
+                         "her lucky duck, and it's got my name on the bottom. I'm going to need a minute."),
+                 },
+                 accept=("I'm not coming in, I'm just standing very near the door. The Baron doesn't like me. The Baron "
+                         "doesn't know I exist. Go on, I'll be right behind you, invisibly."),
+                 done=("The gull is the richest creature in Booty Bay, and the law says so, because I wrote the law. He's "
+                       "standing on my desk. He's wearing her thimble. He's looking at my chair. Get out, all of you, I need "
+                       "to sit down, and I'm not sitting in that.")),
+            dict(id="wc_tm_payout", title="Settling the Book", giver="bootybay_quay_bookie",
+                 turn_in="bootybay_quay_bookie", zone="Booty Bay", level=57,
+                 desc=("Three-Fingers Moll's hoard has been found, under the Baron's own chair, and left by law to a seagull "
+                       "who thinks he's a parrot. Half of Booty Bay bet against you finding it, and one anonymous punter bet "
+                       "a fortune on you, and Lucky Fen has spent all night with his ledger working out who owes what. He's "
+                       "ruined, he says, gloriously. He'd like you there while he pays out. Ask him how the book settled."),
+                 objectives=[{"type": "dialogue", "topics": ["the_payout", "the_admiral", "your_share"],
+                              "label": "Ask Lucky Fen how the book settled"}],
+                 topics={
+                     "the_payout": T(
+                         "How did the book settle?",
+                         "Everybody who bet against you lost, which is everybody in Booty Bay except one. That one bet a "
+                         "fortune on you at forty to one, and now owns most of my business, my boat and, I think, my hat. "
+                         "He collected this morning, through Pike, in a sack. He took the hat."),
+                     "the_admiral": T(
+                         "The gull bet on me?",
+                         "With Moll's own gold, through Pike, from the first day you picked up that map. He picked you out of "
+                         "every fool on the coast, followed you over three continents to make sure you didn't give up, and "
+                         "bet on you the whole way. He's now the richest bird alive and the second-largest landholder in "
+                         "Booty Bay. The Baron has started calling him Admiral to his face."),
+                     "your_share": T(
+                         "Do I get anything?",
+                         "The Admiral left something for you with Pike, which I'm told is customary between captains. And "
+                         "I've got a few things from Moll's strongbox that the will didn't mention, which I'm told the "
+                         "Admiral wants you to have, because he likes your face too. He tapped on them, three times, with "
+                         "his beak. Take them before he changes his mind."),
+                 },
+                 accept=("Sit down, I'll pour, it's the Baron's wine, he sent a case over to say he's not angry, which "
+                         "means he's furious. I've never been happier to be ruined."),
+                 done=("Forty to one, against, on a map drawn by a bird. I'm going to tell this story for the rest of my "
+                       "life, and nobody is ever going to believe me. Take your things, and if you ever see a gull wearing a "
+                       "thimble, salute him. He'll notice if you don't."),
+                 rewards=[
+                     dict(slot="sword_1h", kind="weapon", type="sword_1h", ident="rogue_crit",
+                          name="Three-Fingers Moll's Cutlass", icon="gear_inv_sword_25",
+                          flavour="A goblin cutlass with a grip worn to fit a hand missing two fingers. Its owner won "
+                                  "every fight she ever had, except the one with the fishbone."),
+                     dict(slot="head", kind="armor", type="cloth", ident="caster",
+                          name="The Admiral's Feathered Tricorne", icon="gear_inv_helmet_33",
+                          flavour="A captain's hat with one long white gull feather in the band. The Admiral gave you the "
+                                  "feather himself, which is the highest honour a gull can give."),
+                     dict(slot="neck", kind="armor", type=None, ident="tank",
+                          name="Moll's Lucky Duck", icon="gear_inv_jewelry_necklace_05",
+                          flavour="A small rubber duck on a chain, with REVVY written on the bottom in a goblin's hand. "
+                                  "It squeaks, very quietly, when you squeeze it, and Moll squeezed it before every boarding."),
+                 ]),
+        ],
+    )
