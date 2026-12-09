@@ -2780,6 +2780,15 @@
         "category": "quest",
         "description": "A palm-sized gyroscope pulled out of the ruins of Gadgetzan, still spinning faintly. Somebody built it to last, and it has.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_wb_watch",
+        "name": "A Watch That Runs Backwards",
+        "category": "quest",
+        "description": "A silver pocket watch, Swiss, beautifully made, with its hands going round the wrong way at exactly the right speed. Inside the case, in small engraved German, it says for Lotte, so you know how much longer. The time it shows isn't any time of day.",
+        "chance": 0.05,
+        "starts_quest": "wc_wb_found",
+        "world_chain": "the_backwards_watch"
       }
     ],
     "Dunecrest Raptor": [
@@ -2805,6 +2814,15 @@
         "category": "quest",
         "description": "A swollen venom sac from a thornback scorpid, still taut. It's the bitterest thing in Tanaris and the start of every good cure.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_wb_watch",
+        "name": "A Watch That Runs Backwards",
+        "category": "quest",
+        "description": "A silver pocket watch, Swiss, beautifully made, with its hands going round the wrong way at exactly the right speed. Inside the case, in small engraved German, it says for Lotte, so you know how much longer. The time it shows isn't any time of day.",
+        "chance": 0.03,
+        "starts_quest": "wc_wb_found",
+        "world_chain": "the_backwards_watch"
       }
     ],
     "Bonefield Hyena": [
