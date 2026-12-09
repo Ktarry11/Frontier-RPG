@@ -34,7 +34,8 @@ Fields 42-43, the Scorpid Wash 42-44, Angor Fortress 44-46, the Catalogue Ground
   Hematos), 6 cave bosses; rare and cave loot (data/loot/badlands_*).
 - Uldaman: 16 creatures, 6 bosses (Revelosh, Galgann Firehammer, Ironaya; the Obsidian Sentinel, the Archivist,
   Archaedas), their scripts (combat/encounters/uldaman.py, the Catalogued rule), loot, Atlas lore, Orgrimmar dungeon
-  rep, a timewalking and a heroic callboard daily. Its bosses borrow art until sheet UL1 (claude/uldaman_boss_prompts.md).
+  rep, a timewalking and a heroic callboard daily. Its bosses wear Kyle's UL1 (9 Dec 2026, claude/uldaman_boss_prompts.md, `uld_*`); the
+  Obsidian Sentinel was cut by hand to keep its floating shards, which the slicer drops as separate pieces.
 - Kargath: 23 people (inn, flight path, bank, trainers, vendors), 18 townsfolk, a mailbox.
 - 6 people out in the zone (tools/build_badlands_people.py).
 - 47 quests, 37 from Kargath, all paying Orgrimmar (tools/badlands_quests.py), with a drop-started one.
