@@ -9,19 +9,15 @@
       "required_level": 55,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 12,
-        "stamina": 6
+        "strength": 19,
+        "stamina": 19
       },
-      "secondary_stats": {
-        "attack_power": 31
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 101,
       "weapon_damage_max": 137,
       "attack_speed": 2.6,
       "stat_template": "str_physical",
-      "item_id": "bo_ongars_branding_iron",
-      "armor_value": null,
-      "identity": "strength"
+      "item_id": "bo_ongars_branding_iron"
     },
     {
       "name": "Horse-Line Jerkin",
@@ -30,17 +26,14 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 15,
-        "stamina": 8
+        "agility": 23,
+        "stamina": 23
       },
-      "secondary_stats": {
-        "attack_power": 37
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 190,
       "stat_template": "agi_physical",
-      "item_id": "bo_horse_line_jerkin",
-      "identity": "agility"
+      "item_id": "bo_horse_line_jerkin"
     },
     {
       "name": "Stolen-Herd Wristwraps",
@@ -49,17 +42,16 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 5
+        "intellect": 9,
+        "spirit": 9
       },
       "secondary_stats": {
-        "healing_power": 30
+        "healing_power": 25
       },
       "armor_type": "cloth",
       "armor_value": 65,
       "stat_template": "spi_healer",
-      "item_id": "bo_stolen_herd_wristwraps",
-      "identity": "high_healer"
+      "item_id": "bo_stolen_herd_wristwraps"
     },
     {
       "name": "Brand-Scarred Coif",
@@ -68,17 +60,14 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 10
+        "agility": 19,
+        "spirit": 19
       },
-      "secondary_stats": {
-        "attack_power": 25,
-        "hit_rating": 10
-      },
+      "secondary_stats": {},
       "armor_type": "mail",
       "armor_value": 257,
-      "stat_template": "agi_physical",
-      "item_id": "bo_brand_scarred_coif",
-      "identity": "hunter_precise"
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bo_brand_scarred_coif"
     }
   ],
   "Mother Saran, the Felt-Presser": [
@@ -90,19 +79,17 @@
       "required_level": 55,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 27
+        "intellect": 39,
+        "stamina": 39
       },
       "secondary_stats": {
-        "spell_power": 80,
-        "haste": 23
+        "spell_power": 31
       },
       "weapon_damage_min": 55,
       "weapon_damage_max": 75,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "bo_sarans_felting_rod",
-      "armor_value": null,
-      "identity": "haste_caster"
+      "item_id": "bo_sarans_felting_rod"
     },
     {
       "name": "Black Felt Mantle",
@@ -111,17 +98,14 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "intellect": 9,
-        "spirit": 6
+        "intellect": 19,
+        "spirit": 19
       },
-      "secondary_stats": {
-        "healing_power": 36
-      },
+      "secondary_stats": {},
       "armor_type": "cloth",
       "armor_value": 80,
       "stat_template": "spi_healer",
-      "item_id": "bo_black_felt_mantle",
-      "identity": "high_healer"
+      "item_id": "bo_black_felt_mantle"
     },
     {
       "name": "Press-Weight Gauntlets",
@@ -130,17 +114,16 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "strength": 13,
+        "stamina": 16
       },
       "secondary_stats": {
-        "attack_power": 26
+        "defense_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 316,
       "stat_template": "str_physical",
-      "item_id": "bo_press_weight_gauntlets",
-      "identity": "strength"
+      "item_id": "bo_press_weight_gauntlets"
     },
     {
       "name": "Ash-Pressed Band",
@@ -149,16 +132,12 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 7
+        "strength": 14,
+        "agility": 14
       },
-      "secondary_stats": {
-        "attack_power": 19,
-        "crit_chance_physical": 7
-      },
+      "secondary_stats": {},
       "stat_template": "agi_physical",
-      "item_id": "bo_ash_pressed_band",
-      "armor_value": null,
-      "identity": "rogue_crit"
+      "item_id": "bo_ash_pressed_band"
     }
   ],
   "Arslan the Black Bow": [
@@ -170,19 +149,15 @@
       "required_level": 56,
       "weapon_type": "bow",
       "primary_stats": {
-        "agility": 7
+        "strength": 14,
+        "agility": 14
       },
-      "secondary_stats": {
-        "attack_power": 20,
-        "hit_rating": 7
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 87,
       "weapon_damage_max": 118,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "bo_the_black_bow",
-      "armor_value": null,
-      "identity": "assassin"
+      "item_id": "bo_the_black_bow"
     },
     {
       "name": "Archer's Saddle Leggings",
@@ -191,17 +166,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 12
+        "agility": 16,
+        "intellect": 16
       },
       "secondary_stats": {
-        "attack_power": 32,
-        "hit_rating": 12
+        "attack_power": 28
       },
       "armor_type": "mail",
       "armor_value": 309,
-      "stat_template": "agi_physical",
-      "item_id": "bo_archers_saddle_leggings",
-      "identity": "hunter_precise"
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bo_archers_saddle_leggings"
     },
     {
       "name": "Draw-Hand Bracers",
@@ -210,17 +184,14 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 9
+        "strength": 16,
+        "intellect": 16
       },
-      "secondary_stats": {
-        "attack_power": 24
-      },
+      "secondary_stats": {},
       "armor_type": "plate",
       "armor_value": 321,
       "stat_template": "str_int_hybrid",
-      "item_id": "bo_draw_hand_bracers",
-      "identity": "crusader"
+      "item_id": "bo_draw_hand_bracers"
     },
     {
       "name": "Fletcher's Black Cowl",
@@ -229,17 +200,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 8
+        "intellect": 17,
+        "stamina": 17
       },
       "secondary_stats": {
-        "spell_power": 30,
-        "crit_chance_spell": 12
+        "spell_power": 18
       },
       "armor_type": "cloth",
       "armor_value": 81,
       "stat_template": "int_caster",
-      "item_id": "bo_fletchers_black_cowl",
-      "identity": "caster_crit"
+      "item_id": "bo_fletchers_black_cowl"
     }
   ],
   "Burnfeather": [
@@ -251,19 +221,15 @@
       "required_level": 56,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 13,
-        "stamina": 7
+        "agility": 20,
+        "stamina": 20
       },
-      "secondary_stats": {
-        "attack_power": 32
-      },
+      "secondary_stats": {},
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "bo_burnfeathers_talon",
-      "armor_value": null,
-      "identity": "agility"
+      "item_id": "bo_burnfeathers_talon"
     },
     {
       "name": "Singed Plume Cloak",
@@ -272,16 +238,14 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 5
+        "intellect": 9,
+        "spirit": 9
       },
       "secondary_stats": {
-        "healing_power": 29
+        "healing_power": 23
       },
       "stat_template": "spi_healer",
-      "item_id": "bo_singed_plume_cloak",
-      "armor_value": null,
-      "identity": "high_healer"
+      "item_id": "bo_singed_plume_cloak"
     },
     {
       "name": "Eagle-Mews Boots",
@@ -290,17 +254,14 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 8
+        "agility": 16,
+        "spirit": 16
       },
-      "secondary_stats": {
-        "attack_power": 21,
-        "crit_chance_physical": 8
-      },
+      "secondary_stats": {},
       "armor_type": "mail",
       "armor_value": 214,
-      "stat_template": "agi_physical",
-      "item_id": "bo_eagle_mews_boots",
-      "identity": "hunter_crit"
+      "stat_template": "agi_int_hybrid",
+      "item_id": "bo_eagle_mews_boots"
     },
     {
       "name": "Falconer's Glove",
@@ -309,17 +270,16 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "intellect": 11,
-        "stamina": 11
+        "intellect": 10
       },
       "secondary_stats": {
-        "spell_power": 20
+        "spell_power": 24,
+        "crit_chance_spell": 6
       },
       "armor_type": "cloth",
       "armor_value": 67,
       "stat_template": "int_caster",
-      "item_id": "bo_falconers_glove",
-      "identity": "sturdy_caster"
+      "item_id": "bo_falconers_glove"
     }
   ],
   "Tulga the Black Drum": [
@@ -799,7 +759,7 @@
     },
     {
       "name": "Terms Written in Ash",
-      "slot": "trinket",
+      "slot": "ring",
       "item_level": 61,
       "rarity": "rare",
       "required_level": 58,
