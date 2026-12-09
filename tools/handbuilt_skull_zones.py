@@ -2443,6 +2443,93 @@ SPECS["The Hidden Folk's Field"] = dict(
     ],
 )
 
+# ============================================================================ THE BURNING STEPPES (8 Dec 2026)
+# One skull map off the West Steppes, placed blind (Kyle is never told where). A new topology: THE WORM-RUN.
+BS_CL = "assets/tiles/cave_landmarks/"
+
+# THE FLAMING CLIFFS. Mongolia came through with the herders, and a piece of the Gobi came with it: Bayanzag, the red
+# cliffs where the dinosaur eggs were found. Nothing here was cut by water. The only ground is a net of trenches the
+# Olgoi-Khorkhoi ploughed through the red rock, and a worm's trail branches the way a worm does: one trunk out of the
+# camp, splitting in two, and each of those splitting again, each branch narrower than the one it came from, until
+# they end in the chambers where it stopped to turn. Most branches go nowhere else. One old pair of tunnels has met
+# in the north, so there's a single loop. You come in at the bottom of the trunk.
+def _trench(*pts):
+    return list(pts)
+
+
+SPECS["The Flaming Cliffs"] = dict(
+    slug="flaming_cliffs", W=120, H=104, region="The West Steppes", seed=1121,
+    desc="Red cliffs in a grey desert, cut through and through with trenches too smooth and too round for water to have "
+         "made. The herders won't graze here. They say the trenches are still being dug.",
+    mode="canyon", shore_w=1.2,
+    lakes=[(70, 91, 2.6, 1.8, 0)],
+    rivers=[],
+    flats=[],
+    # the chambers: the camp, the two forks, and the turning chambers at the ends of the branches
+    open=[(58, 88, 13, 8, 0), (60, 68, 6, 5, 0), (32, 58, 6, 5, 20), (88, 58, 6, 5, -20), (30, 32, 5, 5, 0),
+          (90, 32, 5, 5, 0), (14, 82, 9, 7, 15), (14, 12, 9, 7, -10), (54, 16, 9, 6, 0), (104, 86, 9, 7, -15),
+          (106, 12, 10, 8, 10), (64, 40, 8, 6, 0)],
+    outline=[],
+    passes=[([(60, 104), (60, 94)], 8),
+            # the trunk, out of the camp
+            (_trench((60, 88), (56, 80), (62, 74), (60, 68)), 9),
+            # the first split, and the second
+            (_trench((60, 68), (50, 70), (42, 64), (32, 58)), 7),
+            (_trench((60, 68), (70, 66), (78, 60), (88, 58)), 7),
+            (_trench((32, 58), (24, 66), (18, 72), (14, 82)), 6),
+            (_trench((32, 58), (36, 48), (30, 40), (30, 32)), 6),
+            (_trench((88, 58), (96, 66), (100, 76), (104, 86)), 6),
+            (_trench((88, 58), (84, 48), (90, 40), (90, 32)), 6),
+            # the last splits, narrowest
+            (_trench((30, 32), (22, 26), (16, 18), (14, 12)), 5),
+            (_trench((30, 32), (38, 24), (46, 22), (54, 16)), 5),
+            (_trench((90, 32), (98, 24), (104, 18), (106, 12)), 5),
+            (_trench((90, 32), (80, 36), (72, 40), (64, 40)), 5),
+            # the one place two tunnels met
+            (_trench((54, 16), (60, 26), (64, 40)), 4)],
+    rocks=[(12, 84, 1.8, 1.5), (18, 78, 1.4, 1.2), (102, 88, 1.6, 1.4), (110, 10, 1.8, 1.6), (50, 14, 1.4, 1.2)],
+    roads=[],
+    portal=(60, 101),
+    giver=("hz_cliffs_bolormaa", (53, 87)),
+    subzones=[("The Flaming Cliffs", 0, 0, 120, 104), ("The Herders' Well", 44, 78, 32, 26),
+              ("The Egg Ledges", 0, 68, 30, 30), ("The Almas Cave", 0, 0, 30, 26),
+              ("The Saxaul Grove", 40, 4, 28, 22), ("The Singing Dunes", 54, 30, 22, 18),
+              ("The Bone Pit", 90, 72, 30, 32), ("The Worm's Nest", 90, 0, 30, 26)],
+    materials={"land": ("southern_needles/materials/sn_cracked_clay", "southern_needles/materials/sn_gravel_scatter"),
+               "sand": ("southern_needles/materials/sn_rippled_sand", "southern_needles/materials/sn_dust_drift"),
+               "red": ("southern_needles/materials/sn_red_sand", "southern_needles/materials/sn_shaded_red"),
+               "salt": ("southern_needles/materials/sn_salt_crust", None),
+               "camp": ("southern_needles/materials/sn_camp_dirt", None),
+               "water_s": ("southern_needles/materials/sn_pool_shallow", None),
+               "water_d": ("southern_needles/materials/sn_pool_deep", None),
+               "rock": ("southern_needles/materials/sn_layered_stone", "southern_needles/materials/sn_undercut")},
+    regions={"sand": [(64, 40, 8, 5), (54, 16, 7, 4)], "red": [(14, 82, 7, 5), (106, 12, 8, 6), (104, 86, 6, 5)],
+             "salt": [(70, 88, 5, 3)], "camp": [(54, 88, 6, 4)]},
+    tint=(1.0, 0.95, 0.9), dark=0.08,
+    scatter=[("sn_dead_shrub", BAD_SN, 4, False, 14, "land", 1122, 9),
+             ("sn_thornbush", BAD_SN, 4, False, 10, (40, 4, 68, 26), 1123, 6),
+             ("sn_boulder_red", BAD_SN, 4, "core", 10, "edge", 1124, 10)],
+    props=[
+        # Bolormaa's camp by the well: her tent, her fire, her water jars
+        ("sn_hide_tent", BAD_SN, 50, 84, 5, "core"), ("sn_cook_fire", BAD_SN, 58, 90, 3, "core"),
+        ("sn_clay_vessel", BAD_SN, 66, 88, 2, "core"), ("sn_drying_rack", BAD_SN, 64, 84, 3, "core"),
+        # the egg ledges: the old bones in the red
+        ("dino_skeleton", BS_CL, 14, 80, 6, "core"), ("sn_split_stone", BAD_SN, 8, 86, 3, "core"),
+        # the almas cave
+        ("cave_entrance", BS_CL, 12, 9, 6, "core"), ("sn_stone_pile", BAD_SN, 18, 14, 3, "core"),
+        # the saxaul grove
+        ("sn_dead_shrub", BAD_SN, 56, 14, 4, "core"), ("sn_thornbush", BAD_SN, 50, 18, 3, "core"),
+        # the bone pit: what the worm didn't finish
+        ("dragon_bones", BS_CL, 104, 84, 6, "core"), ("sn_rib_bones", BAD_SN, 98, 88, 3, "core"),
+        ("sn_kodo_skull", BAD_SN, 108, 90, 3, "core"),
+        # the worm's nest: the hoodoos round the hole it turns in
+        ("sn_rock_spire", BAD_SN, 100, 10, 6, "core"), ("sn_rock_spire", BAD_SN, 112, 16, 5, "core"),
+        # a cairn where every fork splits, the way the herders mark a road
+        ("sn_cairn", BAD_SN, 60, 64, 3, "core"), ("sn_cairn", BAD_SN, 34, 54, 3, "core"),
+        ("sn_cairn", BAD_SN, 86, 54, 3, "core"),
+    ],
+)
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
@@ -2464,7 +2551,9 @@ EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
                # the Badlands' (8 Dec 2026)
                "The Grand Stair": ("Badlands North", (190, 152)),
                # the Searing Gorge's (8 Dec 2026)
-               "The Hidden Folk's Field": ("The Gorge Rim", (8, 104))}
+               "The Hidden Folk's Field": ("The Gorge Rim", (8, 104)),
+               # the Burning Steppes' (8 Dec 2026)
+               "The Flaming Cliffs": ("The West Steppes", (8, 8))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)
