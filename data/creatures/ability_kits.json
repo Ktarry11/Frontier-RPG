@@ -128585,6 +128585,222 @@
           "attack_power": 164
         }
       }
+    ],
+    "hidden_vermilion_coyote": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 169,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Yip and Lunge",
+        "kind": "damage",
+        "amount": 253,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn Hock",
+        "kind": "dot",
+        "amount": 68,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3
+      }
+    ],
+    "hidden_stair_scorpid": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 177,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stair Venom",
+        "kind": "dot",
+        "amount": 76,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Chitin Plate",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_pink_cliff_condor": [
+      {
+        "name": "Talons",
+        "kind": "damage",
+        "amount": 176,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stoop From the Cliff",
+        "kind": "damage",
+        "amount": 281,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Buffeted",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_banded_stone_walker": [
+      {
+        "name": "Banded Fist",
+        "kind": "damage",
+        "amount": 184,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rockfall",
+        "kind": "damage",
+        "amount": 263,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Layered Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_old_monsoon": [
+      {
+        "name": "Monsoon Bolt",
+        "kind": "damage",
+        "amount": 377,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Flash Flood",
+        "kind": "damage",
+        "amount": 377,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Soaked Through",
+        "kind": "dot",
+        "amount": 207,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Hail",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "Every Wash at Once",
+        "kind": "damage",
+        "amount": 716,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "hidden_kaibab_the_last_lion": [
+      {
+        "name": "Kaibab's Claws",
+        "kind": "damage",
+        "amount": 377,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Off the Pink Cliff",
+        "kind": "damage",
+        "amount": 716,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Raked",
+        "kind": "dot",
+        "amount": 207,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "Mountain Lion's Stare",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "The Last One Left",
+        "kind": "damage",
+        "amount": 377,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

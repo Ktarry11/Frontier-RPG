@@ -1897,7 +1897,7 @@ def write_people():
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
-             + winterspring_quests() + wetlands_hidden_quests())
+             + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -4021,6 +4021,126 @@ NODE_PARENT.update({"The Rougarou's Run": "wetlands_south"})
 WETLANDS_LEVELS = {"The Rougarou's Run": list(_RR)}
 
 
+
+# ============================================================================ THE BADLANDS (8 Dec 2026)
+# One skull map off Badlands North, placed blind (Kyle is never told where). A piece of the Grand Staircase, whole.
+_GS = (41, 43)         # The Grand Stair
+
+ZONES["The Grand Stair"] = dict(
+    kind="skull", parent="Badlands North", levels=_GS,
+    creatures={
+        "Vermilion Coyote": _creature("beast_fast", 41, False, "cs_rift_jackal", DMG("Bite"),
+                                      DMG("Yip and Lunge", 1.5, 3), DOT("Torn Hock", 0.4, sch="physical")),
+        "Stair Scorpid": _creature("beast_large", 41, False, "scorpion", DMG("Pincer", 1.05),
+                                   DOT("Stair Venom", 0.45, sch="nature"), BUF("Chitin Plate", armor=60)),
+        "Pink Cliff Condor": _creature("beast_fast", 42, False, "vulture_2", DMG("Talons"),
+                                       DMG("Stoop From the Cliff", 1.6, 3), DEB("Buffeted", agility=-14)),
+        "Banded Stone Walker": _creature("elemental_bruiser", 42, False, "golem_stone_1", DMG("Banded Fist", 1.05),
+                                         DMG("Rockfall", 1.5, 3), BUF("Layered Hide", armor=70)),
+        "Old Monsoon": _creature("elemental_caster", 43, True, "sk_storm_elemental",
+            DMG("Monsoon Bolt", sch="nature"), DMG("Flash Flood", 1.0, 5, "nature"),
+            DOT("Soaked Through", 0.55, sch="nature", d=4), DEB("Hail", agility=-22, intellect=-22),
+            DMG("Every Wash at Once", 1.9, 3, "nature")),
+        "Kaibab, the Last Lion": _creature("beast_large", 43, True, "ps_boss_cave_lion",
+            DMG("Kaibab's Claws"), DMG("Off the Pink Cliff", 1.9, 3), DOT("Raked", 0.55, sch="physical", d=4),
+            DEB("Mountain Lion's Stare", agility=-24, intellect=-24), DMG("The Last One Left", 1.0, 5)),
+    },
+    encounters=_skull_table("The Grand Stair", {"Vermilion Coyote": 2, "Stair Scorpid": 2}, {
+        "The Grand Stair": {"Vermilion Coyote": 2, "Stair Scorpid": 2},
+        "The Chocolate Step": {"Vermilion Coyote": 3, "Stair Scorpid": 3},
+        "The Vermilion Step": {"Vermilion Coyote": 3, "Stair Scorpid": 2, "Pink Cliff Condor": 1},
+        "The White Step": {"Banded Stone Walker": 3, "Pink Cliff Condor": 2},
+        "The Grey Step": {"Banded Stone Walker": 3, "Pink Cliff Condor": 2, "Old Monsoon": 0},
+        "The Pink Step": {"Pink Cliff Condor": 3, "Banded Stone Walker": 2, "Kaibab, the Last Lion": 0}}),
+    weights={},
+    loot={
+        "Old Monsoon": [
+            ("Monsoon-Front Mantle", "shoulder", "of the Sorcerer", "It smells like rain on hot rock, and it always will.", "cloth", None, "epic"),
+            ("Flash-Flood Greaves", "legs", "of the Champion", "Mud dried into every joint, and they still bend.", "plate", None),
+            ("Wash-Runner's Boots", "feet", "of the Monkey", "Made for getting out of a wash before the water does.", "leather", None),
+            ("Hailstone Signet", "ring", "of the Prophet", "A stone of hail that hasn't melted.", None, None),
+            ("Thunderhead Hauberk", "chest", "of the Hunt", "The links are cold to the touch on the hottest day.", "mail", None),
+        ],
+        "Kaibab, the Last Lion": [
+            ("Last Lion's Pelt", "back", "of the Tiger", "The colour of the pink cliffs at sundown.", None, None, "epic"),
+            ("Kaibab's Fang", "main_hand", "of the Tiger", "Long as a knife, and sharper.", None, "dagger"),
+            ("Pink Cliff Spaulders", "shoulder", "of the Wolf", "Banded red and cream, like the step it came from.", "mail", None),
+            ("Plateau-Walker's Wraps", "wrist", "of the Physician", "Worn soft by a long walk up.", "cloth", None),
+            ("Ridgeline Girdle", "waist", "of the Bear", "Heavy, and it doesn't care.", "plate", None),
+        ],
+    },
+)
+
+NPCS["hz_stair_ezra"] = dict(name="Ezra Tullis", zone="The Grand Stair", race="human", gender="male",
+                             greeting="Thirty years I surveyed the Grand Staircase for the government, and I never once "
+                                      "got the whole thing in one look. Now it's all right here. Mind the edges.")
+DROPS["Banded Stone Walker"] = ("stair_benchmark", "Brass Benchmark", "A brass survey disc stamped with an elevation "
+                                                                    "and a warning not to disturb it. Something did.",
+                                0.75)
+NODE_PARENT.update({"The Grand Stair": "badlands_north"})
+BADLANDS_LEVELS = {"The Grand Stair": list(_GS)}
+
+
+def badlands_hidden_quests():
+    gs = "the_grand_stair"
+    return [
+        Q("hz_stair_coyotes", "Coyotes on the Steps", "hz_stair_ezra", gs, _GS[0],
+          [{"type": "kill", "target": "Vermilion Coyote", "count": 8}, {"type": "kill", "target": "Stair Scorpid", "count": 6}],
+          "Name's Ezra Tullis, and I surveyed this country for thirty years before it moved. The coyotes came with "
+          "it, and they've figured out that a man alone on a shelf of rock is easy pickings. My knees won't take "
+          "the ramps anymore, so I'm stuck on the bottom step with them. The scorpids have moved into my water "
+          "barrels, too, which is a new kind of insult. Clear the Vermilion Coyotes and the Stair Scorpids off the "
+          "lower steps, and I'll show you the way up.",
+          "Every step has one ramp, and it's never where you'd think. Look for the cairns.",
+          "Quiet on the bottom step for the first time in a month. I slept with my boots off.\n\nNow let's talk "
+          "about the rest of the climb.",
+          R(_GS[0], ("Surveyor's Hat-Cloth", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Step-Climber's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Ramp-Warden Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_stair_benchmarks"),
+        Q("hz_stair_benchmarks", "Benchmarks", "hz_stair_ezra", gs, _GS[0] + 1,
+          [{"type": "fetch", "target": "stair_benchmark", "count": 6}],
+          "Every survey I ever ran on the Staircase ended with a brass benchmark set in the rock, stamped with the "
+          "elevation. The stone walkers up on the white and grey steps have been prying them out and swallowing "
+          "them, the way a chicken swallows grit. My whole life's work is sitting in their bellies. It sounds "
+          "foolish, but I'd like them back. Bring me the benchmarks out of the Banded Stone Walkers.",
+          "They're on the middle steps. Hit them hard and they come apart, benchmarks and all.",
+          "That one's mine, and that one, and this one I set the year my daughter was born.\n\nThey're still "
+          "accurate, too, give or take a world.",
+          R(_GS[0] + 1, ("Benchmark-Strung Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+            ("Contour-Line Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Transit-Sight Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)")),
+          nxt="hz_stair_thunderhead"),
+        Q("hz_stair_thunderhead", "Old Monsoon", "hz_stair_ezra", gs, _GS[1],
+          [{"type": "kill", "target": "Old Monsoon", "count": 1},
+           {"type": "kill", "target": "Banded Stone Walker", "count": 5}],
+          "Back home the monsoon came every summer, and every summer it killed somebody in a wash who thought the "
+          "sky looked fine. Up on the grey step the monsoon's got a body. The walkers call it up, and it hangs over "
+          "the step and pours flash floods down every ramp. I lost a mule to it last week, and nearly lost myself. "
+          "Go up to the grey step and bring down Old Monsoon, and the walkers that call it.",
+          "When you hear the water coming, get to high ground. Then turn round and fight.",
+          "Blue sky over every step, and not a cloud on it. I'd forgotten what that looked like out here.\n\nThere's "
+          "still the lion, though.",
+          R(_GS[1], ("Rainmaker's Staff", "main_hand", "of the Invoker", None, "staff", "Staff (Int/SP)"),
+            ("Floodwall Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Monsoon Vestments", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")),
+          nxt="hz_stair_kaibab", elite=True),
+        Q("hz_stair_kaibab", "Kaibab, the Last Lion", "hz_stair_ezra", gs, _GS[1],
+          [{"type": "kill", "target": "Kaibab, the Last Lion", "count": 1}],
+          "There used to be mountain lions all over the Kaibab Plateau. By the time I retired, folks said there was "
+          "one left, an old male nobody had ever got close to, and they named him for the plateau. He came through "
+          "with the rest of it, and he's up on the pink step now, the top of the whole stair. He's old and he's "
+          "hungry, and he's taken every goat I've tried to keep. Climb to the pink step and give Kaibab, the Last "
+          "Lion, a better end than starving.",
+          "He waits at the edge of the pink cliffs, where the stair runs out of steps.",
+          "He was the last one, and now he's gone too. I'll go up there tomorrow and sit where he sat.\n\nIt's "
+          "a long way down from the top.",
+          R(_GS[1], ("Plateau Hunter's Blade", "main_hand", "of the Tiger", None, "sword_1h", "Sword (Agi/Crit)"),
+            ("Pink Cliff Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
+            ("Top-Step Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
+          elite=True),
+    ]
+
 def wetlands_hidden_quests():
     rr = "the_rougarous_run"
     return [
@@ -4278,6 +4398,7 @@ def main():
     lv["zones"].update(CAELORA_124_LEVELS)
     lv["zones"].update(WINTERSPRING_LEVELS)
     lv["zones"].update(WETLANDS_LEVELS)
+    lv["zones"].update(BADLANDS_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

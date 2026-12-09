@@ -78,6 +78,7 @@
     "Rider-Captain Aelthir": "hh_saber_riders_longbow",
     "The Glacier's Hymn": "hh_hymnstone_pendant",
     "The Rougarou": "hh_rougarou_moon_cleaver",
+    "Kaibab, the Last Lion": "hh_kaibab_last_light",
     "The Root-Father": "hh_root_fathers_heartwood",
     "The Keeper of the First Page": "hh_page_before_writing",
     "Gulpmaw": "hh_coal_forest_carapace",
@@ -8795,6 +8796,37 @@
       "attack_speed": 2.9,
       "block_value": 0,
       "heroic_only": "The Rougarou",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_kaibab_last_light": {
+      "name": "Kaibab's Last Light",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 78,
+        "intellect": 69
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 52708,
+      "flavor_text": "Whoever carries it sees a little further from the top of anything.",
+      "identity": "hunter_keen",
+      "icon_id": "gear_epic_hh_kaibab_s_last_light",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "heroic_only": "Kaibab, the Last Lion",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
