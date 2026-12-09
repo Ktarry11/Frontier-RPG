@@ -173,6 +173,9 @@ def main():
     # World chains: quest chains that leave their zone and build to something (tools/qa_world_chains.py)
     from qa_world_chains import findings as world_chain_findings
     bad += [f"world chains: {x}" for x in world_chain_findings()]
+    # Quests that start by mail (tools/qa_quest_mail.py)
+    from qa_quest_mail import findings as quest_mail_findings
+    bad += [f"quest mail: {x}" for x in quest_mail_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
