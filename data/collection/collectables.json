@@ -24719,6 +24719,38 @@
       "source": "quest:wc_eb_rung"
     },
     {
+      "id": "title_wc_the_scarecrow_harvest",
+      "name": "Title: Who Burned the Harvest",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Burned the Harvest. Earned burning the last granary of Andorhal.",
+      "effect": {
+        "title": "{name}, Who Burned the Harvest"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_scarecrow_harvest",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_sh_harvest"
+    },
+    {
+      "id": "title_wc_a_dog_called_bosun",
+      "name": "Title: Friend of Bosun",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Friend of Bosun. Earned finding a ship's dog who belongs to every port.",
+      "effect": {
+        "title": "{name}, Friend of Bosun"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_a_dog_called_bosun",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_bo_home"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",
