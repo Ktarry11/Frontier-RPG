@@ -1897,7 +1897,8 @@ def write_people():
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
-             + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests())
+             + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
+             + steppes_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -4143,10 +4144,10 @@ def badlands_hidden_quests():
 
 # ============================================================================ THE SEARING GORGE (8 Dec 2026)
 # One skull map off the Gorge Rim, placed blind (Kyle is never told where). Iceland's lava field, and the people in it.
-_HF = (47, 49)         # The Hidden Folk's Field
+_HFF = (47, 49)         # The Hidden Folk's Field
 
 ZONES["The Hidden Folk's Field"] = dict(
-    kind="skull", parent="The Gorge Rim", levels=_HF,
+    kind="skull", parent="The Gorge Rim", levels=_HFF,
     creatures={
         "Field Marsh-Light": _creature("elemental_caster", 47, False, "wisp_2", DMG("Cold Glimmer", sch="frost"),
                                        DEB("Led Astray", agility=-14, intellect=-14), DOT("Chill of the Bog", 0.4, sch="frost")),
@@ -4197,13 +4198,13 @@ DROPS["Night-Walking Troll"] = ("field_iceland_spar", "Iceland Spar", "A clear c
                                                                       "Turn it and it finds the sun through cloud.",
                                 0.75)
 NODE_PARENT.update({"The Hidden Folk's Field": "gorge_rim"})
-GORGE_LEVELS = {"The Hidden Folk's Field": list(_HF)}
+GORGE_LEVELS = {"The Hidden Folk's Field": list(_HFF)}
 
 
 def gorge_hidden_quests():
     hf = "the_hidden_folks_field"
     return [
-        Q("hz_field_lights", "Lights in the Lava Field", "hz_field_gudrun", hf, _HF[0],
+        Q("hz_field_lights", "Lights in the Lava Field", "hz_field_gudrun", hf, _HFF[0],
           [{"type": "kill", "target": "Field Marsh-Light", "count": 8},
            {"type": "kill", "target": "Lava Field Raven", "count": 6}],
           "I'm Gudrun, and I farmed sheep under the lava fields at home for fifty years. My grandmother taught me to "
@@ -4214,11 +4215,11 @@ def gorge_hidden_quests():
           "Stay in the moss lanes, and if a light calls your name, don't answer it.",
           "No lights tonight, and the ravens have gone quiet. The hidden folk will be glad of the peace as well, I "
           "think.\n\nThere's still the trolls to talk about.",
-          R(_HF[0], ("Sheep-Fold Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+          R(_HFF[0], ("Sheep-Fold Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
             ("Moss-Lane Treads", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
             ("Lava-Field Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
           nxt="hz_field_spar"),
-        Q("hz_field_spar", "Iceland Spar", "hz_field_gudrun", hf, _HF[0] + 1,
+        Q("hz_field_spar", "Iceland Spar", "hz_field_gudrun", hf, _HFF[0] + 1,
           [{"type": "fetch", "target": "field_iceland_spar", "count": 6}],
           "Back home we tell the children that trolls turn to stone in the sunlight. Out here it's true, and every "
           "morning the ones on the north side stop wherever the sun finds them. At night they walk again. They carry "
@@ -4228,11 +4229,11 @@ def gorge_hidden_quests():
           "Go at dusk, when they're stiff and slow. By midnight they're quick enough to catch you.",
           "Look how it splits the light. I'll hang these on the cairn tonight, and we'll see who's standing still "
           "in the morning.",
-          R(_HF[0] + 1, ("Sunstone Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+          R(_HFF[0] + 1, ("Sunstone Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
             ("Troll-Hide Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
             ("Spar-Lens Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)")),
           nxt="hz_field_gryla"),
-        Q("hz_field_gryla", "Gryla", "hz_field_gudrun", hf, _HF[1],
+        Q("hz_field_gryla", "Gryla", "hz_field_gudrun", hf, _HFF[1],
           [{"type": "kill", "target": "Gryla", "count": 1},
            {"type": "kill", "target": "Night-Walking Troll", "count": 5}],
           "Every Icelandic child knows about Gryla, the troll-woman who comes down from the mountains at Christmas "
@@ -4243,11 +4244,11 @@ def gorge_hidden_quests():
           "She throws her pot when she's cornered. Don't be where it lands.",
           "So she's gone, and her sack with her. My grandmother would have laughed to hear it.\n\nThere's one "
           "more thing out there, though, and it's hers.",
-          R(_HF[1], ("Pot-Stirrer's Staff", "main_hand", "of the Invoker", None, "staff", "Staff (Int/SP)"),
+          R(_HFF[1], ("Pot-Stirrer's Staff", "main_hand", "of the Invoker", None, "staff", "Staff (Int/SP)"),
             ("Cave-Door Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
             ("Christmas-Eve Vestments", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")),
           nxt="hz_field_yule_cat", elite=True),
-        Q("hz_field_yule_cat", "The Yule Cat", "hz_field_gudrun", hf, _HF[1],
+        Q("hz_field_yule_cat", "The Yule Cat", "hz_field_gudrun", hf, _HFF[1],
           [{"type": "kill", "target": "The Yule Cat", "count": 1}],
           "Gryla kept a cat, and the story says it eats anyone who hasn't got new clothes by Christmas. We used to "
           "knit all autumn so nobody would be caught. It's out by the hot spring in the south-west of the field, a "
@@ -4257,9 +4258,133 @@ def gorge_hidden_quests():
           "It hides in the steam. Wait for it to show itself, then don't let it go back in.",
           "It's gone, then. I'll knit you something anyway, because the old habits don't care what's true.\n\n"
           "Come back before winter and it'll be ready.",
-          R(_HF[1], ("Yule Cat's Fang", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+          R(_HFF[1], ("Yule Cat's Fang", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
             ("Knitted Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
             ("Hot-Spring Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
+          elite=True),
+    ]
+
+
+# ============================================================================ THE BURNING STEPPES (8 Dec 2026)
+# One skull map off the West Steppes, placed blind (Kyle is never told where). The Gobi's red cliffs and its worm.
+_FCL = (56, 58)        # The Flaming Cliffs
+
+ZONES["The Flaming Cliffs"] = dict(
+    kind="skull", parent="The West Steppes", levels=_FCL,
+    creatures={
+        "Gobi Scorpion": _creature("beast_fast", 56, False, "scorpion", DMG("Pincer"),
+                                   DMG("Tail Strike", 1.5, 3), DOT("Desert Venom", 0.4, sch="nature")),
+        "Singing Dune Whirl": _creature("elemental_caster", 56, False, "sc_heap_dust_devil", DMG("Sand Lash", sch="nature"),
+                                        DEB("Sand in the Eyes", agility=-16, intellect=-16), DMG("The Dune Sings", 1.4, 3, "nature")),
+        "Cliff Lammergeier": _creature("beast_fast", 57, False, "vulture_2", DMG("Talon Rake"),
+                                       DMG("Drop the Bone", 1.6, 3), DEB("Torn Open", armor=-40)),
+        "Olgoi Wormling": _creature("beast_large", 57, False, "cs_blight_grub", DMG("Gnash", 1.05),
+                                    DOT("Acid Spit", 0.45, sch="nature"), BUF("Thick Hide", armor=70)),
+        "The Almas": _creature("humanoid_warrior", 58, True, "fe_rage_scar_yeti",
+            DMG("Wild Man's Fists"), DMG("Thrown From the Ledge", 1.9, 3), DEB("Half-Man's Howl", agility=-22, strength=-22),
+            BUF("Hair Like Felt", armor=120), DMG("Out of the Cave", 1.0, 5)),
+        "The Olgoi-Khorkhoi": _creature("beast_large", 58, True, "pl_carrion_grub",
+            DMG("Swallow Whole"), DMG("Burst From the Sand", 1.9, 3), DOT("Yellow Venom", 0.55, sch="nature", d=4),
+            DMG("Death at a Distance", 1.3, 4, "nature"), DEB("Sand-Blind", agility=-20, intellect=-20)),
+    },
+    encounters=_skull_table("The Flaming Cliffs", {"Gobi Scorpion": 2, "Singing Dune Whirl": 2}, {
+        "The Flaming Cliffs": {"Gobi Scorpion": 2, "Olgoi Wormling": 2, "Cliff Lammergeier": 1},
+        "The Herders' Well": {"Gobi Scorpion": 3, "Cliff Lammergeier": 2},
+        "The Egg Ledges": {"Olgoi Wormling": 3, "Cliff Lammergeier": 2},
+        "The Saxaul Grove": {"Gobi Scorpion": 3, "Singing Dune Whirl": 2},
+        "The Singing Dunes": {"Singing Dune Whirl": 3, "Olgoi Wormling": 2},
+        "The Bone Pit": {"Cliff Lammergeier": 3, "Olgoi Wormling": 2},
+        "The Almas Cave": {"Cliff Lammergeier": 2, "Gobi Scorpion": 2, "The Almas": 0},
+        "The Worm's Nest": {"Olgoi Wormling": 3, "Singing Dune Whirl": 2, "The Olgoi-Khorkhoi": 0}}),
+    weights={},
+    loot={
+        "The Almas": [
+            ("Almas-Hair Mantle", "shoulder", "of the Bear", "Rust-red hair felted thick. It's warmer than it has any right to be.", "leather", None, "epic"),
+            ("Cave-Ledge Greaves", "legs", "of the Champion", "Scratched all over, as if something tried to climb out of them.", "plate", None),
+            ("Wild Man's Wraps", "wrist", "of the Prophet", "They smell of smoke and juniper.", "cloth", None),
+            ("Felted Hunter's Girdle", "waist", "of the Hunt", "Stitched with a herder's knot nobody uses any more.", "mail", None),
+            ("Ledge-Finder Ring", "ring", "of the Tiger", "It's always cold on the side that faces the cliffs.", None, None),
+        ],
+        "The Olgoi-Khorkhoi": [
+            ("Worm-Gut Hauberk", "chest", "of the Hunt", "Red, smooth and seamless. It doesn't feel like it was made.", "mail", None, "epic"),
+            ("Spark-Struck Mitts", "hands", "of the Sorcerer", "The hair on your arms stands up when you put them on.", "cloth", None),
+            ("Trench-Runner Boots", "feet", "of the Monkey", "Worn smooth on the soles, like the trenches.", "leather", None),
+            ("Nest-Wall Pauldrons", "shoulder", "of the Defender", "Grit's still working its way out of the joints.", "plate", None),
+            ("Yellow Venom Choker", "neck", "of the Invoker", "A drop of something yellow, sealed in a bead of red glass.", None, None),
+        ],
+    },
+)
+
+NPCS["hz_cliffs_bolormaa"] = dict(name="Bolormaa Tserendorj", zone="The Flaming Cliffs", race="human", gender="female",
+                                  greeting="Sit down and have some tea, it's salty and you'll hate it. And don't walk on "
+                                           "the sand where it's smooth.")
+DROPS["Olgoi Wormling"] = ("cliffs_swallowed_egg", "Swallowed Fossil Egg", "A stone egg, smooth from the inside of "
+                                                                         "a worm. It's older than anything alive.",
+                           0.75)
+NODE_PARENT.update({"The Flaming Cliffs": "west_steppes"})
+STEPPES_LEVELS = {"The Flaming Cliffs": list(_FCL)}
+
+
+def steppes_hidden_quests():
+    fc = "the_flaming_cliffs"
+    return [
+        Q("hz_cliffs_well", "The Herders' Well", "hz_cliffs_bolormaa", fc, _FCL[0],
+          [{"type": "kill", "target": "Gobi Scorpion", "count": 8},
+           {"type": "kill", "target": "Singing Dune Whirl", "count": 6}],
+          "I'm Bolormaa, and I drove camels round Bayanzag for thirty years before the sky changed. The tourists "
+          "came to see the cliffs where the eggs were found, and I sold them tea and told them about the worm, and "
+          "we all laughed. Nobody's laughing now. The scorpions have found my well, and the dunes in the middle "
+          "have started singing the way they did when I was a girl, which is never a good sign. Put down the Gobi "
+          "Scorpions round the well, and the Singing Dune Whirls that come down out of the dunes.",
+          "Shake your boots out every morning. You'll thank me the first time you do it.",
+          "The well's quiet and the dunes have stopped singing. I'll make you tea, and you'll drink it, even the "
+          "salt.\n\nThen we'll talk about the eggs.",
+          R(_FCL[0], ("Camel-Driver's Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Gravel-Road Treads", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Well-Warden Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_cliffs_eggs"),
+        Q("hz_cliffs_eggs", "Eggs in the Red", "hz_cliffs_bolormaa", fc, _FCL[0] + 1,
+          [{"type": "fetch", "target": "cliffs_swallowed_egg", "count": 6}],
+          "The cliffs are full of dinosaur eggs, turned to stone a hundred million years ago. The old museums took "
+          "the best ones, and the rest stayed in the rock where they belonged. Now the worm's young are digging "
+          "them out and swallowing them, and I don't know why, and I don't like not knowing. My father found an egg "
+          "here when he was a boy and put it back, because you don't keep what the Gobi buries. Bring me the eggs "
+          "out of the Olgoi Wormlings, and I'll put every one back where it came from.",
+          "The wormlings like the red ground on the egg ledges. Watch for the sand moving when nothing's blowing it.",
+          "Six eggs, and every one of them warm. A stone egg shouldn't be warm.\n\nI'll put them back tonight, "
+          "and I'll sleep badly.",
+          R(_FCL[0] + 1, ("Egg-Ledge Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+            ("Red-Dust Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Fossil-Hunter's Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)")),
+          nxt="hz_cliffs_almas"),
+        Q("hz_cliffs_almas", "The Almas", "hz_cliffs_bolormaa", fc, _FCL[1],
+          [{"type": "kill", "target": "The Almas", "count": 1},
+           {"type": "kill", "target": "Cliff Lammergeier", "count": 5}],
+          "My grandmother saw an almas once, a wild man covered in red hair, walking along a ridge in the Altai. "
+          "She said he looked at her like he was deciding something, and then he left. This one doesn't leave. He "
+          "lives in a cave in the far corner of the cliffs, and the lammergeiers follow him for whatever he throws off "
+          "the ledge. Last week he threw one of my camels. Go to the almas cave and finish the Almas, and the "
+          "Cliff Lammergeiers that eat after him.",
+          "He fights from the ledge if he can. Make him come down to you.",
+          "So he's gone. My grandmother would want me to be sorry, and I'm trying.\n\nThere's only the worm now, "
+          "and the worm is the reason all of them came.",
+          R(_FCL[1], ("Wild Man's Cudgel", "main_hand", "of the Bear", None, "mace_2h", "Two-Hand Mace (Str/Sta)"),
+            ("Cave-Mouth Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Altai Vestments", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")),
+          nxt="hz_cliffs_worm", elite=True),
+        Q("hz_cliffs_worm", "The Olgoi-Khorkhoi", "hz_cliffs_bolormaa", fc, _FCL[1],
+          [{"type": "kill", "target": "The Olgoi-Khorkhoi", "count": 1}],
+          "Every herder in the south Gobi knows about the Olgoi-Khorkhoi. It's red like a gut, as long as a man, and "
+          "it spits a poison that kills a camel where it stands. The scientists never found one, and they told us "
+          "it was a story for keeping children out of the dunes. Every trench in this place is one it dug, and it's "
+          "in the nest at the end of the longest one, turning round and round. Go to the worm's nest and finish the "
+          "Olgoi-Khorkhoi before it digs its way out to the steppe.",
+          "Don't stand on the smooth sand in the nest, and don't stand still. It knows where your feet are.",
+          "The scientists were wrong, and my grandmother was right. That's how it usually goes.\n\nI'll tell the "
+          "herders on the steppe, and they'll laugh at me, and that's fine.",
+          R(_FCL[1], ("Worm-Tooth Dagger", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Trench-Crawler's Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
+            ("Red Gobi Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
           elite=True),
     ]
 
@@ -4523,6 +4648,7 @@ def main():
     lv["zones"].update(WETLANDS_LEVELS)
     lv["zones"].update(BADLANDS_LEVELS)
     lv["zones"].update(GORGE_LEVELS)
+    lv["zones"].update(STEPPES_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()
