@@ -7368,5 +7368,196 @@
       "identity": "strength_hit",
       "stat_template": "str_physical"
     }
+  ],
+  "Gryla": [
+    {
+      "name": "Gryla's Sack-Cloth Mantle",
+      "slot": "shoulder",
+      "item_level": 54,
+      "rarity": "epic",
+      "required_level": 47,
+      "flavor_text": "It still smells of turnips and boiled wool.",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 34,
+        "spell_hit_rating": 13
+      },
+      "armor_type": "cloth",
+      "armor_value": 97,
+      "identity": "precise_caster",
+      "stat_template": "int_caster"
+    },
+    {
+      "name": "Ladle-Iron Gauntlets",
+      "slot": "hands",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Heavy enough to stir a pot the size of a house.",
+      "primary_stats": {
+        "stamina": 16,
+        "strength": 7
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "armor_type": "plate",
+      "armor_value": 294,
+      "identity": "tank",
+      "stat_template": "str_physical"
+    },
+    {
+      "name": "Thirteenth Son's Boots",
+      "slot": "feet",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "One of the boys left them behind. He won't be back for them.",
+      "primary_stats": {
+        "stamina": 7,
+        "agility": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 122,
+      "secondary_stats": {
+        "attack_power": 25
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
+    },
+    {
+      "name": "Turf-Roof Signet",
+      "slot": "ring",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Green moss grows on it overnight, every night.",
+      "primary_stats": {
+        "intellect": 6,
+        "spirit": 5
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_value": null,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
+    },
+    {
+      "name": "Cave-Mouth Hauberk",
+      "slot": "chest",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Hung with little bones that click when you walk.",
+      "primary_stats": {
+        "agility": 11
+      },
+      "secondary_stats": {
+        "attack_power": 31,
+        "hit_rating": 11
+      },
+      "armor_type": "mail",
+      "armor_value": 283,
+      "identity": "hunter_precise",
+      "stat_template": "agi_physical"
+    }
+  ],
+  "The Yule Cat": [
+    {
+      "name": "The Yule Cat's Collar",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "epic",
+      "required_level": 47,
+      "flavor_text": "Red, worn soft, and far too big for anything you'd call a cat.",
+      "primary_stats": {
+        "strength": 10,
+        "stamina": 6
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
+    },
+    {
+      "name": "Black Pelt Cloak",
+      "slot": "back",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Warm as a stove, and it never quite stops purring.",
+      "primary_stats": {
+        "stamina": 5
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 5
+      },
+      "identity": "physical",
+      "stat_template": "agi_physical"
+    },
+    {
+      "name": "Steam-Spring Leggings",
+      "slot": "legs",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Damp at the hem whatever the weather.",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "healing_power": 32
+      },
+      "armor_type": "cloth",
+      "armor_value": 88,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
+    },
+    {
+      "name": "Midwinter Girdle",
+      "slot": "waist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Buckled with a bell that doesn't ring.",
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 6
+      },
+      "armor_type": "plate",
+      "armor_value": 294,
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
+    },
+    {
+      "name": "Cat's-Eye Bracers",
+      "slot": "wrist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 47,
+      "flavor_text": "Two green stones that catch any light going.",
+      "primary_stats": {
+        "agility": 8
+      },
+      "secondary_stats": {
+        "attack_power": 19,
+        "crit_chance_physical": 8
+      },
+      "armor_type": "mail",
+      "armor_value": 196,
+      "identity": "hunter_crit",
+      "stat_template": "agi_physical"
+    }
   ]
 }
