@@ -10909,6 +10909,250 @@
           }
         }
       }
+    },
+    "The East Steppes": {
+      "name": "The East Steppes",
+      "open_zone": {
+        "name": "The East Steppes",
+        "creatures": {
+          "Steppe Wolf": 3,
+          "Steppe Ash Vulture": 3
+        }
+      },
+      "subzones": {
+        "The Grass Sea": {
+          "name": "The Grass Sea",
+          "creatures": {
+            "Steppe Wolf": 3,
+            "Steppe Ash Vulture": 3,
+            "Grassfire Elemental": 2
+          }
+        },
+        "The Cauldron Road": {
+          "name": "The Cauldron Road",
+          "creatures": {
+            "Steppe Wolf": 4,
+            "Steppe Ash Vulture": 3
+          }
+        },
+        "The Kopjes": {
+          "name": "The Kopjes",
+          "creatures": {
+            "Kopje Basilisk": 4,
+            "Granite Elemental": 3,
+            "Grassfire Elemental": 2,
+            "Old Greymane": 0
+          }
+        },
+        "The First Camp": {
+          "name": "The First Camp",
+          "creatures": {
+            "Camp-Raiding Whelp": 4,
+            "Steppe Wolf": 2
+          }
+        },
+        "The Smoke Line": {
+          "name": "The Smoke Line",
+          "creatures": {
+            "Grassfire Elemental": 4,
+            "Smoke-Choked Wraith": 4,
+            "Volchan": 0
+          }
+        },
+        "Dreadmaul Rock": {
+          "name": "Dreadmaul Rock",
+          "creatures": {
+            "Dreadmaul Brute": 5,
+            "Dreadmaul Warhound": 3,
+            "Dreadmaul Mauler": 2
+          }
+        },
+        "The Altar of Storms": {
+          "name": "The Altar of Storms",
+          "creatures": {
+            "Altar Stormcaller": 4,
+            "Bound Storm Spirit": 4,
+            "Dreadmaul Mauler": 2,
+            "Gorgon'och": 0
+          }
+        },
+        "The Ridge Road": {
+          "name": "The Ridge Road",
+          "creatures": {
+            "Ridge Outrunner": 4,
+            "Ridge Worg Rider": 3
+          }
+        }
+      },
+      "caves": {
+        "The Dreadmaul Den": {
+          "name": "The Dreadmaul Den",
+          "creatures": {
+            "Den Brute": 4,
+            "Den Mauler": 4,
+            "Den Warhound": 4,
+            "Old Spit": 0,
+            "Stormcaller Mok'gash": 0,
+            "Warlord Krull Dreadmaul": 0
+          }
+        }
+      }
+    },
+    "The West Steppes": {
+      "name": "The West Steppes",
+      "open_zone": {
+        "name": "The West Steppes",
+        "creatures": {
+          "Golden Edge Wolf": 3,
+          "Grassland Kite": 3
+        }
+      },
+      "subzones": {
+        "The Golden Edge": {
+          "name": "The Golden Edge",
+          "creatures": {
+            "Golden Edge Wolf": 3,
+            "Grassland Kite": 3
+          }
+        },
+        "The Ridge Road": {
+          "name": "The Ridge Road",
+          "creatures": {
+            "Golden Edge Wolf": 3,
+            "Grassland Kite": 3,
+            "Burn Line Whelp": 2
+          }
+        },
+        "The Banners' Camp": {
+          "name": "The Banners' Camp",
+          "creatures": {
+            "Burn Line Whelp": 3,
+            "Golden Edge Wolf": 2
+          }
+        },
+        "The Burn Line": {
+          "name": "The Burn Line",
+          "creatures": {
+            "Burning Grass Elemental": 4,
+            "Black Dragonspawn Burner": 3,
+            "Burn Line Wraith": 3,
+            "Khan of Wolves": 0
+          }
+        },
+        "The Kurgan Field": {
+          "name": "The Kurgan Field",
+          "creatures": {
+            "Kurgan Wight": 4,
+            "Kurgan Archer": 3,
+            "Kurgan Barrow-Shade": 2,
+            "Unegen the Grave-Shaman": 0
+          }
+        },
+        "The Black Grass": {
+          "name": "The Black Grass",
+          "creatures": {
+            "Black Grass Hound": 4,
+            "Kurgan Barrow-Shade": 2,
+            "Smokeveil": 0
+          }
+        },
+        "The Blackrock Warcamp": {
+          "name": "The Blackrock Warcamp",
+          "creatures": {
+            "Warcamp Grunt": 5,
+            "Warcamp Warcaller": 3,
+            "Warcamp Warlock": 3
+          }
+        }
+      },
+      "caves": {
+        "The Kurgan": {
+          "name": "The Kurgan",
+          "creatures": {
+            "Kurgan Bone-Guard": 4,
+            "Kurgan Shade": 4,
+            "Barrow Horseman": 4,
+            "The Balbal Warden": 0,
+            "The Horse Queen": 0,
+            "Tarqitai, the Gilded Rider": 0
+          }
+        }
+      }
+    },
+    "The Scorch": {
+      "name": "The Scorch",
+      "open_zone": {
+        "name": "The Scorch",
+        "creatures": {
+          "Scorch Hound": 3,
+          "Bone Field Vulture": 2
+        }
+      },
+      "subzones": {
+        "The Glass Plain": {
+          "name": "The Glass Plain",
+          "creatures": {
+            "Glass Golem": 3,
+            "Scorch Flamewalker": 3,
+            "Scorch Hound": 2
+          }
+        },
+        "The Scorched Road": {
+          "name": "The Scorched Road",
+          "creatures": {
+            "Glasshide Crawler": 4,
+            "Scorch Hound": 3
+          }
+        },
+        "The Bone Field": {
+          "name": "The Bone Field",
+          "creatures": {
+            "Bone Field Vulture": 4,
+            "Glass Golem": 2,
+            "Glasshide Crawler": 2
+          }
+        },
+        "The Hunting Ground": {
+          "name": "The Hunting Ground",
+          "creatures": {
+            "Scorch Drake": 4,
+            "Dragonspawn Hunter": 4,
+            "Dragonflight Flamecaller": 2,
+            "Cinderhide": 0
+          }
+        },
+        "Blackrock Stronghold": {
+          "name": "Blackrock Stronghold",
+          "creatures": {
+            "Stronghold Grunt": 5,
+            "Stronghold Shadowcaster": 3,
+            "Stronghold Warcaller": 3,
+            "Overlord Gorrok": 0
+          }
+        },
+        "The Ember Clutch": {
+          "name": "The Ember Clutch",
+          "creatures": {
+            "Brood Whelp": 5,
+            "Dragonspawn Hunter": 2,
+            "Scorch Drake": 2,
+            "The Glass Colossus": 0
+          }
+        }
+      },
+      "caves": {
+        "The Ember Clutch": {
+          "name": "The Ember Clutch",
+          "creatures": {
+            "Brood-Cell Whelp": 4,
+            "Clutch Guardian": 4,
+            "Egg-Tender Flamecaller": 4,
+            "Scaldmaw the Clutchkeeper": 0,
+            "The Ashwing Twins": 0,
+            "Vaelathra, Brood of the Scorch": 0
+          }
+        }
+      }
     }
   }
 }

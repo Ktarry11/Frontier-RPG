@@ -43955,6 +43955,29 @@
         "cook_cheese",
         "cook_water"
       ]
+    },
+    {
+      "vendor_id": "ws_banners_quartermaster",
+      "name": "Quartermaster Bolat",
+      "zone": "west_steppes",
+      "x": 60,
+      "y": 44,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 57,
+      "sells_gear": true,
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 4,
+      "facing": "down",
+      "greeting": "Everything the Banners make, I keep, and everything I keep, I'll trade to a friend. Prove you're one out on the grass and you'll find my tent a lot friendlier.",
+      "sells": [
+        "healing_potion_major",
+        "mana_potion_major",
+        "heavy_arrows",
+        "heavy_bolts"
+      ]
     }
   ]
 }

@@ -612,6 +612,8 @@ EXALTED_MOUNTS = (
      "A shaggy yak under a goblin saddle, a lantern swinging off the side and snow in its coat."),
     ("unbroken_horn", "unbroken_war_kodo", "Unbroken War Kodo",
      "A scarred grey kodo with one horn broken off and bound, carrying a torn banner rolled up behind the saddle."),
+    ("nine_banners", "nine_banners_steppe_horse", "Nine Banners Steppe Horse",
+     "A short, tough dun horse under a red and gold wooden saddle, a blue silk scarf tied at the bridle."),
 )
 for fid, cid, name, blurb in EXALTED_MOUNTS:
     add(cid, f"Reins of the {name}", "mount", 100, "epic", f"{blurb} Sold at Exalted with {_FACTIONS[fid]['name']}.",
@@ -735,6 +737,7 @@ UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", 
                 "thorium_war_ram": "jadehorn_elk", "everlook_snow_yak": "golden_dromedary",
                 "unbroken_war_kodo": "kodo", "petrified_raptor": "coinscale_raptor",
                 "seamborn_charger": "nightmare", "unchained_drake": "rose",
+                "nine_banners_steppe_horse": "golden_dromedary",
                 }
 SERVICE_ICON = {"bank": "col_satchel_bank", "peddler": "col_peddler_bell", "mail": "col_courier_horn",
                 "class_trainer": "col_book_master", "profession_trainer": "col_book_professions",

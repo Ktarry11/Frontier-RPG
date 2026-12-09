@@ -3496,6 +3496,22 @@
       "needs_art": false
     },
     {
+      "id": "form_br_overlord",
+      "name": "Charm of Overlord Gorrok",
+      "kind": "form",
+      "price": 6950000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Overlord Gorrok, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_br_overlord",
+        "form_name": "Overlord Gorrok",
+        "sprite": "assets/creatures/br_overlord.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_br_overlord",
+      "needs_art": false
+    },
+    {
       "id": "form_br_warcaller",
       "name": "Charm of the Hollow Broodkeeper",
       "kind": "form",
@@ -3525,6 +3541,22 @@
       },
       "icon_id": "col_charm_humanoid",
       "art": "col_form_br_warlock",
+      "needs_art": false
+    },
+    {
+      "id": "form_br_worg_rider",
+      "name": "Charm of the Ridge Worg Rider",
+      "kind": "form",
+      "price": 2330000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Ridge Worg Rider.",
+      "effect": {
+        "form_id": "form_br_worg_rider",
+        "form_name": "Ridge Worg Rider",
+        "sprite": "assets/creatures/br_worg_rider.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_br_worg_rider",
       "needs_art": false
     },
     {
@@ -12505,14 +12537,14 @@
     },
     {
       "id": "form_pl_skeletal_warhorse",
-      "name": "Charm of the Blighted Warhorse",
+      "name": "Charm of the Barrow Horseman",
       "kind": "form",
       "price": 2350000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Blighted Warhorse.",
+      "blurb": "Walk the map as a Barrow Horseman.",
       "effect": {
         "form_id": "form_pl_skeletal_warhorse",
-        "form_name": "Blighted Warhorse",
+        "form_name": "Barrow Horseman",
         "sprite": "assets/creatures/pl_skeletal_warhorse.png"
       },
       "icon_id": "col_charm_wolf",
@@ -12565,6 +12597,22 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_ps_arcane_remnant",
+      "needs_art": false
+    },
+    {
+      "id": "form_ps_barrow_shade",
+      "name": "Charm of the Kurgan Barrow-Shade",
+      "kind": "form",
+      "price": 2390000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kurgan Barrow-Shade.",
+      "effect": {
+        "form_id": "form_ps_barrow_shade",
+        "form_name": "Kurgan Barrow-Shade",
+        "sprite": "assets/creatures/ps_barrow_shade.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_ps_barrow_shade",
       "needs_art": false
     },
     {
@@ -17065,17 +17113,17 @@
     },
     {
       "id": "form_vz_boss_revenant",
-      "name": "Charm of The Moonguard Revenant",
+      "name": "Charm of Tarqitai, the Gilded Rider",
       "kind": "form",
-      "price": 4070000,
+      "price": 4020000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Moonguard Revenant, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Tarqitai, the Gilded Rider, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_vz_boss_revenant",
-        "form_name": "The Moonguard Revenant",
+        "form_name": "Tarqitai, the Gilded Rider",
         "sprite": "assets/creatures/vz_boss_revenant.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_vz_boss_revenant",
       "needs_art": false
     },
@@ -24958,6 +25006,25 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:unbroken_horn"
+    },
+    {
+      "id": "nine_banners_steppe_horse",
+      "name": "Reins of the Nine Banners Steppe Horse",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A short, tough dun horse under a red and gold wooden saddle, a blue silk scarf tied at the bridle. Sold at Exalted with The Nine Banners.",
+      "effect": {
+        "mount_id": "nine_banners_steppe_horse",
+        "mount_name": "Nine Banners Steppe Horse",
+        "tier": 1,
+        "exalted_mount_of": "nine_banners"
+      },
+      "icon_id": "col_reins_golden_dromedary",
+      "art": "col_nine_banners_steppe_horse",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:nine_banners"
     },
     {
       "id": "keepsake_kesten_the_catalogued",
