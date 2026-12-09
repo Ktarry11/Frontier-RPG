@@ -6330,6 +6330,75 @@
       "objective": "wc_ec_moonwell",
       "where": "the moonwell in Ashenvale",
       "chain": "the_empty_chair"
+    },
+    "wc_kt_orchard": {
+      "zone": "Western Hillsbrad",
+      "at": [
+        134,
+        115
+      ],
+      "radius": 3,
+      "level": 21,
+      "scales": false,
+      "waves": [
+        [
+          "Orchard Wasp",
+          "Orchard Wasp"
+        ],
+        [
+          "Giant Spider",
+          "Orchard Wasp",
+          "Orchard Wasp"
+        ],
+        [
+          "Orchard Wasp",
+          "Giant Spider",
+          "Orchard Wasp"
+        ]
+      ],
+      "intro": "Pip flew the kite off the hill above the orchard to show it really flies, and the wind took it and dropped it into the top of the oldest apple tree, right beside the wasps' nest. The wasps aren't pleased. Pip is standing at the bottom of the tree in tears, saying he's sorry, over and over, to the kite.",
+      "between": [
+        "The first of the wasps fall in the grass. The nest is humming like a kettle, and more are coming out.",
+        "Something with too many legs comes down the trunk toward the kite, interested in the ribbons."
+      ],
+      "won": "The orchard is quiet, apart from Pip, who has stopped crying and started cheering. You climb up and unhook the kite, and it's barely torn, just one more ribbon frayed. Pip says that one can be his, because he flew it highest.",
+      "objective": "wc_kt_orchard",
+      "where": "the Hillsbrad orchard",
+      "chain": "the_kite"
+    },
+    "wc_kt_gardens": {
+      "zone": "The Crownlands",
+      "at": [
+        26,
+        82
+      ],
+      "radius": 3,
+      "level": 23,
+      "scales": false,
+      "waves": [
+        [
+          "Runaway Topiary",
+          "Gilded Peafowl"
+        ],
+        [
+          "Menagerie Ape",
+          "Runaway Topiary"
+        ],
+        [
+          "Runaway Topiary",
+          "Menagerie Ape",
+          "Gilded Peafowl"
+        ]
+      ],
+      "intro": "The skiff comes in over the Crownlands, and the wind off the drop snatches the kite out of your hands and carries it into the Hanging Gardens. It comes down on a hedge clipped into the shape of a swan, which turns its head to look at it. All over the garden, the topiary is waking up, and the menagerie ape has seen the ribbons.",
+      "between": [
+        "The first hedge-beast goes down in a shower of clippings. The ape has the kite's tail in one fist.",
+        "The peafowl are screaming, the topiary swan is advancing, and the ape is trying to eat a ribbon."
+      ],
+      "won": "The gardens are still. The ape has dropped the kite and gone up a tree to sulk, and the swan hedge has gone back to being a hedge. The kite is muddy and every ribbon on its tail is full of writing, and Ardenhall's meadow is just across the bridge.",
+      "objective": "wc_kt_gardens",
+      "where": "the Hanging Gardens of the Crownlands",
+      "chain": "the_kite"
     }
   }
 }
