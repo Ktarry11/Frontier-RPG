@@ -421,6 +421,7 @@ ZONE_BIOME = {
     "Menethil Harbor": "forest",
     "Wetlands North": "forest",
     "Wetlands South": "forest",               # painted ground (baked); the biome only names the fallback
+    "Badlands North": "desert",               # painted ground (baked); the biome only names the fallback
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",

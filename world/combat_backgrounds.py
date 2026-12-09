@@ -308,6 +308,7 @@ ZONE_BACKGROUND = {
     "Menethil Harbor": "mossy_forest",
     "Wetlands North": "mossy_forest",
     "Wetlands South": "jungle",                   # the bayou: cypress, moss and black water
+    "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol             # the old marsh: wet grass, willows, grey light
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
