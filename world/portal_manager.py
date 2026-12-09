@@ -1246,6 +1246,16 @@ class PortalManager:
                 (150, 2): ("Flame Crest", 70, 105),          # back up to the south gate: arrive (70,105)
                 (198, 60): ("The Scorch", 5, 145),           # east under the mountain onto the glass: arrive (5,145)
                 (22, 124): ("The Kurgan", 60, 105),          # into the burial mound: arrive (60,105)
+                (100, 164): ("The Black Ordu", 95, 134),     # through the black ger into the Tenth Banner's ordu
+            },
+            # The Black Ordu (tools/handbuilt_black_ordu.py): two floors, a way down, a fast exit (9 Dec 2026)
+            "The Black Ordu": {
+                (95, 138): ("The West Steppes", 100, 160),   # back out through the black ger
+                (118, 4): ("The Black Ordu: The Kiln Below", 20, 6),   # down behind the Khan's great ger
+            },
+            "The Black Ordu: The Kiln Below": {
+                (20, 2): ("The Black Ordu", 118, 8),         # back up the shaft
+                (166, 126): ("The West Steppes", 100, 160),  # the fast exit past Ghazrath
             },
             "The Scorch": {
                 (2, 145): ("The West Steppes", 195, 60),     # back west off the glass: arrive (195,60)

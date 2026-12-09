@@ -24,6 +24,7 @@ from tools.moonglade_quests import CYCLE
 
 FC, EAST, WEST, SCORCH = "flame_crest", "east_steppes", "west_steppes", "scorch"
 DEN, KURGAN, CLUTCH = "dreadmaul_den", "kurgan", "ember_clutch"
+ORDU, KILN = "black_ordu", "black_ordu:_the_kiln_below"     # the Tenth Banner's dungeon (9 Dec 2026)
 
 # ---- Flame Crest (the hub)
 COMMANDER, SCOUTMASTER, LOOKOUT, SEER, RIDER = "fc_commander", "fc_scout_master", "fc_lookout", "fc_shaman", \
@@ -31,8 +32,9 @@ COMMANDER, SCOUTMASTER, LOOKOUT, SEER, RIDER = "fc_commander", "fc_scout_master"
 NORTH_GUARD, SOUTH_GUARD = "fc_north_guard", "fc_south_guard"
 WORKS, CLOTH, WOOD = "pt_fc_works", "pt_fc_cloth", "pt_fc_wood"
 ENVOY, HERBS, HIDE, FISH = "fc_envoy", "pt_fc_herbs", "pt_fc_hide", "pt_fc_fish"
+HORSES = "fc_herd_master"       # Ganbold, in the Herders' Yard: the Black Ordu's horse quests (9 Dec 2026)
 HUB_GIVERS = {COMMANDER, SCOUTMASTER, LOOKOUT, SEER, RIDER, NORTH_GUARD, SOUTH_GUARD, WORKS, CLOTH, WOOD, ENVOY, HERBS,
-              HIDE, FISH}
+              HIDE, FISH, HORSES}
 # ---- out on the Steppes
 ELDER, WATCHER, ROAD_SCOUT = "es_camp_elder", "es_storm_watcher", "es_road_scout"
 AIGERIM, SHAMAN, BURN_RIDER, KEEPER = "ws_aigerim", "ws_banners_shaman", "ws_burn_rider", "ws_kurgan_keeper"
@@ -41,7 +43,7 @@ EAST_PEOPLE, WEST_PEOPLE, SCORCH_PEOPLE = (ELDER, WATCHER, ROAD_SCOUT), (AIGERIM
     (GLASS_RIDER, HORDE_SCOUT)
 
 #: the herders pay the Nine Banners; the Horde pays Orgrimmar
-HERDERS = {ENVOY, HERBS, HIDE, FISH, ELDER, WATCHER, AIGERIM, SHAMAN, BURN_RIDER, KEEPER, GLASS_RIDER}
+HERDERS = {ENVOY, HERBS, HIDE, FISH, HORSES, ELDER, WATCHER, AIGERIM, SHAMAN, BURN_RIDER, KEEPER, GLASS_RIDER}
 FACTION_BY_GIVER = {g: ("nine_banners" if g in HERDERS else "orgrimmar")
                     for g in HUB_GIVERS | set(EAST_PEOPLE) | set(WEST_PEOPLE) | set(SCORCH_PEOPLE)}
 
@@ -600,6 +602,67 @@ def build():
         "Take your best. She won't leave her eggs, so you'll have to go all the way in.",
         "She's gone, and her eggs with her. The grass will still burn, but nothing new will hatch to light it. "
         "The whole ridge owes you, and so do the Banners."))
+    # ---- the Black Ordu (55-58), the Tenth Banner's camp and the kiln under it: given in the Herders' Yard
+    a(Q("bsq_the_herd_burner", "The Herd-Burner", HORSES, 55, 56, "Herdkeeper's",
+        "I've kept the Banners' horses all my life, and I know every brand the Nine Banners use. Lately I've been "
+        "seeing horses with a brand I don't know, black and still smoking, ridden by men who used to be our "
+        "cousins. Ongar the Herd-Burner does the branding himself in the Tenth Banner's horse lines, and he's proud "
+        "of it. Arslan the Black Bow rides beside him, and he's the one who taught the burners to shoot fire into "
+        "our tents. Go into the Black Ordu and finish Ongar the Herd-Burner and Arslan the Black Bow.",
+        [boss("Ongar the Herd-Burner", ORDU), boss("Arslan the Black Bow", ORDU)],
+        "Take a full party. The ordu's in the burned hollow off the old herding track in the West Steppes, where "
+        "the black ger stands.",
+        "Our horses won't come back, I know that. But no more of them will go, and that's worth more to me than "
+        "anything you could give me.", elite=True))
+    a(Q("bsq_the_tenth_banner", "The Tenth Banner", HORSES, 56, 57, "Banner-Breaker",
+        "We came through as ten banners, not nine, and I broke Temir's first warhorse for him. When the dragons came down "
+        "on us his clan made a bargain: they'd ride for the dragonflight, and the dragons would leave their herds "
+        "alone. He took black horsehair for his standard and Aigerim's mother's eagle for his own, and the dragons "
+        "set the bird alight and she lived. Nobody here says his name now, and I'd like to stop thinking it. Go into "
+        "the Black Ordu and finish Khan Temir of the Tenth Banner, and put Burnfeather out of her pain.",
+        [boss("Khan Temir of the Tenth Banner", ORDU), boss("Burnfeather", ORDU)],
+        "The Khan holds court in the great ger at the top of the ordu. The eagle's in the mews on the west side.",
+        "So Temir's dead, and the eagle's free of him at last. I'll ride out and tell Aigerim myself, and then I "
+        "won't say his name again.", elite=True))
+    a(Q("bsq_the_black_drum", "The Black Drum", HERBS, 56, 57, "Drumbreaker",
+        "Old Saran taught me which weeds come up first after a burn, when I was a boy carrying her baskets. Now she "
+        "presses black felt out of the ash for the Tenth Banner and wraps their dead in it so the dragons can find "
+        "them. Tulga drums beside her, the shaman who drummed the dragons down out of the sky on the night of the "
+        "bargain, and I heard that drum from forty miles off. I don't want to hear it again. Go into the Black Ordu "
+        "and finish Tulga the Black Drum and Mother Saran, the Felt-Presser.",
+        [boss("Tulga the Black Drum", ORDU), boss("Mother Saran, the Felt-Presser", ORDU)],
+        "Tulga's in the ring of fires on the east side of the ordu, and Saran's at the felt press below him.",
+        "The drum's quiet, then, and Saran with it. I'll gather the first weeds after the next burn the way she "
+        "taught me, and I won't think of her when I do.", elite=True))
+    a(Q("bsq_what_the_kiln_made", "What the Kiln Made", HERBS, 57, 58, "Kilnbreaker",
+        "My brother Erlan rode out to look for the Tenth Banner's ordu last spring, and he didn't come back. A rider "
+        "who got out of the kiln under it told me what they do down there: they sell our riders to the dragons, and "
+        "the dragons put them in the fire until they come out as something else. The thing at the middle of the "
+        "kiln wears a Nine Banners keepsake round its neck. I've decided not to wonder whose, and I'm not managing it. "
+        "Go down into the kiln under the Black Ordu and finish The Remade, and Pyrestoker Vaegrim who keeps the "
+        "fire.",
+        [boss("The Remade", KILN), boss("Pyrestoker Vaegrim", KILN)],
+        "The kiln's down behind the Khan's great ger. Vaegrim's in the pens at the bottom of the shaft.",
+        "Don't tell me what it looked like. If the keepsake's whole, give it to someone who'll wear it.", elite=True))
+    a(Q("bsq_the_patient_one", "The Patient One", FISH, 58, 58, "Bargain-Breaker",
+        "Altani used to cook beside me at every summer camp, and she made the best mutton broth on the steppe. She "
+        "went down into the kiln under the Tenth Banner's ordu of her own will, and now she speaks for the dragon "
+        "who made the bargain. He's called Ghazrath, and he's waited three years for our herds to burn. He'll wait "
+        "thirty more if he has to, and I don't want my grandchildren growing up under his patience. Go down into "
+        "the kiln under the Black Ordu and finish Altani, the Dragon's Voice, and Ghazrath the Patient.",
+        [boss("Altani, the Dragon's Voice", KILN), boss("Ghazrath the Patient", KILN)],
+        "Take your best. Altani's in the hollow at the south-west of the kiln, and Ghazrath's in the hall past her.",
+        "The bargain's broken. The grass will still burn, but nobody will be lighting it on purpose any more. Sit "
+        "down, and I'll make you the broth she used to make.", elite=True))
+    a(Q("bsq_eggs_in_the_kiln", "Eggs in the Kiln", HIDE, 57, 58, "Eggbreaker",
+        "Every whelp I've skinned this season came out of the same clutch, and it isn't on the Scorch, whatever the "
+        "Commander thinks. The Tenth Banner keeps eggs for the dragons in the cells under their ordu, and a "
+        "broodguard sits on them. Every whelp that comes down on the herders' camps at dusk hatched in those cells. "
+        "I'd rather skin something that's done some good in its life. Go down into the kiln under the Black Ordu "
+        "and finish Ashmaw the Broodguard, and every Kiln Whelp you find in the cells.",
+        [boss("Ashmaw the Broodguard", KILN), k("Kiln Whelp", 8, KILN)],
+        "The brood cells are on the east side of the kiln, past the branding pens. You'll smell them first.",
+        "No more whelps out of the kiln. I'll still have hides to work, but they'll be honest ones.", elite=True))
     # ---- the golden "!"
     a(Q("bsq_dragonflight_hunting_orders", "Dragonflight Hunting Orders", "item:bsq_hunting_orders", 59, 60,
         "Ordermarked",

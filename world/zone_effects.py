@@ -368,6 +368,10 @@ STORM_CAVE = _cave(0.26, weather=[{"layer": "wx_rain_light", "strength": 0.16, "
 FADED = _cave(0.28, weather=[_fog("atm_void_wisps", 0.14, 0.25)], light=_lt("light_dusk", 0.12))
 FOUNDRY = _cave(0.26, weather=[_fog("atm_steam", 0.12, 0.25)], light=_lt("light_ember_underglow", 0.12))
 BLOODY = _cave(0.32, light=_lt("light_ember_underglow", 0.12))
+#: the Black Ordu's hollow: open to a sky full of ash, the camp's fires low (9 Dec 2026)
+ASH_HOLLOW = _cave(0.22, tint={"layer": "shade_dust_haze", "strength": 0.1},
+                   weather=[{"layer": "wx_ashfall", "strength": 0.22, "floor": 0.1, "tile": 14, "speed": (-6, 14)}],
+                   light=_lt("light_ember_underglow", 0.12))
 DEEP_DARK = _cave(0.36, tint={"layer": "shade_underwater", "strength": 0.14})
 DREAM = _cave(0.28, weather=[_fog("atm_swamp_mist", 0.16)], light=_lt("light_arcane_shimmer", 0.1))
 FALLOUT_CAVE = lambda k: _cave(  # noqa: E731
@@ -381,7 +385,8 @@ CAVES = [
     (DAYLIT, ("Thunder Ridge", "Drygulch Ravine", "Serena's Hollow", "The Eldest's Crown", "The Eldest Sequoia",
              "Shriekhollow", "The Sunken Kraal")),
     (FIRE, ("Ragefire Chasm", "The Emberdeep", "The Ashvent", "The Cinderwell", "The Bone Hollow", "The Slave Tunnels",
-            "The Seam Below", "The Ember Clutch")),
+            "The Seam Below", "The Ember Clutch", "The Black Ordu: The Kiln Below")),
+    (ASH_HOLLOW, ("The Black Ordu",)),
     (GROTTO, ("Sunken Grotto of the Deep", "The Tidewrack", "Wrackline Hold", "Sunken Temple Grotto",
              "Hetaera's Grotto", "The Lashings", "The Drownbell")),
     (DROWNED, ("The Drowned Pens", "Blackfathom Deeps", "The Drowned Shrine", "The Drowned Barrow", "The Drowning Floor",

@@ -4903,15 +4903,21 @@
           "bsq_the_gilded_rider",
           "bsq_onto_the_glass",
           "bsq_drake_scales",
+          "bsq_the_herd_burner",
+          "bsq_the_tenth_banner",
+          "bsq_the_black_drum",
+          "bsq_what_the_kiln_made",
+          "bsq_the_patient_one",
+          "bsq_eggs_in_the_kiln",
           "bsq_dragonflight_hunting_orders"
         ]
       },
       "dungeon_rep": {
-        "_comment": "A boss kill in Mazthoril pays 75, until Blackrock Mountain has a dungeon.",
+        "_comment": "A boss kill in the Black Ordu pays 75: the Tenth Banner's camp and the kiln under it (tools/build_black_ordu_content.py, Kyle 9 Dec 2026).",
         "per_boss": 75,
         "dungeons": [
-          "Mazthoril",
-          "Mazthoril: The Deep Lair"
+          "The Black Ordu",
+          "The Black Ordu: The Kiln Below"
         ]
       },
       "kill_rep": {
