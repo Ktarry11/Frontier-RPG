@@ -134,7 +134,7 @@ def dress(L):
     # ---- the Drill Camp: boilers, pipes, the crew's huts, the drill rig over a vent
     B("di_boiler_works", 114, 20, 10)
     B("di_steam_pipes", 96, 34, 5)
-    B("gob_cargo_crane", 124, 30, 9)
+    B("wm_drill_rig", 124, 30, 9)
     A("st_fumarole", 112, 36, 4)
     A("rf_tool_rack", 100, 28, 3)
     A("rf_supply_crates", 118, 34, 3)
