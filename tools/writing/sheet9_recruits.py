@@ -87,7 +87,9 @@ BATCH = {
                   "about it for twenty years. He did his doctorate on red mangroves, and he could talk for an hour about "
                   "the way their roots hold a coastline together if you let him.\n\n"
                   "For the last two years before the Integration he drove up to Xalapa every Sunday to sit with his "
-                  "mother, who called him by her brother's name and was always pleased to see him.",
+                  "mother, who called him by her brother's name and was always pleased to see him. Emilio, his "
+                  "partner of six years, a schoolteacher with a terrible singing voice, came with him every time and "
+                  "made her laugh.",
         "adjustment": "The harbour was going under when he arrived, and nobody had time for a wet Mexican with a pocket "
                       "full of seeds. He planted them anyway in the mud of the drowned row, and three weeks later they "
                       "were knee high, which isn't possible.\n\n"
@@ -100,8 +102,8 @@ BATCH = {
                "notebooks since he arrived, all with plants nobody on Earth has ever drawn.",
         "forward": "He wants to plant a living wall of mangroves around the whole harbour so it stops drowning, and he "
                    "thinks he can do it in ten years.\n\n"
-                   "He also wants to know what happened to his mother, and he's made his peace with the idea that he "
-                   "may never find out.",
+                   "He also wants to know what happened to his mother, and to Emilio, who was at home in Xalapa that "
+                   "morning. He's made a kind of peace with the idea that he may never find out.",
         "look": "Mexican man from Veracruz, 41, lean and fit, black wavy hair threaded with grey, salt-and-pepper "
                 "stubble, warm brown skin, dark eyes, a warm open face. Deep green druid robes with roots and leaves "
                 "woven through the shoulders, a twisted mangrove-wood staff with a soft green light, a field notebook "
@@ -121,8 +123,8 @@ BATCH = {
         "before": "He grew up in Salt Lake and ran away to Moab at nineteen to live in a van and climb, which his "
                   "parents forgave him for eventually. He met Dev on his second day there, and they climbed together for "
                   "twenty years.\n\n"
-                  "He was married once, briefly, to a woman who said he loved rock more than her, and he's still not "
-                  "sure she was wrong.",
+                  "He was married once, briefly, to a woman who said he loved rock more than her, and the man he was "
+                  "with after her said the same thing. He's still not sure either of them was wrong.",
         "adjustment": "He spent the first month walking the foot of every spire in the Badlands, calling Dev's name. "
                       "The orcs in Kargath thought he'd lost his mind, and for a while he thought so too.\n\n"
                       "Then he started climbing again because it was the only thing that made his head go quiet, and the "

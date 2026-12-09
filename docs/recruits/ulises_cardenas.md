@@ -7,7 +7,7 @@ Druid, Restoration (healer), level 31, on the drowned row at Menethil Harbor bes
   Xalapa who spent fifteen years knee deep in the lagoon at La Mancha counting crabs. Bright, curious and talkative,
   he names every plant out loud and teaches whether you asked or not.
 - **The cost:** his mother, Rosario, in Xalapa, who'd stopped knowing him two years before and called him Lalo, her
-  brother's name. He drove up every Sunday anyway. He doesn't know where she is, and he's happier here than he ever
+  brother's name. He drove up every Sunday anyway, with his partner Emilio, a schoolteacher who sang to her badly. Emilio was at home in Xalapa that morning, and Ulises doesn't know where he is either. Ulises is gay (Kyle, 9 Dec 2026: one gay and two bi in Sheet 9). He doesn't know where she is, and he's happier here than he ever
   was at home, and the guilt of those two together is the whole of him.
 - **Came through:** out on the lagoon with a shirt pocket full of seed pods. He waded ashore at Menethil while it was
   sinking and planted them in the drowned row because he didn't know what else to do. Three weeks later they were knee

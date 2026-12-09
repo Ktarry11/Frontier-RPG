@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "Badlands South",
+  "dials": {
+   "warmth": 1.3,
+   "nerve": 1.2,
+   "pride": 1.4,
+   "restless": 0.7
+  },
+  "likes": [
+   "quest",
+   "undead"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "grinding"
+  ],
+  "stages": {
+   "stranger": "Gilberto Baca, at the little chapel among the hoodoos. If you're passing, you're welcome in the shade, and if you can carry a brick, you're welcome to carry one.",
+   "acquaintance": "Chimayo, in the mountains of northern New Mexico. My family has been there nine generations, since before there was a United States to be part of, and I laid adobe like my father and his father.",
+   "companion": "My wife Yolanda died three winters before all this, in the sickness. My son and daughter had moved to Albuquerque. I used to complain they never came home, and now I'd give anything to complain about it again.",
+   "friend": "The chapel came through with me, with the roof gone. My great-great-grandfather built it with his own hands. When the ogres came I stood in the door with a mason's hammer, and something answered me, warm and gold and patient. I still don't know if I deserved it.",
+   "sworn": "My grandfather used to say a house is only finished when someone you trust is sleeping under its roof. You're welcome under mine, always, for as long as it stands."
+  },
+  "moments": [
+   {
+    "id": "the_guadalupe",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's holding the little carved Guadalupe from his belt in both hands, thumbing the chipped paint of her cloak.",
+    "options": [
+     {
+      "text": "Your grandfather carved her?",
+      "trust": 12,
+      "reply": "In 1961, the year my father went to war. My grandmother prayed with her every night until he came home. Every Baca since has carried her, and she's never let one of us down yet."
+     },
+     {
+      "text": "Does she work?",
+      "trust": 2,
+      "reply": "Ha, she's not a tool, she's family. Ask me again in a hundred years."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he kneels in the dust a moment with his head down, then stands and offers his hand to whoever's nearest.",
+    "line": "Up, all of you, slowly. Nobody built anything worth keeping without a wall falling down first.",
+    "options": [
+     {
+      "text": "We rushed it. That's on us.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Yes, we did, and adobe teaches you that. You can't rush a wall, you lay a course and you let it dry."
+     },
+     {
+      "text": "Were you praying?",
+      "trust": 6,
+      "mood": 2,
+      "reply": "A little, for all of you. And a little for myself, for patience, which I always need more of."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've walked this same ground for days, and my chapel's sitting out there with no roof. My hands are getting restless.",
+   "leaving_good": "Honest work, all of it, and I'm grateful to every one of you. I'm going back to my chapel to lay a few courses, so come and visit.",
+   "leaving_bored": "Forgive me, but I can't keep walking in circles while my walls stand open to the sky. Find me at the chapel when there's real work.",
+   "after_wipe": "Up, slowly, and help each other. We'll lay this course again, more carefully.",
+   "wipe_warning": "That's the second time we've fallen, and a good mason knows when the mud is wrong. Let's stop and think.",
+   "wipe_leave": "No more, not today, I'm going back to the chapel. I won't watch good people fall a third time.",
+   "zone_warning": "We're out of our depth here, and pride won't make the walls any thicker. We should turn back.",
+   "zone_leave": "I'm going back to the hoodoos, and you'd do well to come with me. We'll return when we're ready.",
+   "gear_refuse": "Thank you, no, I'll keep my own plate. It's dented in all the places I'm used to.",
+   "gear_taken": "Please, it's yours, take it. I've made do with less all my life.",
+   "gear_short": "This plate's been patched with adobe in two places, and that's not a joke. Something stronger, por favor.",
+   "gear_upgrade": "Now that's good workmanship, look at the joins. My grandfather would have approved.",
+   "back": "Ah, there you are, gracias a Dios! Come, the coffee's on and there's work to talk about.",
+   "send_word": "Gilberto has sent word from his chapel in Badlands South. The east wall's up to the window sills, and he's ready to travel.",
+   "walkout_talk": "Leaving without a proper goodbye isn't how my mother raised me. Sit with me a moment so I can explain.",
+   "neglect": "So long on the bench that I carved two santos and started a third. She's coming along nicely, thank you for asking.",
+   "asked_to_stay": "Bueno, another trip, and after that the walls need me. Adobe doesn't wait for anyone.",
+   "on_break": "Gilberto is rebuilding his family's chapel in Badlands South. He'll be ready to travel again soon.",
+   "mail_yes": "Your letter arrived, and I read it over my morning coffee. I'll be in {town} in a few days, God willing.",
+   "mail_later": "Forgive me, not yet, the mud's finally right for the west wall. Ask me again soon.",
+   "mail_see_me": "Some things should be said face to face. Come up to the chapel, and I'll make coffee."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First I'd like to find a chapel, if there's one here, and then a decent bowl of something hot.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll look at the buildings while you shop. Somebody here knows how to lay a wall.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Done, and everyone still standing. Gracias a Dios, and gracias to all of you.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down it goes, like a bad wall! Now we build something better.",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Behind me, behind me, now! I've got it!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Good earth here, you can see it in the colour. A man could build a house out of this ground.",
+    "kind": "open"
+   }
+  ]
+ }
+}

@@ -3573,5 +3573,58 @@
     }
    ]
   }
+ },
+ "wyatt_ranger": {
+  "from": "Wave 4: 'what he resolves is not knowing what happened to Dev. ... one arrow off the top of the tower, the route named for his friend, and it can't miss.'",
+  "ability": {
+   "ability_id": "personal_sworn_wyatt_a_route_for_dev",
+   "name": "A Route for Dev",
+   "engine": "live: one heavy shot that cannot miss and always crits, ignoring half the target's armour, from any row (cannot_miss, always_crits, armor_ignore_pct 50)",
+   "effect_type": "ranged_damage",
+   "target_type": "enemy",
+   "resource_type": "archery_points",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "stat_mods": {},
+   "description": "Wyatt takes the shot from the top of the route he named for his friend. One heavy arrow at any enemy in any row that can't miss, always crits, and ignores half its armour.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 160
+    }
+   ],
+   "cannot_miss": true,
+   "always_crits": true,
+   "armor_ignore_pct": 50
+  }
+ },
+ "gilberto_paladin": {
+  "from": "Wave 4: 'what he resolves is building alone. ... the Light comes down on everything in front of him at once, and everyone under his roof is healed by it.'",
+  "ability": {
+   "ability_id": "personal_sworn_gilberto_under_one_roof",
+   "name": "Under One Roof",
+   "engine": "live: holy spell damage on every enemy, plus heals_party_pct_max 12",
+   "effect_type": "spell_damage",
+   "target_type": "all_enemies",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "stat_mods": {},
+   "description": "Gilberto raises his sword in the chapel door, and the Light answers. Holy damage strikes every enemy, and every ally is healed for 12% of their maximum health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 45,
+     "effect_value": 140
+    }
+   ],
+   "damage_school": "holy",
+   "heals_party_pct_max": 12
+  }
  }
 }

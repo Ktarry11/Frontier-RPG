@@ -27445,6 +27445,40 @@
       "source": "sworn:ulises_druid"
     },
     {
+      "id": "keepsake_wyatt_ranger",
+      "name": "Wyatt's Carabiner",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A steel locking carabiner, scuffed and a little bent at the gate, the one clipped to his end of the rope the day it was cut. Dev's end is under a cairn at the foot of the Needle.",
+      "effect": {
+        "recruit_id": "wyatt_ranger",
+        "from": "Wyatt Sorensen"
+      },
+      "icon_id": "col_keepsake_wyatt",
+      "art": "col_keepsake_wyatt",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:wyatt_ranger"
+    },
+    {
+      "id": "keepsake_gilberto_paladin",
+      "name": "Gilberto's Guadalupe",
+      "kind": "keepsake",
+      "price": 0,
+      "rarity": "epic",
+      "blurb": "A little Virgin of Guadalupe carved and painted by his grandfather in 1961, the year his father went to war. Every Baca since has carried her, and she's never let one of them down yet.",
+      "effect": {
+        "recruit_id": "gilberto_paladin",
+        "from": "Gilberto Baca"
+      },
+      "icon_id": "col_keepsake_gilberto",
+      "art": "col_keepsake_gilberto",
+      "needs_art": false,
+      "found_only": true,
+      "source": "sworn:gilberto_paladin"
+    },
+    {
       "id": "keepsake_mural_shard",
       "name": "Mural Shard",
       "kind": "keepsake",

@@ -11554,6 +11554,176 @@
       "reward_gold": 13500,
       "unique_item_defs": [],
       "completes_bond": "ulises_druid"
+    },
+    {
+      "quest_id": "rq_wyatt_the_other_end",
+      "title": "The Other End of the Rope",
+      "giver_npc_id": "kg_river_guide",
+      "turn_in_npc_id": "kg_tf_earth_grandpa",
+      "zone": "kargath",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "Wyatt Sorensen guided climbers out of Moab for fourteen years, and for twenty he climbed with one partner, Dev Kessler, who belayed him up everything that ever mattered. They were on Castleton Tower when the light came. Wyatt was on the wall and Dev was on the ledge below, and when Wyatt looked down the ledge was gone and the rope was cut clean. He's climbed every spire in the Badlands since, and he tells everyone it's for the views. Cal Moody ran the river out of Moab and has known Wyatt longer than anyone here, and Wyatt thinks Cal knows something he hasn't said.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_climber",
+            "the_partner",
+            "the_needle"
+          ]
+        }
+      ],
+      "accept_text": "Wyatt sent you, huh? About time, honestly. Sit down in the shade, it's going to take a minute, and it's not a good minute.",
+      "turn_in_text": "You're asking about the climber at the Needle. Sit down, please. The first winter, I walked out into the slot canyons looking for my daughter's goats, and I found a man at the foot of that spire, a young man in climbing clothes, with half a rope tied to him, cut clean. I buried him under a cairn the way my grandfather taught me, and I kept this, the little metal plate on his harness. There are two letters scratched on it, a D and a K. I never knew who to tell.",
+      "next_quest_id": "rq_wyatt_the_needle",
+      "recruit": "wyatt_ranger",
+      "with_recruit": "wyatt_ranger",
+      "reward_exp": 2760,
+      "reward_gold": 11100,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_wyatt_the_needle",
+      "title": "The Needle",
+      "giver_npc_id": "kg_tf_earth_grandpa",
+      "turn_in_npc_id": "kg_tf_earth_grandpa",
+      "zone": "badlands_north",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "Walt Begay-Tate found a climber at the foot of the Needle in the first winter, with half a rope cut clean, and buried him under a cairn. He kept the little steel belay plate from the man's harness, and it has two letters scratched on it, D and K. Wyatt has seen it, and he hasn't said a word since, except to ask you to come with him. The slot canyons are full of cougars and rattlers and worse, and the Needle is at the very end of them. Walk him there.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_wyatt_slot_canyons",
+          "count": 1,
+          "label": "Reach the foot of the Needle with Wyatt"
+        }
+      ],
+      "accept_text": "Go with him, and go carefully. The canyons there flood without warning. Tell him I made the cairn properly, the old way, and that I said the words over it.",
+      "turn_in_text": "He came back and sat down next to me and asked how I built the cairn, every stone, and I told him. Then he asked me whether a man can climb a spire over somebody's grave without it being wrong. I told him that in my family we'd call that a gift, not a wrong. He's going up tomorrow at dawn, and he wants you there to see it.",
+      "next_quest_id": "rq_wyatt_a_route_for_dev",
+      "recruit": "wyatt_ranger",
+      "with_recruit": "wyatt_ranger",
+      "reward_exp": 2760,
+      "reward_gold": 11100,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_wyatt_a_route_for_dev",
+      "title": "A Route for Dev",
+      "giver_npc_id": "kg_tf_earth_grandpa",
+      "turn_in_npc_id": "bn_geologist",
+      "zone": "badlands_north",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "At dawn Wyatt climbed the Needle, alone on the rock and with you watching from the foot of it, over the cairn where Dev Kessler is buried. Nobody had ever been up it, and now he has, by the line Dev would have picked. He wants it on a map, properly, with a name, so it's there for anyone who comes after. Priya Natarajan is mapping the Badlands North for Dr. Ayer, and her survey camp isn't far. Walk over to her with him.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Badlands North",
+          "radius": 5,
+          "count": 1,
+          "label": "Walk to Priya Natarajan's survey camp with Wyatt",
+          "target_x": 126,
+          "target_y": 100
+        }
+      ],
+      "accept_text": "Go on, both of you. It's a good thing he's done. Tell him the old man said so, and that the words I said at the cairn are still good.",
+      "turn_in_text": "He asked me for my best pen and drew it onto my survey map himself, a thin line up the north face of the Needle, and he wrote Dev's Line next to it in very small, very neat capitals. Then he laughed, a real laugh, and said Dev would hate how neat it was. He told me about him for an hour, the singing, the van, the fifty-one times up Castleton. I'm keeping this map forever.",
+      "next_quest_id": null,
+      "recruit": "wyatt_ranger",
+      "with_recruit": "wyatt_ranger",
+      "reward_exp": 4140,
+      "reward_gold": 16650,
+      "unique_item_defs": [],
+      "completes_bond": "wyatt_ranger"
+    },
+    {
+      "quest_id": "rq_gilberto_the_vigas",
+      "title": "The Vigas",
+      "giver_npc_id": "bs_stone_wife",
+      "turn_in_npc_id": "bs_fortress_spy",
+      "zone": "badlands_south",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Gilberto Baca's family has lived in Chimayo, in northern New Mexico, for nine generations, and the little chapel his great-great-grandfather built came through into the Badlands with its roof gone. He's raised the walls again in adobe with whoever would help, and he cut the roof beams himself from the old pines that came through by the Kargath road. Last week they disappeared from the chapel yard overnight, every one. Lorraine Pike comes to the chapel every day, and Gilberto says she saw who took them, so go and ask her. He'd go himself, but he says he'd only shout, and he doesn't like to shout at a lady.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_chapel",
+            "the_mason",
+            "the_carts"
+          ]
+        }
+      ],
+      "accept_text": "Gilberto sent you? Then sit down here with me and my Harold for a minute. Harold's the one in stone, waving. He doesn't mind company.",
+      "turn_in_text": "Long pine beams with the bark on? Yes, I counted them, twelve on two carts, going east into Angor four nights ago. The Shadowforge burn timber in the forges when they run short of coal, and they've been running short. If your mason wants them back, he'd better be quick, because those forges are hungry.",
+      "next_quest_id": "rq_gilberto_angor",
+      "recruit": "gilberto_paladin",
+      "with_recruit": "gilberto_paladin",
+      "reward_exp": 3240,
+      "reward_gold": 12900,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_gilberto_angor",
+      "title": "Angor's Yard",
+      "giver_npc_id": "bs_fortress_spy",
+      "turn_in_npc_id": "bs_fortress_spy",
+      "zone": "badlands_south",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Gilberto's twelve pine vigas, the roof beams for his family's chapel, went east into Angor Fortress on two Shadowforge carts four nights ago. Scout Brakk Dustfang has been watching the fortress for the Warlord, and he says the carts are still sitting in the outer yard by the forge doors. The Shadowforge burn timber when they run short of coal, and they're running short. Go in with Gilberto and take the beams back before they're ash. He's already sharpened his sword twice this morning.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_gilberto_angor",
+          "count": 1,
+          "label": "Take back Gilberto's vigas from Angor's outer yard"
+        }
+      ],
+      "accept_text": "Go in through the east wall, where it's slumped, and keep low until you're in the yard. Your mason won't keep low. I can tell already.",
+      "turn_in_text": "Twelve beams, one old human, and a lot of Shadowforge who'll be telling stories about him. The Warlord's going to lend him two kodos to haul them back, because I asked, and because I've never seen anyone walk into Angor that politely. He wants you at the chapel when the roof goes on.",
+      "next_quest_id": "rq_gilberto_under_one_roof",
+      "recruit": "gilberto_paladin",
+      "with_recruit": "gilberto_paladin",
+      "reward_exp": 3240,
+      "reward_gold": 12900,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_gilberto_under_one_roof",
+      "title": "Under One Roof",
+      "giver_npc_id": "bs_fortress_spy",
+      "turn_in_npc_id": "bs_stone_wife",
+      "zone": "badlands_south",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Gilberto has his vigas back, all twelve, and two of the Warlord's kodos have hauled them home to the chapel among the hoodoos. The roof goes on today. He's asked everyone who ever carried a brick to come, Earthborn from Kargath and orcs who like the work and anyone else who'll stand still for a prayer. There's no priest in the Badlands, so he says he'll lead a rosary himself, and he says it like a man who's nervous. Go and stand with Lorraine Pike while the roof goes on.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Badlands South",
+          "radius": 6,
+          "count": 1,
+          "label": "Raise the chapel roof with Gilberto and everyone who helped",
+          "target_x": 128,
+          "target_y": 126
+        }
+      ],
+      "accept_text": "Go on, he'll want you there. Tell him the Warlord says he can keep the kodos for the week, and that she wants to see this chapel for herself one day.",
+      "turn_in_text": "They raised it in an afternoon, twelve beams and a lot of shouting in three languages, and then Gilberto stood in the door and said a rosary with forty of us inside, orcs and all. I've never said one in my life, and I said that one. He asked if he could turn Harold to face the door, and I said yes, and they did it together, very carefully. I'll be there every Sunday now. We both will.",
+      "next_quest_id": null,
+      "recruit": "gilberto_paladin",
+      "with_recruit": "gilberto_paladin",
+      "reward_exp": 4860,
+      "reward_gold": 19350,
+      "unique_item_defs": [],
+      "completes_bond": "gilberto_paladin"
     }
   ],
   "topics": {
@@ -14720,6 +14890,34 @@
         "label": "What do you make of him?",
         "response": "He's a doctor of trees, he tells me, which I didn't know was a thing a person could be. He heals my dockhands for nothing and talks to the herons. He's the happiest man in this harbour, and he looks guilty about it, and I've never worked out why. If you find out, you can tell me."
       }
+    },
+    "rq_wyatt_the_other_end": {
+      "the_climber": {
+        "label": "What's Wyatt like?",
+        "response": "Funniest guy in any campground, and the best climber I ever saw come out of Moab, and I saw a lot. He laughs when things go wrong, every time, like it's a reflex. Out here he's been climbing like he's being chased. I've watched him do routes alone that I wouldn't do with three ropes."
+      },
+      "the_partner": {
+        "label": "Who was Dev?",
+        "response": "Dev Kessler, the loudest, kindest belayer in the whole desert, and a terrible singer. He and Wyatt were joined at the harness for twenty years. Dev had a wife back in Moab who used to say she only got him on weekdays. Wyatt hasn't said his name out loud since he got here, not once in my hearing."
+      },
+      "the_needle": {
+        "label": "What haven't you told him?",
+        "response": "Walt Begay-Tate, the old man who sits in the shade by the post, told me something the first spring. In the first winter he found a climber at the foot of the Needle, the tallest spire in the slot canyons, and buried him. I didn't tell Wyatt, because I wasn't sure, and because I didn't want it to be true. Go and ask Walt, and then go and tell Wyatt yourself, because I can't."
+      }
+    },
+    "rq_gilberto_the_vigas": {
+      "the_chapel": {
+        "label": "What's the chapel to him?",
+        "response": "It's his great-great-grandfather's, built with his own hands out of the mud of his own land. Gilberto's been raising the walls back up, a course a day, with anyone who'll carry a brick. I don't go to church, never have, but I sit in there every afternoon, because it's the only quiet place in this whole country. Harold would have liked it."
+      },
+      "the_mason": {
+        "label": "What's Gilberto like?",
+        "response": "Courteous, like men used to be, and patient as stone. He's the only person in this desert who's never once told me to stop coming out here to stand with Harold. When the ogres came he stood in the chapel door with a hammer, and something came down and answered him. I saw it from the rows, a light like sunrise. He doesn't talk about it much."
+      },
+      "the_carts": {
+        "label": "Who took the beams?",
+        "response": "Shadowforge, two carts, at night, going east toward Angor. I saw them from the rows because I was out there late with Harold. They don't bother me, the keepers or the dwarves, none of them, and I've stopped asking why. Scout Brakk is watching the fortress for the Warlord, and he'll know where they went."
+      }
     }
   },
   "recruits": {
@@ -15907,6 +16105,24 @@
         "rq_ulises_the_drowned_row": "The harbourmaster will tell you it's hopeless, and he'll be very polite about it. Listen anyway, and then I'll tell you why he's wrong.",
         "rq_ulises_seed_stock": "They're my oldest trees out there, and they're dropping seed, and the murlocs are cutting their roots. Please, let's go before there's nothing left.",
         "rq_ulises_rosarios_line": "Her name was Rosario, and she planted anything she found, a lemon seed, a bean from the soup. I'm going to give her a coast."
+      }
+    },
+    "wyatt_ranger": {
+      "ask": "There's a thing I've been dodging for three years, and I think I'm done dodging. Cal Moody in Kargath knows more than he's said, I can tell. Go ask him for me, would you? I'd rather not be the one asking.",
+      "after": "Dev's under a cairn at the foot of the Needle, and the route above him is his now, on Priya's map in ink. I climb because I love it again. Turns out I'd forgotten what that felt like.",
+      "lines": {
+        "rq_wyatt_the_other_end": "Cal's known me since I was a dirtbag kid in a van. If anybody's been keeping something from me, it's him, and he'd only do it to be kind.",
+        "rq_wyatt_the_needle": "I already know what's at the end of this canyon, I think. I just need to see it, and I don't want to see it by myself.",
+        "rq_wyatt_a_route_for_dev": "He'd have picked the north face, the hard way, the fun way. So that's how I'm doing it."
+      }
+    },
+    "gilberto_paladin": {
+      "ask": "The vigas for the roof are gone, every one, and I cut them myself from the old pines by the road. Lorraine saw who took them. Will you go and ask her, and then come back and help an old man get them home?",
+      "after": "The roof is on, gracias a Dios, and every Sunday the chapel is full. Earthborn from Kargath, orcs who like the singing, Lorraine at the front. It's the chapel my great-great-grandfather built, and I finally understand that it was never the walls.",
+      "lines": {
+        "rq_gilberto_the_vigas": "Lorraine sees everything from out there in the rows. She's the one who told me where the ogres were camped, the first winter.",
+        "rq_gilberto_angor": "They're only beams of wood to anyone else. To me they're the roof my grandfather's grandfather slept under. Stay close, and I'll do the rest.",
+        "rq_gilberto_under_one_roof": "My grandfather said a house is only finished when someone sleeps under its roof. Today it's finished, and everybody's welcome under it."
       }
     }
   }
