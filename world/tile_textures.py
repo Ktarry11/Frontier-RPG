@@ -427,6 +427,7 @@ ZONE_BIOME = {
     "The Gorge Rim": "mountain",
     "Thorium Point": "mountain",
     "The Cauldron": "mountain",               # painted ground (baked); the biome only names the fallback
+    "The East Steppes": "savanna",            # painted ground (baked); the biome only names the fallback
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",
