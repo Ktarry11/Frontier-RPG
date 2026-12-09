@@ -2202,6 +2202,74 @@ def register_baked(zone, baked_dir, chunk=20):
     return True
 
 
+# ============================================================================ THE WETLANDS (8 Dec 2026)
+# One skull map off the Wetlands' south, placed blind (Kyle is never told where). Kyle: skull zones "should be fun".
+# A new topology, not one already hidden (docs/secret_rules.md): THE BRAID.
+WET_STV = "assets/tiles/stranglethorn/props/"
+WET_FE = "assets/tiles/feralas/props/"
+WET_EK = "assets/tiles/eastern_kingdoms/props/"
+WET_PS = "assets/tiles/plaguelands_secrets/props/"
+WET_MG = "assets/tiles/moonglade/props/"
+WET_BLD = "assets/buildings/"
+
+# THE ROUGAROU'S RUN. The bayou families brought their stories through with their water, and one of them came true.
+# Three black channels braid across the map from west to east, crossing and parting again, so the dry ground between
+# them is a string of long diamond-shaped hummocks joined where the channels run shallow. The rougarou hunts the
+# hummocks at night, the feux follets lead travellers off the fords, and an old traiteuse keeps a fire at the near end.
+SPECS["The Rougarou's Run"] = dict(
+    slug="rougarous_run", W=118, H=92, region="Wetlands South", seed=1061,
+    desc="Three black channels braiding across the swamp, crossing and parting again, and long hummocks of cypress "
+         "between them. The families tell a story about what hunts out here at night. Out here it isn't a story.",
+    # THE BRAID: three channels run west to east, and each one swaps places with its neighbour twice, so the dry
+    # ground is cut into diamonds. Where two channels cross, the water spreads and runs shallow: those are the fords,
+    # and the only ways from one hummock to the next. You come in at the south-west and work east.
+    mode="canyon", shore_w=1.5,
+    lakes=[],
+    rivers=[([(2, 24), (24, 30), (42, 46), (60, 60), (78, 46), (96, 30), (116, 24)], 7.0, 0.5),
+            ([(2, 46), (22, 46), (42, 30), (60, 24), (78, 30), (96, 46), (116, 46)], 7.0, 0.5),
+            ([(2, 68), (24, 62), (42, 46), (60, 32), (78, 46), (96, 62), (116, 68)], 7.0, 0.5)],
+    flats=[(42, 46, 5.0, 5.0), (60, 28, 4.6, 4.6), (78, 46, 5.0, 5.0), (60, 56, 4.4, 4.4), (22, 46, 4.0, 4.0),
+           (96, 46, 4.0, 4.0), (32, 36, 3.6, 3.6), (88, 36, 3.6, 3.6)],
+    open=[],
+    outline=[[(4, 8), (30, 5), (60, 9), (90, 5), (114, 9), (114, 40), (112, 64), (114, 86), (90, 88), (60, 86),
+              (34, 89), (18, 86), (6, 84), (4, 60), (6, 34)]],
+    passes=[([(14, 92), (14, 82)], 8)],
+    rocks=[],
+    roads=[],
+    portal=(14, 89),
+    giver=("hz_run_eulalie", (20, 80)),
+    subzones=[("The Braid", 0, 0, 118, 92), ("The Near Hummock", 0, 66, 44, 26), ("The Crossing of Three", 34, 20, 52, 48),
+              ("The Feux Follets", 80, 48, 38, 30), ("The Rougarou's Hummock", 80, 0, 38, 30),
+              ("The Drowned Cabin", 0, 0, 34, 30)],
+    materials={"land": ("tirisfal/materials/tf_marsh_moss", "feralas/ground/fe_moss"),
+               "bog": ("stranglethorn/materials/stv_bog", "silverpine/materials/sp_peat"),
+               "camp": ("feralas/ground/fe_gnoll_dirt", "tirisfal/materials/tf_shore_mud"),
+               "grass": ("feralas/ground/fe_marsh_grass", None),
+               "water_s": ("stranglethorn/materials/stv_swamp", None),
+               "water_d": ("tirisfal/materials/tf_pond_deep", None),
+               "rock": ("silverpine/materials/sp_cliff_a", "silverpine/materials/sp_moss_rock")},
+    regions={"bog": [(100, 14, 12, 8), (14, 14, 10, 8), (100, 64, 10, 8)], "camp": [(20, 80, 6, 4)],
+             "grass": [(60, 76, 18, 6), (60, 12, 16, 5)]},
+    tint=(0.92, 1.0, 0.92), dark=0.14,
+    scatter=[("fe_moss_curtain_tree", WET_FE, 10, "core", 26, "edge", 1062, 6),
+             ("ek_willow", WET_EK, 9, "core", 10, "land", 1063, 9),
+             ("ps_reed_clump", WET_PS, 3, False, 14, "land", 1064, 8)],
+    props=[
+        # the traiteuse's fire at the near end, and the cabin the families' story says the rougarou took
+        ("ps_bog_lantern_post", WET_PS, 24, 78, 4, "core"), ("ev_home_stilts", WET_BLD, 14, 22, 8, "core"),
+        ("stv_boat_wreck", WET_STV, 26, 20, 3, "core"), ("stv_fish_rack", WET_STV, 30, 82, 3, "core"),
+        # the crossing of three: a dead cypress standing in the middle of the water, lanterns on the fords
+        ("stv_tree_dead_giant", WET_STV, 60, 46, 8, "core"), ("ps_bog_lantern_post", WET_PS, 42, 50, 4, "core"),
+        ("ps_bog_lantern_post", WET_PS, 78, 50, 4, "core"),
+        # the rougarou's hummock: bones and a den under the roots
+        ("stv_raptor_nest", WET_STV, 100, 16, 3, "core"), ("fe_sinking_tree", WET_FE, 104, 12, 7, "core"),
+        ("stv_moss_curtain", WET_STV, 92, 20, 5, "core"),
+        # the feux follets' water: lily rafts and drowned snags
+        ("fe_dead_snag", WET_FE, 100, 70, 7, "core"), ("mg_reed_bed", WET_MG, 90, 72, 4, False),
+    ],
+)
+
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
@@ -2217,7 +2285,9 @@ EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
                "The Amber Run": ("The Gilded Canopy", (54, 165)), "The Splitlight": ("The South Shardcut", (9, 17)),
                "The Coil": ("The Lenswold", (57, 174)), "The Hedgewild": ("The Crownlands", (67, 238)),
                # Winterspring's (4 Dec 2026): each behind a lone stone at the end of a track that goes nowhere else
-               "The Hollow Fangs": ("Winterspring West", (84, 156)), "The Singing Ice": ("Winterspring North", (104, 55))}
+               "The Hollow Fangs": ("Winterspring West", (84, 156)), "The Singing Ice": ("Winterspring North", (104, 55)),
+               # the Wetlands' (8 Dec 2026): behind the sinking tree at the end of the deeps
+               "The Rougarou's Run": ("Wetlands South", (14, 160))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)

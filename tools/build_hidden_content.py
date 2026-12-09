@@ -1897,7 +1897,7 @@ def write_people():
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
-             + winterspring_quests())
+             + winterspring_quests() + wetlands_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -3963,6 +3963,127 @@ WINTERSPRING_LEVELS = {"The Hollow Fangs": list(_HF), "The Ten Thousand Smokes":
                        "The Singing Ice": list(_SI)}
 
 
+# ============================================================================ THE WETLANDS (8 Dec 2026)
+# One skull map off Wetlands South, placed blind (Kyle is never told where). The families' rougarou story, come true.
+_RR = (36, 38)         # The Rougarou's Run
+
+ZONES["The Rougarou's Run"] = dict(
+    kind="skull", parent="Wetlands South", levels=_RR,
+    creatures={
+        "Feu Follet": _creature("elemental_caster", 36, False, "ps_mere_wisp", DMG("Marsh Light", sch="magic"),
+                                DEB("Led Astray", intellect=-12, agility=-12), DOT("Will-o'-Burn", 0.4, sch="magic")),
+        "Bayou Haint": _creature("undead_caster", 37, False, "ps_fen_drowned", DMG("Cold Hand", sch="magic"),
+                                 DOT("Swamp Chill", 0.4, sch="magic"), DEB("Haunted", agility=-14)),
+        "Rougarou-Bitten Trapper": _creature("humanoid_warrior", 37, False, "worgen_1", DMG("Torn Claw"),
+                                             DMG("Half-Turned Lunge", 1.5, 3), BUF("Moonfever", attack_power=24)),
+        "Braid Gator": _creature("beast_large", 37, False, "bayou_alligator", DMG("Jaws", 1.05),
+                                 DMG("Death Roll", 1.5, 3), BUF("Thick Hide", armor=60)),
+        "The Rougarou": _creature("humanoid_warrior", 38, True, "worgen_2",
+            DMG("Rougarou's Claws"), DMG("Out of the Cypress", 1.9, 3), DOT("Bitten", 0.55, sch="physical", d=4),
+            DEB("The Howl", agility=-22, intellect=-22), DMG("Every Story Was True", 1.0, 5)),
+        "Le Grand Feu Follet": _creature("elemental_caster", 38, True, "sk_gold_wisp",
+            DMG("The Great Light", sch="magic"), DMG("All the Fords at Once", 1.0, 5, "magic"),
+            DOT("Burning Swamp Gas", 0.55, d=5), DEB("Follow Me", intellect=-24, agility=-24),
+            HEAL("Feeds on the Lost", 2.0, 5)),
+    },
+    encounters=_skull_table("The Rougarou's Run", {"Braid Gator": 2, "Feu Follet": 2}, {
+        "The Braid": {"Braid Gator": 3, "Feu Follet": 2, "Bayou Haint": 2},
+        "The Near Hummock": {"Feu Follet": 3, "Braid Gator": 2},
+        "The Crossing of Three": {"Bayou Haint": 3, "Feu Follet": 3},
+        "The Feux Follets": {"Feu Follet": 4, "Bayou Haint": 2, "Le Grand Feu Follet": 0},
+        "The Rougarou's Hummock": {"Rougarou-Bitten Trapper": 4, "Braid Gator": 1, "The Rougarou": 0},
+        "The Drowned Cabin": {"Rougarou-Bitten Trapper": 3, "Bayou Haint": 2}}),
+    weights={},
+    loot={
+        "The Rougarou": [
+            ("Rougarou-Hide Mantle", "shoulder", "of the Monkey", "The families say you shouldn't wear it on a full moon.", "leather", None, "epic"),
+            ("Cypress-Knot Cudgel", "main_hand", "of the Bear", "Carved from the root the rougarou slept under.", None, "mace_2h"),
+            ("Moonfever Wraps", "wrist", "of the Physician", "They're warm, and they shouldn't be.", "cloth", None),
+            ("Bayou Hunter's Hauberk", "chest", "of the Hunt", "Gator scale over chain, and three claw marks across it.", "mail", None),
+            ("Traiteuse's Knot", "neck", "of the Sorcerer", "A string with nine knots in it, and a prayer in each.", None, None),
+        ],
+        "Le Grand Feu Follet": [
+            ("Lantern of the Lost", "off_hand", "of the Invoker", "It always knows the way. It doesn't always tell you.", None, "tome", "epic"),
+            ("Marsh-Light Robe", "chest", "of the Prophet", "It glows a little in the dark, and that's all it does.", "cloth", None),
+            ("Ford-Walker's Treads", "feet", "of the Wolf", "They've never once stepped off a ford.", "leather", None),
+            ("Swamp-Gas Gauntlets", "hands", "of the Champion", "Blackened from the inside out.", "plate", None),
+            ("Will-o'-Ring", "ring", "of the Tiger", "It's never where you left it.", None, None),
+        ],
+    },
+)
+
+NPCS["hz_run_eulalie"] = dict(name="Mamere Eulalie Doucet", zone="The Rougarou's Run", race="human", gender="female",
+                              greeting="Come sit by the fire, cher, and keep your back to it. I'm a traiteuse, and I "
+                                       "treated folks in Vermilion Parish for sixty years. Out here I treat the bitten.")
+DROPS["Bayou Haint"] = ("haint_button", "Haint's Button", "A brass coat button, green with age, cold as the water it "
+                                                          "came out of.", 0.75)
+NODE_PARENT.update({"The Rougarou's Run": "wetlands_south"})
+WETLANDS_LEVELS = {"The Rougarou's Run": list(_RR)}
+
+
+def wetlands_hidden_quests():
+    rr = "the_rougarous_run"
+    return [
+        Q("hz_run_lights", "Don't Follow the Lights", "hz_run_eulalie", rr, _RR[0],
+          [{"type": "kill", "target": "Feu Follet", "count": 8}, {"type": "kill", "target": "Bayou Haint", "count": 6}],
+          "I'm Eulalie Doucet, and I've been a traiteuse since before your mama was born. Back home we told the "
+          "children not to follow the feux follets, the lights over the water, because they'd lead you off the path "
+          "and drown you. Out here the lights are real, and so are the haints they leave behind. Every soul the lights "
+          "drown stands up and walks the fords. Put out the Feu Follets and lay the Bayou Haints down, and I'll pray "
+          "over them proper.",
+          "Whatever you do out there, don't follow a light that moves when you look at it.",
+          "The fords are dark tonight, the way they're supposed to be. I said a prayer for every one of them.\n\n"
+          "There's still the big one, though, and there's still him.",
+          R(_RR[0], ("Traiteuse's Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Ford-Runner's Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Haint-Warder Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_run_buttons"),
+        Q("hz_run_buttons", "Brass Buttons", "hz_run_eulalie", rr, _RR[0] + 1,
+          [{"type": "fetch", "target": "haint_button", "count": 6}],
+          "Every haint out there still has a button off the coat they drowned in. If I've got the button, I can "
+          "say a prayer with the name sewn under it, and a prayer with a name in it carries a long way. My husband "
+          "drowned in the Atchafalaya when I was thirty, and I never got to say one for him. I've been saying "
+          "everybody else's ever since, to make up for it. Bring me the buttons off the Bayou Haints, and I'll say "
+          "them all.",
+          "The haints keep to the fords and the middle crossing. They come up out of the water slow.",
+          "Six names, and I've said them all. One of them was a Doucet, and I don't know which branch.\n\nThat'll "
+          "keep me up tonight.",
+          R(_RR[0] + 1, ("Button-Strung Necklace", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+            ("Bayou-Woven Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Drowned Man's Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)")),
+          nxt="hz_run_rougarou"),
+        Q("hz_run_rougarou", "The Rougarou", "hz_run_eulalie", rr, _RR[1],
+          [{"type": "kill", "target": "The Rougarou", "count": 1},
+           {"type": "kill", "target": "Rougarou-Bitten Trapper", "count": 5}],
+          "Every family in south Louisiana has a rougarou story, and I've told mine a thousand times to keep the "
+          "children home after dark. I never once believed it. Then we came through, and the story came with us, and "
+          "now he hunts the far hummock with the trappers he's bitten running at his heels. I treated two of them "
+          "before they turned, and I couldn't save either one. Go to the far hummock and end the Rougarou, and his "
+          "bitten with him.",
+          "He's on the north-east hummock, where the cypress grows thickest. You'll smell him first.",
+          "It's done, then. I always told the children the rougarou couldn't cross running water.\n\nTurns out he "
+          "could. Turns out you could too.",
+          R(_RR[1], ("Rougarou Slayer's Blade", "main_hand", "of the Tiger", None, "sword_1h", "Sword (Agi/Crit)"),
+            ("Moon-Ward Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Vermilion Vestments", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)"),
+            ("Bitten Hunter's Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)")),
+          elite=True),
+        Q("hz_run_grand", "Le Grand Feu Follet", "hz_run_eulalie", rr, _RR[1],
+          [{"type": "kill", "target": "Le Grand Feu Follet", "count": 1}],
+          "The little lights all come from one big one, out over the water in the south-east, and it's been leading "
+          "folks off the fords for three years. I watched it take a boy from the landing last summer. He walked into "
+          "the black water smiling, like he was going home. I've never wanted anything dead as bad as I want that "
+          "light put out. Go and put out Le Grand Feu Follet, and don't you look straight at it.",
+          "Fight it with your eyes half shut if you have to. It only needs you to want to follow.",
+          "The water's dark from one end of the braid to the other. I'm going to sit here a while and look at it.\n\n"
+          "You go on home now, and don't follow any lights on the way.",
+          R(_RR[1], ("Lightless Staff", "main_hand", "of the Invoker", None, "staff", "Staff (Int/SP)"),
+            ("Swamp-Gas Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)"),
+            ("Fordwatch Girdle", "waist", "of the Champion", "plate", None, "Plate Belt (Str/Sta)")),
+          elite=True),
+    ]
+
+
 def winterspring_quests():
     hf, ts, si = "the_hollow_fangs", "the_ten_thousand_smokes", "the_singing_ice"
     return [
@@ -4156,6 +4277,7 @@ def main():
     lv = json.loads(lp.read_text(encoding="utf-8"))
     lv["zones"].update(CAELORA_124_LEVELS)
     lv["zones"].update(WINTERSPRING_LEVELS)
+    lv["zones"].update(WETLANDS_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

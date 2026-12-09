@@ -151,8 +151,8 @@ def dress(L):
     B("ek_barracks_hall", 80, 22, 10)
     B("ek_village_chapel", 112, 24, 10)
     B("ek_stable_block", 76, 34, 8)
-    A("tm_war_banner", 90, 30, 5)
-    A("tm_war_banner", 102, 30, 5)
+    A("gs_lantern_post", 90, 30, 5)
+    A("gs_lantern_post", 102, 30, 5)
     # ---- Deepwater Square: the inn, the bank, the store, the smithy
     B("ek_village_inn", 72, 66, 11)
     B("ek_townhouse", 92, 42, 10)

@@ -91,3 +91,13 @@ to its own band.
   and the dig under Thelgen Rock.
 - Out of the zone: the envoy's report up to Overlord Gath'rok at Hammerfall, and Dun Algaz pointing east at the
   Badlands. No rare has a quest built round it; no explore point near a hidden door.
+
+## Secrets, the hidden map and the world map (8 Dec 2026)
+
+- `tools/build_wetlands_secrets.py`: 8 hidden caches (three on each open map, two in Menethil), by the same rules as
+  Winterspring's. Placed blind; counts only.
+- One skull map (`tools/handbuilt_skull_zones.py`, content in `tools/build_hidden_content.py`, baked by
+  `tools/bake_skull_zones.py`): THE BRAID, a new shape. A giver, four quests (two elite) and two bosses. Its door is
+  placed blind and isn't written down here.
+- The world map: Wetlands North under Arathi Central (the span lines up), Wetlands South below it; Menethil drawn as
+  its town icon. Re-baked with `tools/bake_world_maps.py` (only the touched thumbnails kept).

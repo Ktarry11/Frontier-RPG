@@ -1405,7 +1405,20 @@
       60
      ],
      "thumb": "winterspring_south.png",
-     "ways": [],
+     "ways": [
+      {
+       "to": "Mazthoril",
+       "x": 42,
+       "y": 92,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Darkwhisper Gorge",
+       "x": 124,
+       "y": 158,
+       "kind": "dungeon"
+      }
+     ],
      "next": [
       {
        "to": "Winterspring West",
@@ -2089,6 +2102,12 @@
        "continent": "eastern_kingdoms"
       },
       {
+       "to": "Wetlands North",
+       "x": 128,
+       "y": 168,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "Arathi East",
        "x": 186,
        "y": 92,
@@ -2715,6 +2734,74 @@
        "to": "The Crossing",
        "x": 54,
        "y": 112,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Wetlands North": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      30,
+      33
+     ],
+     "thumb": "wetlands_north.png",
+     "ways": [
+      {
+       "to": "Menethil Harbor",
+       "x": 2,
+       "y": 112,
+       "kind": "town"
+      },
+      {
+       "to": "Thelgen Rock",
+       "x": 96,
+       "y": 44,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Wetlands South",
+       "x": 124,
+       "y": 168,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Arathi Central",
+       "x": 150,
+       "y": 2,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Wetlands South": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      33,
+      37
+     ],
+     "thumb": "wetlands_south.png",
+     "ways": [
+      {
+       "to": "Menethil Harbor",
+       "x": 2,
+       "y": 30,
+       "kind": "town"
+      },
+      {
+       "to": "The Drowned Pens",
+       "x": 168,
+       "y": 70,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Wetlands North",
+       "x": 124,
+       "y": 2,
        "continent": "eastern_kingdoms"
       }
      ]
@@ -4317,6 +4404,24 @@
    "y": 128,
    "continent": "eastern_kingdoms"
   },
+  "Menethil Harbor": {
+   "zone": "Wetlands North",
+   "x": 2,
+   "y": 112,
+   "continent": "eastern_kingdoms"
+  },
+  "Thelgen Rock": {
+   "zone": "Wetlands North",
+   "x": 96,
+   "y": 44,
+   "continent": "eastern_kingdoms"
+  },
+  "The Drowned Pens": {
+   "zone": "Wetlands South",
+   "x": 168,
+   "y": 70,
+   "continent": "eastern_kingdoms"
+  },
   "Everlook": {
    "zone": "Winterspring East",
    "x": 2,
@@ -4335,6 +4440,18 @@
    "y": 148,
    "continent": "kalimdor"
   },
+  "Mazthoril": {
+   "zone": "Winterspring South",
+   "x": 42,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "Darkwhisper Gorge": {
+   "zone": "Winterspring South",
+   "x": 124,
+   "y": 158,
+   "continent": "kalimdor"
+  },
   "Moonglade": {
    "zone": "Winterspring West",
    "x": 2,
@@ -4345,6 +4462,42 @@
    "zone": "Winterspring West",
    "x": 130,
    "y": 152,
+   "continent": "kalimdor"
+  },
+  "The Bloodhoof Approach": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "Narache": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "The Survivors' Cave": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "Western Mulgore": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "The Fallen Bluff Approach": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
+   "continent": "kalimdor"
+  },
+  "The Venture Co. Mine": {
+   "zone": "The Quillboar Ground",
+   "x": 216,
+   "y": 80,
    "continent": "kalimdor"
   },
   "The Cistern": {
@@ -4405,6 +4558,18 @@
    "zone": "Stonetalon West",
    "x": 96,
    "y": 70,
+   "continent": "kalimdor"
+  },
+  "Mazthoril: The Deep Lair": {
+   "zone": "Winterspring South",
+   "x": 42,
+   "y": 92,
+   "continent": "kalimdor"
+  },
+  "Darkwhisper Gorge: The Rift": {
+   "zone": "Winterspring South",
+   "x": 124,
+   "y": 158,
    "continent": "kalimdor"
   },
   "The Hearthdeep": {
