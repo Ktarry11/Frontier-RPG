@@ -418,6 +418,8 @@ ZONE_BIOME = {
     "Central Azshara": "mythical_forest",    # painted ground (baked); the biome only names the fallback
     "East Azshara": "coast",                 # painted ground (baked); the biome only names the fallback
     "Everlook": "mountain",
+    "Menethil Harbor": "forest",
+    "Wetlands North": "forest",               # painted ground (baked); the biome only names the fallback
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",

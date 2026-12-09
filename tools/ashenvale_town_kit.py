@@ -45,7 +45,10 @@ _DIRS = [AP, XP, GP, "assets/tiles/barrens/props/", "assets/tiles/dungeon_props/
          # Dawnhaven (Kyle's DH2 and DH4, 21 Nov 2026)
          "assets/tiles/dawnhaven/props/",
          # Everlook (4 Dec 2026): the goblin kit and the Long Winter's snow set
-         "assets/tiles/goblin_shared/props/", "assets/tiles/plaguelands_secrets/props/"]
+         "assets/tiles/goblin_shared/props/", "assets/tiles/plaguelands_secrets/props/",
+         # Menethil Harbor (8 Dec 2026): Stranglethorn's dock kit, Orgrimmar's banners, the barrens' fen props, the market
+         "assets/tiles/stranglethorn/props/", "assets/tiles/orgrimmar/props/", "assets/tiles/barrens/props/",
+         "assets/tiles/market/props/"]
 INDEX = {}
 for _d in _DIRS:
     if os.path.isdir(_d):

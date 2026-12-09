@@ -59,10 +59,12 @@ RU = "assets/tiles/ruins/"
 PORTALS = {(4, 84): "Arathi West",
            (186, 92): "Arathi East",
            (38, 40): "Boulderfist Hall",
-           (170, 114): "Drywhisker Deeps"}
+           (170, 114): "Drywhisker Deeps",
+           # the Thandol Span (8 Dec 2026, claude/wetlands_plan.md): south over the gorge into the Wetlands
+           (128, 168): "Wetlands North"}
 #: Arrival is 2 tiles SOUTH of the registered tile for an overworld portal, +3 leaving a cave. Those
 #: columns are kept clear of solid landmarks by hand in dress().
-ARRIVALS = [(4, 86), (186, 94), (38, 42), (170, 116)]
+ARRIVALS = [(4, 86), (186, 94), (38, 42), (170, 116), (128, 165)]
 START = (10, 84)
 
 # ---- roads -----------------------------------------------------------------------------------------
@@ -80,6 +82,8 @@ ROADS = {
     "refuge":     ([(60, 92), (78, 124), (96, 138), (128, 130), (152, 110), (166, 98)], 2.4),
     # east off the last ring down into the gorge
     "drywhisker": ([(156, 92), (164, 104), (170, 114)], 2.4),
+    # south off the refuge road through the ridge to the Thandol Span (8 Dec 2026)
+    "thandol":    ([(128, 130), (130, 144), (128, 156), (128, 169)], 2.6),
 }
 _RS = K.RoadSet(ROADS)
 road_dist = _RS.dist
@@ -272,6 +276,8 @@ def dress(L):
     # rather than something you wander into. Portal tile (138,62) - see
     # world/portal_manager.py.
     b("orc_great_gatehouse", 138, 60, 14, solid=False, road_ok=True, nudge=0)
+    # ---- THE THANDOL SPAN: the bridge south over the gorge into the Wetlands (8 Dec 2026)
+    p("assets/tiles/cave_entrances/ent_gate_rope_bridge.png", 128, 160, 6, solid=False, road_ok=True, nudge=0)
     for x in (126, 132, 146, 152):
         b("orc_stockade_section", x, 58, 7, solid=True, nudge=0)
     b("orc_watch_tower", 122, 56, 13, nudge=2)

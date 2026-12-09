@@ -321,6 +321,16 @@ _set("dark_iron_dwarves", 6, 5, "assets/creatures/_src/dark_iron_dwarves", """
     did_chained did_ragged did_iron_mask did_crawler did_ash_cultist did_molten_brute
     did_thane did_warlord did_dark_seer did_gilded_engineer did_flame_lord did_elder""")
 
+#: THE EASTERN KINGDOMS MIDDLE (Kyle, 8 Dec 2026, tools/icon_sheets/ek_middle_creatures.png): the Wetlands' Dragonmaw
+#: and the red dragonflight, the bayou's beasts, the Burning Steppes' Blackrock orcs and black dragonflight, and the
+#: Badlands' titan keeper and petrified wanderer. Creature sprites, cut straight into place.
+_set("ek_middle_creatures", 6, 5, "assets/creatures", """
+    dm_grunt dm_bonecrusher dm_chain_handler dm_shaman dm_whelp_rider dm_warlord
+    red_drake_loose red_dragon_maddened red_whelp_feral red_dragonspawn red_broodguard_drake red_dragon_matriarch
+    bayou_alligator bayou_bull_gator swamp_cottonmouth swamp_mosquito_swarm swamp_snapping_turtle bog_heron_stalker
+    br_grunt br_warlock br_outrunner br_worg_rider br_warcaller br_overlord
+    black_whelp black_drake black_dragonspawn black_flamecaller titan_stone_keeper petrified_wanderer""")
+
 #: Kyle's market sheets, 15 Nov 2026 (docs/archive/market_town_art_prompts.md). The Forsaken had three buildings and the
 #: goblin ports fourteen; the props are the mailboxes by every inn and the market dressing.
 _set("forsaken_town", 6, 5, "assets/buildings", """
