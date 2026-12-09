@@ -15784,3 +15784,431 @@ RECRUITS["gilberto_paladin"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# MATHIEU BELANGER (Primalist, Mountain King, 47, Thorium Point). Goal: learn what happened to his crew of five, Rejean
+# above all. Ending: sad. The Dark Irons kept the Earthborn's brass tags on a board in the Slag Pits, and scratched a
+# cross on the tags of the ones who died. Rejean's is crossed; Mathieu hangs the board in the freed yard.
+# =====================================================================================================================
+RECRUITS["mathieu_primalist"] = dict(
+    level=47,
+    ask=("Kerra says there's a board in the pits. I don't know what's on it, and I've been too much of a coward to go "
+         "and look. Ask her about it for me, would you? Then come and get me, because I'll want somebody behind me."),
+    after=("Rejean's tag is on the board in the freed yard, with Sully's and the others, and mine's beside them, taken "
+           "off. I came up. I'm allowed to have come up. I'm still learning to believe that, one morning at a time."),
+    people=[],
+    fights={
+        "rq_mathieu_slag_pits": dict(
+            zone="The Gorge Rim", sub="The Slag Pits", level=47, scales=True,
+            waves=[["Dark Iron Slaver", "Dark Iron Taskmaster"],
+                   ["Pit Slag Golem", "Dark Iron Slaver"],
+                   ["Dark Iron Taskmaster", "Dark Iron Taskmaster", "Pit Slag Golem"]],
+            intro=("The Slag Pits smell exactly the way Mathieu said they would, sulphur and hot iron and something "
+                   "worse underneath. He stops at the lip of the first pit for a long moment and doesn't move. Then he "
+                   "draws both axes and goes down first, the way he always does."),
+            between=["The slavers come at him from both sides, and the rock comes up out of the floor to meet them. "
+                     "Mathieu doesn't say a word, and he doesn't slow down.",
+                     "At the bottom of the deepest pit there's an overseer's shed with a board nailed to the wall, "
+                     "and the golems are standing in front of it as if they know what it's for."],
+            won=("The board is rough planks hung with brass tags on nails, dozens of them, Earthborn tags from mines "
+                 "all over the world. Some have a cross scratched into the brass. Mathieu finds his crew in a row, "
+                 "five of them, and stands very still. Rejean's has a cross. So do Big Tony's and Dougie's. He lifts "
+                 "the whole board off the wall without a word."),
+            where="the overseers' shed at the bottom of the Slag Pits"),
+    },
+    quests=[
+        dict(id="rq_mathieu_seven_forty_two", title="Seven Forty-Two", giver="tp_tf_dwarf_freed",
+             turn_in="gr_escaped_slave", zone="Thorium Point",
+             desc=("Mathieu Belanger mined nickel two kilometres under Sudbury on a crew of six, and the six of them "
+                   "came up in the slave pits of the Searing Gorge. They worked there a year and a half before the "
+                   "Brotherhood broke in, and Mathieu held up a tunnel long enough for forty people to get out "
+                   "under it. His own crew weren't among them. Freed Kerra was in the pits with him, and she says "
+                   "the Dark Irons kept something he needs to see. Hear it from her, then find Hemmi Gudmundsson on "
+                   "the Gorge Rim, who escaped from the pits more recently than anyone."),
+             objectives=[{"type": "dialogue", "topics": ["the_tunnel", "the_crew", "the_board"]}],
+             accept=("He sent you to ask me about the board. Good, he's ready. Sit, and keep your voice down, the "
+                     "pits still give me bad dreams when I talk about them."),
+             done=("The board, yes, I saw it the night I ran. In the overseers' shed at the bottom of the Slag Pits. "
+                   "They take the little brass tags off the Earthborn, the ones the miners wear, and they hang them "
+                   "on nails. When one of us died, they'd scratch a cross on the tag. I don't know why they kept "
+                   "count. If your friend's crew are on that wall, that's where he'll find them."),
+             line=("Kerra was three years in there. Whatever she tells you, she's earned the right to say it slowly, "
+                   "so let her take her time."),
+             topics={
+                 "the_tunnel": T("What did he do in the pits?",
+                                 "When the Brotherhood broke the gate, the main tunnel started coming down on top of "
+                                 "us. Mathieu put his hands up against the roof, and the rock stopped. Forty of us "
+                                 "ran out under his arms while he held it. When the last one was out he let go, and "
+                                 "the whole tunnel came down behind him. I owe him my life, and so do thirty nine "
+                                 "others."),
+                 "the_crew": T("What happened to his crew?",
+                               "There were six of them when they came in, from some deep mine in the north of their "
+                               "world. They kept to themselves, kept their heads down like he told them to, and "
+                               "worked. They were split up after the first winter, sent to different pits. When we "
+                               "ran, his five weren't in our tunnel. He's never asked anybody what became of them, "
+                               "and I've never had the courage to tell him I didn't know."),
+                 "the_board": T("What's the board?",
+                                "The overseers keep a record, a board in their shed at the bottom of the Slag Pits. "
+                                "I only saw it once, on the night we ran, and I didn't understand it then. I think "
+                                "it's what he needs to see, and I think it'll hurt him. Hemmi out on the Rim got "
+                                "out of there last spring, and he'll know if it's still hanging."),
+             }),
+        dict(id="rq_mathieu_the_slag_pits", title="The Slag Pits", giver="gr_escaped_slave",
+             turn_in="gr_escaped_slave", zone="The Gorge Rim",
+             desc=("Hemmi Gudmundsson says the board is still hanging in the overseers' shed at the bottom of the Slag "
+                   "Pits, and that the Dark Irons scratch a cross on the brass tag of every Earthborn who dies down "
+                   "there. Mathieu's crew were split up and sent to other pits after the first winter, and he's never "
+                   "known what became of them. He wants the board. Go down into the pits with him, past the slavers "
+                   "and the golems, and stand behind him while he reads it. He's asked for nobody else, and he says that's "
+                   "how he wants it."),
+             objectives=[{"type": "fight", "target": "rq_mathieu_slag_pits", "count": 1,
+                          "label": "Reach the overseers' board in the Slag Pits, with Mathieu"}],
+             accept=("Go quietly as far as you can, and then go loud. He won't go quietly, I can tell you that now, "
+                     "but go with him anyway."),
+             done=("He came up out of the pits carrying the whole board on his back like a door, and he hasn't "
+                   "said a word. Three of the five are crossed, he told me that much, with his finger, not his voice. "
+                   "The other two aren't, which might mean they were sold east and might mean nothing at all. He "
+                   "wants to take the board home to Thorium Point."),
+             line=("I told them to keep their heads down. Now I go and read what that cost. Stay behind me, and don't "
+                   "say anything kind until we're out."),
+             topics={}),
+        dict(id="rq_mathieu_every_tag", title="Every Tag on the Board", giver="gr_escaped_slave",
+             turn_in="tp_tf_dwarf_freed", zone="Thorium Point",
+             desc=("Mathieu has the board from the Slag Pits, dozens of brass tags from Earthborn miners all over the "
+                   "world, and his own crew among them. Rejean Lacroix, his partner of fifteen years, has a cross "
+                   "scratched on his tag. So do Big Tony and Dougie. Sully's and Marc-Andre's are clean, which might "
+                   "mean they're alive somewhere in the east, or might mean nothing. He wants to hang the board in the "
+                   "freed people's yard, where everyone who came out of the pits can find their own. Walk it home with "
+                   "him."),
+             objectives=[{"type": "explore", "target": "Thorium Point", "near_npc": "tp_tf_dwarf_freed", "radius": 5,
+                          "count": 1, "label": "Hang the board in the freed people's yard with Mathieu"}],
+             accept=("Take him home. Tell Kerra she was right to send you, and that he'll want her there when he hangs "
+                     "it."),
+             done=("He nailed it to the yard wall himself, and then he read every name on it out loud, every tag, "
+                   "not just his own crew, so that somebody had. When he got to Rejean he stopped for a long while, "
+                   "and then he sang a bit of some song in French, badly, and laughed, and cried. Then he took his "
+                   "own tag off his collar and hung it on a nail beside them, the way you do when you come up. Half "
+                   "the yard was crying by the end, and I was one of them."),
+             line=("Underground, you take your tag off the board when you come up. I never took mine off. I think "
+                   "it's time."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# EINAR HALLGRIMSSON (Tinker, Invention, 50, the Cauldron). Goal: stop living in a waiting room, and put the Cauldron's
+# heat to work warming Thorium Point. Ending: happy. He lays the heat line across the Black Crust and opens it into the
+# bath house, and the freed yard is warm through the winter.
+# =====================================================================================================================
+RECRUITS["einar_tinker"] = dict(
+    level=50,
+    ask=("I've been drawing a pipeline for a year, the Cauldron's heat straight up to Thorium Point, and I've never "
+         "built it. Helga says it's because building it would mean I'm staying. Ask her, she'll explain me better than "
+         "I can."),
+    after=("The heat line's running, the bath house is warm, and the freed yard won't spend another winter cold. I've "
+           "stopped waiting. If Katrin and Oli ever walk through that gate, they'll find their father built something "
+           "good. If they don't, I still did."),
+    people=[],
+    fights={
+        "rq_einar_black_crust": dict(
+            zone="The Cauldron", sub="The Black Crust", level=50, scales=True,
+            waves=[["Cauldron Lava Spider", "Magma Hound"],
+                   ["Basalt Shambler", "Cauldron Lava Spider"],
+                   ["Magma Hound", "Magma Hound", "Basalt Shambler"]],
+            intro=("The Black Crust is the only route for the line, a mile of cooled lava that isn't always cool, "
+                   "with the vents breathing under it. Einar has the pipe sections loaded on a dwarven sledge and a "
+                   "spanner in his teeth. He checks his gauge, grins, and says the readings are terrible and they're "
+                   "going anyway."),
+            between=["The spiders come up through the cracks in the crust, and Einar keeps laying pipe with one "
+                     "hand and patching you with the other. He talks the whole time, mostly about flow rates.",
+                     "The hounds smell the heat in the pipe and come running, and the shamblers come after them, "
+                     "slow and enormous. Einar locks the last joint with his whole weight on the spanner and shouts "
+                     "that it holds."],
+            won=("The line runs all the way across the Black Crust now, a mile of dwarven pipe bolted to the rock, "
+                 "warm to the touch already. Einar sits down on the last section and laughs until he cries, and then "
+                 "wipes his goggles and says that's the first thing he's built here that he meant to keep."),
+            where="the Black Crust, along the line of the new pipe"),
+    },
+    quests=[
+        dict(id="rq_einar_svartsengi", title="Svartsengi", giver="ca_vent_team", turn_in="tp_sigrun",
+             zone="The Cauldron",
+             desc=("Einar Hallgrimsson ran the geothermal plant at Svartsengi in Iceland, and he walked into the "
+                   "Searing Gorge with a wrench in one hand and a pressure gauge in the other. His children were in "
+                   "Copenhagen with their mother, and he's never heard a word. He's cheerful about everything, very "
+                   "deliberately. For a year he's been drawing a heat line from the Cauldron up to Thorium Point, and "
+                   "he's never built it. Helga Sveinsdottir runs his vent team and says she knows why, so ask her, and "
+                   "then take the plans to Dr. Hallsdottir."),
+             objectives=[{"type": "dialogue", "topics": ["the_engineer", "the_waiting", "the_line"]}],
+             accept=("He sent you to me about the line? About time he did. Stand on the stone path, please, and I'll tell you "
+                     "what he won't."),
+             done=("A heat line from the Cauldron to the Point, across the Black Crust. I've seen his drawings, he "
+                   "leaves them everywhere. It's good engineering, better than anything my crew could manage. The "
+                   "crust is the only route, and the crust is full of things that like heat. If he's ready to build "
+                   "it, I'll give him every section of pipe the Brotherhood can spare. Tell him Gunnar at the bath "
+                   "house will want to be there when it opens."),
+             line=("Helga will tell you I'm a coward about this, and she'll be right. Go on, she enjoys it."),
+             topics={
+                 "the_engineer": T("What's Einar like?",
+                                   "The best engineer in the whole valley, and the cheeriest man I've ever met, "
+                                   "which I didn't trust at first. He's fixed every valve on this team and half the "
+                                   "Brotherhood's. He jokes when a vent blows and he jokes when somebody's hurt. I "
+                                   "used to think it was nerves, and now I think it's a decision."),
+                 "the_waiting": T("Why hasn't he built it?",
+                                  "Because building it means staying, and staying means admitting his kids might not "
+                                  "come. He's been living like a man in an airport, cheerful, waiting for his flight "
+                                  "to be called. Every time he picks up the drawings he puts them down again. I've "
+                                  "watched him do it a dozen times."),
+                 "the_line": T("What's the plan?",
+                               "Dwarven pipe, a mile of it, from the hot vents here across the Black Crust and up to "
+                               "the bath house at Thorium Point. The freed yard would be warm all winter, and the "
+                               "people who came out of the pits wouldn't sleep cold another night. It's the best "
+                               "idea anyone's had in this valley. Sigrun has to sign off the route, so take it to "
+                               "her."),
+             }),
+        dict(id="rq_einar_black_crust", title="The Black Crust", giver="tp_sigrun", turn_in="tp_driller",
+             zone="The Cauldron",
+             desc=("Dr. Hallsdottir has signed off Einar's heat line, a mile of dwarven pipe from the Cauldron's vents "
+                   "across the Black Crust and up to the bath house at Thorium Point. The Brotherhood has given every "
+                   "section it can spare. The crust is the only route, and it's thick with lava spiders and magma "
+                   "hounds that go mad for heat, which the pipe will be full of. Go out with Einar and keep the "
+                   "crust off him while he lays it. He's packed three spanners and no lunch."),
+             objectives=[{"type": "fight", "target": "rq_einar_black_crust", "count": 1,
+                          "label": "Lay the heat line across the Black Crust, with Einar"}],
+             accept=("I've checked his route twice, and it's sound, if anything out there is. Go with him. He'll "
+                     "talk the whole way, so just keep him alive while he does it."),
+             done=("The pipe's arrived at my wall, warm already, and Einar came in behind it covered in soot and "
+                   "grinning like a schoolboy. He says the last valve is mine to open, since it's my bath house. I "
+                   "told him no, it's his, and he went very quiet. I think he wants you there."),
+             line=("The readings out there are terrible, and we're going anyway. That's engineering, mostly."),
+             topics={}),
+        dict(id="rq_einar_the_heat_line", title="The Heat Line", giver="tp_driller", turn_in="tp_driller",
+             zone="Thorium Point",
+             desc=("The heat line runs all the way from the Cauldron to the bath house wall at Thorium Point, a mile "
+                   "of warm pipe across the Black Crust. There's one valve left to open, and Gunnar Olafsson says it's "
+                   "Einar's, not his. Einar has stopped joking, which everyone agrees is a bad sign or a very good "
+                   "one. The freed people from the pits have come out of the yard to watch. Stand with him when he "
+                   "turns it."),
+             objectives=[{"type": "explore", "target": "Thorium Point", "near_npc": "tp_driller", "radius": 5,
+                          "count": 1, "label": "Open the heat line into the bath house with Einar"}],
+             accept=("Go and stand with him. I've never seen him nervous about a valve before, and I've seen him "
+                     "open some very angry ones."),
+             done=("He turned it, slow, a quarter at a time, watching that old gauge on his chest. The pipes "
+                   "knocked, and then the water came up hot into every basin in the bath house, and the freed folk "
+                   "from the yard started laughing and crying and putting their hands in it. Einar sat down on the "
+                   "floor in the steam and said he'd stopped waiting, that this was where he lived now. Then he "
+                   "said if his kids ever came through the gate, they'd find their father built something good. I "
+                   "think he meant it. I hope so."),
+             line=("Katrin used to say every engineer has one thing they're proud of. I think this is mine. Stand "
+                   "close, I might need a hand on the wheel."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# JACK RIORDAN (Warrior, Fury, 53, Flame Crest). Goal: a horse he trusts the way he trusted Banjo, and a reason to stay
+# somewhere longer than a season. Ending: never settled for certain. He brings in the wild grey colt off the Grass Sea
+# and takes the Banners' remounts for the winter; maybe longer, he says, and for once not knowing doesn't scare him.
+# =====================================================================================================================
+RECRUITS["jack_warrior"] = dict(
+    level=53,
+    ask=("There's a grey colt running wild on the Grass Sea, and the wolves are on him. Ganbold reckons nobody can "
+         "catch him. Have a yarn with Ganbold, would you, and then come and help me prove him wrong."),
+    after=("The grey's in the yard, the Banners' remounts are mine for the winter, and my swag's unpacked. Maybe I'll "
+           "stay past the spring. I don't know yet, and for the first time in thirty years that doesn't scare me."),
+    people=[],
+    fights={
+        "rq_jack_grass_sea": dict(
+            zone="The East Steppes", sub="The Grass Sea", level=53, scales=True,
+            waves=[["Steppe Wolf", "Steppe Wolf"],
+                   ["Grassfire Elemental", "Steppe Wolf"],
+                   ["Steppe Ash Vulture", "Steppe Wolf", "Steppe Wolf"]],
+            intro=("The Grass Sea runs gold to the horizon, and somewhere in it a grey colt is running for his life "
+                   "with half a wolf pack on his heels. Jack pulls his hat down, uncoils the old stockwhip from his "
+                   "hip, and looks at it for a long moment. Then he rides in."),
+            between=["The first wolves break off the colt and come for you instead, which is the point. Jack laughs "
+                     "out loud, the first real laugh you've heard from him.",
+                     "The grass catches fire ahead of the pack, and the colt bolts straight for it. Jack cracks the "
+                     "whip once, loud as a gunshot, and the grey wheels away from the flames as if he's heard it all "
+                     "his life."],
+            won=("The wolves are scattered and the colt stands blowing in the trampled grass, white with sweat and "
+                 "watching Jack. Jack walks up to him slowly, talking the whole way, rubbish mostly, and puts a hand "
+                 "on his neck. The grey puts his nose in Jack's shirt pocket, looking for an apple."),
+            where="the Grass Sea, where the grey colt runs"),
+    },
+    quests=[
+        dict(id="rq_jack_banjo", title="Banjo", giver="fc_herd_master", turn_in="fc_envoy", zone="Flame Crest",
+             desc=("Jack Riordan drove cattle across the Kimberley for thirty years and never stayed anywhere longer "
+                   "than a season. He came through onto the Steppes on his stock horse, Banjo, and Banjo died in the "
+                   "second winter with his head in Jack's lap. Jack hasn't sat a horse properly since. Herd-Master "
+                   "Ganbold counts the Banners' remounts every morning and has watched Jack watching them, and he says "
+                   "there's something Jack needs to hear. Ask him, and then take what he tells you to Baatar, who "
+                   "keeps the Banners' word at Flame Crest."),
+             objectives=[{"type": "dialogue", "topics": ["the_drover", "the_horse", "the_grey"]}],
+             accept=("Jack sent you to me? Then he's ready to listen, at last. Sit on the fence, and I'll tell you "
+                     "what I've seen."),
+             done=("The grey on the Grass Sea, yes, we all know him. Born wild, never been under a saddle, and the "
+                   "steppe wolves have been running him for a week. Three of our best riders have tried for him and "
+                   "come back with nothing but rope burns. If your drover wants him, he'd better go before the "
+                   "wolves have him. Tell him the Banners would be glad if he did."),
+             line=("Ganbold reckons I've got a look on me when I watch the horses. He's not wrong, the old bugger."),
+             topics={
+                 "the_drover": T("What's Jack like with the horses?",
+                                 "He's the best horseman I've seen who wasn't born in a saddle on our grass. He "
+                                 "comes to the yard every morning and helps me count the remounts, and he talks to "
+                                 "every one of them. He never rides any of them. He always leaves before noon, as "
+                                 "if he's due somewhere, and he's never due anywhere."),
+                 "the_horse": T("What happened to Banjo?",
+                                "He came through on a bay stock horse, old even then, sixteen years together. The "
+                                "second winter the horse lay down out on the grass, and Jack sat with him all night "
+                                "with the horse's head in his lap. Our shaman said it was only age, and it was. Jack "
+                                "hasn't cracked that whip since, and he hasn't sat a horse for more than an hour."),
+                 "the_grey": T("What does he need to hear?",
+                               "There's a wild grey colt on the Grass Sea, the finest horse I've seen in this world "
+                               "or the last. Nobody can catch him, and the wolves are running him down. I watched "
+                               "Jack watch that colt from the ridge for an hour last week, without moving. I think "
+                               "that horse is the thing he's been looking for, and I think he's afraid of it."),
+             }),
+        dict(id="rq_jack_grass_sea", title="The Grass Sea", giver="fc_envoy", turn_in="fc_envoy",
+             zone="The East Steppes",
+             desc=("A wild grey colt runs on the Grass Sea in the East Steppes, never ridden, and the finest horse "
+                   "Ganbold says he's ever seen. The steppe wolves have been running him down for a week, and three "
+                   "of the Banners' best riders have come back with nothing but rope burns. Jack wants him. Ride out "
+                   "with Jack, keep the wolves off, and see whether the colt will come to him. Jack's taken the old whip off "
+                   "its nail, and Ganbold says that means he's serious."),
+             objectives=[{"type": "fight", "target": "rq_jack_grass_sea", "count": 1,
+                          "label": "Drive the wolves off the grey colt on the Grass Sea, with Jack"}],
+             accept=("Go, quickly, before the wolves finish him. And tell your drover that if the colt comes to "
+                     "him, the Banners will call it a sign, and we don't call many things signs."),
+             done=("He walked the grey all the way back from the Grass Sea without a halter, the colt following him "
+                   "like a dog, with its nose in his pocket. He cracked that old whip once out there, Ganbold says, "
+                   "for the first time since his horse died. He's taking the colt to the Herders' Yard now, and he "
+                   "wants you with him."),
+             line=("Haven't cracked this in two years. Reckon it's time I found out if I still remember how."),
+             topics={}),
+        dict(id="rq_jack_a_reason_to_stay", title="A Reason to Stay", giver="fc_envoy", turn_in="fc_herd_master",
+             zone="Flame Crest",
+             desc=("Jack has brought the wild grey off the Grass Sea, and the colt follows him like a dog with its "
+                   "nose in his shirt pocket. Herd-Master Ganbold is waiting at the Herders' Yard in Flame Crest, and "
+                   "Baatar says the Banners have an offer to make. Jack has never stayed anywhere longer than a "
+                   "season, and he's never been asked to. Walk the grey into the yard with him. Baatar says to be ready to "
+                   "stand in the gate if he tries to bolt."),
+             objectives=[{"type": "explore", "target": "Flame Crest", "near_npc": "fc_herd_master", "radius": 5,
+                          "count": 1, "label": "Bring the grey colt into the Herders' Yard with Jack"}],
+             accept=("Go on, walk him in. And don't let him run off before Ganbold has said his piece, because he "
+                     "will try."),
+             done=("I offered him the remounts, all forty of them, to run for the Banners through the winter, and "
+                   "the grey to bring on as his own. He stood there with his hat in his hands and didn't say a word "
+                   "for so long I thought he'd ride off. Then he unpacked his swag on my fence and hung that whip on a "
+                   "nail. He says he'll stay the winter, maybe longer, he doesn't know. He says not knowing doesn't "
+                   "frighten him for once. I think it's the first time he's ever said that."),
+             line=("Thirty years I never stayed anywhere. Reckon I'll find out what it's like."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# SAIF AL KETBI (Hunter, Beast Mastery, 56, the West Steppes). Goal: Aigerim's respect, earned and not asked for, and a
+# hunt flown wing to wing. Ending: happy. Aigerim's old eagle goes down past the burn line; Najma finds it and Saif
+# brings it back; the two fly together, and the Banners take him as one of their own.
+# =====================================================================================================================
+RECRUITS["saif_hunter"] = dict(
+    level=56,
+    ask=("Something's happened to Aigerim's eagle, and she won't say what, and she won't ask anyone for help. Enkhjin "
+         "knows more. Please, speak to her for me, and then come with me, because I think this is my chance."),
+    after=("Aigerim flies her eagle beside my falcon now, every morning, and calls it a hunt. The Banners call me by "
+           "name at the fire. I didn't stop being myself to earn it, and that's the part I'm proudest of."),
+    people=[],
+    fights={
+        "rq_saif_burn_line": dict(
+            zone="The West Steppes", sub="The Burn Line", level=56, scales=True,
+            waves=[["Burn Line Whelp", "Burn Line Whelp"],
+                   ["Black Dragonspawn Burner", "Burn Line Wraith"],
+                   ["Black Dragonspawn Burner", "Burn Line Whelp", "Burn Line Whelp"]],
+            intro=("Beyond the burn line the grass is black and smoking, and somewhere in it Aigerim's old eagle, "
+                   "Altyn, is down with a broken wing. Saif casts Najma off his glove without a word, and she climbs "
+                   "into the smoke in tight circles. Then she stoops, once, and holds over a single point in the ash."),
+            between=["The whelps come up out of the smoke at the falcon, and Saif shoots them out of the air one after "
+                     "another, calmly, the way he'd shoot at a target in the sands.",
+                     "The dragonspawn are standing over the eagle when you reach it, and Najma comes down on the "
+                     "first of them like a thrown knife. Saif says a word in Arabic, very quietly, and draws."],
+            won=("The great golden eagle lies in the ash with one wing spread and broken, glaring at all of you. Saif "
+                 "kneels, very slowly, talking to her in Arabic, and wraps her in his own coat. She lets him. Najma "
+                 "lands on his shoulder and looks down at the eagle as if she's thinking about saying something rude."),
+            where="the far side of the burn line, where Aigerim's eagle went down"),
+    },
+    quests=[
+        dict(id="rq_saif_the_toy_bird", title="The Toy Bird", giver="ws_banners_shaman", turn_in="ws_aigerim",
+             zone="The West Steppes",
+             desc=("Saif Al Ketbi flew falcons in Al Ain as his father and grandfather did, and he came through onto "
+                   "the West Steppes with his young saker, Najma, on his glove. The Nine Banners took him in, and "
+                   "their eagle hunters took one look at his falcon and laughed. Aigerim, who leads them, still calls "
+                   "Najma a toy bird in front of the whole camp. Something has happened to Aigerim's own eagle, and "
+                   "she won't say what. Shaman Enkhjin ties a scarf to the cairn every morning and knows everyone's "
+                   "business, so ask her, and then go to Aigerim."),
+             objectives=[{"type": "dialogue", "topics": ["the_falconer", "the_eagles", "aigerim"]}],
+             accept=("The falconer sent you? Good, it's time someone in this camp swallowed their pride, and I didn't "
+                     "think it would be him first. Sit by the cairn with me."),
+             done=("Altyn's down beyond the burn line, my old eagle, twelve years together. She went after a whelp "
+                   "yesterday and took a wing full of fire, and I watched her fall into the smoke. I can't reach her "
+                   "past the dragonspawn, and I can't find her in the ash. A falcon could. Tell him I asked, and tell "
+                   "him I know exactly what it cost me to ask."),
+             line=("Enkhjin sees everything from that cairn. If anyone knows what's wrong with Aigerim, it's her."),
+             topics={
+                 "the_falconer": T("What do you make of Saif?",
+                                   "Courteous, patient, proud as a khan, and he's never once raised his voice, not "
+                                   "even when Aigerim laughs at his bird. He prays five times a day toward a "
+                                   "direction he guessed, and I've never seen a man so sure of something so "
+                                   "uncertain. He brought in more meat that first winter than any eagle. The cooks "
+                                   "adore him."),
+                 "the_eagles": T("Why do the eagle hunters laugh at his falcon?",
+                                 "Our people have hunted with golden eagles for a thousand years, birds that take "
+                                 "wolves. To us a falcon is a pretty thing for chasing pigeons. Aigerim says it "
+                                 "every week, and every week Saif smiles and says nothing. I think it hurts him more "
+                                 "than he shows, and I think she knows it."),
+                 "aigerim": T("What's happened to Aigerim's eagle?",
+                              "Her old eagle, Altyn, went after a burn line whelp yesterday and came down in the "
+                              "smoke with a wing on fire. Aigerim won't say a word about it, and she rode the line "
+                              "all night looking. She can't find the bird in the ash, and the dragonspawn are thick "
+                              "out there. A falcon could find her, from the air, and Aigerim knows it."),
+             }),
+        dict(id="rq_saif_burn_line", title="Beyond the Burn Line", giver="ws_aigerim", turn_in="ws_aigerim",
+             zone="The West Steppes",
+             desc=("Aigerim's old eagle, Altyn, came down beyond the burn line with a wing on fire, and the dragonspawn "
+                   "are thick out there. Aigerim can't find the bird in the smoke and the ash, and she's asked, through "
+                   "gritted teeth, whether Saif's falcon could. Saif didn't make her ask twice. Go past the burn line "
+                   "with him, keep the whelps and the dragonspawn off, and let Najma find the eagle. Saif hasn't said a word "
+                   "about all the toy bird jokes, and he doesn't intend to."),
+             objectives=[{"type": "fight", "target": "rq_saif_burn_line", "count": 1,
+                          "label": "Find Aigerim's eagle beyond the burn line, with Saif and Najma"}],
+             accept=("Go, please, and quickly. If she's alive, bring her back to me. If she isn't, bring me that, too."),
+             done=("He walked her all the way back wrapped in his own coat, and she let him carry her, Altyn, who "
+                   "won't let my own sister touch her. Enkhjin's set the wing, and she'll fly again by spring. I "
+                   "stood there with nothing to say for the first time in my life. Then I asked him to ride out with "
+                   "me tomorrow at dawn, both birds. Tell him that's not a favour. It's a hunt."),
+             line=("Najma will find her. She's small, and she's fast, and she's never once failed me. Stay close to me "
+                   "in the smoke."),
+             topics={}),
+        dict(id="rq_saif_wing_to_wing", title="Wing to Wing", giver="ws_aigerim", turn_in="ws_banners_shaman",
+             zone="The West Steppes",
+             desc=("Altyn's wing is set, and Aigerim has asked Saif to ride out with her at dawn, falcon and eagle "
+                   "together, which no one in the Nine Banners has ever done. She was very clear that it isn't a "
+                   "favour, it's a hunt. The whole camp is up early to watch. Ride out with them, and come back to "
+                   "Shaman Enkhjin's cairn when it's done. Enkhjin says she tied two scarves to the cairn this morning, one "
+                   "for each bird."),
+             objectives=[{"type": "explore", "target": "The West Steppes", "near_npc": "ws_aigerim", "radius": 6,
+                          "count": 1, "label": "Ride out at dawn with Saif and Aigerim, falcon and eagle"}],
+             accept=("Go, the light's coming. And keep your mouth shut out there, the both of them are proud enough "
+                     "to fall off their horses rather than look at each other."),
+             done=("Falcon and eagle went up together off the ridge, the little one high and the great one low, and "
+                   "came down on the same hare from two sides. Aigerim laughed out loud and called it the best hunt "
+                   "she'd seen in twenty years, in front of everyone. Then she called him Saif, by name, for the "
+                   "first time, and made a place for him beside her at the fire. He took it. He gave you his "
+                   "father's hood, I saw, and that's no small thing for that man."),
+             line=("My father said a falconer and his bird hunt as one. Today we find out if two falconers can."),
+             topics={}),
+    ],
+)

@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "Flame Crest",
+  "dials": {
+   "warmth": 1.0,
+   "nerve": 1.5,
+   "pride": 0.9,
+   "restless": 1.6
+  },
+  "likes": [
+   "new_ground",
+   "beast"
+  ],
+  "dislikes": [
+   "grinding",
+   "full_party"
+  ],
+  "stages": {
+   "stranger": "Jack, out of the Herders' Yard. If there's a horse that won't settle or a fight that needs finishing, I'm your bloke, and I'll be gone by spring either way.",
+   "acquaintance": "The Kimberley, Western Australia, cattle country the size of a small European nation. I drove stock for thirty years between stations nobody's heard of, and I never stayed anywhere longer than a season.",
+   "companion": "I was married once, to a nurse in Broome, Kate, three years. There's been a bloke or two since, and a woman or two, and none of them lasted either, because I never stuck around long enough to find out if they would.",
+   "friend": "I came through on Banjo, my stock horse, sixteen years we'd been together. He died in the second winter, out on the grass, with his head in my lap. I haven't sat a horse properly since, and I don't say his name much.",
+   "sworn": "Thirty years I never had a reason to stay anywhere. You're the closest I've come to one. Where you're going, I'm going, and I won't be gone by spring."
+  },
+  "moments": [
+   {
+    "id": "the_whip",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's sitting by the fire uncoiling the old stockwhip from his hip, running the plait through his fingers, and coiling it up again.",
+    "options": [
+     {
+      "text": "You haven't cracked it since Banjo, have you?",
+      "trust": 12,
+      "reply": "Not once since he went. The crack was for him, so he'd know where I was in the dust. No point cracking it for a horse that can't hear it."
+     },
+     {
+      "text": "Teach me to crack it.",
+      "trust": 4,
+      "reply": "Ha, you'd take your own ear off first go. Maybe one day, when I can stand the sound again."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's sitting in the dirt with his hat over his face, and for a moment you think he's hurt. Then he lifts the brim.",
+    "line": "Well, that was about as graceful as a camel in a dunny. Is anybody broken?",
+    "options": [
+     {
+      "text": "You scared me for a second there.",
+      "trust": 8,
+      "mood": 3,
+      "reply": "Sorry about that, didn't mean to. Takes more than that to put me down for good, though."
+     },
+     {
+      "text": "A camel in a what?",
+      "trust": 6,
+      "mood": 5,
+      "reply": "A dunny, a toilet, an outhouse. Never mind, it's funnier in Australian."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same paddock again, every day this week. I'm getting itchy feet, and you don't want to see me with itchy feet.",
+   "leaving_good": "Good droving, all of you, honest work. I'm heading back to the Herders' Yard for a bit to sit on a fence and look at horses.",
+   "leaving_bored": "Can't do the same loop again, sorry, it's not in me. Find me at Flame Crest when there's somewhere new to go.",
+   "after_wipe": "Up you get, steady now, everybody shake it off. Nothing broken that won't mend.",
+   "wipe_warning": "Twice down now, and on a drive you'd rest the mob after twice. Worth thinking about.",
+   "wipe_leave": "Nah, I'm pulling out, going back to the yard. I won't watch the lot of you go under three times.",
+   "zone_warning": "This country's too big for us yet, and I can feel it in my gut. Time to turn the mob round.",
+   "zone_leave": "Heading back to Flame Crest, and you'd be wise to follow. We'll come back with a bigger mob.",
+   "gear_refuse": "Nah, she'll be right, I'll keep what I've got. It's worn in.",
+   "gear_taken": "Take it, no worries. I've fought in less, believe me.",
+   "gear_short": "This plate's held together with fencing wire and good intentions. Something solid would do me nicely.",
+   "gear_upgrade": "Strewth, that's good gear, that's really good. I'd take on a dragon in this.",
+   "back": "Look who's back, and you took your time! The horses missed you, and so did I, a bit.",
+   "send_word": "Jack has sent word from the Herders' Yard at Flame Crest. He's restless again and asking where you're headed.",
+   "walkout_talk": "Yeah, I took off on you, which is sort of my whole problem. Sit down a minute and I'll explain myself.",
+   "neglect": "I've been on that bench so long I broke in two of the Banners' colts. They're good horses now, no thanks to you.",
+   "asked_to_stay": "Righto, one more run. After that I'll need to see some horizon.",
+   "on_break": "Jack is working the Herders' Yard at Flame Crest. He'll be ready to ride again soon.",
+   "mail_yes": "Your letter found me, which takes some doing out here. Give me a week's ride and I'll be in {town}.",
+   "mail_later": "Can't this week, the Banners are moving the remounts and they need every rider. Soon, though, mate.",
+   "mail_see_me": "That's a fireside yarn, not a letter. Ride over to the Herders' Yard and we'll talk."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Right, a feed, a beer if there's one going, and then I'm off to look at their horses.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll find the stables, the rest of you can find the pub.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "That's the whole mob through the gate and nobody lost. Good droving, the lot of you.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Strewth, down she goes! Like a bull in a branding race!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind me, quick, I've got this one!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at that country, will you. A man could drive a mob across that for a month and never see a fence.",
+    "kind": "open"
+   }
+  ]
+ }
+}

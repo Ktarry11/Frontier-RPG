@@ -5534,6 +5534,142 @@
       "objective": "rq_gilberto_angor",
       "where": "the outer yard of Angor Fortress",
       "recruit": "gilberto_paladin"
+    },
+    "rq_mathieu_slag_pits": {
+      "zone": "The Gorge Rim",
+      "at": [
+        164,
+        27
+      ],
+      "radius": 3,
+      "level": 47,
+      "scales": true,
+      "waves": [
+        [
+          "Dark Iron Slaver",
+          "Dark Iron Taskmaster"
+        ],
+        [
+          "Pit Slag Golem",
+          "Dark Iron Slaver"
+        ],
+        [
+          "Dark Iron Taskmaster",
+          "Dark Iron Taskmaster",
+          "Pit Slag Golem"
+        ]
+      ],
+      "intro": "The Slag Pits smell exactly the way Mathieu said they would, sulphur and hot iron and something worse underneath. He stops at the lip of the first pit for a long moment and doesn't move. Then he draws both axes and goes down first, the way he always does.",
+      "between": [
+        "The slavers come at him from both sides, and the rock comes up out of the floor to meet them. Mathieu doesn't say a word, and he doesn't slow down.",
+        "At the bottom of the deepest pit there's an overseer's shed with a board nailed to the wall, and the golems are standing in front of it as if they know what it's for."
+      ],
+      "won": "The board is rough planks hung with brass tags on nails, dozens of them, Earthborn tags from mines all over the world. Some have a cross scratched into the brass. Mathieu finds his crew in a row, five of them, and stands very still. Rejean's has a cross. So do Big Tony's and Dougie's. He lifts the whole board off the wall without a word.",
+      "objective": "rq_mathieu_slag_pits",
+      "where": "the overseers' shed at the bottom of the Slag Pits",
+      "recruit": "mathieu_primalist"
+    },
+    "rq_einar_black_crust": {
+      "zone": "The Cauldron",
+      "at": [
+        36,
+        43
+      ],
+      "radius": 3,
+      "level": 50,
+      "scales": true,
+      "waves": [
+        [
+          "Cauldron Lava Spider",
+          "Magma Hound"
+        ],
+        [
+          "Basalt Shambler",
+          "Cauldron Lava Spider"
+        ],
+        [
+          "Magma Hound",
+          "Magma Hound",
+          "Basalt Shambler"
+        ]
+      ],
+      "intro": "The Black Crust is the only route for the line, a mile of cooled lava that isn't always cool, with the vents breathing under it. Einar has the pipe sections loaded on a dwarven sledge and a spanner in his teeth. He checks his gauge, grins, and says the readings are terrible and they're going anyway.",
+      "between": [
+        "The spiders come up through the cracks in the crust, and Einar keeps laying pipe with one hand and patching you with the other. He talks the whole time, mostly about flow rates.",
+        "The hounds smell the heat in the pipe and come running, and the shamblers come after them, slow and enormous. Einar locks the last joint with his whole weight on the spanner and shouts that it holds."
+      ],
+      "won": "The line runs all the way across the Black Crust now, a mile of dwarven pipe bolted to the rock, warm to the touch already. Einar sits down on the last section and laughs until he cries, and then wipes his goggles and says that's the first thing he's built here that he meant to keep.",
+      "objective": "rq_einar_black_crust",
+      "where": "the Black Crust, along the line of the new pipe",
+      "recruit": "einar_tinker"
+    },
+    "rq_jack_grass_sea": {
+      "zone": "The East Steppes",
+      "at": [
+        96,
+        74
+      ],
+      "radius": 3,
+      "level": 53,
+      "scales": true,
+      "waves": [
+        [
+          "Steppe Wolf",
+          "Steppe Wolf"
+        ],
+        [
+          "Grassfire Elemental",
+          "Steppe Wolf"
+        ],
+        [
+          "Steppe Ash Vulture",
+          "Steppe Wolf",
+          "Steppe Wolf"
+        ]
+      ],
+      "intro": "The Grass Sea runs gold to the horizon, and somewhere in it a grey colt is running for his life with half a wolf pack on his heels. Jack pulls his hat down, uncoils the old stockwhip from his hip, and looks at it for a long moment. Then he rides in.",
+      "between": [
+        "The first wolves break off the colt and come for you instead, which is the point. Jack laughs out loud, the first real laugh you've heard from him.",
+        "The grass catches fire ahead of the pack, and the colt bolts straight for it. Jack cracks the whip once, loud as a gunshot, and the grey wheels away from the flames as if he's heard it all his life."
+      ],
+      "won": "The wolves are scattered and the colt stands blowing in the trampled grass, white with sweat and watching Jack. Jack walks up to him slowly, talking the whole way, rubbish mostly, and puts a hand on his neck. The grey puts his nose in Jack's shirt pocket, looking for an apple.",
+      "objective": "rq_jack_grass_sea",
+      "where": "the Grass Sea, where the grey colt runs",
+      "recruit": "jack_warrior"
+    },
+    "rq_saif_burn_line": {
+      "zone": "The West Steppes",
+      "at": [
+        122,
+        79
+      ],
+      "radius": 3,
+      "level": 56,
+      "scales": true,
+      "waves": [
+        [
+          "Burn Line Whelp",
+          "Burn Line Whelp"
+        ],
+        [
+          "Black Dragonspawn Burner",
+          "Burn Line Wraith"
+        ],
+        [
+          "Black Dragonspawn Burner",
+          "Burn Line Whelp",
+          "Burn Line Whelp"
+        ]
+      ],
+      "intro": "Beyond the burn line the grass is black and smoking, and somewhere in it Aigerim's old eagle, Altyn, is down with a broken wing. Saif casts Najma off his glove without a word, and she climbs into the smoke in tight circles. Then she stoops, once, and holds over a single point in the ash.",
+      "between": [
+        "The whelps come up out of the smoke at the falcon, and Saif shoots them out of the air one after another, calmly, the way he'd shoot at a target in the sands.",
+        "The dragonspawn are standing over the eagle when you reach it, and Najma comes down on the first of them like a thrown knife. Saif says a word in Arabic, very quietly, and draws."
+      ],
+      "won": "The great golden eagle lies in the ash with one wing spread and broken, glaring at all of you. Saif kneels, very slowly, talking to her in Arabic, and wraps her in his own coat. She lets him. Najma lands on his shoulder and looks down at the eagle as if she's thinking about saying something rude.",
+      "objective": "rq_saif_burn_line",
+      "where": "the far side of the burn line, where Aigerim's eagle went down",
+      "recruit": "saif_hunter"
     }
   }
 }

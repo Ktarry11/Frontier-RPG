@@ -11724,6 +11724,346 @@
       "reward_gold": 19350,
       "unique_item_defs": [],
       "completes_bond": "gilberto_paladin"
+    },
+    {
+      "quest_id": "rq_mathieu_seven_forty_two",
+      "title": "Seven Forty-Two",
+      "giver_npc_id": "tp_tf_dwarf_freed",
+      "turn_in_npc_id": "gr_escaped_slave",
+      "zone": "thorium_point",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "Mathieu Belanger mined nickel two kilometres under Sudbury on a crew of six, and the six of them came up in the slave pits of the Searing Gorge. They worked there a year and a half before the Brotherhood broke in, and Mathieu held up a tunnel long enough for forty people to get out under it. His own crew weren't among them. Freed Kerra was in the pits with him, and she says the Dark Irons kept something he needs to see. Hear it from her, then find Hemmi Gudmundsson on the Gorge Rim, who escaped from the pits more recently than anyone.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_tunnel",
+            "the_crew",
+            "the_board"
+          ]
+        }
+      ],
+      "accept_text": "He sent you to ask me about the board. Good, he's ready. Sit, and keep your voice down, the pits still give me bad dreams when I talk about them.",
+      "turn_in_text": "The board, yes, I saw it the night I ran. In the overseers' shed at the bottom of the Slag Pits. They take the little brass tags off the Earthborn, the ones the miners wear, and they hang them on nails. When one of us died, they'd scratch a cross on the tag. I don't know why they kept count. If your friend's crew are on that wall, that's where he'll find them.",
+      "next_quest_id": "rq_mathieu_the_slag_pits",
+      "recruit": "mathieu_primalist",
+      "with_recruit": "mathieu_primalist",
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_mathieu_the_slag_pits",
+      "title": "The Slag Pits",
+      "giver_npc_id": "gr_escaped_slave",
+      "turn_in_npc_id": "gr_escaped_slave",
+      "zone": "gorge_rim",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "Hemmi Gudmundsson says the board is still hanging in the overseers' shed at the bottom of the Slag Pits, and that the Dark Irons scratch a cross on the brass tag of every Earthborn who dies down there. Mathieu's crew were split up and sent to other pits after the first winter, and he's never known what became of them. He wants the board. Go down into the pits with him, past the slavers and the golems, and stand behind him while he reads it. He's asked for nobody else, and he says that's how he wants it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_mathieu_slag_pits",
+          "count": 1,
+          "label": "Reach the overseers' board in the Slag Pits, with Mathieu"
+        }
+      ],
+      "accept_text": "Go quietly as far as you can, and then go loud. He won't go quietly, I can tell you that now, but go with him anyway.",
+      "turn_in_text": "He came up out of the pits carrying the whole board on his back like a door, and he hasn't said a word. Three of the five are crossed, he told me that much, with his finger, not his voice. The other two aren't, which might mean they were sold east and might mean nothing at all. He wants to take the board home to Thorium Point.",
+      "next_quest_id": "rq_mathieu_every_tag",
+      "recruit": "mathieu_primalist",
+      "with_recruit": "mathieu_primalist",
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_mathieu_every_tag",
+      "title": "Every Tag on the Board",
+      "giver_npc_id": "gr_escaped_slave",
+      "turn_in_npc_id": "tp_tf_dwarf_freed",
+      "zone": "thorium_point",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "Mathieu has the board from the Slag Pits, dozens of brass tags from Earthborn miners all over the world, and his own crew among them. Rejean Lacroix, his partner of fifteen years, has a cross scratched on his tag. So do Big Tony and Dougie. Sully's and Marc-Andre's are clean, which might mean they're alive somewhere in the east, or might mean nothing. He wants to hang the board in the freed people's yard, where everyone who came out of the pits can find their own. Walk it home with him.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Thorium Point",
+          "radius": 5,
+          "count": 1,
+          "label": "Hang the board in the freed people's yard with Mathieu",
+          "target_x": 22,
+          "target_y": 80
+        }
+      ],
+      "accept_text": "Take him home. Tell Kerra she was right to send you, and that he'll want her there when he hangs it.",
+      "turn_in_text": "He nailed it to the yard wall himself, and then he read every name on it out loud, every tag, not just his own crew, so that somebody had. When he got to Rejean he stopped for a long while, and then he sang a bit of some song in French, badly, and laughed, and cried. Then he took his own tag off his collar and hung it on a nail beside them, the way you do when you come up. Half the yard was crying by the end, and I was one of them.",
+      "next_quest_id": null,
+      "recruit": "mathieu_primalist",
+      "with_recruit": "mathieu_primalist",
+      "reward_exp": 5220,
+      "reward_gold": 20700,
+      "unique_item_defs": [],
+      "completes_bond": "mathieu_primalist"
+    },
+    {
+      "quest_id": "rq_einar_svartsengi",
+      "title": "Svartsengi",
+      "giver_npc_id": "ca_vent_team",
+      "turn_in_npc_id": "tp_sigrun",
+      "zone": "cauldron",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Einar Hallgrimsson ran the geothermal plant at Svartsengi in Iceland, and he walked into the Searing Gorge with a wrench in one hand and a pressure gauge in the other. His children were in Copenhagen with their mother, and he's never heard a word. He's cheerful about everything, very deliberately. For a year he's been drawing a heat line from the Cauldron up to Thorium Point, and he's never built it. Helga Sveinsdottir runs his vent team and says she knows why, so ask her, and then take the plans to Dr. Hallsdottir.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_engineer",
+            "the_waiting",
+            "the_line"
+          ]
+        }
+      ],
+      "accept_text": "He sent you to me about the line? About time he did. Stand on the stone path, please, and I'll tell you what he won't.",
+      "turn_in_text": "A heat line from the Cauldron to the Point, across the Black Crust. I've seen his drawings, he leaves them everywhere. It's good engineering, better than anything my crew could manage. The crust is the only route, and the crust is full of things that like heat. If he's ready to build it, I'll give him every section of pipe the Brotherhood can spare. Tell him Gunnar at the bath house will want to be there when it opens.",
+      "next_quest_id": "rq_einar_black_crust",
+      "recruit": "einar_tinker",
+      "with_recruit": "einar_tinker",
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_einar_black_crust",
+      "title": "The Black Crust",
+      "giver_npc_id": "tp_sigrun",
+      "turn_in_npc_id": "tp_driller",
+      "zone": "cauldron",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "Dr. Hallsdottir has signed off Einar's heat line, a mile of dwarven pipe from the Cauldron's vents across the Black Crust and up to the bath house at Thorium Point. The Brotherhood has given every section it can spare. The crust is the only route, and it's thick with lava spiders and magma hounds that go mad for heat, which the pipe will be full of. Go out with Einar and keep the crust off him while he lays it. He's packed three spanners and no lunch.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_einar_black_crust",
+          "count": 1,
+          "label": "Lay the heat line across the Black Crust, with Einar"
+        }
+      ],
+      "accept_text": "I've checked his route twice, and it's sound, if anything out there is. Go with him. He'll talk the whole way, so just keep him alive while he does it.",
+      "turn_in_text": "The pipe's arrived at my wall, warm already, and Einar came in behind it covered in soot and grinning like a schoolboy. He says the last valve is mine to open, since it's my bath house. I told him no, it's his, and he went very quiet. I think he wants you there.",
+      "next_quest_id": "rq_einar_the_heat_line",
+      "recruit": "einar_tinker",
+      "with_recruit": "einar_tinker",
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_einar_the_heat_line",
+      "title": "The Heat Line",
+      "giver_npc_id": "tp_driller",
+      "turn_in_npc_id": "tp_driller",
+      "zone": "thorium_point",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The heat line runs all the way from the Cauldron to the bath house wall at Thorium Point, a mile of warm pipe across the Black Crust. There's one valve left to open, and Gunnar Olafsson says it's Einar's, not his. Einar has stopped joking, which everyone agrees is a bad sign or a very good one. The freed people from the pits have come out of the yard to watch. Stand with him when he turns it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Thorium Point",
+          "radius": 5,
+          "count": 1,
+          "label": "Open the heat line into the bath house with Einar",
+          "target_x": 116,
+          "target_y": 26
+        }
+      ],
+      "accept_text": "Go and stand with him. I've never seen him nervous about a valve before, and I've seen him open some very angry ones.",
+      "turn_in_text": "He turned it, slow, a quarter at a time, watching that old gauge on his chest. The pipes knocked, and then the water came up hot into every basin in the bath house, and the freed folk from the yard started laughing and crying and putting their hands in it. Einar sat down on the floor in the steam and said he'd stopped waiting, that this was where he lived now. Then he said if his kids ever came through the gate, they'd find their father built something good. I think he meant it. I hope so.",
+      "next_quest_id": null,
+      "recruit": "einar_tinker",
+      "with_recruit": "einar_tinker",
+      "reward_exp": 5580,
+      "reward_gold": 22050,
+      "unique_item_defs": [],
+      "completes_bond": "einar_tinker"
+    },
+    {
+      "quest_id": "rq_jack_banjo",
+      "title": "Banjo",
+      "giver_npc_id": "fc_herd_master",
+      "turn_in_npc_id": "fc_envoy",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "Jack Riordan drove cattle across the Kimberley for thirty years and never stayed anywhere longer than a season. He came through onto the Steppes on his stock horse, Banjo, and Banjo died in the second winter with his head in Jack's lap. Jack hasn't sat a horse properly since. Herd-Master Ganbold counts the Banners' remounts every morning and has watched Jack watching them, and he says there's something Jack needs to hear. Ask him, and then take what he tells you to Baatar, who keeps the Banners' word at Flame Crest.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_drover",
+            "the_horse",
+            "the_grey"
+          ]
+        }
+      ],
+      "accept_text": "Jack sent you to me? Then he's ready to listen, at last. Sit on the fence, and I'll tell you what I've seen.",
+      "turn_in_text": "The grey on the Grass Sea, yes, we all know him. Born wild, never been under a saddle, and the steppe wolves have been running him for a week. Three of our best riders have tried for him and come back with nothing but rope burns. If your drover wants him, he'd better go before the wolves have him. Tell him the Banners would be glad if he did.",
+      "next_quest_id": "rq_jack_grass_sea",
+      "recruit": "jack_warrior",
+      "with_recruit": "jack_warrior",
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_jack_grass_sea",
+      "title": "The Grass Sea",
+      "giver_npc_id": "fc_envoy",
+      "turn_in_npc_id": "fc_envoy",
+      "zone": "east_steppes",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "A wild grey colt runs on the Grass Sea in the East Steppes, never ridden, and the finest horse Ganbold says he's ever seen. The steppe wolves have been running him down for a week, and three of the Banners' best riders have come back with nothing but rope burns. Jack wants him. Ride out with Jack, keep the wolves off, and see whether the colt will come to him. Jack's taken the old whip off its nail, and Ganbold says that means he's serious.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_jack_grass_sea",
+          "count": 1,
+          "label": "Drive the wolves off the grey colt on the Grass Sea, with Jack"
+        }
+      ],
+      "accept_text": "Go, quickly, before the wolves finish him. And tell your drover that if the colt comes to him, the Banners will call it a sign, and we don't call many things signs.",
+      "turn_in_text": "He walked the grey all the way back from the Grass Sea without a halter, the colt following him like a dog, with its nose in his pocket. He cracked that old whip once out there, Ganbold says, for the first time since his horse died. He's taking the colt to the Herders' Yard now, and he wants you with him.",
+      "next_quest_id": "rq_jack_a_reason_to_stay",
+      "recruit": "jack_warrior",
+      "with_recruit": "jack_warrior",
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_jack_a_reason_to_stay",
+      "title": "A Reason to Stay",
+      "giver_npc_id": "fc_envoy",
+      "turn_in_npc_id": "fc_herd_master",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "Jack has brought the wild grey off the Grass Sea, and the colt follows him like a dog with its nose in his shirt pocket. Herd-Master Ganbold is waiting at the Herders' Yard in Flame Crest, and Baatar says the Banners have an offer to make. Jack has never stayed anywhere longer than a season, and he's never been asked to. Walk the grey into the yard with him. Baatar says to be ready to stand in the gate if he tries to bolt.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "Flame Crest",
+          "radius": 5,
+          "count": 1,
+          "label": "Bring the grey colt into the Herders' Yard with Jack",
+          "target_x": 54,
+          "target_y": 94
+        }
+      ],
+      "accept_text": "Go on, walk him in. And don't let him run off before Ganbold has said his piece, because he will try.",
+      "turn_in_text": "I offered him the remounts, all forty of them, to run for the Banners through the winter, and the grey to bring on as his own. He stood there with his hat in his hands and didn't say a word for so long I thought he'd ride off. Then he unpacked his swag on my fence and hung that whip on a nail. He says he'll stay the winter, maybe longer, he doesn't know. He says not knowing doesn't frighten him for once. I think it's the first time he's ever said that.",
+      "next_quest_id": null,
+      "recruit": "jack_warrior",
+      "with_recruit": "jack_warrior",
+      "reward_exp": 5940,
+      "reward_gold": 23400,
+      "unique_item_defs": [],
+      "completes_bond": "jack_warrior"
+    },
+    {
+      "quest_id": "rq_saif_the_toy_bird",
+      "title": "The Toy Bird",
+      "giver_npc_id": "ws_banners_shaman",
+      "turn_in_npc_id": "ws_aigerim",
+      "zone": "west_steppes",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Saif Al Ketbi flew falcons in Al Ain as his father and grandfather did, and he came through onto the West Steppes with his young saker, Najma, on his glove. The Nine Banners took him in, and their eagle hunters took one look at his falcon and laughed. Aigerim, who leads them, still calls Najma a toy bird in front of the whole camp. Something has happened to Aigerim's own eagle, and she won't say what. Shaman Enkhjin ties a scarf to the cairn every morning and knows everyone's business, so ask her, and then go to Aigerim.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_falconer",
+            "the_eagles",
+            "aigerim"
+          ]
+        }
+      ],
+      "accept_text": "The falconer sent you? Good, it's time someone in this camp swallowed their pride, and I didn't think it would be him first. Sit by the cairn with me.",
+      "turn_in_text": "Altyn's down beyond the burn line, my old eagle, twelve years together. She went after a whelp yesterday and took a wing full of fire, and I watched her fall into the smoke. I can't reach her past the dragonspawn, and I can't find her in the ash. A falcon could. Tell him I asked, and tell him I know exactly what it cost me to ask.",
+      "next_quest_id": "rq_saif_burn_line",
+      "recruit": "saif_hunter",
+      "with_recruit": "saif_hunter",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [],
+      "recruit_first": true
+    },
+    {
+      "quest_id": "rq_saif_burn_line",
+      "title": "Beyond the Burn Line",
+      "giver_npc_id": "ws_aigerim",
+      "turn_in_npc_id": "ws_aigerim",
+      "zone": "west_steppes",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Aigerim's old eagle, Altyn, came down beyond the burn line with a wing on fire, and the dragonspawn are thick out there. Aigerim can't find the bird in the smoke and the ash, and she's asked, through gritted teeth, whether Saif's falcon could. Saif didn't make her ask twice. Go past the burn line with him, keep the whelps and the dragonspawn off, and let Najma find the eagle. Saif hasn't said a word about all the toy bird jokes, and he doesn't intend to.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "rq_saif_burn_line",
+          "count": 1,
+          "label": "Find Aigerim's eagle beyond the burn line, with Saif and Najma"
+        }
+      ],
+      "accept_text": "Go, please, and quickly. If she's alive, bring her back to me. If she isn't, bring me that, too.",
+      "turn_in_text": "He walked her all the way back wrapped in his own coat, and she let him carry her, Altyn, who won't let my own sister touch her. Enkhjin's set the wing, and she'll fly again by spring. I stood there with nothing to say for the first time in my life. Then I asked him to ride out with me tomorrow at dawn, both birds. Tell him that's not a favour. It's a hunt.",
+      "next_quest_id": "rq_saif_wing_to_wing",
+      "recruit": "saif_hunter",
+      "with_recruit": "saif_hunter",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": []
+    },
+    {
+      "quest_id": "rq_saif_wing_to_wing",
+      "title": "Wing to Wing",
+      "giver_npc_id": "ws_aigerim",
+      "turn_in_npc_id": "ws_banners_shaman",
+      "zone": "west_steppes",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "Altyn's wing is set, and Aigerim has asked Saif to ride out with her at dawn, falcon and eagle together, which no one in the Nine Banners has ever done. She was very clear that it isn't a favour, it's a hunt. The whole camp is up early to watch. Ride out with them, and come back to Shaman Enkhjin's cairn when it's done. Enkhjin says she tied two scarves to the cairn this morning, one for each bird.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "The West Steppes",
+          "radius": 6,
+          "count": 1,
+          "label": "Ride out at dawn with Saif and Aigerim, falcon and eagle",
+          "target_x": 48,
+          "target_y": 36
+        }
+      ],
+      "accept_text": "Go, the light's coming. And keep your mouth shut out there, the both of them are proud enough to fall off their horses rather than look at each other.",
+      "turn_in_text": "Falcon and eagle went up together off the ridge, the little one high and the great one low, and came down on the same hare from two sides. Aigerim laughed out loud and called it the best hunt she'd seen in twenty years, in front of everyone. Then she called him Saif, by name, for the first time, and made a place for him beside her at the fire. He took it. He gave you his father's hood, I saw, and that's no small thing for that man.",
+      "next_quest_id": null,
+      "recruit": "saif_hunter",
+      "with_recruit": "saif_hunter",
+      "reward_exp": 6180,
+      "reward_gold": 24300,
+      "unique_item_defs": [],
+      "completes_bond": "saif_hunter"
     }
   ],
   "topics": {
@@ -14918,6 +15258,62 @@
         "label": "Who took the beams?",
         "response": "Shadowforge, two carts, at night, going east toward Angor. I saw them from the rows because I was out there late with Harold. They don't bother me, the keepers or the dwarves, none of them, and I've stopped asking why. Scout Brakk is watching the fortress for the Warlord, and he'll know where they went."
       }
+    },
+    "rq_mathieu_seven_forty_two": {
+      "the_tunnel": {
+        "label": "What did he do in the pits?",
+        "response": "When the Brotherhood broke the gate, the main tunnel started coming down on top of us. Mathieu put his hands up against the roof, and the rock stopped. Forty of us ran out under his arms while he held it. When the last one was out he let go, and the whole tunnel came down behind him. I owe him my life, and so do thirty nine others."
+      },
+      "the_crew": {
+        "label": "What happened to his crew?",
+        "response": "There were six of them when they came in, from some deep mine in the north of their world. They kept to themselves, kept their heads down like he told them to, and worked. They were split up after the first winter, sent to different pits. When we ran, his five weren't in our tunnel. He's never asked anybody what became of them, and I've never had the courage to tell him I didn't know."
+      },
+      "the_board": {
+        "label": "What's the board?",
+        "response": "The overseers keep a record, a board in their shed at the bottom of the Slag Pits. I only saw it once, on the night we ran, and I didn't understand it then. I think it's what he needs to see, and I think it'll hurt him. Hemmi out on the Rim got out of there last spring, and he'll know if it's still hanging."
+      }
+    },
+    "rq_einar_svartsengi": {
+      "the_engineer": {
+        "label": "What's Einar like?",
+        "response": "The best engineer in the whole valley, and the cheeriest man I've ever met, which I didn't trust at first. He's fixed every valve on this team and half the Brotherhood's. He jokes when a vent blows and he jokes when somebody's hurt. I used to think it was nerves, and now I think it's a decision."
+      },
+      "the_waiting": {
+        "label": "Why hasn't he built it?",
+        "response": "Because building it means staying, and staying means admitting his kids might not come. He's been living like a man in an airport, cheerful, waiting for his flight to be called. Every time he picks up the drawings he puts them down again. I've watched him do it a dozen times."
+      },
+      "the_line": {
+        "label": "What's the plan?",
+        "response": "Dwarven pipe, a mile of it, from the hot vents here across the Black Crust and up to the bath house at Thorium Point. The freed yard would be warm all winter, and the people who came out of the pits wouldn't sleep cold another night. It's the best idea anyone's had in this valley. Sigrun has to sign off the route, so take it to her."
+      }
+    },
+    "rq_jack_banjo": {
+      "the_drover": {
+        "label": "What's Jack like with the horses?",
+        "response": "He's the best horseman I've seen who wasn't born in a saddle on our grass. He comes to the yard every morning and helps me count the remounts, and he talks to every one of them. He never rides any of them. He always leaves before noon, as if he's due somewhere, and he's never due anywhere."
+      },
+      "the_horse": {
+        "label": "What happened to Banjo?",
+        "response": "He came through on a bay stock horse, old even then, sixteen years together. The second winter the horse lay down out on the grass, and Jack sat with him all night with the horse's head in his lap. Our shaman said it was only age, and it was. Jack hasn't cracked that whip since, and he hasn't sat a horse for more than an hour."
+      },
+      "the_grey": {
+        "label": "What does he need to hear?",
+        "response": "There's a wild grey colt on the Grass Sea, the finest horse I've seen in this world or the last. Nobody can catch him, and the wolves are running him down. I watched Jack watch that colt from the ridge for an hour last week, without moving. I think that horse is the thing he's been looking for, and I think he's afraid of it."
+      }
+    },
+    "rq_saif_the_toy_bird": {
+      "the_falconer": {
+        "label": "What do you make of Saif?",
+        "response": "Courteous, patient, proud as a khan, and he's never once raised his voice, not even when Aigerim laughs at his bird. He prays five times a day toward a direction he guessed, and I've never seen a man so sure of something so uncertain. He brought in more meat that first winter than any eagle. The cooks adore him."
+      },
+      "the_eagles": {
+        "label": "Why do the eagle hunters laugh at his falcon?",
+        "response": "Our people have hunted with golden eagles for a thousand years, birds that take wolves. To us a falcon is a pretty thing for chasing pigeons. Aigerim says it every week, and every week Saif smiles and says nothing. I think it hurts him more than he shows, and I think she knows it."
+      },
+      "aigerim": {
+        "label": "What's happened to Aigerim's eagle?",
+        "response": "Her old eagle, Altyn, went after a burn line whelp yesterday and came down in the smoke with a wing on fire. Aigerim won't say a word about it, and she rode the line all night looking. She can't find the bird in the ash, and the dragonspawn are thick out there. A falcon could find her, from the air, and Aigerim knows it."
+      }
     }
   },
   "recruits": {
@@ -16123,6 +16519,42 @@
         "rq_gilberto_the_vigas": "Lorraine sees everything from out there in the rows. She's the one who told me where the ogres were camped, the first winter.",
         "rq_gilberto_angor": "They're only beams of wood to anyone else. To me they're the roof my grandfather's grandfather slept under. Stay close, and I'll do the rest.",
         "rq_gilberto_under_one_roof": "My grandfather said a house is only finished when someone sleeps under its roof. Today it's finished, and everybody's welcome under it."
+      }
+    },
+    "mathieu_primalist": {
+      "ask": "Kerra says there's a board in the pits. I don't know what's on it, and I've been too much of a coward to go and look. Ask her about it for me, would you? Then come and get me, because I'll want somebody behind me.",
+      "after": "Rejean's tag is on the board in the freed yard, with Sully's and the others, and mine's beside them, taken off. I came up. I'm allowed to have come up. I'm still learning to believe that, one morning at a time.",
+      "lines": {
+        "rq_mathieu_seven_forty_two": "Kerra was three years in there. Whatever she tells you, she's earned the right to say it slowly, so let her take her time.",
+        "rq_mathieu_the_slag_pits": "I told them to keep their heads down. Now I go and read what that cost. Stay behind me, and don't say anything kind until we're out.",
+        "rq_mathieu_every_tag": "Underground, you take your tag off the board when you come up. I never took mine off. I think it's time."
+      }
+    },
+    "einar_tinker": {
+      "ask": "I've been drawing a pipeline for a year, the Cauldron's heat straight up to Thorium Point, and I've never built it. Helga says it's because building it would mean I'm staying. Ask her, she'll explain me better than I can.",
+      "after": "The heat line's running, the bath house is warm, and the freed yard won't spend another winter cold. I've stopped waiting. If Katrin and Oli ever walk through that gate, they'll find their father built something good. If they don't, I still did.",
+      "lines": {
+        "rq_einar_svartsengi": "Helga will tell you I'm a coward about this, and she'll be right. Go on, she enjoys it.",
+        "rq_einar_black_crust": "The readings out there are terrible, and we're going anyway. That's engineering, mostly.",
+        "rq_einar_the_heat_line": "Katrin used to say every engineer has one thing they're proud of. I think this is mine. Stand close, I might need a hand on the wheel."
+      }
+    },
+    "jack_warrior": {
+      "ask": "There's a grey colt running wild on the Grass Sea, and the wolves are on him. Ganbold reckons nobody can catch him. Have a yarn with Ganbold, would you, and then come and help me prove him wrong.",
+      "after": "The grey's in the yard, the Banners' remounts are mine for the winter, and my swag's unpacked. Maybe I'll stay past the spring. I don't know yet, and for the first time in thirty years that doesn't scare me.",
+      "lines": {
+        "rq_jack_banjo": "Ganbold reckons I've got a look on me when I watch the horses. He's not wrong, the old bugger.",
+        "rq_jack_grass_sea": "Haven't cracked this in two years. Reckon it's time I found out if I still remember how.",
+        "rq_jack_a_reason_to_stay": "Thirty years I never stayed anywhere. Reckon I'll find out what it's like."
+      }
+    },
+    "saif_hunter": {
+      "ask": "Something's happened to Aigerim's eagle, and she won't say what, and she won't ask anyone for help. Enkhjin knows more. Please, speak to her for me, and then come with me, because I think this is my chance.",
+      "after": "Aigerim flies her eagle beside my falcon now, every morning, and calls it a hunt. The Banners call me by name at the fire. I didn't stop being myself to earn it, and that's the part I'm proudest of.",
+      "lines": {
+        "rq_saif_the_toy_bird": "Enkhjin sees everything from that cairn. If anyone knows what's wrong with Aigerim, it's her.",
+        "rq_saif_burn_line": "Najma will find her. She's small, and she's fast, and she's never once failed me. Stay close to me in the smoke.",
+        "rq_saif_wing_to_wing": "My father said a falconer and his bird hunt as one. Today we find out if two falconers can."
       }
     }
   }

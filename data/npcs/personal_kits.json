@@ -15216,5 +15216,481 @@
         "heals_lowest_ally_pct": 70
       }
     ]
+  },
+  "mathieu_primalist": {
+    "name": "Mathieu Belanger",
+    "passives": {
+      "_name": "Two Kilometres Down",
+      "_from": "'two kilometres underground, on a crew of six'",
+      "armor_pct": 10,
+      "max_health_pct": 8
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_mathieu_stand_on_the_stone",
+        "name": "Stand on the Stone",
+        "from": "'Stand on the stone, not the crust'",
+        "engine": "live: party damage reduction + taunts_all",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 4,
+        "stat_mods": {
+          "physical_damage_taken_pct": -20,
+          "magic_damage_taken_pct": -20
+        },
+        "description": "For 4 turns enemies target Mathieu first and the party takes 20% less damage.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "taunts_all": true
+      },
+      {
+        "ability_id": "personal_mathieu_held_up_the_tunnel",
+        "name": "Held Up the Tunnel",
+        "from": "'he could hold up a tunnel with his hands, and he did'",
+        "engine": "live: verified against its text 13 Nov 2026 (party death_prevent)",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 15,
+        "duration": 3,
+        "stat_mods": {},
+        "description": "For 3 turns, the first blow that would kill any ally leaves them at 1 health instead. Once each.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "death_prevent": {
+          "hp": 1
+        }
+      },
+      {
+        "ability_id": "personal_mathieu_counting_heads",
+        "name": "Counting Heads",
+        "from": "'he still counts them every morning in his head'",
+        "engine": "live: heals_lowest_ally_pct 80 - the most wounded living ally is healed for 80% of the damage dealt",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "An axe blow that heals the most wounded ally for 80% of the damage dealt.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 75
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 174
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 273
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 372
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 471
+          }
+        ],
+        "is_instant": true,
+        "heals_lowest_ally_pct": 80
+      }
+    ]
+  },
+  "einar_tinker": {
+    "name": "Einar Hallgrimsson",
+    "passives": {
+      "_name": "Svartsengi",
+      "_from": "'a geothermal engineer at the Svartsengi plant'",
+      "healing_done": 6,
+      "fire_resistance": 10
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_einar_a_valve_for_everything",
+        "name": "A Valve for Everything",
+        "from": "'a valve for every problem'",
+        "engine": "live: grants_turn - the healed ally's turn meter is filled",
+        "effect_type": "heal",
+        "target_type": "ally",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Heals an ally and lets them act again immediately.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 55
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 257
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 460
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 662
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 864
+          }
+        ],
+        "is_instant": true,
+        "grants_turn": true
+      },
+      {
+        "ability_id": "personal_einar_mind_the_crust",
+        "name": "Mind the Crust",
+        "from": "'Mind the crust there, it's thinner than it looks'",
+        "engine": "live: verified against its text 13 Nov 2026 (party damage_taken_pct)",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 2,
+        "stat_mods": {
+          "damage_taken_pct": -0.25
+        },
+        "description": "Einar reads the gauge and calls the blow before it lands. For 2 turns the party takes 25% less damage.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true
+      },
+      {
+        "ability_id": "personal_einar_hot_water_through_winter",
+        "name": "Hot Water Through Winter",
+        "from": "'so nobody there spends another winter cold'",
+        "engine": "live: wounded_allies_bonus_pct",
+        "effect_type": "heal",
+        "target_type": "party",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Heals the party, healing 25% more for each ally below half health.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 60
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 171
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 282
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 393
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 504
+          }
+        ],
+        "is_instant": true,
+        "wounded_allies_bonus_pct": 25
+      }
+    ]
+  },
+  "jack_warrior": {
+    "name": "Jack Riordan",
+    "passives": {
+      "_name": "Thirty Years in the Saddle",
+      "_from": "'Jack drove cattle across the Kimberley for thirty years'",
+      "haste": 5,
+      "crit_chance_physical": 4
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_jack_twelve_hundred_head",
+        "name": "Twelve Hundred Head",
+        "from": "'walking twelve hundred head down the Gibb River Road'",
+        "engine": "live: an area attack aimed at a row hits that row",
+        "effect_type": "damage",
+        "target_type": "enemy_aoe",
+        "resource_type": "rage",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Strikes every enemy in one row once.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 20,
+            "effect_value": 65
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 20,
+            "effect_value": 115
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 20,
+            "effect_value": 164
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 20,
+            "effect_value": 214
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 20,
+            "effect_value": 264
+          }
+        ],
+        "is_instant": true
+      },
+      {
+        "ability_id": "personal_jack_never_stayed_anywhere",
+        "name": "Never Stayed Anywhere",
+        "from": "'he never stayed in one place long enough to call it home'",
+        "engine": "live: turn_on_kill",
+        "effect_type": "buff",
+        "target_type": "self",
+        "resource_type": "rage",
+        "cooldown": 10,
+        "duration": 4,
+        "stat_mods": {},
+        "description": "Jack is ready to act at once, and for 4 turns a killing blow from him gives him his next action at once.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 20,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "turn_meter_boost": 1.0,
+        "turn_on_kill": true
+      },
+      {
+        "ability_id": "personal_jack_best_man_in_a_crisis",
+        "name": "Best Man in a Crisis",
+        "from": "'the best man in a crisis'",
+        "engine": "live: cannot_miss and always_crits",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "rage",
+        "cooldown": 15,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "One attack that cannot miss and always critically strikes.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 20,
+            "effect_value": 130
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 20,
+            "effect_value": 286
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 20,
+            "effect_value": 442
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 20,
+            "effect_value": 597
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 20,
+            "effect_value": 753
+          }
+        ],
+        "is_instant": true,
+        "cannot_miss": true,
+        "always_crits": true
+      }
+    ]
+  },
+  "saif_hunter": {
+    "name": "Saif Al Ketbi",
+    "passives": {
+      "_name": "A Falcon at Six",
+      "_from": "'his father put a falcon on his wrist when he was six'",
+      "pet_damage": 10,
+      "crit_chance_physical": 3
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_saif_najma",
+        "name": "Najma",
+        "from": "'this is Najma, and she's already decided whether she likes you'",
+        "engine": "live: summon_pet",
+        "effect_type": "summon_pet",
+        "target_type": "self",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Calls Najma, his saker falcon, to fight beside him.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 40
+          }
+        ],
+        "is_instant": true,
+        "summon_pet_template": "war_falcon",
+        "pet_name": "Najma"
+      },
+      {
+        "ability_id": "personal_saif_she_s_already_decided",
+        "name": "She's Already Decided",
+        "from": "'she's already decided whether she likes you'",
+        "engine": "live: reveals_intent and sure_target",
+        "effect_type": "debuff",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 3,
+        "stat_mods": {},
+        "description": "For 3 turns, shows what the target will do next, and the party's attacks on it cannot miss.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 0
+          }
+        ],
+        "is_instant": true,
+        "reveals_intent": "all",
+        "sure_target": true
+      },
+      {
+        "ability_id": "personal_saif_the_stoop",
+        "name": "The Stoop",
+        "from": "'he brought in more than any eagle that winter'",
+        "engine": "live: high_health_bonus",
+        "effect_type": "ranged_damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "A falcon's dive. Deals 60% more damage to a target above 80% health.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 85
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 197
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 309
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 421
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 533
+          }
+        ],
+        "is_instant": true,
+        "high_health_bonus": {
+          "above": 80,
+          "bonus": 60
+        }
+      }
+    ]
   }
 }
