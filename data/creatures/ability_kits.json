@@ -125064,6 +125064,227 @@
           "attack_power": 117
         }
       }
+    ],
+    "hidden_feu_follet": [
+      {
+        "name": "Marsh Light",
+        "kind": "damage",
+        "amount": 150,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Led Astray",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -12,
+          "agility": -12
+        }
+      },
+      {
+        "name": "Will-o'-Burn",
+        "kind": "dot",
+        "amount": 60,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      }
+    ],
+    "hidden_bayou_haint": [
+      {
+        "name": "Cold Hand",
+        "kind": "damage",
+        "amount": 153,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "Swamp Chill",
+        "kind": "dot",
+        "amount": 61,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Haunted",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14
+        }
+      }
+    ],
+    "hidden_rougaroubitten_trapper": [
+      {
+        "name": "Torn Claw",
+        "kind": "damage",
+        "amount": 153,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Half-Turned Lunge",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Moonfever",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 24
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_braid_gator": [
+      {
+        "name": "Jaws",
+        "kind": "damage",
+        "amount": 161,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Death Roll",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thick Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_rougarou": [
+      {
+        "name": "Rougarou's Claws",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Cypress",
+        "kind": "damage",
+        "amount": 655,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bitten",
+        "kind": "dot",
+        "amount": 190,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "The Howl",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "Every Story Was True",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_le_grand_feu_follet": [
+      {
+        "name": "The Great Light",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "magic"
+      },
+      {
+        "name": "All the Fords at Once",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Burning Swamp Gas",
+        "kind": "dot",
+        "amount": 190,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 5
+      },
+      {
+        "name": "Follow Me",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -24,
+          "agility": -24
+        }
+      },
+      {
+        "name": "Feeds on the Lost",
+        "kind": "heal",
+        "amount": 689,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      }
     ]
   }
 }

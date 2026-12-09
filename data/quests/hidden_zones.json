@@ -10187,6 +10187,318 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_run_lights",
+      "title": "Don't Follow the Lights",
+      "giver_npc_id": "hz_run_eulalie",
+      "zone": "the_rougarous_run",
+      "level_min": 36,
+      "level_max": 38,
+      "elite": false,
+      "description": "I'm Eulalie Doucet, and I've been a traiteuse since before your mama was born. Back home we told the children not to follow the feux follets, the lights over the water, because they'd lead you off the path and drown you. Out here the lights are real, and so are the haints they leave behind. Every soul the lights drown stands up and walks the fords. Put out the Feu Follets and lay the Bayou Haints down, and I'll pray over them proper.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Feu Follet",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Bayou Haint",
+          "count": 6
+        }
+      ],
+      "reward_exp": 3932,
+      "reward_gold": 15048,
+      "accept_text": "Whatever you do out there, don't follow a light that moves when you look at it.",
+      "turn_in_text": "The fords are dark tonight, the way they're supposed to be. I said a prayer for every one of them.\n\nThere's still the big one, though, and there's still him.",
+      "unique_item_defs": [
+        {
+          "name": "Traiteuse's Shawl",
+          "slot": "back",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 36,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Ford-Runner's Boots",
+          "slot": "feet",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 36,
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 11
+          },
+          "armor_type": "leather",
+          "armor_value": 90,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Haint-Warder Gauntlets",
+          "slot": "hands",
+          "item_level": 40,
+          "rarity": "rare",
+          "required_level": 36,
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 218,
+          "label": "Plate Gloves (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_run_buttons"
+    },
+    {
+      "quest_id": "hz_run_buttons",
+      "title": "Brass Buttons",
+      "giver_npc_id": "hz_run_eulalie",
+      "zone": "the_rougarous_run",
+      "level_min": 37,
+      "level_max": 39,
+      "elite": false,
+      "description": "Every haint out there still has a button off the coat they drowned in. If I've got the button, I can say a prayer with the name sewn under it, and a prayer with a name in it carries a long way. My husband drowned in the Atchafalaya when I was thirty, and I never got to say one for him. I've been saying everybody else's ever since, to make up for it. Bring me the buttons off the Bayou Haints, and I'll say them all.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "haint_button",
+          "count": 6
+        }
+      ],
+      "reward_exp": 4042,
+      "reward_gold": 15466,
+      "accept_text": "The haints keep to the fords and the middle crossing. They come up out of the water slow.",
+      "turn_in_text": "Six names, and I've said them all. One of them was a Doucet, and I don't know which branch.\n\nThat'll keep me up tonight.",
+      "unique_item_defs": [
+        {
+          "name": "Button-Strung Necklace",
+          "slot": "neck",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 16
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Bayou-Woven Leggings",
+          "slot": "legs",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "agility": 16,
+            "spirit": 16
+          },
+          "armor_type": "leather",
+          "armor_value": 134,
+          "label": "Leather Legs (Agi/Spi)"
+        },
+        {
+          "name": "Drowned Man's Coif",
+          "slot": "head",
+          "item_level": 41,
+          "rarity": "rare",
+          "required_level": 37,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 16
+          },
+          "armor_type": "mail",
+          "armor_value": 182,
+          "label": "Mail Helm (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_run_rougarou"
+    },
+    {
+      "quest_id": "hz_run_rougarou",
+      "title": "The Rougarou (Elite)",
+      "giver_npc_id": "hz_run_eulalie",
+      "zone": "the_rougarous_run",
+      "level_min": 38,
+      "level_max": 40,
+      "elite": true,
+      "description": "Every family in south Louisiana has a rougarou story, and I've told mine a thousand times to keep the children home after dark. I never once believed it. Then we came through, and the story came with us, and now he hunts the far hummock with the trappers he's bitten running at his heels. I treated two of them before they turned, and I couldn't save either one. Go to the far hummock and end the Rougarou, and his bitten with him.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Rougarou",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Rougarou-Bitten Trapper",
+          "count": 5
+        }
+      ],
+      "reward_exp": 7220,
+      "reward_gold": 28880,
+      "accept_text": "He's on the north-east hummock, where the cypress grows thickest. You'll smell him first.",
+      "turn_in_text": "It's done, then. I always told the children the rougarou couldn't cross running water.\n\nTurns out he could. Turns out you could too.",
+      "unique_item_defs": [
+        {
+          "name": "Rougarou Slayer's Blade",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "strength": 14,
+            "agility": 14
+          },
+          "weapon_damage_min": 76,
+          "weapon_damage_max": 102,
+          "attack_speed": 2.4,
+          "label": "Sword (Agi/Crit)"
+        },
+        {
+          "name": "Moon-Ward Breastplate",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 12,
+            "dodge_rating": 8
+          },
+          "armor_type": "plate",
+          "armor_value": 330,
+          "label": "Plate Chest (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Vermilion Vestments",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "intellect": 10,
+            "spirit": 10
+          },
+          "secondary_stats": {
+            "healing_power": 27
+          },
+          "armor_type": "cloth",
+          "armor_value": 68,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        },
+        {
+          "name": "Bitten Hunter's Jerkin",
+          "slot": "chest",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 17
+          },
+          "armor_type": "leather",
+          "armor_value": 137,
+          "label": "Leather Chest (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_run_grand",
+      "title": "Le Grand Feu Follet (Elite)",
+      "giver_npc_id": "hz_run_eulalie",
+      "zone": "the_rougarous_run",
+      "level_min": 38,
+      "level_max": 40,
+      "elite": true,
+      "description": "The little lights all come from one big one, out over the water in the south-east, and it's been leading folks off the fords for three years. I watched it take a boy from the landing last summer. He walked into the black water smiling, like he was going home. I've never wanted anything dead as bad as I want that light put out. Go and put out Le Grand Feu Follet, and don't you look straight at it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Le Grand Feu Follet",
+          "count": 1
+        }
+      ],
+      "reward_exp": 7220,
+      "reward_gold": 28880,
+      "accept_text": "Fight it with your eyes half shut if you have to. It only needs you to want to follow.",
+      "turn_in_text": "The water's dark from one end of the braid to the other. I'm going to sit here a while and look at it.\n\nYou go on home now, and don't follow any lights on the way.",
+      "unique_item_defs": [
+        {
+          "name": "Lightless Staff",
+          "slot": "main_hand",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 30
+          },
+          "secondary_stats": {
+            "spell_power": 38,
+            "crit_chance_spell": 10
+          },
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 56,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/SP)"
+        },
+        {
+          "name": "Swamp-Gas Spaulders",
+          "slot": "shoulder",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_type": "mail",
+          "armor_value": 186,
+          "label": "Mail Shoulders (Agi/Int/AP)"
+        },
+        {
+          "name": "Fordwatch Girdle",
+          "slot": "waist",
+          "item_level": 42,
+          "rarity": "rare",
+          "required_level": 38,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 6
+          },
+          "armor_type": "plate",
+          "armor_value": 229,
+          "label": "Plate Belt (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

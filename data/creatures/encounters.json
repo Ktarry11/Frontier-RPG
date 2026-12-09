@@ -10335,6 +10335,62 @@
           }
         }
       }
+    },
+    "The Rougarou's Run": {
+      "open_zone": {
+        "name": "The Rougarou's Run",
+        "creatures": {
+          "Braid Gator": 2,
+          "Feu Follet": 2
+        }
+      },
+      "subzones": {
+        "The Braid": {
+          "name": "The Braid",
+          "creatures": {
+            "Braid Gator": 3,
+            "Feu Follet": 2,
+            "Bayou Haint": 2
+          }
+        },
+        "The Near Hummock": {
+          "name": "The Near Hummock",
+          "creatures": {
+            "Feu Follet": 3,
+            "Braid Gator": 2
+          }
+        },
+        "The Crossing of Three": {
+          "name": "The Crossing of Three",
+          "creatures": {
+            "Bayou Haint": 3,
+            "Feu Follet": 3
+          }
+        },
+        "The Feux Follets": {
+          "name": "The Feux Follets",
+          "creatures": {
+            "Feu Follet": 4,
+            "Bayou Haint": 2,
+            "Le Grand Feu Follet": 0
+          }
+        },
+        "The Rougarou's Hummock": {
+          "name": "The Rougarou's Hummock",
+          "creatures": {
+            "Rougarou-Bitten Trapper": 4,
+            "Braid Gator": 1,
+            "The Rougarou": 0
+          }
+        },
+        "The Drowned Cabin": {
+          "name": "The Drowned Cabin",
+          "creatures": {
+            "Rougarou-Bitten Trapper": 3,
+            "Bayou Haint": 2
+          }
+        }
+      }
     }
   }
 }

@@ -90,6 +90,9 @@ HIDDEN_HEROIC_ONLY = {
                               "skull"),
     "The Glacier's Hymn": ("hh_hymnstone_pendant", "Hymnstone Pendant", "neck", "armor", None, "tide_healer",
                            "Hold it to your ear and you'll hear the ice singing.", "skull"),
+    "The Rougarou": ("hh_rougarou_moon_cleaver", "Rougarou's Moon-Cleaver", "main_hand", "weapon", "axe_1h",
+                     "strength_haste", "The families say it hums on a full moon. Nobody's stayed up to check.",
+                     "skull"),
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),
