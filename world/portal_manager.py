@@ -1201,7 +1201,12 @@ class PortalManager:
             },
             "Kargath": {
                 (70, 2): ("Badlands North", 46, 165),        # out of the north gate: arrive (46,165)
-                # (138,72) the east gate goes in with Badlands South; it fails safe until then
+                (138, 72): ("Badlands South", 5, 60),        # out of the east gate: arrive (5,60)
+            },
+            "Badlands South": {
+                (2, 60): ("Kargath", 135, 72),               # back to Kargath's east gate: arrive (135,72)
+                # (2,150) the Gorge pass goes in with the Searing Gorge, (172,16) the Bone Hollow with its cave;
+                # both fail safe until then
             },
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
