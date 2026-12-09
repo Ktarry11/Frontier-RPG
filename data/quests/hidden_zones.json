@@ -11510,6 +11510,303 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_lakes_ask",
+      "title": "Ask Before You Take",
+      "giver_npc_id": "hz_lakes_tseveen",
+      "zone": "the_eight_lakes",
+      "level_min": 58,
+      "level_max": 60,
+      "elite": false,
+      "description": "I'm Tseveen. I grazed sheep in the Khangai for sixty years, and these are the Eight Lakes, every one of them, lava and larch and all. Back home you ask the lake before you fish it and the mountain before you cut its trees, and the spirits leave you alone. Up here nobody asked, because nobody was here to ask, and the spirits have gone sour. The wolves have gone sour with them, and the little savdags in the larch throw stones at anything that moves. Put down the Khangai Grey Wolves and the Larch-Root Savdags round the outer lakes, so I can get round my ovoos again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Khangai Grey Wolf",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Larch-Root Savdag",
+          "count": 5
+        }
+      ],
+      "reward_exp": 6336,
+      "reward_gold": 24244,
+      "accept_text": "Don't take anything from the lakes on your way. Not a fish, not a stone.",
+      "turn_in_text": "Good. I walked to the third lake this morning and nothing threw a stone at me.\n\nNow the ovoos, and then we'll talk about the ones who are angriest.",
+      "unique_item_defs": [
+        {
+          "name": "Herder's Felt Boots",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 19,
+            "stamina": 19
+          },
+          "armor_type": "leather",
+          "armor_value": 153,
+          "label": "Leather Boots (Str/Sta)"
+        },
+        {
+          "name": "Larch-Smoke Shawl",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "intellect": 17,
+            "spirit": 17
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Ovoo-Keeper's Gauntlets",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "required_level": 58,
+          "primary_stats": {
+            "strength": 16,
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 367,
+          "label": "Plate Gloves (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lakes_khadag"
+    },
+    {
+      "quest_id": "hz_lakes_khadag",
+      "title": "Blue Silk",
+      "giver_npc_id": "hz_lakes_tseveen",
+      "zone": "the_eight_lakes",
+      "level_min": 59,
+      "level_max": 61,
+      "elite": false,
+      "description": "There's an ovoo on every neck of land between the lakes, a pile of stones with blue silk tied round the pole, and I've kept every one of them since I came. The khadags are offerings, the colour of the sky, so the spirits know we're asking and not just taking. The wisps out of the lakes have been tearing them off and dragging them under. I've no more silk to tie. Bring me the khadags back from the Lus Wisps, and I'll wash them and tie them on again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "lakes_torn_khadag",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6445,
+      "reward_gold": 24662,
+      "accept_text": "The wisps come up out of the cold lake and the eighth lake, mostly. They don't like being looked at.",
+      "turn_in_text": "Six of them, soaked through and still blue. I'll have them dry by tonight.\n\nThe spirits will know someone's asking again. That's half of it. The other half is the ones who won't listen.",
+      "unique_item_defs": [
+        {
+          "name": "Sky-Blue Sash",
+          "slot": "waist",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "intellect": 13,
+            "spirit": 13
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_type": "cloth",
+          "armor_value": 81,
+          "label": "Cloth Belt (Int/Spi)"
+        },
+        {
+          "name": "Lakeshore Coif",
+          "slot": "head",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "agility": 19,
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "armor_type": "mail",
+          "armor_value": 317,
+          "label": "Mail Helm (Agi/Int/AP)"
+        },
+        {
+          "name": "Offering-Tier's Bracers",
+          "slot": "wrist",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "agility": 20,
+            "stamina": 20
+          },
+          "armor_type": "leather",
+          "armor_value": 162,
+          "label": "Leather Wrists (Agi/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_lakes_cone"
+    },
+    {
+      "quest_id": "hz_lakes_cone",
+      "title": "The Cone and the Cold Lake (Elite)",
+      "giver_npc_id": "hz_lakes_tseveen",
+      "zone": "the_eight_lakes",
+      "level_min": 59,
+      "level_max": 61,
+      "elite": true,
+      "description": "Two of them won't listen to silk. The savdag of the cone is the master of the mountain, and he's been throwing cinders down on the larch since the day the lakes came through. In the cold lake there's a taimen as long as a boat, the river-wolf, and he's eaten every fish in it and started on the argali that come down to drink. Back home I'd go up the mountain and ask them both, but they're past asking. Go to the cone and the cold lake, and finish the Savdag of the Cone and the Taimen King.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Savdag of the Cone",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Taimen King",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11210,
+      "reward_gold": 44840,
+      "accept_text": "The cone's crater has one way in, from the south-west. The taimen keeps to the cold lake on the east side.",
+      "turn_in_text": "The cone's gone quiet, and the cold lake's still. I'll leave milk at both of them tomorrow, the way you should.\n\nThere's only the eighth lake now, inside the lava.",
+      "unique_item_defs": [
+        {
+          "name": "River-Wolf Harpoon",
+          "slot": "main_hand",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "weapon_type": "polearm",
+          "primary_stats": {
+            "agility": 51,
+            "intellect": 51
+          },
+          "secondary_stats": {
+            "attack_power": 25
+          },
+          "weapon_damage_min": 165,
+          "weapon_damage_max": 224,
+          "attack_speed": 3.3,
+          "label": "Polearm (Agi/Sta)"
+        },
+        {
+          "name": "Cone-Walker's Breastplate",
+          "slot": "chest",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "stamina": 34
+          },
+          "secondary_stats": {
+            "defense_rating": 18,
+            "dodge_rating": 12
+          },
+          "armor_type": "plate",
+          "armor_value": 562,
+          "label": "Plate Chest (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Ash-Gold Robe",
+          "slot": "chest",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "intellect": 25,
+            "stamina": 25
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_type": "cloth",
+          "armor_value": 117,
+          "label": "Cloth Chest (Int/SP/Crit)"
+        }
+      ],
+      "next_quest_id": "hz_lakes_eighth"
+    },
+    {
+      "quest_id": "hz_lakes_eighth",
+      "title": "The Eighth Lake (Elite)",
+      "giver_npc_id": "hz_lakes_tseveen",
+      "zone": "the_eight_lakes",
+      "level_min": 59,
+      "level_max": 61,
+      "elite": true,
+      "description": "The eighth lake is the biggest and the deepest, and the lava closed round it when the cone last woke, so you can only reach its shore through three gaps in the flow. Its lus is the oldest spirit up here, and it's the one that sent the wisps after my silk. It isn't angry about one thing. It's angry that it came through to a place where nobody knew to ask it anything, and I can't fix that with silk. Go through the lava to the eighth lake, and finish the Lus of the Eighth Lake.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Lus of the Eighth Lake",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11210,
+      "reward_gold": 44840,
+      "accept_text": "Take your best. The water's cold enough to stop your heart, and it'll try.",
+      "turn_in_text": "It's quiet. All eight of them are quiet, for the first time since I got here.\n\nI'll keep the ovoos anyway. Somebody has to ask, even when nobody's answering.",
+      "unique_item_defs": [
+        {
+          "name": "Khangai Larch Longbow",
+          "slot": "ranged",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "weapon_type": "bow",
+          "primary_stats": {
+            "strength": 18,
+            "agility": 18
+          },
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 2.8,
+          "label": "Bow (Agi/Crit)"
+        },
+        {
+          "name": "Still-Water Spaulders",
+          "slot": "shoulder",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "intellect": 16,
+            "spirit": 16
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_type": "mail",
+          "armor_value": 317,
+          "label": "Mail Shoulders (Int/Spi/Healing)"
+        },
+        {
+          "name": "Lus-Asked Leggings",
+          "slot": "legs",
+          "item_level": 63,
+          "rarity": "rare",
+          "required_level": 59,
+          "primary_stats": {
+            "strength": 29,
+            "stamina": 29
+          },
+          "armor_type": "plate",
+          "armor_value": 562,
+          "label": "Plate Legs (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

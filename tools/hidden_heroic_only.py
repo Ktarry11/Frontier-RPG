@@ -98,6 +98,9 @@ HIDDEN_HEROIC_ONLY = {
                               "skull"),
     "The Yule Cat": ("hh_yule_cat_bell", "The Yule Cat's Bell", "neck", "armor", None, "precise_caster",
                      "It never rings. Then, one night in midwinter, it will.", "skull"),
+    "The Lus of the Eighth Lake": ("hh_eighth_lake_khadag", "Khadag of the Eighth Lake", "neck", "armor", None,
+                                   "precise_caster", "Blue silk, dry however long it's been in the water.",
+                                   "frontier"),
     "The Olgoi-Khorkhoi": ("hh_death_worm_spark", "The Death Worm's Spark", "ranged", "weapon", "wand", "precise_caster",
                            "The herders say it kills from a distance. So does this.", "skull"),
     # ---- frontier zones (69)
