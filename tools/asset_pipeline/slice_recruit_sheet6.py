@@ -91,6 +91,14 @@ IDS8 = [
 ]
 
 
+#: Sheet 9, the Wetlands, Badlands, Gorge and Steppes (claude/recruit_art_prompts_sheet9.md, 9 Dec 2026): a 4x2 sprite
+#: sheet and a 4x2 portrait sheet, read with --sheet9
+IDS9 = [
+    "beau_druid", "ulises_druid", "wyatt_ranger", "gilberto_paladin",
+    "mathieu_primalist", "einar_tinker", "jack_warrior", "saif_hunter",
+]
+
+
 def aetherians(men, women, folder="aetherian"):
     """The two 6x4 Aetherian sheets, front only: aetherian_m1..m24 and aetherian_w1..w24, each a down.png on a canvas
     sized like the P6 Aetherians'. The blood elf townsfolk use it too, with folder="blood_elf"."""
@@ -115,12 +123,14 @@ def main():
     if len(sys.argv) < 3:
         raise SystemExit(__doc__)
     global IDS
-    kind, sheets = sys.argv[1], [a for a in sys.argv[2:] if a not in ("--sheet7", "--sheet8")]
+    kind, sheets = sys.argv[1], [a for a in sys.argv[2:] if a not in ("--sheet7", "--sheet8", "--sheet9")]
     rows = 4
     if "--sheet7" in sys.argv:
         IDS = IDS7
     if "--sheet8" in sys.argv:
         IDS, rows = IDS8, 2
+    if "--sheet9" in sys.argv:
+        IDS, rows = IDS9, 2
     if kind == "aetherians":
         return aetherians(*sheets)
     if kind == "blood_elves":
