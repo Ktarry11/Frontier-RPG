@@ -10425,14 +10425,14 @@
     },
     {
       "id": "form_fz_boss_archivist",
-      "name": "Charm of Archivist Nine",
+      "name": "Charm of The Postman",
       "kind": "form",
-      "price": 5560000,
+      "price": 5520000,
       "rarity": "epic",
-      "blurb": "Walk the map as Archivist Nine, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Postman, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_fz_boss_archivist",
-        "form_name": "Archivist Nine",
+        "form_name": "The Postman",
         "sprite": "assets/creatures/fz_boss_archivist.png"
       },
       "icon_id": "col_charm_wolf",
@@ -24573,6 +24573,54 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:wc_l7_topping_out"
+    },
+    {
+      "id": "title_wc_return_to_sender",
+      "name": "Title: of the Dead Letter Office",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You of the Dead Letter Office. Earned returning Elias Ash's last letter to the one it was for.",
+      "effect": {
+        "title": "{name} of the Dead Letter Office"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_return_to_sender",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_rts_last_letter"
+    },
+    {
+      "id": "title_wc_the_release",
+      "name": "Title: Who Carried the Eagle",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Carried the Eagle. Earned carrying Aigerim's eagle to the mountains and letting her go.",
+      "effect": {
+        "title": "{name}, Who Carried the Eagle"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_release",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_rel_release"
+    },
+    {
+      "id": "title_wc_the_worst_map",
+      "name": "Title: the Gullible",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You the Gullible. Earned following a map drawn by a seagull across three continents.",
+      "effect": {
+        "title": "{name} the Gullible"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_worst_map",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_tm_payout"
     },
     {
       "id": "stormhide_thunder_lizard",

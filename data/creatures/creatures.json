@@ -31017,6 +31017,64 @@
       "quest_only": true,
       "world_chain": "local_seven",
       "boss_multiplier": 1.8
+    },
+    "Grey Courier": {
+      "template": "undead_caster",
+      "level_range": [
+        57,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "spectral_servant",
+      "quest_only": true,
+      "world_chain": "return_to_sender"
+    },
+    "The Postman": {
+      "template": "undead_caster",
+      "level_range": [
+        58,
+        58
+      ],
+      "is_boss": true,
+      "ability_kit": "archivist_nine",
+      "quest_only": true,
+      "world_chain": "return_to_sender",
+      "boss_multiplier": 2.0
+    },
+    "Scar Brood-Drake": {
+      "template": "beast_large",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "scorch_drake",
+      "quest_only": true,
+      "world_chain": "the_release"
+    },
+    "Old Clawback": {
+      "template": "beast_fast",
+      "level_range": [
+        56,
+        56
+      ],
+      "is_boss": true,
+      "ability_kit": "ridge_cougar",
+      "quest_only": true,
+      "world_chain": "the_release",
+      "boss_multiplier": 1.8
+    },
+    "Admiral Squawks": {
+      "template": "beast_fast",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "stormcrest_gull",
+      "quest_only": true,
+      "world_chain": "the_worst_map",
+      "boss_multiplier": 1.6
     }
   }
 }

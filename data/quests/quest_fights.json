@@ -5882,6 +5882,75 @@
       "objective": "wc_l7_slipway",
       "where": "the third slipway",
       "chain": "local_seven"
+    },
+    "wc_rel_last_hunt": {
+      "zone": "The West Steppes",
+      "at": [
+        83,
+        62
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Golden Edge Wolf",
+          "Golden Edge Wolf"
+        ],
+        [
+          "Grassland Kite",
+          "Golden Edge Wolf",
+          "Grassland Kite"
+        ],
+        [
+          "Golden Edge Wolf",
+          "Golden Edge Wolf",
+          "Golden Edge Wolf"
+        ]
+      ],
+      "intro": "Aigerim rides out onto the Golden Edge at first light with the eagle on her fist, and you ride beside her. She pulls the hood and the eagle goes up in three beats, higher than you'd believe, a speck, and then she stoops. A wolf breaks from the grass, and then the whole pack does.",
+      "between": [
+        "The eagle is on the first wolf before it's taken four strides, and the pack turns on you instead. Kites come in low over the grass for whatever's left.",
+        "The pack's old leader comes out of the long grass, grey to the muzzle, and he's brought every wolf he has."
+      ],
+      "won": "The Golden Edge is quiet, and the eagle comes down to Aigerim's fist out of an empty sky and sits there, breathing hard and very pleased with herself. Aigerim doesn't say anything for a long time. Then she says it was a good last hunt, and that her grandfather would have been jealous.",
+      "objective": "wc_rel_last_hunt",
+      "where": "the Golden Edge",
+      "chain": "the_release"
+    },
+    "wc_tm_squawks": {
+      "zone": "Booty Bay",
+      "at": [
+        41,
+        26
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Stormcrest Gull",
+          "Stormcrest Gull"
+        ],
+        [
+          "Admiral Squawks",
+          "Stormcrest Gull"
+        ],
+        [
+          "Admiral Squawks",
+          "Stormcrest Gull",
+          "Stormcrest Gull"
+        ]
+      ],
+      "intro": "Admiral Squawks is standing on the harbour ring's highest piling with his chest out and a goblin's thimble on his head like a hat. When he sees you he screams the only word he knows, which is a very rude one, and the gulls of Booty Bay come down on you like a squall.",
+      "between": [
+        "The gulls scatter, and the Admiral drops off his piling and comes at you himself, beak first, still screaming the word.",
+        "He retreats to the piling, calls his whole crew down again and comes back in for one last pass, with his thimble crooked and his dignity intact."
+      ],
+      "won": "The Admiral gives up all at once, the way gulls do, and stands on a barrel looking at you as if none of this ever happened. Then he hops along the harbour rail to the Baron's balcony, taps the rail three times with his beak and looks back at you, waiting.",
+      "objective": "wc_tm_squawks",
+      "where": "the harbour ring at Booty Bay",
+      "chain": "the_worst_map"
     }
   }
 }
