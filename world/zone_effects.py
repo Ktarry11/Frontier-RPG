@@ -361,11 +361,11 @@ FALLOUT_CAVE = lambda k: _cave(  # noqa: E731
 
 CAVES = [
     (EARTH, ("The Den", "Dustwind Cave", "Boulder'gor", "Boulderfist Hall", "Razorfen Kraul", "The Broodspiral",
-            "The Thornheart Warren")),
+            "The Thornheart Warren", "Dustbelch Grotto")),
     (MINE, ("Azurelode Mine", "Boulder Lode Mine", "Windshear Mine", "Drywhisker Deeps")),
     (DAYLIT, ("Thunder Ridge", "Drygulch Ravine", "Serena's Hollow", "The Eldest's Crown", "The Eldest Sequoia",
              "Shriekhollow", "The Sunken Kraal")),
-    (FIRE, ("Ragefire Chasm", "The Emberdeep", "The Ashvent", "The Cinderwell")),
+    (FIRE, ("Ragefire Chasm", "The Emberdeep", "The Ashvent", "The Cinderwell", "The Bone Hollow")),
     (GROTTO, ("Sunken Grotto of the Deep", "The Tidewrack", "Wrackline Hold", "Sunken Temple Grotto",
              "Hetaera's Grotto", "The Lashings", "The Drownbell")),
     (DROWNED, ("The Drowned Pens", "Blackfathom Deeps", "The Drowned Shrine", "The Drowned Barrow", "The Drowning Floor",

@@ -6409,6 +6409,9 @@ def _build_all_zones():
     from tools import handbuilt_wetlands_caves as wetcaves      # the Wetlands' two caves (8 Dec 2026)
     for _cave in wetcaves.CAVES:
         zones[_cave] = wetcaves.generate(_cave)
+    from tools import handbuilt_badlands_caves as badcaves      # the Badlands' two caves (8 Dec 2026)
+    for _cave in badcaves.CAVES:
+        zones[_cave] = badcaves.generate(_cave)
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)

@@ -10391,6 +10391,204 @@
           }
         }
       }
+    },
+    "Badlands North": {
+      "name": "Badlands North",
+      "open_zone": {
+        "name": "Badlands North",
+        "creatures": {
+          "Badlands Buzzard": 3,
+          "Badlands Hyena": 3,
+          "Crag Lizard": 3
+        }
+      },
+      "subzones": {
+        "The Red Flats": {
+          "name": "The Red Flats",
+          "creatures": {
+            "Badlands Buzzard": 3,
+            "Badlands Hyena": 3,
+            "Crag Lizard": 3
+          }
+        },
+        "The Algaz Road": {
+          "name": "The Algaz Road",
+          "creatures": {
+            "Badlands Buzzard": 4,
+            "Badlands Hyena": 4,
+            "Crag Lizard": 3
+          }
+        },
+        "The Kargath Road": {
+          "name": "The Kargath Road",
+          "creatures": {
+            "Badlands Hyena": 4,
+            "Kargath Road Scorpid": 4,
+            "Badlands Buzzard": 2,
+            "Broken Tooth": 0
+          }
+        },
+        "The Trogg Runs": {
+          "name": "The Trogg Runs",
+          "creatures": {
+            "Stonevault Trogg": 5,
+            "Stonevault Bonesnapper": 4
+          }
+        },
+        "The Uldaman Dig": {
+          "name": "The Uldaman Dig",
+          "creatures": {
+            "Dig Trogg": 4,
+            "Shadowforge Digger": 4,
+            "Shadowforge Slagcaller": 3,
+            "Awakened Stone Sentry": 3
+          }
+        },
+        "The Slot Canyons": {
+          "name": "The Slot Canyons",
+          "creatures": {
+            "Slot Canyon Rattler": 4,
+            "Canyon Cougar": 4,
+            "Flash-Flood Dust Devil": 3,
+            "Rumbler": 0
+          }
+        },
+        "The Buttes": {
+          "name": "The Buttes",
+          "creatures": {
+            "Butte Vulture": 4,
+            "Redstone Basilisk": 4,
+            "Butte Scorpid": 3,
+            "Zaricotl": 0
+          }
+        },
+        "The Dustbelch Mounds": {
+          "name": "The Dustbelch Mounds",
+          "creatures": {
+            "Dustbelch Ogre": 5,
+            "Dustbelch Mauler": 4,
+            "Dustbelch Brute": 3
+          }
+        },
+        "The First Statues": {
+          "name": "The First Statues",
+          "creatures": {
+            "Petrified Wanderer": 4,
+            "Keeper's Stone Sentry": 4,
+            "Titan Stone Keeper": 3
+          }
+        }
+      },
+      "caves": {
+        "Dustbelch Grotto": {
+          "name": "Dustbelch Grotto",
+          "creatures": {
+            "Dustbelch Feaster": 4,
+            "Dustbelch Pit Fighter": 4,
+            "Dustbelch Ogre-Mage": 4,
+            "Grotto Rat": 4,
+            "Gorlash the Glutton": 0,
+            "Brawlmaster Urg": 0,
+            "Krog and Vagga, the Two Heads": 0
+          }
+        }
+      }
+    },
+    "Badlands South": {
+      "name": "Badlands South",
+      "open_zone": {
+        "name": "Badlands South",
+        "creatures": {
+          "Ridge Huntress": 3,
+          "Badlands Vulture": 3,
+          "Hoodoo Lizard": 2
+        }
+      },
+      "subzones": {
+        "The Red Waste": {
+          "name": "The Red Waste",
+          "creatures": {
+            "Ridge Huntress": 3,
+            "Badlands Vulture": 3,
+            "Hoodoo Lizard": 2
+          }
+        },
+        "The Kargath Road": {
+          "name": "The Kargath Road",
+          "creatures": {
+            "Ridge Huntress": 4,
+            "Badlands Vulture": 4
+          }
+        },
+        "The Hoodoo Fields": {
+          "name": "The Hoodoo Fields",
+          "creatures": {
+            "Hoodoo Basilisk": 4,
+            "Hoodoo Lizard": 4,
+            "Hoodoo Rumbler": 3,
+            "Gravelmaw": 0
+          }
+        },
+        "The Scorpid Wash": {
+          "name": "The Scorpid Wash",
+          "creatures": {
+            "Wash Scorpid": 5,
+            "Carrion Vulture": 3,
+            "Wash Dust Devil": 3
+          }
+        },
+        "Angor Fortress": {
+          "name": "Angor Fortress",
+          "creatures": {
+            "Shadowforge Warrior": 5,
+            "Shadowforge Ambusher": 3,
+            "Shadowforge Flame Keeper": 3,
+            "Angor Warden": 2,
+            "War Golem": 0
+          }
+        },
+        "The Catalogue Ground": {
+          "name": "The Catalogue Ground",
+          "creatures": {
+            "Petrified Husk": 4,
+            "Keeper's Stoneward": 4,
+            "Cataloguing Construct": 3,
+            "Catalogue Keeper": 3,
+            "Anathemus": 0
+          }
+        },
+        "The Scar": {
+          "name": "The Scar",
+          "creatures": {
+            "Scar Whelp": 4,
+            "Scar Flamecaller": 4,
+            "Scar Drake": 3,
+            "Scar Dragonspawn": 3,
+            "Hematos": 0
+          }
+        },
+        "The Gorge Pass": {
+          "name": "The Gorge Pass",
+          "creatures": {
+            "Gorge Pass Basalt Elemental": 4,
+            "Blackrock Outrunner": 4
+          }
+        }
+      },
+      "caves": {
+        "The Bone Hollow": {
+          "name": "The Bone Hollow",
+          "creatures": {
+            "Scar Cultist": 4,
+            "Hollow Whelp": 4,
+            "Hollow Dragonspawn": 4,
+            "Hollow Broodkeeper": 4,
+            "Cinderwing": 0,
+            "Flamecaller Ozrath": 0,
+            "Ashvex, Brood of the Scar": 0
+          }
+        }
+      }
     }
   }
 }

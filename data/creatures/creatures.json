@@ -3356,8 +3356,8 @@
     "Carrion Vulture": {
       "template": "beast_fast",
       "level_range": [
-        2,
-        5
+        43,
+        44
       ],
       "is_boss": false,
       "ability_kit": "carrion_vulture"
@@ -28810,6 +28810,595 @@
       "ability_kit": "hidden_le_grand_feu_follet",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "Badlands Buzzard": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "badlands_buzzard"
+    },
+    "Badlands Hyena": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "badlands_hyena"
+    },
+    "Crag Lizard": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "crag_lizard"
+    },
+    "Kargath Road Scorpid": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "kargath_road_scorpid"
+    },
+    "Stonevault Trogg": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "stonevault_trogg"
+    },
+    "Stonevault Bonesnapper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "stonevault_bonesnapper"
+    },
+    "Dig Trogg": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        37,
+        38
+      ],
+      "is_boss": false,
+      "ability_kit": "dig_trogg"
+    },
+    "Shadowforge Digger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        37,
+        38
+      ],
+      "is_boss": false,
+      "ability_kit": "shadowforge_digger"
+    },
+    "Shadowforge Slagcaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        38,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "shadowforge_slagcaller"
+    },
+    "Awakened Stone Sentry": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        38,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "awakened_stone_sentry"
+    },
+    "Slot Canyon Rattler": {
+      "template": "beast_fast",
+      "level_range": [
+        37,
+        38
+      ],
+      "is_boss": false,
+      "ability_kit": "slot_canyon_rattler"
+    },
+    "Canyon Cougar": {
+      "template": "beast_fast",
+      "level_range": [
+        37,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "canyon_cougar"
+    },
+    "Flash-Flood Dust Devil": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        38,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "flash_flood_dust_devil"
+    },
+    "Butte Vulture": {
+      "template": "beast_fast",
+      "level_range": [
+        38,
+        39
+      ],
+      "is_boss": false,
+      "ability_kit": "butte_vulture"
+    },
+    "Redstone Basilisk": {
+      "template": "beast_large",
+      "level_range": [
+        38,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "redstone_basilisk"
+    },
+    "Butte Scorpid": {
+      "template": "beast_large",
+      "level_range": [
+        38,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "butte_scorpid"
+    },
+    "Dustbelch Ogre": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_ogre"
+    },
+    "Dustbelch Mauler": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_mauler"
+    },
+    "Dustbelch Brute": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_brute"
+    },
+    "Petrified Wanderer": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "petrified_wanderer"
+    },
+    "Keeper's Stone Sentry": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        39,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "keepers_stone_sentry"
+    },
+    "Titan Stone Keeper": {
+      "template": "elemental_caster",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "titan_stone_keeper"
+    },
+    "Broken Tooth": {
+      "template": "beast_fast",
+      "level_range": [
+        37,
+        37
+      ],
+      "is_boss": true,
+      "ability_kit": "broken_tooth",
+      "boss_multiplier": 1.8
+    },
+    "Rumbler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        39,
+        39
+      ],
+      "is_boss": true,
+      "ability_kit": "rumbler",
+      "boss_multiplier": 1.8
+    },
+    "Zaricotl": {
+      "template": "beast_fast",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": true,
+      "ability_kit": "zaricotl",
+      "boss_multiplier": 1.8
+    },
+    "Ridge Huntress": {
+      "template": "beast_fast",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "ridge_huntress"
+    },
+    "Badlands Vulture": {
+      "template": "beast_fast",
+      "level_range": [
+        41,
+        42
+      ],
+      "is_boss": false,
+      "ability_kit": "badlands_vulture"
+    },
+    "Hoodoo Basilisk": {
+      "template": "beast_large",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "hoodoo_basilisk"
+    },
+    "Hoodoo Lizard": {
+      "template": "beast_fast",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "hoodoo_lizard"
+    },
+    "Hoodoo Rumbler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "hoodoo_rumbler"
+    },
+    "Wash Scorpid": {
+      "template": "beast_large",
+      "level_range": [
+        42,
+        43
+      ],
+      "is_boss": false,
+      "ability_kit": "wash_scorpid"
+    },
+    "Wash Dust Devil": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        43,
+        44
+      ],
+      "is_boss": false,
+      "ability_kit": "wash_dust_devil"
+    },
+    "Shadowforge Warrior": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "shadowforge_warrior"
+    },
+    "Shadowforge Ambusher": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "shadowforge_ambusher"
+    },
+    "Shadowforge Flame Keeper": {
+      "template": "humanoid_caster",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "shadowforge_flame_keeper"
+    },
+    "Angor Warden": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "angor_warden"
+    },
+    "Keeper's Stoneward": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "keepers_stoneward"
+    },
+    "Petrified Husk": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "petrified_husk"
+    },
+    "Cataloguing Construct": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "cataloguing_construct"
+    },
+    "Catalogue Keeper": {
+      "template": "elemental_caster",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "catalogue_keeper"
+    },
+    "Scar Whelp": {
+      "template": "beast_fast",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "scar_whelp"
+    },
+    "Scar Flamecaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "scar_flamecaller"
+    },
+    "Scar Drake": {
+      "template": "beast_large",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "scar_drake"
+    },
+    "Scar Dragonspawn": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "scar_dragonspawn"
+    },
+    "Gorge Pass Basalt Elemental": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "gorge_pass_basalt_elemental"
+    },
+    "Blackrock Outrunner": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "blackrock_outrunner"
+    },
+    "Gravelmaw": {
+      "template": "beast_large",
+      "level_range": [
+        43,
+        43
+      ],
+      "is_boss": true,
+      "ability_kit": "gravelmaw",
+      "boss_multiplier": 1.8
+    },
+    "War Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        45,
+        45
+      ],
+      "is_boss": true,
+      "ability_kit": "war_golem",
+      "boss_multiplier": 1.8
+    },
+    "Anathemus": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "anathemus",
+      "boss_multiplier": 1.8
+    },
+    "Hematos": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "hematos",
+      "boss_multiplier": 1.8
+    },
+    "Dustbelch Feaster": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_feaster"
+    },
+    "Dustbelch Pit Fighter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        41
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_pit_fighter"
+    },
+    "Dustbelch Ogre-Mage": {
+      "template": "humanoid_caster",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "dustbelch_ogre_mage"
+    },
+    "Grotto Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        39,
+        40
+      ],
+      "is_boss": false,
+      "ability_kit": "grotto_rat"
+    },
+    "Gorlash the Glutton": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        40,
+        40
+      ],
+      "is_boss": true,
+      "ability_kit": "gorlash_the_glutton",
+      "boss_multiplier": 2.2
+    },
+    "Brawlmaster Urg": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "brawlmaster_urg",
+      "boss_multiplier": 2.4
+    },
+    "Krog and Vagga, the Two Heads": {
+      "template": "humanoid_caster",
+      "level_range": [
+        41,
+        41
+      ],
+      "is_boss": true,
+      "ability_kit": "krog_and_vagga,_the_two_heads",
+      "boss_multiplier": 2.4
+    },
+    "Scar Cultist": {
+      "template": "humanoid_caster",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "scar_cultist"
+    },
+    "Hollow Whelp": {
+      "template": "beast_fast",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_whelp"
+    },
+    "Hollow Dragonspawn": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_dragonspawn"
+    },
+    "Hollow Broodkeeper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        45,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "hollow_broodkeeper"
+    },
+    "Cinderwing": {
+      "template": "beast_large",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "cinderwing",
+      "boss_multiplier": 2.2
+    },
+    "Flamecaller Ozrath": {
+      "template": "humanoid_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "flamecaller_ozrath",
+      "boss_multiplier": 2.2
+    },
+    "Ashvex, Brood of the Scar": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "ashvex,_brood_of_the_scar",
+      "boss_multiplier": 2.4
     }
   }
 }
