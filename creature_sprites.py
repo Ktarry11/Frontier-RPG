@@ -47,6 +47,9 @@ SHEETS = {
                        'bo_tulga_the_black_drum', 'bo_khan_temir'],
     'black_ordu_bo2': ['bo_pyrestoker_vaegrim', 'bo_ashmaw_the_broodguard', 'bo_the_remade', 'bo_altani',
                        'bo_ghazrath_the_patient', 'bo_tenth_banner_rider'],
+    # ---- Uldaman's bosses (claude/uldaman_boss_prompts.md, UL1, Kyle's art 9 Dec 2026)
+    'badlands_ul1': ['uld_revelosh', 'uld_galgann_firehammer', 'uld_ironaya', 'uld_obsidian_sentinel',
+                     'uld_the_archivist', 'uld_archaedas'],
     # ---- the Burning Steppes' cave bosses (claude/steppes_cave_boss_prompts.md, SB3, Kyle's art 9 Dec 2026)
     'steppes_sb3': ['sb3_old_spit', 'sb3_mokgash', 'sb3_krull_dreadmaul', 'sb3_balbal_warden', 'sb3_horse_queen',
                     'sb3_tarqitai', 'sb3_scaldmaw', 'sb3_ashwing_twins', 'sb3_vaelathra'],
@@ -545,16 +548,17 @@ _RULES = [
     (r"^shadowforge\ surveyor$", "dark_iron_digger"),
     (r"^shadowforge\ sharpshooter$", "dark_iron_cutthroat"),
     (r"^earthen\ custodian$", "kh_temple_guardian"),
-    (r"^revelosh$", "trogg"),
-    (r"^galgann\ firehammer$", "dark_iron_warlord"),
-    (r"^ironaya$", "ae_construct_titan"),
+    # Uldaman's bosses wear Kyle's UL1 (9 Dec 2026)
+    (r"^revelosh$", "uld_revelosh"),
+    (r"^galgann\ firehammer$", "uld_galgann_firehammer"),
+    (r"^ironaya$", "uld_ironaya"),
     (r"^stone\ steward$", "kh_stonewarden"),
     (r"^vault\ warder$", "kh_sentinel_construct"),
     (r"^record\ keeper$", "titan_stone_keeper"),
     (r"^waking\ earthen$", "st_pumice_golem"),
-    (r"^the\ obsidian\ sentinel$", "sc_geode_guardian"),
-    (r"^the\ archivist$", "cs_archive_sentinel"),
-    (r"^archaedas$", "kh_waking_guardian"),
+    (r"^the\ obsidian\ sentinel$", "uld_obsidian_sentinel"),
+    (r"^the\ archivist$", "uld_the_archivist"),
+    (r"^archaedas$", "uld_archaedas"),
     # THE BLACK ORDU (tools/build_black_ordu_content.py, 9 Dec 2026): exact names; Kyle's BO1 and BO2 for the bosses.
     (r"^tenth\ banner\ rider$", "bo_tenth_banner_rider"),
     (r"^tenth\ banner\ bowman$", "bandit_human_3"),

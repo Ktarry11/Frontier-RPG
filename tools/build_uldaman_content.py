@@ -55,17 +55,17 @@ ROSTER = {
     "Shadowforge Surveyor":       ("humanoid_warrior", 41, 42, None, "dark_iron_digger", (E1,)),
     "Shadowforge Sharpshooter":   ("humanoid_ranged", 41, 42, None, "dark_iron_cutthroat", (E1,)),
     "Earthen Custodian":          ("elemental_bruiser", 41, 42, None, "kh_temple_guardian", (E1,)),
-    "Revelosh":                   ("humanoid_caster", 40, 40, 2.5, "trogg", (E1,)),
-    "Galgann Firehammer":         ("humanoid_warrior", 41, 41, 2.5, "dark_iron_warlord", (E1,)),
-    "Ironaya":                    ("elemental_bruiser", 42, 42, 2.8, "ae_construct_titan", (E1,)),
+    "Revelosh":                   ("humanoid_caster", 40, 40, 2.5, "uld_revelosh", (E1,)),
+    "Galgann Firehammer":         ("humanoid_warrior", 41, 41, 2.5, "uld_galgann_firehammer", (E1,)),
+    "Ironaya":                    ("elemental_bruiser", 42, 42, 2.8, "uld_ironaya", (E1,)),
     # ---- the Hall of Records: the vault's keepers, still at work
     "Stone Steward":              ("elemental_bruiser", 43, 44, None, "kh_stonewarden", (E2,)),
     "Vault Warder":               ("elemental_bruiser", 43, 45, None, "kh_sentinel_construct", (E2,)),
     "Record Keeper":              ("elemental_caster", 43, 45, None, "titan_stone_keeper", (E2,)),
     "Waking Earthen":             ("elemental_bruiser", 44, 45, None, "st_pumice_golem", (E2,)),
-    "The Obsidian Sentinel":      ("elemental_bruiser", 43, 43, 2.5, "sc_geode_guardian", (E2,)),
-    "The Archivist":              ("elemental_caster", 44, 44, 2.5, "cs_archive_sentinel", (E2,)),
-    "Archaedas":                  ("elemental_bruiser", 45, 45, 2.8, "kh_waking_guardian", (E2,)),
+    "The Obsidian Sentinel":      ("elemental_bruiser", 43, 43, 2.5, "uld_obsidian_sentinel", (E2,)),
+    "The Archivist":              ("elemental_caster", 44, 44, 2.5, "uld_the_archivist", (E2,)),
+    "Archaedas":                  ("elemental_bruiser", 45, 45, 2.8, "uld_archaedas", (E2,)),
 }
 BOSSES = [n for n, r in ROSTER.items() if r[3]]
 FINALS = {E1: "Ironaya", E2: "Archaedas"}
