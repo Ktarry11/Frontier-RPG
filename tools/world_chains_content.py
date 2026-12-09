@@ -680,3 +680,12 @@ CHAINS["one_roll"] = dict(
              prefix="Rememberer's"),
     ],
 )
+
+
+# =====================================================================================================================
+# THE ENDGAME CHAINS (9 Dec 2026): four long chains across the 55-60 zones, each opened by a monster drop that only falls
+# once two other zones' stories are done, each ending in a choice of named epics and a title. Written in their own file.
+# =====================================================================================================================
+from tools.world_chains_endgame import add_endgame  # noqa: E402
+
+add_endgame(CHAINS, T)

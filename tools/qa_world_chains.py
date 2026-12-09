@@ -6,7 +6,9 @@ done, then it is; each step is offered at its giver only once the step before it
 step puts the thing to deliver in the bag; objectives are filled the way play fills them (topics asked, fights won,
 kills, spots reached, the bag carried); the turn-in NPC is the one who takes it; the last step pays a reward. It also
 holds the file to the builder's own promises: every chain leaves the zone it starts in, every fight is in the fights
-file, every new person stands in the world.
+file, every new person stands in the world. A chain opened by a drop (the endgame set, 9 Dec 2026) is checked for the drop
+being on a creature, not falling until its gate is done, and stopping once it's held; a chain's title is in the
+Collection; a chain's epic has its own icon and its line of lore.
 """
 import contextlib
 import io
@@ -70,6 +72,8 @@ def _play():
         qmm._quest_manager = qmm.QuestManager()
         qm = qmm.get_quest_manager()
     amb = {r["npc_id"] for r in json.loads((ROOT / "data/npcs/ambient_npcs.json").read_text(encoding="utf-8"))["npcs"]}
+    drops = json.loads((ROOT / "data/creatures/quest_drops.json").read_text(encoding="utf-8"))["drops"]
+    col = json.loads((ROOT / "data/collection/collectables.json").read_text(encoding="utf-8"))["collectables"]
     chains = {}
     for q in data["quests"]:
         chains.setdefault(q["world_chain"], []).append(q)
@@ -85,12 +89,27 @@ def _play():
             bad.append(f"{cid}: not loaded by the quest manager")
             continue
         gate = chain[0].get("requires_quests") or []
-        if gate and first in qm.get_offerable_quests(first.giver_npc_id, 60):
+        hero = _M()
+        party = _Party([hero])
+        starter = first.giver_npc_id[5:] if first.giver_npc_id.startswith("item:") else None
+        if starter:
+            # A DROP OPENS IT: the drop is on a creature, and it doesn't fall until every zone in the gate is done
+            # (world/quest_manager.still_needs_item), which is the Linken's Sword shape these chains promise
+            if not any(d.get("starts_quest") == first.quest_id for rows in drops.values() for d in rows):
+                bad.append(f"{cid}: nothing drops {starter}")
+            if qm.still_needs_item(hero, starter):
+                bad.append(f"{cid}: {starter} drops before its gate {gate}")
+        elif gate and first in qm.get_offerable_quests(first.giver_npc_id, 60):
             bad.append(f"{cid}: offered before its gate {gate}")
         for g in gate:
             qm.quests[g].status = QuestStatus.COMPLETED
-        hero = _M()
-        party = _Party([hero])
+        if starter:
+            if not qm.still_needs_item(hero, starter):
+                bad.append(f"{cid}: {starter} never drops, even with its gate done")
+            from entities.loot_item import add_loot_item
+            add_loot_item(hero, starter, starter, category="quest", starts_quest_id=first.quest_id)
+            if qm.still_needs_item(hero, starter):
+                bad.append(f"{cid}: {starter} keeps dropping once it's in the bag")
         for i, qd in enumerate(chain):
             qid = qd["quest_id"]
             q = qm.quests[qid]
@@ -101,7 +120,9 @@ def _play():
             if i + 1 < len(chain) and qm.quests[chain[i + 1]["quest_id"]] in \
                     qm.get_offerable_quests(chain[i + 1]["giver_npc_id"], 60):
                 bad.append(f"{chain[i + 1]['quest_id']}: offered before {qid} is done")
-            if q not in qm.get_offerable_quests(q.giver_npc_id, 60):
+            if q.giver_npc_id.startswith("item:"):
+                pass                                  # taken from the bag, checked above
+            elif q not in qm.get_offerable_quests(q.giver_npc_id, 60):
                 bad.append(f"{qid}: not offered at {q.giver_npc_id}")
                 break
             with contextlib.redirect_stdout(io.StringIO()):
@@ -144,6 +165,34 @@ def _play():
                     bad.append(f"{qid}: {o['target']} still in the bag after the hand-in")
         if party.exp <= 0 or party.copper <= 0:
             bad.append(f"{cid}: the chain paid nothing")
+        title = next((t for t in data.get("titles", []) if t["quest"] == chain[-1]["quest_id"]), None)
+        if title and not any(e["id"] == title["id"] and e.get("source") == f"quest:{title['quest']}" for e in col):
+            bad.append(f"{cid}: its title {title['id']} isn't in the Collection (tools/build_collection.py --write)")
+    # ONE ICON PER ITEM (Kyle, 16 Nov 2026): a chain's epic draws art no other epic in the game draws
+    epic_users = {}
+
+    def walk(o, where):
+        if isinstance(o, dict):
+            if o.get("rarity") == "epic" and isinstance(o.get("icon_id"), str) and o.get("name"):
+                epic_users.setdefault(o["icon_id"], set()).add(o["name"])
+            for v in o.values():
+                walk(v, where)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v, where)
+    for f in sorted((ROOT / "data").rglob("*.json")):
+        try:
+            walk(json.loads(f.read_text(encoding="utf-8")), f.name)
+        except (OSError, ValueError):
+            continue
+    for q in data["quests"]:
+        for d in q.get("unique_item_defs") or []:
+            if d.get("rarity") == "epic":
+                others = epic_users.get(d.get("icon_id"), set()) - {d["name"]}
+                if others:
+                    bad.append(f"{d['name']} shares its icon {d.get('icon_id')} with {sorted(others)[:3]}")
+                if not d.get("flavor_text"):
+                    bad.append(f"{d['name']}: an epic without its line of lore")
     for fid, f in fights().items():
         if f.get("chain") and f["chain"] not in chains:
             bad.append(f"fight {fid}: belongs to a chain that isn't in the file")
