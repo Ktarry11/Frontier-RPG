@@ -34,7 +34,6 @@ SR = "assets/tiles/skull_rock/props/"         # lava spikes, cracked pillars
 DP = "assets/tiles/dungeon_props/"
 CE = "assets/tiles/cave_entrances/"
 BLD = "assets/buildings/"                     # the Dark Iron set (di_*)
-UD = "assets/tiles/underdark/props/"          # ice stalagmites
 PS = "assets/tiles/plaguelands_secrets/props/"
 ST = "assets/tiles/stonetalon/props/"         # fumaroles, cinder cones, moss and obsidian boulders
 
@@ -229,7 +228,6 @@ def dress(L):
     C = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=CE, **kw)       # noqa: E731
     B = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=BLD, **kw)      # noqa: E731
     G = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=DP, **kw)       # noqa: E731
-    U = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=UD, **kw)       # noqa: E731
 
     S("sn_layered_stack", HIDDEN_DOOR[0] + 3, HIDDEN_DOOR[1] + 4, 6, solid="core", nudge=0)
     # ---- the pass in: the Brotherhood's stone gate and a cairn
@@ -245,9 +243,10 @@ def dress(L):
     G("rf_tool_rack", 96, 114, 3, solid="core")
     G("rf_supply_crates", 106, 108, 3, solid="core")
     # ---- the glacier tongue: ice standing up out of the snow, the lagoon below it
-    U("ud_ice_stalagmites", 30, 36, 5, solid="core")
-    U("ud_ice_stalagmites", 46, 28, 5, solid="core")
-    U("ud_ice_stalagmites", 20, 30, 4, solid="core")
+    PS = "assets/tiles/plaguelands_secrets/props/"   # the glacier's seracs (the Plaguelands' north)
+    L.prop("ps_glacier_seracs", 30, 36, 5, path_dir=PS, solid="core")
+    L.prop("ps_glacier_seracs", 46, 28, 5, path_dir=PS, solid="core")
+    L.prop("ps_glacier_seracs", 20, 30, 4, path_dir=PS, solid="core")
     # ---- Firewatch Ridge: the Dark Irons' watchtower and braziers
     B("di_watchtower", 98, 30, 11, solid="core")
     B("di_brazier", 108, 36, 3, solid="core")
