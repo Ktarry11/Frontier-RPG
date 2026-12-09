@@ -42,7 +42,7 @@ GROUPS = {
     "qi_flask": "crude_sludge_sample pd_vat_tissue sps_marsh_sample wc_gr_bottle",
     "qi_vial": "pd_sump_vial uc_stray_vial sps_reagent_vial",
     "qi_clay_jar": "sep_spider_fat",
-    "qi_egg": "sunscale_raptor_egg",
+    "qi_egg": "sunscale_raptor_egg wc_re_egg wc_re_snap",
     # minerals and relics
     "qi_ore": "mesa_ore ragefire_ore_sample vein_core_sample wc_eb_filing",
     "qi_crystal": "spire_wind_crystal iceshard_fragment",
@@ -62,7 +62,7 @@ GROUPS = {
     "qi_dewleaf": "nightmare_dewdrop",
     "qi_root": "moonwell_root_sample",
     # tools and trophies
-    "qi_horn": "sentinel_signal_horn hunters_horn_shard",
+    "qi_horn": "sentinel_signal_horn hunters_horn_shard wc_dg_tooth",
     "qi_lantern": "sps_miner_lamp oil_pressure_gauge",
     "qi_harpoon": "fen_harpoon_head",
     "qi_pennant": "kolkar_warpennant wc_kt_kite",
