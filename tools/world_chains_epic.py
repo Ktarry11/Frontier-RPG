@@ -5300,3 +5300,460 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # THE LAST CROSSING (19-23), horror: the Decrepit Ferry in Silverpine, Brill, Fenris Isle's drowned docks, Ratchet.
+    # The Fenris ferry sank with everyone aboard the night the worgen came over the water, before the war. It still
+    # crosses at midnight. Tickets for it have started turning up in people's coats in Brill, punched for tonight, and
+    # three of the people who found one walked down to the landing and never came back. The ticket you find has your own
+    # name on it. The ferryman's crew list has one name never found among the drowned: a deckhand who was drunk and
+    # missed the last crossing, and who has missed every boat he's tried to catch since. The ferryman wants his fare.
+    # =================================================================================================================
+    CHAINS["the_last_crossing"] = dict(
+        title=("{name}, Who Paid the Ferryman", "Earned paying the last fare on the Fenris ferry."),
+        people=[],
+        creatures={},
+        items={
+            "wc_fy_ticket": (
+                "A Punched Ferry Ticket",
+                "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's "
+                "punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours."),
+            "wc_fy_bills": (
+                "Bill's Unpunched Ticket",
+                "A Fenris ferry ticket, crew pass, made out to William Harrow, deckhand, for the last crossing. It has "
+                "never been punched. Twenty years in a sailor's coat have worn it nearly through."),
+        },
+        fights={
+            "wc_fy_landing": dict(
+                zone="Silverpine South", sub="The Decrepit Ferry", level=22, scales=False,
+                waves=[["Drowned Deckhand", "Drowned Deckhand"],
+                       ["Carrion Bird", "Drowned Deckhand", "Carrion Bird"],
+                       ["Drowned Ferryman", "Drowned Deckhand"]],
+                intro=("At midnight a bell rings out on the lake where no bell is, and a ferry comes out of the mist, low in "
+                       "the water, with its lamps lit green. The drowned crew stand at the rail with their ropes ready, and "
+                       "on the deck behind them the passengers are waiting in rows, facing the shore. As the ferry bumps the "
+                       "landing, the crew step down onto the boards. They're looking at the ticket in your hand."),
+                between=["The first of the crew fall back into the water without a splash. On the deck, the passengers "
+                         "haven't moved.",
+                         "The ferryman steps down onto the landing, tall and dripping, with his hand out, palm up, for the "
+                         "fare. It's the same hand he's held out for twenty years."],
+                won=("You put Bill's ticket into the ferryman's hand, and he punches it, very carefully, with a little brass "
+                     "punch from his coat. Then he nods, and steps back aboard. The ferry pulls away into the mist with its "
+                     "green lamps going out one by one, and settles, and goes down, the way it should have twenty years "
+                     "ago. On the landing there are three pairs of shoes, side by side, and they're dry."),
+                where="the Decrepit Ferry landing"),
+        },
+        quests=[
+            dict(id="wc_fy_ticket", title="Your Name on It", giver="item:wc_fy_ticket", turn_in="brill_gravedigger",
+                 zone="Silverpine South", level=19,
+                 starter=dict(item="wc_fy_ticket", drops={"Drowned Deckhand": 0.05, "Drowned Ferryman": 0.15}),
+                 desc=("It was in the drowned thing's coat, and it's dry, which nothing else on it is. It's a ferry ticket for "
+                       "the old Fenris crossing, single fare, foot passenger, punched for tonight's midnight boat. The name "
+                       "written on it, in a neat clerk's hand, is yours. The Fenris ferry sank before the war, and everyone "
+                       "aboard drowned. Gravedigger Hollis in Brill has buried most of the people who drowned in these lakes, "
+                       "and some of them twice."),
+                 objectives=[{"type": "deliver", "target": "wc_fy_ticket", "count": 1,
+                              "label": "Take the ticket to Gravedigger Hollis in Brill"}],
+                 accept=("The ticket is cold and the ink is fresh. Whatever you do tonight, don't go down to the landing at "
+                         "midnight."),
+                 done=("Your name, in the clerk's hand, punched for tonight. You're the fourth this month, and the other "
+                       "three walked down to the landing. Sit down, quick, before the bell goes.")),
+            dict(id="wc_fy_crew", title="The Crew List", giver="brill_gravedigger", turn_in="brill_gravedigger",
+                 zone="Brill", level=20,
+                 desc=("Gravedigger Hollis says you're the fourth person in Brill this month to find a ticket for the Fenris "
+                       "ferry in your coat, punched for midnight with your name on it. The other three walked down to the "
+                       "Decrepit Ferry landing that night, and they never came back. The ferry sank twenty years ago, the "
+                       "night the worgen came over the water, and Hollis buried what the lake gave back. He still has the "
+                       "ferry office's crew list. Ask him about the crossing."),
+                 objectives=[{"type": "dialogue", "topics": ["the_three", "the_sinking", "the_crew_list"],
+                              "label": "Ask Gravedigger Hollis about the Fenris ferry"}],
+                 topics={
+                     "the_three": T(
+                         "Who were the other three?",
+                         "A cooper's lad, a woman from the Brill Square bakery, and old Rennick's nephew, all in one month. "
+                         "Each found a ticket in a coat that had hung by the door all night, and each laughed about it at the "
+                         "inn. Each one got up at a quarter to midnight and walked out to the ferry road without a word. Their "
+                         "families followed them, and couldn't catch up, however they ran."),
+                     "the_sinking": T(
+                         "How did the ferry sink?",
+                         "The night the worgen came across from Gilneas, the ferry was halfway over to Fenris with a full deck, "
+                         "and the worgen came swimming. The ferryman tried to turn her, and she went over. I've buried "
+                         "forty-one of them, and the lake keeps the rest. He never did finish the crossing."),
+                     "the_crew_list": T(
+                         "What's on the crew list?",
+                         "Seven crew, and I've found six of them, in the reeds, over the years. The seventh was a deckhand, "
+                         "William Harrow, a boy, nineteen, who was drunk that night at the inn and missed the boat. He took "
+                         "ship out of Southshore the next week and never came back. The sailors say there's a William, Bill, "
+                         "on the docks at Ratchet, who's missed every boat he's ever tried to catch."),
+                 },
+                 accept=("Sit here, by the fire, where I can see you, and if you start to get up at a quarter to midnight, I'm "
+                         "going to sit on you. I'll tell you about the ferry, and you'll tell me what to do."),
+                 done=("The ferryman never finished his crossing, and his crew's one short, and he wants his fare. I think he's "
+                       "been sending tickets out looking for it. Meryl Ashdown lost her neighbour's boy to the landing. She "
+                       "wants to do something, so let her send you.")),
+            dict(id="wc_fy_docks", title="One Short", giver="brill_human_sympathizer", turn_in="ratchet_drunk_sailor",
+                 zone="Brill", level=21,
+                 desc=("The Fenris ferry's crew was seven, and six of them drowned with it. The seventh, a nineteen-year-old "
+                       "deckhand called William Harrow, missed the last crossing because he was drunk, and the sailors say "
+                       "he's Barnacle Bill of Ratchet, who's missed every boat since. Meryl Ashdown lost her neighbour's boy "
+                       "to the landing. She thinks the three who walked down there are on Fenris now, with the rest of the "
+                       "drowned, on the old docks. Go and look among the drowned at Fenris, then cross the sea to Ratchet and "
+                       "ask Bill."),
+                 objectives=[{"type": "kill", "target": "Drowned Sailor", "alt_targets": ["Waterlogged Wretch"],
+                              "count": 6, "zone": "Fenris Isle",
+                              "label": "Search the drowned on Fenris Isle's old docks"},
+                             {"type": "dialogue", "topics": ["the_ferry", "the_night", "the_ticket"],
+                              "label": "Ask Barnacle Bill about the Fenris ferry"}],
+                 topics={
+                     "the_ferry": T(
+                         "Were you a deckhand on the Fenris ferry?",
+                         "Twenty years ago, and I was nineteen, and I was the worst deckhand on the lake, and I loved it. I "
+                         "coiled the ropes and swept the deck and rang the bell coming in. I haven't heard anybody say the "
+                         "word Fenris in twenty years. I've been trying very hard not to."),
+                     "the_night": T(
+                         "What happened the night it sank?",
+                         "I was at the inn in Brill, drinking on my wages, and I meant to go, I had my coat on. I heard the "
+                         "bell for the midnight boat, and I couldn't make my feet go out of the door. In the morning they "
+                         "were all gone, and I went to sea, and I've never once made a boat on time since. My feet won't let "
+                         "me."),
+                     "the_ticket": T(
+                         "Do you still have your ticket?",
+                         "My crew pass for that crossing, never punched, in the lining of my coat, for twenty years. I've "
+                         "tried to throw it in the sea a hundred times. It's always back in the lining in the morning, dry. "
+                         "I've always known it was waiting for me."),
+                 },
+                 accept=("Go and find them, if they're there, and if they're not, so much the better. Then find Bill, and be "
+                         "kind, because he's been running from this a long time."),
+                 done=("Take it, take my ticket, please, I can't hand it over myself, I've tried, my hand won't open. You "
+                       "give it to him, the ferryman, Old Corrigan. Tell him Bill's sorry he was late.")),
+            dict(id="wc_fy_fare", title="The Fare", giver="ratchet_drunk_sailor", turn_in="brill_gravedigger",
+                 zone="Ratchet", level=22, grant=["wc_fy_bills"],
+                 desc=("Barnacle Bill was William Harrow, deckhand on the Fenris ferry, and he missed the last crossing twenty "
+                       "years ago because his feet wouldn't carry him out of the inn. His crew pass has never been punched, "
+                       "and it comes back to the lining of his coat whenever he throws it away. The ferryman has been sending "
+                       "tickets out looking for his last fare. Bill's hand won't open to give it over, so he's given you his "
+                       "coat. Go down to the Decrepit Ferry landing at midnight, and pay the ferryman."),
+                 objectives=[{"type": "fight", "target": "wc_fy_landing", "count": 1,
+                              "label": "Pay the ferryman at the Decrepit Ferry landing at midnight"},
+                             {"type": "dialogue", "topics": ["the_shoes", "the_lake", "the_tickets"],
+                              "label": "Tell Gravedigger Hollis the ferry's gone down"}],
+                 topics={
+                     "the_shoes": T(
+                         "There were three pairs of shoes on the landing.",
+                         "The cooper's lad, the baker, and Rennick's nephew, their shoes, dry, on the boards, side by side. "
+                         "That's how the drowned leave things, when they're done with them. I'll take the shoes to the "
+                         "families, and I'll dig three more graves, and they'll stay in them. I know they will."),
+                     "the_lake": T(
+                         "Is it over?",
+                         "The bell didn't ring last night, for the first time in twenty years, and the whole of Brill slept "
+                         "through. The lake's flat and grey and ordinary. Old Corrigan finished his crossing. He went down "
+                         "the way he should have, with his crew complete."),
+                     "the_tickets": T(
+                         "What about the tickets?",
+                         "Gone, all of them, out of every coat in Brill, and yours too, look in your pocket. There's nothing "
+                         "there but lint. Bill's ticket was the only one that mattered. The others were just the ferryman "
+                         "asking for it."),
+                 },
+                 accept=("Midnight, the Decrepit Ferry landing, and wear my coat so he knows it's my fare. Don't get on the "
+                         "boat, whatever they say to you, don't put a foot on the deck."),
+                 done=("Bill will want to know, though he won't ask, so somebody had better tell him. Here, sit, have a cup, "
+                       "you were out there at midnight. Nobody goes down to that landing and comes back on their own feet.")),
+            dict(id="wc_fy_late", title="Bill Catches a Boat", giver="brill_human_sympathizer",
+                 turn_in="ratchet_drunk_sailor", zone="Brill", level=23,
+                 desc=("The Fenris ferry has gone down properly, at last, with its crew complete and its last fare punched, "
+                       "and the three who walked down to the landing have left their shoes on the boards. Every ticket in "
+                       "Brill has vanished from every coat. Meryl Ashdown wants Bill to know, and so does Gravedigger Hollis, "
+                       "because Bill has been running from that ferry for twenty years. He's on the docks at Ratchet. Cross "
+                       "the sea and tell him."),
+                 objectives=[{"type": "dialogue", "topics": ["the_news", "his_feet", "the_boat"],
+                              "label": "Tell Barnacle Bill his fare's been paid"}],
+                 topics={
+                     "the_news": T(
+                         "Your fare's paid, and the ferry's gone down.",
+                         "Corrigan punched it, did he, with the little brass punch, he always did it so careful. Then he's "
+                         "home, and the lads are home, and I'm the only one left. I woke up this morning and my coat was "
+                         "light, and I knew. I sat on the dock and cried like I was nineteen."),
+                     "his_feet": T(
+                         "What will you do now?",
+                         "This morning, the first time in twenty years, I walked up the gangplank of the Booty Bay boat. I "
+                         "wasn't going anywhere, I just wanted to see if I could, and my feet went up it like it was nothing. "
+                         "Then I walked down again, because I'm not daft. I've got a dog to visit at Saltspur."),
+                     "the_boat": T(
+                         "Will you catch the Saltspur boat?",
+                         "The first of the month, on the dock the night before, sober, with a cold meatball in my pocket, I've "
+                         "said it before and now I mean it. My feet are mine again. They've been the ferry's for twenty "
+                         "years, and now they're mine. Bosun won't believe it either."),
+                 },
+                 accept=("Tell him, and then tell him again, he won't believe it the first time. Tell him Hollis has three "
+                         "pairs of dry shoes, and that's the end of it."),
+                 done=("Here, they came off the lake this morning, at the landing, things the ferry carried and never "
+                       "delivered. Hollis sent them over. I think Corrigan would want the crew's last deckhand to hand them "
+                       "out."),
+                 rewards=[
+                     dict(slot="back", kind="armor", type=None, ident="tank", name="Bill's Coat",
+                          icon="gear_inv_misc_cape_19",
+                          flavour="A sailor's heavy wool coat with a torn lining where a ticket was kept for twenty years. It "
+                                  "feels lighter than it should."),
+                     dict(slot="wand", kind="weapon", type="wand", ident="shadow", name="The Ferryman's Punch",
+                          icon="gear_inv_wand_12",
+                          flavour="A little brass ticket punch on a chain, from the coat of the Fenris ferryman. Whatever it "
+                                  "marks is paid for, and settled."),
+                     dict(slot="feet", kind="armor", type="leather", ident="rogue_crit", name="Dry Shoes",
+                          icon="gear_inv_boots_02",
+                          flavour="Plain leather shoes, left side by side on the Decrepit Ferry landing. They're always dry, "
+                                  "and they always know the way home."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # RELIEF OF THE WATCH (36-40), sad and uplifting: Hammerfall, the Far Cairn and the Drowned Barrow in eastern Arathi,
+    # Kael's Bastion in the Underdark, Camp Taurajo. The barrow-dead of the Arathi coast rise every night and walk the
+    # cliffs, and they kill anyone they meet. Morag MacInnes, a piper from Skye, found that when she plays they stop and
+    # listen. They're Arathor's coast watch, sworn in the troll wars to hold until relieved, and nobody ever came. The
+    # elves' Codex keeps the words of the oath and the relief. The watch-horn needs mending by a carver of promises. Then
+    # Morag plays, you sound the horn and say the words, and the watch stands down.
+    # =================================================================================================================
+    CHAINS["relief_of_the_watch"] = dict(
+        title=("{name}, Who Relieved the Watch", "Earned relieving Arathor's coast watch after three thousand years."),
+        people=[
+            ("wc_morag_macinnes", "Morag MacInnes", "Arathi East", "The Far Cairn", None, "human", "female", 5,
+             "Portree, on Skye, and I piped at every wedding and funeral on the island for thirty years. The dead out here "
+             "like the pipes better than the living ever did, and I've stopped asking why."),
+        ],
+        creatures={},
+        items={
+            "wc_rw_words": (
+                "Morag's Notebook",
+                "A piper's notebook, half tunes and half words, in pencil. The last six pages are the same few lines, "
+                "written over and over as Morag heard them, in a language she doesn't speak, from the mouths of the "
+                "barrow-dead."),
+            "wc_rw_horn": (
+                "The Watch-Horn of Arathor",
+                "A long horn of yellowed bone bound in green bronze, cracked along its length, from the Drowned Barrow. "
+                "Old letters run round its mouth, and when the wind blows across it, it makes a very low sound, like a "
+                "sigh."),
+        },
+        fights={
+            "wc_rw_barrow": dict(
+                zone="Arathi East", sub="The Drowned Barrow", level=38, scales=False,
+                waves=[["Barrow Shade", "Barrow Shade"],
+                       ["Arathor Revenant", "Tidecrawler", "Barrow Shade"],
+                       ["Arathor Revenant", "Arathor Revenant"]],
+                intro=("The Drowned Barrow floods to the waist at high tide, and the horn hangs on a bronze hook over the "
+                       "captain's bier, where it's hung for three thousand years. As you reach for it, the barrow wakes. The "
+                       "dead of the watch come up out of the water in their green-bronze mail, and they don't speak, and "
+                       "they won't let the horn leave the barrow without a fight."),
+                between=["The first shades sink back into the flood. Outside, very faintly, you can hear Morag piping on the "
+                         "cliff above, to keep the rest of them listening.",
+                         "Two revenants in captain's mail come out from behind the bier, with their swords drawn. They stand "
+                         "between you and the horn the way they've stood on the cliffs, as if nothing could move them."],
+                won=("The barrow is quiet, and the water's going out. You lift the horn down off its hook, and it's cracked "
+                     "along its whole length, and it sighs in your hands as the wind comes in through the barrow door. The "
+                     "dead you fought are lying in the water, and they're already getting up again. They'll be on the "
+                     "cliffs tonight, as they've been every night."),
+                where="the Drowned Barrow"),
+            "wc_rw_relief": dict(
+                zone="Arathi East", sub="The Far Cairn", level=40, scales=False,
+                waves=[["Barrow Shade", "Barrow Shade", "Arathor Revenant"],
+                       ["Arathor Revenant", "Barrow Shade", "Arathor Revenant"],
+                       ["Arathor Revenant", "Arathor Revenant", "Barrow Shade"]],
+                intro=("At dusk the watch comes up out of the barrows along the whole coast and forms ranks at the Far Cairn, "
+                       "hundreds of them, in green-bronze mail, facing the sea. Morag tunes her pipes, and plays the lament, "
+                       "and the ranks go still. You lift the mended horn, and sound it, and say the words of the relief. Most "
+                       "of the ranks bow their heads. Some of them, the oldest, don't believe it, and draw their swords."),
+                between=["The first who wouldn't believe it fall, and the ranks behind them haven't moved. Morag is still "
+                         "playing, with tears running into her collar.",
+                         "You sound the horn again, and say the words again, louder. More of them lay their swords down on the "
+                         "grass, but the last few come on, slowly, as if they're tired of fighting too."],
+                won=("The last of them lower their swords. Then, rank by rank, from the cliff edge back, the watch of Arathor "
+                     "kneels, and lays its weapons on the grass, and lies down, and is gone. Morag plays the last notes of "
+                     "the lament over an empty headland. For the first time in three thousand years, nobody is watching the "
+                     "coast, and it's all right."),
+                where="the Far Cairn"),
+        },
+        quests=[
+            dict(id="wc_rw_pipes", title="Pipes on the Moor", giver="wc_davie_rennie", turn_in="wc_davie_rennie",
+                 zone="Hammerfall", level=36,
+                 desc=("Davie Rennie, the Glasgow postman who carried the Codex's crystal, is still at Hammerfall waiting for "
+                       "his ankle to mend. He sits on the east wall at night because he can't sleep. For a month he's heard "
+                       "bagpipes out on the eastern moor, a lament, and he'd know a Highland piper anywhere. The barrow-dead "
+                       "on that coast kill anyone they meet, and the piper is still alive. Ask Davie about the pipes."),
+                 objectives=[{"type": "dialogue", "topics": ["the_pipes", "the_dead", "the_piper"],
+                              "label": "Ask Davie Rennie about the pipes on the moor"}],
+                 topics={
+                     "the_pipes": T(
+                         "What have you heard?",
+                         "Pipes, out east, every night after dark, a lament, the Flowers of the Forest. My granny had that "
+                         "played at her funeral in Govan, and I'd know it anywhere. That's a Highland piper, and a good one, "
+                         "out on a moor full of dead things. I've been sitting on this wall crying into my tea like a big "
+                         "wean."),
+                     "the_dead": T(
+                         "What about the barrow-dead?",
+                         "The orcs call them the watch, the dead in old green bronze who come up out of the barrows along the "
+                         "coast and walk the cliffs all night. They kill whatever they meet, the orcs say, and they don't "
+                         "talk. The sergeant lost a patrol out there last spring. Nobody goes east after dark."),
+                     "the_piper": T(
+                         "Who's the piper?",
+                         "That's the thing, I asked the wind-riders, and they've seen her from the air, a wee woman in a kilt "
+                         "standing on the Far Cairn with the dead all round her. They're standing still, the riders say, all of "
+                         "them, listening. I can't walk out there on this ankle. Would you go and say hello from Glasgow?"),
+                 },
+                 accept=("Pull up a bit of wall, it's dark soon, and you'll hear her yourself. Then you'll want to go, I "
+                         "promise you."),
+                 done=("Tell her there's a postman from Glasgow at Hammerfall who'd stand her a dram. Tell her Davie said the "
+                       "Flowers of the Forest was his granny's. Mind the dead on the way.")),
+            dict(id="wc_rw_cairn", title="The Far Cairn", giver="wc_davie_rennie", turn_in="wc_morag_macinnes",
+                 zone="Hammerfall", level=37,
+                 desc=("Somebody pipes a lament on the Far Cairn every night, on the eastern Arathi coast, and the wind-riders "
+                       "say the barrow-dead stand round her and listen. Everywhere else on that coast they kill whatever they "
+                       "meet. Davie Rennie can't walk out there on his ankle, and he'd like you to say hello from Glasgow. "
+                       "The shades on the southern moor are between Hammerfall and the cairn. Get through them, and find "
+                       "the piper."),
+                 objectives=[{"type": "kill", "target": "Barrow Shade", "count": 6, "zone": "Arathi East",
+                              "label": "Get through the barrow shades on the way to the Far Cairn"},
+                             {"type": "dialogue", "topics": ["the_pipes", "the_watch", "the_words"],
+                              "label": "Ask the piper on the Far Cairn about the dead"}],
+                 topics={
+                     "the_pipes": T(
+                         "Why do they listen to you?",
+                         "I don't know, and I've thought about it a great deal, standing up here with a hundred dead men round "
+                         "me. The first night I came through I was on this cairn with my pipes, and they came up out of the "
+                         "ground, and I was so frightened I played, and they stopped. I've played every night since, because when "
+                         "I stop, they walk. I've worn out two sets of reeds."),
+                     "the_watch": T(
+                         "What are they?",
+                         "Soldiers, an old army, from the look of the mail, and they stand in ranks facing the sea, every "
+                         "night, like a watch. When I play the lament, some of them weep, if the dead can weep. I've seen the "
+                         "same faces for three years. I've given them names, God forgive me."),
+                     "the_words": T(
+                         "Do they ever speak?",
+                         "Every night, at the end, when the pipes stop, the captain says the same few words, to me or to the "
+                         "sea. I've written them down as best I can, pages of them, in my notebook. I don't know the language. "
+                         "I think he's asking me something, and I think it's always the same question."),
+                 },
+                 accept=("Tell her Davie says the Flowers of the Forest was his granny's. She'll want to know there's another "
+                         "Scot this side of the world."),
+                 done=("Davie from Glasgow, with a broken ankle, crying into his tea, of course he is. Here's my notebook, "
+                       "and the words in it. Somebody on this side of the world must know what they mean.")),
+            dict(id="wc_rw_codex", title="Held Until Relieved", giver="wc_morag_macinnes", turn_in="kb_codex_master",
+                 zone="Arathi East", level=38, grant=["wc_rw_words"],
+                 desc=("Morag MacInnes has piped on the Far Cairn every night for three years, and the barrow-dead of the "
+                       "Arathi coast stand still and listen while she plays. At the end, every night, their captain says the "
+                       "same few words, and she's written them down by ear in her notebook. The blood elves fought beside "
+                       "Arathor in the troll wars, three thousand years ago, and their Codex keeps the oldest records in the "
+                       "world. Codex-Master Ilarien Duskwaking at Kael's Bastion reads anything. Take her Morag's notebook."),
+                 objectives=[{"type": "deliver", "target": "wc_rw_words", "count": 1,
+                              "label": "Take Morag's notebook to Codex-Master Ilarien at Kael's Bastion"},
+                             {"type": "dialogue", "topics": ["the_words", "the_oath", "the_relief"],
+                              "label": "Ask the Codex-Master what the words mean"}],
+                 topics={
+                     "the_words": T(
+                         "What is the captain saying?",
+                         "Old Arathorian, spelled by a Highland piper, which I didn't think I'd ever see in my life. It says, "
+                         "the watch is kept, is the watch relieved. It's a challenge, the oldest in the human kingdoms, the one "
+                         "a sentry gives at the end of a watch. He's been asking it every night for three thousand years."),
+                     "the_oath": T(
+                         "Who are they?",
+                         "Arathor's coast watch, sworn by the king in the troll wars to hold the eastern cliffs against the "
+                         "Amani, until relieved. My people's records say they held, and the war ended, and the kingdom moved "
+                         "its capital. Nobody came to relieve them, because nobody remembered they were there. They're still "
+                         "holding."),
+                     "the_relief": T(
+                         "How do you relieve them?",
+                         "The relief is in the same record, a few lines, and the sounding of the watch-horn, the one they were "
+                         "given when they swore. It's in the Drowned Barrow, my records say, over the captain's bier. Whoever "
+                         "sounds it and gives the answer stands for the king. I'll write the answer out for you, and for her."),
+                 },
+                 accept=("Take the notebook down to the elves, under the Bastion, and keep it dry. I'll keep playing. Come "
+                         "back before I run out of tunes."),
+                 done=("Three thousand years at their posts because nobody wrote down that they were there, and now a "
+                       "piper's written them down. I'll put them in the Codex. That's the first entry I've made in three years "
+                       "that I was glad of.")),
+            dict(id="wc_rw_horn", title="The Watch-Horn", giver="wc_morag_macinnes", turn_in="taurajo_totem_carver",
+                 zone="Arathi East", level=39, grant=["wc_rw_horn"],
+                 desc=("The barrow-dead of Arathi are Arathor's coast watch, sworn in the troll wars to hold until relieved, "
+                       "and nobody ever came. The Codex-Master has written out the answer to their captain's challenge. The "
+                       "relief also needs their watch-horn, which hangs in the Drowned Barrow over the captain's bier, and "
+                       "the watch won't let it go easily. Morag has heard that horns and promises are the same work to the "
+                       "tauren. Carver Ahonen at Camp Taurajo carves promises into totems, and he'll know how to mend a horn "
+                       "sworn on one."),
+                 objectives=[{"type": "fight", "target": "wc_rw_barrow", "count": 1,
+                              "label": "Take the watch-horn from the Drowned Barrow"},
+                             {"type": "deliver", "target": "wc_rw_horn", "count": 1,
+                              "label": "Take the cracked horn to Carver Ahonen at Camp Taurajo"},
+                             {"type": "dialogue", "topics": ["the_crack", "the_promise", "the_carving"],
+                              "label": "Ask Carver Ahonen to mend the horn"}],
+                 topics={
+                     "the_crack": T(
+                         "Can you mend it?",
+                         "A horn is a promise you can hear, my grandfather said, and this one's cracked because the promise was "
+                         "never kept back to them. They kept theirs, and nobody kept the other half. I can bind it with "
+                         "sinew and a carving. It'll sound, once more, true."),
+                     "the_promise": T(
+                         "What do you mean, the other half?",
+                         "A watch is two promises, the one the watchers make to hold, and the one their people make to come "
+                         "back for them. The first was kept for three thousand years. The second was forgotten in a season. "
+                         "When you sound this, you're keeping it for them, very late."),
+                     "the_carving": T(
+                         "What will you carve on it?",
+                         "A ring of hands, all the way round the bronze, each holding the next, the way we carve it on the "
+                         "totems for promises kept. It isn't my people's watch, and it isn't my people's king. It's still a "
+                         "promise, and every promise is mine to carve. It'll take me the night, and I'll be glad of it."),
+                 },
+                 accept=("I'll keep the watch listening while you're in the barrow. Get the horn, and don't break it any more "
+                         "than it's broken, and take it across the sea."),
+                 done=("There, bound with sinew and carved round with hands, and it'll sound once more, truly, and then "
+                       "it'll rest with them. Take it back to your piper. Tell her the tauren kept the other half for her.")),
+            dict(id="wc_rw_relief", title="The Watch Is Relieved", giver="taurajo_totem_carver",
+                 turn_in="wc_morag_macinnes", zone="Camp Taurajo", level=40, grant=["wc_rw_horn"],
+                 desc=("Arathor's coast watch has held the Arathi cliffs for three thousand years, sworn to hold until "
+                       "relieved, and every night their captain asks Morag MacInnes whether the watch is relieved. Carver "
+                       "Ahonen has bound the cracked watch-horn with sinew and carved it round with hands, and it'll sound "
+                       "true once more. The Codex-Master has written out the answer. At dusk the whole watch forms ranks at "
+                       "the Far Cairn. Take the horn to Morag, and when she plays, sound it and give the answer."),
+                 objectives=[{"type": "deliver", "target": "wc_rw_horn", "count": 1,
+                              "label": "Bring the mended horn to Morag on the Far Cairn"},
+                             {"type": "fight", "target": "wc_rw_relief", "count": 1,
+                              "label": "Sound the horn and relieve the watch at dusk"},
+                             {"type": "dialogue", "topics": ["the_headland", "the_lament", "the_dram"],
+                              "label": "Stand with Morag on the empty headland"}],
+                 topics={
+                     "the_headland": T(
+                         "Where have they gone?",
+                         "Gone, all of them, rank by rank, from the cliff edge back, and the captain last, and he bowed to me "
+                         "before he lay down. I'd named him Hamish, God help me, for my father. The headland's never been so "
+                         "empty, and I've never been so glad of it. Listen, you can hear the sea for the first time."),
+                     "the_lament": T(
+                         "Will you keep playing here?",
+                         "Every year, on this night, the Flowers of the Forest, on this cairn, for the watch that was relieved. "
+                         "That's what we do at home for the ones who held the line. Then I'm going to play reels at the orcs' "
+                         "camp until they throw me out, because I've played nothing but laments for three years. I'm sick of "
+                         "laments."),
+                     "the_dram": T(
+                         "Davie wants to stand you a dram.",
+                         "The postman from Glasgow with the ankle, tell him he's on, and he's buying, and I'll be at Hammerfall "
+                         "by the weekend. We'll sit on his wall and argue about football. The dead didn't care for football, "
+                         "it's the one thing I couldn't teach them. I tried for a whole winter."),
+                 },
+                 accept=("Carry it carefully, it'll sound once, and only once, truly. Sound it at dusk, when the watch forms, "
+                         "and give them the answer loud."),
+                 done=("The elves sent these up from the Bastion, and the tauren sent one too, and I've added a bit of my own "
+                       "tartan, because I'm sentimental. You stood for a king tonight, three thousand years late. They "
+                       "waited for you."),
+                 rewards=[
+                     dict(slot="sword_1h", kind="weapon", type="sword_1h", ident="strength",
+                          name="Blade of the Coast Watch", icon="gear_inv_weapon_shortblade_23",
+                          flavour="A short Arathorian blade in green bronze, laid on the grass at the Far Cairn by a captain "
+                                  "Morag called Hamish. It's never once been sheathed."),
+                     dict(slot="shoulder", kind="armor", type="mail", ident="healer", name="Mantle of the Relieved",
+                          icon="gear_inv_shoulder_20",
+                          flavour="Green-bronze watch mail from the Drowned Barrow, with a strip of Skye tartan tied at the "
+                                  "clasp. It's lighter now than it was."),
+                     dict(slot="neck", kind="armor", type=None, ident="caster", name="The Ring of Hands",
+                          icon="gear_inv_jewelry_amulet_04",
+                          flavour="A tauren carving of linked hands in pale horn on a cord, cut from the binding of the "
+                                  "watch-horn. Every promise made near it gets kept."),
+                 ]),
+        ],
+    )

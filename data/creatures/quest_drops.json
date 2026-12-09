@@ -1496,6 +1496,15 @@
         "description": "A water-stained ticket stub for a crossing to Fenris Isle.",
         "chance": 0.14,
         "starts_quest": "sps_ferry_ticket"
+      },
+      {
+        "item_id": "wc_fy_ticket",
+        "name": "A Punched Ferry Ticket",
+        "category": "quest",
+        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
+        "chance": 0.05,
+        "starts_quest": "wc_fy_ticket",
+        "world_chain": "the_last_crossing"
       }
     ],
     "Risen Husk": [
@@ -10661,6 +10670,17 @@
         "chance": 0.03,
         "starts_quest": "wc_re_egg",
         "world_chain": "snap"
+      }
+    ],
+    "Drowned Ferryman": [
+      {
+        "item_id": "wc_fy_ticket",
+        "name": "A Punched Ferry Ticket",
+        "category": "quest",
+        "description": "A ferry ticket of the old Fenris crossing, single fare, foot passenger, damp and soft as cloth. It's punched for tonight's midnight crossing. The name written on it in a neat clerk's hand is yours.",
+        "chance": 0.15,
+        "starts_quest": "wc_fy_ticket",
+        "world_chain": "the_last_crossing"
       }
     ]
   }

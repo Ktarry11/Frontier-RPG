@@ -6499,6 +6499,110 @@
       "objective": "wc_dg_catalogue",
       "where": "the Catalogue Ground of the Badlands",
       "chain": "the_tooth"
+    },
+    "wc_fy_landing": {
+      "zone": "Silverpine South",
+      "at": [
+        128,
+        39
+      ],
+      "radius": 3,
+      "level": 22,
+      "scales": false,
+      "waves": [
+        [
+          "Drowned Deckhand",
+          "Drowned Deckhand"
+        ],
+        [
+          "Carrion Bird",
+          "Drowned Deckhand",
+          "Carrion Bird"
+        ],
+        [
+          "Drowned Ferryman",
+          "Drowned Deckhand"
+        ]
+      ],
+      "intro": "At midnight a bell rings out on the lake where no bell is, and a ferry comes out of the mist, low in the water, with its lamps lit green. The drowned crew stand at the rail with their ropes ready, and on the deck behind them the passengers are waiting in rows, facing the shore. As the ferry bumps the landing, the crew step down onto the boards. They're looking at the ticket in your hand.",
+      "between": [
+        "The first of the crew fall back into the water without a splash. On the deck, the passengers haven't moved.",
+        "The ferryman steps down onto the landing, tall and dripping, with his hand out, palm up, for the fare. It's the same hand he's held out for twenty years."
+      ],
+      "won": "You put Bill's ticket into the ferryman's hand, and he punches it, very carefully, with a little brass punch from his coat. Then he nods, and steps back aboard. The ferry pulls away into the mist with its green lamps going out one by one, and settles, and goes down, the way it should have twenty years ago. On the landing there are three pairs of shoes, side by side, and they're dry.",
+      "objective": "wc_fy_landing",
+      "where": "the Decrepit Ferry landing",
+      "chain": "the_last_crossing"
+    },
+    "wc_rw_barrow": {
+      "zone": "Arathi East",
+      "at": [
+        35,
+        41
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": false,
+      "waves": [
+        [
+          "Barrow Shade",
+          "Barrow Shade"
+        ],
+        [
+          "Arathor Revenant",
+          "Tidecrawler",
+          "Barrow Shade"
+        ],
+        [
+          "Arathor Revenant",
+          "Arathor Revenant"
+        ]
+      ],
+      "intro": "The Drowned Barrow floods to the waist at high tide, and the horn hangs on a bronze hook over the captain's bier, where it's hung for three thousand years. As you reach for it, the barrow wakes. The dead of the watch come up out of the water in their green-bronze mail, and they don't speak, and they won't let the horn leave the barrow without a fight.",
+      "between": [
+        "The first shades sink back into the flood. Outside, very faintly, you can hear Morag piping on the cliff above, to keep the rest of them listening.",
+        "Two revenants in captain's mail come out from behind the bier, with their swords drawn. They stand between you and the horn the way they've stood on the cliffs, as if nothing could move them."
+      ],
+      "won": "The barrow is quiet, and the water's going out. You lift the horn down off its hook, and it's cracked along its whole length, and it sighs in your hands as the wind comes in through the barrow door. The dead you fought are lying in the water, and they're already getting up again. They'll be on the cliffs tonight, as they've been every night.",
+      "objective": "wc_rw_barrow",
+      "where": "the Drowned Barrow",
+      "chain": "relief_of_the_watch"
+    },
+    "wc_rw_relief": {
+      "zone": "Arathi East",
+      "at": [
+        184,
+        49
+      ],
+      "radius": 3,
+      "level": 40,
+      "scales": false,
+      "waves": [
+        [
+          "Barrow Shade",
+          "Barrow Shade",
+          "Arathor Revenant"
+        ],
+        [
+          "Arathor Revenant",
+          "Barrow Shade",
+          "Arathor Revenant"
+        ],
+        [
+          "Arathor Revenant",
+          "Arathor Revenant",
+          "Barrow Shade"
+        ]
+      ],
+      "intro": "At dusk the watch comes up out of the barrows along the whole coast and forms ranks at the Far Cairn, hundreds of them, in green-bronze mail, facing the sea. Morag tunes her pipes, and plays the lament, and the ranks go still. You lift the mended horn, and sound it, and say the words of the relief. Most of the ranks bow their heads. Some of them, the oldest, don't believe it, and draw their swords.",
+      "between": [
+        "The first who wouldn't believe it fall, and the ranks behind them haven't moved. Morag is still playing, with tears running into her collar.",
+        "You sound the horn again, and say the words again, louder. More of them lay their swords down on the grass, but the last few come on, slowly, as if they're tired of fighting too."
+      ],
+      "won": "The last of them lower their swords. Then, rank by rank, from the cliff edge back, the watch of Arathor kneels, and lays its weapons on the grass, and lies down, and is gone. Morag plays the last notes of the lament over an empty headland. For the first time in three thousand years, nobody is watching the coast, and it's all right.",
+      "objective": "wc_rw_relief",
+      "where": "the Far Cairn",
+      "chain": "relief_of_the_watch"
     }
   }
 }
