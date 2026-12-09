@@ -64,8 +64,10 @@ Line, the Burn Line and the Black Grass), the Scorch, Flame Crest, the herders' 
 Camp), the Altar of Storms, Blackrock Stronghold and the Ember Clutch's egg cave. SB2's Nine Banners camp kit (two
 gers, the nine standards, an ovoo, a corral, Aigerim's eagle perch, a cart and a felt rack) in both camps and Flame
 Crest's Herders' Yard, cut from magenta with the smoke and horsehair despilled. The Dreadmaul Den and the Kurgan keep
-the plain dug-cave background. The cave bosses still borrow ogre, golem, revenant and drake sprites until a Steppes
-boss sheet is drawn. The Nine Banners' card and the steppe horse were already Kyle's.
+the plain dug-cave background. The nine cave bosses have their own art since Kyle's SB3 (9 Dec 2026,
+`claude/steppes_cave_boss_prompts.md`, `sb3_*`), and SB4 (`sb4_*`) gave the Flaming Cliffs' Almas and death worm, the
+Eight Lakes' three bosses and Unegen the Grave-Shaman theirs. The Horse Queen's and Tarqitai's smoke was recoloured
+where the magenta key had tinted it. The Nine Banners' card and the steppe horse were already Kyle's.
 
 ## Fixed along the way
 - The Gorge's skull levels were named `_HF`, the same as the Hollow Fangs', and a full rebuild of the hidden content
@@ -107,7 +109,6 @@ the Savdag of the Cone, the Taimen King), each with an epic, and a heroic-only n
   `tools/build_new_zone_secrets.py`; every new hidden zone needs that run.
 
 ## Left for later
-- The Steppes cave boss sheet (the three caves' nine bosses still borrow sprites).
 - Recruits for the Wetlands, Badlands, Searing Gorge and Burning Steppes.
 - Blackrock Mountain's dungeon.
 - Backlog (Kyle, 8 Dec 2026): more mounts that drop very rarely from heroic or dungeon bosses, "but not yet".

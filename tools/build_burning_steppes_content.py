@@ -127,7 +127,7 @@ ROSTER = {
                                ["The Khan's Jaws", "Call the Pack", "Dragged Down", "First of the Pack"], WEST),
     "Smokeveil":              ("elemental_caster", 56, 56, 1.8, "elemental_fire_4", "rare", "fire",
                                ["Smokeveil's Flame", "Wall of Smoke", "Blinded by Ash", "Flare Up"], WEST),
-    "Unegen the Grave-Shaman": ("humanoid_caster", 57, 57, 1.8, "revenant_2", "rare", "shadow",
+    "Unegen the Grave-Shaman": ("humanoid_caster", 57, 57, 1.8, "sb4_unegen", "rare", "shadow",
                                ["Unegen's Curse", "Drum of the Dead", "Grave-Bound", "The Ancestors Answer"], WEST),
     # ================================================================ the Scorch (58-60)
     "Glasshide Crawler":      ("beast_large", 58, 58, None, "sg_slag_crawler", "beast", "fire",
@@ -168,9 +168,9 @@ ROSTER = {
                                ["Maul", "Overhead Smash", "Ogre Skin"], DEN),
     "Den Warhound":           ("beast_fast", 53, 54, None, "worg_4", "beast", "physical",
                                ["Bite", "Pounce", "Mauled"], DEN),
-    "Old Spit":               ("humanoid_warrior", 53, 53, 2.2, "dw_ogre_brute", "boss", "fire", [], DEN),
-    "Stormcaller Mok'gash":   ("humanoid_caster", 53, 53, 2.2, "dw_two_faced_ogre", "boss", "nature", [], DEN),
-    "Warlord Krull Dreadmaul": ("humanoid_warrior", 54, 54, 2.4, "dw_leaking_ogre", "boss", "physical", [], DEN),
+    "Old Spit":               ("humanoid_warrior", 53, 53, 2.2, "sb3_old_spit", "boss", "fire", [], DEN),
+    "Stormcaller Mok'gash":   ("humanoid_caster", 53, 53, 2.2, "sb3_mokgash", "boss", "nature", [], DEN),
+    "Warlord Krull Dreadmaul": ("humanoid_warrior", 54, 54, 2.4, "sb3_krull_dreadmaul", "boss", "physical", [], DEN),
     # ================================================================ the Kurgan (56-57)
     "Kurgan Bone-Guard":      ("humanoid_warrior", 56, 57, None, "skeleton_warrior_1", "warrior", "physical",
                                ["Bronze Blade", "Shield Rush", "Old Bones"], KUR),
@@ -178,9 +178,9 @@ ROSTER = {
                                ["Shadow Bolt", "Wail", "Grave Cold"], KUR),
     "Barrow Horseman":        ("humanoid_warrior", 56, 57, None, "pl_skeletal_warhorse", "warrior", "physical",
                                ["Lance", "Ride Down", "Gilded Mail"], KUR),
-    "The Balbal Warden":      ("elemental_bruiser", 56, 56, 2.2, "golem_stone_3", "boss", "physical", [], KUR),
-    "The Horse Queen":        ("beast_large", 56, 56, 2.2, "qg_boneknit_kodo", "boss", "shadow", [], KUR),
-    "Tarqitai, the Gilded Rider": ("humanoid_warrior", 57, 57, 2.4, "vz_boss_revenant", "boss", "shadow", [], KUR),
+    "The Balbal Warden":      ("elemental_bruiser", 56, 56, 2.2, "sb3_balbal_warden", "boss", "physical", [], KUR),
+    "The Horse Queen":        ("beast_large", 56, 56, 2.2, "sb3_horse_queen", "boss", "shadow", [], KUR),
+    "Tarqitai, the Gilded Rider": ("humanoid_warrior", 57, 57, 2.4, "sb3_tarqitai", "boss", "shadow", [], KUR),
     # ================================================================ the Ember Clutch (59-60)
     "Brood-Cell Whelp":           ("beast_fast", 59, 60, None, "black_whelp", "beast", "fire",
                                ["Bite", "Spit Fire", "Singed"], CLU),
@@ -188,9 +188,9 @@ ROSTER = {
                                ["Guardian's Glaive", "Fire Breath", "Dragonscale"], CLU),
     "Egg-Tender Flamecaller": ("humanoid_caster", 59, 60, None, "black_flamecaller", "caster", "fire",
                                ["Flamestrike", "Warm the Eggs", "Immolate"], CLU),
-    "Scaldmaw the Clutchkeeper": ("beast_large", 59, 59, 2.2, "black_drake", "boss", "fire", [], CLU),
-    "The Ashwing Twins":      ("beast_large", 59, 59, 2.2, "red_drake_loose", "boss", "fire", [], CLU),
-    "Vaelathra, Brood of the Scorch": ("beast_large", 60, 60, 2.4, "red_dragon_matriarch", "boss", "fire", [], CLU),
+    "Scaldmaw the Clutchkeeper": ("beast_large", 59, 59, 2.2, "sb3_scaldmaw", "boss", "fire", [], CLU),
+    "The Ashwing Twins":      ("beast_large", 59, 59, 2.2, "sb3_ashwing_twins", "boss", "fire", [], CLU),
+    "Vaelathra, Brood of the Scorch": ("beast_large", 60, 60, 2.4, "sb3_vaelathra", "boss", "fire", [], CLU),
 }
 RARES = {n for n, r in ROSTER.items() if r[3] and r[8] in OPEN}
 BOSSES = {n for n, r in ROSTER.items() if r[3] and r[8] in BC.CAVES}
