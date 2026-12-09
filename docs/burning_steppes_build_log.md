@@ -109,6 +109,5 @@ the Savdag of the Cone, the Taimen King), each with an epic, and a heroic-only n
   `tools/build_new_zone_secrets.py`; every new hidden zone needs that run.
 
 ## Left for later
-- Recruits for the Wetlands, Badlands, Searing Gorge and Burning Steppes.
 - Blackrock Mountain's dungeon.
 - Backlog (Kyle, 8 Dec 2026): more mounts that drop very rarely from heroic or dungeon bosses, "but not yet".
