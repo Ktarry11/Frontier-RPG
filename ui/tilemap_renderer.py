@@ -1442,7 +1442,8 @@ class TilemapRenderer:
                                      cam_top * par)
                 mist = lay.get("mist", 0.0)
                 if mist:
-                    wl = self._sky_layer("sky_wisps", (int(ls * 1.6), int(ls * 1.6)), mist)
+                    # "mist_layer": the sea's haze between its depth layers (world/underwater_effects.py)
+                    wl = self._sky_layer(lay.get("mist_layer", "sky_wisps"), (int(ls * 1.6), int(ls * 1.6)), mist)
                     if wl is not None:
                         par = lay.get("parallax", 0.35) + 0.06
                         self._tile_layer(screen, viewport_rect, wl, cam_left * par + t * (5.0 + 3.0 * i),
