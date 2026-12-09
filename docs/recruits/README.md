@@ -318,3 +318,5 @@ fourth).
 | 129 | Ximena Huamán | Primalist 58 | Winterspring South (the Glacier Foot) | `ximena_huaman.md` | Happy | Waves 2 to 4, group lines and her quest (5 Dec 2026) |
 | 130 | Beau Thibodeaux | Druid 35 | Wetlands South (the Families' Landing) | `beau_thibodeaux.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 131 | Ulises Cardenas | Druid 31 | Menethil Harbor (the drowned row) | `ulises_cardenas.md` | Still unknown | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 132 | Wyatt Sorensen | Ranger 38 | Badlands North (the slot canyons) | `wyatt_sorensen.md` | Sad | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 133 | Gilberto Baca | Paladin 44 | Badlands South (his family's chapel) | `gilberto_baca.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |

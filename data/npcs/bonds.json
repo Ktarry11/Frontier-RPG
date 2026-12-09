@@ -3652,6 +3652,94 @@
         "mail_see_me": "Allora, this isn't for a letter. Come to Steamwheedle, sit by my fire, and I'll pour you something while we talk."
       }
     },
+    "gilberto_paladin": {
+      "home": "Badlands South",
+      "dials": {
+        "warmth": 1.3,
+        "nerve": 1.2,
+        "pride": 1.4,
+        "restless": 0.7
+      },
+      "likes": [
+        "quest",
+        "undead"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Gilberto Baca, at the little chapel among the hoodoos. If you're passing, you're welcome in the shade, and if you can carry a brick, you're welcome to carry one.",
+        "acquaintance": "Chimayo, in the mountains of northern New Mexico. My family has been there nine generations, since before there was a United States to be part of, and I laid adobe like my father and his father.",
+        "companion": "My wife Yolanda died three winters before all this, in the sickness. My son and daughter had moved to Albuquerque. I used to complain they never came home, and now I'd give anything to complain about it again.",
+        "friend": "The chapel came through with me, with the roof gone. My great-great-grandfather built it with his own hands. When the ogres came I stood in the door with a mason's hammer, and something answered me, warm and gold and patient. I still don't know if I deserved it.",
+        "sworn": "My grandfather used to say a house is only finished when someone you trust is sleeping under its roof. You're welcome under mine, always, for as long as it stands."
+      },
+      "moments": [
+        {
+          "id": "the_guadalupe",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's holding the little carved Guadalupe from his belt in both hands, thumbing the chipped paint of her cloak.",
+          "options": [
+            {
+              "text": "Your grandfather carved her?",
+              "trust": 12,
+              "reply": "In 1961, the year my father went to war. My grandmother prayed with her every night until he came home. Every Baca since has carried her, and she's never let one of us down yet."
+            },
+            {
+              "text": "Does she work?",
+              "trust": 2,
+              "reply": "Ha, she's not a tool, she's family. Ask me again in a hundred years."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he kneels in the dust a moment with his head down, then stands and offers his hand to whoever's nearest.",
+          "line": "Up, all of you, slowly. Nobody built anything worth keeping without a wall falling down first.",
+          "options": [
+            {
+              "text": "We rushed it. That's on us.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Yes, we did, and adobe teaches you that. You can't rush a wall, you lay a course and you let it dry."
+            },
+            {
+              "text": "Were you praying?",
+              "trust": 6,
+              "mood": 2,
+              "reply": "A little, for all of you. And a little for myself, for patience, which I always need more of."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked this same ground for days, and my chapel's sitting out there with no roof. My hands are getting restless.",
+        "leaving_good": "Honest work, all of it, and I'm grateful to every one of you. I'm going back to my chapel to lay a few courses, so come and visit.",
+        "leaving_bored": "Forgive me, but I can't keep walking in circles while my walls stand open to the sky. Find me at the chapel when there's real work.",
+        "after_wipe": "Up, slowly, and help each other. We'll lay this course again, more carefully.",
+        "wipe_warning": "That's the second time we've fallen, and a good mason knows when the mud is wrong. Let's stop and think.",
+        "wipe_leave": "No more, not today, I'm going back to the chapel. I won't watch good people fall a third time.",
+        "zone_warning": "We're out of our depth here, and pride won't make the walls any thicker. We should turn back.",
+        "zone_leave": "I'm going back to the hoodoos, and you'd do well to come with me. We'll return when we're ready.",
+        "gear_refuse": "Thank you, no, I'll keep my own plate. It's dented in all the places I'm used to.",
+        "gear_taken": "Please, it's yours, take it. I've made do with less all my life.",
+        "gear_short": "This plate's been patched with adobe in two places, and that's not a joke. Something stronger, por favor.",
+        "gear_upgrade": "Now that's good workmanship, look at the joins. My grandfather would have approved.",
+        "back": "Ah, there you are, gracias a Dios! Come, the coffee's on and there's work to talk about.",
+        "send_word": "Gilberto has sent word from his chapel in Badlands South. The east wall's up to the window sills, and he's ready to travel.",
+        "walkout_talk": "Leaving without a proper goodbye isn't how my mother raised me. Sit with me a moment so I can explain.",
+        "neglect": "So long on the bench that I carved two santos and started a third. She's coming along nicely, thank you for asking.",
+        "asked_to_stay": "Bueno, another trip, and after that the walls need me. Adobe doesn't wait for anyone.",
+        "on_break": "Gilberto is rebuilding his family's chapel in Badlands South. He'll be ready to travel again soon.",
+        "mail_yes": "Your letter arrived, and I read it over my morning coffee. I'll be in {town} in a few days, God willing.",
+        "mail_later": "Forgive me, not yet, the mud's finally right for the west wall. Ask me again soon.",
+        "mail_see_me": "Some things should be said face to face. Come up to the chapel, and I'll make coffee."
+      }
+    },
     "giorgi_primalist": {
       "home": "the high ground above Tarren Mill",
       "dials": {
@@ -10306,8 +10394,8 @@
       "stages": {
         "stranger": "I'm Ulises, the one planting sticks in the mud of the drowned row. They're mangroves, and in ten years they'll be holding up half the harbour, so please don't step on them.",
         "acquaintance": "Veracruz, on the Gulf of Mexico, and then Xalapa up in the hills, where the institute was. I spent fifteen years in a lagoon counting crabs, and I loved every single day of it.",
-        "companion": "My mother lives in Xalapa, in the house I grew up in. She'd stopped knowing me before all this, and she called me by her brother's name, Lalo. I went up every Sunday anyway, because she was always so happy to see Lalo.",
-        "friend": "Can I tell you something terrible? I'm happier here than I ever was at home. The work is wonderful, and the plants are new, and every night I feel guilty about it, because I don't know where she is.",
+        "companion": "My mother lives in Xalapa, in the house I grew up in. She'd stopped knowing me before all this, and she called me Lalo, her brother's name. Emilio, my partner, came with me every Sunday and sang to her, very badly, and she loved him for it.",
+        "friend": "Can I tell you something terrible? I'm happier here than I ever was at home. The work is wonderful, and the plants are new, and every night I feel guilty about it, because I don't know where she is, or where Emilio is.",
         "sworn": "You heard the worst thing I've ever said about myself, and you didn't flinch. Wherever you go now, I'll keep you alive, the way the roots keep a coast."
       },
       "moments": [
@@ -10803,6 +10891,94 @@
         "mail_yes": "Copy that, I'm on my way. I'll be in {town}. Have the job and the procedure ready.",
         "mail_later": "I'm on the fence for a few more rotations, and I don't leave a post early. After my last rotation, I'll come.",
         "mail_see_me": "We'll go through it step by step, and that's done across a table. Come to the fence at Ariden's Watch."
+      }
+    },
+    "wyatt_ranger": {
+      "home": "Badlands North",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 1.5,
+        "pride": 1.0,
+        "restless": 1.5
+      },
+      "likes": [
+        "new_ground",
+        "boss"
+      ],
+      "dislikes": [
+        "grinding",
+        "full_party"
+      ],
+      "stages": {
+        "stranger": "Wyatt, from the slot canyons. If you need a way up something the scouts say can't be climbed, I'm your guy, and I'll probably say it's easy.",
+        "acquaintance": "Moab, Utah, red rock country. I guided climbers up the desert towers for fourteen years, and I lived in a van for six of them by choice, which my mom has never forgiven.",
+        "companion": "I climbed with one guy for twenty years, Dev Kessler. He belayed me up everything I ever did that mattered. We were on Castleton Tower the morning the light came, and I was on the wall and he was on the ledge.",
+        "friend": "When I looked down, the ledge was gone, and the rope below me was cut clean, like scissors. I came down somewhere else entirely. I've climbed every spire in the Badlands since, and I tell everybody it's for the views.",
+        "sworn": "Twenty years, one person on the other end of my rope. I didn't think there'd be a second. You're it, if you want it, and I'll catch you every time."
+      },
+      "moments": [
+        {
+          "id": "the_carabiner",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's opening and closing the steel carabiner on the back of his belt, over and over, click, click, staring at nothing.",
+          "options": [
+            {
+              "text": "That was on the rope, wasn't it?",
+              "trust": 12,
+              "reply": "It was clipped to me when it got cut. Dev's end is somewhere, and so's Dev. I keep thinking if I hold onto this end long enough the other end'll turn up."
+            },
+            {
+              "text": "You're going to wear that gate out.",
+              "trust": 2,
+              "reply": "Ha, yeah, that's what he used to say about my nerves. Sorry, I'll stop."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's already on his feet, laughing, a bit too loud, dust all down one side.",
+          "line": "Okay, so that route doesn't go. Good to know, good beta, everybody's still breathing, right?",
+          "options": [
+            {
+              "text": "That's not funny, we nearly died.",
+              "trust": 6,
+              "mood": 2,
+              "reply": "No, you're right, it isn't. I laugh when it's close, it's a climber thing. I'll take it more seriously, promise."
+            },
+            {
+              "text": "Good beta. Let's try the other line.",
+              "trust": 8,
+              "mood": 5,
+              "reply": "See, that's the attitude, that's exactly it. We find another line, and we go up it."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We keep walking the same flat ground, and I can feel my fingers going soft. Can we go up something?",
+        "leaving_good": "Solid run, all of it, and I'd rope up with any of you. I'm heading back to the canyons to climb something stupid for a while.",
+        "leaving_bored": "I can't do loops, man, it makes me itchy. Come find me in the slot canyons when there's something real.",
+        "after_wipe": "Alright, up, everybody, shake it out, check your limbs. That route doesn't go, so we find another.",
+        "wipe_warning": "Two falls now, and a good guide knows when to bail. I'm saying it out loud, we should think about bailing.",
+        "wipe_leave": "No, I'm calling it, I'm out. I don't watch my team fall three times, not again, not ever.",
+        "zone_warning": "This country's above our grade right now. I can read it, and it's reading us back.",
+        "zone_leave": "I'm bailing, and you should too. We'll come back when we can send it.",
+        "gear_refuse": "No thanks, I travel light. Less weight, more up.",
+        "gear_taken": "Yeah, go for it, take it. I'll climb in whatever's left, I've climbed in worse.",
+        "gear_short": "This leather's shredded from the rock, and my cloak's mostly holes. Something light and tough would be sick.",
+        "gear_upgrade": "Whoa, look at this, it's really nice. I could send anything in this.",
+        "back": "Hey, welcome back! I found a crack system you wouldn't believe, so come look.",
+        "send_word": "Wyatt has sent word from the slot canyons in Badlands North. He's done three new routes and he's bored again.",
+        "walkout_talk": "Yeah, I bailed on you back there, and I owe you a better reason than I gave. Sit down a sec.",
+        "neglect": "I sat on that bench so long I put up a route on the inn's chimney. The innkeeper wasn't stoked.",
+        "asked_to_stay": "Alright, alright, one more pitch. After that the canyons are calling, and they're loud.",
+        "on_break": "Wyatt is climbing in the slot canyons of Badlands North. He'll be back on the rope soon.",
+        "mail_yes": "Got the letter, man! Give me a few days to get down off this tower and I'll be in {town}.",
+        "mail_later": "Can't this week, the Kargath scouts need me up the north buttes. Hit me up again soon.",
+        "mail_see_me": "That's not a letter thing, man. Meet me in the canyons and we'll talk on top of something."
       }
     },
     "ximena_primalist": {

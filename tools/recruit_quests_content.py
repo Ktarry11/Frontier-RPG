@@ -15568,3 +15568,219 @@ RECRUITS["ulises_druid"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# WYATT SORENSEN (Ranger, Farstrider, 38, Badlands North). Goal: find out what happened to Dev Kessler, his rope partner
+# of twenty years, which he's been too afraid to look for. Ending: sad. Walt Begay-Tate buried a climber at the foot of
+# the Needle in the first winter, with half a cut rope; Wyatt climbs the Needle and names the route for Dev.
+# =====================================================================================================================
+RECRUITS["wyatt_ranger"] = dict(
+    level=38,
+    ask=("There's a thing I've been dodging for three years, and I think I'm done dodging. Cal Moody in Kargath knows "
+         "more than he's said, I can tell. Go ask him for me, would you? I'd rather not be the one asking."),
+    after=("Dev's under a cairn at the foot of the Needle, and the route above him is his now, on Priya's map in ink. "
+           "I climb because I love it again. Turns out I'd forgotten what that felt like."),
+    people=[],
+    fights={
+        "rq_wyatt_slot_canyons": dict(
+            zone="Badlands North", sub="The Slot Canyons", level=38, scales=True,
+            waves=[["Canyon Cougar", "Slot Canyon Rattler"],
+                   ["Flash-Flood Dust Devil", "Canyon Cougar"],
+                   ["Rumbler", "Slot Canyon Rattler", "Canyon Cougar"]],
+            intro=("The slot canyons narrow until the walls nearly touch overhead, red and smooth as glass, and the "
+                   "light comes down in a thin gold seam. The Needle is at the far end, the tallest spire in the "
+                   "Badlands. Wyatt goes first without a joke, which is the first time you've seen him do anything "
+                   "without a joke."),
+            between=["The cougars come down off the ledges where you can't see them, and Wyatt shoots them off the "
+                     "walls without slowing his pace. He keeps looking ahead, never back.",
+                     "The canyon opens out at the foot of the Needle, and something enormous and made of stone shrugs "
+                     "itself up out of the sand to meet you. Wyatt says, very quietly, that this is the place."],
+            won=("At the foot of the Needle there's a cairn of red stones, neatly made, with a frayed length of "
+                 "climbing rope coiled on top, cut clean at one end. Wyatt kneels and puts his carabiner beside it, "
+                 "and for a long time he doesn't say anything at all. Then he looks up at the spire."),
+            where="the foot of the Needle in the slot canyons"),
+    },
+    quests=[
+        dict(id="rq_wyatt_the_other_end", title="The Other End of the Rope", giver="kg_river_guide",
+             turn_in="kg_tf_earth_grandpa", zone="Kargath",
+             desc=("Wyatt Sorensen guided climbers out of Moab for fourteen years, and for twenty he climbed with one "
+                   "partner, Dev Kessler, who belayed him up everything that ever mattered. They were on Castleton "
+                   "Tower when the light came. Wyatt was on the wall and Dev was on the ledge below, and when Wyatt "
+                   "looked down the ledge was gone and the rope was cut clean. He's climbed every spire in the "
+                   "Badlands since, and he tells everyone it's for the views. Cal Moody ran the river out of Moab and "
+                   "has known Wyatt longer than anyone here, and Wyatt thinks Cal knows something he hasn't said."),
+             objectives=[{"type": "dialogue", "topics": ["the_climber", "the_partner", "the_needle"]}],
+             accept=("Wyatt sent you, huh? About time, honestly. Sit down in the shade, it's going to take a minute, "
+                     "and it's not a good minute."),
+             done=("You're asking about the climber at the Needle. Sit down, please. The first winter, I walked out "
+                   "into the slot canyons looking for my daughter's goats, and I found a man at the foot of that "
+                   "spire, a young man in climbing clothes, with half a rope tied to him, cut clean. I buried him "
+                   "under a cairn the way my grandfather taught me, and I kept this, the little metal plate on his "
+                   "harness. There are two letters scratched on it, a D and a K. I never knew who to tell."),
+             line=("Cal's known me since I was a dirtbag kid in a van. If anybody's been keeping something from me, it's "
+                   "him, and he'd only do it to be kind."),
+             topics={
+                 "the_climber": T("What's Wyatt like?",
+                                  "Funniest guy in any campground, and the best climber I ever saw come out of "
+                                  "Moab, and I saw a lot. He laughs when things go wrong, every time, like it's a "
+                                  "reflex. Out here he's been climbing like he's being chased. I've watched him do "
+                                  "routes alone that I wouldn't do with three ropes."),
+                 "the_partner": T("Who was Dev?",
+                                  "Dev Kessler, the loudest, kindest belayer in the whole desert, and a terrible "
+                                  "singer. He and Wyatt were joined at the harness for twenty years. Dev had a wife "
+                                  "back in Moab who used to say she only got him on weekdays. Wyatt hasn't said his "
+                                  "name out loud since he got here, not once in my hearing."),
+                 "the_needle": T("What haven't you told him?",
+                                 "Walt Begay-Tate, the old man who sits in the shade by the post, told me something "
+                                 "the first spring. In the first winter he found a climber at the foot of the Needle, "
+                                 "the tallest spire in the slot canyons, and buried him. I didn't tell Wyatt, because "
+                                 "I wasn't sure, and because I didn't want it to be true. Go and ask Walt, and then go "
+                                 "and tell Wyatt yourself, because I can't."),
+             }),
+        dict(id="rq_wyatt_the_needle", title="The Needle", giver="kg_tf_earth_grandpa",
+             turn_in="kg_tf_earth_grandpa", zone="Badlands North",
+             desc=("Walt Begay-Tate found a climber at the foot of the Needle in the first winter, with half a rope cut "
+                   "clean, and buried him under a cairn. He kept the little steel belay plate from the man's harness, "
+                   "and it has two letters scratched on it, D and K. Wyatt has seen it, and he hasn't said a word "
+                   "since, except to ask you to come with him. The slot canyons are full of cougars and rattlers and "
+                   "worse, and the Needle is at the very end of them. Walk him there."),
+             objectives=[{"type": "fight", "target": "rq_wyatt_slot_canyons", "count": 1,
+                          "label": "Reach the foot of the Needle with Wyatt"}],
+             accept=("Go with him, and go carefully. The canyons there flood without warning. Tell him I made the "
+                     "cairn properly, the old way, and that I said the words over it."),
+             done=("He came back and sat down next to me and asked how I built the cairn, every stone, and I told "
+                   "him. Then he asked me whether a man can climb a spire over somebody's grave without it being "
+                   "wrong. I told him that in my family we'd call that a gift, not a wrong. He's going up tomorrow at "
+                   "dawn, and he wants you there to see it."),
+             line=("I already know what's at the end of this canyon, I think. I just need to see it, and I don't want "
+                   "to see it by myself."),
+             topics={}),
+        dict(id="rq_wyatt_a_route_for_dev", title="A Route for Dev", giver="kg_tf_earth_grandpa",
+             turn_in="bn_geologist", zone="Badlands North",
+             desc=("At dawn Wyatt climbed the Needle, alone on the rock and with you watching from the foot of it, "
+                   "over the cairn where Dev Kessler is buried. Nobody had ever been up it, and now he has, by the "
+                   "line Dev would have picked. He wants it on a map, properly, with a name, so it's there for anyone "
+                   "who comes after. Priya Natarajan is mapping the Badlands North for Dr. Ayer, and her survey camp "
+                   "isn't far. Walk over to her with him."),
+             objectives=[{"type": "explore", "target": "Badlands North", "near_npc": "bn_geologist", "radius": 5,
+                          "count": 1, "label": "Walk to Priya Natarajan's survey camp with Wyatt"}],
+             accept=("Go on, both of you. It's a good thing he's done. Tell him the old man said so, and that the "
+                     "words I said at the cairn are still good."),
+             done=("He asked me for my best pen and drew it onto my survey map himself, a thin line up the north face "
+                   "of the Needle, and he wrote Dev's Line next to it in very small, very neat capitals. Then he "
+                   "laughed, a real laugh, and said Dev would hate how neat it was. He told me about him for an hour, "
+                   "the singing, the van, the fifty-one times up Castleton. I'm keeping this map forever."),
+             line=("He'd have picked the north face, the hard way, the fun way. So that's how I'm doing it."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# GILBERTO BACA (Paladin, Retribution, 44, Badlands South). Goal: the roof on his family's chapel and a Mass said under
+# it with everyone who helped. Ending: happy. The Shadowforge carted off the pine vigas he cut; he takes them back from
+# Angor Fortress and raises the roof with Earthborn and orcs, and Lorraine Pike at the front.
+# =====================================================================================================================
+RECRUITS["gilberto_paladin"] = dict(
+    level=44,
+    ask=("The vigas for the roof are gone, every one, and I cut them myself from the old pines by the road. Lorraine "
+         "saw who took them. Will you go and ask her, and then come back and help an old man get them home?"),
+    after=("The roof is on, gracias a Dios, and every Sunday the chapel is full. Earthborn from Kargath, orcs who like "
+           "the singing, Lorraine at the front. It's the chapel my great-great-grandfather built, and I finally "
+           "understand that it was never the walls."),
+    people=[],
+    fights={
+        "rq_gilberto_angor": dict(
+            zone="Badlands South", sub="Angor Fortress", level=44, scales=True,
+            waves=[["Shadowforge Warrior", "Shadowforge Ambusher"],
+                   ["Angor Warden", "Shadowforge Flame Keeper"],
+                   ["Shadowforge Warrior", "Shadowforge Warrior", "Angor Warden"]],
+            intro=("The carts are inside Angor's outer yard, still loaded, a dozen long pine beams stacked by the "
+                   "forge doors with the bark still on them. Gilberto looks at them the way another man would look at "
+                   "his children. He says, very politely, that those are his, and then he draws his sword."),
+            between=["The first Shadowforge go down in the dust of the yard, and Gilberto steps over them and lays "
+                     "his hand on the nearest beam, as if checking it for cracks. He doesn't hurry.",
+                     "The flame keepers come out of the forge with fire in their hands, and the gold light rises off "
+                     "Gilberto like heat off adobe at noon. He says a word in Spanish you don't catch."],
+            won=("The yard is quiet, and Gilberto runs his hand down every beam, one by one, counting them. Twelve, "
+                 "every one whole. He laughs, the first time you've heard him laugh out loud, and says his "
+                 "great-great-grandfather would have fought for these too."),
+            where="the outer yard of Angor Fortress"),
+    },
+    quests=[
+        dict(id="rq_gilberto_the_vigas", title="The Vigas", giver="bs_stone_wife", turn_in="bs_fortress_spy",
+             zone="Badlands South",
+             desc=("Gilberto Baca's family has lived in Chimayo, in northern New Mexico, for nine generations, and the "
+                   "little chapel his great-great-grandfather built came through into the Badlands with its roof "
+                   "gone. He's raised the walls again in adobe with whoever would help, and he cut the roof beams "
+                   "himself from the old pines that came through by the Kargath road. Last week they disappeared "
+                   "from the chapel yard overnight, every one. Lorraine Pike comes to the chapel every day, and "
+                   "Gilberto says she saw who took them, so go and ask her. He'd go himself, but he says he'd only shout, and "
+                   "he doesn't like to shout at a lady."),
+             objectives=[{"type": "dialogue", "topics": ["the_chapel", "the_mason", "the_carts"]}],
+             accept=("Gilberto sent you? Then sit down here with me and my Harold for a minute. Harold's the one in "
+                     "stone, waving. He doesn't mind company."),
+             done=("Long pine beams with the bark on? Yes, I counted them, twelve on two carts, going east into "
+                   "Angor four nights ago. The Shadowforge burn timber in the forges when they run short of coal, and "
+                   "they've been running short. If your mason wants them back, he'd better be quick, because those "
+                   "forges are hungry."),
+             line=("Lorraine sees everything from out there in the rows. She's the one who told me where the ogres "
+                   "were camped, the first winter."),
+             topics={
+                 "the_chapel": T("What's the chapel to him?",
+                                 "It's his great-great-grandfather's, built with his own hands out of the mud of his "
+                                 "own land. Gilberto's been raising the walls back up, a course a day, with anyone "
+                                 "who'll carry a brick. I don't go to church, never have, but I sit in there every "
+                                 "afternoon, because it's the only quiet place in this whole country. Harold would "
+                                 "have liked it."),
+                 "the_mason": T("What's Gilberto like?",
+                                "Courteous, like men used to be, and patient as stone. He's the only person in this "
+                                "desert who's never once told me to stop coming out here to stand with Harold. When "
+                                "the ogres came he stood in the chapel door with a hammer, and something came down "
+                                "and answered him. I saw it from the rows, a light like sunrise. He doesn't talk "
+                                "about it much."),
+                 "the_carts": T("Who took the beams?",
+                                "Shadowforge, two carts, at night, going east toward Angor. I saw them from the rows "
+                                "because I was out there late with Harold. They don't bother me, the keepers or the "
+                                "dwarves, none of them, and I've stopped asking why. Scout Brakk is watching the "
+                                "fortress for the Warlord, and he'll know where they went."),
+             }),
+        dict(id="rq_gilberto_angor", title="Angor's Yard", giver="bs_fortress_spy", turn_in="bs_fortress_spy",
+             zone="Badlands South",
+             desc=("Gilberto's twelve pine vigas, the roof beams for his family's chapel, went east into Angor Fortress "
+                   "on two Shadowforge carts four nights ago. Scout Brakk Dustfang has been watching the fortress for "
+                   "the Warlord, and he says the carts are still sitting in the outer yard by the forge doors. The "
+                   "Shadowforge burn timber when they run short of coal, and they're running short. Go in with "
+                   "Gilberto and take the beams back before they're ash. He's already sharpened his sword twice this morning."),
+             objectives=[{"type": "fight", "target": "rq_gilberto_angor", "count": 1,
+                          "label": "Take back Gilberto's vigas from Angor's outer yard"}],
+             accept=("Go in through the east wall, where it's slumped, and keep low until you're in the yard. Your "
+                     "mason won't keep low. I can tell already."),
+             done=("Twelve beams, one old human, and a lot of Shadowforge who'll be telling stories about him. The "
+                   "Warlord's going to lend him two kodos to haul them back, because I asked, and because I've never "
+                   "seen anyone walk into Angor that politely. He wants you at the chapel when the roof goes on."),
+             line=("They're only beams of wood to anyone else. To me they're the roof my grandfather's grandfather "
+                   "slept under. Stay close, and I'll do the rest."),
+             topics={}),
+        dict(id="rq_gilberto_under_one_roof", title="Under One Roof", giver="bs_fortress_spy",
+             turn_in="bs_stone_wife", zone="Badlands South",
+             desc=("Gilberto has his vigas back, all twelve, and two of the Warlord's kodos have hauled them home to "
+                   "the chapel among the hoodoos. The roof goes on today. He's asked everyone who ever carried a brick "
+                   "to come, Earthborn from Kargath and orcs who like the work and anyone else who'll stand still for "
+                   "a prayer. There's no priest in the Badlands, so he says he'll lead a rosary himself, and he says "
+                   "it like a man who's nervous. Go and stand with Lorraine Pike while the roof goes on."),
+             objectives=[{"type": "explore", "target": "Badlands South", "near_npc": "bs_stone_wife", "radius": 6,
+                          "count": 1, "label": "Raise the chapel roof with Gilberto and everyone who helped"}],
+             accept=("Go on, he'll want you there. Tell him the Warlord says he can keep the kodos for the week, "
+                     "and that she wants to see this chapel for herself one day."),
+             done=("They raised it in an afternoon, twelve beams and a lot of shouting in three languages, and then "
+                   "Gilberto stood in the door and said a rosary with forty of us inside, orcs and all. I've never "
+                   "said one in my life, and I said that one. He asked if he could turn Harold to face the door, and "
+                   "I said yes, and they did it together, very carefully. I'll be there every Sunday now. We both "
+                   "will."),
+             line=("My grandfather said a house is only finished when someone sleeps under its roof. Today it's "
+                   "finished, and everybody's welcome under it."),
+             topics={}),
+    ],
+)

@@ -5466,6 +5466,74 @@
       "objective": "rq_ulises_baradin_shore",
       "where": "the old mangrove stand on Baradin Shore",
       "recruit": "ulises_druid"
+    },
+    "rq_wyatt_slot_canyons": {
+      "zone": "Badlands North",
+      "at": [
+        101,
+        91
+      ],
+      "radius": 3,
+      "level": 38,
+      "scales": true,
+      "waves": [
+        [
+          "Canyon Cougar",
+          "Slot Canyon Rattler"
+        ],
+        [
+          "Flash-Flood Dust Devil",
+          "Canyon Cougar"
+        ],
+        [
+          "Rumbler",
+          "Slot Canyon Rattler",
+          "Canyon Cougar"
+        ]
+      ],
+      "intro": "The slot canyons narrow until the walls nearly touch overhead, red and smooth as glass, and the light comes down in a thin gold seam. The Needle is at the far end, the tallest spire in the Badlands. Wyatt goes first without a joke, which is the first time you've seen him do anything without a joke.",
+      "between": [
+        "The cougars come down off the ledges where you can't see them, and Wyatt shoots them off the walls without slowing his pace. He keeps looking ahead, never back.",
+        "The canyon opens out at the foot of the Needle, and something enormous and made of stone shrugs itself up out of the sand to meet you. Wyatt says, very quietly, that this is the place."
+      ],
+      "won": "At the foot of the Needle there's a cairn of red stones, neatly made, with a frayed length of climbing rope coiled on top, cut clean at one end. Wyatt kneels and puts his carabiner beside it, and for a long time he doesn't say anything at all. Then he looks up at the spire.",
+      "objective": "rq_wyatt_slot_canyons",
+      "where": "the foot of the Needle in the slot canyons",
+      "recruit": "wyatt_ranger"
+    },
+    "rq_gilberto_angor": {
+      "zone": "Badlands South",
+      "at": [
+        116,
+        85
+      ],
+      "radius": 3,
+      "level": 44,
+      "scales": true,
+      "waves": [
+        [
+          "Shadowforge Warrior",
+          "Shadowforge Ambusher"
+        ],
+        [
+          "Angor Warden",
+          "Shadowforge Flame Keeper"
+        ],
+        [
+          "Shadowforge Warrior",
+          "Shadowforge Warrior",
+          "Angor Warden"
+        ]
+      ],
+      "intro": "The carts are inside Angor's outer yard, still loaded, a dozen long pine beams stacked by the forge doors with the bark still on them. Gilberto looks at them the way another man would look at his children. He says, very politely, that those are his, and then he draws his sword.",
+      "between": [
+        "The first Shadowforge go down in the dust of the yard, and Gilberto steps over them and lays his hand on the nearest beam, as if checking it for cracks. He doesn't hurry.",
+        "The flame keepers come out of the forge with fire in their hands, and the gold light rises off Gilberto like heat off adobe at noon. He says a word in Spanish you don't catch."
+      ],
+      "won": "The yard is quiet, and Gilberto runs his hand down every beam, one by one, counting them. Twelve, every one whole. He laughs, the first time you've heard him laugh out loud, and says his great-great-grandfather would have fought for these too.",
+      "objective": "rq_gilberto_angor",
+      "where": "the outer yard of Angor Fortress",
+      "recruit": "gilberto_paladin"
     }
   }
 }
