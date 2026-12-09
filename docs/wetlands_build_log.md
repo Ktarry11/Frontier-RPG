@@ -77,3 +77,17 @@ to its own band.
   in the south, the marsh woods; fishing pools in both maps.
 - The people out in the zones: `tools/build_wetlands_people.py` (the span's rope-warden, a Horde scout over Dun Modr,
   a trapper, the families' matriarch and her son, a Dragonmaw defector, the pens' watcher).
+
+## The quests (8 Dec 2026)
+
+- 40 quests (`tools/wetlands_quests.py`, built by `tools/build_wetlands_quests.py` into `data/quests/wetlands.json`):
+  28 given in Menethil (70%), one started by a dropped Dragonmaw order, nobody giving more than four, all paying
+  Orgrimmar. Every rule the Winterspring builder checks is checked here too; Wetlands is on the story-done list in
+  `tools/audit_quest_voice.py`.
+- The Dragonmaw thread: the Watch, the Angerfang Camp, Mokra in the reeds, the flamebinders' muster rolls, the night
+  seven of the eleven came home, then Grukhar in the pens. The reds: the nesting isles, Chainscale's mercy, the brood
+  mother. The families: the landing, the letters from Lafayette, the cottonmouths, the channels, Etienne. The old
+  Wetlands: the raptor road, the Bluegills' nets and tide-charms, the Mosshide, fen fever, Ironbeard's tomb, Dun Modr
+  and the dig under Thelgen Rock.
+- Out of the zone: the envoy's report up to Overlord Gath'rok at Hammerfall, and Dun Algaz pointing east at the
+  Badlands. No rare has a quest built round it; no explore point near a hidden door.
