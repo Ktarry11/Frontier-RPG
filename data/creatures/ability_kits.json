@@ -130597,6 +130597,226 @@
           "attack_power": 140
         }
       }
+    ],
+    "hidden_field_marshlight": [
+      {
+        "name": "Cold Glimmer",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Led Astray",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -14,
+          "intellect": -14
+        }
+      },
+      {
+        "name": "Chill of the Bog",
+        "kind": "dot",
+        "amount": 80,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      }
+    ],
+    "hidden_lava_field_raven": [
+      {
+        "name": "Peck",
+        "kind": "damage",
+        "amount": 200,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Go for the Eyes",
+        "kind": "damage",
+        "amount": 299,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pecked Raw",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -30
+        }
+      }
+    ],
+    "hidden_mosshide_ram": [
+      {
+        "name": "Headbutt",
+        "kind": "damage",
+        "amount": 211,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Charge Down the Lane",
+        "kind": "damage",
+        "amount": 322,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thick Fleece",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 60
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_nightwalking_troll": [
+      {
+        "name": "Boulder Fist",
+        "kind": "damage",
+        "amount": 211,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Throw a Rock",
+        "kind": "damage",
+        "amount": 302,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stone Skin",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_gryla": [
+      {
+        "name": "Gryla's Ladle",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Into the Sack",
+        "kind": "damage",
+        "amount": 735,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cauldron Steam",
+        "kind": "dot",
+        "amount": 213,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 4
+      },
+      {
+        "name": "Thirteen Sons Come Home",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      },
+      {
+        "name": "The Pot Boils Over",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_the_yule_cat": [
+      {
+        "name": "Yule Cat's Claws",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Out of the Steam",
+        "kind": "damage",
+        "amount": 735,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Raked to the Bone",
+        "kind": "dot",
+        "amount": 213,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 4
+      },
+      {
+        "name": "No New Clothes",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -60,
+          "agility": -20
+        }
+      },
+      {
+        "name": "Hungry All Winter",
+        "kind": "damage",
+        "amount": 387,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
     ]
   }
 }

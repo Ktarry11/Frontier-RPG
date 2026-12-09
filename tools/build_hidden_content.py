@@ -1897,7 +1897,7 @@ def write_people():
                     "gender": n["gender"], "appearance_variant": 3})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
-             + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests())
+             + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -4141,6 +4141,129 @@ def badlands_hidden_quests():
           elite=True),
     ]
 
+# ============================================================================ THE SEARING GORGE (8 Dec 2026)
+# One skull map off the Gorge Rim, placed blind (Kyle is never told where). Iceland's lava field, and the people in it.
+_HF = (47, 49)         # The Hidden Folk's Field
+
+ZONES["The Hidden Folk's Field"] = dict(
+    kind="skull", parent="The Gorge Rim", levels=_HF,
+    creatures={
+        "Field Marsh-Light": _creature("elemental_caster", 47, False, "wisp_2", DMG("Cold Glimmer", sch="frost"),
+                                       DEB("Led Astray", agility=-14, intellect=-14), DOT("Chill of the Bog", 0.4, sch="frost")),
+        "Lava Field Raven": _creature("beast_fast", 47, False, "dw_many_eyed_crow", DMG("Peck"),
+                                      DMG("Go for the Eyes", 1.5, 3), DEB("Pecked Raw", armor=-30)),
+        "Moss-Hide Ram": _creature("beast_fast", 48, False, "ram", DMG("Headbutt", 1.05),
+                                   DMG("Charge Down the Lane", 1.6, 3), BUF("Thick Fleece", armor=60)),
+        "Night-Walking Troll": _creature("humanoid_warrior", 48, False, "mountain_giant_granite", DMG("Boulder Fist", 1.05),
+                                         DMG("Throw a Rock", 1.5, 3), BUF("Stone Skin", armor=80)),
+        "Gryla": _creature("humanoid_caster", 49, True, "ps_boss_bog_hag",
+            DMG("Gryla's Ladle", sch="physical"), DMG("Into the Sack", 1.9, 3), DOT("Cauldron Steam", 0.55, sch="fire", d=4),
+            DEB("Thirteen Sons Come Home", agility=-22, intellect=-22), DMG("The Pot Boils Over", 1.0, 5, "fire")),
+        "The Yule Cat": _creature("beast_large", 49, True, "panther_2",
+            DMG("Yule Cat's Claws"), DMG("Out of the Steam", 1.9, 3), DOT("Raked to the Bone", 0.55, sch="physical", d=4),
+            DEB("No New Clothes", armor=-60, agility=-20), DMG("Hungry All Winter", 1.0, 5)),
+    },
+    encounters=_skull_table("The Hidden Folk's Field", {"Field Marsh-Light": 2, "Lava Field Raven": 2}, {
+        "The Hidden Folk's Field": {"Field Marsh-Light": 2, "Lava Field Raven": 2, "Moss-Hide Ram": 1},
+        "The Milk Stones": {"Field Marsh-Light": 3, "Lava Field Raven": 2},
+        "The Elf Church": {"Field Marsh-Light": 3, "Moss-Hide Ram": 2},
+        "The Stoned Trolls": {"Night-Walking Troll": 3, "Moss-Hide Ram": 2},
+        "Gryla's Cave": {"Night-Walking Troll": 3, "Lava Field Raven": 2, "Gryla": 0},
+        "The Cat's Spring": {"Moss-Hide Ram": 2, "Field Marsh-Light": 2, "The Yule Cat": 0}}),
+    weights={},
+    loot={
+        "Gryla": [
+            ("Gryla's Sack-Cloth Mantle", "shoulder", "of the Sorcerer", "It still smells of turnips and boiled wool.", "cloth", None, "epic"),
+            ("Ladle-Iron Gauntlets", "hands", "of the Champion", "Heavy enough to stir a pot the size of a house.", "plate", None),
+            ("Thirteenth Son's Boots", "feet", "of the Monkey", "One of the boys left them behind. He won't be back for them.", "leather", None),
+            ("Turf-Roof Signet", "ring", "of the Prophet", "Green moss grows on it overnight, every night.", None, None),
+            ("Cave-Mouth Hauberk", "chest", "of the Hunt", "Hung with little bones that click when you walk.", "mail", None),
+        ],
+        "The Yule Cat": [
+            ("The Yule Cat's Collar", "neck", "of the Tiger", "Red, worn soft, and far too big for anything you'd call a cat.", None, None, "epic"),
+            ("Black Pelt Cloak", "back", "of the Wolf", "Warm as a stove, and it never quite stops purring.", None, None),
+            ("Steam-Spring Leggings", "legs", "of the Physician", "Damp at the hem whatever the weather.", "cloth", None),
+            ("Midwinter Girdle", "waist", "of the Bear", "Buckled with a bell that doesn't ring.", "plate", None),
+            ("Cat's-Eye Bracers", "wrist", "of the Hunt", "Two green stones that catch any light going.", "mail", None),
+        ],
+    },
+)
+
+NPCS["hz_field_gudrun"] = dict(name="Gudrun Thorvaldsdottir", zone="The Hidden Folk's Field", race="human",
+                               gender="female",
+                               greeting="Mind the rocks, dear, and don't sit on any of them. There's milk on the flat one "
+                                        "by the cairn, and it isn't for you.")
+DROPS["Night-Walking Troll"] = ("field_iceland_spar", "Iceland Spar", "A clear crystal that splits the light in two. "
+                                                                      "Turn it and it finds the sun through cloud.",
+                                0.75)
+NODE_PARENT.update({"The Hidden Folk's Field": "gorge_rim"})
+GORGE_LEVELS = {"The Hidden Folk's Field": list(_HF)}
+
+
+def gorge_hidden_quests():
+    hf = "the_hidden_folks_field"
+    return [
+        Q("hz_field_lights", "Lights in the Lava Field", "hz_field_gudrun", hf, _HF[0],
+          [{"type": "kill", "target": "Field Marsh-Light", "count": 8},
+           {"type": "kill", "target": "Lava Field Raven", "count": 6}],
+          "I'm Gudrun, and I farmed sheep under the lava fields at home for fifty years. My grandmother taught me to "
+          "leave milk on the rocks for the hidden folk, and to never follow a light you didn't light yourself. The "
+          "lights out here are the second kind, and the ravens follow them to see who falls. Two of the drilling "
+          "crew went in after a light last week, and only one came back. Put out the Field Marsh-Lights in the "
+          "lanes, and the Lava Field Ravens with them.",
+          "Stay in the moss lanes, and if a light calls your name, don't answer it.",
+          "No lights tonight, and the ravens have gone quiet. The hidden folk will be glad of the peace as well, I "
+          "think.\n\nThere's still the trolls to talk about.",
+          R(_HF[0], ("Sheep-Fold Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Moss-Lane Treads", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Lava-Field Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_field_spar"),
+        Q("hz_field_spar", "Iceland Spar", "hz_field_gudrun", hf, _HF[0] + 1,
+          [{"type": "fetch", "target": "field_iceland_spar", "count": 6}],
+          "Back home we tell the children that trolls turn to stone in the sunlight. Out here it's true, and every "
+          "morning the ones on the north side stop wherever the sun finds them. At night they walk again. They carry "
+          "Iceland spar in their bellies, the crystal the old sailors used to find the sun through cloud. If I hang "
+          "enough of it round the Milk Stones, the light will find them before they find me. Bring me the spar out "
+          "of the Night-Walking Trolls.",
+          "Go at dusk, when they're stiff and slow. By midnight they're quick enough to catch you.",
+          "Look how it splits the light. I'll hang these on the cairn tonight, and we'll see who's standing still "
+          "in the morning.",
+          R(_HF[0] + 1, ("Sunstone Pendant", "neck", "of the Prophet", None, None, "Necklace (Int/Spi)"),
+            ("Troll-Hide Leggings", "legs", "of the Wolf", "leather", None, "Leather Legs (Agi/Spi)"),
+            ("Spar-Lens Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)")),
+          nxt="hz_field_gryla"),
+        Q("hz_field_gryla", "Gryla", "hz_field_gudrun", hf, _HF[1],
+          [{"type": "kill", "target": "Gryla", "count": 1},
+           {"type": "kill", "target": "Night-Walking Troll", "count": 5}],
+          "Every Icelandic child knows about Gryla, the troll-woman who comes down from the mountains at Christmas "
+          "with a sack for the naughty ones. She's real here, and she keeps her cave in the north-west corner of the "
+          "field with a pot on the fire that's big enough to bathe in. The trolls fetch for her, and lately they've "
+          "been fetching from our camp. I'm too old to be afraid of her, but I'm not too old to want her gone. Go "
+          "into Gryla's cave and finish her, and the trolls who carry her sack.",
+          "She throws her pot when she's cornered. Don't be where it lands.",
+          "So she's gone, and her sack with her. My grandmother would have laughed to hear it.\n\nThere's one "
+          "more thing out there, though, and it's hers.",
+          R(_HF[1], ("Pot-Stirrer's Staff", "main_hand", "of the Invoker", None, "staff", "Staff (Int/SP)"),
+            ("Cave-Door Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Christmas-Eve Vestments", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi/Healing)")),
+          nxt="hz_field_yule_cat", elite=True),
+        Q("hz_field_yule_cat", "The Yule Cat", "hz_field_gudrun", hf, _HF[1],
+          [{"type": "kill", "target": "The Yule Cat", "count": 1}],
+          "Gryla kept a cat, and the story says it eats anyone who hasn't got new clothes by Christmas. We used to "
+          "knit all autumn so nobody would be caught. It's out by the hot spring in the south-west of the field, a "
+          "black cat the size of a barn, and it's been hungry since the day it came through. With Gryla gone, it's "
+          "got nobody to feed it. Go down to the spring and give the Yule Cat an end before it comes looking for "
+          "supper.",
+          "It hides in the steam. Wait for it to show itself, then don't let it go back in.",
+          "It's gone, then. I'll knit you something anyway, because the old habits don't care what's true.\n\n"
+          "Come back before winter and it'll be ready.",
+          R(_HF[1], ("Yule Cat's Fang", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
+            ("Knitted Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
+            ("Hot-Spring Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
+          elite=True),
+    ]
+
+
 def wetlands_hidden_quests():
     rr = "the_rougarous_run"
     return [
@@ -4399,6 +4522,7 @@ def main():
     lv["zones"].update(WINTERSPRING_LEVELS)
     lv["zones"].update(WETLANDS_LEVELS)
     lv["zones"].update(BADLANDS_LEVELS)
+    lv["zones"].update(GORGE_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

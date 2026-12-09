@@ -10880,6 +10880,344 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_field_lights",
+      "title": "Lights in the Lava Field",
+      "giver_npc_id": "hz_field_gudrun",
+      "zone": "the_hidden_folks_field",
+      "level_min": 47,
+      "level_max": 49,
+      "elite": false,
+      "description": "I'm Gudrun, and I farmed sheep under the lava fields at home for fifty years. My grandmother taught me to leave milk on the rocks for the hidden folk, and to never follow a light you didn't light yourself. The lights out here are the second kind, and the ravens follow them to see who falls. Two of the drilling crew went in after a light last week, and only one came back. Put out the Field Marsh-Lights in the lanes, and the Lava Field Ravens with them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Field Marsh-Light",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Lava Field Raven",
+          "count": 6
+        }
+      ],
+      "reward_exp": 5134,
+      "reward_gold": 19646,
+      "accept_text": "Stay in the moss lanes, and if a light calls your name, don't answer it.",
+      "turn_in_text": "No lights tonight, and the ravens have gone quiet. The hidden folk will be glad of the peace as well, I think.\n\nThere's still the trolls to talk about.",
+      "unique_item_defs": [
+        {
+          "name": "Sheep-Fold Shawl",
+          "slot": "back",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 8
+          },
+          "label": "Cloak (SP/Int/Sta)",
+          "armor_value": null,
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Moss-Lane Treads",
+          "slot": "feet",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 7
+          },
+          "armor_type": "leather",
+          "armor_value": 115,
+          "label": "Leather Boots (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 23
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Lava-Field Gauntlets",
+          "slot": "hands",
+          "item_level": 51,
+          "rarity": "rare",
+          "required_level": 47,
+          "primary_stats": {
+            "stamina": 16,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 13
+          },
+          "armor_type": "plate",
+          "armor_value": 278,
+          "label": "Plate Gloves (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
+        }
+      ],
+      "next_quest_id": "hz_field_spar"
+    },
+    {
+      "quest_id": "hz_field_spar",
+      "title": "Iceland Spar",
+      "giver_npc_id": "hz_field_gudrun",
+      "zone": "the_hidden_folks_field",
+      "level_min": 48,
+      "level_max": 50,
+      "elite": false,
+      "description": "Back home we tell the children that trolls turn to stone in the sunlight. Out here it's true, and every morning the ones on the north side stop wherever the sun finds them. At night they walk again. They carry Iceland spar in their bellies, the crystal the old sailors used to find the sun through cloud. If I hang enough of it round the Milk Stones, the light will find them before they find me. Bring me the spar out of the Night-Walking Trolls.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "field_iceland_spar",
+          "count": 6
+        }
+      ],
+      "reward_exp": 5244,
+      "reward_gold": 20064,
+      "accept_text": "Go at dusk, when they're stiff and slow. By midnight they're quick enough to catch you.",
+      "turn_in_text": "Look how it splits the light. I'll hang these on the cairn tonight, and we'll see who's standing still in the morning.",
+      "unique_item_defs": [
+        {
+          "name": "Sunstone Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
+        },
+        {
+          "name": "Troll-Hide Leggings",
+          "slot": "legs",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "agility": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 170,
+          "label": "Leather Legs (AP/Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 27,
+            "crit_chance_physical": 10
+          },
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Spar-Lens Coif",
+          "slot": "head",
+          "item_level": 52,
+          "rarity": "rare",
+          "required_level": 48,
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_type": "mail",
+          "armor_value": 231,
+          "label": "Mail Helm (AP/Agi/Hit)",
+          "identity": "hunter_precise",
+          "stat_template": "agi_physical"
+        }
+      ],
+      "next_quest_id": "hz_field_gryla"
+    },
+    {
+      "quest_id": "hz_field_gryla",
+      "title": "Gryla (Elite)",
+      "giver_npc_id": "hz_field_gudrun",
+      "zone": "the_hidden_folks_field",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "Every Icelandic child knows about Gryla, the troll-woman who comes down from the mountains at Christmas with a sack for the naughty ones. She's real here, and she keeps her cave in the north-west corner of the field with a pot on the fire that's big enough to bathe in. The trolls fetch for her, and lately they've been fetching from our camp. I'm too old to be afraid of her, but I'm not too old to want her gone. Go into Gryla's cave and finish her, and the trolls who carry her sack.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gryla",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Night-Walking Troll",
+          "count": 5
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "She throws her pot when she's cornered. Don't be where it lands.",
+      "turn_in_text": "So she's gone, and her sack with her. My grandmother would have laughed to hear it.\n\nThere's one more thing out there, though, and it's hers.",
+      "unique_item_defs": [
+        {
+          "name": "Pot-Stirrer's Staff",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 58,
+            "crit_chance_spell": 23
+          },
+          "weapon_damage_min": 51,
+          "weapon_damage_max": 69,
+          "attack_speed": 3.2,
+          "label": "Staff (SP/Crit/Int)",
+          "armor_value": null,
+          "identity": "caster_crit",
+          "stat_template": "int_caster"
+        },
+        {
+          "name": "Cave-Door Breastplate",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "stamina": 26
+          },
+          "secondary_stats": {
+            "dodge_rating": 10,
+            "defense_rating": 11
+          },
+          "armor_type": "plate",
+          "armor_value": 417,
+          "label": "Plate Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Christmas-Eve Vestments",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Chest (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
+        }
+      ],
+      "next_quest_id": "hz_field_yule_cat"
+    },
+    {
+      "quest_id": "hz_field_yule_cat",
+      "title": "The Yule Cat (Elite)",
+      "giver_npc_id": "hz_field_gudrun",
+      "zone": "the_hidden_folks_field",
+      "level_min": 49,
+      "level_max": 51,
+      "elite": true,
+      "description": "Gryla kept a cat, and the story says it eats anyone who hasn't got new clothes by Christmas. We used to knit all autumn so nobody would be caught. It's out by the hot spring in the south-west of the field, a black cat the size of a barn, and it's been hungry since the day it came through. With Gryla gone, it's got nobody to feed it. Go down to the spring and give the Yule Cat an end before it comes looking for supper.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Yule Cat",
+          "count": 1
+        }
+      ],
+      "reward_exp": 9310,
+      "reward_gold": 37240,
+      "accept_text": "It hides in the steam. Wait for it to show itself, then don't let it go back in.",
+      "turn_in_text": "It's gone, then. I'll knit you something anyway, because the old habits don't care what's true.\n\nCome back before winter and it'll be ready.",
+      "unique_item_defs": [
+        {
+          "name": "Yule Cat's Fang",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "weapon_type": "dagger",
+          "primary_stats": {
+            "strength": 12
+          },
+          "weapon_damage_min": 93,
+          "weapon_damage_max": 126,
+          "attack_speed": 1.7,
+          "label": "Dagger (AP/Str/Haste)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 31,
+            "haste": 10
+          },
+          "identity": "strength_haste",
+          "stat_template": "str_physical"
+        },
+        {
+          "name": "Knitted Jerkin",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 10
+          },
+          "armor_type": "leather",
+          "armor_value": 173,
+          "label": "Leather Chest (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 34
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
+        },
+        {
+          "name": "Hot-Spring Spaulders",
+          "slot": "shoulder",
+          "item_level": 53,
+          "rarity": "rare",
+          "required_level": 49,
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_type": "mail",
+          "armor_value": 235,
+          "label": "Mail Shoulders (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

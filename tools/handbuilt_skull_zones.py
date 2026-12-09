@@ -2345,6 +2345,104 @@ SPECS["The Grand Stair"] = dict(
     ],
 )
 
+# ============================================================================ THE SEARING GORGE (8 Dec 2026)
+# One skull map off the Gorge Rim, placed blind (Kyle is never told where). A new topology: THE BOULDER MAZE.
+SG_ST = "assets/tiles/stonetalon/props/"
+SG_PS = "assets/tiles/plaguelands_secrets/props/"
+SG_DP = "assets/tiles/skull_rock/props/"
+
+# THE HIDDEN FOLK'S FIELD. Iceland came through with its lava fields, and with the people who live in the rocks: the
+# huldufolk, who Icelanders still build roads around. Here nobody built a road at all. The whole map is an old lava
+# field crowded with great moss-grown hummocks, and the only ground between them is a maze of narrow moss lanes. In the
+# middle stands the Elf Church, one huge rock with a ring of open ground round it. The trolls who were caught by the
+# sunrise stand where they stopped, Gryla keeps her cave in the north-west, and her cat waits by the hot spring.
+def _maze():
+    """A real maze, grown and then braided: a 7 x 6 grid of 14-tile cells over the field, a seeded depth-first walk
+    knocks the walls through, a few more walls fall so there are loops (a maze with only one way is a chore, not
+    fun), and the walls that stay are drawn as chains of uneven lava mounds, never one round blob. The middle six cells
+    are opened into the Elf Church's ring. You come in at the east, in the middle row."""
+    import random
+    rnd = random.Random(1101)
+    C, R, S, X0, Y0 = 7, 6, 14, 6, 6
+    walls = {("v", i, j) for i in range(C - 1) for j in range(R)} | {("h", i, j) for i in range(C) for j in range(R - 1)}
+    seen, stack = {(6, 3)}, [(6, 3)]
+    while stack:
+        i, j = stack[-1]
+        nxt = [(ni, nj) for ni, nj in ((i + 1, j), (i - 1, j), (i, j + 1), (i, j - 1))
+               if 0 <= ni < C and 0 <= nj < R and (ni, nj) not in seen]
+        if not nxt:
+            stack.pop()
+            continue
+        ni, nj = rnd.choice(nxt)
+        walls.discard(("v", min(i, ni), j) if ni != i else ("h", i, min(j, nj)))
+        seen.add((ni, nj))
+        stack.append((ni, nj))
+    for w in rnd.sample(sorted(walls), 3):          # the braid: loops, so a dead end isn't the only answer
+        walls.discard(w)
+    church = {(i, j) for i in (2, 3, 4) for j in (2, 3)}
+    walls = {w for w in walls if not ((w[1], w[2]) in church and
+                                      ((w[1] + 1, w[2]) if w[0] == "v" else (w[1], w[2] + 1)) in church)}
+    out = []
+    for kind, i, j in sorted(walls):
+        steps = [t + rnd.uniform(-0.8, 0.8) for t in (0.5, 4.0, 7.5, 11.0, 14.0)]
+        if kind == "v":
+            x, ya = X0 + S * (i + 1), Y0 + S * j
+            pts = [(x + rnd.uniform(-1.6, 1.6), ya + t) for t in steps]
+        else:
+            xa, y = X0 + S * i, Y0 + S * (j + 1)
+            pts = [(xa + t, y + rnd.uniform(-1.6, 1.6)) for t in steps]
+        for px, py in pts:
+            big = rnd.random() < 0.3
+            out.append((round(px, 1), round(py, 1), round(rnd.uniform(2.0, 3.0) + big, 1),
+                        round(rnd.uniform(1.8, 2.8) + big * 0.8, 1)))
+    return out + [(55, 48, 6.0, 4.4), (51, 45, 3.0, 2.6)]          # the Elf Church itself, a split rock
+
+
+SPECS["The Hidden Folk's Field"] = dict(
+    slug="hidden_folks_field", W=110, H=96, region="The Gorge Rim", seed=1101,
+    desc="An old lava field so crowded with moss-grown mounds that there's no straight line across it. The Icelanders "
+         "who came through with it leave milk out on the rocks, and they say the rocks aren't empty.",
+    mode="canyon", shore_w=1.5,
+    lakes=[(13, 82, 3.6, 2.8, 0)],
+    rivers=[],
+    flats=[],
+    open=[],
+    outline=[[(4, 6), (40, 3), (80, 5), (106, 4), (107, 40), (107, 60), (105, 92), (70, 93), (36, 92), (4, 91),
+              (3, 60), (5, 30)]],
+    passes=[([(110, 48), (100, 48)], 8)],
+    rocks=_maze(),
+    roads=[],
+    portal=(108, 48),
+    giver=("hz_field_gudrun", (98, 54)),
+    subzones=[("The Hidden Folk's Field", 0, 0, 110, 96), ("The Milk Stones", 90, 34, 20, 28),
+              ("The Elf Church", 34, 34, 42, 28), ("The Stoned Trolls", 62, 0, 48, 34),
+              ("Gryla's Cave", 0, 0, 34, 34), ("The Cat's Spring", 0, 62, 34, 34)],
+    materials={"land": ("stonetalon/materials/st_wet_moss", "hillsbrad/materials/hb_moss_rock"),
+               "lava": ("stonetalon/materials/st_basalt", "stonetalon/materials/st_scoria"),
+               "church": ("stonetalon/materials/st_ash_plain", None),
+               "steam": ("stonetalon/materials/st_steaming_ground", "stonetalon/materials/st_sulphur"),
+               "camp": ("stonetalon/materials/st_camp_earth", None),
+               "water_s": ("stonetalon/materials/st_crater_shallow", None),
+               "water_d": ("stonetalon/materials/st_crater_deep", None),
+               "rock": ("stonetalon/materials/st_basalt_cliff", "stonetalon/materials/st_obsidian")},
+    regions={"lava": [(64, 6, 40, 20), (8, 36, 24, 20)], "church": [(48, 42, 14, 12)],
+             "steam": [(6, 74, 16, 14)], "camp": [(96, 52, 6, 4)]},
+    tint=(0.94, 1.0, 0.95), dark=0.12,
+    scatter=[("st_moss_boulder", SG_ST, 5, "core", 16, "land", 1102, 9),
+             ("st_pumice_pile", SG_ST, 3, False, 14, "land", 1103, 8)],
+    props=[
+        # Gudrun's place at the near end: the milk stones, a cairn
+        ("st_rim_cairn", SG_ST, 92, 44, 4, "core"), ("st_moss_boulder", SG_ST, 104, 58, 5, "core"),
+        # the trolls the sunrise caught, standing where they stopped
+        ("st_obsidian_boulder", SG_ST, 69, 14, 6, "core"), ("st_obsidian_boulder", SG_ST, 97, 27, 6, "core"),
+        ("st_obsidian_boulder", SG_ST, 83, 12, 5, "core"),
+        # Gryla's cave mouth and her pots
+        ("st_lava_tube_mouth", SG_ST, 12, 12, 7, "core"), ("bone_pile", SG_DP, 16, 16, 3, "core"),
+        # the cat's spring: steam and seracs off the glacier's edge
+        ("st_fumarole", SG_ST, 17, 86, 4, "core"), ("ps_glacier_seracs", SG_PS, 9, 78, 5, "core"),
+    ],
+)
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
@@ -2364,7 +2462,9 @@ EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
                # the Wetlands' (8 Dec 2026): behind the sinking tree at the end of the deeps
                "The Rougarou's Run": ("Wetlands South", (14, 160)),
                # the Badlands' (8 Dec 2026)
-               "The Grand Stair": ("Badlands North", (190, 152))}
+               "The Grand Stair": ("Badlands North", (190, 152)),
+               # the Searing Gorge's (8 Dec 2026)
+               "The Hidden Folk's Field": ("The Gorge Rim", (8, 104))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)
