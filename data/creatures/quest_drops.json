@@ -2871,6 +2871,15 @@
         "category": "quest",
         "description": "A waxed pouch of coarse black powder, stolen from somebody's warehouse and packed for a ship's cannon. It smells of sulphur and bad decisions.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_tm_map",
+        "name": "A Map Drawn by a Bird",
+        "category": "quest",
+        "description": "A treasure map on a stained square of sailcloth, drawn in squid ink by something with webbed feet. There are eleven X's on it, a drawing of the sun looking angry, and what is either a palm tree or a very frightened goblin.",
+        "chance": 0.07,
+        "starts_quest": "wc_tm_map",
+        "world_chain": "the_worst_map"
       }
     ],
     "Drownbell Bosun": [
@@ -5020,6 +5029,15 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "wc_rts_letter",
+        "name": "A Letter Gone Grey",
+        "category": "quest",
+        "description": "A letter folded in four, the paper grey and soft as old linen, addressed in a careful hand to Rowena Ash, Brill. It's sealed with wax the colour of a bruise, and it's cold, colder than the hand that carried it.",
+        "chance": 0.04,
+        "starts_quest": "wc_rts_letter",
+        "world_chain": "return_to_sender"
       }
     ],
     "Scar Bone Construct": [
@@ -5067,6 +5085,15 @@
         "amount": 1,
         "icon_id": "qi_crystal",
         "sell_price": 25
+      },
+      {
+        "item_id": "wc_rts_letter",
+        "name": "A Letter Gone Grey",
+        "category": "quest",
+        "description": "A letter folded in four, the paper grey and soft as old linen, addressed in a careful hand to Rowena Ash, Brill. It's sealed with wax the colour of a bruise, and it's cold, colder than the hand that carried it.",
+        "chance": 0.07,
+        "starts_quest": "wc_rts_letter",
+        "world_chain": "return_to_sender"
       }
     ],
     "Spore-Walker": [
@@ -8097,6 +8124,15 @@
         "category": "quest",
         "description": "A waxed pouch of coarse black powder, stolen from somebody's warehouse and packed for a ship's cannon. It smells of sulphur and bad decisions.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_tm_map",
+        "name": "A Map Drawn by a Bird",
+        "category": "quest",
+        "description": "A treasure map on a stained square of sailcloth, drawn in squid ink by something with webbed feet. There are eleven X's on it, a drawing of the sun looking angry, and what is either a palm tree or a very frightened goblin.",
+        "chance": 0.05,
+        "starts_quest": "wc_tm_map",
+        "world_chain": "the_worst_map"
       }
     ],
     "Bark-Borer Beetle": [

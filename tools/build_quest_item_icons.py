@@ -17,13 +17,13 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 GROUPS = {
     # documents
-    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter",
+    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter wc_rts_letter",
     "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders",
-    "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet",
-    "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page",
+    "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet wc_rts_bundle",
+    "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page wc_rts_warning wc_tm_note",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
     "qi_journal": "pd_voss_codex sp_wl_journal wc_count_notebook",
-    "qi_chart": "waterlogged_chart wc_post_table_item",
+    "qi_chart": "waterlogged_chart wc_post_table_item wc_rel_map wc_tm_map",
     "qi_ticket": "sps_ferry_ticket uc_muster_slip",
     # keys, seals, tokens
     "qi_key_iron": "captured_farmer_shackle_key",
@@ -35,7 +35,7 @@ GROUPS = {
     "qi_prayer_beads": "pilgrim_prayer_beads",
     "qi_coin_pouch": "cultist_hoarded_coin razormane_toll_pouch",
     # containers
-    "qi_crate": "salvaged_caravan_crate salvaged_cargo_crate stolen_cargo sps_cargo_crate wc_l7_packet",
+    "qi_crate": "salvaged_caravan_crate salvaged_cargo_crate stolen_cargo sps_cargo_crate wc_l7_packet wc_rel_basket",
     "qi_strongbox": "waterlogged_strongbox",
     "qi_powder_keg": "bandit_powder_keg powder_charge",
     "qi_seed_sack": "trampled_grain_sack groldom_seed_sack sp_seed_sack",
