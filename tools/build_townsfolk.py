@@ -95,6 +95,7 @@ TOWNS = {
     "aridens_watch": "Ariden's Watch",
     "cinderwharf": "Cinderwharf",
     "tempest_shallows": "Tempest Shallows",
+    "menethil_harbor": "Menethil Harbor",
 }
 SPACING = 3          # nobody stands closer than this to anyone else, if the district has room
 

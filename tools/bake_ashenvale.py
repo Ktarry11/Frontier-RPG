@@ -1380,6 +1380,59 @@ EVERLOOK_SHEET.update({
     "av_root_earth":     _cl("cl_snow_trampled"),
     "av_fern_floor":     _asp("asp_snow_packed"),
 })
+#: THE WETLANDS (tools/handbuilt_wetlands_*.py, claude/wetlands_plan.md): the old marsh painted from the game's own
+#: wet ground (Hillsbrad's marsh grass, Silverpine's peat and bog mud, Feralas's sawgrass and reed water, Tirisfal's
+#: dark ponds), and the bayou graft (Stranglethorn's duckweed swamp and black bog) as the "corrupt" layers. Kyle, 8 Dec
+#: 2026: "use old tiles / props that you can obviously".
+_HB = T / "hillsbrad" / "materials"
+_SP = T / "silverpine" / "materials"
+_TF = T / "tirisfal" / "materials"
+_SV = T / "stranglethorn" / "materials"
+_HF = T / "haunted_forest"
+WETLANDS_SHEET = {
+    "av_forest_floor":   (_HB / "hb_marsh.png", 0.5, None, None),
+    "av_forest_grass":   (_FE / "fe_moss.png", 0.5, None, None),
+    "av_fern_floor":     (_TF / "tf_marsh_moss.png", 0.5, None, None),
+    "av_root_earth":     (_SP / "sp_peat.png", 0.5, None, None),
+    "av_needle_mulch":   (_FE / "fe_mist_moss.png", 0.5, None, None),
+    "av_bluebell":       (_FE / "fe_marsh_grass.png", 0.5, None, None),
+    "av_road_centre":    (_FE / "fe_mud_trail.png", 0.5, None, None),
+    "av_road_edge":      (_TF / "tf_shore_mud.png", 0.5, None, None),
+    "av_elven_paving":   (_HB / "hb_flagstone.png", 0.5, None, None),
+    "av_mossy_cobble":   (_SP / "sp_old_cobble.png", 0.5, None, None),
+    "av_plaza_stone":    (_HB / "hb_cobble.png", 0.5, None, None),
+    "av_rocky_ground":   (_SP / "sp_moss_rock.png", 0.5, None, None),
+    "av_stream_bed":     (_SV / "stv_mud.png", 0.5, None, None),
+    "av_lake_mud":       (_HF / "bog_mud.png", 0.5, None, None),
+    "av_lake_shallow":   (_SV / "stv_swamp.png", 0.5, None, None),
+    "av_lake_deep":      (_TF / "tf_pond_deep.png", 0.5, None, None),
+    "av_moon_water":     (_FE / "fe_reed_water.png", 0.5, None, None),
+    "av_moon_deep":      (_TF / "tf_pond_deep.png", 0.3, None, None),
+    "av_moon_rim":       (_SP / "sp_moss_rock.png", 0.5, None, None),
+    "av_cliff_a":        (_SP / "sp_cliff_a.png", 0.5, None, None),
+    "av_cliff_b":        (_SP / "sp_cliff_b.png", 0.5, None, None),
+    "av_canopy":         (_HF / "forest_floor_mossy_dark.png", 0.35, None, "canopy"),
+    "av_beach":          (_SP / "sp_wet_shingle.png", 0.5, None, None),
+    "av_wet_sand":       (_TF / "tf_shore_mud.png", 0.5, None, None),
+    "av_sea_shallow":    (_SP / "sp_sea_shallow.png", 0.5, None, None),
+    "av_sea_deep":       (_SP / "sp_sea_deep.png", 0.5, None, None),
+    "av_scorched":       (_TF / "tf_ash_ground.png", 0.5, None, None),
+    "av_burned_forest":  (_SV / "stv_burnt.png", 0.5, None, None),
+    "av_fel_earth":      (_SV / "stv_bog.png", 0.5, None, None),
+    "av_corrupt_ground": (_SV / "stv_rot.png", 0.5, None, None),
+    "av_satyr_earth":    (_FE / "fe_gnoll_dirt.png", 0.5, None, None),
+}
+#: MENETHIL HARBOR (tools/handbuilt_menethil_harbor.py): the Wetlands' ground, with cobbled streets, the keep's
+#: flagstones and a trodden mud yard at the Horde post
+MENETHIL_SHEET = dict(WETLANDS_SHEET)
+MENETHIL_SHEET.update({
+    "av_road_centre":    (_HB / "hb_cobble.png", 0.5, None, None),
+    "av_road_edge":      (_HB / "hb_road.png", 0.5, None, None),
+    "av_plaza_stone":    (_HB / "hb_flagstone.png", 0.5, None, None),
+    "av_elven_paving":   (_HB / "hb_flagstone.png", 0.5, None, None),
+    "av_satyr_earth":    (_TF / "tf_mud_puddles.png", 0.5, None, None),
+    "av_rocky_ground":   (_HB / "hb_gravel.png", 0.5, None, None),
+})
 WPL_SHEET = _plague_sheet(east=False)
 EPL_SHEET = _plague_sheet(east=True)
 #: NARACHE (tools/handbuilt_mulgore_narache.py, Mulgore Act 3): Mulgore's own ground, with Kyle's MN1 tiles only where
@@ -1413,7 +1466,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"wetlands_north": WETLANDS_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
@@ -1994,7 +2047,7 @@ def bake(zone="west", preview=None, scale=4, only=None):
     elif zone == "deadwind_east":
         # Deadwind East: the gorge, broken time, Karazhan's crag and the rupture under the wheel (DEADWIND_EAST_SHEET)
         from tools import handbuilt_deadwind_east as M
-    elif zone.startswith(("feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_")):
+    elif zone.startswith(("feralas_", "worldtree_", "caelora_", "mulgore_", "winterspring_", "wetlands_")):
         # Feralas (docs/feralas_brief.md): the three open maps, FERALAS_SHEET / FERALAS_COAST_SHEET
         import importlib
         M = importlib.import_module(f"tools.handbuilt_{zone}")
@@ -2052,7 +2105,7 @@ def main():
     if "--preview" in sys.argv:
         preview = sys.argv[sys.argv.index("--preview") + 1]
     sc = int(sys.argv[sys.argv.index("--scale") + 1]) if "--scale" in sys.argv else 4
-    zone = next((z for z in ("caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
+    zone = next((z for z in ("wetlands_north", "caelora_ardenhall", "caelora_crownlands", "caelora_shardcut_north", "caelora_shardcut_south", "caelora_low_hoist", "caelora_coffer_ring", "caelora_lowstair", "caelora_lenswold", "caelora_loftwood", "caelora_gilded_canopy", "caelora_anchorhold", "caelora_shattered_reaches", "caelora_white_expanse", "caelora_lumen_reach", "worldtree_fading_firmament", "worldtree_ascendant_bastions", "worldtree_aurelion", "worldtree_anchorfields", "worldtree_celestial_expanse", "worldtree_halcyon_rest", "worldtree_keelstone", "worldtree_dawnspear_wreck", "worldtree_lastlight", "worldtree_spearhold", "worldtree_mossroof", "worldtree_heartwatch", "worldtree_highrest", "worldtree_lenswatch", "worldtree_sunward_crown", "worldtree_cloudbreak", "worldtree_upper_boughs", "worldtree_middle_boughs", "worldtree_great_settlement", "worldtree_lower_boughs", "worldtree_rootwater_isle", "mulgore_quillboar_ground", "mulgore_narache", "mulgore_bloodhoof", "mulgore_west", "mulgore_north", "winterspring_west", "winterspring_east", "winterspring_north", "winterspring_south", "feralas_high_wilderness", "feralas_forgotten_coast", "feralas_twin_colossals", "deadwind_west", "deadwind_east", "azshara_east", "azshara_central", "azshara_west", "dawnhaven_amberleaf", "dawnhaven_dawnrest", "dawnhaven_duskfall", "wpl_south", "wpl_north", "epl_west", "epl_east", "felwood_north", "felwood_south", "stonetalon_east", "stonetalon_west", "east") if z in sys.argv), "west")
     only = None
     if "--region" in sys.argv:       # x0,y0,x1,y1 in tiles: bake only the 20x20 chunks touching it (fast look-dev)
         x0, y0, x1, y1 = map(int, sys.argv[sys.argv.index("--region") + 1].split(","))

@@ -1158,6 +1158,7 @@ class PortalManager:
                 # The Hammerfall gate. The town used to BE this patch of moor; now it is
                 # a door in it, which is the whole point of giving it its own zone.
                 (138, 62): ("Hammerfall", 52, 85),
+                (128, 168): ("Wetlands North", 150, 5),      # the Thandol Span, 8 Dec 2026: arrive (150,5)
             },
             "Arathi East": {
                 (4, 92): ("Arathi Central", 184, 94),
@@ -1170,6 +1171,16 @@ class PortalManager:
             # Leaving a cave arrives at the destination tile +3, which is why each of these sits three
             # tiles north of the overworld mouth it came out of.
             "Boulder'gor": {(30, 46): ("Arathi West", 44, 31)},
+            # ===== THE WETLANDS (claude/wetlands_plan.md, 8 Dec 2026): North 30-33, Menethil, South 33-37 =====
+            # Menethil Harbor, Wetlands South and Thelgen Rock go in as each map is built; until then their tiles
+            # on this map fail safe, the same as Thoradin's Wall did.
+            "Wetlands North": {
+                (150, 2): ("Arathi Central", 128, 165),      # back over the Thandol Span: arrive (128,165)
+                (2, 112): ("Menethil Harbor", 145, 52),      # Menethil's east gate: arrive (145,52)
+            },
+            "Menethil Harbor": {
+                (148, 52): ("Wetlands North", 5, 112),       # out of the east gate: arrive (5,112)
+            },
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
             # until there was somewhere to sail to - an unregistered portal tile fails safe,
