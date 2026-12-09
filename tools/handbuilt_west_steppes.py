@@ -237,6 +237,8 @@ def chests(L):
             L.chest(best[1], best[2])
 
 
+NB = "assets/tiles/burning_steppes/props/"          # the Nine Banners' camp kit (Kyle's SB2, 9 Dec 2026)
+
 def dress(L):
     A = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=AS, **kw)       # noqa: E731
     S = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=SN, **kw)       # noqa: E731
@@ -245,15 +247,19 @@ def dress(L):
     D = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=DW, **kw)       # noqa: E731
 
     A("asp_boulder_lichen", HIDDEN_DOOR[0] + 3, HIDDEN_DOOR[1] + 4, 5, solid="core", nudge=0)
-    # ---- the Nine Banners' main camp (Mulgore's felt tent and the tauren camp kit until their own art lands)
-    M("bh_burnt_yurt", 44, 30, 6, solid="core")
-    A("tau_hide_tent_small", 62, 32, 5, solid="core")
-    A("tau_hide_tent_small", 34, 40, 5, solid="core")
+    # ---- the Nine Banners' main camp (Kyle's SB2): the gers, the nine standards, Aigerim's eagle perch, the
+    # horse corral, the felt rack, a cart and the ovoo
+    N = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=NB, **kw)       # noqa: E731
+    N("nb_ger_large", 44, 28, 8, solid="core")
+    N("nb_ger_small", 62, 32, 5, solid="core")
+    N("nb_ger_small", 32, 40, 5, solid="core")
+    N("nb_nine_banners", 56, 22, 7, solid="core")
+    N("nb_eagle_perch", 52, 34, 4, solid="core")
     A("tau_cook_fire", 52, 44, 2, solid="core")
-    A("tau_drying_rack", 66, 48, 3, solid="core")
-    A("tau_hitching_post", 70, 40, 3, solid="core")
-    A("tau_hitching_post", 72, 44, 3, solid="core")
-    S("sn_cairn", 38, 50, 4, solid="core")
+    N("nb_felt_rack", 66, 48, 4, solid="core")
+    N("nb_corral", 72, 40, 5, solid="core")
+    N("nb_cart", 26, 52, 4, solid="core")
+    N("nb_ovoo", 38, 52, 5, solid="core")
     # ---- the kurgans: burial mounds and their stone guardians
     L.prop("mu_rr_standing_stone", 36, 110, 5, path_dir=MUL, solid="core")
     L.prop("mu_rr_standing_stone", 24, 104, 5, path_dir=MUL, solid="core")

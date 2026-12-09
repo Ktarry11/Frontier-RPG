@@ -45,7 +45,10 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "mz_ice_halls", "mz_lair", "dw_gorge", "dw_depths",
                 # the Wetlands, Uldaman and the Searing Gorge (claude/ek_zones_art_prompts.md, EK1, Kyle's art 8 Dec 2026)
                 "sg_gorge_rim", "sg_cauldron", "sg_thorium_point", "sg_blackrock_gate", "ul_excavation",
-                "ul_hall_of_records", "wl_bayou", "wl_menethil")
+                "ul_hall_of_records", "wl_bayou", "wl_menethil",
+                # the Burning Steppes (SB1, Kyle's art 9 Dec 2026)
+                "bs_east_steppes", "bs_burn_line", "bs_scorch", "bs_flame_crest", "bs_nine_banners",
+                "bs_altar_of_storms", "bs_blackrock_stronghold", "bs_egg_cave")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -324,13 +327,22 @@ ZONE_BACKGROUND = {
     "The Gorge Rim": "sg_gorge_rim",              # black basalt, moss and steam, the glacier behind (EK1)
     "The Cauldron": "sg_cauldron",                # the Seam's lava and black crust (EK1)
     "The Blackrock Gate": "sg_blackrock_gate",    # the sealed gate at the Cauldron's end (EK1)
-    "The East Steppes": "savanna",                # golden grass under a big sky, until SB1
-    "Flame Crest": "mountain",                    # the ridge fortress, until SB1
-    "The West Steppes": "savanna",                # the burning half, until SB1
-    "The Scorch": "st_ashvent",                   # the black glass under the mountain, until SB1
+    "The East Steppes": "bs_east_steppes",        # golden grass under a big sky, one smoke on the horizon (SB1)
+    "Flame Crest": "bs_flame_crest",              # the Horde's ridge fortress over the grass (SB1)
+    "The West Steppes": "bs_burn_line",           # the burning half: gold on one side, black on the other (SB1)
+    "The Scorch": "bs_scorch",                    # black glass and lava under the mountain's fist (SB1)
     "The Dreadmaul Den": "mossy_dungeon",         # the ogres' dug spiral
-    "The Kurgan": "mossy_dungeon",                # the burial mound, until SB1
-    "The Ember Clutch": "fire_dungeon",           # the brood's egg-chambers, until SB1
+    "The Kurgan": "mossy_dungeon",                # the burial mound's passages
+    "The Ember Clutch": "bs_egg_cave",            # the brood's egg-chambers; the Scorch's subzone too (SB1)
+    # the Steppes' subzones whose ground isn't their half's (names checked unique, 9 Dec 2026)
+    "The Golden Edge": "bs_east_steppes",         # the west half's unburned grass
+    "The Smoke Line": "bs_burn_line",             # where the east half is already burning
+    "The Burn Line": "bs_burn_line",
+    "The Black Grass": "bs_burn_line",
+    "The First Camp": "bs_nine_banners",          # the herders' gers (SB1)
+    "The Banners' Camp": "bs_nine_banners",
+    "The Altar of Storms": "bs_altar_of_storms",  # the ogres' chained stones (SB1)
+    "Blackrock Stronghold": "bs_blackrock_stronghold",   # the stronghold's gate (SB1)
     "The Slave Tunnels": "dark_dungeon",          # the Dark Irons' slave workings: their pipes and furnaces
     "The Glacier Tongue": "ws_glacier_foot",      # the piece of Vatnajokull that came down on the rim
     "The Steam Fields": "ws_hot_springs",         # the rim's fumarole field

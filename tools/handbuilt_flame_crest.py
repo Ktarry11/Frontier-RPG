@@ -144,12 +144,11 @@ def dress(L):
     B("orc_wyvern_roost", 108, 20, 11)
     B("orc_signal_beacon", 118, 30, 8)
     # ---- the Herders' Yard: the envoy's felt tent, the corral, the herders' kit
-    A("bh_burnt_yurt", 30, 72, 6)
-    A("tau_hide_tent_small", 46, 76, 5)
-    A("tau_hitching_post", 40, 92, 3)
-    A("tau_hitching_post", 50, 94, 3)
+    A("nb_ger_large", 28, 72, 7)
+    A("nb_ger_small", 46, 74, 5)
+    A("nb_corral", 44, 96, 5)
     A("sn_water_trough", 24, 96, 3)
-    A("tau_drying_rack", 36, 90, 3)
+    A("nb_felt_rack", 34, 90, 4)
     # ---- the Lookout: the tower that watches the mountain, a shaman's fire
     B("orc_stone_watch_tower", 112, 76, 11)
     A("sn_cook_fire", 106, 90, 3)

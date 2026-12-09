@@ -58,20 +58,21 @@ Blackrock Stronghold 59-60, the Ember Clutch 59-60. Every table is checked again
 - World map: the East Steppes beside the Cauldron, the Scorch under it by Blackrock, the West Steppes beside the
   Scorch.
 
-## Art
-Prompts sent and waiting: SB1 (8 backgrounds: bs_east_steppes, bs_burn_line, bs_scorch, bs_flame_crest,
-bs_nine_banners, bs_altar_of_storms, bs_blackrock_stronghold, bs_egg_cave) and SB2 (the Nine Banners' camp kit: two
-gers, the nine-banner standard, an ovoo, a corral, an eagle perch, a cart and a felt rack). Until then the backgrounds
-borrow savanna, mountain, ash-vent and dungeon art, and the camps use the burnt yurt. The cave bosses borrow ogre,
-golem, revenant and drake sprites until a Steppes boss sheet is drawn. The Nine Banners' card and the steppe horse are
-already Kyle's.
+## Art (Kyle's, 9 Dec 2026)
+SB1's eight combat backgrounds: the East Steppes (and the Golden Edge), the burn line (the West Steppes, the Smoke
+Line, the Burn Line and the Black Grass), the Scorch, Flame Crest, the herders' camp (the First Camp and the Banners'
+Camp), the Altar of Storms, Blackrock Stronghold and the Ember Clutch's egg cave. SB2's Nine Banners camp kit (two
+gers, the nine standards, an ovoo, a corral, Aigerim's eagle perch, a cart and a felt rack) in both camps and Flame
+Crest's Herders' Yard, cut from magenta with the smoke and horsehair despilled. The Dreadmaul Den and the Kurgan keep
+the plain dug-cave background. The cave bosses still borrow ogre, golem, revenant and drake sprites until a Steppes
+boss sheet is drawn. The Nine Banners' card and the steppe horse were already Kyle's.
 
 ## Fixed along the way
 - The Gorge's skull levels were named `_HF`, the same as the Hollow Fangs', and a full rebuild of the hidden content
   would have dropped the Hollow Fangs' quests to 47-49. Renamed `_HFF`. The shipped data was never wrong.
 
 ## Left for later
-- SB1 and SB2 when they arrive, then the cave boss sheet.
+- The Steppes cave boss sheet.
 - Recruits for the Wetlands, Badlands, Searing Gorge and Burning Steppes.
 - Blackrock Mountain's dungeon.
 - Backlog (Kyle, 8 Dec 2026): more mounts that drop very rarely from heroic or dungeon bosses, "but not yet".
