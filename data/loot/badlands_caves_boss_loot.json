@@ -9,15 +9,19 @@
       "required_level": 39,
       "weapon_type": "dagger",
       "primary_stats": {
-        "agility": 15,
-        "stamina": 15
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "weapon_damage_min": 76,
       "weapon_damage_max": 102,
       "attack_speed": 1.7,
       "stat_template": "agi_physical",
-      "item_id": "badc_gorlashs_carving_knife"
+      "item_id": "badc_gorlashs_carving_knife",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Feasting Hall Apron",
@@ -26,16 +30,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "stamina": 12,
-        "intellect": 12
+        "spirit": 10,
+        "intellect": 10
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 26
       },
       "armor_type": "cloth",
       "armor_value": 68,
       "stat_template": "spi_healer",
-      "item_id": "badc_feasting_hall_apron"
+      "item_id": "badc_feasting_hall_apron",
+      "identity": "spirit_healer"
     },
     {
       "name": "Grease-Slick Gauntlets",
@@ -44,14 +49,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 11
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 15,
+        "crit_chance_physical": 5
+      },
       "armor_type": "plate",
       "armor_value": 229,
       "stat_template": "str_physical",
-      "item_id": "badc_grease_slick_gauntlets"
+      "item_id": "badc_grease_slick_gauntlets",
+      "identity": "strength_crit"
     },
     {
       "name": "Larder Keeper's Belt",
@@ -60,14 +68,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "agility": 11,
-        "spirit": 11
+        "agility": 6,
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 18
+      },
       "armor_type": "mail",
       "armor_value": 152,
       "stat_template": "agi_int_hybrid",
-      "item_id": "badc_larder_keepers_belt"
+      "item_id": "badc_larder_keepers_belt",
+      "identity": "hunter"
     }
   ],
   "Brawlmaster Urg": [
@@ -78,14 +89,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 12,
-        "agility": 12
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19,
+        "hit_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 97,
       "stat_template": "agi_physical",
-      "item_id": "badc_urgs_knuckle_wraps"
+      "item_id": "badc_urgs_knuckle_wraps",
+      "identity": "physical"
     },
     {
       "name": "Pit Fighter's Girdle",
@@ -94,16 +108,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 13
+        "strength": 6
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "attack_power": 18,
+        "hit_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 234,
       "stat_template": "str_physical",
-      "item_id": "badc_pit_fighters_girdle"
+      "item_id": "badc_pit_fighters_girdle",
+      "identity": "strength_hit"
     },
     {
       "name": "Crowd-Roar Pendant",
@@ -112,12 +127,16 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 10,
-        "intellect": 10
+        "strength": 6,
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 14
+      },
       "stat_template": "str_int_hybrid",
-      "item_id": "badc_crowd_roar_pendant"
+      "item_id": "badc_crowd_roar_pendant",
+      "armor_value": null,
+      "identity": "crusader"
     },
     {
       "name": "Ringside Mantle",
@@ -126,16 +145,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 6
+        "spell_power": 21,
+        "spell_hit_rating": 9
       },
       "armor_type": "cloth",
       "armor_value": 59,
       "stat_template": "int_caster",
-      "item_id": "badc_ringside_mantle"
+      "item_id": "badc_ringside_mantle",
+      "identity": "precise_caster"
     }
   ],
   "Krog and Vagga, the Two Heads": [
@@ -147,17 +167,18 @@
       "required_level": 40,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 29,
-        "stamina": 29
+        "intellect": 25
       },
       "secondary_stats": {
-        "spell_power": 23
+        "fire_spell_power": 68
       },
       "weapon_damage_min": 42,
       "weapon_damage_max": 57,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "badc_vaggas_fire_scorched_staff"
+      "item_id": "badc_vaggas_fire_scorched_staff",
+      "armor_value": null,
+      "identity": "fire"
     },
     {
       "name": "Krog's Head-Knocker",
@@ -167,15 +188,19 @@
       "required_level": 40,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 33,
-        "stamina": 33
+        "strength": 21,
+        "stamina": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 53
+      },
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "badc_krogs_head_knocker"
+      "item_id": "badc_krogs_head_knocker",
+      "armor_value": null,
+      "identity": "strength"
     },
     {
       "name": "Two-Headed Hauberk",
@@ -184,16 +209,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "agility": 12,
-        "intellect": 12
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 24,
+        "hit_rating": 9
       },
       "armor_type": "mail",
       "armor_value": 225,
       "stat_template": "agi_physical",
-      "item_id": "badc_two_headed_hauberk"
+      "item_id": "badc_two_headed_hauberk",
+      "identity": "assassin"
     },
     {
       "name": "Chieftain's Ogre-Hide Boots",
@@ -202,14 +228,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "intellect": 12,
-        "spirit": 12
+        "intellect": 6,
+        "spirit": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23
+      },
       "armor_type": "leather",
       "armor_value": 97,
       "stat_template": "spi_healer",
-      "item_id": "badc_chieftains_ogre_hide_boots"
+      "item_id": "badc_chieftains_ogre_hide_boots",
+      "identity": "high_healer"
     }
   ],
   "Cinderwing": [
@@ -220,16 +249,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 10
+        "strength": 7
       },
       "secondary_stats": {
-        "hit_rating": 8,
-        "crit_chance_physical": 8
+        "attack_power": 19,
+        "crit_chance_physical": 7
       },
       "armor_type": "plate",
       "armor_value": 261,
       "stat_template": "str_physical",
-      "item_id": "badc_cinderwings_broken_shackle"
+      "item_id": "badc_cinderwings_broken_shackle",
+      "identity": "strength_crit"
     },
     {
       "name": "Chain-Scarred Leggings",
@@ -238,14 +268,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 19,
-        "stamina": 19
+        "stamina": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 30,
+        "hit_rating": 8
+      },
       "armor_type": "leather",
       "armor_value": 157,
       "stat_template": "agi_physical",
-      "item_id": "badc_chain_scarred_leggings"
+      "item_id": "badc_chain_scarred_leggings",
+      "identity": "physical"
     },
     {
       "name": "Ember-Scale Cloak",
@@ -254,14 +287,15 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 9
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 21
       },
       "stat_template": "int_caster",
-      "item_id": "badc_ember_scale_cloak"
+      "item_id": "badc_ember_scale_cloak",
+      "armor_value": null,
+      "identity": "caster"
     },
     {
       "name": "Captive Drake's Band",
@@ -270,12 +304,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 12,
-        "spirit": 12
+        "agility": 6
       },
-      "secondary_stats": {},
-      "stat_template": "agi_int_hybrid",
-      "item_id": "badc_captive_drakes_band"
+      "secondary_stats": {
+        "attack_power": 16,
+        "crit_chance_physical": 6
+      },
+      "stat_template": "agi_physical",
+      "item_id": "badc_captive_drakes_band",
+      "armor_value": null,
+      "identity": "hunter_crit"
     }
   ],
   "Flamecaller Ozrath": [
@@ -287,17 +325,19 @@
       "required_level": 45,
       "weapon_type": "wand",
       "primary_stats": {
-        "intellect": 7
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "crit_chance_spell": 5
+        "spell_power": 22,
+        "haste": 5
       },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 1.9,
       "stat_template": "int_caster",
-      "item_id": "badc_ozraths_brand_iron"
+      "item_id": "badc_ozraths_brand_iron",
+      "armor_value": null,
+      "identity": "haste_caster"
     },
     {
       "name": "Heart Cavity Vestments",
@@ -306,16 +346,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 11,
-        "spirit": 11
+        "intellect": 9,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 30
+        "healing_power": 37
       },
       "armor_type": "cloth",
       "armor_value": 78,
       "stat_template": "spi_healer",
-      "item_id": "badc_heart_cavity_vestments"
+      "item_id": "badc_heart_cavity_vestments",
+      "identity": "high_healer"
     },
     {
       "name": "Cultist's Shadowflame Hood",
@@ -324,16 +365,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 11,
-        "intellect": 11
+        "agility": 10,
+        "stamina": 6
       },
       "secondary_stats": {
-        "attack_power": 19
+        "attack_power": 26
       },
       "armor_type": "mail",
       "armor_value": 213,
       "stat_template": "agi_physical",
-      "item_id": "badc_cultists_shadowflame_hood"
+      "item_id": "badc_cultists_shadowflame_hood",
+      "identity": "agility"
     },
     {
       "name": "Brood-Sworn Pauldrons",
@@ -342,14 +384,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "strength": 9,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 24
+      },
       "armor_type": "plate",
       "armor_value": 319,
       "stat_template": "str_int_hybrid",
-      "item_id": "badc_brood_sworn_pauldrons"
+      "item_id": "badc_brood_sworn_pauldrons",
+      "identity": "crusader"
     }
   ],
   "Ashvex, Brood of the Scar": [
@@ -361,17 +406,19 @@
       "required_level": 46,
       "weapon_type": "polearm",
       "primary_stats": {
-        "strength": 28,
-        "stamina": 38
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 22
+        "attack_power": 50,
+        "crit_chance_physical": 19
       },
       "weapon_damage_min": 117,
       "weapon_damage_max": 159,
       "attack_speed": 3.3,
       "stat_template": "str_physical",
-      "item_id": "badc_ashvexs_scale_edged_glaive"
+      "item_id": "badc_ashvexs_scale_edged_glaive",
+      "armor_value": null,
+      "identity": "strength_crit"
     },
     {
       "name": "Brood of the Scar Jerkin",
@@ -380,14 +427,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 19,
-        "agility": 19
+        "agility": 12,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 31
+      },
       "armor_type": "leather",
       "armor_value": 160,
       "stat_template": "agi_physical",
-      "item_id": "badc_brood_of_the_scar_jerkin"
+      "item_id": "badc_brood_of_the_scar_jerkin",
+      "identity": "agility"
     },
     {
       "name": "Skull Chamber Mantle",
@@ -396,16 +446,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "stamina": 11,
-        "intellect": 11
+        "intellect": 7,
+        "spirit": 5
       },
       "secondary_stats": {
-        "healing_power": 20
+        "healing_power": 30
       },
       "armor_type": "cloth",
       "armor_value": 68,
       "stat_template": "spi_healer",
-      "item_id": "badc_skull_chamber_mantle"
+      "item_id": "badc_skull_chamber_mantle",
+      "identity": "high_healer"
     },
     {
       "name": "Scar-Born Heart Pendant",
@@ -414,14 +465,16 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 11
+        "spell_power": 22,
+        "haste": 7
       },
       "stat_template": "int_caster",
-      "item_id": "badc_scar_born_heart_pendant"
+      "item_id": "badc_scar_born_heart_pendant",
+      "armor_value": null,
+      "identity": "haste_caster"
     }
   ]
 }

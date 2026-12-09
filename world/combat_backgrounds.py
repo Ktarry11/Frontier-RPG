@@ -313,14 +313,16 @@ ZONE_BACKGROUND = {
     "Kargath": "mountain",                        # the Horde's canyon town
     "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Badlands South": "mountain",                 # hoodoos, the Scar and the keepers' field
-    "Dustbelch Grotto": "dark_dungeon",           # the ogres' warren under the mounds
+    "Dustbelch Grotto": "mossy_dungeon",          # the ogres' warren under the mounds: a plain dug cave
     "The Bone Hollow": "fire_dungeon",            # the black dragonflight cult's hollow, fire in the heart
     "Uldaman": "dark_dungeon",                    # the dwarven dig under the Badlands
     "Uldaman: The Hall of Records": "keep",       # the titan vault: carved stone halls, not a cave
     "Thorium Point": "st_blowdown",               # the Brotherhood's shelf on the rim
     "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set
     "The Cauldron": "st_ashvent",                 # the Seam's lava and black crust: Stonetalon's vent set
-    "The Slave Tunnels": "fire_dungeon",          # the Dark Irons' slave workings under the slag pits
+    "The Slave Tunnels": "dark_dungeon",          # the Dark Irons' slave workings: their pipes and furnaces
+    "The Glacier Tongue": "ws_glacier_foot",      # the piece of Vatnajokull that came down on the rim
+    "The Steam Fields": "ws_hot_springs",         # the rim's fumarole field
     "The Seam Below": "fire_dungeon",             # the lava tube round the lake of fire
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
     "The Snowfields": "ws_spruce_snowfield",

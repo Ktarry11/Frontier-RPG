@@ -10221,10 +10221,16 @@
           "rarity": "rare",
           "required_level": 36,
           "primary_stats": {
-            "intellect": 10,
-            "spirit": 10
+            "intellect": 3
           },
-          "label": "Cloak (Int/Spi)"
+          "label": "Cloak (SP/Hit/Int)",
+          "armor_value": null,
+          "secondary_stats": {
+            "spell_power": 14,
+            "spell_hit_rating": 6
+          },
+          "identity": "precise_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Ford-Runner's Boots",
@@ -10233,12 +10239,17 @@
           "rarity": "rare",
           "required_level": 36,
           "primary_stats": {
-            "agility": 11,
-            "stamina": 11
+            "agility": 6,
+            "stamina": 5
           },
           "armor_type": "leather",
           "armor_value": 90,
-          "label": "Leather Boots (Agi/Sta)"
+          "label": "Leather Boots (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Haint-Warder Gauntlets",
@@ -10247,15 +10258,17 @@
           "rarity": "rare",
           "required_level": 36,
           "primary_stats": {
-            "strength": 8,
-            "stamina": 10
+            "stamina": 11
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 8,
+            "dodge_rating": 5
           },
           "armor_type": "plate",
           "armor_value": 218,
-          "label": "Plate Gloves (Str/Sta)"
+          "label": "Plate Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "next_quest_id": "hz_run_buttons"
@@ -10288,13 +10301,16 @@
           "rarity": "rare",
           "required_level": 37,
           "primary_stats": {
-            "intellect": 6,
-            "spirit": 6
+            "spirit": 6,
+            "intellect": 6
           },
           "secondary_stats": {
             "healing_power": 16
           },
-          "label": "Necklace (Int/Spi)"
+          "label": "Necklace (HP/Spi/Int)",
+          "armor_value": null,
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Bayou-Woven Leggings",
@@ -10303,12 +10319,17 @@
           "rarity": "rare",
           "required_level": 37,
           "primary_stats": {
-            "agility": 16,
-            "spirit": 16
+            "agility": 8
           },
           "armor_type": "leather",
           "armor_value": 134,
-          "label": "Leather Legs (Agi/Spi)"
+          "label": "Leather Legs (AP/Agi/Hit)",
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "identity": "assassin",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Drowned Man's Coif",
@@ -10317,15 +10338,17 @@
           "rarity": "rare",
           "required_level": 37,
           "primary_stats": {
-            "agility": 10,
-            "intellect": 10
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 16
+            "attack_power": 23
           },
           "armor_type": "mail",
           "armor_value": 182,
-          "label": "Mail Helm (Agi/Int/AP)"
+          "label": "Mail Helm (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         }
       ],
       "next_quest_id": "hz_run_rougarou"
@@ -10364,13 +10387,19 @@
           "required_level": 38,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 14,
-            "agility": 14
+            "strength": 7
           },
           "weapon_damage_min": 76,
           "weapon_damage_max": 102,
           "attack_speed": 2.4,
-          "label": "Sword (Agi/Crit)"
+          "label": "Sword (AP/Str/Crit)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 19,
+            "crit_chance_physical": 7
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Moon-Ward Breastplate",
@@ -10379,15 +10408,17 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "stamina": 19
+            "stamina": 18
           },
           "secondary_stats": {
-            "defense_rating": 12,
-            "dodge_rating": 8
+            "defense_rating": 13,
+            "dodge_rating": 9
           },
           "armor_type": "plate",
           "armor_value": 330,
-          "label": "Plate Chest (Sta/Def/Dodge)"
+          "label": "Plate Chest (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         },
         {
           "name": "Vermilion Vestments",
@@ -10396,15 +10427,17 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "intellect": 10,
-            "spirit": 10
+            "spirit": 11,
+            "intellect": 11
           },
           "secondary_stats": {
-            "healing_power": 27
+            "healing_power": 26
           },
           "armor_type": "cloth",
           "armor_value": 68,
-          "label": "Cloth Chest (Int/Spi/Healing)"
+          "label": "Cloth Chest (HP/Spi/Int)",
+          "identity": "spirit_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Bitten Hunter's Jerkin",
@@ -10413,12 +10446,17 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "agility": 17,
-            "stamina": 17
+            "agility": 9,
+            "stamina": 7
           },
           "armor_type": "leather",
           "armor_value": 137,
-          "label": "Leather Chest (Agi/Sta)"
+          "label": "Leather Chest (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         }
       ],
       "next_quest_id": null
@@ -10452,16 +10490,18 @@
           "required_level": 38,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 30
+            "intellect": 24
           },
           "secondary_stats": {
-            "spell_power": 38,
-            "crit_chance_spell": 10
+            "spell_power": 54
           },
           "weapon_damage_min": 41,
           "weapon_damage_max": 56,
           "attack_speed": 3.2,
-          "label": "Staff (Int/SP)"
+          "label": "Staff (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Swamp-Gas Spaulders",
@@ -10470,15 +10510,17 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "agility": 10,
-            "intellect": 10
+            "agility": 7,
+            "intellect": 6
           },
           "secondary_stats": {
-            "attack_power": 17
+            "attack_power": 23
           },
           "armor_type": "mail",
           "armor_value": 186,
-          "label": "Mail Shoulders (Agi/Int/AP)"
+          "label": "Mail Shoulders (AP/Agi/Int)",
+          "identity": "hunter",
+          "stat_template": "agi_int_hybrid"
         },
         {
           "name": "Fordwatch Girdle",
@@ -10487,15 +10529,17 @@
           "rarity": "rare",
           "required_level": 38,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 12
+            "stamina": 13
           },
           "secondary_stats": {
-            "defense_rating": 6
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 229,
-          "label": "Plate Belt (Str/Sta)"
+          "label": "Plate Belt (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "next_quest_id": null
@@ -10533,10 +10577,16 @@
           "rarity": "rare",
           "required_level": 41,
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 11
+            "intellect": 7,
+            "stamina": 7
           },
-          "label": "Cloak (Int/Spi)"
+          "label": "Cloak (SP/Int/Sta)",
+          "armor_value": null,
+          "secondary_stats": {
+            "spell_power": 15
+          },
+          "identity": "sturdy_caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Step-Climber's Boots",
@@ -10545,12 +10595,17 @@
           "rarity": "rare",
           "required_level": 41,
           "primary_stats": {
-            "agility": 12,
-            "stamina": 12
+            "agility": 6,
+            "stamina": 6
           },
           "armor_type": "leather",
           "armor_value": 102,
-          "label": "Leather Boots (Agi/Sta)"
+          "label": "Leather Boots (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Ramp-Warden Gauntlets",
@@ -10559,15 +10614,17 @@
           "rarity": "rare",
           "required_level": 41,
           "primary_stats": {
-            "strength": 10,
-            "stamina": 12
+            "stamina": 14
           },
           "secondary_stats": {
-            "defense_rating": 7
+            "defense_rating": 9,
+            "dodge_rating": 6
           },
           "armor_type": "plate",
           "armor_value": 245,
-          "label": "Plate Gloves (Str/Sta)"
+          "label": "Plate Gloves (Sta/Def/Dodge)",
+          "identity": "tank_any",
+          "stat_template": "str_physical"
         }
       ],
       "next_quest_id": "hz_stair_benchmarks"
@@ -10600,13 +10657,16 @@
           "rarity": "rare",
           "required_level": 42,
           "primary_stats": {
-            "intellect": 7,
-            "spirit": 7
+            "intellect": 5,
+            "spirit": 4
           },
           "secondary_stats": {
-            "healing_power": 18
+            "healing_power": 22
           },
-          "label": "Necklace (Int/Spi)"
+          "label": "Necklace (HP/Int/Spi)",
+          "armor_value": null,
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         },
         {
           "name": "Contour-Line Leggings",
@@ -10615,12 +10675,17 @@
           "rarity": "rare",
           "required_level": 42,
           "primary_stats": {
-            "agility": 18,
-            "spirit": 18
+            "agility": 9
           },
           "armor_type": "leather",
           "armor_value": 150,
-          "label": "Leather Legs (Agi/Spi)"
+          "label": "Leather Legs (AP/Agi/Crit)",
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 9
+          },
+          "identity": "rogue_crit",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Transit-Sight Coif",
@@ -10629,15 +10694,17 @@
           "rarity": "rare",
           "required_level": 42,
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 7
           },
           "secondary_stats": {
-            "attack_power": 18
+            "attack_power": 21,
+            "crit_chance_physical": 7
           },
           "armor_type": "mail",
           "armor_value": 204,
-          "label": "Mail Helm (Agi/Int/AP)"
+          "label": "Mail Helm (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "next_quest_id": "hz_stair_thunderhead"
@@ -10676,16 +10743,18 @@
           "required_level": 43,
           "weapon_type": "staff",
           "primary_stats": {
-            "intellect": 35
+            "intellect": 27
           },
           "secondary_stats": {
-            "spell_power": 42,
-            "crit_chance_spell": 11
+            "spell_power": 61
           },
           "weapon_damage_min": 46,
           "weapon_damage_max": 62,
           "attack_speed": 3.2,
-          "label": "Staff (Int/SP)"
+          "label": "Staff (SP/Int)",
+          "armor_value": null,
+          "identity": "caster",
+          "stat_template": "int_caster"
         },
         {
           "name": "Floodwall Breastplate",
@@ -10694,15 +10763,17 @@
           "rarity": "rare",
           "required_level": 43,
           "primary_stats": {
-            "stamina": 21
+            "stamina": 20,
+            "strength": 8
           },
           "secondary_stats": {
-            "defense_rating": 13,
-            "dodge_rating": 9
+            "defense_rating": 16
           },
           "armor_type": "plate",
           "armor_value": 370,
-          "label": "Plate Chest (Sta/Def/Dodge)"
+          "label": "Plate Chest (Sta/Def/Str)",
+          "identity": "tank",
+          "stat_template": "str_physical"
         },
         {
           "name": "Monsoon Vestments",
@@ -10711,15 +10782,17 @@
           "rarity": "rare",
           "required_level": 43,
           "primary_stats": {
-            "intellect": 11,
-            "spirit": 11
+            "intellect": 9,
+            "spirit": 6
           },
           "secondary_stats": {
-            "healing_power": 30
+            "healing_power": 37
           },
           "armor_type": "cloth",
           "armor_value": 77,
-          "label": "Cloth Chest (Int/Spi/Healing)"
+          "label": "Cloth Chest (HP/Int/Spi)",
+          "identity": "high_healer",
+          "stat_template": "spi_healer"
         }
       ],
       "next_quest_id": "hz_stair_kaibab"
@@ -10753,13 +10826,19 @@
           "required_level": 43,
           "weapon_type": "sword_1h",
           "primary_stats": {
-            "strength": 16,
-            "agility": 16
+            "strength": 8
           },
           "weapon_damage_min": 83,
           "weapon_damage_max": 113,
           "attack_speed": 2.4,
-          "label": "Sword (Agi/Crit)"
+          "label": "Sword (AP/Str/Crit)",
+          "armor_value": null,
+          "secondary_stats": {
+            "attack_power": 21,
+            "crit_chance_physical": 8
+          },
+          "identity": "strength_crit",
+          "stat_template": "str_physical"
         },
         {
           "name": "Pink Cliff Jerkin",
@@ -10768,12 +10847,17 @@
           "rarity": "rare",
           "required_level": 43,
           "primary_stats": {
-            "agility": 19,
-            "stamina": 19
+            "agility": 11,
+            "stamina": 9
           },
           "armor_type": "leather",
           "armor_value": 154,
-          "label": "Leather Chest (Agi/Sta)"
+          "label": "Leather Chest (AP/Agi/Sta)",
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "identity": "feral",
+          "stat_template": "agi_physical"
         },
         {
           "name": "Top-Step Spaulders",
@@ -10782,15 +10866,17 @@
           "rarity": "rare",
           "required_level": 43,
           "primary_stats": {
-            "agility": 11,
-            "intellect": 11
+            "agility": 8
           },
           "secondary_stats": {
-            "attack_power": 19
+            "attack_power": 20,
+            "crit_chance_physical": 8
           },
           "armor_type": "mail",
           "armor_value": 208,
-          "label": "Mail Shoulders (Agi/Int/AP)"
+          "label": "Mail Shoulders (AP/Agi/Crit)",
+          "identity": "hunter_crit",
+          "stat_template": "agi_physical"
         }
       ],
       "next_quest_id": null
