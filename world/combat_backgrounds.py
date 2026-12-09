@@ -328,6 +328,9 @@ ZONE_BACKGROUND = {
     "Flame Crest": "mountain",                    # the ridge fortress, until SB1
     "The West Steppes": "savanna",                # the burning half, until SB1
     "The Scorch": "st_ashvent",                   # the black glass under the mountain, until SB1
+    "The Dreadmaul Den": "mossy_dungeon",         # the ogres' dug spiral
+    "The Kurgan": "mossy_dungeon",                # the burial mound, until SB1
+    "The Ember Clutch": "fire_dungeon",           # the brood's egg-chambers, until SB1
     "The Slave Tunnels": "dark_dungeon",          # the Dark Irons' slave workings: their pipes and furnaces
     "The Glacier Tongue": "ws_glacier_foot",      # the piece of Vatnajokull that came down on the rim
     "The Steam Fields": "ws_hot_springs",         # the rim's fumarole field
