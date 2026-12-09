@@ -1236,6 +1236,7 @@ class PortalManager:
             "The East Steppes": {
                 (2, 64): ("The Cauldron", 195, 150),         # back west into the Cauldron: arrive (195,150)
                 (110, 168): ("Flame Crest", 70, 5),          # up the ridge road to the north gate: arrive (70,5)
+                (168, 20): ("The Dreadmaul Den", 60, 105),   # down the ogres' mound: arrive (60,105)
             },
             "Flame Crest": {
                 (70, 2): ("The East Steppes", 110, 165),     # out of the north gate: arrive (110,165)
@@ -1244,10 +1245,16 @@ class PortalManager:
             "The West Steppes": {
                 (150, 2): ("Flame Crest", 70, 105),          # back up to the south gate: arrive (70,105)
                 (198, 60): ("The Scorch", 5, 145),           # east under the mountain onto the glass: arrive (5,145)
+                (22, 124): ("The Kurgan", 60, 105),          # into the burial mound: arrive (60,105)
             },
             "The Scorch": {
                 (2, 145): ("The West Steppes", 195, 60),     # back west off the glass: arrive (195,60)
+                (176, 18): ("The Ember Clutch", 12, 100),    # down into the brood's rise: arrive (12,100)
             },
+            # the Burning Steppes' caves (tools/handbuilt_burning_steppes_caves.py)
+            "The Dreadmaul Den": {(60, 107): ("The East Steppes", 168, 23)},
+            "The Kurgan": {(60, 107): ("The West Steppes", 25, 124)},
+            "The Ember Clutch": {(10, 100): ("The Scorch", 176, 21)},
             # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
             "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},
             "The Seam Below": {(64, 107): ("The Cauldron", 184, 123)},
