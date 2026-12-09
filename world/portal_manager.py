@@ -1239,6 +1239,14 @@ class PortalManager:
             },
             "Flame Crest": {
                 (70, 2): ("The East Steppes", 110, 165),     # out of the north gate: arrive (110,165)
+                (70, 108): ("The West Steppes", 150, 5),     # down through the south gate: arrive (150,5)
+            },
+            "The West Steppes": {
+                (150, 2): ("Flame Crest", 70, 105),          # back up to the south gate: arrive (70,105)
+                (198, 60): ("The Scorch", 5, 145),           # east under the mountain onto the glass: arrive (5,145)
+            },
+            "The Scorch": {
+                (2, 145): ("The West Steppes", 195, 60),     # back west off the glass: arrive (195,60)
             },
             # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
             "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},

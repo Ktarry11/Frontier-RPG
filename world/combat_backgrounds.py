@@ -326,6 +326,8 @@ ZONE_BACKGROUND = {
     "The Blackrock Gate": "sg_blackrock_gate",    # the sealed gate at the Cauldron's end (EK1)
     "The East Steppes": "savanna",                # golden grass under a big sky, until SB1
     "Flame Crest": "mountain",                    # the ridge fortress, until SB1
+    "The West Steppes": "savanna",                # the burning half, until SB1
+    "The Scorch": "st_ashvent",                   # the black glass under the mountain, until SB1
     "The Slave Tunnels": "dark_dungeon",          # the Dark Irons' slave workings: their pipes and furnaces
     "The Glacier Tongue": "ws_glacier_foot",      # the piece of Vatnajokull that came down on the rim
     "The Steam Fields": "ws_hot_springs",         # the rim's fumarole field
