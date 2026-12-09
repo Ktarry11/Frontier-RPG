@@ -2803,6 +2803,88 @@
        "x": 124,
        "y": 2,
        "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Badlands North",
+       "x": 196,
+       "y": 150,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "Badlands North": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      1,
+      1
+     ],
+     "thumb": "badlands_north.png",
+     "ways": [
+      {
+       "to": "Uldaman",
+       "x": 46,
+       "y": 16,
+       "kind": "dungeon"
+      },
+      {
+       "to": "Kargath",
+       "x": 46,
+       "y": 168,
+       "kind": "town"
+      },
+      {
+       "to": "Dustbelch Grotto",
+       "x": 176,
+       "y": 24,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Wetlands South",
+       "x": 2,
+       "y": 80,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "Badlands South",
+       "x": 46,
+       "y": 168,
+       "continent": "eastern_kingdoms",
+       "via": "Kargath"
+      }
+     ]
+    },
+    "Badlands South": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      1,
+      1
+     ],
+     "thumb": "badlands_south.png",
+     "ways": [
+      {
+       "to": "Kargath",
+       "x": 2,
+       "y": 60,
+       "kind": "town"
+      },
+      {
+       "to": "The Bone Hollow",
+       "x": 172,
+       "y": 16,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "Badlands North",
+       "x": 2,
+       "y": 60,
+       "continent": "eastern_kingdoms",
+       "via": "Kargath"
       }
      ]
     },
@@ -3569,6 +3651,30 @@
    "x": 110,
    "y": 160,
    "continent": "kalimdor"
+  },
+  "Uldaman": {
+   "zone": "Badlands North",
+   "x": 46,
+   "y": 16,
+   "continent": "eastern_kingdoms"
+  },
+  "Kargath": {
+   "zone": "Badlands North",
+   "x": 46,
+   "y": 168,
+   "continent": "eastern_kingdoms"
+  },
+  "Dustbelch Grotto": {
+   "zone": "Badlands North",
+   "x": 176,
+   "y": 24,
+   "continent": "eastern_kingdoms"
+  },
+  "The Bone Hollow": {
+   "zone": "Badlands South",
+   "x": 172,
+   "y": 16,
+   "continent": "eastern_kingdoms"
   },
   "Hetaera's Grotto": {
    "zone": "Central Azshara",
@@ -4607,6 +4713,12 @@
    "x": 90,
    "y": 156,
    "continent": "caelora"
+  },
+  "Uldaman: The Hall of Records": {
+   "zone": "Badlands North",
+   "x": 46,
+   "y": 16,
+   "continent": "eastern_kingdoms"
   },
   "Scholomance: Lower Halls": {
    "zone": "Western Plaguelands South",
