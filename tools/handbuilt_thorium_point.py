@@ -135,6 +135,9 @@ def dress(L):
     B("di_boiler_works", 114, 20, 10)
     B("di_steam_pipes", 96, 34, 5)
     B("wm_drill_rig", 124, 30, 9)
+    B("sg_turf_house", 104, 22, 6)                 # the Icelanders' turf houses (SG4)
+    B("sg_turf_house", 92, 24, 6)
+    A("sg_wellhead", 112, 42, 4)                   # the capped well by the vent
     A("st_fumarole", 112, 36, 4)
     A("rf_tool_rack", 100, 28, 3)
     A("rf_supply_crates", 118, 34, 3)

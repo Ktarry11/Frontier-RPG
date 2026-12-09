@@ -52,7 +52,9 @@ def main():
             wild += 1
             if not creatures.get(src, {}).get("is_boss"):
                 bad.append(f"{e['id']} drops from {src}, which isn't a rare")
-            if src in hidden or not any(not is_hidden(z) for z in in_subzone.get(src, ())):
+            if eff.get("dungeon_boss"):
+                pass        # a dungeon's last boss (tools/build_collection.py DUNGEON_MOUNTS): is_boss is the test
+            elif src in hidden or not any(not is_hidden(z) for z in in_subzone.get(src, ())):
                 bad.append(f"{e['id']}'s rare stands in no open-world subzone")
             if not 0.01 <= float(eff.get("drop_chance", 0)) <= 0.10:
                 bad.append(f"{e['id']}'s drop chance {eff.get('drop_chance')} is outside 1-10%")

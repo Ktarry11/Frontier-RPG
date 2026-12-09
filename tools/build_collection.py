@@ -541,6 +541,26 @@ for cid, name, rare, blurb in WILD_MOUNTS:
         needs_art=True)
     ITEMS[-1].update(found_only=True, source=f"rare:{rare}")
 
+# ---------------------------------------------------------------- dungeon mounts (claude/ek_zones_art_prompts.md, 8 Dec 2026)
+# Kyle: "add on 3 special ones". One from the last boss of each new zone's big instance, 1 in 100, the same roll as the
+# rares' (combat/combat_engine.py asks world/collection.rare_drop of every boss it kills). FOUND ONLY.
+DUNGEON_MOUNT_CHANCE = 0.01
+DUNGEON_MOUNTS = (
+    ("petrified_raptor", "Petrified Raptor", "Archaedas",
+     "A raptor the keepers only half catalogued: living scales in front, banded sandstone behind."),
+    ("seamborn_charger", "Seamborn Charger", "Obsidion",
+     "A horse of cooling lava with a mane of slow fire. It leaves embers where it stands."),
+    ("unchained_drake", "Unchained Drake", "Kaelthrasa the Unchained",
+     "A young red drake out of the Drowned Pens, the broken collar still round its neck."),
+)
+for cid, name, boss, blurb in DUNGEON_MOUNTS:
+    add(cid, f"Reins of the {name}", "mount", 600, "epic", blurb,
+        {"mount_id": cid, "mount_name": name, "tier": 1, "drops_from": boss, "drop_chance": DUNGEON_MOUNT_CHANCE,
+         "dungeon_boss": True},
+        f"col_reins_{cid}" if (ROOT / f"assets/icons/collection/col_reins_{cid}.png").exists() else "qi_trophy_cord",
+        needs_art=True)
+    ITEMS[-1].update(found_only=True, source=f"boss:{boss}")
+
 # ---------------------------------------------------------------- Exalted mounts (sheets H11 to H13, 19 Nov 2026)
 # One per faction, sold by its quartermaster once you're Exalted (world/faction_manager.vendor_unlocks puts it on the
 # shelf; world/rep_items keeps it off the auction house and out of the mail). FOUND ONLY: no trader lists them.
@@ -585,6 +605,13 @@ EXALTED_MOUNTS = (
      "A wild wyvern off the Upper Boughs, tamed the way Gu'lok tames them, in teal and red with a heartwood saddle."),
     ("aetherians", "aetherian_lumen_stag", "Lumen Stag",
      "A tall white stag with crystal antlers that hold the light, in the scholar houses' white and gold."),
+    # sheet SG3 (claude/ek_zones_art_prompts.md, 8 Dec 2026): the Brotherhood's, and the two factions that had none
+    ("thorium_brotherhood", "thorium_war_ram", "Thorium War Ram",
+     "A black-wooled mountain ram with thorium-capped horns and riveted plate, forge-glow in the seams."),
+    ("everlook", "everlook_snow_yak", "Everlook Snow Yak",
+     "A shaggy yak under a goblin saddle, a lantern swinging off the side and snow in its coat."),
+    ("unbroken_horn", "unbroken_war_kodo", "Unbroken War Kodo",
+     "A scarred grey kodo with one horn broken off and bound, carrying a torn banner rolled up behind the saddle."),
 )
 for fid, cid, name, blurb in EXALTED_MOUNTS:
     add(cid, f"Reins of the {name}", "mount", 100, "epic", f"{blurb} Sold at Exalted with {_FACTIONS[fid]['name']}.",
@@ -705,6 +732,9 @@ UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", 
                 "timbermaw_great_badger": "crowned_grizzly", "sunreach_dragonhawk": "hawkstrider",
                 "liquidators_hazard_mule": "golden_dromedary", "cenarion_stormcrow": "twilight",
                 "wakened_dream_jackalope": "spring",
+                "thorium_war_ram": "jadehorn_elk", "everlook_snow_yak": "golden_dromedary",
+                "unbroken_war_kodo": "kodo", "petrified_raptor": "coinscale_raptor",
+                "seamborn_charger": "nightmare", "unchained_drake": "rose",
                 }
 SERVICE_ICON = {"bank": "col_satchel_bank", "peddler": "col_peddler_bell", "mail": "col_courier_horn",
                 "class_trainer": "col_book_master", "profession_trainer": "col_book_professions",

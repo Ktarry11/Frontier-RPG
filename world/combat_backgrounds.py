@@ -42,7 +42,10 @@ FLAT_FOLDERS = ("dark_dungeon", "fire_dungeon", "ice_dungeon", "desert", "savann
                 "ws_spruce_snowfield", "ws_starfall", "ws_kel_theril", "ws_hot_springs", "ws_frostfire_grotto",
                 "ws_winterfall_village", "ws_ice_thistle", "ws_owl_wing", "ws_ice_thistle_caves", "ws_high_glacier",
                 "ws_tundra_river", "ws_deep_dens", "ws_ice_cavern", "ws_glacier_foot", "ws_hyjal_border", "ev_streets",
-                "mz_ice_halls", "mz_lair", "dw_gorge", "dw_depths")
+                "mz_ice_halls", "mz_lair", "dw_gorge", "dw_depths",
+                # the Wetlands, Uldaman and the Searing Gorge (claude/ek_zones_art_prompts.md, EK1, Kyle's art 8 Dec 2026)
+                "sg_gorge_rim", "sg_cauldron", "sg_thorium_point", "sg_blackrock_gate", "ul_excavation",
+                "ul_hall_of_records", "wl_bayou", "wl_menethil")
 
 # Nearest-match: every ZONE_BIOME / CAVE_BIOME tag in world/tile_textures.py
 # routed to whichever of the 7 available packs reads closest. Chosen by eye
@@ -305,9 +308,9 @@ ZONE_BACKGROUND = {
     # --- Deadwind Pass (docs/deadwind_brief.md; its own art, sheet H3, 18 Nov 2026) -----------------------
     # --- Winterspring (docs/winterspring_background_prompts.md, sheets WS1 and WS2, Kyle's art 4 Dec 2026) --------
     "Everlook": "ev_streets",                     # the boomtown street, the zeppelin tower and the aurora
-    "Menethil Harbor": "mossy_forest",            # the half-drowned harbour
+    "Menethil Harbor": "wl_menethil",             # the half-drowned harbour (EK1)
     "Wetlands North": "mossy_forest",             # the old marsh: wet grass, willows, grey light
-    "Wetlands South": "jungle",                   # the bayou: cypress, moss and black water
+    "Wetlands South": "wl_bayou",                 # the bayou: cypress, moss and black water (EK1)
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol
     "Kargath": "mountain",                        # the Horde's canyon town
@@ -315,11 +318,12 @@ ZONE_BACKGROUND = {
     "Badlands South": "mountain",                 # hoodoos, the Scar and the keepers' field
     "Dustbelch Grotto": "mossy_dungeon",          # the ogres' warren under the mounds: a plain dug cave
     "The Bone Hollow": "fire_dungeon",            # the black dragonflight cult's hollow, fire in the heart
-    "Uldaman": "dark_dungeon",                    # the dwarven dig under the Badlands
-    "Uldaman: The Hall of Records": "keep",       # the titan vault: carved stone halls, not a cave
-    "Thorium Point": "st_blowdown",               # the Brotherhood's shelf on the rim
-    "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set
-    "The Cauldron": "st_ashvent",                 # the Seam's lava and black crust: Stonetalon's vent set
+    "Uldaman": "ul_excavation",                   # the dwarven dig under the Badlands (EK1)
+    "Uldaman: The Hall of Records": "ul_hall_of_records",   # the titan vault (EK1)
+    "Thorium Point": "sg_thorium_point",          # the Brotherhood's shelf on the rim (EK1)
+    "The Gorge Rim": "sg_gorge_rim",              # black basalt, moss and steam, the glacier behind (EK1)
+    "The Cauldron": "sg_cauldron",                # the Seam's lava and black crust (EK1)
+    "The Blackrock Gate": "sg_blackrock_gate",    # the sealed gate at the Cauldron's end (EK1)
     "The Slave Tunnels": "dark_dungeon",          # the Dark Irons' slave workings: their pipes and furnaces
     "The Glacier Tongue": "ws_glacier_foot",      # the piece of Vatnajokull that came down on the rim
     "The Steam Fields": "ws_hot_springs",         # the rim's fumarole field
