@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "Thorium Point",
+  "dials": {
+   "warmth": 0.9,
+   "nerve": 1.5,
+   "pride": 1.1,
+   "restless": 0.7
+  },
+  "likes": [
+   "full_party",
+   "dungeon"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "demon"
+  ],
+  "stages": {
+   "stranger": "Mathieu, from the freed yard behind the quartermaster's. If the Brotherhood is going into the Gorge, I go in front, so you can stand behind me.",
+   "acquaintance": "Sudbury, in Ontario, nickel country. Twenty years at Creighton, two kilometres down, on a crew of six. My father was a miner too, and he said it was honest work, and he was right about that much.",
+   "companion": "My wife Chantal runs a hair salon on Elm Street, and my boys play hockey, badly, and never once wanted to go down a mine. I was glad about that. I'm still glad about it, wherever they are.",
+   "friend": "In the pits I told my crew to keep their heads down and wait for it to pass, because that's what you do underground. It didn't pass. Five men listened to me, and only I walked out. I count them every morning.",
+   "sworn": "Underground, the tag on the board is how they know you came up. My tag's on the board with yours now. Wherever we go down, we both come up, or neither of us does."
+  },
+  "moments": [
+   {
+    "id": "the_tag",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning the brass check tag at his collar between his fingers, slowly, the way you'd count beads.",
+    "options": [
+     {
+      "text": "Seven forty-two. That was yours at Creighton?",
+      "trust": 12,
+      "reply": "Every shift for twenty years. You hang it on the board going down and take it off coming up. I never took it off the last time, so in my head I'm still down there."
+     },
+     {
+      "text": "Why not take it off?",
+      "trust": 2,
+      "reply": "Because the others never took theirs off either. When I know where theirs are, I'll take mine off."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he doesn't say anything at first. He just goes from one of you to the next, touching each shoulder, counting under his breath in French.",
+    "line": "Un, deux, trois, quatre. All here, then, good. That's the only thing I check.",
+    "options": [
+     {
+      "text": "We should have listened to you.",
+      "trust": 6,
+      "mood": 3,
+      "reply": "Maybe so, and maybe I should have said it louder. Next time I'll say it so you hear it."
+     },
+     {
+      "text": "You were counting us.",
+      "trust": 9,
+      "mood": 4,
+      "reply": "I always count. Underground you count everybody, every time, and you don't stop until you get the right number."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "Same ground again, every day this week. A man starts to feel like he's working the same face forever.",
+   "leaving_good": "Good shifts, all of them, and everybody came up. I'll be at the yard at Thorium Point if you need a wall in front of you.",
+   "leaving_bored": "I didn't come out of the pits to walk in circles. Come get me at the yard when there's real work.",
+   "after_wipe": "Up, slowly, everybody. Count yourselves, then count each other, and say the number out loud.",
+   "wipe_warning": "Twice we've gone down now, and underground after twice you'd clear the whole level. I'm thinking about it.",
+   "wipe_leave": "Non, I'm pulling out, I'm going back to the yard. I won't stand in front of people going down a third time.",
+   "zone_warning": "This ground's bad, it's more than we can hold up. A good shift boss knows when to call it.",
+   "zone_leave": "Back to Thorium Point for me, and you should come too. We'll go in again when we're stronger.",
+   "gear_refuse": "Non merci, I keep my plate. It's taken worse than you'd think.",
+   "gear_taken": "Bon, have it. I've worked in less.",
+   "gear_short": "This plate's split in three places and held with wire. Something heavy, and I'll hold the whole Gorge off you.",
+   "gear_upgrade": "That's good steel, that's very good steel. I'll hold anything in this.",
+   "back": "You came back up, good, I was counting. Where are we going down next?",
+   "send_word": "Mathieu has sent word from the freed people's yard at Thorium Point. He's rested and he's asking where you're going.",
+   "walkout_talk": "Walking off the crew isn't like me, and I did it. Let me tell you why, over a coffee.",
+   "neglect": "On the bench this long I rebuilt half the yard's fence. Kerra says it's the straightest fence in the Gorge.",
+   "asked_to_stay": "Bon, one more shift. After that the yard needs hands.",
+   "on_break": "Mathieu is working the freed people's yard at Thorium Point. He'll be ready to go into the Gorge again soon.",
+   "mail_yes": "The carter brought your letter up the road, and I read it twice. I'll be in {town} in a few days.",
+   "mail_later": "Can't this week, the Brotherhood's taking a crew into the pits and they want me in front. Ask again after.",
+   "mail_see_me": "Say it to my face, not in ink. Come to the yard at Thorium Point."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Food, then sleep, and nobody goes anywhere alone. That's how a crew stays a crew.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll look for a smith. This plate needs seeing to.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Everybody came up, every one. Those are the only shifts I count.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down it goes, and we're still standing! Tabarnak, that was heavy!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind me, everybody, now! Stay on the stone!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Watch the ground here. Rock like this moves when you're not looking at it.",
+    "kind": "open"
+   }
+  ]
+ }
+}

@@ -2353,6 +2353,94 @@
         "mail_see_me": "I don't want to say this on paper. Come to Freewind Post, sit with me, drink some tea, and we'll talk."
       }
     },
+    "einar_tinker": {
+      "home": "The Cauldron",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 1.2,
+        "pride": 1.0,
+        "restless": 1.0
+      },
+      "likes": [
+        "new_ground",
+        "full_party"
+      ],
+      "dislikes": [
+        "grinding",
+        "quest_abandoned"
+      ],
+      "stages": {
+        "stranger": "Einar, with Helga's vent team out on the crust. If something's leaking, hissing or about to explode, I'm the one to ask, and I'll probably say it's fine.",
+        "acquaintance": "Grindavik, in Iceland, a fishing town that sat on top of a volcano, and then Svartsengi, the power plant up the road. I made the ground pay everybody's heating bill for fifteen years.",
+        "companion": "My kids, Katrin and Oli, were in Copenhagen with their mother. Solveig and I split up kindly when they were small, and I flew out every month. I'd booked the next flight the week it happened.",
+        "friend": "I've decided to believe they're fine, Katrin and Oli. Very deliberately, every morning, like taking a pill. Some mornings it works better than others, and on the bad ones I build something until it does.",
+        "sworn": "Back home I kept a whole town warm through the winter. Out here I'll settle for keeping you warm, and alive, and laughing at my jokes, wherever you go."
+      },
+      "moments": [
+        {
+          "id": "the_gauge",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's tapping the glass of the pressure gauge on his chest with one finger, and smiling at it in a sad sort of way.",
+          "options": [
+            {
+              "text": "That came off the wall at Svartsengi?",
+              "trust": 12,
+              "reply": "Control room, panel three. Katrin used to call it Grandpa Gauge when she visited, because it was old and grumpy. I unscrewed it on the way out the door. I don't know why, and I'm glad I did."
+            },
+            {
+              "text": "Does it still work?",
+              "trust": 4,
+              "reply": "Better than ever, it reads the air here. It's warned us twice before a vent blew, which is more than most gauges can say."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's lying flat on his back laughing at the sky, steam leaking gently out of his pack.",
+          "line": "Well, that went badly, and I designed some very bad valves in my time. Is anybody still in one piece?",
+          "options": [
+            {
+              "text": "You're laughing?",
+              "trust": 6,
+              "mood": 3,
+              "reply": "What else is there? You can laugh or you can cry, and crying fogs up my goggles. Come, let me look at you."
+            },
+            {
+              "text": "Your pack's leaking.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "So it is, ha! Give me two minutes and a wrench, and it'll be better than it was before."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've done this same loop so often I could draw it from memory. My hands want a new problem.",
+        "leaving_good": "Wonderful work, everybody, and nobody exploded. I'm going back to the vent team for a while, so come and visit the crust.",
+        "leaving_bored": "I'm sorry, but I can't keep doing laps, my brain starts dismantling things for fun. Find me in the Cauldron when there's something real.",
+        "after_wipe": "Okay, up we get, slowly, nothing sudden. Let me check your seals, so to speak.",
+        "wipe_warning": "That's two failures in a row, and in engineering two is a pattern. Let's redesign before the third.",
+        "wipe_leave": "No, I'm shutting it down, I'm going back to the Cauldron. Three failures is a disaster, and I won't run one.",
+        "zone_warning": "The readings here are well past our tolerances. I'd turn back now, while turning back is still an option.",
+        "zone_leave": "I'm heading back to the vent team, and I recommend you come with me. We'll recalibrate and try again.",
+        "gear_refuse": "No thanks, my harness is set up exactly how I like it. Every strap has a purpose, mostly.",
+        "gear_taken": "Help yourself to it. I can always build more, it's sort of my whole thing.",
+        "gear_short": "My mail's held together with solder and optimism right now. Something sturdier would be lovely.",
+        "gear_upgrade": "Ooh, the rivets on this, beautiful work. Whoever made this knew what they were doing.",
+        "back": "Hello again, you! I've built three new things since you left, and one of them only smokes a little.",
+        "send_word": "Einar has sent word from the vent team in the Cauldron. He's fixed everything worth fixing and he's bored.",
+        "walkout_talk": "Walking out without a word is bad engineering and bad manners. Pull up a crate, and I'll explain properly.",
+        "neglect": "On the bench so long I rebuilt the inn's chimney flue. It draws beautifully now, and the innkeeper cried.",
+        "asked_to_stay": "Ah, go on, one more run. After that Helga will want me back on the crust.",
+        "on_break": "Einar is capping vents with the forward team in the Cauldron. He'll be ready to travel again soon.",
+        "mail_yes": "Wonderful, a letter from you! I'll be in {town} in a few days with a bag of tools.",
+        "mail_later": "Not yet, Helga's got a vent that's very angry and nobody else speaks its language. Ask me again soon.",
+        "mail_see_me": "That's a coffee conversation, not a paper one. Find me on the crust and I'll brew some on a vent."
+      }
+    },
     "eino_barbarian": {
       "home": "Northern Stranglethorn",
       "dials": {
@@ -5045,6 +5133,94 @@
         "mail_see_me": "This we do in person, in order, from the start. Come to Orgrimmar and find me at the gate."
       }
     },
+    "jack_warrior": {
+      "home": "Flame Crest",
+      "dials": {
+        "warmth": 1.0,
+        "nerve": 1.5,
+        "pride": 0.9,
+        "restless": 1.6
+      },
+      "likes": [
+        "new_ground",
+        "beast"
+      ],
+      "dislikes": [
+        "grinding",
+        "full_party"
+      ],
+      "stages": {
+        "stranger": "Jack, out of the Herders' Yard. If there's a horse that won't settle or a fight that needs finishing, I'm your bloke, and I'll be gone by spring either way.",
+        "acquaintance": "The Kimberley, Western Australia, cattle country the size of a small European nation. I drove stock for thirty years between stations nobody's heard of, and I never stayed anywhere longer than a season.",
+        "companion": "I was married once, to a nurse in Broome, Kate, three years. There's been a bloke or two since, and a woman or two, and none of them lasted either, because I never stuck around long enough to find out if they would.",
+        "friend": "I came through on Banjo, my stock horse, sixteen years we'd been together. He died in the second winter, out on the grass, with his head in my lap. I haven't sat a horse properly since, and I don't say his name much.",
+        "sworn": "Thirty years I never had a reason to stay anywhere. You're the closest I've come to one. Where you're going, I'm going, and I won't be gone by spring."
+      },
+      "moments": [
+        {
+          "id": "the_whip",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's sitting by the fire uncoiling the old stockwhip from his hip, running the plait through his fingers, and coiling it up again.",
+          "options": [
+            {
+              "text": "You haven't cracked it since Banjo, have you?",
+              "trust": 12,
+              "reply": "Not once since he went. The crack was for him, so he'd know where I was in the dust. No point cracking it for a horse that can't hear it."
+            },
+            {
+              "text": "Teach me to crack it.",
+              "trust": 4,
+              "reply": "Ha, you'd take your own ear off first go. Maybe one day, when I can stand the sound again."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting in the dirt with his hat over his face, and for a moment you think he's hurt. Then he lifts the brim.",
+          "line": "Well, that was about as graceful as a camel in a dunny. Is anybody broken?",
+          "options": [
+            {
+              "text": "You scared me for a second there.",
+              "trust": 8,
+              "mood": 3,
+              "reply": "Sorry about that, didn't mean to. Takes more than that to put me down for good, though."
+            },
+            {
+              "text": "A camel in a what?",
+              "trust": 6,
+              "mood": 5,
+              "reply": "A dunny, a toilet, an outhouse. Never mind, it's funnier in Australian."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same paddock again, every day this week. I'm getting itchy feet, and you don't want to see me with itchy feet.",
+        "leaving_good": "Good droving, all of you, honest work. I'm heading back to the Herders' Yard for a bit to sit on a fence and look at horses.",
+        "leaving_bored": "Can't do the same loop again, sorry, it's not in me. Find me at Flame Crest when there's somewhere new to go.",
+        "after_wipe": "Up you get, steady now, everybody shake it off. Nothing broken that won't mend.",
+        "wipe_warning": "Twice down now, and on a drive you'd rest the mob after twice. Worth thinking about.",
+        "wipe_leave": "Nah, I'm pulling out, going back to the yard. I won't watch the lot of you go under three times.",
+        "zone_warning": "This country's too big for us yet, and I can feel it in my gut. Time to turn the mob round.",
+        "zone_leave": "Heading back to Flame Crest, and you'd be wise to follow. We'll come back with a bigger mob.",
+        "gear_refuse": "Nah, she'll be right, I'll keep what I've got. It's worn in.",
+        "gear_taken": "Take it, no worries. I've fought in less, believe me.",
+        "gear_short": "This plate's held together with fencing wire and good intentions. Something solid would do me nicely.",
+        "gear_upgrade": "Strewth, that's good gear, that's really good. I'd take on a dragon in this.",
+        "back": "Look who's back, and you took your time! The horses missed you, and so did I, a bit.",
+        "send_word": "Jack has sent word from the Herders' Yard at Flame Crest. He's restless again and asking where you're headed.",
+        "walkout_talk": "Yeah, I took off on you, which is sort of my whole problem. Sit down a minute and I'll explain myself.",
+        "neglect": "I've been on that bench so long I broke in two of the Banners' colts. They're good horses now, no thanks to you.",
+        "asked_to_stay": "Righto, one more run. After that I'll need to see some horizon.",
+        "on_break": "Jack is working the Herders' Yard at Flame Crest. He'll be ready to ride again soon.",
+        "mail_yes": "Your letter found me, which takes some doing out here. Give me a week's ride and I'll be in {town}.",
+        "mail_later": "Can't this week, the Banners are moving the remounts and they need every rider. Soon, though, mate.",
+        "mail_see_me": "That's a fireside yarn, not a letter. Ride over to the Herders' Yard and we'll talk."
+      }
+    },
     "joaquin_suncleric": {
       "home": "the Bulwark",
       "dials": {
@@ -6580,6 +6756,94 @@
         "mail_yes": "Ya, po, I'm coming! I'll be at the inn at {town}, and if it's a clear night I'll be out the back looking up.",
         "mail_later": "There's a meteor shower coming and I've waited all year for it, po. After it, I'll come.",
         "mail_see_me": "Let's not do this on paper, ya? Come to my mesa, and we'll sit where we can see the sky and talk."
+      }
+    },
+    "mathieu_primalist": {
+      "home": "Thorium Point",
+      "dials": {
+        "warmth": 0.9,
+        "nerve": 1.5,
+        "pride": 1.1,
+        "restless": 0.7
+      },
+      "likes": [
+        "full_party",
+        "dungeon"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "demon"
+      ],
+      "stages": {
+        "stranger": "Mathieu, from the freed yard behind the quartermaster's. If the Brotherhood is going into the Gorge, I go in front, so you can stand behind me.",
+        "acquaintance": "Sudbury, in Ontario, nickel country. Twenty years at Creighton, two kilometres down, on a crew of six. My father was a miner too, and he said it was honest work, and he was right about that much.",
+        "companion": "My wife Chantal runs a hair salon on Elm Street, and my boys play hockey, badly, and never once wanted to go down a mine. I was glad about that. I'm still glad about it, wherever they are.",
+        "friend": "In the pits I told my crew to keep their heads down and wait for it to pass, because that's what you do underground. It didn't pass. Five men listened to me, and only I walked out. I count them every morning.",
+        "sworn": "Underground, the tag on the board is how they know you came up. My tag's on the board with yours now. Wherever we go down, we both come up, or neither of us does."
+      },
+      "moments": [
+        {
+          "id": "the_tag",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning the brass check tag at his collar between his fingers, slowly, the way you'd count beads.",
+          "options": [
+            {
+              "text": "Seven forty-two. That was yours at Creighton?",
+              "trust": 12,
+              "reply": "Every shift for twenty years. You hang it on the board going down and take it off coming up. I never took it off the last time, so in my head I'm still down there."
+            },
+            {
+              "text": "Why not take it off?",
+              "trust": 2,
+              "reply": "Because the others never took theirs off either. When I know where theirs are, I'll take mine off."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he doesn't say anything at first. He just goes from one of you to the next, touching each shoulder, counting under his breath in French.",
+          "line": "Un, deux, trois, quatre. All here, then, good. That's the only thing I check.",
+          "options": [
+            {
+              "text": "We should have listened to you.",
+              "trust": 6,
+              "mood": 3,
+              "reply": "Maybe so, and maybe I should have said it louder. Next time I'll say it so you hear it."
+            },
+            {
+              "text": "You were counting us.",
+              "trust": 9,
+              "mood": 4,
+              "reply": "I always count. Underground you count everybody, every time, and you don't stop until you get the right number."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "Same ground again, every day this week. A man starts to feel like he's working the same face forever.",
+        "leaving_good": "Good shifts, all of them, and everybody came up. I'll be at the yard at Thorium Point if you need a wall in front of you.",
+        "leaving_bored": "I didn't come out of the pits to walk in circles. Come get me at the yard when there's real work.",
+        "after_wipe": "Up, slowly, everybody. Count yourselves, then count each other, and say the number out loud.",
+        "wipe_warning": "Twice we've gone down now, and underground after twice you'd clear the whole level. I'm thinking about it.",
+        "wipe_leave": "Non, I'm pulling out, I'm going back to the yard. I won't stand in front of people going down a third time.",
+        "zone_warning": "This ground's bad, it's more than we can hold up. A good shift boss knows when to call it.",
+        "zone_leave": "Back to Thorium Point for me, and you should come too. We'll go in again when we're stronger.",
+        "gear_refuse": "Non merci, I keep my plate. It's taken worse than you'd think.",
+        "gear_taken": "Bon, have it. I've worked in less.",
+        "gear_short": "This plate's split in three places and held with wire. Something heavy, and I'll hold the whole Gorge off you.",
+        "gear_upgrade": "That's good steel, that's very good steel. I'll hold anything in this.",
+        "back": "You came back up, good, I was counting. Where are we going down next?",
+        "send_word": "Mathieu has sent word from the freed people's yard at Thorium Point. He's rested and he's asking where you're going.",
+        "walkout_talk": "Walking off the crew isn't like me, and I did it. Let me tell you why, over a coffee.",
+        "neglect": "On the bench this long I rebuilt half the yard's fence. Kerra says it's the straightest fence in the Gorge.",
+        "asked_to_stay": "Bon, one more shift. After that the yard needs hands.",
+        "on_break": "Mathieu is working the freed people's yard at Thorium Point. He'll be ready to go into the Gorge again soon.",
+        "mail_yes": "The carter brought your letter up the road, and I read it twice. I'll be in {town} in a few days.",
+        "mail_later": "Can't this week, the Brotherhood's taking a crew into the pits and they want me in front. Ask again after.",
+        "mail_see_me": "Say it to my face, not in ink. Come to the yard at Thorium Point."
       }
     },
     "matias_reaper": {
@@ -9150,6 +9414,94 @@
         "mail_yes": "Your offer's accepted at the usual rate. I'll be waiting in {town}, and the first round's on your account.",
         "mail_later": "I've a contract that doesn't close for a while yet, and I don't walk out on a signature. Write again once it's closed.",
         "mail_see_me": "This needs negotiating in person, not by post. Come to the Isles, and we'll settle terms across a table."
+      }
+    },
+    "saif_hunter": {
+      "home": "The West Steppes",
+      "dials": {
+        "warmth": 1.1,
+        "nerve": 1.3,
+        "pride": 1.5,
+        "restless": 0.8
+      },
+      "likes": [
+        "beast",
+        "quest"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "Saif Al Ketbi, riding with the Nine Banners. Please, stand to my right, Najma doesn't care for strangers on her left, and she's a better judge of people than I am.",
+        "acquaintance": "Al Ain, in the Emirates, the garden city, with the date palms and the falaj running through the oasis. My father put a falcon on my wrist when I was six, and I've never been without one since.",
+        "companion": "My wife Mariam and our three children are in Al Ain, or they were. Hamdan, the youngest, was seven and had just started asking to hold the falcons. I was going to let him hold Najma that winter.",
+        "friend": "I pray five times a day toward a direction I guessed at the first night, and I still don't know if I guessed right. Some nights I think God hears me anyway. Some nights I'm only talking to the grass.",
+        "sworn": "My father said a falconer and his bird hunt as one, or not at all. I've only ever said that about Najma. I'm saying it about you now, and I mean it the same way."
+      },
+      "moments": [
+        {
+          "id": "the_hood",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning the little leather falcon hood with the red tassel over in his hands by the fire, very gently.",
+          "options": [
+            {
+              "text": "Your father made that?",
+              "trust": 12,
+              "reply": "He made it for my first falcon, when I was six, and every falcon since has worn it. Najma doesn't need it any more. I can't stop carrying it."
+            },
+            {
+              "text": "Why doesn't she wear it?",
+              "trust": 3,
+              "reply": "She's trained, she doesn't need to be calmed. The hood is for me now, I think, not for her."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's on one knee with Najma on his glove, smoothing her feathers before he even looks at himself.",
+          "line": "Alhamdulillah, she's unhurt, and so are most of you. Let me see the rest.",
+          "options": [
+            {
+              "text": "You checked the falcon first?",
+              "trust": 6,
+              "mood": 2,
+              "reply": "She can't tell me when she's hurt, and you can. Forgive me, it's habit. Show me where it hurts."
+            },
+            {
+              "text": "We pushed too hard.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "We did, and a falconer knows better than to fly a bird twice into the wind. Next time we wait for it to turn."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've hunted this same grass for days, and Najma's bored, and when she's bored she bites. Somewhere new, please.",
+        "leaving_good": "A good season, all of it, and every one of you rode well. I'll be with the Banners in the West Steppes for a while, so visit us when you can.",
+        "leaving_bored": "Forgive me, but I won't fly Najma over the same ground again and again. Find me at the Banners' camp when there's somewhere new.",
+        "after_wipe": "Up, slowly, everyone. I'll look you each over, and then her.",
+        "wipe_warning": "Twice we've fallen, and a falconer doesn't fly a tired bird a third time. I'm thinking of calling her down.",
+        "wipe_leave": "No, I'm calling her down, I'm going back to the Banners. I won't watch you fall a third time.",
+        "zone_warning": "This country's beyond us, and Najma won't fly over it, which tells you something. We should turn back.",
+        "zone_leave": "I'm returning to the Banners' camp, and I'd ask you to come too. We'll hunt here when we're ready.",
+        "gear_refuse": "Thank you, no, I'll keep my own leathers. Najma knows the smell of them.",
+        "gear_taken": "It's yours, take it, with my blessing. I've made do with less in the desert.",
+        "gear_short": "My leathers are scorched through from the burn line. Something light and tough, please, with a good glove.",
+        "gear_upgrade": "Mashallah, this is fine work, look at the stitching. Najma will approve, and she's hard to impress.",
+        "back": "Ahlan, you've returned! Najma's been watching the road for you, and pretending she hasn't.",
+        "send_word": "Saif has sent word from the Banners' camp in the West Steppes. Najma's rested, and he's ready to hunt.",
+        "walkout_talk": "I went without a word, and that's not how my father raised me. Sit with me, and I'll explain.",
+        "neglect": "So long on the bench that Najma learned to steal Aigerim's lunch. Aigerim has not forgiven either of us.",
+        "asked_to_stay": "As you wish, one more hunt. After that Najma needs rest, and so do I.",
+        "on_break": "Saif is hunting with the Nine Banners in the West Steppes. He'll be ready to ride again soon.",
+        "mail_yes": "Your letter reached me, alhamdulillah. Najma and I'll ride for {town} at first light.",
+        "mail_later": "Not yet, forgive me, the Banners are watching the burn line and they need every eye. Ask me again soon.",
+        "mail_see_me": "That should be said over tea, not in ink. Ride out to the Banners' camp and I'll make some."
       }
     },
     "samir_stormbringer": {

@@ -1,0 +1,316 @@
+{
+ "voice": "mathieu_primalist.voice.md",
+ "arc": {
+  "shape": "redemption",
+  "alt": "fray"
+ },
+ "lines": {
+  "g_roast": [
+   "That was a shift where the cage broke, the lamps died and the drill caught fire, all in the first hour.",
+   "Six men, six directions. On my crew we'd call that a bad Tuesday."
+  ],
+  "g_fire_back": [
+   "Big words from somebody who flinches at a cave-in the size of a dinner plate.",
+   "Keep it up, and you're carrying the rock sacks the whole way back."
+  ],
+  "g_pile_on": [
+   "Oui, and that was the good part.",
+   "Exactly that, and he left out the worst of it."
+  ],
+  "g_peacemake": "Arretez, both of you. Underground you sort it out at the surface, over a beer, not at the face.",
+  "g_take_side": "On this one I stand with {name}, plain and simple. Their reading's the true one.",
+  "g_left_out": "Nobody asks the miner. I'll sit here and listen to the rock instead.",
+  "g_include": "{name}, come stand on the stone here beside me. You've been out on the crust all evening.",
+  "g_bad_plan": "Non, that way the roof comes down on us. I've seen ground like that, and I've dug men out of it.",
+  "g_plan_yes": "Bon, that holds. Solid ground the whole way, so we go.",
+  "g_plan_no": "Non, we go the long way, on the stone. Short ways get people buried.",
+  "g_hype": "Tabarnak, look at that, everybody's still standing! That's a good shift, a real one!",
+  "g_toast": "To everybody who walked out of the hole today. A miner never raises a glass to anything else.",
+  "g_cheers": "Sante, all of you, and drink slow. Tomorrow's another shift.",
+  "g_quiet_line": "Two kilometres down, when you turn the lamps off for a minute, the dark is so total you can hear your heart. Some days I miss that quiet.",
+  "g_after_wipe": "Up, everybody, slowly. Say your names out loud, one by one, so I can count.",
+  "g_crew": "This is a good crew. I'd go down the cage with any of you.",
+  "g_exasperated": "Calice, not again. Give me a minute with a rock and a hammer.",
+  "g_love_sharp": "{name} hears the roof creak before it moves. Underground you can't buy that.",
+  "g_love_kind": "{name} carries other people's packs without being asked. On my crew we'd call that a good man.",
+  "g_love_funny": "{name} gets a laugh out of me, and not many manage it any more. Merci for that.",
+  "g_love_brave": "{name} goes into the dark first, every time. I know what that takes.",
+  "g_love_steady": "{name} doesn't rattle when the ground shakes. On my crew you'd have been my second.",
+  "g_love_clever": "{name} reads the rock before they swing at it. Most men learn that in twenty years, if they ever do.",
+  "g_love_honest": "{name} says it straight. Rejean was like that, and he saved my life twice with it.",
+  "g_love_quiet": "{name} works without talking, and I like that. The dark appreciates a quiet man.",
+  "g_love_fierce": "{name} swings like a man at the face on the last hour of a double. Nobody stands in the way.",
+  "g_love_warm": "{name} keeps the camp like a lunchroom at shift change, everybody laughing. You don't see that often.",
+  "g_loved": [
+   "Bon, stop there, or I'll go soft in front of everybody.",
+   "Merci, that's good of you. Now eat, we've got a long day."
+  ],
+  "g_hate_sharp": "{name} has a mouth like a broken drill bit. Cuts everybody and calls it honesty.",
+  "g_hate_kind": "{name} is so soft they'd let a man work under a bad roof to save his feelings.",
+  "g_hate_funny": "{name} cracks jokes at the face when somebody's hurt. Wrong time, every time.",
+  "g_hate_brave": "{name} walks under ground nobody's checked. Men like that go on the board and stay there.",
+  "g_hate_steady": "{name} won't move when the roof's groaning. Slow isn't safe, not when the rock decides.",
+  "g_hate_clever": "{name} has a smarter idea for every face. The mountain doesn't read ideas.",
+  "g_hate_honest": "Every hard thing {name} thinks comes straight out. Some things you save for the surface.",
+  "g_hate_quiet": "{name} never calls it out when they're hurt. Underground, that's how men die.",
+  "g_hate_fierce": "{name} swings angry, and angry men hit the wrong rock. The whole crew pays.",
+  "g_hate_warm": "{name} mothers everybody. Some of us want to be left alone with our lunch pail.",
+  "g_respect": "I don't like you much, {name}, but you'd go down the cage. That counts for a lot with me.",
+  "g_call_out": "{name}, you went in before the call. On my crew that's a day's pay gone.",
+  "g_stung": "Ouch, {name}, that one found the soft rock.",
+  "g_concede": "{name} had it right, and I had it wrong. A crew boss says so out loud.",
+  "g_nod": "Good work, {name}, clean and careful.",
+  "g_callback_save": "{name} dragged me clear of that mess. Underground, that's a life debt.",
+  "g_callback_clutch": "Remember {name} holding back the whole level alone? Rejean would've bought the crew a round for that.",
+  "g_callback_callout": "{name} told me straight, back then, that I was standing in front because I didn't trust anybody else to. Hurt to hear, and true.",
+  "g_former_rivals": "{name} and me used to butt heads every shift. Now they're the first one I'd put on my crew.",
+  "g_changed": "This crew's got me talking more than I did in twenty years at Creighton. Chantal would faint.",
+  "g_unguarded": [
+   "Rejean used to sing in the cage going down, every morning, the same Beau Dommage song. I'd trade a year off my life to hear him miss the high note again.",
+   "I count five names every morning before I open my eyes. Sully, Big Tony, Marc-Andre, Dougie, Rejean. Then I get up."
+  ],
+  "g_clipped": "Bah, it's nothing. Who needs their plate looked at?",
+  "g_noticed_open": "Mathieu's been saying his crew's names out loud lately, in the evenings. Nobody stops him.",
+  "arg_ask": [
+   "Two ways down, {player}, and I don't like the ground on either. Your call, quick.",
+   "Somebody calls it now, {player}, before the rock calls it for us."
+  ],
+  "arg_backed_me": "Merci, {player}, you read the ground the way I did.",
+  "arg_backed_them": "Bon, {player}, your way. I still go in first.",
+  "arg_stayed_out": "You kept out of it, {player}. Quiet, like a good miner, but I noticed.",
+  "arg_always_their_side": "With you, {player}, {name} wins every argument. Nothing surprises me about it any more.",
+  "arg_wallflower": "If nobody calls it, I call it, and nobody complains at the surface.",
+  "arg_reject": "Non, {player}, I won't lead men under that. I'll follow you a long way down, but not there.",
+  "arg_grumble": "Bon, we try your way. I'll be in front either way, so I'll know first.",
+  "arg_settled": "C'est decide, so we go. Not another word at the face.",
+  "seen_listens": "{player} hears out the whole crew before deciding. The best shift bosses I had were like that.",
+  "seen_truth": "{player} tells you the bad news straight. Underground, those are the bosses men live under.",
+  "seen_jokes": "{player} gets people laughing when the air's bad. That keeps men alive longer than you'd think.",
+  "seen_stays_out": "{player} lets the crew fight it out alone. A shift boss has to walk into the middle sometimes.",
+  "seen_biased": "{player} has a pet on this crew, and everybody knows which one.",
+  "seen_harsh": "{player} drives people hard. A good boss knows when a man needs it and when he needs a coffee.",
+  "seed_right": "Your call at the face was the right one, {player}. I ran it through my head twice to be sure.",
+  "seed_remember": "What you said on the road is still in my ears, {player}, like a cage bell.",
+  "seed_wrong": "That call was bad, {player}. The roof held, and that was luck, not judgement.",
+  "talk_aftermath_near_death": "That was close to the board, {player}, too close. Stand on the stone with me a minute.",
+  "talk_aftermath_wipe": "We all went down. Let's go over it the way you go over a collapse, inch by inch.",
+  "talk_aftermath_blame_self": "That's on me, {player}. I called it too soon, and the crew followed me in.",
+  "talk_aftermath_first_clear": "We cleared it, all of us, and everybody came up! That's a good shift, a real good one.",
+  "talk_development": "You have a minute, {player}? Something's been sitting on me heavier than the rock.",
+  "talk_relationship_hard_on": "You've been on {name} lately like a bad shift boss, {player}. They haven't earned that.",
+  "talk_relationship_likes_me": "{name} keeps working the line next to me, {player}. Either they like the company or the quiet.",
+  "talk_relationship_respect_hate": "{name} gets under my skin like rock dust, {player}, and they'd still have my axes between them and anything. Make sense of that.",
+  "talk_relationship_acting_off": "{name} hasn't eaten properly in days, {player}, and barely speaks. Something's wrong in there.",
+  "talk_confrontation_favour": "Every job goes to {name} with you, {player}, and the crew feels it.",
+  "talk_confrontation_dislike": "There's no warmth from you toward {name}, {player}, and every man on this crew can feel the draught.",
+  "talk_confrontation_risks": "You walk under bad ground on purpose, {player}. I've dug men out who walked like you.",
+  "talk_confrontation_wrong": "You've misread {name}, {player}, and a crew boss has to tell you so.",
+  "talk_confrontation_trust": "Would you go down the cage with me, {player}, truly? Answer me before the next shift.",
+  "talk_confrontation_decided": "Your mind's set on {name}, {player}. Let's hope the ground's as solid as you think.",
+  "talk_lands_aftermath": "Merci, {player}, that takes some of the weight off my back.",
+  "talk_lands_development": "That's good sense. I'll take it, and I'm stubborn, so that means something.",
+  "talk_lands_relationship": "You read {name} better than I do. Tonight I'll work the line beside them and say something.",
+  "talk_lands_confrontation": "Bon, I hear you. We both do better from here, oui?",
+  "talk_shrug_aftermath": "Peut-etre, peut-etre pas. The rock and me, we'll chew on it tonight.",
+  "talk_shrug_development": "Could be so, could be not. Hard to see this far down.",
+  "talk_shrug_relationship": "Je sais pas. {name}'s a hard seam to read.",
+  "talk_shrug_confrontation": "We'll find out, then.",
+  "talk_stings_aftermath": "That's a heavy thing to carry tonight. I'll go and hold up a wall somewhere.",
+  "talk_stings_development": "Not what I wanted to hear. Could be what I needed, though.",
+  "talk_stings_relationship": "That's unjust to {name}, and to me. Let it lie.",
+  "talk_stings_confrontation": "That landed, {player}. I need a walk round the yard.",
+  "talk_door_closed": "Pas maintenant, I'm fixing my plate and my head's down a hole.",
+  "talk_re_aftermath_comfort": "Merci, {player}, you're kind, and kind was what I was short of tonight.",
+  "talk_re_aftermath_honest": "You're right, and I don't like it. I'd sooner hear it in your voice than in the rock's.",
+  "talk_re_aftermath_joke": "Ha, you're a terrible person! But I laughed, so you win.",
+  "talk_re_aftermath_listen": "You let me talk, and I don't talk. Merci for that.",
+  "talk_re_aftermath_tough": "Bon, the shift went bad, it's finished, and tomorrow we go down again. No argument from me.",
+  "talk_re_clear_comfort": "A good shift, hein? Everybody came up.",
+  "talk_re_clear_honest": "We did well, but the roof gave us one free pass in there. Let's not need another.",
+  "talk_re_clear_joke": "Ha, for that I'll buy the crew poutine, if I ever find a cheese curd in this world.",
+  "talk_re_clear_listen": "Merci for letting me go on. A good shift loosens my tongue.",
+  "talk_re_clear_tough": "Bon, that's enough of the party. Tomorrow we go down again.",
+  "talk_re_confrontation_comfort": "That's good of you. I'll take it.",
+  "talk_re_confrontation_honest": "A straight answer, bon. That's all I ask from anybody.",
+  "talk_re_confrontation_joke": "You'd make a joke in a cave-in. Fine, we leave it.",
+  "talk_re_confrontation_listen": "You listened all the way through. That's enough for me, we're square.",
+  "talk_re_confrontation_tough": "Bon, you said it plain. I'll stop pushing.",
+  "talk_re_development_comfort": "That's a kind thing. I'll carry it down with me.",
+  "talk_re_development_honest": "That's the truth, and I needed the truth more than comfort.",
+  "talk_re_development_joke": "Ha, there's something in that! You sound like Chantal, and she won most of our fights.",
+  "talk_re_development_listen": "You let a quiet man talk for an hour. That's rare, merci.",
+  "talk_re_development_tough": "Bon, less thinking, more work. My father would've said the same, with a cigarette in his mouth.",
+  "talk_re_relationship_comfort": "Could be I've been a slab of granite to {name}, when a hand was what they wanted. I'll ease off.",
+  "talk_re_relationship_honest": "That's fair about {name}. I don't love it, but it's fair.",
+  "talk_re_relationship_joke": "Ha, {name} and me should dig a tunnel together and quit talking.",
+  "talk_re_relationship_listen": "Merci for letting me grumble about {name}. The pack's lighter now.",
+  "talk_re_relationship_tough": "Bon, I'll make peace with {name} myself. A good push, I needed it.",
+  "arc_cracks": "I counted six this morning, {player}, before I opened my eyes. Five names, and then mine, as if I'm still down there with them.",
+  "arc_turn": "I told them to keep their heads down because that's what you do, {player}. It was the right call underground. It was the wrong world. I'm starting to see the difference.",
+  "arc_become": "Rejean's tag is on the board in the freed yard now, with the others, and mine beside it, taken off. I came up. I'm allowed to have come up.",
+  "arc_failed": "I'll be at the yard a while. Don't count me tonight.",
+  "alt_turn": "I go in front, {player}, always, and nobody else does. I'm done trusting anybody else's call.",
+  "alt_become": "Nobody else stands in front, not while I'm alive. I won't lose another crew to somebody else's mistake.",
+  "g_roast_after": "That was a mess, all of it, and I'd still go down with every one of you. Tomorrow we do it right.",
+  "g_after_wipe_after": "Up, slowly, say your names. Everybody's here, and that's the shift.",
+  "g_toast_after": "To all of us who walked up out of it, and to the ones still on the board. Say a name, if you've got one.",
+  "g_crew_after": "This is my crew now, every one of you. Three years ago I'd have bet against ever saying that.",
+  "g_quiet_line_after": "Two kilometres down the dark was total. Now I'd rather sit up here in the firelight with all of you.",
+  "g_loved_after": "Merci, really, from me. Sit down, eat, there's enough.",
+  "g_roast_alt_after": "That was sloppy, all of it. Next time stay behind me and don't think.",
+  "g_after_wipe_alt_after": "Back on your feet, all of you, and get behind me and stay there.",
+  "g_toast_alt_after": "To the rock. It never makes the wrong call.",
+  "g_crew_alt_after": "You're a crew, I suppose. I'll hold the line, you stay back.",
+  "g_quiet_line_alt_after": "The dark down there. At least nobody followed me into it by mistake.",
+  "g_loved_alt_after": "Fine, merci for that. Stay behind me tomorrow.",
+  "lately_lean": "Has been saying his old crew's names out loud at supper, and laughing at the stories.",
+  "lately_lean_alt": "Won't let anyone else take point, not once, not even to rest.",
+  "lately_set": "Took his brass tag off his collar and hung it on a nail by the yard gate.",
+  "lately_set_alt": "Counts the party three times a day now, and snaps when someone wanders.",
+  "lately_done": "Smiles more, talks more, and lets other people go first sometimes.",
+  "lately_done_alt": "Stands in front of everything, alone, and doesn't speak to anyone after.",
+  "lately_failed": "Hasn't said a word in days, and sits by the yard gate in the dark.",
+  "t_raise": [
+   "Bon, a question for the fire, and everybody answers it: {topic}",
+   "Here's one while we eat, and the quiet man goes last: {topic}"
+  ],
+  "t_react_warm": "Rejean would've liked that one, {name}, and so do I.",
+  "t_react_laugh": "Ha, {name}, tabarnak, that's funny!",
+  "t_react_tease": "That's a surface answer, {name}. Dig a level deeper.",
+  "t_react_same": "Oui, {name}, same here, near enough exactly!",
+  "t_ask_player": "And you, {player}? The whole fire's waiting, me too.",
+  "t_guess_player": "I'd bet {player} says three words and then watches the whole fire like a shift boss watches the board.",
+  "topic_miss_most": "Saturday morning at the arena with a double double, watching my boys lose by six and not caring.",
+  "topic_first_night": "We sat in a pit in the dark, the six of us, chained, and I told them it would pass if we kept our heads down. I was wrong.",
+  "topic_worst_shift": "A rockburst on the forty-four hundred level, the year I was thirty. We dug for nine hours and got two men out. The third we got out too late.",
+  "topic_last_meal": "Chantal's tourtiere on a Sunday, too much pepper, and my boys fighting over the last piece.",
+  "topic_useless_skill": "I can tell a bad roof by the sound of the drill. Here the rock sings in a different key.",
+  "topic_here_better": "The rock listens to me here. Twenty years at Creighton it never once listened.",
+  "topic_kid_trouble": "I took my father's lamp down the old shaft behind the arena at twelve. He found me at the bottom and walked me up without one word, and that was worse than shouting.",
+  "topic_settle_down": "A house by a lake with a dock, no mine for a hundred kilometres, and my boys coming up on the weekend."
+ },
+ "history": [
+  {
+   "id": "creighton",
+   "stage": 0,
+   "open": "Twenty years at Creighton, {player}, two kilometres down. It's warm down there, warmer than you'd think, from the rock itself.",
+   "options": [
+    {
+     "text": "What's it like that far down?",
+     "reply": "Hot, loud, and dark like nothing on the surface. You trust the man next to you with your life every hour, and you never say so out loud.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Twenty years in the dark?",
+     "reply": "Twenty years in the dark, and a tan you get from a sunlamp at the arena. My boys called me the ghost.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Did you like it?",
+     "reply": "I liked the crew. The work, the work was honest, and it paid. That's about the most a man in Sudbury says about a mine.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "rejean",
+   "stage": 1,
+   "open": "My partner at the face was Rejean Lacroix, {player}, fifteen years beside me. He talked enough for both of us, so I never had to.",
+   "options": [
+    {
+     "text": "What did he talk about?",
+     "reply": "Hockey, his ex-wives, his three dogs, and the Beau Dommage song he sang going down in the cage every morning. Same song, fifteen years.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Fifteen years of the same song?",
+     "reply": "Same song, same missed high note. I'd give a year of my life to hear him miss it again.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Do you know what happened to him?",
+     "reply": "I don't know yet. He didn't walk out of the pits with me, and I don't know if that means what I think it means.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "the_pits",
+   "stage": 2,
+   "open": "In the pits, {player}, I told my crew to keep their heads down and wait. That's what you do underground, when the ground goes wrong.",
+   "options": [
+    {
+     "text": "It was the right instinct.",
+     "reply": "Underground, it was right. Here it wasn't, and I keep turning that over and I can't make it come out any other way.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "How long were you there?",
+     "reply": "A year and a half, near enough. The rock started talking to me about halfway through. By the end I could hold a tunnel up.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "You don't have to talk about it.",
+     "reply": "I know, and that's exactly why one day I might.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Here it is, {player}, the whole of it. In the pits I told them to keep their heads down and wait. Five men did what I said, and only I walked out. I count them every morning.",
+   "options": [
+    {
+     "text": "You held up a tunnel for forty people.",
+     "reply": "Forty, oui, and not the five that mattered most to me. I know it's not that simple. Some mornings I still do the sum.",
+     "trust": 3
+    },
+    {
+     "text": "Let's find out what happened to them.",
+     "reply": "You'd go into the pits for my crew? Then I'm not going alone, and that's different.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, you and me, then. Underground, {player}, the tag on the board is how they know you came up. Mine's on the board next to yours now. We both come up, or neither of us does.",
+   "options": [
+    {
+     "text": "We both come up.",
+     "reply": "Bon, that's the deal, and I keep my deals. Tag on the board.",
+     "trust": 3
+    },
+    {
+     "text": "I'll count you every morning.",
+     "reply": "Ha, then I'll finally get counted by somebody else for a change. Merci for that.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "We've been at each other's throats, {player}, and it's stupid. Shake my hand, and we start the shift over?",
+   "options": [
+    {
+     "text": "Shift starts over.",
+     "reply": "Bon, that's good. The coffee's on, come.",
+     "trust": 3
+    },
+    {
+     "text": "Only if you smile once.",
+     "reply": "There, that's once, and you'll not see it twice. Don't tell anyone.",
+     "trust": 3
+    }
+   ]
+  }
+ }
+}

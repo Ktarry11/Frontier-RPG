@@ -576,25 +576,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 162
+     "effect_value": 182
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 230
+     "effect_value": 269
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 298
+     "effect_value": 356
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 365
+     "effect_value": 443
     }
    ],
    "damage_school": "nature",
@@ -869,6 +869,55 @@
    "enemy_mods": {
     "miss_chance_pct": 30
    }
+  }
+ },
+ "einar_tinker": {
+  "from": "Wave 4: 'what he resolves is living in a waiting room. ... he opens the line, and the heat runs through the whole party at once and keeps on running.'",
+  "ability": {
+   "ability_id": "personal_sworn_einar_the_heat_line",
+   "name": "The Heat Line",
+   "engine": "live: party heal over time for 4 turns, plus heals_party_pct_max 15 at once",
+   "effect_type": "hot",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 13,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Einar opens the line. Every ally is healed for 15% of their maximum at once, and keeps healing each turn for 4 turns.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 40,
+     "effect_value": 45
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 56,
+     "effect_value": 206
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 72,
+     "effect_value": 366
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 88,
+     "effect_value": 527
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 104,
+     "effect_value": 688
+    }
+   ],
+   "heals_party_pct_max": 15
   }
  },
  "eino_barbarian": {
@@ -1418,25 +1467,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 56,
-     "effect_value": 188
+     "effect_value": 205
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 72,
-     "effect_value": 266
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 88,
-     "effect_value": 345
+     "effect_value": 395
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 104,
-     "effect_value": 423
+     "effect_value": 490
     }
    ],
    "cannot_miss": true,
@@ -2217,6 +2266,55 @@
    ]
   }
  },
+ "jack_warrior": {
+  "from": "Wave 4: 'what he resolves is never having a reason to stay. ... he rides through the whole mob at once, and nothing can turn him.'",
+  "ability": {
+   "ability_id": "personal_sworn_jack_a_reason_to_stay",
+   "name": "A Reason to Stay",
+   "engine": "live: hit on every enemy that can't miss",
+   "effect_type": "damage",
+   "target_type": "all_enemies",
+   "resource_type": "rage",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Jack rides through the whole mob at once, both swords out. Strikes every enemy, and it can't miss.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 90
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 30,
+     "effect_value": 172
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 30,
+     "effect_value": 255
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 30,
+     "effect_value": 338
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 30,
+     "effect_value": 420
+    }
+   ],
+   "cannot_miss": true
+  }
+ },
  "joaquin_suncleric": {
   "from": "Wave 4: 'what he resolves is carrying it alone. ... he takes a share of every ally's pain into himself, healing them and taking some of the damage.'",
   "ability": {
@@ -2519,25 +2617,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 49,
-     "effect_value": 154
+     "effect_value": 172
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 63,
-     "effect_value": 218
+     "effect_value": 255
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 77,
-     "effect_value": 282
+     "effect_value": 338
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 91,
-     "effect_value": 346
+     "effect_value": 420
     }
    ],
    "cannot_miss": true,
@@ -2752,25 +2850,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 30,
-     "effect_value": 188
+     "effect_value": 205
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 30,
-     "effect_value": 266
+     "effect_value": 300
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 30,
-     "effect_value": 345
+     "effect_value": 395
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 30,
-     "effect_value": 423
+     "effect_value": 490
     }
    ],
    "party_rider": {
@@ -3028,6 +3126,36 @@
    ],
    "damage_school": "arcane",
    "heals_party_pct_max": 12
+  }
+ },
+ "mathieu_primalist": {
+  "from": "Wave 4: 'what he resolves is keep your heads down. ... the whole crew carries the load together, and nobody takes the weight alone.'",
+  "ability": {
+   "ability_id": "personal_sworn_mathieu_every_tag_on_the_board",
+   "name": "Every Tag on the Board",
+   "engine": "live: party damage spread, even (the one hit keeps an equal share), 30% reduced, 4 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 4,
+   "is_instant": true,
+   "stat_mods": {},
+   "description": "Mathieu hangs every tag on the board. For 4 turns a hit on any ally is split evenly across the whole party, and the shares carried by the others are 30% lighter.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 100
+    }
+   ],
+   "damage_share": {
+    "spread": true,
+    "even": true,
+    "pct": 100,
+    "reduction_pct": 30
+   }
   }
  },
  "matias_reaper": {
@@ -3696,25 +3824,25 @@
      "rank": 2,
      "level_req": 15,
      "cost": 63,
-     "effect_value": 154
+     "effect_value": 172
     },
     {
      "rank": 3,
      "level_req": 30,
      "cost": 81,
-     "effect_value": 218
+     "effect_value": 255
     },
     {
      "rank": 4,
      "level_req": 45,
      "cost": 99,
-     "effect_value": 282
+     "effect_value": 338
     },
     {
      "rank": 5,
      "level_req": 60,
      "cost": 117,
-     "effect_value": 346
+     "effect_value": 420
     }
    ],
    "cannot_miss": true
@@ -4145,6 +4273,56 @@
      "effect_value": 100
     }
    ]
+  }
+ },
+ "saif_hunter": {
+  "from": "Wave 4: 'what he resolves is waiting to be respected. ... falcon and eagle stoop together through a whole line of them.'",
+  "ability": {
+   "ability_id": "personal_sworn_saif_wing_to_wing",
+   "name": "Wing to Wing",
+   "engine": "live: a strike through one enemy row that cannot miss and ignores 50% of armour",
+   "effect_type": "ranged_damage",
+   "target_type": "enemy_aoe",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": false,
+   "stat_mods": {},
+   "description": "Najma and Aigerim's eagle stoop together. They strike through every enemy in one row, can't miss, and ignore half of each target's armour.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 30,
+     "effect_value": 150
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 42,
+     "effect_value": 242
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 54,
+     "effect_value": 334
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 66,
+     "effect_value": 426
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 78,
+     "effect_value": 518
+    }
+   ],
+   "cannot_miss": true,
+   "armor_ignore_pct": 50
   }
  },
  "samir_stormbringer": {

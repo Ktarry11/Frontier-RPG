@@ -320,3 +320,7 @@ fourth).
 | 131 | Ulises Cardenas | Druid 31 | Menethil Harbor (the drowned row) | `ulises_cardenas.md` | Still unknown | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 132 | Wyatt Sorensen | Ranger 38 | Badlands North (the slot canyons) | `wyatt_sorensen.md` | Sad | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
 | 133 | Gilberto Baca | Paladin 44 | Badlands South (his family's chapel) | `gilberto_baca.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 134 | Mathieu Belanger | Primalist 47 | Thorium Point (the freed people's yard) | `mathieu_belanger.md` | Sad | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 135 | Einar Hallgrimsson | Tinker 50 | The Cauldron (the vent team) | `einar_hallgrimsson.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 136 | Jack Riordan | Warrior 53 | Flame Crest (the Herders' Yard) | `jack_riordan.md` | Still unknown | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 137 | Saif Al Ketbi | Hunter 56 | The West Steppes (the Banners' camp) | `saif_al_ketbi.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |

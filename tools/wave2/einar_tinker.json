@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "The Cauldron",
+  "dials": {
+   "warmth": 1.4,
+   "nerve": 1.2,
+   "pride": 1.0,
+   "restless": 1.0
+  },
+  "likes": [
+   "new_ground",
+   "full_party"
+  ],
+  "dislikes": [
+   "grinding",
+   "quest_abandoned"
+  ],
+  "stages": {
+   "stranger": "Einar, with Helga's vent team out on the crust. If something's leaking, hissing or about to explode, I'm the one to ask, and I'll probably say it's fine.",
+   "acquaintance": "Grindavik, in Iceland, a fishing town that sat on top of a volcano, and then Svartsengi, the power plant up the road. I made the ground pay everybody's heating bill for fifteen years.",
+   "companion": "My kids, Katrin and Oli, were in Copenhagen with their mother. Solveig and I split up kindly when they were small, and I flew out every month. I'd booked the next flight the week it happened.",
+   "friend": "I've decided to believe they're fine, Katrin and Oli. Very deliberately, every morning, like taking a pill. Some mornings it works better than others, and on the bad ones I build something until it does.",
+   "sworn": "Back home I kept a whole town warm through the winter. Out here I'll settle for keeping you warm, and alive, and laughing at my jokes, wherever you go."
+  },
+  "moments": [
+   {
+    "id": "the_gauge",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's tapping the glass of the pressure gauge on his chest with one finger, and smiling at it in a sad sort of way.",
+    "options": [
+     {
+      "text": "That came off the wall at Svartsengi?",
+      "trust": 12,
+      "reply": "Control room, panel three. Katrin used to call it Grandpa Gauge when she visited, because it was old and grumpy. I unscrewed it on the way out the door. I don't know why, and I'm glad I did."
+     },
+     {
+      "text": "Does it still work?",
+      "trust": 4,
+      "reply": "Better than ever, it reads the air here. It's warned us twice before a vent blew, which is more than most gauges can say."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's lying flat on his back laughing at the sky, steam leaking gently out of his pack.",
+    "line": "Well, that went badly, and I designed some very bad valves in my time. Is anybody still in one piece?",
+    "options": [
+     {
+      "text": "You're laughing?",
+      "trust": 6,
+      "mood": 3,
+      "reply": "What else is there? You can laugh or you can cry, and crying fogs up my goggles. Come, let me look at you."
+     },
+     {
+      "text": "Your pack's leaking.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "So it is, ha! Give me two minutes and a wrench, and it'll be better than it was before."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've done this same loop so often I could draw it from memory. My hands want a new problem.",
+   "leaving_good": "Wonderful work, everybody, and nobody exploded. I'm going back to the vent team for a while, so come and visit the crust.",
+   "leaving_bored": "I'm sorry, but I can't keep doing laps, my brain starts dismantling things for fun. Find me in the Cauldron when there's something real.",
+   "after_wipe": "Okay, up we get, slowly, nothing sudden. Let me check your seals, so to speak.",
+   "wipe_warning": "That's two failures in a row, and in engineering two is a pattern. Let's redesign before the third.",
+   "wipe_leave": "No, I'm shutting it down, I'm going back to the Cauldron. Three failures is a disaster, and I won't run one.",
+   "zone_warning": "The readings here are well past our tolerances. I'd turn back now, while turning back is still an option.",
+   "zone_leave": "I'm heading back to the vent team, and I recommend you come with me. We'll recalibrate and try again.",
+   "gear_refuse": "No thanks, my harness is set up exactly how I like it. Every strap has a purpose, mostly.",
+   "gear_taken": "Help yourself to it. I can always build more, it's sort of my whole thing.",
+   "gear_short": "My mail's held together with solder and optimism right now. Something sturdier would be lovely.",
+   "gear_upgrade": "Ooh, the rivets on this, beautiful work. Whoever made this knew what they were doing.",
+   "back": "Hello again, you! I've built three new things since you left, and one of them only smokes a little.",
+   "send_word": "Einar has sent word from the vent team in the Cauldron. He's fixed everything worth fixing and he's bored.",
+   "walkout_talk": "Walking out without a word is bad engineering and bad manners. Pull up a crate, and I'll explain properly.",
+   "neglect": "On the bench so long I rebuilt the inn's chimney flue. It draws beautifully now, and the innkeeper cried.",
+   "asked_to_stay": "Ah, go on, one more run. After that Helga will want me back on the crust.",
+   "on_break": "Einar is capping vents with the forward team in the Cauldron. He'll be ready to travel again soon.",
+   "mail_yes": "Wonderful, a letter from you! I'll be in {town} in a few days with a bag of tools.",
+   "mail_later": "Not yet, Helga's got a vent that's very angry and nobody else speaks its language. Ask me again soon.",
+   "mail_see_me": "That's a coffee conversation, not a paper one. Find me on the crust and I'll brew some on a vent."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Somewhere in this town is a hot bath, and I intend to find it before anyone else does.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll look for spare parts. Every town has a pile of something useful nobody's using.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Every one of us intact, and nothing exploded that wasn't meant to. A triumph of engineering.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Ha, pressure released, problem solved! Beautiful work, everybody!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hold still, hold still, I've got you patched!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at the steam on that, everybody. There's enough heat under this ground to warm a whole city.",
+    "kind": "open"
+   }
+  ]
+ }
+}
