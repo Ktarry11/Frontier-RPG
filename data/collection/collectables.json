@@ -24623,6 +24623,38 @@
       "source": "quest:wc_tm_payout"
     },
     {
+      "id": "title_wc_the_thirty_first",
+      "name": "Title: Who Counted to Thirty-One",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Counted to Thirty-One. Earned finding the last two Earthborn of the sky islands.",
+      "effect": {
+        "title": "{name}, Who Counted to Thirty-One"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_thirty_first",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_31_tally"
+    },
+    {
+      "id": "title_wc_the_wedding",
+      "name": "Title: Best Man of Everlook",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Best Man of Everlook. Earned standing up for Bud and Silas at the only wedding in Everlook.",
+      "effect": {
+        "title": "{name}, Best Man of Everlook"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_wedding",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_wed_wedding"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

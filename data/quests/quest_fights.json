@@ -5951,6 +5951,40 @@
       "objective": "wc_tm_squawks",
       "where": "the harbour ring at Booty Bay",
       "chain": "the_worst_map"
+    },
+    "wc_wed_cake": {
+      "zone": "Winterspring South",
+      "at": [
+        103,
+        86
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Icefall Yeti",
+          "Icefall Yeti"
+        ],
+        [
+          "Meltwater Elemental",
+          "Icefall Yeti",
+          "Icefall Yeti"
+        ],
+        [
+          "Old Meltmaw",
+          "Icefall Yeti"
+        ]
+      ],
+      "intro": "The yetis have the wedding cake, all four tiers of it, on a flat rock at the foot of the glacier, and they're sitting round it in a ring looking at it with enormous respect. One of them is wearing the little sugar groom on his head. They see you, and they all stand up at once.",
+      "between": [
+        "The first yetis go down in a spray of icing, and the meltwater rises off the glacier in a shape that's very protective of the cake.",
+        "Old Meltmaw comes out from under the icefall with the sugar bride in his fist and the top tier under his arm."
+      ],
+      "won": "The yetis are gone and so is the top tier, which Old Meltmaw ate on his way down, sugar bride and all. The other three tiers are intact, cold, and only slightly furry. Cookie is going to say it was always meant to be a three-tier cake.",
+      "objective": "wc_wed_cake",
+      "where": "the foot of the glacier",
+      "chain": "the_wedding"
     }
   }
 }
