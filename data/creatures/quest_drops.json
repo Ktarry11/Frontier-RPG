@@ -2369,6 +2369,15 @@
         "category": "quest",
         "description": "Signed in at weight. The weight is not the weight.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_re_egg",
+        "name": "A Warm Speckled Egg",
+        "category": "quest",
+        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
+        "chance": 0.06,
+        "starts_quest": "wc_re_egg",
+        "world_chain": "snap"
       }
     ],
     "Snapjaw Leechswarm": [
@@ -10641,6 +10650,17 @@
         "chance": 0.04,
         "starts_quest": "wc_kt_kite",
         "world_chain": "the_kite"
+      }
+    ],
+    "Gurbashi Gatekeeper": [
+      {
+        "item_id": "wc_re_egg",
+        "name": "A Warm Speckled Egg",
+        "category": "quest",
+        "description": "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when you hold it to your ear, and then knocks, twice, quite firmly.",
+        "chance": 0.03,
+        "starts_quest": "wc_re_egg",
+        "world_chain": "snap"
       }
     ]
   }

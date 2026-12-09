@@ -24799,6 +24799,38 @@
       "source": "quest:wc_kt_home"
     },
     {
+      "id": "title_wc_snap",
+      "name": "Title: Mother of Raptors",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Mother of Raptors. Earned taking a stolen raptor hatchling home across the sea.",
+      "effect": {
+        "title": "{name}, Mother of Raptors"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_snap",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_re_home"
+    },
+    {
+      "id": "title_wc_the_tooth",
+      "name": "Title: Third Author",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Third Author. Earned settling the most important argument in Badlands palaeontology.",
+      "effect": {
+        "title": "{name}, Third Author"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_tooth",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_dg_ale"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

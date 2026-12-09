@@ -6399,6 +6399,106 @@
       "objective": "wc_kt_gardens",
       "where": "the Hanging Gardens of the Crownlands",
       "chain": "the_kite"
+    },
+    "wc_re_pits": {
+      "zone": "Central Stranglethorn",
+      "at": [
+        145,
+        103
+      ],
+      "radius": 3,
+      "level": 34,
+      "scales": false,
+      "waves": [
+        [
+          "Gurbashi Beast-Drover",
+          "Gurbashi Beast-Drover"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Bloodvine Raptor",
+          "Gurbashi Beast-Drover"
+        ],
+        [
+          "Gurbashi Gatekeeper",
+          "Gurbashi Gatekeeper"
+        ]
+      ],
+      "intro": "The egg cracks in your bag on the road past the Gurubashi flats, and a hatchling the length of your forearm climbs out, looks at you, and screams. The beast-drovers on the flats hear it. They know a Sunscale scream when they hear one, and that one's worth a purse in the arena pits, and they come running with nets and poles.",
+      "between": [
+        "The first drovers go down in the grass. The hatchling has climbed onto your shoulder and is screaming at them in a very small voice.",
+        "The arena's gatekeepers come out to see what the noise is about. The hatchling bites one on the ankle, very hard, and looks enormously pleased with herself."
+      ],
+      "won": "The flats are quiet. The hatchling climbs down off your shoulder, eats a drover's glove, and climbs back into your bag with her head sticking out. She's decided where she lives, and it's with you.",
+      "objective": "wc_re_pits",
+      "where": "the Gurubashi flats",
+      "chain": "snap"
+    },
+    "wc_re_nest": {
+      "zone": "Southern Barrens",
+      "at": [
+        222,
+        100
+      ],
+      "radius": 3,
+      "level": 36,
+      "scales": false,
+      "waves": [
+        [
+          "Sunscale Stalker",
+          "Sunscale Lashtail"
+        ],
+        [
+          "Sunscale Lashtail",
+          "Sunscale Stalker",
+          "Sunscale Lashtail"
+        ],
+        [
+          "Razorbeak the Nestbreaker"
+        ]
+      ],
+      "intro": "At the edge of the raptor grounds, Snap goes quiet in your bag for the first time since she hatched, and puts her head up, and sniffs. The Sunscale flock smell her, and they smell you, and they come out of the long grass to see which of you is the thief. Beastcaller Nira said this would happen. Hold your ground and don't run, and don't hurt the Nest-Mother.",
+      "between": [
+        "The flock's young males back off into the grass, hissing. Snap is answering them, very loudly, from your shoulder.",
+        "The flock scatters all at once, and the Nest-Mother crouches over her clutch. Something big is coming through the grass, the one that robs nests, and it's come for the eggs."
+      ],
+      "won": "Razorbeak the Nestbreaker is down. The Nest-Mother stands up from her clutch, walks over very slowly, and puts her nose against Snap's. Snap climbs down off your shoulder and goes and stands under her, between her feet. Then she turns round and screams at you once, and you think that's goodbye.",
+      "objective": "wc_re_nest",
+      "where": "the raptor grounds of the Southern Barrens",
+      "chain": "snap"
+    },
+    "wc_dg_catalogue": {
+      "zone": "Badlands South",
+      "at": [
+        151,
+        131
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": false,
+      "waves": [
+        [
+          "Cataloguing Construct",
+          "Petrified Husk"
+        ],
+        [
+          "Keeper's Stoneward",
+          "Cataloguing Construct"
+        ],
+        [
+          "Catalogue Keeper",
+          "Cataloguing Construct"
+        ]
+      ],
+      "intro": "Priya wanted to know if the runes on the tooth matched the marks on the Catalogue Ground's stones, so you've brought it to the edge of the ground to compare. The constructs notice. A cataloguing construct turns its great stone head toward the tooth, and its runes light up the same colour as the tooth's, and it says something in a voice like a quarry. It seems to think the tooth is overdue.",
+      "between": [
+        "The first construct falls apart into neat, labelled pieces. Another one is already walking over with a stone tablet, and it looks like a form.",
+        "The Catalogue Keeper itself rises from its plinth, holding out one enormous hand for the tooth. It has the patience of something that's been waiting since before the dwarves."
+      ],
+      "won": "The constructs are still, and the tooth's runes have gone dark again. Priya has written down every mark on every stone, very fast, and she's laughing. She says the runes on the tooth aren't a curse or a prayer. She thinks they're a shelf number.",
+      "objective": "wc_dg_catalogue",
+      "where": "the Catalogue Ground of the Badlands",
+      "chain": "the_tooth"
     }
   }
 }
