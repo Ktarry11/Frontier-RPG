@@ -4619,6 +4619,83 @@
           "The Horn's shelf (tools/build_unbroken_horn.py, 7 Dec 2026): friendly the army's stores, honored item level 70 blues and the Horn's everyday recipes, revered 72 epics and recipes, exalted 75 epics and recipes. Quest rep stops a quarter into Honored; the rest waits on the raid, and shows locked."
         ]
       }
+    },
+    "thorium_brotherhood": {
+      "name": "The Thorium Brotherhood",
+      "description": "Dark Iron dwarves who walked out on Ragnaros, and the Icelandic engineers working beside them at Thorium Point to vent the Searing Gorge before the Cauldron goes.",
+      "home_zone": "thorium_point",
+      "home_name": "Thorium Point, in the Searing Gorge",
+      "leader": {
+        "title": "Thane",
+        "name": "Hagra Coalbeard",
+        "npc_id": "tp_thane",
+        "location": "The Forge Terrace, Thorium Point",
+        "line": "My clan worked the Firelord's forges for three hundred years. When the Seam opened we put our hammers down and walked. If you'll help us shut it, you'll eat at our table."
+      },
+      "_lore_note": "Kyle, 8 Dec 2026: 'thorium brotherhood and The Herders can be new factions, yes'.",
+      "lore": [
+        "The Thorium Brotherhood was a guild of Dark Iron smiths before it was anything else, the best forge-clans under Blackrock Mountain. When the Integration came and the Searing Gorge started to split, Ragnaros's priests welcomed it as their lord pushing through.",
+        "Thane Hagra Coalbeard didn't. She took her clan and every smith who'd follow her up onto the rim and built Thorium Point on a shelf of black rock over the Seam.",
+        "A crew of Earthborn geothermal engineers from Iceland came through with the rift itself. Dr. Sigrun Hallsdottir's people know volcanoes the way the dwarves know metal, and the two of them have been arguing and drinking together ever since.",
+        "Their plan is to vent the Seam's pressure before it opens the Cauldron all the way. The loyalists below have the opposite plan, and the slave pits on the rim keep both sides supplied with hands."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/build_searing_gorge_quests.py).",
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": []
+      },
+      "dungeon_rep": {
+        "_comment": "A boss kill in Khaz Varun pays 75.",
+        "per_boss": 75,
+        "dungeons": [
+          "Khaz Varun, the Black Hollow"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "Ragnaros's loyalist Dark Irons in the Cauldron: 10 a kill to Honored. Khaz Varun's trash: 10 a kill to Revered, since the dungeon is the road past Honored."
+        ],
+        "creatures": {}
+      },
+      "rewards": {
+        "vendor_stock": {
+          "tp_quartermaster": {
+            "friendly": [
+              "unique:tabard_thorium_brotherhood",
+              "tp_quench_draught"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:tp_seamwatch_pendant",
+              "rep_tp_dark_iron_bracers"
+            ],
+            "revered": [
+              "unique:tp_bath_house_robe",
+              "unique:tp_driller_s_gloves",
+              "unique:tp_lava_walker_boots",
+              "unique:tp_seam_survey_coif",
+              "unique:tp_forge_clan_breastplate",
+              "unique:tp_quench_tempered_bracers",
+              "rep_tp_magma_set_pendant",
+              "rep_tp_vent_gauge_goggles"
+            ],
+            "exalted": [
+              "unique:tp_coalbeards_hammer",
+              "unique:tp_krafla_drillstaff",
+              "unique:tp_seam_venting_rifle",
+              "rep_tp_thorium_seam_plate",
+              "rep_tp_pressure_bolt_launcher"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_thorium_point.py, 8 Dec 2026): friendly the Brotherhood's supply, honored a neck piece and a smithing pattern, revered six blues and two patterns (jewelcrafting, engineering), exalted three epics and two recipes (smithing, engineering)."
+        ],
+        "quests": {}
+      }
     }
   }
 }

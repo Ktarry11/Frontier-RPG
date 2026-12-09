@@ -8614,6 +8614,59 @@
       ],
       "source": "vendor",
       "faction": "unbroken_horn"
+    },
+    "rep_tp_magma_set_pendant": {
+      "name": "Magma-Set Pendant",
+      "inputs": {
+        "setting_necklace_thorium": 1,
+        "bar_thorium": 2,
+        "gem_azure_diamond": 4
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "thorium",
+        "identity": "caster_crit",
+        "flavor": "A fire opal from the Seam's edge, set in thorium while it was still warm.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Magma-Set Pendant",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 32,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "A fire opal from the Seam's edge, set in thorium while it was still warm.",
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_jewelry_necklace_10"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "thorium_brotherhood",
+      "_rare_ingredients_todo": true
     }
   }
 }

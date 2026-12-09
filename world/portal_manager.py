@@ -1218,6 +1218,11 @@ class PortalManager:
             # their tiles fail safe.
             "The Gorge Rim": {
                 (198, 124): ("Badlands South", 5, 150),      # back east through the Gorge pass: arrive (5,150)
+                (60, 168): ("Thorium Point", 70, 5),         # down the Thorium road to the north gate: arrive (70,5)
+            },
+            "Thorium Point": {
+                (70, 2): ("The Gorge Rim", 60, 165),         # out of the north gate: arrive (60,165)
+                # (70,108) the Cauldron gate goes in with the Cauldron; it fails safe until then
             },
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {

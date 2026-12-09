@@ -4177,6 +4177,24 @@
         "stamina": 60,
         "defense_rating": 22
       }
+    },
+    {
+      "consumable_id": "tp_quench_draught",
+      "name": "Brotherhood Quench Draught",
+      "consumable_type": "elixir",
+      "description": "A Dark Iron draught brewed from the quench pool, smoky and mineral. +22 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 44,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 7000,
+      "sell_price": 70,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 22
+      }
     }
   ],
   "food": [
