@@ -2956,11 +2956,118 @@
      ],
      "next": [
       {
+       "to": "The East Steppes",
+       "x": 198,
+       "y": 150,
+       "continent": "eastern_kingdoms"
+      },
+      {
        "to": "The Gorge Rim",
        "x": 100,
        "y": 2,
        "continent": "eastern_kingdoms",
        "via": "Thorium Point"
+      }
+     ]
+    },
+    "The East Steppes": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      51,
+      54
+     ],
+     "thumb": "the_east_steppes.png",
+     "ways": [
+      {
+       "to": "Flame Crest",
+       "x": 110,
+       "y": 168,
+       "kind": "town"
+      },
+      {
+       "to": "The Dreadmaul Den",
+       "x": 168,
+       "y": 20,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Cauldron",
+       "x": 2,
+       "y": 64,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The West Steppes",
+       "x": 110,
+       "y": 168,
+       "continent": "eastern_kingdoms",
+       "via": "Flame Crest"
+      }
+     ]
+    },
+    "The Scorch": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      58,
+      60
+     ],
+     "thumb": "the_scorch.png",
+     "ways": [
+      {
+       "to": "The Ember Clutch",
+       "x": 176,
+       "y": 18,
+       "kind": "cave"
+      }
+     ],
+     "next": [
+      {
+       "to": "The West Steppes",
+       "x": 2,
+       "y": 145,
+       "continent": "eastern_kingdoms"
+      }
+     ]
+    },
+    "The West Steppes": {
+     "w": 200,
+     "h": 170,
+     "levels": [
+      54,
+      57
+     ],
+     "thumb": "the_west_steppes.png",
+     "ways": [
+      {
+       "to": "The Kurgan",
+       "x": 22,
+       "y": 124,
+       "kind": "cave"
+      },
+      {
+       "to": "Flame Crest",
+       "x": 150,
+       "y": 2,
+       "kind": "town"
+      }
+     ],
+     "next": [
+      {
+       "to": "The Scorch",
+       "x": 198,
+       "y": 60,
+       "continent": "eastern_kingdoms"
+      },
+      {
+       "to": "The East Steppes",
+       "x": 150,
+       "y": 2,
+       "continent": "eastern_kingdoms",
+       "via": "Flame Crest"
       }
      ]
     },
@@ -4340,6 +4447,18 @@
    "y": 62,
    "continent": "eastern_kingdoms"
   },
+  "Flame Crest": {
+   "zone": "The East Steppes",
+   "x": 110,
+   "y": 168,
+   "continent": "eastern_kingdoms"
+  },
+  "The Dreadmaul Den": {
+   "zone": "The East Steppes",
+   "x": 168,
+   "y": 20,
+   "continent": "eastern_kingdoms"
+  },
   "Lastlight": {
    "zone": "The Fading Firmament",
    "x": 100,
@@ -4460,6 +4579,12 @@
    "y": 80,
    "continent": "kalimdor"
   },
+  "The Ember Clutch": {
+   "zone": "The Scorch",
+   "x": 176,
+   "y": 18,
+   "continent": "eastern_kingdoms"
+  },
   "Anchorhold": {
    "zone": "The Shattered Reaches",
    "x": 62,
@@ -4512,6 +4637,12 @@
    "zone": "The Upper Boughs",
    "x": 90,
    "y": 105,
+   "continent": "eastern_kingdoms"
+  },
+  "The Kurgan": {
+   "zone": "The West Steppes",
+   "x": 22,
+   "y": 124,
    "continent": "eastern_kingdoms"
   },
   "The Shardlight Grotto": {
