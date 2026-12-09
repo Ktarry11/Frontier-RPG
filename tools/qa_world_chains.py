@@ -101,7 +101,8 @@ def _play():
             # (world/quest_manager.still_needs_item), which is the Linken's Sword shape these chains promise
             if not any(d.get("starts_quest") == first.quest_id for rows in drops.values() for d in rows):
                 bad.append(f"{cid}: nothing drops {starter}")
-            if qm.still_needs_item(hero, starter):
+            # an ungated drop (a lower-level chain) is meant to fall from the start
+            if gate and qm.still_needs_item(hero, starter):
                 bad.append(f"{cid}: {starter} drops before its gate {gate}")
         elif gate and first in qm.get_offerable_quests(first.giver_npc_id, 60):
             bad.append(f"{cid}: offered before its gate {gate}")

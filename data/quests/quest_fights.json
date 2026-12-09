@@ -6296,6 +6296,40 @@
       "objective": "wc_bo_bar",
       "where": "the landing bar off Saltspur",
       "chain": "a_dog_called_bosun"
+    },
+    "wc_ec_moonwell": {
+      "zone": "Ashenvale West",
+      "at": [
+        110,
+        88
+      ],
+      "radius": 3,
+      "level": 27,
+      "scales": false,
+      "waves": [
+        [
+          "Satyr Trickster",
+          "Satyr Trickster"
+        ],
+        [
+          "Satyr Soulstealer",
+          "Satyr Trickster",
+          "Satyr Ravager"
+        ],
+        [
+          "Satyr Ravager",
+          "Satyr Soulstealer"
+        ]
+      ],
+      "intro": "Hana Kovarova sits on a stone by the moonwell with her violin under her chin, playing something slow and very sad, and she doesn't stop when she sees you. Out of the dark under the trees come the satyrs, drawn by the music the way moths come to a lamp. They're dancing, horribly, and they're getting closer to her with every bar.",
+      "between": [
+        "The first of them fall, and Hana keeps playing, because she says if she stops they'll all come at once. Her bow hand is shaking.",
+        "More of them come out of the trees, bigger ones, with their eyes on the violin. Hana moves on to the next movement, faster."
+      ],
+      "won": "The last satyr runs back into the dark, and Hana plays the final chord and lets it ring over the water. Then she puts the violin down and sits with her head in her hands for a while. When she looks up, she asks who sent you, and when you tell her, she laughs and cries at once.",
+      "objective": "wc_ec_moonwell",
+      "where": "the moonwell in Ashenvale",
+      "chain": "the_empty_chair"
     }
   }
 }

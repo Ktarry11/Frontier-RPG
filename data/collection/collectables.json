@@ -24751,6 +24751,38 @@
       "source": "quest:wc_bo_home"
     },
     {
+      "id": "title_wc_the_empty_chair",
+      "name": "Title: of the Fourth Chair",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You of the Fourth Chair. Earned bringing the Cluj Quartet back together across the world.",
+      "effect": {
+        "title": "{name} of the Fourth Chair"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_empty_chair",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_ec_sunday"
+    },
+    {
+      "id": "title_wc_the_backwards_watch",
+      "name": "Title: Keeper of the Backwards Watch",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Keeper of the Backwards Watch. Earned carrying a watch home the long way round.",
+      "effect": {
+        "title": "{name}, Keeper of the Backwards Watch"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_backwards_watch",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_wb_lotte"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

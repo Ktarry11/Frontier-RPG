@@ -7077,6 +7077,587 @@
           "flavor_text": "A sailor's knife for the dog watch, the quiet hours between evening and night. Somebody has carved a little one-eared terrier on the handle."
         }
       ]
+    },
+    {
+      "quest_id": "wc_ec_chairs",
+      "title": "Four Chairs",
+      "giver_npc_id": "rq_andrei_dragomir",
+      "turn_in_npc_id": "rq_andrei_dragomir",
+      "zone": "brill",
+      "level_min": 24,
+      "level_max": 24,
+      "description": "Andrei Dragomir teaches music to the Forsaken children of Brill who can't sleep, and every Sunday at dusk he sets out four chairs in the empty barn behind the inn, and plays the cello alone. He was the cellist of the Cluj String Quartet, on a coach to Vienna for a concert, when the world changed. He hasn't seen the other three since. Ask him about the chairs. The children of Brill already know not to sit on the fourth.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_quartet",
+            "the_coach",
+            "the_chairs"
+          ],
+          "label": "Ask Andrei Dragomir about the four chairs"
+        }
+      ],
+      "accept_text": "Sit on one of the chairs, if you like, but not that one, that one's Elena's. I'll tell you about them while I tune.",
+      "turn_in_text": "A man in Ratchet who plays the viola, very late, on a Sunday. It can only be Toni. I've written to him, if you'll carry it, because the post from here goes through Undercity and it takes a month.",
+      "next_quest_id": "wc_ec_letter",
+      "reward_exp": 1800,
+      "reward_gold": 7200,
+      "world_chain": "the_empty_chair"
+    },
+    {
+      "quest_id": "wc_ec_letter",
+      "title": "Very Late, on a Sunday",
+      "giver_npc_id": "rq_andrei_dragomir",
+      "turn_in_npc_id": "rq_toni_ferrer",
+      "zone": "brill",
+      "level_min": 25,
+      "level_max": 25,
+      "description": "A sailor told Andrei Dragomir there's a man in Ratchet who plays the viola on the pier on Sundays, very late, and Andrei is certain it's Toni Ferrer, the quartet's violist, who was late for everything. Toni missed the coach the night the world changed. Andrei has written him a letter and folded it round a sheet of music. Take it to Ratchet. Find Toni, and give it to him before he can be late for it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_ec_letter",
+          "count": 1,
+          "label": "Take Andrei's letter to Toni Ferrer in Ratchet"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_letter",
+            "the_coach_missed",
+            "hana"
+          ],
+          "label": "Ask Toni Ferrer about the quartet"
+        }
+      ],
+      "accept_text": "Don't let him make you late, he'll try, he can't help it. Give it to him and wait while he reads it, because he'll want to talk.",
+      "turn_in_text": "Go to Astranaar for me, please, I'll only be late and miss her. Tell her it's Toni, and that I'm sorry I missed the coach. She'll know what that means.",
+      "next_quest_id": "wc_ec_moonwell",
+      "reward_exp": 1900,
+      "reward_gold": 7500,
+      "world_chain": "the_empty_chair",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_ec_letter",
+            "name": "Andrei's Letter to Toni",
+            "description": "A letter in Romanian and bad Catalan, folded round a sheet of music. On the front it says Toni Ferrer, Ratchet, the viola player, he will be late, and underneath, underlined, please don't let him be late.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_ec_moonwell",
+      "title": "The Lake Listens",
+      "giver_npc_id": "rq_toni_ferrer",
+      "turn_in_npc_id": "wc_hana_kovarova",
+      "zone": "ratchet",
+      "level_min": 27,
+      "level_max": 27,
+      "description": "A night elf sentinel told Toni Ferrer there's a human woman at Astranaar who plays the quartet's Dvorak by the lake at night, and Toni has been too frightened to go and look in case it isn't her. It's almost certainly Hana Kovarova, the quartet's second violin. The trouble is that she's taken to playing at the moonwell, and the satyrs come out of the trees to listen. Go to Ashenvale and keep them off her while she plays. Then tell her Toni's sorry he missed the coach.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_ec_moonwell",
+          "count": 1,
+          "label": "Keep the satyrs off Hana at the moonwell"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_moonwell",
+            "the_case",
+            "elena"
+          ],
+          "label": "Tell Hana Kovarova who sent you"
+        }
+      ],
+      "accept_text": "Go now, she plays every night, and the satyrs come every night. I'll be at Pastor Lindo's service on Sunday, on time, I swear it, waiting for news.",
+      "turn_in_text": "Toni, sorry he missed the coach, and Andrei with his four chairs. I knew they'd be alive, they're the kind who are. Elena's violin needs mending before it can play anything properly, and I know who should mend it.",
+      "next_quest_id": "wc_ec_violin",
+      "reward_exp": 1960,
+      "reward_gold": 8100,
+      "world_chain": "the_empty_chair"
+    },
+    {
+      "quest_id": "wc_ec_violin",
+      "title": "Worg-Gut Strings",
+      "giver_npc_id": "wc_hana_kovarova",
+      "turn_in_npc_id": "rq_luthier_marrow",
+      "zone": "astranaar",
+      "level_min": 28,
+      "level_max": 28,
+      "description": "Hana Kovarova woke in Ashenvale holding Elena Vasile's violin instead of her own, and it's been cracked from the shoulder to the f-hole for three years. Nobody knows where Elena is. Luthier Gideon Marlowe in Undercity made forty violins when he was alive, and the night elves say he's the only one on either continent who'd know what to do with it. He'll want proper gut for the strings, and the best comes from the old grey worgs in Silverpine. Take him the violin.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Old Grey Worg",
+          "count": 4,
+          "zone": "silverpine_north",
+          "label": "Hunt the old grey worgs in Silverpine for gut strings"
+        },
+        {
+          "type": "deliver",
+          "target": "wc_ec_violin",
+          "count": 1,
+          "label": "Take Elena's violin to Luthier Gideon Marlowe in Undercity"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_crack",
+            "the_strings",
+            "the_part"
+          ],
+          "label": "Ask Luthier Gideon what he can do"
+        }
+      ],
+      "accept_text": "Wrap it in my shawl, it gets cold at night by the lake. Don't let anybody glue it, whatever they say, he'll know what to do.",
+      "turn_in_text": "I'll write to the old man in Brill, the cellist, and tell him it's mended, because I want him to know who did it. I made forty violins, and I remember every one. I'll remember this one too.",
+      "next_quest_id": "wc_ec_fiddler",
+      "reward_exp": 2000,
+      "reward_gold": 8100,
+      "world_chain": "the_empty_chair",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_ec_violin",
+            "name": "Elena's Violin",
+            "description": "A violin in a battered black case with a Cluj conservatory sticker on the lid. The top is cracked from the shoulder to the f-hole, and two of the strings are gone. Inside the case, in pencil, someone has written E. Vasile, first violin, don't touch.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_ec_fiddler",
+      "title": "By Ear",
+      "giver_npc_id": "rq_andrei_dragomir",
+      "turn_in_npc_id": "lr_tf_inn_musician_earth",
+      "zone": "brill",
+      "level_min": 29,
+      "level_max": 29,
+      "description": "Luthier Gideon Marlowe has mended Elena Vasile's violin and strung it with worg gut, and he's written to Andrei Dragomir to say who should play it. Hana wants to keep her own part, so the first violin's chair needs somebody else. Gideon has heard of an Earthborn fiddler at the inn in Lumen Reach, Liam Doherty, who played twenty years of Thursdays in a pub in Galway and can't read a note. Andrei thinks that's exactly right. Take Liam the violin, and ask him.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_ec_mended",
+          "count": 1,
+          "label": "Take Elena's violin to Liam Doherty in Lumen Reach"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_violin",
+            "reading_music",
+            "the_part"
+          ],
+          "label": "Ask Liam Doherty to play Elena's part"
+        }
+      ],
+      "accept_text": "Carry it in both arms, like a baby, that's how Elena carried it. Ask him for me, and tell him there's a chair.",
+      "turn_in_text": "Sunday at dusk, then, every Sunday, and Toni had better be on time. I'll have it by heart by next week, I promise you. Go and tell them.",
+      "next_quest_id": "wc_ec_sunday",
+      "reward_exp": 2040,
+      "reward_gold": 8400,
+      "world_chain": "the_empty_chair",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_ec_mended",
+            "name": "Elena's Violin, Mended",
+            "description": "The same violin, the crack closed with a line of hide glue so fine you have to tilt it to the light. It has four new strings of worg gut, and it smells of varnish and of the Undercity, faintly.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_ec_sunday",
+      "title": "Sunday at Dusk",
+      "giver_npc_id": "rq_toni_ferrer",
+      "turn_in_npc_id": "rq_andrei_dragomir",
+      "zone": "ratchet",
+      "level_min": 30,
+      "level_max": 30,
+      "description": "The Cluj String Quartet can't be in one room. Andrei is in Brill, Toni in Ratchet, Hana in Astranaar, and Elena is nowhere anyone knows. So they've agreed to play the slow movement of the Dvorak every Sunday at dusk, each of them where they are, and Liam Doherty in Lumen Reach will play Elena's part on her mended violin. Toni has sworn to be on time. Go back to Brill and sit with Andrei for the first Sunday.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_first_sunday",
+            "the_fourth_chair",
+            "elena"
+          ],
+          "label": "Sit with Andrei for the first Sunday"
+        }
+      ],
+      "accept_text": "Sunday at dusk, I'll be on time, I swear on my viola, I've set three alarms and asked the pastor to shout. Go and sit with Andrei, and tell him I was on time.",
+      "turn_in_text": "Toni was on time, I'm told, the pastor wrote to say so, and he'd never have believed it. Here, I want you to have these. They came through with us, and we've no use for them now, and the quartet owes you a great deal.",
+      "next_quest_id": null,
+      "reward_exp": 3180,
+      "reward_gold": 13050,
+      "world_chain": "the_empty_chair",
+      "unique_item_defs": [
+        {
+          "name": "Andrei's Endpin Staff",
+          "slot": "main_hand",
+          "item_level": 34,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 24
+          },
+          "secondary_stats": {
+            "spell_power": 55
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 12295,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_15",
+          "weapon_damage_min": 45,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.0,
+          "block_value": 0,
+          "flavor_text": "A cellist's old steel endpin, lengthened into a staff by a Brill smith. It still leaves a small round mark wherever it rests, the way it marked every stage in Europe."
+        },
+        {
+          "name": "Concert Black",
+          "slot": "back",
+          "item_level": 34,
+          "rarity": "epic",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 17
+          },
+          "armor_value": 44,
+          "required_level": 30,
+          "sell_price": 5410,
+          "identity": "agility",
+          "icon_id": "gear_inv_misc_cape_13",
+          "flavor_text": "A long black concert coat from the Cluj Quartet's tour wardrobe, worn every Sunday at dusk. Its pockets hold rosin and a folded set list."
+        },
+        {
+          "name": "Elena's Tuning Ring",
+          "slot": "ring",
+          "item_level": 34,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 30,
+          "sell_price": 5901,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_27",
+          "flavor_text": "A thin silver ring found in the lining of Elena's violin case. Held near a string, it hums an A that's exactly in tune."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_wb_found",
+      "title": "The Wrong Way Round",
+      "giver_npc_id": "item:wc_wb_watch",
+      "turn_in_npc_id": "stw_smith",
+      "zone": "northern_tanaris",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "It was in the creature's nest of bright scrap, ticking, and when you pick it up the ticking doesn't change. It's a silver pocket watch, Swiss and beautifully made, and its hands are going round the wrong way, at exactly the right speed. Inside the case it says, in engraved German, for Lotte, so you know how much longer. The time it shows isn't any time of day. Smith Dorga Ironside at Steamwheedle Port mends anything with a spring in it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_wb_watch",
+          "count": 1,
+          "label": "Take the watch to Smith Dorga Ironside at Steamwheedle Port"
+        }
+      ],
+      "accept_text": "It ticks against your palm like a small heart. Dorga at the Port will know whether it's broken, or whether it's doing this on purpose.",
+      "turn_in_text": "That's not broken, and I'll tell you how I know, because I've had it before. Sit down, out of the sun. This watch has been through my forge once already, and it's come back.",
+      "next_quest_id": "wc_wb_dorga",
+      "reward_exp": 3400,
+      "reward_gold": 13500,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_dorga",
+      "title": "Nine Hours",
+      "giver_npc_id": "stw_smith",
+      "turn_in_npc_id": "stw_smith",
+      "zone": "steamwheedle_port",
+      "level_min": 46,
+      "level_max": 46,
+      "description": "Smith Dorga Ironside at Steamwheedle Port says the watch that runs backwards isn't broken. She's had it before, a year ago, and she knows exactly what it does. It was in her apron for one night, and in the morning it read nine hours. Nine hours later, something happened that she doesn't talk about to customers. Ask her what it counts down to.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_first_time",
+            "nine_hours",
+            "where_it_came_from"
+          ],
+          "label": "Ask Smith Dorga what the watch counts down to"
+        }
+      ],
+      "accept_text": "Sit down, out of the sun, and put it on the bench where I can see it. Don't wind it, it doesn't need winding, it never has.",
+      "turn_in_text": "Take it, I'm not keeping it, I've had my nine hours. Go and ask the fiddler in Menethil where he got it. I'd like to know where it's going, as long as it isn't here.",
+      "next_quest_id": "wc_wb_dewey",
+      "reward_exp": 3400,
+      "reward_gold": 13500,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_dewey",
+      "title": "The Fiddler Cried",
+      "giver_npc_id": "stw_smith",
+      "turn_in_npc_id": "mh_tf_earth_fiddler",
+      "zone": "steamwheedle_port",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "The watch that runs backwards came to Steamwheedle Port from a troll sailor, who got it from a Cajun fiddler in Menethil Harbor. The fiddler cried when he sold it, and told the troll to give it away when it got to zero. Smith Dorga had nine hours on it, and she won't say more. Dewey Arceneaux plays at the Deepwater Tavern for his supper. Ask him what the watch counted down to for him.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "his_count",
+            "zero",
+            "before_me"
+          ],
+          "label": "Ask Dewey Arceneaux what the watch counted down to"
+        }
+      ],
+      "accept_text": "Ask the fiddler about it, and listen to him play while you do. He'll tell you more if you let him finish the tune first.",
+      "turn_in_text": "Going home the long way, that's what Yai said, and I believed her. Celeste down at the docks can get you on a boat to the desert. Tell Yai Dewey's still playing.",
+      "next_quest_id": "wc_wb_malee",
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_malee",
+      "title": "Going Home the Long Way",
+      "giver_npc_id": "pt_mh_fish",
+      "turn_in_npc_id": "rq_malee_srisuk",
+      "zone": "menethil_harbor",
+      "level_min": 47,
+      "level_max": 47,
+      "description": "Dewey Arceneaux had the watch that runs backwards for forty-one days, until his drummer walked into the tavern, and he got it from an old Thai woman with a sweet cart at Fourth Peg, in the desert. She told him it wasn't hers either, and that it was going home the long way. Angler Celeste Boudreaux knows the boats south. Go to Fourth Peg and find Yai Malee Srisuk. Ask her where she got it, and buy a sweet, because she'll insist.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "fourth_peg",
+          "radius": 8,
+          "count": 1,
+          "label": "Find Yai Malee's sweet cart in Fourth Peg",
+          "target_x": 47,
+          "target_y": 36
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "her_count",
+            "the_grandson",
+            "before_her"
+          ],
+          "label": "Ask Yai Malee Srisuk where she got the watch"
+        }
+      ],
+      "accept_text": "Fourth Peg's a long way, and Yai will feed you till you can't move. Tell her Dewey sent you, and that he's still playing.",
+      "turn_in_text": "Take a sweet, child, take two, you'll need them for the climb. The tall woman is at the very top of the tree. Tell her the watch counted to my Krit, and she'll be glad.",
+      "next_quest_id": "wc_wb_ingrid",
+      "reward_exp": 3480,
+      "reward_gold": 13800,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_ingrid",
+      "title": "Her Turn",
+      "giver_npc_id": "rq_malee_srisuk",
+      "turn_in_npc_id": "ub_transplant",
+      "zone": "fourth_peg",
+      "level_min": 48,
+      "level_max": 48,
+      "description": "Yai Malee Srisuk had the watch that runs backwards for two hundred and six days, until her grandson walked up the road to her cart. She got it from a very tall, very cross Norwegian woman who climbs the great tree for the weather. The woman said the watch is for a girl called Lotte, and that it's going home. Ingrid Haugen keeps the weather post at Highrest, the last bed on the tree. Climb up and ask her about her turn.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "highrest",
+          "radius": 8,
+          "count": 1,
+          "label": "Climb to the weather post at Highrest",
+          "target_x": 68,
+          "target_y": 42
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "her_turn",
+            "lotte",
+            "the_survey"
+          ],
+          "label": "Ask Ingrid Haugen about her turn with the watch"
+        }
+      ],
+      "accept_text": "It's a long climb, and the wind will try to take you off the bark. Tell her Krit came home.",
+      "turn_in_text": "Go up to Lenswatch and see the surveyor-captain, and don't let him measure it again. He'll want to. Tell him I said it's time it went home.",
+      "next_quest_id": "wc_wb_lens",
+      "reward_exp": 3560,
+      "reward_gold": 14100,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_lens",
+      "title": "Measured for a Month",
+      "giver_npc_id": "ub_transplant",
+      "turn_in_npc_id": "lw_surveyor",
+      "zone": "highrest",
+      "level_min": 49,
+      "level_max": 49,
+      "description": "Ingrid Haugen had the watch that runs backwards for eleven days, until the storm broke and a wyvern brought her brother up through the cloud. She got it from the surveyors of the House of the Patient Lens, who found it on an empty island and measured it for a month. Surveyor-Captain Ilvaro Destren has spent his whole life measuring things. He knows there's an Earthborn woman named Lotte in his own annex. Go to Lenswatch and ask him why he never took it to her.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_measurements",
+            "the_island",
+            "lotte"
+          ],
+          "label": "Ask Surveyor-Captain Ilvaro Destren about the watch"
+        }
+      ],
+      "accept_text": "He'll want to measure it again, I promise you, so hold onto it. Tell him the weather's broken, and it's time.",
+      "turn_in_text": "Lotte Brandli keeps our instruments in time in the Annex, which is either very funny or very sad. Take it to her now, before I lose my nerve again. I'll stand at the door, if you don't mind.",
+      "next_quest_id": "wc_wb_lotte",
+      "reward_exp": 3640,
+      "reward_gold": 14400,
+      "world_chain": "the_backwards_watch"
+    },
+    {
+      "quest_id": "wc_wb_lotte",
+      "title": "So You Know How Much Longer",
+      "giver_npc_id": "lw_surveyor",
+      "turn_in_npc_id": "wc_lotte_brandli",
+      "zone": "lenswatch",
+      "level_min": 50,
+      "level_max": 50,
+      "description": "The watch that runs backwards has gone round the world the long way, counting down to a son's ship, a drummer with a washboard, a grandson on a desert road, a brother on a wyvern and a boy come home from the Reaches. Every holder passed it on at zero. Inside, it says for Lotte, so you know how much longer. Lotte Brandli keeps the survey's instruments in time in the Annex at Lenswatch. Take it to her.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_wb_watch",
+          "count": 1,
+          "label": "Take the watch to Lotte Brandli in the Annex"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_watch",
+            "grandfather",
+            "forwards"
+          ],
+          "label": "Give Lotte Brandli her watch"
+        }
+      ],
+      "accept_text": "I'll stand at the door, I've earned that much and no more. Give it to her, and then come and tell me what it says.",
+      "turn_in_text": "Take these, please, they're from the survey's stores and the captain says you're to have your pick. I'll keep the watch running forwards on my bench, next to the instruments, where I can hear it. It keeps perfect time, he'd be so cross.",
+      "next_quest_id": null,
+      "reward_exp": 5580,
+      "reward_gold": 22050,
+      "world_chain": "the_backwards_watch",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_wb_watch",
+            "name": "A Watch That Runs Backwards",
+            "description": "A silver pocket watch, Swiss, beautifully made, with its hands going round the wrong way at exactly the right speed. Inside the case, in small engraved German, it says for Lotte, so you know how much longer. The time it shows isn't any time of day.",
+            "count": 1
+          }
+        ]
+      },
+      "unique_item_defs": [
+        {
+          "name": "Werner's Loupe Cap",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12
+          },
+          "secondary_stats": {
+            "attack_power": 31,
+            "crit_chance_physical": 12
+          },
+          "armor_value": 194,
+          "required_level": 50,
+          "sell_price": 20788,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_helmet_45",
+          "flavor_text": "A watchmaker's leather cap with a brass loupe hinged over one eye. Through it, every moving part of anything is perfectly clear."
+        },
+        {
+          "name": "Hands-Back Sabatons",
+          "slot": "feet",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 21,
+            "strength": 9
+          },
+          "secondary_stats": {
+            "defense_rating": 18
+          },
+          "armor_value": 381,
+          "required_level": 50,
+          "sell_price": 16890,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_06",
+          "flavor_text": "Heavy plate boots from the survey's stores, each with a little clock face set in the heel. The hands go backwards until the wearer's needed."
+        },
+        {
+          "name": "Lotte's Ring of Hours",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 50,
+          "sell_price": 15591,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_ring_29",
+          "flavor_text": "A silver ring with twelve tiny notches round the band, made by a watchmaker in La Chaux-de-Fonds for a granddaughter going away to Zurich."
+        }
+      ]
     }
   ],
   "topics": {
@@ -8395,6 +8976,174 @@
         "label": "Will you go and see him?",
         "response": "The Saltspur supply boat goes out of here on the first of every month, and I've decided I'm going to be on it, the next one. I've never caught a boat on time in my life. For him, I'll be on the dock the night before, sober, with a cold meatball in my pocket. He'll look at me as if I'm late, and I probably still will be."
       }
+    },
+    "wc_ec_chairs": {
+      "the_quartet": {
+        "label": "Who were the quartet?",
+        "response": "Elena Vasile on first violin, who was the best of us and knew it, Hana Kovarova on second, from Brno, who was better than she knew. Toni Ferrer on viola, a Catalan, who was late for everything including his own wedding. Me on the cello, the old man, the one who carried the music stands. Twelve years together, and we never once had a fight that lasted past supper."
+      },
+      "the_coach": {
+        "label": "What happened on the coach?",
+        "response": "We were on the motorway outside Budapest, at night, and Elena was asleep against the window with her violin case on her knees, and Hana was reading. Toni wasn't there, because he'd missed the coach, of course. Then there was a light, and I woke up in a field in Tirisfal with my cello, and nobody else. I've had three years to wonder where they woke up."
+      },
+      "the_chairs": {
+        "label": "Why four chairs?",
+        "response": "Because we always set out four, every rehearsal, every Sunday, for twelve years, and I can't stop. I play my part of the Dvorak, the slow movement, and I hear the other three in my head, and the children come and sit on the floor. Last week a sailor came through from the docks. He said there's a man in Ratchet who plays the viola on the pier on Sundays, very late."
+      }
+    },
+    "wc_ec_letter": {
+      "the_letter": {
+        "label": "Andrei's alive, in Brill.",
+        "response": "Andrei, the old man, with his music stands, alive, teaching children, of course he is. Look, he's sent the second movement, with all his old pencil marks, slower here, Toni, watch Elena here. I'm sorry, I'm crying on it, give me a minute. He spelled my name wrong, the way he always did."
+      },
+      "the_coach_missed": {
+        "label": "Why weren't you on the coach?",
+        "response": "Because I was late, because I'm always late, because I stopped for a coffee at the station and the coach went without me. I was standing on the pavement in Cluj shouting at a coach, and then there was the light, and I was standing on the pier here, still shouting. If I'd been on time, I'd have been with them. I've thought about that every day for three years."
+      },
+      "hana": {
+        "label": "Do you know where the others are?",
+        "response": "Hana, I think, Hana's alive. A night elf sentinel came through on a ship last month, and I was playing on the pier, and she said there's a human woman at Astranaar who plays that same music by the lake. Nobody else in this world plays the Dvorak. I've been too frightened to go and look, in case it isn't her."
+      }
+    },
+    "wc_ec_moonwell": {
+      "the_moonwell": {
+        "label": "Why play at the moonwell?",
+        "response": "Because it's the only place in Ashenvale where the sound comes back right, off the water and the old stones, like the hall in Cluj. The night elves are very kind, and they come and listen, and they don't clap, which I like. The satyrs started coming a month ago. I couldn't stop playing, because it's the only thing I've got."
+      },
+      "the_case": {
+        "label": "Is that your violin?",
+        "response": "No, and that's the thing, it's not mine, it's Elena's. When I woke in Ashenvale, I was holding her case, not mine, the one she was holding on the coach. I've been playing my own part on her violin for three years, and it's cracked, and it sounds like her. I've never once played her part on it."
+      },
+      "elena": {
+        "label": "Do you know what happened to Elena?",
+        "response": "No, and I've asked everybody, the sentinels and the druids and every ship's crew that comes through. She was asleep against the window, and then I was in a forest holding her violin. I don't know if she's alive somewhere, with my violin, or if she isn't anywhere at all. So I keep it, and I keep it tuned, in case."
+      }
+    },
+    "wc_ec_violin": {
+      "the_crack": {
+        "label": "Can you mend it?",
+        "response": "A clean crack, along the grain, from a fall or a blow, three years old, and nobody's tried to glue it, thank the dark. Anybody who'd tried would have ruined it. It's a good Romanian instrument, eighty years old, and somebody loved it very much. Yes, I can mend it, and it'll sound better than it did."
+      },
+      "the_strings": {
+        "label": "Why worg gut?",
+        "response": "Because it's the nearest thing this world has to the sheep gut of the old violins, and the old grey worgs are lean and long-lived, and their gut is fine and strong. Steel strings would be louder, and they'd be wrong for this one. I've spun them myself, while you watched. It's the first time I've done it since I died."
+      },
+      "the_part": {
+        "label": "Who should play it?",
+        "response": "Not the second violin, she's right, she should keep her own part, and her own place. A violin like this wants its own part played on it again, the first violin's, the hard one. I've heard there's an Earthborn fiddler in the sky, in Lumen Reach, who plays in an inn. Pub fiddlers can't read a note, and they play better than anyone, when it matters."
+      }
+    },
+    "wc_ec_fiddler": {
+      "the_violin": {
+        "label": "This is Elena's violin.",
+        "response": "That's a lovely thing, that is, that's a proper instrument, not a fiddle at all. Feel the weight of it, and the neck's like silk. My fiddle's made of sky-wood, and it's out of tune in ways I can't describe. This one's in tune with something I didn't know I could hear."
+      },
+      "reading_music": {
+        "label": "Can you read music?",
+        "response": "Not a note, never have, my father couldn't either and he was the best fiddler in Connemara. I learn by ear, I've got four hundred tunes in my head and not one on paper. If somebody plays me this slow movement once, I'll have it. Twice, and I'll have it right."
+      },
+      "the_part": {
+        "label": "Will you play it on Sundays?",
+        "response": "At dusk, every Sunday, in the inn, at the same hour as the others play theirs a world away. I'll put a chair for Elena next to me, wherever she is, and I'll play her part on her fiddle. Tell the old man I'll do it properly. I've never once played anything properly in my life, and I'll do this."
+      }
+    },
+    "wc_ec_sunday": {
+      "the_first_sunday": {
+        "label": "How was it?",
+        "response": "I set out the four chairs, and I tuned, and I waited for dusk, and I played. The children sat on the floor. Somewhere in the middle of it, I stopped hearing the others in my head and started hearing them for real, or I believed I did. That's the same thing, at my age."
+      },
+      "the_fourth_chair": {
+        "label": "Is the fourth chair still empty?",
+        "response": "It's empty in Brill, and in Lumen Reach a pub fiddler from Galway is sitting next to one just like it, playing Elena's part on Elena's violin, by ear. Hana wrote to say he plays it wrong in two places and better in three. Elena would hate it, and then she'd laugh, and then she'd steal his tune. I've kept the chair, and I'll always keep it."
+      },
+      "elena": {
+        "label": "Do you think she's out there?",
+        "response": "I think she's somewhere with Hana's violin, if she's anywhere, playing the second part, and wondering who's playing hers. I think if she is, she plays it on Sundays at dusk, because that's what we did. So every Sunday at dusk there are five of us, maybe. That's more than most quartets have."
+      }
+    },
+    "wc_wb_dorga": {
+      "the_first_time": {
+        "label": "Where did you get it before?",
+        "response": "A troll sailor sold it to me for a scrap price a year ago, because it ran backwards, and he said it was bad luck. I took it apart on that bench, every wheel, and put it back, and it ran backwards just the same. There's nothing wrong with it, not one tooth on one wheel. It just goes the wrong way round, very precisely."
+      },
+      "nine_hours": {
+        "label": "What happened after nine hours?",
+        "response": "My son's ship came in, early, three weeks early, and I hadn't seen him in two years, since he went to sea. I looked at the watch while he was hugging me, and it said nothing, all the hands at the top. Then it started going backwards again from twelve hours. That's when I gave it away, because I didn't want to know what it was counting to next."
+      },
+      "where_it_came_from": {
+        "label": "Who had it before the troll?",
+        "response": "He got it off a fiddler in Menethil Harbor, a human, a Cajun, who plays at the tavern for his supper. The troll said the fiddler cried when he sold it, and told him to give it away when it got to zero. I didn't, I gave it to a tinker, and the tinker must have lost it in the sand. I think it's been trying to get somewhere."
+      }
+    },
+    "wc_wb_dewey": {
+      "his_count": {
+        "label": "What did it count down to for you?",
+        "response": "Forty-one days, when I first got it, and I wound it and shook it and cussed at it, and it kept going backwards. I'd come through on my own, no wife, no band, three years in this damp, playing for supper. On the forty-first day, a Lafourche boy walked into the tavern with a washboard. He'd been my drummer for twenty years."
+      },
+      "zero": {
+        "label": "What happened at zero?",
+        "response": "Remy's cousin, the boy with the washboard, came in the door just as I was tuning, and the watch in my pocket stopped ticking, all hands at the top. I didn't need to look. We played till the tavern threw us out, and then we played on the pier. Next morning, the watch was going backwards again, and I knew it wasn't mine to keep."
+      },
+      "before_me": {
+        "label": "Who had it before you?",
+        "response": "An old Thai lady with a sweet cart, at Fourth Peg in the desert, who calls everybody child. She gave it to me on a supply boat when I was going north and crying about it. She said it would count to somebody, and she was right. She said it wasn't hers either, that it was going home the long way."
+      }
+    },
+    "wc_wb_malee": {
+      "her_count": {
+        "label": "What did it count down to for you?",
+        "response": "Two hundred and six days, child, and I was so angry with it. Two hundred and six days is a long time to be an old woman alone in a desert with a cart. I sold sweets, and I looked at it every night, and every night it was one day less. I kept it under my pillow so I could hear it."
+      },
+      "the_grandson": {
+        "label": "What happened at zero?",
+        "response": "My grandson Krit came up the road with a goblin caravan, thin as a stick, with sand in his hair. He'd walked from the coast, asking every camp for an old lady with a sweet cart. I gave him a sweet, and then I sat down in the dust and couldn't get up. The watch was quiet, all hands at the top, and I thought, ah, so that's what you were for."
+      },
+      "before_her": {
+        "label": "Who had it before you?",
+        "response": "A Norwegian woman, very tall, very cross, who climbs trees for the weather, at the top of the great tree where the wyverns fly. She came down to buy sweets and saw me crying over my cart and gave it to me. She said she'd had her turn. She said, it's for a girl called Lotte, it's going home, pass it on."
+      }
+    },
+    "wc_wb_ingrid": {
+      "her_turn": {
+        "label": "What did it count down to for you?",
+        "response": "Eleven days, and I'm a scientist, so I wrote down every reading. It kept perfect time backwards, to the second, against my chronometer. On the eleventh day the storm that had pinned me on this tree for a month broke, and the wind dropped, and a wyvern came up out of the cloud with my brother on it. I hadn't known he was alive."
+      },
+      "lotte": {
+        "label": "How do you know it's for Lotte?",
+        "response": "Because it says so, inside, in German, for Lotte, so you know how much longer, and because I asked. The surveyors of the Patient Lens found it before me, on an empty island, and they'd read the inscription. They said there's an Earthborn woman called Lotte in their annex. They thought it might be hers, and they're too polite to ask."
+      },
+      "the_survey": {
+        "label": "Why didn't they give it to her?",
+        "response": "Because the surveyor-captain measured it for a month first, he couldn't help himself, and then he gave it to me to take down the tree, and I had my eleven days. Then I gave it to an old lady who was crying over a sweet cart, because she needed it more than Lotte did, that day. It's been going round like that ever since. Take it up to Lenswatch, it's time."
+      }
+    },
+    "wc_wb_lens": {
+      "the_measurements": {
+        "label": "What did you measure?",
+        "response": "Everything I could, for a month, against our best crystal clocks. It keeps perfect time, backwards, to a hair, and nothing in it should make it do that. Then it reached zero on the morning a skiff came in from the Reaches with my sister's boy, who we'd thought was lost. I stopped measuring after that."
+      },
+      "the_island": {
+        "label": "Where did you find it?",
+        "response": "On an empty island in the low country, lying on a flat stone as if somebody had set it down to rest. There was nobody on the island, and no sign that anybody had ever been there. It was ticking. It was going backwards, and it had a girl's name inside."
+      },
+      "lotte": {
+        "label": "Why didn't you take it to her?",
+        "response": "Because I'm a coward, and because I didn't know what it would say. If it said years, I couldn't bear to give her that. So I gave it to the Norwegian to take down the tree, and I told myself it would find its way. It seems it went the long way round, and it seems it's found it."
+      }
+    },
+    "wc_wb_lotte": {
+      "the_watch": {
+        "label": "Is this yours?",
+        "response": "Oh, oh, that's Opa's, that's the watch Opa made me when I went to university in Zurich. He made it run backwards so I'd know how long until Christmas, until I came home to La Chaux-de-Fonds. It was in my coat pocket when the world changed, and when I woke up it was gone. I thought I'd lost it forever."
+      },
+      "grandfather": {
+        "label": "Where's your grandfather?",
+        "response": "At home, I suppose, in his workshop, in the other world, with the cuckoo clocks he pretended to hate. He was ninety, and he didn't come through, and I'll never see him again. He always said a good watch finds its way home, and he said it about people too. I never thought he meant it so exactly."
+      },
+      "forwards": {
+        "label": "The hands have stopped at the top.",
+        "response": "It's at zero, look, all the hands at the top, and now it's going forwards, listen to it. It's never gone forwards in its life, Opa built it not to. I think it's finished, I think it's done what he made it for. I'm home, as much as I'll ever be, and it knows."
+      }
     }
   },
   "titles": [
@@ -8493,6 +9242,18 @@
       "format": "{name}, Friend of Bosun",
       "blurb": "Earned finding a ship's dog who belongs to every port.",
       "quest": "wc_bo_home"
+    },
+    {
+      "id": "title_wc_the_empty_chair",
+      "format": "{name} of the Fourth Chair",
+      "blurb": "Earned bringing the Cluj Quartet back together across the world.",
+      "quest": "wc_ec_sunday"
+    },
+    {
+      "id": "title_wc_the_backwards_watch",
+      "format": "{name}, Keeper of the Backwards Watch",
+      "blurb": "Earned carrying a watch home the long way round.",
+      "quest": "wc_wb_lotte"
     }
   ]
 }
