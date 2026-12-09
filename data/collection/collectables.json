@@ -24655,6 +24655,22 @@
       "source": "quest:wc_wed_wedding"
     },
     {
+      "id": "title_wc_the_drowned_choir",
+      "name": "Title: Who Silenced the Choir",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You, Who Silenced the Choir. Earned silencing the drowned choir under Zin-Azshari.",
+      "effect": {
+        "title": "{name}, Who Silenced the Choir"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_the_drowned_choir",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_dc_unsung"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

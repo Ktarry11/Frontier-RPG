@@ -26,7 +26,7 @@ def add_epic(CHAINS, T):
             ("wc_tony_medeiros", "Tony Medeiros", "Steamwheedle Port", "The Quay", None, "human", "male", 7,
              "Fall River, Massachusetts, and before you ask, yes, the goblins pay better than the union did. They "
              "also try to pay me in fireworks, so it evens out."),
-            ("wc_marcus_whitfield", "Marcus Whitfield", "The Ascendant Bastions", 262, 196, "human", "male", 3,
+            ("wc_marcus_greer", "Marcus Greer", "The Ascendant Bastions", 262, 196, "human", "male", 3,
              "I'm from Dorchester, and I spent twenty-two years connecting steel, and now I weld warships for people who think I'm a "
              "clever monkey. Every seam I put in has a story, and most of them end badly for the ship."),
         ],
@@ -51,7 +51,7 @@ def add_epic(CHAINS, T):
             "wc_l7_pass": (
                 "Embassy Letter",
                 "A letter on heavy Aetherian paper under the Ground Embassy's seal, asking the bearer be allowed to "
-                "speak with a ward of the Yard Pens named Marcus Whitfield."),
+                "speak with a ward of the Yard Pens named Marcus Greer."),
             "wc_l7_tag": (
                 "Marcus's Weld Tag",
                 "A steel tag the size of a coin with a weld bead run round its edge as neat as stitching, and a seven "
@@ -197,7 +197,7 @@ def add_epic(CHAINS, T):
                          "building a port. If there's steel going up anywhere in that desert, Tony's on top of it."),
                      "marcus": T(
                          "Tell me about Marcus.",
-                         "Marcus Whitfield, Dorchester, the best welder I ever had and the only man in the gang who read "
+                         "Marcus Greer, Dorchester, the best welder I ever had and the only man in the gang who read "
                          "books on his lunch. He didn't come down with us. He was up on the crane when the world "
                          "changed, and the crane went somewhere else, and so did he. An Earthborn from the sky stopped "
                          "here a month ago and said there was a Boston welder up there in the Ascendancy's pens. I've "
@@ -289,7 +289,7 @@ def add_epic(CHAINS, T):
                          "Have you heard anything of Marcus?",
                          "One thing, and I've been sitting on it because I didn't know what to do with it. A ship from "
                          "the sky put in here last spring with a crate of letters for the Ground Embassy, and a goblin "
-                         "read me the list of names on the front. Marcus Whitfield, Yard Pens, Ascendant Bastions. I "
+                         "read me the list of names on the front. Marcus Greer, Yard Pens, Ascendant Bastions. I "
                          "can't fly and I can't swim, and I've been waiting two years for somebody to come by who could "
                          "get up there."),
                  },
@@ -317,7 +317,7 @@ def add_epic(CHAINS, T):
                  prefix="Riveter's"),
             dict(id="wc_l7_packet", title="A Packet for the Sky", giver="wc_tony_medeiros", turn_in="au_embassy_aide",
                  zone="Steamwheedle Port", level=57, grant=["wc_l7_packet"],
-                 desc=("Tony Medeiros has put together a packet for Marcus Whitfield: the red ballcap Marcus left in his "
+                 desc=("Tony Medeiros has put together a packet for Marcus Greer: the red ballcap Marcus left in his "
                        "truck the morning the world changed, a tin of goblin coffee that Tony swears is better than "
                        "Dunkin', and a letter that starts with the word Brother. The Ascendant Bastions are a long way "
                        "from Tanaris. The Ground Embassy in Aurelion is the only door Tony knows of that might open on "
@@ -333,7 +333,7 @@ def add_epic(CHAINS, T):
             dict(id="wc_l7_embassy", title="What the Embassy Can Do", giver="au_embassy_aide",
                  turn_in="au_embassy_aide", zone="Aurelion", level=57,
                  desc=("Hamid Sadeghi was an interpreter in Tehran for twenty years, and now he speaks for the ground in "
-                       "a city that's only just begun to listen. He knows the name Marcus Whitfield from the list of wards "
+                       "a city that's only just begun to listen. He knows the name Marcus Greer from the list of wards "
                        "the houses gave the Embassy, with a note beside it in a clerk's hand. He's been trying to get the "
                        "Yard Pens' people out for months, and he hasn't managed one. He'd like to explain why before you "
                        "go. Hear him out."),
@@ -342,7 +342,7 @@ def add_epic(CHAINS, T):
                  topics={
                      "the_list": T(
                          "What does the list say about Marcus?",
-                         "Marcus Whitfield, Earthborn, welder, taken off the Bastion of Ascent's crane by the Ascendancy "
+                         "Marcus Greer, Earthborn, welder, taken off the Bastion of Ascent's crane by the Ascendancy "
                          "in the first week, assigned to the Yard Pens for the slipways. And beside it, in the clerk's "
                          "hand, a note that says skilled, don't release. I've asked the council about that note four "
                          "times. Every time they tell me it isn't theirs, and every time they're telling the truth."),
@@ -364,30 +364,30 @@ def add_epic(CHAINS, T):
                  done=("The free skiffs fly from the Skydocks to Dawnspear Wreck, and from the wreck you'll find the way "
                        "into the pens. Here's the letter. Give him the cap first, before you say anything, because "
                        "people in the pens need a minute.")),
-            dict(id="wc_l7_marcus", title="Into the Yard Pens", giver="au_embassy_aide", turn_in="wc_marcus_whitfield",
+            dict(id="wc_l7_marcus", title="Into the Yard Pens", giver="au_embassy_aide", turn_in="wc_marcus_greer",
                  zone="Aurelion", level=57, grant=["wc_l7_pass", "wc_l7_packet"],
-                 desc=("Marcus Whitfield of Dorchester welds hulls in the Ascendancy's Yard Pens on the Ascendant "
+                 desc=("Marcus Greer of Dorchester welds hulls in the Ascendancy's Yard Pens on the Ascendant "
                        "Bastions, and has done since the first week of the Integration. He doesn't know anybody from home is looking for him. Hamid Sadeghi has given you an "
                        "Embassy letter that might make an overseer hesitate, and Tony Medeiros's packet is still in your "
                        "pack. The free skiffs fly from Aurelion's Skydocks to Dawnspear Wreck, and the wreck's people "
                        "know the way into the pens. When you find Marcus, give him the cap before you say a word."),
                  objectives=[{"type": "deliver", "target": "wc_l7_packet", "count": 1,
-                              "label": "Give Tony's packet to Marcus Whitfield in the Yard Pens"},
+                              "label": "Give Tony's packet to Marcus Greer in the Yard Pens"},
                              {"type": "deliver", "target": "wc_l7_pass", "count": 1,
                               "label": "Show the Embassy letter in the Yard Pens"}],
                  accept=("I hope he's well, though I've never met a man in the pens who was. Go carefully, and come back "
                          "and tell me how he is, if you can."),
                  done=("That's my hat, that's my Sox cap, where did you get my hat? It's Tony, of course it's Tony. Give me a "
                        "minute, I'm not crying, it's the flux, the flux gets in your eyes.")),
-            dict(id="wc_l7_stay", title="Why Marcus Stays", giver="wc_marcus_whitfield",
-                 turn_in="wc_marcus_whitfield", zone="The Ascendant Bastions", level=57,
-                 desc=("Marcus Whitfield has his Red Sox cap on, his letter from Tony open on his knee and a mug of "
+            dict(id="wc_l7_stay", title="Why Marcus Stays", giver="wc_marcus_greer",
+                 turn_in="wc_marcus_greer", zone="The Ascendant Bastions", level=57,
+                 desc=("Marcus Greer has his Red Sox cap on, his letter from Tony open on his knee and a mug of "
                        "goblin coffee he's making last. He's read the Embassy letter as well, and he's folded it up "
                        "small and put it in his boot, which isn't where you'd keep something you meant to use. He has "
                        "something to say about leaving. He's been rehearsing it, by the look of him. Sit on the welding "
                        "bench and hear him out."),
                  objectives=[{"type": "dialogue", "topics": ["leaving", "the_seams", "rosa"],
-                              "label": "Hear Marcus Whitfield out about the pens"}],
+                              "label": "Hear Marcus Greer out about the pens"}],
                  topics={
                      "leaving": T(
                          "The Embassy letter could get you out.",
@@ -413,10 +413,10 @@ def add_epic(CHAINS, T):
                  done=("The repair-drones are on my third hull tonight, the big one, looking for my work. If they find "
                        "it, three months of seams get fixed and that ship flies. I could use somebody on the slipway "
                        "who doesn't mind breaking drones.")),
-            dict(id="wc_l7_slipway", title="The Third Hull", giver="wc_marcus_whitfield", turn_in="wc_marcus_whitfield",
+            dict(id="wc_l7_slipway", title="The Third Hull", giver="wc_marcus_greer", turn_in="wc_marcus_greer",
                  zone="The Ascendant Bastions", level=58,
                  desc=("The repair-drones are crawling over the third hull on the Ascendancy's slipways tonight, ticking "
-                       "off seams on an overseer's slate, and every seam they fix is one of Marcus Whitfield's weak ones "
+                       "off seams on an overseer's slate, and every seam they fix is one of Marcus Greer's weak ones "
                        "made good. Three months of careful bad welding is on that keel. If the drones finish, the biggest "
                        "warship on the slipways will fly sound. Get onto the third slipway. Break the inspection before it's "
                        "done."),
@@ -430,9 +430,9 @@ def add_epic(CHAINS, T):
                  rewards=[("chest", "armor", "mail", "healer"), ("legs", "armor", "plate", "tank"),
                           ("hands", "armor", "leather", "hunter")],
                  prefix="Slipway"),
-            dict(id="wc_l7_tag", title="A Tag for the Beam", giver="wc_marcus_whitfield", turn_in="wpl_pf_flamekeeper",
+            dict(id="wc_l7_tag", title="A Tag for the Beam", giver="wc_marcus_greer", turn_in="wpl_pf_flamekeeper",
                  zone="The Ascendant Bastions", level=58, grant=["wc_l7_tag"],
-                 desc=("Marcus Whitfield isn't leaving the Yard Pens, and he wants Rory Callahan to understand why "
+                 desc=("Marcus Greer isn't leaving the Yard Pens, and he wants Rory Callahan to understand why "
                        "without having to write it down. He's made a weld tag, a steel coin with a bead run round its "
                        "edge as neat as stitching and a seven scratched in the middle. In Local 7, when a man couldn't be "
                        "there for a topping-out, the gang hung something of his on the beam instead. Rory's cutting a beam right "
@@ -512,7 +512,7 @@ def add_epic(CHAINS, T):
                  accept=("Carry it the right way up, it still has his dust in it, and the dust is all that's left of "
                          "where he was. Tell the foreman Sully was well liked here. The grunts still paint his shamrocks "
                          "on their shields."),
-                 done=("Come up on the scaffold with me, mind the ladder. Medeiros goes on in chalk, and Whitfield next to "
+                 done=("Come up on the scaffold with me, mind the ladder. Medeiros goes on in chalk, and Greer next to "
                        "him. Sullivan in chalk, and his hat on the hook. Murphy in chalk, and the belt beside it, and don't "
                        "anybody tell me he's dead. Callahan goes on last. Now the tree on top, and swing her up, and that's Local 7 topped out on "
                        "the wrong side of the world. Thank you, from all of us."),
@@ -2056,6 +2056,336 @@ def add_epic(CHAINS, T):
                           name="Best Man's Boutonniere", icon="gear_inv_jewelry_amulet_05",
                           flavour="A sprig of gold blossom from the sky, pinned to a ribbon. One apple, eaten at a "
                                   "wedding, by two old men from a cold place."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE DROWNED CHOIR (57-59), scary: Tempest Isle and Cinderwharf, Menethil Harbor, Talrendis Landing and the drowned
+    # court of Zin-Azshari. Sailors on every coast hear the same hymn at night from under the water, in a language
+    # nobody speaks, and some of them walk off the side smiling. Then the drowned walk back up the beach, singing. The
+    # hymn is a Highborne court song from the risen city, sung by a choir of the drowned, and it's a list of names: every
+    # sailor the sea has taken since the world changed. It sings the names a night or two before they drown. Ambrose
+    # Landry in Menethil heard his own name, and he'd like to have a word with the choirmaster about that.
+    # =================================================================================================================
+    CHAINS["the_drowned_choir"] = dict(
+        title=("{name}, Who Silenced the Choir", "Earned silencing the drowned choir under Zin-Azshari."),
+        people=[],
+        creatures={
+            "Choir-Drowned": dict(template="undead_basic", level=(57, 58), kit="blackwood_drowned",
+                                  sprite="zombie_3", zones=["Tempest Shallows", "East Azshara"],
+                                  subs=["The Tempest Shallows", "The Drowned Promenade"], chance=0.4),
+            "The Choirmaster": dict(template="undead_caster", level=(59, 59), kit="promenade_noble",
+                                    sprite="az_ghost_noble", zones=["East Azshara"], subs=["The Drowned Court"],
+                                    chance=0.05, boss=True, mult=2.2),
+        },
+        items={
+            "wc_dc_logbook": (
+                "A Waterlogged Logbook",
+                "The log of the barge Lucky Rivet out of Cinderwharf, swollen with seawater. The last three entries are "
+                "in three different hands, and all three of them say the singing was back."),
+            "wc_dc_words": (
+                "Ambrose's Transcription",
+                "The words of the hymn written down by ear in a careful old hand, spelled the way a Louisiana man hears "
+                "a language he doesn't know. In the margin, underlined, are two words that aren't in the hymn's language "
+                "at all: Ambrose Landry."),
+        },
+        fights={
+            "wc_dc_shore": dict(
+                zone="Talrendis Landing", sub="The Landing Shore", level=58, scales=False,
+                waves=[["Choir-Drowned", "Choir-Drowned"],
+                       ["Drowned Hound", "Choir-Drowned", "Choir-Drowned"],
+                       ["Choir-Drowned", "Choir-Drowned", "Drowned Hound"]],
+                intro=("The tide goes out further than it should, all at once, and the singing starts under the water, "
+                       "very sweet and very far off. Then the sea comes back, and it brings people with it. They walk up "
+                       "the Landing Shore in their sailors' clothes with their eyes open and their mouths moving, and "
+                       "they're singing the same hymn."),
+                between=["The first of them fall in the shallows and keep singing with their faces in the water. More are "
+                         "walking up out of the surf, and one of them is wearing a goblin's harbour cap.",
+                         "Something four-legged comes up out of the sea behind them, drowned and grinning, and the hymn "
+                         "gets louder."],
+                won=("The shore is quiet and the tide is where it should be. The drowned lie on the sand with their "
+                     "mouths still open, and every one of them is facing out to sea, toward the drowned city."),
+                where="the Landing Shore at Talrendis"),
+            "wc_dc_court": dict(
+                zone="East Azshara", sub="The Drowned Court", level=59, scales=False,
+                waves=[["Court Tormented", "Choir-Drowned", "Choir-Drowned"],
+                       ["Choir-Drowned", "Choir-Drowned", "Court Tormented"],
+                       ["The Choirmaster", "Choir-Drowned"]],
+                intro=("The drowned court of Zin-Azshari is full of the choir, rank on rank of the sea's dead standing in "
+                       "their rotted finery and their sailors' oilskins side by side, singing. At the front, on the steps "
+                       "of the court, a Highborne choirmaster in a drowned silk robe beats time with a hand that has no skin "
+                       "left on it. As you walk in, the hymn changes, and you hear a name in it you know."),
+                between=["The front ranks fall and the ones behind step forward into their places without missing a "
+                         "note. The choirmaster hasn't turned round.",
+                         "The choirmaster lowers his hand, and the whole choir stops, at once, and turns to look at you. "
+                         "Then he does turn round."],
+                won=("The choirmaster comes apart in a cloud of silt and silk, and the choir stops singing all at once, "
+                     "for the first time in three years. In the silence you can hear the sea, very ordinary, slapping on "
+                     "the court's steps. The drowned sit down where they stand, one by one, like tired people at the end "
+                     "of a long night."),
+                where="the drowned court of Zin-Azshari"),
+        },
+        quests=[
+            dict(id="wc_dc_logbook", title="The Lucky Rivet's Log", giver="item:wc_dc_logbook",
+                 turn_in="cw_harbourmaster", zone="Tempest Shallows", level=57,
+                 requires=["tmp_the_wreck_captain", "pln_the_weeper"],
+                 starter=dict(item="wc_dc_logbook", drops={"Wreckpicker Murloc": 0.05, "Shallows Snapper": 0.04}),
+                 desc=("It was in the creature's gut, wrapped in oilcloth, which is how it survived. It's the log of the "
+                       "barge Lucky Rivet out of Cinderwharf, swollen with seawater, and the last three entries are in three "
+                       "different hands. The first says the singing was back. The second says the bosun walked off the side "
+                       "at the change of the watch, smiling, and nobody stopped him because nobody could move. The third is "
+                       "just the words of a song, written out by somebody who didn't speak the language. Cinderwharf's "
+                       "harbourmaster has lost four barges, and the Lucky Rivet was one of them."),
+                 objectives=[{"type": "deliver", "target": "wc_dc_logbook", "count": 1,
+                              "label": "Take the log to Harbourmaster Skezz Mooringline in Cinderwharf"}],
+                 accept=("The oilcloth smells of the deep sea, cold and clean and wrong. Harbourmaster Skezz runs the berths "
+                         "at Cinderwharf, on the far side of the volcano."),
+                 done=("That's the Lucky Rivet's log, that's Gorrik's hand, he couldn't spell anchor. Four barges I've "
+                       "lost, and I told the Underwriter it was naga, because what else was I going to tell her? Sit down, "
+                       "because I'm going to tell you what I didn't put in the report.")),
+            dict(id="wc_dc_report", title="What Wasn't in the Report", giver="cw_harbourmaster",
+                 turn_in="cw_harbourmaster", zone="Cinderwharf", level=57,
+                 desc=("Harbourmaster Skezz Mooringline has lost four barges between Cinderwharf and the landing this "
+                       "season, and she told the Underwriter it was naga. It wasn't naga. The crews who came back talked "
+                       "about singing at night under the water, very sweet and very far off, and about men who walked off "
+                       "the side smiling. Skezz has heard it herself, from the end of the jetty, and she's stopped standing "
+                       "on the jetty after dark. Ask her what she left out of the report."),
+                 objectives=[{"type": "dialogue", "topics": ["the_barges", "the_singing", "the_others"],
+                              "label": "Ask Harbourmaster Skezz what she left out of the report"}],
+                 topics={
+                     "the_barges": T(
+                         "What happened to the barges?",
+                         "Four barges, nineteen crew, and nine of them came home. The ones who came home all tell it the same "
+                         "way. The singing starts after midnight, the sea goes flat as glass, and you can't move, not a finger, "
+                         "you just stand there and listen. Then somebody puts down whatever they're holding and walks off the "
+                         "side, smiling, like they've heard their mother call them in for supper."),
+                     "the_singing": T(
+                         "What does it sound like?",
+                         "Like a choir, a big one, a hundred voices, in a church under the water. It's in a language nobody "
+                         "speaks, old and slow and very beautiful. I heard it once from the end of the jetty, and I stood "
+                         "there till dawn with the tears running down my face, and I don't cry. I'd have walked in, if the "
+                         "jetty had been longer."),
+                     "the_others": T(
+                         "Is it only here?",
+                         "No, and that's the bit that frightens me. I wrote to every harbourmaster I know, and Menethil wrote "
+                         "back, and Booty Bay, and some goblins on the Azshara coast. Same singing, same smiling, same flat sea. "
+                         "The old harbourmaster at Menethil said his town's lost a whole street of sailors to it, and he's "
+                         "named the street after them."),
+                 },
+                 accept=("Shut the door, and don't open the window, I don't care how hot it gets in here. I'll tell you, "
+                         "and then you'll go and look, and then you'll believe me."),
+                 done=("The drowned come back, you know. The ones that walk off the side. The crews on the night run say "
+                       "they've seen them standing in the shallows on the Tempest Shallows after dark, in their oilskins, "
+                       "singing along. Go down there at night. If you see Gorrik, he still owes me a fee.")),
+            dict(id="wc_dc_shallows", title="They Walk Back Up the Beach", giver="cw_harbourmaster",
+                 turn_in="mh_harbourmaster", zone="Cinderwharf", level=58,
+                 desc=("The sailors who walk off the side don't stay drowned. The night crews say they've seen them standing "
+                       "in the shallows off Tempest Isle after midnight, in their oilskins and their harbour caps, singing "
+                       "along with the choir under the water. They only come up when somebody's out looking for the song. "
+                       "Go down to the Tempest Shallows after dark and put them back down. Then take what you've seen to "
+                       "Harbourmaster Brannoc Stonepier in Menethil, whose town has lost a whole street to this."),
+                 objectives=[{"type": "kill", "target": "Choir-Drowned", "count": 4, "zone": "Tempest Shallows",
+                              "label": "Put down the drowned singing in the Tempest Shallows"},
+                             {"type": "explore", "target": "Tempest Shallows", "sub": "The Tempest Shallows",
+                              "radius": 8, "count": 1, "label": "Wade the shallows after midnight"},
+                             {"type": "dialogue", "topics": ["the_drowned_row", "the_flooding", "the_old_man"],
+                              "label": "Ask Harbourmaster Brannoc about Menethil's drowned"}],
+                 topics={
+                     "the_drowned_row": T(
+                         "Why is it called the Drowned Row?",
+                         "Because every house on it lost somebody to the singing, the first winter after the world changed. "
+                         "Fourteen fishermen, in eleven nights, from one street. We named the row for them so nobody would "
+                         "forget, and so nobody would buy a house on it without knowing. Nobody has, in three years."),
+                     "the_flooding": T(
+                         "Is the flooding part of it?",
+                         "I don't know, and I've stopped pretending I do. The piers sat six feet over the water for a hundred "
+                         "years, and now I bail out my office every morning. The sea's coming up, and the singing's coming up "
+                         "with it, and on the bad nights the water in the harbour goes flat as a plate. I've lived by the sea "
+                         "all my life, and I've never been afraid of it until now."),
+                     "the_old_man": T(
+                         "Has anyone here written the song down?",
+                         "Ambrose Landry, the old man from the bayou, Earthborn, from somewhere called Terrebonne Parish. He's "
+                         "sat on the end of the pier every bad night for three years writing down the words as he hears them, "
+                         "because he says his grandmother taught him you name the thing that's calling you or it names you "
+                         "first. He came to me this morning white as a sheet. Ask him why."),
+                 },
+                 accept=("They come up when somebody's out looking for the song, the crews say, so go and look for it. "
+                         "Stand in the water, and listen, and don't walk any further than your knees."),
+                 done=("You put them down on the Tempest Shallows, and they were singing as they went? Then it's the same "
+                       "song, on two continents, and it's coming from the same place. Go and see Ambrose on the end of the "
+                       "pier. He hasn't left it since dawn.")),
+            dict(id="wc_dc_name", title="Ambrose Hears His Name", giver="mh_old_ambrose", turn_in="mh_old_ambrose",
+                 zone="Menethil Harbor", level=58,
+                 desc=("Ambrose Landry has sat on the end of Menethil's pier every bad night for three years, writing down "
+                       "the drowned choir's hymn word by word as he hears it, in a language he doesn't speak. His grandmother "
+                       "in Terrebonne Parish taught him that you name the thing that's calling you, or it names you first. "
+                       "Last night, in the middle of the hymn, the choir sang his name. He's written it down in the margin "
+                       "and underlined it. Sit with him on the pier."),
+                 objectives=[{"type": "dialogue", "topics": ["the_words", "the_names", "his_name"],
+                              "label": "Sit with Ambrose Landry on the pier"}],
+                 topics={
+                     "the_words": T(
+                         "What have you written down?",
+                         "Three years of it, every bad night, spelled the way I hear it, which is the way a Cajun boy hears "
+                         "anything that isn't French. It's a hymn, slow, with a lot of verses, and the verses are different "
+                         "every night but the chorus is the same. Out on the bayou we'd call a thing like that a feu follet, "
+                         "a light that calls you off the path into the water. This isn't a light. This is a choir."),
+                     "the_names": T(
+                         "What's in the verses?",
+                         "It's names, sha, and that's the part nobody else noticed, because nobody else wrote it down. Every verse is a "
+                         "list of names, sailors' names, and I've matched forty of them to men who drowned since the world "
+                         "changed. Then I found nine names in the verses from last spring that hadn't drowned yet. They "
+                         "drowned in the summer, every one."),
+                     "his_name": T(
+                         "And last night?",
+                         "Last night, in the third verse, slow and sweet as anything, Ambrose Landry, twice. I'm seventy-six, "
+                         "and I've buried a wife and two brothers and a whole parish, and I'm not scared of dying. But I'll be "
+                         "damned if I'm going to walk into the sea smiling because some dead fool in a silk robe sang my name "
+                         "at me. Somebody needs to read these words."),
+                 },
+                 accept=("Sit on the crate, sha, and keep your feet back from the edge. It's daytime, but I don't trust the "
+                         "edge any more."),
+                 done=("The words aren't any language from home, and they aren't the orcs' or the trolls'. The goblins say "
+                       "the elves on the Azshara coast read the old languages, the drowned ones. Take my book to them. If "
+                       "they can read it, maybe they can tell me how to unsing a name.")),
+            dict(id="wc_dc_words", title="A Hymn Spelled by Ear", giver="mh_old_ambrose",
+                 turn_in="tl_conclave_warder", zone="Menethil Harbor", level=58, grant=["wc_dc_words"],
+                 desc=("Ambrose Landry has three years of the drowned choir's hymn written down by ear, spelled the way a "
+                       "Louisiana man hears a language he doesn't know, and his own name is underlined in the margin. The "
+                       "goblins say the blood elves of the Sunreach Conclave at Talrendis Landing, on the Azshara coast, read "
+                       "the drowned city's old tongue. Spellwarder Aelis Dawnmere keeps the Conclave's wards there. Take "
+                       "Ambrose's book to her. He'd like to know how to unsing a name."),
+                 objectives=[{"type": "deliver", "target": "wc_dc_words", "count": 1,
+                              "label": "Take Ambrose's transcription to Spellwarder Aelis at Talrendis Landing"}],
+                 accept=("Don't read it out loud, sha. I don't know what it does when it's said, and I'd rather nobody "
+                         "found out on my account."),
+                 done=("Give it here, quickly, and don't say any of it. I know this, I've heard this. My wards have been "
+                       "turning out to sea for a month, and I thought it was the dig. It isn't the dig.")),
+            dict(id="wc_dc_aelis", title="The Queen's Court Hymn", giver="tl_conclave_warder",
+                 turn_in="tl_conclave_warder", zone="Talrendis Landing", level=58,
+                 desc=("Spellwarder Aelis Dawnmere keeps the Sunreach Conclave's wards over the dig at Talrendis Landing, "
+                       "and for a month they've been turning to point out to sea, toward the risen city of Zin-Azshari. "
+                       "She's read Ambrose Landry's transcription, spelled by ear, and she's gone very pale. She knows the "
+                       "hymn. Every Highborne child once learned it, and none of them has sung it in ten thousand years. Ask "
+                       "her what it is."),
+                 objectives=[{"type": "dialogue", "topics": ["the_hymn", "the_choir", "the_names"],
+                              "label": "Ask Spellwarder Aelis about the hymn"}],
+                 topics={
+                     "the_hymn": T(
+                         "What is the hymn?",
+                         "A court hymn from Zin-Azshari, the one they sang in the drowned court every night when the city was "
+                         "alive, to call the lords home from the sea. Every Highborne child learned it once. My grandmother "
+                         "could sing the first verse, and she told me never to. Ambrose has written down three years of it, "
+                         "spelled like a man from a swamp, and he's got every word right."),
+                     "the_choir": T(
+                         "Who's singing it?",
+                         "The court's own choir, drowned with their city ten thousand years ago, and risen with it when it "
+                         "rose. They've been singing the hymn every night since, to call the lords home, and the lords aren't "
+                         "coming. So the choir calls whoever's on the water instead. And whoever comes, joins the choir. That's "
+                         "the drowned you put down on the beach."),
+                     "the_names": T(
+                         "Why does it sing names?",
+                         "The hymn has a verse where the choirmaster names everyone he's calling home. In the old court it "
+                         "was the lords, one by one. Now he names whoever's on the water, a night or two before he calls them, "
+                         "because a name sung in the hymn belongs to the hymn. Ambrose's name belongs to it now. The only way "
+                         "to give it back is to stop the choirmaster before he sings the verse again."),
+                 },
+                 accept=("Shut the pavilion flap, and keep your voice down. My wards are listening to the sea, and I don't "
+                         "want the sea listening back."),
+                 done=("The drowned walk up our own Landing Shore at low tide now, singing, and Magistrix Emberwind has been "
+                       "pretending it's sea mist. Before anybody goes into that court, the shore has to be held. The night "
+                       "provisioner, Dana, knows when the tide turns wrong.")),
+            dict(id="wc_dc_promenade", title="The Drowned Promenade", giver="tl_conclave_dig_magister",
+                 turn_in="tl_conclave_dig_magister", zone="Talrendis Landing", level=58,
+                 desc=("Magistrix Ysolde Emberwind has stopped pretending the drowned on the Landing Shore are sea mist. The "
+                       "choir's dead walk up out of the sea along the old Drowned Promenade in Zin-Azshari, where the "
+                       "Highborne nobles used to stroll above the water, and they come ashore from there. She wants the "
+                       "promenade thinned before anyone goes into the court beyond it. The nobles who still walk it in their "
+                       "rotted silks will try to stop you. Clear the promenade."),
+                 objectives=[{"type": "kill", "target": "Choir-Drowned", "count": 4, "zone": "East Azshara",
+                              "label": "Put down the choir's drowned on the Drowned Promenade"},
+                             {"type": "kill", "target": "Promenade Noble", "count": 6, "zone": "East Azshara",
+                              "label": "Put down the nobles who still walk the promenade"}],
+                 accept=("The nobles are the city's own dead, and they think it's still a summer evening. The drowned "
+                         "sailors are the choir's, and they're the ones singing. Kill the singers first."),
+                 done=("The promenade's quieter than it's been since the city rose, and the hymn's thinner tonight, I can "
+                       "hear the gaps in it. That's the choir short of voices. Dana says the tide's going to turn wrong "
+                       "tonight, so you'd better go and see her.")),
+            dict(id="wc_dc_shore", title="The Tide Turns Wrong", giver="tl_provisioner", turn_in="tl_provisioner",
+                 zone="Talrendis Landing", level=58,
+                 desc=("Provisioner Dana Whitfield ran a canteen on an oil rig in the North Sea for nine years, and she knows "
+                       "tides the way other people know clocks. Tonight the tide off Talrendis Landing is going to run out "
+                       "much too far, much too fast, and she knows what comes back with it now. The Conclave's guards won't "
+                       "stand on the Landing Shore at night any more. Dana will keep the canteen open and the lamps lit. "
+                       "Hold the shore."),
+                 objectives=[{"type": "fight", "target": "wc_dc_shore", "count": 1,
+                              "label": "Hold the Landing Shore when the tide turns wrong"}],
+                 accept=("On the rig, when the sea went flat, you went inside and you didn't come out till it was rough "
+                         "again. There's no inside here. Stand on the sand, and I'll keep the kettle on."),
+                 done=("I watched from the canteen with the lamp turned down, and I've never seen anything like it, and I "
+                       "worked nine winters in the North Sea. They all fell facing the same way. Aelis says that's where the "
+                       "choirmaster is.")),
+            dict(id="wc_dc_court", title="The Choirmaster", giver="tl_provisioner", turn_in="tl_conclave_warder",
+                 zone="Talrendis Landing", level=59,
+                 desc=("The choir's drowned all fell facing the same way, out over the water toward the drowned court of "
+                       "Zin-Azshari, where the Highborne choirmaster still beats time on the steps after ten thousand years. "
+                       "He's the one who sings the names. Ambrose Landry's is in his next verse. Spellwarder Aelis says the "
+                       "hymn stops when he does, and every name in it goes back to the one it belongs to. Go into the "
+                       "drowned court and stop the choirmaster."),
+                 objectives=[{"type": "fight", "target": "wc_dc_court", "count": 1,
+                              "label": "Stop the choirmaster in the drowned court"}],
+                 accept=("When you walk in, he'll change the hymn and sing a name at you, to see if it holds. Don't listen "
+                         "to whose name it is. Whatever you do, don't stop walking."),
+                 done=("It stopped, it stopped, my wards have turned back round and they're pointing at the dig, where they "
+                       "should be. I heard it stop from here, all the way across the water. Every harbour on three "
+                       "continents heard it stop tonight. Dana's packing a basket for Menethil. Go with it, and tell Ambrose his name is his own again.")),
+            dict(id="wc_dc_unsung", title="Unsung", giver="tl_provisioner", turn_in="mh_old_ambrose",
+                 zone="Talrendis Landing", level=59,
+                 desc=("The drowned choir under Zin-Azshari has stopped singing for the first time in three years, and every "
+                       "harbour on three continents heard the silence. Ambrose Landry's name, sung in the choirmaster's "
+                       "last verse, belongs to him again. He's on the end of Menethil's pier, where he's been every bad night "
+                       "for three years, waiting to hear it stop. Go back to Menethil and sit with him. He has the whole hymn "
+                       "in his book, and he's decided what to do with it."),
+                 objectives=[{"type": "dialogue", "topics": ["the_silence", "the_book", "the_row"],
+                              "label": "Sit with Ambrose on the pier"}],
+                 topics={
+                     "the_silence": T(
+                         "Did you hear it stop?",
+                         "At a quarter past two, by my watch, which stopped in Terrebonne three years ago and which I wind "
+                         "anyway. The sea went rough again, all at once, ordinary rough, slapping on the pilings like it "
+                         "always did. I sat here and laughed till I cried. A fisherman came out to see if I was dying."),
+                     "the_book": T(
+                         "What will you do with the book?",
+                         "Burn it, every page except one. Three years of a dead man's hymn I don't need, and I don't want "
+                         "anybody reading it out loud by mistake. The one page I'm keeping is the one with all the names on "
+                         "it, the sailors the choir took, every one I could match. They're going on a board at the end of the "
+                         "Drowned Row."),
+                     "the_row": T(
+                         "What about the Drowned Row?",
+                         "Fourteen names from Menethil, nineteen from Cinderwharf, a hundred from all over. My grandmother said "
+                         "you name the dead out loud on All Saints' so they know where home is. I'm going to read them out on "
+                         "the pier every year, all of them, in my terrible French and my worse English. Mine isn't on the "
+                         "list, and that's the first time in my life I've been glad to be left off something."),
+                 },
+                 accept=("Sit down, sha, both feet on the boards. It's night, and I'm on the end of the pier, and I'm not "
+                         "scared. Do you know how long it's been since I could say that?"),
+                 done=("Here, take these, they came out of the drowned court, and Aelis sent them on with a note that says "
+                       "nobody in the Conclave will touch them. I'll touch them. I'm seventy-six and I've had my name sung by "
+                       "a dead elf. Nothing frightens me now except the price of crawfish."),
+                 rewards=[
+                     dict(slot="polearm", kind="weapon", type="polearm", ident="agility",
+                          name="Choirmaster's Conducting Spear", icon="gear_inv_spear_05",
+                          flavour="A long Highborne staff-spear of drowned coral and silver that once beat time for a choir "
+                                  "of the dead. It's quiet now, and it hums only when the tide turns."),
+                     dict(slot="legs", kind="armor", type="mail", ident="healer", name="Oilskins of the Drowned Row",
+                          icon="gear_inv_pants_02",
+                          flavour="Sailor's oilskin leggings sewn with fourteen knots, one for each fisherman of "
+                                  "Menethil's Drowned Row. They never get wet."),
+                     dict(slot="ring", kind="armor", type=None, ident="shadow", name="Ambrose's Unsung Ring",
+                          icon="gear_inv_jewelry_ring_13",
+                          flavour="A plain iron ring from a Louisiana bait shop, engraved on the inside with a name that "
+                                  "belongs to the man who wore it, and to nobody else."),
                  ]),
         ],
     )
