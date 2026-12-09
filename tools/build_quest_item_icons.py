@@ -22,9 +22,9 @@ GROUPS = {
     "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet wc_rts_bundle wc_gr_reviews wc_eb_receipt",
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page wc_rts_warning wc_tm_note wc_wed_song wc_dc_words",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
-    "qi_journal": "pd_voss_codex sp_wl_journal wc_count_notebook wc_dc_logbook",
+    "qi_journal": "pd_voss_codex sp_wl_journal wc_count_notebook wc_dc_logbook wc_rw_words",
     "qi_chart": "waterlogged_chart wc_post_table_item wc_rel_map wc_tm_map wc_31_chart",
-    "qi_ticket": "sps_ferry_ticket uc_muster_slip",
+    "qi_ticket": "sps_ferry_ticket uc_muster_slip wc_fy_ticket wc_fy_bills",
     # keys, seals, tokens
     "qi_key_iron": "captured_farmer_shackle_key",
     "qi_key_brass": "sps_servitor_key",
@@ -62,7 +62,7 @@ GROUPS = {
     "qi_dewleaf": "nightmare_dewdrop",
     "qi_root": "moonwell_root_sample",
     # tools and trophies
-    "qi_horn": "sentinel_signal_horn hunters_horn_shard wc_dg_tooth",
+    "qi_horn": "sentinel_signal_horn hunters_horn_shard wc_dg_tooth wc_rw_horn",
     "qi_lantern": "sps_miner_lamp oil_pressure_gauge",
     "qi_harpoon": "fen_harpoon_head",
     "qi_pennant": "kolkar_warpennant wc_kt_kite",
