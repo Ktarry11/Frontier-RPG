@@ -10671,6 +10671,188 @@
           }
         }
       }
+    },
+    "The Gorge Rim": {
+      "name": "The Gorge Rim",
+      "open_zone": {
+        "name": "The Gorge Rim",
+        "creatures": {
+          "Gorge Buzzard": 3,
+          "Basalt Lizard": 3,
+          "Searing Lava Spider": 2
+        }
+      },
+      "subzones": {
+        "The Black Sands": {
+          "name": "The Black Sands",
+          "creatures": {
+            "Gorge Buzzard": 3,
+            "Basalt Lizard": 3,
+            "Searing Lava Spider": 2
+          }
+        },
+        "The Gorge Pass": {
+          "name": "The Gorge Pass",
+          "creatures": {
+            "Gorge Buzzard": 4,
+            "Basalt Lizard": 4
+          }
+        },
+        "The Moss Fields": {
+          "name": "The Moss Fields",
+          "creatures": {
+            "Mossrock Elemental": 4,
+            "Basalt Lizard": 3,
+            "Gorge Buzzard": 2
+          }
+        },
+        "The Thorium Road": {
+          "name": "The Thorium Road",
+          "creatures": {
+            "Gorge Buzzard": 4,
+            "Searing Lava Spider": 3
+          }
+        },
+        "The Steam Fields": {
+          "name": "The Steam Fields",
+          "creatures": {
+            "Fumarole Steamwalker": 5,
+            "Searing Lava Spider": 4,
+            "Scald": 0
+          }
+        },
+        "The Glacier Tongue": {
+          "name": "The Glacier Tongue",
+          "creatures": {
+            "Glacier Yeti": 4,
+            "Meltwater Elemental": 4,
+            "Glacier Ram": 3,
+            "Old Hrimhorn": 0
+          }
+        },
+        "Firewatch Ridge": {
+          "name": "Firewatch Ridge",
+          "creatures": {
+            "Firewatch Sentry": 5,
+            "Firewatch Rifleman": 4,
+            "Highlord Mastrogonde": 0
+          }
+        },
+        "The Slag Pits": {
+          "name": "The Slag Pits",
+          "creatures": {
+            "Dark Iron Slaver": 5,
+            "Dark Iron Taskmaster": 4,
+            "Pit Slag Golem": 2
+          }
+        }
+      },
+      "caves": {
+        "The Slave Tunnels": {
+          "name": "The Slave Tunnels",
+          "creatures": {
+            "Tunnel Slaver": 4,
+            "Tunnel Overseer": 4,
+            "Tunnel Slag Golem": 4,
+            "Tunnel Rat": 4,
+            "The Chainmistress": 0,
+            "Slag-Fed Golem": 0,
+            "Overseer Maltorius": 0
+          }
+        }
+      }
+    },
+    "The Cauldron": {
+      "name": "The Cauldron",
+      "open_zone": {
+        "name": "The Cauldron",
+        "creatures": {
+          "Cauldron Lava Spider": 3,
+          "Magma Hound": 3,
+          "Basalt Shambler": 2
+        }
+      },
+      "subzones": {
+        "The Molten Floor": {
+          "name": "The Molten Floor",
+          "creatures": {
+            "Cauldron Lava Spider": 3,
+            "Magma Hound": 3,
+            "Basalt Shambler": 2
+          }
+        },
+        "The Thorium Descent": {
+          "name": "The Thorium Descent",
+          "creatures": {
+            "Cauldron Lava Spider": 4,
+            "Magma Hound": 4
+          }
+        },
+        "The Black Crust": {
+          "name": "The Black Crust",
+          "creatures": {
+            "Basalt Shambler": 4,
+            "Magma Hound": 3,
+            "Cauldron Lava Spider": 3
+          }
+        },
+        "The Seam": {
+          "name": "The Seam",
+          "creatures": {
+            "Seam Elemental": 4,
+            "Molten Elemental": 4,
+            "Seam Ash Elemental": 3
+          }
+        },
+        "The Slag Works": {
+          "name": "The Slag Works",
+          "creatures": {
+            "Loyalist Smelter": 5,
+            "Loyalist Slagcaller": 4,
+            "Slag Crawler": 3,
+            "Smoldar": 0
+          }
+        },
+        "The Firelord's Camp": {
+          "name": "The Firelord's Camp",
+          "creatures": {
+            "Firelord's Zealot": 5,
+            "Flamekeeper Priest": 4,
+            "Firesworn Guard": 3,
+            "Slagmaw": 0
+          }
+        },
+        "The Cinder Rise": {
+          "name": "The Cinder Rise",
+          "creatures": {
+            "Cinder Elemental": 4,
+            "Rising Inferno": 4,
+            "Molten Elemental": 2
+          }
+        },
+        "The Blackrock Gate": {
+          "name": "The Blackrock Gate",
+          "creatures": {
+            "Blackrock Gate Sentry": 5,
+            "Blackrock Warcaller": 3,
+            "Rising Inferno": 2,
+            "Brother Ashveil": 0
+          }
+        }
+      },
+      "caves": {
+        "The Seam Below": {
+          "name": "The Seam Below",
+          "creatures": {
+            "Seam Cultist": 4,
+            "Lava Tube Spider": 4,
+            "Tube Molten Fiend": 4,
+            "Emberwyrm": 0,
+            "Lathoric the Black": 0,
+            "Obsidion": 0
+          }
+        }
+      }
     }
   }
 }

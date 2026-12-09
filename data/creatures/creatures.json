@@ -2866,8 +2866,8 @@
     "Molten Elemental": {
       "template": "elemental_bruiser",
       "level_range": [
-        13,
-        16
+        50,
+        51
       ],
       "is_boss": false,
       "ability_kit": "molten_elemental"
@@ -26813,8 +26813,8 @@
     "Meltwater Elemental": {
       "template": "elemental_caster",
       "level_range": [
-        58,
-        60
+        46,
+        47
       ],
       "is_boss": false,
       "ability_kit": "meltwater_elemental"
@@ -29601,6 +29601,432 @@
       "ability_kit": "hidden_kaibab_the_last_lion",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "Gorge Buzzard": {
+      "template": "beast_fast",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "gorge_buzzard"
+    },
+    "Basalt Lizard": {
+      "template": "beast_fast",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "basalt_lizard"
+    },
+    "Mossrock Elemental": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        44,
+        45
+      ],
+      "is_boss": false,
+      "ability_kit": "mossrock_elemental"
+    },
+    "Searing Lava Spider": {
+      "template": "beast_fast",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "searing_lava_spider"
+    },
+    "Fumarole Steamwalker": {
+      "template": "elemental_caster",
+      "level_range": [
+        45,
+        46
+      ],
+      "is_boss": false,
+      "ability_kit": "fumarole_steamwalker"
+    },
+    "Glacier Yeti": {
+      "template": "beast_large",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "glacier_yeti"
+    },
+    "Glacier Ram": {
+      "template": "beast_fast",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "glacier_ram"
+    },
+    "Dark Iron Slaver": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "dark_iron_slaver"
+    },
+    "Dark Iron Taskmaster": {
+      "template": "humanoid_caster",
+      "level_range": [
+        46,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "dark_iron_taskmaster"
+    },
+    "Pit Slag Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "pit_slag_golem"
+    },
+    "Firewatch Sentry": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "firewatch_sentry"
+    },
+    "Firewatch Rifleman": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "firewatch_rifleman"
+    },
+    "Scald": {
+      "template": "elemental_caster",
+      "level_range": [
+        46,
+        46
+      ],
+      "is_boss": true,
+      "ability_kit": "scald",
+      "boss_multiplier": 1.8
+    },
+    "Old Hrimhorn": {
+      "template": "beast_large",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "old_hrimhorn",
+      "boss_multiplier": 1.8
+    },
+    "Highlord Mastrogonde": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        48,
+        48
+      ],
+      "is_boss": true,
+      "ability_kit": "highlord_mastrogonde",
+      "boss_multiplier": 1.8
+    },
+    "Cauldron Lava Spider": {
+      "template": "beast_fast",
+      "level_range": [
+        48,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "cauldron_lava_spider"
+    },
+    "Magma Hound": {
+      "template": "beast_fast",
+      "level_range": [
+        48,
+        49
+      ],
+      "is_boss": false,
+      "ability_kit": "magma_hound"
+    },
+    "Basalt Shambler": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        48,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "basalt_shambler"
+    },
+    "Seam Elemental": {
+      "template": "elemental_caster",
+      "level_range": [
+        49,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "seam_elemental"
+    },
+    "Seam Ash Elemental": {
+      "template": "elemental_caster",
+      "level_range": [
+        49,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "seam_ash_elemental"
+    },
+    "Loyalist Smelter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        49,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "loyalist_smelter"
+    },
+    "Loyalist Slagcaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        49,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "loyalist_slagcaller"
+    },
+    "Slag Crawler": {
+      "template": "beast_large",
+      "level_range": [
+        49,
+        50
+      ],
+      "is_boss": false,
+      "ability_kit": "slag_crawler"
+    },
+    "Firelord's Zealot": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        50,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "firelords_zealot"
+    },
+    "Flamekeeper Priest": {
+      "template": "humanoid_caster",
+      "level_range": [
+        50,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "flamekeeper_priest"
+    },
+    "Firesworn Guard": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        50,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "firesworn_guard"
+    },
+    "Cinder Elemental": {
+      "template": "elemental_caster",
+      "level_range": [
+        50,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "cinder_elemental"
+    },
+    "Rising Inferno": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "rising_inferno"
+    },
+    "Blackrock Gate Sentry": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "blackrock_gate_sentry"
+    },
+    "Blackrock Warcaller": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "blackrock_warcaller"
+    },
+    "Smoldar": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        50,
+        50
+      ],
+      "is_boss": true,
+      "ability_kit": "smoldar",
+      "boss_multiplier": 1.8
+    },
+    "Slagmaw": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "slagmaw",
+      "boss_multiplier": 1.8
+    },
+    "Brother Ashveil": {
+      "template": "humanoid_caster",
+      "level_range": [
+        52,
+        52
+      ],
+      "is_boss": true,
+      "ability_kit": "brother_ashveil",
+      "boss_multiplier": 1.8
+    },
+    "Tunnel Slaver": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "tunnel_slaver"
+    },
+    "Tunnel Overseer": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "tunnel_overseer"
+    },
+    "Tunnel Slag Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        48
+      ],
+      "is_boss": false,
+      "ability_kit": "tunnel_slag_golem"
+    },
+    "Tunnel Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        46,
+        47
+      ],
+      "is_boss": false,
+      "ability_kit": "tunnel_rat"
+    },
+    "The Chainmistress": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "the_chainmistress",
+      "boss_multiplier": 2.2
+    },
+    "Slag-Fed Golem": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        47,
+        47
+      ],
+      "is_boss": true,
+      "ability_kit": "slag_fed_golem",
+      "boss_multiplier": 2.2
+    },
+    "Overseer Maltorius": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        48,
+        48
+      ],
+      "is_boss": true,
+      "ability_kit": "overseer_maltorius",
+      "boss_multiplier": 2.4
+    },
+    "Seam Cultist": {
+      "template": "humanoid_caster",
+      "level_range": [
+        50,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "seam_cultist"
+    },
+    "Lava Tube Spider": {
+      "template": "beast_fast",
+      "level_range": [
+        50,
+        51
+      ],
+      "is_boss": false,
+      "ability_kit": "lava_tube_spider"
+    },
+    "Tube Molten Fiend": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        51,
+        52
+      ],
+      "is_boss": false,
+      "ability_kit": "tube_molten_fiend"
+    },
+    "Emberwyrm": {
+      "template": "beast_large",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "emberwyrm",
+      "boss_multiplier": 2.2
+    },
+    "Lathoric the Black": {
+      "template": "humanoid_caster",
+      "level_range": [
+        51,
+        51
+      ],
+      "is_boss": true,
+      "ability_kit": "lathoric_the_black",
+      "boss_multiplier": 2.2
+    },
+    "Obsidion": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        52,
+        52
+      ],
+      "is_boss": true,
+      "ability_kit": "obsidion",
+      "boss_multiplier": 2.4
     }
   }
 }
