@@ -33,6 +33,7 @@ SN = "assets/tiles/southern_needles/props/"
 SR = "assets/tiles/skull_rock/props/"         # lava spikes, lava pools, ritual braziers, cracked pillars
 DP = "assets/tiles/dungeon_props/"
 CE = "assets/tiles/cave_entrances/"
+SG = "assets/tiles/searing_gorge/props/"      # the Gorge's own (SG4, 8 Dec 2026)
 BLD = "assets/buildings/"                     # the Dark Iron set (di_*)
 ST = "assets/tiles/stonetalon/props/"         # cinder cones, fumaroles, obsidian boulders
 
@@ -256,10 +257,8 @@ def dress(L):
     T("st_cinder_cone", 146, 124, 6, solid="core")
     T("st_cinder_cone", 170, 120, 6, solid="core")
     K("lava_spikes", 152, 136, 3, solid="core")
-    # ---- the Blackrock gate: the mountain's sealed portcullis between its feet, braziers, the old statues
-    C("ent_castle_portcullis", 96, 160, 12, solid="core")
-    B("di_dwarf_statue", 84, 152, 8, solid="core")
-    B("di_dwarf_statue", 108, 152, 8, solid="core")
+    # ---- the Blackrock gate: the mountain's sealed gate, braziers
+    L.prop("sg_blackrock_gate", 96, 160, 11, path_dir=SG, solid="core")      # SG4, Kyle's art: statues and all
     B("di_brazier", 90, 148, 3, solid="core")
     B("di_brazier", 102, 148, 3, solid="core")
     # ---- the Steppes road out

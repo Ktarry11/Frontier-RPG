@@ -43,7 +43,7 @@ FACTION_BY_GIVER = {g: "thorium_brotherhood" for g in HUB_GIVERS | set(RIM_PEOPL
 
 # ---- places (each one is checked walkable from its map's way in)
 STEAM_HEART, GLACIER_FOOT = (100, 108), (40, 44)
-SEAM_FORD, BLACKROCK_GATE = (84, 118), (98, 152)
+SEAM_FORD, BLACKROCK_GATE = (84, 118), (96, 147)
 
 
 def k(target, n, zone):

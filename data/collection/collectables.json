@@ -1833,17 +1833,17 @@
     },
     {
       "id": "form_ab_slag_colossus",
-      "name": "Charm of The Slag Colossus",
+      "name": "Charm of Slag-Fed Golem",
       "kind": "form",
-      "price": 3240000,
+      "price": 3200000,
       "rarity": "epic",
-      "blurb": "Walk the map as The Slag Colossus, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as Slag-Fed Golem, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ab_slag_colossus",
-        "form_name": "The Slag Colossus",
+        "form_name": "Slag-Fed Golem",
         "sprite": "assets/creatures/ab_slag_colossus.png"
       },
-      "icon_id": "col_charm_giant",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_ab_slag_colossus",
       "needs_art": false
     },
@@ -3144,6 +3144,38 @@
       "needs_art": false
     },
     {
+      "id": "form_bayou_alligator",
+      "name": "Charm of the Creep Gator",
+      "kind": "form",
+      "price": 760000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Creep Gator.",
+      "effect": {
+        "form_id": "form_bayou_alligator",
+        "form_name": "Creep Gator",
+        "sprite": "assets/creatures/bayou_alligator.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bayou_alligator",
+      "needs_art": false
+    },
+    {
+      "id": "form_bayou_bull_gator",
+      "name": "Charm of Old Bonnie",
+      "kind": "form",
+      "price": 3640000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Bonnie, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_bayou_bull_gator",
+        "form_name": "Old Bonnie",
+        "sprite": "assets/creatures/bayou_bull_gator.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bayou_bull_gator",
+      "needs_art": false
+    },
+    {
       "id": "form_bear_1",
       "name": "Charm of the Mesa Stonebiter",
       "kind": "form",
@@ -3240,6 +3272,70 @@
       "needs_art": false
     },
     {
+      "id": "form_black_dragonspawn",
+      "name": "Charm of the Scar Dragonspawn",
+      "kind": "form",
+      "price": 1770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scar Dragonspawn.",
+      "effect": {
+        "form_id": "form_black_dragonspawn",
+        "form_name": "Scar Dragonspawn",
+        "sprite": "assets/creatures/black_dragonspawn.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_black_dragonspawn",
+      "needs_art": false
+    },
+    {
+      "id": "form_black_drake",
+      "name": "Charm of the Scar Drake",
+      "kind": "form",
+      "price": 2100000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scar Drake.",
+      "effect": {
+        "form_id": "form_black_drake",
+        "form_name": "Scar Drake",
+        "sprite": "assets/creatures/black_drake.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_black_drake",
+      "needs_art": false
+    },
+    {
+      "id": "form_black_flamecaller",
+      "name": "Charm of the Scar Flamecaller",
+      "kind": "form",
+      "price": 1720000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scar Flamecaller.",
+      "effect": {
+        "form_id": "form_black_flamecaller",
+        "form_name": "Scar Flamecaller",
+        "sprite": "assets/creatures/black_flamecaller.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_black_flamecaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_black_whelp",
+      "name": "Charm of the Scar Whelp",
+      "kind": "form",
+      "price": 1810000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scar Whelp.",
+      "effect": {
+        "form_id": "form_black_whelp",
+        "form_name": "Scar Whelp",
+        "sprite": "assets/creatures/black_whelp.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_black_whelp",
+      "needs_art": false
+    },
+    {
       "id": "form_bloodelf_magister",
       "name": "Charm of Magister Quillfire",
       "kind": "form",
@@ -3320,6 +3416,22 @@
       "needs_art": false
     },
     {
+      "id": "form_bog_heron_stalker",
+      "name": "Charm of the Bayou Heron",
+      "kind": "form",
+      "price": 920000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Bayou Heron.",
+      "effect": {
+        "form_id": "form_bog_heron_stalker",
+        "form_name": "Bayou Heron",
+        "sprite": "assets/creatures/bog_heron_stalker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_bog_heron_stalker",
+      "needs_art": false
+    },
+    {
       "id": "form_bog_lord_1",
       "name": "Charm of the Bog Beast",
       "kind": "form",
@@ -3349,6 +3461,70 @@
       },
       "icon_id": "col_charm_plant",
       "art": "col_form_bog_lord_2",
+      "needs_art": false
+    },
+    {
+      "id": "form_br_grunt",
+      "name": "Charm of the Blackrock Gate Sentry",
+      "kind": "form",
+      "price": 3380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blackrock Gate Sentry.",
+      "effect": {
+        "form_id": "form_br_grunt",
+        "form_name": "Blackrock Gate Sentry",
+        "sprite": "assets/creatures/br_grunt.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_br_grunt",
+      "needs_art": false
+    },
+    {
+      "id": "form_br_outrunner",
+      "name": "Charm of the Blackrock Outrunner",
+      "kind": "form",
+      "price": 1730000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blackrock Outrunner.",
+      "effect": {
+        "form_id": "form_br_outrunner",
+        "form_name": "Blackrock Outrunner",
+        "sprite": "assets/creatures/br_outrunner.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_br_outrunner",
+      "needs_art": false
+    },
+    {
+      "id": "form_br_warcaller",
+      "name": "Charm of the Hollow Broodkeeper",
+      "kind": "form",
+      "price": 1970000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hollow Broodkeeper.",
+      "effect": {
+        "form_id": "form_br_warcaller",
+        "form_name": "Hollow Broodkeeper",
+        "sprite": "assets/creatures/br_warcaller.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_br_warcaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_br_warlock",
+      "name": "Charm of the Scar Cultist",
+      "kind": "form",
+      "price": 1520000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scar Cultist.",
+      "effect": {
+        "form_id": "form_br_warlock",
+        "form_name": "Scar Cultist",
+        "sprite": "assets/creatures/br_warlock.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_br_warlock",
       "needs_art": false
     },
     {
@@ -7177,14 +7353,14 @@
     },
     {
       "id": "form_dark_iron_cutthroat",
-      "name": "Charm of the Castout Cutthroat",
+      "name": "Charm of the Shadowforge Sharpshooter",
       "kind": "form",
-      "price": 2400000,
+      "price": 1350000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Castout Cutthroat.",
+      "blurb": "Walk the map as a Shadowforge Sharpshooter.",
       "effect": {
         "form_id": "form_dark_iron_cutthroat",
-        "form_name": "Castout Cutthroat",
+        "form_name": "Shadowforge Sharpshooter",
         "sprite": "assets/creatures/dark_iron_cutthroat.png"
       },
       "icon_id": "col_charm_wolf",
@@ -7193,46 +7369,46 @@
     },
     {
       "id": "form_dark_iron_digger",
-      "name": "Charm of the Crazed Miner",
+      "name": "Charm of the Dun Modr Squatter",
       "kind": "form",
-      "price": 2580000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Crazed Miner.",
+      "price": 770000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dun Modr Squatter.",
       "effect": {
         "form_id": "form_dark_iron_digger",
-        "form_name": "Crazed Miner",
+        "form_name": "Dun Modr Squatter",
         "sprite": "assets/creatures/dark_iron_digger.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_dark_iron_digger",
       "needs_art": false
     },
     {
       "id": "form_dark_iron_slagcaller",
-      "name": "Charm of the Castout Slagcaller",
+      "name": "Charm of the Dun Modr Firecaller",
       "kind": "form",
-      "price": 2980000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Castout Slagcaller.",
+      "price": 960000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dun Modr Firecaller.",
       "effect": {
         "form_id": "form_dark_iron_slagcaller",
-        "form_name": "Castout Slagcaller",
+        "form_name": "Dun Modr Firecaller",
         "sprite": "assets/creatures/dark_iron_slagcaller.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_dark_iron_slagcaller",
       "needs_art": false
     },
     {
       "id": "form_dark_iron_warlord",
-      "name": "Charm of the Molten Thane",
+      "name": "Charm of the Angor Warden",
       "kind": "form",
-      "price": 2760000,
+      "price": 1630000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Molten Thane.",
+      "blurb": "Walk the map as an Angor Warden.",
       "effect": {
         "form_id": "form_dark_iron_warlord",
-        "form_name": "Molten Thane",
+        "form_name": "Angor Warden",
         "sprite": "assets/creatures/dark_iron_warlord.png"
       },
       "icon_id": "col_charm_wolf",
@@ -7413,6 +7589,198 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_dh_warden_isilien",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_firesworn_guard",
+      "name": "Charm of the Firesworn Guard",
+      "kind": "form",
+      "price": 1350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Firesworn Guard.",
+      "effect": {
+        "form_id": "form_di_firesworn_guard",
+        "form_name": "Firesworn Guard",
+        "sprite": "assets/creatures/di_firesworn_guard.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_di_firesworn_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_flamekeeper",
+      "name": "Charm of the Seam Cultist",
+      "kind": "form",
+      "price": 1540000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Seam Cultist.",
+      "effect": {
+        "form_id": "form_di_flamekeeper",
+        "form_name": "Seam Cultist",
+        "sprite": "assets/creatures/di_flamekeeper.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_di_flamekeeper",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_rifleman",
+      "name": "Charm of the Firewatch Rifleman",
+      "kind": "form",
+      "price": 1860000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Firewatch Rifleman.",
+      "effect": {
+        "form_id": "form_di_rifleman",
+        "form_name": "Firewatch Rifleman",
+        "sprite": "assets/creatures/di_rifleman.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_di_rifleman",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_slaver",
+      "name": "Charm of the Tunnel Slaver",
+      "kind": "form",
+      "price": 1820000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Tunnel Slaver.",
+      "effect": {
+        "form_id": "form_di_slaver",
+        "form_name": "Tunnel Slaver",
+        "sprite": "assets/creatures/di_slaver.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_di_slaver",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_smelter",
+      "name": "Charm of the Loyalist Smelter",
+      "kind": "form",
+      "price": 1680000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Loyalist Smelter.",
+      "effect": {
+        "form_id": "form_di_smelter",
+        "form_name": "Loyalist Smelter",
+        "sprite": "assets/creatures/di_smelter.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_di_smelter",
+      "needs_art": false
+    },
+    {
+      "id": "form_di_zealot",
+      "name": "Charm of the Firelord's Zealot",
+      "kind": "form",
+      "price": 1260000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Firelord's Zealot.",
+      "effect": {
+        "form_id": "form_di_zealot",
+        "form_name": "Firelord's Zealot",
+        "sprite": "assets/creatures/di_zealot.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_di_zealot",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_bonecrusher",
+      "name": "Charm of the Dragonmaw Bonecrusher",
+      "kind": "form",
+      "price": 1020000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dragonmaw Bonecrusher.",
+      "effect": {
+        "form_id": "form_dm_bonecrusher",
+        "form_name": "Dragonmaw Bonecrusher",
+        "sprite": "assets/creatures/dm_bonecrusher.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_dm_bonecrusher",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_chain_handler",
+      "name": "Charm of the Dragonmaw Netter",
+      "kind": "form",
+      "price": 710000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dragonmaw Netter.",
+      "effect": {
+        "form_id": "form_dm_chain_handler",
+        "form_name": "Dragonmaw Netter",
+        "sprite": "assets/creatures/dm_chain_handler.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_dm_chain_handler",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_grunt",
+      "name": "Charm of the Dragonmaw Scout",
+      "kind": "form",
+      "price": 930000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dragonmaw Scout.",
+      "effect": {
+        "form_id": "form_dm_grunt",
+        "form_name": "Dragonmaw Scout",
+        "sprite": "assets/creatures/dm_grunt.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_dm_grunt",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_shaman",
+      "name": "Charm of the Pens Flamebinder",
+      "kind": "form",
+      "price": 1170000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pens Flamebinder.",
+      "effect": {
+        "form_id": "form_dm_shaman",
+        "form_name": "Pens Flamebinder",
+        "sprite": "assets/creatures/dm_shaman.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_dm_shaman",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_warlord",
+      "name": "Charm of Pen-Master Grukhar",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Pen-Master Grukhar, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dm_warlord",
+        "form_name": "Pen-Master Grukhar",
+        "sprite": "assets/creatures/dm_warlord.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dm_warlord",
+      "needs_art": false
+    },
+    {
+      "id": "form_dm_whelp_rider",
+      "name": "Charm of the Dragonmaw Whelp-Rider",
+      "kind": "form",
+      "price": 710000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dragonmaw Whelp-Rider.",
+      "effect": {
+        "form_id": "form_dm_whelp_rider",
+        "form_name": "Dragonmaw Whelp-Rider",
+        "sprite": "assets/creatures/dm_whelp_rider.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_dm_whelp_rider",
       "needs_art": false
     },
     {
@@ -7865,17 +8233,17 @@
     },
     {
       "id": "form_dw_ogre_brute",
-      "name": "Charm of the Grosh'gok Brute",
+      "name": "Charm of the Dustbelch Brute",
       "kind": "form",
-      "price": 2370000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Grosh'gok Brute.",
+      "price": 680000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Dustbelch Brute.",
       "effect": {
         "form_id": "form_dw_ogre_brute",
-        "form_name": "Grosh'gok Brute",
+        "form_name": "Dustbelch Brute",
         "sprite": "assets/creatures/dw_ogre_brute.png"
       },
-      "icon_id": "col_charm_giant",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_dw_ogre_brute",
       "needs_art": false
     },
@@ -8313,17 +8681,17 @@
     },
     {
       "id": "form_elemental_fire_1",
-      "name": "Charm of the Slag Elemental",
+      "name": "Charm of the Seam Elemental",
       "kind": "form",
-      "price": 3350000,
+      "price": 2080000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Slag Elemental.",
+      "blurb": "Walk the map as a Seam Elemental.",
       "effect": {
         "form_id": "form_elemental_fire_1",
-        "form_name": "Slag Elemental",
+        "form_name": "Seam Elemental",
         "sprite": "assets/creatures/elemental_fire_1.png"
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_drowned",
       "art": "col_form_elemental_fire_1",
       "needs_art": false
     },
@@ -8345,14 +8713,14 @@
     },
     {
       "id": "form_elemental_fire_3",
-      "name": "Charm of the Molten Elemental",
+      "name": "Charm of the Cinder Elemental",
       "kind": "form",
-      "price": 180000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Molten Elemental.",
+      "price": 1780000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Cinder Elemental.",
       "effect": {
         "form_id": "form_elemental_fire_3",
-        "form_name": "Molten Elemental",
+        "form_name": "Cinder Elemental",
         "sprite": "assets/creatures/elemental_fire_3.png"
       },
       "icon_id": "col_charm_elemental",
@@ -8601,17 +8969,17 @@
     },
     {
       "id": "form_fe_hyena",
-      "name": "Charm of the Woodpaw Hyena",
+      "name": "Charm of the Ridge Huntress",
       "kind": "form",
       "price": 1620000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Woodpaw Hyena.",
+      "blurb": "Walk the map as a Ridge Huntress.",
       "effect": {
         "form_id": "form_fe_hyena",
-        "form_name": "Woodpaw Hyena",
+        "form_name": "Ridge Huntress",
         "sprite": "assets/creatures/fe_hyena.png"
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_fe_hyena",
       "needs_art": false
     },
@@ -10041,14 +10409,14 @@
     },
     {
       "id": "form_golem_stone_1",
-      "name": "Charm of the Stone Golem",
+      "name": "Charm of the Awakened Stone Sentry",
       "kind": "form",
-      "price": 3230000,
-      "rarity": "rare",
-      "blurb": "Walk the map as a Stone Golem.",
+      "price": 1080000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Awakened Stone Sentry.",
       "effect": {
         "form_id": "form_golem_stone_1",
-        "form_name": "Stone Golem",
+        "form_name": "Awakened Stone Sentry",
         "sprite": "assets/creatures/golem_stone_1.png"
       },
       "icon_id": "col_charm_elemental",
@@ -10633,14 +11001,14 @@
     },
     {
       "id": "form_kh_sentinel_construct",
-      "name": "Charm of the Kharad Sentinel",
+      "name": "Charm of the Vault Warder",
       "kind": "form",
       "price": 1250000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Kharad Sentinel.",
+      "blurb": "Walk the map as a Vault Warder.",
       "effect": {
         "form_id": "form_kh_sentinel_construct",
-        "form_name": "Kharad Sentinel",
+        "form_name": "Vault Warder",
         "sprite": "assets/creatures/kh_sentinel_construct.png"
       },
       "icon_id": "col_charm_wolf",
@@ -10649,33 +11017,33 @@
     },
     {
       "id": "form_kh_stonewarden",
-      "name": "Charm of the Flue Guardian",
+      "name": "Charm of the Stone Steward",
       "kind": "form",
-      "price": 2360000,
+      "price": 1320000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Flue Guardian.",
+      "blurb": "Walk the map as a Stone Steward.",
       "effect": {
         "form_id": "form_kh_stonewarden",
-        "form_name": "Flue Guardian",
+        "form_name": "Stone Steward",
         "sprite": "assets/creatures/kh_stonewarden.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_kh_stonewarden",
       "needs_art": false
     },
     {
       "id": "form_kh_temple_guardian",
-      "name": "Charm of the Forge Guardian",
+      "name": "Charm of the Earthen Custodian",
       "kind": "form",
       "price": 1770000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Forge Guardian.",
+      "blurb": "Walk the map as an Earthen Custodian.",
       "effect": {
         "form_id": "form_kh_temple_guardian",
-        "form_name": "Forge Guardian",
+        "form_name": "Earthen Custodian",
         "sprite": "assets/creatures/kh_temple_guardian.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_kh_temple_guardian",
       "needs_art": false
     },
@@ -10869,6 +11237,22 @@
       },
       "icon_id": "col_charm_giant",
       "art": "col_form_mountain_giant_granite",
+      "needs_art": false
+    },
+    {
+      "id": "form_mountain_giant_sandstone",
+      "name": "Charm of Anathemus",
+      "kind": "form",
+      "price": 6250000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Anathemus, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_mountain_giant_sandstone",
+        "form_name": "Anathemus",
+        "sprite": "assets/creatures/mountain_giant_sandstone.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_mountain_giant_sandstone",
       "needs_art": false
     },
     {
@@ -11509,6 +11893,22 @@
       },
       "icon_id": "col_charm_bird",
       "art": "col_form_panther_4",
+      "needs_art": false
+    },
+    {
+      "id": "form_petrified_wanderer",
+      "name": "Charm of the Petrified Wanderer",
+      "kind": "form",
+      "price": 990000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Petrified Wanderer.",
+      "effect": {
+        "form_id": "form_petrified_wanderer",
+        "form_name": "Petrified Wanderer",
+        "sprite": "assets/creatures/petrified_wanderer.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_petrified_wanderer",
       "needs_art": false
     },
     {
@@ -12168,6 +12568,22 @@
       "needs_art": false
     },
     {
+      "id": "form_ps_bog_lurker",
+      "name": "Charm of the Black Water Lurker",
+      "kind": "form",
+      "price": 1030000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Black Water Lurker.",
+      "effect": {
+        "form_id": "form_ps_bog_lurker",
+        "form_name": "Black Water Lurker",
+        "sprite": "assets/creatures/ps_bog_lurker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_ps_bog_lurker",
+      "needs_art": false
+    },
+    {
       "id": "form_ps_boss_mammoth_matriarch",
       "name": "Charm of The Thawed Matriarch",
       "kind": "form",
@@ -12745,17 +13161,17 @@
     },
     {
       "id": "form_raptor_2",
-      "name": "Charm of the Pit-Stock Raptor",
+      "name": "Charm of the Sundown Ripper",
       "kind": "form",
       "price": 990000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Pit-Stock Raptor.",
+      "blurb": "Walk the map as a Sundown Ripper.",
       "effect": {
         "form_id": "form_raptor_2",
-        "form_name": "Pit-Stock Raptor",
+        "form_name": "Sundown Ripper",
         "sprite": "assets/creatures/raptor_2.png"
       },
-      "icon_id": "col_charm_beast",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_raptor_2",
       "needs_art": false
     },
@@ -12821,6 +13237,102 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_rat_plague_2",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_broodguard_drake",
+      "name": "Charm of the Pen-Bred Drake",
+      "kind": "form",
+      "price": 1020000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Pen-Bred Drake.",
+      "effect": {
+        "form_id": "form_red_broodguard_drake",
+        "form_name": "Pen-Bred Drake",
+        "sprite": "assets/creatures/red_broodguard_drake.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_red_broodguard_drake",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_dragon_maddened",
+      "name": "Charm of Rustcollar",
+      "kind": "form",
+      "price": 4260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Rustcollar, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_red_dragon_maddened",
+        "form_name": "Rustcollar",
+        "sprite": "assets/creatures/red_dragon_maddened.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_red_dragon_maddened",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_dragon_matriarch",
+      "name": "Charm of Kaelthrasa the Unchained",
+      "kind": "form",
+      "price": 4550000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Kaelthrasa the Unchained, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_red_dragon_matriarch",
+        "form_name": "Kaelthrasa the Unchained",
+        "sprite": "assets/creatures/red_dragon_matriarch.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_red_dragon_matriarch",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_dragonspawn",
+      "name": "Charm of the Red Dragonspawn Renegade",
+      "kind": "form",
+      "price": 1080000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Red Dragonspawn Renegade.",
+      "effect": {
+        "form_id": "form_red_dragonspawn",
+        "form_name": "Red Dragonspawn Renegade",
+        "sprite": "assets/creatures/red_dragonspawn.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_red_dragonspawn",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_drake_loose",
+      "name": "Charm of the Unchained Red Drake",
+      "kind": "form",
+      "price": 980000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Unchained Red Drake.",
+      "effect": {
+        "form_id": "form_red_drake_loose",
+        "form_name": "Unchained Red Drake",
+        "sprite": "assets/creatures/red_drake_loose.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_red_drake_loose",
+      "needs_art": false
+    },
+    {
+      "id": "form_red_whelp_feral",
+      "name": "Charm of the Loose Red Whelp",
+      "kind": "form",
+      "price": 1000000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Loose Red Whelp.",
+      "effect": {
+        "form_id": "form_red_whelp_feral",
+        "form_name": "Loose Red Whelp",
+        "sprite": "assets/creatures/red_whelp_feral.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_red_whelp_feral",
       "needs_art": false
     },
     {
@@ -14088,6 +14600,102 @@
       "needs_art": false
     },
     {
+      "id": "form_sg_chainmistress",
+      "name": "Charm of The Chainmistress",
+      "kind": "form",
+      "price": 3100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Chainmistress, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sg_chainmistress",
+        "form_name": "The Chainmistress",
+        "sprite": "assets/creatures/sg_chainmistress.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sg_chainmistress",
+      "needs_art": false
+    },
+    {
+      "id": "form_sg_emberwyrm",
+      "name": "Charm of Emberwyrm",
+      "kind": "form",
+      "price": 6660000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Emberwyrm, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sg_emberwyrm",
+        "form_name": "Emberwyrm",
+        "sprite": "assets/creatures/sg_emberwyrm.png"
+      },
+      "icon_id": "col_charm_dragonkin",
+      "art": "col_form_sg_emberwyrm",
+      "needs_art": false
+    },
+    {
+      "id": "form_sg_lathoric",
+      "name": "Charm of Lathoric the Black",
+      "kind": "form",
+      "price": 6100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lathoric the Black, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sg_lathoric",
+        "form_name": "Lathoric the Black",
+        "sprite": "assets/creatures/sg_lathoric.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sg_lathoric",
+      "needs_art": false
+    },
+    {
+      "id": "form_sg_obsidion",
+      "name": "Charm of Obsidion",
+      "kind": "form",
+      "price": 4670000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Obsidion, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sg_obsidion",
+        "form_name": "Obsidion",
+        "sprite": "assets/creatures/sg_obsidion.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sg_obsidion",
+      "needs_art": false
+    },
+    {
+      "id": "form_sg_overseer_maltorius",
+      "name": "Charm of Overseer Maltorius",
+      "kind": "form",
+      "price": 6250000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Overseer Maltorius, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sg_overseer_maltorius",
+        "form_name": "Overseer Maltorius",
+        "sprite": "assets/creatures/sg_overseer_maltorius.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_sg_overseer_maltorius",
+      "needs_art": false
+    },
+    {
+      "id": "form_sg_slag_crawler",
+      "name": "Charm of the Slag Crawler",
+      "kind": "form",
+      "price": 1870000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Slag Crawler.",
+      "effect": {
+        "form_id": "form_sg_slag_crawler",
+        "form_name": "Slag Crawler",
+        "sprite": "assets/creatures/sg_slag_crawler.png"
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_sg_slag_crawler",
+      "needs_art": false
+    },
+    {
       "id": "form_silithid_worker_1",
       "name": "Charm of the Hive Spitter",
       "kind": "form",
@@ -14761,14 +15369,14 @@
     },
     {
       "id": "form_slime_green_1",
-      "name": "Charm of Muckmaw",
+      "name": "Charm of the Gelatinous Spawn",
       "kind": "form",
-      "price": 1860000,
-      "rarity": "rare",
-      "blurb": "Walk the map as Muckmaw, which most people only ever see at the end of a dungeon.",
+      "price": 1140000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Gelatinous Spawn.",
       "effect": {
         "form_id": "form_slime_green_1",
-        "form_name": "Muckmaw",
+        "form_name": "Gelatinous Spawn",
         "sprite": "assets/creatures/slime_green_1.png"
       },
       "icon_id": "col_charm_wolf",
@@ -15912,6 +16520,54 @@
       "needs_art": false
     },
     {
+      "id": "form_swamp_cottonmouth",
+      "name": "Charm of the Sawgrass Cottonmouth",
+      "kind": "form",
+      "price": 1120000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Sawgrass Cottonmouth.",
+      "effect": {
+        "form_id": "form_swamp_cottonmouth",
+        "form_name": "Sawgrass Cottonmouth",
+        "sprite": "assets/creatures/swamp_cottonmouth.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_swamp_cottonmouth",
+      "needs_art": false
+    },
+    {
+      "id": "form_swamp_mosquito_swarm",
+      "name": "Charm of the Fen Mosquito Swarm",
+      "kind": "form",
+      "price": 660000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Fen Mosquito Swarm.",
+      "effect": {
+        "form_id": "form_swamp_mosquito_swarm",
+        "form_name": "Fen Mosquito Swarm",
+        "sprite": "assets/creatures/swamp_mosquito_swarm.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_swamp_mosquito_swarm",
+      "needs_art": false
+    },
+    {
+      "id": "form_swamp_snapping_turtle",
+      "name": "Charm of the Alligator Snapper",
+      "kind": "form",
+      "price": 900000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as an Alligator Snapper.",
+      "effect": {
+        "form_id": "form_swamp_snapping_turtle",
+        "form_name": "Alligator Snapper",
+        "sprite": "assets/creatures/swamp_snapping_turtle.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_swamp_snapping_turtle",
+      "needs_art": false
+    },
+    {
       "id": "form_syndicate_rogue_1",
       "name": "Charm of the Raider's Rest Smuggler",
       "kind": "form",
@@ -16069,6 +16725,22 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_tide_lurker_3",
+      "needs_art": false
+    },
+    {
+      "id": "form_titan_stone_keeper",
+      "name": "Charm of the Titan Stone Keeper",
+      "kind": "form",
+      "price": 910000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Titan Stone Keeper.",
+      "effect": {
+        "form_id": "form_titan_stone_keeper",
+        "form_name": "Titan Stone Keeper",
+        "sprite": "assets/creatures/titan_stone_keeper.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_titan_stone_keeper",
       "needs_art": false
     },
     {
@@ -23807,6 +24479,69 @@
       "source": "rare:Old Mossback"
     },
     {
+      "id": "petrified_raptor",
+      "name": "Reins of the Petrified Raptor",
+      "kind": "mount",
+      "price": 6000000,
+      "rarity": "epic",
+      "blurb": "A raptor the keepers only half catalogued: living scales in front, banded sandstone behind.",
+      "effect": {
+        "mount_id": "petrified_raptor",
+        "mount_name": "Petrified Raptor",
+        "tier": 1,
+        "drops_from": "Archaedas",
+        "drop_chance": 0.01,
+        "dungeon_boss": true
+      },
+      "icon_id": "col_reins_coinscale_raptor",
+      "art": "col_petrified_raptor",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Archaedas"
+    },
+    {
+      "id": "seamborn_charger",
+      "name": "Reins of the Seamborn Charger",
+      "kind": "mount",
+      "price": 6000000,
+      "rarity": "epic",
+      "blurb": "A horse of cooling lava with a mane of slow fire. It leaves embers where it stands.",
+      "effect": {
+        "mount_id": "seamborn_charger",
+        "mount_name": "Seamborn Charger",
+        "tier": 1,
+        "drops_from": "Obsidion",
+        "drop_chance": 0.01,
+        "dungeon_boss": true
+      },
+      "icon_id": "col_reins_nightmare",
+      "art": "col_seamborn_charger",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Obsidion"
+    },
+    {
+      "id": "unchained_drake",
+      "name": "Reins of the Unchained Drake",
+      "kind": "mount",
+      "price": 6000000,
+      "rarity": "epic",
+      "blurb": "A young red drake out of the Drowned Pens, the broken collar still round its neck.",
+      "effect": {
+        "mount_id": "unchained_drake",
+        "mount_name": "Unchained Drake",
+        "tier": 1,
+        "drops_from": "Kaelthrasa the Unchained",
+        "drop_chance": 0.01,
+        "dungeon_boss": true
+      },
+      "icon_id": "col_reins_rose",
+      "art": "col_unchained_drake",
+      "needs_art": false,
+      "found_only": true,
+      "source": "boss:Kaelthrasa the Unchained"
+    },
+    {
       "id": "crimson_codex_spellbound_construct",
       "name": "Reins of the Spellbound Construct",
       "kind": "mount",
@@ -24166,6 +24901,63 @@
       "needs_art": false,
       "found_only": true,
       "source": "exalted:aetherians"
+    },
+    {
+      "id": "thorium_war_ram",
+      "name": "Reins of the Thorium War Ram",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A black-wooled mountain ram with thorium-capped horns and riveted plate, forge-glow in the seams. Sold at Exalted with The Thorium Brotherhood.",
+      "effect": {
+        "mount_id": "thorium_war_ram",
+        "mount_name": "Thorium War Ram",
+        "tier": 1,
+        "exalted_mount_of": "thorium_brotherhood"
+      },
+      "icon_id": "col_reins_jadehorn_elk",
+      "art": "col_thorium_war_ram",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:thorium_brotherhood"
+    },
+    {
+      "id": "everlook_snow_yak",
+      "name": "Reins of the Everlook Snow Yak",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A shaggy yak under a goblin saddle, a lantern swinging off the side and snow in its coat. Sold at Exalted with Everlook.",
+      "effect": {
+        "mount_id": "everlook_snow_yak",
+        "mount_name": "Everlook Snow Yak",
+        "tier": 1,
+        "exalted_mount_of": "everlook"
+      },
+      "icon_id": "col_reins_golden_dromedary",
+      "art": "col_everlook_snow_yak",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:everlook"
+    },
+    {
+      "id": "unbroken_war_kodo",
+      "name": "Reins of the Unbroken War Kodo",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A scarred grey kodo with one horn broken off and bound, carrying a torn banner rolled up behind the saddle. Sold at Exalted with The Unbroken Horn.",
+      "effect": {
+        "mount_id": "unbroken_war_kodo",
+        "mount_name": "Unbroken War Kodo",
+        "tier": 1,
+        "exalted_mount_of": "unbroken_horn"
+      },
+      "icon_id": "col_reins_kodo",
+      "art": "col_unbroken_war_kodo",
+      "needs_art": false,
+      "found_only": true,
+      "source": "exalted:unbroken_horn"
     },
     {
       "id": "keepsake_kesten_the_catalogued",
