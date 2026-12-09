@@ -6240,13 +6240,13 @@
       "zone": "everlook",
       "level_min": 57,
       "level_max": 57,
-      "description": "The fourth of the Eighth Ring's bells went on a cartel barge to Booty Bay forty years ago and never arrived, and the Cartel's ledger says Bloodsail in the margin, underlined. The Bloodsail have it hanging on the stern of a launch, and they ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. The launch is beached in the Bloodsail Shallows for careening. Take the bell back from Captain Hesper Vane's crew. Then tell the Baron at Booty Bay, who's always known exactly where it was.",
+      "description": "The fourth of the Eighth Ring's bells went on a cartel barge to Booty Bay forty years ago and never arrived, and the Cartel's ledger says Bloodsail in the margin, underlined. The Bloodsail have it hanging on the stern of a launch, and they ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. The launch is beached in the Bloodsail Shallows for careening. Take the bell back from Captain Brisa Thornquist's crew. Then tell the Baron at Booty Bay, who's always known exactly where it was.",
       "objectives": [
         {
           "type": "fight",
           "target": "wc_eb_ship",
           "count": 1,
-          "label": "Take the bell from Captain Vane's launch in the Bloodsail Shallows"
+          "label": "Take the bell from Captain Thornquist's launch in the Bloodsail Shallows"
         },
         {
           "type": "dialogue",
@@ -6475,6 +6475,606 @@
           "identity": "shield_tank",
           "icon_id": "gear_inv_gauntlets_17",
           "flavor_text": "Bronze-backed plate gauntlets set with a curl of the Market Steps bell. They ring very faintly whenever the wearer stands between someone and harm."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_sh_field",
+      "title": "Not One of Mine",
+      "giver_npc_id": "brill_scarecrow_tender",
+      "turn_in_npc_id": "brill_scarecrow_tender",
+      "zone": "brill",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "Old Pruit has made every scarecrow in Brill's fields for forty years, alive and dead, and she knows every one of them by the stitches. This morning there was one in the Solliden field that isn't hers. It's wearing the coat of Tobin Ashe, a farmhand who walked out to check the fences three weeks ago and never came back. It's facing Widow Marren's house, and Pruit says it's closer than it was at dawn. Ask her what she's seen.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_stitches",
+            "the_coat",
+            "closer"
+          ],
+          "label": "Ask Old Pruit about the scarecrow that isn't hers"
+        }
+      ],
+      "accept_text": "Come and stand where I can see you, and keep your back to the fields. I'll tell you, and I don't care if you believe me.",
+      "turn_in_text": "Marren says there were more last night, out past Agamand, all facing houses. Go out to the fields after dark. Don't turn your back on any of them, and count the coats.",
+      "next_quest_id": "wc_sh_night",
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_night",
+      "title": "Count the Coats",
+      "giver_npc_id": "brill_scarecrow_tender",
+      "turn_in_npc_id": "wt_solliden_farmer",
+      "zone": "brill",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "The scarecrows in the fields of Western Tirisfal weren't made by anyone in Brill. They stand without poles, they wear the clothes of farmhands who went missing, and every night they're a little closer to the farmhouses they face. Old Pruit says they only walk when nobody's looking. Go out to Solliden and Agamand after dark and pull them down. Then go to Widow Marren, who's had one outside her window every morning for a week.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollow Scarecrow",
+          "count": 5,
+          "zone": "western_tirisfal",
+          "label": "Pull down the scarecrows in the Tirisfal fields"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_window",
+            "the_hat",
+            "the_roots"
+          ],
+          "label": "Ask Widow Marren about the scarecrow at her window"
+        }
+      ],
+      "accept_text": "Take a lantern, and take a second one for when the first goes out. Count the coats, and remember the ones you know.",
+      "turn_in_text": "Roots, I said, roots like a turnip. Old Nettles will know what kind, he's farmed here longer than anyone, and he's dead too. Show him the hole.",
+      "next_quest_id": "wc_sh_roots",
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_roots",
+      "title": "They Grow",
+      "giver_npc_id": "wt_solliden_farmer",
+      "turn_in_npc_id": "brill_farmer",
+      "zone": "brill",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "Widow Marren pulled a scarecrow over with a rope this morning, and it came up out of her bean rows like a turnip, trailing white roots a yard long that were still moving. The scarecrows in Tirisfal's fields aren't made by anybody, they grow. Old Farmer Nettles has farmed Brill's fields longer than anyone, living and dead. Go and look at the hole in the Solliden field, then ask Nettles what kind of seed grows a man's coat. Marren has left the hole open, and she won't go near it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_tirisfal",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at the hole the scarecrow came out of",
+          "target_x": 60,
+          "target_y": 72
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_seed",
+            "the_sacks",
+            "the_peddler"
+          ],
+          "label": "Ask Old Farmer Nettles what kind of seed it is"
+        }
+      ],
+      "accept_text": "The hole's still there, in the bean rows, and it's cold. Put your hand in it, if you want to know what I mean.",
+      "turn_in_text": "Andorhal's mark, the old granary, where the plague grain was stored before the war. If he sold it to the orcs' camps, the orcs' grain liaison at Camp Taurajo will have the sacks. You'd better hope they never sowed it.",
+      "next_quest_id": "wc_sh_taurajo",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_taurajo",
+      "title": "The Grain Trade",
+      "giver_npc_id": "brill_farmer",
+      "turn_in_npc_id": "taurajo_orc_liaison",
+      "zone": "brill",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "The seed that grew Tirisfal's scarecrows came in sacks stamped with the mark of Andorhal's old granary, where the plague grain was stored before the war. The peddler who sold it took his cart south to the ships, and he said the orcs' camps and the tauren's were buying. Liaison Grukdar runs the grain between Orgrimmar and Camp Taurajo. Search the camp's granary for the sacks, and put down anything that's grown in the Field of Giants. Then ask Grukdar where his seed came from.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "camp_taurajo",
+          "radius": 8,
+          "count": 1,
+          "label": "Search Camp Taurajo's granary for Andorhal's sacks",
+          "target_x": 42,
+          "target_y": 46
+        },
+        {
+          "type": "kill",
+          "target": "Hollow Scarecrow",
+          "count": 5,
+          "zone": "southern_barrens",
+          "label": "Pull down the scarecrows in the Field of Giants"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_sacks",
+            "the_field",
+            "the_sky"
+          ],
+          "label": "Ask Liaison Grukdar where his seed came from"
+        }
+      ],
+      "accept_text": "Go through the granary with a torch, and if a sack moves, burn it. Then go out to the Field of Giants, because I won't.",
+      "turn_in_text": "Twenty sacks, and I'm burning every one of them tonight, and I don't care what the grain cost. If he sold to the sky folk, the wardens' orchards are full of them by now. Somebody should tell them what a scarecrow is.",
+      "next_quest_id": "wc_sh_sky",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_sky",
+      "title": "No Crows in the Sky",
+      "giver_npc_id": "taurajo_orc_liaison",
+      "turn_in_npc_id": "af_old_warden",
+      "zone": "camp_taurajo",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "The peddler who sold Andorhal's seed sold the most of it to the sky, to the wardens of the floating islands for their orchards, and the Aetherians have never seen a scarecrow in their lives. There are no crows up there. Something has come up all the same in the old Estates on the Anchorfields, standing in the orchard rows, facing the houses. Old Warden Ebbe Tharn at Keelstone keeps the wardens' stories. Pull the scarecrows out of the Estates, and tell him what they are.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hollow Scarecrow",
+          "count": 5,
+          "zone": "anchorfields",
+          "label": "Pull down the scarecrows in the orchards of the Estates"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_orchard",
+            "the_servants",
+            "the_story"
+          ],
+          "label": "Tell Old Warden Ebbe Tharn what the scarecrows are"
+        }
+      ],
+      "accept_text": "Take the skiff to the Estates, and pull up every one you find, roots and all. Don't let any of them get behind you, and don't let any of them get near a door.",
+      "turn_in_text": "Andorhal, you say, an old granary in the dead lands below. If the seed came from there, something there's still sowing it. The Forsaken keep a garrison at the edge of those lands, the Bulwark. Their captain walks the fields to Andorhal.",
+      "next_quest_id": "wc_sh_andorhal",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_andorhal",
+      "title": "The Last Granary",
+      "giver_npc_id": "af_old_warden",
+      "turn_in_npc_id": "wpl_bulwark_captain",
+      "zone": "anchorfields",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "The scarecrows growing in fields on three continents came from seed sown out of Andorhal's old granary sacks, and somebody's still filling them. Deathguard Captain Ludo Vance keeps the Bulwark, at the edge of the Plaguelands, and his patrols walk the fields between the Bulwark and Andorhal. Fewer of them come back every week. Go and look at Andorhal's granary from the edge of the town, and don't go in. Then ask the captain what his patrols have seen.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "western_plaguelands_south",
+          "radius": 8,
+          "count": 1,
+          "label": "Look at Andorhal's granary from the edge of town",
+          "target_x": 56,
+          "target_y": 117
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_patrols",
+            "the_whistling",
+            "the_field"
+          ],
+          "label": "Ask Captain Ludo Vance what his patrols have seen"
+        }
+      ],
+      "accept_text": "Look from the edge, and don't go in, and if you hear whistling, walk away backwards. I'll be at the Bulwark, waiting to hear.",
+      "turn_in_text": "Then it's him, and it's time somebody burned that field and everything in it. I can't spare the men, because I haven't got the men. I can spare a torch.",
+      "next_quest_id": "wc_sh_harvest",
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    {
+      "quest_id": "wc_sh_harvest",
+      "title": "Bringing In the Harvest",
+      "giver_npc_id": "wpl_bulwark_captain",
+      "turn_in_npc_id": "brill_scarecrow_tender",
+      "zone": "bulwark",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Behind Andorhal's granary there's a green field in the middle of the ash, full of scarecrows in rows, and Hollin Reave, the granary-master, still goes up and down them every night, whistling, with a sack of seed. Every scarecrow on three continents grew from his seed. Captain Ludo Vance can't spare the men to burn the field. He's given you a torch instead. Go into the field behind the granary, and stop the Harvestman, then go home to Brill and tell Old Pruit.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_sh_granary",
+          "count": 1,
+          "label": "Stop the Harvestman in the field behind Andorhal's granary"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_fields",
+            "the_coats",
+            "a_real_one"
+          ],
+          "label": "Tell Old Pruit the harvest is over"
+        }
+      ],
+      "accept_text": "Burn the field, all of it, and don't stop to look at their faces. If you know one of the coats, keep walking, and remember it after.",
+      "turn_in_text": "Here, these came off the Deathguard's own rack, the captain sent them over, with a note in his terrible writing that says thank you. I've added a scarecrow's button to each, a proper one, from my mother's tin, for luck.",
+      "next_quest_id": null,
+      "reward_exp": 6420,
+      "reward_gold": 25200,
+      "world_chain": "the_scarecrow_harvest",
+      "unique_item_defs": [
+        {
+          "name": "Reave's Scythe",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 38,
+            "stamina": 23
+          },
+          "secondary_stats": {
+            "attack_power": 99
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 41957,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_07",
+          "weapon_damage_min": 192,
+          "weapon_damage_max": 260,
+          "attack_speed": 3.3,
+          "block_value": 0,
+          "flavor_text": "The granary-master's harvest scythe, its blade gone black and cold. It never stops humming a harvest tune, very quietly."
+        },
+        {
+          "name": "Pruit's Stitching Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11
+          },
+          "secondary_stats": {
+            "attack_power": 31,
+            "crit_chance_physical": 11
+          },
+          "armor_value": 187,
+          "required_level": 57,
+          "sell_price": 21818,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_23",
+          "flavor_text": "Old leather gloves with a needle and a cross-stitch at each knuckle. Anything stitched with them faces the right way."
+        },
+        {
+          "name": "The Burning Torch",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "wand",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 29,
+            "crit_chance_spell": 12
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 26852,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 121,
+          "weapon_damage_max": 164,
+          "attack_speed": 1.7,
+          "block_value": 0,
+          "flavor_text": "Captain Vance's torch from the field behind Andorhal's granary. It's still lit, and it never goes out, and nothing made of straw will stand near it."
+        }
+      ]
+    },
+    {
+      "quest_id": "wc_bo_missing",
+      "title": "He Didn't Come Off the Boat",
+      "giver_npc_id": "ratchet_drunk_sailor",
+      "turn_in_npc_id": "ratchet_drunk_sailor",
+      "zone": "ratchet",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "Barnacle Bill has missed every ship he ever meant to catch, and he's been left on Ratchet's dock so often that he's stopped minding. The one thing he's never missed is Bosun, the scruffy one-eared ship's terrier who belongs to nobody and has a bowl in every port. Bosun went out on the Booty Bay run a month ago, the way he always does, and he didn't come off the boat when it came back. Bill is worried sick. Ask him about Bosun.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_dog",
+            "the_bowls",
+            "the_boat"
+          ],
+          "label": "Ask Barnacle Bill about Bosun"
+        }
+      ],
+      "accept_text": "Sit down, if you can find a crate that isn't mine. I'll tell you about him, and you'll go and find him, because I'll only miss the boat.",
+      "turn_in_text": "The Beckford lad was in a Bloodsail hold for two years, and he says Bosun was in there with him. I've never got the whole story out of him, because he won't sit still long enough. You should try him.",
+      "next_quest_id": "wc_bo_hold",
+      "reward_exp": 2760,
+      "reward_gold": 11100,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_hold",
+      "title": "In the Bloodsail Hold",
+      "giver_npc_id": "ratchet_drunk_sailor",
+      "turn_in_npc_id": "rq_andre_beckford",
+      "zone": "ratchet",
+      "level_min": 38,
+      "level_max": 38,
+      "description": "Andre Beckford spent two years in a Bloodsail hold before he was freed, and now his feet won't stop moving. Barnacle Bill says Bosun was in that hold too, somehow, and that Andre's never told the whole story because he can't sit still long enough. Bosun's been missing a month, since the Booty Bay run. Andre walks the Ratchet docks all day. Walk with him, and ask him about the dog.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_hold",
+            "the_biscuits",
+            "the_night"
+          ],
+          "label": "Walk with Andre Beckford and ask about Bosun"
+        }
+      ],
+      "accept_text": "Walk with me, I can't do this sitting down. Every time I tell it, I end up at the end of the pier, so we might as well start there.",
+      "turn_in_text": "If he got off at Booty Bay, the Bloodsail will be looking for him, because there's a price on his head, ten gold, I've seen the notice. There's a goblin kid at the Bay, Scrip, who carries crates by the crane and knows everything. Bosun pulled him out of the harbour once.",
+      "next_quest_id": "wc_bo_bounty",
+      "reward_exp": 2760,
+      "reward_gold": 11100,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_bounty",
+      "title": "Ten Gold for a Terrier",
+      "giver_npc_id": "rq_andre_beckford",
+      "turn_in_npc_id": "bootybay_street_kid",
+      "zone": "ratchet",
+      "level_min": 40,
+      "level_max": 40,
+      "description": "The Bloodsail have had a price of ten gold on Bosun's head since the night he barked the Cartel's ships down to their hold, and if he got off at Booty Bay, their swabs on the Cape will be hunting him. Andre Beckford wants them stopped before they find him. There's a goblin kid called Scrip at Booty Bay who carries crates by the crane and knows everything that happens on the quay. Bosun pulled him out of the harbour once. Deal with the swabs, then ask Scrip where the dog went.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bloodsail Swab",
+          "count": 8,
+          "zone": "southern_stranglethorn",
+          "label": "Stop the Bloodsail swabs hunting Bosun on the coast"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_harbour",
+            "the_bowl",
+            "where_he_went"
+          ],
+          "label": "Ask Scrip at Booty Bay where Bosun went"
+        }
+      ],
+      "accept_text": "Ten gold for an old dog that never hurt anybody, and they'd do it, too. Put a stop to it, and then find Scrip, he's always by the crane.",
+      "turn_in_text": "Swabs, for a dog, honest, and you stopped them, and nobody's paying you. I'd carry your crates for nothing, if you had any crates. Go to Menethil, and find the old man on the pier.",
+      "next_quest_id": "wc_bo_pier",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_pier",
+      "title": "The Bad Nights",
+      "giver_npc_id": "bootybay_street_kid",
+      "turn_in_npc_id": "mh_old_ambrose",
+      "zone": "booty_bay",
+      "level_min": 41,
+      "level_max": 41,
+      "description": "Bosun got on a fishing boat for Menethil Harbor after a day lying by his bowl at Booty Bay, and Scrip says there's an old man there the dog always visits. Ambrose Landry sits on the end of Menethil's pier at night, and he told Scrip once that Bosun's the only one who'll sit with him on the bad nights. Ambrose is a Cajun man from Terrebonne Parish, and he doesn't sit with just anybody. Go to Menethil and ask him about the dog. Bosun has been missing for a month now.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_pier",
+            "the_visits",
+            "the_last_time"
+          ],
+          "label": "Ask Ambrose Landry about Bosun"
+        }
+      ],
+      "accept_text": "Pier's long, mind the loose board halfway. He's the old man at the very end, and he'll be glad of the company.",
+      "turn_in_text": "Go on to Steamwheedle, sha, and find him for me, and for Bill and the boy. If he's gone off to die somewhere, I'd like somebody he knows to be there. Celeste knows the barge crews, she'll tell you which one.",
+      "next_quest_id": "wc_bo_caravan",
+      "reward_exp": 3190,
+      "reward_gold": 12300,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_caravan",
+      "title": "Slower on the Steps",
+      "giver_npc_id": "pt_mh_fish",
+      "turn_in_npc_id": "rq_ornella_ferri",
+      "zone": "menethil_harbor",
+      "level_min": 42,
+      "level_max": 42,
+      "description": "Bosun stayed three nights with Ambrose Landry on Menethil's pier, licked his hand on the third morning, and got on the cargo barge for Steamwheedle Port. Angler Celeste Boudreaux knows the barge crews, and she says the crew put him off at the port and he walked straight up the quay to Ornella Ferri's kitchen. Then he went out on the caravan road, where the raptors run, and he hasn't come back. Drive the raptors off the road, then ask Ornella what she saw. The road is no place for an old dog.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dunecrest Raptor",
+          "count": 6,
+          "zone": "northern_tanaris",
+          "label": "Drive the raptors off the caravan road"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_kitchen",
+            "the_road",
+            "the_boat_west"
+          ],
+          "label": "Ask Ornella Ferri what she saw"
+        }
+      ],
+      "accept_text": "Ornella feeds him every time he's in, she says he's the best customer she's ever had. Clear the road first, because if he's out there, he'll need it clear.",
+      "turn_in_text": "Go to Saltspur, and quickly, because he's old and that camp's on the edge of the Saltgrave. If you find him, give him this, it's a meatball, he likes them cold.",
+      "next_quest_id": "wc_bo_bar",
+      "reward_exp": 3080,
+      "reward_gold": 12300,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_bar",
+      "title": "An Old Dog on a Rock",
+      "giver_npc_id": "rq_ornella_ferri",
+      "turn_in_npc_id": "saltspur_bosun",
+      "zone": "steamwheedle_port",
+      "level_min": 43,
+      "level_max": 43,
+      "description": "Bosun got on an orc supply boat for Saltspur Landing, so tired he had to be lifted aboard, and Ornella Ferri thinks he went to find the camp's bosun, an orc with no ship and a very lonely life. The camp sits on the edge of the Saltgrave, where the crabs come up out of the surf and the gulls hunt the bars. Bosun Kaz Tidewright has sent word that the dog's been out on the landing bar since dawn, barking at something. Go out to the bar and bring the old dog in. Then ask Kaz about him.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_bo_bar",
+          "count": 1,
+          "label": "Get Bosun off the landing bar"
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_camp",
+            "the_dog",
+            "staying"
+          ],
+          "label": "Ask Bosun Kaz Tidewright about the dog"
+        }
+      ],
+      "accept_text": "Take him this meatball, it's cold, he likes them cold. Then bring him off that rock before the tide does.",
+      "turn_in_text": "Look at him, asleep on my bunk with his feet in the air, the old fraud. I'm going to build him a proper bed, out of a ship's chest. Bill in Ratchet will want to know, so take him the news.",
+      "next_quest_id": "wc_bo_home",
+      "reward_exp": 3160,
+      "reward_gold": 12600,
+      "world_chain": "a_dog_called_bosun"
+    },
+    {
+      "quest_id": "wc_bo_home",
+      "title": "Bosun of Saltspur",
+      "giver_npc_id": "saltspur_bosun",
+      "turn_in_npc_id": "ratchet_drunk_sailor",
+      "zone": "saltspur_landing",
+      "level_min": 44,
+      "level_max": 44,
+      "description": "Bosun has come ashore at Saltspur Landing for good, as far as anyone can tell, asleep on the bunk of an orc bosun with no ship who's been eating alone on the end of a jetty for a year. Kaz Tidewright is building him a bed out of a ship's chest. Every port from Ratchet to Menethil has a bowl with his name on it, and every one of them will want to know. Barnacle Bill is waiting on Ratchet's dock. Go and tell him where Bosun is.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_news",
+            "the_bowls",
+            "the_boat"
+          ],
+          "label": "Tell Barnacle Bill where Bosun is"
+        }
+      ],
+      "accept_text": "Kaz will want you to tell them all, and so will he, I reckon, if he could talk. Start with Bill, he's waited longest.",
+      "turn_in_text": "Here, these are the things nine years of crews have left in his bowls, as presents, and the dock kept them for him. He'd want you to have them, I'm sure of it. He always shared.",
+      "next_quest_id": null,
+      "reward_exp": 4860,
+      "reward_gold": 19350,
+      "world_chain": "a_dog_called_bosun",
+      "unique_item_defs": [
+        {
+          "name": "Bosun's Collar",
+          "slot": "neck",
+          "item_level": 48,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 12175,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_necklace_07",
+          "flavor_text": "A worn leather collar with nine years of brass tags from every port on two coasts. It smells of salt and dog."
+        },
+        {
+          "name": "Barnacle Bill's Sea Boots",
+          "slot": "feet",
+          "item_level": 48,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 225,
+          "required_level": 44,
+          "sell_price": 13189,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_03",
+          "flavor_text": "Salt-stained mail boots that have never once made it onto a boat on time. Bosun slept on them for a winter."
+        },
+        {
+          "name": "The Dog-Watch Knife",
+          "slot": "main_hand",
+          "item_level": 48,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 28,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 0,
+          "required_level": 44,
+          "sell_price": 19277,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 110,
+          "weapon_damage_max": 149,
+          "attack_speed": 1.8,
+          "block_value": 0,
+          "flavor_text": "A sailor's knife for the dog watch, the quiet hours between evening and night. Somebody has carved a little one-eared terrier on the handle."
         }
       ]
     }
@@ -7547,7 +8147,7 @@
     "wc_eb_ship": {
       "the_barge": {
         "label": "You knew the Bloodsail had it?",
-        "response": "Of course I knew, I know where every crate that was ever meant for this cove ended up. The barge was mine, and the bell was mine, and Vane took both the year she got her first ship. I never went after it, because it was only a bell. Then she started ringing it before raids, and I found I minded."
+        "response": "Of course I knew, I know where every crate that was ever meant for this cove ended up. The barge was mine, and the bell was mine, and Thornquist took both the year she got her first ship. I never went after it, because it was only a bell. Then she started ringing it before raids, and I found I minded."
       },
       "the_bell_ringing": {
         "label": "Why did it bother you?",
@@ -7598,6 +8198,202 @@
       "the_door": {
         "label": "What will you do now?",
         "response": "Ring Blue Door Lane every evening, because that's our street, and I'm the oldest Ashlane child, so it's my job. Grandmother says one day there'll be a street to hang it on again. Mason Thorne's drawn the plans, and the council keeps saying next year. I'm going to ring it every evening till they mean it."
+      }
+    },
+    "wc_sh_field": {
+      "the_stitches": {
+        "label": "How do you know it isn't yours?",
+        "response": "Because I stitch the faces with a cross at each eye, always have, my mother did the same. This one's got no stitches at all, it's a sack with a face that's just there, like a face in a knot of wood. There's no pole holding it up, either. It's standing on its own."
+      },
+      "the_coat": {
+        "label": "Whose coat is it wearing?",
+        "response": "Tobin Ashe's, the farmhand, I'd know it anywhere because I mended the elbow myself. He walked out to check the Solliden fences three weeks ago and never came back, and the Deathguard said wolves. Wolves don't take a man's coat and dress a scarecrow in it. Wolves don't do the buttons up."
+      },
+      "closer": {
+        "label": "Is it really moving?",
+        "response": "At dawn it was in the middle of the field, by the old well. At noon it was ten yards nearer the widow's house, and nobody saw it go. I sat and watched it all afternoon, and it never moved once while I looked. Then I blinked, and the shadow was in a different place."
+      }
+    },
+    "wc_sh_night": {
+      "the_window": {
+        "label": "What's at your window?",
+        "response": "Every morning for seven days, a scarecrow, a new one, standing in the bean rows facing my bedroom. Every night it's nearer, and last night it was close enough that I could have opened the window and touched it. I didn't sleep. I'm dead, and I didn't sleep."
+      },
+      "the_hat": {
+        "label": "Whose clothes was it wearing?",
+        "response": "My husband's hat, the felt one, the one I buried him in, before he got up again and walked off toward Undercity. I don't know where he is now. I don't know how his hat got on that thing. I put it on the windowsill, and it's still there, and I can't touch it."
+      },
+      "the_roots": {
+        "label": "What happens when they fall?",
+        "response": "They don't fall, that's the thing, they come up. I pulled one over this morning with a rope, and it came up out of the ground like a turnip, with roots. White roots, a yard long, and they were still moving. Go and look at the hole if you don't believe me."
+      }
+    },
+    "wc_sh_roots": {
+      "the_seed": {
+        "label": "What grows like that?",
+        "response": "Nothing that was ever meant to, and I've grown everything in this ground. Those roots are grain roots, wheat, but white all through, like they've never seen light. The ground they come out of is cold. I put my hand in the hole, and it was colder than I am."
+      },
+      "the_sacks": {
+        "label": "Where did the seed come from?",
+        "response": "Last spring a peddler came through with seed wheat, cheap, good grain, in old sacks with a granary's mark stamped on them. We sowed it in the spring fields, Solliden and Agamand and the Balnir strip. It never came up. Then three weeks ago, all at once, it did."
+      },
+      "the_peddler": {
+        "label": "Where did the peddler go?",
+        "response": "South and west, he said, to the ships, with a cart full of sacks. He said the grain trade wanted it across the sea, the orcs' camps and the tauren's, and the sky folk were buying too. The mark on the sacks was a sheaf and a tower. I didn't know it then, and I know it now, it's Andorhal's."
+      }
+    },
+    "wc_sh_taurajo": {
+      "the_sacks": {
+        "label": "Where did your seed come from?",
+        "response": "A human peddler off a ship at Ratchet, cheap, good-looking grain, a sheaf and a tower on every sack. I bought forty sacks for the tauren's south fields, because the plains needed seed after the fires. Twenty went into the ground in the Field of Giants. The other twenty are still in my granary, and I haven't slept since I saw them."
+      },
+      "the_field": {
+        "label": "What happened in the Field of Giants?",
+        "response": "Nothing came up all summer, and then, three weeks ago, a whole field of scarecrows came up instead. The tauren went to see, and the scarecrows were wearing their dead's clothes, the braves we buried on the plains after the fires. The elders won't go near it. The children have started dreaming about it."
+      },
+      "the_sky": {
+        "label": "Did he sell to anyone else?",
+        "response": "He said the sky folk had bought the most, the wardens of the floating islands, for their orchards. The Aetherians have never had a scarecrow in their lives, he said, because they've got no crows up there. He laughed when he said it. I didn't think it was funny, and I don't now."
+      }
+    },
+    "wc_sh_sky": {
+      "the_orchard": {
+        "label": "What did the wardens think they were?",
+        "response": "Statues, at first, a gift from the ground, ugly ones, put up in the night by somebody's idea of a joke. Then the gardener's boy said one had turned its head. Then they started wearing the clothes of the Estates' servants, the ones who've gone missing this month. We don't have a word for what they are, and we've been calling them the guests."
+      },
+      "the_servants": {
+        "label": "Who's gone missing?",
+        "response": "Six of the Estates' household, a cook and a groom and four of the orchard hands, one a week since the grain was sown. Their families keep the doors locked now, and the guests stand outside the doors. One of them was wearing the cook's apron with her keys still in the pocket. Her husband asked me to get the keys back."
+      },
+      "the_story": {
+        "label": "What will you tell them?",
+        "response": "My grandfather's grandfather saw an island fall, and the story's come down to me word for word, and I said I'd rather not add a new ending. This is a new ending, and it's a bad one. I'll tell it the way you told it to me, a scarecrow is a man made of straw to frighten birds. I'll tell them that these ones were made to frighten us."
+      }
+    },
+    "wc_sh_andorhal": {
+      "the_patrols": {
+        "label": "What have your patrols seen?",
+        "response": "Scarecrows, in the wheat behind the granary, where there's been no wheat since the plague. Rows of them, hundreds, wearing Deathguard tabards, some of them. I've lost eleven men this season, and I've found four of their tabards on scarecrows. The other seven I haven't looked for."
+      },
+      "the_whistling": {
+        "label": "Is there anything else?",
+        "response": "Whistling, at night, from the granary, a harvest tune, the kind the Andorhal reapers sang when the town was alive. My men hear it on the night watch from a mile off. Something tall goes up and down the rows with a sack, sowing, and the next morning there are more of them. It never stops whistling."
+      },
+      "the_field": {
+        "label": "Who is it?",
+        "response": "The granary-master, the old records say, a man called Hollin Reave, who stored the plague grain before the war and didn't know what it was. He died in his own granary when the plague came, and he never stopped working. He's still bringing in the harvest. He's harvesting us."
+      }
+    },
+    "wc_sh_harvest": {
+      "the_fields": {
+        "label": "Did they fall here too?",
+        "response": "Last night at midnight, every one of them, all at once, I heard it from my bed. It sounded like the whole of Tirisfal sighing. In the morning they were straw and sacking in the rows, and the roots had gone grey and dry. Marren opened her window for the first time in a week."
+      },
+      "the_coats": {
+        "label": "What happens to the clothes?",
+        "response": "We're taking them back, every coat and hat and apron, to whoever's left to have them. Marren's got her husband's hat on the peg by her door now, and she says it's company. Tobin Ashe's coat is going to his sister. The tauren and the sky folk will do their own, the way they do it."
+      },
+      "a_real_one": {
+        "label": "What will you do now?",
+        "response": "Make a scarecrow, a proper one, with a pole and a cross at each eye, the way my mother taught me. I'm going to stand it in the Solliden field facing away from the houses, out at the crows. Then I'm going to sleep for a week. If it's moved when I wake up, I'm moving to Undercity."
+      }
+    },
+    "wc_bo_missing": {
+      "the_dog": {
+        "label": "Who is Bosun?",
+        "response": "Grey terrier, one ear, a face like a doormat that's had bad news. He came off a wreck nine years ago and he's never stayed on land more than a week since. Every ship on this coast has had him aboard, and every crew swears he's lucky. He's not lucky, he's just clever, and he gets off before the bad ones sail."
+      },
+      "the_bowls": {
+        "label": "Who does he belong to?",
+        "response": "Nobody, and everybody, there's a bowl with his name on it in every port from here to Menethil. Molka keeps one under the bar, the goblins at the Bay keep one by the crane, and I'm told there's one in the sky, which I don't believe. Everybody thinks he's theirs. He lets them think it."
+      },
+      "the_boat": {
+        "label": "What happened on the boat?",
+        "response": "He went out on the Booty Bay run a month ago, standing on the prow like a figurehead, the way he always does. The boat came back, and he wasn't on it, and the crew said he got off at the Bay. He's never missed the return in nine years. He's old now, and I'm frightened he's gone off somewhere to do what old dogs do."
+      }
+    },
+    "wc_bo_hold": {
+      "the_hold": {
+        "label": "Was Bosun in the hold?",
+        "response": "Not in it, on it, on the ship, the Bloodsail's own ship's dog, as far as they were concerned. He'd come aboard at some port and they'd kept him for luck. They fed him better than they fed us. Then one night he squeezed through the grating into the hold, and lay down on my feet, and stayed."
+      },
+      "the_biscuits": {
+        "label": "What did he do?",
+        "response": "He stole for us, every night, for two years. He'd go up to the galley and come back down through the grating with a biscuit in his mouth, and drop it in somebody's lap, a different man every night. He kept a rota, I swear to you, he never missed anybody. Haidar says that dog's the only reason he can still look at the sea."
+      },
+      "the_night": {
+        "label": "How did you get out?",
+        "response": "The night the Cartel's ships came for us, he was the one barking at the hatch, so they knew where we were. Then he jumped off the side and swam to the goblin boat as if he'd been waiting for it. He stayed with us in Ratchet for a week, and then he went back to sea. The Bloodsail have had a price on him ever since."
+      }
+    },
+    "wc_bo_bounty": {
+      "the_harbour": {
+        "label": "Did Bosun save you?",
+        "response": "I fell off the East Quay when I was six, carrying a crate that was bigger than me, and goblins don't float, everybody knows that. Bosun went in after me off the top of the ladder, and he got me by the collar, and he swam me to the pilings. I held on till the crane hand came. I've given him half my lunch every day since, and I'm eleven now."
+      },
+      "the_bowl": {
+        "label": "Has he been at his bowl?",
+        "response": "His bowl's by the crane, I fill it every morning, and it's been empty every morning this month. That's the thing, it's been empty, so he's been eating, but nobody's seen him do it. He came in on the Ratchet boat and he went straight to it. Then he lay by it for a whole day, like he was saying goodbye to it."
+      },
+      "where_he_went": {
+        "label": "Where did he go?",
+        "response": "He got on a fishing boat for Menethil, the next morning, standing on the prow. I asked the crew to bring him back and they said he'd go where he liked, and he always had. There's an old man in Menethil he visits, everybody knows, the one who sits on the end of the pier. He told me once that Bosun's the only one who'll sit with him on the bad nights."
+      }
+    },
+    "wc_bo_pier": {
+      "the_pier": {
+        "label": "Does Bosun sit with you?",
+        "response": "Every time his boat's in, he comes and finds me on the end of the pier, and he lies down on my feet, and he doesn't move till morning. When the sea goes strange at night, he growls at it, low, the whole time. My grandmother had a dog like that on the bayou, that growled at the feu follet. I think dogs know things we've forgotten, sha."
+      },
+      "the_visits": {
+        "label": "How long has he been coming?",
+        "response": "Three years, since the first bad winter, the very first night I sat out here. He came up the pier in the dark, and sat down beside me, and I told him everything, about my wife and my brothers and my parish. He listened better than any priest I ever had. I've never told anybody that."
+      },
+      "the_last_time": {
+        "label": "When did you last see him?",
+        "response": "A fortnight ago, and he stayed three nights, which he never does, and he was slower on the steps than I am. On the third morning he licked my hand, which he never does either, and he walked down to the cargo boats. Remy says he got on the barge for Steamwheedle. I'll tell you true, I thought he was saying goodbye."
+      }
+    },
+    "wc_bo_caravan": {
+      "the_kitchen": {
+        "label": "Did Bosun come to you?",
+        "response": "He comes every time he's in port, and he sits by the stove and looks at me, and I give him a plate. I give him what I'd give my husband, and he eats it more politely. He's the only customer I've ever given a ten. Don't tell anybody, especially not that Gorza."
+      },
+      "the_road": {
+        "label": "Why did he go out on the road?",
+        "response": "Because a caravan had come in with a lame boy riding in the back, and the boy cried for his dog, which the raptors had taken. Bosun listened to the boy all evening. In the morning he went out on the caravan road by himself, and he came back two days later with the other dog, alive, limping, with Bosun walking beside it like a nurse. I gave him a ten for that, too."
+      },
+      "the_boat_west": {
+        "label": "Where is he now?",
+        "response": "He went down to the quay after that and got on an orc supply boat for Saltspur Landing, the Horde's camp out on the islands. He was very tired, I could see it, he had to be lifted aboard. The orc who runs the camp is a bosun with no ship, they say, and a very lonely man. I think Bosun heard about him."
+      }
+    },
+    "wc_bo_bar": {
+      "the_camp": {
+        "label": "How's the camp?",
+        "response": "I'm a bosun running a shore camp, which isn't a job that exists, with four boats and no officer and nobody to talk to but the cook. I've been out here a year, and I've had no letters, because nobody knows I'm here. I've been eating on my own on the end of the jetty. A month ago, a dog started eating with me."
+      },
+      "the_dog": {
+        "label": "Did Bosun come here before?",
+        "response": "Off the first supply boat of the season, a month ago, and he walked up the jetty and sat down next to me and looked at my supper. I gave him half, and he stayed a week, and he slept on my bunk. Then he left on the boat, and I thought, well, that's that. Now he's come back, and he's brought you."
+      },
+      "staying": {
+        "label": "Will you keep him?",
+        "response": "If he'll have me, and it looks like he's decided, because he's on my bunk and he won't get off it. He's old, and I'm a sailor without a ship, and between us we make one useful bosun. Every port will want him back, I know that. Tell them he's at Saltspur, keeping the camp, and that he's eating well."
+      }
+    },
+    "wc_bo_home": {
+      "the_news": {
+        "label": "He's at Saltspur, with the camp's bosun.",
+        "response": "With a bosun, a real one, with no ship, on his bunk, and he's eating well. Of course he is. He always did know where he was wanted before anybody else did. He's gone to keep a lonely man company, and he'll do it till the end, and he'll do it properly."
+      },
+      "the_bowls": {
+        "label": "What about all his bowls?",
+        "response": "Molka says she's keeping his under the bar, full, in case he ever comes in on a supply boat. Scrip's keeping his by the crane, and Ornella's keeping a plate warm. Ambrose sent word he'll keep his feet warm on the pier for him. That's the thing about Bosun, he's never stopped belonging to any of us."
+      },
+      "the_boat": {
+        "label": "Will you go and see him?",
+        "response": "The Saltspur supply boat goes out of here on the first of every month, and I've decided I'm going to be on it, the next one. I've never caught a boat on time in my life. For him, I'll be on the dock the night before, sober, with a cold meatball in my pocket. He'll look at me as if I'm late, and I probably still will be."
       }
     }
   },
@@ -7685,6 +8481,18 @@
       "format": "{name}, Bellbringer of the Eighth",
       "blurb": "Earned bringing the Eighth Ring's bells home.",
       "quest": "wc_eb_rung"
+    },
+    {
+      "id": "title_wc_the_scarecrow_harvest",
+      "format": "{name}, Who Burned the Harvest",
+      "blurb": "Earned burning the last granary of Andorhal.",
+      "quest": "wc_sh_harvest"
+    },
+    {
+      "id": "title_wc_a_dog_called_bosun",
+      "format": "{name}, Friend of Bosun",
+      "blurb": "Earned finding a ship's dog who belongs to every port.",
+      "quest": "wc_bo_home"
     }
   ]
 }
