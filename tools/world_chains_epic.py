@@ -2389,3 +2389,414 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # THE GOAT (30-36), weird and funny: Tarren Mill, the Aspen Wilderness, Freewind Post, Booty Bay, Low Hoist and the
+    # North Shardcut in the sky, then Freewind again. Dafydd Prys came through from Snowdonia with one thing, his Welsh
+    # mountain goat Myfanwy, and she's gone. She turns up on the highest thing in every place she goes: a wyvern, the
+    # Broken Lift, Freewind's rope bridges, Booty Bay's crane, a quarry lift in the sky. Nobody knows how she travels.
+    # Every time something has her cornered, she climbs out of reach and looks down at it. Nobody kills the goat. She
+    # ends up an honorary citizen of Freewind, checking the bridge ropes every morning with Bridge-Keeper Oda.
+    # =================================================================================================================
+    CHAINS["the_goat"] = dict(
+        title=("{name}, Friend of Myfanwy", "Earned chasing a Welsh mountain goat across three continents."),
+        people=[
+            ("wc_dafydd_prys", "Dafydd Prys", "Tarren Mill", "The Mill Yard", None, "human", "male", 3,
+             "Llanberis, under Snowdon, sheep and goats and a bit of slate when there was slate. If you've seen a "
+             "white goat with one bent horn standing somewhere she shouldn't be, that's mine, and I'd like her back."),
+        ],
+        creatures={
+            "Ledge Crag-Crow": dict(template="beast_fast", level=(34, 35), kit="ashcrown_raven", sprite="vulture_3",
+                                    zones=["The North Shardcut"], subs=["The Cutting Ledges"], chance=0.45),
+        },
+        items={
+            "wc_gt_writ": (
+                "Myfanwy's Writ of Freewind",
+                "A strip of painted hide from the elders of Freewind Post, declaring one white goat with a bent horn an "
+                "honorary citizen of the Needles, with all the rights of the bridges. One corner has been chewed off, "
+                "and the elders say that's how she signed it."),
+        },
+        fights={
+            "wc_gt_lift": dict(
+                zone="The Aspen Wilderness", sub="The Broken Lift", level=31, scales=False,
+                waves=[["Redscrub Scavenger", "Redscrub Scavenger"],
+                       ["Ashcrown Raven", "Redscrub Scavenger", "Ashcrown Raven"],
+                       ["Seam-Struck Kodo", "Redscrub Scavenger"]],
+                intro=("A white goat with one bent horn is standing on the very top of the Broken Lift's tower, on a beam "
+                       "about as wide as a hand, chewing. The scavengers of the lift yard have her cornered, or think they "
+                       "do. They're circling the tower's foot and yapping up at her, and she's looking down at them the "
+                       "way a duchess looks at a puddle."),
+                between=["The first of the scavengers go down. The goat hasn't stopped chewing, and she's moved one foot "
+                         "to get a better view.",
+                         "Something big comes stamping out of the seam toward the tower, and the goat finally looks "
+                         "interested."],
+                won=("The lift yard is quiet. You look up for the goat, and the beam is empty, and a moment later a stone "
+                     "rattles down the cliff from somewhere much higher up. She's on the rim, against the sky, and then "
+                     "she isn't."),
+                where="the Broken Lift in the Aspen Wilderness"),
+            "wc_gt_span": dict(
+                zone="Freewind Post", sub="The Long Mesa", level=32, scales=False,
+                waves=[["Sheerwing Harpy", "Sheerwing Harpy"],
+                       ["Thermal Vulture", "Sheerwing Harpy", "Thermal Vulture"],
+                       ["Sheerwing Rooktender", "Sheerwing Harpy"]],
+                intro=("The goat is in the very middle of the third span, where the bridge sags lowest over nothing at "
+                       "all, eating the handrope. The Sheerwing harpies have spotted her from the Needle's Eye, and they "
+                       "think she's dinner. They come down out of the sun shrieking, and the goat doesn't even look up."),
+                between=["The first harpies fall away down the Needles. The goat has eaten another foot of handrope.",
+                         "The vultures are circling lower, and the harpies have sent for their rooktender. The goat "
+                         "bleats once, at you, as if you're late."],
+                won=("The sky's clear. The goat walks off the far end of the span as if nothing happened, and climbs "
+                     "straight up the side of the goblin cargo balloon tethered at the Landing, and the balloon casts off "
+                     "for the coast. Bridge-Keeper Oda is staring at the chewed handrope as if it's personally insulted "
+                     "her."),
+                where="the rope bridges over Freewind"),
+            "wc_gt_quay": dict(
+                zone="Booty Bay", sub="The East Quay", level=35, scales=False,
+                waves=[["Spit Scavenger Crab", "Spit Scavenger Crab"],
+                       ["Bloodsail Swab", "Bloodsail Swab"],
+                       ["Bloodsail Swab", "Spit Scavenger Crab", "Bloodsail Swab"]],
+                intro=("The goat has come down off the crane at last, for a cabbage, and the whole East Quay wants her. "
+                       "The crabs off the spit want the cabbage, and a crew of Bloodsail swabs has rowed in under the "
+                       "pilings, because a ship's goat brings luck and a goat that climbs rigging is worth a fortune. They "
+                       "come up the ladders with a net."),
+                between=["The crabs scuttle back off the quay. The goat finishes the cabbage and starts on the net.",
+                         "More swabs come over the edge with a bigger net. The goat backs up onto a stack of crates, and "
+                         "then onto a higher stack, with great dignity."],
+                won=("The Bloodsail are back in their boat, rowing hard, and their net's in the harbour. The goat is on "
+                     "top of the tallest crate on the quay, the one with the Steamwheedle crystal seal on it, the one the "
+                     "crane is about to lift. Durgo shouts something in orcish, and the crane lifts anyway."),
+                where="the East Quay of Booty Bay"),
+        },
+        quests=[
+            dict(id="wc_gt_gone", title="Myfanwy", giver="wc_dafydd_prys", turn_in="wc_dafydd_prys",
+                 zone="Tarren Mill", level=30,
+                 desc=("Dafydd Prys kept sheep and goats on the slopes under Snowdon, and when the world changed he came "
+                       "through with one thing, his Welsh mountain goat Myfanwy. She's eleven, white, with one bent horn, "
+                       "and she's been the only thing in this world he knew from the last one. Three nights ago she was "
+                       "standing on the ridge of Tarren Mill's roof, which nobody has ever managed to get onto. In the "
+                       "morning she was gone. Ask Dafydd about her."),
+                 objectives=[{"type": "dialogue", "topics": ["myfanwy", "the_roof", "up"],
+                              "label": "Ask Dafydd Prys about his goat"}],
+                 topics={
+                     "myfanwy": T(
+                         "Tell me about Myfanwy.",
+                         "Welsh mountain goat, eleven years old, white as a bridal sheet, with one horn bent where she "
+                         "tried to argue with a slate wagon. She's clever and she's rude and she's eaten two of my coats. "
+                         "My mam had her mother, and my nain had hers. When I woke up in this place she was standing on my "
+                         "chest, looking down at me, as if it was my fault."),
+                     "the_roof": T(
+                         "How did she get on the mill roof?",
+                         "Nobody knows, and I've had the miller and his whole family out looking at it. There's no ladder, "
+                         "there's no tree, the wall's sheer and the roof's slick with moss. She was standing on the very "
+                         "ridge at sunset, chewing a bit of thatch, looking at the mountains to the south. I've seen that "
+                         "look before, and I've never liked what comes after it."),
+                     "up": T(
+                         "Where would she go?",
+                         "Up, bach, always up. A mountain goat doesn't go anywhere, she goes higher, and when she's at the "
+                         "top of one thing she looks round for a taller thing. On Snowdon she used to stand on the summit "
+                         "cairn and stare at the tourists till they gave her their sandwiches. In a world this size she "
+                         "could be on top of anything."),
+                 },
+                 accept=("Sit on the trough, it's the only thing here she hasn't stood on. I'll tell you about her, and "
+                         "you'll think I'm daft, and you'll be right."),
+                 done=("The wind-rider at the roost, Ghulrak, was shouting about his wyvern the morning she went, and I "
+                       "didn't listen, because I was shouting about my goat. Now I'm thinking we were shouting about the "
+                       "same thing.")),
+            dict(id="wc_gt_wyvern", title="Something on the Wyvern", giver="wc_dafydd_prys",
+                 turn_in="tarren_mill_flight_master", zone="Tarren Mill", level=30,
+                 desc=("The morning Myfanwy vanished from Tarren Mill, Wind-Rider Ghulrak at the roost was shouting about "
+                       "his wyvern, and Dafydd Prys was too busy shouting about his goat to hear. Dafydd has a terrible "
+                       "feeling the two of them were shouting about the same thing. The wyvern roost stands on the hill "
+                       "above the mill yard, and it's the tallest thing in the town. Look at the mill roof she stood on, "
+                       "then climb up to the roost. Ask Ghulrak what he was shouting about."),
+                 objectives=[{"type": "explore", "target": "Tarren Mill", "sub": "The Mill Yard", "radius": 8,
+                              "count": 1, "label": "Look at the mill roof Myfanwy stood on"},
+                             {"type": "dialogue", "topics": ["the_landing", "the_passenger", "the_zeppelin"],
+                              "label": "Ask Wind-Rider Ghulrak what he was shouting about"}],
+                 topics={
+                     "the_landing": T(
+                         "What happened to your wyvern?",
+                         "She came in from the night run to the coast with her ears flat and her eyes rolling, and she "
+                         "wouldn't land. Twenty years I've flown wyverns, and I've never seen one frightened of a roost. "
+                         "She circled the hill three times screaming. When she finally came down she lay on her belly and "
+                         "wouldn't get up till noon."),
+                     "the_passenger": T(
+                         "Was something on her?",
+                         "A goat, standing up, on the saddle, all four feet together, like a statue on a plinth. It must "
+                         "have climbed onto her from the mill roof when she flew low over the town at dusk. It rode her all "
+                         "the way to the coast and back, standing up, in a crosswind. When the wyvern landed, it stepped "
+                         "off onto the roost, looked at me, and ate my flight log."),
+                     "the_zeppelin": T(
+                         "Where did it go?",
+                         "The goblins' zeppelin was moored at the tower that morning, bound for Kalimdor, and the goat "
+                         "walked up the mooring line. Not the gangplank, the line, at an angle a spider would think twice "
+                         "about. The crew sent word from the far side that it got off on the cliffs over the Aspen chutes "
+                         "and went straight up the rock. I sent the wyvern to the healer."),
+                 },
+                 accept=("Mind the roost steps, they're worn. If you're asking about that goat, I'll tell you about that "
+                         "goat, and then I'm going to have a lie down."),
+                 done=("The chute runners in the Aspen Wilderness will know where she is, they run every ledge on that "
+                       "rim. Tell the farmer his goat's flown further than most orcs I know. Then go, because I don't want "
+                       "her coming back here.")),
+            dict(id="wc_gt_lift", title="The Top of the Broken Lift", giver="tarren_mill_flight_master",
+                 turn_in="asp_rim_runner", zone="Tarren Mill", level=31,
+                 desc=("Myfanwy rode a wyvern standing up, ate the flight log, walked up a zeppelin's mooring line, and got "
+                       "off on the cliffs over the Aspen Wilderness. Runner Ash Winterfall runs the chutes along the rim "
+                       "there, and he's sent word down the line about a white goat standing on top of the Broken Lift. The "
+                       "lift yard's scavengers have her cornered, or they think they do. Go to the Aspen Wilderness and get "
+                       "them away from her. Nobody's to hurt the goat."),
+                 objectives=[{"type": "fight", "target": "wc_gt_lift", "count": 1,
+                              "label": "Drive the scavengers away from the goat on the Broken Lift"}],
+                 accept=("Take the zeppelin, and walk up the gangplank like a normal person. If you see that goat, don't "
+                         "let her near my birds."),
+                 done=("You went up to save the goat, and the goat left you standing there? That's about right. I've been "
+                       "chasing her along the rim for two days, and she's the only thing up here faster than me.")),
+            dict(id="wc_gt_rim", title="Faster Than the Runner", giver="asp_rim_runner", turn_in="fw_bridge_keeper",
+                 zone="The Aspen Wilderness", level=32,
+                 desc=("Runner Ash Winterfall takes the chutes along the Aspen rim faster than anyone alive, and Myfanwy "
+                       "has beaten him to the top of every one of them for two days. The Rimcliff harpies have noticed her "
+                       "too, and they've been trying to knock her off the ledges to see if she'll break. Ash wants the "
+                       "harpies thinned, because she won't stop climbing and he can't keep up. He thinks she's heading "
+                       "south along the rim toward the tallest thing she can see, which is the Needles. Then go on to "
+                       "Freewind Post and warn Bridge-Keeper Oda."),
+                 objectives=[{"type": "kill", "target": "Rimcliff Harpy", "alt_targets": ["Rimcliff Harpy Windcaller"],
+                              "count": 6, "zone": "The Aspen Wilderness",
+                              "label": "Drive the Rimcliff harpies off the goat's ledges"},
+                             {"type": "dialogue", "topics": ["the_spans", "the_rope", "the_goat"],
+                              "label": "Warn Bridge-Keeper Oda at Freewind Post"}],
+                 topics={
+                     "the_spans": T(
+                         "What do you keep here?",
+                         "Three spans, rope and plank, slung between the mesas of Freewind over a drop you could lose a "
+                         "kodo in without hearing it land. I check every rope on all three every morning before anyone "
+                         "crosses, and it takes two hours. Nobody's ever asked me to, and nobody's ever thanked me. Nobody's "
+                         "ever fallen, either."),
+                     "the_rope": T(
+                         "Has anything strange happened?",
+                         "Yesterday morning a handrope on the third span had been chewed half through, right in the middle "
+                         "where it sags lowest. I thought it was the harpies, and I spent the afternoon splicing it. This "
+                         "morning it was chewed again, in a different place, and there were hoofprints on the planks. Small "
+                         "ones, cloven, going out to the middle and not coming back."),
+                     "the_goat": T(
+                         "There's a goat coming.",
+                         "Then there's a goat on my bridge already, and I've been splicing rope after her for two days like "
+                         "a fool. She'll be out in the middle of the third span, where the wind's worst and the harpies can "
+                         "see her. The Sheerwing flock will have her off that bridge by noon. If she goes over, she'll take "
+                         "my handrope with her."),
+                 },
+                 accept=("Kill the harpies first, or she'll climb somewhere even they can't follow, and I'll lose her for "
+                         "good. Then run south, because she won't wait for either of us."),
+                 done=("The middle of the third span, and the Sheerwing flock already circling. I'll hold the near end. "
+                       "You get out there and keep them off her, and if you can, stop her eating my bridge.")),
+            dict(id="wc_gt_span", title="The Third Span", giver="fw_bridge_keeper", turn_in="fw_bridge_keeper",
+                 zone="Freewind Post", level=32,
+                 desc=("Myfanwy is standing in the middle of the third rope bridge over Freewind Post, where it sags "
+                       "lowest over the drop, eating the handrope. Bridge-Keeper Oda has spent two days splicing rope "
+                       "after her. The Sheerwing harpies from the Needle's Eye have seen her and think she's dinner. Oda "
+                       "will hold the near end of the span. Go out onto the bridge and keep the harpies off the goat."),
+                 objectives=[{"type": "fight", "target": "wc_gt_span", "count": 1,
+                              "label": "Keep the harpies off Myfanwy on the third span"}],
+                 accept=("Walk in the middle of the planks, and don't touch the handropes, half of them are chewed. If you "
+                         "fall, I'll be very upset, because it'll mean I missed one."),
+                 done=("She went up the side of the goblin balloon like it was a ladder, and the balloon's bound for Booty "
+                       "Bay with a cargo of hides. I've never seen anything climb like that, not even the harpies. I think "
+                       "I'm in love with that goat.")),
+            dict(id="wc_gt_crane", title="On Top of the Crane", giver="fw_bridge_keeper",
+                 turn_in="bootybay_crane_hand", zone="Freewind Post", level=34,
+                 desc=("Myfanwy climbed the side of a goblin cargo balloon at Freewind's landing and sailed away to Booty "
+                       "Bay on top of a load of hides. Bridge-Keeper Oda has written to the bay's harbour office, and the "
+                       "harbour office has written back in capital letters. There's a goat on top of the big crane on the "
+                       "quay, and she won't come down. Crane-Hand Durgo works that crane. Go to Booty Bay and ask him what "
+                       "she's doing up there."),
+                 objectives=[{"type": "dialogue", "topics": ["the_crane", "the_goat_above", "the_cabbage"],
+                              "label": "Ask Crane-Hand Durgo about the goat on his crane"}],
+                 topics={
+                     "the_crane": T(
+                         "What's she doing up there?",
+                         "Standing on the very tip of the jib, ninety feet over the harbour, chewing. She's been there two "
+                         "days, and I can't swing the arm, because if I swing the arm she moves, and if she moves the whole "
+                         "bay screams. Every cargo on the quay is waiting. The Baron's man has been down here twice to ask "
+                         "me if I've tried asking her nicely."),
+                     "the_goat_above": T(
+                         "Has anyone tried to get her down?",
+                         "Three goblins on a rope, a troll with a fishing net, and a gnome who thought he could talk to her. "
+                         "The goblins are in the infirmary and the troll is in the harbour. The gnome she ate a bit of. "
+                         "Nobody's tried again since."),
+                     "the_cabbage": T(
+                         "What would bring her down?",
+                         "A cabbage, I reckon, a big one. She came down halfway this morning when the market girl went past "
+                         "with a barrow of them, and then went back up when the girl screamed. I've got one in my cabin, "
+                         "saved, because I'm not stupid. Trouble is, the minute she's on the quay, every crab and pirate in "
+                         "the bay is going to want her."),
+                 },
+                 accept=("Tell Durgo to try a cabbage, because I've heard what the harbour office tried. Then bring me "
+                         "word she's safe, or don't, and I'll go on worrying."),
+                 done=("Stand under it once and you won't do it twice, I always say. With her up there, nobody'll stand "
+                       "under it at all. Get your cabbage ready.")),
+            dict(id="wc_gt_quay", title="A Cabbage on the East Quay", giver="bootybay_crane_hand",
+                 turn_in="bootybay_crane_hand", zone="Booty Bay", level=35,
+                 desc=("Myfanwy has stood on the tip of Booty Bay's big crane for two days, and every cargo on the quay is "
+                       "waiting for her. Crane-Hand Durgo thinks a cabbage will bring her down. The trouble is that the "
+                       "crabs off the spit want the cabbage, and the Bloodsail want the goat, because a goat that climbs "
+                       "rigging is worth a fortune as a ship's goat. Durgo's going to put the cabbage on the East Quay. Keep "
+                       "everybody else away from her while she eats it."),
+                 objectives=[{"type": "fight", "target": "wc_gt_quay", "count": 1,
+                              "label": "Keep the crabs and the Bloodsail off Myfanwy on the East Quay"}],
+                 accept=("Here's the cabbage, and it's the best one I could find, so don't you eat it either. When she's "
+                         "on the quay, I'll lower the arm. Don't let them get a net on her."),
+                 done=("She was on the crystal crate when I lifted it, and the crate was going on the sky barge, and now "
+                       "she's on the sky barge. I've worked this crane for six years. I've never lifted anything that waved "
+                       "at me.")),
+            dict(id="wc_gt_hoist", title="Up and Down the Hoist", giver="bootybay_crane_hand", turn_in="sc_liftmaster",
+                 zone="Booty Bay", level=35,
+                 desc=("Myfanwy rode a crate of crystal off Booty Bay's East Quay and onto a sky barge, and the sky barge "
+                       "was bound for the quarry at Low Hoist in Caelora. Crane-Hand Durgo has never lifted anything that "
+                       "waved at him before. Liftmaster Cobb Ainsley runs the quarry lifts at Low Hoist, and a crate that "
+                       "came up the lift last week had a goat on it. Nobody's been able to get her off the lift since. Go "
+                       "to Low Hoist and ask the liftmaster."),
+                 objectives=[{"type": "explore", "target": "Low Hoist", "sub": "The Pit", "radius": 8, "count": 1,
+                              "label": "Look down the pit at Low Hoist"},
+                             {"type": "dialogue", "topics": ["the_lift", "the_ledges", "the_crows"],
+                              "label": "Ask Liftmaster Cobb Ainsley about the goat on his lift"}],
+                 topics={
+                     "the_lift": T(
+                         "Is she still on the lift?",
+                         "She rode it up and down for six days, on top of the cage, every trip, all day. The crews started "
+                         "timing their shifts by her, and the quarrymaster wanted to put her on the payroll. Then yesterday "
+                         "she got off at the top and walked up the cliff above the cutting ledges. That's where the crag-crows "
+                         "nest."),
+                     "the_ledges": T(
+                         "How high are the ledges?",
+                         "High enough that the quarry stopped cutting there, because the wind takes the cutters off. Above "
+                         "them there's nothing but the cliff and the sky, and she's standing on the top ledge looking at the "
+                         "islands. I don't know how she got up there, and I've stopped asking how she does anything. She's "
+                         "a goat in the sky, and the sky seems to suit her."),
+                     "the_crows": T(
+                         "Are the crows dangerous?",
+                         "To a cutter, very, they're big and mean and they go for the eyes, and these ones aren't the "
+                         "ordinary sort. They came in on the wind a few nights ago, bigger than anything we've had on the "
+                         "ledges. They've been diving at her all morning, and she's been butting them out of the air. She's "
+                         "winning, but she's eleven, and she's tired."),
+                 },
+                 accept=("Mind the edge of the pit, it doesn't stop where you think it does. If you're here about the goat, "
+                         "I've got a lot to say, and most of it's admiring."),
+                 done=("Go up to the ledges and get those crows off her. When she's done with the ledges, Jory's skiffs "
+                       "are the only thing higher, and I think she knows it.")),
+            dict(id="wc_gt_crows", title="Crag-Crows on the Ledges", giver="sc_liftmaster", turn_in="sc_skiffmaster",
+                 zone="Low Hoist", level=36,
+                 desc=("Myfanwy left the quarry lift at Low Hoist and climbed the cliff above the cutting ledges of the "
+                       "North Shardcut, where the wind takes the cutters off. A flock of crag-crows came in on the wind a "
+                       "few nights ago, bigger and meaner than anything the quarry's seen. They've been diving at her all "
+                       "morning, and she's been butting them out of the air, but she's eleven and she's tired. Go up to the "
+                       "cutting ledges and drive the crows off. Then find Skiffmaster Jory Penrose, because his skiffs are "
+                       "the only thing higher than the cliff."),
+                 objectives=[{"type": "kill", "target": "Ledge Crag-Crow", "count": 6, "zone": "The North Shardcut",
+                              "label": "Drive the crag-crows off the cutting ledges"},
+                             {"type": "dialogue", "topics": ["the_skiff", "the_island", "the_way_home"],
+                              "label": "Ask Skiffmaster Jory Penrose where she went"}],
+                 topics={
+                     "the_skiff": T(
+                         "Did the goat come here?",
+                         "She walked off the top of the cliff onto my skiff as it went past the ledges, about a yard of fresh "
+                         "air between them, as calm as a vicar getting on a bus. Then she stood on the prow all the way out "
+                         "to the anchor islands. My crew wanted to throw her off. I said anybody who could make that jump "
+                         "had paid her fare."),
+                     "the_island": T(
+                         "Where did she go?",
+                         "To the highest island on the run, the one with the anchor stone on top, and she climbed the anchor "
+                         "stone. She stood on the very top of it for an hour, looking at everything, and you could see the "
+                         "whole of Caelora from there. Then she bleated once, quite loud, and climbed down. I think she'd "
+                         "finally run out of up."),
+                     "the_way_home": T(
+                         "Where is she now?",
+                         "She got back on my skiff for the return, and at the quarry she walked straight onto the sky barge "
+                         "going down to the trading balloons. I asked the barge where it was bound, because I'd got fond of "
+                         "her, and it was Freewind. She'd been looking at the Needles the whole time she stood on that stone. "
+                         "I think she's picked her mountain."),
+                 },
+                 accept=("Go up to the ledges and get those crows off her, before she falls off with one of them. They're "
+                         "not from round here, and nobody's sorry to see them go."),
+                 done=("She's bound for Freewind, I'd put money on it. Go after her, and give the old girl my regards, "
+                       "because she's the best passenger I've ever had.")),
+            dict(id="wc_gt_citizen", title="Citizen of the Needles", giver="sc_skiffmaster",
+                 turn_in="fw_bridge_keeper", zone="Low Hoist", level=36,
+                 desc=("Myfanwy stood on the highest anchor stone in Caelora for an hour, looked at everything, and decided. "
+                       "She rode the sky barge down to the trading balloons and the balloon home to Freewind Post, and she "
+                       "walked straight out onto the third span. Bridge-Keeper Oda has sent word that the goat's back, and "
+                       "that the elders have had a meeting about her. Go back to Freewind. Oda wants to tell you what the "
+                       "elders decided."),
+                 objectives=[{"type": "dialogue", "topics": ["the_elders", "the_mornings", "the_farmer"],
+                              "label": "Ask Bridge-Keeper Oda what the elders decided"}],
+                 topics={
+                     "the_elders": T(
+                         "What did the elders decide?",
+                         "They made her a citizen of Freewind, with all the rights of the bridges. The vote was eleven to "
+                         "one, and the one was the elder she ate the hat of. They painted the writ on hide and held it out "
+                         "for her to see, and she chewed the corner off. The elders say that counts as signing."),
+                     "the_mornings": T(
+                         "What does she do here?",
+                         "She checks the ropes with me every morning, all three spans, before anyone crosses. She walks ahead "
+                         "of me along the planks and stops at every frayed strand and chews it off. I've found more weak rope "
+                         "in three days with her than I did in a year without her. For the first time in my life somebody "
+                         "does the job with me."),
+                     "the_farmer": T(
+                         "What about Dafydd?",
+                         "He's her family, and I won't keep what isn't mine. But she's stood on top of everything in three "
+                         "continents, and this is where she came back to, so I think she's chosen. The elders have made him "
+                         "a copy of the writ. Take it to him, and tell him she's well, and that he's welcome on my bridges "
+                         "any morning he likes."),
+                 },
+                 accept=("She's out on the third span now, in the middle, where the wind's worst, and she's never looked "
+                         "happier. Sit with me at the end of the span and I'll tell you."),
+                 done=("Take him the writ, and tell him she checks my ropes, and that I'll feed her cabbage. Tell him the "
+                       "middle of the third span is the best view in Kalimdor, and that she found it herself.")),
+            dict(id="wc_gt_writ", title="The Best View in Kalimdor", giver="fw_bridge_keeper",
+                 turn_in="wc_dafydd_prys", zone="Freewind Post", level=36, grant=["wc_gt_writ"],
+                 desc=("Myfanwy is an honorary citizen of Freewind Post, with all the rights of the bridges, and she signed "
+                       "the writ herself by eating the corner off it. She checks the rope bridges with Bridge-Keeper Oda "
+                       "every morning, and she's never looked happier. The elders have made a copy of the writ for her "
+                       "family. Dafydd Prys is still standing in the mill yard at Tarren Mill, looking at the roof. Take him "
+                       "the writ, and tell him where his goat chose to live."),
+                 objectives=[{"type": "deliver", "target": "wc_gt_writ", "count": 1,
+                              "label": "Take Myfanwy's writ to Dafydd Prys in Tarren Mill"},
+                             {"type": "dialogue", "topics": ["the_writ", "the_view", "visiting"],
+                              "label": "Tell Dafydd where Myfanwy chose to live"}],
+                 topics={
+                     "the_writ": T(
+                         "She's a citizen of Freewind.",
+                         "A citizen, is she, with the rights of the bridges. That's more than they ever gave me in "
+                         "Llanberis, and I paid the council tax. Look at that corner, though, that's her teeth, I'd know them "
+                         "anywhere. She ate my mam's wedding hat in exactly that shape."),
+                     "the_view": T(
+                         "She's happy there.",
+                         "Of course she's happy, she's a mountain goat on a bridge over nothing in a wind that would take "
+                         "your teeth out. That's heaven to her, mun. On Snowdon she'd stand on the summit cairn for hours "
+                         "watching the weather come in off the sea. She's found herself a bigger summit, and somebody to "
+                         "walk the ridge with, and I'm glad."),
+                     "visiting": T(
+                         "Will you go and see her?",
+                         "I will, in the spring, on a wyvern, if Ghulrak's beast will have me, which I doubt. I'll stand at "
+                         "the end of that bridge and she'll look at me the way she always did. Then she'll eat my coat, and "
+                         "I'll know she remembers me. That's all I wanted, really, to know where she was."),
+                 },
+                 accept=("Don't let her eat it on the way, she can smell her own writing. And mind the wyvern, it still "
+                         "won't land with its ears up."),
+                 done=("Here, these came out of the trunk I woke up next to, and I've no use for half of them, because "
+                       "I'm a shepherd, not a hero. Have whichever suits you best. And if you're ever in Freewind, give her a cabbage from "
+                       "me."),
+                 rewards=[
+                     dict(slot="staff", kind="weapon", type="staff", ident="spirit_healer",
+                          name="Dafydd's Shepherd's Crook", icon="gear_inv_staff_13",
+                          flavour="A hazel crook from the slopes under Snowdon, its handle worn smooth by three "
+                                  "generations of Prys hands. One end has been chewed."),
+                     dict(slot="feet", kind="armor", type="leather", ident="agility",
+                          name="Bridge-Walker's Soft Boots", icon="gear_inv_boots_03",
+                          flavour="Freewind bridge boots, soft-soled for the planks. Whoever wears them never once "
+                                  "looks down."),
+                     dict(slot="neck", kind="armor", type=None, ident="tank", name="Myfanwy's Bell",
+                          icon="gear_inv_jewelry_necklace_08",
+                          flavour="A little brass goat bell on a leather strap, with a dent where it met a slate wagon. "
+                                  "It rings on its own whenever there's somewhere higher to go."),
+                 ]),
+        ],
+    )
