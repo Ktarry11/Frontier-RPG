@@ -46,6 +46,9 @@ PEOPLE = [
     ("bb_tf_quay_kid", "Sprocket Jr.", "goblin", M, "The East Quay",
      "My dad's the harbourmaster, and he says I'll run this bay one day. Right now I run errands, but that's "
      "how every baron started, probably."),
+    ("bb_tf_fado_regular", "Bosun Ellery Crisp", "human", M, "The Inn Deck",
+     "Thursdays I sit at the back of the inn for the fado, and I don't understand a word of it. I cry every "
+     "time anyway, and the goblins have stopped laughing at me, mostly."),
     ("bb_tf_gull_kid", "Little Tunn", "goblin", M, "The Fish Market",
      "I feed the gulls the heads off the fish, all of them except the one with the thimble. He doesn't eat "
      "heads. He waits for me to bring him the good bits on a plate, and I do, because he's rich."),
