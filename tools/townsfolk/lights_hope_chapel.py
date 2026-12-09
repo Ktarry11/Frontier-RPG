@@ -25,6 +25,8 @@ PEOPLE = [
      "Twenty years as a nurse in Hamburg, and the plague here is nothing like anything we had. The Light helps, and clean bandages help nearly as much."),
     ("lhc_tf_az_patient", "Old Corwin Hale", "human", M, "The Infirmary",
      "Three weeks in the hospital now, and the fever's finally broken. The nurses won't let me out until I can walk to the gate and back, so I practise."),
+    ("lhc_tf_az_laundress", "Laundress Wenna Hobb", "human", F, "The Infirmary",
+     "The infirmary goes through forty sheets a day, and I boil every one of them twice. Sergeant Reyes says clean linen saves more lives than prayer, and Brother Hamund pretends he didn't hear her."),
     ("lhc_tf_kitchen_girl", "Dory Lowe", "human", F, "The Infirmary",
      "Greta's my aunt, and her kitchen feeds everyone in the chapel town. Soup for the sick, stew for the soldiers, and bread for the lot of them."),
     # ---- the Command Row
