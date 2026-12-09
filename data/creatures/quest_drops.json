@@ -3684,15 +3684,6 @@
         "starts_quest_id": "tmp_the_ships_log"
       },
       {
-        "item_id": "cb_ts_brass",
-        "name": "Wreck Brass Fitting",
-        "category": "quest",
-        "icon_id": "cb_brass_fitting",
-        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_sky_canister",
         "name": "A Canister From the Sky",
         "category": "quest",
@@ -3700,6 +3691,15 @@
         "chance": 0.08,
         "starts_quest": "wc_post_canister",
         "world_chain": "wrong_days"
+      },
+      {
+        "item_id": "cb_ts_brass",
+        "name": "Wreck Brass Fitting",
+        "category": "quest",
+        "icon_id": "cb_brass_fitting",
+        "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Gate-Squatter Brawler": [
@@ -8252,15 +8252,6 @@
         "chance": 0.75
       },
       {
-        "item_id": "cb_wsw_fetish",
-        "name": "Winterfall Fetish",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
         "item_id": "wc_ashpaw_totem",
         "name": "A Totem in Timbermaw Style",
         "category": "quest",
@@ -8268,6 +8259,15 @@
         "chance": 0.08,
         "starts_quest": "wc_ash_totem",
         "world_chain": "the_last_face"
+      },
+      {
+        "item_id": "cb_wsw_fetish",
+        "name": "Winterfall Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Shardtooth Bear": [
@@ -9283,6 +9283,15 @@
         "category": "quest",
         "description": "A grey scale flecked with mica that catches the light like the granite the basilisk lives on.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_es_mica",
+        "name": "Kopje Mica",
+        "category": "quest",
+        "icon_id": "cb_cut_crystal",
+        "description": "A flake of glittering mica the size of a palm, peeled off a basilisk's back or knocked out of a granite elemental. It shines like a mirror nobody's cleaned.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Steppe Wolf": [
@@ -9292,6 +9301,15 @@
         "category": "quest",
         "description": "A thick grey pelt, coarse on top and soft as felt underneath.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_es_pelt",
+        "name": "Thick Steppe Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Dreadmaul Brute": [
@@ -9310,6 +9328,15 @@
         "category": "quest",
         "description": "A bundle of feathers, teeth and copper wire that hums when you hold it, like the air before lightning.",
         "chance": 0.6
+      },
+      {
+        "item_id": "cb_es_fetish",
+        "name": "Humming Storm Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Black Dragonspawn Burner": [
@@ -9319,6 +9346,15 @@
         "category": "quest",
         "description": "A black iron torch that's still warm, though the fire in it went out an hour ago.",
         "chance": 0.6
+      },
+      {
+        "item_id": "cb_ws_ember",
+        "name": "Undying Ember",
+        "category": "quest",
+        "icon_id": "cb_ember_tin",
+        "description": "A coal the size of a walnut that won't go out, even in snow. It's warm through any glove and it ticks, very quietly, like it's counting.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Kurgan Wight": [
@@ -9328,6 +9364,15 @@
         "category": "quest",
         "description": "A little gold plaque of a stag curled round on itself, the kind the old riders sewed on their coats.",
         "chance": 0.6
+      },
+      {
+        "item_id": "cb_ws_plaque",
+        "name": "Kurgan Gold Plaque",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Golden Edge Wolf": [
@@ -9346,6 +9391,15 @@
         "category": "quest",
         "description": "A shard of black glass with a red light deep inside it, as if the fire that made it never quite went out.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sc_glass",
+        "name": "Shard of Scorch Glass",
+        "category": "quest",
+        "icon_id": "cb_vent_glass",
+        "description": "A black shard of glass with a thread of fire still moving inside it, very slowly, like a worm in amber.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Scorch Drake": [
@@ -9355,6 +9409,15 @@
         "category": "quest",
         "description": "A black scale as big as a hand, hot enough that you'd want gloves.",
         "chance": 0.75
+      },
+      {
+        "item_id": "cb_sc_scale",
+        "name": "Scorch Drake Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_red",
+        "description": "A red-black scale the size of a plate, hot on one side and cool on the other. It rings like a bell when you tap it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Dragonspawn Hunter": [
@@ -9365,6 +9428,15 @@
         "description": "A strip of hide branded with draconic marks and a crude map of the steppe, with the herders' camps circled.",
         "chance": 0.1,
         "starts_quest_id": "bsq_dragonflight_hunting_orders"
+      },
+      {
+        "item_id": "cb_sc_scale",
+        "name": "Scorch Drake Scale",
+        "category": "quest",
+        "icon_id": "cb_scale_red",
+        "description": "A red-black scale the size of a plate, hot on one side and cool on the other. It rings like a bell when you tap it.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
     "Olgoi Wormling": [
@@ -9374,6 +9446,46 @@
         "category": "quest",
         "description": "A stone egg, smooth from the inside of a worm. It's older than anything alive.",
         "chance": 0.75
+      }
+    ],
+    "Winterfall Ravager": [
+      {
+        "item_id": "wc_ashpaw_totem",
+        "name": "A Totem in Timbermaw Style",
+        "category": "quest",
+        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
+        "chance": 0.05,
+        "starts_quest": "wc_ash_totem",
+        "world_chain": "the_last_face"
+      },
+      {
+        "item_id": "cb_wsw_fetish",
+        "name": "Winterfall Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Lus Wisp": [
+      {
+        "item_id": "lakes_torn_khadag",
+        "name": "Torn Khadag",
+        "category": "quest",
+        "description": "A long scarf of blue silk, torn off an ovoo and soaked through. It's still the colour of the sky.",
+        "chance": 0.75
+      }
+    ],
+    "Tunnel Overseer": [
+      {
+        "item_id": "wc_coal_hammerhead",
+        "name": "A Hammer-Head With a Maker's Mark",
+        "category": "quest",
+        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
+        "chance": 0.06,
+        "starts_quest": "wc_coal_head",
+        "world_chain": "the_coalfather"
       }
     ],
     "Haldarr Felsworn": [
@@ -10124,26 +10236,6 @@
         "callboard": true
       }
     ],
-    "Winterfall Ravager": [
-      {
-        "item_id": "cb_wsw_fetish",
-        "name": "Winterfall Fetish",
-        "category": "quest",
-        "icon_id": "cb_bone_charm",
-        "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
-        "chance": 0.75,
-        "callboard": true
-      },
-      {
-        "item_id": "wc_ashpaw_totem",
-        "name": "A Totem in Timbermaw Style",
-        "category": "quest",
-        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
-        "chance": 0.05,
-        "starts_quest": "wc_ash_totem",
-        "world_chain": "the_last_face"
-      }
-    ],
     "Winterfall Shaman": [
       {
         "item_id": "cb_wse_rot",
@@ -10285,24 +10377,158 @@
         "callboard": true
       }
     ],
-    "Lus Wisp": [
+    "Granite Elemental": [
       {
-        "item_id": "lakes_torn_khadag",
-        "name": "Torn Khadag",
+        "item_id": "cb_es_mica",
+        "name": "Kopje Mica",
         "category": "quest",
-        "description": "A long scarf of blue silk, torn off an ovoo and soaked through. It's still the colour of the sky.",
-        "chance": 0.75
+        "icon_id": "cb_cut_crystal",
+        "description": "A flake of glittering mica the size of a palm, peeled off a basilisk's back or knocked out of a granite elemental. It shines like a mirror nobody's cleaned.",
+        "chance": 0.75,
+        "callboard": true
       }
     ],
-    "Tunnel Overseer": [
+    "Bound Storm Spirit": [
       {
-        "item_id": "wc_coal_hammerhead",
-        "name": "A Hammer-Head With a Maker's Mark",
+        "item_id": "cb_es_fetish",
+        "name": "Humming Storm Fetish",
         "category": "quest",
-        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
-        "chance": 0.06,
-        "starts_quest": "wc_coal_head",
-        "world_chain": "the_coalfather"
+        "icon_id": "cb_bone_charm",
+        "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dreadmaul Mauler": [
+      {
+        "item_id": "cb_es_fetish",
+        "name": "Humming Storm Fetish",
+        "category": "quest",
+        "icon_id": "cb_bone_charm",
+        "description": "Feathers, teeth and copper wire bound into a knot, and it hums. Your hair stands up while you hold it.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Ridge Worg Rider": [
+      {
+        "item_id": "cb_es_pelt",
+        "name": "Thick Steppe Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Dreadmaul Warhound": [
+      {
+        "item_id": "cb_es_pelt",
+        "name": "Thick Steppe Pelt",
+        "category": "quest",
+        "icon_id": "cb_hide_grey",
+        "description": "A grey pelt with a winter undercoat coming in, dense enough to sleep on. It smells of grass smoke.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Kurgan Archer": [
+      {
+        "item_id": "cb_ws_plaque",
+        "name": "Kurgan Gold Plaque",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Kurgan Barrow-Shade": [
+      {
+        "item_id": "cb_ws_plaque",
+        "name": "Kurgan Gold Plaque",
+        "category": "quest",
+        "icon_id": "cb_highborne_silver",
+        "description": "A little gold plaque of a stag with its legs folded under it, with a thread hole at each corner. It's very old and very cold.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Burning Grass Elemental": [
+      {
+        "item_id": "cb_ws_ember",
+        "name": "Undying Ember",
+        "category": "quest",
+        "icon_id": "cb_ember_tin",
+        "description": "A coal the size of a walnut that won't go out, even in snow. It's warm through any glove and it ticks, very quietly, like it's counting.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Black Grass Hound": [
+      {
+        "item_id": "cb_ws_ash",
+        "name": "Pouch of Black Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Burn Line Wraith": [
+      {
+        "item_id": "cb_ws_ash",
+        "name": "Pouch of Black Ash",
+        "category": "quest",
+        "icon_id": "cb_ash_pouch",
+        "description": "A leather pouch of ash so fine it pours like water. It doesn't smell of smoke. It smells of nothing, which is worse.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Glasshide Crawler": [
+      {
+        "item_id": "cb_sc_glass",
+        "name": "Shard of Scorch Glass",
+        "category": "quest",
+        "icon_id": "cb_vent_glass",
+        "description": "A black shard of glass with a thread of fire still moving inside it, very slowly, like a worm in amber.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Grunt": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Shadowcaster": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
+      }
+    ],
+    "Stronghold Warcaller": [
+      {
+        "item_id": "cb_sc_orders",
+        "name": "Stronghold Orders",
+        "category": "quest",
+        "icon_id": "cb_cipher_letter",
+        "description": "A folded sheet of orders in an orc's cramped hand, with a great deal of underlining and one drawing of a very angry dragon.",
+        "chance": 0.75,
+        "callboard": true
       }
     ]
   }

@@ -22,7 +22,10 @@
     "winterspring_west": "Winterspring West",
     "winterspring_east": "Winterspring East",
     "winterspring_north": "Winterspring North",
-    "winterspring_south": "Winterspring South"
+    "winterspring_south": "Winterspring South",
+    "east_steppes": "The East Steppes",
+    "west_steppes": "The West Steppes",
+    "scorch": "The Scorch"
   },
   "gear_recipes": {
     "Copper Chain Belt": "blacksmith_copper_chain_belt",
@@ -15103,6 +15106,1995 @@
       }
     },
     {
+      "quest_id": "cb_es_greymane",
+      "title": "Wanted: Old Greymane",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A bounty notice with a wolf's head drawn on it, badly, by somebody who has clearly never stood close to a wolf: Old Greymane leads the packs on the kopjes, and he's grown cunning enough to cut a herd in half and run one half off a ledge. The herders have lost forty head to him since the thaw. He's grey to the muzzle and he won't come at a single rider, only at a crowd. Take a crowd, then, and finish him. Signed by Herd-Master Ganbold, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Greymane",
+          "count": 1,
+          "zone": "east_steppes",
+          "label": "Kill Old Greymane on the Kopjes"
+        }
+      ],
+      "accept_text": "He dens among the kopjes in the middle of the grass. If he runs, don't chase him into the rocks, because that's what he wants.",
+      "turn_in_text": "Greymane's pelt is on the yard fence, and the remounts slept through the night for the first time this month. Your pay's under the board, from Ganbold.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_es_cart_road",
+      "title": "Everything Wants the Carts",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander's own hand, in an orc's square letters pressed hard enough to tear the paper: the supply carts up from the Cauldron road don't reach the ridge with all their wheels. Wolves trail them, vultures circle them, the grass catches fire under them and the worg riders off the ridge road pick at whatever's left. I want the road taught a lesson. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Steppe Wolf",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Steppe Wolves on the Cauldron Road"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Ash Vulture",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Steppe Ash Vultures over the Grass Sea"
+        },
+        {
+          "type": "kill",
+          "target": "Grassfire Elemental",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Grassfire Elementals in the Grass Sea"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Worg Rider",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Ridge Worg Riders on the Ridge Road"
+        }
+      ],
+      "accept_text": "Walk the Cauldron road north and the ridge road east. The carters will cheer you, and then they'll ask you to push.",
+      "turn_in_text": "Two carts in, all wheels, nothing on fire. The Commander says that's adequate, which from him is a parade. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_altar",
+      "title": "The Altar Is Loud Again",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A scrap of hide with charcoal writing, signed by the Seer: the ogres at the Altar of Storms are calling the sky down again, and every bolt they bring starts a fire somewhere on the grass. The stormcallers chant, the bound spirits answer and the maulers stand guard so nobody interrupts. I'd like them interrupted. Signed by Seer Utakh, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Altar Stormcaller",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Altar Stormcallers at the Altar of Storms"
+        },
+        {
+          "type": "kill",
+          "target": "Bound Storm Spirit",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Bound Storm Spirits at the Altar of Storms"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Mauler",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Dreadmaul Maulers guarding the altar"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Outrunner",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Ridge Outrunners watching the altar road"
+        }
+      ],
+      "accept_text": "Break the stormcallers first, because the spirits only stay while somebody's calling them. Mind your head when the sky goes green.",
+      "turn_in_text": "The sky over the altar is plain grey again, and plain grey is a lovely colour. Marks are under the board, with a blessing from Utakh.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_mica",
+      "title": "Mica for the Polishers",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the miner, with a thumbprint of grey dust in the corner: the basilisks on the kopjes grow mica in their scales, and the granite that walks round there's half mica already. Ground fine, it's the best polish for mithril I've ever used, and the smiths on the ridge have run out. The orcs laugh at me for polishing anything, so I don't ask them. Signed by Miner Grolt Deepvein, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_es_mica",
+          "count": 6,
+          "label": "Kopje mica from the basilisks and walking granite"
+        }
+      ],
+      "accept_text": "The basilisks on the kopjes carry the cleanest flakes. Don't look one in the eye while you're peeling it, because that's how you end up as more granite.",
+      "turn_in_text": "Six flakes, and two of them clean enough to shave in. The ridge's smiths will stop sulking now. Marks are under the board, from Grolt.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_first_camp",
+      "title": "Has Anybody Been to the First Camp?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written in a neat hand by the Banners' envoy, with a little drawing of a teapot at the bottom: the First Camp is where we pitched our gers when we came through, and nobody's been back since the whelps took it. I left a kettle there. It was a good kettle. Would somebody walk past the camp, the kopjes and the smoke line, and tell me whether the steppe out there's still ours or the fire's. Signed by Baatar of the Nine Banners, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the First Camp",
+          "target_x": 156,
+          "target_y": 85
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Kopjes",
+          "target_x": 35,
+          "target_y": 132
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Smoke Line",
+          "target_x": 164,
+          "target_y": 126
+        }
+      ],
+      "accept_text": "Just look, and come back. If you see a kettle, don't bring it, because you'll only get my hopes up.",
+      "turn_in_text": "Still ours, you say, and the kettle's still there, upside down on a post where somebody's left it for me. That's the best news I've had all season. Marks are under the board, from Baatar.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_volchan",
+      "title": "Wanted: Volchan",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Scout-Master, with a burn mark through one corner that she's left on purpose: the thing in the Smoke Line that the herders call Volchan is a grass fire that learned to think. It walks the line every dusk and lights whatever's left standing, and it lit two of my scouts last week. They lived, which they keep reminding me. Take a group and put it out for good. Signed by Scout-Master Vashka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Volchan",
+          "count": 1,
+          "zone": "east_steppes",
+          "label": "Kill Volchan on the Smoke Line"
+        }
+      ],
+      "accept_text": "Volchan walks the Smoke Line at the edge of the grass. Bring water, bring frost if you've got it, and don't stand downwind.",
+      "turn_in_text": "The Smoke Line's only smoke now. My scouts would like you to know they're very grateful and that they were nearly fine. Pay's under the board, from Vashka.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_es_dreadmaul",
+      "title": "The Rock Is Full Again",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander, and underlined twice: the Dreadmaul at the rock have bred back faster than the Warlord's head stayed on its spike. Brutes on the slopes, maulers at the top, warhounds running the herds at night. If they're allowed to get comfortable, they'll come back up the ridge. Make them uncomfortable. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dreadmaul Brute",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Dreadmaul Brutes on Dreadmaul Rock"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Mauler",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Dreadmaul Maulers at the top of the rock"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Warhound",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Dreadmaul Warhounds round the rock"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Worg Rider",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Ridge Worg Riders running with the Dreadmaul"
+        }
+      ],
+      "accept_text": "Up the rock, the usual way. The hounds smell you long before the ogres see you, so kill the hounds first.",
+      "turn_in_text": "The rock's quiet, and the herders have stopped sleeping with their boots on. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_kopje_walk",
+      "title": "Rocks That Get Up",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A careful note in charcoal, signed by the Wind Rider: from the air the kopjes look like piles of granite, and some of the piles move. The granite walks, the basilisks bask on top of it and the grass catches fire round both of them. My wyvern won't land there any more, and she's braver than me. Signed by Wind Rider Oshka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Granite Elemental",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Granite Elementals on the Kopjes"
+        },
+        {
+          "type": "kill",
+          "target": "Kopje Basilisk",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Kopje Basilisks on the Kopjes"
+        },
+        {
+          "type": "kill",
+          "target": "Grassfire Elemental",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Grassfire Elementals round the Kopjes"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Wolf",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Steppe Wolves hunting round the Kopjes"
+        }
+      ],
+      "accept_text": "They're all on the kopjes in the middle of the grass. If a rock looks at you, it's not a rock.",
+      "turn_in_text": "My wyvern landed on a kopje this morning and nothing got up underneath her. She's very proud of herself. Marks are under the board, from Oshka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_fetishes",
+      "title": "Feathers, Teeth and Copper Wire",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Seer, in the careful hand of somebody who doesn't write often: the ogres who call the storm carry fetishes of feathers, teeth and copper wire, and every one hums with the storm it's caught. Bring me the fetishes and I'll let the storms out slowly, over the water barrels, where they'll do some good. The spirits and the maulers carry them too. Signed by Seer Utakh, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_es_fetish",
+          "count": 6,
+          "label": "Storm fetishes from the altar's ogres and spirits"
+        }
+      ],
+      "accept_text": "Keep them apart from each other in your pack. Two fetishes touching will have an argument, and you'll be standing between them.",
+      "turn_in_text": "Six fetishes, all humming, and the barrels are going to be full by morning. Marks are under the board, from Utakh.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_ridge_watch",
+      "title": "The Ridge Road Watch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A note in big round letters, with a drawing of a very small grunt next to a very big gate: the ridge road's posts haven't been walked since the last watch went sick on Saule's fish. Walk the ridge road, the Cauldron road and the edge of the Grass Sea, and come back and tell me nothing happened. I'd like to hear that once. Signed by Grunt Morga, the South Gate.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the Ridge Road",
+          "target_x": 110,
+          "target_y": 146
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the Cauldron Road",
+          "target_x": 25,
+          "target_y": 64
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the edge of the Grass Sea",
+          "target_x": 96,
+          "target_y": 74
+        }
+      ],
+      "accept_text": "Don't eat anything Saule gives you before you go. I'm not saying it was the fish. I'm saying it was the fish.",
+      "turn_in_text": "Nothing happened, you say, and you said it the way I like. Marks are under the board, from Morga.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_gorgonoch",
+      "title": "Wanted: Gorgon'och",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander with a dagger, which seems unnecessary: Gorgon'och is the biggest ogre at the Altar of Storms, and he's started calling the lightning down himself instead of making his shamans do it. He's set fire to half the east grass. He wears the Warlord's old helmet now, and it doesn't suit him. Take a group, and take the helmet off him. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Gorgon'och",
+          "count": 1,
+          "zone": "east_steppes",
+          "label": "Kill Gorgon'och at the Altar of Storms"
+        }
+      ],
+      "accept_text": "He stands at the altar with his arms up, shouting at the sky. Hit him while he's busy shouting.",
+      "turn_in_text": "The helmet's on my desk, dented, and the grass east of the altar is only smouldering. Pay's under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_es_smoke",
+      "title": "Things in the Smoke",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written by the herbalist on a page torn out of his plant book, with a pressed leaf still stuck to it: something walks in the smoke along the Smoke Line, wraiths with the faces of people who choked there, and the grass elementals walk with them. The vultures follow both for whatever falls. My grandfather would've told you not to look at the wraiths' faces, so I'm telling you. Signed by Herbalist Altan, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Smoke-Choked Wraith",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Smoke-Choked Wraiths on the Smoke Line"
+        },
+        {
+          "type": "kill",
+          "target": "Grassfire Elemental",
+          "count": 4,
+          "zone": "east_steppes",
+          "label": "Grassfire Elementals on the Smoke Line"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Ash Vulture",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Steppe Ash Vultures over the Smoke Line"
+        },
+        {
+          "type": "kill",
+          "target": "Camp-Raiding Whelp",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Camp-Raiding Whelps diving through the smoke"
+        }
+      ],
+      "accept_text": "Go at noon, when the smoke's thinnest. At dusk you can't tell the wraiths from the smoke, and neither can they.",
+      "turn_in_text": "The smoke's thinner, and the sungrass along the line is coming up green under it. Marks are under the board, from Altan.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_camp_whelps",
+      "title": "Whelps in Baatar's Kettle",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Banners' envoy, with a second little teapot drawn crying: the whelps have moved into the First Camp, and one of them is sleeping in my kettle. I've seen it through the glass. The wolves and vultures round the camp eat whatever the whelps leave. Please clear the camp, and please don't dent the kettle. Signed by Baatar of the Nine Banners, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Camp-Raiding Whelp",
+          "count": 5,
+          "zone": "east_steppes",
+          "label": "Camp-Raiding Whelps at the First Camp"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Wolf",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Steppe Wolves round the First Camp"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Ash Vulture",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Steppe Ash Vultures over the First Camp"
+        },
+        {
+          "type": "kill",
+          "target": "Grassfire Elemental",
+          "count": 3,
+          "zone": "east_steppes",
+          "label": "Grassfire Elementals the whelps set walking"
+        }
+      ],
+      "accept_text": "The kettle is copper, with a dent already on the left side. That dent is mine, and I'd like it to stay the only one.",
+      "turn_in_text": "You got the whelp out of my kettle without a new dent. I'm going to make tea in it tonight and think about you. Marks are under the board, from Baatar.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_pelts",
+      "title": "Coats Before the Cold",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the tanner, with a tuft of grey fur tied to the pin: on the steppe a winter coat is a wolf pelt lined with felt, and the cold's coming down off the mountain early. The wolves on the grass, the worgs under the ridge riders and the warhounds at the rock all have good fur. The children need coats first. Signed by Tanner Dulma, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_es_pelt",
+          "count": 6,
+          "label": "Thick pelts from the wolves, worgs and warhounds"
+        }
+      ],
+      "accept_text": "Skin them clean and don't cut through the middle, because a pelt with a hole in the middle's only a draught you're wearing.",
+      "turn_in_text": "Six pelts, and the first two coats are already being cut. Marks are under the board, from Dulma.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_es_altar_look",
+      "title": "What Does the Altar Look Like Now?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "east_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A careful note from the Wind Rider, who has drawn the altar from above, rather well: I need somebody on the ground to tell me what I can't see from my wyvern. Walk the altar, the rock and the kopjes, and tell me whether the ogres are building anything new. My wyvern says no, but she says no to everything. Signed by Wind Rider Oshka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Altar of Storms",
+          "target_x": 100,
+          "target_y": 23
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over Dreadmaul Rock",
+          "target_x": 169,
+          "target_y": 30
+        },
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Kopjes",
+          "target_x": 35,
+          "target_y": 132
+        }
+      ],
+      "accept_text": "Look and go. You'll be tempted to start a fight at the altar, so take a deep breath before you get there.",
+      "turn_in_text": "Nothing new at the altar, nothing new on the rock. My wyvern was right, and she'll be unbearable about it. Marks are under the board, from Oshka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "east_steppes",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_khan",
+      "title": "Wanted: The Khan of Wolves",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Written by Aigerim herself, in a hand that doesn't waste ink: there's a wolf on the burn line the children call the Khan, because he walks in front of the fire and the fire follows him. My eagle has seen him three times and wouldn't stoop on him once. A wolf an eagle won't touch is a wolf I want dead. You'll want friends with you. Signed by Aigerim of the Nine Banners.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Khan of Wolves",
+          "count": 1,
+          "zone": "west_steppes",
+          "label": "Kill the Khan of Wolves on the Burn Line"
+        }
+      ],
+      "accept_text": "He's on the burn line, always in front of it, never behind. When you see the grass catch, look for him in the smoke.",
+      "turn_in_text": "The burn line moved back a hand's width last night, my riders say. The Khan's pelt is going to the youngest herder in the camp. Your pay's under the board, from Aigerim.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_burn_line",
+      "title": "The Line Is Closer",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the burn line's rider, who has measured, with knots on a string: the burn line is closer to the camp today than yesterday, by two knots. The burners carry the fire, the grass elementals spread it and the wraiths walk in what's left. The whelps fly over all of it, laughing, I swear. Push them all back. Signed by Rider Daulet, the Burn Line.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black Dragonspawn Burner",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Black Dragonspawn Burners on the Burn Line"
+        },
+        {
+          "type": "kill",
+          "target": "Burning Grass Elemental",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Burning Grass Elementals on the Burn Line"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Wraith",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Burn Line Wraiths on the Burn Line"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Whelp",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Burn Line Whelps over the Burn Line"
+        }
+      ],
+      "accept_text": "Start with the burners, because they carry the fire. The rest follow the fire, and a fire with nobody carrying it starves.",
+      "turn_in_text": "One knot back, today. I'll measure again in the morning, and I'll measure with a smile. Marks are under the board, from Daulet.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_kurgan_field",
+      "title": "The Old Ones Are Walking",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Grandmother Zhanar, and copied out in Common by one of the children, who has drawn a horse in the margin: the kurgans came through with the grass, and the riders under them came too. Now the wights walk the field, the archers stand on the mounds and the shades drift between them. At home we never dug into them, because you don't. Something here has dug into them anyway. Signed by Grandmother Zhanar.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kurgan Wight",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Kurgan Wights on the Kurgan Field"
+        },
+        {
+          "type": "kill",
+          "target": "Kurgan Archer",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Kurgan Archers on the mounds"
+        },
+        {
+          "type": "kill",
+          "target": "Kurgan Barrow-Shade",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Kurgan Barrow-Shades on the Kurgan Field"
+        },
+        {
+          "type": "kill",
+          "target": "Black Grass Hound",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Black Grass Hounds digging at the mounds"
+        }
+      ],
+      "accept_text": "Be respectful with them. They were somebody's grandfathers once, and they didn't ask to get up.",
+      "turn_in_text": "The field is quiet again, and I've tied a blue scarf to every mound you passed. Marks are under the board, from Zhanar.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_plaques",
+      "title": "Gold That Walks",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Banners' shaman, in a hand that slants hard to the right: the old riders were buried with their gold, little plaques of stags and horses sewn onto their coats. Now they're walking, and the gold walks with them, and the Blackrock warcamp would love to melt it down. Bring me the plaques and I'll put them back where they belong. Signed by Shaman Enkhjin.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_plaque",
+          "count": 6,
+          "label": "Gold plaques from the walking kurgan dead"
+        }
+      ],
+      "accept_text": "Carry them face down, so they can't see where they're going. That's what my grandmother said, and I've never argued with her.",
+      "turn_in_text": "Six plaques, face down, and I'll take them back tonight with milk and a song. Marks are under the board, from Enkhjin.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_golden_edge",
+      "title": "Is the Golden Edge Still Gold?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Herd-Master Ganbold, with the Banners' nine tassels drawn along the bottom: the Golden Edge is where the grass is still good, and the horses need to graze somewhere that isn't on fire. Ride the Golden Edge, the ridge road and the banners' camp, and tell me where the grass is longest. The horses can't tell me themselves, though they try. Signed by Herd-Master Ganbold, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Ride the Golden Edge",
+          "target_x": 83,
+          "target_y": 62
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Ride the Ridge Road",
+          "target_x": 159,
+          "target_y": 18
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Ride past the Banners' Camp",
+          "target_x": 52,
+          "target_y": 39
+        }
+      ],
+      "accept_text": "You don't need a horse. You need eyes, and the patience to look at grass for longer than you'd like.",
+      "turn_in_text": "Longest by the camp, you say, and greenest on the ridge. The herds go up tomorrow. Marks are under the board, from Ganbold.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_unegen",
+      "title": "Wanted: Unegen the Grave-Shaman",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Grandmother Zhanar, and this time she's written it herself, slowly, in Kazakh and then in Common: Unegen was a shaman when the riders were buried, and he's the one who woke them. He stands in the Kurgan Field and calls the old ones out of the ground one by one. He was a liar when he was alive, and he's a liar now. Put him back under. Signed by Grandmother Zhanar.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Unegen the Grave-Shaman",
+          "count": 1,
+          "zone": "west_steppes",
+          "label": "Kill Unegen the Grave-Shaman on the Kurgan Field"
+        }
+      ],
+      "accept_text": "He'll tell you he's protecting them. He's lying to you, so don't let him talk for long.",
+      "turn_in_text": "He's quiet, and the mounds are quiet, and I'm going to sleep for a day. Your pay's under the board, from Zhanar.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_warcamp",
+      "title": "The Warcamp Sends Riders",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander, who has drawn the warcamp from memory and labelled every tent: the Blackrock warcamp under the mountain sends its grunts out every morning and its warcallers stand on the walls telling them how brave they are. The warlocks call worse things out of the smoke. Go and make the walls less crowded. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warcamp Grunt",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Warcamp Grunts at the Blackrock Warcamp"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warcaller",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Warcamp Warcallers on the warcamp walls"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warlock",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Warcamp Warlocks in the warcamp"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Whelp",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Burn Line Whelps roosting on the warcamp walls"
+        }
+      ],
+      "accept_text": "Kill the warcallers and the grunts lose their nerve. Kill the warlocks and they lose their friends.",
+      "turn_in_text": "No riders out of the warcamp this morning. The Banners noticed, and they sent tea up the ridge to me, which I didn't ask for and drank. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_black_grass",
+      "title": "Hounds in the Black Grass",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the South Gate's grunt, in big round letters: something's breeding hounds in the black grass, black as the ash, and they smoulder when they run. The barrow-shades drift through it at night and the wraiths come in off the burn line. My gate is the closest gate, and I'd like it to stay a gate. Signed by Grunt Morga, the South Gate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black Grass Hound",
+          "count": 5,
+          "zone": "west_steppes",
+          "label": "Black Grass Hounds in the Black Grass"
+        },
+        {
+          "type": "kill",
+          "target": "Kurgan Barrow-Shade",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Kurgan Barrow-Shades drifting in the Black Grass"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Wraith",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Burn Line Wraiths on the edge of the Black Grass"
+        },
+        {
+          "type": "kill",
+          "target": "Black Dragonspawn Burner",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Black Dragonspawn Burners at the edge of the Black Grass"
+        }
+      ],
+      "accept_text": "The hounds smoulder, so you'll see them coming at night. In the day you'll only smell them, and you'll wish you hadn't.",
+      "turn_in_text": "My gate's still a gate. I checked twice. Marks are under the board, from Morga.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_embers",
+      "title": "Torches That Never Go Out",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by Aigerim, with her eagle's feather tucked under the pin: the torches the burners carry never quite go out, and Seer Utakh wants to know why. If something's feeding them from the mountain, the fire will never stop. Bring me the embers from their torches, and from the grass that walks, and we'll find out what's in them. Signed by Aigerim of the Nine Banners.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_ember",
+          "count": 6,
+          "label": "Undying embers from the burners and the walking grass"
+        }
+      ],
+      "accept_text": "Carry them in a tin, and carry the tin away from anything you love. My eagle won't fly near them, and she's never wrong.",
+      "turn_in_text": "Six embers, ticking, and Utakh's face when he heard them was something I'll keep. Marks are under the board, from Aigerim.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_kurgans_count",
+      "title": "Counting the Mounds",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Banners' shaman, with nine little mounds drawn in a row: I count the kurgans every month, to see whether any more have been dug into. Walk the Kurgan Field, the Black Grass and the Burn Line's edge, and count what's open. Don't step on any of them, please. Signed by Shaman Enkhjin.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the open mounds on the Kurgan Field",
+          "target_x": 33,
+          "target_y": 116
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the open mounds in the Black Grass",
+          "target_x": 101,
+          "target_y": 137
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Count the open mounds along the Burn Line",
+          "target_x": 122,
+          "target_y": 79
+        }
+      ],
+      "accept_text": "If you step on one by accident, say sorry out loud. It costs nothing and it might matter.",
+      "turn_in_text": "No new ones open this month. I'll tie a blue scarf to the cairn and say thank you to the sky. Marks are under the board, from Enkhjin.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_smokeveil",
+      "title": "Wanted: Smokeveil",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Scout-Master with a note scrawled underneath in another hand that just says, it's real: Smokeveil walks the Black Grass at night and wears the smoke like a cloak, and my scouts keep walking into it by accident. When they come out they can't remember their own names for an hour. One of them still thinks he's a horse. Take a group and burn the cloak off it. Signed by Scout-Master Vashka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Smokeveil",
+          "count": 1,
+          "zone": "west_steppes",
+          "label": "Kill Smokeveil in the Black Grass"
+        }
+      ],
+      "accept_text": "Smokeveil's in the Black Grass after dark. If you start forgetting things, shout your name until you stop.",
+      "turn_in_text": "Smokeveil's gone, and my scout's stopped eating grass, mostly. Pay's under the board, from Vashka.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_ws_golden_wolves",
+      "title": "The Golden Edge Is Hungry",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Banners' cook, who signs with a ladle: the wolves on the Golden Edge have learned to follow the herds and the kites have learned to follow the wolves, and between them they eat the lambs. The whelps from the burn line have started coming up for the leftovers. I'd like to feed the camp before they feed themselves. Signed by Cook Saule, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Golden Edge Wolf",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Golden Edge Wolves on the Golden Edge"
+        },
+        {
+          "type": "kill",
+          "target": "Grassland Kite",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Grassland Kites over the Golden Edge"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Whelp",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Burn Line Whelps raiding the Golden Edge"
+        },
+        {
+          "type": "kill",
+          "target": "Black Dragonspawn Burner",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Black Dragonspawn Burners creeping up from the burn line"
+        }
+      ],
+      "accept_text": "They work together, so break them apart. Kill the kites first and the wolves lose their eyes.",
+      "turn_in_text": "Lambs all counted and all present, and there's mutton broth tonight for whoever wants it. Marks are under the board, from Saule.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_ridge_west",
+      "title": "Riders on the West Ridge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Wind Rider, who has drawn arrows on a little map: the Blackrock riders come up the west ridge road from the warcamp to test how far they can get. The warlocks ride with them now, and the whelps fly over the lot. Break the next ones up before they reach the camp. Signed by Wind Rider Oshka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warcamp Grunt",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Warcamp Grunts on the west ridge"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warlock",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Warcamp Warlocks riding with them"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Whelp",
+          "count": 4,
+          "zone": "west_steppes",
+          "label": "Burn Line Whelps over the ridge road"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warcaller",
+          "count": 3,
+          "zone": "west_steppes",
+          "label": "Warcamp Warcallers leading the riders"
+        }
+      ],
+      "accept_text": "From the air I can see them coming a long way off, so they'll be where I said. I'm never wrong from the air.",
+      "turn_in_text": "Nobody came up the ridge road this morning, and my wyvern got a nap in. Marks are under the board, from Oshka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_ash",
+      "title": "Black Grass Ash",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the herbalist, with a smear of grey on it that he's labelled, helpfully, as ash: the ash in the Black Grass isn't from any fire I know, and the hounds that breed in it carry it in their fur. The wraiths shed it as they walk. I want enough to find out what it is, before it reaches the good grass. Signed by Herbalist Altan, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_ws_ash",
+          "count": 6,
+          "label": "Black grass ash from the hounds and wraiths"
+        }
+      ],
+      "accept_text": "Tie the pouches tight and don't breathe it in. I did, once, and I dreamed about the colour grey for a week.",
+      "turn_in_text": "Six pouches, and Old Saran says it's what's left when grass forgets it was alive. I'll be thinking about that all night. Marks are under the board, from Altan.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_ws_warcamp_look",
+      "title": "What's the Warcamp Doing?",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "west_steppes",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lookout, with a spyglass drawn in the corner that's longer than the note: from the lookout I can see the warcamp's fires, but not what's under them. Walk past the warcamp, the black grass and the ridge road, and tell me whether they're building something. If they are, I'd like to know before it's finished. Signed by Lookout Grenth, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Blackrock Warcamp",
+          "target_x": 165,
+          "target_y": 128
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Black Grass",
+          "target_x": 101,
+          "target_y": 137
+        },
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the west Ridge Road",
+          "target_x": 159,
+          "target_y": 18
+        }
+      ],
+      "accept_text": "Don't stop to fight. If they see you looking, they'll start building faster just to annoy me.",
+      "turn_in_text": "Nothing new, you say, only more tents. More tents I can live with. Marks are under the board, from Grenth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "west_steppes",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_cinderhide",
+      "title": "Wanted: Cinderhide",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Wind Rider, who has crossed out three earlier drafts on the same page: Cinderhide is the biggest drake on the hunting ground, and he's the one who marks a herd and calls the others down on it. He took a wyvern out of the air last week, rider and all. The rider walked home. The wyvern didn't. Take a group and bring him down. Signed by Wind Rider Oshka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Cinderhide",
+          "count": 1,
+          "zone": "scorch",
+          "label": "Kill Cinderhide on the Hunting Ground"
+        }
+      ],
+      "accept_text": "He circles the hunting ground and lands to feed. Catch him on the ground, because nobody catches him in the air.",
+      "turn_in_text": "The hunting ground's quiet and my riders are flying low again. That wyvern was called Pebble, and I'll tell her you did it. Pay's under the board, from Oshka.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 0,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sc_glass_plain",
+      "title": "The Glass Walks",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the North Gate's grunt, who has underlined the word walks: the riders coming back off the Scorch say the glass walks, and they aren't joking. Golems made of it march the plain, flamewalkers stride across it and the hounds run between them. I'd like the plain a bit less busy before the next riders go out. Signed by Grunt Thrag, the North Gate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glass Golem",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Glass Golems on the Glass Plain"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Flamewalker",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Scorch Flamewalkers on the Glass Plain"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Hound",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Hounds on the Glass Plain"
+        },
+        {
+          "type": "kill",
+          "target": "Glasshide Crawler",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Glasshide Crawlers at the edge of the plain"
+        }
+      ],
+      "accept_text": "The golems are slow and the flamewalkers aren't. Kill the quick ones first.",
+      "turn_in_text": "The riders came back with all their boots on, which for the Scorch is a holiday. Marks are under the board, from Thrag.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 0,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_bone_field",
+      "title": "Pickers on the Bone Field",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lookout, who's drawn the ribs from far away, very small: the dragons bring down whatever they hunt and leave the bones on the field, and the scavengers have moved in. Vultures pick the ribs, crawlers live under them and the golems wander in to stand there for no reason I can see. Clear them out so my scouts can count the bones. Signed by Lookout Grenth, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bone Field Vulture",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Bone Field Vultures on the Bone Field"
+        },
+        {
+          "type": "kill",
+          "target": "Glasshide Crawler",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Glasshide Crawlers under the ribs"
+        },
+        {
+          "type": "kill",
+          "target": "Glass Golem",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Glass Golems standing on the Bone Field"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Hound",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Hounds nosing round the ribs"
+        }
+      ],
+      "accept_text": "The crawlers hide under the biggest ribs. Knock on the bone before you walk past it.",
+      "turn_in_text": "My scouts counted the bones, and there are more than there were. That's not good news, but it's news. Marks are under the board, from Grenth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 0,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_glass",
+      "title": "Glass With the Fire Still In",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the weaver, in a hand that loops: da golems on da Scorch be made of glass dat still has da fire in it, mon, and ground fine it holds an enchantment like nothing else I ever worked. Da crawlers carry shards of it on dere backs. Bring me some and I'll make you somet'ing pretty, maybe. Signed by Weaver Zazji, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sc_glass",
+          "count": 6,
+          "label": "Scorch glass from the golems and crawlers"
+        }
+      ],
+      "accept_text": "Wrap dem in wool, mon. If two of dem touch in your pack, you gonna hear about it all da way home.",
+      "turn_in_text": "Six shards, and one of dem got a whole little sunset inside. I'm keepin' dat one. Marks are under da board, from Zazji.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 0,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_road",
+      "title": "The Scorched Road Run",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander, who has drawn the road as a single straight line and then a lot of angry circles: the Scorched Road is the only way to the stronghold, and I want it watched. Walk the road, the glass plain and the bone field, and come back and tell me where the dragons are landing. A road nobody lands on is a road we can use. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the Scorched Road",
+          "target_x": 25,
+          "target_y": 143
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the Glass Plain",
+          "target_x": 82,
+          "target_y": 88
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Walk the Bone Field",
+          "target_x": 104,
+          "target_y": 144
+        }
+      ],
+      "accept_text": "Wear boots you don't mind ruining. Everything on the Scorch ruins boots.",
+      "turn_in_text": "Landing on the bone field, you say, and never on the road. Then the road's ours. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 0,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_colossus",
+      "title": "Wanted: The Glass Colossus",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the miner, who's stopped polishing anything for long enough to write it: at the back of the Ember Clutch there's a golem the size of a house, made of the finest glass on the Scorch, and it guards the eggs like a nursemaid. It's walked through two of the Commander's raids without noticing them. Take a big group, and take a hammer. Signed by Miner Grolt Deepvein, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Glass Colossus",
+          "count": 1,
+          "zone": "scorch",
+          "label": "Kill the Glass Colossus in the Ember Clutch"
+        }
+      ],
+      "accept_text": "Hit it where the glass is cloudiest. Clear glass is strong, and cloudy glass is tired.",
+      "turn_in_text": "It came down like a chandelier, from what I'm told, and I'd have paid to hear it. The best shards are mine and your pay's under the board, from Grolt.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 1,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sc_hunting_ground",
+      "title": "The Hunting Ground",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Scout-Master, with a list of her scouts' names, some crossed out and some not: the black dragonflight's hunters walk the hunting ground and mark whatever they want, and the flamecallers call the drakes down on it. Every herd that strays onto that ground is gone by dusk. I want the callers gone first. Signed by Scout-Master Vashka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dragonflight Flamecaller",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Dragonflight Flamecallers on the Hunting Ground"
+        },
+        {
+          "type": "kill",
+          "target": "Dragonspawn Hunter",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Dragonspawn Hunters on the Hunting Ground"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Drake",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Drakes on the Hunting Ground"
+        },
+        {
+          "type": "kill",
+          "target": "Bone Field Vulture",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Bone Field Vultures following the hunters"
+        }
+      ],
+      "accept_text": "Kill the flamecallers first, every time. A drake nobody's calling is just a big lizard with opinions.",
+      "turn_in_text": "No herds lost this week, and none of my scouts' names got a line through them. Marks are under the board, from Vashka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 1,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_stronghold_gate",
+      "title": "The Stronghold's Gate",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lookout, with a very long arrow drawn from the lookout to the gate: the stronghold at the mountain's foot sends its grunts out to the gate every morning, and the shadowcasters stand behind them, and the warcallers shout at both. Thin out the gate so the Commander's raid has a door to walk through. He's been sharpening things for a week. Signed by Lookout Grenth, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stronghold Grunt",
+          "count": 4,
+          "zone": "scorch",
+          "label": "Stronghold Grunts at Blackrock Stronghold"
+        },
+        {
+          "type": "kill",
+          "target": "Stronghold Shadowcaster",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Stronghold Shadowcasters at Blackrock Stronghold"
+        },
+        {
+          "type": "kill",
+          "target": "Stronghold Warcaller",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Stronghold Warcallers at Blackrock Stronghold"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Hound",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Hounds chained at the stronghold gate"
+        }
+      ],
+      "accept_text": "The shadowcasters stand at the back. Go round, not through, and they'll never see you coming.",
+      "turn_in_text": "The gate's thin and the Commander's sharpening things. Marks are under the board, from Grenth.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 1,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_scales",
+      "title": "Drake Scale for the Coats",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the tanner, with a scrap of red-black scale stitched to the paper: a coat lined with drake scale turns dragonfire, or so the old stories say, and the herders have been telling the old stories a lot lately. The drakes and the hunters on the Scorch both carry scale. Bring me some and I'll line the riders' coats. Signed by Tanner Dulma, Flame Crest.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sc_scale",
+          "count": 6,
+          "label": "Drake scale from the drakes and dragonspawn hunters"
+        }
+      ],
+      "accept_text": "Cut them from the belly, where they're thinnest. The back scales will break your knife, and then your temper.",
+      "turn_in_text": "Six scales, and the first coat's already lined. The rider who tried it on stood in the forge and laughed. Marks are under the board, from Dulma.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 1,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_clutch_look",
+      "title": "Eyes on the Clutch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Wind Rider, who has drawn the clutch from above and then circled it until the pencil broke: I can't fly over the Ember Clutch without getting shot at, so I need somebody to walk round it. Look at the clutch, the hunting ground and the stronghold, and tell me whether the eggs are moving. Eggs that move are eggs about to hatch. Signed by Wind Rider Oshka, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Ember Clutch",
+          "target_x": 168,
+          "target_y": 31
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Hunting Ground",
+          "target_x": 164,
+          "target_y": 97
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over Blackrock Stronghold",
+          "target_x": 92,
+          "target_y": 36
+        }
+      ],
+      "accept_text": "Keep low and keep moving. Everything on the Scorch looks up first and down second.",
+      "turn_in_text": "The eggs are staying where they are, you say. That's good, because I'd hate to chase them. Marks are under the board, from Oshka.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 1,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_gorrok",
+      "title": "Wanted: Overlord Gorrok",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander, in red ink this time, and very neatly, which is somehow worse: Overlord Gorrok holds the stronghold's yard and gives the orders to every warband on the steppe. I knew him once, before the Integration, when we were both younger and stupider. He's still both. Take a group and end him, and tell him Gorrash sent you. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Overlord Gorrok",
+          "count": 1,
+          "zone": "scorch",
+          "label": "Kill Overlord Gorrok at Blackrock Stronghold"
+        }
+      ],
+      "accept_text": "He'll be in the yard, shouting. He always shouts. Shout back, he hates that.",
+      "turn_in_text": "He's done, and I'm not going to say anything about it. Your pay's under the board.",
+      "repeatable": true,
+      "reward_gold": 19200,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 2,
+        "slot": 0,
+        "group": true,
+        "marks": 5
+      }
+    },
+    {
+      "quest_id": "cb_sc_road_hounds",
+      "title": "Hounds on the Scorched Road",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the South Gate's grunt, with a paw print stamped in ash next to her name: the hounds run the Scorched Road in packs now, and the crawlers come out of the glass at the edges to finish what they leave. The vultures follow both. The supply runners would like to keep their legs. Signed by Grunt Morga, the South Gate.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scorch Hound",
+          "count": 5,
+          "zone": "scorch",
+          "label": "Scorch Hounds on the Scorched Road"
+        },
+        {
+          "type": "kill",
+          "target": "Glasshide Crawler",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Glasshide Crawlers on the Scorched Road"
+        },
+        {
+          "type": "kill",
+          "target": "Bone Field Vulture",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Bone Field Vultures over the road"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Flamewalker",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Flamewalkers crossing the road"
+        }
+      ],
+      "accept_text": "They come at you from the side, not the front. Watch the glass at the edge of the road.",
+      "turn_in_text": "The runners came back with both legs each, and I counted them myself. Marks are under the board, from Morga.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 2,
+        "slot": 1,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_clutch",
+      "title": "Whelps Out of the Clutch",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the tanner, who has written underneath in smaller letters that she's sure about this: every whelp she's skinned this season came out of the Ember Clutch. The whelps hatch, the hunters guard them and the drakes guard the hunters. Fewer whelps today means fewer raids next month. Signed by Tanner Dulma, Flame Crest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brood Whelp",
+          "count": 5,
+          "zone": "scorch",
+          "label": "Brood Whelps in the Ember Clutch"
+        },
+        {
+          "type": "kill",
+          "target": "Dragonspawn Hunter",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Dragonspawn Hunters in the Ember Clutch"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Drake",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Scorch Drakes guarding the Ember Clutch"
+        },
+        {
+          "type": "kill",
+          "target": "Dragonflight Flamecaller",
+          "count": 3,
+          "zone": "scorch",
+          "label": "Dragonflight Flamecallers tending the clutch"
+        }
+      ],
+      "accept_text": "The whelps are small and loud and they bite. The drakes are big and quiet and they bite worse.",
+      "turn_in_text": "Fewer whelps, and I didn't have to skin any of them myself this time. Marks are under the board, from Dulma.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 2,
+        "slot": 2,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_orders",
+      "title": "Orders Out of the Stronghold",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Commander, and stamped with Flame Crest's seal: every warband on the steppe gets its orders from the stronghold, and the stronghold writes them down, because Gorrok likes paperwork. His grunts, shadowcasters and warcallers all carry them. Bring me the orders and I'll know where they're going before they do. Signed, Commander Gorrash Bloodfang.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cb_sc_orders",
+          "count": 6,
+          "label": "Written orders off the stronghold's grunts, shadowcasters and warcallers"
+        }
+      ],
+      "accept_text": "Bring them all, even the ones that look like nothing. Gorrok's worst orders always look like nothing.",
+      "turn_in_text": "Six sets of orders, and one of them's a shopping list. I'm going to read that one first. Marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 2,
+        "slot": 3,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
+      "quest_id": "cb_sc_bones_look",
+      "title": "Counting the Ribs",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "scorch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the herbalist, who's drawn one great rib very carefully: my grandfather told me the Gilded Rider was buried under the biggest bones on the steppe, and I want to know whether the Bone Field's bones are growing. Walk the bone field, the glass plain and the road, and tell me what's new. I'll write it down next to his story. Signed by Herbalist Altan, Flame Crest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Bone Field",
+          "target_x": 104,
+          "target_y": 144
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Glass Plain",
+          "target_x": 82,
+          "target_y": 88
+        },
+        {
+          "type": "explore",
+          "target": "scorch",
+          "radius": 8,
+          "count": 1,
+          "label": "Look over the Scorched Road",
+          "target_x": 25,
+          "target_y": 143
+        }
+      ],
+      "accept_text": "Just look round and come back. Don't pick anything up, and don't let anything pick you up either.",
+      "turn_in_text": "Three new ribs, you say, and all from the same beast. I'll write it in my book next to my grandfather's story. Marks are under the board, from Altan.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "zone",
+        "zone": "scorch",
+        "set": 2,
+        "slot": 4,
+        "group": false,
+        "marks": 2
+      }
+    },
+    {
       "quest_id": "cbc_blacksmithing_bs_bronze_crusader_gloves",
       "title": "For the Front: Bronze Crusader Gloves",
       "giver_npc_id": "callboard",
@@ -16160,7 +18152,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from Lastlight's lamp-cutters: they're kitting out a new post, and they need 2 Dreamsilk Sash and 3 Spellfire Robe before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "A long notice from Lastlight's lamp-cutters: they're kitting out a new post, and they need 2 Dreamsilk Sash and 3 Starthread Sash before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
       "objectives": [
         {
           "type": "fetch",
@@ -16170,9 +18162,9 @@
         },
         {
           "type": "fetch",
-          "target": "gear:Spellfire Robe",
+          "target": "gear:Starthread Sash",
           "count": 3,
-          "label": "Spellfire Robe (Tailoring)"
+          "label": "Starthread Sash (Tailoring)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
@@ -17456,24 +19448,24 @@
       }
     },
     {
-      "quest_id": "cbc_jewelcrafting_jc_ring_thorium_spi_healer",
-      "title": "A Standing Order: Skyglass Diamond Circle",
+      "quest_id": "cbc_jewelcrafting_jc_cut_sparkling_gloam_sapphire",
+      "title": "Wanted, by Nightfall: Sparkling Gloam Sapphire",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Sunreach Conclave: they need 3 Skyglass Diamond Circle, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "A hurried notice from an Aurelion gem-cutter: 6 Sparkling Gloam Sapphire, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Skyglass Diamond Circle",
-          "count": 3,
-          "label": "Skyglass Diamond Circle (Jewelcrafting)"
+          "target": "mat:cut_sparkling_gloam_sapphire",
+          "count": 6,
+          "label": "Sparkling Gloam Sapphire (Jewelcrafting)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 290.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 318.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -17485,81 +19477,23 @@
       }
     },
     {
-      "quest_id": "cbc_jewelcrafting_m60_glacier_ring",
-      "title": "For the Front: Glacier Sapphire Ring",
+      "quest_id": "cbc_jewelcrafting_jc_ring_thorium_str_physical",
+      "title": "Wanted, by Nightfall: Heartsblood Garnet Signet",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 3 Glacier Sapphire Ring for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
+      "description": "A hurried notice from the Sunreach Conclave: 2 Heartsblood Garnet Signet, today, because the last order went missing on the road. They'll take them from anyone with the trade and the hands for it. The board pays the marks the moment the order's in. Make them, then come back to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Glacier Sapphire Ring",
-          "count": 3,
-          "label": "Glacier Sapphire Ring (Jewelcrafting)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 300.",
-      "turn_in_text": "They'll be on the road before dark. Thank you for being quick about it. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "jewelcrafting",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_jewelcrafting_spc_cut_spc_flawless_prismatic_prismatic_shard",
-      "title": "For the Front: Flawless Prismatic Shard",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 4 Flawless Prismatic Shard for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:cut_spc_flawless_prismatic_prismatic_shard",
-          "count": 4,
-          "label": "Flawless Prismatic Shard (Jewelcrafting)"
-        }
-      ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 320.",
-      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "craft",
-        "trade": "jewelcrafting",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbc_jewelcrafting_jc_ring_truesilver_spi_healer",
-      "title": "For the Front: Blue Sapphire Circle",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 2 Blue Sapphire Circle for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "gear:Blue Sapphire Circle",
+          "target": "gear:Heartsblood Garnet Signet",
           "count": 2,
-          "label": "Blue Sapphire Circle (Jewelcrafting)"
+          "label": "Heartsblood Garnet Signet (Jewelcrafting)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 255.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 275.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -17572,23 +19506,81 @@
       }
     },
     {
-      "quest_id": "cbc_jewelcrafting_spx_goldsmith_ring_45_0",
-      "title": "A Standing Order: Goldspun Spellband",
+      "quest_id": "cbc_jewelcrafting_jc_neck_truesilver_int_caster",
+      "title": "For the Front: Moonsilver Zircon Choker",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Booty Bay fence with good taste: they need 3 Goldspun Spellband, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "description": "Pinned by an Aurelion gem-cutter, in a firm hand: 3 Moonsilver Zircon Choker for the people holding the line out east and south. Everything made at home is something the front doesn't have to carry. Fill the order and the board pays in marks. Any board will take it.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Goldspun Spellband",
+          "target": "gear:Moonsilver Zircon Choker",
           "count": 3,
-          "label": "Goldspun Spellband (Jewelcrafting)"
+          "label": "Moonsilver Zircon Choker (Jewelcrafting)"
         }
       ],
-      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 225.",
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 245.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "jewelcrafting",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_jewelcrafting_jewe_x29r_waking_58",
+      "title": "A Standing Order: Flawless Waking Stone",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by an Aurelion gem-cutter: they need 3 Flawless Waking Stone, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "con:jewe_x29_waking_58",
+          "count": 3,
+          "label": "Flawless Waking Stone (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 285.",
+      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "craft",
+        "trade": "jewelcrafting",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbc_jewelcrafting_jc_ring_thorium_int_caster",
+      "title": "A Standing Order: Large Opal Loop",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by a Booty Bay fence with good taste: they need 2 Large Opal Loop, made fresh, and they'd rather have them from a crafter who signs their work than from a trader who doesn't. It isn't glamorous work. It's the kind of order that keeps a town running, and whoever fills it today gets paid in marks. Bring them to any board.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "gear:Large Opal Loop",
+          "count": 2,
+          "label": "Large Opal Loop (Jewelcrafting)"
+        }
+      ],
+      "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. The recipe takes jewelcrafting at 285.",
       "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
@@ -17602,29 +19594,29 @@
     },
     {
       "quest_id": "cbc_jewelcrafting_pair_high",
-      "title": "Outfitting Order: Glacier Sapphire Pendant",
+      "title": "A Double Order from Teardrop Black Diamond",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from an Aurelion gem-cutter: they're kitting out a new post, and they need 4 Glacier Sapphire Pendant and 2 Black Diamond Band before it opens. Nobody else on the board has the trade to fill it. Make the whole order and hand it in together. Any board will take it, and the marks are waiting.",
+      "description": "Posted by a Booty Bay fence with good taste, who clearly ran out of patience with the last crafter: 5 Teardrop Black Diamond, and 3 Flawless Prismatic Shard besides. They want both halves of the order in one delivery, not in dribs and drabs. It's twice the work, and the board pays for it. Bring the lot to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Glacier Sapphire Pendant",
-          "count": 4,
-          "label": "Glacier Sapphire Pendant (Jewelcrafting)"
+          "target": "mat:cut_teardrop_black_diamond",
+          "count": 5,
+          "label": "Teardrop Black Diamond (Jewelcrafting)"
         },
         {
           "type": "fetch",
-          "target": "gear:Black Diamond Band",
-          "count": 2,
-          "label": "Black Diamond Band (Jewelcrafting)"
+          "target": "mat:cut_spc_flawless_prismatic_prismatic_shard",
+          "count": 3,
+          "label": "Flawless Prismatic Shard (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it.",
-      "turn_in_text": "Already crated and labelled for the front. Somebody out there will be glad of them. Your marks are in the box.",
+      "turn_in_text": "Every one of them counted and checked. Good, honest work. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 19200,
       "reward_exp": 0,
@@ -18926,20 +20918,20 @@
       }
     },
     {
-      "quest_id": "cbg_mining_ore_coal",
-      "title": "A Load of Coal",
+      "quest_id": "cbg_mining_ore_deepearth",
+      "title": "A Load of Deepearth Ore",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by Forgemaster Garrun of Onyxhollow: 14 Coal, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "description": "Pinned by Forgemaster Garrun of Onyxhollow: 14 Deepearth Ore, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:ore_coal",
+          "target": "mat:ore_deepearth",
           "count": 14,
-          "label": "Coal (Mining)"
+          "label": "Deepearth Ore (Mining)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19072,18 +21064,18 @@
     },
     {
       "quest_id": "cbg_herbalism_herb_black_lotus",
-      "title": "Short on Black Lotus",
+      "title": "A Load of Black Lotus",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from a Moonglade druid, written twice over where the rain got at it: they're short 12 Black Lotus and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "Pinned by the Royal Apothecary Society: 14 Black Lotus, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:herb_black_lotus",
-          "count": 12,
+          "count": 14,
           "label": "Black Lotus (Herbalism)"
         }
       ],
@@ -19107,7 +21099,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from the Royal Apothecary Society, written twice over where the rain got at it: they're short 14 Blindweed and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "A notice from a Moonglade druid, written twice over where the rain got at it: they're short 14 Blindweed and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
       "objectives": [
         {
           "type": "fetch",
@@ -19117,7 +21109,7 @@
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
+      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19129,78 +21121,49 @@
       }
     },
     {
-      "quest_id": "cbg_herbalism_herb_icecap",
-      "title": "A Load of Icecap",
+      "quest_id": "cbg_herbalism_herb_khadgar",
+      "title": "A Load of Khadgar's Whisker",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by a Moonglade druid: 12 Icecap, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "description": "Pinned by the Royal Apothecary Society: 16 Khadgar's Whisker, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:herb_icecap",
-          "count": 12,
-          "label": "Icecap (Herbalism)"
-        }
-      ],
-      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "gather",
-        "trade": "herbalism",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbg_herbalism_herb_firebloom",
-      "title": "Short on Firebloom",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "A notice from the Royal Apothecary Society, written twice over where the rain got at it: they're short 12 Firebloom and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:herb_firebloom",
-          "count": 12,
-          "label": "Firebloom (Herbalism)"
-        }
-      ],
-      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "gather",
-        "trade": "herbalism",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbg_skinning_leather_medium",
-      "title": "A Load of Medium Leather",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by the Pale Watch's quartermaster: 16 Medium Leather, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:leather_medium",
+          "target": "mat:herb_khadgar",
           "count": 16,
-          "label": "Medium Leather (Skinning)"
+          "label": "Khadgar's Whisker (Herbalism)"
+        }
+      ],
+      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
+      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "gather",
+        "trade": "herbalism",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbg_herbalism_herb_golden_sansam",
+      "title": "Short on Golden Sansam",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from the Royal Apothecary Society, written twice over where the rain got at it: they're short 12 Golden Sansam and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:herb_golden_sansam",
+          "count": 12,
+          "label": "Golden Sansam (Herbalism)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19210,8 +21173,8 @@
       "reward_exp": 0,
       "callboard": {
         "tab": "gather",
-        "trade": "skinning",
-        "band": "low",
+        "trade": "herbalism",
+        "band": "high",
         "marks": 3
       }
     },
@@ -19245,20 +21208,20 @@
       }
     },
     {
-      "quest_id": "cbg_skinning_leather_heavy",
-      "title": "A Load of Heavy Leather",
+      "quest_id": "cbg_skinning_leather_medium",
+      "title": "A Load of Medium Leather",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Pale Watch's quartermaster: 14 Heavy Leather, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "description": "Pinned by the Pale Watch's quartermaster: 14 Medium Leather, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:leather_heavy",
+          "target": "mat:leather_medium",
           "count": 14,
-          "label": "Heavy Leather (Skinning)"
+          "label": "Medium Leather (Skinning)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19270,6 +21233,64 @@
         "tab": "gather",
         "trade": "skinning",
         "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbg_skinning_leather_heavy",
+      "title": "A Load of Heavy Leather",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Pale Watch's quartermaster: 16 Heavy Leather, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:leather_heavy",
+          "count": 16,
+          "label": "Heavy Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
+      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "gather",
+        "trade": "skinning",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbg_skinning_leather_rugged",
+      "title": "Wanted in Bulk: Rugged Leather",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Posted by a Mojache tanner: 12 Rugged Leather, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:leather_rugged",
+          "count": 12,
+          "label": "Rugged Leather (Skinning)"
+        }
+      ],
+      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
+      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "gather",
+        "trade": "skinning",
+        "band": "high",
         "marks": 3
       }
     },
@@ -19303,64 +21324,6 @@
       }
     },
     {
-      "quest_id": "cbg_skinning_leather_rugged",
-      "title": "A Load of Rugged Leather",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by the Pale Watch's quartermaster: 12 Rugged Leather, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:leather_rugged",
-          "count": 12,
-          "label": "Rugged Leather (Skinning)"
-        }
-      ],
-      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "gather",
-        "trade": "skinning",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbg_fishing_fish_longjaw_mud_snapper",
-      "title": "Wanted in Bulk: Longjaw Mud Snapper",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Posted by the Talrendis galley: 19 Longjaw Mud Snapper, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:fish_longjaw_mud_snapper",
-          "count": 19,
-          "label": "Longjaw Mud Snapper (Fishing)"
-        }
-      ],
-      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "gather",
-        "trade": "fishing",
-        "band": "low",
-        "marks": 3
-      }
-    },
-    {
       "quest_id": "cbg_fishing_fish_firefin_snapper",
       "title": "A Load of Firefin Snapper",
       "giver_npc_id": "callboard",
@@ -19368,17 +21331,17 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Talrendis galley: 19 Firefin Snapper, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "description": "Pinned by Cinderwharf's harbour cooks: 13 Firefin Snapper, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:fish_firefin_snapper",
-          "count": 19,
+          "count": 13,
           "label": "Firefin Snapper (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
+      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19397,17 +21360,17 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from the Lastlight mess hall, written twice over where the rain got at it: they're short 15 Sagefish and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "A notice from Cinderwharf's harbour cooks, written twice over where the rain got at it: they're short 19 Sagefish and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:fish_sagefish",
-          "count": 15,
+          "count": 19,
           "label": "Sagefish (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
+      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19420,19 +21383,48 @@
     },
     {
       "quest_id": "cbg_fishing_fish_bristle_whisker_catfish",
-      "title": "Short on Bristle Whisker Catfish",
+      "title": "A Load of Bristle Whisker Catfish",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from the Talrendis galley, written twice over where the rain got at it: they're short 15 Bristle Whisker Catfish and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "Pinned by the Talrendis galley: 13 Bristle Whisker Catfish, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:fish_bristle_whisker_catfish",
-          "count": 15,
+          "count": 13,
           "label": "Bristle Whisker Catfish (Fishing)"
+        }
+      ],
+      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
+      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "gather",
+        "trade": "fishing",
+        "band": "low",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbg_fishing_fish_rainbow_fin_albacore",
+      "title": "A Load of Rainbow Fin Albacore",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Lastlight mess hall: 17 Rainbow Fin Albacore, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:fish_rainbow_fin_albacore",
+          "count": 17,
+          "label": "Rainbow Fin Albacore (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19448,53 +21440,24 @@
       }
     },
     {
-      "quest_id": "cbg_fishing_fish_darkclaw_lobster",
-      "title": "Wanted in Bulk: Darkclaw Lobster",
+      "quest_id": "cbg_fishing_fish_glossy_mightfish",
+      "title": "Wanted in Bulk: Glossy Mightfish",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Lastlight mess hall: 10 Darkclaw Lobster, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Posted by the Lastlight mess hall: 10 Glossy Mightfish, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:fish_darkclaw_lobster",
+          "target": "mat:fish_glossy_mightfish",
           "count": 10,
-          "label": "Darkclaw Lobster (Fishing)"
+          "label": "Glossy Mightfish (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
       "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
-      "repeatable": true,
-      "reward_gold": 12000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "gather",
-        "trade": "fishing",
-        "band": "high",
-        "marks": 3
-      }
-    },
-    {
-      "quest_id": "cbg_fishing_fish_winter_squid",
-      "title": "A Load of Winter Squid",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "orgrimmar",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by Cinderwharf's harbour cooks: 10 Winter Squid, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
-      "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:fish_winter_squid",
-          "count": 10,
-          "label": "Winter Squid (Fishing)"
-        }
-      ],
-      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19513,17 +21476,17 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by Cinderwharf's harbour cooks: 12 Nightfin Snapper, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
+      "description": "Pinned by Cinderwharf's harbour cooks: 10 Nightfin Snapper, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:fish_nightfin_snapper",
-          "count": 12,
+          "count": 10,
           "label": "Nightfin Snapper (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
+      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19536,13 +21499,13 @@
     },
     {
       "quest_id": "cbg_fishing_fish_redgill",
-      "title": "Wanted in Bulk: Redgill",
+      "title": "A Load of Redgill",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Talrendis galley: 12 Redgill, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Pinned by Cinderwharf's harbour cooks: 12 Redgill, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
@@ -19564,53 +21527,53 @@
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_oakheart_stump",
-      "title": "Wanted in Bulk: Oakheart Stump",
+      "quest_id": "cbg_fishing_fish_sunscale_salmon",
+      "title": "Wanted in Bulk: Sunscale Salmon",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Lastlight skiff yard: 24 Oakheart Stump, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Posted by the Talrendis galley: 12 Sunscale Salmon, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_oakheart_stump",
-          "count": 24,
-          "label": "Oakheart Stump (Woodcutting)"
+          "target": "mat:fish_sunscale_salmon",
+          "count": 12,
+          "label": "Sunscale Salmon (Fishing)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "That's the whole load, weighed and tallied. It'll go out on the next cart. The marks are in the box under the board.",
+      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
       "callboard": {
         "tab": "gather",
-        "trade": "woodcutting",
-        "band": "low",
+        "trade": "fishing",
+        "band": "high",
         "marks": 3
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_silverbark_tree",
-      "title": "Short on Silverbark Log",
+      "quest_id": "cbg_woodcutting_wood_redbark_tree",
+      "title": "Short on Redbark Log",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from the Lastlight skiff yard, written twice over where the rain got at it: they're short 24 Silverbark Log and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "A notice from Timbermaw Hold's carvers, written twice over where the rain got at it: they're short 18 Redbark Log and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_silverbark_tree",
-          "count": 24,
-          "label": "Silverbark Log (Woodcutting)"
+          "target": "mat:wood_redbark_tree",
+          "count": 18,
+          "label": "Redbark Log (Woodcutting)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
-      "turn_in_text": "Good, clean goods, and more than enough. Somebody's going to have an easier week because of you. Marks under the board.",
+      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
       "repeatable": true,
       "reward_gold": 12000,
       "reward_exp": 0,
@@ -19623,13 +21586,13 @@
     },
     {
       "quest_id": "cbg_woodcutting_wood_goldenleaf_tree",
-      "title": "Wanted in Bulk: Goldenleaf Log",
+      "title": "Short on Goldenleaf Log",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Timbermaw Hold's carvers: 22 Goldenleaf Log, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "A notice from the Lastlight skiff yard, written twice over where the rain got at it: they're short 22 Goldenleaf Log and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
       "objectives": [
         {
           "type": "fetch",
@@ -19658,12 +21621,12 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Freewind timberwright: 24 Ashwood, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Posted by the Lastlight skiff yard: 20 Ashwood, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
       "objectives": [
         {
           "type": "fetch",
           "target": "mat:wood_ashwood",
-          "count": 24,
+          "count": 20,
           "label": "Ashwood (Woodcutting)"
         }
       ],
@@ -19680,20 +21643,20 @@
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_frostheart_tree",
-      "title": "Wanted in Bulk: Frostheart Log",
+      "quest_id": "cbg_woodcutting_wood_softpine",
+      "title": "A Load of Softpine",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Freewind timberwright: 16 Frostheart Log, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Pinned by a Freewind timberwright: 18 Softpine, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_frostheart_tree",
-          "count": 16,
-          "label": "Frostheart Log (Woodcutting)"
+          "target": "mat:wood_softpine",
+          "count": 18,
+          "label": "Softpine (Woodcutting)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19704,25 +21667,25 @@
       "callboard": {
         "tab": "gather",
         "trade": "woodcutting",
-        "band": "high",
+        "band": "low",
         "marks": 3
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_moonpetal_tree",
-      "title": "Wanted in Bulk: Moonpetal Log",
+      "quest_id": "cbg_woodcutting_wood_stormoak_tree",
+      "title": "A Load of Stormoak Log",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Timbermaw Hold's carvers: 14 Moonpetal Log, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Pinned by Timbermaw Hold's carvers: 10 Stormoak Log, gathered fresh and brought to a board. There's no rush on it, but there's no surplus either. The board pays in marks the moment it's handed over. You know where to find it, and so does everyone else, so be quick.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_moonpetal_tree",
-          "count": 14,
-          "label": "Moonpetal Log (Woodcutting)"
+          "target": "mat:wood_stormoak_tree",
+          "count": 10,
+          "label": "Stormoak Log (Woodcutting)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19738,20 +21701,49 @@
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_felbark_tree",
-      "title": "Short on Felbark Log",
+      "quest_id": "cbg_woodcutting_wood_frostheart_tree",
+      "title": "Wanted in Bulk: Frostheart Log",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from Timbermaw Hold's carvers, written twice over where the rain got at it: they're short 14 Felbark Log and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "description": "Posted by the Lastlight skiff yard: 12 Frostheart Log, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_felbark_tree",
+          "target": "mat:wood_frostheart_tree",
+          "count": 12,
+          "label": "Frostheart Log (Woodcutting)"
+        }
+      ],
+      "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
+      "turn_in_text": "Counted twice and it comes out right both times. Thank you for the haul. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 12000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "gather",
+        "trade": "woodcutting",
+        "band": "high",
+        "marks": 3
+      }
+    },
+    {
+      "quest_id": "cbg_woodcutting_wood_marshwillow",
+      "title": "Short on Marshwillow Log",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "orgrimmar",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A notice from Timbermaw Hold's carvers, written twice over where the rain got at it: they're short 14 Marshwillow Log and the next caravan's a week out. Whoever brings it in gets paid in marks today. It's plain work, but it's work that matters. Any board will take the load.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_marshwillow",
           "count": 14,
-          "label": "Felbark Log (Woodcutting)"
+          "label": "Marshwillow Log (Woodcutting)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -19767,20 +21759,20 @@
       }
     },
     {
-      "quest_id": "cbg_woodcutting_wood_thornveil_stump",
-      "title": "Wanted in Bulk: Thornveil Stump",
+      "quest_id": "cbg_woodcutting_wood_starleaf_tree",
+      "title": "Wanted in Bulk: Starleaf Log",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Freewind timberwright: 10 Thornveil Stump, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
+      "description": "Posted by a Freewind timberwright: 10 Starleaf Log, raw and unsorted, and they'll do the sorting themselves. Stores run low faster than anyone planned for. They don't care where it comes from, so long as it's honest. Bring it to any board and the marks are yours.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_thornveil_stump",
+          "target": "mat:wood_starleaf_tree",
           "count": 10,
-          "label": "Thornveil Stump (Woodcutting)"
+          "label": "Starleaf Log (Woodcutting)"
         }
       ],
       "accept_text": "Gather them wherever they grow, swim or lie, or buy them, then hand the load in at any board. The board takes them out of your bags when you do.",
@@ -20055,25 +22047,25 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Pale Watch's quartermaster, in ink that hasn't quite dried: 3 Black Diamond Band, 3 Masterwork Warlord's Seal and 5 Stormy Skyglass Diamond, every piece of it top work. They've turned away three crafters already this month. Nobody's asking how you came by it, only that it's right. The marks are generous, and any board will take the lot.",
+      "description": "Pinned by the Pale Watch's quartermaster, in ink that hasn't quite dried: 5 Stormy Blue Sapphire, 3 Black Diamond Pendant and 5 Prismatic Shard, every piece of it top work. They've turned away three crafters already this month. Nobody's asking how you came by it, only that it's right. The marks are generous, and any board will take the lot.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Black Diamond Band",
-          "count": 3,
-          "label": "Black Diamond Band (Jewelcrafting)"
-        },
-        {
-          "type": "fetch",
-          "target": "gear:Masterwork Warlord's Seal",
-          "count": 3,
-          "label": "Masterwork Warlord's Seal (Jewelcrafting)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:cut_stormy_azure_diamond",
+          "target": "mat:cut_stormy_blue_sapphire",
           "count": 5,
-          "label": "Stormy Skyglass Diamond (Jewelcrafting)"
+          "label": "Stormy Blue Sapphire (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "gear:Black Diamond Pendant",
+          "count": 3,
+          "label": "Black Diamond Pendant (Jewelcrafting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:cut_prismatic_prismatic_shard",
+          "count": 5,
+          "label": "Prismatic Shard (Jewelcrafting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20307,7 +22299,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Bulwark's quartermaster, and they're clearly setting up somewhere new: 2 Moonglow Slippers, 3 Inscribed Cinder Agate and 7 Potent Healing Potion. It's a forge's worth of work, a loom's and a still's, all on one sheet of paper. Anyone who can put it together gets paid handsomely. Any board takes the bundle.",
+      "description": "Posted by the Bulwark's quartermaster, and they're clearly setting up somewhere new: 2 Moonglow Slippers, 3 Brilliant Sunscar Topaz and 7 Potent Healing Potion. It's a forge's worth of work, a loom's and a still's, all on one sheet of paper. Anyone who can put it together gets paid handsomely. Any board takes the bundle.",
       "objectives": [
         {
           "type": "fetch",
@@ -20317,9 +22309,9 @@
         },
         {
           "type": "fetch",
-          "target": "mat:cut_inscribed_cinder_agate",
+          "target": "mat:cut_brilliant_sunscar_topaz",
           "count": 3,
-          "label": "Inscribed Cinder Agate (Jewelcrafting)"
+          "label": "Brilliant Sunscar Topaz (Jewelcrafting)"
         },
         {
           "type": "fetch",
@@ -20559,7 +22551,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Talrendis provisioner: 6 Enchant Boots: Superior Stormcaller, 3 Moonsilk Vestments, 10 Darkclaw Lobster and 12 Black Lotus, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
+      "description": "Posted by a Talrendis provisioner: 6 Enchant Boots: Superior Stormcaller, 3 Moonsilk Vestments, 10 Glossy Mightfish and 12 Black Lotus, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
       "objectives": [
         {
           "type": "fetch",
@@ -20575,9 +22567,9 @@
         },
         {
           "type": "fetch",
-          "target": "mat:fish_darkclaw_lobster",
+          "target": "mat:fish_glossy_mightfish",
           "count": 10,
-          "label": "Darkclaw Lobster (Fishing)"
+          "label": "Glossy Mightfish (Fishing)"
         },
         {
           "type": "fetch",
@@ -20601,13 +22593,13 @@
     },
     {
       "quest_id": "cbb_mixed_2",
-      "title": "Stocking an Outpost",
+      "title": "A Mixed Bundle for Pale Watch",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from the Light's Hope commissary, ticked down the side in red: 6 Enchant Bracer: Superior Strength, 6 Superior Tonic of Might, 12 Coal and 12 Dreamfoil. Some of it's off the land and some of it's off a workbench, and they need the lot. Whoever brings it in gets paid like a quartermaster. Any board will take the bundle.",
+      "description": "Posted by the Pale Watch's quartermaster: 6 Enchant Bracer: Superior Strength, 6 Superior Tonic of Might, 12 Coal and 12 Sungrass, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
       "objectives": [
         {
           "type": "fetch",
@@ -20629,9 +22621,9 @@
         },
         {
           "type": "fetch",
-          "target": "mat:herb_dreamfoil",
+          "target": "mat:herb_sungrass",
           "count": 12,
-          "label": "Dreamfoil (Herbalism)"
+          "label": "Sungrass (Herbalism)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20649,37 +22641,37 @@
     },
     {
       "quest_id": "cbb_mixed_3",
-      "title": "A Mixed Bundle for Cinderwharf",
+      "title": "A Mixed Bundle for Lastlight",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Cinderwharf's harbourmaster: 3 Enchant Bracer: Major Agility, 4 Stormy Blue Sapphire, 12 Elementium Ore and 10 Thick Leather, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
+      "description": "Posted by Lastlight's steward: 2 Shadowsilk Mantle, 5 Enchant Boots: Superior Agility, 12 Golden Sansam and 12 Elementium Ore, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:enchant_bracer_major_agility",
-          "count": 3,
-          "label": "Enchant Bracer: Major Agility (Enchanting)"
+          "target": "gear:Shadowsilk Mantle",
+          "count": 2,
+          "label": "Shadowsilk Mantle (Tailoring)"
         },
         {
           "type": "fetch",
-          "target": "mat:cut_stormy_blue_sapphire",
-          "count": 4,
-          "label": "Stormy Blue Sapphire (Jewelcrafting)"
+          "target": "mat:enchant_boots_superior_agility",
+          "count": 5,
+          "label": "Enchant Boots: Superior Agility (Enchanting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_golden_sansam",
+          "count": 12,
+          "label": "Golden Sansam (Herbalism)"
         },
         {
           "type": "fetch",
           "target": "mat:ore_elementium",
           "count": 12,
           "label": "Elementium Ore (Mining)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:leather_thick",
-          "count": 10,
-          "label": "Thick Leather (Skinning)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20703,25 +22695,25 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Lastlight's steward: 3 Wildthorn Pike, 5 Concentrated Healing Potion, 12 Dreamfoil and 10 Rugged Leather, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
+      "description": "Posted by Lastlight's steward: 2 Moonpetal Wand, 5 Wildland Brawler's Stew, 12 Bloodthistle and 10 Rugged Leather, raw and finished together in one delivery. They're stocking a whole outpost and they'd rather have one runner than six. The board pays well over the usual rate for it. Bring all of it to any board at once.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "gear:Wildthorn Pike",
-          "count": 3,
-          "label": "Wildthorn Pike (Woodworking)"
+          "target": "gear:Moonpetal Wand",
+          "count": 2,
+          "label": "Moonpetal Wand (Woodworking)"
         },
         {
           "type": "fetch",
-          "target": "con:spc_potion_concentrated_healing",
+          "target": "con:meal_cooked_x16_stew_53",
           "count": 5,
-          "label": "Concentrated Healing Potion (Alchemy)"
+          "label": "Wildland Brawler's Stew (Cooking)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_dreamfoil",
+          "target": "mat:herb_bloodthistle",
           "count": 12,
-          "label": "Dreamfoil (Herbalism)"
+          "label": "Bloodthistle (Herbalism)"
         },
         {
           "type": "fetch",
@@ -20751,7 +22743,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from Lastlight's steward, ticked down the side in red: 5 Flask of Restoration, 5 Old Country Fisher's Pie, 12 Ebonthorn Stump and 10 Glossy Mightfish. Some of it's off the land and some of it's off a workbench, and they need the lot. Whoever brings it in gets paid like a quartermaster. Any board will take the bundle.",
+      "description": "A long notice from Lastlight's steward, ticked down the side in red: 5 Flask of Restoration, 5 Old Country Fisher's Pie, 12 Bloodbark Log and 10 Lightning Eel. Some of it's off the land and some of it's off a workbench, and they need the lot. Whoever brings it in gets paid like a quartermaster. Any board will take the bundle.",
       "objectives": [
         {
           "type": "fetch",
@@ -20767,15 +22759,15 @@
         },
         {
           "type": "fetch",
-          "target": "mat:wood_ebonthorn_stump",
+          "target": "mat:wood_bloodbark",
           "count": 12,
-          "label": "Ebonthorn Stump (Woodcutting)"
+          "label": "Bloodbark Log (Woodcutting)"
         },
         {
           "type": "fetch",
-          "target": "mat:fish_glossy_mightfish",
+          "target": "mat:fish_lightning_eel",
           "count": 10,
-          "label": "Glossy Mightfish (Fishing)"
+          "label": "Lightning Eel (Fishing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20799,7 +22791,7 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A long notice from Cinderwharf's harbourmaster, ticked down the side in red: 6 Dark Iron Bomb, 6 Enchant Chest: Major Stats, 12 Purple Lotus and 12 Thorium Ore. Some of it's off the land and some of it's off a workbench, and they need the lot. Whoever brings it in gets paid like a quartermaster. Any board will take the bundle.",
+      "description": "A long notice from the Pale Watch's quartermaster, ticked down the side in red: 6 Dark Iron Bomb, 6 Enchant Chest: Major Stats, 12 Wraithbloom and 12 Mithril Ore. Some of it's off the land and some of it's off a workbench, and they need the lot. Whoever brings it in gets paid like a quartermaster. Any board will take the bundle.",
       "objectives": [
         {
           "type": "fetch",
@@ -20815,15 +22807,15 @@
         },
         {
           "type": "fetch",
-          "target": "mat:herb_purple_lotus",
+          "target": "mat:herb_wraithbloom",
           "count": 12,
-          "label": "Purple Lotus (Herbalism)"
+          "label": "Wraithbloom (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:ore_thorium",
+          "target": "mat:ore_mithril",
           "count": 12,
-          "label": "Thorium Ore (Mining)"
+          "label": "Mithril Ore (Mining)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20847,25 +22839,25 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Talrendis provisioner: 15 Elementium Ore, 18 Mithril Ore and 20 Dark Iron Ore, all of it the high stuff, and all of it this week. Only someone who knows the trade properly will find that much in a day. The pay's better than any single order on the board. Bring the whole haul to any board.",
+      "description": "Posted by a Talrendis provisioner: 17 Mithril Ore, 16 Thorium Ore and 15 Elementium Ore, all of it the high stuff, and all of it this week. Only someone who knows the trade properly will find that much in a day. The pay's better than any single order on the board. Bring the whole haul to any board.",
       "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:ore_mithril",
+          "count": 17,
+          "label": "Mithril Ore (Mining)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_thorium",
+          "count": 16,
+          "label": "Thorium Ore (Mining)"
+        },
         {
           "type": "fetch",
           "target": "mat:ore_elementium",
           "count": 15,
           "label": "Elementium Ore (Mining)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:ore_mithril",
-          "count": 18,
-          "label": "Mithril Ore (Mining)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:ore_dark_iron",
-          "count": 20,
-          "label": "Dark Iron Ore (Mining)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20889,25 +22881,25 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "A notice from an Aurelion house steward, with a rough map pinned under it that doesn't help much: 19 Golden Sansam, 16 Icecap and 15 Sungrass. It's a hard day's herbalism for anyone, and they're paying for exactly that. Nobody minds where it came from. Any board will take the haul.",
+      "description": "A notice from an Aurelion house steward, with a rough map pinned under it that doesn't help much: 19 Firebloom, 16 Golden Sansam and 15 Purple Lotus. It's a hard day's herbalism for anyone, and they're paying for exactly that. Nobody minds where it came from. Any board will take the haul.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:herb_golden_sansam",
+          "target": "mat:herb_firebloom",
           "count": 19,
+          "label": "Firebloom (Herbalism)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:herb_golden_sansam",
+          "count": 16,
           "label": "Golden Sansam (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_icecap",
-          "count": 16,
-          "label": "Icecap (Herbalism)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:herb_sungrass",
+          "target": "mat:herb_purple_lotus",
           "count": 15,
-          "label": "Sungrass (Herbalism)"
+          "label": "Purple Lotus (Herbalism)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -20961,31 +22953,31 @@
     },
     {
       "quest_id": "cbb_gmaster_fishing",
-      "title": "Master Fishing: The Big Haul",
+      "title": "A Master's Haul of Fishing",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Cinderwharf's harbourmaster: 14 Sunscale Salmon, 16 Redgill and 15 Lightning Eel, all of it the high stuff, and all of it this week. Only someone who knows the trade properly will find that much in a day. The pay's better than any single order on the board. Bring the whole haul to any board.",
+      "description": "A notice from Lastlight's steward, with a rough map pinned under it that doesn't help much: 15 Redgill, 16 Lightning Eel and 13 Winter Squid. It's a hard day's fishing for anyone, and they're paying for exactly that. Nobody minds where it came from. Any board will take the haul.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:fish_sunscale_salmon",
-          "count": 14,
-          "label": "Sunscale Salmon (Fishing)"
-        },
-        {
-          "type": "fetch",
           "target": "mat:fish_redgill",
-          "count": 16,
+          "count": 15,
           "label": "Redgill (Fishing)"
         },
         {
           "type": "fetch",
           "target": "mat:fish_lightning_eel",
-          "count": 15,
+          "count": 16,
           "label": "Lightning Eel (Fishing)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:fish_winter_squid",
+          "count": 13,
+          "label": "Winter Squid (Fishing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -21009,25 +23001,25 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Lastlight's steward: 20 Ebonthorn Stump, 14 Emberwood Stump and 15 Felbark Log, all of it the high stuff, and all of it this week. Only someone who knows the trade properly will find that much in a day. The pay's better than any single order on the board. Bring the whole haul to any board.",
+      "description": "Posted by the Light's Hope commissary: 15 Emberwood Stump, 14 Frostheart Log and 18 Dreamwillow Log, all of it the high stuff, and all of it this week. Only someone who knows the trade properly will find that much in a day. The pay's better than any single order on the board. Bring the whole haul to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_ebonthorn_stump",
-          "count": 20,
-          "label": "Ebonthorn Stump (Woodcutting)"
-        },
-        {
-          "type": "fetch",
           "target": "mat:wood_emberwood_stump",
-          "count": 14,
+          "count": 15,
           "label": "Emberwood Stump (Woodcutting)"
         },
         {
           "type": "fetch",
-          "target": "mat:wood_felbark_tree",
-          "count": 15,
-          "label": "Felbark Log (Woodcutting)"
+          "target": "mat:wood_frostheart_tree",
+          "count": 14,
+          "label": "Frostheart Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_dreamwillow",
+          "count": 18,
+          "label": "Dreamwillow Log (Woodcutting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -21051,35 +23043,35 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Bulwark's quartermaster: 12 Truesilver Ore, 12 Khadgar's Whisker, 12 Thornveil Stump and 10 Sunscale Salmon, everything a camp needs off the land in one go. Those things don't usually travel together, but they do today. Whoever gathers the lot gets paid like it's three jobs. Any board will take the bundle.",
+      "description": "Pinned by a Talrendis provisioner: 12 Nightcap, 12 Marshwillow Log, 10 Rugged Leather and 10 Glossy Mightfish, everything a camp needs off the land in one go. Those things don't usually travel together, but they do today. Whoever gathers the lot gets paid like it's three jobs. Any board will take the bundle.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:ore_truesilver",
+          "target": "mat:herb_nightcap",
           "count": 12,
-          "label": "Truesilver Ore (Mining)"
+          "label": "Nightcap (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_khadgar",
+          "target": "mat:wood_marshwillow",
           "count": 12,
-          "label": "Khadgar's Whisker (Herbalism)"
+          "label": "Marshwillow Log (Woodcutting)"
         },
         {
           "type": "fetch",
-          "target": "mat:wood_thornveil_stump",
-          "count": 12,
-          "label": "Thornveil Stump (Woodcutting)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:fish_sunscale_salmon",
+          "target": "mat:leather_rugged",
           "count": 10,
-          "label": "Sunscale Salmon (Fishing)"
+          "label": "Rugged Leather (Skinning)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:fish_glossy_mightfish",
+          "count": 10,
+          "label": "Glossy Mightfish (Fishing)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
-      "turn_in_text": "Every piece of it, counted and crated. That's a week's supply in one delivery. The marks are in the box under the board, and there are a lot of them.",
+      "turn_in_text": "That's the whole bundle, and it's right down to the last one. Somebody's going to sleep easier tonight. Your marks are waiting under the board.",
       "repeatable": true,
       "reward_gold": 48000,
       "reward_exp": 0,
@@ -21099,14 +23091,8 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Talrendis provisioner, who's had a long season: 10 Lightning Eel, 12 Dark Iron Ore, 12 Frostheart Log and 12 Purple Lotus. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
+      "description": "Posted by a Talrendis provisioner, who's had a long season: 12 Dark Iron Ore, 12 Nightcap, 10 Nightfin Snapper and 10 Rugged Leather. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
       "objectives": [
-        {
-          "type": "fetch",
-          "target": "mat:fish_lightning_eel",
-          "count": 10,
-          "label": "Lightning Eel (Fishing)"
-        },
         {
           "type": "fetch",
           "target": "mat:ore_dark_iron",
@@ -21115,15 +23101,21 @@
         },
         {
           "type": "fetch",
-          "target": "mat:wood_frostheart_tree",
+          "target": "mat:herb_nightcap",
           "count": 12,
-          "label": "Frostheart Log (Woodcutting)"
+          "label": "Nightcap (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_purple_lotus",
-          "count": 12,
-          "label": "Purple Lotus (Herbalism)"
+          "target": "mat:fish_nightfin_snapper",
+          "count": 10,
+          "label": "Nightfin Snapper (Fishing)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:leather_rugged",
+          "count": 10,
+          "label": "Rugged Leather (Skinning)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -21141,41 +23133,41 @@
     },
     {
       "quest_id": "cbb_provisioner_3",
-      "title": "Off the Land, All of It",
+      "title": "Provisioner's Bundle",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by a Talrendis provisioner, who's had a long season: 12 Emberwood Stump, 10 Redgill, 12 Felslag Ore and 12 Dreamfoil. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
+      "description": "Pinned by Timbermaw Hold's elders: 12 Dreamwillow Log, 10 Stonescale Eel, 12 Dark Iron Ore and 12 Icecap, everything a camp needs off the land in one go. Those things don't usually travel together, but they do today. Whoever gathers the lot gets paid like it's three jobs. Any board will take the bundle.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:wood_emberwood_stump",
+          "target": "mat:wood_dreamwillow",
           "count": 12,
-          "label": "Emberwood Stump (Woodcutting)"
+          "label": "Dreamwillow Log (Woodcutting)"
         },
         {
           "type": "fetch",
-          "target": "mat:fish_redgill",
+          "target": "mat:fish_stonescale_eel",
           "count": 10,
-          "label": "Redgill (Fishing)"
+          "label": "Stonescale Eel (Fishing)"
         },
         {
           "type": "fetch",
-          "target": "mat:ore_felslag",
+          "target": "mat:ore_dark_iron",
           "count": 12,
-          "label": "Felslag Ore (Mining)"
+          "label": "Dark Iron Ore (Mining)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_dreamfoil",
+          "target": "mat:herb_icecap",
           "count": 12,
-          "label": "Dreamfoil (Herbalism)"
+          "label": "Icecap (Herbalism)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
-      "turn_in_text": "That's the whole bundle, and it's right down to the last one. Somebody's going to sleep easier tonight. Your marks are waiting under the board.",
+      "turn_in_text": "Every piece of it, counted and crated. That's a week's supply in one delivery. The marks are in the box under the board, and there are a lot of them.",
       "repeatable": true,
       "reward_gold": 48000,
       "reward_exp": 0,
@@ -21195,19 +23187,19 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Pale Watch's quartermaster, who's had a long season: 12 Black Lotus, 10 Thick Leather, 10 Winter Squid and 12 Elementium Ore. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
+      "description": "Posted by the Bulwark's quartermaster, who's had a long season: 10 Rugged Leather, 12 Frostforged Silver Ore, 10 Winter Squid and 12 Felbark Log. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:herb_black_lotus",
-          "count": 12,
-          "label": "Black Lotus (Herbalism)"
+          "target": "mat:leather_rugged",
+          "count": 10,
+          "label": "Rugged Leather (Skinning)"
         },
         {
           "type": "fetch",
-          "target": "mat:leather_thick",
-          "count": 10,
-          "label": "Thick Leather (Skinning)"
+          "target": "mat:ore_frostforged_silver",
+          "count": 12,
+          "label": "Frostforged Silver Ore (Mining)"
         },
         {
           "type": "fetch",
@@ -21217,13 +23209,13 @@
         },
         {
           "type": "fetch",
-          "target": "mat:ore_elementium",
+          "target": "mat:wood_felbark_tree",
           "count": 12,
-          "label": "Elementium Ore (Mining)"
+          "label": "Felbark Log (Woodcutting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
-      "turn_in_text": "That's the whole bundle, and it's right down to the last one. Somebody's going to sleep easier tonight. Your marks are waiting under the board.",
+      "turn_in_text": "Every piece of it, counted and crated. That's a week's supply in one delivery. The marks are in the box under the board, and there are a lot of them.",
       "repeatable": true,
       "reward_gold": 48000,
       "reward_exp": 0,
@@ -21243,31 +23235,31 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by Timbermaw Hold's elders, who's had a long season: 10 Sunscale Salmon, 12 Dark Iron Ore, 10 Thick Leather and 12 Thornveil Stump. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
+      "description": "Posted by Timbermaw Hold's elders, who's had a long season: 12 Golden Sansam, 12 Deepearth Ore, 12 Dreamwillow Log and 10 Thick Leather. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:fish_sunscale_salmon",
-          "count": 10,
-          "label": "Sunscale Salmon (Fishing)"
+          "target": "mat:herb_golden_sansam",
+          "count": 12,
+          "label": "Golden Sansam (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:ore_dark_iron",
+          "target": "mat:ore_deepearth",
           "count": 12,
-          "label": "Dark Iron Ore (Mining)"
+          "label": "Deepearth Ore (Mining)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:wood_dreamwillow",
+          "count": 12,
+          "label": "Dreamwillow Log (Woodcutting)"
         },
         {
           "type": "fetch",
           "target": "mat:leather_thick",
           "count": 10,
           "label": "Thick Leather (Skinning)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:wood_thornveil_stump",
-          "count": 12,
-          "label": "Thornveil Stump (Woodcutting)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
@@ -21291,35 +23283,35 @@
       "zone": "orgrimmar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Posted by the Pale Watch's quartermaster, who's had a long season: 12 Dark Iron Ore, 12 Firebloom, 10 Glossy Mightfish and 10 Thick Leather. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
+      "description": "Posted by the Light's Hope commissary, who's had a long season: 12 Khadgar's Whisker, 12 Felbark Log, 12 Deepearth Ore and 10 Glossy Mightfish. It's a little of every gathering trade, and they'll take it from anyone who can bring it all at once. The marks are well over the usual. Bring the bundle to any board.",
       "objectives": [
         {
           "type": "fetch",
-          "target": "mat:ore_dark_iron",
+          "target": "mat:herb_khadgar",
           "count": 12,
-          "label": "Dark Iron Ore (Mining)"
+          "label": "Khadgar's Whisker (Herbalism)"
         },
         {
           "type": "fetch",
-          "target": "mat:herb_firebloom",
+          "target": "mat:wood_felbark_tree",
           "count": 12,
-          "label": "Firebloom (Herbalism)"
+          "label": "Felbark Log (Woodcutting)"
+        },
+        {
+          "type": "fetch",
+          "target": "mat:ore_deepearth",
+          "count": 12,
+          "label": "Deepearth Ore (Mining)"
         },
         {
           "type": "fetch",
           "target": "mat:fish_glossy_mightfish",
           "count": 10,
           "label": "Glossy Mightfish (Fishing)"
-        },
-        {
-          "type": "fetch",
-          "target": "mat:leather_thick",
-          "count": 10,
-          "label": "Thick Leather (Skinning)"
         }
       ],
       "accept_text": "Make them or buy them, then hand them in at any board. The board takes them out of your bags when you do, so keep the ones you're wearing out of it. A bundle goes in whole or not at all.",
-      "turn_in_text": "That's the whole bundle, and it's right down to the last one. Somebody's going to sleep easier tonight. Your marks are waiting under the board.",
+      "turn_in_text": "Every piece of it, counted and crated. That's a week's supply in one delivery. The marks are in the box under the board, and there are a lot of them.",
       "repeatable": true,
       "reward_gold": 48000,
       "reward_exp": 0,
@@ -22028,14 +24020,43 @@
       }
     },
     {
+      "quest_id": "cbd_uldaman",
+      "title": "The Heart of Uldaman",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "uldaman",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Uldaman has filled up again. They want Archaedas brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archaedas",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Archaedas on a heroic run of Uldaman"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Uldaman. Only a heroic run counts, and only Archaedas, at the end of it.",
+      "turn_in_text": "Archaedas is dead again, and Uldaman is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Uldaman",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbd_lashings",
-      "title": "The Heart of The Lashings",
+      "title": "Heroic: The Lashings",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "lashings",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Lashings has filled up again. They want Captain Ardessa Rake brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Captain Ardessa Rake has been seen at the heart of The Lashings again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22046,7 +24067,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Lashings. Only a heroic run counts, and only Captain Ardessa Rake, at the end of it.",
-      "turn_in_text": "Captain Ardessa Rake is dead again, and The Lashings is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Captain Ardessa Rake is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22058,13 +24079,13 @@
     },
     {
       "quest_id": "cbd_mother_vein",
-      "title": "Heroic: The Mother Vein",
+      "title": "The Heart of The Mother Vein",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "mother_vein",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: The Thirst has been seen at the heart of The Mother Vein again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Mother Vein has filled up again. They want The Thirst brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22075,7 +24096,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Mother Vein. Only a heroic run counts, and only The Thirst, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: The Thirst is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "The Thirst is dead again, and The Mother Vein is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22145,13 +24166,13 @@
     },
     {
       "quest_id": "cbd_jaedenar",
-      "title": "The Heart of Jaedenar",
+      "title": "Heroic: Jaedenar",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "jaedenar",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Jaedenar has filled up again. They want Zar'gothrax the Unbound brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Zar'gothrax the Unbound has been seen at the heart of Jaedenar again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22162,7 +24183,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Jaedenar. Only a heroic run counts, and only Zar'gothrax the Unbound, at the end of it.",
-      "turn_in_text": "Zar'gothrax the Unbound is dead again, and Jaedenar is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Zar'gothrax the Unbound is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22174,13 +24195,13 @@
     },
     {
       "quest_id": "cbd_royal_hive",
-      "title": "Heroic: The Royal Hive",
+      "title": "The Heart of The Royal Hive",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "royal_hive",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Royal Consort Zhir'ak has been seen at the heart of The Royal Hive again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Royal Hive has filled up again. They want Royal Consort Zhir'ak brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22191,13 +24212,42 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Royal Hive. Only a heroic run counts, and only Royal Consort Zhir'ak, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Royal Consort Zhir'ak is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Royal Consort Zhir'ak is dead again, and The Royal Hive is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
       "callboard": {
         "tab": "dungeon",
         "dungeon": "The Royal Hive",
+        "marks": 6
+      }
+    },
+    {
+      "quest_id": "cbd_black_ordu",
+      "title": "Heroic: The Black Ordu",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "black_ordu",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: Ghazrath the Patient has been seen at the heart of The Black Ordu again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ghazrath the Patient",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Ghazrath the Patient on a heroic run of The Black Ordu"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Black Ordu. Only a heroic run counts, and only Ghazrath the Patient, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: Ghazrath the Patient is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Black Ordu",
         "marks": 6
       }
     },
@@ -22232,13 +24282,13 @@
     },
     {
       "quest_id": "cbd_rotroot_deeps",
-      "title": "Heroic: The Rotroot Deeps",
+      "title": "The Heart of The Rotroot Deeps",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "rotroot_deeps",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Xavras the Gloomtender has been seen at the heart of The Rotroot Deeps again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Rotroot Deeps has filled up again. They want Xavras the Gloomtender brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22249,7 +24299,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Rotroot Deeps. Only a heroic run counts, and only Xavras the Gloomtender, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Xavras the Gloomtender is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Xavras the Gloomtender is dead again, and The Rotroot Deeps is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22319,13 +24369,13 @@
     },
     {
       "quest_id": "cbd_stratholme",
-      "title": "The Heart of Stratholme",
+      "title": "Heroic: Stratholme",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "stratholme",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Stratholme has filled up again. They want Grand Crusader Dathrohan brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Grand Crusader Dathrohan has been seen at the heart of Stratholme again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22336,7 +24386,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Stratholme. Only a heroic run counts, and only Grand Crusader Dathrohan, at the end of it.",
-      "turn_in_text": "Grand Crusader Dathrohan is dead again, and Stratholme is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Grand Crusader Dathrohan is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22377,13 +24427,13 @@
     },
     {
       "quest_id": "cbd_hearthglen",
-      "title": "Heroic: Hearthglen",
+      "title": "The Heart of Hearthglen",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "hearthglen",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Grand Crusader Victor Hale has been seen at the heart of Hearthglen again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Hearthglen has filled up again. They want Grand Crusader Victor Hale brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22394,7 +24444,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Hearthglen. Only a heroic run counts, and only Grand Crusader Victor Hale, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Grand Crusader Victor Hale is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Grand Crusader Victor Hale is dead again, and Hearthglen is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22406,13 +24456,13 @@
     },
     {
       "quest_id": "cbd_mazthoril",
-      "title": "The Heart of Mazthoril",
+      "title": "Heroic: Mazthoril",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "mazthoril",
       "level_min": 60,
       "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Mazthoril has filled up again. They want Azurmaw, Eldest of Mazthoril brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "description": "A war-council notice with a capital's seal: Azurmaw, Eldest of Mazthoril has been seen at the heart of Mazthoril again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22423,7 +24473,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of Mazthoril. Only a heroic run counts, and only Azurmaw, Eldest of Mazthoril, at the end of it.",
-      "turn_in_text": "Azurmaw, Eldest of Mazthoril is dead again, and Mazthoril is quiet for another day. Your marks are under the board.",
+      "turn_in_text": "The councils' scouts confirm it: Azurmaw, Eldest of Mazthoril is down, on a heroic run. Well fought. The big pouch is yours.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22464,13 +24514,13 @@
     },
     {
       "quest_id": "cbd_drowned_palace",
-      "title": "Heroic: The Drowned Palace",
+      "title": "The Heart of The Drowned Palace",
       "giver_npc_id": "callboard",
       "turn_in_npc_id": "callboard",
       "zone": "drowned_palace",
       "level_min": 60,
       "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Echo of the Queen has been seen at the heart of The Drowned Palace again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and The Drowned Palace has filled up again. They want Echo of the Queen brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
       "objectives": [
         {
           "type": "kill_boss",
@@ -22481,7 +24531,7 @@
         }
       ],
       "accept_text": "Choose Heroic at the door of The Drowned Palace. Only a heroic run counts, and only Echo of the Queen, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Echo of the Queen is down, on a heroic run. Well fought. The big pouch is yours.",
+      "turn_in_text": "Echo of the Queen is dead again, and The Drowned Palace is quiet for another day. Your marks are under the board.",
       "repeatable": true,
       "reward_gold": 36000,
       "reward_exp": 0,
@@ -22546,64 +24596,6 @@
       "callboard": {
         "tab": "dungeon",
         "dungeon": "The Ascendant Spire",
-        "marks": 6
-      }
-    },
-    {
-      "quest_id": "cbd_uldaman",
-      "title": "The Heart of Uldaman",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "uldaman",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Uldaman has filled up again. They want Archaedas brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
-      "objectives": [
-        {
-          "type": "kill_boss",
-          "target": "Archaedas",
-          "count": 1,
-          "heroic": true,
-          "label": "Defeat Archaedas on a heroic run of Uldaman"
-        }
-      ],
-      "accept_text": "Choose Heroic at the door of Uldaman. Only a heroic run counts, and only Archaedas, at the end of it.",
-      "turn_in_text": "Archaedas is dead again, and Uldaman is quiet for another day. Your marks are under the board.",
-      "repeatable": true,
-      "reward_gold": 36000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "dungeon",
-        "dungeon": "Uldaman",
-        "marks": 6
-      }
-    },
-    {
-      "quest_id": "cbd_black_ordu",
-      "title": "Heroic: The Black Ordu",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "black_ordu",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "A war-council notice with a capital's seal: Ghazrath the Patient has been seen at the heart of The Black Ordu again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
-      "objectives": [
-        {
-          "type": "kill_boss",
-          "target": "Ghazrath the Patient",
-          "count": 1,
-          "heroic": true,
-          "label": "Defeat Ghazrath the Patient on a heroic run of The Black Ordu"
-        }
-      ],
-      "accept_text": "Choose Heroic at the door of The Black Ordu. Only a heroic run counts, and only Ghazrath the Patient, at the end of it.",
-      "turn_in_text": "The councils' scouts confirm it: Ghazrath the Patient is down, on a heroic run. Well fought. The big pouch is yours.",
-      "repeatable": true,
-      "reward_gold": 36000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "dungeon",
-        "dungeon": "The Black Ordu",
         "marks": 6
       }
     },
@@ -23358,6 +25350,36 @@
       }
     },
     {
+      "quest_id": "cbt_uldaman",
+      "title": "The Old Road to Archaedas",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "uldaman",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Uldaman is on today's timewalking, and the board wants it run at level 45, the way it was built to be. Choose Timewalking at the door. Bringing down Archaedas at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archaedas",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Archaedas on a timewalking run of Uldaman"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Uldaman. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Archaedas again, after all this time, and at level 45. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Uldaman",
+        "level": 45,
+        "marks": 8
+      }
+    },
+    {
       "quest_id": "cbt_wailing_caverns",
       "title": "The Old Road to Sporeback the Bloated",
       "giver_npc_id": "callboard",
@@ -23414,36 +25436,6 @@
         "tab": "timewalk",
         "dungeon": "Widow's Lair",
         "level": 19,
-        "marks": 8
-      }
-    },
-    {
-      "quest_id": "cbt_uldaman",
-      "title": "The Old Road to Archaedas",
-      "giver_npc_id": "callboard",
-      "turn_in_npc_id": "callboard",
-      "zone": "uldaman",
-      "level_min": 60,
-      "level_max": 60,
-      "description": "Pinned under a sketch of the dungeon's door: Uldaman is on today's timewalking, and the board wants it run at level 45, the way it was built to be. Choose Timewalking at the door. Bringing down Archaedas at the end is the proof the board wants, and the Waymarks are waiting.",
-      "objectives": [
-        {
-          "type": "kill_boss",
-          "target": "Archaedas",
-          "count": 1,
-          "timewalk": true,
-          "label": "Defeat Archaedas on a timewalking run of Uldaman"
-        }
-      ],
-      "accept_text": "Choose Timewalking at the door of Uldaman. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
-      "turn_in_text": "Archaedas again, after all this time, and at level 45. The board pays for that. Your marks are in the box.",
-      "repeatable": true,
-      "reward_gold": 36000,
-      "reward_exp": 0,
-      "callboard": {
-        "tab": "timewalk",
-        "dungeon": "Uldaman",
-        "level": 45,
         "marks": 8
       }
     }

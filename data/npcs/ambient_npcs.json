@@ -39420,6 +39420,45 @@
       "facing": "down"
     },
     {
+      "npc_id": "hz_lakes_tseveen",
+      "name": "Grandfather Tseveen",
+      "zone": "the_eight_lakes",
+      "x": 22,
+      "y": 92,
+      "greeting": "Sit, sit. I've been up here since the sky changed, keeping the ovoos, and nobody's come to sit by my fire in all that time.",
+      "facing": "down",
+      "race": "human",
+      "gender": "male",
+      "appearance_variant": 3
+    },
+    {
+      "npc_id": "wc_petro_hnatiuk",
+      "name": "Petro Hnatiuk",
+      "zone": "bulwark",
+      "x": 77,
+      "y": 72,
+      "greeting": "Twelve pyres a day the Forsaken burn here, and I sit with every one of them. They think I'm praying, and I let them, because counting is a kind of praying if you do it long enough.",
+      "gender": "male",
+      "race": "human",
+      "appearance_variant": 5,
+      "facing": "down",
+      "world_chain": "the_long_count"
+    },
+    {
+      "npc_id": "lhc_tf_az_laundress",
+      "name": "Laundress Wenna Hobb",
+      "zone": "lights_hope_chapel",
+      "x": 8,
+      "y": 36,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 55,
+      "facing": "right",
+      "greeting": "The infirmary goes through forty sheets a day, and I boil every one of them twice. Sergeant Reyes says clean linen saves more lives than prayer, and Brother Hamund pretends he didn't hear her.",
+      "townsfolk": true,
+      "district": "The Infirmary"
+    },
+    {
       "npc_id": "callboard_orgrimmar",
       "name": "Callboard",
       "zone": "orgrimmar",
@@ -39624,43 +39663,16 @@
       "callboard": true
     },
     {
-      "npc_id": "hz_lakes_tseveen",
-      "name": "Grandfather Tseveen",
-      "zone": "the_eight_lakes",
-      "x": 22,
-      "y": 92,
-      "greeting": "Sit, sit. I've been up here since the sky changed, keeping the ovoos, and nobody's come to sit by my fire in all that time.",
+      "npc_id": "callboard_flame_crest",
+      "name": "Callboard",
+      "zone": "flame_crest",
+      "x": 63,
+      "y": 60,
+      "greeting": "The callboard: notices pinned three deep, from every town that's still standing. Today's work is on the front, and every board in the world shows the same. Half the notices are in orc and half in Kazakh, and somebody's pinned a cup of tea to the corner.",
+      "prop": "assets/buildings/cb_board_orc.png",
       "facing": "down",
-      "race": "human",
-      "gender": "male",
-      "appearance_variant": 3
-    },
-    {
-      "npc_id": "wc_petro_hnatiuk",
-      "name": "Petro Hnatiuk",
-      "zone": "bulwark",
-      "x": 77,
-      "y": 72,
-      "greeting": "Twelve pyres a day the Forsaken burn here, and I sit with every one of them. They think I'm praying, and I let them, because counting is a kind of praying if you do it long enough.",
-      "gender": "male",
-      "race": "human",
-      "appearance_variant": 5,
-      "facing": "down",
-      "world_chain": "the_long_count"
-    },
-    {
-      "npc_id": "lhc_tf_az_laundress",
-      "name": "Laundress Wenna Hobb",
-      "zone": "lights_hope_chapel",
-      "x": 8,
-      "y": 36,
-      "race": "human",
-      "gender": "female",
-      "appearance_variant": 55,
-      "facing": "right",
-      "greeting": "The infirmary goes through forty sheets a day, and I boil every one of them twice. Sergeant Reyes says clean linen saves more lives than prayer, and Brother Hamund pretends he didn't hear her.",
-      "townsfolk": true,
-      "district": "The Infirmary"
+      "is_callboard": true,
+      "callboard": true
     }
   ]
 }
