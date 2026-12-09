@@ -10853,6 +10853,62 @@
           }
         }
       }
+    },
+    "The Hidden Folk's Field": {
+      "open_zone": {
+        "name": "The Hidden Folk's Field",
+        "creatures": {
+          "Field Marsh-Light": 2,
+          "Lava Field Raven": 2
+        }
+      },
+      "subzones": {
+        "The Hidden Folk's Field": {
+          "name": "The Hidden Folk's Field",
+          "creatures": {
+            "Field Marsh-Light": 2,
+            "Lava Field Raven": 2,
+            "Moss-Hide Ram": 1
+          }
+        },
+        "The Milk Stones": {
+          "name": "The Milk Stones",
+          "creatures": {
+            "Field Marsh-Light": 3,
+            "Lava Field Raven": 2
+          }
+        },
+        "The Elf Church": {
+          "name": "The Elf Church",
+          "creatures": {
+            "Field Marsh-Light": 3,
+            "Moss-Hide Ram": 2
+          }
+        },
+        "The Stoned Trolls": {
+          "name": "The Stoned Trolls",
+          "creatures": {
+            "Night-Walking Troll": 3,
+            "Moss-Hide Ram": 2
+          }
+        },
+        "Gryla's Cave": {
+          "name": "Gryla's Cave",
+          "creatures": {
+            "Night-Walking Troll": 3,
+            "Lava Field Raven": 2,
+            "Gryla": 0
+          }
+        },
+        "The Cat's Spring": {
+          "name": "The Cat's Spring",
+          "creatures": {
+            "Moss-Hide Ram": 2,
+            "Field Marsh-Light": 2,
+            "The Yule Cat": 0
+          }
+        }
+      }
     }
   }
 }

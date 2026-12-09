@@ -79,6 +79,7 @@
     "The Glacier's Hymn": "hh_hymnstone_pendant",
     "The Rougarou": "hh_rougarou_moon_cleaver",
     "Kaibab, the Last Lion": "hh_kaibab_last_light",
+    "The Yule Cat": "hh_yule_cat_bell",
     "The Root-Father": "hh_root_fathers_heartwood",
     "The Keeper of the First Page": "hh_page_before_writing",
     "Gulpmaw": "hh_coal_forest_carapace",
@@ -8827,6 +8828,32 @@
       "attack_speed": 3.4,
       "block_value": 0,
       "heroic_only": "Kaibab, the Last Lion",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_yule_cat_bell": {
+      "name": "The Yule Cat's Bell",
+      "slot": "neck",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 42,
+        "spell_hit_rating": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 25300,
+      "flavor_text": "It never rings. Then, one night in midwinter, it will.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_hh_the_yule_cat_s_bell",
+      "heroic_only": "The Yule Cat",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true

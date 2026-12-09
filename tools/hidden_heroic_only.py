@@ -96,6 +96,8 @@ HIDDEN_HEROIC_ONLY = {
     "Kaibab, the Last Lion": ("hh_kaibab_last_light", "Kaibab's Last Light", "main_hand", "weapon", "polearm",
                               "hunter_keen", "Whoever carries it sees a little further from the top of anything.",
                               "skull"),
+    "The Yule Cat": ("hh_yule_cat_bell", "The Yule Cat's Bell", "neck", "armor", None, "precise_caster",
+                     "It never rings. Then, one night in midwinter, it will.", "skull"),
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),
