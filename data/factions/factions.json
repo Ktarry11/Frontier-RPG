@@ -4827,6 +4827,141 @@
         ],
         "quests": {}
       }
+    },
+    "nine_banners": {
+      "name": "The Nine Banners",
+      "description": "The herders who came through with the steppe: Mongolian and Kazakh riders, their horses and their eagles, living on the grass the black dragonflight keeps setting alight.",
+      "home_zone": "west_steppes",
+      "home_name": "The Banners' Camp, in the West Steppes",
+      "leader": {
+        "title": "Eagle Huntress",
+        "name": "Aigerim",
+        "npc_id": "ws_aigerim",
+        "location": "The Banners' Camp, the West Steppes",
+        "line": "We don't fight the fire. We move, and we let it go hungry. The dragons are another matter, and for them we'll need friends."
+      },
+      "_lore_note": "Kyle, 8 Dec 2026: named the Nine Banners, led by Aigerim, a Kazakh eagle huntress.",
+      "lore": [
+        "The Nine Banners take their name from the nine white horsehair standards the Mongols once carried before them. The herders brought the old standards through with them, and they plant them wherever the main camp stands.",
+        "They came through with their grass. One night a whole steppe came down round Blackrock Mountain, with its families, their felt tents, their horses and their eagles. By morning the black dragonflight had found it.",
+        "Aigerim was an eagle huntress from the Altai before she was anyone's leader. The families chose her because her eagle could see the fire coming before anyone else, and because she never once told them to stand and fight it.",
+        "Flame Crest needs the Banners' riders, who see more of the steppe in a day than the Horde's wolves see in a week. The Banners need the Horde's walls when the dragons come low. Neither side has said so out loud."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/build_burning_steppes_quests.py).",
+        "default": 225,
+        "boss": 250,
+        "capstones": {},
+        "zones": []
+      },
+      "dungeon_rep": {
+        "_comment": "A boss kill in Mazthoril pays 75, until Blackrock Mountain has a dungeon.",
+        "per_boss": 75,
+        "dungeons": [
+          "Mazthoril",
+          "Mazthoril: The Deep Lair"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "The burners in the East and West Steppes: 10 a kill to Honored. The black dragonflight on the Scorch and in the Ember Clutch: 10 a kill to Revered."
+        ],
+        "creatures": {
+          "Grassfire Elemental": [
+            10,
+            "honored"
+          ],
+          "Smoke-Choked Wraith": [
+            10,
+            "honored"
+          ],
+          "Camp-Raiding Whelp": [
+            10,
+            "honored"
+          ],
+          "Burn Line Whelp": [
+            10,
+            "honored"
+          ],
+          "Burning Grass Elemental": [
+            10,
+            "honored"
+          ],
+          "Black Dragonspawn Burner": [
+            10,
+            "honored"
+          ],
+          "Burn Line Wraith": [
+            10,
+            "honored"
+          ],
+          "Scorch Drake": [
+            10,
+            "revered"
+          ],
+          "Dragonspawn Hunter": [
+            10,
+            "revered"
+          ],
+          "Dragonflight Flamecaller": [
+            10,
+            "revered"
+          ],
+          "Brood Whelp": [
+            10,
+            "revered"
+          ],
+          "Brood-Cell Whelp": [
+            10,
+            "revered"
+          ],
+          "Clutch Guardian": [
+            10,
+            "revered"
+          ],
+          "Egg-Tender Flamecaller": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "ws_banners_quartermaster": {
+            "friendly": [
+              "unique:tabard_nine_banners",
+              "nb_airag"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:nb_blue_scarf_pendant",
+              "rep_nb_saddle_leather_bracers"
+            ],
+            "revered": [
+              "unique:nb_felt_riding_coat",
+              "unique:nb_eagle_gauntlet",
+              "unique:nb_herders_boots",
+              "unique:nb_shamans_cap",
+              "unique:nb_nine_standard_mail",
+              "unique:nb_wind_scarf_wraps",
+              "rep_nb_felt_lined_boots",
+              "rep_nb_eagle_feather_cloak"
+            ],
+            "exalted": [
+              "unique:nb_aigerims_horn_bow",
+              "unique:nb_ninth_banner_sabre",
+              "unique:nb_sky_drum_mace",
+              "rep_nb_steppe_rider_harness",
+              "rep_nb_white_felt_mantle"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_nine_banners.py, 8 Dec 2026): friendly the Banners' airag, honored a neck piece and a leatherworking pattern, revered six blues and two patterns (leatherworking, tailoring), exalted three epics and two recipes (leatherworking, tailoring)."
+        ],
+        "quests": {}
+      }
     }
   }
 }

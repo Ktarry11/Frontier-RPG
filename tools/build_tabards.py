@@ -49,6 +49,7 @@ COLOURS = {
     "aetherians": ((235, 235, 245), (205, 160, 50)),
     "everlook": ((70, 120, 175), (225, 230, 240)),           # Everlook's frost blue with snow-white trim
     "thorium_brotherhood": ((45, 40, 40), (210, 120, 40)),   # the Brotherhood's soot black with forge orange
+    "nine_banners": ((235, 230, 215), (70, 120, 190)),       # the Banners' white felt with sky-blue silk
     "unbroken_horn": ((90, 30, 110), (160, 30, 40)),
 }
 #: keys a tabard's own builder sets that this one must keep (the Horn's is guild-only, tools/build_unbroken_horn.py)

@@ -18924,6 +18924,162 @@
       ],
       "source": "vendor",
       "faction": "unbroken_horn"
+    },
+    "rep_nb_steppe_rider_harness": {
+      "name": "Steppe Rider's Harness",
+      "inputs": {
+        "leather_frostscale": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "frostscale",
+        "identity": "hunter",
+        "flavor": "The Banners' best riding leather, cut and stitched so you can draw a bow at a gallop and never feel it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Steppe Rider's Harness",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 26,
+            "intellect": 22
+          },
+          "secondary_stats": {
+            "attack_power": 79
+          },
+          "armor_value": 406,
+          "required_level": 60,
+          "sell_price": 42167,
+          "flavor_text": "The Banners' best riding leather, cut and stitched so you can draw a bow at a gallop and never feel it.",
+          "identity": "hunter",
+          "icon_id": "gear_epic_chest_leather_1"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "nine_banners",
+      "_rare_ingredients_todo": true
+    },
+    "rep_nb_saddle_leather_bracers": {
+      "name": "Saddle-Leather Bracers",
+      "inputs": {
+        "leather_frostscale": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostscale",
+        "identity": "agility",
+        "flavor": "The first thing a Banners child learns to stitch is a bracer for a bow arm.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Saddle-Leather Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "The first thing a Banners child learns to stitch is a bracer for a bow arm.",
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_18"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "nine_banners",
+      "_rare_ingredients_todo": true
+    },
+    "rep_nb_eagle_feather_cloak": {
+      "name": "Eagle-Feather Cloak",
+      "inputs": {
+        "leather_frostscale": 10,
+        "thread_silken": 2
+      },
+      "skill_required": 300,
+      "output": {
+        "kind": "armor",
+        "slot": "back",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "frostscale",
+        "identity": "hunter",
+        "flavor": "Moulted eagle feathers stitched on soft hide. Nobody plucks an eagle for it, and they'll ask.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Eagle-Feather Cloak",
+          "slot": "back",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 35
+          },
+          "armor_value": 85,
+          "required_level": 60,
+          "sell_price": 12567,
+          "flavor_text": "Moulted eagle feathers stitched on soft hide. Nobody plucks an eagle for it, and they'll ask.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_misc_cape_10"
+        }
+      },
+      "skill_range": [
+        300,
+        305,
+        310,
+        315
+      ],
+      "source": "vendor",
+      "faction": "nine_banners",
+      "_rare_ingredients_todo": true
     }
   }
 }

@@ -17311,6 +17311,110 @@
           ],
           "source": "vendor",
           "faction": "unbroken_horn"
+        },
+        "rep_nb_white_felt_mantle": {
+          "name": "White Felt Mantle",
+          "inputs": {
+            "bolt_voidweave": 16,
+            "thread_silken": 2
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "spi_healer",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "voidweave",
+            "identity": "spirit_healer",
+            "flavor": "Felt pressed from the herds' own wool, layered until no spark gets through. The shamans wear nothing else.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "White Felt Mantle",
+              "slot": "shoulder",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 23,
+                "intellect": 23
+              },
+              "secondary_stats": {
+                "healing_power": 65
+              },
+              "armor_value": 171,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "Felt pressed from the herds' own wool, layered until no spark gets through. The shamans wear nothing else.",
+              "identity": "spirit_healer",
+              "icon_id": "gear_epic_shoulder_cloth_1"
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "nine_banners",
+          "_rare_ingredients_todo": true
+        },
+        "rep_nb_felt_lined_boots": {
+          "name": "Felt-Lined Boots",
+          "inputs": {
+            "bolt_voidweave": 16,
+            "thread_silken": 2
+          },
+          "skill_required": 300,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "voidweave",
+            "identity": "caster_crit",
+            "flavor": "Thick felt inside, silk outside, and warm enough for a winter on the steppe.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Felt-Lined Boots",
+              "slot": "feet",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "spell_power": 35,
+                "crit_chance_spell": 14
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "Thick felt inside, silk outside, and warm enough for a winter on the steppe.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_boots_plate_04"
+            }
+          },
+          "skill_range": [
+            300,
+            305,
+            310,
+            315
+          ],
+          "source": "vendor",
+          "faction": "nine_banners",
+          "_rare_ingredients_todo": true
         }
       }
     },
