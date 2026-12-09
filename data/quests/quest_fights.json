@@ -5985,6 +5985,76 @@
       "objective": "wc_wed_cake",
       "where": "the foot of the glacier",
       "chain": "the_wedding"
+    },
+    "wc_dc_shore": {
+      "zone": "Talrendis Landing",
+      "at": [
+        65,
+        74
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Drowned Hound",
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Choir-Drowned",
+          "Choir-Drowned",
+          "Drowned Hound"
+        ]
+      ],
+      "intro": "The tide goes out further than it should, all at once, and the singing starts under the water, very sweet and very far off. Then the sea comes back, and it brings people with it. They walk up the Landing Shore in their sailors' clothes with their eyes open and their mouths moving, and they're singing the same hymn.",
+      "between": [
+        "The first of them fall in the shallows and keep singing with their faces in the water. More are walking up out of the surf, and one of them is wearing a goblin's harbour cap.",
+        "Something four-legged comes up out of the sea behind them, drowned and grinning, and the hymn gets louder."
+      ],
+      "won": "The shore is quiet and the tide is where it should be. The drowned lie on the sand with their mouths still open, and every one of them is facing out to sea, toward the drowned city.",
+      "objective": "wc_dc_shore",
+      "where": "the Landing Shore at Talrendis",
+      "chain": "the_drowned_choir"
+    },
+    "wc_dc_court": {
+      "zone": "East Azshara",
+      "at": [
+        176,
+        109
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Court Tormented",
+          "Choir-Drowned",
+          "Choir-Drowned"
+        ],
+        [
+          "Choir-Drowned",
+          "Choir-Drowned",
+          "Court Tormented"
+        ],
+        [
+          "The Choirmaster",
+          "Choir-Drowned"
+        ]
+      ],
+      "intro": "The drowned court of Zin-Azshari is full of the choir, rank on rank of the sea's dead standing in their rotted finery and their sailors' oilskins side by side, singing. At the front, on the steps of the court, a Highborne choirmaster in a drowned silk robe beats time with a hand that has no skin left on it. As you walk in, the hymn changes, and you hear a name in it you know.",
+      "between": [
+        "The front ranks fall and the ones behind step forward into their places without missing a note. The choirmaster hasn't turned round.",
+        "The choirmaster lowers his hand, and the whole choir stops, at once, and turns to look at you. Then he does turn round."
+      ],
+      "won": "The choirmaster comes apart in a cloud of silt and silk, and the choir stops singing all at once, for the first time in three years. In the silence you can hear the sea, very ordinary, slapping on the court's steps. The drowned sit down where they stand, one by one, like tired people at the end of a long night.",
+      "objective": "wc_dc_court",
+      "where": "the drowned court of Zin-Azshari",
+      "chain": "the_drowned_choir"
     }
   }
 }

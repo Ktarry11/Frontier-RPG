@@ -89,6 +89,10 @@ def _play():
             bad.append(f"{cid}: not loaded by the quest manager")
             continue
         gate = chain[0].get("requires_quests") or []
+        # chains share gates, and an earlier chain's play-through will have completed them: start this one clean
+        for g in gate:
+            if g in qm.quests:
+                qm.quests[g].status = QuestStatus.NOT_STARTED
         hero = _M()
         party = _Party([hero])
         starter = first.giver_npc_id[5:] if first.giver_npc_id.startswith("item:") else None

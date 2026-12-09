@@ -31086,6 +31086,29 @@
       "ability_kit": "shard_wraith",
       "quest_only": true,
       "world_chain": "the_thirty_first"
+    },
+    "Choir-Drowned": {
+      "template": "undead_basic",
+      "level_range": [
+        57,
+        58
+      ],
+      "is_boss": false,
+      "ability_kit": "blackwood_drowned",
+      "quest_only": true,
+      "world_chain": "the_drowned_choir"
+    },
+    "The Choirmaster": {
+      "template": "undead_caster",
+      "level_range": [
+        59,
+        59
+      ],
+      "is_boss": true,
+      "ability_kit": "promenade_noble",
+      "quest_only": true,
+      "world_chain": "the_drowned_choir",
+      "boss_multiplier": 2.2
     }
   }
 }
