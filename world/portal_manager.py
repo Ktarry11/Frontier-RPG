@@ -1197,6 +1197,11 @@ class PortalManager:
             # Kargath, Uldaman and the Dustbelch Grotto go in as each map is built; until then their tiles fail safe.
             "Badlands North": {
                 (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
+                (46, 168): ("Kargath", 70, 5),               # down the Kargath road to the north gate: arrive (70,5)
+            },
+            "Kargath": {
+                (70, 2): ("Badlands North", 46, 165),        # out of the north gate: arrive (46,165)
+                # (138,72) the east gate goes in with Badlands South; it fails safe until then
             },
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely

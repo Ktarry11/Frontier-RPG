@@ -34,7 +34,8 @@ TOWNS = {"astranaar": "tools.handbuilt_astranaar", "splintertree": "tools.handbu
          "ariden_watch": "tools.handbuilt_ariden_watch", "moonglade": "tools.handbuilt_moonglade",
          "camp_mojache": "tools.handbuilt_camp_mojache",
          "feathermoon_stronghold": "tools.handbuilt_feathermoon_stronghold",
-         "everlook": "tools.handbuilt_everlook", "menethil_harbor": "tools.handbuilt_menethil_harbor"}
+         "everlook": "tools.handbuilt_everlook", "menethil_harbor": "tools.handbuilt_menethil_harbor",
+         "kargath": "tools.handbuilt_kargath"}
 
 MATS = dict(AV.MATERIALS)
 MATS.update({
