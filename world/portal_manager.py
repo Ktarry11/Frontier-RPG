@@ -1198,6 +1198,8 @@ class PortalManager:
             "Badlands North": {
                 (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
                 (46, 168): ("Kargath", 70, 5),               # down the Kargath road to the north gate: arrive (70,5)
+                (176, 24): ("Dustbelch Grotto", 50, 105),    # down into the ogres' warren: arrive (50,105)
+                # (46,16) Uldaman's doors go in with the dungeon; until then they fail safe
             },
             "Kargath": {
                 (70, 2): ("Badlands North", 46, 165),        # out of the north gate: arrive (46,165)
@@ -1205,9 +1207,12 @@ class PortalManager:
             },
             "Badlands South": {
                 (2, 60): ("Kargath", 135, 72),               # back to Kargath's east gate: arrive (135,72)
-                # (2,150) the Gorge pass goes in with the Searing Gorge, (172,16) the Bone Hollow with its cave;
-                # both fail safe until then
+                (172, 16): ("The Bone Hollow", 6, 20),       # down into the cult's hollow: arrive (6,20)
+                # (2,150) the Gorge pass goes in with the Searing Gorge; it fails safe until then
             },
+            # the Badlands' caves (tools/handbuilt_badlands_caves.py)
+            "Dustbelch Grotto": {(50, 107): ("Badlands North", 176, 27)},
+            "The Bone Hollow": {(4, 20): ("Badlands South", 172, 19)},
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
             # until there was somewhere to sail to - an unregistered portal tile fails safe,

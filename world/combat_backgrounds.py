@@ -312,6 +312,8 @@ ZONE_BACKGROUND = {
     "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
     "Badlands South": "mountain",                 # hoodoos, the Scar and the keepers' field
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
+    "Dustbelch Grotto": "dark_dungeon",             # the ogres' warren under the mounds
+    "The Bone Hollow": "fire_dungeon",             # the black dragonflight cult's hollow, fire in the heart
     "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol             # the old marsh: wet grass, willows, grey light
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
     "The Snowfields": "ws_spruce_snowfield",
