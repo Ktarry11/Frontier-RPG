@@ -1,0 +1,4767 @@
+{
+  "quests": [
+    {
+      "quest_id": "bsq_the_steppes_road",
+      "title": "The Steppes Road",
+      "giver_npc_id": "es_road_scout",
+      "zone": "east_steppes",
+      "level_min": 51,
+      "level_max": 51,
+      "description": "You came out of the Cauldron, so you've seen what the Dark Irons left of the road. Past here it's grass, gold to the edge of the world, and it's on fire in the south-east. The Commander sent me to watch the road for Blackrock outriders, and I've seen three this week where I used to see none. Somebody on the ridge needs to hear that before they reach the gate. Carry my report east and south up the ridge road to Commander Gorrash Bloodfang at Flame Crest.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "bsq_road_report",
+          "count": 1,
+          "label": "The scout's report taken to Commander Gorrash"
+        }
+      ],
+      "accept_text": "Stay on the road and keep the smoke on your right. You'll see the walls before you see the gate.",
+      "turn_in_text": "Three outriders in a week, on a road they never used to touch. Rakka's eyes are good and her temper's worse, and I trust both of them. Sit down, because I've got work for you.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "fc_commander",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "bsq_road_report",
+            "name": "Rakka's Report",
+            "description": "A strip of hide scratched with tallies and an orcish word for riders, underlined twice.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 3720,
+      "reward_gold": 14700,
+      "unique_item_defs": [
+        {
+          "name": "Roadwarden's Mace",
+          "slot": "main_hand",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 8771,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 70,
+          "weapon_damage_max": 95,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Roadwarden's Jerkin",
+          "slot": "chest",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 130,
+          "required_level": 51,
+          "sell_price": 9233,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Roadwarden's Pendant",
+          "slot": "neck",
+          "item_level": 52,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 5
+          },
+          "secondary_stats": {
+            "attack_power": 14,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 5540,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 52,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_wolves_on_the_road",
+      "title": "Wolves on the Road",
+      "giver_npc_id": "fc_north_guard",
+      "zone": "flame_crest",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "Every cart that comes up the ridge road has wolves trailing it and vultures circling over them. The wolves wait for a wheel to break, and the vultures wait for the wolves to finish. We lost a water cart that way last week, and half the grunts on the wall went thirsty. Out here a lost cart means a dry wall for days. Walk the road north and put down every Steppe Wolf and Steppe Ash Vulture that hunts it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Steppe Wolf",
+          "count": 10,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Steppe Ash Vulture",
+          "count": 8,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The wolves run in threes, so when you've seen one, look for the other two.",
+      "turn_in_text": "Two carts came up this morning with every wheel on them. The drivers bought me a drink, which they never do.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Gatewatch Greatsword",
+          "slot": "main_hand",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17
+          },
+          "secondary_stats": {
+            "attack_power": 44,
+            "hit_rating": 17
+          },
+          "armor_value": 0,
+          "required_level": 51,
+          "sell_price": 12012,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_sword_36",
+          "weapon_damage_min": 96,
+          "weapon_damage_max": 130,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Gatewatch Bracers",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 92,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Gatewatch Hood",
+          "slot": "head",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 25
+          },
+          "armor_value": 56,
+          "required_level": 51,
+          "sell_price": 7688,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_32"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_wolf_pelts",
+      "title": "Wolf Pelts",
+      "giver_npc_id": "pt_fc_hide",
+      "zone": "flame_crest",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "On the steppe a winter coat is a wolf pelt lined with felt, and the children here need coats before the cold comes down off the mountain. The wolves have been taking our lambs since the night we came through, so I don't feel sorry for them. A good pelt is thick on top and soft underneath, and the steppe wolves grow the best ones. My mother made forty coats a winter, and I'd like to make half that. Bring me the pelts off the Steppe Wolves in the east half.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_wolf_pelt",
+          "count": 6,
+          "label": "Steppe Wolf Pelts"
+        }
+      ],
+      "accept_text": "Cut along the belly and you'll keep the whole back in one piece.",
+      "turn_in_text": "These are good and thick. Six children are going to be warm this winter, and they'll never know who to thank, so I'll tell them.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Fleece-Lined Hauberk",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 212,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_12"
+        },
+        {
+          "name": "Fleece-Lined Sash",
+          "slot": "waist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "spell_power": 16
+          },
+          "armor_value": 46,
+          "required_level": 51,
+          "sell_price": 5285,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_belt_30"
+        },
+        {
+          "name": "Fleece-Lined Sabatons",
+          "slot": "feet",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "dodge_rating": 6,
+            "defense_rating": 8
+          },
+          "armor_value": 221,
+          "required_level": 51,
+          "sell_price": 6246,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_grassfire",
+      "title": "Grassfire",
+      "giver_npc_id": "fc_shaman",
+      "zone": "flame_crest",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The fire on the grass isn't wild, and it isn't natural either. When it burns hot enough it stands up and walks, and the elementals it makes carry it further than the wind ever could. The smoke walks with them, and it chokes anything that breathes it. The spirits of the grass are screaming about it, and I can't make them stop. Go into the Smoke Line and put down the Grassfire Elementals and the Smoke-Choked Wraiths.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grassfire Elemental",
+          "count": 10,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Smoke-Choked Wraith",
+          "count": 6,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "Wet a cloth and tie it over your face before you go in. You'll thank the herders for that one.",
+      "turn_in_text": "The spirits are quieter tonight, for the first time since I came up the ridge. The fire's still there, but it's stopped walking.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Ashseer's Grips",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 93,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Ashseer's Spaulders",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 183,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Ashseer's Pendant",
+          "slot": "neck",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "haste": 5
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 5997,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_whelps_at_the_first_camp",
+      "title": "Whelps at the First Camp",
+      "giver_npc_id": "es_camp_elder",
+      "zone": "east_steppes",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "This is the first camp, where we stopped the night the sky changed, and somebody always keeps the fire going here. The black whelps have found it, and they come down at dusk to steal what they can and burn what they can't. Last night they set a tent alight with a child asleep in it. We got her out, and I don't want to be that lucky twice. Put down the Camp-Raiding Whelps round the first camp.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Camp-Raiding Whelp",
+          "count": 8,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "They come in low over the grass. Watch the horses, because they'll see them first.",
+      "turn_in_text": "No whelps tonight, and the horses are calm. I'll sleep, and so will the girl, which matters more.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Firstcamp Cloak",
+          "slot": "back",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 16,
+            "hit_rating": 5
+          },
+          "armor_value": 40,
+          "required_level": 51,
+          "sell_price": 5285,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_15"
+        },
+        {
+          "name": "Firstcamp Cuffs",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "armor_value": 46,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Firstcamp Legplates",
+          "slot": "legs",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 319,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_stolen_felt",
+      "title": "Stolen Felt",
+      "giver_npc_id": "es_camp_elder",
+      "zone": "east_steppes",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The Dreadmaul ogres raided the camp before we'd even put the tents up, and they took the felt we'd brought through with us. Felt takes a family a whole summer to press, and some of those rolls were older than me. The brutes up at their rock sleep on it now, and I'd like it back before they ruin it. Every roll has a family's mark stitched in the corner. Bring me the stolen felt off the Dreadmaul Brutes.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_stolen_felt",
+          "count": 5,
+          "label": "Rolls of Stolen Felt"
+        }
+      ],
+      "accept_text": "Not every brute's got some. Look for the ones with something white under them.",
+      "turn_in_text": "That's the Altangerel family's mark, and that one's mine. They'll need washing, and then they'll need a tent to go round.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Feltworker's Cap",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "agility": 7
+          },
+          "secondary_stats": {
+            "dodge_rating": 7
+          },
+          "armor_value": 114,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_13"
+        },
+        {
+          "name": "Feltworker's Band",
+          "slot": "ring",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 5997,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Feltworker's Gauntlets",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 150,
+          "required_level": 52,
+          "sell_price": 6496,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_mica_scales",
+      "title": "Mica Scales",
+      "giver_npc_id": "pt_fc_works",
+      "zone": "flame_crest",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The basilisks out on the kopjes grow scales full of mica, and mica ground fine makes the best polishing paste I've ever used on mithril. The orcs laughed at me when I first tried it, and they stopped laughing when they saw the shine. The basilisks don't like sharing their rocks, and they stare at anyone who gets close. Don't look them in the eye for long. Bring me the scales off the Kopje Basilisks.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_basilisk_scale",
+          "count": 6,
+          "label": "Kopje Basilisk Scales"
+        }
+      ],
+      "accept_text": "Keep your eyes on its feet, not its face, and you'll be fine.",
+      "turn_in_text": "Look at that glitter. Every blade on the ridge is going to shine like a mirror, and I'll be insufferable about it.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Micaglint Staff",
+          "slot": "main_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 20,
+            "stamina": 20
+          },
+          "secondary_stats": {
+            "spell_power": 40
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 12493,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 39,
+          "weapon_damage_max": 54,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Micaglint Jerkin",
+          "slot": "chest",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 135,
+          "required_level": 52,
+          "sell_price": 9994,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Micaglint Waistguard",
+          "slot": "waist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 4
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 225,
+          "required_level": 52,
+          "sell_price": 5497,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_granite_walks",
+      "title": "The Granite Walks",
+      "giver_npc_id": "fc_scout_master",
+      "zone": "flame_crest",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The kopjes out in the grass used to be good lookout posts, piles of granite you could see a day's ride from. Now some of the granite gets up and walks, and the basilisks have moved into the rest. My scouts can't climb a kopje without something stony waking up under them. I'd like my lookouts back. Go out to the Kopjes and put down the Granite Elementals and the Kopje Basilisks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Granite Elemental",
+          "count": 8,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Kopje Basilisk",
+          "count": 6,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The elementals look like rocks until they don't. Throw something at them first.",
+      "turn_in_text": "My scouts are back up on the kopjes, and they can see the whole east half again. They've asked me to thank you, and I'm doing it badly.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Kopjeward Mantle",
+          "slot": "shoulder",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "crit_chance_spell": 9
+          },
+          "armor_value": 57,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Kopjeward Breeches",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 135,
+          "required_level": 52,
+          "sell_price": 9994,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Kopjeward Vambraces",
+          "slot": "wrist",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 13,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 225,
+          "required_level": 52,
+          "sell_price": 4997,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_dreadmaul_rock",
+      "title": "Dreadmaul Rock",
+      "giver_npc_id": "fc_commander",
+      "zone": "flame_crest",
+      "level_min": 52,
+      "level_max": 54,
+      "description": "The Dreadmaul ogres hold the rock in the north-east, and they've been raiding the herders and my carts alike since the grass came. They've got a den dug under the rock, and every raid comes out of it. Before I send anyone down there, I want their camp on top cleared. The brutes, the maulers and their warhounds all answer to a warlord in the den. Go up to Dreadmaul Rock and put down the Dreadmaul Brutes, the Dreadmaul Warhounds and the Dreadmaul Maulers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dreadmaul Brute",
+          "count": 10,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Warhound",
+          "count": 6,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Mauler",
+          "count": 4,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The warhounds go for your legs. Kill them first or you'll be fighting on your knees.",
+      "turn_in_text": "Their camp's empty and their fires are out. Now there's only the den, and the warlord who sits in it.",
+      "next_quest_id": "bsq_warlord_krull",
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Ridgeholder's Shield",
+          "slot": "off_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 21,
+            "spell_hit_rating": 5
+          },
+          "armor_value": 257,
+          "required_level": 52,
+          "sell_price": 8310,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_shield_16",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 30
+        },
+        {
+          "name": "Ridgeholder's Greaves",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "crit_chance_physical": 7,
+            "attack_power": 14
+          },
+          "armor_value": 152,
+          "required_level": 52,
+          "sell_price": 6752,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Ridgeholder's Robe",
+          "slot": "chest",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 69,
+          "required_level": 52,
+          "sell_price": 10387,
+          "identity": "healer",
+          "icon_id": "gear_inv_shirt_15"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_altar_of_storms",
+      "title": "The Altar of Storms",
+      "giver_npc_id": "es_storm_watcher",
+      "zone": "east_steppes",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "I watch the altar for Elder Dorj, because when the ogres call the storm, the grass catches. The stones up there are older than the ogres, and something's bound into them that comes out when they shout. I need to know if the binding's breaking, and I can't get close enough to see. The storm spirits drift down off the hill and set fire to anything they touch. Go up to the Altar of Storms and look, and put down the Bound Storm Spirits on your way.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "east_steppes",
+          "target_x": 100,
+          "target_y": 34,
+          "radius": 5,
+          "label": "The Altar of Storms"
+        },
+        {
+          "type": "kill",
+          "target": "Bound Storm Spirit",
+          "count": 6,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The spirits crackle before they strike, so when your hair stands up, don't stand still.",
+      "turn_in_text": "The stones are cracked, you say, and the spirits leak out of the cracks. That's worse than I hoped, and better than I feared.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Stormwatch Shield",
+          "slot": "off_hand",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 9,
+            "strength": 3
+          },
+          "secondary_stats": {
+            "block_value": 8
+          },
+          "armor_value": 421,
+          "required_level": 53,
+          "sell_price": 7995,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 49
+        },
+        {
+          "name": "Stormwatch Breeches",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 9
+          },
+          "armor_value": 135,
+          "required_level": 53,
+          "sell_price": 9994,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Stormwatch Gloves",
+          "slot": "hands",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 25
+          },
+          "armor_value": 46,
+          "required_level": 53,
+          "sell_price": 6496,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_15"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_storm_fetishes",
+      "title": "Storm Fetishes",
+      "giver_npc_id": "fc_shaman",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "The ogres who call the storm carry fetishes of feathers, teeth and copper wire, and every one of them hums with the storm they've caught. If I can read them, I can tell you what's bound in the altar and how long it'll stay bound. The stormcallers won't hand them over, but I don't think they'll need them much longer. Mind the lightning, because it doesn't care whose side you're on. Bring me the fetishes off the Altar Stormcallers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_storm_fetish",
+          "count": 5,
+          "label": "Storm Fetishes"
+        }
+      ],
+      "accept_text": "Don't hold them too long. They hum, and then they bite.",
+      "turn_in_text": "Listen to this one. That's not an ogre's storm, it's something older, and it's angry. I'll need a few nights with these before I tell the Commander.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Thunderbound Spear",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 21
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "haste": 19
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 12984,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_weapon_halberd_07",
+          "weapon_damage_min": 99,
+          "weapon_damage_max": 135,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Thunderbound Hood",
+          "slot": "head",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 58,
+          "required_level": 53,
+          "sell_price": 8310,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_28"
+        },
+        {
+          "name": "Thunderbound Grips",
+          "slot": "hands",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 95,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_stormcallers",
+      "title": "Stormcallers",
+      "giver_npc_id": "fc_scout_master",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "Every time the ogres at the altar call the storm, my scouts out in the grass have to run from the fire it starts. One of them didn't run fast enough last week. The stormcallers do the calling, and the maulers stand round them while they do it. If the callers go quiet, the grass stays gold a little longer. Go up to the Altar of Storms and put down the Altar Stormcallers and the Dreadmaul Maulers guarding them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Altar Stormcaller",
+          "count": 8,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Dreadmaul Mauler",
+          "count": 6,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The callers hide behind the maulers, so you'll want to go round, not through.",
+      "turn_in_text": "No storms over the altar tonight, and no fire in the grass. My scouts can walk instead of running, and they're grateful.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Galebreaker Legguards",
+          "slot": "legs",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "nature_spell_power": 29,
+            "haste": 10
+          },
+          "armor_value": 220,
+          "required_level": 53,
+          "sell_price": 10387,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Galebreaker Cloak",
+          "slot": "back",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "spell_power": 14,
+            "crit_chance_spell": 6
+          },
+          "armor_value": 42,
+          "required_level": 53,
+          "sell_price": 5713,
+          "identity": "battlemage",
+          "icon_id": "gear_inv_misc_cape_18"
+        },
+        {
+          "name": "Galebreaker Pauldrons",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 21,
+            "hit_rating": 8
+          },
+          "armor_value": 280,
+          "required_level": 53,
+          "sell_price": 8310,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_outriders_on_the_ridge",
+      "title": "Outriders on the Ridge",
+      "giver_npc_id": "fc_wind_rider",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "From the air I can see the Blackrock orcs coming up out of the south on wolves, scouting the ridge road. They're testing us, seeing how far they can come before anyone stops them. So far the answer is all the way to the gate. I'd like the answer to be shorter. Ride down the ridge road and put down the Ridge Outrunners and the Ridge Worg Riders.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Ridge Outrunner",
+          "count": 8,
+          "zone": "east_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Ridge Worg Rider",
+          "count": 6,
+          "zone": "east_steppes"
+        }
+      ],
+      "accept_text": "The riders charge and the outrunners throw axes. It's the axes that'll catch you.",
+      "turn_in_text": "I flew the ridge this morning and saw nothing on it but grass. That's the best thing I've seen from the air in a month.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Skyrider's Staff",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17
+          },
+          "secondary_stats": {
+            "attack_power": 47,
+            "hit_rating": 17
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 12984,
+          "identity": "assassin",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 40,
+          "weapon_damage_max": 55,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Skyrider's Belt",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 95,
+          "required_level": 53,
+          "sell_price": 5713,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Skyrider's Band",
+          "slot": "ring",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 6232,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_sungrass",
+      "title": "Sungrass",
+      "giver_npc_id": "pt_fc_herbs",
+      "zone": "flame_crest",
+      "level_min": 51,
+      "level_max": 52,
+      "description": "At home we dried steppe sage for tea and for wounds, and here the same hills grow sungrass that does both better. The orcs use it for a salve, and they're running out, because nobody wants to pick it with wolves about. I'd go myself, but I'm needed here. It grows in the open grass in the east half, wherever the sun's been longest. Gather sungrass in the East Steppes and bring it back to me.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "herb_sungrass",
+          "count": 8,
+          "label": "Sungrass gathered"
+        }
+      ],
+      "accept_text": "It's the gold stalks with the round heads. Pull it gently, and it'll grow back.",
+      "turn_in_text": "That's enough for a pot of salve and a pot of tea, and both will be gone by tomorrow. Thank you.",
+      "next_quest_id": null,
+      "reward_exp": 3800,
+      "reward_gold": 15000,
+      "unique_item_defs": [
+        {
+          "name": "Sunbloom Breastplate",
+          "slot": "chest",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 319,
+          "required_level": 51,
+          "sell_price": 9610,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Sunbloom Slippers",
+          "slot": "feet",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 3
+          },
+          "secondary_stats": {
+            "spell_power": 17,
+            "crit_chance_spell": 8
+          },
+          "armor_value": 46,
+          "required_level": 51,
+          "sell_price": 6246,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Sunbloom Wristguards",
+          "slot": "wrist",
+          "item_level": 53,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 14
+          },
+          "armor_value": 147,
+          "required_level": 51,
+          "sell_price": 4805,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 53,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_mithril_from_the_kopjes",
+      "title": "Mithril From the Kopjes",
+      "giver_npc_id": "pt_fc_works",
+      "zone": "flame_crest",
+      "level_min": 52,
+      "level_max": 53,
+      "description": "The kopjes are full of mithril, and the veins run right up to the surface where the granite's cracked. Every smith on the ridge is waiting on it, and we're down to scraps. The Blackrock orcs used to mine there before the grass came, and they left their picks behind. That leaves the veins to anybody with a pick and the nerve to use it. Mine the mithril out of the veins in the East Steppes and bring it to me.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_mithril",
+          "count": 8,
+          "label": "Mithril mined"
+        }
+      ],
+      "accept_text": "Look for the veins where the granite's split. The basilisks like those spots too.",
+      "turn_in_text": "That's good ore, clean and heavy. The forge will be lit all night, and nobody will be complaining about scraps.",
+      "next_quest_id": null,
+      "reward_exp": 3880,
+      "reward_gold": 15300,
+      "unique_item_defs": [
+        {
+          "name": "Kopjeminer Longbow",
+          "slot": "ranged",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 6,
+            "agility": 4
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 0,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_10",
+          "weapon_damage_min": 61,
+          "weapon_damage_max": 83,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Kopjeminer Coif",
+          "slot": "head",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 183,
+          "required_level": 52,
+          "sell_price": 7995,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_63"
+        },
+        {
+          "name": "Kopjeminer Leggings",
+          "slot": "legs",
+          "item_level": 54,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 25,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 67,
+          "required_level": 52,
+          "sell_price": 9994,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 54,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_into_the_den",
+      "title": "Into the Den",
+      "giver_npc_id": "fc_commander",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 54,
+      "description": "Under Dreadmaul Rock the ogres dug a den that winds round and round and down, like a snail's shell. My scouts went in to map it and came back dizzy and short a man. The brutes and maulers sleep in the turns, and the warhounds guard the way down. If we're going to reach the warlord, the turns have to be cleared. Go down into the Dreadmaul Den and put down the Den Brutes and the Den Maulers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Den Brute",
+          "count": 8,
+          "zone": "dreadmaul_den"
+        },
+        {
+          "type": "kill",
+          "target": "Den Mauler",
+          "count": 6,
+          "zone": "dreadmaul_den"
+        }
+      ],
+      "accept_text": "Take a party. It's a long way down, and there's no short way back.",
+      "turn_in_text": "The turns are clear, and my scouts mapped the whole spiral without losing anybody. Now there's the warlord, sitting in the middle of it.",
+      "next_quest_id": null,
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Denbreaker Knife",
+          "slot": "main_hand",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 7
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 9868,
+          "identity": "assassin",
+          "icon_id": "gear_inv_weapon_shortblade_11",
+          "weapon_damage_min": 73,
+          "weapon_damage_max": 100,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Denbreaker Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 116,
+          "required_level": 53,
+          "sell_price": 8310,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Denbreaker Sabatons",
+          "slot": "feet",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "hit_rating": 6
+          },
+          "armor_value": 229,
+          "required_level": 53,
+          "sell_price": 6752,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_boots_plate_09"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_old_spit_and_mokgash",
+      "title": "Old Spit and Mok'gash",
+      "giver_npc_id": "fc_envoy",
+      "zone": "flame_crest",
+      "level_min": 53,
+      "level_max": 53,
+      "description": "There are two ogres in the Dreadmaul Den that the herders talk about round every fire. One's a cook they call Old Spit, who roasts our horses on a spit the size of a tent pole. The other's Mok'gash, who calls the storm at the altar and sets our grass alight. Aigerim asked the Commander to deal with them, and the Commander asked me to ask you. Go down into the Dreadmaul Den and finish Old Spit and Stormcaller Mok'gash.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Old Spit",
+          "count": 1,
+          "zone": "dreadmaul_den"
+        },
+        {
+          "type": "kill_boss",
+          "target": "Stormcaller Mok'gash",
+          "count": 1,
+          "zone": "dreadmaul_den"
+        }
+      ],
+      "accept_text": "Take a party. The cook throws hot fat, and the caller's got worse.",
+      "turn_in_text": "No more horses on the spit, and no more storms over the grass. I'll ride to Aigerim tonight, and she'll remember your name.",
+      "next_quest_id": null,
+      "reward_exp": 5044,
+      "reward_gold": 19890,
+      "unique_item_defs": [
+        {
+          "name": "Horsefriend Tome",
+          "slot": "off_hand",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 53,
+          "sell_price": 9348,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_5",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Horsefriend Handguards",
+          "slot": "hands",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 17,
+            "strength": 7
+          },
+          "secondary_stats": {
+            "defense_rating": 14
+          },
+          "armor_value": 299,
+          "required_level": 53,
+          "sell_price": 10127,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Horsefriend Girdle",
+          "slot": "waist",
+          "item_level": 55,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "hit_rating": 8
+          },
+          "armor_value": 199,
+          "required_level": 53,
+          "sell_price": 8569,
+          "identity": "hunter_precise",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_warlord_krull",
+      "title": "Warlord Krull",
+      "giver_npc_id": "fc_commander",
+      "zone": "flame_crest",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "Warlord Krull Dreadmaul sits in the hall at the middle of his spiral, and every raid on the ridge or the herders starts with an order from him. With his camp gone, he'll have to come out himself or send what's left of his den. I'd rather he did neither. He's big even for an ogre, and he eats when he's hurt. Go down into the Dreadmaul Den and finish Warlord Krull Dreadmaul.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Warlord Krull Dreadmaul",
+          "count": 1,
+          "zone": "dreadmaul_den"
+        }
+      ],
+      "accept_text": "Take a party, and don't let him get to his food.",
+      "turn_in_text": "The Dreadmaul will spend a year fighting over who's in charge, and they won't have time to raid anyone. That's good work.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bsq_dreadmaul_rock"
+      ],
+      "reward_exp": 5148,
+      "reward_gold": 20280,
+      "unique_item_defs": [
+        {
+          "name": "Commander's Mace",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 15372,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 132,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Commander's Jerkin",
+          "slot": "chest",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 183,
+          "required_level": 54,
+          "sell_price": 16181,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Commander's Pendant",
+          "slot": "neck",
+          "item_level": 56,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 9709,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_down_the_south_gate",
+      "title": "Down the South Gate",
+      "giver_npc_id": "fc_south_guard",
+      "zone": "flame_crest",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "Past my gate the road goes down to the west half, where the grass is still gold for a while before the burn line. The wolves there are bigger than the ones in the east, and the kites take anything smaller than a sheep. Every rider who goes down comes back with a story about one or the other. I'd like a quieter road. Go down the south gate and put down every Golden Edge Wolf and Grassland Kite on the road.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Golden Edge Wolf",
+          "count": 10,
+          "zone": "west_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Grassland Kite",
+          "count": 8,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "The kites stoop from straight above, so don't forget to look up.",
+      "turn_in_text": "The last rider came back with no story at all, which is the best kind. Thank you.",
+      "next_quest_id": null,
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Southwatch Greatsword",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 16
+          },
+          "secondary_stats": {
+            "attack_power": 49,
+            "crit_chance_physical": 16
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 13484,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_sword_18",
+          "weapon_damage_min": 101,
+          "weapon_damage_max": 137,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Southwatch Bracers",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 97,
+          "required_level": 54,
+          "sell_price": 5394,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Southwatch Hood",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "crit_chance_spell": 10
+          },
+          "armor_value": 59,
+          "required_level": 54,
+          "sell_price": 8630,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_helmet_57"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_wolf_fangs",
+      "title": "Wolf Fangs",
+      "giver_npc_id": "pt_fc_hide",
+      "zone": "flame_crest",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "The herders string wolf fangs for their children to keep the wolves away, and it works better than you'd think. A wolf smells its own kind on the string and goes looking for easier meals. The golden edge wolves grow the longest fangs on the steppe, and the camp's children need new strings. Their old ones burned in the last fire. Bring me the fangs off the Golden Edge Wolves in the west half.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_golden_wolf_fang",
+          "count": 6,
+          "label": "Golden Edge Wolf Fangs"
+        }
+      ],
+      "accept_text": "Pull them from the root, and wash them before you're back.",
+      "turn_in_text": "These are long and sound. I'll string them tonight, and every child in the camp will have one by morning.",
+      "next_quest_id": null,
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Fangstrung Hauberk",
+          "slot": "chest",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 224,
+          "required_level": 54,
+          "sell_price": 10788,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_17"
+        },
+        {
+          "name": "Fangstrung Sash",
+          "slot": "waist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 48,
+          "required_level": 54,
+          "sell_price": 5933,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_belt_27"
+        },
+        {
+          "name": "Fangstrung Sabatons",
+          "slot": "feet",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 9,
+            "dodge_rating": 6
+          },
+          "armor_value": 233,
+          "required_level": 54,
+          "sell_price": 7012,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_boots_plate_02"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_to_aigerims_camp",
+      "title": "To Aigerim's Camp",
+      "giver_npc_id": "fc_envoy",
+      "zone": "flame_crest",
+      "level_min": 54,
+      "level_max": 54,
+      "description": "Aigerim sent me to sit on this ridge and talk to the orcs, and now I've got something to tell her that won't wait for the next rider. The Commander's agreed to send help down to the burn line, and he wants to know where she needs it. That's more than the Horde has ever offered us, and I'd like her to hear it from someone she can look in the eye. Her camp's in the north-west of the west half, under the nine banners. Carry my letter down the south gate to Aigerim.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "bsq_baatars_letter",
+          "count": 1,
+          "label": "Baatar's letter taken to Aigerim"
+        }
+      ],
+      "accept_text": "Follow the road west along the golden edge. You'll see the banners from a long way off.",
+      "turn_in_text": "So the Commander's finally said it out loud. Baatar must have drunk a lot of tea for this. Sit down, because I've got work for you.",
+      "next_quest_id": "bsq_whelps_in_the_grass",
+      "turn_in_npc_id": "ws_aigerim",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "bsq_baatars_letter",
+            "name": "Baatar's Letter",
+            "description": "A letter in a neat hand, folded round a small blue silk scarf.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 3960,
+      "reward_gold": 15600,
+      "unique_item_defs": [
+        {
+          "name": "Envoy's Grips",
+          "slot": "hands",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 6
+          },
+          "armor_value": 95,
+          "required_level": 54,
+          "sell_price": 6752,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Envoy's Spaulders",
+          "slot": "shoulder",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 186,
+          "required_level": 54,
+          "sell_price": 8310,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Envoy's Pendant",
+          "slot": "neck",
+          "item_level": 55,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "spell_power": 19
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 6232,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 55,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_whelps_in_the_grass",
+      "title": "Whelps in the Grass",
+      "giver_npc_id": "ws_aigerim",
+      "zone": "west_steppes",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "My eagle sees the whelps before any of us, and lately she won't fly at all. They come up out of the burn line in flocks and dive at the horses, and a horse that panics in the grass can run itself into the fire. We lost two foals that way this month. I won't lose a third. Put down the Burn Line Whelps round the camp and the golden edge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Burn Line Whelp",
+          "count": 10,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "They dive at anything that moves fast, so stand still and they'll come to you.",
+      "turn_in_text": "My eagle flew this morning, for the first time in a week. She came back with a whelp's tail feather, and she's very pleased with herself.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bsq_to_aigerims_camp"
+      ],
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Eagle-Eye Cloak",
+          "slot": "back",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 5
+          },
+          "armor_value": 43,
+          "required_level": 54,
+          "sell_price": 5933,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Eagle-Eye Cuffs",
+          "slot": "wrist",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 48,
+          "required_level": 54,
+          "sell_price": 5394,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Eagle-Eye Legplates",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "hit_rating": 9
+          },
+          "armor_value": 337,
+          "required_level": 54,
+          "sell_price": 10788,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_burn_line",
+      "title": "The Burn Line",
+      "giver_npc_id": "ws_burn_rider",
+      "zone": "west_steppes",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "I ride the burn line every day to see where it's gone, and every day it's closer to the camp. It moves like a herd, slow and then all at once, and the elementals in it push it along. I need someone to stand on it and tell me what's driving it, because my horse won't go near. It's hot, but it's not as hot as it looks. Go to the burn line and stand on it, and put down the Burning Grass Elementals you find there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "target_x": 140,
+          "target_y": 52,
+          "radius": 5,
+          "label": "The burn line"
+        },
+        {
+          "type": "kill",
+          "target": "Burning Grass Elemental",
+          "count": 6,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "Go in where the smoke's thinnest. It's thinnest where the fire's freshest.",
+      "turn_in_text": "Dragonspawn feeding the fire, and elementals walking it forward. So it's not a fire at all, it's an army. Aigerim needs to hear that.",
+      "next_quest_id": "bsq_the_burners",
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Linewatch Cap",
+          "slot": "head",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 10
+          },
+          "secondary_stats": {
+            "dodge_rating": 6
+          },
+          "armor_value": 118,
+          "required_level": 55,
+          "sell_price": 8630,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Linewatch Band",
+          "slot": "ring",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 6473,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        },
+        {
+          "name": "Linewatch Gauntlets",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 155,
+          "required_level": 55,
+          "sell_price": 7012,
+          "identity": "crusader",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_burners",
+      "title": "The Burners",
+      "giver_npc_id": "ws_aigerim",
+      "zone": "west_steppes",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "The burn line isn't moving on its own. The black dragonflight's spawn walk it, carrying fire, and the wraiths in the smoke follow them. We don't fight the fire, because fire can't be beaten, it can only be starved. The burners are another matter. They can be stopped. Go to the burn line and put down the Black Dragonspawn Burners and the Burn Line Wraiths.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black Dragonspawn Burner",
+          "count": 8,
+          "zone": "west_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Burn Line Wraith",
+          "count": 6,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "The burners carry torches. Knock the torch away and they're only dragonspawn.",
+      "turn_in_text": "The line didn't move last night, for the first time since we came. We'll let the fire starve now, and the grass will come back.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bsq_the_burn_line"
+      ],
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Firewarden's Staff",
+          "slot": "main_hand",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "spell_power": 46,
+            "crit_chance_spell": 18
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 13995,
+          "identity": "caster_crit",
+          "icon_id": "gear_inv_staff_06",
+          "weapon_damage_min": 41,
+          "weapon_damage_max": 56,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Firewarden's Jerkin",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 9
+          },
+          "secondary_stats": {
+            "attack_power": 25,
+            "crit_chance_physical": 9
+          },
+          "armor_value": 143,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Firewarden's Waistguard",
+          "slot": "waist",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 237,
+          "required_level": 55,
+          "sell_price": 6158,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_15"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_burners_torches",
+      "title": "Burners' Torches",
+      "giver_npc_id": "fc_envoy",
+      "zone": "flame_crest",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "The torches the dragonspawn carry never quite go out, and Aigerim wants to know why. If something's feeding them from the mountain, the fire will never starve, however many burners we stop. Our shaman can read a fire the way I read a letter, but she needs the torches to read. The burners won't give them up while they're breathing. Bring me the torches off the Black Dragonspawn Burners at the burn line.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_burner_torch",
+          "count": 5,
+          "label": "Burners' Torches"
+        }
+      ],
+      "accept_text": "Carry them by the iron, not the head. They're warm for hours.",
+      "turn_in_text": "Still warm, every one. I'll send these down to Enkhjin tonight, and we'll know by morning what's lighting them.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Torchbreaker Mantle",
+          "slot": "shoulder",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 60,
+          "required_level": 55,
+          "sell_price": 8957,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Torchbreaker Breeches",
+          "slot": "legs",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 31,
+            "hit_rating": 7
+          },
+          "armor_value": 143,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "physical",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Torchbreaker Vambraces",
+          "slot": "wrist",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 237,
+          "required_level": 55,
+          "sell_price": 5598,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_starve_the_fire",
+      "title": "Starve the Fire",
+      "giver_npc_id": "fc_shaman",
+      "zone": "flame_crest",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "The herders say you can't beat a fire, you can only starve it, and they're right. But the elementals in the burn line don't need grass to burn, because they carry their own fire with them. While they walk, the fire never starves. The spirits of the grass are begging me to stop them, and I can't do it from the ridge. Go to the burn line and put down the Burning Grass Elementals.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Burning Grass Elemental",
+          "count": 10,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "Their fists burn through leather, so don't let them land one.",
+      "turn_in_text": "The spirits are singing instead of screaming, for one night at least. I'll take that, and I'll thank you for it.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Embersnuffer Shield",
+          "slot": "off_hand",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 20,
+            "haste": 6
+          },
+          "armor_value": 266,
+          "required_level": 55,
+          "sell_price": 8957,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 31
+        },
+        {
+          "name": "Embersnuffer Greaves",
+          "slot": "feet",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 158,
+          "required_level": 55,
+          "sell_price": 7277,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Embersnuffer Robe",
+          "slot": "chest",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 35
+          },
+          "armor_value": 71,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_shirt_green_01"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_kurgans",
+      "title": "The Kurgans",
+      "giver_npc_id": "ws_kurgan_keeper",
+      "zone": "west_steppes",
+      "level_min": 55,
+      "level_max": 55,
+      "description": "The kurgans came through with the grass, and the old riders under them came too. At home we never dug into them, because you don't, and nobody ever had to tell us twice. Here something's dug out of them from the inside, and the stone guardians round them have turned to face the camp. I'm too old to walk out there and look, and too stubborn to let it be. Go out to the kurgans and look, and put down the Kurgan Archers you find there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "west_steppes",
+          "target_x": 36,
+          "target_y": 108,
+          "radius": 5,
+          "label": "The kurgans"
+        },
+        {
+          "type": "kill",
+          "target": "Kurgan Archer",
+          "count": 6,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "Don't step on the mounds themselves. It's rude, and it's dangerous.",
+      "turn_in_text": "Open from the inside, you say, and the dead walking out in their gold. My grandmother would have known what to do, and I wish she were here.",
+      "next_quest_id": "bsq_the_risen_riders",
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Barrowkeeper Shield",
+          "slot": "off_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 11,
+            "strength": 2
+          },
+          "secondary_stats": {
+            "block_value": 9
+          },
+          "armor_value": 436,
+          "required_level": 55,
+          "sell_price": 8630,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 50
+        },
+        {
+          "name": "Barrowkeeper Breeches",
+          "slot": "legs",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 19,
+            "agility": 8
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 140,
+          "required_level": 55,
+          "sell_price": 10788,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Barrowkeeper Gloves",
+          "slot": "hands",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 26
+          },
+          "armor_value": 48,
+          "required_level": 55,
+          "sell_price": 7012,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_kurgan_gold",
+      "title": "Kurgan Gold",
+      "giver_npc_id": "ws_banners_shaman",
+      "zone": "west_steppes",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "The old riders were buried with their gold, little plaques of stags and horses sewn on their coats. Now they're walking, and the gold walks with them. If I can put the gold back in the ground with the right words, the riders may follow it and lie down again. It's an old way, and I don't know if it works here. Bring me the gold off the Kurgan Wights in the kurgan field.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_kurgan_gold",
+          "count": 5,
+          "label": "Pieces of Kurgan Gold"
+        }
+      ],
+      "accept_text": "Take only the gold. Whatever else they're carrying, leave it where it falls.",
+      "turn_in_text": "Stags and horses, curled round on themselves. I'll take these back to the mounds tonight, and we'll see whether the old ways work here.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Gravecalm Spear",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 18
+          },
+          "secondary_stats": {
+            "attack_power": 46,
+            "crit_chance_physical": 18
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_weapon_halberd_09",
+          "weapon_damage_min": 104,
+          "weapon_damage_max": 141,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Gravecalm Hood",
+          "slot": "head",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "healing_power": 24
+          },
+          "armor_value": 61,
+          "required_level": 56,
+          "sell_price": 9290,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_helmet_02"
+        },
+        {
+          "name": "Gravecalm Grips",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_risen_riders",
+      "title": "The Risen Riders",
+      "giver_npc_id": "fc_scout_master",
+      "zone": "flame_crest",
+      "level_min": 55,
+      "level_max": 57,
+      "description": "The herders tell me the dead in the kurgans are awake, and my scouts have seen them riding the black grass at night. They're in old gold armour and they don't make a sound. Two of my scouts went to look closer and didn't come back. I don't know what woke them, and I don't need to know to put them back down. Go to the kurgan field and put down the Kurgan Wights and the Kurgan Barrow-Shades.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kurgan Wight",
+          "count": 10,
+          "zone": "west_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Kurgan Barrow-Shade",
+          "count": 6,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "The shades wail before they strike. Cover your ears and don't stop swinging.",
+      "turn_in_text": "Quiet on the black grass last night, and my scouts slept. Zhanar says the dead will stay down for a while, and I'll take her word for it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "bsq_the_kurgans"
+      ],
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Gravewatch Legguards",
+          "slot": "legs",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 10
+          },
+          "armor_value": 232,
+          "required_level": 55,
+          "sell_price": 11613,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Gravewatch Cloak",
+          "slot": "back",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "spell_power": 16,
+            "spell_hit_rating": 7
+          },
+          "armor_value": 44,
+          "required_level": 55,
+          "sell_price": 6387,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_misc_cape_16"
+        },
+        {
+          "name": "Gravewatch Pauldrons",
+          "slot": "shoulder",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 295,
+          "required_level": 55,
+          "sell_price": 9290,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_shoulder_07"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_black_grass_hounds",
+      "title": "Black Grass Hounds",
+      "giver_npc_id": "fc_south_guard",
+      "zone": "flame_crest",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "Something's breeding hounds in the black grass, and they're not wolves. They're black as the ash and they smoulder when they run, and they've started coming up the road to the south gate at night. One of them bit a grunt on the wall, and the bite's still burning a week later. I want them gone before they come over the wall. Go out onto the black grass and put down the Black Grass Hounds.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Black Grass Hound",
+          "count": 10,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "They burn where they bite, so keep your shield up and don't offer them an arm.",
+      "turn_in_text": "The road's quiet at night again, and the grunt with the bite says it's finally cooling. Thank you.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Ashhound Staff",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19
+          },
+          "secondary_stats": {
+            "attack_power": 48,
+            "hit_rating": 19
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 14516,
+          "identity": "assassin",
+          "icon_id": "gear_inv_staff_30",
+          "weapon_damage_min": 42,
+          "weapon_damage_max": 57,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Ashhound Belt",
+          "slot": "waist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 6
+          },
+          "secondary_stats": {
+            "attack_power": 18,
+            "hit_rating": 6
+          },
+          "armor_value": 100,
+          "required_level": 56,
+          "sell_price": 6387,
+          "identity": "assassin",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Ashhound Band",
+          "slot": "ring",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "haste": 6
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 6968,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_jewelry_ring_19"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_warcamp",
+      "title": "The Warcamp",
+      "giver_npc_id": "fc_commander",
+      "zone": "flame_crest",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "The Blackrock orcs have a warcamp below the mountain, and every outrider and raider on the steppe comes out of it. They answer to the stronghold on the Scorch, and they carry its orders to the burn line. If the warcamp falls, the stronghold loses its hands on the grass. I've waited a long time to say that and mean it. Go to the Blackrock warcamp and put down the Warcamp Grunts, the Warcamp Warcallers and the Warcamp Warlocks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Warcamp Grunt",
+          "count": 10,
+          "zone": "west_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warcaller",
+          "count": 6,
+          "zone": "west_steppes"
+        },
+        {
+          "type": "kill",
+          "target": "Warcamp Warlock",
+          "count": 6,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "The warlocks curse from the back, and you'll have to go through the grunts to reach them.",
+      "turn_in_text": "The warcamp's burning, and for once it's their fire and not ours. The stronghold will feel that.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Warbreaker Breastplate",
+          "slot": "chest",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 37
+          },
+          "armor_value": 349,
+          "required_level": 56,
+          "sell_price": 11613,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_chest_plate05"
+        },
+        {
+          "name": "Warbreaker Slippers",
+          "slot": "feet",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 22
+          },
+          "armor_value": 50,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_fabric_01"
+        },
+        {
+          "name": "Warbreaker Wristguards",
+          "slot": "wrist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "intellect": 10,
+            "agility": 9
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_value": 161,
+          "required_level": 56,
+          "sell_price": 5806,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_emberwood",
+      "title": "Emberwood",
+      "giver_npc_id": "pt_fc_wood",
+      "zone": "flame_crest",
+      "level_min": 55,
+      "level_max": 56,
+      "description": "There's no forest on the steppe, only the odd willow by the river. But where the fire's been, it leaves stumps that burned so slowly they turned to emberwood, hard as iron and light as pine. It's the best wood I've worked, and it's lying out on the black grass for anyone who'll fetch it. Nobody will, because of the hounds. Cut emberwood in the burned ground and bring it back to me.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "wood_emberwood_stump",
+          "count": 6,
+          "label": "Emberwood cut"
+        }
+      ],
+      "accept_text": "It's the black stumps that still glow a little. Take a good axe.",
+      "turn_in_text": "Feel how light it is. I'll make shafts out of this that won't break, and I'll make the first one for you.",
+      "next_quest_id": null,
+      "reward_exp": 4120,
+      "reward_gold": 16200,
+      "unique_item_defs": [
+        {
+          "name": "Charbark Longbow",
+          "slot": "ranged",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 7
+          },
+          "secondary_stats": {
+            "attack_power": 17,
+            "crit_chance_physical": 5
+          },
+          "armor_value": 0,
+          "required_level": 55,
+          "sell_price": 8957,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 87,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Charbark Coif",
+          "slot": "head",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 193,
+          "required_level": 55,
+          "sell_price": 8957,
+          "identity": "high_healer",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Charbark Leggings",
+          "slot": "legs",
+          "item_level": 57,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "stamina": 14,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 24
+          },
+          "armor_value": 71,
+          "required_level": 55,
+          "sell_price": 11196,
+          "identity": "sturdy_caster",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 57,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_kites_at_the_racks",
+      "title": "Kites at the Racks",
+      "giver_npc_id": "pt_fc_fish",
+      "zone": "flame_crest",
+      "level_min": 54,
+      "level_max": 55,
+      "description": "I dry fish and meat on racks outside the camp for winter, and the kites have learned where the racks are. They work together, the first drawing the dogs off while the second steals, and they've emptied the racks twice this week. A camp that loses its winter stores moves early, and moving early is how families get lost. I'm not losing anyone to a bird. Put down the Grassland Kites round the golden edge.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Grassland Kite",
+          "count": 8,
+          "zone": "west_steppes"
+        }
+      ],
+      "accept_text": "They hate noise. Shout at them and they'll come close enough to hit.",
+      "turn_in_text": "The racks are full and the kites are gone. We'll eat well this winter, and you'll eat with us.",
+      "next_quest_id": null,
+      "reward_exp": 4040,
+      "reward_gold": 15900,
+      "unique_item_defs": [
+        {
+          "name": "Kitewing Knife",
+          "slot": "main_hand",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "hit_rating": 7
+          },
+          "armor_value": 0,
+          "required_level": 54,
+          "sell_price": 10248,
+          "identity": "physical",
+          "icon_id": "gear_inv_throwingknife_04",
+          "weapon_damage_min": 75,
+          "weapon_damage_max": 101,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Kitewing Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 118,
+          "required_level": 54,
+          "sell_price": 8630,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Kitewing Sabatons",
+          "slot": "feet",
+          "item_level": 56,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 22,
+            "haste": 8
+          },
+          "armor_value": 233,
+          "required_level": 54,
+          "sell_price": 7012,
+          "identity": "strength_haste",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 56,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_into_the_kurgan",
+      "title": "Into the Kurgan",
+      "giver_npc_id": "fc_wind_rider",
+      "zone": "flame_crest",
+      "level_min": 56,
+      "level_max": 57,
+      "description": "I've seen it from the air, a mound bigger than all the others with a black hole torn in its side. The herders say it's the oldest kurgan, and that the first riders lie in it. The dead that ride the black grass come out of that hole every night. Somebody has to go in and close it from the inside. Go down into the Kurgan and put down every Kurgan Bone-Guard and Barrow Horseman in the passage.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kurgan Bone-Guard",
+          "count": 8,
+          "zone": "kurgan"
+        },
+        {
+          "type": "kill",
+          "target": "Barrow Horseman",
+          "count": 6,
+          "zone": "kurgan"
+        }
+      ],
+      "accept_text": "Take a party. It's a long passage in, and nowhere to run in it.",
+      "turn_in_text": "The passage is clear, and nothing rode out of the hole last night. There's still whatever's in the middle of it, though.",
+      "next_quest_id": null,
+      "reward_exp": 4200,
+      "reward_gold": 16500,
+      "unique_item_defs": [
+        {
+          "name": "Tombrider Tome",
+          "slot": "off_hand",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 6
+          },
+          "secondary_stats": {
+            "healing_power": 25
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 6968,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Tombrider Handguards",
+          "slot": "hands",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 17
+          },
+          "secondary_stats": {
+            "defense_rating": 8,
+            "dodge_rating": 5
+          },
+          "armor_value": 241,
+          "required_level": 56,
+          "sell_price": 7548,
+          "identity": "tank_any",
+          "icon_id": "gear_inv_gauntlets_12"
+        },
+        {
+          "name": "Tombrider Girdle",
+          "slot": "waist",
+          "item_level": 58,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 161,
+          "required_level": 56,
+          "sell_price": 6387,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_warden_and_the_queen",
+      "title": "The Warden and the Queen",
+      "giver_npc_id": "fc_envoy",
+      "zone": "flame_crest",
+      "level_min": 56,
+      "level_max": 56,
+      "description": "I sat with Grandmother Zhanar last night, and she says two of the graves in the great kurgan hold guardians. One's a stone warden, a balbal like the ones round the mounds, carved to watch the dead forever. The other's a queen buried with her horses, and her horses are walking too. Aigerim wants them both laid down before anything else comes out. Go down into the Kurgan, and finish The Balbal Warden and The Horse Queen.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Balbal Warden",
+          "count": 1,
+          "zone": "kurgan"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Horse Queen",
+          "count": 1,
+          "zone": "kurgan"
+        }
+      ],
+      "accept_text": "Take a party. The warden doesn't move until you're close, and then it doesn't stop.",
+      "turn_in_text": "The warden's broken and the queen's lying down with her horses. Zhanar will want to say the old words over them, and so will I.",
+      "next_quest_id": null,
+      "reward_exp": 5356,
+      "reward_gold": 21060,
+      "unique_item_defs": [
+        {
+          "name": "Moundwarden Mace",
+          "slot": "main_hand",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 38
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 16548,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 101,
+          "weapon_damage_max": 137,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Moundwarden Jerkin",
+          "slot": "chest",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 16,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 190,
+          "required_level": 56,
+          "sell_price": 17419,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Moundwarden Pendant",
+          "slot": "neck",
+          "item_level": 58,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "hit_rating": 8
+          },
+          "armor_value": 0,
+          "required_level": 56,
+          "sell_price": 10451,
+          "identity": "strength_hit",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 58,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_the_gilded_rider",
+      "title": "The Gilded Rider",
+      "giver_npc_id": "pt_fc_herbs",
+      "zone": "flame_crest",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "My grandfather told us about the Gilded Rider when we were small. He was the first of the riders, buried in gold from head to foot under the biggest kurgan, and he'd wake if the steppe ever burned. We thought it was a story to keep us from playing with fire. He's awake now, in the tomb at the middle of the great kurgan. Go down into the Kurgan and finish Tarqitai, the Gilded Rider.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Tarqitai, the Gilded Rider",
+          "count": 1,
+          "zone": "kurgan"
+        }
+      ],
+      "accept_text": "Take a party. He'll ride at you even in a tomb.",
+      "turn_in_text": "So my grandfather's story was true, all of it. I'll tell my own children, and they won't believe me either.",
+      "next_quest_id": null,
+      "reward_exp": 5460,
+      "reward_gold": 21450,
+      "unique_item_defs": [
+        {
+          "name": "Gilt-Rider's Greatsword",
+          "slot": "main_hand",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 29
+          },
+          "secondary_stats": {
+            "attack_power": 59,
+            "crit_chance_physical": 20
+          },
+          "armor_value": 0,
+          "required_level": 57,
+          "sell_price": 22569,
+          "identity": "strength_crit",
+          "icon_id": "gear_inv_sword_45",
+          "weapon_damage_min": 139,
+          "weapon_damage_max": 188,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Gilt-Rider's Bracers",
+          "slot": "wrist",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8
+          },
+          "secondary_stats": {
+            "attack_power": 23,
+            "crit_chance_physical": 8
+          },
+          "armor_value": 134,
+          "required_level": 57,
+          "sell_price": 9028,
+          "identity": "rogue_crit",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Gilt-Rider's Hood",
+          "slot": "head",
+          "item_level": 59,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 36
+          },
+          "armor_value": 81,
+          "required_level": 57,
+          "sell_price": 14444,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_07"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_onto_the_glass",
+      "title": "Onto the Glass",
+      "giver_npc_id": "sc_road_rider",
+      "zone": "scorch",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "This is as far as a horse will go, because past here the ground's glass and it cuts their hooves to ribbons. The crawlers out there live under the crust and come up when they feel footsteps, and the hounds follow them. Anyone walking to the stronghold has to cross that first. I'd go with you, but my horse won't. Put down the Glasshide Crawlers and the Scorch Hounds on the road onto the glass.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Glasshide Crawler",
+          "count": 8,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Scorch Hound",
+          "count": 6,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "Walk softly on the glass. The crawlers can't see, but they'll hear heavy feet.",
+      "turn_in_text": "The road's clear as far as I can see, which on the Scorch isn't far. I'll wait here for whoever needs a horse on the way back.",
+      "next_quest_id": null,
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "unique_item_defs": [
+        {
+          "name": "Glasswalker Hauberk",
+          "slot": "chest",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24,
+            "crit_chance_physical": 10
+          },
+          "armor_value": 236,
+          "required_level": 58,
+          "sell_price": 12037,
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Glasswalker Sash",
+          "slot": "waist",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "spell_power": 19,
+            "spell_hit_rating": 8
+          },
+          "armor_value": 51,
+          "required_level": 58,
+          "sell_price": 6620,
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Glasswalker Sabatons",
+          "slot": "feet",
+          "item_level": 59,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 11
+          },
+          "armor_value": 246,
+          "required_level": 58,
+          "sell_price": 7824,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_04"
+        }
+      ],
+      "gear_reward_gear_level": 59,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_scorch_glass",
+      "title": "Scorch Glass",
+      "giver_npc_id": "pt_fc_cloth",
+      "zone": "flame_crest",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "Da golems on da Scorch be made of glass dat still has da fire in it, mon. Grind it fine and it holds an enchantment like nothing else I ever worked. I been wanting some since da first rider came back with a shard in his boot. Da golems don't give it up easy, and dey don't feel pain. Bring me da shards off da Glass Golems out on da Scorch.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_glass_shard",
+          "count": 6,
+          "label": "Scorch Glass Shards"
+        }
+      ],
+      "accept_text": "Wear your gloves, mon. Da edges be sharper dan dey look, and dat's sharp.",
+      "turn_in_text": "Look at da light in dat. I'll have charms on half da ridge's cloaks by da end of da week, and dey'll thank me in da cold.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Glassweave Grips",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 104,
+          "required_level": 58,
+          "sell_price": 8105,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Glassweave Spaulders",
+          "slot": "shoulder",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 33
+          },
+          "armor_value": 203,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Glassweave Pendant",
+          "slot": "neck",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 7482,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_bone_field",
+      "title": "The Bone Field",
+      "giver_npc_id": "fc_lookout",
+      "zone": "flame_crest",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "From the lookout I can see a field of bones on the Scorch, great white ribs sticking up out of the glass. The dragons bring down whatever they hunt and leave it there, and the vultures pick it clean. I want to know what they've been hunting, because some of those bones look too big for anything that walks the grass. The vultures will come at anyone who gets close. Go to the bone field and look, and put down the Bone Field Vultures.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "scorch",
+          "target_x": 104,
+          "target_y": 134,
+          "radius": 5,
+          "label": "The bone field"
+        },
+        {
+          "type": "kill",
+          "target": "Bone Field Vulture",
+          "count": 8,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "The vultures fight over everything, so let them fight each other first if they'll do it.",
+      "turn_in_text": "Kodo bones, and horse, and something bigger that none of us can name. The dragons are hunting further than we thought, and I'll tell the Commander.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Bonewatch Cloak",
+          "slot": "back",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20,
+            "hit_rating": 5
+          },
+          "armor_value": 46,
+          "required_level": 58,
+          "sell_price": 6858,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Bonewatch Cuffs",
+          "slot": "wrist",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 58,
+          "sell_price": 6235,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Bonewatch Legplates",
+          "slot": "legs",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 361,
+          "required_level": 58,
+          "sell_price": 12469,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_flamewalkers",
+      "title": "Flamewalkers",
+      "giver_npc_id": "fc_north_guard",
+      "zone": "flame_crest",
+      "level_min": 58,
+      "level_max": 59,
+      "description": "The riders coming back off the Scorch say the glass walks, and they're not joking. There are golems made of it, and fire elementals that walk across it leaving it hotter behind them. My cousin rides supply to the scouts out there, and she's had her horse burned twice. Somebody needs to thin them before the next run. Go out onto the Scorch and put down the Scorch Flamewalkers and the Glass Golems.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scorch Flamewalker",
+          "count": 8,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Glass Golem",
+          "count": 6,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "The golems shatter when they die, so don't be standing next to one.",
+      "turn_in_text": "My cousin's run came back without a burn on it. She says to tell you she owes you a drink, and she never says that.",
+      "next_quest_id": null,
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Glassguard Cap",
+          "slot": "head",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 127,
+          "required_level": 58,
+          "sell_price": 9976,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_53"
+        },
+        {
+          "name": "Glassguard Band",
+          "slot": "ring",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 5,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 58,
+          "sell_price": 7482,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Glassguard Gauntlets",
+          "slot": "hands",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_value": 166,
+          "required_level": 58,
+          "sell_price": 8105,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_hunting_ground",
+      "title": "The Hunting Ground",
+      "giver_npc_id": "sc_horde_scout",
+      "zone": "scorch",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "From here I can count the drakes over the hunting ground, and I've stopped, because the number doesn't help. The dragonspawn hunt on foot below them and drive whatever they find toward the drakes. Nothing gets across that ground, not wolves, not herders, not my scouts. I'd like to send a scout across and get her back. Go into the hunting ground and put down the Scorch Drakes and the Dragonspawn Hunters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Scorch Drake",
+          "count": 6,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Dragonspawn Hunter",
+          "count": 8,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "The drakes dive when you're busy with the hunters. Keep looking up.",
+      "turn_in_text": "My scout crossed the hunting ground this morning and came back to tell me about it. That's never happened before.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Drakewatch Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_25",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Drakewatch Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 59,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Drakewatch Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 59,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_28"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_drake_scales",
+      "title": "Drake Scales",
+      "giver_npc_id": "pt_fc_hide",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "A coat lined with drake scale turns dragonfire, or so the old stories say, and the herders have been telling the old stories a lot lately. The Scorch drakes are the only ones close enough to get scales from. I'd like to find out if the stories are true before the dragons come down on the camp. If they are, every rider gets one. Bring me the scales off the Scorch Drakes.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "bsq_drake_scale",
+          "count": 6,
+          "label": "Scorch Drake Scales"
+        }
+      ],
+      "accept_text": "Let them cool before you carry them. They'll burn through a pack.",
+      "turn_in_text": "Hot still, and hard as iron. I'll line a coat tonight and hold it over the fire, and we'll see whether the stories hold.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Drakehide Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Drakehide Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 59,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Drakehide Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 59,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_the_stronghold",
+      "title": "The Stronghold",
+      "giver_npc_id": "fc_lookout",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "The Blackrock stronghold sits at the mountain's foot, behind the great gate into Blackrock Mountain itself. From the lookout I can see the fires, but I can't see how many orcs are behind them. The Commander won't plan anything until he knows. I need someone to get close enough to count. Go to the front of Blackrock Stronghold and look.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "scorch",
+          "target_x": 90,
+          "target_y": 54,
+          "radius": 5,
+          "label": "The front of Blackrock Stronghold"
+        }
+      ],
+      "accept_text": "Keep to the rocks on the left of the road, and nobody at the gate'll look twice.",
+      "turn_in_text": "That many, and the gate behind them still shut. Whatever's in the mountain isn't coming out yet, but the orcs in front of it are.",
+      "next_quest_id": "bsq_stronghold_assault",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "unique_item_defs": [
+        {
+          "name": "Gatewatcher Shield",
+          "slot": "off_hand",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 280,
+          "required_level": 59,
+          "sell_price": 9976,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 32
+        },
+        {
+          "name": "Gatewatcher Greaves",
+          "slot": "feet",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 166,
+          "required_level": 59,
+          "sell_price": 8105,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Gatewatcher Robe",
+          "slot": "chest",
+          "item_level": 60,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 31
+          },
+          "armor_value": 75,
+          "required_level": 59,
+          "sell_price": 12469,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_34"
+        }
+      ],
+      "gear_reward_gear_level": 60,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_stronghold_assault",
+      "title": "Stronghold Assault (Elite)",
+      "giver_npc_id": "fc_lookout",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "The stronghold sends its orders out to every warband on the steppe, and every warband sends back what it takes. While it stands, the Blackrock orcs have a heart on the Scorch, and the warcamps will keep coming back. The Commander says we can't take it, but we can bleed it. I'd like to see it bleed. Go to Blackrock Stronghold and put down the Stronghold Grunts, the Stronghold Shadowcasters and the Stronghold Warcallers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Stronghold Grunt",
+          "count": 10,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Stronghold Shadowcaster",
+          "count": 6,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Stronghold Warcaller",
+          "count": 6,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "Bring some friends. The stronghold doesn't fight one at a time.",
+      "turn_in_text": "Fewer fires at the stronghold tonight than last night. It's still standing, but it knows we're coming now.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "bsq_the_stronghold"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Stronghold-Breaker Shield",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 15,
+            "strength": 5
+          },
+          "secondary_stats": {
+            "block_value": 13
+          },
+          "armor_value": 687,
+          "required_level": 59,
+          "sell_price": 16030,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 80
+        },
+        {
+          "name": "Stronghold-Breaker Breeches",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 28,
+            "agility": 18
+          },
+          "secondary_stats": {
+            "dodge_rating": 14
+          },
+          "armor_value": 221,
+          "required_level": 59,
+          "sell_price": 20037,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_11"
+        },
+        {
+          "name": "Stronghold-Breaker Gloves",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 39
+          },
+          "armor_value": 76,
+          "required_level": 59,
+          "sell_price": 13024,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_flamecallers",
+      "title": "Flamecallers",
+      "giver_npc_id": "fc_wind_rider",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "The black dragonflight's flamecallers stand on the hunting ground and call the drakes down on whatever they've marked. The whelps swarm round them like flies round a carcass. I watched them mark a herder's string of horses from the air last week, and I couldn't get down in time. I'd like them to know what it's like to be marked. Go to the hunting ground and put down the Dragonflight Flamecallers and the Brood Whelps.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Dragonflight Flamecaller",
+          "count": 8,
+          "zone": "scorch"
+        },
+        {
+          "type": "kill",
+          "target": "Brood Whelp",
+          "count": 8,
+          "zone": "scorch"
+        }
+      ],
+      "accept_text": "The flamecallers burn whatever's close. Get in fast and finish them.",
+      "turn_in_text": "I flew over the hunting ground at dusk, and nothing marked me. That's a first, and I'll take it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Flamebane Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Flamebane Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_38"
+        },
+        {
+          "name": "Flamebane Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 59,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_thorium_on_the_glass",
+      "title": "Thorium on the Glass",
+      "giver_npc_id": "pt_fc_works",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "The glass on the Scorch has thorium in it, veins of it set in the black like silver in coal. Nobody's mined it, because nobody's mad enough to stand still out there. I am, but I'm needed at the forge. Every blade we make from it will be better than anything the Blackrock orcs carry. Mine the thorium out of the veins on the Scorch and bring it back to me.",
+      "objectives": [
+        {
+          "type": "gather",
+          "target": "ore_thorium",
+          "count": 8,
+          "label": "Thorium mined"
+        }
+      ],
+      "accept_text": "The veins glow green through the glass. Strike them quick and don't stand still.",
+      "turn_in_text": "That's thorium as clean as I've seen. The forge will be lit for a week, and the Blackrock orcs won't like what comes out of it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Glassforged Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 59,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Glassforged Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 59,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Glassforged Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_28"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_into_the_clutch",
+      "title": "Into the Clutch",
+      "giver_npc_id": "fc_scout_master",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "Under the brood's rise on the Scorch, the black dragonflight keeps its eggs in a nest of hot cells cut into the rock. Every whelp that raids the herders came out of one of them. My scouts found the way in and barely found the way out. The guardians in there don't sleep. Go down into the Ember Clutch and put down the Brood-Cell Whelps and the Clutch Guardians.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brood-Cell Whelp",
+          "count": 8,
+          "zone": "ember_clutch"
+        },
+        {
+          "type": "kill",
+          "target": "Clutch Guardian",
+          "count": 6,
+          "zone": "ember_clutch"
+        }
+      ],
+      "accept_text": "Take a party. The cells all look the same, and they've all got something in them.",
+      "turn_in_text": "The outer cells are clear, and my scouts marked a way through. The deeper ones are hotter, and so is whatever's in them.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Clutchbreaker Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_27",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.8,
+          "block_value": 0
+        },
+        {
+          "name": "Clutchbreaker Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 59,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_22"
+        },
+        {
+          "name": "Clutchbreaker Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "bsq_scaldmaw_and_the_twins",
+      "title": "Scaldmaw and the Twins",
+      "giver_npc_id": "fc_south_guard",
+      "zone": "flame_crest",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "My scouts who came back from the Ember Clutch talk about three dragons in there. Two of them are drakes that guard the eggs, one old and scarred the scouts call Scaldmaw, and a pair that hunt together they call the Ashwing Twins. They're the ones that come out to hunt the grass when the brood's hungry. If they're gone, the brood goes hungry. Go down into the Ember Clutch and finish Scaldmaw the Clutchkeeper, and The Ashwing Twins with him.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Scaldmaw the Clutchkeeper",
+          "count": 1,
+          "zone": "ember_clutch"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Ashwing Twins",
+          "count": 1,
+          "zone": "ember_clutch"
+        }
+      ],
+      "accept_text": "Take a party, and watch the twins. When one's in front of you, the other isn't.",
+      "turn_in_text": "Three fewer dragons hunting the grass. The herders will sleep better, and so will my wall.",
+      "next_quest_id": null,
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "unique_item_defs": [
+        {
+          "name": "Clutchwarden Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 54
+          },
+          "armor_value": 500,
+          "required_level": 59,
+          "sell_price": 19365,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate06"
+        },
+        {
+          "name": "Clutchwarden Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 31
+          },
+          "armor_value": 72,
+          "required_level": 59,
+          "sell_price": 12587,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_05"
+        },
+        {
+          "name": "Clutchwarden Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 12,
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "attack_power": 24
+          },
+          "armor_value": 231,
+          "required_level": 59,
+          "sell_price": 9682,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_vaelathra",
+      "title": "Vaelathra",
+      "giver_npc_id": "fc_wind_rider",
+      "zone": "flame_crest",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "At the back of the Ember Clutch, in the hottest cell, the brood's mother sits on the last of her eggs. The herders call her Vaelathra, and every fire on the steppe started with a whelp she hatched. I've flown over that rise a hundred times and never dared go lower. The wyverns won't go near it either. Go down into the Ember Clutch and finish Vaelathra, Brood of the Scorch.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Vaelathra, Brood of the Scorch",
+          "count": 1,
+          "zone": "ember_clutch"
+        }
+      ],
+      "accept_text": "Take your best. She won't leave her eggs, so you'll have to go all the way in.",
+      "turn_in_text": "She's gone, and her eggs with her. The grass will still burn, but nothing new will hatch to light it. The whole ridge owes you, and so do the Banners.",
+      "next_quest_id": null,
+      "reward_exp": 5772,
+      "reward_gold": 22620,
+      "unique_item_defs": [
+        {
+          "name": "Broodbane Longbow",
+          "slot": "ranged",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_04",
+          "weapon_damage_min": 98,
+          "weapon_damage_max": 133,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Broodbane Coif",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_46"
+        },
+        {
+          "name": "Broodbane Leggings",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 21
+          },
+          "secondary_stats": {
+            "spell_power": 47
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "bsq_dragonflight_hunting_orders",
+      "title": "Dragonflight Hunting Orders",
+      "giver_npc_id": "item:bsq_hunting_orders",
+      "zone": "scorch",
+      "level_min": 59,
+      "level_max": 60,
+      "description": "The strip of hide is branded with draconic marks and a crude map of the steppe. The Nine Banners' camps are circled on it, every one, and a line runs from each of them to the Ember Clutch. Next to the main camp someone's drawn a mark that looks like a claw closing. Whatever the dragonflight is planning, the herders are at the middle of it. Aigerim, at the Banners' camp in the West Steppes, needs to see this.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "bsq_hunting_orders",
+          "count": 1,
+          "label": "The hunting orders taken to Aigerim"
+        }
+      ],
+      "accept_text": "Ride west to the camp under the white standards, and somebody'll take you to her.",
+      "turn_in_text": "Every camp circled, and ours with a claw. We'll move the main camp before the next moon, and we'll keep moving. Thank you for bringing this.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ws_aigerim",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Ordermarked Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_01",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Ordermarked Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 59,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_05"
+        },
+        {
+          "name": "Ordermarked Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 59,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}
