@@ -7090,5 +7090,597 @@
     "A tiny fire boils nothing. {player}, fire or stars?"
    ]
   ]
+ },
+ {
+  "id": "who_feeds_the_party",
+  "between": [
+   "beau_druid",
+   "vuk_knight"
+  ],
+  "asker": "beau_druid",
+  "stakes": "low",
+  "sides": {
+   "beau_druid": "Beau cooks tonight",
+   "vuk_knight": "Vuk cooks tonight"
+  },
+  "third": "You both cook, one pot each, and the party votes with its spoons.",
+  "lines": [
+   [
+    "beau_druid",
+    "Big man's been eyeing my pot for ten minutes, cher, like he's planning a takeover."
+   ],
+   [
+    "vuk_knight",
+    "Your pot needs saving. Too much pepper, not enough meat, and you stir it like a tourist."
+   ],
+   [
+    "beau_druid",
+    "Like a tourist, he says. I've fed forty-two people off one pot at the landing, and every one of them came back for seconds."
+   ],
+   [
+    "vuk_knight",
+    "Forty-two people with no choice. Give me the spoon and I will feed them properly."
+   ]
+  ]
+ },
+ {
+  "id": "how_hot_the_pot",
+  "between": [
+   "beau_druid",
+   "alonso_pyromancer"
+  ],
+  "asker": "alonso_pyromancer",
+  "stakes": "low",
+  "sides": {
+   "beau_druid": "Cajun heat, in the pot from the start",
+   "alonso_pyromancer": "chile on the side, so everybody chooses"
+  },
+  "third": "Two pots, and a fair warning on the hot one.",
+  "lines": [
+   [
+    "alonso_pyromancer",
+    "Beau, my friend, you've put enough cayenne in there to fire a kiln. Some of these people have tongues."
+   ],
+   [
+    "beau_druid",
+    "Mais, that's the heat that keeps the swamp out of your bones, Alonso. Back home my mama put it in the rice too."
+   ],
+   [
+    "alonso_pyromancer",
+    "At my table the salsa goes on the side, in a little bowl, and every man decides for himself how brave he is today."
+   ]
+  ]
+ },
+ {
+  "id": "rest_or_train",
+  "between": [
+   "ulises_druid",
+   "imelda_primalist"
+  ],
+  "asker": "ulises_druid",
+  "stakes": "low",
+  "sides": {
+   "ulises_druid": "a full rest day",
+   "imelda_primalist": "light training in the morning"
+  },
+  "third": "Rest in the morning, a short session after lunch, and Ulises checks everyone's bruises first.",
+  "lines": [
+   [
+    "ulises_druid",
+    "Por favor, everybody's bruised, and the data says tissue heals faster when you stop hitting it."
+   ],
+   [
+    "imelda_primalist",
+    "Tissue heals, but timing doesn't come back so easy. Skip two days and the footwork goes soft."
+   ],
+   [
+    "ulises_druid",
+    "Imelda, with respect, your footwork is the only thing in this camp that isn't bruised."
+   ],
+   [
+    "imelda_primalist",
+    "Good, so it stays that way. Pads at six, and you can hold them, doctor."
+   ]
+  ]
+ },
+ {
+  "id": "the_green_spring",
+  "between": [
+   "ulises_druid",
+   "driss_shaman"
+  ],
+  "asker": "driss_shaman",
+  "stakes": "medium",
+  "sides": {
+   "ulises_druid": "drink from the spring, the plants say it's clean",
+   "driss_shaman": "boil every drop first"
+  },
+  "third": "Ulises tests it his way, Driss boils it anyway, and everybody gets tea out of the argument.",
+  "lines": [
+   [
+    "driss_shaman",
+    "The water looks clean, my friend, and clean-looking water has killed more caravans than bandits."
+   ],
+   [
+    "ulises_druid",
+    "But look at the reeds round it, Driss, look how healthy they are. Those plants would never grow by poisoned water."
+   ],
+   [
+    "driss_shaman",
+    "Then the reeds may drink from it. We will boil it, and make tea, and nobody will be sick tomorrow, inshallah."
+   ]
+  ]
+ },
+ {
+  "id": "up_or_around",
+  "between": [
+   "wyatt_ranger",
+   "ratih_ranger"
+  ],
+  "asker": "wyatt_ranger",
+  "stakes": "medium",
+  "sides": {
+   "wyatt_ranger": "straight up the ridge",
+   "ratih_ranger": "the long way round, on her map"
+  },
+  "third": "Wyatt climbs and drops a rope, Ratih walks the map round, and you see who's at the top first.",
+  "lines": [
+   [
+    "wyatt_ranger",
+    "Dude, there's a clean line straight up that ridge, I can see the holds from here. Twenty minutes, tops."
+   ],
+   [
+    "ratih_ranger",
+    "We go round the shoulder. It takes two hours, and nobody falls."
+   ],
+   [
+    "wyatt_ranger",
+    "Nobody's gonna fall, I'll rope everybody in, it's practically a staircase."
+   ],
+   [
+    "ratih_ranger",
+    "Your staircase isn't on my map. My way is, and I walked it twice."
+   ]
+  ]
+ },
+ {
+  "id": "check_the_rope",
+  "between": [
+   "wyatt_ranger",
+   "renata_rogue"
+  ],
+  "asker": "renata_rogue",
+  "stakes": "medium",
+  "sides": {
+   "wyatt_ranger": "it's fine, it held yesterday",
+   "renata_rogue": "every anchor checked, every time"
+  },
+  "third": "Renata checks it out loud while Wyatt counts down, and it takes exactly thirty seconds.",
+  "lines": [
+   [
+    "renata_rogue",
+    "Oye, cowboy, you didn't check that anchor. I watched you. You looked at it like it owed you money and walked away."
+   ],
+   [
+    "wyatt_ranger",
+    "It held yesterday, Renata, it's bomber, I could hang a truck off it."
+   ],
+   [
+    "renata_rogue",
+    "Yesterday is how stunt people end up in the newspaper. Tres, dos, uno, check it, then we go."
+   ]
+  ]
+ },
+ {
+  "id": "adobe_or_brick",
+  "between": [
+   "gilberto_paladin",
+   "tobias_paladin"
+  ],
+  "asker": "gilberto_paladin",
+  "stakes": "low",
+  "sides": {
+   "gilberto_paladin": "adobe, sun-dried, the old way",
+   "tobias_paladin": "fired brick and lime mortar"
+  },
+  "third": "Gilberto builds the wall, Tobias builds the corner, and you see which one's still standing next year.",
+  "lines": [
+   [
+    "gilberto_paladin",
+    "Tobias, my friend, you can't fire a brick out here, there's no wood for a kiln. Mud and sun, that's all a wall needs."
+   ],
+   [
+    "tobias_paladin",
+    "Mud washes away in the first proper rain. A fired brick stands three hundred years, na ja, if the mortar is honest."
+   ],
+   [
+    "gilberto_paladin",
+    "My great-great-grandfather's chapel stood two hundred years in mud, and it's still standing, in a different desert."
+   ],
+   [
+    "tobias_paladin",
+    "Then he plastered it every spring. I have seen your plaster, and I'm saying nothing."
+   ]
+  ]
+ },
+ {
+  "id": "the_scorpion_in_the_boot",
+  "between": [
+   "gilberto_paladin",
+   "camila_venomancer"
+  ],
+  "asker": "camila_venomancer",
+  "stakes": "low",
+  "sides": {
+   "gilberto_paladin": "kill it, it's in the camp",
+   "camila_venomancer": "carry it out, unharmed"
+  },
+  "third": "Camila carries it out, and Gilberto checks every boot in camp twice for the rest of the night.",
+  "lines": [
+   [
+    "camila_venomancer",
+    "Stand still, Gilberto. There's a scorpion in your boot. Don't you dare stamp on it."
+   ],
+   [
+    "gilberto_paladin",
+    "Mija, in Chimayo we'd put a shovel through it and say a prayer for its soul afterwards."
+   ],
+   [
+    "camila_venomancer",
+    "In my lab we'd say it was minding its own business in a dark warm place, which is what a boot is. I'll take it outside."
+   ]
+  ]
+ },
+ {
+  "id": "habs_or_leafs",
+  "between": [
+   "mathieu_primalist",
+   "etienne_mage"
+  ],
+  "asker": "etienne_mage",
+  "stakes": "low",
+  "sides": {
+   "mathieu_primalist": "the Canadiens, obviously",
+   "etienne_mage": "the Canadiens, but Etienne's way of saying it"
+  },
+  "third": "They're both Habs fans, it turns out, and they spend an hour agreeing angrily.",
+  "lines": [
+   [
+    "etienne_mage",
+    "Mathieu, I need to know before we go any further. Is Sudbury a Leafs town or a real hockey town?"
+   ],
+   [
+    "mathieu_primalist",
+    "My father would have thrown you out of the house for asking that. Canadiens, since before I could skate."
+   ],
+   [
+    "etienne_mage",
+    "Ha, okay, okay, good! Then the only thing left to fight about is whether your poutine has the right curds."
+   ],
+   [
+    "mathieu_primalist",
+    "It does, and we're not fighting about it, because I'll win."
+   ]
+  ]
+ },
+ {
+  "id": "shore_it_or_read_it",
+  "between": [
+   "mathieu_primalist",
+   "ramiro_primalist"
+  ],
+  "asker": "mathieu_primalist",
+  "stakes": "medium",
+  "sides": {
+   "mathieu_primalist": "timber the roof before going in",
+   "ramiro_primalist": "listen to the rock, and go in light"
+  },
+  "third": "Mathieu shores the mouth, Ramiro listens past it, and they both go in first.",
+  "lines": [
+   [
+    "mathieu_primalist",
+    "That roof's bad, Ramiro. We timber it before anybody walks under it, that's how it's done."
+   ],
+   [
+    "ramiro_primalist",
+    "Pues, the rock here is tired, but not angry. If we hammer timbers into it, it will wake up angry."
+   ],
+   [
+    "mathieu_primalist",
+    "Rock doesn't get angry. It gets heavy, and then it gets you."
+   ],
+   [
+    "ramiro_primalist",
+    "In Potosi we say the mountain listens. Here, I think it listens to both of us. Let me go first, quietly."
+   ]
+  ]
+ },
+ {
+  "id": "best_town_in_iceland",
+  "between": [
+   "einar_tinker",
+   "gunnar_barbarian"
+  ],
+  "asker": "gunnar_barbarian",
+  "stakes": "low",
+  "sides": {
+   "einar_tinker": "Grindavik, on its volcano",
+   "gunnar_barbarian": "Akureyri, in the north"
+  },
+  "third": "You declare them both wrong, and they unite against you for a full hour.",
+  "lines": [
+   [
+    "gunnar_barbarian",
+    "HA, another Icelander! But from the south, Einar, from the windy end, where the fish live in the houses!"
+   ],
+   [
+    "einar_tinker",
+    "Better a windy town than Akureyri, Gunnar, where it's dark from October and everybody pretends they like it."
+   ],
+   [
+    "gunnar_barbarian",
+    "We have the best ice cream in Iceland, in the snow, at midnight! Sit, sit, I'll explain why you're wrong."
+   ]
+  ]
+ },
+ {
+  "id": "fix_it_now_or_properly",
+  "between": [
+   "einar_tinker",
+   "facundo_chronomancer"
+  ],
+  "asker": "facundo_chronomancer",
+  "stakes": "low",
+  "sides": {
+   "einar_tinker": "patch it now, it'll hold",
+   "facundo_chronomancer": "take it apart and repair it properly"
+  },
+  "third": "Einar patches it tonight, and Facundo takes it apart tomorrow and does it properly.",
+  "lines": [
+   [
+    "facundo_chronomancer",
+    "That valve is leaking because the seat is worn. Wrapping it in wire is not a repair, it's an apology."
+   ],
+   [
+    "einar_tinker",
+    "It's a very good apology, Facundo, and it'll hold till morning, I promise."
+   ],
+   [
+    "facundo_chronomancer",
+    "My grandfather said a man who promises a machine will hold has never been on time for anything."
+   ]
+  ]
+ },
+ {
+  "id": "drover_or_gaucho",
+  "between": [
+   "jack_warrior",
+   "joaquin_suncleric"
+  ],
+  "asker": "joaquin_suncleric",
+  "stakes": "low",
+  "sides": {
+   "jack_warrior": "the stock saddle and the whip",
+   "joaquin_suncleric": "the gaucho's sheepskin and the boleadoras"
+  },
+  "third": "They swap saddles for an afternoon, and both of them come back walking funny.",
+  "lines": [
+   [
+    "joaquin_suncleric",
+    "A question for the drover, che. Why do you sit a horse like it owes you money?"
+   ],
+   [
+    "jack_warrior",
+    "Because I've sat one for thirty years across country you'd need a passport for, and they mostly do owe me money."
+   ],
+   [
+    "joaquin_suncleric",
+    "My grandfather rode the pampas on a sheepskin and nothing else. He'd have called your saddle an armchair."
+   ],
+   [
+    "jack_warrior",
+    "Your grandfather never tried to turn twelve hundred head at a gallop, mate. That armchair's been earned."
+   ]
+  ]
+ },
+ {
+  "id": "one_more_fight",
+  "between": [
+   "jack_warrior",
+   "bruno_templar"
+  ],
+  "asker": "bruno_templar",
+  "stakes": "medium",
+  "sides": {
+   "jack_warrior": "push on while it's light",
+   "bruno_templar": "rest, fresh legs for the next round"
+  },
+  "third": "A short rest, water, and then Jack leads them out before the light goes.",
+  "lines": [
+   [
+    "bruno_templar",
+    "Ei, cowboy, one more fight now and we go in on tired legs. Rest, water, then the next round."
+   ],
+   [
+    "jack_warrior",
+    "Light's going, Bruno. Out here you push on while you can see, and sleep when you can't."
+   ],
+   [
+    "bruno_templar",
+    "A boxer who doesn't sit down between rounds goes down in the fifth. Five minutes, I'm asking you."
+   ]
+  ]
+ },
+ {
+  "id": "who_pours_the_coffee",
+  "between": [
+   "saif_hunter",
+   "mohammed_chronomancer"
+  ],
+  "asker": "mohammed_chronomancer",
+  "stakes": "low",
+  "sides": {
+   "saif_hunter": "Saif pours, Emirati style, with cardamom",
+   "mohammed_chronomancer": "Mohammed pours, the way his mother did"
+  },
+  "third": "Each pours the other a cup, and they argue about who drank the most politely.",
+  "lines": [
+   [
+    "mohammed_chronomancer",
+    "Saif, habibi, please, sit, I'm the host tonight, I've been the host since I arrived. Let me pour."
+   ],
+   [
+    "saif_hunter",
+    "With respect, Mohammed, you poured last night, and the night before. My father would be ashamed of me."
+   ],
+   [
+    "mohammed_chronomancer",
+    "Then we'll both be ashamed together, and drink, and argue about the cardamom until the pot's empty."
+   ]
+  ]
+ },
+ {
+  "id": "the_dawn_start",
+  "between": [
+   "saif_hunter",
+   "tobias_paladin"
+  ],
+  "asker": "tobias_paladin",
+  "stakes": "low",
+  "sides": {
+   "saif_hunter": "leave after the dawn prayer and the falcon's flown",
+   "tobias_paladin": "leave at first light, packed and walking"
+  },
+  "third": "Saif prays, Tobias packs his kit and the falcon's both, and everyone's walking before the sun clears the hills.",
+  "lines": [
+   [
+    "tobias_paladin",
+    "We leave at first light, Saif. Packed, fed and walking. That's how a site starts on time."
+   ],
+   [
+    "saif_hunter",
+    "First light is when I pray, Tobias, and when Najma flies. Give us half an hour, and we'll catch your site before lunch."
+   ],
+   [
+    "tobias_paladin",
+    "Na ja, half an hour. I'll pack the falcon's things myself, so nobody's waiting on a bird."
+   ]
+  ]
+ },
+ {
+  "id": "leave_the_wolves",
+  "between": [
+   "wade_barbarian",
+   "dale_reaper"
+  ],
+  "asker": "dale_reaper",
+  "stakes": "medium",
+  "sides": {
+   "wade_barbarian": "take the pack's leader cleanly",
+   "dale_reaper": "leave them be unless they come at the camp"
+  },
+  "third": "Wade watches the pack from the ridge, and if they come down, he takes the leader.",
+  "lines": [
+   [
+    "dale_reaper",
+    "Those wolves haven't bothered anybody, Wade. Back home we'd leave a coyote alone till it got in the chickens."
+   ],
+   [
+    "wade_barbarian",
+    "Up north you take the old leader before he teaches the young ones bad habits. Clean, once, and done."
+   ],
+   [
+    "dale_reaper",
+    "Well, I suppose that's a way to look at it. I'd still sooner wait and see, if it's all the same."
+   ]
+  ]
+ },
+ {
+  "id": "fire_tonight",
+  "between": [
+   "wade_barbarian",
+   "wes_warrior"
+  ],
+  "asker": "wade_barbarian",
+  "stakes": "low",
+  "sides": {
+   "wade_barbarian": "a big fire, it's a cold night",
+   "wes_warrior": "a small fire, nothing that shows for a mile"
+  },
+  "third": "A small fire in a pit, and Wade's furs for anybody who's cold.",
+  "lines": [
+   [
+    "wade_barbarian",
+    "Cold night coming. A proper fire, or we'll all be stiff by morning."
+   ],
+   [
+    "wes_warrior",
+    "A proper fire shows for a mile. I'd keep it small and keep it low."
+   ],
+   [
+    "wade_barbarian",
+    "Small and low, then, and anybody who's cold gets a fur. That's the trade."
+   ]
+  ]
+ },
+ {
+  "id": "pisco_is_peruvian",
+  "between": [
+   "ximena_primalist",
+   "valentina_starcaller"
+  ],
+  "asker": "ximena_primalist",
+  "stakes": "low",
+  "sides": {
+   "ximena_primalist": "pisco is Peruvian",
+   "valentina_starcaller": "pisco is Chilean"
+  },
+  "third": "Pisco belongs to whoever pours it, and they both agree you're a coward.",
+  "lines": [
+   [
+    "ximena_primalist",
+    "Valentina, you said Chilean pisco at dinner, out loud, in front of people. Take it back."
+   ],
+   [
+    "valentina_starcaller",
+    "Ay, no, never, Ximena! The valley of Elqui has the clearest skies and the best pisco on the whole planet."
+   ],
+   [
+    "ximena_primalist",
+    "Pisco is a town in Peru. The drink is named after the town. This isn't an argument, it's a geography lesson."
+   ],
+   [
+    "valentina_starcaller",
+    "Then explain why ours tastes better, profesora, and I'll listen very politely and still disagree."
+   ]
+  ]
+ },
+ {
+  "id": "let_me_see_the_ankle",
+  "between": [
+   "ximena_primalist",
+   "mariana_priest"
+  ],
+  "asker": "mariana_priest",
+  "stakes": "medium",
+  "sides": {
+   "ximena_primalist": "strap it and keep climbing",
+   "mariana_priest": "boot off, examine it properly, then decide"
+  },
+  "third": "Mariana looks at it, Ximena climbs on it strapped, and Mariana walks right behind her.",
+  "lines": [
+   [
+    "mariana_priest",
+    "Ximena, boot off, please. You're limping, and I'd like to know why before you put weight on it again."
+   ],
+   [
+    "ximena_primalist",
+    "It's a twist, that's all. I've climbed on worse at six thousand metres with a sprain and a cold."
+   ],
+   [
+    "mariana_priest",
+    "At six thousand metres you had no doctor. Now you have one, and she's asking nicely, once."
+   ]
+  ]
  }
 ]
