@@ -10615,6 +10615,62 @@
           }
         }
       }
+    },
+    "The Grand Stair": {
+      "open_zone": {
+        "name": "The Grand Stair",
+        "creatures": {
+          "Vermilion Coyote": 2,
+          "Stair Scorpid": 2
+        }
+      },
+      "subzones": {
+        "The Grand Stair": {
+          "name": "The Grand Stair",
+          "creatures": {
+            "Vermilion Coyote": 2,
+            "Stair Scorpid": 2
+          }
+        },
+        "The Chocolate Step": {
+          "name": "The Chocolate Step",
+          "creatures": {
+            "Vermilion Coyote": 3,
+            "Stair Scorpid": 3
+          }
+        },
+        "The Vermilion Step": {
+          "name": "The Vermilion Step",
+          "creatures": {
+            "Vermilion Coyote": 3,
+            "Stair Scorpid": 2,
+            "Pink Cliff Condor": 1
+          }
+        },
+        "The White Step": {
+          "name": "The White Step",
+          "creatures": {
+            "Banded Stone Walker": 3,
+            "Pink Cliff Condor": 2
+          }
+        },
+        "The Grey Step": {
+          "name": "The Grey Step",
+          "creatures": {
+            "Banded Stone Walker": 3,
+            "Pink Cliff Condor": 2,
+            "Old Monsoon": 0
+          }
+        },
+        "The Pink Step": {
+          "name": "The Pink Step",
+          "creatures": {
+            "Pink Cliff Condor": 3,
+            "Banded Stone Walker": 2,
+            "Kaibab, the Last Lion": 0
+          }
+        }
+      }
     }
   }
 }

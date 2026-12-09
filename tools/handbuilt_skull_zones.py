@@ -2270,6 +2270,81 @@ SPECS["The Rougarou's Run"] = dict(
 )
 
 
+# ============================================================================ THE BADLANDS (8 Dec 2026)
+# One skull map off the Badlands' north, placed blind (Kyle is never told where). A new topology: THE GRAND STAIR.
+BAD_SN = "assets/tiles/southern_needles/props/"
+BAD_DP = "assets/tiles/dungeon_props/"
+BAD_CL = "assets/tiles/cave_landmarks/"
+
+# THE GRAND STAIR. The doubling brought a piece of the Grand Staircase through whole: five long cliff terraces, one
+# above the other, each its own colour (chocolate, vermilion, white, grey and pink), climbing to the north-east. Each
+# terrace is a long tilted shelf, and the only way up from one to the next is a single ramp, never where the last one
+# was. You come in on the lowest step and climb.
+def _step(i):
+    """The i-th terrace, from the bottom: a long shelf tilted up to the east, 18 tiles above the one below it."""
+    y0, x0, x1 = 92 - 18 * i, 4 + 8 * i, 76 + 8 * i
+    return [(x0, y0 + 2), (x1, y0 - 5), (x1, y0 + 6), (x0, y0 + 12)]
+
+
+def _ramp(i, x):
+    """The one ramp up from step i to step i+1, at x."""
+    a, b = _step(i), _step(i + 1)
+    top = a[0][1] + (a[1][1] - a[0][1]) * (x - a[0][0]) / (a[1][0] - a[0][0])
+    bot = b[3][1] + (b[2][1] - b[3][1]) * (x - b[3][0]) / (b[2][0] - b[3][0])
+    return ([(x, int(top) + 2), (x + 2, int(bot) - 2)], 4)
+
+
+_STEPS = [_step(i) for i in range(5)]
+SPECS["The Grand Stair"] = dict(
+    slug="grand_stair", W=118, H=112, region="Badlands North", seed=1081,
+    desc="Five cliffs stacked like steps, each one a different colour, climbing out of the red toward a sky that's "
+         "too big. Somebody's built a camp on the bottom step. Something lives on the top one.",
+    mode="canyon", shore_w=1.5,
+    lakes=[(32, 100, 3.0, 2.0, 0)],
+    rivers=[],
+    flats=[],
+    open=[],
+    outline=_STEPS,
+    # the ramps: one up from each step, at a different place every time
+    passes=[([(16, 111), (16, 102)], 8), _ramp(0, 58), _ramp(1, 30), _ramp(2, 92), _ramp(3, 54)],
+    rocks=[(46, 98, 2.4, 2.0), (82, 82, 2.2, 2.0), (62, 64, 2.4, 2.0), (42, 46, 2.2, 2.0), (98, 26, 2.4, 2.0)],
+    roads=[],
+    portal=(16, 109),
+    giver=("hz_stair_ezra", (22, 100)),
+    subzones=[("The Grand Stair", 0, 0, 118, 112), ("The Chocolate Step", 0, 84, 84, 28),
+              ("The Vermilion Step", 10, 66, 84, 24), ("The White Step", 18, 48, 84, 24),
+              ("The Grey Step", 26, 30, 84, 24), ("The Pink Step", 34, 0, 84, 30)],
+    materials={"land": ("southern_needles/materials/sn_hardpan", "southern_needles/materials/sn_dust_pebbles"),
+               "choc": ("southern_needles/materials/sn_shaded_red", "southern_needles/materials/sn_camp_dirt"),
+               "verm": ("southern_needles/materials/sn_red_sand", None),
+               "white": ("southern_needles/materials/sn_sandstone_pale", "southern_needles/materials/sn_salt_crust"),
+               "grey": ("southern_needles/materials/sn_stone_cracks", "southern_needles/materials/sn_scree"),
+               "pink": ("southern_needles/materials/sn_layered_stone", None),
+               "camp": ("southern_needles/materials/sn_camp_dirt", None),
+               "water_s": ("southern_needles/materials/sn_pool_shallow", None),
+               "water_d": ("southern_needles/materials/sn_pool_deep", None),
+               "rock": ("stonetalon/materials/st_sandstone_cliff", "southern_needles/materials/sn_layered_stone")},
+    regions={k: [(x0 + 14 + 24 * j, y0 + 4 - 2 * j, 14, 5) for j in range(3)]
+             for k, (x0, y0) in zip(("choc", "verm", "white", "grey", "pink"),
+                                    ((4 + 8 * i, 92 - 18 * i) for i in range(5)))} | {"camp": [(22, 100, 6, 4)]},
+    tint=(1.0, 0.96, 0.9), dark=0.06,
+    scatter=[("sn_saguaro", BAD_SN, 7, "core", 10, "land", 1082, 10),
+             ("sn_desert_sage", BAD_SN, 3, False, 18, "land", 1083, 8),
+             ("sn_dead_shrub", BAD_SN, 4, False, 12, "land", 1084, 9)],
+    props=[
+        # the hermit's camp on the bottom step
+        ("sn_hide_tent", BAD_SN, 18, 96, 5, "core"), ("sn_cook_fire", BAD_SN, 26, 102, 3, "core"),
+        ("sn_water_trough", BAD_SN, 36, 102, 3, "core"), ("sn_windsock", BAD_SN, 10, 100, 5, "core"),
+        # cairns beside every ramp, the old surveyors' marks
+        ("sn_cairn", BAD_SN, 64, 86, 3, "core"), ("sn_cairn", BAD_SN, 36, 72, 3, "core"),
+        ("sn_cairn", BAD_SN, 98, 48, 3, "core"), ("sn_cairn", BAD_SN, 60, 36, 3, "core"),
+        # an arch on the white step, bones on the grey, the lion's den on the pink
+        ("sn_rock_arch", BAD_SN, 74, 60, 7, "core"), ("sn_rib_bones", BAD_SN, 70, 42, 3, "core"),
+        ("sn_kodo_skull", BAD_SN, 96, 20, 3, "core"), ("sn_layered_stack", BAD_SN, 106, 14, 6, "core"),
+        ("dino_skeleton", BAD_CL, 46, 78, 6, "core"),
+    ],
+)
+
 #: each map's portal tile (its way out, and where its secret door leads)
 PORTALS = {n: s["portal"] for n, s in SPECS.items()}
 
@@ -2287,7 +2362,9 @@ EXTRA_DOORS = {"The Lowfold": ("The Shattered Reaches", (22, 167)),
                # Winterspring's (4 Dec 2026): each behind a lone stone at the end of a track that goes nowhere else
                "The Hollow Fangs": ("Winterspring West", (84, 156)), "The Singing Ice": ("Winterspring North", (104, 55)),
                # the Wetlands' (8 Dec 2026): behind the sinking tree at the end of the deeps
-               "The Rougarou's Run": ("Wetlands South", (14, 160))}
+               "The Rougarou's Run": ("Wetlands South", (14, 160)),
+               # the Badlands' (8 Dec 2026)
+               "The Grand Stair": ("Badlands North", (190, 152))}
 
 
 #: hidden zones whose door is placed by hand in a skull zone's layout: zone -> (parent, door tile)
