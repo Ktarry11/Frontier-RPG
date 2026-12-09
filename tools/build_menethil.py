@@ -133,7 +133,7 @@ AMBIENT = {
     "pt_mh_hide": ("Tanner Bryce Holloway", "human", M, 3, "down",
                    "Skinning and leatherworking. Raptor hide, crocolisk, and now gator, which makes a better boot "
                    "than any of them. I'll teach you to take it clean and work it soft."),
-    "pt_mh_cloth": ("Seamstress Ida Marlowe", "human", F, 4, "down",
+    "pt_mh_cloth": ("Seamstress Ida Threadgill", "human", F, 4, "down",
                     "Tailoring and enchanting. Everything in this town is damp, so I'll teach you to sew something "
                     "that keeps the wet out, and then how to make it hold a charm."),
     "pt_mh_wood": ("Woodwright Fenwick Ash", "human", M, 4, "down",

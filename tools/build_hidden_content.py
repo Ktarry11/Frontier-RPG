@@ -4072,7 +4072,7 @@ ZONES["The Grand Stair"] = dict(
     },
 )
 
-NPCS["hz_stair_ezra"] = dict(name="Ezra Tullis", zone="The Grand Stair", race="human", gender="male",
+NPCS["hz_stair_ezra"] = dict(name="Ezra Holcombe", zone="The Grand Stair", race="human", gender="male",
                              greeting="Thirty years I surveyed the Grand Staircase for the government, and I never once "
                                       "got the whole thing in one look. Now it's all right here. Mind the edges.")
 DROPS["Banded Stone Walker"] = ("stair_benchmark", "Brass Benchmark", "A brass survey disc stamped with an elevation "
@@ -4087,7 +4087,7 @@ def badlands_hidden_quests():
     return [
         Q("hz_stair_coyotes", "Coyotes on the Steps", "hz_stair_ezra", gs, _GS[0],
           [{"type": "kill", "target": "Vermilion Coyote", "count": 8}, {"type": "kill", "target": "Stair Scorpid", "count": 6}],
-          "Name's Ezra Tullis, and I surveyed this country for thirty years before it moved. The coyotes came with "
+          "Name's Ezra Holcombe, and I surveyed this country for thirty years before it moved. The coyotes came with "
           "it, and they've figured out that a man alone on a shelf of rock is easy pickings. My knees won't take "
           "the ramps anymore, so I'm stuck on the bottom step with them. The scorpids have moved into my water "
           "barrels, too, which is a new kind of insult. Clear the Vermilion Coyotes and the Stair Scorpids off the "

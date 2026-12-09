@@ -316,3 +316,5 @@ fourth).
 | 127 | Rafa | Guardian 24 | Ratchet (the tavern) | `rafa.md` | Happy | Claude's own recruit; every wave, his quest and the five (5 Dec 2026) |
 | 128 | Wade Lindgren | Barbarian 58 | Winterspring North (the trapline) | `wade_lindgren.md` | Still unknown | Waves 2 to 4, group lines and his quest (5 Dec 2026) |
 | 129 | Ximena Huamán | Primalist 58 | Winterspring South (the Glacier Foot) | `ximena_huaman.md` | Happy | Waves 2 to 4, group lines and her quest (5 Dec 2026) |
+| 130 | Beau Thibodeaux | Druid 35 | Wetlands South (the Families' Landing) | `beau_thibodeaux.md` | Happy | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |
+| 131 | Ulises Cardenas | Druid 31 | Menethil Harbor (the drowned row) | `ulises_cardenas.md` | Still unknown | Sheet 9: every wave, group lines and his quest (9 Dec 2026) |

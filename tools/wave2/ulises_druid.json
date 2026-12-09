@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "Menethil Harbor",
+  "dials": {
+   "warmth": 1.4,
+   "nerve": 0.9,
+   "pride": 1.0,
+   "restless": 1.2
+  },
+  "likes": [
+   "new_ground",
+   "quest"
+  ],
+  "dislikes": [
+   "grinding",
+   "undead"
+  ],
+  "stages": {
+   "stranger": "I'm Ulises, the one planting sticks in the mud of the drowned row. They're mangroves, and in ten years they'll be holding up half the harbour, so please don't step on them.",
+   "acquaintance": "Veracruz, on the Gulf of Mexico, and then Xalapa up in the hills, where the institute was. I spent fifteen years in a lagoon counting crabs, and I loved every single day of it.",
+   "companion": "My mother lives in Xalapa, in the house I grew up in. She'd stopped knowing me before all this, and she called me by her brother's name, Lalo. I went up every Sunday anyway, because she was always so happy to see Lalo.",
+   "friend": "Can I tell you something terrible? I'm happier here than I ever was at home. The work is wonderful, and the plants are new, and every night I feel guilty about it, because I don't know where she is.",
+   "sworn": "You heard the worst thing I've ever said about myself, and you didn't flinch. Wherever you go now, I'll keep you alive, the way the roots keep a coast."
+  },
+  "moments": [
+   {
+    "id": "the_notebook",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's drawing a leaf in his field notebook by the fire, very carefully, with his tongue between his teeth.",
+    "options": [
+     {
+      "text": "Who are the notebooks for?",
+      "trust": 12,
+      "reply": "For whoever comes after me, I think. And a little bit for my mother. She used to press flowers in the phone book, and she'd have loved these."
+     },
+     {
+      "text": "Don't you ever stop working?",
+      "trust": 2,
+      "reply": "Not really, no, and I'm sorry if it's annoying. When I stop, I start thinking, and drawing is better than thinking."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's going from one of you to the next with his hands out, not saying anything at all, which isn't like him.",
+    "line": "Everybody breathe for me, please, slowly. Let me look at each of you before anyone stands up.",
+    "options": [
+     {
+      "text": "That was on me. I pulled too early.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "Thank you for saying so, really, these things happen to everybody. Next time give me a moment to get the roots down first, and I'll keep you up."
+     },
+     {
+      "text": "Your healing was too slow.",
+      "trust": 0,
+      "mood": -4,
+      "reply": "Maybe it was, and I'll think about that tonight. It doesn't feel nice to hear, though."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've walked past this same tree four times, and I've already drawn it twice. Can we go somewhere I haven't been?",
+   "leaving_good": "That was wonderful, all of it, and I've got a notebook full. I'm going back to the drowned row to plant for a while.",
+   "leaving_bored": "I'm sorry, but I can't do the same circle again. Come find me at Menethil when there's something new to see.",
+   "after_wipe": "Slowly, everybody, slowly. Let me look at you before you try to be brave.",
+   "wipe_warning": "Twice now, and I could barely hold some of you. Please, let's be more careful.",
+   "wipe_leave": "I can't do it a third time, I'm sorry. I'm going back to Menethil before I lose somebody.",
+   "zone_warning": "We're not ready for this place, and even the plants here look angry. I think we should turn back.",
+   "zone_leave": "I'm going home to the harbour, and I really think you should come with me. We'll come back stronger.",
+   "gear_refuse": "No, thank you, I'll keep my robe. It's got pockets for my seeds.",
+   "gear_taken": "Please, take it, it's yours. I don't need much as long as I've got my notebook.",
+   "gear_short": "This robe's falling apart, and it's mostly mud by now. Something with a bit more weave, please, and plenty of pockets.",
+   "gear_upgrade": "Oh, que bonito, look at this! I'd plant a whole forest in this.",
+   "back": "You came back! I've got so many new things to show you, so sit down.",
+   "send_word": "Ulises has sent word from Menethil Harbor. The new mangroves have taken, and he's got room in his notebook again.",
+   "walkout_talk": "I left, and I'm sorry, I panicked. Come sit with me and I'll try to explain.",
+   "neglect": "All that time on the bench, I named every heron on the drowned row. There are eleven, and Gregorio is my favourite.",
+   "asked_to_stay": "Bueno, one more trip. After that the mangroves need watering, and nobody else remembers.",
+   "on_break": "Ulises is planting mangroves along the drowned row at Menethil Harbor. He'll be ready to travel again soon.",
+   "mail_yes": "I got your letter, and I'm so happy! I'll be in {town} in a few days, with seeds.",
+   "mail_later": "Not this week, I'm sorry, the new line of mangroves is still too young to leave.",
+   "mail_see_me": "There's too much to say on paper, so please, come to the drowned row and I'll make coffee."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Is there a market here? I'd love to see what they grow, and then what they cook with it.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll find the herbalist, and the rest of you can find the beds.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Everybody's alive, and I found four plants down there I've never seen before. Que bonito, all of it.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Oye, we did it! I kept every one of you up, look at that!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hold on, hold on, I've got you! Stay with me!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at that ground, everybody. Something wonderful grows here, and I want to find it.",
+    "kind": "open"
+   }
+  ]
+ }
+}
