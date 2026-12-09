@@ -1208,11 +1208,17 @@ class PortalManager:
             "Badlands South": {
                 (2, 60): ("Kargath", 135, 72),               # back to Kargath's east gate: arrive (135,72)
                 (172, 16): ("The Bone Hollow", 6, 20),       # down into the cult's hollow: arrive (6,20)
-                # (2,150) the Gorge pass goes in with the Searing Gorge; it fails safe until then
+                (2, 150): ("The Gorge Rim", 195, 124),       # west through the Gorge pass: arrive (195,124)
             },
             # the Badlands' caves (tools/handbuilt_badlands_caves.py)
             "Dustbelch Grotto": {(50, 107): ("Badlands North", 176, 27)},
             "The Bone Hollow": {(4, 20): ("Badlands South", 172, 19)},
+            # ===== THE SEARING GORGE (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): the Rim 44-48, Thorium
+            # Point, the Cauldron 48-52. Thorium Point and the Slave Tunnels go in as each map is built; until then
+            # their tiles fail safe.
+            "The Gorge Rim": {
+                (198, 124): ("Badlands South", 5, 150),      # back east through the Gorge pass: arrive (5,150)
+            },
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {
                 (80, 118): ("Badlands North", 46, 19),       # back out through the titan doors

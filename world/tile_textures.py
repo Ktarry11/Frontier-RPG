@@ -423,7 +423,8 @@ ZONE_BIOME = {
     "Wetlands South": "forest",               # painted ground (baked); the biome only names the fallback
     "Kargath": "desert",
     "Badlands North": "desert",
-    "Badlands South": "desert",               # painted ground (baked); the biome only names the fallback
+    "Badlands South": "desert",
+    "The Gorge Rim": "mountain",               # painted ground (baked); the biome only names the fallback
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",
