@@ -17,8 +17,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 GROUPS = {
     # documents
-    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter",
-    "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll",
+    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter",
+    "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders",
     "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet",
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
@@ -30,12 +30,12 @@ GROUPS = {
     "qi_key_brass": "sps_servitor_key",
     "qi_shackle": "fen_cur_collar",
     "qi_signet": "lordaeron_signet pd_noble_signet sp_crow_ring fen_noble_signet",
-    "qi_ward_seal": "ward_seal_stone faols_seal_fragment sps_grave_token sps_gilnean_seal",
-    "qi_dog_tag": "sps_deserter_tag",
+    "qi_ward_seal": "ward_seal_stone faols_seal_fragment sps_grave_token sps_gilnean_seal wc_l7_pass",
+    "qi_dog_tag": "sps_deserter_tag wc_l7_tag",
     "qi_prayer_beads": "pilgrim_prayer_beads",
     "qi_coin_pouch": "cultist_hoarded_coin razormane_toll_pouch",
     # containers
-    "qi_crate": "salvaged_caravan_crate salvaged_cargo_crate stolen_cargo sps_cargo_crate",
+    "qi_crate": "salvaged_caravan_crate salvaged_cargo_crate stolen_cargo sps_cargo_crate wc_l7_packet",
     "qi_strongbox": "waterlogged_strongbox",
     "qi_powder_keg": "bandit_powder_keg powder_charge",
     "qi_seed_sack": "trampled_grain_sack groldom_seed_sack sp_seed_sack",
@@ -67,7 +67,7 @@ GROUPS = {
     "qi_harpoon": "fen_harpoon_head",
     "qi_pennant": "kolkar_warpennant",
     "qi_totem": "hexed_darkspear_totem kolkar_windseer_totem witchwing_hex_totem corrupted_furbolg_totem fang_totem_shard wc_ashpaw_totem wc_ashpaw_totem_wrapped",
-    "qi_trophy_cord": "eel_hide_cord skinner_trophy_cord sps_alpha_tooth",
+    "qi_trophy_cord": "eel_hide_cord skinner_trophy_cord sps_alpha_tooth wc_l7_hardhat",
     "qi_gold_thread": "spun_gold_thread",
     # vendor-trash sheet icons that suit quest items
     "vt_feathers": "sunbaked_vulture_feather witchwing_feather razormane_quill_bundle thunderhawk_pinion harpy_roost_down",

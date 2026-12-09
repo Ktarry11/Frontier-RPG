@@ -24559,6 +24559,22 @@
       "source": "quest:wc_coal_whole"
     },
     {
+      "id": "title_wc_local_seven",
+      "name": "Title: of Local Seven",
+      "kind": "title",
+      "price": 7500000,
+      "rarity": "epic",
+      "blurb": "Shown with your name: You of Local Seven. Earned topping out a beam at the Bulwark for a raising gang from Boston.",
+      "effect": {
+        "title": "{name} of Local Seven"
+      },
+      "icon_id": "col_title_rare",
+      "art": "col_title_wc_local_seven",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:wc_l7_topping_out"
+    },
+    {
       "id": "stormhide_thunder_lizard",
       "name": "Reins of the Stormhide Thunder Lizard",
       "kind": "mount",

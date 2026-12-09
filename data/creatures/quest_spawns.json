@@ -1,0 +1,15 @@
+{
+  "_about": "Creatures that walk only while a quest wants them dead (world/creature_manager.quest_hunt). Written by tools/build_world_chains.py.",
+  "spawns": {
+    "The Cataloguer": {
+      "zones": [
+        "Badlands North"
+      ],
+      "subzones": [
+        "The First Statues"
+      ],
+      "chance": 0.4,
+      "world_chain": "local_seven"
+    }
+  }
+}

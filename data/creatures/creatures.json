@@ -31005,6 +31005,18 @@
       "ability_kit": "hidden_the_lus_of_the_eighth_lake",
       "is_boss": true,
       "boss_multiplier": 2.5
+    },
+    "The Cataloguer": {
+      "template": "elemental_caster",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "catalogue_keeper",
+      "quest_only": true,
+      "world_chain": "local_seven",
+      "boss_multiplier": 1.8
     }
   }
 }

@@ -2658,9 +2658,28 @@ def sprite_for(name, template=None):
     return hit
 
 
+_QUEST = None
+
+
+def _quest_sprites():
+    """Exact names -> sprite for the creatures that walk only during a quest (data/creatures/quest_sprites.json,
+    written by tools/build_world_chains.py), so a chain's monster can wear any sprite the game already has."""
+    global _QUEST
+    if _QUEST is None:
+        import json
+        try:
+            _QUEST = json.loads((Path(__file__).resolve().parent / "data/creatures/quest_sprites.json")
+                                .read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _QUEST = {}
+    return _QUEST
+
+
 def _sprite_for(name, template=None):
     if name in _hidden_sprites():
         return _hidden_sprites()[name]
+    if name in _quest_sprites():
+        return _quest_sprites()[name]
     fam = None
     for rx, sprite, only in RULES:
         if not rx.search(name or ""):

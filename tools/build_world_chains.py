@@ -148,6 +148,10 @@ def build():
     amb = json.loads(AMBIENT.read_text(encoding="utf-8"))
     vendors = json.loads((ROOT / "data/npcs/vendors.json").read_text(encoding="utf-8"))["vendors"]
     creatures = set(json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"])
+    # a chain's own monsters, which walk only while its quest wants them (world/creature_manager.quest_hunt)
+    hunts, bad_h = _hunts()
+    bad += bad_h
+    creatures |= set(hunts)
     new_ids = {p[0] for ch in C.CHAINS.values() for p in ch.get("people", [])}
     known = {r["npc_id"] for r in amb["npcs"] if not r.get("world_chain")} | \
         {v.get("npc_id") or v.get("vendor_id") for v in vendors} | new_ids
@@ -374,12 +378,62 @@ def build():
                 o["target"] = zone_key(o["target"])
             if o["type"] in ("kill", "kill_boss") and o.get("zone"):
                 o["zone"] = zone_key(o["zone"])
-    return bad, quests, topics, fights, placed, amb, drops, titles
+    return bad, quests, topics, fights, placed, amb, drops, titles, hunts
+
+
+def _hunts():
+    """The chains' quest-only creatures: CHAINS[cid]["creatures"] = {name: dict(template, level=(lo, hi), kit, sprite,
+    zones=[zone names], subs=[subzone keys] or None, chance, boss=False, mult=None)}. They draw a sprite the game
+    already has, fight with a kit it already has, and walk at their own level wherever they're put, so a level 50
+    horror can be hunted in Durotar (Kyle, 9 Dec 2026)."""
+    import creature_sprites as CS
+    zm, _pm = B._world()
+    templates = json.loads((ROOT / "data/creatures/templates.json").read_text(encoding="utf-8"))["templates"]
+    kits = json.loads((ROOT / "data/creatures/ability_kits.json").read_text(encoding="utf-8"))
+    kits = kits.get("kits", kits)
+    existing = json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"]
+    out, bad = {}, []
+    for cid, ch in C.CHAINS.items():
+        for name, c in ch.get("creatures", {}).items():
+            w = f"{cid} creature {name}"
+            if name in existing and not existing[name].get("world_chain"):
+                bad.append(f"{w}: a creature of that name already lives somewhere")
+            if c["template"] not in templates:
+                bad.append(f"{w}: no template {c['template']}")
+            if c["kit"] not in kits:
+                bad.append(f"{w}: no ability kit {c['kit']}")
+            if not (CS.sprite_path(c["sprite"]).exists() or CS.VARIANTS.get(c["sprite"])):
+                bad.append(f"{w}: no sprite {c['sprite']}")
+            keys = []
+            for z in c["zones"]:
+                t = B._tilemap(zm, z)
+                if t is None:
+                    bad.append(f"{w}: no zone {z}")
+                    continue
+                for sub in c.get("subs") or []:
+                    # the encounter roll knows a subzone by its table key, which isn't always its name
+                    hit = next((sz.get("table_key") for sz in getattr(t, "subzones", [])
+                                if sub in (sz.get("name"), sz.get("table_key"))), None)
+                    if hit is None:
+                        if len(c["zones"]) == 1:
+                            bad.append(f"{w}: no subzone {sub} in {z}")
+                    else:
+                        keys.append(hit)
+            if not 0.05 <= c.get("chance", 0.3) <= 0.6:
+                bad.append(f"{w}: hunt chance outside 5-60%")
+            lo, hi = c["level"]
+            row = {"template": c["template"], "level_range": [lo, hi], "is_boss": bool(c.get("boss")),
+                   "ability_kit": c["kit"], "quest_only": True, "world_chain": cid}
+            if c.get("mult"):
+                row["boss_multiplier"] = c["mult"]
+            out[name] = dict(row=row, sprite=c["sprite"], zones=list(c["zones"]), subs=sorted(set(keys)) or None,
+                             chance=c.get("chance", 0.3))
+    return out, bad
 
 
 def main():
     check = "--check" in sys.argv
-    bad, quests, topics, fights, placed, amb, drops, titles = build()
+    bad, quests, topics, fights, placed, amb, drops, titles, hunts = build()
     if len({q["quest_id"] for q in quests}) != len(quests):
         bad.append("duplicate quest ids")
     if bad:
@@ -403,6 +457,23 @@ def main():
     for cr, rows in drops.items():
         qd["drops"].setdefault(cr, []).extend(rows)
     DROPS.write_text(json.dumps(qd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    cr_path = ROOT / "data/creatures/creatures.json"
+    crd = json.loads(cr_path.read_text(encoding="utf-8"))
+    crd["creatures"] = {k: v for k, v in crd["creatures"].items() if not v.get("world_chain")}
+    for name, h in hunts.items():
+        crd["creatures"][name] = h["row"]
+    cr_path.write_text(json.dumps(crd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    sp_path = ROOT / "data/creatures/quest_spawns.json"
+    spd = json.loads(sp_path.read_text(encoding="utf-8"))
+    spd["spawns"] = {k: v for k, v in spd.get("spawns", {}).items() if not v.get("world_chain")}
+    for name, h in hunts.items():
+        spd["spawns"][name] = {"zones": h["zones"], "subzones": h["subs"], "chance": h["chance"],
+                               "world_chain": h["row"]["world_chain"]}
+    sp_path.write_text(json.dumps(spd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    qs_path = ROOT / "data/creatures/quest_sprites.json"
+    # only this builder writes it, so it's the chains' creatures and nothing else
+    qsd = {name: h["sprite"] for name, h in hunts.items()}
+    qs_path.write_text(json.dumps(dict(sorted(qsd.items())), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     doc = json.loads(FIGHTS.read_text(encoding="utf-8"))
     doc["fights"] = {k: v for k, v in doc["fights"].items() if not v.get("chain")}
     doc["fights"].update(fights)

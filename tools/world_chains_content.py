@@ -689,3 +689,8 @@ CHAINS["one_roll"] = dict(
 from tools.world_chains_endgame import add_endgame  # noqa: E402
 
 add_endgame(CHAINS, T)
+
+# THE EPIC SET (9 Dec 2026): long chains that cross all three continents, with quest-only creatures.
+from tools.world_chains_epic import add_epic  # noqa: E402
+
+add_epic(CHAINS, T)
