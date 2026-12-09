@@ -4822,3 +4822,481 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # SNAP (32-36), heartwarming and funny: Stranglethorn and Grom'gol, Booty Bay, Ratchet, Camp Taurajo and the raptor
+    # grounds of the Southern Barrens. A warm speckled egg turns up in a Gurubashi beast-drover's sack, and it isn't a
+    # jungle egg. Somebody's been stealing Sunscale eggs from the Barrens and shipping them across the sea for the arena
+    # pits. On the way to finding out who, it hatches in your bag, the hatchling decides you're her mother, and she eats
+    # everything. You take her home to the Barrens, hold the nest against the raptor that robs nests, and her own flock
+    # takes her in.
+    # =================================================================================================================
+    CHAINS["snap"] = dict(
+        title=("{name}, Mother of Raptors", "Earned taking a stolen raptor hatchling home across the sea."),
+        people=[],
+        creatures={},
+        items={
+            "wc_re_egg": (
+                "A Warm Speckled Egg",
+                "A raptor egg the size of a melon, gold with rust-red speckles, and warm. Something inside it shifts when "
+                "you hold it to your ear, and then knocks, twice, quite firmly."),
+            "wc_re_snap": (
+                "Snap",
+                "A raptor hatchling the length of your forearm, gold and rust-red, with very large feet and a great many "
+                "small teeth. She rides in your bag with her head out, and she's eaten a strap, a map and most of a boot."),
+        },
+        fights={
+            "wc_re_pits": dict(
+                zone="Central Stranglethorn", sub="Gurbashi Flats", level=34, scales=False,
+                waves=[["Gurbashi Beast-Drover", "Gurbashi Beast-Drover"],
+                       ["Gurbashi Gatekeeper", "Bloodvine Raptor", "Gurbashi Beast-Drover"],
+                       ["Gurbashi Gatekeeper", "Gurbashi Gatekeeper"]],
+                intro=("The egg cracks in your bag on the road past the Gurubashi flats, and a hatchling the length of your "
+                       "forearm climbs out, looks at you, and screams. The beast-drovers on the flats hear it. They know a "
+                       "Sunscale scream when they hear one, and that one's worth a purse in the arena pits, and they come "
+                       "running with nets and poles."),
+                between=["The first drovers go down in the grass. The hatchling has climbed onto your shoulder and is "
+                         "screaming at them in a very small voice.",
+                         "The arena's gatekeepers come out to see what the noise is about. The hatchling bites one on the "
+                         "ankle, very hard, and looks enormously pleased with herself."],
+                won=("The flats are quiet. The hatchling climbs down off your shoulder, eats a drover's glove, and climbs back "
+                     "into your bag with her head sticking out. She's decided where she lives, and it's with you."),
+                where="the Gurubashi flats"),
+            "wc_re_nest": dict(
+                zone="Southern Barrens", sub="Raptor Grounds", level=36, scales=False,
+                waves=[["Sunscale Stalker", "Sunscale Lashtail"],
+                       ["Sunscale Lashtail", "Sunscale Stalker", "Sunscale Lashtail"],
+                       ["Razorbeak the Nestbreaker"]],
+                intro=("At the edge of the raptor grounds, Snap goes quiet in your bag for the first time since she hatched, "
+                       "and puts her head up, and sniffs. The Sunscale flock smell her, and they smell you, and they come out "
+                       "of the long grass to see which of you is the thief. Beastcaller Nira said this would happen. Hold "
+                       "your ground and don't run, and don't hurt the Nest-Mother."),
+                between=["The flock's young males back off into the grass, hissing. Snap is answering them, very loudly, from "
+                         "your shoulder.",
+                         "The flock scatters all at once, and the Nest-Mother crouches over her clutch. Something big is "
+                         "coming through the grass, the one that robs nests, and it's come for the eggs."],
+                won=("Razorbeak the Nestbreaker is down. The Nest-Mother stands up from her clutch, walks over very slowly, "
+                     "and puts her nose against Snap's. Snap climbs down off your shoulder and goes and stands under her, "
+                     "between her feet. Then she turns round and screams at you once, and you think that's goodbye."),
+                where="the raptor grounds of the Southern Barrens"),
+        },
+        quests=[
+            dict(id="wc_re_egg", title="A Warm Speckled Egg", giver="item:wc_re_egg", turn_in="gromgol_beast_handler",
+                 zone="Central Stranglethorn", level=32,
+                 starter=dict(item="wc_re_egg", drops={"Gurbashi Beast-Drover": 0.06, "Gurbashi Gatekeeper": 0.03}),
+                 desc=("It was in the drover's sack, wrapped in straw, a raptor egg the size of a melon, gold with rust-red "
+                       "speckles and still warm. It isn't like the jungle raptors' eggs, which are green. Something inside it "
+                       "shifts when you hold it to your ear, and then it knocks, twice, quite firmly. Beast-Handler Kozza "
+                       "keeps the tamed raptors at Grom'gol. She'll know what it is."),
+                 objectives=[{"type": "deliver", "target": "wc_re_egg", "count": 1,
+                              "label": "Take the egg to Beast-Handler Kozza at Grom'gol"}],
+                 accept=("Keep it warm, against your chest, inside your shirt. Kozza at Grom'gol knows raptors better than "
+                         "anybody south of the Vine Road."),
+                 done=("That's no jungle egg, that's Sunscale, from the Barrens, across the sea, and it's due to hatch any "
+                       "day. Somebody's been stealing eggs, and I know where they're going, so sit down.")),
+            dict(id="wc_re_smugglers", title="Eggs for the Pits", giver="gromgol_beast_handler",
+                 turn_in="bootybay_smuggler", zone="Grom'gol", level=33, grant=["wc_re_egg"],
+                 desc=("Beast-Handler Kozza says the egg is Sunscale, from the raptor grounds of the Southern Barrens across "
+                       "the sea, and it's due to hatch any day. Somebody's been stealing Barrens eggs and shipping them over "
+                       "to raise for the Gurubashi arena pits, where a raptor that's never seen its own flock fights to the "
+                       "death. The beast-drovers on the flats carry them in. Kozza wants the drovers stopped, and she wants "
+                       "to know who ships them. Velvet Pike, at Booty Bay, smuggles everything else, so she'll know."),
+                 objectives=[{"type": "fight", "target": "wc_re_pits", "count": 1,
+                              "label": "Get the hatchling away from the Gurubashi drovers"},
+                             {"type": "dialogue", "topics": ["the_trade", "the_ships", "the_hatchling"],
+                              "label": "Ask Velvet Pike who ships the eggs"}],
+                 topics={
+                     "the_trade": T(
+                         "Who ships raptor eggs?",
+                         "I didn't see you, and I'm not telling you, and this is a very good question. The arena pays forty "
+                         "gold a clutch for Barrens eggs, because a Sunscale raised in the pits fights like nothing else alive. "
+                         "I don't touch it, and that's not because I'm nice. It's because the eggs hatch in the hold, and then "
+                         "you've got a boat full of very small, very angry raptors."),
+                     "the_ships": T(
+                         "Where do they come from?",
+                         "Ratchet, on a goblin boat, in crates marked salt fish. The goblin who loads them is Fintan, who's "
+                         "built a whole career on never asking what's in the crates. I'd wager he's never asked about these, "
+                         "either. You might want to ask him for him."),
+                     "the_hatchling": T(
+                         "What do I do with her?",
+                         "You've got a raptor in your bag, and she's eating the strap, and she thinks you're her mother. That's "
+                         "your problem, and it's a bigger one every day, because they grow fast. Take her home, across the sea, "
+                         "to her own flock, if they'll have her. Do it before she's big enough to eat you."),
+                 },
+                 accept=("Take the egg with you, it won't hatch any kinder here. If it hatches on the road, don't let the "
+                         "drovers have it, whatever they offer."),
+                 done=("It hatched on you, did it, and now it won't get out of your bag? I'm sorry, I'm laughing, it's just "
+                       "your face. She's chewing your map. Go and see Fintan.")),
+            dict(id="wc_re_fintan", title="Salt Fish", giver="bootybay_smuggler", turn_in="ratchet_smuggler",
+                 zone="Booty Bay", level=34, grant=["wc_re_snap"],
+                 desc=("The Sunscale egg hatched on the Gurubashi flats, and the hatchling has decided you're her mother. She "
+                       "rides in your bag with her head out, screaming at anything that comes near, and she's eaten a strap "
+                       "and most of a map. Velvet Pike says the eggs come over from Ratchet in crates marked salt fish, "
+                       "loaded by a goblin called Fintan, who never asks what's in the crates. Take the hatchling across the "
+                       "sea to Ratchet. Show Fintan what was in his salt fish."),
+                 objectives=[{"type": "deliver", "target": "wc_re_snap", "count": 1,
+                              "label": "Show the hatchling to Smuggler Fintan in Ratchet"},
+                             {"type": "dialogue", "topics": ["the_crates", "the_buyer", "her_name"],
+                              "label": "Ask Smuggler Fintan about the salt fish"}],
+                 topics={
+                     "the_crates": T(
+                         "This came out of your salt fish.",
+                         "That came out of, no, no, that's not salt fish, that's a raptor, and it's looking at me. I've been "
+                         "loading those crates for a year, and I thought they were very warm for fish, and I didn't ask, "
+                         "because I never ask. She's biting my boot. I think I deserve that."),
+                     "the_buyer": T(
+                         "Who brings you the crates?",
+                         "A pair of Razormane from Blackthorn Ridge, who bring them to the edge of town at night and take their "
+                         "money from a goblin from the arena. The quilboar raid the raptor grounds when the Nest-Mother's off "
+                         "hunting. I'll tell the Cartel, and the boat won't run again. I'm going to start asking what's in "
+                         "crates, and I'm not happy about it."),
+                     "her_name": T(
+                         "Does she have a name?",
+                         "She should have, she's going to need one, she's going to be eight feet long and terrify people. Call "
+                         "her Snap, because that's what she's doing to my boot. Snap, stop it. She won't stop it, will she?"),
+                 },
+                 accept=("Don't let her near the boat's rigging, she'll eat it. Take her over to Ratchet and show the goblin "
+                         "what his fish looked like."),
+                 done=("Snap, she's called Snap now, and she's never going to let go of my boot. Take her home. Beastcaller "
+                       "Nira at Camp Taurajo knows the raptor grounds, and she'll know whether they'll have her back.")),
+            dict(id="wc_re_nira", title="Whether They'll Have Her", giver="ratchet_smuggler",
+                 turn_in="taurajo_beast_trainer", zone="Ratchet", level=35, grant=["wc_re_snap"],
+                 desc=("Snap is a Sunscale hatchling stolen as an egg from the raptor grounds of the Southern Barrens, shipped "
+                       "across the sea in crates marked salt fish, hatched on the Gurubashi flats, and named by a goblin she "
+                       "was biting at the time. She thinks you're her mother. She needs to go home before she's too big to "
+                       "carry, and before she forgets what a raptor is. Beastcaller Nira at Camp Taurajo knows the Sunscale "
+                       "flock. Take Snap to her and ask whether they'll have her back."),
+                 objectives=[{"type": "deliver", "target": "wc_re_snap", "count": 1,
+                              "label": "Take Snap to Beastcaller Nira at Camp Taurajo"},
+                             {"type": "dialogue", "topics": ["the_flock", "the_nest_mother", "the_thief"],
+                              "label": "Ask Beastcaller Nira whether the flock will take Snap back"}],
+                 topics={
+                     "the_flock": T(
+                         "Will her flock take her back?",
+                         "Maybe, and maybe not, because she smells of you and of a boat and of goblins. The young males will "
+                         "come out of the grass to see who stole her, and they'll think it was you. Don't run, and don't hurt "
+                         "them, because they're only doing what they should. Let them look at you until they're done."),
+                     "the_nest_mother": T(
+                         "Who decides whether she stays?",
+                         "The Nest-Mother, always, she's the oldest of them and she knows every egg she's ever laid. If she "
+                         "knows Snap, she'll take her, and nothing on the plains will argue. She's lost a whole clutch this "
+                         "year, to quilboar and to worse. She's angry, and she's grieving, and she'll be fierce."),
+                     "the_thief": T(
+                         "What's worse than quilboar?",
+                         "Razorbeak, the old male that robs nests, that's driven out of every flock on the plain and lives "
+                         "by stealing eggs. He's been taking what the quilboar leave behind. When you bring a hatchling to "
+                         "that nest, he'll smell it. He'll come, and you'll have to stand between him and the clutch."),
+                 },
+                 accept=("Keep the boat rail between her and the water, raptors can't swim and she doesn't know that yet. "
+                         "Nira will know what to do, she always does."),
+                 done=("Let me see her, little one, oh, look at those feet, she's going to be enormous. She's a Sunscale, all "
+                       "right, from the clutch that was taken in the spring. We'll take her out to the grounds at dawn.")),
+            dict(id="wc_re_home", title="Snap Goes Home", giver="taurajo_beast_trainer",
+                 turn_in="taurajo_beast_trainer", zone="Camp Taurajo", level=36,
+                 desc=("Beastcaller Nira says Snap is a Sunscale from the clutch stolen in the spring, and the Nest-Mother of "
+                       "the raptor grounds has lost a whole clutch this year. The young males will think you stole her. Then "
+                       "Razorbeak the Nestbreaker, the old male that robs nests, will smell the hatchling and come for the "
+                       "clutch. Take Snap out to the raptor grounds at dawn, stand your ground, and keep Razorbeak off the "
+                       "nest. Then come back to Nira and tell her what the Nest-Mother did."),
+                 objectives=[{"type": "fight", "target": "wc_re_nest", "count": 1,
+                              "label": "Take Snap to the raptor grounds and hold the nest"},
+                             {"type": "dialogue", "topics": ["the_nest_mother", "goodbye", "dawn"],
+                              "label": "Tell Beastcaller Nira what happened"}],
+                 topics={
+                     "the_nest_mother": T(
+                         "The Nest-Mother took her.",
+                         "She did, she knew her, I saw it from the rise, she put her nose to Snap's and that was all it took. "
+                         "In all my years keeping beasts, I've never seen a Nest-Mother take one back once it had smelled of "
+                         "people. You stood between her clutch and Razorbeak. I think she knew that too."),
+                     "goodbye": T(
+                         "She screamed at me when she went.",
+                         "That was goodbye, the way a raptor says it, and it was a good loud one. She'll grow up with her flock "
+                         "now and run the plains and frighten quilboar for forty years. She won't forget you. Raptors never "
+                         "forget the first face they see."),
+                     "dawn": T(
+                         "Will I see her again?",
+                         "Go out to the edge of the grounds at dawn, any dawn, and stand still by the long grass. A young "
+                         "Sunscale with very large feet will come to the edge and look at you, and then go back. That's her, "
+                         "checking on you. She'll do it all her life."),
+                 },
+                 accept=("Walk slowly, keep your hands open, and let her ride on your shoulder where they can see her. "
+                         "Whatever happens, don't hurt the Nest-Mother."),
+                 done=("Fintan sent these over from Ratchet, with a note that says sorry, and Kozza sent a raptor tooth on a "
+                       "string. I've added something from my own pack. Snap would want you to have them, if Snap wanted "
+                       "anything that wasn't food."),
+                 rewards=[
+                     dict(slot="head", kind="armor", type="mail", ident="hunter", name="Nest-Mother's Crest",
+                          icon="gear_inv_helmet_14",
+                          flavour="A mail helm crested with gold and rust-red Sunscale quills, shed by the Nest-Mother of "
+                                  "the Barrens. Young raptors come to the edge of the grass to look at whoever wears it."),
+                     dict(slot="hands", kind="armor", type="leather", ident="feral", name="Snap-Bitten Gloves",
+                          icon="gear_inv_gauntlets_03",
+                          flavour="Good leather gloves with a neat ring of tiny tooth marks round every finger. They're "
+                                  "very nearly chewed through, and they'll last forever."),
+                     dict(slot="ring", kind="armor", type=None, ident="caster", name="Eggshell Band",
+                          icon="gear_inv_jewelry_ring_31",
+                          flavour="A ring of gold and rust-red eggshell set in silver by a Taurajo jeweller, from the egg "
+                                  "that hatched on the Gurubashi flats."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE TOOTH (40-44), comedy: the Badlands dig and the Catalogue Ground, Freewind Post, Lowstair in the Lenswold.
+    # Dig-Foreman Hurley Copperseam of the Explorers' League has found a titan relic, a carved fang the length of his arm,
+    # covered in runes. Dr. Adaeze Okafor, an Earthborn palaeontologist with a nearly whole allosaur in the new rock to
+    # the south, says it's a tooth, and it's her tooth, and he's had it on his mantel for a month. They bet a barrel of
+    # Shagra's ale on it. Troggs, a geologist, the Catalogue Ground's constructs, a tauren runecarver and a forty-page
+    # report from the Lenswold later, it turns out they're both right, and arguing about author order.
+    # =================================================================================================================
+    CHAINS["the_tooth"] = dict(
+        title=("{name}, Third Author", "Earned settling the most important argument in Badlands palaeontology."),
+        people=[],
+        creatures={},
+        items={
+            "wc_dg_tooth": (
+                "The Relic, or the Tooth",
+                "A curved, serrated fang the length of a dwarf's forearm, brown and stone-heavy, wrapped in an Explorers' "
+                "League flag. Neat rows of angular runes are cut into its root, and a label in a palaeontologist's hand "
+                "is tied to its tip, and the label says MINE."),
+        },
+        fights={
+            "wc_dg_catalogue": dict(
+                zone="Badlands South", sub="The Catalogue Ground", level=43, scales=False,
+                waves=[["Cataloguing Construct", "Petrified Husk"],
+                       ["Keeper's Stoneward", "Cataloguing Construct"],
+                       ["Catalogue Keeper", "Cataloguing Construct"]],
+                intro=("Priya wanted to know if the runes on the tooth matched the marks on the Catalogue Ground's stones, so "
+                       "you've brought it to the edge of the ground to compare. The constructs notice. A cataloguing "
+                       "construct turns its great stone head toward the tooth, and its runes light up the same colour as the "
+                       "tooth's, and it says something in a voice like a quarry. It seems to think the tooth is overdue."),
+                between=["The first construct falls apart into neat, labelled pieces. Another one is already walking over "
+                         "with a stone tablet, and it looks like a form.",
+                         "The Catalogue Keeper itself rises from its plinth, holding out one enormous hand for the tooth. It "
+                         "has the patience of something that's been waiting since before the dwarves."],
+                won=("The constructs are still, and the tooth's runes have gone dark again. Priya has written down every mark "
+                     "on every stone, very fast, and she's laughing. She says the runes on the tooth aren't a curse or a "
+                     "prayer. She thinks they're a shelf number."),
+                where="the Catalogue Ground of the Badlands"),
+        },
+        quests=[
+            dict(id="wc_dg_relic", title="The Relic", giver="bn_dig_foreman", turn_in="bn_dig_foreman",
+                 zone="Badlands North", level=40,
+                 desc=("Dig-Foreman Hurley Copperseam has been with the Explorers' League at the Uldaman dig for twenty years, "
+                       "and a month ago he found the relic of his career. It's a carved fang the length of his arm, covered in "
+                       "titan runes, and it's on his mantel in the foreman's hut. Dr. Adaeze Okafor, the Earthborn bone "
+                       "doctor in the new rock to the south, says it's a tooth. She says it's her tooth, specifically, and "
+                       "she wants it back. Ask Hurley about the relic."),
+                 objectives=[{"type": "dialogue", "topics": ["the_relic", "the_doctor", "the_bet"],
+                              "label": "Ask Dig-Foreman Hurley about his relic"}],
+                 topics={
+                     "the_relic": T(
+                         "What is the relic?",
+                         "A ceremonial fang of the titans, carved in their own image of some great beast, the runes cut by "
+                         "their own hands, found by mine in the dig's lowest gallery. I've spent twenty years looking for one "
+                         "thing that proves the titans had a sense of beauty. This is it. It's the finest piece of carving "
+                         "I've ever seen."),
+                     "the_doctor": T(
+                         "What does Dr. Okafor say?",
+                         "That it isn't carved, it's grown, it's a tooth, out of a beast she calls an allosaur that lived "
+                         "before her world had grass. She says it's the missing tooth out of the skull she's digging, and the "
+                         "troggs must have carried it into my gallery. She came up here and tied a label on it. The label "
+                         "says MINE, in capital letters."),
+                     "the_bet": T(
+                         "How will you settle it?",
+                         "We've bet a barrel of Shagra's best ale on it, and we've agreed on a judge, which is you, because "
+                         "you've no opinion and you can carry things. Take it down to her and let her make her case. Then "
+                         "let her see what a dwarf can prove. I've never lost a bet about rock, and I've made a lot of them."),
+                 },
+                 accept=("Come into the hut, mind the relic, it's on the mantel. Don't touch the label, she'll know, she "
+                         "always knows."),
+                 done=("Wrap it in the League's flag, it's earned it. Take it to her, and listen to her, and then come back "
+                       "and tell me she's wrong.")),
+            dict(id="wc_dg_okafor", title="Mine", giver="bn_dig_foreman", turn_in="bs_bone_reader",
+                 zone="Badlands North", level=40, grant=["wc_dg_tooth"],
+                 desc=("Dig-Foreman Hurley Copperseam says the carved fang from the Uldaman dig is a titan relic, the finest "
+                       "carving he's ever seen. Dr. Adaeze Okafor says it's the missing tooth of the allosaur she's digging "
+                       "out of the new rock in the southern Badlands, and she's tied a label to it that says MINE. They've bet "
+                       "a barrel of Shagra's ale on it, and you're the judge. Take the fang to Dr. Okafor. Let her make her "
+                       "case."),
+                 objectives=[{"type": "deliver", "target": "wc_dg_tooth", "count": 1,
+                              "label": "Take the fang to Dr. Adaeze Okafor"},
+                             {"type": "dialogue", "topics": ["the_tooth", "the_allosaur", "the_runes"],
+                              "label": "Let Dr. Okafor make her case"}],
+                 topics={
+                     "the_tooth": T(
+                         "Is it a tooth?",
+                         "Look at the serrations along the edge, like a steak knife, and the wear at the tip, and the root, "
+                         "which is a root, because teeth have roots and carvings don't. It's a maxillary tooth from an "
+                         "allosaur, a big one, eleven metres. I've held a hundred of them in Colorado. I could pick this one "
+                         "out of a bucket blindfolded."),
+                     "the_allosaur": T(
+                         "Tell me about the allosaur.",
+                         "She's lying in the new rock out there, nearly whole, the finest specimen I've ever seen, and she came "
+                         "through with the rock when the world changed. She's missing one tooth, upper jaw, left side, third "
+                         "from the front. I measured the socket. This tooth fits it like a key."),
+                     "the_runes": T(
+                         "What about the runes?",
+                         "Ah, well, the runes, yes, that's where Hurley's got me, and I'll admit it to you and not to him. "
+                         "Somebody cut those runes into the root, very neatly, a long time ago, which makes no sense for a "
+                         "tooth from my world. Unless the rock came through, and something here found the tooth, and wrote on "
+                         "it. That's a better question than whose it is."),
+                 },
+                 accept=("Carry it carefully, it's the most important carving in Azeroth, and I'll be here when you come "
+                         "back with my ale."),
+                 done=("The rest of the jaw's gone from my dig, you know, three more teeth and a piece of the maxilla, "
+                       "stolen in the night. Troggs, Priya says, and she's been tracking them. She'll tell you where they "
+                       "went.")),
+            dict(id="wc_dg_troggs", title="The Rest of the Jaw", giver="bs_bone_reader", turn_in="bn_geologist",
+                 zone="Badlands South", level=41,
+                 desc=("Dr. Adaeze Okafor's allosaur is missing a tooth, and Hurley's relic fits the socket like a key. Then "
+                       "there are the runes, cut neatly into the root a long time ago, which no tooth from her world should "
+                       "have. The rest of the jaw has been stolen from her dig by troggs, and the troggs live at the Uldaman "
+                       "dig, which means Hurley's gallery. Priya Natarajan, the geologist mapping where the two rocks meet, has "
+                       "been tracking them. Get the jaw back from the troggs, then ask Priya what she's found."),
+                 objectives=[{"type": "kill", "target": "Dig Trogg", "alt_targets": ["Shadowforge Digger"], "count": 8,
+                              "zone": "Badlands North", "label": "Take the allosaur's jaw back from the dig's troggs"},
+                             {"type": "dialogue", "topics": ["the_contact", "the_jaw", "the_marks"],
+                              "label": "Ask Priya Natarajan what she's found"}],
+                 topics={
+                     "the_contact": T(
+                         "What have you been mapping?",
+                         "The contact between the two formations, the old Badlands rock and the new rock from home, the "
+                         "Morrison. There isn't a contact, there's no join, no fault, no weathering. The new rock just sits on "
+                         "the old like a book on a table. My advisor won't believe me, and I can't stop staring at it."),
+                     "the_jaw": T(
+                         "Did the troggs have the jaw?",
+                         "Three teeth and the maxilla, in a trogg nest in Hurley's lowest gallery, laid out in a row on a flat "
+                         "stone. The troggs didn't steal it to eat, they stole it to put it back. That's where Hurley's relic "
+                         "came from too, the same flat stone. The troggs have been carrying her allosaur into the dig a piece at "
+                         "a time."),
+                     "the_marks": T(
+                         "Why would they do that?",
+                         "Because the flat stone's got runes on it, the same runes as the tooth's root, and the same runes as the "
+                         "stones on the Catalogue Ground to the south. I think the troggs are doing what something told them "
+                         "to do a very long time ago. I think it's filing. I want to take the tooth to the Catalogue Ground and "
+                         "compare the marks, and I'd like you to come, because the constructs move."),
+                 },
+                 accept=("Hurley's going to hate this part, so don't tell him till it's done. The troggs are in his lowest "
+                         "gallery, and they bite."),
+                 done=("Three teeth and the maxilla, and they all go back to Adaeze, every piece. The tooth comes with us to "
+                       "the Catalogue Ground. If I'm right, the constructs will know it.")),
+            dict(id="wc_dg_catalogue", title="Overdue", giver="bn_geologist", turn_in="pt_freewind_runes",
+                 zone="Badlands North", level=43,
+                 desc=("Priya Natarajan found the allosaur's stolen jaw laid out on a flat stone in the troggs' nest in "
+                       "Hurley's lowest gallery, and the stone is cut with the same runes as the tooth's root and the "
+                       "Catalogue Ground's stones. She thinks the troggs have been filing the bones where something told "
+                       "them to, a long time ago. She wants to take the tooth to the Catalogue Ground and compare the marks, "
+                       "and the constructs there move. Then the runes need reading. Runecarver Sakima Stonehollow at Freewind "
+                       "Post reads runes older than writing."),
+                 objectives=[{"type": "fight", "target": "wc_dg_catalogue", "count": 1,
+                              "label": "Compare the tooth's runes at the Catalogue Ground"},
+                             {"type": "dialogue", "topics": ["the_runes", "the_shelf", "the_titans"],
+                              "label": "Ask Runecarver Sakima to read the runes"}],
+                 topics={
+                     "the_runes": T(
+                         "Can you read these runes?",
+                         "Some of them, the way you can read a word in a language you half know. They're the old earth-runes, "
+                         "older than my people's, the ones carved on the oldest stones in the world. Our elders say they were "
+                         "the first marks anything ever made. I've never seen them on a tooth."),
+                     "the_shelf": T(
+                         "What do they say?",
+                         "Tooth, large, one, and then a number, a long one, and then a word that means kept, or placed. I've "
+                         "seen that word on the boundary stones at Thunder Bluff, the ones nobody carved. Your geologist is "
+                         "right, it isn't a prayer and it isn't a curse. It's a label, it's somebody's catalogue, and the tooth "
+                         "is item four thousand and something."),
+                     "the_titans": T(
+                         "So it's a titan relic after all?",
+                         "It's a tooth, and it's a titan relic, and it's both, the way a book in a library is both a book and "
+                         "a library's. The bone grew in the doctor's world, and something old in this one found it and wrote "
+                         "its number on it. Your dwarf and your doctor are both right, and they're going to hate that. I'd "
+                         "send it to the sky folk's scholars, who argue for a living, and let them write it down."),
+                 },
+                 accept=("Bring the tooth, and your notebook, and keep your head down. If the constructs want it back, they're "
+                         "going to have to fill in a form."),
+                 done=("Both right, the dwarf and the doctor, that's the funniest thing I've heard since the plains split. "
+                       "Take it up to the Lenswold, where the scholars will write forty pages on it. They'll enjoy that very "
+                       "much.")),
+            dict(id="wc_dg_review", title="Forty Pages", giver="pt_freewind_runes", turn_in="ls_envoy",
+                 zone="Freewind Post", level=44, grant=["wc_dg_tooth"],
+                 desc=("Runecarver Sakima Stonehollow has read the runes on Hurley's relic, and they aren't a curse or a "
+                       "prayer. They're a label, a number in some ancient catalogue, cut into the root of a tooth that grew "
+                       "in Dr. Okafor's world. The dwarf and the doctor are both right, and they're going to hate it. "
+                       "Apothecary Halloran Pike at Lowstair trades notes with the scholars of the Lenswold, who argue for a "
+                       "living. Take the tooth up to him and ask for a proper review."),
+                 objectives=[{"type": "deliver", "target": "wc_dg_tooth", "count": 1,
+                              "label": "Take the tooth to Apothecary Halloran Pike at Lowstair"},
+                             {"type": "dialogue", "topics": ["the_review", "the_verdict", "the_authors"],
+                              "label": "Ask Halloran Pike what the scholars concluded"}],
+                 topics={
+                     "the_review": T(
+                         "What did the scholars do?",
+                         "They argued for nine days, in four courts, in two languages and one dead one, and the refectory ran "
+                         "out of tea. A third-year student fainted. The senior fellow measured the tooth with callipers so "
+                         "old they're a relic themselves. Then they wrote it all down, forty pages, double-sided."),
+                     "the_verdict": T(
+                         "What's the verdict?",
+                         "Page forty, last paragraph, I'll read it to you, it's the only part anybody will read. It says the "
+                         "object is a tooth, of a beast from the Earthborn's world, bearing a label in an ancient hand of this "
+                         "one. It says that both parties are correct, and that both should be ashamed of their tone. I've "
+                         "never enjoyed a document more."),
+                     "the_authors": T(
+                         "What about the bet?",
+                         "The scholars recommend the parties publish together, and they've already drafted the title page. "
+                         "There's a dispute over whose name goes first, and the senior fellow has ruled on it. He says the "
+                         "name that goes first belongs to whoever carried the tooth. That's you, I'm afraid."),
+                 },
+                 accept=("The Lenswold will be thrilled, they don't get many teeth. Hold it by the flag, the runes are "
+                         "delicate."),
+                 done=("Take the report down to the foreman, and the tooth with it, and be there when he reads page forty. "
+                       "I'd give a great deal to see his face, and I haven't had a face of my own in years.")),
+            dict(id="wc_dg_ale", title="Shagra's Best Ale", giver="ls_envoy", turn_in="bn_dig_foreman",
+                 zone="Lowstair", level=44,
+                 desc=("The Lenswold's scholars argued for nine days and wrote forty pages, and page forty says Hurley's relic "
+                       "is a tooth from Dr. Okafor's world with a label from an ancient hand of this one. Both parties are "
+                       "correct, and both should be ashamed of their tone. The scholars recommend they publish together, "
+                       "with your name first. There's still a barrel of Shagra's ale riding on it. Take the report to Hurley "
+                       "at the dig, where Dr. Okafor is waiting."),
+                 objectives=[{"type": "dialogue", "topics": ["page_forty", "the_barrel", "the_paper"],
+                              "label": "Read page forty to Hurley and Dr. Okafor"}],
+                 topics={
+                     "page_forty": T(
+                         "Both of you are right.",
+                         "Both of us, a tooth and a relic, that's, well, that's, I don't know what that is. She's laughing, "
+                         "look at her, she's laughing so hard she's sat down in the spoil heap. A label, the titans put a label "
+                         "on her lizard. Twenty years I've waited to find out what they were like, and it turns out they were "
+                         "librarians."),
+                     "the_barrel": T(
+                         "Who gets the ale?",
+                         "Nobody won, so we're drinking it together, the doctor and me, tonight, in the hut, under the place on "
+                         "the mantel where the tooth was. She says the tooth goes back in her skull, and I've said yes, and the "
+                         "label stays on it, and she's said yes. That's how science works, apparently. It's a lot like "
+                         "drinking."),
+                     "the_paper": T(
+                         "Will you publish together?",
+                         "Copperseam and Okafor, or Okafor and Copperseam, we argued about that all afternoon, and then we "
+                         "read the bit where your name goes first. So it's you, then her, then me, and she's agreed I can be "
+                         "last as long as I'm not least. A dwarf, a palaeontologist and whoever you are. It'll be the "
+                         "finest paper in the history of two worlds."),
+                 },
+                 accept=("Take the report to the dig, and stand well back when he reads it. Don't let him tear page forty, "
+                         "it's the only copy that's been signed."),
+                 done=("These came out of the gallery with the bones, things the troggs had filed with them, and Adaeze says "
+                       "you're to have your pick. A first author deserves something. Come back for the ale, it's a big "
+                       "barrel."),
+                 rewards=[
+                     dict(slot="mace_2h", kind="weapon", type="mace_2h", ident="strength",
+                          name="Copperseam's Excavation Maul", icon="gear_inv_hammer_03",
+                          flavour="Twenty years of Explorers' League digging in one heavy maul. It's never broken a "
+                                  "specimen, and it's broken a great many troggs."),
+                     dict(slot="chest", kind="armor", type="leather", ident="agility",
+                          name="Field Jacket of the Morrison", icon="gear_inv_chest_leather_09",
+                          flavour="A palaeontologist's canvas-and-leather field jacket with nineteen pockets, every one "
+                                  "holding a brush, a label or a bone."),
+                     dict(slot="ring", kind="armor", type=None, ident="healer", name="Shelf Number Ring",
+                          icon="gear_inv_jewelry_ring_33",
+                          flavour="A stone ring from the troggs' filing stone, cut with a long number in the oldest runes in "
+                                  "the world. Somebody, somewhere, knows exactly where it belongs."),
+                 ]),
+        ],
+    )
