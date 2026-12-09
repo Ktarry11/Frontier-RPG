@@ -1,7 +1,6 @@
 {
  "_doc": [
-  "SWORN SKILLS - built by tools/build_sworn_skills.py from tools/wave4/sworn_skills.json. Do not edit here; edit the source and rebuild.",
-  "CHECK tools/BUILDERS.md BEFORE RE-RUNNING ANY BUILDER (5 Dec 2026): if a later pass changed this file, a blind re-run undoes it; test with tools/dev/builder_drift.sh first."
+  "SWORN SKILLS - built by tools/build_sworn_skills.py from tools/wave4/sworn_skills.json. Do not edit here; edit the source and rebuild."
  ],
  "adrian_templar": {
   "from": "Wave 4: 'he stops holding the line and spreads it, so the whole party shares the damage he'd have taken. It's about letting other people carry some of it.'",
@@ -252,6 +251,34 @@
     ],
     "pct": 100
    }
+  }
+ },
+ "beau_druid": {
+  "from": "Wave 4: 'what he resolves is the dread of saying out loud that they might be gone. ... whatever comes up out of the water at the party comes through him first.'",
+  "ability": {
+   "ability_id": "personal_sworn_beau_through_me_first",
+   "name": "It Comes Through Me First",
+   "engine": "live: damage_share 100% to Beau from every ally, 45% lighter, for 3 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 45
+   },
+   "description": "Beau puts himself between the party and whatever's coming. For 3 turns every hit aimed at an ally lands on him instead, and he takes 45% less from it.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
   }
  },
  "berat_tinker": {
@@ -4646,6 +4673,56 @@
     "lethal_only": true,
     "uses": 1
    }
+  }
+ },
+ "ulises_druid": {
+  "from": "Wave 4: 'what he resolves is the guilt of being happy here. ... the roots come up round the whole party at once, and they hold hardest where the shore is breaking.'",
+  "ability": {
+   "ability_id": "personal_sworn_ulises_roots_keep_a_coast",
+   "name": "The Way Roots Keep a Coast",
+   "engine": "live: heals_party_pct_max 20, and wounded_allies_bonus_pct 20 for each ally below half health",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 20,
+   "wounded_allies_bonus_pct": 20,
+   "description": "Mangrove roots come up round the whole party. Heals every ally for 20% of their maximum health, and 20% more for each ally below half health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 50,
+     "effect_value": 60
+    },
+    {
+     "rank": 2,
+     "level_req": 15,
+     "cost": 70,
+     "effect_value": 190
+    },
+    {
+     "rank": 3,
+     "level_req": 30,
+     "cost": 90,
+     "effect_value": 320
+    },
+    {
+     "rank": 4,
+     "level_req": 45,
+     "cost": 110,
+     "effect_value": 450
+    },
+    {
+     "rank": 5,
+     "level_req": 60,
+     "cost": 130,
+     "effect_value": 580
+    }
+   ]
   }
  },
  "valentina_starcaller": {

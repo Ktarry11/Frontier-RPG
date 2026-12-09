@@ -1044,6 +1044,95 @@
         "mail_see_me": "You'll hear all of it, and you'll hear it from me. Come to the Drowned Shrine."
       }
     },
+    "beau_druid": {
+      "home": "Wetlands South",
+      "dials": {
+        "warmth": 1.5,
+        "nerve": 1.3,
+        "pride": 0.9,
+        "restless": 0.8
+      },
+      "likes": [
+        "full_party",
+        "beast"
+      ],
+      "dislikes": [
+        "quest_abandoned",
+        "grinding"
+      ],
+      "stages": {
+        "stranger": "I'm Beau, out past the landing in the camp on stilts. If you're passing through the bayou, come by and eat something, because nobody leaves my place hungry.",
+        "acquaintance": "Houma, down in Terrebonne Parish, in Louisiana. I ran a shrimp boat called the Miss Renee for twenty years, and I'll tell you all about her if you've got a week.",
+        "companion": "The Miss Renee was named for my wife, and my daughter Claire painted the lure on my belt when she was eleven. They were up in Baton Rouge that weekend looking at the university. I was supposed to drive up on the Sunday.",
+        "friend": "I don't say this to people, so let me get it out. Every morning I tell myself they came through somewhere and they're fine, and every night I don't believe it. I keep cooking for everybody because if I stop, I'll sit down, and I don't know if I'll get up.",
+        "sworn": "You stuck with me through the worst of it, and you never once told me to cheer up. Whatever comes up out of the water at you from now on, it comes through me first."
+      },
+      "moments": [
+        {
+          "id": "the_lure",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's turning the chartreuse lure over in his fingers by the fire, not looking at anybody.",
+          "options": [
+            {
+              "text": "Claire painted that, didn't she?",
+              "trust": 12,
+              "reply": "She did, at the kitchen table, with my wife's nail polish. Renee was furious about the polish, and she kept the lure on the fridge for a month anyway."
+            },
+            {
+              "text": "You should fish with it some time.",
+              "trust": 0,
+              "reply": "No, cher, not that one. You don't put a thing like that in the water where something might take it."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's sitting up in the mud laughing, a little too hard, and nobody else is.",
+          "line": "Well, that went about as good as my first gumbo. Everybody still got all their arms?",
+          "options": [
+            {
+              "text": "You don't have to joke about it.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "No, maybe I don't. That one scared me some, if you want the truth. Give me a minute and I'll be all right."
+            },
+            {
+              "text": "Your first gumbo was that bad?",
+              "trust": 4,
+              "mood": 3,
+              "reply": "Mais, it was worse. My mama fed it to the dog, and the dog left home."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've been walking these same paths for days now. I'm starting to talk to the herons, and they're not great company.",
+        "leaving_good": "Good run, every one of you, and I'm proud of you. I'm going back to the landing to cook for the children for a while, so come eat when you're passing.",
+        "leaving_bored": "I can't keep walking in circles, cher, it gets into my head. Come find me at the landing when there's something real to do.",
+        "after_wipe": "All right, everybody up slow, and check each other. I'll put something on to eat once we're out of here.",
+        "wipe_warning": "Twice we've gone down now, and I've seen what happens when people keep pushing on a bad tide. Let's think before we go again.",
+        "wipe_leave": "No, I'm done, I'm going home to the landing. I can't watch the people I'm with go down three times running.",
+        "zone_warning": "We're too small for this country yet, and I can feel it in my teeth. We should turn back while we can.",
+        "zone_leave": "I'm going back to the bayou, and you'd be smart to come with me. We'll try it again when we're bigger.",
+        "gear_refuse": "No thank you, I'll keep my own hide on. It's fit me fine this long.",
+        "gear_taken": "Go on and take it, then. I'll manage in what's left, I always do.",
+        "gear_short": "This leather's thin as a paper plate now. Get me something heavy and I'll stand in front of anything.",
+        "gear_upgrade": "Oh, now that's nice. I could stand in front of a whole bull gator in this.",
+        "back": "Well, look what the tide brought in! I kept a bowl warm for you, and it's only a little burnt.",
+        "send_word": "Beau has sent word from the Families' Landing. The children have eaten him out of rice, and he's ready to go.",
+        "walkout_talk": "Me walking out on you like that, it wasn't right, and I'm sorry for it. Sit down and eat something, and I'll explain myself.",
+        "neglect": "I've been sat here so long the Arceneaux children taught me a card game, and they cheat, cher, every one of them.",
+        "asked_to_stay": "All right, I'll stay for one more. After that the landing's going to want its cook back.",
+        "on_break": "Beau is cooking for the Families' Landing in Wetlands South. He'll be ready to go again in a few days.",
+        "mail_yes": "Cher, I read your letter twice over coffee! I'll be in {town} in a few days, and I'm bringing boudin.",
+        "mail_later": "Not this week, the river's up and the landing needs every pair of hands. Ask me again soon.",
+        "mail_see_me": "That's a front porch conversation, cher, not a letter one. Come down to the landing and we'll talk over a bowl.",
+        "quest_abandoned": "You just walk away from it? Somebody asked us for help, and they're still waiting on it."
+      }
+    },
     "berat_tinker": {
       "home": "Brill",
       "dials": {
@@ -10198,6 +10287,94 @@
         "mail_see_me": "Let's not do this by letter. Come to Fenris and we'll talk it through before, not during, like I always say."
       }
     },
+    "ulises_druid": {
+      "home": "Menethil Harbor",
+      "dials": {
+        "warmth": 1.4,
+        "nerve": 0.9,
+        "pride": 1.0,
+        "restless": 1.2
+      },
+      "likes": [
+        "new_ground",
+        "quest"
+      ],
+      "dislikes": [
+        "grinding",
+        "undead"
+      ],
+      "stages": {
+        "stranger": "I'm Ulises, the one planting sticks in the mud of the drowned row. They're mangroves, and in ten years they'll be holding up half the harbour, so please don't step on them.",
+        "acquaintance": "Veracruz, on the Gulf of Mexico, and then Xalapa up in the hills, where the institute was. I spent fifteen years in a lagoon counting crabs, and I loved every single day of it.",
+        "companion": "My mother lives in Xalapa, in the house I grew up in. She'd stopped knowing me before all this, and she called me by her brother's name, Lalo. I went up every Sunday anyway, because she was always so happy to see Lalo.",
+        "friend": "Can I tell you something terrible? I'm happier here than I ever was at home. The work is wonderful, and the plants are new, and every night I feel guilty about it, because I don't know where she is.",
+        "sworn": "You heard the worst thing I've ever said about myself, and you didn't flinch. Wherever you go now, I'll keep you alive, the way the roots keep a coast."
+      },
+      "moments": [
+        {
+          "id": "the_notebook",
+          "stage": "friend",
+          "when": "talk",
+          "prompt": "He's drawing a leaf in his field notebook by the fire, very carefully, with his tongue between his teeth.",
+          "options": [
+            {
+              "text": "Who are the notebooks for?",
+              "trust": 12,
+              "reply": "For whoever comes after me, I think. And a little bit for my mother. She used to press flowers in the phone book, and she'd have loved these."
+            },
+            {
+              "text": "Don't you ever stop working?",
+              "trust": 2,
+              "reply": "Not really, no, and I'm sorry if it's annoying. When I stop, I start thinking, and drawing is better than thinking."
+            }
+          ]
+        },
+        {
+          "id": "first_wipe",
+          "stage": "any",
+          "when": "wipe",
+          "prompt": "After the wipe he's going from one of you to the next with his hands out, not saying anything at all, which isn't like him.",
+          "line": "Everybody breathe for me, please, slowly. Let me look at each of you before anyone stands up.",
+          "options": [
+            {
+              "text": "That was on me. I pulled too early.",
+              "trust": 8,
+              "mood": 4,
+              "reply": "Thank you for saying so, really, these things happen to everybody. Next time give me a moment to get the roots down first, and I'll keep you up."
+            },
+            {
+              "text": "Your healing was too slow.",
+              "trust": 0,
+              "mood": -4,
+              "reply": "Maybe it was, and I'll think about that tonight. It doesn't feel nice to hear, though."
+            }
+          ]
+        }
+      ],
+      "lines": {
+        "bored_warning": "We've walked past this same tree four times, and I've already drawn it twice. Can we go somewhere I haven't been?",
+        "leaving_good": "That was wonderful, all of it, and I've got a notebook full. I'm going back to the drowned row to plant for a while.",
+        "leaving_bored": "I'm sorry, but I can't do the same circle again. Come find me at Menethil when there's something new to see.",
+        "after_wipe": "Slowly, everybody, slowly. Let me look at you before you try to be brave.",
+        "wipe_warning": "Twice now, and I could barely hold some of you. Please, let's be more careful.",
+        "wipe_leave": "I can't do it a third time, I'm sorry. I'm going back to Menethil before I lose somebody.",
+        "zone_warning": "We're not ready for this place, and even the plants here look angry. I think we should turn back.",
+        "zone_leave": "I'm going home to the harbour, and I really think you should come with me. We'll come back stronger.",
+        "gear_refuse": "No, thank you, I'll keep my robe. It's got pockets for my seeds.",
+        "gear_taken": "Please, take it, it's yours. I don't need much as long as I've got my notebook.",
+        "gear_short": "This robe's falling apart, and it's mostly mud by now. Something with a bit more weave, please, and plenty of pockets.",
+        "gear_upgrade": "Oh, que bonito, look at this! I'd plant a whole forest in this.",
+        "back": "You came back! I've got so many new things to show you, so sit down.",
+        "send_word": "Ulises has sent word from Menethil Harbor. The new mangroves have taken, and he's got room in his notebook again.",
+        "walkout_talk": "I left, and I'm sorry, I panicked. Come sit with me and I'll try to explain.",
+        "neglect": "All that time on the bench, I named every heron on the drowned row. There are eleven, and Gregorio is my favourite.",
+        "asked_to_stay": "Bueno, one more trip. After that the mangroves need watering, and nobody else remembers.",
+        "on_break": "Ulises is planting mangroves along the drowned row at Menethil Harbor. He'll be ready to travel again soon.",
+        "mail_yes": "I got your letter, and I'm so happy! I'll be in {town} in a few days, with seeds.",
+        "mail_later": "Not this week, I'm sorry, the new line of mangroves is still too young to leave.",
+        "mail_see_me": "There's too much to say on paper, so please, come to the drowned row and I'll make coffee."
+      }
+    },
     "valentina_starcaller": {
       "home": "Moonglade",
       "dials": {
@@ -10646,8 +10823,8 @@
       ],
       "stages": {
         "stranger": "I'm Ximena, the one at the Glacier Foot yelling at people to clip in. If you're going up the ice, come and see me first, and I'll tell you if you're coming back.",
-        "acquaintance": "Huaraz, in the Cordillera Blanca, in Peru. I ran a guiding company with my cousin Rosa, and I summited Huascaran eleven times. On a mountain I'm very rude. Down here I'll feed you until you can't move.",
-        "companion": "Sunday lunch at my grandmother's, every week, twenty of us at one table, cuy if it was a birthday, and everybody shouting. My cousin Rosa still owes me money from a card game in 2019. I'd give her the money just to hear her argue about it.",
+        "acquaintance": "Huaraz, in the Cordillera Blanca, in Peru. I ran a guiding company with my cousin Yesenia, and I summited Huascaran eleven times. On a mountain I'm very rude. Down here I'll feed you until you can't move.",
+        "companion": "Sunday lunch at my grandmother's, every week, twenty of us at one table, cuy if it was a birthday, and everybody shouting. My cousin Yesenia still owes me money from a card game in 2019. I'd give her the money just to hear her argue about it.",
         "friend": "I led two rescues on Huascaran in the same storm. The first one I carried down on my back. The second was a girl, nineteen, her first big mountain, and I went back up for her twice. I came down on my own. I don't say her name, and I'd like you not to ask yet.",
         "sworn": "On the mountain I promise everybody the same thing, that I bring them down. I've only broken it once. I'm making it to you now, off the mountain too, wherever you go."
       },
