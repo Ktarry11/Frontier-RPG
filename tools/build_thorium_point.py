@@ -184,10 +184,14 @@ FACTION = {
     "dungeon_rep": {"_comment": "A boss kill in Khaz Varun pays 75.", "per_boss": 75,
                     "dungeons": ["Khaz Varun, the Black Hollow"]},
 }
-#: the loyalists in the Cauldron (10 a kill to Honored) and Khaz Varun's trash (10 a kill to Revered); filled in as the
-#: Cauldron's creatures go in (tools/build_searing_gorge_content.py)
-KILL_REP_HONORED = []
-KILL_REP_REVERED = []
+#: the slavers and the loyalists (10 a kill to Honored; tools/build_searing_gorge_content.py) and Khaz Varun's trash (10 a
+#: kill to Revered)
+KILL_REP_HONORED = ["Loyalist Smelter", "Loyalist Slagcaller", "Firelord's Zealot", "Flamekeeper Priest",
+                    "Firesworn Guard", "Seam Cultist", "Dark Iron Slaver", "Dark Iron Taskmaster", "Tunnel Slaver",
+                    "Tunnel Overseer"]
+KILL_REP_REVERED = ["Ashclaim Trespasser", "Crazed Miner", "Masked Zealot", "Chained Berserker", "Fire-Worshipper",
+                    "Iron Golem", "Stone Golem", "Clockwork Sentry", "Steam Automaton", "Forge Titan", "Iron Hound",
+                    "Molten Thane"]
 
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
 HONORED = [("tp_seamwatch_pendant", "Seamwatch Pendant", "neck", "armor", None, "strength", 40,
