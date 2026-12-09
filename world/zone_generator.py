@@ -6435,6 +6435,9 @@ def _build_all_zones():
     from tools import handbuilt_uldaman as dulda                # Uldaman, the Badlands' dungeon, 40-45, two floors
     for _floor in dulda.FLOORS:
         zones[_floor] = dulda.generate_floor(_floor)
+    from tools import handbuilt_black_ordu as dordu           # the Burning Steppes' home-brew dungeon, 55-58, two floors
+    for _floor in dordu.FLOORS:
+        zones[_floor] = dordu.generate_floor(_floor)
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)

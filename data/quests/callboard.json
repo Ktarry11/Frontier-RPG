@@ -22579,6 +22579,35 @@
       }
     },
     {
+      "quest_id": "cbd_black_ordu",
+      "title": "Heroic: The Black Ordu",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "black_ordu",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A war-council notice with a capital's seal: Ghazrath the Patient has been seen at the heart of The Black Ordu again, as strong as ever, and every capital's council wants it put down on a heroic run, by a group ready for the worst it can do. Choose Heroic at the door. Bring it down and come back to any board, and the councils will pay in marks.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Ghazrath the Patient",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Ghazrath the Patient on a heroic run of The Black Ordu"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of The Black Ordu. Only a heroic run counts, and only Ghazrath the Patient, at the end of it.",
+      "turn_in_text": "The councils' scouts confirm it: Ghazrath the Patient is down, on a heroic run. Well fought. The big pouch is yours.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "The Black Ordu",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbt_ambermill_tower",
       "title": "Timewalking: Ambermill Tower",
       "giver_npc_id": "callboard",

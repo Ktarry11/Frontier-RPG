@@ -107,6 +107,9 @@ AMBIENT = {
     "fc_envoy": ("Baatar of the Nine Banners", "human", M, 4, "down",
                  "Aigerim sent me to sit on this ridge and talk to the orcs, so here I sit. Your Commander shouts, and "
                  "I drink tea. We understand each other better every week."),
+    "fc_herd_master": ("Herd-Master Ganbold", "human", M, 2, "down",
+                       "These are the Banners' remounts, and I count them every morning. Since the Tenth Banner went "
+                       "over, I count them every night as well."),
     "pt_fc_hide": ("Tanner Dulma", "human", F, 3, "down",
                    "Skinning and leatherworking. On the steppe nothing of an animal goes to waste, not the hide, the "
                    "sinew or the bone. I'll teach you to take it all and use it all."),

@@ -54,8 +54,10 @@ MAPS = {
     SQ.DEN: (None, None, ("The East Steppes", "The Dreadmaul Den")),
     SQ.KURGAN: (None, None, ("The West Steppes", "The Kurgan")),
     SQ.CLUTCH: (None, None, ("The Scorch", "The Ember Clutch")),
+    SQ.ORDU: (None, None, ("The West Steppes", "The Black Ordu")),
+    SQ.KILN: (None, None, ("The West Steppes", "The Black Ordu: The Kiln Below")),
 }
-CAVES = {SQ.DEN, SQ.KURGAN, SQ.CLUTCH}
+CAVES = {SQ.DEN, SQ.KURGAN, SQ.CLUTCH, SQ.ORDU, SQ.KILN}
 #: the hidden doors: no explore point within this many tiles of one (Kyle: never point at hidden content)
 HIDDEN = {SQ.EAST: __import__("tools.handbuilt_east_steppes", fromlist=["x"]).HIDDEN_DOOR,
           SQ.WEST: __import__("tools.handbuilt_west_steppes", fromlist=["x"]).HIDDEN_DOOR}
