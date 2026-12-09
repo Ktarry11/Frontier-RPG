@@ -320,6 +320,8 @@ ZONE_BACKGROUND = {
     "Thorium Point": "st_blowdown",               # the Brotherhood's shelf on the rim
     "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set
     "The Cauldron": "st_ashvent",                 # the Seam's lava and black crust: Stonetalon's vent set
+    "The Slave Tunnels": "fire_dungeon",          # the Dark Irons' slave workings under the slag pits
+    "The Seam Below": "fire_dungeon",             # the lava tube round the lake of fire
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
     "The Snowfields": "ws_spruce_snowfield",
     "The Spruce Barrens": "ws_spruce_snowfield",

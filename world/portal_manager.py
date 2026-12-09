@@ -1219,6 +1219,7 @@ class PortalManager:
             "The Gorge Rim": {
                 (198, 124): ("Badlands South", 5, 150),      # back east through the Gorge pass: arrive (5,150)
                 (60, 168): ("Thorium Point", 70, 5),         # down the Thorium road to the north gate: arrive (70,5)
+                (172, 18): ("The Slave Tunnels", 10, 86),    # down the mine head into the slave workings: arrive (10,86)
             },
             "Thorium Point": {
                 (70, 2): ("The Gorge Rim", 60, 165),         # out of the north gate: arrive (60,165)
@@ -1226,8 +1227,12 @@ class PortalManager:
             },
             "The Cauldron": {
                 (100, 2): ("Thorium Point", 70, 105),        # back up to Thorium Point's south gate: arrive (70,105)
+                (184, 120): ("The Seam Below", 64, 105),     # down the fissure into the lava tube: arrive (64,105)
                 # (198,150) the Steppes road goes in with the Burning Steppes; it fails safe until then
             },
+            # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
+            "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},
+            "The Seam Below": {(64, 107): ("The Cauldron", 184, 123)},
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {
                 (80, 118): ("Badlands North", 46, 19),       # back out through the titan doors
