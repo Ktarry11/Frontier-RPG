@@ -4315,6 +4315,70 @@ ZONES["The Flaming Cliffs"] = dict(
     },
 )
 
+# THE EIGHT LAKES (9 Dec 2026): the frontier behind the Flaming Cliffs. Kyle: "One frontier zone". Placed blind.
+_EL = (58, 59)         # The Eight Lakes (frontier): 58-59, the Steppes aren't pure 60
+
+ZONES["The Eight Lakes"] = dict(
+    kind="frontier", frontier_type="open", parent="The Flaming Cliffs", region="The West Steppes", levels=_EL,
+    creatures={
+        "Khangai Grey Wolf": _creature("beast_fast", 58, False, "worg_1", DMG("Bite"), DEB("Hamstring", agility=-18),
+                                       BUF("Pack Howl", attack_power=26)),
+        "Argali Ram": _creature("beast_large", 59, False, "ram", DMG("Horn Butt", 1.05), DMG("Headlong Charge", 1.5, 3),
+                                BUF("Thick Fleece", armor=80)),
+        "Lus Wisp": _creature("elemental_caster", 58, False, "ps_mere_wisp", DMG("Cold Water", sch="frost"),
+                              DOT("Pulled Under", 0.45, sch="frost"), DEB("Lake-Chill", agility=-16, intellect=-16)),
+        "Larch-Root Savdag": _creature("elemental_bruiser", 59, False, "golem_stone_2", DMG("Stone Fist"),
+                                       DMG("The Hill Shrugs", 1.4, 3), BUF("Rooted", armor=90)),
+        "The Taimen King": _creature("beast_large", 59, True, "ps_bog_eel",
+            DMG("River-Wolf's Jaws"), DMG("Drags You Under", 1.9, 3), DOT("Torn on the Teeth", 0.55, d=4),
+            BUF("Cold-Water Muscle", armor=110), DMG("Thrashing in the Shallows", 1.0, 5)),
+        "The Savdag of the Cone": _creature("elemental_bruiser", 59, True, "mountain_giant_granite",
+            DMG("The Mountain's Fist"), DMG("Rockslide", 1.0, 5), DOT("Cinders", 0.55, sch="fire", d=5),
+            BUF("Older Than the Lava", armor=110, magic_resistance=50), DMG("The Cone Wakes", 2.2, 4, "fire")),
+        "The Lus of the Eighth Lake": _creature("elemental_caster", 59, True, "elemental_water",
+            DMG("Black Water", sch="frost"), DMG("Under the Ice", 1.9, 3, "frost"), DOT("Drowning", 0.6, sch="frost", d=4),
+            DEB("Nobody Asked", agility=-24, intellect=-24), DMG("The Whole Lake Rises", 1.0, 5, "frost")),
+    },
+    encounters=_skull_table("The Eight Lakes", {"Khangai Grey Wolf": 2, "Argali Ram": 2}, {
+        "Tseveen's Shore": {"Khangai Grey Wolf": 3, "Argali Ram": 1},
+        "The Larch Woods": {"Khangai Grey Wolf": 3, "Larch-Root Savdag": 2},
+        "The Lava Fields": {"Larch-Root Savdag": 3, "Argali Ram": 2},
+        "The Cone": {"Larch-Root Savdag": 3, "The Savdag of the Cone": 0},
+        "The Cold Lake": {"Lus Wisp": 3, "Argali Ram": 1, "The Taimen King": 0},
+        "The Eighth Lake": {"Lus Wisp": 4, "The Lus of the Eighth Lake": 0}}),
+    weights={},
+    loot={
+        "The Taimen King": [
+            ("Jaw of the River-Wolf", "main_hand", "of the Tiger", "The teeth point backwards, so nothing it bites gets away.", None, "dagger", "epic"),
+            ("Taimen-Scale Hauberk", "chest", "of the Hunt", "Red at the tail end, like the fish.", "mail", None),
+            ("Cold Lake Waders", "legs", "of the Monkey", "Waterproof, and they'll stay that way.", "leather", None),
+            ("Fly-Tier's Gloves", "hands", "of the Physician", "Nimble enough to tie a mouse-hair fly.", "cloth", None),
+            ("Riverbed Stone", "ring", "of the Champion", "Smooth as an egg, and cold however long you wear it.", None, None),
+        ],
+        "The Savdag of the Cone": [
+            ("Heart of the Cone", "main_hand", "of the Vanquisher", "The last of the lava, cooled round a stone that was already old.", None, "mace_2h", "epic"),
+            ("Black Scoria Bulwark", "off_hand", "of the Defender", "Light as cork and hard as iron.", None, "shield", "epic"),
+            ("Crater-Rim Pauldrons", "shoulder", "of the Juggernaut", "They sit on your shoulders like a mountain does.", "plate", None),
+            ("Mountain-Master's Vestments", "chest", "of the Prophet", "Embroidered with the hills of a country you've never seen.", "cloth", None),
+            ("Larch-Gold Girdle", "waist", "of the Wolf", "Leather the colour of the larches in autumn.", "leather", None),
+        ],
+        "The Lus of the Eighth Lake": [
+            ("Mirror of the Eighth Lake", "main_hand", "of the Sorcerer", "A staff of black larch with a lake in the top of it, and it ripples.", None, "staff", "epic"),
+            ("Undertow Leggings", "legs", "of the Invoker", "Woven from something that was water a moment ago.", "cloth", None),
+            ("Spirit-Asked Greaves", "legs", "of the Champion", "Somebody asked first, before they made these.", "plate", None),
+            ("Khadag-Bound Bracers", "wrist", "of the Hunt", "Wrapped in blue silk, the way you'd wrap an offering.", "mail", None),
+            ("Pendant of the Still Water", "neck", "of the Owl", "Look into it long enough and you'll see the bottom of the lake.", None, None),
+        ],
+    },
+)
+
+NPCS["hz_lakes_tseveen"] = dict(name="Grandfather Tseveen", zone="The Eight Lakes", race="human", gender="male",
+                                greeting="Sit, sit. I've been up here since the sky changed, keeping the ovoos, and "
+                                         "nobody's come to sit by my fire in all that time.")
+DROPS["Lus Wisp"] = ("lakes_torn_khadag", "Torn Khadag", "A long scarf of blue silk, torn off an ovoo and soaked "
+                                                         "through. It's still the colour of the sky.", 0.75)
+NODE_PARENT.update({"The Eight Lakes": "west_steppes"})
+
 NPCS["hz_cliffs_bolormaa"] = dict(name="Bolormaa Tserendorj", zone="The Flaming Cliffs", race="human", gender="female",
                                   greeting="Sit down and have some tea, it's salty and you'll hate it. And don't walk on "
                                            "the sand where it's smooth.")
@@ -4322,11 +4386,12 @@ DROPS["Olgoi Wormling"] = ("cliffs_swallowed_egg", "Swallowed Fossil Egg", "A st
                                                                          "a worm. It's older than anything alive.",
                            0.75)
 NODE_PARENT.update({"The Flaming Cliffs": "west_steppes"})
-STEPPES_LEVELS = {"The Flaming Cliffs": list(_FCL)}
+STEPPES_LEVELS = {"The Flaming Cliffs": list(_FCL), "The Eight Lakes": list(_EL)}
 
 
 def steppes_hidden_quests():
     fc = "the_flaming_cliffs"
+    el = "the_eight_lakes"
     return [
         Q("hz_cliffs_well", "The Herders' Well", "hz_cliffs_bolormaa", fc, _FCL[0],
           [{"type": "kill", "target": "Gobi Scorpion", "count": 8},
@@ -4385,6 +4450,66 @@ def steppes_hidden_quests():
           R(_FCL[1], ("Worm-Tooth Dagger", "main_hand", "of the Tiger", None, "dagger", "Dagger (Agi/Crit)"),
             ("Trench-Crawler's Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
             ("Red Gobi Spaulders", "shoulder", "of the Hunt", "mail", None, "Mail Shoulders (Agi/Int/AP)")),
+          elite=True),
+        # ------------------------------------------------------------------ The Eight Lakes (frontier)
+        Q("hz_lakes_ask", "Ask Before You Take", "hz_lakes_tseveen", el, _EL[0],
+          [{"type": "kill", "target": "Khangai Grey Wolf", "count": 8},
+           {"type": "kill", "target": "Larch-Root Savdag", "count": 5}],
+          "I'm Tseveen. I grazed sheep in the Khangai for sixty years, and these are the Eight Lakes, every one of "
+          "them, lava and larch and all. Back home you ask the lake before you fish it and the mountain before you "
+          "cut its trees, and the spirits leave you alone. Up here nobody asked, because nobody was here to ask, and "
+          "the spirits have gone sour. The wolves have gone sour with them, and the little savdags in the larch "
+          "throw stones at anything that moves. Put down the Khangai Grey Wolves and the Larch-Root Savdags round "
+          "the outer lakes, so I can get round my ovoos again.",
+          "Don't take anything from the lakes on your way. Not a fish, not a stone.",
+          "Good. I walked to the third lake this morning and nothing threw a stone at me.\n\nNow the ovoos, and "
+          "then we'll talk about the ones who are angriest.",
+          R(_EL[0], ("Herder's Felt Boots", "feet", "of the Bear", "leather", None, "Leather Boots (Str/Sta)"),
+            ("Larch-Smoke Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
+            ("Ovoo-Keeper's Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_lakes_khadag"),
+        Q("hz_lakes_khadag", "Blue Silk", "hz_lakes_tseveen", el, _EL[0] + 1,
+          [{"type": "fetch", "target": "lakes_torn_khadag", "count": 6}],
+          "There's an ovoo on every neck of land between the lakes, a pile of stones with blue silk tied round the "
+          "pole, and I've kept every one of them since I came. The khadags are offerings, the colour of the sky, so "
+          "the spirits know we're asking and not just taking. The wisps out of the lakes have been tearing them off "
+          "and dragging them under. I've no more silk to tie. Bring me the khadags back from the Lus Wisps, and "
+          "I'll wash them and tie them on again.",
+          "The wisps come up out of the cold lake and the eighth lake, mostly. They don't like being looked at.",
+          "Six of them, soaked through and still blue. I'll have them dry by tonight.\n\nThe spirits will know "
+          "someone's asking again. That's half of it. The other half is the ones who won't listen.",
+          R(_EL[0] + 1, ("Sky-Blue Sash", "waist", "of the Prophet", "cloth", None, "Cloth Belt (Int/Spi)"),
+            ("Lakeshore Coif", "head", "of the Hunt", "mail", None, "Mail Helm (Agi/Int/AP)"),
+            ("Offering-Tier's Bracers", "wrist", "of the Monkey", "leather", None, "Leather Wrists (Agi/Sta)")),
+          nxt="hz_lakes_cone"),
+        Q("hz_lakes_cone", "The Cone and the Cold Lake", "hz_lakes_tseveen", el, _EL[1],
+          [{"type": "kill", "target": "The Savdag of the Cone", "count": 1},
+           {"type": "kill", "target": "The Taimen King", "count": 1}],
+          "Two of them won't listen to silk. The savdag of the cone is the master of the mountain, and he's been "
+          "throwing cinders down on the larch since the day the lakes came through. In the cold lake there's a "
+          "taimen as long as a boat, the river-wolf, and he's eaten every fish in it and started on the argali that "
+          "come down to drink. Back home I'd go up the mountain and ask them both, but they're past asking. Go to the "
+          "cone and the cold lake, and finish the Savdag of the Cone and the Taimen King.",
+          "The cone's crater has one way in, from the south-west. The taimen keeps to the cold lake on the east side.",
+          "The cone's gone quiet, and the cold lake's still. I'll leave milk at both of them tomorrow, the way you "
+          "should.\n\nThere's only the eighth lake now, inside the lava.",
+          R(_EL[1], ("River-Wolf Harpoon", "main_hand", "of the Hunt", None, "polearm", "Polearm (Agi/Sta)"),
+            ("Cone-Walker's Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def/Dodge)"),
+            ("Ash-Gold Robe", "chest", "of the Sorcerer", "cloth", None, "Cloth Chest (Int/SP/Crit)")),
+          nxt="hz_lakes_eighth", elite=True),
+        Q("hz_lakes_eighth", "The Eighth Lake", "hz_lakes_tseveen", el, _EL[1],
+          [{"type": "kill", "target": "The Lus of the Eighth Lake", "count": 1}],
+          "The eighth lake is the biggest and the deepest, and the lava closed round it when the cone last woke, so "
+          "you can only reach its shore through three gaps in the flow. Its lus is the oldest spirit up here, and it's "
+          "the one that sent the wisps after my silk. It isn't angry about one thing. It's angry that it came through "
+          "to a place where nobody knew to ask it anything, and I can't fix that with silk. Go through the lava to the "
+          "eighth lake, and finish the Lus of the Eighth Lake.",
+          "Take your best. The water's cold enough to stop your heart, and it'll try.",
+          "It's quiet. All eight of them are quiet, for the first time since I got here.\n\nI'll keep the ovoos "
+          "anyway. Somebody has to ask, even when nobody's answering.",
+          R(_EL[1], ("Khangai Larch Longbow", "ranged", "of the Tiger", None, "bow", "Bow (Agi/Crit)"),
+            ("Still-Water Spaulders", "shoulder", "of the Prophet", "mail", None, "Mail Shoulders (Int/Spi/Healing)"),
+            ("Lus-Asked Leggings", "legs", "of the Bear", "plate", None, "Plate Legs (Str/Sta)")),
           elite=True),
     ]
 

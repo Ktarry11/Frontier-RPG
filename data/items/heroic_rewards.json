@@ -80,6 +80,7 @@
     "The Rougarou": "hh_rougarou_moon_cleaver",
     "Kaibab, the Last Lion": "hh_kaibab_last_light",
     "The Yule Cat": "hh_yule_cat_bell",
+    "The Lus of the Eighth Lake": "hh_eighth_lake_khadag",
     "The Olgoi-Khorkhoi": "hh_death_worm_spark",
     "The Root-Father": "hh_root_fathers_heartwood",
     "The Keeper of the First Page": "hh_page_before_writing",
@@ -8855,6 +8856,32 @@
       "identity": "precise_caster",
       "icon_id": "gear_epic_hh_the_yule_cat_s_bell",
       "heroic_only": "The Yule Cat",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_eighth_lake_khadag": {
+      "name": "Khadag of the Eighth Lake",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 45,
+        "spell_hit_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "Blue silk, dry however long it's been in the water.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_hh_khadag_of_the_eighth_lake",
+      "heroic_only": "The Lus of the Eighth Lake",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
