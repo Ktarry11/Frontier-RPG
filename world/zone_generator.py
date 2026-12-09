@@ -5856,6 +5856,7 @@ def _build_all_zones():
     from tools import handbuilt_gorge_rim as dsgr
     from tools import handbuilt_thorium_point as dthp
     from tools import handbuilt_the_cauldron as dcau
+    from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_winterspring_east as dwse
     from tools import handbuilt_winterspring_north as dwsn
     from tools import handbuilt_winterspring_south as dwss
@@ -6102,6 +6103,7 @@ def _build_all_zones():
         "Kargath": dkar.generate_kargath(),                     # the Horde's canyon town, the Badlands' one town
         "Thorium Point": dthp.generate_thorium_point(),         # the Thorium Brotherhood's town, the Gorge's one town
         "The Gorge Rim": dsgr.generate_gorge_rim(),
+        "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "The Cauldron": dcau.generate_the_cauldron(),           # tools/handbuilt_the_cauldron.py, the Seam's hot side, 48-52             # tools/handbuilt_gorge_rim.py, the Searing Gorge's cold side, 44-48
         "Badlands South": dbls.generate_badlands_south(),       # tools/handbuilt_badlands_south.py, hoodoos and the Scar, 41-47
         "Winterspring West": dwsw.generate_winterspring_west(),  # tools/handbuilt_winterspring_west.py, 55-57

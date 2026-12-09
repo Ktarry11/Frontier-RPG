@@ -17,7 +17,7 @@ yet"), and the road runs on south-east toward the Burning Steppes.
 
 HARD CONTRACTS (world/portal_manager.py)
   (100, 2)    <-> Thorium Point        its Cauldron gate (70,108)
-  (198, 150)  <-> Burning Steppes      when the Steppes go in (fails safe until then)
+  (198, 150)  <-> The East Steppes     the Steppes road (5,64)
   (184, 120)  <-> The Seam Below       the cave under the cinder rise
   Blackrock Mountain's gate (96,160) is a picture and a sealed door, not a portal.
 """
@@ -37,7 +37,7 @@ SG = "assets/tiles/searing_gorge/props/"      # the Gorge's own (SG4, 8 Dec 2026
 BLD = "assets/buildings/"                     # the Dark Iron set (di_*)
 ST = "assets/tiles/stonetalon/props/"         # cinder cones, fumaroles, obsidian boulders
 
-PORTALS = {(100, 2): "Thorium Point", (198, 150): "Burning Steppes", (184, 120): "The Seam Below"}
+PORTALS = {(100, 2): "Thorium Point", (198, 150): "The East Steppes", (184, 120): "The Seam Below"}
 ARRIVALS = [(100, 5), (195, 150), (184, 123)]
 START = (100, 8)
 

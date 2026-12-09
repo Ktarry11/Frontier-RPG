@@ -226,6 +226,12 @@ GORGE_RIM = {       # the Searing Gorge's rim: steam off the ground, a little as
     "glows": {"strength": 0.7},
     "light": {"layer": "light_ember_underglow", "strength": 0.08, "breathe": 0.15},
 }
+STEPPES = {         # the Burning Steppes' grass: cloud shadow over the gold, a thin ash on the wind (8 Dec 2026)
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.18, "tile": 16, "drift": (3.0, 1.0)},
+    "weather": [{"layer": "wx_ashfall", "strength": 0.08, "floor": 0.04, "tile": 14, "speed": (-8, 10)}],
+    "glows": {"strength": 0.7},
+    "light": {"layer": "light_desert_glare", "strength": 0.12, "breathe": 0.1},
+}
 EMBERS = {          # the Ashen Reach: volcanic, ash in the air and fire under everything
     "shade": {"layer": "shade_dust_haze", "strength": 0.14},
     "weather": [{"layer": "wx_ashfall", "strength": 0.26, "floor": 0.12, "tile": 14, "speed": (-6, 14)}],
@@ -285,6 +291,7 @@ for _p, _maps, _towns in (
     (STORM, ("Tempest Shallows",), ()),
     (EMBERS, ("The Ashen Reach", "The Cauldron"), ("Cinderwharf",)),
     (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
+    (STEPPES, ("The East Steppes",), ()),
 ):
     for _n in _maps:
         ZONES[_n] = _p
