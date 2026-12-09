@@ -687,6 +687,16 @@
         122
       ],
       "continent": "eastern_kingdoms"
+    },
+    "kargath": {
+      "name": "Kargath",
+      "zone": "Kargath",
+      "master": "kg_flightmaster",
+      "pos": [
+        36,
+        130
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1123,6 +1133,12 @@
       "inn"
     ],
     "mh_flightmaster": [
+      "flight"
+    ],
+    "kg_innkeeper": [
+      "inn"
+    ],
+    "kg_flightmaster": [
       "flight"
     ]
   }
