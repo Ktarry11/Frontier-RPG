@@ -18,6 +18,7 @@ yet"), and the road runs on south-east toward the Burning Steppes.
 HARD CONTRACTS (world/portal_manager.py)
   (100, 2)    <-> Thorium Point        its Cauldron gate (70,108)
   (198, 150)  <-> Burning Steppes      when the Steppes go in (fails safe until then)
+  (184, 120)  <-> The Seam Below       the cave under the cinder rise
   Blackrock Mountain's gate (96,160) is a picture and a sealed door, not a portal.
 """
 import numpy as np
@@ -35,8 +36,8 @@ CE = "assets/tiles/cave_entrances/"
 BLD = "assets/buildings/"                     # the Dark Iron set (di_*)
 ST = "assets/tiles/stonetalon/props/"         # cinder cones, fumaroles, obsidian boulders
 
-PORTALS = {(100, 2): "Thorium Point", (198, 150): "Burning Steppes"}
-ARRIVALS = [(100, 5), (195, 150)]
+PORTALS = {(100, 2): "Thorium Point", (198, 150): "Burning Steppes", (184, 120): "The Seam Below"}
+ARRIVALS = [(100, 5), (195, 150), (184, 123)]
 START = (100, 8)
 
 # ------------------------------------------------------------------ the plan
@@ -91,7 +92,7 @@ LUSH = 0.0
 HIDDEN_DOOR = (190, 12)
 GAPS = [
     ("ell", 100, 2, 6, 5), ("ell", 198, 150, 6, 6),
-    ("ell", 42, 118, 10, 7), ("ell", 158, 60, 10, 7), ("ell", 96, 152, 8, 5),
+    ("ell", 42, 118, 10, 7), ("ell", 158, 60, 10, 7), ("ell", 96, 152, 8, 5), ("ell", 184, 122, 5, 4),
     ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
 ]
 
@@ -130,7 +131,7 @@ def road_dist(gx, gy, names=None):
     return SPEC.road_dist(gx, gy, names)
 
 
-CAVES = {}
+CAVES = {(184, 120): ("ent_volcanic_fissure", 8, 6)}
 
 SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win on overlap
     ("The Molten Floor", 0, 0, 200, 170, "The Cauldron"),
