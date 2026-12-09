@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "Badlands North",
+  "dials": {
+   "warmth": 1.1,
+   "nerve": 1.5,
+   "pride": 1.0,
+   "restless": 1.5
+  },
+  "likes": [
+   "new_ground",
+   "boss"
+  ],
+  "dislikes": [
+   "grinding",
+   "full_party"
+  ],
+  "stages": {
+   "stranger": "Wyatt, from the slot canyons. If you need a way up something the scouts say can't be climbed, I'm your guy, and I'll probably say it's easy.",
+   "acquaintance": "Moab, Utah, red rock country. I guided climbers up the desert towers for fourteen years, and I lived in a van for six of them by choice, which my mom has never forgiven.",
+   "companion": "I climbed with one guy for twenty years, Dev Kessler. He belayed me up everything I ever did that mattered. We were on Castleton Tower the morning the light came, and I was on the wall and he was on the ledge.",
+   "friend": "When I looked down, the ledge was gone, and the rope below me was cut clean, like scissors. I came down somewhere else entirely. I've climbed every spire in the Badlands since, and I tell everybody it's for the views.",
+   "sworn": "Twenty years, one person on the other end of my rope. I didn't think there'd be a second. You're it, if you want it, and I'll catch you every time."
+  },
+  "moments": [
+   {
+    "id": "the_carabiner",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's opening and closing the steel carabiner on the back of his belt, over and over, click, click, staring at nothing.",
+    "options": [
+     {
+      "text": "That was on the rope, wasn't it?",
+      "trust": 12,
+      "reply": "It was clipped to me when it got cut. Dev's end is somewhere, and so's Dev. I keep thinking if I hold onto this end long enough the other end'll turn up."
+     },
+     {
+      "text": "You're going to wear that gate out.",
+      "trust": 2,
+      "reply": "Ha, yeah, that's what he used to say about my nerves. Sorry, I'll stop."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's already on his feet, laughing, a bit too loud, dust all down one side.",
+    "line": "Okay, so that route doesn't go. Good to know, good beta, everybody's still breathing, right?",
+    "options": [
+     {
+      "text": "That's not funny, we nearly died.",
+      "trust": 6,
+      "mood": 2,
+      "reply": "No, you're right, it isn't. I laugh when it's close, it's a climber thing. I'll take it more seriously, promise."
+     },
+     {
+      "text": "Good beta. Let's try the other line.",
+      "trust": 8,
+      "mood": 5,
+      "reply": "See, that's the attitude, that's exactly it. We find another line, and we go up it."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We keep walking the same flat ground, and I can feel my fingers going soft. Can we go up something?",
+   "leaving_good": "Solid run, all of it, and I'd rope up with any of you. I'm heading back to the canyons to climb something stupid for a while.",
+   "leaving_bored": "I can't do loops, man, it makes me itchy. Come find me in the slot canyons when there's something real.",
+   "after_wipe": "Alright, up, everybody, shake it out, check your limbs. That route doesn't go, so we find another.",
+   "wipe_warning": "Two falls now, and a good guide knows when to bail. I'm saying it out loud, we should think about bailing.",
+   "wipe_leave": "No, I'm calling it, I'm out. I don't watch my team fall three times, not again, not ever.",
+   "zone_warning": "This country's above our grade right now. I can read it, and it's reading us back.",
+   "zone_leave": "I'm bailing, and you should too. We'll come back when we can send it.",
+   "gear_refuse": "No thanks, I travel light. Less weight, more up.",
+   "gear_taken": "Yeah, go for it, take it. I'll climb in whatever's left, I've climbed in worse.",
+   "gear_short": "This leather's shredded from the rock, and my cloak's mostly holes. Something light and tough would be sick.",
+   "gear_upgrade": "Whoa, look at this, it's really nice. I could send anything in this.",
+   "back": "Hey, welcome back! I found a crack system you wouldn't believe, so come look.",
+   "send_word": "Wyatt has sent word from the slot canyons in Badlands North. He's done three new routes and he's bored again.",
+   "walkout_talk": "Yeah, I bailed on you back there, and I owe you a better reason than I gave. Sit down a sec.",
+   "neglect": "I sat on that bench so long I put up a route on the inn's chimney. The innkeeper wasn't stoked.",
+   "asked_to_stay": "Alright, alright, one more pitch. After that the canyons are calling, and they're loud.",
+   "on_break": "Wyatt is climbing in the slot canyons of Badlands North. He'll be back on the rope soon.",
+   "mail_yes": "Got the letter, man! Give me a few days to get down off this tower and I'll be in {town}.",
+   "mail_later": "Can't this week, the Kargath scouts need me up the north buttes. Hit me up again soon.",
+   "mail_see_me": "That's not a letter thing, man. Meet me in the canyons and we'll talk on top of something."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "Real food, real beds, and nobody asking me to scout anything. Let's not waste it.",
+    "kind": "open"
+   },
+   {
+    "text": "I'm getting new chalk if they've got anything that'll pass for it.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Topped out, everybody's down safe, and that's a send. A clean one.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Dude, that was the crux, and we crushed it!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Hold on, hold on, I've got you, don't let go!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at those walls, man. I bet nobody's ever been up any of them.",
+    "kind": "open"
+   }
+  ]
+ }
+}

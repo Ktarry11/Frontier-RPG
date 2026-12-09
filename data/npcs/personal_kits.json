@@ -14947,5 +14947,274 @@
         "heals_pct_max": 50
       }
     ]
+  },
+  "wyatt_ranger": {
+    "name": "Wyatt Sorensen",
+    "passives": {
+      "_name": "Fourteen Years on the Towers",
+      "_from": "'Wyatt guided climbers out of Moab for fourteen years'",
+      "crit_chance_physical": 4,
+      "dodge": 4
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_wyatt_the_fun_way",
+        "name": "The Fun Way",
+        "from": "'I know the fun way'",
+        "engine": "live: a ranged attack reaches any row (combat/rows.py) and high_health_bonus",
+        "effect_type": "ranged_damage",
+        "target_type": "enemy",
+        "resource_type": "archery_points",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "A shot at any enemy in any row, dealing 50% more damage to a target above 60% health.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 85
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 25,
+            "effect_value": 197
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 25,
+            "effect_value": 309
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 25,
+            "effect_value": 421
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 25,
+            "effect_value": 533
+          }
+        ],
+        "is_instant": true,
+        "high_health_bonus": {
+          "above": 60,
+          "bonus": 50
+        }
+      },
+      {
+        "ability_id": "personal_wyatt_clipped_in",
+        "name": "Clipped In",
+        "from": "'the one that was clipped to the rope the day it was cut'",
+        "engine": "live: verified against its text 13 Nov 2026 (death_prevent)",
+        "effect_type": "buff",
+        "target_type": "self",
+        "resource_type": "archery_points",
+        "cooldown": 15,
+        "duration": 10,
+        "stat_mods": {},
+        "description": "The next hit that would drop Wyatt below 20% health instead leaves him at 20%.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 100
+          }
+        ],
+        "is_instant": true,
+        "death_prevent": {
+          "pct": 20,
+          "lethal_only": false
+        }
+      },
+      {
+        "ability_id": "personal_wyatt_reading_the_rock",
+        "name": "Reading the Rock",
+        "from": "'he could get to places nobody else could'",
+        "engine": "live: reveals_intent - the combat log says what each revealed enemy will do on its next turn",
+        "effect_type": "buff",
+        "target_type": "party",
+        "resource_type": "archery_points",
+        "cooldown": 12,
+        "duration": 3,
+        "stat_mods": {
+          "crit_chance_physical": 8,
+          "crit_chance_spell": 8
+        },
+        "description": "For 3 turns the party sees each enemy's next ability before it is used, and gains 8% critical strike chance.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 25,
+            "effect_value": 0
+          }
+        ],
+        "is_instant": true,
+        "reveals_intent": "all"
+      }
+    ]
+  },
+  "gilberto_paladin": {
+    "name": "Gilberto Baca",
+    "passives": {
+      "_name": "Nine Generations",
+      "_from": "'Gilberto's family has lived in Chimayo for nine generations'",
+      "armor_pct": 6,
+      "crit_chance_physical": 3
+    },
+    "abilities": [
+      {
+        "ability_id": "personal_gilberto_brick_by_brick",
+        "name": "Brick by Brick",
+        "from": "'brick by brick, with whoever will help'",
+        "engine": "live: consecutive_target_bonus - 20% per attack in a row on the same target, to 100%",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Deals 20% more damage for each consecutive turn Gilberto has attacked this target, up to 100%.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 70
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 162
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 254
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 347
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 439
+          }
+        ],
+        "is_instant": true,
+        "consecutive_target_bonus": {
+          "pct": 20,
+          "cap": 100
+        }
+      },
+      {
+        "ability_id": "personal_gilberto_built_to_last_a_hundred_years",
+        "name": "Built to Last a Hundred Years",
+        "from": "'He builds things to last a hundred years'",
+        "engine": "live: armor_ignore_pct 60, added to the caster's armour penetration for this one swing",
+        "effect_type": "damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 10,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "A heavy blow that ignores 60% of the target's armour.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 95
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 220
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 346
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 471
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 596
+          }
+        ],
+        "is_instant": true,
+        "armor_ignore_pct": 60
+      },
+      {
+        "ability_id": "personal_gilberto_warm_and_gold_and_very_patient",
+        "name": "Warm and Gold and Very Patient",
+        "from": "'Something answered him there, warm and gold and very patient'",
+        "engine": "live: heals_lowest_ally_pct 70",
+        "effect_type": "spell_damage",
+        "target_type": "enemy",
+        "resource_type": "mana",
+        "cooldown": 12,
+        "duration": 0,
+        "stat_mods": {},
+        "description": "Holy damage to one enemy that heals the most wounded ally for 70% of the amount.",
+        "ranks": [
+          {
+            "rank": 1,
+            "level_req": 1,
+            "cost": 30,
+            "effect_value": 80
+          },
+          {
+            "rank": 2,
+            "level_req": 15,
+            "cost": 42,
+            "effect_value": 226
+          },
+          {
+            "rank": 3,
+            "level_req": 30,
+            "cost": 54,
+            "effect_value": 372
+          },
+          {
+            "rank": 4,
+            "level_req": 45,
+            "cost": 66,
+            "effect_value": 518
+          },
+          {
+            "rank": 5,
+            "level_req": 60,
+            "cost": 78,
+            "effect_value": 664
+          }
+        ],
+        "is_instant": true,
+        "damage_school": "holy",
+        "heals_lowest_ally_pct": 70
+      }
+    ]
   }
 }
