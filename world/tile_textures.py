@@ -429,6 +429,8 @@ ZONE_BIOME = {
     "The Cauldron": "mountain",               # painted ground (baked); the biome only names the fallback
     "The East Steppes": "savanna",            # painted ground (baked); the biome only names the fallback
     "Flame Crest": "savanna",
+    "The West Steppes": "savanna",
+    "The Scorch": "mountain",
     "Winterspring West": "mountain",          # painted ground (baked); the biome only names the fallback
     "Winterspring East": "mountain",
     "Winterspring North": "mountain",
