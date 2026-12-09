@@ -3519,5 +3519,59 @@
     "uses": 1
    }
   }
+ },
+ "beau_druid": {
+  "from": "Wave 4: 'what he resolves is the dread of saying out loud that they might be gone. ... whatever comes up out of the water at the party comes through him first.'",
+  "ability": {
+   "ability_id": "personal_sworn_beau_through_me_first",
+   "name": "It Comes Through Me First",
+   "engine": "live: damage_share 100% to Beau from every ally, 45% lighter, for 3 turns",
+   "effect_type": "buff",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 15,
+   "duration": 3,
+   "is_instant": true,
+   "stat_mods": {},
+   "damage_share": {
+    "pct": 100,
+    "reduction_pct": 45
+   },
+   "description": "Beau puts himself between the party and whatever's coming. For 3 turns every hit aimed at an ally lands on him instead, and he takes 45% less from it.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 35,
+     "effect_value": 100
+    }
+   ]
+  }
+ },
+ "ulises_druid": {
+  "from": "Wave 4: 'what he resolves is the guilt of being happy here. ... the roots come up round the whole party at once, and they hold hardest where the shore is breaking.'",
+  "ability": {
+   "ability_id": "personal_sworn_ulises_roots_keep_a_coast",
+   "name": "The Way Roots Keep a Coast",
+   "engine": "live: heals_party_pct_max 20, and wounded_allies_bonus_pct 20 for each ally below half health",
+   "effect_type": "heal",
+   "target_type": "party",
+   "resource_type": "mana",
+   "cooldown": 14,
+   "duration": 0,
+   "is_instant": true,
+   "stat_mods": {},
+   "heals_party_pct_max": 20,
+   "wounded_allies_bonus_pct": 20,
+   "description": "Mangrove roots come up round the whole party. Heals every ally for 20% of their maximum health, and 20% more for each ally below half health.",
+   "ranks": [
+    {
+     "rank": 1,
+     "level_req": 1,
+     "cost": 50,
+     "effect_value": 60
+    }
+   ]
+  }
  }
 }

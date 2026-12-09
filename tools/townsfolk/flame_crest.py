@@ -9,7 +9,7 @@ M, F = "male", "female"
 
 PEOPLE = [
     # ---- the North Gate
-    ("fc_tf_orc_lookout", "Grunt Varza", "orc", F, "The North Gate",
+    ("fc_tf_orc_lookout", "Grunt Durgha", "orc", F, "The North Gate",
      "From the gate you can see the whole east half, gold to the edge. Some mornings the smoke rolls in and you can't see past the wall."),
     ("fc_tf_goblin_hauler", "Spazzle", "goblin", M, "The North Gate",
      "Wet rags, two coppers each. You'll want one over your face when the wind turns, and it always turns."),
@@ -37,7 +37,7 @@ PEOPLE = [
      "I've moved camp sixty times in my life, and the sixty-first was the strangest. The grass is the same, the sky is the same, and the dragons are new."),
     ("fc_tf_earth_boy", "Erlan", "human", M, "The Herders' Yard",
      "I'm going to be an eagle hunter like Aigerim. She says I've got to be patient first, and patient is the hardest part."),
-    ("fc_tf_earth_horseman", "Ganbold", "human", M, "The Herders' Yard",
+    ("fc_tf_earth_horseman", "Batbayar", "human", M, "The Herders' Yard",
      "The orcs ride wolves and we ride horses, and every evening one of them asks to try. Most of them stay on for nearly a minute."),
     # ---- the Lookout
     ("fc_tf_orc_watcher", "Watcher Kesh", "orc", F, "The Lookout",

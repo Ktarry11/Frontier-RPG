@@ -1,0 +1,127 @@
+{
+ "bond": {
+  "home": "Wetlands South",
+  "dials": {
+   "warmth": 1.5,
+   "nerve": 1.3,
+   "pride": 0.9,
+   "restless": 0.8
+  },
+  "likes": [
+   "full_party",
+   "beast"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "grinding"
+  ],
+  "stages": {
+   "stranger": "I'm Beau, out past the landing in the camp on stilts. If you're passing through the bayou, come by and eat something, because nobody leaves my place hungry.",
+   "acquaintance": "Houma, down in Terrebonne Parish, in Louisiana. I ran a shrimp boat called the Miss Renee for twenty years, and I'll tell you all about her if you've got a week.",
+   "companion": "The Miss Renee was named for my wife, and my daughter Claire painted the lure on my belt when she was eleven. They were up in Baton Rouge that weekend looking at the university. I was supposed to drive up on the Sunday.",
+   "friend": "I don't say this to people, so let me get it out. Every morning I tell myself they came through somewhere and they're fine, and every night I don't believe it. I keep cooking for everybody because if I stop, I'll sit down, and I don't know if I'll get up.",
+   "sworn": "You stuck with me through the worst of it, and you never once told me to cheer up. Whatever comes up out of the water at you from now on, it comes through me first."
+  },
+  "moments": [
+   {
+    "id": "the_lure",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning the chartreuse lure over in his fingers by the fire, not looking at anybody.",
+    "options": [
+     {
+      "text": "Claire painted that, didn't she?",
+      "trust": 12,
+      "reply": "She did, at the kitchen table, with my wife's nail polish. Renee was furious about the polish, and she kept the lure on the fridge for a month anyway."
+     },
+     {
+      "text": "You should fish with it some time.",
+      "trust": 0,
+      "reply": "No, cher, not that one. You don't put a thing like that in the water where something might take it."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's sitting up in the mud laughing, a little too hard, and nobody else is.",
+    "line": "Well, that went about as good as my first gumbo. Everybody still got all their arms?",
+    "options": [
+     {
+      "text": "You don't have to joke about it.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "No, maybe I don't. That one scared me some, if you want the truth. Give me a minute and I'll be all right."
+     },
+     {
+      "text": "Your first gumbo was that bad?",
+      "trust": 4,
+      "mood": 3,
+      "reply": "Mais, it was worse. My mama fed it to the dog, and the dog left home."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've been walking these same paths for days now. I'm starting to talk to the herons, and they're not great company.",
+   "leaving_good": "Good run, every one of you, and I'm proud of you. I'm going back to the landing to cook for the children for a while, so come eat when you're passing.",
+   "leaving_bored": "I can't keep walking in circles, cher, it gets into my head. Come find me at the landing when there's something real to do.",
+   "after_wipe": "All right, everybody up slow, and check each other. I'll put something on to eat once we're out of here.",
+   "wipe_warning": "Twice we've gone down now, and I've seen what happens when people keep pushing on a bad tide. Let's think before we go again.",
+   "wipe_leave": "No, I'm done, I'm going home to the landing. I can't watch the people I'm with go down three times running.",
+   "zone_warning": "We're too small for this country yet, and I can feel it in my teeth. We should turn back while we can.",
+   "zone_leave": "I'm going back to the bayou, and you'd be smart to come with me. We'll try it again when we're bigger.",
+   "gear_refuse": "No thank you, I'll keep my own hide on. It's fit me fine this long.",
+   "gear_taken": "Go on and take it, then. I'll manage in what's left, I always do.",
+   "gear_short": "This leather's thin as a paper plate now. Get me something heavy and I'll stand in front of anything.",
+   "gear_upgrade": "Oh, now that's nice. I could stand in front of a whole bull gator in this.",
+   "back": "Well, look what the tide brought in! I kept a bowl warm for you, and it's only a little burnt.",
+   "send_word": "Beau has sent word from the Families' Landing. The children have eaten him out of rice, and he's ready to go.",
+   "walkout_talk": "Me walking out on you like that, it wasn't right, and I'm sorry for it. Sit down and eat something, and I'll explain myself.",
+   "neglect": "I've been sat here so long the Arceneaux children taught me a card game, and they cheat, cher, every one of them.",
+   "asked_to_stay": "All right, I'll stay for one more. After that the landing's going to want its cook back.",
+   "on_break": "Beau is cooking for the Families' Landing in Wetlands South. He'll be ready to go again in a few days.",
+   "mail_yes": "Cher, I read your letter twice over coffee! I'll be in {town} in a few days, and I'm bringing boudin.",
+   "mail_later": "Not this week, the river's up and the landing needs every pair of hands. Ask me again soon.",
+   "mail_see_me": "That's a front porch conversation, cher, not a letter one. Come down to the landing and we'll talk over a bowl.",
+   "quest_abandoned": "You just walk away from it? Somebody asked us for help, and they're still waiting on it."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First thing, I'm making groceries. Anybody want anything, speak now or eat what I buy.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll find us somewhere to eat, and I'll warn you now, it won't be as good as mine.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "That's done, and everybody's walking. That calls for something hot to eat.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Big ugly thing, and it went down like a gator in a net! Ca c'est bon!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Get behind me, quick! I've got this one!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look at all that water. I'd bet my boat something in there has teeth.",
+    "kind": "open"
+   }
+  ]
+ }
+}

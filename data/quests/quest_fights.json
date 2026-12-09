@@ -103,6 +103,650 @@
       "where": "the tally-master's desk in the Tithe Yards",
       "chain": "crown_and_lance"
     },
+    "mq_readings_at_the_lip": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        203,
+        52
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Riftlit Scavenger",
+          "Hollowed Plainstrider"
+        ],
+        [
+          "Riftlit Scavenger",
+          "Riftlit Scavenger"
+        ]
+      ],
+      "intro": "Sasha's needles start to jump, and Riftlit Scavengers come climbing over the lip toward his instruments.",
+      "between": [
+        "Sasha shouts that the first reading's done. Two more are coming up over the lip, and they're coming together."
+      ],
+      "won": "The needles settle, and Sasha has both his readings.",
+      "objective": "mq_readings_at_the_lip",
+      "where": "Sasha's post on the chasm's lip"
+    },
+    "mq_hold_the_wall": {
+      "zone": "Eclipsed Taurajo",
+      "at": [
+        8,
+        40
+      ],
+      "radius": 2,
+      "level": 61,
+      "waves": [
+        [
+          "Gorehide Brute",
+          "Thornspitter",
+          "Thornspitter"
+        ],
+        [
+          "Unrested Brave",
+          "Unrested Brave",
+          "Boneknit Kodo"
+        ],
+        [
+          "Bramble Horror",
+          "Fleshweaver Mystic",
+          "Fleshweaver Mystic"
+        ]
+      ],
+      "intro": "Gorehide Brutes come out of the dark at the west gate, and the thornspitters are already in the grass behind them.",
+      "between": [
+        "The quillboar break, and behind them the dead of Red Rocks walk out of the dark in a line, slow and quiet.",
+        "The Fleshweaver Mystics come last, singing, and the Bramble Horror they've grown lurches up to the gate between them."
+      ],
+      "won": "The last of them falls at the gate, and the whole wall roars. Elder Longtread is waiting for you.",
+      "objective": "mq_hold_the_wall",
+      "where": "the west gate of Eclipsed Taurajo"
+    },
+    "mq2_hesk_thornmaw": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        46,
+        148
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Ravine Thornguard",
+          "Brambleblade Ravager"
+        ],
+        [
+          "Chieftain Hesk Thornmaw",
+          "Bramble Horror"
+        ]
+      ],
+      "intro": "Hesk's thornguard come out of the den to meet you, and behind them something huge is pulling itself free of the Great Bramble.",
+      "between": [
+        "The guard falls, and Chieftain Hesk Thornmaw steps out of the bramble with a Bramble Horror grown up around his shoulders like a cloak."
+      ],
+      "won": "Hesk falls in his own den, and the bramble over him goes still for the first time since the eclipse.",
+      "objective": "mq2_hesk_thornmaw",
+      "where": "Hesk's den at the heart of Brambleblade Ravine"
+    },
+    "mq3_hold_the_ledge": {
+      "zone": "Narache",
+      "at": [
+        100,
+        40
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Stitched Brute",
+          "Seam Hound"
+        ],
+        [
+          "Stitched Pair",
+          "Seam Hound"
+        ],
+        [
+          "Patchwork Kodo",
+          "Stitched Brute"
+        ]
+      ],
+      "intro": "Ottavin's crew lower the first span out over the gorge, and the Stitched come up the ledge toward the noise.",
+      "between": [
+        "The first of them go down, and the crew cheer and get back to the winch. More are already coming up the ledge.",
+        "A Patchwork Kodo comes up the ledge at a run, with a Stitched Brute right behind it."
+      ],
+      "won": "The last of them falls at the engine's foot, and the first span locks into place over the gorge.",
+      "objective": "mq3_hold_the_ledge",
+      "where": "Ottavin's yard on the Engine Ledge"
+    },
+    "mq3_the_rifts_tap": {
+      "zone": "Narache",
+      "at": [
+        139,
+        91
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Crawler"
+        ]
+      ],
+      "intro": "Caelith's crystals light up along the Great Pit's lip, and the pit answers. Things start climbing out of it toward the light.",
+      "between": [
+        "The crystals flare again, brighter, and something bigger drags itself up the ramp."
+      ],
+      "won": "The pit goes quiet, and Caelith's crystals have drunk everything it gave off.",
+      "objective": "mq3_the_rifts_tap",
+      "where": "the Great Pit's lip, by Caelith's crystals"
+    },
+    "mq3_the_midwife_of_hooks": {
+      "zone": "Narache",
+      "at": [
+        150,
+        92
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "The Midwife of Hooks"
+        ]
+      ],
+      "intro": "The floor of the Great Pit is warm and soft underfoot, and the newest of the pit-born turn round to look at you.",
+      "between": [
+        "The Midwife of Hooks comes up through the floor of the pit with her hooks already out, and the pit-born crawl away from her."
+      ],
+      "won": "The Midwife of Hooks falls in her own pit, and for the first time since the eclipse nothing new climbs out of it.",
+      "objective": "mq3_the_midwife_of_hooks",
+      "where": "the floor of the Great Pit"
+    },
+    "mq4_ottavins_last_engine": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        80,
+        77
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Stitched Brute",
+          "Seam Hound"
+        ],
+        [
+          "Hookwright",
+          "Chainwarden"
+        ],
+        [
+          "Patchwork Kodo",
+          "Stitched Pair"
+        ]
+      ],
+      "intro": "Ottavin swings the engine round to face the gate, and every demon on the wall turns to look at the noise.",
+      "between": [
+        "The engine's core is glowing white now, and Ottavin's shouting numbers at it. Hookwrights come down off the wall for him.",
+        "A Patchwork Kodo charges out of the gate with a Stitched Pair behind it, and Ottavin waves you back from the engine."
+      ],
+      "won": "The last of them falls, and Ottavin pulls every lever on the engine at once.",
+      "objective": "mq4_ottavins_last_engine",
+      "where": "in front of Bloodhoof's great gate"
+    },
+    "mq4_the_breach": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        80,
+        64
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Penitent Brave",
+          "Penitent Brave"
+        ],
+        [
+          "Kennel-Keeper",
+          "Leashed Penitent"
+        ],
+        [
+          "Chainwarden",
+          "Iron Confessor"
+        ]
+      ],
+      "intro": "Hakan goes through the blown gate first, roaring, and the town comes at the two of you.",
+      "between": [
+        "The Penitents go down, and the Kennel-Keepers slip every leash they're holding.",
+        "The army's pouring through the gate behind you now, and Hakan's still standing in the middle of the breach."
+      ],
+      "won": "The breach is held, and the army's through. Hakan sits down against the gatepost, very slowly.",
+      "objective": "mq4_the_breach",
+      "where": "just inside Bloodhoof's gate"
+    },
+    "mq4_the_hearth_taker": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        80,
+        38
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Choirmaster",
+          "Hookwright"
+        ],
+        [
+          "The Hearth-Taker"
+        ]
+      ],
+      "intro": "The chieftain's hall is lit like a feast, and the Choir is singing for whatever sits in the seat.",
+      "between": [
+        "The Hearth-Taker gets up out of the chieftain's seat, with its poker in one hand and its chain of carved totems in the other."
+      ],
+      "won": "The Hearth-Taker falls across the chieftain's seat, and every fire in the hall goes out at once.",
+      "objective": "mq4_the_hearth_taker",
+      "where": "the chieftain's hall"
+    },
+    "mq4_under_bloodhoof": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        96,
+        54
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Wretch"
+        ]
+      ],
+      "intro": "Sasha's spikes go into the ground round the split, and the rift under the town answers.",
+      "between": [
+        "Sasha's on the fourth spike out of eight, and something big is coming up the split toward him."
+      ],
+      "won": "The last of them falls back into the split, and Sasha picks up his hammer and climbs down the ladder.",
+      "objective": "mq4_under_bloodhoof",
+      "where": "the split beside Bloodhoof's totem"
+    },
+    "mq5_let_go": {
+      "zone": "The Quillboar Ground",
+      "at": [
+        172,
+        50
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Unrested Brave",
+          "Wrapped Seer"
+        ],
+        [
+          "Boneknit Kodo",
+          "Unrested Brave"
+        ],
+        [
+          "Palemane Husk",
+          "Palemane Husk"
+        ]
+      ],
+      "intro": "Narm lifts his hands off the totem for the first time in three years, and the graves at Red Rocks open all at once.",
+      "between": [
+        "The first of the dead fall back, and Narm starts to sing them down, one name at a time.",
+        "The last of the graves give up what's left in them, and Narm's voice is cracking."
+      ],
+      "won": "The dead lie down, and stay down, and Narm sits on the stones and cries.",
+      "objective": "mq5_let_go",
+      "where": "the stones at Red Rocks"
+    },
+    "mq5_the_well_fire": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        128,
+        72
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Seam Hound",
+          "Seam Hound"
+        ],
+        [
+          "Stitched Brute",
+          "Patchwork Kodo"
+        ],
+        [
+          "Hookwright",
+          "Kennel-Keeper"
+        ]
+      ],
+      "intro": "The well's signal fire is burning low, and the hounds are already circling it.",
+      "between": [
+        "The hounds go down, and something heavier comes out of the dark toward the elders.",
+        "The Hookwrights come last, with their leashes, the way they always do."
+      ],
+      "won": "The well's clear, and the elders come up out of it one by one, into the light of the relief party's torches. Far away to the west, the other fire goes out.",
+      "objective": "mq5_the_well_fire",
+      "where": "the Winterhoof well"
+    },
+    "mq5_the_ledge_fire": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        36,
+        108
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Stitched Pair",
+          "Seam Hound"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Wretch"
+        ]
+      ],
+      "intro": "The crew's fire is on a ledge under the gorge's lip, and the things in the gorge are climbing up to it.",
+      "between": [
+        "The first of them fall back into the gorge, and the crew start lowering a rope.",
+        "Something big hauls itself up over the lip, and the rope stops moving."
+      ],
+      "won": "The ledge is clear, and the crew climb up the rope one by one. Far away to the east, the other fire goes out.",
+      "objective": "mq5_the_ledge_fire",
+      "where": "the ledge under the gorge's lip"
+    },
+    "mq5_hold_the_door": {
+      "zone": "The Bloodhoof Approach",
+      "at": [
+        72,
+        58
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Pitborn Wretch",
+          "Pitborn Crawler"
+        ],
+        [
+          "Unfinished Hulk",
+          "Pitborn Crawler"
+        ]
+      ],
+      "intro": "Velanthe's door flickers, and something on the far side of the Great Pit's anchor follows the power through.",
+      "between": [
+        "The door flares again, brighter, and a bigger shape steps out of it."
+      ],
+      "won": "The door settles, and nothing else comes through tonight.",
+      "objective": "mq5_hold_the_door",
+      "where": "Velanthe's door in Bloodhoof"
+    },
+    "mq6_kill_gazzik": {
+      "zone": "The Venture Co. Mine",
+      "at": [
+        63,
+        37
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Venture Enforcer",
+          "Venture Enforcer"
+        ],
+        [
+          "Gazzik Sparkvein",
+          "Venture Enforcer"
+        ]
+      ],
+      "intro": "Gazzik sees the ledger in your hand and doesn't argue. He just nods to the two goblins by the door.",
+      "between": [
+        "The enforcers go down, and Gazzik comes round the desk himself, with the knife he keeps under it."
+      ],
+      "won": "Gazzik's dead on the floor of his office, between the desk and the ledger, and the mine's very quiet.",
+      "objective": "mq6_kill_gazzik",
+      "where": "Gazzik's office"
+    },
+    "mq6_the_thing_under_baeldun": {
+      "zone": "Western Mulgore",
+      "at": [
+        56,
+        46
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "One of the Paid",
+          "One of the Paid",
+          "Pitborn Wretch"
+        ],
+        [
+          "The Thing Under Bael'dun"
+        ]
+      ],
+      "intro": "At the bottom of the dig, the things that crawl out of the dark are wearing what's left of work boots and orange vests.",
+      "between": [
+        "The ground of the pit splits, and something huge climbs out of it with a miner's lamp still on its head."
+      ],
+      "won": "Joost Vos falls, and the lamp on his helmet goes out. In the rock where he stood, something's still beating.",
+      "objective": "mq6_the_thing_under_baeldun",
+      "where": "the bottom of Bael'dun"
+    },
+    "mq7_the_old_road": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        70
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Bluff-Fallen Brave",
+          "Hunter-Rise Stalker"
+        ],
+        [
+          "Spirit-Rise Wailer",
+          "Bluff-Fallen Brave"
+        ]
+      ],
+      "intro": "The army comes up the old road with its drums going, and everything at the foot hears it coming.",
+      "between": [
+        "The first rush breaks on the front rank, and the wailers come drifting down off the cliffs."
+      ],
+      "won": "The road's open to the foot, and the army's dug in at the top of it, very loudly.",
+      "objective": "mq7_the_old_road",
+      "where": "the top of the old road"
+    },
+    "mq7_taking_the_foot": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        54
+      ],
+      "radius": 3,
+      "level": 62,
+      "waves": [
+        [
+          "Bluff-Fallen Brave",
+          "Bluff-Fallen Brave",
+          "Rootflesh Creeper"
+        ],
+        [
+          "The Hornbreaker"
+        ]
+      ],
+      "intro": "Grenna plants her axe at the edge of the foot and says this ground is ours. Something at the lifts stands up.",
+      "between": [
+        "The dead fall back, and the Hornbreaker walks out from under the lifts, dragging its counterweight, straight at Grenna."
+      ],
+      "won": "The Hornbreaker goes down at the foot of the lifts. Grenna's still standing over the ground she promised you, and then she isn't.",
+      "objective": "mq7_taking_the_foot",
+      "where": "the foot of the bluffs"
+    },
+    "mq7_the_camp_holds": {
+      "zone": "The Fallen Bluff Approach",
+      "at": [
+        90,
+        54
+      ],
+      "radius": 3,
+      "level": 61,
+      "waves": [
+        [
+          "Spirit-Rise Wailer",
+          "Hunter-Rise Stalker"
+        ],
+        [
+          "Rootflesh Creeper",
+          "Bluff-Fallen Brave"
+        ],
+        [
+          "Hunter-Rise Stalker",
+          "Hunter-Rise Stalker",
+          "Spirit-Rise Wailer"
+        ]
+      ],
+      "intro": "The first night at the foot, the rises send everything they've got down the cliffs at the camp.",
+      "between": [
+        "They break on the barricade and pull back, and then they come again from the other side.",
+        "The last of them come down in a rush, the hunting things first."
+      ],
+      "won": "Dawn comes up red over the rises, and the camp's still standing.",
+      "objective": "mq7_the_camp_holds",
+      "where": "the siege camp at the foot"
+    },
+    "cb_wa_point_raid": {
+      "zone": "West Azshara",
+      "at": [
+        30,
+        153
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Haldarr Rogue",
+          "Haldarr Trickster",
+          "Haldarr Rogue"
+        ],
+        [
+          "Haldarr Felsworn",
+          "Haldarr Felsworn",
+          "Haldarr Trickster"
+        ],
+        [
+          "Forlorn Doomguard",
+          "Haldarr Felsworn",
+          "Haldarr Rogue"
+        ]
+      ],
+      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
+      "between": [
+        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
+        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
+      ],
+      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
+      "objective": "cb_wa_point_raid",
+      "where": "the lumber stacks at Talrendis Point",
+      "callboard": true
+    },
+    "cb_dw_ravine_raid": {
+      "zone": "Deadwind West",
+      "at": [
+        43,
+        23
+      ],
+      "radius": 3,
+      "level": 58,
+      "scales": false,
+      "waves": [
+        [
+          "Grosh'gok Brute",
+          "Grosh'gok Two-Face",
+          "Grosh'gok Brute"
+        ],
+        [
+          "Grosh'gok Sore-Shaman",
+          "Chained Mauler",
+          "Grosh'gok Two-Face"
+        ],
+        [
+          "Chained Mauler",
+          "Grosh'gok Brute",
+          "Grosh'gok Sore-Shaman"
+        ]
+      ],
+      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
+      "between": [
+        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
+        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
+      ],
+      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
+      "objective": "cb_dw_ravine_raid",
+      "where": "the mouth of Deadwind Ravine",
+      "callboard": true
+    },
+    "cb_de_rupture_fence": {
+      "zone": "Deadwind East",
+      "at": [
+        152,
+        94
+      ],
+      "radius": 3,
+      "level": 59,
+      "scales": false,
+      "waves": [
+        [
+          "Bloated Walker",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Fused Mass",
+          "Bloated Walker",
+          "Gorge Slagcrawler"
+        ],
+        [
+          "Many-Armed Thing",
+          "Fused Mass",
+          "Bloated Walker"
+        ]
+      ],
+      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
+      "between": [
+        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
+        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
+      ],
+      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
+      "objective": "cb_de_rupture_fence",
+      "where": "the fence at the Rupture",
+      "callboard": true
+    },
     "rq_kesten_sorting_house": {
       "zone": "Eastern Tirisfal",
       "at": [
@@ -4755,649 +5399,73 @@
       "where": "the peak above the High Glacier",
       "recruit": "ximena_primalist"
     },
-    "mq_readings_at_the_lip": {
-      "zone": "The Quillboar Ground",
+    "rq_beau_black_water": {
+      "zone": "Wetlands South",
       "at": [
-        203,
-        52
+        105,
+        87
       ],
       "radius": 3,
-      "level": 61,
+      "level": 35,
+      "scales": true,
       "waves": [
         [
-          "Riftlit Scavenger",
-          "Hollowed Plainstrider"
+          "Black Water Lurker",
+          "Bayou Alligator"
         ],
         [
-          "Riftlit Scavenger",
-          "Riftlit Scavenger"
+          "Alligator Snapper",
+          "Black Water Lurker"
+        ],
+        [
+          "Black Water Lurker",
+          "Black Water Lurker",
+          "Alligator Snapper"
         ]
       ],
-      "intro": "Sasha's needles start to jump, and Riftlit Scavengers come climbing over the lip toward his instruments.",
+      "intro": "Black Water is still and dark, and the wreck of the riders' skiff sits half out of it on a mud bank, with the mail satchel still strapped under the thwart. Beau goes into the water first without a word, and comes up on four legs. Something under the surface notices.",
       "between": [
-        "Sasha shouts that the first reading's done. Two more are coming up over the lip, and they're coming together."
+        "The lurkers come up out of the mud all at once, and the bear puts himself between them and the wreck. He doesn't give an inch, and he doesn't make a single joke.",
+        "The big snappers come last, out of the deep channel, slow and enormous. Beau is breathing hard, and you hear him say his daughter's name under his breath, once."
       ],
-      "won": "The needles settle, and Sasha has both his readings.",
-      "objective": "mq_readings_at_the_lip",
-      "where": "Sasha's post on the chasm's lip"
+      "won": "Beau drags the satchel up onto the bank and sits down in the mud beside it, back on two legs and soaked through. He doesn't open it. He holds it on his knees and asks you to walk back with him to Menethil, because he wants Josette there when he does.",
+      "objective": "rq_beau_black_water",
+      "where": "the wreck of the riders' skiff in Black Water",
+      "recruit": "beau_druid"
     },
-    "mq_hold_the_wall": {
-      "zone": "Eclipsed Taurajo",
+    "rq_ulises_baradin_shore": {
+      "zone": "Wetlands North",
       "at": [
-        8,
-        40
-      ],
-      "radius": 2,
-      "level": 61,
-      "waves": [
-        [
-          "Gorehide Brute",
-          "Thornspitter",
-          "Thornspitter"
-        ],
-        [
-          "Unrested Brave",
-          "Unrested Brave",
-          "Boneknit Kodo"
-        ],
-        [
-          "Bramble Horror",
-          "Fleshweaver Mystic",
-          "Fleshweaver Mystic"
-        ]
-      ],
-      "intro": "Gorehide Brutes come out of the dark at the west gate, and the thornspitters are already in the grass behind them.",
-      "between": [
-        "The quillboar break, and behind them the dead of Red Rocks walk out of the dark in a line, slow and quiet.",
-        "The Fleshweaver Mystics come last, singing, and the Bramble Horror they've grown lurches up to the gate between them."
-      ],
-      "won": "The last of them falls at the gate, and the whole wall roars. Elder Longtread is waiting for you.",
-      "objective": "mq_hold_the_wall",
-      "where": "the west gate of Eclipsed Taurajo"
-    },
-    "mq2_hesk_thornmaw": {
-      "zone": "The Quillboar Ground",
-      "at": [
-        46,
-        148
+        25,
+        53
       ],
       "radius": 3,
-      "level": 62,
+      "level": 31,
+      "scales": true,
       "waves": [
         [
-          "Ravine Thornguard",
-          "Brambleblade Ravager"
+          "Bluegill Murloc",
+          "Bluegill Murloc"
         ],
         [
-          "Chieftain Hesk Thornmaw",
-          "Bramble Horror"
+          "Bluegill Tidehunter",
+          "Bluegill Murloc",
+          "Wetlands Crocolisk"
+        ],
+        [
+          "Bluegill Tidehunter",
+          "Bluegill Tidehunter"
         ]
       ],
-      "intro": "Hesk's thornguard come out of the den to meet you, and behind them something huge is pulling itself free of the Great Bramble.",
+      "intro": "The stand on Baradin Shore is the oldest of the mangroves Ulises planted in his first winter, out of the harbour's reach, and it's dropping seed now, long green pods hanging over the tide. The Bluegills have found it too, and they're hacking the roots for their huts. Ulises puts a hand on the nearest trunk and says the trees are frightened.",
       "between": [
-        "The guard falls, and Chieftain Hesk Thornmaw steps out of the bramble with a Bramble Horror grown up around his shoulders like a cloak."
+        "The first murlocs scatter, and Ulises is already wading out under the trees, filling his robe with seed pods and talking to the roots under his breath in Spanish.",
+        "The tidehunters come up out of the surf together, and the roots come up out of the mud to meet them. Ulises looks as surprised as you are, and then very pleased."
       ],
-      "won": "Hesk falls in his own den, and the bramble over him goes still for the first time since the eclipse.",
-      "objective": "mq2_hesk_thornmaw",
-      "where": "Hesk's den at the heart of Brambleblade Ravine"
-    },
-    "mq3_hold_the_ledge": {
-      "zone": "Narache",
-      "at": [
-        100,
-        40
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Stitched Brute",
-          "Seam Hound"
-        ],
-        [
-          "Stitched Pair",
-          "Seam Hound"
-        ],
-        [
-          "Patchwork Kodo",
-          "Stitched Brute"
-        ]
-      ],
-      "intro": "Ottavin's crew lower the first span out over the gorge, and the Stitched come up the ledge toward the noise.",
-      "between": [
-        "The first of them go down, and the crew cheer and get back to the winch. More are already coming up the ledge.",
-        "A Patchwork Kodo comes up the ledge at a run, with a Stitched Brute right behind it."
-      ],
-      "won": "The last of them falls at the engine's foot, and the first span locks into place over the gorge.",
-      "objective": "mq3_hold_the_ledge",
-      "where": "Ottavin's yard on the Engine Ledge"
-    },
-    "mq3_the_rifts_tap": {
-      "zone": "Narache",
-      "at": [
-        139,
-        91
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Pitborn Wretch",
-          "Pitborn Crawler"
-        ],
-        [
-          "Unfinished Hulk",
-          "Pitborn Crawler"
-        ]
-      ],
-      "intro": "Caelith's crystals light up along the Great Pit's lip, and the pit answers. Things start climbing out of it toward the light.",
-      "between": [
-        "The crystals flare again, brighter, and something bigger drags itself up the ramp."
-      ],
-      "won": "The pit goes quiet, and Caelith's crystals have drunk everything it gave off.",
-      "objective": "mq3_the_rifts_tap",
-      "where": "the Great Pit's lip, by Caelith's crystals"
-    },
-    "mq3_the_midwife_of_hooks": {
-      "zone": "Narache",
-      "at": [
-        150,
-        92
-      ],
-      "radius": 3,
-      "level": 62,
-      "waves": [
-        [
-          "Pitborn Wretch",
-          "Pitborn Crawler"
-        ],
-        [
-          "The Midwife of Hooks"
-        ]
-      ],
-      "intro": "The floor of the Great Pit is warm and soft underfoot, and the newest of the pit-born turn round to look at you.",
-      "between": [
-        "The Midwife of Hooks comes up through the floor of the pit with her hooks already out, and the pit-born crawl away from her."
-      ],
-      "won": "The Midwife of Hooks falls in her own pit, and for the first time since the eclipse nothing new climbs out of it.",
-      "objective": "mq3_the_midwife_of_hooks",
-      "where": "the floor of the Great Pit"
-    },
-    "mq4_ottavins_last_engine": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        80,
-        77
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Stitched Brute",
-          "Seam Hound"
-        ],
-        [
-          "Hookwright",
-          "Chainwarden"
-        ],
-        [
-          "Patchwork Kodo",
-          "Stitched Pair"
-        ]
-      ],
-      "intro": "Ottavin swings the engine round to face the gate, and every demon on the wall turns to look at the noise.",
-      "between": [
-        "The engine's core is glowing white now, and Ottavin's shouting numbers at it. Hookwrights come down off the wall for him.",
-        "A Patchwork Kodo charges out of the gate with a Stitched Pair behind it, and Ottavin waves you back from the engine."
-      ],
-      "won": "The last of them falls, and Ottavin pulls every lever on the engine at once.",
-      "objective": "mq4_ottavins_last_engine",
-      "where": "in front of Bloodhoof's great gate"
-    },
-    "mq4_the_breach": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        80,
-        64
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Penitent Brave",
-          "Penitent Brave"
-        ],
-        [
-          "Kennel-Keeper",
-          "Leashed Penitent"
-        ],
-        [
-          "Chainwarden",
-          "Iron Confessor"
-        ]
-      ],
-      "intro": "Hakan goes through the blown gate first, roaring, and the town comes at the two of you.",
-      "between": [
-        "The Penitents go down, and the Kennel-Keepers slip every leash they're holding.",
-        "The army's pouring through the gate behind you now, and Hakan's still standing in the middle of the breach."
-      ],
-      "won": "The breach is held, and the army's through. Hakan sits down against the gatepost, very slowly.",
-      "objective": "mq4_the_breach",
-      "where": "just inside Bloodhoof's gate"
-    },
-    "mq4_the_hearth_taker": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        80,
-        38
-      ],
-      "radius": 3,
-      "level": 62,
-      "waves": [
-        [
-          "Choirmaster",
-          "Hookwright"
-        ],
-        [
-          "The Hearth-Taker"
-        ]
-      ],
-      "intro": "The chieftain's hall is lit like a feast, and the Choir is singing for whatever sits in the seat.",
-      "between": [
-        "The Hearth-Taker gets up out of the chieftain's seat, with its poker in one hand and its chain of carved totems in the other."
-      ],
-      "won": "The Hearth-Taker falls across the chieftain's seat, and every fire in the hall goes out at once.",
-      "objective": "mq4_the_hearth_taker",
-      "where": "the chieftain's hall"
-    },
-    "mq4_under_bloodhoof": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        96,
-        54
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Pitborn Wretch",
-          "Pitborn Crawler"
-        ],
-        [
-          "Unfinished Hulk",
-          "Pitborn Wretch"
-        ]
-      ],
-      "intro": "Sasha's spikes go into the ground round the split, and the rift under the town answers.",
-      "between": [
-        "Sasha's on the fourth spike out of eight, and something big is coming up the split toward him."
-      ],
-      "won": "The last of them falls back into the split, and Sasha picks up his hammer and climbs down the ladder.",
-      "objective": "mq4_under_bloodhoof",
-      "where": "the split beside Bloodhoof's totem"
-    },
-    "mq5_let_go": {
-      "zone": "The Quillboar Ground",
-      "at": [
-        172,
-        50
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Unrested Brave",
-          "Wrapped Seer"
-        ],
-        [
-          "Boneknit Kodo",
-          "Unrested Brave"
-        ],
-        [
-          "Palemane Husk",
-          "Palemane Husk"
-        ]
-      ],
-      "intro": "Narm lifts his hands off the totem for the first time in three years, and the graves at Red Rocks open all at once.",
-      "between": [
-        "The first of the dead fall back, and Narm starts to sing them down, one name at a time.",
-        "The last of the graves give up what's left in them, and Narm's voice is cracking."
-      ],
-      "won": "The dead lie down, and stay down, and Narm sits on the stones and cries.",
-      "objective": "mq5_let_go",
-      "where": "the stones at Red Rocks"
-    },
-    "mq5_the_well_fire": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        128,
-        72
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Seam Hound",
-          "Seam Hound"
-        ],
-        [
-          "Stitched Brute",
-          "Patchwork Kodo"
-        ],
-        [
-          "Hookwright",
-          "Kennel-Keeper"
-        ]
-      ],
-      "intro": "The well's signal fire is burning low, and the hounds are already circling it.",
-      "between": [
-        "The hounds go down, and something heavier comes out of the dark toward the elders.",
-        "The Hookwrights come last, with their leashes, the way they always do."
-      ],
-      "won": "The well's clear, and the elders come up out of it one by one, into the light of the relief party's torches. Far away to the west, the other fire goes out.",
-      "objective": "mq5_the_well_fire",
-      "where": "the Winterhoof well"
-    },
-    "mq5_the_ledge_fire": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        36,
-        108
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Pitborn Wretch",
-          "Pitborn Crawler"
-        ],
-        [
-          "Stitched Pair",
-          "Seam Hound"
-        ],
-        [
-          "Unfinished Hulk",
-          "Pitborn Wretch"
-        ]
-      ],
-      "intro": "The crew's fire is on a ledge under the gorge's lip, and the things in the gorge are climbing up to it.",
-      "between": [
-        "The first of them fall back into the gorge, and the crew start lowering a rope.",
-        "Something big hauls itself up over the lip, and the rope stops moving."
-      ],
-      "won": "The ledge is clear, and the crew climb up the rope one by one. Far away to the east, the other fire goes out.",
-      "objective": "mq5_the_ledge_fire",
-      "where": "the ledge under the gorge's lip"
-    },
-    "mq5_hold_the_door": {
-      "zone": "The Bloodhoof Approach",
-      "at": [
-        72,
-        58
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Pitborn Wretch",
-          "Pitborn Crawler"
-        ],
-        [
-          "Unfinished Hulk",
-          "Pitborn Crawler"
-        ]
-      ],
-      "intro": "Velanthe's door flickers, and something on the far side of the Great Pit's anchor follows the power through.",
-      "between": [
-        "The door flares again, brighter, and a bigger shape steps out of it."
-      ],
-      "won": "The door settles, and nothing else comes through tonight.",
-      "objective": "mq5_hold_the_door",
-      "where": "Velanthe's door in Bloodhoof"
-    },
-    "mq6_kill_gazzik": {
-      "zone": "The Venture Co. Mine",
-      "at": [
-        63,
-        37
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Venture Enforcer",
-          "Venture Enforcer"
-        ],
-        [
-          "Gazzik Sparkvein",
-          "Venture Enforcer"
-        ]
-      ],
-      "intro": "Gazzik sees the ledger in your hand and doesn't argue. He just nods to the two goblins by the door.",
-      "between": [
-        "The enforcers go down, and Gazzik comes round the desk himself, with the knife he keeps under it."
-      ],
-      "won": "Gazzik's dead on the floor of his office, between the desk and the ledger, and the mine's very quiet.",
-      "objective": "mq6_kill_gazzik",
-      "where": "Gazzik's office"
-    },
-    "mq6_the_thing_under_baeldun": {
-      "zone": "Western Mulgore",
-      "at": [
-        56,
-        46
-      ],
-      "radius": 3,
-      "level": 62,
-      "waves": [
-        [
-          "One of the Paid",
-          "One of the Paid",
-          "Pitborn Wretch"
-        ],
-        [
-          "The Thing Under Bael'dun"
-        ]
-      ],
-      "intro": "At the bottom of the dig, the things that crawl out of the dark are wearing what's left of work boots and orange vests.",
-      "between": [
-        "The ground of the pit splits, and something huge climbs out of it with a miner's lamp still on its head."
-      ],
-      "won": "Joost Vos falls, and the lamp on his helmet goes out. In the rock where he stood, something's still beating.",
-      "objective": "mq6_the_thing_under_baeldun",
-      "where": "the bottom of Bael'dun"
-    },
-    "mq7_the_old_road": {
-      "zone": "The Fallen Bluff Approach",
-      "at": [
-        90,
-        70
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Bluff-Fallen Brave",
-          "Hunter-Rise Stalker"
-        ],
-        [
-          "Spirit-Rise Wailer",
-          "Bluff-Fallen Brave"
-        ]
-      ],
-      "intro": "The army comes up the old road with its drums going, and everything at the foot hears it coming.",
-      "between": [
-        "The first rush breaks on the front rank, and the wailers come drifting down off the cliffs."
-      ],
-      "won": "The road's open to the foot, and the army's dug in at the top of it, very loudly.",
-      "objective": "mq7_the_old_road",
-      "where": "the top of the old road"
-    },
-    "mq7_taking_the_foot": {
-      "zone": "The Fallen Bluff Approach",
-      "at": [
-        90,
-        54
-      ],
-      "radius": 3,
-      "level": 62,
-      "waves": [
-        [
-          "Bluff-Fallen Brave",
-          "Bluff-Fallen Brave",
-          "Rootflesh Creeper"
-        ],
-        [
-          "The Hornbreaker"
-        ]
-      ],
-      "intro": "Grenna plants her axe at the edge of the foot and says this ground is ours. Something at the lifts stands up.",
-      "between": [
-        "The dead fall back, and the Hornbreaker walks out from under the lifts, dragging its counterweight, straight at Grenna."
-      ],
-      "won": "The Hornbreaker goes down at the foot of the lifts. Grenna's still standing over the ground she promised you, and then she isn't.",
-      "objective": "mq7_taking_the_foot",
-      "where": "the foot of the bluffs"
-    },
-    "mq7_the_camp_holds": {
-      "zone": "The Fallen Bluff Approach",
-      "at": [
-        90,
-        54
-      ],
-      "radius": 3,
-      "level": 61,
-      "waves": [
-        [
-          "Spirit-Rise Wailer",
-          "Hunter-Rise Stalker"
-        ],
-        [
-          "Rootflesh Creeper",
-          "Bluff-Fallen Brave"
-        ],
-        [
-          "Hunter-Rise Stalker",
-          "Hunter-Rise Stalker",
-          "Spirit-Rise Wailer"
-        ]
-      ],
-      "intro": "The first night at the foot, the rises send everything they've got down the cliffs at the camp.",
-      "between": [
-        "They break on the barricade and pull back, and then they come again from the other side.",
-        "The last of them come down in a rush, the hunting things first."
-      ],
-      "won": "Dawn comes up red over the rises, and the camp's still standing.",
-      "objective": "mq7_the_camp_holds",
-      "where": "the siege camp at the foot"
-    },
-    "cb_wa_point_raid": {
-      "zone": "West Azshara",
-      "at": [
-        30,
-        153
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Haldarr Rogue",
-          "Haldarr Trickster",
-          "Haldarr Rogue"
-        ],
-        [
-          "Haldarr Felsworn",
-          "Haldarr Felsworn",
-          "Haldarr Trickster"
-        ],
-        [
-          "Forlorn Doomguard",
-          "Haldarr Felsworn",
-          "Haldarr Rogue"
-        ]
-      ],
-      "intro": "The lumber stacks at Talrendis Point loom in the dark, and the first satyrs come over them laughing. More are coming up the beach behind them.",
-      "between": [
-        "The rogues fall back and the felsworn come forward, brands glowing, chanting to something on the Forlorn Ridge.",
-        "A doomguard steps out of a burst of green fire, bought and paid for, and the last of the felsworn rally to it."
-      ],
-      "won": "The beach is quiet, the lumber is still stacked and the satyrs that ran are running a long way. Talrendis Point holds.",
-      "objective": "cb_wa_point_raid",
-      "where": "the lumber stacks at Talrendis Point",
-      "callboard": true
-    },
-    "cb_dw_ravine_raid": {
-      "zone": "Deadwind West",
-      "at": [
-        43,
-        23
-      ],
-      "radius": 3,
-      "level": 58,
-      "scales": false,
-      "waves": [
-        [
-          "Grosh'gok Brute",
-          "Grosh'gok Two-Face",
-          "Grosh'gok Brute"
-        ],
-        [
-          "Grosh'gok Sore-Shaman",
-          "Chained Mauler",
-          "Grosh'gok Two-Face"
-        ],
-        [
-          "Chained Mauler",
-          "Grosh'gok Brute",
-          "Grosh'gok Sore-Shaman"
-        ]
-      ],
-      "intro": "The ravine narrows to a gap you could hold with a handful of people, and the first Grosh'gok come round the bend roaring.",
-      "between": [
-        "The brutes fall back, and the shamans come up behind the chained maulers, dragging them on their chains.",
-        "One last push comes round the bend, maulers off their chains and the shamans howling behind them."
-      ],
-      "won": "The ravine's full of quiet, and what's left of the raid is running back to the compound. The Crossing's safe for another night.",
-      "objective": "cb_dw_ravine_raid",
-      "where": "the mouth of Deadwind Ravine",
-      "callboard": true
-    },
-    "cb_de_rupture_fence": {
-      "zone": "Deadwind East",
-      "at": [
-        152,
-        94
-      ],
-      "radius": 3,
-      "level": 59,
-      "scales": false,
-      "waves": [
-        [
-          "Bloated Walker",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Fused Mass",
-          "Bloated Walker",
-          "Gorge Slagcrawler"
-        ],
-        [
-          "Many-Armed Thing",
-          "Fused Mass",
-          "Bloated Walker"
-        ]
-      ],
-      "intro": "The sample team kneels at the fence with their jars, and the first bloated walkers lurch out of the glow toward them.",
-      "between": [
-        "The walkers go down, and the fused masses roll out of the glow after them, slow and heavy.",
-        "The ground shakes, and a many-armed thing hauls itself up out of the glow, the last of them at its back."
-      ],
-      "won": "The team seals its last jar and stands up. Nothing else comes out of the glow. They walk back to the Watch with every sample and every hand.",
-      "objective": "cb_de_rupture_fence",
-      "where": "the fence at the Rupture",
-      "callboard": true
+      "won": "Ulises comes out from under the trees with his robe sagging with seed pods, mud to the waist, laughing. He says there's enough here to plant the whole drowned row twice. Then he goes quiet, and asks if you'll be there when he plants the first line.",
+      "objective": "rq_ulises_baradin_shore",
+      "where": "the old mangrove stand on Baradin Shore",
+      "recruit": "ulises_druid"
     }
   }
 }

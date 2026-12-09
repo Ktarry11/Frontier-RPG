@@ -15346,3 +15346,225 @@ RECRUITS["ximena_primalist"] = dict(
              topics={}),
     ],
 )
+
+
+# =====================================================================================================================
+# BEAU THIBODEAUX (Druid, Feral, 35, Wetlands South). Goal: find Renee and Claire, which he never says out loud.
+# Ending: happy. A rider's mail satchel sunk in Black Water holds a letter from Claire; she and her mother came through
+# with a church group out of Baton Rouge and are coming north with a caravan by spring.
+# =====================================================================================================================
+RECRUITS["beau_druid"] = dict(
+    level=35,
+    ask=("There's a thing I've been putting off, cher, and I think I've put it off long enough. Odile knows the whole of "
+         "it, so go and ask her, and then come find me. I'd rather you heard it from somebody who isn't me."),
+    after=("They're coming north with a caravan, Renee and Claire, and they'll be at the landing by the spring. I've "
+           "already started building a second room on the camp, and I've burned two pots of rice from not paying "
+           "attention. Don't tell anybody I cried, now."),
+    people=[],
+    fights={
+        "rq_beau_black_water": dict(
+            zone="Wetlands South", sub="Black Water", level=35, scales=True,
+            waves=[["Black Water Lurker", "Bayou Alligator"],
+                   ["Alligator Snapper", "Black Water Lurker"],
+                   ["Black Water Lurker", "Black Water Lurker", "Alligator Snapper"]],
+            intro=("Black Water is still and dark, and the wreck of the riders' skiff sits half out of it on a mud "
+                   "bank, with the mail satchel still strapped under the thwart. Beau goes into the water first "
+                   "without a word, and comes up on four legs. Something under the surface notices."),
+            between=["The lurkers come up out of the mud all at once, and the bear puts himself between them and the "
+                     "wreck. He doesn't give an inch, and he doesn't make a single joke.",
+                     "The big snappers come last, out of the deep channel, slow and enormous. Beau is breathing hard, "
+                     "and you hear him say his daughter's name under his breath, once."],
+            won=("Beau drags the satchel up onto the bank and sits down in the mud beside it, back on two legs and "
+                 "soaked through. He doesn't open it. He holds it on his knees and asks you to walk back with him to "
+                 "Menethil, because he wants Josette there when he does."),
+            where="the wreck of the riders' skiff in Black Water"),
+    },
+    quests=[
+        dict(id="rq_beau_three_bowls", title="Three Bowls", giver="ws_odile", turn_in="mh_josette",
+             zone="Wetlands South",
+             desc=("Beau Thibodeaux ran a shrimp boat out of Houma for twenty years, and he came through into the "
+                   "Wetlands with the bayou on the morning the season opened. His wife Renee and his daughter Claire "
+                   "were up in Baton Rouge that weekend, and he hasn't heard a word of them since. He cooks for the "
+                   "whole Families' Landing and jokes about everything, except that. Odile Arceneaux, who runs the "
+                   "landing, says she's the only one he's ever told the whole of it to, and he's asked you to hear it "
+                   "from her. Then go to Josette Guidry in Menethil, who nursed in Houma and keeps the harbour's list "
+                   "of Earthborn names."),
+             objectives=[{"type": "dialogue", "topics": ["the_cook", "the_family", "the_letters"]}],
+             accept=("He sent you to me, did he? Then he's finally ready, the poor man. Sit down here on the dock, "
+                     "and I'll tell you what he won't."),
+             done=("Beau Thibodeaux, from Terrebonne? Lord, I knew him to wave at, from the shrimp market. I nursed at "
+                   "the hospital in Houma for twelve years. Listen, there's something he needs to know, and I've been "
+                   "too much of a coward to walk down there and tell him. A satchel came up the Dun Algaz road with "
+                   "the Horde riders last month, letters for the Earthborn in the Wetlands. The skiff went over in "
+                   "Black Water, and Luc swears he saw Terrebonne written on one of them before it went under."),
+             line=("Odile knows all of it, cher, so ask her. I'll be out on the water when you're done. I'm not hiding, "
+                   "I'm just fishing for something to do with my hands."),
+             topics={
+                 "the_cook": T("What's Beau like?",
+                               "He feeds every child at this landing before he feeds himself, and he'll walk into "
+                               "Black Water after anything that takes one of ours. He jokes from the minute he wakes "
+                               "up to the minute he sleeps. I've known him three years, and I've seen him without a "
+                               "smile on his face exactly once, and that was the night he told me about his girls. The children here "
+                               "would follow him into the sea."),
+                 "the_family": T("What happened to his family?",
+                                 "His wife Renee and his girl Claire went up to Baton Rouge on the Friday, to look at "
+                                 "the university, because Claire wanted to study the sea. He was meant to drive up on "
+                                 "the Sunday and take them to dinner. The light came on the Saturday morning while he "
+                                 "was out on the bay. Every morning he sets out bowls without thinking, and some "
+                                 "mornings he sets out three."),
+                 "the_letters": T("Why hasn't he looked for them?",
+                                  "Because looking means finding out, and finding out might mean they're gone. "
+                                  "Josette up in Menethil keeps a list of every Earthborn name that comes through the "
+                                  "harbour, and he's never once gone to read it. I don't blame him. But I think he's "
+                                  "ready now, because he asked you to come to me, and that's the first time he's "
+                                  "asked anybody for anything."),
+             }),
+        dict(id="rq_beau_black_water", title="Black Water", giver="mh_josette", turn_in="mh_josette",
+             zone="Wetlands South",
+             desc=("A satchel of letters for the Earthborn in the Wetlands came up the Dun Algaz road with the Horde "
+                   "riders last month, and the skiff carrying it across the bayou went over in Black Water. Luc "
+                   "Thibodeaux, Beau's cousin, swears he saw Terrebonne written on one of the letters before it went "
+                   "under. The wreck is still sitting on a mud bank out there, and the lurkers and snappers of Black "
+                   "Water have made a nest of it. Beau wants the satchel. Go with him, and keep the water off his back "
+                   "while he gets it."),
+             objectives=[{"type": "fight", "target": "rq_beau_black_water", "count": 1,
+                          "label": "Recover the riders' mail satchel from Black Water, with Beau"}],
+             accept=("Go on, both of you, and bring that satchel back to me dry if you can. I'll put the kettle on, "
+                     "because whatever's in it, he's going to need something hot."),
+             done=("He's sat right there on my step with it on his knees for ten minutes, and he hasn't opened it. "
+                   "Give him a moment. When he's ready, he wants to read it at the landing, with Odile and the "
+                   "children around him, and he wants you to walk him home."),
+             line=("Whatever's in that satchel, cher, I'm getting it out of the water. Stay close, and don't let "
+                   "anything come up behind me."),
+             topics={}),
+        dict(id="rq_beau_chartreuse", title="Chartreuse", giver="mh_josette", turn_in="ws_odile",
+             zone="Wetlands South",
+             desc=("Beau has the riders' satchel, and somewhere in it, maybe, is a letter with Terrebonne written on it. "
+                   "He hasn't opened it yet, and he won't do it in Menethil. He wants to read it at the Families' "
+                   "Landing, out on the water where he's lived these three years, with Odile and the children around "
+                   "him. Josette Guidry says to let him set the pace and keep him company. Walk back down to the "
+                   "landing with him."),
+             objectives=[{"type": "explore", "target": "Wetlands South", "near_npc": "ws_odile", "radius": 5,
+                          "count": 1, "label": "Walk back to the Families' Landing with Beau"}],
+             accept=("Go on, take him home. And tell him Josette Guidry from Houma says his Renee always tipped well "
+                     "at the shrimp market, and smiled at everybody, and I hope to God it's her."),
+             done=("He opened it on my dock with the children all round him, and it was Claire's hand on the front. "
+                   "She and her mama came through with a church group out of Baton Rouge, at the far edge of the "
+                   "Badlands, and they've been writing to every harbour on the map. They're coming north with a "
+                   "caravan, and they'll be here by the spring. That big fool sat down on my dock and cried like a "
+                   "baby, and then he got up and cooked for forty-two people. I've never been so happy to be fed in "
+                   "my life."),
+             line=("I can't read it in town, cher. I want my feet on the water and the children making noise when I "
+                   "find out, one way or the other."),
+             topics={}),
+    ],
+)
+
+
+# =====================================================================================================================
+# ULISES CARDENAS (Druid, Restoration, 31, Menethil Harbor). Goal: plant a living wall round the drowned harbour, and
+# learn to be happy here without knowing what became of his mother. Ending: never known. He names the first full line
+# of mangroves for her, Rosario, and carries not knowing.
+# =====================================================================================================================
+RECRUITS["ulises_druid"] = dict(
+    level=31,
+    ask=("The drowned row is losing a hand's width of shore every season, and my seedlings can't keep up. I've got a "
+         "plan, and it's a good one, but it needs seed I can't get on my own. Will you help me? I'll explain "
+         "everything, probably too much."),
+    after=("The first full line is in the ground and holding, and I've called it Rosario's Line. I'll never know where "
+           "she is. I've decided I can carry that and still be happy here, and I think she'd have liked me for it."),
+    people=[],
+    fights={
+        "rq_ulises_baradin_shore": dict(
+            zone="Wetlands North", sub="Baradin Shore", level=31, scales=True,
+            waves=[["Bluegill Murloc", "Bluegill Murloc"],
+                   ["Bluegill Tidehunter", "Bluegill Murloc", "Wetlands Crocolisk"],
+                   ["Bluegill Tidehunter", "Bluegill Tidehunter"]],
+            intro=("The stand on Baradin Shore is the oldest of the mangroves Ulises planted in his first winter, out "
+                   "of the harbour's reach, and it's dropping seed now, long green pods hanging over the tide. The "
+                   "Bluegills have found it too, and they're hacking the roots for their huts. Ulises puts a hand "
+                   "on the nearest trunk and says the trees are frightened."),
+            between=["The first murlocs scatter, and Ulises is already wading out under the trees, filling his robe "
+                     "with seed pods and talking to the roots under his breath in Spanish.",
+                     "The tidehunters come up out of the surf together, and the roots come up out of the mud to meet "
+                     "them. Ulises looks as surprised as you are, and then very pleased."],
+            won=("Ulises comes out from under the trees with his robe sagging with seed pods, mud to the waist, "
+                 "laughing. He says there's enough here to plant the whole drowned row twice. Then he goes quiet, and "
+                 "asks if you'll be there when he plants the first line."),
+            where="the old mangrove stand on Baradin Shore"),
+    },
+    quests=[
+        dict(id="rq_ulises_the_drowned_row", title="The Drowned Row", giver="mh_harbourmaster",
+             turn_in="mh_tf_earth_grandmere", zone="Menethil Harbor",
+             desc=("Ulises Cardenas studied mangroves for fifteen years in a lagoon on the Gulf of Mexico, and he "
+                   "waded ashore here with a pocket full of seed pods while the harbour was sinking. His seedlings "
+                   "are the only thing holding the drowned row together, and he wants to plant a living wall round "
+                   "the whole harbour. Harbourmaster Brannoc Stonepier knows what the tide is doing better than "
+                   "anyone, and Ulises wants you to hear it from him first. After that, he'd like you to meet Mawmaw "
+                   "Delphine Guidry on the row, who has opinions about everything, and about him most of all. He says "
+                   "he'll explain the plan afterwards, and he says it like a man who's practised the explanation."),
+             objectives=[{"type": "dialogue", "topics": ["the_tide", "the_mangroves", "the_doctor"]}],
+             accept=("The Mexican with the sticks, yes. Stand on the dry bit, if you can find one. I'll tell you what "
+                     "my harbour's doing, and you can tell me whether his trees can stop it."),
+             done=("Oh, you mean Ulises, the tree doctor. That boy comes and sits on my step every evening and tells me the Latin name of every "
+                   "weed in my yard, and I let him, because he's lonely and he's sweet. He told me about his mama, "
+                   "the one who stopped knowing him. My Pierre went the same way, at the end. You go and help him "
+                   "with his trees, cher, and then you bring him back here to me."),
+             line=("The harbourmaster will tell you it's hopeless, and he'll be very polite about it. Listen anyway, "
+                   "and then I'll tell you why he's wrong."),
+             topics={
+                 "the_tide": T("What's the tide doing to the harbour?",
+                               "The whole harbour's sinking, slow, a hand's width a season, and the drowned row "
+                               "goes first because it was lowest to start with. I've lost two piers and a warehouse "
+                               "since the world changed. Every spring I put sandbags down, and every autumn the sea "
+                               "takes them back. I've stopped arguing with it."),
+                 "the_mangroves": T("Are his trees helping?",
+                                    "The stretch of shore where his little trees are rooted is the only stretch "
+                                    "that's held this year, and I've measured it twice to be sure. The roots grab the "
+                                    "mud and the mud stays put, and I don't pretend to understand it. He says if he "
+                                    "had seed enough he could plant a wall round the whole harbour. I'd like to "
+                                    "believe him."),
+                 "the_doctor": T("What do you make of him?",
+                                 "He's a doctor of trees, he tells me, which I didn't know was a thing a person "
+                                 "could be. He heals my dockhands for nothing and talks to the herons. He's the "
+                                 "happiest man in this harbour, and he looks guilty about it, and I've never worked "
+                                 "out why. If you find out, you can tell me."),
+             }),
+        dict(id="rq_ulises_seed_stock", title="Seed Stock", giver="mh_tf_earth_grandmere",
+             turn_in="mh_tf_earth_grandmere", zone="Wetlands North",
+             desc=("Ulises's first trees, the ones he planted out on Baradin Shore in his first winter, are old enough "
+                   "now to drop seed, enough of it to plant the whole drowned row twice. The Bluegill murlocs have "
+                   "found the stand as well, and they're hacking the roots to build their huts. Ulises says the trees "
+                   "are frightened, and he says it with a straight face. Go out to Baradin Shore with him, keep the "
+                   "murlocs off the roots, and help him gather the seed. Mawmaw Delphine has already cleared her "
+                   "yard for the seedlings."),
+             objectives=[{"type": "fight", "target": "rq_ulises_baradin_shore", "count": 1,
+                          "label": "Gather mangrove seed on Baradin Shore, with Ulises"}],
+             accept=("Go on, go with him, and keep those fish-men off his trees. He'll talk at you the whole way, so "
+                     "you just nod."),
+             done=("Look at him, mud to the belt and a robe full of seed, grinning like a boy. He wants to plant the "
+                   "first line in the morning, at the end of my row where the water comes in worst. He asked me what "
+                   "he should call it, and I told him he already knows."),
+             line=("They're my oldest trees out there, and they're dropping seed, and the murlocs are cutting their "
+                   "roots. Please, let's go before there's nothing left."),
+             topics={}),
+        dict(id="rq_ulises_rosarios_line", title="Rosario's Line", giver="mh_tf_earth_grandmere",
+             turn_in="mh_tf_earth_grandmere", zone="Menethil Harbor",
+             desc=("Ulises has the seed, and in the morning he plants the first full line of mangroves along the end "
+                   "of the drowned row, where the water comes in worst. Mawmaw Delphine says he's going to name it, "
+                   "and that he already knows the name, and that he'll need somebody beside him when he says it out "
+                   "loud. His mother, Rosario, stopped knowing who he was before the Integration, and he's never "
+                   "found out where she is. Stand with him while he plants. Mawmaw says that's all he needs from you."),
+             objectives=[{"type": "explore", "target": "Menethil Harbor", "near_npc": "mh_tf_earth_grandmere",
+                          "radius": 6, "count": 1, "label": "Plant the first line on the drowned row with Ulises"}],
+             accept=("Stand by him, cher, that's all. He'll do the digging, and he'll do the talking, and you just be "
+                     "there when he stops."),
+             done=("He planted forty of them in a row, all the way to the water, and he stood at the end and said "
+                   "her name, Rosario, and called it Rosario's Line. Then he said he'll never know where she is, and "
+                   "that he's decided he can carry that and still love it here. I held his hand, because my Pierre "
+                   "forgot me at the end too, and I know. He'll be all right, that boy. He's got roots now."),
+             line=("Her name was Rosario, and she planted anything she found, a lemon seed, a bean from the soup. "
+                   "I'm going to give her a coast."),
+             topics={}),
+    ],
+)

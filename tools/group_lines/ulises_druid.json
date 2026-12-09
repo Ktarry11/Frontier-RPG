@@ -1,0 +1,316 @@
+{
+ "voice": "ulises_druid.voice.md",
+ "arc": {
+  "shape": "belonging",
+  "alt": "homesick"
+ },
+ "lines": {
+  "g_roast": [
+   "That was so bad it belongs in a field report. Specimen behaviour, chaotic, no evidence of a plan.",
+   "Mira, we moved like a flock of flamingos in a hailstorm, beautiful and completely useless."
+  ],
+  "g_fire_back": [
+   "Oh, very funny, and I'm a scientist, so I can prove you wrong with diagrams.",
+   "Ay, cruel, and that's going in the margin of my notebook."
+  ],
+  "g_pile_on": [
+   "Yes, and add that to the list, because the list is long.",
+   "Oye, that's exactly right, and I was thinking it in Spanish."
+  ],
+  "g_peacemake": "Please, both of you, breathe. Even mangroves share the same mud, and they don't fight about it.",
+  "g_take_side": "The evidence favours {name} here, sorry, and I'm only reporting the data.",
+  "g_left_out": "Nobody asks the botanist, of course. A fern and I will be in the corner, discussing it.",
+  "g_include": "{name}, come here, look at this leaf with me. You've been quiet all evening, and the leaf is very good company.",
+  "g_bad_plan": "Por favor, no, there's a gap in that idea the size of a lagoon. Somebody will get hurt, and I'll be the one stitching them.",
+  "g_plan_yes": "Good, that's sensible, and it keeps everybody inside the reach of my staff. Andale, all of you.",
+  "g_plan_no": "No, we go slower, together, so I can keep everyone alive. Please trust me on this.",
+  "g_hype": "Que bonito, everybody, look at us! Not one of you needed stitches!",
+  "g_toast": "To everyone at this fire, still breathing. Salud, and to all the plants nobody's named yet.",
+  "g_cheers": "Salud, all of you! Drink water too, please, I'm a healer and I'm watching.",
+  "g_quiet_line": "At dawn in the lagoon the herons come in low over the water, one after another, and the mangroves drip. I used to think nothing could be more alive than that.",
+  "g_after_wipe": "Slowly, everybody, very slowly. Let me put my hands on each of you before anybody tries to be brave.",
+  "g_crew": "This is a good group. I'd trust any of you to carry my notebook, and nobody carries my notebook.",
+  "g_exasperated": "Por Dios, again? Excuse me while I draw a leaf and remember how to breathe.",
+  "g_love_sharp": "{name} notices everything, the way a good field scientist does. I'd hire you tomorrow.",
+  "g_love_kind": "{name} takes care of people without being asked. My mother would've fed you until you couldn't move.",
+  "g_love_funny": "{name} gets me laughing until I forget what I was worried about. That's a kind of medicine too.",
+  "g_love_brave": "{name} goes first into everything, so I can follow with bandages. Thank you, truly.",
+  "g_love_steady": "{name} stays calm when everything's on fire. That makes my job so much easier.",
+  "g_love_clever": "{name} thinks things through properly. In my old department you'd have been running the lab.",
+  "g_love_honest": "{name} tells me the truth even when it's not nice. A good scientist needs that more than praise.",
+  "g_love_quiet": "{name} is quiet the way the lagoon is quiet, full of things happening underneath.",
+  "g_love_fierce": "In a fight {name} is a mangrove crab defending its hole, all claws and no retreat. I admire it.",
+  "g_love_warm": "{name} makes this group feel like a Sunday market in Xalapa. Please never change.",
+  "g_loved": [
+   "Ay, basta, or the tears start, and then I can't see to heal anybody.",
+   "That's very kind, gracias. Now please drink some water, you look thirsty."
+  ],
+  "g_hate_sharp": "{name} says cruel things and calls it honesty. Those aren't the same, and I've studied both.",
+  "g_hate_kind": "{name} is so gentle they'd let someone bleed out rather than be rude. Kindness needs a backbone too.",
+  "g_hate_funny": "{name} jokes when people are hurt. Laugh later, please, when I've stopped the bleeding.",
+  "g_hate_brave": "{name} runs ahead where I can't reach them. Brave is lovely until I'm stitching it back together.",
+  "g_hate_steady": "{name} won't hurry even when someone's losing blood. Slow is not the same as calm.",
+  "g_hate_clever": "{name} always has a better theory. Theories don't close wounds, carino.",
+  "g_hate_honest": "{name} says every hard truth in front of everyone. Some truths are for later, in private.",
+  "g_hate_quiet": "{name} never tells me when they're hurt. I'm not a mind reader, I'm only a botanist.",
+  "g_hate_fierce": "{name} fights angry and gets reckless, and I'm the one who pays for it with mana.",
+  "g_hate_warm": "{name} fusses over everyone, which is lovely, and also my whole job. Please leave me something to do.",
+  "g_respect": "We're very different, {name}, you and me, but you keep people alive. I respect that.",
+  "g_call_out": "{name}, you ran ahead where I couldn't reach you. I nearly lost you, and that scared me.",
+  "g_stung": "Ay, {name}, that one went in deep.",
+  "g_concede": "{name} had it right, and my hypothesis was wrong. I'm adjusting my notes.",
+  "g_nod": "Beautifully done, {name}. Clean and careful.",
+  "g_callback_save": "{name} pulled me out of trouble back there. I'll name a plant after you, I promise.",
+  "g_callback_clutch": "Remember {name} holding everything together while I was out of mana? I wrote it in my notebook.",
+  "g_callback_callout": "{name} told me I was wrong back then, in front of everybody. Correct, as it turned out, and I hated it.",
+  "g_former_rivals": "{name} and I used to disagree about everything. Now theirs is the first opinion I ask for.",
+  "g_changed": "This group has made me braver, I think. My old colleagues wouldn't recognise me.",
+  "g_unguarded": [
+   "My mother called me Lalo, her brother's name, for the last two years. I let her, because she was so happy to see him every Sunday.",
+   "Sometimes I'm so happy here I feel sick about it. Then I go and plant something until it passes."
+  ],
+  "g_clipped": "No, it's nothing, really. Does anyone need healing?",
+  "g_noticed_open": "Ulises keeps bringing up his mother lately, and smiling while he does it. Everybody's letting him.",
+  "arg_ask": [
+   "There are two ways forward, {player}, and both of them worry me. You decide, please.",
+   "Somebody has to choose, {player}, and I'd rather it wasn't the botanist."
+  ],
+  "arg_backed_me": "Gracias, {player}, I was hoping you'd read it the same way.",
+  "arg_backed_them": "Bueno, {player}, your way, then. I'll stay close with the bandages.",
+  "arg_stayed_out": "You kept out of that one, {player}. Very diplomatic, and I noticed.",
+  "arg_always_their_side": "It's always {name}'s side with you, {player}, whatever the question. I've been collecting data.",
+  "arg_wallflower": "If nobody else will decide, I will, and then nobody can blame the healer after.",
+  "arg_reject": "I can't do that, {player}, I'm sorry. I'll follow you almost anywhere, but not into something that kills people for nothing.",
+  "arg_grumble": "Bueno, we'll run the experiment your way, and I'll record the results very politely.",
+  "arg_settled": "Good, it's decided, so let's go. No more debating, please.",
+  "seen_listens": "{player} hears everyone before choosing. A good research group works exactly like that.",
+  "seen_truth": "{player} tells the truth even when it's ugly. In science we'd call that integrity.",
+  "seen_jokes": "{player} makes people laugh when things are bad. I think that heals more than I do.",
+  "seen_stays_out": "{player} keeps out of every argument. Sometimes the lead author has to take a position.",
+  "seen_biased": "{player} plays favourites, and anyone with eyes can see who they are.",
+  "seen_harsh": "{player} is hard on people. Some need it, and some only needed a coffee.",
+  "seed_right": "The decision you made back there was correct, {player}. I checked my working twice.",
+  "seed_remember": "What you said on the trail, {player}, I wrote it in my notebook. I hope that's all right.",
+  "seed_wrong": "That decision was wrong, {player}, and we were lucky. Lucky isn't a method.",
+  "talk_aftermath_near_death": "That was too close, {player}, far too close. Sit with me while I check you over.",
+  "talk_aftermath_wipe": "We lost that one. Sit with me, and we'll take it apart like a failed experiment.",
+  "talk_aftermath_blame_self": "That was my fault, {player}. I was too slow with the heals, and everyone paid.",
+  "talk_aftermath_first_clear": "We cleared it, all of us, and everybody's alive! I'm so proud I could cry.",
+  "talk_development": "Oye, {player}, do you have a minute? I've been thinking about something while I planted.",
+  "talk_relationship_hard_on": "You've been very hard on {name} lately, {player}. Harder than the evidence supports, I think.",
+  "talk_relationship_likes_me": "{name} keeps coming to watch me plant, {player}. Either it's my company or the mangroves, and I'm hoping it's me.",
+  "talk_relationship_respect_hate": "{name} frustrates me so much, {player}, and still they'd be the first one I'd heal. How does that work?",
+  "talk_relationship_acting_off": "{name} has been withdrawn for days, {player}, eating almost nothing. A symptom like that worries me.",
+  "talk_confrontation_favour": "Everything goes through {name} with you, {player}, and the others feel it.",
+  "talk_confrontation_dislike": "You don't like {name}, {player}, and it's showing in how you speak to them.",
+  "talk_confrontation_risks": "You gamble with your own blood, {player}, and I can only heal so fast.",
+  "talk_confrontation_wrong": "You misjudged {name}, {player}, and I'd sooner say it gently now than watch it go wrong later.",
+  "talk_confrontation_trust": "Do you trust me, {player}, truly? Tell me before the next fight, please.",
+  "talk_confrontation_decided": "You've settled on what you think of {name}, {player}. Ojala the evidence holds up.",
+  "talk_lands_aftermath": "Gracias, {player}, I needed to hear that. I'll sleep a little better.",
+  "talk_lands_development": "That's good advice, and I'll actually take it, which surprises me.",
+  "talk_lands_relationship": "You see {name} more clearly than I do. Coffee with them tonight, I think.",
+  "talk_lands_confrontation": "Okay, I hear you, and you're right. We'll both do better.",
+  "talk_shrug_aftermath": "Maybe, maybe not. Let me water the seedlings and see what I think.",
+  "talk_shrug_development": "Perhaps, perhaps not. The data's incomplete.",
+  "talk_shrug_relationship": "I don't know, honestly. {name} is hard to read.",
+  "talk_shrug_confrontation": "We'll find out, I suppose.",
+  "talk_stings_aftermath": "That's heavy to carry tonight. I'll sit with my notebook a while.",
+  "talk_stings_development": "That's not what I hoped you'd say, and it might be true anyway.",
+  "talk_stings_relationship": "That's unfair to {name}, and to me. Please drop it.",
+  "talk_stings_confrontation": "That hurt, {player}. I need to walk.",
+  "talk_door_closed": "Later, por favor. I'm in the middle of something, and my head is full.",
+  "talk_re_aftermath_comfort": "Gracias, {player}, that was gentle, and I needed gentle tonight.",
+  "talk_re_aftermath_honest": "You're right, and I hate it, and I'm glad you said it anyway.",
+  "talk_re_aftermath_joke": "Ay, you're terrible! But I laughed, so you win this time.",
+  "talk_re_aftermath_listen": "You let me talk and talk. Thank you for sitting with me.",
+  "talk_re_aftermath_tough": "Fine, it was bad, it's finished, and tomorrow we try again. I can't argue.",
+  "talk_re_clear_comfort": "It was wonderful, wasn't it? Nobody needed more than a bandage.",
+  "talk_re_clear_honest": "We did well, but we were lucky once in there. Let's not need luck next time.",
+  "talk_re_clear_joke": "Ha, for that I'll cook picadas, and you get the first one with extra salsa.",
+  "talk_re_clear_listen": "Thank you for letting me babble. Good days make me talk like a parrot.",
+  "talk_re_clear_tough": "Okay, enough celebrating. Tomorrow we do it again, better.",
+  "talk_re_confrontation_comfort": "That's kind of you, gracias. I'll take it.",
+  "talk_re_confrontation_honest": "A clear answer, thank you. That's all I wanted.",
+  "talk_re_confrontation_joke": "You'd make a joke at your own funeral. Bueno, we leave it there.",
+  "talk_re_confrontation_listen": "You listened to me properly, and that's enough. We're fine now, you and me.",
+  "talk_re_confrontation_tough": "Okay, you've said it plainly. I'll stop pushing.",
+  "talk_re_development_comfort": "That's lovely, gracias. I'll keep it with me while I plant.",
+  "talk_re_development_honest": "That's honest, and I needed honest more than nice.",
+  "talk_re_development_joke": "Ha, maybe you've got something there! My old supervisor used to say the same, and he was usually mistaken.",
+  "talk_re_development_listen": "You let me go on about plants for an hour and never yawned. That means a lot.",
+  "talk_re_development_tough": "Okay, less worrying, more working. Mama used to say that with a wooden spoon in her hand.",
+  "talk_re_relationship_comfort": "Perhaps I've been all microscope with {name}, when a warm hand would do. I'll be softer with them.",
+  "talk_re_relationship_honest": "That's accurate about {name}. I wish it weren't.",
+  "talk_re_relationship_joke": "Ha, perhaps {name} and I should plant something together and stop arguing.",
+  "talk_re_relationship_listen": "Thank you for letting me complain about {name}. My chest is lighter now.",
+  "talk_re_relationship_tough": "Bueno, I'll mend things with {name} on my own. You were right to make me.",
+  "arc_cracks": "I caught myself laughing in the mud this morning, {player}, so happy, and then I thought of my mother and couldn't breathe for a minute.",
+  "arc_turn": "Maybe loving it here isn't a betrayal, {player}. I think she'd want me to. I'm trying to believe that.",
+  "arc_become": "This is my coast now, {player}, and these are my people. I'll never know where she is, and I can carry that and still be happy. She'd have liked that about me.",
+  "arc_failed": "I'll be at the drowned row for a while. Please don't come looking for me tonight.",
+  "alt_turn": "Every time I'm happy here it feels like I'm betraying her, {player}. Maybe I shouldn't be here at all.",
+  "alt_become": "I keep looking at the sea, {player}, as if a boat might come. I know it won't, and I keep looking.",
+  "g_roast_after": "That was a disaster, everyone, and I love you all, and we'll do better tomorrow.",
+  "g_after_wipe_after": "Slowly, everybody, carefully. We're all here, and nothing else counts tonight.",
+  "g_toast_after": "To everyone here, and to everyone we've lost track of. Say a name, if you like.",
+  "g_crew_after": "This group is home to me now, every one of you. I'd plant a whole coast for you.",
+  "g_quiet_line_after": "I used to watch the herons come in alone at dawn. These days I shake somebody awake to share it.",
+  "g_loved_after": "Ay, gracias, really. Come, I'll make coffee, there's always coffee.",
+  "g_roast_alt_after": "That was bad, and I'm sorry, my head is somewhere in Xalapa tonight.",
+  "g_after_wipe_alt_after": "Get up, please, all of you. I don't have it in me to lose anybody else.",
+  "g_toast_alt_after": "To home, wherever it is now. To the people who aren't here.",
+  "g_crew_alt_after": "You're good people. I'm just not sure this is where I'm meant to be.",
+  "g_quiet_line_alt_after": "The lagoon at dawn. It's in my head every morning now, and it hurts every morning.",
+  "g_loved_alt_after": "Gracias, you're kind to say it. I'm sorry I'm so far away tonight.",
+  "lately_lean": "Has been planting with his sleeves rolled up and singing under his breath.",
+  "lately_lean_alt": "Has been standing at the end of the pier at dusk, looking out to sea.",
+  "lately_set": "Has started calling the drowned row home without correcting himself.",
+  "lately_set_alt": "Talks about Xalapa as if he's going back next week.",
+  "lately_done": "Laughs easily, and talks about his mother with a smile instead of a wince.",
+  "lately_done_alt": "Fills his notebook with drawings of plants from home instead of plants from here.",
+  "lately_failed": "Has stopped drawing in his notebook, and leaves it closed in his pack.",
+  "t_raise": [
+   "Okay, everybody, a question while the coffee boils, and I want real answers: {topic}",
+   "A small survey, please, everybody participates, me last: {topic}"
+  ],
+  "t_react_warm": "Que bonito, {name}, truly. That's going in the notebook.",
+  "t_react_laugh": "Ha, {name}, that's ridiculous, and I love it!",
+  "t_react_tease": "That's not a real answer, {name}. Give me more data, please.",
+  "t_react_same": "Yes, {name}, yes, mine too, almost word for word!",
+  "t_ask_player": "Your turn, {player}. I'm very curious, and I'm a scientist, so I won't let it go.",
+  "t_guess_player": "My hypothesis is that {player} says something very short and then watches all of us like a heron.",
+  "topic_miss_most": "My mother's picadas on a Sunday in Xalapa, with green salsa, before she forgot me.",
+  "topic_first_night": "I waded ashore here while the harbour was sinking and slept on a roof with my seed pods in my shirt so they'd stay dry.",
+  "topic_worst_shift": "A hurricane on the Gulf that flattened a whole stretch of mangroves we'd spent five years restoring. I sat in the mud and cried, and then we started again.",
+  "topic_last_meal": "Tamales from a woman outside the institute, eaten standing up in the car park on my way to the lagoon.",
+  "topic_useless_skill": "I can count crabs in a lagoon faster than anyone in Mexico. Here the crabs are different, and they bite.",
+  "topic_here_better": "Every plant here is new. I've filled four notebooks with things nobody on Earth has ever drawn, and I'm not finished.",
+  "topic_kid_trouble": "I planted a mango seed in my mother's best flowerpot when I was seven and pulled out her geraniums to do it. She was furious, and she watered it every day.",
+  "topic_settle_down": "A little house on a coast I planted myself, with a long table and too many visitors and a garden that's mostly experiments."
+ },
+ "history": [
+  {
+   "id": "the_lagoon",
+   "stage": 0,
+   "open": "Fifteen years, {player}, I spent most mornings knee deep in the lagoon at La Mancha counting crabs. Do you know how many kinds of crab live in a mangrove? Have a guess.",
+   "options": [
+    {
+     "text": "Ten?",
+     "reply": "More than forty, and I knew every one by name. My colleagues said I was the only man in Mexico who could flirt with a crab.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Why crabs?",
+     "reply": "They turn over the mud and keep the trees alive. Nobody notices them, and everything depends on them. I liked that.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Do you miss it?",
+     "reply": "Every single morning. And every morning I find something new here, and I'm happy, and then I feel guilty for being happy.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "sundays",
+   "stage": 1,
+   "open": "Every Sunday, {player}, I drove up to Xalapa to sit with my mother. She'd stopped knowing me, and she called me Lalo, her brother's name.",
+   "options": [
+    {
+     "text": "That must have hurt.",
+     "reply": "At first, very much. Then I realised she was so happy to see Lalo, and I could give her that every week.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "What was she like before?",
+     "reply": "Loud, funny, terrible at cooking, wonderful at everything else. She told the whole street I had a doctorate, every day, for twenty years.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Do you think she came through?",
+     "reply": "I don't know. I've decided that wherever she is, someone's being kind to her, and she's calling them by the wrong name and making them laugh.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "the_seeds",
+   "stage": 2,
+   "open": "My pockets were full of seed pods the day everything changed, {player}. I planted them here because my hands needed something to do. Three weeks later they were knee high.",
+   "options": [
+    {
+     "text": "That's not possible.",
+     "reply": "No, it isn't, and that's when I understood that the land here was listening to me. It's still the strangest thing in my life, and I've had a strange life.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "What were you thinking when you planted them?",
+     "reply": "Of my mother, honestly. She used to plant anything she found. A lemon seed, a bean from the soup, a cutting from a neighbour's wall.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "Green fingers.",
+     "reply": "Green everything, by now. I found a leaf in my ear last week.",
+     "trust": 2,
+     "impression": "jokes"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Can I tell you something terrible, {player}? I'm happier here than I ever was at home. And every night I feel guilty, because I have no idea where she is.",
+   "options": [
+    {
+     "text": "She'd want you to be happy.",
+     "reply": "I say that to myself most nights. It helps to hear it from someone else's mouth, so gracias.",
+     "trust": 3
+    },
+    {
+     "text": "You can be both, happy and missing her.",
+     "reply": "Both at once, like the mangroves, one foot in the salt and one in the fresh. Maybe I can do that.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, then, you and me. Wherever you go now, {player}, I'll keep you alive, the way the roots keep a coast.",
+   "options": [
+    {
+     "text": "And I'll keep the coast.",
+     "reply": "Then we're a whole ecosystem, you and me. Oye, I love that.",
+     "trust": 3
+    },
+    {
+     "text": "I'm honoured.",
+     "reply": "No, I'm the honoured one. You heard the worst thing about me and stayed.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "We've been cold with each other, {player}, and I don't like it. Can we have a coffee and start again?",
+   "options": [
+    {
+     "text": "Coffee, and we start again.",
+     "reply": "Good, I'll make it strong, strong enough to argue with. You'll need it.",
+     "trust": 3
+    },
+    {
+     "text": "Only if you stop naming plants at me.",
+     "reply": "Ha, never, that's a condition I can't accept. But I'll name fewer.",
+     "trust": 3
+    }
+   ]
+  }
+ }
+}
