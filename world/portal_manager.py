@@ -1222,7 +1222,11 @@ class PortalManager:
             },
             "Thorium Point": {
                 (70, 2): ("The Gorge Rim", 60, 165),         # out of the north gate: arrive (60,165)
-                # (70,108) the Cauldron gate goes in with the Cauldron; it fails safe until then
+                (70, 108): ("The Cauldron", 100, 5),         # down through the Cauldron gate: arrive (100,5)
+            },
+            "The Cauldron": {
+                (100, 2): ("Thorium Point", 70, 105),        # back up to Thorium Point's south gate: arrive (70,105)
+                # (198,150) the Steppes road goes in with the Burning Steppes; it fails safe until then
             },
             # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
             "Uldaman": {
