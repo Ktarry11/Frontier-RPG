@@ -305,20 +305,21 @@ ZONE_BACKGROUND = {
     # --- Deadwind Pass (docs/deadwind_brief.md; its own art, sheet H3, 18 Nov 2026) -----------------------
     # --- Winterspring (docs/winterspring_background_prompts.md, sheets WS1 and WS2, Kyle's art 4 Dec 2026) --------
     "Everlook": "ev_streets",                     # the boomtown street, the zeppelin tower and the aurora
-    "Menethil Harbor": "mossy_forest",
-    "Wetlands North": "mossy_forest",
+    "Menethil Harbor": "mossy_forest",            # the half-drowned harbour
+    "Wetlands North": "mossy_forest",             # the old marsh: wet grass, willows, grey light
     "Wetlands South": "jungle",                   # the bayou: cypress, moss and black water
-    "Kargath": "mountain",
-    "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
-    "Badlands South": "mountain",
-    "Thorium Point": "st_blowdown",
-    "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set                 # hoodoos, the Scar and the keepers' field
     "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
-    "Dustbelch Grotto": "dark_dungeon",             # the ogres' warren under the mounds
-    "The Bone Hollow": "fire_dungeon",
-    "Uldaman": "dark_dungeon",                     # the dwarven dig under the Badlands
-    "Uldaman: The Hall of Records": "keep",        # the titan vault: carved stone halls, not a cave             # the black dragonflight cult's hollow, fire in the heart
-    "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol             # the old marsh: wet grass, willows, grey light
+    "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol
+    "Kargath": "mountain",                        # the Horde's canyon town
+    "Badlands North": "mountain",                 # red mesas, slot canyons and sheer rims, the Needles' set
+    "Badlands South": "mountain",                 # hoodoos, the Scar and the keepers' field
+    "Dustbelch Grotto": "dark_dungeon",           # the ogres' warren under the mounds
+    "The Bone Hollow": "fire_dungeon",            # the black dragonflight cult's hollow, fire in the heart
+    "Uldaman": "dark_dungeon",                    # the dwarven dig under the Badlands
+    "Uldaman: The Hall of Records": "keep",       # the titan vault: carved stone halls, not a cave
+    "Thorium Point": "st_blowdown",               # the Brotherhood's shelf on the rim
+    "The Gorge Rim": "st_blowdown",               # black basalt, ash and steam: Stonetalon's blast-zone set
+    "The Cauldron": "st_ashvent",                 # the Seam's lava and black crust: Stonetalon's vent set
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
     "The Snowfields": "ws_spruce_snowfield",
     "The Spruce Barrens": "ws_spruce_snowfield",

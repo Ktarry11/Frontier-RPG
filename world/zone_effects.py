@@ -283,7 +283,7 @@ for _p, _maps, _towns in (
       "The Great Settlement")),
     (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ()),
     (STORM, ("Tempest Shallows",), ()),
-    (EMBERS, ("The Ashen Reach",), ("Cinderwharf",)),
+    (EMBERS, ("The Ashen Reach", "The Cauldron"), ("Cinderwharf",)),
     (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
 ):
     for _n in _maps:
