@@ -21,8 +21,8 @@ LOOT. Four items a boss, item level = boss level + 3, spread over every armour t
 
 REPUTATION. Every boss kill pays the Nine Banners (tools/build_nine_banners.py writes the faction's dungeon_rep).
 
-SPRITES. Borrowed until Kyle's boss sheet: the Tenth Banner's riders are the bandit set, their steeds the burning
-deathcharger, the kiln's dragons the black and red flights' art.
+SPRITES. The bosses and the Tenth Banner Rider are Kyle's BO1 and BO2 (9 Dec 2026); the rest of the trash borrows the
+bandit set, the burning deathcharger and the black flight's art.
 """
 import json
 import sys
@@ -54,28 +54,28 @@ def T(level):
 #: name -> (template, lo, hi, boss multiplier or None, sprite, floors it walks)
 ROSTER = {
     # ---- the ordu: the Tenth Banner's riders, their steeds and their hounds
-    "Tenth Banner Rider":         ("humanoid_warrior", 55, 57, None, "bandit_human_6", (F1,)),
+    "Tenth Banner Rider":         ("humanoid_warrior", 55, 57, None, "bo_tenth_banner_rider", (F1,)),
     "Tenth Banner Bowman":        ("humanoid_ranged", 55, 57, None, "bandit_human_3", (F1,)),
     "Tenth Banner Felt-Burner":   ("humanoid_caster", 55, 57, None, "cultist_robed_5", (F1,)),
     "Black-Branded Steed":        ("beast_fast", 55, 56, None, "strat_deathcharger", (F1,)),
     "Ordu Ash Hound":             ("beast_fast", 55, 57, None, "worg_5", (F1,)),
-    "Ongar the Herd-Burner":      ("humanoid_warrior", 55, 55, 2.5, "bandit_human_4", (F1,)),
-    "Mother Saran, the Felt-Presser": ("humanoid_caster", 55, 55, 2.5, "cultist_robed_1", (F1,)),
-    "Arslan the Black Bow":       ("humanoid_ranged", 56, 56, 2.5, "scarlet_archer", (F1,)),
-    "Burnfeather":                ("beast_fast", 56, 56, 2.5, "sk_gale_hawk", (F1,)),
-    "Tulga the Black Drum":       ("humanoid_caster", 57, 57, 2.5, "twilight_cultist", (F1,)),
-    "Khan Temir of the Tenth Banner": ("humanoid_warrior", 57, 57, 2.8, "bandit_human_2", (F1,)),
+    "Ongar the Herd-Burner":      ("humanoid_warrior", 55, 55, 2.5, "bo_ongar_the_herd_burner", (F1,)),
+    "Mother Saran, the Felt-Presser": ("humanoid_caster", 55, 55, 2.5, "bo_mother_saran", (F1,)),
+    "Arslan the Black Bow":       ("humanoid_ranged", 56, 56, 2.5, "bo_arslan_the_black_bow", (F1,)),
+    "Burnfeather":                ("beast_fast", 56, 56, 2.5, "bo_burnfeather", (F1,)),
+    "Tulga the Black Drum":       ("humanoid_caster", 57, 57, 2.5, "bo_tulga_the_black_drum", (F1,)),
+    "Khan Temir of the Tenth Banner": ("humanoid_warrior", 57, 57, 2.8, "bo_khan_temir", (F1,)),
     # ---- the kiln: the dragons who dug it, and what they made
     "Half-Remade Rider":          ("humanoid_warrior", 57, 58, None, "bandit_human_1", (F2,)),
     "Kiln Dragonspawn":           ("humanoid_warrior", 57, 58, None, "black_dragonspawn", (F2,)),
     "Brood Flamecaller":          ("humanoid_caster", 57, 58, None, "black_flamecaller", (F2,)),
     "Kiln Whelp":                 ("beast_fast", 57, 58, None, "black_whelp", (F2,)),
     "Clutch Drake":               ("beast_large", 58, 58, None, "black_drake", (F2,)),
-    "Pyrestoker Vaegrim":         ("humanoid_warrior", 57, 57, 2.5, "red_dragonspawn", (F2,)),
-    "Ashmaw the Broodguard":      ("beast_large", 58, 58, 2.5, "red_broodguard_drake", (F2,)),
-    "The Remade":                 ("humanoid_warrior", 58, 58, 2.5, "dm_warlord", (F2,)),
-    "Altani, the Dragon's Voice": ("humanoid_caster", 58, 58, 2.5, "cultist_robed_6", (F2,)),
-    "Ghazrath the Patient":       ("beast_large", 58, 58, 2.8, "red_dragon_maddened", (F2,)),
+    "Pyrestoker Vaegrim":         ("humanoid_warrior", 57, 57, 2.5, "bo_pyrestoker_vaegrim", (F2,)),
+    "Ashmaw the Broodguard":      ("beast_large", 58, 58, 2.5, "bo_ashmaw_the_broodguard", (F2,)),
+    "The Remade":                 ("humanoid_warrior", 58, 58, 2.5, "bo_the_remade", (F2,)),
+    "Altani, the Dragon's Voice": ("humanoid_caster", 58, 58, 2.5, "bo_altani", (F2,)),
+    "Ghazrath the Patient":       ("beast_large", 58, 58, 2.8, "bo_ghazrath_the_patient", (F2,)),
 }
 BOSSES = [n for n, r in ROSTER.items() if r[3]]
 FINALS = {F1: "Khan Temir of the Tenth Banner", F2: "Ghazrath the Patient"}
