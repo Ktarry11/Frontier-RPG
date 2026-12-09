@@ -46,6 +46,9 @@ PEOPLE = [
     ("bb_tf_quay_kid", "Sprocket Jr.", "goblin", M, "The East Quay",
      "My dad's the harbourmaster, and he says I'll run this bay one day. Right now I run errands, but that's "
      "how every baron started, probably."),
+    ("bb_tf_gull_kid", "Little Tunn", "goblin", M, "The Fish Market",
+     "I feed the gulls the heads off the fish, all of them except the one with the thimble. He doesn't eat "
+     "heads. He waits for me to bring him the good bits on a plate, and I do, because he's rich."),
     ("bb_tf_fish_gutter", "Gutter Nim", "goblin", F, "The Fish Market",
      "You'd be amazed what turns up inside a shark. Last week it was a boot with the foot still in it, and the"
      " week before a very nice ring."),
