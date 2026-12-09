@@ -48,7 +48,9 @@ _DIRS = [AP, XP, GP, "assets/tiles/barrens/props/", "assets/tiles/dungeon_props/
          "assets/tiles/goblin_shared/props/", "assets/tiles/plaguelands_secrets/props/",
          # Menethil Harbor (8 Dec 2026): Stranglethorn's dock kit, Orgrimmar's banners, the barrens' fen props, the market
          "assets/tiles/stranglethorn/props/", "assets/tiles/orgrimmar/props/", "assets/tiles/barrens/props/",
-         "assets/tiles/market/props/"]
+         "assets/tiles/market/props/",
+         # Kargath (8 Dec 2026): the Needles' camp kit and canyon rock
+         "assets/tiles/southern_needles/props/"]
 INDEX = {}
 for _d in _DIRS:
     if os.path.isdir(_d):
