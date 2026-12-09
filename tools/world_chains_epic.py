@@ -1185,7 +1185,7 @@ def add_epic(CHAINS, T):
         people=[],
         creatures={
             "Admiral Squawks": dict(template="beast_fast", level=(57, 57), kit="stormcrest_gull",
-                                    sprite="cs_stormcrest_gull", zones=["Booty Bay"], subs=None, chance=0.05,
+                                    sprite="wc_admiral_squawks", zones=["Booty Bay"], subs=None, chance=0.05,
                                     boss=True, mult=1.6),
         },
         items={
