@@ -133410,6 +133410,226 @@
           "attack_power": 144
         }
       }
+    ],
+    "hidden_gobi_scorpion": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tail Strike",
+        "kind": "damage",
+        "amount": 327,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Desert Venom",
+        "kind": "dot",
+        "amount": 87,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      }
+    ],
+    "hidden_singing_dune_whirl": [
+      {
+        "name": "Sand Lash",
+        "kind": "damage",
+        "amount": 218,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Sand in the Eyes",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16,
+          "intellect": -16
+        }
+      },
+      {
+        "name": "The Dune Sings",
+        "kind": "damage",
+        "amount": 305,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature"
+      }
+    ],
+    "hidden_cliff_lammergeier": [
+      {
+        "name": "Talon Rake",
+        "kind": "damage",
+        "amount": 222,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drop the Bone",
+        "kind": "damage",
+        "amount": 355,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn Open",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -40
+        }
+      }
+    ],
+    "hidden_olgoi_wormling": [
+      {
+        "name": "Gnash",
+        "kind": "damage",
+        "amount": 233,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Acid Spit",
+        "kind": "dot",
+        "amount": 100,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Thick Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 70
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_almas": [
+      {
+        "name": "Wild Man's Fists",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thrown From the Ledge",
+        "kind": "damage",
+        "amount": 764,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Half-Man's Howl",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "strength": -22
+        }
+      },
+      {
+        "name": "Hair Like Felt",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120
+        },
+        "self_only": true
+      },
+      {
+        "name": "Out of the Cave",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_olgoikhorkhoi": [
+      {
+        "name": "Swallow Whole",
+        "kind": "damage",
+        "amount": 402,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Burst From the Sand",
+        "kind": "damage",
+        "amount": 764,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Yellow Venom",
+        "kind": "dot",
+        "amount": 221,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 4
+      },
+      {
+        "name": "Death at a Distance",
+        "kind": "damage",
+        "amount": 523,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Sand-Blind",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "intellect": -20
+        }
+      }
     ]
   }
 }
