@@ -1,0 +1,426 @@
+{
+  "_notes": "Boss loot for Uldaman (40-45), the Badlands' dungeon, two floors off Badlands North. ONE item per kill from the boss's four; item_level = boss level + 3. Hand-authored in tools/build_uldaman_content.py.",
+  "Revelosh": [
+    {
+      "name": "Revelosh's Earthen Rod",
+      "slot": "main_hand",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 29,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "spell_power": 23
+      },
+      "weapon_damage_min": 42,
+      "weapon_damage_max": 57,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "uld_reveloshs_earthen_rod"
+    },
+    {
+      "name": "Trogg-Oracle Bracers",
+      "slot": "wrist",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "intellect": 7,
+        "spirit": 7
+      },
+      "secondary_stats": {
+        "healing_power": 19
+      },
+      "armor_type": "leather",
+      "armor_value": 97,
+      "stat_template": "spi_healer",
+      "item_id": "uld_trogg_oracle_bracers"
+    },
+    {
+      "name": "Deep Gallery Boots",
+      "slot": "feet",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "strength": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 234,
+      "stat_template": "str_physical",
+      "item_id": "uld_deep_gallery_boots"
+    },
+    {
+      "name": "Stonevault Fetish",
+      "slot": "neck",
+      "item_level": 43,
+      "rarity": "rare",
+      "required_level": 40,
+      "primary_stats": {
+        "agility": 7,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "attack_power": 13
+      },
+      "stat_template": "agi_physical",
+      "item_id": "uld_stonevault_fetish"
+    }
+  ],
+  "Galgann Firehammer": [
+    {
+      "name": "Galgann's Firehammer",
+      "slot": "main_hand",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 20
+      },
+      "weapon_damage_min": 106,
+      "weapon_damage_max": 144,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "uld_galganns_firehammer"
+    },
+    {
+      "name": "Shadowforge Forge-Apron",
+      "slot": "chest",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 26,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 72,
+      "stat_template": "int_caster",
+      "item_id": "uld_shadowforge_forge_apron"
+    },
+    {
+      "name": "Slag-Stained Gauntlets",
+      "slot": "hands",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "agility": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 159,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "uld_slag_stained_gauntlets"
+    },
+    {
+      "name": "Foreman's Ember Band",
+      "slot": "ring",
+      "item_level": 44,
+      "rarity": "rare",
+      "required_level": 41,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "uld_foremans_ember_band"
+    }
+  ],
+  "Ironaya": [
+    {
+      "name": "Ironaya's Stair Key",
+      "slot": "off_hand",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 20
+      },
+      "armor_value": 459,
+      "block_value": 53,
+      "stat_template": "str_physical",
+      "item_id": "uld_ironayas_stair_key"
+    },
+    {
+      "name": "Stone-Keeper's Girdle",
+      "slot": "waist",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "agility": 12,
+        "stamina": 12
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 102,
+      "stat_template": "agi_physical",
+      "item_id": "uld_stone_keepers_girdle"
+    },
+    {
+      "name": "Sealed Stair Mantle",
+      "slot": "shoulder",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "stamina": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 18
+      },
+      "armor_type": "cloth",
+      "armor_value": 62,
+      "stat_template": "spi_healer",
+      "item_id": "uld_sealed_stair_mantle"
+    },
+    {
+      "name": "Verdict-Plate Legguards",
+      "slot": "legs",
+      "item_level": 45,
+      "rarity": "rare",
+      "required_level": 42,
+      "primary_stats": {
+        "strength": 18,
+        "intellect": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 354,
+      "stat_template": "str_int_hybrid",
+      "item_id": "uld_verdict_plate_legguards"
+    }
+  ],
+  "The Obsidian Sentinel": [
+    {
+      "name": "Obsidian Shard Blade",
+      "slot": "main_hand",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 15,
+        "agility": 15
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 82,
+      "weapon_damage_max": 111,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "uld_obsidian_shard_blade"
+    },
+    {
+      "name": "Reforged Obsidian Helm",
+      "slot": "head",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 8
+      },
+      "armor_type": "plate",
+      "armor_value": 306,
+      "stat_template": "str_physical",
+      "item_id": "uld_reforged_obsidian_helm"
+    },
+    {
+      "name": "Splinter-Woven Cloak",
+      "slot": "back",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "uld_splinter_woven_cloak"
+    },
+    {
+      "name": "Sentinel's Glassy Hauberk",
+      "slot": "chest",
+      "item_level": 46,
+      "rarity": "rare",
+      "required_level": 43,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "mail",
+      "armor_value": 241,
+      "stat_template": "spi_healer",
+      "item_id": "uld_sentinels_glassy_hauberk"
+    }
+  ],
+  "The Archivist": [
+    {
+      "name": "The Archivist's Stylus",
+      "slot": "ranged",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "spell_power": 17,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 71,
+      "weapon_damage_max": 96,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "uld_the_archivists_stylus"
+    },
+    {
+      "name": "Reading Room Robe",
+      "slot": "chest",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 77,
+      "stat_template": "spi_healer",
+      "item_id": "uld_reading_room_robe"
+    },
+    {
+      "name": "Tablet-Bearer's Gloves",
+      "slot": "hands",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 256,
+      "stat_template": "str_physical",
+      "item_id": "uld_tablet_bearers_gloves"
+    },
+    {
+      "name": "Margin-Note Leggings",
+      "slot": "legs",
+      "item_level": 47,
+      "rarity": "rare",
+      "required_level": 44,
+      "primary_stats": {
+        "agility": 13,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 246,
+      "stat_template": "agi_physical",
+      "item_id": "uld_margin_note_leggings"
+    }
+  ],
+  "Archaedas": [
+    {
+      "name": "Archaedas's Earthen Maul",
+      "slot": "main_hand",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 29,
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "weapon_damage_min": 115,
+      "weapon_damage_max": 156,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "uld_archaedass_earthen_maul"
+    },
+    {
+      "name": "Maker-Keeper's Vestments",
+      "slot": "chest",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "spell_power": 17
+      },
+      "armor_type": "cloth",
+      "armor_value": 78,
+      "stat_template": "int_caster",
+      "item_id": "uld_maker_keepers_vestments"
+    },
+    {
+      "name": "Khaz'mul Stoneguard Boots",
+      "slot": "feet",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "strength": 13,
+        "agility": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 109,
+      "stat_template": "agi_physical",
+      "item_id": "uld_khazmul_stoneguard_boots"
+    },
+    {
+      "name": "Signet of the Other Record",
+      "slot": "ring",
+      "item_level": 48,
+      "rarity": "rare",
+      "required_level": 45,
+      "primary_stats": {
+        "agility": 12,
+        "spirit": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "uld_signet_of_the_other_record"
+    }
+  ]
+}

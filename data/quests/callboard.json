@@ -22550,6 +22550,35 @@
       }
     },
     {
+      "quest_id": "cbd_uldaman",
+      "title": "The Heart of Uldaman",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "uldaman",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned by the Frontier Quartermasters: the dungeons of the world don't stay cleared for long, and Uldaman has filled up again. They want Archaedas brought down on a heroic run, because nothing less keeps it quiet for a day. Pick Heroic at the door, take a full group, and report to any board when it's done.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archaedas",
+          "count": 1,
+          "heroic": true,
+          "label": "Defeat Archaedas on a heroic run of Uldaman"
+        }
+      ],
+      "accept_text": "Choose Heroic at the door of Uldaman. Only a heroic run counts, and only Archaedas, at the end of it.",
+      "turn_in_text": "Archaedas is dead again, and Uldaman is quiet for another day. Your marks are under the board.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "dungeon",
+        "dungeon": "Uldaman",
+        "marks": 6
+      }
+    },
+    {
       "quest_id": "cbt_ambermill_tower",
       "title": "Timewalking: Ambermill Tower",
       "giver_npc_id": "callboard",
@@ -23356,6 +23385,36 @@
         "tab": "timewalk",
         "dungeon": "Widow's Lair",
         "level": 19,
+        "marks": 8
+      }
+    },
+    {
+      "quest_id": "cbt_uldaman",
+      "title": "The Old Road to Archaedas",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "uldaman",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Pinned under a sketch of the dungeon's door: Uldaman is on today's timewalking, and the board wants it run at level 45, the way it was built to be. Choose Timewalking at the door. Bringing down Archaedas at the end is the proof the board wants, and the Waymarks are waiting.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Archaedas",
+          "count": 1,
+          "timewalk": true,
+          "label": "Defeat Archaedas on a timewalking run of Uldaman"
+        }
+      ],
+      "accept_text": "Choose Timewalking at the door of Uldaman. Only a timewalking run counts, and every boss on it pays Waymarks as well.",
+      "turn_in_text": "Archaedas again, after all this time, and at level 45. The board pays for that. Your marks are in the box.",
+      "repeatable": true,
+      "reward_gold": 36000,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "timewalk",
+        "dungeon": "Uldaman",
+        "level": 45,
         "marks": 8
       }
     }

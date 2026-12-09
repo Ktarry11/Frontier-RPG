@@ -1199,7 +1199,7 @@ class PortalManager:
                 (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
                 (46, 168): ("Kargath", 70, 5),               # down the Kargath road to the north gate: arrive (70,5)
                 (176, 24): ("Dustbelch Grotto", 50, 105),    # down into the ogres' warren: arrive (50,105)
-                # (46,16) Uldaman's doors go in with the dungeon; until then they fail safe
+                (46, 16): ("Uldaman", 80, 116),              # through the titan doors at the top of the dig: arrive (80,116)
             },
             "Kargath": {
                 (70, 2): ("Badlands North", 46, 165),        # out of the north gate: arrive (46,165)
@@ -1213,6 +1213,15 @@ class PortalManager:
             # the Badlands' caves (tools/handbuilt_badlands_caves.py)
             "Dustbelch Grotto": {(50, 107): ("Badlands North", 176, 27)},
             "The Bone Hollow": {(4, 20): ("Badlands South", 172, 19)},
+            # Uldaman (tools/handbuilt_uldaman.py): two floors, a stair, a fast exit
+            "Uldaman": {
+                (80, 118): ("Badlands North", 46, 19),       # back out through the titan doors
+                (150, 8): ("Uldaman: The Hall of Records", 20, 6),   # the stair down to the vault
+            },
+            "Uldaman: The Hall of Records": {
+                (20, 2): ("Uldaman", 146, 9),                # back up the stair
+                (147, 100): ("Badlands North", 46, 19),      # the fast exit past Archaedas
+            },
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
             # until there was somewhere to sail to - an unregistered portal tile fails safe,
