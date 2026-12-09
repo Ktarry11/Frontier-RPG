@@ -2770,8 +2770,8 @@
         "stamina": 11
       },
       "secondary_stats": {
-        "defense_rating": 8,
-        "dodge_rating": 5
+        "dodge_rating": 6,
+        "defense_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 218,
@@ -6989,11 +6989,16 @@
       "required_level": 36,
       "flavor_text": "The families say you shouldn't wear it on a full moon.",
       "primary_stats": {
-        "agility": 19,
-        "stamina": 19
+        "agility": 11,
+        "stamina": 9
       },
       "armor_type": "leather",
-      "armor_value": 154
+      "armor_value": 154,
+      "secondary_stats": {
+        "attack_power": 30
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Cypress-Knot Cudgel",
@@ -7004,12 +7009,18 @@
       "flavor_text": "Carved from the root the rougarou slept under.",
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 33,
-        "stamina": 33
+        "strength": 17
       },
       "weapon_damage_min": 104,
       "weapon_damage_max": 141,
-      "attack_speed": 3.6
+      "attack_speed": 3.6,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 46,
+        "hit_rating": 17
+      },
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Moonfever Wraps",
@@ -7019,14 +7030,16 @@
       "required_level": 36,
       "flavor_text": "They're warm, and they shouldn't be.",
       "primary_stats": {
-        "stamina": 8,
-        "intellect": 8
+        "intellect": 5,
+        "spirit": 4
       },
       "secondary_stats": {
-        "healing_power": 14
+        "healing_power": 21
       },
       "armor_type": "cloth",
-      "armor_value": 48
+      "armor_value": 48,
+      "identity": "high_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Bayou Hunter's Hauberk",
@@ -7036,14 +7049,16 @@
       "required_level": 36,
       "flavor_text": "Gator scale over chain, and three claw marks across it.",
       "primary_stats": {
-        "agility": 12,
-        "intellect": 12
+        "agility": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 20
+        "attack_power": 28
       },
       "armor_type": "mail",
-      "armor_value": 225
+      "armor_value": 225,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     },
     {
       "name": "Traiteuse's Knot",
@@ -7053,12 +7068,14 @@
       "required_level": 36,
       "flavor_text": "A string with nine knots in it, and a prayer in each.",
       "primary_stats": {
-        "intellect": 9,
-        "stamina": 9
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 9
-      }
+        "spell_power": 18
+      },
+      "armor_value": null,
+      "identity": "caster",
+      "stat_template": "int_caster"
     }
   ],
   "Le Grand Feu Follet": [
@@ -7071,12 +7088,15 @@
       "flavor_text": "It always knows the way. It doesn't always tell you.",
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 10
+        "intellect": 6
       },
       "secondary_stats": {
         "spell_power": 25,
-        "crit_chance_spell": 7
-      }
+        "crit_chance_spell": 10
+      },
+      "armor_value": null,
+      "identity": "caster_crit",
+      "stat_template": "int_caster"
     },
     {
       "name": "Marsh-Light Robe",
@@ -7086,14 +7106,16 @@
       "required_level": 36,
       "flavor_text": "It glows a little in the dark, and that's all it does.",
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 27
+        "healing_power": 32
       },
       "armor_type": "cloth",
-      "armor_value": 70
+      "armor_value": 70,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Ford-Walker's Treads",
@@ -7103,11 +7125,16 @@
       "required_level": 36,
       "flavor_text": "They've never once stepped off a ford.",
       "primary_stats": {
-        "agility": 12,
-        "spirit": 12
+        "agility": 7,
+        "stamina": 4
       },
       "armor_type": "leather",
-      "armor_value": 97
+      "armor_value": 97,
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Swamp-Gas Gauntlets",
@@ -7117,14 +7144,16 @@
       "required_level": 36,
       "flavor_text": "Blackened from the inside out.",
       "primary_stats": {
-        "strength": 10,
-        "stamina": 13
+        "stamina": 13,
+        "strength": 6
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "defense_rating": 11
       },
       "armor_type": "plate",
-      "armor_value": 234
+      "armor_value": 234,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Will-o'-Ring",
@@ -7134,9 +7163,15 @@
       "required_level": 36,
       "flavor_text": "It's never where you left it.",
       "primary_stats": {
-        "strength": 10,
-        "agility": 10
-      }
+        "strength": 8,
+        "stamina": 3
+      },
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 16
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     }
   ],
   "Old Monsoon": [
@@ -7148,14 +7183,16 @@
       "required_level": 41,
       "flavor_text": "It smells like rain on hot rock, and it always will.",
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 14,
+        "stamina": 14
       },
       "secondary_stats": {
-        "spell_power": 19
+        "spell_power": 28
       },
       "armor_type": "cloth",
-      "armor_value": 86
+      "armor_value": 86,
+      "identity": "sturdy_caster",
+      "stat_template": "int_caster"
     },
     {
       "name": "Flash-Flood Greaves",
@@ -7165,14 +7202,16 @@
       "required_level": 41,
       "flavor_text": "Mud dried into every joint, and they still bend.",
       "primary_stats": {
-        "strength": 16,
-        "stamina": 20
+        "stamina": 21,
+        "strength": 9
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "defense_rating": 17
       },
       "armor_type": "plate",
-      "armor_value": 378
+      "armor_value": 378,
+      "identity": "tank",
+      "stat_template": "str_physical"
     },
     {
       "name": "Wash-Runner's Boots",
@@ -7182,11 +7221,16 @@
       "required_level": 41,
       "flavor_text": "Made for getting out of a wash before the water does.",
       "primary_stats": {
-        "agility": 13,
-        "stamina": 13
+        "agility": 7,
+        "stamina": 7
       },
       "armor_type": "leather",
-      "armor_value": 109
+      "armor_value": 109,
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "identity": "feral",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Hailstone Signet",
@@ -7196,12 +7240,15 @@
       "required_level": 41,
       "flavor_text": "A stone of hail that hasn't melted.",
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "healing_power": 19
-      }
+        "healing_power": 23
+      },
+      "armor_value": null,
+      "identity": "healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Thunderhead Hauberk",
@@ -7211,14 +7258,16 @@
       "required_level": 41,
       "flavor_text": "The links are cold to the touch on the hottest day.",
       "primary_stats": {
-        "agility": 13,
-        "intellect": 13
+        "agility": 10,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 23
+        "attack_power": 31
       },
       "armor_type": "mail",
-      "armor_value": 252
+      "armor_value": 252,
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid"
     }
   ],
   "Kaibab, the Last Lion": [
@@ -7230,10 +7279,15 @@
       "required_level": 41,
       "flavor_text": "The colour of the pink cliffs at sundown.",
       "primary_stats": {
-        "strength": 15,
-        "agility": 15
+        "strength": 8
       },
-      "armor_value": 62
+      "armor_value": 62,
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 7
+      },
+      "identity": "strength_crit",
+      "stat_template": "str_physical"
     },
     {
       "name": "Kaibab's Fang",
@@ -7244,12 +7298,18 @@
       "flavor_text": "Long as a knife, and sharper.",
       "weapon_type": "dagger",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "strength": 10,
+        "stamina": 6
       },
       "weapon_damage_min": 85,
       "weapon_damage_max": 115,
-      "attack_speed": 1.7
+      "attack_speed": 1.7,
+      "armor_value": null,
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "identity": "strength",
+      "stat_template": "str_physical"
     },
     {
       "name": "Pink Cliff Spaulders",
@@ -7259,11 +7319,16 @@
       "required_level": 41,
       "flavor_text": "Banded red and cream, like the step it came from.",
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "agility": 10,
+        "stamina": 6
       },
       "armor_type": "mail",
-      "armor_value": 213
+      "armor_value": 213,
+      "secondary_stats": {
+        "attack_power": 26
+      },
+      "identity": "agility",
+      "stat_template": "agi_physical"
     },
     {
       "name": "Plateau-Walker's Wraps",
@@ -7273,14 +7338,16 @@
       "required_level": 41,
       "flavor_text": "Worn soft by a long walk up.",
       "primary_stats": {
-        "stamina": 9,
-        "intellect": 9
+        "spirit": 7,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 16
+        "healing_power": 21
       },
       "armor_type": "cloth",
-      "armor_value": 54
+      "armor_value": 54,
+      "identity": "spirit_healer",
+      "stat_template": "spi_healer"
     },
     {
       "name": "Ridgeline Girdle",
@@ -7290,11 +7357,16 @@
       "required_level": 41,
       "flavor_text": "Heavy, and it doesn't care.",
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
       "armor_type": "plate",
-      "armor_value": 261
+      "armor_value": 261,
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
+      "identity": "strength_hit",
+      "stat_template": "str_physical"
     }
   ]
 }

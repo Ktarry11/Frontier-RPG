@@ -9,15 +9,19 @@
       "required_level": 37,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 13,
-        "agility": 13
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 21,
+        "hit_rating": 5
+      },
       "weapon_damage_min": 72,
       "weapon_damage_max": 98,
       "attack_speed": 2.6,
       "stat_template": "agi_physical",
-      "item_id": "bad_broken_tooths_jawbone"
+      "item_id": "bad_broken_tooths_jawbone",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Cackling Hide Jerkin",
@@ -26,14 +30,17 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "agility": 10,
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 26
+      },
       "armor_type": "leather",
       "armor_value": 131,
       "stat_template": "agi_physical",
-      "item_id": "bad_cackling_hide_jerkin"
+      "item_id": "bad_cackling_hide_jerkin",
+      "identity": "agility"
     },
     {
       "name": "Road-Dust Wraps",
@@ -42,8 +49,8 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "intellect": 7,
-        "spirit": 7
+        "spirit": 7,
+        "intellect": 7
       },
       "secondary_stats": {
         "healing_power": 17
@@ -51,7 +58,8 @@
       "armor_type": "cloth",
       "armor_value": 45,
       "stat_template": "spi_healer",
-      "item_id": "bad_road_dust_wraps"
+      "item_id": "bad_road_dust_wraps",
+      "identity": "spirit_healer"
     },
     {
       "name": "Scavenger's Mail Boots",
@@ -60,14 +68,17 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "agility": 11,
-        "spirit": 11
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 16,
+        "hit_rating": 5
+      },
       "armor_type": "mail",
       "armor_value": 145,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "bad_scavengers_mail_boots"
+      "stat_template": "agi_physical",
+      "item_id": "bad_scavengers_mail_boots",
+      "identity": "hunter_precise"
     }
   ],
   "Rumbler": [
@@ -78,12 +89,16 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 10
+        "strength": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 13,
+        "hit_rating": 6
+      },
       "stat_template": "str_physical",
-      "item_id": "bad_rumblers_heartstone"
+      "item_id": "bad_rumblers_heartstone",
+      "armor_value": null,
+      "identity": "strength_hit"
     },
     {
       "name": "Slot Canyon Greaves",
@@ -92,14 +107,18 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 17,
-        "intellect": 17
+        "strength": 9,
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 22,
+        "crit_chance_physical": 7
+      },
       "armor_type": "plate",
       "armor_value": 330,
       "stat_template": "str_int_hybrid",
-      "item_id": "bad_slot_canyon_greaves"
+      "item_id": "bad_slot_canyon_greaves",
+      "identity": "crusader_crit"
     },
     {
       "name": "Quaking Ground Staff",
@@ -109,17 +128,19 @@
       "required_level": 39,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 28,
-        "stamina": 28
+        "stamina": 19
       },
       "secondary_stats": {
-        "spell_power": 23
+        "spell_power": 40,
+        "crit_chance_spell": 19
       },
       "weapon_damage_min": 41,
       "weapon_damage_max": 56,
       "attack_speed": 3.2,
       "stat_template": "int_caster",
-      "item_id": "bad_quaking_ground_staff"
+      "item_id": "bad_quaking_ground_staff",
+      "armor_value": null,
+      "identity": "battlemage"
     },
     {
       "name": "Gravel-Packed Belt",
@@ -128,16 +149,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "agility": 8,
-        "intellect": 8
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 14
+        "attack_power": 15,
+        "crit_chance_physical": 6
       },
       "armor_type": "mail",
       "armor_value": 152,
       "stat_template": "agi_physical",
-      "item_id": "bad_gravel_packed_belt"
+      "item_id": "bad_gravel_packed_belt",
+      "identity": "rogue_crit"
     }
   ],
   "Zaricotl": [
@@ -148,12 +170,16 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 5,
+        "spirit": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 19
+      },
       "stat_template": "spi_healer",
-      "item_id": "bad_zaricotls_pinion_cloak"
+      "item_id": "bad_zaricotls_pinion_cloak",
+      "armor_value": null,
+      "identity": "high_healer"
     },
     {
       "name": "Butte-Rider's Bow",
@@ -164,16 +190,18 @@
       "weapon_type": "bow",
       "primary_stats": {
         "agility": 7,
-        "intellect": 7
+        "stamina": 4
       },
       "secondary_stats": {
-        "attack_power": 13
+        "attack_power": 16
       },
       "weapon_damage_min": 65,
       "weapon_damage_max": 89,
       "attack_speed": 2.8,
       "stat_template": "agi_physical",
-      "item_id": "bad_butte_riders_bow"
+      "item_id": "bad_butte_riders_bow",
+      "armor_value": null,
+      "identity": "agility"
     },
     {
       "name": "Talon-Torn Mantle",
@@ -182,16 +210,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 5
       },
       "secondary_stats": {
         "spell_power": 22,
-        "crit_chance_spell": 6
+        "spell_hit_rating": 9
       },
       "armor_type": "cloth",
       "armor_value": 59,
       "stat_template": "int_caster",
-      "item_id": "bad_talon_torn_mantle"
+      "item_id": "bad_talon_torn_mantle",
+      "identity": "precise_caster"
     },
     {
       "name": "Carrion Picker's Gauntlets",
@@ -200,16 +229,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 13
+        "strength": 6
       },
       "secondary_stats": {
-        "defense_rating": 6
+        "attack_power": 18,
+        "hit_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 234,
       "stat_template": "str_physical",
-      "item_id": "bad_carrion_pickers_gauntlets"
+      "item_id": "bad_carrion_pickers_gauntlets",
+      "identity": "strength_hit"
     }
   ],
   "Gravelmaw": [
@@ -220,14 +250,16 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 10
+        "spell_power": 17,
+        "crit_chance_spell": 7
       },
       "stat_template": "int_caster",
-      "item_id": "bad_gravelmaws_crystal_eye"
+      "item_id": "bad_gravelmaws_crystal_eye",
+      "armor_value": null,
+      "identity": "caster_crit"
     },
     {
       "name": "Hoodoo-Scale Hauberk",
@@ -236,14 +268,17 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "agility": 18,
-        "spirit": 18
+        "agility": 10,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29
+      },
       "armor_type": "mail",
       "armor_value": 241,
       "stat_template": "agi_int_hybrid",
-      "item_id": "bad_hoodoo_scale_hauberk"
+      "item_id": "bad_hoodoo_scale_hauberk",
+      "identity": "hunter"
     },
     {
       "name": "Stone-Gazed Sabatons",
@@ -252,14 +287,17 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 13
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "hit_rating": 7
+      },
       "armor_type": "plate",
       "armor_value": 250,
       "stat_template": "str_physical",
-      "item_id": "bad_stone_gazed_sabatons"
+      "item_id": "bad_stone_gazed_sabatons",
+      "identity": "strength_hit"
     },
     {
       "name": "Basilisk-Hide Hood",
@@ -268,14 +306,17 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "agility": 15,
-        "stamina": 15
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 20,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 127,
       "stat_template": "agi_physical",
-      "item_id": "bad_basilisk_hide_hood"
+      "item_id": "bad_basilisk_hide_hood",
+      "identity": "rogue_crit"
     }
   ],
   "War Golem": [
@@ -287,17 +328,19 @@
       "required_level": 45,
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 29,
-        "stamina": 37
+        "strength": 19
       },
       "secondary_stats": {
-        "defense_rating": 22
+        "attack_power": 50,
+        "crit_chance_physical": 19
       },
       "weapon_damage_min": 115,
       "weapon_damage_max": 156,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "bad_war_golems_piston_arm"
+      "item_id": "bad_war_golems_piston_arm",
+      "armor_value": null,
+      "identity": "strength_crit"
     },
     {
       "name": "Angor Siege Plating",
@@ -306,16 +349,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 12
+        "strength": 9
       },
       "secondary_stats": {
-        "hit_rating": 9,
-        "crit_chance_physical": 9
+        "attack_power": 23,
+        "hit_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 319,
       "stat_template": "str_physical",
-      "item_id": "bad_angor_siege_plating"
+      "item_id": "bad_angor_siege_plating",
+      "identity": "strength_hit"
     },
     {
       "name": "Overdriven Coil",
@@ -324,14 +368,16 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "crit_chance_spell": 5
+        "spell_power": 22,
+        "haste": 5
       },
       "stat_template": "int_caster",
-      "item_id": "bad_overdriven_coil"
+      "item_id": "bad_overdriven_coil",
+      "armor_value": null,
+      "identity": "haste_caster"
     },
     {
       "name": "Golem-Oil Leggings",
@@ -340,16 +386,17 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "stamina": 13,
-        "intellect": 13
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "healing_power": 23
+        "healing_power": 35
       },
       "armor_type": "leather",
       "armor_value": 157,
       "stat_template": "spi_healer",
-      "item_id": "bad_golem_oil_leggings"
+      "item_id": "bad_golem_oil_leggings",
+      "identity": "healer"
     }
   ],
   "Anathemus": [
@@ -361,12 +408,17 @@
       "required_level": 46,
       "weapon_type": "shield",
       "primary_stats": {
-        "stamina": 22
+        "strength": 9
       },
-      "armor_value": 499,
-      "block_value": 58,
+      "armor_value": 299,
+      "block_value": 34,
       "stat_template": "str_physical",
-      "item_id": "bad_anathemuss_boulder_fist"
+      "item_id": "bad_anathemuss_boulder_fist",
+      "secondary_stats": {
+        "attack_power": 24,
+        "haste": 8
+      },
+      "identity": "strength_haste"
     },
     {
       "name": "Mountain-Walker's Girdle",
@@ -375,14 +427,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "agility": 13
+        "agility": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 17,
+        "crit_chance_physical": 7
+      },
       "armor_type": "leather",
       "armor_value": 111,
       "stat_template": "agi_physical",
-      "item_id": "bad_mountain_walkers_girdle"
+      "item_id": "bad_mountain_walkers_girdle",
+      "identity": "rogue_crit"
     },
     {
       "name": "Catalogue-Stone Circlet",
@@ -391,16 +446,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "intellect": 10,
-        "spirit": 10
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "healing_power": 26
+        "healing_power": 32
       },
       "armor_type": "cloth",
       "armor_value": 68,
       "stat_template": "spi_healer",
-      "item_id": "bad_catalogue_stone_circlet"
+      "item_id": "bad_catalogue_stone_circlet",
+      "identity": "high_healer"
     },
     {
       "name": "Sandstone Giant's Bracers",
@@ -409,14 +465,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "strength": 8,
+        "intellect": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 19
+      },
       "armor_type": "mail",
       "armor_value": 178,
       "stat_template": "str_int_hybrid",
-      "item_id": "bad_sandstone_giants_bracers"
+      "item_id": "bad_sandstone_giants_bracers",
+      "identity": "crusader"
     }
   ],
   "Hematos": [
@@ -428,15 +487,19 @@
       "required_level": 47,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 17,
-        "agility": 17
+        "stamina": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 29,
+        "hit_rating": 6
+      },
       "weapon_damage_min": 88,
       "weapon_damage_max": 120,
       "attack_speed": 2.4,
       "stat_template": "agi_physical",
-      "item_id": "bad_hematoss_fang"
+      "item_id": "bad_hematoss_fang",
+      "armor_value": null,
+      "identity": "physical"
     },
     {
       "name": "Blood-Red Scale Leggings",
@@ -445,14 +508,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 20,
-        "spirit": 20
+        "agility": 11,
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "attack_power": 33
+      },
       "armor_type": "mail",
       "armor_value": 262,
       "stat_template": "agi_int_hybrid",
-      "item_id": "bad_blood_red_scale_leggings"
+      "item_id": "bad_blood_red_scale_leggings",
+      "identity": "hunter"
     },
     {
       "name": "Old Hunger Robe",
@@ -461,16 +527,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 18
+        "spell_power": 29,
+        "spell_hit_rating": 12
       },
       "armor_type": "cloth",
       "armor_value": 82,
       "stat_template": "int_caster",
-      "item_id": "bad_old_hunger_robe"
+      "item_id": "bad_old_hunger_robe",
+      "identity": "precise_caster"
     },
     {
       "name": "Scar-Burned Gauntlets",
@@ -479,14 +546,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "intellect": 14,
-        "spirit": 14
+        "spirit": 6,
+        "intellect": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 27
+      },
       "armor_type": "plate",
       "armor_value": 272,
       "stat_template": "spi_healer",
-      "item_id": "bad_scar_burned_gauntlets"
+      "item_id": "bad_scar_burned_gauntlets",
+      "identity": "healer"
     }
   ]
 }
