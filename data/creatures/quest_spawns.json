@@ -67,6 +67,28 @@
       ],
       "chance": 0.4,
       "world_chain": "the_thirty_first"
+    },
+    "Choir-Drowned": {
+      "zones": [
+        "Tempest Shallows",
+        "East Azshara"
+      ],
+      "subzones": [
+        "The Drowned Promenade",
+        "The Tempest Shallows"
+      ],
+      "chance": 0.4,
+      "world_chain": "the_drowned_choir"
+    },
+    "The Choirmaster": {
+      "zones": [
+        "East Azshara"
+      ],
+      "subzones": [
+        "The Drowned Court"
+      ],
+      "chance": 0.05,
+      "world_chain": "the_drowned_choir"
     }
   }
 }

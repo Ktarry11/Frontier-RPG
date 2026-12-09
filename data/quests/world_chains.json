@@ -2526,7 +2526,7 @@
       "zone": "steamwheedle_port",
       "level_min": 57,
       "level_max": 57,
-      "description": "Tony Medeiros has put together a packet for Marcus Whitfield: the red ballcap Marcus left in his truck the morning the world changed, a tin of goblin coffee that Tony swears is better than Dunkin', and a letter that starts with the word Brother. The Ascendant Bastions are a long way from Tanaris. The Ground Embassy in Aurelion is the only door Tony knows of that might open on the Yard Pens. Hamid Sadeghi works there, and he reads every name that comes through. Take the packet up to him.",
+      "description": "Tony Medeiros has put together a packet for Marcus Greer: the red ballcap Marcus left in his truck the morning the world changed, a tin of goblin coffee that Tony swears is better than Dunkin', and a letter that starts with the word Brother. The Ascendant Bastions are a long way from Tanaris. The Ground Embassy in Aurelion is the only door Tony knows of that might open on the Yard Pens. Hamid Sadeghi works there, and he reads every name that comes through. Take the packet up to him.",
       "objectives": [
         {
           "type": "deliver",
@@ -2560,7 +2560,7 @@
       "zone": "aurelion",
       "level_min": 57,
       "level_max": 57,
-      "description": "Hamid Sadeghi was an interpreter in Tehran for twenty years, and now he speaks for the ground in a city that's only just begun to listen. He knows the name Marcus Whitfield from the list of wards the houses gave the Embassy, with a note beside it in a clerk's hand. He's been trying to get the Yard Pens' people out for months, and he hasn't managed one. He'd like to explain why before you go. Hear him out.",
+      "description": "Hamid Sadeghi was an interpreter in Tehran for twenty years, and now he speaks for the ground in a city that's only just begun to listen. He knows the name Marcus Greer from the list of wards the houses gave the Embassy, with a note beside it in a clerk's hand. He's been trying to get the Yard Pens' people out for months, and he hasn't managed one. He'd like to explain why before you go. Hear him out.",
       "objectives": [
         {
           "type": "dialogue",
@@ -2583,17 +2583,17 @@
       "quest_id": "wc_l7_marcus",
       "title": "Into the Yard Pens",
       "giver_npc_id": "au_embassy_aide",
-      "turn_in_npc_id": "wc_marcus_whitfield",
+      "turn_in_npc_id": "wc_marcus_greer",
       "zone": "aurelion",
       "level_min": 57,
       "level_max": 57,
-      "description": "Marcus Whitfield of Dorchester welds hulls in the Ascendancy's Yard Pens on the Ascendant Bastions, and has done since the first week of the Integration. He doesn't know anybody from home is looking for him. Hamid Sadeghi has given you an Embassy letter that might make an overseer hesitate, and Tony Medeiros's packet is still in your pack. The free skiffs fly from Aurelion's Skydocks to Dawnspear Wreck, and the wreck's people know the way into the pens. When you find Marcus, give him the cap before you say a word.",
+      "description": "Marcus Greer of Dorchester welds hulls in the Ascendancy's Yard Pens on the Ascendant Bastions, and has done since the first week of the Integration. He doesn't know anybody from home is looking for him. Hamid Sadeghi has given you an Embassy letter that might make an overseer hesitate, and Tony Medeiros's packet is still in your pack. The free skiffs fly from Aurelion's Skydocks to Dawnspear Wreck, and the wreck's people know the way into the pens. When you find Marcus, give him the cap before you say a word.",
       "objectives": [
         {
           "type": "deliver",
           "target": "wc_l7_packet",
           "count": 1,
-          "label": "Give Tony's packet to Marcus Whitfield in the Yard Pens"
+          "label": "Give Tony's packet to Marcus Greer in the Yard Pens"
         },
         {
           "type": "deliver",
@@ -2613,7 +2613,7 @@
           {
             "item_id": "wc_l7_pass",
             "name": "Embassy Letter",
-            "description": "A letter on heavy Aetherian paper under the Ground Embassy's seal, asking the bearer be allowed to speak with a ward of the Yard Pens named Marcus Whitfield.",
+            "description": "A letter on heavy Aetherian paper under the Ground Embassy's seal, asking the bearer be allowed to speak with a ward of the Yard Pens named Marcus Greer.",
             "count": 1
           },
           {
@@ -2628,12 +2628,12 @@
     {
       "quest_id": "wc_l7_stay",
       "title": "Why Marcus Stays",
-      "giver_npc_id": "wc_marcus_whitfield",
-      "turn_in_npc_id": "wc_marcus_whitfield",
+      "giver_npc_id": "wc_marcus_greer",
+      "turn_in_npc_id": "wc_marcus_greer",
       "zone": "ascendant_bastions",
       "level_min": 57,
       "level_max": 57,
-      "description": "Marcus Whitfield has his Red Sox cap on, his letter from Tony open on his knee and a mug of goblin coffee he's making last. He's read the Embassy letter as well, and he's folded it up small and put it in his boot, which isn't where you'd keep something you meant to use. He has something to say about leaving. He's been rehearsing it, by the look of him. Sit on the welding bench and hear him out.",
+      "description": "Marcus Greer has his Red Sox cap on, his letter from Tony open on his knee and a mug of goblin coffee he's making last. He's read the Embassy letter as well, and he's folded it up small and put it in his boot, which isn't where you'd keep something you meant to use. He has something to say about leaving. He's been rehearsing it, by the look of him. Sit on the welding bench and hear him out.",
       "objectives": [
         {
           "type": "dialogue",
@@ -2642,7 +2642,7 @@
             "the_seams",
             "rosa"
           ],
-          "label": "Hear Marcus Whitfield out about the pens"
+          "label": "Hear Marcus Greer out about the pens"
         }
       ],
       "accept_text": "Sit on the bench, it's cold but it's clean. Tony always said I talked too much at lunch. I'm going to prove him right.",
@@ -2655,12 +2655,12 @@
     {
       "quest_id": "wc_l7_slipway",
       "title": "The Third Hull",
-      "giver_npc_id": "wc_marcus_whitfield",
-      "turn_in_npc_id": "wc_marcus_whitfield",
+      "giver_npc_id": "wc_marcus_greer",
+      "turn_in_npc_id": "wc_marcus_greer",
       "zone": "ascendant_bastions",
       "level_min": 58,
       "level_max": 58,
-      "description": "The repair-drones are crawling over the third hull on the Ascendancy's slipways tonight, ticking off seams on an overseer's slate, and every seam they fix is one of Marcus Whitfield's weak ones made good. Three months of careful bad welding is on that keel. If the drones finish, the biggest warship on the slipways will fly sound. Get onto the third slipway. Break the inspection before it's done.",
+      "description": "The repair-drones are crawling over the third hull on the Ascendancy's slipways tonight, ticking off seams on an overseer's slate, and every seam they fix is one of Marcus Greer's weak ones made good. Three months of careful bad welding is on that keel. If the drones finish, the biggest warship on the slipways will fly sound. Get onto the third slipway. Break the inspection before it's done.",
       "objectives": [
         {
           "type": "fight",
@@ -2744,12 +2744,12 @@
     {
       "quest_id": "wc_l7_tag",
       "title": "A Tag for the Beam",
-      "giver_npc_id": "wc_marcus_whitfield",
+      "giver_npc_id": "wc_marcus_greer",
       "turn_in_npc_id": "wpl_pf_flamekeeper",
       "zone": "ascendant_bastions",
       "level_min": 58,
       "level_max": 58,
-      "description": "Marcus Whitfield isn't leaving the Yard Pens, and he wants Rory Callahan to understand why without having to write it down. He's made a weld tag, a steel coin with a bead run round its edge as neat as stitching and a seven scratched in the middle. In Local 7, when a man couldn't be there for a topping-out, the gang hung something of his on the beam instead. Rory's cutting a beam right now. Take the tag down to the Bulwark and give it to him.",
+      "description": "Marcus Greer isn't leaving the Yard Pens, and he wants Rory Callahan to understand why without having to write it down. He's made a weld tag, a steel coin with a bead run round its edge as neat as stitching and a seven scratched in the middle. In Local 7, when a man couldn't be there for a topping-out, the gang hung something of his on the beam instead. Rory's cutting a beam right now. Take the tag down to the Bulwark and give it to him.",
       "objectives": [
         {
           "type": "deliver",
@@ -2919,7 +2919,7 @@
         }
       ],
       "accept_text": "Carry it the right way up, it still has his dust in it, and the dust is all that's left of where he was. Tell the foreman Sully was well liked here. The grunts still paint his shamrocks on their shields.",
-      "turn_in_text": "Come up on the scaffold with me, mind the ladder. Medeiros goes on in chalk, and Whitfield next to him. Sullivan in chalk, and his hat on the hook. Murphy in chalk, and the belt beside it, and don't anybody tell me he's dead. Callahan goes on last. Now the tree on top, and swing her up, and that's Local 7 topped out on the wrong side of the world. Thank you, from all of us.",
+      "turn_in_text": "Come up on the scaffold with me, mind the ladder. Medeiros goes on in chalk, and Greer next to him. Sullivan in chalk, and his hat on the hook. Murphy in chalk, and the belt beside it, and don't anybody tell me he's dead. Callahan goes on last. Now the tree on top, and swing her up, and that's Local 7 topped out on the wrong side of the world. Thank you, from all of us.",
       "next_quest_id": null,
       "reward_exp": 6540,
       "reward_gold": 25650,
@@ -4383,7 +4383,7 @@
           "radius": 8,
           "count": 1,
           "label": "Climb to the foot of Karazhan's stair",
-          "target_x": 160,
+          "target_x": 161,
           "target_y": 153
         }
       ],
@@ -4929,6 +4929,370 @@
           "flavor_text": "A sprig of gold blossom from the sky, pinned to a ribbon. One apple, eaten at a wedding, by two old men from a cold place."
         }
       ]
+    },
+    {
+      "quest_id": "wc_dc_logbook",
+      "title": "The Lucky Rivet's Log",
+      "giver_npc_id": "item:wc_dc_logbook",
+      "turn_in_npc_id": "cw_harbourmaster",
+      "zone": "tempest_shallows",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "It was in the creature's gut, wrapped in oilcloth, which is how it survived. It's the log of the barge Lucky Rivet out of Cinderwharf, swollen with seawater, and the last three entries are in three different hands. The first says the singing was back. The second says the bosun walked off the side at the change of the watch, smiling, and nobody stopped him because nobody could move. The third is just the words of a song, written out by somebody who didn't speak the language. Cinderwharf's harbourmaster has lost four barges, and the Lucky Rivet was one of them.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_dc_logbook",
+          "count": 1,
+          "label": "Take the log to Harbourmaster Skezz Mooringline in Cinderwharf"
+        }
+      ],
+      "accept_text": "The oilcloth smells of the deep sea, cold and clean and wrong. Harbourmaster Skezz runs the berths at Cinderwharf, on the far side of the volcano.",
+      "turn_in_text": "That's the Lucky Rivet's log, that's Gorrik's hand, he couldn't spell anchor. Four barges I've lost, and I told the Underwriter it was naga, because what else was I going to tell her? Sit down, because I'm going to tell you what I didn't put in the report.",
+      "next_quest_id": "wc_dc_report",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_drowned_choir",
+      "requires_quests": [
+        "tmp_the_wreck_captain",
+        "pln_the_weeper"
+      ]
+    },
+    {
+      "quest_id": "wc_dc_report",
+      "title": "What Wasn't in the Report",
+      "giver_npc_id": "cw_harbourmaster",
+      "turn_in_npc_id": "cw_harbourmaster",
+      "zone": "cinderwharf",
+      "level_min": 57,
+      "level_max": 57,
+      "description": "Harbourmaster Skezz Mooringline has lost four barges between Cinderwharf and the landing this season, and she told the Underwriter it was naga. It wasn't naga. The crews who came back talked about singing at night under the water, very sweet and very far off, and about men who walked off the side smiling. Skezz has heard it herself, from the end of the jetty, and she's stopped standing on the jetty after dark. Ask her what she left out of the report.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_barges",
+            "the_singing",
+            "the_others"
+          ],
+          "label": "Ask Harbourmaster Skezz what she left out of the report"
+        }
+      ],
+      "accept_text": "Shut the door, and don't open the window, I don't care how hot it gets in here. I'll tell you, and then you'll go and look, and then you'll believe me.",
+      "turn_in_text": "The drowned come back, you know. The ones that walk off the side. The crews on the night run say they've seen them standing in the shallows on the Tempest Shallows after dark, in their oilskins, singing along. Go down there at night. If you see Gorrik, he still owes me a fee.",
+      "next_quest_id": "wc_dc_shallows",
+      "reward_exp": 4280,
+      "reward_gold": 16800,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_shallows",
+      "title": "They Walk Back Up the Beach",
+      "giver_npc_id": "cw_harbourmaster",
+      "turn_in_npc_id": "mh_harbourmaster",
+      "zone": "cinderwharf",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "The sailors who walk off the side don't stay drowned. The night crews say they've seen them standing in the shallows off Tempest Isle after midnight, in their oilskins and their harbour caps, singing along with the choir under the water. They only come up when somebody's out looking for the song. Go down to the Tempest Shallows after dark and put them back down. Then take what you've seen to Harbourmaster Brannoc Stonepier in Menethil, whose town has lost a whole street to this.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Choir-Drowned",
+          "count": 4,
+          "zone": "tempest_shallows",
+          "label": "Put down the drowned singing in the Tempest Shallows"
+        },
+        {
+          "type": "explore",
+          "target": "tempest_shallows",
+          "radius": 8,
+          "count": 1,
+          "label": "Wade the shallows after midnight",
+          "target_x": 183,
+          "target_y": 104
+        },
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_drowned_row",
+            "the_flooding",
+            "the_old_man"
+          ],
+          "label": "Ask Harbourmaster Brannoc about Menethil's drowned"
+        }
+      ],
+      "accept_text": "They come up when somebody's out looking for the song, the crews say, so go and look for it. Stand in the water, and listen, and don't walk any further than your knees.",
+      "turn_in_text": "You put them down on the Tempest Shallows, and they were singing as they went? Then it's the same song, on two continents, and it's coming from the same place. Go and see Ambrose on the end of the pier. He hasn't left it since dawn.",
+      "next_quest_id": "wc_dc_name",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_name",
+      "title": "Ambrose Hears His Name",
+      "giver_npc_id": "mh_old_ambrose",
+      "turn_in_npc_id": "mh_old_ambrose",
+      "zone": "menethil_harbor",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Ambrose Landry has sat on the end of Menethil's pier every bad night for three years, writing down the drowned choir's hymn word by word as he hears it, in a language he doesn't speak. His grandmother in Terrebonne Parish taught him that you name the thing that's calling you, or it names you first. Last night, in the middle of the hymn, the choir sang his name. He's written it down in the margin and underlined it. Sit with him on the pier.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_words",
+            "the_names",
+            "his_name"
+          ],
+          "label": "Sit with Ambrose Landry on the pier"
+        }
+      ],
+      "accept_text": "Sit on the crate, sha, and keep your feet back from the edge. It's daytime, but I don't trust the edge any more.",
+      "turn_in_text": "The words aren't any language from home, and they aren't the orcs' or the trolls'. The goblins say the elves on the Azshara coast read the old languages, the drowned ones. Take my book to them. If they can read it, maybe they can tell me how to unsing a name.",
+      "next_quest_id": "wc_dc_words",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_words",
+      "title": "A Hymn Spelled by Ear",
+      "giver_npc_id": "mh_old_ambrose",
+      "turn_in_npc_id": "tl_conclave_warder",
+      "zone": "menethil_harbor",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Ambrose Landry has three years of the drowned choir's hymn written down by ear, spelled the way a Louisiana man hears a language he doesn't know, and his own name is underlined in the margin. The goblins say the blood elves of the Sunreach Conclave at Talrendis Landing, on the Azshara coast, read the drowned city's old tongue. Spellwarder Aelis Dawnmere keeps the Conclave's wards there. Take Ambrose's book to her. He'd like to know how to unsing a name.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "wc_dc_words",
+          "count": 1,
+          "label": "Take Ambrose's transcription to Spellwarder Aelis at Talrendis Landing"
+        }
+      ],
+      "accept_text": "Don't read it out loud, sha. I don't know what it does when it's said, and I'd rather nobody found out on my account.",
+      "turn_in_text": "Give it here, quickly, and don't say any of it. I know this, I've heard this. My wards have been turning out to sea for a month, and I thought it was the dig. It isn't the dig.",
+      "next_quest_id": "wc_dc_aelis",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "wc_dc_words",
+            "name": "Ambrose's Transcription",
+            "description": "The words of the hymn written down by ear in a careful old hand, spelled the way a Louisiana man hears a language he doesn't know. In the margin, underlined, are two words that aren't in the hymn's language at all: Ambrose Landry.",
+            "count": 1
+          }
+        ]
+      }
+    },
+    {
+      "quest_id": "wc_dc_aelis",
+      "title": "The Queen's Court Hymn",
+      "giver_npc_id": "tl_conclave_warder",
+      "turn_in_npc_id": "tl_conclave_warder",
+      "zone": "talrendis_landing",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Spellwarder Aelis Dawnmere keeps the Sunreach Conclave's wards over the dig at Talrendis Landing, and for a month they've been turning to point out to sea, toward the risen city of Zin-Azshari. She's read Ambrose Landry's transcription, spelled by ear, and she's gone very pale. She knows the hymn. Every Highborne child once learned it, and none of them has sung it in ten thousand years. Ask her what it is.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_hymn",
+            "the_choir",
+            "the_names"
+          ],
+          "label": "Ask Spellwarder Aelis about the hymn"
+        }
+      ],
+      "accept_text": "Shut the pavilion flap, and keep your voice down. My wards are listening to the sea, and I don't want the sea listening back.",
+      "turn_in_text": "The drowned walk up our own Landing Shore at low tide now, singing, and Magistrix Emberwind has been pretending it's sea mist. Before anybody goes into that court, the shore has to be held. The night provisioner, Dana, knows when the tide turns wrong.",
+      "next_quest_id": "wc_dc_promenade",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_promenade",
+      "title": "The Drowned Promenade",
+      "giver_npc_id": "tl_conclave_dig_magister",
+      "turn_in_npc_id": "tl_conclave_dig_magister",
+      "zone": "talrendis_landing",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Magistrix Ysolde Emberwind has stopped pretending the drowned on the Landing Shore are sea mist. The choir's dead walk up out of the sea along the old Drowned Promenade in Zin-Azshari, where the Highborne nobles used to stroll above the water, and they come ashore from there. She wants the promenade thinned before anyone goes into the court beyond it. The nobles who still walk it in their rotted silks will try to stop you. Clear the promenade.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Choir-Drowned",
+          "count": 4,
+          "zone": "east_azshara",
+          "label": "Put down the choir's drowned on the Drowned Promenade"
+        },
+        {
+          "type": "kill",
+          "target": "Promenade Noble",
+          "count": 6,
+          "zone": "east_azshara",
+          "label": "Put down the nobles who still walk the promenade"
+        }
+      ],
+      "accept_text": "The nobles are the city's own dead, and they think it's still a summer evening. The drowned sailors are the choir's, and they're the ones singing. Kill the singers first.",
+      "turn_in_text": "The promenade's quieter than it's been since the city rose, and the hymn's thinner tonight, I can hear the gaps in it. That's the choir short of voices. Dana says the tide's going to turn wrong tonight, so you'd better go and see her.",
+      "next_quest_id": "wc_dc_shore",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_shore",
+      "title": "The Tide Turns Wrong",
+      "giver_npc_id": "tl_provisioner",
+      "turn_in_npc_id": "tl_provisioner",
+      "zone": "talrendis_landing",
+      "level_min": 58,
+      "level_max": 58,
+      "description": "Provisioner Dana Whitfield ran a canteen on an oil rig in the North Sea for nine years, and she knows tides the way other people know clocks. Tonight the tide off Talrendis Landing is going to run out much too far, much too fast, and she knows what comes back with it now. The Conclave's guards won't stand on the Landing Shore at night any more. Dana will keep the canteen open and the lamps lit. Hold the shore.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_dc_shore",
+          "count": 1,
+          "label": "Hold the Landing Shore when the tide turns wrong"
+        }
+      ],
+      "accept_text": "On the rig, when the sea went flat, you went inside and you didn't come out till it was rough again. There's no inside here. Stand on the sand, and I'll keep the kettle on.",
+      "turn_in_text": "I watched from the canteen with the lamp turned down, and I've never seen anything like it, and I worked nine winters in the North Sea. They all fell facing the same way. Aelis says that's where the choirmaster is.",
+      "next_quest_id": "wc_dc_court",
+      "reward_exp": 4360,
+      "reward_gold": 17100,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_court",
+      "title": "The Choirmaster",
+      "giver_npc_id": "tl_provisioner",
+      "turn_in_npc_id": "tl_conclave_warder",
+      "zone": "talrendis_landing",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "The choir's drowned all fell facing the same way, out over the water toward the drowned court of Zin-Azshari, where the Highborne choirmaster still beats time on the steps after ten thousand years. He's the one who sings the names. Ambrose Landry's is in his next verse. Spellwarder Aelis says the hymn stops when he does, and every name in it goes back to the one it belongs to. Go into the drowned court and stop the choirmaster.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "wc_dc_court",
+          "count": 1,
+          "label": "Stop the choirmaster in the drowned court"
+        }
+      ],
+      "accept_text": "When you walk in, he'll change the hymn and sing a name at you, to see if it holds. Don't listen to whose name it is. Whatever you do, don't stop walking.",
+      "turn_in_text": "It stopped, it stopped, my wards have turned back round and they're pointing at the dig, where they should be. I heard it stop from here, all the way across the water. Every harbour on three continents heard it stop tonight. Dana's packing a basket for Menethil. Go with it, and tell Ambrose his name is his own again.",
+      "next_quest_id": "wc_dc_unsung",
+      "reward_exp": 5668,
+      "reward_gold": 22230,
+      "world_chain": "the_drowned_choir"
+    },
+    {
+      "quest_id": "wc_dc_unsung",
+      "title": "Unsung",
+      "giver_npc_id": "tl_provisioner",
+      "turn_in_npc_id": "mh_old_ambrose",
+      "zone": "talrendis_landing",
+      "level_min": 59,
+      "level_max": 59,
+      "description": "The drowned choir under Zin-Azshari has stopped singing for the first time in three years, and every harbour on three continents heard the silence. Ambrose Landry's name, sung in the choirmaster's last verse, belongs to him again. He's on the end of Menethil's pier, where he's been every bad night for three years, waiting to hear it stop. Go back to Menethil and sit with him. He has the whole hymn in his book, and he's decided what to do with it.",
+      "objectives": [
+        {
+          "type": "dialogue",
+          "topics": [
+            "the_silence",
+            "the_book",
+            "the_row"
+          ],
+          "label": "Sit with Ambrose on the pier"
+        }
+      ],
+      "accept_text": "Sit down, sha, both feet on the boards. It's night, and I'm on the end of the pier, and I'm not scared. Do you know how long it's been since I could say that?",
+      "turn_in_text": "Here, take these, they came out of the drowned court, and Aelis sent them on with a note that says nobody in the Conclave will touch them. I'll touch them. I'm seventy-six and I've had my name sung by a dead elf. Nothing frightens me now except the price of crawfish.",
+      "next_quest_id": null,
+      "reward_exp": 8502,
+      "reward_gold": 33345,
+      "world_chain": "the_drowned_choir",
+      "unique_item_defs": [
+        {
+          "name": "Choirmaster's Conducting Spear",
+          "slot": "main_hand",
+          "item_level": 63,
+          "rarity": "epic",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 43,
+            "stamina": 24
+          },
+          "secondary_stats": {
+            "attack_power": 111
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 44898,
+          "identity": "agility",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 214,
+          "weapon_damage_max": 290,
+          "attack_speed": 3.4,
+          "block_value": 0,
+          "flavor_text": "A long Highborne staff-spear of drowned coral and silver that once beat time for a choir of the dead. It's quiet now, and it hums only when the tide turns."
+        },
+        {
+          "name": "Oilskins of the Drowned Row",
+          "slot": "legs",
+          "item_level": 63,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "healing_power": 69
+          },
+          "armor_value": 485,
+          "required_level": 59,
+          "sell_price": 35918,
+          "identity": "healer",
+          "icon_id": "gear_inv_pants_02",
+          "flavor_text": "Sailor's oilskin leggings sewn with fourteen knots, one for each fisherman of Menethil's Drowned Row. They never get wet."
+        },
+        {
+          "name": "Ambrose's Unsung Ring",
+          "slot": "ring",
+          "item_level": 63,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "shadow_spell_power": 46
+          },
+          "armor_value": 0,
+          "required_level": 59,
+          "sell_price": 21551,
+          "identity": "shadow",
+          "icon_id": "gear_inv_jewelry_ring_13",
+          "flavor_text": "A plain iron ring from a Louisiana bait shop, engraved on the inside with a name that belongs to the man who wore it, and to nobody else."
+        }
+      ]
     }
   ],
   "topics": {
@@ -5219,7 +5583,7 @@
       },
       "marcus": {
         "label": "Tell me about Marcus.",
-        "response": "Marcus Whitfield, Dorchester, the best welder I ever had and the only man in the gang who read books on his lunch. He didn't come down with us. He was up on the crane when the world changed, and the crane went somewhere else, and so did he. An Earthborn from the sky stopped here a month ago and said there was a Boston welder up there in the Ascendancy's pens. I've been trying not to think about it."
+        "response": "Marcus Greer, Dorchester, the best welder I ever had and the only man in the gang who read books on his lunch. He didn't come down with us. He was up on the crane when the world changed, and the crane went somewhere else, and so did he. An Earthborn from the sky stopped here a month ago and said there was a Boston welder up there in the Ascendancy's pens. I've been trying not to think about it."
       },
       "sully": {
         "label": "Tell me about Sully.",
@@ -5237,13 +5601,13 @@
       },
       "marcus": {
         "label": "Have you heard anything of Marcus?",
-        "response": "One thing, and I've been sitting on it because I didn't know what to do with it. A ship from the sky put in here last spring with a crate of letters for the Ground Embassy, and a goblin read me the list of names on the front. Marcus Whitfield, Yard Pens, Ascendant Bastions. I can't fly and I can't swim, and I've been waiting two years for somebody to come by who could get up there."
+        "response": "One thing, and I've been sitting on it because I didn't know what to do with it. A ship from the sky put in here last spring with a crate of letters for the Ground Embassy, and a goblin read me the list of names on the front. Marcus Greer, Yard Pens, Ascendant Bastions. I can't fly and I can't swim, and I've been waiting two years for somebody to come by who could get up there."
       }
     },
     "wc_l7_embassy": {
       "the_list": {
         "label": "What does the list say about Marcus?",
-        "response": "Marcus Whitfield, Earthborn, welder, taken off the Bastion of Ascent's crane by the Ascendancy in the first week, assigned to the Yard Pens for the slipways. And beside it, in the clerk's hand, a note that says skilled, don't release. I've asked the council about that note four times. Every time they tell me it isn't theirs, and every time they're telling the truth."
+        "response": "Marcus Greer, Earthborn, welder, taken off the Bastion of Ascent's crane by the Ascendancy in the first week, assigned to the Yard Pens for the slipways. And beside it, in the clerk's hand, a note that says skilled, don't release. I've asked the council about that note four times. Every time they tell me it isn't theirs, and every time they're telling the truth."
       },
       "the_pens": {
         "label": "Why can't the Embassy get him out?",
@@ -5631,6 +5995,76 @@
         "label": "Could you spare one sprig?",
         "response": "One sprig, from the oldest tree, the one that drops its blossom early, three flowers and one very small apple that I'll count as eaten at a wedding, which is a perfectly good use for an apple. Don't tell the House of the Patient Lens. They'll want one for the next treaty. And tell the goblin he still can't have one, not even by Tuesday."
       }
+    },
+    "wc_dc_report": {
+      "the_barges": {
+        "label": "What happened to the barges?",
+        "response": "Four barges, nineteen crew, and nine of them came home. The ones who came home all tell it the same way. The singing starts after midnight, the sea goes flat as glass, and you can't move, not a finger, you just stand there and listen. Then somebody puts down whatever they're holding and walks off the side, smiling, like they've heard their mother call them in for supper."
+      },
+      "the_singing": {
+        "label": "What does it sound like?",
+        "response": "Like a choir, a big one, a hundred voices, in a church under the water. It's in a language nobody speaks, old and slow and very beautiful. I heard it once from the end of the jetty, and I stood there till dawn with the tears running down my face, and I don't cry. I'd have walked in, if the jetty had been longer."
+      },
+      "the_others": {
+        "label": "Is it only here?",
+        "response": "No, and that's the bit that frightens me. I wrote to every harbourmaster I know, and Menethil wrote back, and Booty Bay, and some goblins on the Azshara coast. Same singing, same smiling, same flat sea. The old harbourmaster at Menethil said his town's lost a whole street of sailors to it, and he's named the street after them."
+      }
+    },
+    "wc_dc_shallows": {
+      "the_drowned_row": {
+        "label": "Why is it called the Drowned Row?",
+        "response": "Because every house on it lost somebody to the singing, the first winter after the world changed. Fourteen fishermen, in eleven nights, from one street. We named the row for them so nobody would forget, and so nobody would buy a house on it without knowing. Nobody has, in three years."
+      },
+      "the_flooding": {
+        "label": "Is the flooding part of it?",
+        "response": "I don't know, and I've stopped pretending I do. The piers sat six feet over the water for a hundred years, and now I bail out my office every morning. The sea's coming up, and the singing's coming up with it, and on the bad nights the water in the harbour goes flat as a plate. I've lived by the sea all my life, and I've never been afraid of it until now."
+      },
+      "the_old_man": {
+        "label": "Has anyone here written the song down?",
+        "response": "Ambrose Landry, the old man from the bayou, Earthborn, from somewhere called Terrebonne Parish. He's sat on the end of the pier every bad night for three years writing down the words as he hears them, because he says his grandmother taught him you name the thing that's calling you or it names you first. He came to me this morning white as a sheet. Ask him why."
+      }
+    },
+    "wc_dc_name": {
+      "the_words": {
+        "label": "What have you written down?",
+        "response": "Three years of it, every bad night, spelled the way I hear it, which is the way a Cajun boy hears anything that isn't French. It's a hymn, slow, with a lot of verses, and the verses are different every night but the chorus is the same. Out on the bayou we'd call a thing like that a feu follet, a light that calls you off the path into the water. This isn't a light. This is a choir."
+      },
+      "the_names": {
+        "label": "What's in the verses?",
+        "response": "It's names, sha, and that's the part nobody else noticed, because nobody else wrote it down. Every verse is a list of names, sailors' names, and I've matched forty of them to men who drowned since the world changed. Then I found nine names in the verses from last spring that hadn't drowned yet. They drowned in the summer, every one."
+      },
+      "his_name": {
+        "label": "And last night?",
+        "response": "Last night, in the third verse, slow and sweet as anything, Ambrose Landry, twice. I'm seventy-six, and I've buried a wife and two brothers and a whole parish, and I'm not scared of dying. But I'll be damned if I'm going to walk into the sea smiling because some dead fool in a silk robe sang my name at me. Somebody needs to read these words."
+      }
+    },
+    "wc_dc_aelis": {
+      "the_hymn": {
+        "label": "What is the hymn?",
+        "response": "A court hymn from Zin-Azshari, the one they sang in the drowned court every night when the city was alive, to call the lords home from the sea. Every Highborne child learned it once. My grandmother could sing the first verse, and she told me never to. Ambrose has written down three years of it, spelled like a man from a swamp, and he's got every word right."
+      },
+      "the_choir": {
+        "label": "Who's singing it?",
+        "response": "The court's own choir, drowned with their city ten thousand years ago, and risen with it when it rose. They've been singing the hymn every night since, to call the lords home, and the lords aren't coming. So the choir calls whoever's on the water instead. And whoever comes, joins the choir. That's the drowned you put down on the beach."
+      },
+      "the_names": {
+        "label": "Why does it sing names?",
+        "response": "The hymn has a verse where the choirmaster names everyone he's calling home. In the old court it was the lords, one by one. Now he names whoever's on the water, a night or two before he calls them, because a name sung in the hymn belongs to the hymn. Ambrose's name belongs to it now. The only way to give it back is to stop the choirmaster before he sings the verse again."
+      }
+    },
+    "wc_dc_unsung": {
+      "the_silence": {
+        "label": "Did you hear it stop?",
+        "response": "At a quarter past two, by my watch, which stopped in Terrebonne three years ago and which I wind anyway. The sea went rough again, all at once, ordinary rough, slapping on the pilings like it always did. I sat here and laughed till I cried. A fisherman came out to see if I was dying."
+      },
+      "the_book": {
+        "label": "What will you do with the book?",
+        "response": "Burn it, every page except one. Three years of a dead man's hymn I don't need, and I don't want anybody reading it out loud by mistake. The one page I'm keeping is the one with all the names on it, the sailors the choir took, every one I could match. They're going on a board at the end of the Drowned Row."
+      },
+      "the_row": {
+        "label": "What about the Drowned Row?",
+        "response": "Fourteen names from Menethil, nineteen from Cinderwharf, a hundred from all over. My grandmother said you name the dead out loud on All Saints' so they know where home is. I'm going to read them out on the pier every year, all of them, in my terrible French and my worse English. Mine isn't on the list, and that's the first time in my life I've been glad to be left off something."
+      }
     }
   },
   "titles": [
@@ -5693,6 +6127,12 @@
       "format": "{name}, Best Man of Everlook",
       "blurb": "Earned standing up for Bud and Silas at the only wedding in Everlook.",
       "quest": "wc_wed_wedding"
+    },
+    {
+      "id": "title_wc_the_drowned_choir",
+      "format": "{name}, Who Silenced the Choir",
+      "blurb": "Earned silencing the drowned choir under Zin-Azshari.",
+      "quest": "wc_dc_unsung"
     }
   ]
 }

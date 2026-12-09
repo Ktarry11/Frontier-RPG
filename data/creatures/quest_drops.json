@@ -3660,6 +3660,15 @@
         "category": "quest",
         "description": "Clean white fat from under the shell. It doesn't go rancid in the heat.",
         "chance": 0.75
+      },
+      {
+        "item_id": "wc_dc_logbook",
+        "name": "A Waterlogged Logbook",
+        "category": "quest",
+        "description": "The log of the barge Lucky Rivet out of Cinderwharf, swollen with seawater. The last three entries are in three different hands, and all three of them say the singing was back.",
+        "chance": 0.04,
+        "starts_quest": "wc_dc_logbook",
+        "world_chain": "the_drowned_choir"
       }
     ],
     "Wreckpicker Murloc": [
@@ -3709,6 +3718,15 @@
         "chance": 0.08,
         "starts_quest": "wc_post_canister",
         "world_chain": "wrong_days"
+      },
+      {
+        "item_id": "wc_dc_logbook",
+        "name": "A Waterlogged Logbook",
+        "category": "quest",
+        "description": "The log of the barge Lucky Rivet out of Cinderwharf, swollen with seawater. The last three entries are in three different hands, and all three of them say the singing was back.",
+        "chance": 0.05,
+        "starts_quest": "wc_dc_logbook",
+        "world_chain": "the_drowned_choir"
       }
     ],
     "Gate-Squatter Brawler": [
