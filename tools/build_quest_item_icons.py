@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 
 GROUPS = {
+    # Kyle's own art: Admiral Squawks' map (9 Dec 2026)
+    "qi_squawks_map": "wc_tm_map",
     # documents
     "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter wc_rts_letter wc_31_letter wc_ec_letter",
     "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders wc_gt_writ",
@@ -23,7 +25,7 @@ GROUPS = {
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page wc_rts_warning wc_tm_note wc_wed_song wc_dc_words",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
     "qi_journal": "pd_voss_codex sp_wl_journal wc_count_notebook wc_dc_logbook wc_rw_words",
-    "qi_chart": "waterlogged_chart wc_post_table_item wc_rel_map wc_tm_map wc_31_chart",
+    "qi_chart": "waterlogged_chart wc_post_table_item wc_rel_map wc_31_chart",
     "qi_ticket": "sps_ferry_ticket uc_muster_slip wc_fy_ticket wc_fy_bills",
     # keys, seals, tokens
     "qi_key_iron": "captured_farmer_shackle_key",
