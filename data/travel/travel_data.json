@@ -677,6 +677,16 @@
         -130
       ],
       "continent": "kalimdor"
+    },
+    "menethil_harbor": {
+      "name": "Menethil Harbor",
+      "zone": "Menethil Harbor",
+      "master": "mh_flightmaster",
+      "pos": [
+        16,
+        122
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1108,6 +1118,12 @@
     ],
     "ft_innkeeper": [
       "inn"
+    ],
+    "mh_innkeeper": [
+      "inn"
+    ],
+    "mh_flightmaster": [
+      "flight"
     ]
   }
 }

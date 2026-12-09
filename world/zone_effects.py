@@ -195,6 +195,12 @@ BLASTED = {         # Stonetalon's east, burned out: ash still coming down, embe
     "glows": {"strength": 0.8},
     "light": {"layer": "light_ember_underglow", "strength": 0.14, "breathe": 0.15},
 }
+WETLANDS = {        # the Wetlands: grey marsh light, low mist off the pools, cloud shadow (8 Dec 2026)
+    "shade": {"layer": "shade_cloud_shadows", "strength": 0.18, "tile": 16, "drift": (2.0, 0.8)},
+    "weather": [{"layer": "atm_swamp_mist", "strength": 0.2, "floor": 0.3, "tile": 18, "speed": (-3, 1)}],
+    "glows": {"strength": 0.7},
+    "light": {"layer": "light_moonlight", "strength": 0.1, "breathe": 0.1},
+}
 JUNGLE = {          # Stranglethorn, Feralas, the World Tree: shafts of light through a thick canopy, damp mist
     "shade": {"layer": "shade_jungle_canopy", "strength": 0.2, "tile": 12, "drift": (1.0, 0.3)},
     "weather": [{"layer": "atm_swamp_mist", "strength": 0.14, "floor": 0.3, "tile": 18, "speed": (-3, 1)}],
@@ -256,6 +262,7 @@ for _p, _maps, _towns in (
     (PLAGUE, ("Western Plaguelands South", "Western Plaguelands North", "Eastern Plaguelands West",
               "Eastern Plaguelands East"), ("The Bulwark", "The Pale Watch", "Light's Hope Chapel")),
     (DEADWIND, ("Deadwind West",), ("Ariden's Watch",)),
+    (WETLANDS, ("Wetlands North",), ("Menethil Harbor",)),
     (WINTERSPRING, ("Winterspring West", "Winterspring East", "Winterspring North", "Winterspring South"),
      ("Everlook",)),
     (DEADWIND_RUPTURE, ("Deadwind East",), ()),

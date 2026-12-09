@@ -33,7 +33,8 @@
     "cr_trainer": "*",
     "sc_trainer": "*",
     "ad_trainer": "*",
-    "ct_everlook": "*"
+    "ct_everlook": "*",
+    "ct_menethil": "*"
   },
   "profession_trainers": {
     "pt_vot_forge": [
@@ -718,6 +719,30 @@
       "skinning",
       "leatherworking",
       "tailoring"
+    ],
+    "pt_mh_works": [
+      "mining",
+      "blacksmithing"
+    ],
+    "pt_mh_herbs": [
+      "herbalism",
+      "alchemy"
+    ],
+    "pt_mh_hide": [
+      "skinning",
+      "leatherworking"
+    ],
+    "pt_mh_cloth": [
+      "tailoring",
+      "enchanting"
+    ],
+    "pt_mh_fish": [
+      "cooking",
+      "fishing"
+    ],
+    "pt_mh_wood": [
+      "woodcutting",
+      "woodworking"
     ]
   }
 }

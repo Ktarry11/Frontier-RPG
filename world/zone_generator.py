@@ -5847,6 +5847,8 @@ def _build_all_zones():
     from tools import handbuilt_firstlight_spire as dfls
     from tools import handbuilt_deadwind_west as ddww
     from tools import handbuilt_winterspring_west as dwsw
+    from tools import handbuilt_wetlands_north as dwln
+    from tools import handbuilt_menethil_harbor as dmen
     from tools import handbuilt_winterspring_east as dwse
     from tools import handbuilt_winterspring_north as dwsn
     from tools import handbuilt_winterspring_south as dwss
@@ -6085,6 +6087,9 @@ def _build_all_zones():
         "Deadwind East": ddwe.generate_deadwind_east(),         # tools/handbuilt_deadwind_east.py, 56-58
         "Ariden's Watch": daw_watch.generate_ariden_watch(),    # the liquidators' camp, its own map
         # ===== WINTERSPRING (55-60, docs/winterspring_brief.md, 4 Dec 2026): four zones round one huge Everlook
+        # ===== THE WETLANDS (30-37, claude/wetlands_plan.md, 8 Dec 2026): North, Menethil Harbor, South
+        "Wetlands North": dwln.generate_wetlands_north(),       # tools/handbuilt_wetlands_north.py, 30-33
+        "Menethil Harbor": dmen.generate_menethil_harbor(),     # the half-drowned harbour, the Wetlands' one town
         "Winterspring West": dwsw.generate_winterspring_west(),  # tools/handbuilt_winterspring_west.py, 55-57
         "Winterspring East": dwse.generate_winterspring_east(),  # tools/handbuilt_winterspring_east.py, 56-58
         "Winterspring North": dwsn.generate_winterspring_north(),  # tools/handbuilt_winterspring_north.py, 58-60
