@@ -64,6 +64,8 @@ BOARD_TOWNS = {
     # the 50-54 hubs get one too
     "The Bulwark": "wpl_bulwark_innkeeper", "Onyxhollow": "oh_innkeeper", "Halcyon Rest": "hr_innkeeper",
     "Keelstone": "kl_innkeeper", "Dawnspear Wreck": "dw_steward",
+    # Kyle, 9 Dec 2026: "we have callboard at lvl 60 but they can send to zones 52+": the Burning Steppes' town
+    "Flame Crest": "fc_innkeeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -72,7 +74,7 @@ BOARD_ART = {
     "The Pale Watch": "frontier", "Talrendis Landing": "goblin", "Timbermaw Hold": "furbolg",
     "Ariden's Watch": "liquidator", "Cinderwharf": "dwarf", "Light's Hope Chapel": "argent", "Lastlight": "lastlight", "Everlook": "goblin",
     "The Bulwark": "forsaken", "Onyxhollow": "dwarf", "Halcyon Rest": "aetherian", "Keelstone": "warden",
-    "Dawnspear Wreck": "wreck",
+    "Dawnspear Wreck": "wreck", "Flame Crest": "orc",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -94,6 +96,7 @@ BOARD_LOCAL = {
     "Halcyon Rest": "A skiff's broken oar has been nailed across the top to hold the roof on.",
     "Keelstone": "A length of old anchor chain hangs off one corner, polished by everyone who touches it.",
     "Dawnspear Wreck": "It's a hatch cover off the ship, propped up on two spars and covered in notices.",
+    "Flame Crest": "Half the notices are in orc and half in Kazakh, and somebody's pinned a cup of tea to the corner.",
 }
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
                   "on the front, and every board in the world shows the same.")
@@ -172,6 +175,10 @@ ITEM_ICONS = {
     "cb_wse_rot": "sealed_jar_plague", "cb_wse_hide": "hide", "cb_wse_light": "wisp_jar",
     "cb_wsn_fur": "hide_russet", "cb_wsn_relic": "cut_crystal", "cb_wsn_sap": "lead_jar",
     "cb_wss_ichor": "vial_green", "cb_wss_scale": "scale_blue", "cb_wss_seed": "living_seed",
+    # the Burning Steppes (tools/callboard_zones_g.py)
+    "cb_es_mica": "cut_crystal", "cb_es_fetish": "bone_charm", "cb_es_pelt": "hide_grey",
+    "cb_ws_plaque": "highborne_silver", "cb_ws_ember": "ember_tin", "cb_ws_ash": "ash_pouch",
+    "cb_sc_glass": "vent_glass", "cb_sc_scale": "scale_red", "cb_sc_orders": "cipher_letter",
 }
 
 
