@@ -58,6 +58,9 @@ PEOPLE = [
     ("br_tf_gravedigger", "Gravedigger Amos", "forsaken", M, "Brill Graveyard",
      "I dig graves for the ones who don't get up again. It's odd work for a dead man, and I've gotten very "
      "good at it. Mind where you step, some of the plots are fresh."),
+    ("br_tf_cooper", "Cooper Wendell Barrowby", "forsaken", M, "The South Lane",
+     "Barrels, buckets and the odd coffin when the carpenter's busy. A widow keeps walking past my shop and not "
+     "coming in, and I've started leaving the door open, just in case."),
     ("br_tf_grave_visitor", "Widow Rowena Ash", "forsaken", F, "Brill Graveyard",
      "My husband's buried over there, the proper way, with a stone and everything. I come and sit with him "
      "every evening. He was a terrible listener in life, and he's much better at it now."),
