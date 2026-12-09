@@ -2515,8 +2515,8 @@ SPECS["The Flaming Cliffs"] = dict(
         ("sn_clay_vessel", BAD_SN, 66, 88, 2, "core"), ("sn_drying_rack", BAD_SN, 64, 84, 3, "core"),
         # the egg ledges: the old bones in the red
         ("dino_skeleton", BS_CL, 14, 80, 6, "core"), ("sn_split_stone", BAD_SN, 8, 86, 3, "core"),
-        # the almas cave
-        ("cave_entrance", BS_CL, 12, 9, 6, "core"), ("sn_stone_pile", BAD_SN, 18, 14, 3, "core"),
+        # the almas cave: the stones he piles at its mouth (the mouth itself is the great_tree below)
+        ("sn_stone_pile", BAD_SN, 22, 16, 3, "core"),
         # the saxaul grove
         ("sn_dead_shrub", BAD_SN, 56, 14, 4, "core"), ("sn_thornbush", BAD_SN, 50, 18, 3, "core"),
         # the bone pit: what the worm didn't finish
@@ -2527,6 +2527,77 @@ SPECS["The Flaming Cliffs"] = dict(
         # a cairn where every fork splits, the way the herders mark a road
         ("sn_cairn", BAD_SN, 60, 64, 3, "core"), ("sn_cairn", BAD_SN, 34, 54, 3, "core"),
         ("sn_cairn", BAD_SN, 86, 54, 3, "core"),
+    ],
+    # the way on (9 Dec 2026): the Almas's cave goes further back than anyone's followed it, and comes out a long way
+    # north, somewhere cold and green
+    great_tree=("cave_entrance", BS_CL, 14, 17, 11),
+    tree_leads_to="The Eight Lakes",
+)
+
+# THE EIGHT LAKES. Behind the Almas's cave, and a long way north of the Gobi: Naiman Nuur, in Mongolia's Khangai
+# mountains, whole. A high volcanic plateau where old lava flows dammed eight lakes, with golden larch round their
+# shores and a cinder cone standing over the east end. The herders say every lake has a lus, a spirit of the water,
+# and every mountain a savdag, its master, and you ask before you take anything from either. Here nobody asked.
+EL_NB = "assets/tiles/burning_steppes/props/"
+SPECS["The Eight Lakes"] = dict(
+    slug="eight_lakes", W=128, H=104, region="The West Steppes", seed=1131,
+    desc="A high plateau of old lava and golden larch, cold even in summer, with eight lakes strung across it and a "
+         "black cinder cone over the east end. Every lake has a spirit, and none of them is happy.",
+    # THE NECKLACE: the cone's last flow came down in a ring and dammed the eighth lake, the biggest, inside it; the
+    # other seven are strung round the outside. So the plateau is two worlds: the wide outer ground, lake after lake
+    # through the larch and over the lava, and the eighth lake's own shore inside the wall, reached only through the
+    # three places the flow never closed. The cone stands in the north-east corner, with one way into its crater.
+    mode="canyon", shore_w=1.4,
+    lakes=[(24, 74, 11, 7, 20), (16, 66, 5, 4, 0), (30, 80, 6, 4, 0),          # the first, by Tseveen's shore
+           (18, 42, 9, 11, -10), (26, 34, 6, 5, 0),                             # the second, in the larch
+           (44, 16, 12, 6, 5), (36, 22, 5, 4, 0),                               # the third, under the lava
+           (80, 14, 11, 6, -5), (90, 20, 5, 4, 0),                              # the fourth
+           (104, 40, 8, 10, 10), (110, 32, 5, 4, 0),                            # the fifth
+           (110, 70, 9, 9, 0), (102, 78, 6, 4, 0),                              # the sixth, the cold lake
+           (82, 90, 12, 6, 0), (70, 94, 6, 4, 0),                               # the seventh
+           (64, 54, 15, 10, 0), (54, 60, 7, 5, 0), (76, 48, 7, 5, 0)],         # the eighth
+    rivers=[],
+    flats=[],
+    open=[],
+    outline=[[(4, 12), (22, 4), (46, 6), (70, 3), (96, 6), (124, 4), (126, 34), (121, 58), (126, 84), (118, 100),
+              (90, 99), (62, 101), (34, 97), (10, 100), (3, 78), (7, 52), (2, 30)]],
+    passes=[([(14, 104), (14, 94)], 7)],
+    rocks=[(30, 58, 2, 3), (98, 84, 3, 2), (62, 24, 3, 2)],       # lava tongues off the ring
+    rock_rings=[(115, 13, 7, 1.8, [230]),           # the cone: a crater with one way in, from the south-west
+                (64, 54, 30, 22, 4.6, [200, 330, 100])],   # the flow round the eighth lake, open in three places
+    roads=[],
+    portal=(14, 101),
+    giver=("hz_lakes_tseveen", (22, 92)),
+    subzones=[("The Eight Lakes", 0, 0, 128, 104), ("Tseveen's Shore", 0, 82, 40, 22),
+              ("The Larch Woods", 0, 22, 34, 50), ("The Lava Fields", 30, 0, 64, 26),
+              ("The Cone", 102, 0, 26, 26), ("The Cold Lake", 94, 56, 34, 30), ("The Eighth Lake", 44, 38, 42, 30)],
+    materials={"land": ("aspen/materials/asp_grass_summer", "aspen/materials/asp_turf_grazed"),
+               "larch": ("aspen/materials/asp_duff_gold", "aspen/materials/asp_needle_mat"),
+               "lava": ("stonetalon/materials/st_basalt", "stonetalon/materials/st_scoria"),
+               "shore": ("aspen/materials/asp_wet_stone", "aspen/materials/asp_creek_gravel"),
+               "water_s": ("aspen/materials/asp_pond_shallow", None),
+               "water_d": ("aspen/materials/asp_pond_deep", None),
+               "rock": ("stonetalon/materials/st_basalt_cliff", "aspen/materials/asp_granite_lichen")},
+    regions={"larch": [(10, 40, 12, 22), (98, 94, 14, 6), (36, 66, 8, 6)],
+             "lava": [(62, 14, 18, 7), (115, 13, 5, 4), (60, 26, 5, 4), (94, 58, 4, 4)],
+             "shore": [(64, 54, 19, 13), (110, 70, 12, 12)]},
+    tint=(0.98, 1.0, 1.02), dark=0.06,
+    scatter=[("asp_pine_tall", WSP_AS, 6, "core", 14, (4, 30, 42, 70), 1132, 8),
+             ("asp_pine_young", WSP_AS, 4, "core", 10, "land", 1133, 10),
+             ("asp_boulder_lichen", WSP_AS, 3, "core", 8, "edge", 1134, 10),
+             ("st_obsidian_boulder", WSP_ST, 3, "core", 8, (30, 0, 94, 26), 1135, 9)],
+    props=[
+        # Tseveen's camp where you come out: his ger, his rack and the ovoo he keeps on the shore
+        ("nb_ger_small", EL_NB, 30, 94, 5, "core"), ("nb_felt_rack", EL_NB, 38, 98, 4, "core"),
+        ("nb_ovoo", EL_NB, 18, 86, 5, "core"),
+        # an ovoo on the neck between every pair of lakes, the way the herders mark a place they ask before crossing
+        ("nb_ovoo", EL_NB, 20, 56, 4, "core"), ("nb_ovoo", EL_NB, 30, 24, 4, "core"), ("nb_ovoo", EL_NB, 62, 8, 4, "core"),
+        ("nb_ovoo", EL_NB, 96, 26, 4, "core"), ("nb_ovoo", EL_NB, 112, 54, 4, "core"), ("nb_ovoo", EL_NB, 96, 86, 4, "core"),
+        ("nb_ovoo", EL_NB, 48, 88, 4, "core"),
+        # the cone: black rock round its crater
+        ("st_obsidian_boulder", WSP_ST, 106, 22, 3, "core"), ("st_obsidian_boulder", WSP_ST, 122, 24, 3, "core"),
+        # the eighth lake: a fallen larch into the water, and the bones of what the spirit took
+        ("asp_snag_standing", WSP_AS, 48, 50, 6, "core"), ("ps_bone_heap_snow", WSP_PS, 80, 64, 2, False),
     ],
 )
 

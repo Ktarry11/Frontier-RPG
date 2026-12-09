@@ -135048,6 +135048,280 @@
           "attack_power": 152
         }
       }
+    ],
+    "hidden_khangai_grey_wolf": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hamstring",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      },
+      {
+        "name": "Pack Howl",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "attack_power": 26
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_argali_ram": [
+      {
+        "name": "Horn Butt",
+        "kind": "damage",
+        "amount": 242,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Headlong Charge",
+        "kind": "damage",
+        "amount": 345,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Thick Fleece",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_lus_wisp": [
+      {
+        "name": "Cold Water",
+        "kind": "damage",
+        "amount": 226,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Pulled Under",
+        "kind": "dot",
+        "amount": 102,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Lake-Chill",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -16,
+          "intellect": -16
+        }
+      }
+    ],
+    "hidden_larchroot_savdag": [
+      {
+        "name": "Stone Fist",
+        "kind": "damage",
+        "amount": 230,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Hill Shrugs",
+        "kind": "damage",
+        "amount": 322,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rooted",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_taimen_king": [
+      {
+        "name": "River-Wolf's Jaws",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Drags You Under",
+        "kind": "damage",
+        "amount": 771,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Torn on the Teeth",
+        "kind": "dot",
+        "amount": 223,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 4
+      },
+      {
+        "name": "Cold-Water Muscle",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110
+        },
+        "self_only": true
+      },
+      {
+        "name": "Thrashing in the Shallows",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_savdag_of_the_cone": [
+      {
+        "name": "The Mountain's Fist",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rockslide",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Cinders",
+        "kind": "dot",
+        "amount": 223,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "fire",
+        "duration": 5
+      },
+      {
+        "name": "Older Than the Lava",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Cone Wakes",
+        "kind": "damage",
+        "amount": 893,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "fire"
+      }
+    ],
+    "hidden_the_lus_of_the_eighth_lake": [
+      {
+        "name": "Black Water",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Under the Ice",
+        "kind": "damage",
+        "amount": 771,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Drowning",
+        "kind": "dot",
+        "amount": 244,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Nobody Asked",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "The Whole Lake Rises",
+        "kind": "damage",
+        "amount": 406,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      }
     ]
   }
 }
