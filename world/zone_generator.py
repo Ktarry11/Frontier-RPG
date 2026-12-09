@@ -5858,6 +5858,8 @@ def _build_all_zones():
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
+    from tools import handbuilt_west_steppes as dbsw
+    from tools import handbuilt_the_scorch as dbsc
     from tools import handbuilt_winterspring_east as dwse
     from tools import handbuilt_winterspring_north as dwsn
     from tools import handbuilt_winterspring_south as dwss
@@ -6106,6 +6108,8 @@ def _build_all_zones():
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town
+        "The West Steppes": dbsw.generate_west_steppes(),     # tools/handbuilt_west_steppes.py, the burning half, 54-57
+        "The Scorch": dbsc.generate_the_scorch(),             # tools/handbuilt_the_scorch.py, the black glass, 58-60
         "The Cauldron": dcau.generate_the_cauldron(),           # tools/handbuilt_the_cauldron.py, the Seam's hot side, 48-52             # tools/handbuilt_gorge_rim.py, the Searing Gorge's cold side, 44-48
         "Badlands South": dbls.generate_badlands_south(),       # tools/handbuilt_badlands_south.py, hoodoos and the Scar, 41-47
         "Winterspring West": dwsw.generate_winterspring_west(),  # tools/handbuilt_winterspring_west.py, 55-57

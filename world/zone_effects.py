@@ -291,7 +291,8 @@ for _p, _maps, _towns in (
     (STORM, ("Tempest Shallows",), ()),
     (EMBERS, ("The Ashen Reach", "The Cauldron"), ("Cinderwharf",)),
     (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
-    (STEPPES, ("The East Steppes",), ("Flame Crest",)),
+    (STEPPES, ("The East Steppes", "The West Steppes"), ("Flame Crest",)),
+    (BLASTED, ("The Scorch",), ()),
 ):
     for _n in _maps:
         ZONES[_n] = _p
