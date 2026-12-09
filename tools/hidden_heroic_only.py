@@ -93,6 +93,9 @@ HIDDEN_HEROIC_ONLY = {
     "The Rougarou": ("hh_rougarou_moon_cleaver", "Rougarou's Moon-Cleaver", "main_hand", "weapon", "axe_1h",
                      "strength_haste", "The families say it hums on a full moon. Nobody's stayed up to check.",
                      "skull"),
+    "Kaibab, the Last Lion": ("hh_kaibab_last_light", "Kaibab's Last Light", "main_hand", "weapon", "polearm",
+                              "hunter_keen", "Whoever carries it sees a little further from the top of anything.",
+                              "skull"),
     # ---- frontier zones (69)
     "The Root-Father": ("hh_root_fathers_heartwood", "Root-Father's Heartwood", "main_hand", "weapon", "staff",
                         "bear_weapon", "Cut from the oldest root in the world, and it knows it.", "frontier"),

@@ -10499,6 +10499,301 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_stair_coyotes",
+      "title": "Coyotes on the Steps",
+      "giver_npc_id": "hz_stair_ezra",
+      "zone": "the_grand_stair",
+      "level_min": 41,
+      "level_max": 43,
+      "elite": false,
+      "description": "Name's Ezra Tullis, and I surveyed this country for thirty years before it moved. The coyotes came with it, and they've figured out that a man alone on a shelf of rock is easy pickings. My knees won't take the ramps anymore, so I'm stuck on the bottom step with them. The scorpids have moved into my water barrels, too, which is a new kind of insult. Clear the Vermilion Coyotes and the Stair Scorpids off the lower steps, and I'll show you the way up.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Vermilion Coyote",
+          "count": 8
+        },
+        {
+          "type": "kill",
+          "target": "Stair Scorpid",
+          "count": 6
+        }
+      ],
+      "reward_exp": 4479,
+      "reward_gold": 17138,
+      "accept_text": "Every step has one ramp, and it's never where you'd think. Look for the cairns.",
+      "turn_in_text": "Quiet on the bottom step for the first time in a month. I slept with my boots off.\n\nNow let's talk about the rest of the climb.",
+      "unique_item_defs": [
+        {
+          "name": "Surveyor's Hat-Cloth",
+          "slot": "back",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "label": "Cloak (Int/Spi)"
+        },
+        {
+          "name": "Step-Climber's Boots",
+          "slot": "feet",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 12
+          },
+          "armor_type": "leather",
+          "armor_value": 102,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Ramp-Warden Gauntlets",
+          "slot": "hands",
+          "item_level": 45,
+          "rarity": "rare",
+          "required_level": 41,
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "defense_rating": 7
+          },
+          "armor_type": "plate",
+          "armor_value": 245,
+          "label": "Plate Gloves (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_stair_benchmarks"
+    },
+    {
+      "quest_id": "hz_stair_benchmarks",
+      "title": "Benchmarks",
+      "giver_npc_id": "hz_stair_ezra",
+      "zone": "the_grand_stair",
+      "level_min": 42,
+      "level_max": 44,
+      "elite": false,
+      "description": "Every survey I ever ran on the Staircase ended with a brass benchmark set in the rock, stamped with the elevation. The stone walkers up on the white and grey steps have been prying them out and swallowing them, the way a chicken swallows grit. My whole life's work is sitting in their bellies. It sounds foolish, but I'd like them back. Bring me the benchmarks out of the Banded Stone Walkers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "stair_benchmark",
+          "count": 6
+        }
+      ],
+      "reward_exp": 4588,
+      "reward_gold": 17556,
+      "accept_text": "They're on the middle steps. Hit them hard and they come apart, benchmarks and all.",
+      "turn_in_text": "That one's mine, and that one, and this one I set the year my daughter was born.\n\nThey're still accurate, too, give or take a world.",
+      "unique_item_defs": [
+        {
+          "name": "Benchmark-Strung Pendant",
+          "slot": "neck",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "intellect": 7,
+            "spirit": 7
+          },
+          "secondary_stats": {
+            "healing_power": 18
+          },
+          "label": "Necklace (Int/Spi)"
+        },
+        {
+          "name": "Contour-Line Leggings",
+          "slot": "legs",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "agility": 18,
+            "spirit": 18
+          },
+          "armor_type": "leather",
+          "armor_value": 150,
+          "label": "Leather Legs (Agi/Spi)"
+        },
+        {
+          "name": "Transit-Sight Coif",
+          "slot": "head",
+          "item_level": 46,
+          "rarity": "rare",
+          "required_level": 42,
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 18
+          },
+          "armor_type": "mail",
+          "armor_value": 204,
+          "label": "Mail Helm (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": "hz_stair_thunderhead"
+    },
+    {
+      "quest_id": "hz_stair_thunderhead",
+      "title": "Old Monsoon (Elite)",
+      "giver_npc_id": "hz_stair_ezra",
+      "zone": "the_grand_stair",
+      "level_min": 43,
+      "level_max": 45,
+      "elite": true,
+      "description": "Back home the monsoon came every summer, and every summer it killed somebody in a wash who thought the sky looked fine. Up on the grey step the monsoon's got a body. The walkers call it up, and it hangs over the step and pours flash floods down every ramp. I lost a mule to it last week, and nearly lost myself. Go up to the grey step and bring down Old Monsoon, and the walkers that call it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Old Monsoon",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Banded Stone Walker",
+          "count": 5
+        }
+      ],
+      "reward_exp": 8170,
+      "reward_gold": 32680,
+      "accept_text": "When you hear the water coming, get to high ground. Then turn round and fight.",
+      "turn_in_text": "Blue sky over every step, and not a cloud on it. I'd forgotten what that looked like out here.\n\nThere's still the lion, though.",
+      "unique_item_defs": [
+        {
+          "name": "Rainmaker's Staff",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "weapon_type": "staff",
+          "primary_stats": {
+            "intellect": 35
+          },
+          "secondary_stats": {
+            "spell_power": 42,
+            "crit_chance_spell": 11
+          },
+          "weapon_damage_min": 46,
+          "weapon_damage_max": 62,
+          "attack_speed": 3.2,
+          "label": "Staff (Int/SP)"
+        },
+        {
+          "name": "Floodwall Breastplate",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "stamina": 21
+          },
+          "secondary_stats": {
+            "defense_rating": 13,
+            "dodge_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 370,
+          "label": "Plate Chest (Sta/Def/Dodge)"
+        },
+        {
+          "name": "Monsoon Vestments",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "intellect": 11,
+            "spirit": 11
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_type": "cloth",
+          "armor_value": 77,
+          "label": "Cloth Chest (Int/Spi/Healing)"
+        }
+      ],
+      "next_quest_id": "hz_stair_kaibab"
+    },
+    {
+      "quest_id": "hz_stair_kaibab",
+      "title": "Kaibab, the Last Lion (Elite)",
+      "giver_npc_id": "hz_stair_ezra",
+      "zone": "the_grand_stair",
+      "level_min": 43,
+      "level_max": 45,
+      "elite": true,
+      "description": "There used to be mountain lions all over the Kaibab Plateau. By the time I retired, folks said there was one left, an old male nobody had ever got close to, and they named him for the plateau. He came through with the rest of it, and he's up on the pink step now, the top of the whole stair. He's old and he's hungry, and he's taken every goat I've tried to keep. Climb to the pink step and give Kaibab, the Last Lion, a better end than starving.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kaibab, the Last Lion",
+          "count": 1
+        }
+      ],
+      "reward_exp": 8170,
+      "reward_gold": 32680,
+      "accept_text": "He waits at the edge of the pink cliffs, where the stair runs out of steps.",
+      "turn_in_text": "He was the last one, and now he's gone too. I'll go up there tomorrow and sit where he sat.\n\nIt's a long way down from the top.",
+      "unique_item_defs": [
+        {
+          "name": "Plateau Hunter's Blade",
+          "slot": "main_hand",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "weapon_type": "sword_1h",
+          "primary_stats": {
+            "strength": 16,
+            "agility": 16
+          },
+          "weapon_damage_min": 83,
+          "weapon_damage_max": 113,
+          "attack_speed": 2.4,
+          "label": "Sword (Agi/Crit)"
+        },
+        {
+          "name": "Pink Cliff Jerkin",
+          "slot": "chest",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 19
+          },
+          "armor_type": "leather",
+          "armor_value": 154,
+          "label": "Leather Chest (Agi/Sta)"
+        },
+        {
+          "name": "Top-Step Spaulders",
+          "slot": "shoulder",
+          "item_level": 47,
+          "rarity": "rare",
+          "required_level": 43,
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 19
+          },
+          "armor_type": "mail",
+          "armor_value": 208,
+          "label": "Mail Shoulders (Agi/Int/AP)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }
