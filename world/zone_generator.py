@@ -5850,6 +5850,7 @@ def _build_all_zones():
     from tools import handbuilt_wetlands_north as dwln
     from tools import handbuilt_menethil_harbor as dmen
     from tools import handbuilt_wetlands_south as dwls
+    from tools import handbuilt_badlands_north as dbln
     from tools import handbuilt_winterspring_east as dwse
     from tools import handbuilt_winterspring_north as dwsn
     from tools import handbuilt_winterspring_south as dwss
@@ -6092,6 +6093,7 @@ def _build_all_zones():
         "Wetlands North": dwln.generate_wetlands_north(),       # tools/handbuilt_wetlands_north.py, 30-33
         "Menethil Harbor": dmen.generate_menethil_harbor(),     # the half-drowned harbour, the Wetlands' one town
         "Wetlands South": dwls.generate_wetlands_south(),       # tools/handbuilt_wetlands_south.py, the bayou, 33-37
+        "Badlands North": dbln.generate_badlands_north(),       # tools/handbuilt_badlands_north.py, the doubled land, 35-41
         "Winterspring West": dwsw.generate_winterspring_west(),  # tools/handbuilt_winterspring_west.py, 55-57
         "Winterspring East": dwse.generate_winterspring_east(),  # tools/handbuilt_winterspring_east.py, 56-58
         "Winterspring North": dwsn.generate_winterspring_north(),  # tools/handbuilt_winterspring_north.py, 58-60

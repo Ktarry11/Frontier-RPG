@@ -1188,11 +1188,16 @@ class PortalManager:
                 (124, 2): ("Wetlands North", 124, 165),      # up the north road: arrive (124,165)
                 (2, 30): ("Menethil Harbor", 112, 105),      # Menethil's south gate: arrive (112,105)
                 (168, 70): ("The Drowned Pens", 16, 50),     # down into the pens: arrive (16,50)
-                # (196,150) the Dun Algaz pass goes in with Badlands North; it fails safe until then
+                (196, 150): ("Badlands North", 5, 80),       # east through the Dun Algaz pass: arrive (5,80)
             },
             # the Wetlands' caves (tools/handbuilt_wetlands_caves.py)
             "Thelgen Rock": {(55, 89): ("Wetlands North", 96, 47)},
             "The Drowned Pens": {(14, 50): ("Wetlands South", 168, 73)},
+            # ===== THE BADLANDS (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): North 35-41, Kargath, South =====
+            # Kargath, Uldaman and the Dustbelch Grotto go in as each map is built; until then their tiles fail safe.
+            "Badlands North": {
+                (2, 80): ("Wetlands South", 193, 150),       # back west through the Dun Algaz pass: arrive (193,150)
+            },
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
             # until there was somewhere to sail to - an unregistered portal tile fails safe,
