@@ -707,6 +707,16 @@
         136
       ],
       "continent": "eastern_kingdoms"
+    },
+    "flame_crest": {
+      "name": "Flame Crest",
+      "zone": "Flame Crest",
+      "master": "fc_flightmaster",
+      "pos": [
+        110,
+        140
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1155,6 +1165,12 @@
       "inn"
     ],
     "tp_flightmaster": [
+      "flight"
+    ],
+    "fc_innkeeper": [
+      "inn"
+    ],
+    "fc_flightmaster": [
       "flight"
     ]
   }

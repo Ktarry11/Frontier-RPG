@@ -1235,6 +1235,10 @@ class PortalManager:
             # its tile fails safe.
             "The East Steppes": {
                 (2, 64): ("The Cauldron", 195, 150),         # back west into the Cauldron: arrive (195,150)
+                (110, 168): ("Flame Crest", 70, 5),          # up the ridge road to the north gate: arrive (70,5)
+            },
+            "Flame Crest": {
+                (70, 2): ("The East Steppes", 110, 165),     # out of the north gate: arrive (110,165)
             },
             # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
             "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},
