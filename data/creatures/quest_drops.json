@@ -3691,6 +3691,15 @@
         "description": "A green-crusted brass fitting off an old hull, still solid under the crust.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_sky_canister",
+        "name": "A Canister From the Sky",
+        "category": "quest",
+        "description": "A brass cylinder the length of a forearm, sealed at both ends with tar and stamped with Aetherian sigils. Something inside rattles like folded paper.",
+        "chance": 0.08,
+        "starts_quest": "wc_post_canister",
+        "world_chain": "wrong_days"
       }
     ],
     "Gate-Squatter Brawler": [
@@ -4765,6 +4774,15 @@
         "amount": 1,
         "icon_id": "qi_heart_stone",
         "sell_price": 25
+      },
+      {
+        "item_id": "wc_hnatiuk_dosimeter",
+        "name": "A Liquidator's Dosimeter",
+        "category": "quest",
+        "description": "An old dosimeter in green-painted steel, in a leather case cracked and shaped to somebody's hand. Two words are scratched into the back in Cyrillic, and under them again in careful Latin letters: Hnatiuk, Slavutych.",
+        "chance": 0.07,
+        "starts_quest": "wc_count_counter",
+        "world_chain": "the_long_count"
       }
     ],
     "Darrowshire Spirit": [
@@ -8241,6 +8259,15 @@
         "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_ashpaw_totem",
+        "name": "A Totem in Timbermaw Style",
+        "category": "quest",
+        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
+        "chance": 0.08,
+        "starts_quest": "wc_ash_totem",
+        "world_chain": "the_last_face"
       }
     ],
     "Shardtooth Bear": [
@@ -9192,6 +9219,15 @@
         "category": "quest",
         "description": "A plain folding knife with a wooden handle and a farm's name burned into it in small letters.",
         "chance": 0.4
+      },
+      {
+        "item_id": "wc_coal_hammerhead",
+        "name": "A Hammer-Head With a Maker's Mark",
+        "category": "quest",
+        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
+        "chance": 0.08,
+        "starts_quest": "wc_coal_head",
+        "world_chain": "the_coalfather"
       }
     ],
     "Magma Hound": [
@@ -10097,6 +10133,15 @@
         "description": "A fetish of bone and braided fur, dark with root sap. It smells of wet earth and something older.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "wc_ashpaw_totem",
+        "name": "A Totem in Timbermaw Style",
+        "category": "quest",
+        "description": "A hand-high totem of pale birch with a bear's face at the top and a paw mark burned into the base. The Winterfall have rubbed black sap into the cuts, but the carving underneath is careful and old.",
+        "chance": 0.05,
+        "starts_quest": "wc_ash_totem",
+        "world_chain": "the_last_face"
       }
     ],
     "Winterfall Shaman": [
@@ -10247,6 +10292,17 @@
         "category": "quest",
         "description": "A long scarf of blue silk, torn off an ovoo and soaked through. It's still the colour of the sky.",
         "chance": 0.75
+      }
+    ],
+    "Tunnel Overseer": [
+      {
+        "item_id": "wc_coal_hammerhead",
+        "name": "A Hammer-Head With a Maker's Mark",
+        "category": "quest",
+        "description": "The head of a heavy forging hammer in dark thorium, cracked through the haft-hole and scorched black. Somebody's stamped a maker's mark into the cheek, an anvil with a single coal.",
+        "chance": 0.06,
+        "starts_quest": "wc_coal_head",
+        "world_chain": "the_coalfather"
       }
     ]
   }

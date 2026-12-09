@@ -39,7 +39,10 @@ from world.zone_keys import zone_key                  # noqa: E402
 OUT = ROOT / "data/quests/world_chains.json"
 FIGHTS = ROOT / "data/quests/quest_fights.json"
 AMBIENT = ROOT / "data/npcs/ambient_npcs.json"
+DROPS = ROOT / "data/creatures/quest_drops.json"
 MAX_PER_GIVER = 4
+#: a chain's named epic sits this many item levels over the step's level
+EPIC_STEP = 4
 SKIP_FILES = {OUT.name, "quest_fights.json", "recruit_quests.json"}
 
 
@@ -82,18 +85,31 @@ def _rewards(q, lv, used):
     from build_anchorfields_quests import NOUNS, WEAPON_NOUNS, WEAPON_SLOT
     out, bad = [], []
     ilvl = lv + 2
-    for (slot, kind, typ, ident) in q["rewards"]:
+    for rw in q["rewards"]:
+        epic = isinstance(rw, dict)
+        if epic:
+            slot, kind, typ, ident = rw["slot"], rw["kind"], rw.get("type"), rw["ident"]
+        else:
+            slot, kind, typ, ident = rw
         if kind == "weapon":
             slot = WEAPON_SLOT.get(typ, "main_hand")
             nouns = WEAPON_NOUNS[typ]
         else:
             nouns = NOUNS[(typ, slot)]
-        name = next((f"{q['prefix']} {n}" for n in nouns if f"{q['prefix']} {n}" not in used), None)
+        if epic:
+            # a world chain's last step: a named epic of its own, above the world epics (+2) and under the hidden
+            # bosses' (+5 and up), with a plain line of lore (Kyle: epics keep their flavour text)
+            name = rw["name"]
+            if name in used:
+                bad.append(f"{q['id']}: {name} is named twice")
+        else:
+            name = next((f"{q['prefix']} {n}" for n in nouns if f"{q['prefix']} {n}" not in used), None)
         if name is None:
             bad.append(f"{q['id']}: no free name for a {typ} {slot}")
             continue
         used.add(name)
-        o = {"kind": kind, "slot": slot, "item_level": ilvl, "rarity": "rare", "stat_template": G.IDENTITIES[ident][1]}
+        o = {"kind": kind, "slot": slot, "item_level": lv + EPIC_STEP if epic else ilvl,
+             "rarity": "epic" if epic else "rare", "stat_template": G.IDENTITIES[ident][1]}
         if kind == "weapon":
             o["weapon_type"] = typ
             ident = G.weapon_identity(typ, ident)
@@ -110,6 +126,15 @@ def _rewards(q, lv, used):
         CP.fix_armour(d)
         bad += G.audit_item("quest", rid, d)
         d.pop("flavor_text", None)
+        if epic:
+            bad += [f"{q['id']} {name}: {x}" for x in B._text_problems(f"{name} flavour", rw["flavour"])]
+            d["flavor_text"] = rw["flavour"]
+            d["rarity"] = "epic"
+            # ONE ICON PER ITEM (Kyle, 16 Nov 2026): a chain epic names its own art, which no other epic may draw
+            # (tools/qa_world_chains.py checks it across data/); older non-epic art is fine (Kyle, 30 Nov 2026)
+            d["icon_id"] = rw["icon"]
+            if not (ROOT / "assets/icons/gear" / f"{rw['icon']}.png").exists():
+                bad.append(f"{q['id']} {name}: icon {rw['icon']} is not on disk")
         d["required_level"] = lv
         out.append(d)
     return out, bad
@@ -131,6 +156,7 @@ def build():
 
     zm, pm = B._world()
     quests, topics, fights, people = [], {}, {}, []
+    drops, titles = {}, []
     chain_ids = {q["id"] for ch in C.CHAINS.values() for q in ch["quests"]}
 
     for cid, ch in C.CHAINS.items():
@@ -147,13 +173,36 @@ def build():
             w = f"{cid}/{qid}"
             if qid in other_ids:
                 bad.append(f"{w}: the id is taken")
+            st = q.get("starter")
+            if st:
+                # A DROP STARTS IT (Kyle: "monster-drop quest starters"). The quest's gate (requires) is also the
+                # drop's: world/quest_manager.still_needs_item only lets a starter fall once the quest is unlocked, so
+                # a chain gated on two zones' stories can't begin until both are done (the Linken's Sword shape).
+                if i != 0:
+                    bad.append(f"{w}: only a chain's first step can start from a drop")
+                if q["giver"] != f"item:{st['item']}":
+                    bad.append(f"{w}: a drop-started quest's giver is item:{st['item']}")
+                if st["item"] not in ch.get("items", {}):
+                    bad.append(f"{w}: starter {st['item']} is not in the chain's items")
+                for cr, ch_ in st["drops"].items():
+                    if cr not in creatures:
+                        bad.append(f"{w}: no creature {cr} to drop the starter")
+                    if not 0.02 <= ch_ <= 0.25:
+                        bad.append(f"{w}: starter chance {ch_} on {cr} is outside 2-25%")
+                    nm, ds = ch["items"][st["item"]]
+                    drops.setdefault(cr, []).append({"item_id": st["item"], "name": nm, "category": "quest",
+                                                     "description": ds, "chance": ch_, "starts_quest": qid,
+                                                     "world_chain": cid})
             for npc in (q["giver"], q["turn_in"]):
-                if npc not in known:
+                if npc not in known and not (st and npc == q["giver"]):
                     bad.append(f"{w}: nobody called {npc}")
-            givers[q["giver"]] += 1
+            if not st:
+                givers[q["giver"]] += 1
             bad += B._text_problems(f"{w} desc", q["desc"], desc=True)
             for k in ("accept", "done"):
                 bad += B._text_problems(f"{w} {k}", q[k])
+            if st:
+                bad += B._text_problems(f"{w} starter", ch["items"][st["item"]][1])
             if any(ord(c) > 127 for c in q["title"]):
                 bad.append(f"{w}: title not ASCII")
             for r in q.get("requires", []):
@@ -184,7 +233,8 @@ def build():
                         bad.append(f"{w}: a kill must name its zone")
                 if o["type"] == "fight" and o["target"] not in ch.get("fights", {}):
                     bad.append(f"{w}: fight {o['target']} not defined")
-                if o["type"] == "deliver" and o["target"] not in q.get("grant", []):
+                if o["type"] == "deliver" and o["target"] not in q.get("grant", []) and \
+                        o["target"] != (q.get("starter") or {}).get("item"):
                     bad.append(f"{w}: deliver {o['target']} but the giver never hands it over")
                 if not o.get("label"):
                     bad.append(f"{w}: every objective carries a label")
@@ -214,6 +264,14 @@ def build():
             if q.get("topics"):
                 topics[qid] = {tid: {"label": l, "response": r} for tid, (l, r) in q["topics"].items()}
 
+        if ch.get("title"):
+            # the chain's title, learned when its last step is handed in (tools/build_collection.py reads these;
+            # world/quest_manager.turn_in_quest learns any collectable whose source is quest:<id>)
+            fmt, blurb = ch["title"]
+            if "{name}" not in fmt:
+                bad.append(f"{cid}: a title shows the name")
+            bad += B._text_problems(f"{cid} title blurb", blurb)
+            titles.append({"id": f"title_wc_{cid}", "format": fmt, "blurb": blurb, "quest": chain[-1]["id"]})
         for fid, f in ch.get("fights", {}).items():
             for wave in f["waves"]:
                 for c in wave:
@@ -316,12 +374,12 @@ def build():
                 o["target"] = zone_key(o["target"])
             if o["type"] in ("kill", "kill_boss") and o.get("zone"):
                 o["zone"] = zone_key(o["zone"])
-    return bad, quests, topics, fights, placed, amb
+    return bad, quests, topics, fights, placed, amb, drops, titles
 
 
 def main():
     check = "--check" in sys.argv
-    bad, quests, topics, fights, placed, amb = build()
+    bad, quests, topics, fights, placed, amb, drops, titles = build()
     if len({q["quest_id"] for q in quests}) != len(quests):
         bad.append("duplicate quest ids")
     if bad:
@@ -336,7 +394,15 @@ def main():
     OUT.write_text(json.dumps({
         "_about": "Quest chains that leave their zone and build to something. Built by tools/build_world_chains.py from "
                   "tools/world_chains_content.py; edit the content, not this.",
-        "quests": quests, "topics": topics}, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+        "quests": quests, "topics": topics, "titles": titles}, indent=2, ensure_ascii=True) + "\n", encoding="utf-8")
+    qd = json.loads(DROPS.read_text(encoding="utf-8"))
+    for cr in list(qd["drops"]):
+        qd["drops"][cr] = [d for d in qd["drops"][cr] if not d.get("world_chain")]
+        if not qd["drops"][cr]:
+            del qd["drops"][cr]
+    for cr, rows in drops.items():
+        qd["drops"].setdefault(cr, []).extend(rows)
+    DROPS.write_text(json.dumps(qd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     doc = json.loads(FIGHTS.read_text(encoding="utf-8"))
     doc["fights"] = {k: v for k, v in doc["fights"].items() if not v.get("chain")}
     doc["fights"].update(fights)

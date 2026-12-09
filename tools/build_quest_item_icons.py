@@ -17,13 +17,13 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 GROUPS = {
     # documents
-    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply",
+    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter",
     "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll",
-    "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report",
+    "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet",
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
-    "qi_journal": "pd_voss_codex sp_wl_journal",
-    "qi_chart": "waterlogged_chart",
+    "qi_journal": "pd_voss_codex sp_wl_journal wc_count_notebook",
+    "qi_chart": "waterlogged_chart wc_post_table_item",
     "qi_ticket": "sps_ferry_ticket uc_muster_slip",
     # keys, seals, tokens
     "qi_key_iron": "captured_farmer_shackle_key",
@@ -48,7 +48,7 @@ GROUPS = {
     "qi_crystal": "spire_wind_crystal iceshard_fragment",
     "qi_amber": "hive_amber_shard sps_amber_resin",
     "qi_coral": "sturdy_reef_coral",
-    "qi_tablet": "scourge_rune_shard sep_relic_shard",
+    "qi_tablet": "scourge_rune_shard sep_relic_shard wc_coal_runeplate",
     "qi_headstone": "weathered_grave_marker",
     "qi_heart_stone": "smouldering_imp_heart peat_heart",
     "qi_chalice": "grave_relic",
@@ -66,7 +66,7 @@ GROUPS = {
     "qi_lantern": "sps_miner_lamp oil_pressure_gauge",
     "qi_harpoon": "fen_harpoon_head",
     "qi_pennant": "kolkar_warpennant",
-    "qi_totem": "hexed_darkspear_totem kolkar_windseer_totem witchwing_hex_totem corrupted_furbolg_totem fang_totem_shard",
+    "qi_totem": "hexed_darkspear_totem kolkar_windseer_totem witchwing_hex_totem corrupted_furbolg_totem fang_totem_shard wc_ashpaw_totem wc_ashpaw_totem_wrapped",
     "qi_trophy_cord": "eel_hide_cord skinner_trophy_cord sps_alpha_tooth",
     "qi_gold_thread": "spun_gold_thread",
     # vendor-trash sheet icons that suit quest items
@@ -99,6 +99,10 @@ GROUPS = {
     "vt_fang": "hydra_fang sp_slitherer_fang fen_moon_fang",
     "vt_egg_sac": "sp_skitter_sac",
     "vt_fur_tuft": "fen_banshee_lock",
+    "hf_ticking_copper": "wc_hnatiuk_dosimeter",
+    "cb_brass_tube": "wc_sky_canister",
+    "cb_forge_slag": "wc_coal_hammerhead",
+    "cb_cipher_letter": "wc_coal_letter",
 }
 
 # ---- Tanaris 2026-10-30: Glittervein, the Abyssal Sands and the Lashings. Thirty items that
