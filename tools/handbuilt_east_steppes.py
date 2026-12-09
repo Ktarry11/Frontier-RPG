@@ -230,6 +230,8 @@ def chests(L):
             L.chest(best[1], best[2])
 
 
+NB = "assets/tiles/burning_steppes/props/"          # the Nine Banners' camp kit (Kyle's SB2, 9 Dec 2026)
+
 def dress(L):
     A = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=AS, **kw)       # noqa: E731
     S = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=SN, **kw)       # noqa: E731
@@ -240,12 +242,13 @@ def dress(L):
     A("asp_boulder_lichen", HIDDEN_DOOR[0] - 3, HIDDEN_DOOR[1] - 2, 5, solid="core", nudge=0)
     # ---- the way in from the Cauldron: a cairn on the road
     S("sn_cairn", 20, 60, 3, solid="core")
-    # ---- the Nine Banners' first camp: felt tents (the burnt one from Mulgore until their own kit), a fire, a cart
-    M("bh_burnt_yurt", 148, 80, 6, solid="core")
-    A("tau_hide_tent_small", 162, 80, 5, solid="core")
-    A("tau_cook_fire", 154, 92, 2, solid="core")
-    A("tau_drying_rack", 146, 92, 3, solid="core")
-    A("tau_hitching_post", 164, 92, 3, solid="core")
+    # ---- the Nine Banners' first camp: two gers (Kyle's SB2), the fire, the felt rack, a cart, the ovoo on the rise
+    N = lambda n, x, y, h, **kw: L.prop(n, x, y, h, path_dir=NB, **kw)       # noqa: E731
+    N("nb_ger_large", 148, 80, 7, solid="core")
+    N("nb_ger_small", 162, 80, 5, solid="core")
+    N("nb_felt_rack", 146, 92, 4, solid="core")           # its own fire under the pot
+    N("nb_cart", 166, 92, 4, solid="core")
+    N("nb_ovoo", 140, 72, 4, solid="core")
     # ---- the Altar of Storms: the ogres' standing stones
     S("sn_split_stone", 92, 22, 5, solid="core")
     S("sn_split_stone", 108, 22, 5, solid="core")
