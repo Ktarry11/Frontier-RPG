@@ -42,3 +42,38 @@ to its own band.
 
 - One creature sheet for the whole region (8 Dec 2026): Dragonmaw orcs, the red dragonflight, bayou beasts, Blackrock
   orcs, the black dragonflight, a titan stone keeper and a petrified wanderer. Stand-ins until it lands.
+
+## Wetlands South (8 Dec 2026)
+
+- `tools/handbuilt_wetlands_south.py`, 200x170, levels 33-37, baked from WETLANDS_SOUTH_SHEET (the same marsh, darker:
+  marsh moss floor, Stranglethorn's black bog and duckweed). The bayou proper: wide wading water across the south
+  half with only its middles deep, three black channels crossed at fords, cypress hummocks standing out of the water.
+- The Sawgrass Flats north, the Families' Landing west (stilt house, boathouse, fish racks), Black Water in the
+  middle, the Angerfang Camp north-east (stockade, cages, chains), the Drowned Pens' mouth and Grim Batol's sealed
+  door east, the Nesting Isles south-east, the Cypress Deeps south-west, the Dun Algaz pass in the south-east corner
+  (its portal to the Badlands fails safe until the Badlands go in).
+- Menethil's south gate and Wetlands North's south road both lead in.
+
+## The caves (8 Dec 2026)
+
+- `tools/handbuilt_wetlands_caves.py`, baked by `tools/bake_wetlands_caves.py` from Silverpine's cave set, Tirisfal's
+  slime, crypt stone and ponds, and the bayou's water. Kyle: "Dont make them bare bones", "still want quality".
+- THELGEN ROCK (Wetlands North, 31-33): THE TRIDENT. One shaft down, a ledge off it with a dead Dark Iron's camp, the
+  Fork, then the Slime Pits west (and the Lurker's pocket), the Wellspring north, and a squared dwarven dig east
+  with a crawl back round to the Wellspring. The Mother of Ooze; Foreman Grisk and the Slime-Glutted Lurker optional.
+- THE DROWNED PENS (Wetlands South, 35-37): THE CELL ROW. Built and flooded: a straight row of pens in wading water,
+  square cells off both sides, the last cell's bars rusted into a crack, a passage to the Handlers' Barracks, and a
+  broken ramp down to the eight-sided Breeding Floor with its chain alcoves. Kaelthrasa the Unchained, Pen-Master
+  Grukhar; Chainscale optional.
+
+## Creatures, rares, loot and gathering (8 Dec 2026)
+
+- `tools/build_wetlands_content.py`: 54 creatures. Every subzone keeps to its own band, and the script checks it
+  (Kyle: "ensure that subzones restrict levels"): the Span and the shore at 30-32, Dun Modr and the Watch at 32-33,
+  the Sawgrass Flats at 33-34, Black Water and the camp at 34-36, Grim Batol's door and the Nesting Isles at 35-37.
+- Seven rares (Gnawbone, Razormaw, Thane Grakkus; Old Bonnie, the Cottonmouth Queen, Warmaster Drogg Ashjaw,
+  Rustcollar), 28 rare items; six cave bosses, 24 boss items. All on the item curve, spread across every armour type.
+- Gathering: liferoot and kingsblood heavy, fadeleaf and purple lotus in the bayou, iron and gold, mithril starting
+  in the south, the marsh woods; fishing pools in both maps.
+- The people out in the zones: `tools/build_wetlands_people.py` (the span's rope-warden, a Horde scout over Dun Modr,
+  a trapper, the families' matriarch and her son, a Dragonmaw defector, the pens' watcher).

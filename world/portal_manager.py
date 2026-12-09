@@ -1177,10 +1177,22 @@ class PortalManager:
             "Wetlands North": {
                 (150, 2): ("Arathi Central", 128, 165),      # back over the Thandol Span: arrive (128,165)
                 (2, 112): ("Menethil Harbor", 145, 52),      # Menethil's east gate: arrive (145,52)
+                (124, 168): ("Wetlands South", 124, 5),      # the south road into the bayou: arrive (124,5)
+                (96, 44): ("Thelgen Rock", 55, 87),          # down under the crag: arrive (55,87)
             },
             "Menethil Harbor": {
                 (148, 52): ("Wetlands North", 5, 112),       # out of the east gate: arrive (5,112)
+                (112, 108): ("Wetlands South", 5, 30),       # out of the south gate: arrive (5,30)
             },
+            "Wetlands South": {
+                (124, 2): ("Wetlands North", 124, 165),      # up the north road: arrive (124,165)
+                (2, 30): ("Menethil Harbor", 112, 105),      # Menethil's south gate: arrive (112,105)
+                (168, 70): ("The Drowned Pens", 16, 50),     # down into the pens: arrive (16,50)
+                # (196,150) the Dun Algaz pass goes in with Badlands North; it fails safe until then
+            },
+            # the Wetlands' caves (tools/handbuilt_wetlands_caves.py)
+            "Thelgen Rock": {(55, 89): ("Wetlands North", 96, 47)},
+            "The Drowned Pens": {(14, 50): ("Wetlands South", 168, 73)},
             # ===== TEMPEST ISLE =====
             # The boat. Saltspur's berth tile (52,28) shipped UNREGISTERED on 7 Nov precisely
             # until there was somewhere to sail to - an unregistered portal tile fails safe,
