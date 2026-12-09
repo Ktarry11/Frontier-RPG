@@ -248,7 +248,7 @@ UNDERCITY = {       # under the ruins: a dark vault lit green by the canals and 
 }
 
 for _p, _maps, _towns in (
-    (DESERT, ("Valley of Trials", "Durotar", "Southern Thousand Needles"),
+    (DESERT, ("Valley of Trials", "Durotar", "Southern Thousand Needles", "Badlands North"),
      ("Razor Hill", "Orgrimmar", "Ratchet", "Freewind Post", "Zeppelin Tower")),
     (SAVANNA, ("Northern Barrens", "Central Barrens", "Southern Barrens"), ("Crossroads", "Camp Taurajo")),
     (DUNES, ("Northern Tanaris", "The Abyssal Sands", "The Black Strand", "Glittervein", "The Shimmering Flats"),
