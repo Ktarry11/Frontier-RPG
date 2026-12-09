@@ -3151,7 +3151,7 @@ def add_epic(CHAINS, T):
             "Drownbell Wrecker": dict(template="humanoid_warrior", level=(56, 57), kit="drownbell_deckhand",
                                       sprite="human_marine", zones=["Northern Tanaris"], subs=["The Drownbell Shore"],
                                       chance=0.45),
-            "Captain Hesper Vane": dict(template="humanoid_warrior", level=(57, 57), kit="captain_orlee_vantch",
+            "Captain Brisa Thornquist": dict(template="humanoid_warrior", level=(57, 57), kit="captain_orlee_vantch",
                                         sprite="pirate_captain", zones=["Southern Stranglethorn"],
                                         subs=["Bloodsail Shallows"], chance=0.05, boss=True, mult=2.0),
         },
@@ -3176,17 +3176,17 @@ def add_epic(CHAINS, T):
                 zone="Southern Stranglethorn", sub="Bloodsail Shallows", level=57, scales=False,
                 waves=[["Bloodsail Swab", "Bloodsail Swab", "Bloodsail Cannoneer"],
                        ["Bloodsail Bosun", "Bloodsail Swab", "Bloodsail Cannoneer"],
-                       ["Captain Hesper Vane", "Bloodsail Swab"]],
+                       ["Captain Brisa Thornquist", "Bloodsail Swab"]],
                 intro=("The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on "
                        "its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring "
                        "it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper "
-                       "Vane stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you "
+                       "Thornquist stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you "
                        "coming before you're out of the trees."),
                 between=["The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of "
                          "them come running down the beach.",
-                         "Captain Vane drops off the stern into the water with a cutlass in each hand. She doesn't look "
+                         "Captain Thornquist drops off the stern into the water with a cutlass in each hand. She doesn't look "
                          "angry, she looks curious."],
-                won=("Captain Vane is down, and her crew are swimming for the reef. The bell is still swinging on its "
+                won=("Captain Thornquist is down, and her crew are swimming for the reef. The bell is still swinging on its "
                      "post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the "
                      "name of a street that isn't there any more."),
                 where="the Bloodsail Shallows"),
@@ -3359,17 +3359,17 @@ def add_epic(CHAINS, T):
                        "arrived, and the Cartel's ledger says Bloodsail in the margin, underlined. The Bloodsail have it "
                        "hanging on the stern of a launch, and they ring it before every raid on the Booty Bay road, so the "
                        "merchants hear it coming and run. The launch is beached in the Bloodsail Shallows for careening. "
-                       "Take the bell back from Captain Hesper Vane's crew. Then tell the Baron at Booty Bay, who's always "
+                       "Take the bell back from Captain Brisa Thornquist's crew. Then tell the Baron at Booty Bay, who's always "
                        "known exactly where it was."),
                  objectives=[{"type": "fight", "target": "wc_eb_ship", "count": 1,
-                              "label": "Take the bell from Captain Vane's launch in the Bloodsail Shallows"},
+                              "label": "Take the bell from Captain Thornquist's launch in the Bloodsail Shallows"},
                              {"type": "dialogue", "topics": ["the_barge", "the_bell_ringing", "the_baron"],
                               "label": "Tell Baron Revilgaz you have the bell"}],
                  topics={
                      "the_barge": T(
                          "You knew the Bloodsail had it?",
                          "Of course I knew, I know where every crate that was ever meant for this cove ended up. The barge "
-                         "was mine, and the bell was mine, and Vane took both the year she got her first ship. I never went "
+                         "was mine, and the bell was mine, and Thornquist took both the year she got her first ship. I never went "
                          "after it, because it was only a bell. Then she started ringing it before raids, and I found I "
                          "minded."),
                      "the_bell_ringing": T(
@@ -3517,6 +3517,578 @@ def add_epic(CHAINS, T):
                           name="Gauntlets of the Market Steps", icon="gear_inv_gauntlets_17",
                           flavour="Bronze-backed plate gauntlets set with a curl of the Market Steps bell. They ring very "
                                   "faintly whenever the wearer stands between someone and harm."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE SCARECROW HARVEST (54-57), scary: Brill and Western Tirisfal, Camp Taurajo and the Southern Barrens, the
+    # Anchorfields, the Bulwark and Andorhal. Every morning there's a scarecrow in a field that wasn't there the night
+    # before. It's dressed in the clothes of someone who went missing, it's always facing the farmhouse, and every night
+    # it's a little closer. Nobody's ever seen one move. They aren't made, they grow, from seed sown out of sacks
+    # stamped with Andorhal's granary mark, and that seed went everywhere the old grain trade went. In Andorhal, the
+    # granary's last master is still bringing in the harvest.
+    # =================================================================================================================
+    CHAINS["the_scarecrow_harvest"] = dict(
+        title=("{name}, Who Burned the Harvest", "Earned burning the last granary of Andorhal."),
+        people=[],
+        creatures={
+            "Hollow Scarecrow": dict(template="elemental_bruiser", level=(55, 56), kit="blighted_scarecrow",
+                                     sprite="scarecrow_golem",
+                                     zones=["Western Tirisfal", "Southern Barrens", "The Anchorfields"],
+                                     subs=["Solliden Farmstead", "Agamand Mills", "Field of Giants", "The Estates"],
+                                     chance=0.4),
+            "The Harvestman": dict(template="undead_basic", level=(57, 57), kit="gaunt_scarecrow_king",
+                                   sprite="scarecrow_golem", zones=["Western Plaguelands South"], subs=["Andorhal"],
+                                   chance=0.05, boss=True, mult=2.3),
+        },
+        items={},
+        fights={
+            "wc_sh_granary": dict(
+                zone="Western Plaguelands South", sub="Andorhal", level=57, scales=False,
+                waves=[["Hollow Scarecrow", "Hollow Scarecrow", "Andorhal Skeleton"],
+                       ["Hollow Scarecrow", "Hollow Scarecrow", "Hollow Scarecrow"],
+                       ["The Harvestman", "Hollow Scarecrow"]],
+                intro=("Behind Andorhal's broken granary there's a field that shouldn't be there, green and tall in the "
+                       "middle of the ash, and it's full of scarecrows. There are hundreds, in rows, all facing the granary "
+                       "door, all dressed in somebody's clothes. As you step into the first row, every head in the field "
+                       "turns toward you at once, with a sound like wind in dry corn."),
+                between=["The nearest of them fall apart into straw and old coats. Further back in the rows, more of them "
+                         "have started walking.",
+                         "The granary door opens. Something very tall comes out with a scythe over its shoulder, and a "
+                         "sack of seed at its hip, and it's whistling."],
+                won=("The Harvestman falls in a heap of straw and grain, and the whistling stops. All across the field, "
+                     "row by row, the scarecrows fall over, softly, like people sitting down. Somewhere very far away, in "
+                     "fields on three continents, you know that the same thing has just happened."),
+                where="the field behind Andorhal's granary"),
+        },
+        quests=[
+            dict(id="wc_sh_field", title="Not One of Mine", giver="brill_scarecrow_tender",
+                 turn_in="brill_scarecrow_tender", zone="Brill", level=54,
+                 desc=("Old Pruit has made every scarecrow in Brill's fields for forty years, alive and dead, and she knows "
+                       "every one of them by the stitches. This morning there was one in the Solliden field that isn't "
+                       "hers. It's wearing the coat of Tobin Ashe, a farmhand who walked out to check the fences three "
+                       "weeks ago and never came back. It's facing Widow Marren's house, and Pruit says it's closer than "
+                       "it was at dawn. Ask her what she's seen."),
+                 objectives=[{"type": "dialogue", "topics": ["the_stitches", "the_coat", "closer"],
+                              "label": "Ask Old Pruit about the scarecrow that isn't hers"}],
+                 topics={
+                     "the_stitches": T(
+                         "How do you know it isn't yours?",
+                         "Because I stitch the faces with a cross at each eye, always have, my mother did the same. This "
+                         "one's got no stitches at all, it's a sack with a face that's just there, like a face in a "
+                         "knot of wood. There's no pole holding it up, either. It's standing on its own."),
+                     "the_coat": T(
+                         "Whose coat is it wearing?",
+                         "Tobin Ashe's, the farmhand, I'd know it anywhere because I mended the elbow myself. He walked out "
+                         "to check the Solliden fences three weeks ago and never came back, and the Deathguard said wolves. "
+                         "Wolves don't take a man's coat and dress a scarecrow in it. Wolves don't do the buttons up."),
+                     "closer": T(
+                         "Is it really moving?",
+                         "At dawn it was in the middle of the field, by the old well. At noon it was ten yards nearer the "
+                         "widow's house, and nobody saw it go. I sat and watched it all afternoon, and it never moved once "
+                         "while I looked. Then I blinked, and the shadow was in a different place."),
+                 },
+                 accept=("Come and stand where I can see you, and keep your back to the fields. I'll tell you, and I don't "
+                         "care if you believe me."),
+                 done=("Marren says there were more last night, out past Agamand, all facing houses. Go out to the "
+                       "fields after dark. Don't turn your back on any of them, and count the coats.")),
+            dict(id="wc_sh_night", title="Count the Coats", giver="brill_scarecrow_tender", turn_in="wt_solliden_farmer",
+                 zone="Brill", level=54,
+                 desc=("The scarecrows in the fields of Western Tirisfal weren't made by anyone in Brill. They stand without "
+                       "poles, they wear the clothes of farmhands who went missing, and every night they're a little "
+                       "closer to the farmhouses they face. Old Pruit says they only walk when nobody's looking. Go out to "
+                       "Solliden and Agamand after dark and pull them down. Then go to Widow Marren, who's had one outside "
+                       "her window every morning for a week."),
+                 objectives=[{"type": "kill", "target": "Hollow Scarecrow", "count": 5, "zone": "Western Tirisfal",
+                              "label": "Pull down the scarecrows in the Tirisfal fields"},
+                             {"type": "dialogue", "topics": ["the_window", "the_hat", "the_roots"],
+                              "label": "Ask Widow Marren about the scarecrow at her window"}],
+                 topics={
+                     "the_window": T(
+                         "What's at your window?",
+                         "Every morning for seven days, a scarecrow, a new one, standing in the bean rows facing my bedroom. "
+                         "Every night it's nearer, and last night it was close enough that I could have opened the window and "
+                         "touched it. I didn't sleep. I'm dead, and I didn't sleep."),
+                     "the_hat": T(
+                         "Whose clothes was it wearing?",
+                         "My husband's hat, the felt one, the one I buried him in, before he got up again and walked off "
+                         "toward Undercity. I don't know where he is now. I don't know how his hat got on that thing. I put "
+                         "it on the windowsill, and it's still there, and I can't touch it."),
+                     "the_roots": T(
+                         "What happens when they fall?",
+                         "They don't fall, that's the thing, they come up. I pulled one over this morning with a rope, and "
+                         "it came up out of the ground like a turnip, with roots. White roots, a yard long, and they were "
+                         "still moving. Go and look at the hole if you don't believe me."),
+                 },
+                 accept=("Take a lantern, and take a second one for when the first goes out. Count the coats, and remember "
+                         "the ones you know."),
+                 done=("Roots, I said, roots like a turnip. Old Nettles will know what kind, he's farmed here longer than "
+                       "anyone, and he's dead too. Show him the hole.")),
+            dict(id="wc_sh_roots", title="They Grow", giver="wt_solliden_farmer", turn_in="brill_farmer",
+                 zone="Brill", level=55,
+                 desc=("Widow Marren pulled a scarecrow over with a rope this morning, and it came up out of her bean rows "
+                       "like a turnip, trailing white roots a yard long that were still moving. The scarecrows in "
+                       "Tirisfal's fields aren't made by anybody, they grow. Old Farmer Nettles has farmed Brill's fields longer than "
+                       "anyone, living and dead. Go and look at the hole in the Solliden field, then ask Nettles what kind "
+                       "of seed grows a man's coat. Marren has left the hole open, and she won't go near it."),
+                 objectives=[{"type": "explore", "target": "Western Tirisfal", "sub": "Solliden Farmstead", "radius": 8,
+                              "count": 1, "label": "Look at the hole the scarecrow came out of"},
+                             {"type": "dialogue", "topics": ["the_seed", "the_sacks", "the_peddler"],
+                              "label": "Ask Old Farmer Nettles what kind of seed it is"}],
+                 topics={
+                     "the_seed": T(
+                         "What grows like that?",
+                         "Nothing that was ever meant to, and I've grown everything in this ground. Those roots are grain "
+                         "roots, wheat, but white all through, like they've never seen light. The ground they come out of is "
+                         "cold. I put my hand in the hole, and it was colder than I am."),
+                     "the_sacks": T(
+                         "Where did the seed come from?",
+                         "Last spring a peddler came through with seed wheat, cheap, good grain, in old sacks with a "
+                         "granary's mark stamped on them. We sowed it in the spring fields, Solliden and Agamand and the "
+                         "Balnir strip. It never came up. Then three weeks ago, all at once, it did."),
+                     "the_peddler": T(
+                         "Where did the peddler go?",
+                         "South and west, he said, to the ships, with a cart full of sacks. He said the grain trade wanted "
+                         "it across the sea, the orcs' camps and the tauren's, and the sky folk were buying too. The mark on "
+                         "the sacks was a sheaf and a tower. I didn't know it then, and I know it now, it's Andorhal's."),
+                 },
+                 accept=("The hole's still there, in the bean rows, and it's cold. Put your hand in it, if you want to "
+                         "know what I mean."),
+                 done=("Andorhal's mark, the old granary, where the plague grain was stored before the war. If he sold it "
+                       "to the orcs' camps, the orcs' grain liaison at Camp Taurajo will have the sacks. You'd better hope "
+                       "they never sowed it.")),
+            dict(id="wc_sh_taurajo", title="The Grain Trade", giver="brill_farmer", turn_in="taurajo_orc_liaison",
+                 zone="Brill", level=55,
+                 desc=("The seed that grew Tirisfal's scarecrows came in sacks stamped with the mark of Andorhal's old "
+                       "granary, where the plague grain was stored before the war. The peddler who sold it took his cart "
+                       "south to the ships, and he said the orcs' camps and the tauren's were buying. Liaison Grukdar runs "
+                       "the grain between Orgrimmar and Camp Taurajo. Search the camp's granary for the sacks, and put down "
+                       "anything that's grown in the Field of Giants. Then ask Grukdar where his seed came from."),
+                 objectives=[{"type": "explore", "target": "Camp Taurajo", "sub": "The Granary", "radius": 8,
+                              "count": 1, "label": "Search Camp Taurajo's granary for Andorhal's sacks"},
+                             {"type": "kill", "target": "Hollow Scarecrow", "count": 5, "zone": "Southern Barrens",
+                              "label": "Pull down the scarecrows in the Field of Giants"},
+                             {"type": "dialogue", "topics": ["the_sacks", "the_field", "the_sky"],
+                              "label": "Ask Liaison Grukdar where his seed came from"}],
+                 topics={
+                     "the_sacks": T(
+                         "Where did your seed come from?",
+                         "A human peddler off a ship at Ratchet, cheap, good-looking grain, a sheaf and a tower on every sack. "
+                         "I bought forty sacks for the tauren's south fields, because the plains needed seed after the fires. "
+                         "Twenty went into the ground in the Field of Giants. The other twenty are still in my granary, and I "
+                         "haven't slept since I saw them."),
+                     "the_field": T(
+                         "What happened in the Field of Giants?",
+                         "Nothing came up all summer, and then, three weeks ago, a whole field of scarecrows came up instead. "
+                         "The tauren went to see, and the scarecrows were wearing their dead's clothes, the braves we buried "
+                         "on the plains after the fires. The elders won't go near it. The children have started dreaming "
+                         "about it."),
+                     "the_sky": T(
+                         "Did he sell to anyone else?",
+                         "He said the sky folk had bought the most, the wardens of the floating islands, for their orchards. "
+                         "The Aetherians have never had a scarecrow in their lives, he said, because they've got no crows up "
+                         "there. He laughed when he said it. I didn't think it was funny, and I don't now."),
+                 },
+                 accept=("Go through the granary with a torch, and if a sack moves, burn it. Then go out to the Field of "
+                         "Giants, because I won't."),
+                 done=("Twenty sacks, and I'm burning every one of them tonight, and I don't care what the grain cost. If "
+                       "he sold to the sky folk, the wardens' orchards are full of them by now. Somebody should tell "
+                       "them what a scarecrow is.")),
+            dict(id="wc_sh_sky", title="No Crows in the Sky", giver="taurajo_orc_liaison", turn_in="af_old_warden",
+                 zone="Camp Taurajo", level=56,
+                 desc=("The peddler who sold Andorhal's seed sold the most of it to the sky, to the wardens of the floating "
+                       "islands for their orchards, and the Aetherians have never seen a scarecrow in their lives. There are "
+                       "no crows up there. Something has come up all the same in the old Estates on the Anchorfields, "
+                       "standing in the orchard rows, facing the houses. Old Warden Ebbe Tharn at Keelstone keeps the "
+                       "wardens' stories. Pull the scarecrows out of the Estates, and tell him what they are."),
+                 objectives=[{"type": "kill", "target": "Hollow Scarecrow", "count": 5, "zone": "The Anchorfields",
+                              "label": "Pull down the scarecrows in the orchards of the Estates"},
+                             {"type": "dialogue", "topics": ["the_orchard", "the_servants", "the_story"],
+                              "label": "Tell Old Warden Ebbe Tharn what the scarecrows are"}],
+                 topics={
+                     "the_orchard": T(
+                         "What did the wardens think they were?",
+                         "Statues, at first, a gift from the ground, ugly ones, put up in the night by somebody's idea of a "
+                         "joke. Then the gardener's boy said one had turned its head. Then they started wearing the clothes of "
+                         "the Estates' servants, the ones who've gone missing this month. We don't have a word for what they "
+                         "are, and we've been calling them the guests."),
+                     "the_servants": T(
+                         "Who's gone missing?",
+                         "Six of the Estates' household, a cook and a groom and four of the orchard hands, one a week since the "
+                         "grain was sown. Their families keep the doors locked now, and the guests stand outside the doors. "
+                         "One of them was wearing the cook's apron with her keys still in the pocket. Her husband asked me to "
+                         "get the keys back."),
+                     "the_story": T(
+                         "What will you tell them?",
+                         "My grandfather's grandfather saw an island fall, and the story's come down to me word for word, "
+                         "and I said I'd rather not add a new ending. This is a new ending, and it's a bad one. I'll tell it "
+                         "the way you told it to me, a scarecrow is a man made of straw to frighten birds. I'll tell them "
+                         "that these ones were made to frighten us."),
+                 },
+                 accept=("Take the skiff to the Estates, and pull up every one you find, roots and all. Don't let any of "
+                         "them get behind you, and don't let any of them get near a door."),
+                 done=("Andorhal, you say, an old granary in the dead lands below. If the seed came from there, something "
+                       "there's still sowing it. The Forsaken keep a garrison at the edge of those lands, the Bulwark. "
+                       "Their captain walks the fields to Andorhal.")),
+            dict(id="wc_sh_andorhal", title="The Last Granary", giver="af_old_warden", turn_in="wpl_bulwark_captain",
+                 zone="The Anchorfields", level=56,
+                 desc=("The scarecrows growing in fields on three continents came from seed sown out of Andorhal's old "
+                       "granary sacks, and somebody's still filling them. Deathguard Captain Ludo Vance keeps the Bulwark, at "
+                       "the edge of the Plaguelands, and his patrols walk the fields between the Bulwark and Andorhal. Fewer "
+                       "of them come back every week. Go and look at Andorhal's granary from the edge of the town, and don't "
+                       "go in. Then ask the captain what his patrols have seen."),
+                 objectives=[{"type": "explore", "target": "Western Plaguelands South", "sub": "Andorhal", "radius": 8,
+                              "count": 1, "label": "Look at Andorhal's granary from the edge of town"},
+                             {"type": "dialogue", "topics": ["the_patrols", "the_whistling", "the_field"],
+                              "label": "Ask Captain Ludo Vance what his patrols have seen"}],
+                 topics={
+                     "the_patrols": T(
+                         "What have your patrols seen?",
+                         "Scarecrows, in the wheat behind the granary, where there's been no wheat since the plague. Rows of "
+                         "them, hundreds, wearing Deathguard tabards, some of them. I've lost eleven men this season, and "
+                         "I've found four of their tabards on scarecrows. The other seven I haven't looked for."),
+                     "the_whistling": T(
+                         "Is there anything else?",
+                         "Whistling, at night, from the granary, a harvest tune, the kind the Andorhal reapers sang when the "
+                         "town was alive. My men hear it on the night watch from a mile off. Something tall goes up and down "
+                         "the rows with a sack, sowing, and the next morning there are more of them. It never stops "
+                         "whistling."),
+                     "the_field": T(
+                         "Who is it?",
+                         "The granary-master, the old records say, a man called Hollin Reave, who stored the plague grain "
+                         "before the war and didn't know what it was. He died in his own granary when the plague came, and he "
+                         "never stopped working. He's still bringing in the harvest. He's harvesting us."),
+                 },
+                 accept=("Look from the edge, and don't go in, and if you hear whistling, walk away backwards. I'll be at "
+                         "the Bulwark, waiting to hear."),
+                 done=("Then it's him, and it's time somebody burned that field and everything in it. I can't spare the "
+                       "men, because I haven't got the men. I can spare a torch.")),
+            dict(id="wc_sh_harvest", title="Bringing In the Harvest", giver="wpl_bulwark_captain",
+                 turn_in="brill_scarecrow_tender", zone="The Bulwark", level=57,
+                 desc=("Behind Andorhal's granary there's a green field in the middle of the ash, full of scarecrows in rows, "
+                       "and Hollin Reave, the granary-master, still goes up and down them every night, whistling, with a "
+                       "sack of seed. Every scarecrow on three continents grew from his seed. Captain Ludo Vance can't spare "
+                       "the men to burn the field. He's given you a torch instead. Go into the field behind the granary, and "
+                       "stop the Harvestman, then go home to Brill and tell Old Pruit."),
+                 objectives=[{"type": "fight", "target": "wc_sh_granary", "count": 1,
+                              "label": "Stop the Harvestman in the field behind Andorhal's granary"},
+                             {"type": "dialogue", "topics": ["the_fields", "the_coats", "a_real_one"],
+                              "label": "Tell Old Pruit the harvest is over"}],
+                 topics={
+                     "the_fields": T(
+                         "Did they fall here too?",
+                         "Last night at midnight, every one of them, all at once, I heard it from my bed. It sounded like the "
+                         "whole of Tirisfal sighing. In the morning they were straw and sacking in the rows, and the roots had "
+                         "gone grey and dry. Marren opened her window for the first time in a week."),
+                     "the_coats": T(
+                         "What happens to the clothes?",
+                         "We're taking them back, every coat and hat and apron, to whoever's left to have them. Marren's got her "
+                         "husband's hat on the peg by her door now, and she says it's company. Tobin Ashe's coat is going to his "
+                         "sister. The tauren and the sky folk will do their own, the way they do it."),
+                     "a_real_one": T(
+                         "What will you do now?",
+                         "Make a scarecrow, a proper one, with a pole and a cross at each eye, the way my mother taught me. I'm "
+                         "going to stand it in the Solliden field facing away from the houses, out at the crows. Then I'm "
+                         "going to sleep for a week. If it's moved when I wake up, I'm moving to Undercity."),
+                 },
+                 accept=("Burn the field, all of it, and don't stop to look at their faces. If you know one of the coats, "
+                         "keep walking, and remember it after."),
+                 done=("Here, these came off the Deathguard's own rack, the captain sent them over, with a note in his "
+                       "terrible writing that says thank you. I've added a scarecrow's button to each, a proper one, from "
+                       "my mother's tin, for luck."),
+                 rewards=[
+                     dict(slot="polearm", kind="weapon", type="polearm", ident="strength",
+                          name="Reave's Scythe", icon="gear_inv_spear_07",
+                          flavour="The granary-master's harvest scythe, its blade gone black and cold. It never stops "
+                                  "humming a harvest tune, very quietly."),
+                     dict(slot="hands", kind="armor", type="leather", ident="rogue_crit",
+                          name="Pruit's Stitching Gloves", icon="gear_inv_gauntlets_23",
+                          flavour="Old leather gloves with a needle and a cross-stitch at each knuckle. Anything stitched "
+                                  "with them faces the right way."),
+                     dict(slot="wand", kind="weapon", type="wand", ident="caster_crit",
+                          name="The Burning Torch", icon="gear_inv_staff_05",
+                          flavour="Captain Vance's torch from the field behind Andorhal's granary. It's still lit, and it "
+                                  "never goes out, and nothing made of straw will stand near it."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # A DOG CALLED BOSUN (38-44), heartwarming: Ratchet, Booty Bay and the Stranglethorn coast, Menethil Harbor,
+    # Steamwheedle Port and Tanaris, and the Saltgrave off Saltspur Landing. Bosun is a scruffy one-eared ship's terrier
+    # who belongs to nobody and has a bowl in every port. He's old now, and he didn't come off the Booty Bay boat.
+    # Barnacle Bill, who's missed every ship he ever meant to catch, asks you to find him. Every port has a story of
+    # what Bosun did for it. He's found at last on the bar off Saltspur Landing, where a lonely orc bosun who runs a
+    # camp nobody asked for has been feeding him, and he's decided that's where he's needed.
+    # =================================================================================================================
+    CHAINS["a_dog_called_bosun"] = dict(
+        title=("{name}, Friend of Bosun", "Earned finding a ship's dog who belongs to every port."),
+        people=[],
+        creatures={},
+        items={},
+        fights={
+            "wc_bo_bar": dict(
+                zone="The Saltgrave", sub="The Landing Bar", level=43, scales=False,
+                waves=[["Saltgrave Crab", "Saltgrave Crab"],
+                       ["Gravegull", "Gravegull", "Saltgrave Crab"],
+                       ["Saltgrave Crab", "Gravegull", "Saltgrave Crab"]],
+                intro=("Out on the landing bar, with the tide coming in round him, a scruffy grey terrier with one ear is "
+                       "standing on a rock, barking his head off. The crabs of the Saltgrave have come up out of the "
+                       "shallows round his rock, and the gulls are circling. He's old, and he's tired, and he's clearly "
+                       "decided that if he's going to go, he's going to go loud. Then he sees you, and his tail goes."),
+                between=["The first crabs go back into the surf. Bosun barks at them all the way down, very pleased with "
+                         "himself.",
+                         "The gulls come in low, screaming, and Bosun ducks behind your boots, and keeps barking from "
+                         "there."],
+                won=("The bar's clear, and the tide's up to your knees. Bosun picks his way down off his rock with great "
+                     "care, sniffs your boots, sneezes, and trots off toward the camp on the shore without looking back, as "
+                     "if he'd known you were coming all along."),
+                where="the landing bar off Saltspur"),
+        },
+        quests=[
+            dict(id="wc_bo_missing", title="He Didn't Come Off the Boat", giver="ratchet_drunk_sailor",
+                 turn_in="ratchet_drunk_sailor", zone="Ratchet", level=38,
+                 desc=("Barnacle Bill has missed every ship he ever meant to catch, and he's been left on Ratchet's dock so "
+                       "often that he's stopped minding. The one thing he's never missed is Bosun, the scruffy one-eared "
+                       "ship's terrier who belongs to nobody and has a bowl in every port. Bosun went out on the Booty Bay "
+                       "run a month ago, the way he always does, and he didn't come off the boat when it came back. Bill "
+                       "is worried sick. Ask him about Bosun."),
+                 objectives=[{"type": "dialogue", "topics": ["the_dog", "the_bowls", "the_boat"],
+                              "label": "Ask Barnacle Bill about Bosun"}],
+                 topics={
+                     "the_dog": T(
+                         "Who is Bosun?",
+                         "Grey terrier, one ear, a face like a doormat that's had bad news. He came off a wreck nine years "
+                         "ago and he's never stayed on land more than a week since. Every ship on this coast has had him "
+                         "aboard, and every crew swears he's lucky. He's not lucky, he's just clever, and he gets off before "
+                         "the bad ones sail."),
+                     "the_bowls": T(
+                         "Who does he belong to?",
+                         "Nobody, and everybody, there's a bowl with his name on it in every port from here to Menethil. "
+                         "Molka keeps one under the bar, the goblins at the Bay keep one by the crane, and I'm told there's "
+                         "one in the sky, which I don't believe. Everybody thinks he's theirs. He lets them think it."),
+                     "the_boat": T(
+                         "What happened on the boat?",
+                         "He went out on the Booty Bay run a month ago, standing on the prow like a figurehead, the way he "
+                         "always does. The boat came back, and he wasn't on it, and the crew said he got off at the Bay. "
+                         "He's never missed the return in nine years. He's old now, and I'm frightened he's gone off "
+                         "somewhere to do what old dogs do."),
+                 },
+                 accept=("Sit down, if you can find a crate that isn't mine. I'll tell you about him, and you'll go and "
+                         "find him, because I'll only miss the boat."),
+                 done=("The Beckford lad was in a Bloodsail hold for two years, and he says Bosun was in there with him. "
+                       "I've never got the whole story out of him, because he won't sit still long enough. You should try him.")),
+            dict(id="wc_bo_hold", title="In the Bloodsail Hold", giver="ratchet_drunk_sailor", turn_in="rq_andre_beckford",
+                 zone="Ratchet", level=38,
+                 desc=("Andre Beckford spent two years in a Bloodsail hold before he was freed, and now his feet won't stop "
+                       "moving. Barnacle Bill says Bosun was in that hold too, somehow, and that Andre's never told the whole "
+                       "story because he can't sit still long enough. Bosun's been missing a month, since the Booty Bay run. "
+                       "Andre walks the Ratchet docks all day. Walk with him, and ask him about the dog."),
+                 objectives=[{"type": "dialogue", "topics": ["the_hold", "the_biscuits", "the_night"],
+                              "label": "Walk with Andre Beckford and ask about Bosun"}],
+                 topics={
+                     "the_hold": T(
+                         "Was Bosun in the hold?",
+                         "Not in it, on it, on the ship, the Bloodsail's own ship's dog, as far as they were concerned. He'd "
+                         "come aboard at some port and they'd kept him for luck. They fed him better than they fed us. Then "
+                         "one night he squeezed through the grating into the hold, and lay down on my feet, and stayed."),
+                     "the_biscuits": T(
+                         "What did he do?",
+                         "He stole for us, every night, for two years. He'd go up to the galley and come back down through the "
+                         "grating with a biscuit in his mouth, and drop it in somebody's lap, a different man every night. "
+                         "He kept a rota, I swear to you, he never missed anybody. Haidar says that dog's the only reason he "
+                         "can still look at the sea."),
+                     "the_night": T(
+                         "How did you get out?",
+                         "The night the Cartel's ships came for us, he was the one barking at the hatch, so they knew where we "
+                         "were. Then he jumped off the side and swam to the goblin boat as if he'd been waiting for it. He "
+                         "stayed with us in Ratchet for a week, and then he went back to sea. The Bloodsail have had a price "
+                         "on him ever since."),
+                 },
+                 accept=("Walk with me, I can't do this sitting down. Every time I tell it, I end up at the end of the pier, "
+                         "so we might as well start there."),
+                 done=("If he got off at Booty Bay, the Bloodsail will be looking for him, because there's a price on his "
+                       "head, ten gold, I've seen the notice. There's a goblin kid at the Bay, Scrip, who carries crates "
+                       "by the crane and knows everything. Bosun pulled him out of the harbour once.")),
+            dict(id="wc_bo_bounty", title="Ten Gold for a Terrier", giver="rq_andre_beckford",
+                 turn_in="bootybay_street_kid", zone="Ratchet", level=40,
+                 desc=("The Bloodsail have had a price of ten gold on Bosun's head since the night he barked the Cartel's "
+                       "ships down to their hold, and if he got off at Booty Bay, their swabs on the Cape will be hunting "
+                       "him. Andre Beckford wants them stopped before they find him. There's a goblin kid called Scrip at "
+                       "Booty Bay who carries crates by the crane and knows everything that happens on the quay. Bosun "
+                       "pulled him out of the harbour once. Deal with the swabs, then ask Scrip where the dog went."),
+                 objectives=[{"type": "kill", "target": "Bloodsail Swab", "count": 8, "zone": "Southern Stranglethorn",
+                              "label": "Stop the Bloodsail swabs hunting Bosun on the coast"},
+                             {"type": "dialogue", "topics": ["the_harbour", "the_bowl", "where_he_went"],
+                              "label": "Ask Scrip at Booty Bay where Bosun went"}],
+                 topics={
+                     "the_harbour": T(
+                         "Did Bosun save you?",
+                         "I fell off the East Quay when I was six, carrying a crate that was bigger than me, and goblins don't "
+                         "float, everybody knows that. Bosun went in after me off the top of the ladder, and he got me by the "
+                         "collar, and he swam me to the pilings. I held on till the crane hand came. I've given him half my "
+                         "lunch every day since, and I'm eleven now."),
+                     "the_bowl": T(
+                         "Has he been at his bowl?",
+                         "His bowl's by the crane, I fill it every morning, and it's been empty every morning this month. "
+                         "That's the thing, it's been empty, so he's been eating, but nobody's seen him do it. He came in on "
+                         "the Ratchet boat and he went straight to it. Then he lay by it for a whole day, like he was saying "
+                         "goodbye to it."),
+                     "where_he_went": T(
+                         "Where did he go?",
+                         "He got on a fishing boat for Menethil, the next morning, standing on the prow. I asked the crew to "
+                         "bring him back and they said he'd go where he liked, and he always had. There's an old man in "
+                         "Menethil he visits, everybody knows, the one who sits on the end of the pier. He told me once that "
+                         "Bosun's the only one who'll sit with him on the bad nights."),
+                 },
+                 accept=("Ten gold for an old dog that never hurt anybody, and they'd do it, too. Put a stop to it, and then "
+                         "find Scrip, he's always by the crane."),
+                 done=("Swabs, for a dog, honest, and you stopped them, and nobody's paying you. I'd carry your crates for "
+                       "nothing, if you had any crates. Go to Menethil, and find the old man on the pier.")),
+            dict(id="wc_bo_pier", title="The Bad Nights", giver="bootybay_street_kid", turn_in="mh_old_ambrose",
+                 zone="Booty Bay", level=41,
+                 desc=("Bosun got on a fishing boat for Menethil Harbor after a day lying by his bowl at Booty Bay, and Scrip "
+                       "says there's an old man there the dog always visits. Ambrose Landry sits on the end of Menethil's "
+                       "pier at night, and he told Scrip once that Bosun's the only one who'll sit with him on the bad "
+                       "nights. Ambrose is a Cajun man from Terrebonne Parish, and he doesn't sit with just anybody. Go to "
+                       "Menethil and ask him about the dog. Bosun has been missing for a month now."),
+                 objectives=[{"type": "dialogue", "topics": ["the_pier", "the_visits", "the_last_time"],
+                              "label": "Ask Ambrose Landry about Bosun"}],
+                 topics={
+                     "the_pier": T(
+                         "Does Bosun sit with you?",
+                         "Every time his boat's in, he comes and finds me on the end of the pier, and he lies down on my feet, "
+                         "and he doesn't move till morning. When the sea goes strange at night, he growls at it, low, the "
+                         "whole time. My grandmother had a dog like that on the bayou, that growled at the feu follet. I "
+                         "think dogs know things we've forgotten, sha."),
+                     "the_visits": T(
+                         "How long has he been coming?",
+                         "Three years, since the first bad winter, the very first night I sat out here. He came up the pier in "
+                         "the dark, and sat down beside me, and I told him everything, about my wife and my brothers and my "
+                         "parish. He listened better than any priest I ever had. I've never told anybody that."),
+                     "the_last_time": T(
+                         "When did you last see him?",
+                         "A fortnight ago, and he stayed three nights, which he never does, and he was slower on the steps "
+                         "than I am. On the third morning he licked my hand, which he never does either, and he walked down to "
+                         "the cargo boats. Remy says he got on the barge for Steamwheedle. I'll tell you true, I thought he "
+                         "was saying goodbye."),
+                 },
+                 accept=("Pier's long, mind the loose board halfway. He's the old man at the very end, and he'll be glad of "
+                         "the company."),
+                 done=("Go on to Steamwheedle, sha, and find him for me, and for Bill and the boy. If he's gone off to "
+                       "die somewhere, I'd like somebody he knows to be there. Celeste knows the barge crews, she'll tell "
+                       "you which one.")),
+            dict(id="wc_bo_caravan", title="Slower on the Steps", giver="pt_mh_fish", turn_in="rq_ornella_ferri",
+                 zone="Menethil Harbor", level=42,
+                 desc=("Bosun stayed three nights with Ambrose Landry on Menethil's pier, licked his hand on the third "
+                       "morning, and got on the cargo barge for Steamwheedle Port. Angler Celeste Boudreaux knows the barge "
+                       "crews, and she says the crew put him off at the port and he walked straight up the quay to Ornella "
+                       "Ferri's kitchen. Then he went out on the caravan road, where the raptors run, and he hasn't come "
+                       "back. Drive the raptors off the road, then ask Ornella what she saw. The road is no place for an old dog."),
+                 objectives=[{"type": "kill", "target": "Dunecrest Raptor", "count": 6, "zone": "Northern Tanaris",
+                              "label": "Drive the raptors off the caravan road"},
+                             {"type": "dialogue", "topics": ["the_kitchen", "the_road", "the_boat_west"],
+                              "label": "Ask Ornella Ferri what she saw"}],
+                 topics={
+                     "the_kitchen": T(
+                         "Did Bosun come to you?",
+                         "He comes every time he's in port, and he sits by the stove and looks at me, and I give him a plate. "
+                         "I give him what I'd give my husband, and he eats it more politely. He's the only customer I've ever "
+                         "given a ten. Don't tell anybody, especially not that Gorza."),
+                     "the_road": T(
+                         "Why did he go out on the road?",
+                         "Because a caravan had come in with a lame boy riding in the back, and the boy cried for his dog, "
+                         "which the raptors had taken. Bosun listened to the boy all evening. In the morning he went out on "
+                         "the caravan road by himself, and he came back two days later with the other dog, alive, limping, "
+                         "with Bosun walking beside it like a nurse. I gave him a ten for that, too."),
+                     "the_boat_west": T(
+                         "Where is he now?",
+                         "He went down to the quay after that and got on an orc supply boat for Saltspur Landing, the "
+                         "Horde's camp out on the islands. He was very tired, I could see it, he had to be lifted aboard. "
+                         "The orc who runs the camp is a bosun with no ship, they say, and a very lonely man. I think Bosun "
+                         "heard about him."),
+                 },
+                 accept=("Ornella feeds him every time he's in, she says he's the best customer she's ever had. Clear the "
+                         "road first, because if he's out there, he'll need it clear."),
+                 done=("Go to Saltspur, and quickly, because he's old and that camp's on the edge of the Saltgrave. If you "
+                       "find him, give him this, it's a meatball, he likes them cold.")),
+            dict(id="wc_bo_bar", title="An Old Dog on a Rock", giver="rq_ornella_ferri", turn_in="saltspur_bosun",
+                 zone="Steamwheedle Port", level=43,
+                 desc=("Bosun got on an orc supply boat for Saltspur Landing, so tired he had to be lifted aboard, and Ornella "
+                       "Ferri thinks he went to find the camp's bosun, an orc with no ship and a very lonely life. The camp "
+                       "sits on the edge of the Saltgrave, where the crabs come up out of the surf and the gulls hunt the "
+                       "bars. Bosun Kaz Tidewright has sent word that the dog's been out on the landing bar since dawn, "
+                       "barking at something. Go out to the bar and bring the old dog in. Then ask Kaz about him."),
+                 objectives=[{"type": "fight", "target": "wc_bo_bar", "count": 1,
+                              "label": "Get Bosun off the landing bar"},
+                             {"type": "dialogue", "topics": ["the_camp", "the_dog", "staying"],
+                              "label": "Ask Bosun Kaz Tidewright about the dog"}],
+                 topics={
+                     "the_camp": T(
+                         "How's the camp?",
+                         "I'm a bosun running a shore camp, which isn't a job that exists, with four boats and no officer and "
+                         "nobody to talk to but the cook. I've been out here a year, and I've had no letters, because nobody "
+                         "knows I'm here. I've been eating on my own on the end of the jetty. A month ago, a dog started "
+                         "eating with me."),
+                     "the_dog": T(
+                         "Did Bosun come here before?",
+                         "Off the first supply boat of the season, a month ago, and he walked up the jetty and sat down next "
+                         "to me and looked at my supper. I gave him half, and he stayed a week, and he slept on my bunk. Then "
+                         "he left on the boat, and I thought, well, that's that. Now he's come back, and he's brought you."),
+                     "staying": T(
+                         "Will you keep him?",
+                         "If he'll have me, and it looks like he's decided, because he's on my bunk and he won't get off it. "
+                         "He's old, and I'm a sailor without a ship, and between us we make one useful bosun. Every port will "
+                         "want him back, I know that. Tell them he's at Saltspur, keeping the camp, and that he's eating well."),
+                 },
+                 accept=("Take him this meatball, it's cold, he likes them cold. Then bring him off that rock before the tide "
+                         "does."),
+                 done=("Look at him, asleep on my bunk with his feet in the air, the old fraud. I'm going to build him a "
+                       "proper bed, out of a ship's chest. Bill in Ratchet will want to know, so take him the news.")),
+            dict(id="wc_bo_home", title="Bosun of Saltspur", giver="saltspur_bosun", turn_in="ratchet_drunk_sailor",
+                 zone="Saltspur Landing", level=44,
+                 desc=("Bosun has come ashore at Saltspur Landing for good, as far as anyone can tell, asleep on the bunk of "
+                       "an orc bosun with no ship who's been eating alone on the end of a jetty for a year. Kaz Tidewright is "
+                       "building him a bed out of a ship's chest. Every port from Ratchet to Menethil has a bowl with his "
+                       "name on it, and every one of them will want to know. Barnacle Bill is waiting on Ratchet's dock. Go "
+                       "and tell him where Bosun is."),
+                 objectives=[{"type": "dialogue", "topics": ["the_news", "the_bowls", "the_boat"],
+                              "label": "Tell Barnacle Bill where Bosun is"}],
+                 topics={
+                     "the_news": T(
+                         "He's at Saltspur, with the camp's bosun.",
+                         "With a bosun, a real one, with no ship, on his bunk, and he's eating well. Of course he is. He always "
+                         "did know where he was wanted before anybody else did. He's gone to keep a lonely man company, and "
+                         "he'll do it till the end, and he'll do it properly."),
+                     "the_bowls": T(
+                         "What about all his bowls?",
+                         "Molka says she's keeping his under the bar, full, in case he ever comes in on a supply boat. Scrip's "
+                         "keeping his by the crane, and Ornella's keeping a plate warm. Ambrose sent word he'll keep his feet "
+                         "warm on the pier for him. That's the thing about Bosun, he's never stopped belonging to any of us."),
+                     "the_boat": T(
+                         "Will you go and see him?",
+                         "The Saltspur supply boat goes out of here on the first of every month, and I've decided I'm going "
+                         "to be on it, the next one. I've never caught a boat on time in my life. For him, I'll be on the "
+                         "dock the night before, sober, with a cold meatball in my pocket. He'll look at me as if I'm late, and I probably still will be."),
+                 },
+                 accept=("Kaz will want you to tell them all, and so will he, I reckon, if he could talk. Start with Bill, "
+                         "he's waited longest."),
+                 done=("Here, these are the things nine years of crews have left in his bowls, as presents, and the dock "
+                       "kept them for him. He'd want you to have them, I'm sure of it. He always shared."),
+                 rewards=[
+                     dict(slot="neck", kind="armor", type=None, ident="healer", name="Bosun's Collar",
+                          icon="gear_inv_jewelry_necklace_07",
+                          flavour="A worn leather collar with nine years of brass tags from every port on two coasts. It "
+                                  "smells of salt and dog."),
+                     dict(slot="feet", kind="armor", type="mail", ident="hunter",
+                          name="Barnacle Bill's Sea Boots", icon="gear_inv_boots_plate_03",
+                          flavour="Salt-stained mail boots that have never once made it onto a boat on time. Bosun slept "
+                                  "on them for a winter."),
+                     dict(slot="dagger", kind="weapon", type="dagger", ident="rogue_crit",
+                          name="The Dog-Watch Knife", icon="gear_inv_weapon_shortblade_15",
+                          flavour="A sailor's knife for the dog watch, the quiet hours between evening and night. Somebody "
+                                  "has carved a little one-eared terrier on the handle."),
                  ]),
         ],
     )

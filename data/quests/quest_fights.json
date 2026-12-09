@@ -6213,19 +6213,89 @@
           "Bloodsail Cannoneer"
         ],
         [
-          "Captain Hesper Vane",
+          "Captain Brisa Thornquist",
           "Bloodsail Swab"
         ]
       ],
-      "intro": "The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper Vane stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you coming before you're out of the trees.",
+      "intro": "The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper Thornquist stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you coming before you're out of the trees.",
       "between": [
         "The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of them come running down the beach.",
-        "Captain Vane drops off the stern into the water with a cutlass in each hand. She doesn't look angry, she looks curious."
+        "Captain Thornquist drops off the stern into the water with a cutlass in each hand. She doesn't look angry, she looks curious."
       ],
-      "won": "Captain Vane is down, and her crew are swimming for the reef. The bell is still swinging on its post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the name of a street that isn't there any more.",
+      "won": "Captain Thornquist is down, and her crew are swimming for the reef. The bell is still swinging on its post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the name of a street that isn't there any more.",
       "objective": "wc_eb_ship",
       "where": "the Bloodsail Shallows",
       "chain": "the_eighths_bells"
+    },
+    "wc_sh_granary": {
+      "zone": "Western Plaguelands South",
+      "at": [
+        56,
+        117
+      ],
+      "radius": 3,
+      "level": 57,
+      "scales": false,
+      "waves": [
+        [
+          "Hollow Scarecrow",
+          "Hollow Scarecrow",
+          "Andorhal Skeleton"
+        ],
+        [
+          "Hollow Scarecrow",
+          "Hollow Scarecrow",
+          "Hollow Scarecrow"
+        ],
+        [
+          "The Harvestman",
+          "Hollow Scarecrow"
+        ]
+      ],
+      "intro": "Behind Andorhal's broken granary there's a field that shouldn't be there, green and tall in the middle of the ash, and it's full of scarecrows. There are hundreds, in rows, all facing the granary door, all dressed in somebody's clothes. As you step into the first row, every head in the field turns toward you at once, with a sound like wind in dry corn.",
+      "between": [
+        "The nearest of them fall apart into straw and old coats. Further back in the rows, more of them have started walking.",
+        "The granary door opens. Something very tall comes out with a scythe over its shoulder, and a sack of seed at its hip, and it's whistling."
+      ],
+      "won": "The Harvestman falls in a heap of straw and grain, and the whistling stops. All across the field, row by row, the scarecrows fall over, softly, like people sitting down. Somewhere very far away, in fields on three continents, you know that the same thing has just happened.",
+      "objective": "wc_sh_granary",
+      "where": "the field behind Andorhal's granary",
+      "chain": "the_scarecrow_harvest"
+    },
+    "wc_bo_bar": {
+      "zone": "The Saltgrave",
+      "at": [
+        49,
+        73
+      ],
+      "radius": 3,
+      "level": 43,
+      "scales": false,
+      "waves": [
+        [
+          "Saltgrave Crab",
+          "Saltgrave Crab"
+        ],
+        [
+          "Gravegull",
+          "Gravegull",
+          "Saltgrave Crab"
+        ],
+        [
+          "Saltgrave Crab",
+          "Gravegull",
+          "Saltgrave Crab"
+        ]
+      ],
+      "intro": "Out on the landing bar, with the tide coming in round him, a scruffy grey terrier with one ear is standing on a rock, barking his head off. The crabs of the Saltgrave have come up out of the shallows round his rock, and the gulls are circling. He's old, and he's tired, and he's clearly decided that if he's going to go, he's going to go loud. Then he sees you, and his tail goes.",
+      "between": [
+        "The first crabs go back into the surf. Bosun barks at them all the way down, very pleased with himself.",
+        "The gulls come in low, screaming, and Bosun ducks behind your boots, and keeps barking from there."
+      ],
+      "won": "The bar's clear, and the tide's up to your knees. Bosun picks his way down off his rock with great care, sniffs your boots, sneezes, and trots off toward the camp on the shore without looking back, as if he'd known you were coming all along.",
+      "objective": "wc_bo_bar",
+      "where": "the landing bar off Saltspur",
+      "chain": "a_dog_called_bosun"
     }
   }
 }

@@ -31132,7 +31132,7 @@
       "quest_only": true,
       "world_chain": "the_eighths_bells"
     },
-    "Captain Hesper Vane": {
+    "Captain Brisa Thornquist": {
       "template": "humanoid_warrior",
       "level_range": [
         57,
@@ -31143,6 +31143,29 @@
       "quest_only": true,
       "world_chain": "the_eighths_bells",
       "boss_multiplier": 2.0
+    },
+    "Hollow Scarecrow": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        55,
+        56
+      ],
+      "is_boss": false,
+      "ability_kit": "blighted_scarecrow",
+      "quest_only": true,
+      "world_chain": "the_scarecrow_harvest"
+    },
+    "The Harvestman": {
+      "template": "undead_basic",
+      "level_range": [
+        57,
+        57
+      ],
+      "is_boss": true,
+      "ability_kit": "gaunt_scarecrow_king",
+      "quest_only": true,
+      "world_chain": "the_scarecrow_harvest",
+      "boss_multiplier": 2.3
     }
   }
 }
