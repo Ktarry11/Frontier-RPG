@@ -4455,14 +4455,14 @@ def steppes_hidden_quests():
         Q("hz_lakes_ask", "Ask Before You Take", "hz_lakes_tseveen", el, _EL[0],
           [{"type": "kill", "target": "Khangai Grey Wolf", "count": 8},
            {"type": "kill", "target": "Larch-Root Savdag", "count": 5}],
-          "I'm Tseveen. I grazed sheep in the Khangai for sixty years, and these are the Eight Lakes, every one of "
+          "I'm Tseveen, and I grazed sheep in the Khangai for sixty years. These are the Eight Lakes, every one of "
           "them, lava and larch and all. Back home you ask the lake before you fish it and the mountain before you "
           "cut its trees, and the spirits leave you alone. Up here nobody asked, because nobody was here to ask, and "
           "the spirits have gone sour. The wolves have gone sour with them, and the little savdags in the larch "
           "throw stones at anything that moves. Put down the Khangai Grey Wolves and the Larch-Root Savdags round "
           "the outer lakes, so I can get round my ovoos again.",
-          "Don't take anything from the lakes on your way. Not a fish, not a stone.",
-          "Good. I walked to the third lake this morning and nothing threw a stone at me.\n\nNow the ovoos, and "
+          "The wolves hunt the shores in threes, and the savdags look like boulders until they stand up.",
+          "I walked to the third lake this morning, and nothing threw a stone at me the whole way.\n\nNow the ovoos, and "
           "then we'll talk about the ones who are angriest.",
           R(_EL[0], ("Herder's Felt Boots", "feet", "of the Bear", "leather", None, "Leather Boots (Str/Sta)"),
             ("Larch-Smoke Shawl", "back", "of the Owl", None, None, "Cloak (Int/Spi)"),
@@ -4505,7 +4505,7 @@ def steppes_hidden_quests():
           "to a place where nobody knew to ask it anything, and I can't fix that with silk. Go through the lava to the "
           "eighth lake, and finish the Lus of the Eighth Lake.",
           "Take your best. The water's cold enough to stop your heart, and it'll try.",
-          "It's quiet. All eight of them are quiet, for the first time since I got here.\n\nI'll keep the ovoos "
+          "All eight of them are quiet, for the first time since I got here.\n\nI'll keep the ovoos "
           "anyway. Somebody has to ask, even when nobody's answering.",
           R(_EL[1], ("Khangai Larch Longbow", "ranged", "of the Tiger", None, "bow", "Bow (Agi/Crit)"),
             ("Still-Water Spaulders", "shoulder", "of the Prophet", "mail", None, "Mail Shoulders (Int/Spi/Healing)"),
