@@ -2368,8 +2368,8 @@ def add_epic(CHAINS, T):
                          "the pier every year, all of them, in my terrible French and my worse English. Mine isn't on the "
                          "list, and that's the first time in my life I've been glad to be left off something."),
                  },
-                 accept=("Sit down, sha, both feet on the boards. It's night, and I'm on the end of the pier, and I'm not "
-                         "scared. Do you know how long it's been since I could say that?"),
+                 accept=("Ambrose is on the end of the pier, where he always is. Take him the basket, and sit with him, and "
+                         "keep both feet on the boards."),
                  done=("Here, take these, they came out of the drowned court, and Aelis sent them on with a note that says "
                        "nobody in the Conclave will touch them. I'll touch them. I'm seventy-six and I've had my name sung by "
                        "a dead elf. Nothing frightens me now except the price of crawfish."),
@@ -2533,8 +2533,8 @@ def add_epic(CHAINS, T):
                          "about. The crew sent word from the far side that it got off on the cliffs over the Aspen chutes "
                          "and went straight up the rock. I sent the wyvern to the healer."),
                  },
-                 accept=("Mind the roost steps, they're worn. If you're asking about that goat, I'll tell you about that "
-                         "goat, and then I'm going to have a lie down."),
+                 accept=("Ghulrak's at the roost on the hill, and he's in a temper. Ask him nicely about his wyvern, and don't "
+                         "mention goats until he does."),
                  done=("The chute runners in the Aspen Wilderness will know where she is, they run every ledge on that "
                        "rim. Tell the farmer his goat's flown further than most orcs I know. Then go, because I don't want "
                        "her coming back here.")),
@@ -2678,8 +2678,8 @@ def add_epic(CHAINS, T):
                          "ledges. They've been diving at her all morning, and she's been butting them out of the air. She's "
                          "winning, but she's eleven, and she's tired."),
                  },
-                 accept=("Mind the edge of the pit, it doesn't stop where you think it does. If you're here about the goat, "
-                         "I've got a lot to say, and most of it's admiring."),
+                 accept=("Cobb runs the lifts at Low Hoist, and he talks about that goat to anyone who'll listen. Mind the "
+                         "edge of the pit when you find him."),
                  done=("Go up to the ledges and get those crows off her. When she's done with the ledges, Jory's skiffs "
                        "are the only thing higher, and I think she knows it.")),
             dict(id="wc_gt_crows", title="Crag-Crows on the Ledges", giver="sc_liftmaster", turn_in="sc_skiffmaster",
@@ -2746,8 +2746,8 @@ def add_epic(CHAINS, T):
                          "a copy of the writ. Take it to him, and tell him she's well, and that he's welcome on my bridges "
                          "any morning he likes."),
                  },
-                 accept=("She's out on the third span now, in the middle, where the wind's worst, and she's never looked "
-                         "happier. Sit with me at the end of the span and I'll tell you."),
+                 accept=("Oda sent word down on the last barge, and she says the elders have met. Go back to Freewind, because "
+                         "I think she wants to tell you herself."),
                  done=("Take him the writ, and tell him she checks my ropes, and that I'll feed her cabbage. Tell him the "
                        "middle of the third span is the best view in Kalimdor, and that she found it herself.")),
             dict(id="wc_gt_writ", title="The Best View in Kalimdor", giver="fw_bridge_keeper",
@@ -2797,6 +2797,726 @@ def add_epic(CHAINS, T):
                           icon="gear_inv_jewelry_necklace_08",
                           flavour="A little brass goat bell on a leather strap, with a dent where it met a slate wagon. "
                                   "It rings on its own whenever there's somewhere higher to go."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # GORZA'S GUIDE (44-50), comedy: Kargath, Thorium Point, Steamwheedle Port, Booty Bay, Halcyon Rest, Low Hoist and
+    # Freewind. Gorza the Trader sells water at Kargath and has buried enough customers to have opinions. She's writing
+    # Gorza's Guide to Not Dying Out There, which rates every inn in the world out of five water skins, and you're her
+    # inspector. Every innkeeper she's reviewed takes it personally. By the end they've all written back, and every
+    # review is of Gorza's water stall.
+    # =================================================================================================================
+    CHAINS["gorzas_guide"] = dict(
+        title=("{name} the Inspector", "Earned inspecting every inn in the world for Gorza's Guide."),
+        people=[],
+        creatures={},
+        items={
+            "wc_gr_bottle": (
+                "A Bottle of Holga's Black Spirit",
+                "Brewer Holga Kettlecrown's latest try at the Icelanders' caraway liquor, corked with wax and labelled "
+                "Attempt Thirty-One. The cork is warm, and the bottle hums very faintly."),
+            "wc_gr_reviews": (
+                "A Bundle of Reviews",
+                "Seven letters tied with string, one from every innkeeper Gorza reviewed, and every one of them is a "
+                "review of Gorza's water stall at Kargath. Most of them are written in a very firm hand."),
+        },
+        fights={
+            "wc_gr_brawl": dict(
+                zone="Booty Bay", sub="The Inn Deck", level=48, scales=False,
+                waves=[["Bloodsail Swab", "Bloodsail Swab"],
+                       ["Bloodsail Cannoneer", "Bloodsail Swab", "Bloodsail Swab"],
+                       ["Bloodsail Bosun", "Bloodsail Cannoneer"]],
+                intro=("Gorza's review of the Booty Bay inn deck says, in full, stabbed twice, would stay again. You've "
+                       "barely sat down with your notebook when a Bloodsail swab reads it over your shoulder, decides "
+                       "he's one of the stabbings, and takes offence. The whole deck stands up. Somebody throws a chair, "
+                       "and the quay bookie starts taking bets."),
+                between=["The first of them go over the rail into the harbour. The bookie shortens your odds.",
+                         "The Bloodsail send for their bosun, who's been drinking since noon and is very angry about it. "
+                         "Somebody has started a song."],
+                won=("The deck is quiet, apart from the dripping. The swabs are in the harbour, the bosun is under a "
+                     "table, and the barmaid has already started sweeping up the glass as if this happens every night, "
+                     "which it does. You write one word in the notebook, and the word is accurate."),
+                where="the inn deck at Booty Bay"),
+        },
+        quests=[
+            dict(id="wc_gr_guide", title="Gorza's Guide to Not Dying Out There", giver="kg_general",
+                 turn_in="kg_general", zone="Kargath", level=44,
+                 desc=("Gorza the Trader sells water to travellers at Kargath, and she's buried enough customers to have "
+                       "opinions about how people die out there. Most of them, she says, die tired, hungry and badly "
+                       "rested, and an inn is the difference. So she's writing a book. It rates every inn in the world out "
+                       "of five water skins, and she needs an inspector who travels. Ask her about the Guide."),
+                 objectives=[{"type": "dialogue", "topics": ["the_guide", "the_scale", "the_inspector"],
+                              "label": "Ask Gorza about her Guide"}],
+                 topics={
+                     "the_guide": T(
+                         "What's the Guide?",
+                         "Gorza's Guide to Not Dying Out There, in one volume, with pictures, if I can find somebody who "
+                         "draws. Every inn from here to the sky, what the beds are like, whether the soup's honest, whether "
+                         "anybody will stab you. People read it, they sleep somewhere decent, they live long enough to buy "
+                         "more water from me. It's not kindness, it's business, and it's also kindness."),
+                     "the_scale": T(
+                         "How do you rate them?",
+                         "Out of five water skins, because water's the only thing that matters out here. My sister Shagra's "
+                         "inn across the yard got four, which is a very good score from me, and she's not speaking to me. "
+                         "I took one off for the soup. It's our mother's recipe, and she makes it wrong."),
+                     "the_inspector": T(
+                         "Why did you pick me?",
+                         "Because you travel, and you've got a face that innkeepers tell things to, and you're not my "
+                         "sister. I'll give you my notes and you'll check every review is still true. Some of them I wrote "
+                         "from memory, and some of them I wrote from very bad memory. Start with Shagra, and duck."),
+                 },
+                 accept=("Buy some water first, I'm not having my own inspector die of thirst. Then sit on that barrel and "
+                         "I'll tell you what I'm doing."),
+                 done=("Here are my notes, and here's a pencil, and here's a second pencil for when you break the first one "
+                       "on Shagra. She's across the yard at the Last Water. Tell her the review stands.")),
+            dict(id="wc_gr_shagra", title="Four Water Skins", giver="kg_general", turn_in="kg_innkeeper",
+                 zone="Kargath", level=44,
+                 desc=("Innkeeper Shagra runs the Last Water across the yard from her sister Gorza's stall, and Gorza's "
+                       "Guide gave it four water skins out of five. Gorza took one off for the soup, which is their mother's "
+                       "recipe, and which Gorza says Shagra makes wrong. Shagra says the soup is right and the recipe's "
+                       "wrong, because their mother never had crag lizard to work with. She wants a proper pot of it made "
+                       "for the inspector. Bring her lizard from the Badlands road, then taste the soup and decide."),
+                 objectives=[{"type": "kill", "target": "Crag Lizard", "count": 8, "zone": "Badlands North",
+                              "label": "Bring Shagra crag lizard from the Badlands road"},
+                             {"type": "dialogue", "topics": ["the_soup", "the_sister", "the_verdict"],
+                              "label": "Taste Shagra's soup and hear her side"}],
+                 topics={
+                     "the_soup": T(
+                         "What's wrong with the soup?",
+                         "Nothing's wrong with the soup, that's the point. Our mother made it with goat, because we had "
+                         "goats, and out here we've got lizard, so I make it with lizard. Gorza wants it made with goat, in a "
+                         "desert, by a woman with no goats. Taste it and tell me it isn't good."),
+                     "the_sister": T(
+                         "Do you two always argue?",
+                         "Since the day she was born, and she was born second, which she's never forgiven. She sells water "
+                         "on one side of the yard and I sell beds on the other, and neither of us will move. When she was "
+                         "sick last winter I took her soup every day. She said it needed goat, every day."),
+                     "the_verdict": T(
+                         "The soup's very good.",
+                         "Of course it's good, I've made it every night for nine years. Write that down, inspector, in your "
+                         "neat hand, and give it to her with my compliments. Put five water skins, and underline the five. "
+                         "Then go and inspect somebody else, before she comes over here to argue about it."),
+                 },
+                 accept=("Shagra will make you inspect it properly, so bring her lizards before you sit down. They're on the "
+                         "road out of town, and they're the only thing round here that doesn't need water."),
+                 done=("Five skins, underlined. She'll say you were bribed with soup, and you were, and it was worth it. "
+                       "Next on her list is the dwarves at Thorium Point, who've got baths. Gorza's never had a bath in her "
+                       "life, so her review should be interesting.")),
+            dict(id="wc_gr_quench", title="The Quench Pool", giver="kg_innkeeper", turn_in="tp_tf_dwarf_brewer",
+                 zone="Kargath", level=46,
+                 desc=("Gorza's Guide reviews the Quench Pool at Thorium Point in one line, which reads, hot water, no "
+                       "thank you, three skins. Innkeeper Durga Soothbrew has heard about it, and she's furious, because "
+                       "the baths are the best thing between the Badlands and the Steppes. The trouble is the magma hounds. "
+                       "They've been coming up the hot-spring channels from the Cauldron, and a guest got bitten in the "
+                       "deep pool. Clear the hounds so the inspector can take the waters, then ask Brewer Holga about a "
+                       "house drink for the Guide."),
+                 objectives=[{"type": "kill", "target": "Magma Hound", "count": 6, "zone": "The Cauldron",
+                              "label": "Drive the magma hounds back from the Quench Pool's channels"},
+                             {"type": "dialogue", "topics": ["the_baths", "the_black_spirit", "attempt_thirty"],
+                              "label": "Ask Brewer Holga about a house drink"}],
+                 topics={
+                     "the_baths": T(
+                         "Have you been in the baths?",
+                         "Every night, up to my beard, with a cold ale on the edge. Durga's baths are the only place on this "
+                         "ledge where nothing's on fire on purpose. Your orc lady gave them three skins without getting in, "
+                         "which is like reviewing an ale by smelling the barrel. I hope you went in."),
+                     "the_black_spirit": T(
+                         "What's this black liquor?",
+                         "The Icelanders brought a bottle of it through, a clear spirit made with caraway that they call "
+                         "black death, and they say it with love. It tastes of caraway and regret, and they drink it at "
+                         "midwinter with rotten shark. I've been trying to brew it for a month, because if dwarves can make "
+                         "anything, we can make this. The Icelanders say I'm getting closer, and then they cough."),
+                     "attempt_thirty": T(
+                         "How close are you?",
+                         "Attempt thirty took the varnish off a table, so the Icelanders said it was nearly right. Attempt "
+                         "thirty-one is in this bottle, and it hums, which I don't think it's supposed to. I'm not the "
+                         "judge of it, and neither are the Icelanders, because they're homesick. I want somebody who knows "
+                         "food to taste it, somebody honest."),
+                 },
+                 accept=("Durga's at the Quench Pool counting towels, and she says the review can stand if the inspector gets "
+                         "in the water. Clear the channels first, and then get in. My sister never did."),
+                 done=("There's a woman in Steamwheedle Port with a kitchen on the quay, a ground-walker, who rates "
+                       "everything out of ten and has never given a ten. I want her opinion. Take her the bottle, and tell "
+                       "her it's for the Guide, so she has to be honest.")),
+            dict(id="wc_gr_ornella", title="A Second Opinion", giver="tp_tf_dwarf_brewer", turn_in="rq_ornella_ferri",
+                 zone="Thorium Point", level=47, grant=["wc_gr_bottle"],
+                 desc=("Brewer Holga Kettlecrown has made thirty-one attempts at the Icelanders' caraway spirit, and "
+                       "attempt thirty-one hums. She wants an honest opinion from somebody who knows food, and the most "
+                       "honest palate she's heard of belongs to Ornella Ferri, who runs a kitchen on the quay at Steamwheedle "
+                       "Port. Ornella rates everything out of ten and has never given a ten in her life. Gorza's Guide has "
+                       "a review of her kitchen too. Take her the bottle, and ask her about both."),
+                 objectives=[{"type": "deliver", "target": "wc_gr_bottle", "count": 1,
+                              "label": "Take Holga's bottle to Ornella Ferri at Steamwheedle Port"},
+                             {"type": "dialogue", "topics": ["the_bottle", "the_scale", "the_coffee"],
+                              "label": "Ask Ornella for her opinion"}],
+                 topics={
+                     "the_bottle": T(
+                         "What do you think of Holga's spirit?",
+                         "It's a three, and that's generous, and I'm only being generous because she tried thirty-one times. "
+                         "In Bologna my uncle made grappa in the shed, and it was a three as well, and he went blind in one "
+                         "eye. Tell her less caraway and more patience. Tell her to stop when it hums."),
+                     "the_scale": T(
+                         "What do you think of Gorza's scale?",
+                         "Water skins, who reviews a kitchen in water skins? She gave me two, and said the coffee was the "
+                         "only wet thing in the building. I've been cooking for thirty years and I've never had a review "
+                         "like it. I've framed it, and it's on the wall by the door."),
+                     "the_coffee": T(
+                         "How is the coffee?",
+                         "A six, the same as yesterday and the same as tomorrow, because the beans come off a goblin boat "
+                         "that's been at sea too long. My husband says it's an eight, and my husband is wrong, as usual. "
+                         "Gorza was right about the coffee, and I'll never tell her. You'll never tell her either."),
+                 },
+                 accept=("Wrap it in something, it's warm, and I don't trust warm. If she says it's good, she's lying, "
+                         "and if she says it's bad, believe every word."),
+                 done=("I'm going to write my own review of this Gorza, and you're going to take it to her. First, though, "
+                       "she's sent you to Booty Bay. I've read what she said about the inn deck, and I'd like to hear if "
+                       "it's still true.")),
+            dict(id="wc_gr_brawl", title="Stabbed Twice, Would Stay Again", giver="rq_ornella_ferri",
+                 turn_in="bootybay_quay_bookie", zone="Steamwheedle Port", level=48,
+                 desc=("Gorza's Guide reviews the inn deck at Booty Bay in six words, which are stabbed twice, would stay "
+                       "again. Ornella Ferri wants to know if it's still true, and so does everybody who's read it, because "
+                       "the Guide's notes have been passed round the docks. Go to Booty Bay, sit on the inn deck with your "
+                       "notebook, and see what happens. Somebody will almost certainly read it over your shoulder. The quay "
+                       "bookie is already taking bets."),
+                 objectives=[{"type": "fight", "target": "wc_gr_brawl", "count": 1,
+                              "label": "Survive an evening on the inn deck at Booty Bay"}],
+                 accept=("Eat before you go, because you won't get to eat there. If you're stabbed, don't let them do it "
+                         "twice, or she'll say she was right."),
+                 done=("Three to one against you lasting the night, and you lasted, and I'm ruined. Well, I'm not ruined, "
+                       "because I bet on you as well, quietly. Write it down that the review's accurate. I'll have it "
+                       "framed beside Ornella's.")),
+            dict(id="wc_gr_halcyon", title="Never Been Reviewed", giver="bootybay_baron",
+                 turn_in="hr_innkeeper", zone="Booty Bay", level=49,
+                 desc=("The next name in Gorza's notes is the Guest Hall at Halcyon Rest, far up the river in the sky, "
+                       "and the review is blank. Gorza's never been, and she's heard the beds are soft and the bells are "
+                       "loud. Innkeeper Sela Marrin has had twelve beds and a roof the wind can't lift for twenty years, "
+                       "and she's never once been reviewed. The pavilions where the refugees sleep have been overrun with "
+                       "crashfall scuttlers off the cliffs. Clear them, then sit down with Sela."),
+                 objectives=[{"type": "kill", "target": "Crashfall Scuttler", "count": 8, "zone": "The Celestial Expanse",
+                              "label": "Clear the crashfall scuttlers from below the Rest"},
+                             {"type": "dialogue", "topics": ["the_hall", "the_pavilions", "the_review"],
+                              "label": "Sit down with Innkeeper Sela Marrin"}],
+                 topics={
+                     "the_hall": T(
+                         "Tell me about the Guest Hall.",
+                         "Twelve beds, a stove that's never gone out, and a roof my grandmother pegged down against the wind "
+                         "with her own hands. I change the sheets every morning whether anybody's slept in them or not, "
+                         "because you never know who's coming off the gangway. For twenty years it was nobody. Now it's "
+                         "everybody, and I'm happier than I've ever been."),
+                     "the_pavilions": T(
+                         "Why do the refugees sleep outside?",
+                         "Because the gate bell rings all night when travellers come in, and they'd rather hear it than "
+                         "sleep. Most of them are from the Eighth Ring, and they had bells on every street before it fell. "
+                         "I offered them the hall for nothing, and they said thank you, and they stayed in the pavilions. "
+                         "I take them breakfast instead."),
+                     "the_review": T(
+                         "What should I write?",
+                         "Write that the beds are soft, and the stove's warm, and the bell's loud, and that's the truth. "
+                         "Don't write that I cried when you said you were an inspector, because I didn't. I've never had a "
+                         "review before. I've never had anybody come all this way to see if I'm good."),
+                 },
+                 accept=("Halcyon Rest is a long way up for a review, but my bookie wants a line on it before the season. Go "
+                         "and see if the beds are as soft as they say."),
+                 done=("Five skins, from the Guide? I'll write to her myself, and I'll tell her about the bell. Low Hoist "
+                       "is next on her list, isn't it, the quarry mess. Be kind to Arno, he knows his cooking is a "
+                       "disgrace.")),
+            dict(id="wc_gr_arno", title="The Worst Mess in the Sky", giver="hr_innkeeper", turn_in="sc_innkeeper",
+                 zone="Halcyon Rest", level=49,
+                 desc=("Gorza's Guide reviews the quarry mess at Low Hoist in two words that the builder of the Guide "
+                       "wouldn't let her print, so the page just says one water skin, see me. Messkeeper Arno Tilby has "
+                       "heard about the Guide all the way up in the sky, and he's been dreading the inspector for a week. "
+                       "He knows his cooking's a disgrace. He feeds sixty quarrymen at dawn and dusk on dust and sky-goat, "
+                       "and nobody's ever complained to his face. Go to Low Hoist and let him explain himself."),
+                 objectives=[{"type": "explore", "target": "Low Hoist", "sub": "Low Hoist", "radius": 8, "count": 1,
+                              "label": "Eat a meal at the Low Hoist mess"},
+                             {"type": "dialogue", "topics": ["the_food", "the_crews", "the_secret"],
+                              "label": "Let Messkeeper Arno Tilby explain himself"}],
+                 topics={
+                     "the_food": T(
+                         "Why is the food so bad?",
+                         "Because everything up here tastes of quarry dust, and so does everything I cook, and so do I. The "
+                         "sky-goat's tough and the bread comes up the lift dry and the water tastes of crystal. I've tried "
+                         "everything, and I've stopped trying. Now I just make it hot and make a lot of it."),
+                     "the_crews": T(
+                         "Do the crews complain?",
+                         "Never once, not in eleven years, and I've waited. They come in white with dust, they eat whatever "
+                         "I put in front of them, and they say thanks, Arno, every one of them. Two of them proposed to "
+                         "their wives at that table, over my stew. One of them named his daughter after my bread, and I "
+                         "still don't know if it was a joke."),
+                     "the_secret": T(
+                         "What's the secret of this place?",
+                         "There isn't a secret, it's just the only warm room in the pit. Men come off the ledges half dead "
+                         "with cold and fear, and there's a fire and a bowl and somebody who knows their name. That's all a "
+                         "mess is. Tell your orc lady she can have the food for one skin, and the room for five."),
+                 },
+                 accept=("Arno will make you eat all of it before he'll say a word, and you should let him. Everybody eats it, "
+                         "and they're all still alive."),
+                 done=("I'm going to write her a review of her water, and so's everyone, you know, we've been writing to "
+                       "each other. Tamu at Freewind's collecting them. Go and see him, and take a bun for the road, "
+                       "they're terrible.")),
+            dict(id="wc_gr_tamu", title="The Innkeepers Write Back", giver="sc_innkeeper", turn_in="fw_innkeeper",
+                 zone="Low Hoist", level=50,
+                 desc=("Every innkeeper in Gorza's Guide has heard about it, and they've been writing to each other, from "
+                       "Kargath to the sky. Innkeeper Tamu at Freewind Post has been collecting the letters. They've "
+                       "decided that if Gorza can review their inns, they can review her water stall. Arno Tilby says Tamu "
+                       "has the whole bundle, tied with string, ready for the inspector. Go to Freewind and ask Tamu what "
+                       "they wrote."),
+                 objectives=[{"type": "dialogue", "topics": ["the_letters", "the_wind", "the_verdict"],
+                              "label": "Ask Innkeeper Tamu what the innkeepers wrote"}],
+                 topics={
+                     "the_letters": T(
+                         "What have they written?",
+                         "Reviews of her water stall, every one of them, and they've used her scale. Shagra gave her four "
+                         "skins and took one off for the attitude. Durga gave her three, for never having had a bath. "
+                         "Ornella gave her a six out of ten, and then crossed it out and wrote two skins, to be fair."),
+                     "the_wind": T(
+                         "What did you give her?",
+                         "I've never met her, so I reviewed her review of my inn, which says first night nobody sleeps. "
+                         "That's true, and I've said it myself, so I gave her five skins for honesty. The wind comes under "
+                         "the floor and you lie there doing arithmetic about rope. Second night you sleep fine, and so will "
+                         "she, if she ever comes."),
+                     "the_verdict": T(
+                         "What do they add up to?",
+                         "I added them, because somebody had to, and it comes to five skins exactly, on average, if you "
+                         "count Arno's as a five. Arno's says the room's warm and the water's honest. He wrote it with his "
+                         "thumb, because his pencil broke. Take them to her, inspector, and read them out loud."),
+                 },
+                 accept=("Tamu has the letters in a drawer with the spare rope. Mind the floor when you get there, because it "
+                         "moves, and he says that's normal."),
+                 done=("There, all seven, tied with string. Read Shagra's last, I think it's the nicest, and I don't think "
+                       "she wants anyone to know.")),
+            dict(id="wc_gr_reviews", title="Five Water Skins", giver="fw_innkeeper", turn_in="kg_general",
+                 zone="Freewind Post", level=50, grant=["wc_gr_reviews"],
+                 desc=("Every innkeeper Gorza reviewed has written her a review back, of her water stall at Kargath, using "
+                       "her own scale. Innkeeper Tamu at Freewind has tied them together with string. They add up to five "
+                       "water skins exactly, if you're generous with Arno's thumbprint. Shagra's is at the bottom, and Tamu "
+                       "thinks it's the nicest. Take the bundle back to Gorza at Kargath and read them to her."),
+                 objectives=[{"type": "deliver", "target": "wc_gr_reviews", "count": 1,
+                              "label": "Take the innkeepers' reviews to Gorza at Kargath"},
+                             {"type": "dialogue", "topics": ["the_reviews", "shagras", "the_book"],
+                              "label": "Read the reviews to Gorza"}],
+                 topics={
+                     "the_reviews": T(
+                         "They've reviewed your stall.",
+                         "They've what, all of them, with my skins? Three from the dwarf, for never having a bath, I'll give "
+                         "her that one. Two from the cook who's never had a ten, which means she likes me. One from the "
+                         "bookie at Booty Bay, who says I owe him money, and I do."),
+                     "shagras": T(
+                         "Read me Shagra's review.",
+                         "Read it out, then, I can't, my eyes are full of sand. Four skins, takes one off for the attitude, "
+                         "and then underneath, in small letters, she'd be a five if she came over for soup. She's written "
+                         "it with goat, see, she's spelled out the word goat. That's the first joke she's made since our "
+                         "mother died."),
+                     "the_book": T(
+                         "Will you finish the Guide?",
+                         "I'll finish it, and I'll put their reviews at the back, every one, so travellers know what the "
+                         "innkeepers think of me. That's honest, and honest is the only thing that keeps people alive out "
+                         "here. Then I'm going across the yard for some soup. It still needs goat."),
+                 },
+                 accept=("Don't open them on the way, she'll know if you have. I'd guess they're the first letters anyone's "
+                         "sent her in this world."),
+                 done=("You've done good work, inspector, the best I've had, and the only. Take something from the back "
+                       "of the stall. I've been keeping it for somebody who came back alive, and so far that's you."),
+                 rewards=[
+                     dict(slot="waist", kind="armor", type="leather", ident="agility",
+                          name="Gorza's Water-Skin Bandolier", icon="gear_inv_belt_01",
+                          flavour="Five water skins on a belt of Kargath leather. Never let any of them run dry, because "
+                                  "she'll know."),
+                     dict(slot="head", kind="armor", type="cloth", ident="caster",
+                          name="The Inspector's Spectacles", icon="gear_inv_helmet_36",
+                          flavour="Brass spectacles and a felt cap with a pencil behind the ear. Innkeepers tell the wearer "
+                                  "the truth, and then regret it."),
+                     dict(slot="ring", kind="armor", type=None, ident="tank", name="Shagra's Soup Ring",
+                          icon="gear_inv_jewelry_ring_15",
+                          flavour="A plain copper ring that once held a ladle to its hook at the Last Water. It smells "
+                                  "faintly of lizard, and faintly of goat."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE EIGHTH RING'S BELLS (55-58), uplifting: Aurelion, Steamwheedle Port, Northern Tanaris, Everlook, Booty Bay and
+    # Southern Stranglethorn, Halcyon Rest, the Celestial Expanse. Every street on Aurelion's Eighth Ring had a bell, and
+    # the songs the Eighth still sings were tuned to them. Forty years ago, while the ring cracked, the council sold all
+    # eight to the Steamwheedle Cartel to pay the surveyors who measured the cracks. Four still hang somewhere in the
+    # world, and four were melted. You find them, Halcyon's gate bell stays where it is because it's already home, and
+    # Aurelion's forgemaster casts four new ones with a filing of the old metal in each. The children ring them.
+    # =================================================================================================================
+    CHAINS["the_eighths_bells"] = dict(
+        title=("{name}, Bellbringer of the Eighth", "Earned bringing the Eighth Ring's bells home."),
+        people=[],
+        creatures={
+            "Drownbell Wrecker": dict(template="humanoid_warrior", level=(56, 57), kit="drownbell_deckhand",
+                                      sprite="human_marine", zones=["Northern Tanaris"], subs=["The Drownbell Shore"],
+                                      chance=0.45),
+            "Captain Hesper Vane": dict(template="humanoid_warrior", level=(57, 57), kit="captain_orlee_vantch",
+                                        sprite="pirate_captain", zones=["Southern Stranglethorn"],
+                                        subs=["Bloodsail Shallows"], chance=0.05, boss=True, mult=2.0),
+        },
+        items={
+            "wc_eb_receipt": (
+                "The Council's Bill of Sale",
+                "A copy of a forty-year-old bill of sale from the council of Aurelion to the Steamwheedle Cartel, for "
+                "eight bronze bells, one from each street of the Eighth Ring. The price is written very small, and so "
+                "is the reason, which is to pay the surveyors measuring the cracks."),
+            "wc_eb_filing": (
+                "A Filing of the Gate Bell",
+                "A curl of old bronze filed from the lip of Halcyon Rest's gate bell by Bell-Keeper Anwen Sorrel, wrapped "
+                "in a scrap of blue cloth. It rings very faintly when it's moved."),
+            "wc_eb_bells": (
+                "The Eighth Ring's Bells",
+                "Three old bronze bells and four new ones, crated together in straw, each with its street's name cast or "
+                "cut into the lip. The new ones are brighter than the old, and all seven hum the same note when the "
+                "crate is knocked."),
+        },
+        fights={
+            "wc_eb_ship": dict(
+                zone="Southern Stranglethorn", sub="Bloodsail Shallows", level=57, scales=False,
+                waves=[["Bloodsail Swab", "Bloodsail Swab", "Bloodsail Cannoneer"],
+                       ["Bloodsail Bosun", "Bloodsail Swab", "Bloodsail Cannoneer"],
+                       ["Captain Hesper Vane", "Bloodsail Swab"]],
+                intro=("The Bloodsail launch is beached in the shallows for careening, and hanging from a gallows-post on "
+                       "its stern is a bronze bell with a street's name cut into the lip, Lantern Row. The Bloodsail ring "
+                       "it before every raid on the Booty Bay road, so the merchants hear it coming and run. Captain Hesper "
+                       "Vane stole it off a cartel barge twenty years ago, and she's very fond of it. Her crew sees you "
+                       "coming before you're out of the trees."),
+                between=["The first of the crew go down in the shallows. Somebody on the launch rings the bell, and more of "
+                         "them come running down the beach.",
+                         "Captain Vane drops off the stern into the water with a cutlass in each hand. She doesn't look "
+                         "angry, she looks curious."],
+                won=("Captain Vane is down, and her crew are swimming for the reef. The bell is still swinging on its "
+                     "post, ringing softly in the wind off the sea. Up close, under twenty years of tar, you can read the "
+                     "name of a street that isn't there any more."),
+                where="the Bloodsail Shallows"),
+        },
+        quests=[
+            dict(id="wc_eb_songs", title="Songs Without Bells", giver="au_tf_rest_musician",
+                 turn_in="au_tf_rest_musician", zone="Aurelion", level=55,
+                 desc=("Fiddler Ansel Moor plays the old Eighth Ring songs every evening by the soup pot at the Eighth's "
+                       "Rest, so somebody remembers how they go. The young ones sing them off key, and it isn't their fault. "
+                       "Every song was tuned to the bells on the Eighth's streets, eight of them, one to a street, and the "
+                       "children have never heard a single one. Ansel has been thinking about the bells for forty years. "
+                       "Ask him about them."),
+                 objectives=[{"type": "dialogue", "topics": ["the_songs", "the_bells", "where_they_went"],
+                              "label": "Ask Fiddler Ansel Moor about the bells"}],
+                 topics={
+                     "the_songs": T(
+                         "Why do the children sing off key?",
+                         "Because there's nothing to sing to. On the Eighth, every song started on your street's bell, and "
+                         "you learned the note before you learned your name. Lantern Row sang low and Blue Door Lane sang "
+                         "high, and a choir from both ends of the ring made a chord. The children sing to my fiddle, and "
+                         "my fiddle's a liar."),
+                     "the_bells": T(
+                         "What were the bells like?",
+                         "Bronze, old, about the size of a barrel, one on a post at the end of every street. They rang for "
+                         "births and deaths and dinner and for no reason on summer evenings. My mother said the ring was "
+                         "built round them, and not the other way round. I was nineteen when I last heard them all at "
+                         "once."),
+                     "where_they_went": T(
+                         "Did they fall with the ring?",
+                         "No, and that's what nobody up here says out loud. The bells came down twenty years before the "
+                         "ring did, and the council took them, and nobody told us why. We were told they'd be cleaned and "
+                         "hung again. Clerk Varrow has every word the council ever wrote, if you can stand to ask him."),
+                 },
+                 accept=("Sit by the pot, they'll feed you, they feed everybody. I'll play while I talk, so you hear what "
+                         "the songs should sound like and don't."),
+                 done=("If they're still somewhere, I'd like to know where, before I go. That's all I want, just to know. "
+                       "I've had forty years of not knowing.")),
+            dict(id="wc_eb_ledger", title="Every Word the Council Wrote", giver="au_tf_rest_musician",
+                 turn_in="au_tf_council_clerk", zone="Aurelion", level=55,
+                 desc=("The Eighth Ring's eight street bells came down twenty years before the ring fell, and the council "
+                       "took them, and told the Eighth they'd be cleaned and hung again. They never came back. Fiddler "
+                       "Ansel Moor has waited forty years to find out why. Clerk Ennis Varrow has every word the council has "
+                       "ever written, in his notes, and he'll show anyone who asks. Ask him what happened to the bells."),
+                 objectives=[{"type": "dialogue", "topics": ["the_minutes", "the_sale", "the_shame"],
+                              "label": "Ask Clerk Ennis Varrow what happened to the bells"}],
+                 topics={
+                     "the_minutes": T(
+                         "Do you have the minutes?",
+                         "Forty years back, the session of the long winter, nine days on one question. The Eighth was "
+                         "cracking, and the council wanted surveyors to measure the cracks, and surveyors cost money. The "
+                         "houses wouldn't pay. On the ninth day someone said the Eighth had bells."),
+                     "the_sale": T(
+                         "They sold them?",
+                         "To the Steamwheedle Cartel, all eight, for a sum written so small I needed a lens. The surveyors "
+                         "were paid, and they measured the cracks for twenty years, and the ring fell anyway. The bill of "
+                         "sale is in the Cartel's ledger at Steamwheedle Port, and I've got the council's copy. Take it, it's "
+                         "been in this drawer long enough."),
+                     "the_shame": T(
+                         "Did nobody object?",
+                         "One councillor, the House of Long Memory's member, and the minutes say she was out of order. Then "
+                         "the clerk before me wrote a line in the margin, very small, which says I'm sorry. I didn't know "
+                         "what he meant until today. I've read every word in these books, and that's the only one anybody "
+                         "ever meant."),
+                 },
+                 accept=("Ennis has been reading those books since he was a boy, and nobody ever asks him anything. He'll be "
+                         "glad of you."),
+                 done=("The Cartel keeps every ledger it's ever written, because it never forgets a debt. Their "
+                       "strongbox-keeper at Steamwheedle Port will know who bought the bells after them. Tell her the "
+                       "council sent you, because for once it has.")),
+            dict(id="wc_eb_receipt", title="The Cartel Never Forgets", giver="au_tf_council_clerk",
+                 turn_in="stw_banker", zone="Aurelion", level=56, grant=["wc_eb_receipt"],
+                 desc=("Forty years ago the council of Aurelion sold the Eighth Ring's eight bells to the Steamwheedle "
+                       "Cartel to pay the surveyors measuring the ring's cracks. Clerk Ennis Varrow has given you the "
+                       "council's copy of the bill of sale. The Cartel keeps every ledger it's ever written, because it never "
+                       "forgets a debt, and Strongbox-Keeper Pell at Steamwheedle Port holds them. She'll know where the "
+                       "bells went after that. Take her the bill and ask."),
+                 objectives=[{"type": "deliver", "target": "wc_eb_receipt", "count": 1,
+                              "label": "Take the bill of sale to Strongbox-Keeper Pell at Steamwheedle Port"},
+                             {"type": "dialogue", "topics": ["the_ledger", "the_four", "the_melted"],
+                              "label": "Ask Pell where the bells went"}],
+                 topics={
+                     "the_ledger": T(
+                         "Does the Cartel have a record?",
+                         "Ledger nine hundred and twelve, the long winter, eight bells, bronze, from the sky. I can tell you "
+                         "who bought every one of them and what they paid, because that's what I'm for. It's all in here, in "
+                         "the hand of a goblin who's been dead thirty years. He wrote nice clear numbers."),
+                     "the_four": T(
+                         "Where are they?",
+                         "Four sold on whole. One to a family at Halcyon Rest for their gate, one to a goblin cook going up "
+                         "to Everlook, and one to our own lighthouse here, for a fog bell. The fourth went on a barge to "
+                         "Booty Bay and never arrived, and the margin says Bloodsail, underlined. Four bells whole, out of eight, and that's better than the Cartel usually does by anything."),
+                     "the_melted": T(
+                         "And the other four?",
+                         "Melted for cannon shot in the Cartel foundry, the same winter. I'm sorry, I can see from your face "
+                         "that's not what you wanted. The ledger says they rang lovely when they went into the pot. Some "
+                         "clerk wrote that down, and I don't know why, and I'm glad he did."),
+                 },
+                 accept=("Keep that bill flat and dry, it's the only copy the council has. The Cartel keeps its own, and I'd "
+                         "like to know if the two agree."),
+                 done=("Start with the lighthouse, it's just at the end of the pier. Lamp-Tender Wick will say no, because "
+                       "he says no to everything, but he'll mean maybe.")),
+            dict(id="wc_eb_fog", title="The Fog Bell", giver="stw_banker", turn_in="swp_tf_lighthouse_keeper",
+                 zone="Steamwheedle Port", level=56,
+                 desc=("One of the Eighth Ring's bells hangs as the fog bell on Steamwheedle Port's lighthouse, and "
+                       "Lamp-Tender Wick rings it when the sea fog comes in off the Drownbell Shore. Strongbox-Keeper Pell "
+                       "says he'll say no, and mean maybe. Lately a crew of wreckers has been out on the Drownbell Shore, "
+                       "ringing false bells in the fog to bring ships onto the rocks. Wick can't leave his lamp to deal "
+                       "with them. Put the wreckers down, then ask Wick about his bell."),
+                 objectives=[{"type": "kill", "target": "Drownbell Wrecker", "count": 6, "zone": "Northern Tanaris",
+                              "label": "Put down the wreckers ringing false bells on the Drownbell Shore"},
+                             {"type": "dialogue", "topics": ["the_fog_bell", "the_wreckers", "the_trade"],
+                              "label": "Ask Lamp-Tender Wick about his fog bell"}],
+                 topics={
+                     "the_fog_bell": T(
+                         "Is that one of the Eighth's bells?",
+                         "Says Blue Door Lane round the lip, in a script I can't read, and it's the best bell on this coast. "
+                         "It's got a note that goes through fog like a knife through cake. Ships hear it two miles out and "
+                         "steer by it. I've been ringing it for thirty years, and I've never lost a ship."),
+                     "the_wreckers": T(
+                         "What were the wreckers doing?",
+                         "Ringing tin bells on the rocks in the fog, so captains would think they were hearing mine and "
+                         "steer straight onto the reef. Three ships this year. My bell's the only one on the coast with that "
+                         "note, so the captains who knew it turned away, and the new ones didn't. You've saved some lives "
+                         "out there."),
+                     "the_trade": T(
+                         "Would you give it up?",
+                         "No, and then yes, because the wreckers are done and my lamp's bright enough on its own now. I "
+                         "made the gas mix stronger last spring, and it's only exploded once. There's a family up in the sky "
+                         "that's been singing to nothing for forty years. Blue Door Lane can go home."),
+                 },
+                 accept=("Wick's at the end of the pier, under the lamp, and the cartel won't pay for a guard on his shore. "
+                         "Deal with the wreckers first, and he'll listen to anything."),
+                 done=("Take it down carefully, it's heavier than it looks, and so am I. Everlook's goblin cook has another "
+                       "of them, Cookie, and he's more stubborn than me. Tell him Wick sent you, and he'll laugh.")),
+            dict(id="wc_eb_kitchen", title="The Dinner Bell", giver="swp_tf_lighthouse_keeper", turn_in="ev_cook",
+                 zone="Steamwheedle Port", level=57,
+                 desc=("Lamp-Tender Wick has given up Blue Door Lane's bell from the lighthouse at Steamwheedle Port, now "
+                       "the wreckers on the Drownbell Shore are finished. Another of the Eighth Ring's bells went north to "
+                       "Everlook forty years ago with a goblin cook. Cookie Grubsnout has used it as his dinner bell ever "
+                       "since, and everything on his stove has been boiling since the Integration. Wick says Cookie's more "
+                       "stubborn than he is. Go to Everlook and ask about the bell."),
+                 objectives=[{"type": "dialogue", "topics": ["the_dinner_bell", "the_town", "the_song"],
+                              "label": "Ask Cookie Grubsnout about his dinner bell"}],
+                 topics={
+                     "the_dinner_bell": T(
+                         "Is your dinner bell from the sky?",
+                         "Lantern Row, it says, I had it read by an elf, and it's the deepest bell in Winterspring. My "
+                         "grandfather bought it from the Cartel for a sack of copper, because he wanted a bell you could hear "
+                         "through a blizzard. You can hear it through two blizzards and a wall. When it rings, all of "
+                         "Everlook comes running with a bowl."),
+                     "the_town": T(
+                         "What would Everlook do without it?",
+                         "Starve, probably, or wander about in the snow sniffing. No, I'm joking, they'd come anyway, they "
+                         "come when they smell it, they always have. The bell's just how they know I mean it. I could bang a "
+                         "pot, and they'd come."),
+                     "the_song": T(
+                         "There's a song that starts on it.",
+                         "Is there, now, a song that starts on my bell? Hum it, then, go on, I'm listening. That's sad, that "
+                         "is, and that's lovely, and I've never heard it, and I've rung the note it starts on ten thousand "
+                         "times. Take the bell, and I'll bang a pot."),
+                 },
+                 accept=("Cookie will make you eat before he talks, that's his rule. Take a spoon of your own, his are all "
+                         "bent."),
+                 done=("Wick sent you, did he, the old fog-horn, I owe him a crate of chillies. Lantern Row goes home. The "
+                       "next one's a tougher job, because the Bloodsail have it, and they ring it before they kill "
+                       "people. The Baron at Booty Bay knows the one I mean.")),
+            dict(id="wc_eb_ship", title="Ringing Before the Raid", giver="ev_cook", turn_in="bootybay_baron",
+                 zone="Everlook", level=57,
+                 desc=("The fourth of the Eighth Ring's bells went on a cartel barge to Booty Bay forty years ago and never "
+                       "arrived, and the Cartel's ledger says Bloodsail in the margin, underlined. The Bloodsail have it "
+                       "hanging on the stern of a launch, and they ring it before every raid on the Booty Bay road, so the "
+                       "merchants hear it coming and run. The launch is beached in the Bloodsail Shallows for careening. "
+                       "Take the bell back from Captain Hesper Vane's crew. Then tell the Baron at Booty Bay, who's always "
+                       "known exactly where it was."),
+                 objectives=[{"type": "fight", "target": "wc_eb_ship", "count": 1,
+                              "label": "Take the bell from Captain Vane's launch in the Bloodsail Shallows"},
+                             {"type": "dialogue", "topics": ["the_barge", "the_bell_ringing", "the_baron"],
+                              "label": "Tell Baron Revilgaz you have the bell"}],
+                 topics={
+                     "the_barge": T(
+                         "You knew the Bloodsail had it?",
+                         "Of course I knew, I know where every crate that was ever meant for this cove ended up. The barge "
+                         "was mine, and the bell was mine, and Vane took both the year she got her first ship. I never went "
+                         "after it, because it was only a bell. Then she started ringing it before raids, and I found I "
+                         "minded."),
+                     "the_bell_ringing": T(
+                         "Why did it bother you?",
+                         "Because it rang before every raid on my road for twenty years, and every merchant in the cove "
+                         "learned to run when they heard it. Children here are frightened of that note. Somebody's going to "
+                         "teach them a song that starts on it, and I'd like to hear that. I'd like that very much."),
+                     "the_baron": T(
+                         "Will you let it go?",
+                         "Nothing leaves this cove without my name on it, so give it to me, and I'll sign it there on the lip. "
+                         "I've never once signed anything away for nothing, and it feels very strange. It's left the cove, with my "
+                         "blessing, which nobody's ever had. Don't tell anyone."),
+                 },
+                 accept=("Eat that, it's hot, and then go south. If you see the Bloodsail careening, they're upside down "
+                         "and they're angry about it."),
+                 done=("Three bells from the four that were sold on, and the Baron's name on one of them. The last one's "
+                       "up the river in the sky at Halcyon Rest, on the gate. I've heard about that family. I think you'll "
+                       "find it's the hardest one.")),
+            dict(id="wc_eb_gate", title="The Gate Bell", giver="bootybay_baron", turn_in="hr_tf_bell_keeper",
+                 zone="Booty Bay", level=57,
+                 desc=("The last of the Eighth Ring's bells that was sold whole hangs on the gate at Halcyon Rest, where "
+                       "Bell-Keeper Anwen Sorrel rings it every time a traveller comes off the gangway. Her mother rang it, "
+                       "and her grandmother bought it from the Cartel forty years ago. The refugees from the Eighth sleep in "
+                       "the pavilions at the Rest because they'd rather hear it than sleep indoors. Go up the river and ask "
+                       "Anwen about her bell. The Baron thinks it will be the hardest of them all."),
+                 objectives=[{"type": "dialogue", "topics": ["the_gate", "the_refugees", "the_answer"],
+                              "label": "Ask Bell-Keeper Anwen Sorrel about the gate bell"}],
+                 topics={
+                     "the_gate": T(
+                         "Is your bell from the Eighth?",
+                         "Market Steps, it says round the lip, and I've always known. My grandmother bought it from the "
+                         "goblins because she said a bell that good shouldn't be melted. She hung it on the gate and rang it "
+                         "for every traveller, and so did my mother, and so do I. Four times this morning, more than all "
+                         "last season."),
+                     "the_refugees": T(
+                         "Why do the refugees listen to it?",
+                         "Because it's the Market Steps bell, and half of them lived on the Market Steps. The first night "
+                         "they came down the river, I rang it for them coming off the gangway, and an old woman sat down on "
+                         "the planks and wept. They sleep in the pavilions to hear it. I ring it at night now even when "
+                         "there's nobody coming."),
+                     "the_answer": T(
+                         "Will you give it back?",
+                         "No, and I don't think they'd let me, if I tried. It's home, you see, it's already home, it's where "
+                         "they are, and it's ringing for them. But you can have a piece of it. I'll file a curl off the lip, "
+                         "and every new bell they cast can carry a bit of the Market Steps inside it."),
+                 },
+                 accept=("Go up the river and stand by her gate a while before you ask. You'll see what that bell does to "
+                         "people before she tells you."),
+                 done=("There, wrapped in blue, because the Eighth's doors were blue. Four bells were melted, the goblin "
+                       "said, and four could be cast new, if somebody in Aurelion has the skill. Take it to the "
+                       "forgemaster.")),
+            dict(id="wc_eb_filing", title="A Piece of the Market Steps", giver="hr_tf_bell_keeper",
+                 turn_in="au_smith", zone="Halcyon Rest", level=58, grant=["wc_eb_filing"],
+                 desc=("Four of the Eighth Ring's bells were melted for cannon shot forty years ago, and Halcyon Rest's gate "
+                       "bell is staying where it is, ringing for the Eighth's people where they sleep. Bell-Keeper Anwen "
+                       "Sorrel has filed a curl of bronze off its lip so that new bells can carry a piece of the old. "
+                       "Forgemaster Aurek Dannor has worked the same anvils in Aurelion for six hundred years, and his "
+                       "house cast the first bells. Take him the filing, and ask if he'll cast four more. The patterns are still in his loft."),
+                 objectives=[{"type": "deliver", "target": "wc_eb_filing", "count": 1,
+                              "label": "Take the filing to Forgemaster Aurek Dannor in Aurelion"},
+                             {"type": "dialogue", "topics": ["the_casting", "the_old_bells", "the_crystal"],
+                              "label": "Ask Forgemaster Aurek to cast the bells"}],
+                 topics={
+                     "the_casting": T(
+                         "Can you cast four bells?",
+                         "My house cast the first eight, nine hundred years ago, and the patterns are still in our loft, "
+                         "wrapped in oilcloth. Nobody's asked for them in forty years. I can cast four, with this filing in "
+                         "each, if I've the bronze and the crystal for the tuning. I'll be honest, I've been hoping somebody "
+                         "would ask."),
+                     "the_old_bells": T(
+                         "Why did nobody ask before?",
+                         "Because the council sold them, and everybody knew, and nobody said. The Eighth thought the council "
+                         "would put it right, and the council thought the Eighth had forgotten. My father wanted to cast "
+                         "them again and wasn't allowed. I'm not asking anybody's permission."),
+                     "the_crystal": T(
+                         "What do you need?",
+                         "Tuning crystal from the Silent Forge, out in the Expanse, where the crystal grows in the old "
+                         "smithy's fires. The guardians there won't hand it over, and the elementals won't either. Bring me "
+                         "enough of it and I'll have four bells in the cooling pit by tomorrow's dusk. Bring the others "
+                         "here, and I'll crate them together."),
+                 },
+                 accept=("Wrap it again, in the blue, the Eighth's colour. It'll ring in his ear before you're through his "
+                         "door."),
+                 done=("Go to the Silent Forge, and I'll fire the furnace tonight. I haven't looked forward to a casting "
+                       "like this since I was a boy.")),
+            dict(id="wc_eb_cast", title="Tuning Crystal", giver="au_smith", turn_in="au_eighth_elder",
+                 zone="Aurelion", level=58, grant=["wc_eb_bells"],
+                 desc=("Forgemaster Aurek Dannor's house cast the Eighth Ring's first bells nine hundred years ago, and "
+                       "he'll cast four new ones, each with a curl of the Market Steps bell inside it. He needs tuning "
+                       "crystal from the Silent Forge out in the Celestial Expanse, where the old smithy's fires still grow "
+                       "it and its guardians still keep it. Bring him the crystal, and he'll crate the new bells with "
+                       "Lantern Row, Blue Door Lane and the Bloodsail's bell. Then take all seven to Elder Corrin Ashlane at "
+                       "the Eighth's Rest. The Eighth hasn't heard them for forty years."),
+                 objectives=[{"type": "kill", "target": "Molten Crystal Elemental", "alt_targets": ["Forge Guardian"],
+                              "count": 8, "zone": "The Celestial Expanse",
+                              "label": "Take tuning crystal from the Silent Forge's keepers"},
+                             {"type": "deliver", "target": "wc_eb_bells", "count": 1,
+                              "label": "Take the crate of bells to Elder Corrin Ashlane"}],
+                 accept=("Crystal from the deep fires, the clear kind, not the cloudy, the cloudy rings flat. Bring me that, "
+                         "and I'll do the rest."),
+                 done=("Seven bells, here, at the Rest, after forty years. I'm an old man, and I don't cry, and I'm not "
+                       "crying. Give me a moment before you open the crate.")),
+            dict(id="wc_eb_rung", title="The Children Ring Them", giver="au_eighth_elder",
+                 turn_in="au_tf_rest_children", zone="Aurelion", level=58,
+                 desc=("Seven bells have come home to the Eighth's Rest after forty years, three old and four new, each "
+                       "with a piece of the Market Steps bell inside it. The eighth is ringing on the gate at Halcyon Rest, "
+                       "where the Eighth's people sleep to hear it. Elder Corrin Ashlane has decided that the children "
+                       "should ring them, because the children have never heard them. Fiddler Ansel has tuned his fiddle. "
+                       "Go and stand with Lio Ashlane while they ring."),
+                 objectives=[{"type": "dialogue", "topics": ["the_first_note", "the_song", "the_door"],
+                              "label": "Stand with Lio Ashlane while the children ring the bells"}],
+                 topics={
+                     "the_first_note": T(
+                         "What did it sound like?",
+                         "Like grandmother said, exactly like she said, and I never believed her. Mira rang Lantern Row and "
+                         "it went right down through my feet. Then everybody rang at once, all seven, and old Marta sat down "
+                         "on the ground. Fiddler Ansel stopped playing, because he said his fiddle was finally telling the "
+                         "truth."),
+                     "the_song": T(
+                         "Did they sing?",
+                         "We sang the Blue Door song, the one grandmother sings at bedtime, and it started on the right note "
+                         "for the first time ever. The grown-ups were crying, all of them, and Elder Corrin pretended he had "
+                         "smoke in his eye. There isn't any smoke. I sang it right, and I could tell I was singing it right."),
+                     "the_door": T(
+                         "What will you do now?",
+                         "Ring Blue Door Lane every evening, because that's our street, and I'm the oldest Ashlane child, so "
+                         "it's my job. Grandmother says one day there'll be a street to hang it on again. Mason Thorne's "
+                         "drawn the plans, and the council keeps saying next year. I'm going to ring it every evening till "
+                         "they mean it."),
+                 },
+                 accept=("Go and stand with the children, at the front, where you can hear. Lio's been waiting all afternoon, "
+                         "and he's saved you a place."),
+                 done=("Elder Corrin says you're to have something from the Rest, and he says you're to take it, and not "
+                       "argue, because the Eighth always paid its debts. I think he means you're one of us now."),
+                 rewards=[
+                     dict(slot="mace_1h", kind="weapon", type="mace_1h", ident="healer",
+                          name="Bellcaster's Hammer", icon="gear_inv_hammer_02",
+                          flavour="A light bronze tuning hammer from the Dannor loft, used to true the Eighth Ring's bells "
+                                  "for nine hundred years. It strikes a clean note on anything it hits."),
+                     dict(slot="back", kind="armor", type=None, ident="strength",
+                          name="Bell-Rope of Lantern Row", icon="gear_inv_misc_cape_17",
+                          flavour="A heavy cloak of braided bell-rope, worn smooth by forty years of Everlook dinner "
+                                  "calls. It hangs straight in any wind."),
+                     dict(slot="hands", kind="armor", type="plate", ident="shield_tank",
+                          name="Gauntlets of the Market Steps", icon="gear_inv_gauntlets_17",
+                          flavour="Bronze-backed plate gauntlets set with a curl of the Market Steps bell. They ring very "
+                                  "faintly whenever the wearer stands between someone and harm."),
                  ]),
         ],
     )

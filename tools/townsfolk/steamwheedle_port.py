@@ -62,4 +62,6 @@ PEOPLE = [
      "The best fishing in Tanaris is off the end of this pier, where the lighthouse throws its shadow. The goblins buy everything I catch, and they never ask how."),
     ("swp_tf_pier_wanderer", "Marisol Vega", "human", F, "The Lighthouse Pier",
      "Watching the ships come in reminds me of the harbour in Valparaiso, where I grew up. The ships here have rockets on them, which ours never did."),
+    ("swp_tf_lamp_runner", "Lamp-Runner Fizz", "goblin", F, "The Lighthouse Pier",
+     "I carry the gas cans up the lighthouse stairs, two hundred and twelve of them, twice a day. Wick says the view's my wages, and the view is very nice, and it's not wages."),
 ]
