@@ -697,6 +697,16 @@
         130
       ],
       "continent": "eastern_kingdoms"
+    },
+    "thorium_point": {
+      "name": "Thorium Point",
+      "zone": "Thorium Point",
+      "master": "tp_flightmaster",
+      "pos": [
+        24,
+        136
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1139,6 +1149,12 @@
       "inn"
     ],
     "kg_flightmaster": [
+      "flight"
+    ],
+    "tp_innkeeper": [
+      "inn"
+    ],
+    "tp_flightmaster": [
       "flight"
     ]
   }
