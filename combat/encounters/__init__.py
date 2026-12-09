@@ -52,6 +52,7 @@ def _load():
     from combat.encounters import batch5  # noqa: F401  (batch 5: level 57-60, several mechanics a boss)
     from combat.encounters import winterspring  # noqa: F401  (Mazthoril and Darkwhisper Gorge, 58-60)
     from combat.encounters import uldaman  # noqa: F401  (Uldaman, the Badlands' dungeon, 40-45)
+    from combat.encounters import black_ordu  # noqa: F401  (the Black Ordu, the Steppes' home brew, 55-58)
 
 
 def scripted(name):

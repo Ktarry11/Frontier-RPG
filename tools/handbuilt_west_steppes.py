@@ -37,8 +37,8 @@ DW = "assets/tiles/deadwind/props/"
 BLD = "assets/buildings/"
 MUL = "assets/tiles/mulgore/props/"
 
-PORTALS = {(150, 2): "Flame Crest", (198, 60): "The Scorch", (22, 124): "The Kurgan"}
-ARRIVALS = [(150, 5), (195, 60), (25, 124)]
+PORTALS = {(150, 2): "Flame Crest", (198, 60): "The Scorch", (22, 124): "The Kurgan", (100, 164): "The Black Ordu"}
+ARRIVALS = [(150, 5), (195, 60), (25, 124), (100, 160)]
 START = (150, 8)
 
 # ------------------------------------------------------------------ the plan
@@ -52,6 +52,8 @@ ROADS = {
     "kurgan":   ([(56, 40), (44, 66), (34, 92), (26, 118)], 2.6),
     # across the black grass, the old herding track
     "track":    ([(34, 92), (64, 116), (100, 140), (132, 140)], 2.4),
+    # down off the track into the burned hollow, to the Tenth Banner's ordu (9 Dec 2026)
+    "ordu":     ([(100, 140), (98, 152), (100, 162)], 2.2),
 }
 
 #: a slow river along the north, and a salt lake in the black grass
@@ -85,6 +87,7 @@ LUSH = 0.0
 HIDDEN_DOOR = (8, 8)
 GAPS = [
     ("ell", 150, 2, 6, 5), ("ell", 198, 60, 6, 5), ("ell", 22, 126, 5, 4),
+    ("ell", 100, 162, 7, 5),
     ("ell", 52, 40, 12, 8), ("ell", 164, 120, 12, 8), ("ell", 30, 116, 10, 7),
     ("ell", HIDDEN_DOOR[0], HIDDEN_DOOR[1], 5, 5),
 ]
@@ -139,7 +142,7 @@ def road_dist(gx, gy, names=None):
     return SPEC.road_dist(gx, gy, names)
 
 
-CAVES = {(22, 124): ("ent_burial_barrow", 8, 6)}
+CAVES = {(22, 124): ("ent_burial_barrow", 8, 6), (100, 164): ("ent_black_ordu", 8, 7)}
 
 SUBZONES = [   # (table_key, x, y, w, h, display_name) - later registrations win on overlap
     ("The Golden Edge", 0, 0, 200, 170, "The West Steppes"),
@@ -182,7 +185,7 @@ def build_layout():
     return L
 
 
-NO_TREES = [(52, 40, 16, 11), (164, 120, 16, 11), (30, 116, 12, 9), (150, 8, 8, 6), (194, 60, 8, 6)]
+NO_TREES = [(100, 158, 10, 8), (52, 40, 16, 11), (164, 120, 16, 11), (30, 116, 12, 9), (150, 8, 8, 6), (194, 60, 8, 6)]
 
 
 def open_ground(L):

@@ -334,6 +334,8 @@ ZONE_BACKGROUND = {
     "The Dreadmaul Den": "mossy_dungeon",         # the ogres' dug spiral
     "The Kurgan": "mossy_dungeon",                # the burial mound's passages
     "The Ember Clutch": "bs_egg_cave",            # the brood's egg-chambers; the Scorch's subzone too (SB1)
+    "The Black Ordu": "bs_burn_line",             # the Tenth Banner's camp in its burned hollow (until its own art)
+    "The Black Ordu: The Kiln Below": "bs_egg_cave",   # the dragons' kiln and brood cells under the ordu
     # the Steppes' subzones whose ground isn't their half's (names checked unique, 9 Dec 2026)
     "The Golden Edge": "bs_east_steppes",         # the west half's unburned grass
     "The Smoke Line": "bs_burn_line",             # where the east half is already burning

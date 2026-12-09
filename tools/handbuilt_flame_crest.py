@@ -100,6 +100,7 @@ NPC_POSITIONS = {
     # ---- the Herders' Yard: the Nine Banners' envoy and their horses
     "fc_envoy":         (36, 78),     # Baatar, the Nine Banners' envoy to the Horde
     "fc_horse_trader":  (48, 88),     # the herders' horse trader
+    "fc_herd_master":   (54, 94),     # Ganbold, who keeps the Banners' remounts in the corral (9 Dec 2026)
     "pt_fc_hide":       (28, 86),     # skinning and leatherworking
     "pt_fc_fish":       (22, 94),     # cooking and fishing
     # ---- the Lookout

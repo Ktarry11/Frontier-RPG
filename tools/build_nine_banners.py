@@ -109,8 +109,9 @@ FACTION = {
     ],
     "quest_rep": {"_comment": "Per quest, paid by giver (tools/build_burning_steppes_quests.py).",
                   "default": 225, "boss": 250, "capstones": {}, "zones": []},
-    "dungeon_rep": {"_comment": "A boss kill in Mazthoril pays 75, until Blackrock Mountain has a dungeon.",
-                    "per_boss": 75, "dungeons": ["Mazthoril", "Mazthoril: The Deep Lair"]},
+    "dungeon_rep": {"_comment": ("A boss kill in the Black Ordu pays 75: the Tenth Banner's camp and the kiln under it "
+                                 "(tools/build_black_ordu_content.py, Kyle 9 Dec 2026)."),
+                    "per_boss": 75, "dungeons": ["The Black Ordu", "The Black Ordu: The Kiln Below"]},
 }
 #: the burners in the grass (10 a kill to Honored) and the black dragonflight on the Scorch (10 a kill to Revered)
 KILL_REP_HONORED = ["Grassfire Elemental", "Smoke-Choked Wraith", "Camp-Raiding Whelp", "Burn Line Whelp",
