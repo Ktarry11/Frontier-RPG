@@ -1,0 +1,126 @@
+{
+ "bond": {
+  "home": "The West Steppes",
+  "dials": {
+   "warmth": 1.1,
+   "nerve": 1.3,
+   "pride": 1.5,
+   "restless": 0.8
+  },
+  "likes": [
+   "beast",
+   "quest"
+  ],
+  "dislikes": [
+   "quest_abandoned",
+   "grinding"
+  ],
+  "stages": {
+   "stranger": "Saif Al Ketbi, riding with the Nine Banners. Please, stand to my right, Najma doesn't care for strangers on her left, and she's a better judge of people than I am.",
+   "acquaintance": "Al Ain, in the Emirates, the garden city, with the date palms and the falaj running through the oasis. My father put a falcon on my wrist when I was six, and I've never been without one since.",
+   "companion": "My wife Mariam and our three children are in Al Ain, or they were. Hamdan, the youngest, was seven and had just started asking to hold the falcons. I was going to let him hold Najma that winter.",
+   "friend": "I pray five times a day toward a direction I guessed at the first night, and I still don't know if I guessed right. Some nights I think God hears me anyway. Some nights I'm only talking to the grass.",
+   "sworn": "My father said a falconer and his bird hunt as one, or not at all. I've only ever said that about Najma. I'm saying it about you now, and I mean it the same way."
+  },
+  "moments": [
+   {
+    "id": "the_hood",
+    "stage": "friend",
+    "when": "talk",
+    "prompt": "He's turning the little leather falcon hood with the red tassel over in his hands by the fire, very gently.",
+    "options": [
+     {
+      "text": "Your father made that?",
+      "trust": 12,
+      "reply": "He made it for my first falcon, when I was six, and every falcon since has worn it. Najma doesn't need it any more. I can't stop carrying it."
+     },
+     {
+      "text": "Why doesn't she wear it?",
+      "trust": 3,
+      "reply": "She's trained, she doesn't need to be calmed. The hood is for me now, I think, not for her."
+     }
+    ]
+   },
+   {
+    "id": "first_wipe",
+    "stage": "any",
+    "when": "wipe",
+    "prompt": "After the wipe he's on one knee with Najma on his glove, smoothing her feathers before he even looks at himself.",
+    "line": "Alhamdulillah, she's unhurt, and so are most of you. Let me see the rest.",
+    "options": [
+     {
+      "text": "You checked the falcon first?",
+      "trust": 6,
+      "mood": 2,
+      "reply": "She can't tell me when she's hurt, and you can. Forgive me, it's habit. Show me where it hurts."
+     },
+     {
+      "text": "We pushed too hard.",
+      "trust": 8,
+      "mood": 4,
+      "reply": "We did, and a falconer knows better than to fly a bird twice into the wind. Next time we wait for it to turn."
+     }
+    ]
+   }
+  ],
+  "lines": {
+   "bored_warning": "We've hunted this same grass for days, and Najma's bored, and when she's bored she bites. Somewhere new, please.",
+   "leaving_good": "A good season, all of it, and every one of you rode well. I'll be with the Banners in the West Steppes for a while, so visit us when you can.",
+   "leaving_bored": "Forgive me, but I won't fly Najma over the same ground again and again. Find me at the Banners' camp when there's somewhere new.",
+   "after_wipe": "Up, slowly, everyone. I'll look you each over, and then her.",
+   "wipe_warning": "Twice we've fallen, and a falconer doesn't fly a tired bird a third time. I'm thinking of calling her down.",
+   "wipe_leave": "No, I'm calling her down, I'm going back to the Banners. I won't watch you fall a third time.",
+   "zone_warning": "This country's beyond us, and Najma won't fly over it, which tells you something. We should turn back.",
+   "zone_leave": "I'm returning to the Banners' camp, and I'd ask you to come too. We'll hunt here when we're ready.",
+   "gear_refuse": "Thank you, no, I'll keep my own leathers. Najma knows the smell of them.",
+   "gear_taken": "It's yours, take it, with my blessing. I've made do with less in the desert.",
+   "gear_short": "My leathers are scorched through from the burn line. Something light and tough, please, with a good glove.",
+   "gear_upgrade": "Mashallah, this is fine work, look at the stitching. Najma will approve, and she's hard to impress.",
+   "back": "Ahlan, you've returned! Najma's been watching the road for you, and pretending she hasn't.",
+   "send_word": "Saif has sent word from the Banners' camp in the West Steppes. Najma's rested, and he's ready to hunt.",
+   "walkout_talk": "I went without a word, and that's not how my father raised me. Sit with me, and I'll explain.",
+   "neglect": "So long on the bench that Najma learned to steal Aigerim's lunch. Aigerim has not forgiven either of us.",
+   "asked_to_stay": "As you wish, one more hunt. After that Najma needs rest, and so do I.",
+   "on_break": "Saif is hunting with the Nine Banners in the West Steppes. He'll be ready to ride again soon.",
+   "mail_yes": "Your letter reached me, alhamdulillah. Najma and I'll ride for {town} at first light.",
+   "mail_later": "Not yet, forgive me, the Banners are watching the burn line and they need every eye. Ask me again soon.",
+   "mail_see_me": "That should be said over tea, not in ink. Ride out to the Banners' camp and I'll make some."
+  }
+ },
+ "banter": {
+  "town_arrive": [
+   {
+    "text": "First, somewhere quiet for Najma, then somewhere quiet to pray, then food. In that order, please.",
+    "kind": "open"
+   },
+   {
+    "text": "I'll find the market. There's always a merchant with good dates, even here.",
+    "kind": "reply"
+   }
+  ],
+  "dungeon_clear": [
+   {
+    "text": "Alhamdulillah, everyone's whole. A good hunt, all of you.",
+    "kind": "open"
+   }
+  ],
+  "boss_down": [
+   {
+    "text": "Down it comes, like a bustard to a saker! Well flown, everyone!",
+    "kind": "reply"
+   }
+  ],
+  "close_call": [
+   {
+    "text": "Stay behind me, and keep still! Najma, go for its eyes!",
+    "kind": "open"
+   }
+  ],
+  "zone_arrive": [
+   {
+    "text": "Look how far she can see from up there. This is good country for a falcon.",
+    "kind": "open"
+   }
+  ]
+ }
+}

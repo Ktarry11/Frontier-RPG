@@ -1,0 +1,316 @@
+{
+ "voice": "einar_tinker.voice.md",
+ "arc": {
+  "shape": "settle",
+  "alt": "slide"
+ },
+ "lines": {
+  "g_roast": [
+   "That fight had the elegance of a boiler with a stuck valve, all noise and nobody steering.",
+   "We moved like a committee designing a bridge, and the bridge fell into the fjord."
+  ],
+  "g_fire_back": [
+   "Says the person who tried to fix a pump with a hammer and a prayer.",
+   "Oh, very good, and I'll engrave that on the next pipe I weld, right where everyone can see it."
+  ],
+  "g_pile_on": [
+   "Yes, and the schematics were worse than that.",
+   "Correct, and I have the readings to prove it."
+  ],
+  "g_peacemake": "Right, both of you, step back from the boiler. In Grindavik we'd settle this in the hot pot with nobody wearing anything but a grudge.",
+  "g_take_side": "The numbers favour {name} here, and I'm only an engineer, so I go with the numbers.",
+  "g_left_out": "Nobody consults the engineer, of course. I'll go fix something nobody asked me to fix.",
+  "g_include": "{name}, come and hold this spanner for me while I tighten something. You've been on the edge of the steam all night.",
+  "g_bad_plan": "No, that design fails at the first joint, and the joint is us. Let's draw it again.",
+  "g_plan_yes": "Good, that'll hold pressure. Simple, sturdy, nobody explodes, so off we go.",
+  "g_plan_no": "No, we go the slow way and bleed the line first. Fast ways in this valley end in steam burns.",
+  "g_hype": "Wonderful, all of you, pressure holding, nobody cooked! I'm very proud!",
+  "g_toast": "To everybody still in one piece, and to good valves. Skal, all of you!",
+  "g_cheers": "Skal, everybody, raise them up! Drink water as well, your seals are drying out, I can tell.",
+  "g_quiet_line": "In Grindavik in January the sun barely comes up, and you sit in the hot pot under the stars with steam rolling off the water and snow landing in your hair. My kids used to try to catch it on their tongues.",
+  "g_after_wipe": "Okay, slowly, everybody, up we come. Let me check each of you for leaks before anyone stands.",
+  "g_crew": "This is a good crew. Any of you could run my control room, and nobody touches my control room.",
+  "g_exasperated": "Oh, for the love of Thor, again? Excuse me while I take a kettle apart and recover.",
+  "g_love_sharp": "{name} notices the hairline crack before the pipe bursts. Svartsengi would have taken you on in a heartbeat.",
+  "g_love_kind": "{name} looks after people the way a good engineer looks after a plant, quietly and every day.",
+  "g_love_funny": "{name} keeps the whole camp laughing, and laughing keeps the pressure down. It's basically physics.",
+  "g_love_brave": "{name} walks onto the crust when it's cracking and doesn't blink. I admire it from a safe distance.",
+  "g_love_steady": "{name} never panics, not even when the gauge is in the red. You'd make a superb control room operator.",
+  "g_love_clever": "{name} thinks three stages ahead, like a good turbine. It's a pleasure to watch.",
+  "g_love_honest": "{name} says so plainly when my design's rubbish. Every engineer needs one of those.",
+  "g_love_quiet": "{name} is quiet like a well-built pump, humming along doing important work. I find it soothing.",
+  "g_love_fierce": "{name} hits things like a geyser going off. Stand well back, admire, take notes.",
+  "g_love_warm": "{name} makes every evening feel like a hot pool in January. That's the highest praise an Icelander has.",
+  "g_loved": [
+   "Stop it, you'll fog up my goggles, and then I'll weld something to my own hand.",
+   "Takk, that's very kind. Come, I'll make coffee on the vent, it's the good spot."
+  ],
+  "g_hate_sharp": "{name} has a tongue like a cutting torch, and calls it wit. It's just burning people.",
+  "g_hate_kind": "{name} is so gentle they'd let a pipe burst rather than tell someone they fitted it wrong.",
+  "g_hate_funny": "{name} makes jokes when somebody's hurt. I love a joke, but timing is engineering too.",
+  "g_hate_brave": "{name} runs out onto the thin crust before anyone's tested it. I've seen what lava does to boots.",
+  "g_hate_steady": "{name} refuses to hurry even with the pressure climbing. There's calm, and there's being boiled slowly.",
+  "g_hate_clever": "Whatever I design, {name} has a better version. The vent doesn't care who's cleverer.",
+  "g_hate_honest": "{name} blurts out every hard truth the second it arrives. Some readings you report after the shift.",
+  "g_hate_quiet": "{name} never reports a fault, not one. A silent leak is the most dangerous kind there is.",
+  "g_hate_fierce": "When {name} gets angry in a fight, their hands strip threads. Then we all have to fix it.",
+  "g_hate_warm": "{name} hovers over everybody like an overprotective thermostat. Let people get a little cold sometimes.",
+  "g_respect": "You and I clash, {name}, but your work holds. I respect anything that holds.",
+  "g_call_out": "{name}, you opened the valve before I'd checked the line. Scalds come from exactly that.",
+  "g_stung": "Oof, {name}, that got through the insulation.",
+  "g_concede": "{name} was right and my calculations were wrong. I'm revising the drawings.",
+  "g_nod": "Lovely work, {name}, tidy and precise.",
+  "g_callback_save": "{name} hauled me off that crust before it gave way. I'll build you anything, anything at all.",
+  "g_callback_clutch": "Remember {name} keeping the whole fight running while I was out of power? I wrote it in my logbook.",
+  "g_callback_callout": "{name} told me, way back, that my jokes were a pressure valve I never closed. Annoyingly, the reading was accurate.",
+  "g_former_rivals": "{name} and I used to argue about every repair. Now theirs is the second opinion I trust most.",
+  "g_changed": "This crew's got me talking about things I'd welded shut. My ex-wife wouldn't recognise me.",
+  "g_unguarded": [
+   "Katrin wanted to be a volcanologist, she was nine and she'd decided. Oli wanted to be a pizza. I'd let him be a pizza, gladly, if he'd just ring.",
+   "Every morning I decide they're fine, on purpose, like flipping a switch. Some mornings the switch sticks."
+  ],
+  "g_clipped": "Ah, it's nothing, a loose thought. Who needs patching?",
+  "g_noticed_open": "Einar's been mentioning Katrin and Oli lately with no joke after. Everyone's letting him.",
+  "arg_ask": [
+   "Two designs, {player}, and both have a weak joint. Pick one, please, before something bursts.",
+   "Somebody has to sign off on this, {player}, and I'd rather it was you."
+  ],
+  "arg_backed_me": "Takk, {player}, I hoped you'd read the drawings the same way.",
+  "arg_backed_them": "Fine, {player}, we build it your way. I'll keep a spanner handy.",
+  "arg_stayed_out": "You stayed out of that one, {player}. Very diplomatic, and I noticed the silence.",
+  "arg_always_their_side": "You back {name} every time, {player}, without fail. I've started a spreadsheet.",
+  "arg_wallflower": "If everybody's going to stare at the drawings, I'll sign them off, and nobody complains when it works.",
+  "arg_reject": "I won't run that one, {player}, not with people in the line. I'll follow you a long way, but not into that.",
+  "arg_grumble": "Right, we'll test it your way. I'll be taking measurements, very politely.",
+  "arg_settled": "Good, design approved, so we build it. No more meetings.",
+  "seen_listens": "{player} hears out the whole team before deciding. The best plant manager I ever had did that.",
+  "seen_truth": "{player} reports the real readings, even the ugly ones. In my line of work that's everything.",
+  "seen_jokes": "{player} gets people laughing when the gauges are in the red. That's a safety feature, honestly.",
+  "seen_stays_out": "{player} never steps into a quarrel. Sometimes the engineer in charge has to walk into the steam.",
+  "seen_biased": "{player} has favourites in this crew, and anyone with a gauge could read which.",
+  "seen_harsh": "{player} runs people hard. Some machines need that, and some just need oiling.",
+  "seed_right": "The call you made at the vent tested out perfectly, {player}. I checked the numbers in my head on the walk.",
+  "seed_remember": "What you said on the road is still rattling round my head, {player}, in a good way, like a loose bolt I'm fond of.",
+  "seed_wrong": "That call was wrong, {player}. The pipe held, but that was luck, and luck isn't a safety rating.",
+  "talk_aftermath_near_death": "That was very close to boiling point, {player}. Stand by the vent with me a moment and let's both breathe.",
+  "talk_aftermath_wipe": "Total system failure. Grab a seat by the vent, and we'll run a proper fault analysis, stage by stage.",
+  "talk_aftermath_blame_self": "That failure was mine, {player}. I misread the pressure, and everybody paid for it.",
+  "talk_aftermath_first_clear": "We cleared it, all of us, and the system held! Oh, that's a beautiful feeling.",
+  "talk_development": "Spare me a minute, {player}? There's pressure building in my head and I'd like to bleed it.",
+  "talk_relationship_hard_on": "You've been running {name} hot lately, {player}, hotter than they're rated for.",
+  "talk_relationship_likes_me": "{name} has taken to watching me weld, {player}. I suspect it's the sparks, but I'm choosing to think it's me.",
+  "talk_relationship_respect_hate": "{name} grinds my gears, {player}, and still they'd be the first one I patch in a fight. Explain the physics of that.",
+  "talk_relationship_acting_off": "{name}'s readings have been wrong all week, {player}, quiet and pale. There's a leak in there somewhere.",
+  "talk_confrontation_favour": "All the work goes through {name} with you, {player}, and the rest of the system feels it.",
+  "talk_confrontation_dislike": "The temperature drops every time {name} speaks to you, {player}, and everyone's noticed.",
+  "talk_confrontation_risks": "You run hotter than spec, {player}, on purpose. Boilers that run like that don't last.",
+  "talk_confrontation_wrong": "Your read on {name} is off, {player}, and an engineer reports faults.",
+  "talk_confrontation_trust": "Would you trust me in the control room, {player}, honestly? Tell me before the next run.",
+  "talk_confrontation_decided": "Looks like you've signed off on {name}, {player}. Fingers crossed the tolerances hold.",
+  "talk_lands_aftermath": "Takk, {player}, that eases the pressure considerably.",
+  "talk_lands_development": "That's sound advice, and I'm taking it, which surprises even me.",
+  "talk_lands_relationship": "Your read on {name} beats my gauges. Coffee with them tonight, I think.",
+  "talk_lands_confrontation": "Right, message received. We both recalibrate, yes?",
+  "talk_shrug_aftermath": "Possibly, possibly not. Let me sleep on it next to a nice warm vent.",
+  "talk_shrug_development": "Could be, could be not. The data's inconclusive.",
+  "talk_shrug_relationship": "No idea, to be honest. {name} doesn't come with a manual.",
+  "talk_shrug_confrontation": "Let's see how it tests out, then.",
+  "talk_stings_aftermath": "That's a hard reading to take tonight. I'll go and dismantle something.",
+  "talk_stings_development": "Not what I hoped the numbers would say. Doesn't make them wrong.",
+  "talk_stings_relationship": "That's not fair to {name}, and not to me either. Let's leave it.",
+  "talk_stings_confrontation": "That stung, {player}. I'm going for a walk on the crust.",
+  "talk_door_closed": "Not right now, I'm in the middle of a rebuild and my head's full of washers.",
+  "talk_re_aftermath_comfort": "Takk, {player}, that was gentle, and gentle is exactly what was needed.",
+  "talk_re_aftermath_honest": "Yes, you're right, and I hate it. Better the reading comes from a friend than from an explosion.",
+  "talk_re_aftermath_joke": "Ha, you're terrible! But I laughed, so the pressure's down anyway.",
+  "talk_re_aftermath_listen": "You let me ramble about valves at a time like this. That's real friendship.",
+  "talk_re_aftermath_tough": "Right, it failed, it's logged, we rebuild tomorrow. Very sensible of you.",
+  "talk_re_clear_comfort": "It was a lovely run, wasn't it? Every gauge in the green.",
+  "talk_re_clear_honest": "We did well, but one joint nearly went. Let's reinforce it before next time.",
+  "talk_re_clear_joke": "Ha, for that I'll make everyone a proper Icelandic hot dog, if I can find a sausage that isn't scary.",
+  "talk_re_clear_listen": "Thanks for listening to me go on. A good run makes me chatty, well, chattier.",
+  "talk_re_clear_tough": "Right, that's the party over, tomorrow we run it again.",
+  "talk_re_confrontation_comfort": "That's kind of you, takk. I'll accept it.",
+  "talk_re_confrontation_honest": "Clear, plain, no fluff, good. Give me answers like that every time.",
+  "talk_re_confrontation_joke": "You'd crack a joke during a meltdown. Fine, that's the end of it.",
+  "talk_re_confrontation_listen": "You heard me out properly, and that's enough. The system's restored, you and me.",
+  "talk_re_confrontation_tough": "Right, you said it plain. I'll stop pushing on it.",
+  "talk_re_development_comfort": "That's lovely of you. I'll keep it next to the gauge.",
+  "talk_re_development_honest": "That's an honest reading, and I needed honest more than nice.",
+  "talk_re_development_joke": "Ha, there might be something to that! You sound like Solveig, and she was right most of the time, sadly.",
+  "talk_re_development_listen": "You let me talk about geothermal efficiency for an hour. Nobody has ever done that.",
+  "talk_re_development_tough": "Right, less brooding, more building. My father used to say that, and then go fishing.",
+  "talk_re_relationship_comfort": "Perhaps I've been all spanner with {name}, when oil would have served. I'll be gentler.",
+  "talk_re_relationship_honest": "That's a fair reading on {name}, and I wish the needle sat somewhere else.",
+  "talk_re_relationship_joke": "Ha, {name} and I should probably build something together and stop talking.",
+  "talk_re_relationship_listen": "Takk for letting me vent about {name}. The pressure's right down now.",
+  "talk_re_relationship_tough": "Right, I'll sort it out with {name} myself. Good nudge, I needed it.",
+  "arc_cracks": "I flipped the switch this morning, {player}, they're fine, they're fine, and it wouldn't stay down. I built a whole pump before breakfast to stop thinking.",
+  "arc_turn": "I've been living like I'm in a waiting room, {player}, being cheerful until somebody calls my name. Maybe I need to start living here, properly.",
+  "arc_become": "The heat line's running to Thorium Point, the freed yard's warm, and I've stopped waiting. If Katrin and Oli turn up, they'll find their father built something good. If they don't, I still did.",
+  "arc_failed": "I'll be out on the crust for a bit. Go to sleep without me tonight.",
+  "alt_turn": "Ha, it's fine, everything's fine, it's all fine! Isn't it funny how fine it all is?",
+  "alt_become": "I'm cheerful, I'm always cheerful. If I stop being cheerful the whole thing comes apart, so I don't stop.",
+  "g_roast_after": "That was a mess, everybody, and I love this crew, and tomorrow we run it properly.",
+  "g_after_wipe_after": "Slowly, everyone, up you come. Everyone's here, and that's my only reading tonight.",
+  "g_toast_after": "To everyone here, and to the ones we're still hoping for. Say a name, if you like.",
+  "g_crew_after": "This is my crew, all of you, my plant. I'd keep every one of you warm through any winter.",
+  "g_quiet_line_after": "I used to sit in the hot pot under the stars alone after the kids went home. Now I drag one of you along to look.",
+  "g_loved_after": "Ah, takk, really. Come, coffee's on the vent, there's always coffee.",
+  "g_roast_alt_after": "Ha, that was a disaster! Fine, fine, everything's fine, let's do it again!",
+  "g_after_wipe_alt_after": "Up we get, ha, all fine, nothing's wrong, nothing's ever wrong!",
+  "g_toast_alt_after": "To everything being fine. It's always fine.",
+  "g_crew_alt_after": "You're a great crew, wonderful, the best, really. I need to go and fix something.",
+  "g_quiet_line_alt_after": "The hot pot in Grindavik. I don't think about it, I've got far too much to do.",
+  "g_loved_alt_after": "Ha, thanks, very kind, can't stop, something's leaking.",
+  "lately_lean": "Talks about Katrin and Oli more these days, and doesn't make a joke afterwards.",
+  "lately_lean_alt": "Laughs at everything now, even when nothing's funny.",
+  "lately_set": "Started sketching a heat line to Thorium Point in his logbook, page after page.",
+  "lately_set_alt": "Hasn't stopped working in days, and laughs when anyone asks him to rest.",
+  "lately_done": "Seems settled, easy in himself, and keeps the whole camp's coffee hot.",
+  "lately_done_alt": "Grins all day and sits alone by the vent all night.",
+  "lately_failed": "Has stopped making jokes, and sits staring at his pressure gauge.",
+  "t_raise": [
+   "Right, everyone, kettle's on, a question, and every hand goes up: {topic}",
+   "One for the fire, please, and the engineer answers last: {topic}"
+  ],
+  "t_react_warm": "Oh, {name}, lovely, that's going in the logbook.",
+  "t_react_laugh": "Ha, {name}, that's ridiculous, brilliant!",
+  "t_react_tease": "That's a theoretical answer, {name}. Let's hear the practical one.",
+  "t_react_same": "Yes, {name}, mine too, word for word!",
+  "t_ask_player": "Over to you, {player}. Everybody's watching the gauge.",
+  "t_guess_player": "Prediction, {player} gives us four very efficient words and then reads the whole room like a gauge.",
+  "topic_miss_most": "The hot pot in Grindavik on a January night with snow falling on the steam, and Katrin and Oli racing each other to the deep end.",
+  "topic_first_night": "I slept next to a vent with my wrench under my pillow, which in Iceland we'd call camping.",
+  "topic_worst_shift": "The night they evacuated Grindavik. I was at the plant keeping the heat running for everyone else while my own town emptied.",
+  "topic_last_meal": "A lamb hot dog from the stand by the harbour, eaten in the car, on the way to the night shift.",
+  "topic_useless_skill": "I can tell you the temperature of a borehole by the sound of the steam. Here every vent's speaking a different dialect.",
+  "topic_here_better": "There's more heat in this valley than in all of Iceland. An engineer's dream, if you ignore the fire elementals.",
+  "topic_kid_trouble": "I boiled an egg in the town's hot water main at eleven by drilling into it. It worked, and my father had to explain it to the council.",
+  "topic_settle_down": "A little house with a hot tub I built myself, piped straight off a vent, and the kids visiting every summer."
+ },
+ "history": [
+  {
+   "id": "grindavik",
+   "stage": 0,
+   "open": "I grew up in Grindavik, {player}, a fishing town that sat right on top of a volcano. When it finally erupted, everyone acted surprised, and I never understood why.",
+   "options": [
+    {
+     "text": "What happened to the town?",
+     "reply": "Emptied, in a night. The lava stopped at the walls they'd built, mostly. I kept the heat running at the plant while my own street went quiet.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "That explains a lot about you.",
+     "reply": "Ha, yes, I get that a lot. We're a calm people, because panicking is pointless when the ground's on fire.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Do you miss it?",
+     "reply": "The hot pool, the harbour, the smell of the fish factory. Yes, all of it, even the smell.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "the_kids",
+   "stage": 1,
+   "open": "Katrin was nine and Oli was six, {player}. They lived in Copenhagen with their mother, and I flew out every month to see them.",
+   "options": [
+    {
+     "text": "Tell me about them.",
+     "reply": "Katrin had decided to be a volcanologist, with total certainty. Oli wanted to be a pizza when he grew up, and I said that was a fine career.",
+     "trust": 2,
+     "impression": "listens"
+    },
+    {
+     "text": "A pizza?",
+     "reply": "With extra cheese, he was very specific about it. Frankly it's a better plan than most.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "Do you think they're all right?",
+     "reply": "I've decided they are, every morning, on purpose. Some mornings it's harder to decide than others.",
+     "trust": 2,
+     "impression": "truth"
+    }
+   ]
+  },
+  {
+   "id": "svartsengi",
+   "stage": 2,
+   "open": "I was in the control room at Svartsengi, {player}, reading a pressure log, when the floor got very warm, very fast. I unscrewed this gauge from panel three on my way out the door.",
+   "options": [
+    {
+     "text": "Why the gauge?",
+     "reply": "Katrin called it Grandpa Gauge, because it was old and grumpy. I didn't think about it, my hands just did it. Now it's the most useful thing I own.",
+     "trust": 2,
+     "impression": "truth"
+    },
+    {
+     "text": "And then?",
+     "reply": "Then I walked out of the door into this valley with a wrench in one hand and the gauge in the other, and a dwarf asked if I could fix his bath house.",
+     "trust": 2,
+     "impression": "jokes"
+    },
+    {
+     "text": "You don't have to tell me more.",
+     "reply": "Takk, that's kind. I like telling it, mostly. It's the waiting after that I keep to myself.",
+     "trust": 2,
+     "impression": "listens"
+    }
+   ]
+  }
+ ],
+ "milestones": {
+  "friend": {
+   "open": "Here's the truth of it, {player}. Each morning I decide Katrin and Oli are fine, on purpose, like flipping a switch. Some mornings the switch sticks, and on those I build things until it doesn't.",
+   "options": [
+    {
+     "text": "Then build something with me.",
+     "reply": "You'd do that? Then I've got a heat line I've been drawing for a year, and I'd love a second pair of hands.",
+     "trust": 3
+    },
+    {
+     "text": "You don't have to be cheerful for me.",
+     "reply": "Oh, well, that's new to me, and very kind. I might take you up on it.",
+     "trust": 3
+    }
+   ]
+  },
+  "sworn": {
+   "open": "Sworn, you and I, then. Back home I kept a whole town warm through the winter, {player}. Out here I'll settle for keeping you warm, and alive, wherever you go.",
+   "options": [
+    {
+     "text": "And laughing at your jokes?",
+     "reply": "Ha, that part's mandatory, I'm afraid. It's in the contract, page one.",
+     "trust": 3
+    },
+    {
+     "text": "I'll keep you warm too.",
+     "reply": "Then we're a closed loop, you and me, the most efficient kind. Takk for that.",
+     "trust": 3
+    }
+   ]
+  },
+  "reconciled": {
+   "open": "We've had a fault between us, {player}, and I don't like faults. Shall we reset the system and start again?",
+   "options": [
+    {
+     "text": "System reset.",
+     "reply": "Wonderful, rebooting now. Coffee's on the vent.",
+     "trust": 3
+    },
+    {
+     "text": "Only if you fix my boots.",
+     "reply": "Ha, deal, I'll even make them waterproof, more or less.",
+     "trust": 3
+    }
+   ]
+  }
+ }
+}
