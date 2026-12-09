@@ -71,8 +71,43 @@ boss sheet is drawn. The Nine Banners' card and the steppe horse were already Ky
 - The Gorge's skull levels were named `_HF`, the same as the Hollow Fangs', and a full rebuild of the hidden content
   would have dropped the Hollow Fangs' quests to 47-49. Renamed `_HFF`. The shipped data was never wrong.
 
+## The Black Ordu (55-58), the Steppes' home-brew dungeon (9 Dec 2026)
+Kyle: "One frontier zone and one home brew for it as well. Maybe one to help nine banner rep", then "11 boss 2 floor
+dungeon", 55-58. Original Frontier story, no WoW dungeon underneath: the Nine Banners were ten, and the Tenth Banner
+took the black dragonflight's bargain.
+
+| Floor | Size | Levels | Bosses |
+|---|---|---|---|
+| The Black Ordu | 190x140 | 55-57 | Ongar the Herd-Burner, Mother Saran the Felt-Presser, Arslan the Black Bow, Burnfeather, Tulga the Black Drum, Khan Temir of the Tenth Banner (finale) |
+| The Kiln Below | 170x140 | 57-58 | Pyrestoker Vaegrim, Ashmaw the Broodguard, The Remade, Altani the Dragon's Voice, Ghazrath the Patient (finale) |
+
+- Maps `tools/handbuilt_black_ordu.py`, bake `tools/bake_black_ordu.py`, content `tools/build_black_ordu_content.py`,
+  scripts `combat/encounters/black_ordu.py` (the dungeon rule is the Bargain's Brand, a magic-dispellable burn).
+- The door is a black ger flanked by black horsehair standards in the West Steppes' black grass, made from Kyle's SB2
+  art (`ent_black_ordu`, and `tb_*` props inside).
+- 21 creatures, 44 boss items (item level + 3, every armour type and template), Atlas lore and ability text, a heroic
+  board quest, its heroic drops on the Frontier Mark shelf.
+- The Nine Banners' dungeon rep moved here from Mazthoril (75 a boss).
+- Six quests from Flame Crest's Herders' Yard, all paying the Nine Banners: Ganbold the herd-master (new), Herbalist
+  Altan, Tanner Dulma and Cook Saule. Every boss is named in one.
+- Tuned in tools/sim_dungeon_runs.py against Mazthoril: a rested party clears the ordu 3 of 3 and the kiln 3 of 4; a
+  party that never stops to eat or drink loses runs on both floors, which is where Mazthoril sits too.
+- The bosses and the Tenth Banner Rider are Kyle's BO1 and BO2 (`claude/black_ordu_boss_prompts.md`, 9 Dec 2026); the
+  rest of the trash borrows the bandit set, the burning deathcharger and the black flight's art.
+
+## A frontier zone (9 Dec 2026)
+One frontier, behind one of the four new skull zones, placed blind: **The Eight Lakes** (58-59), Mongolia's Naiman
+Nuur. A new topology, the necklace: a lava ring round the biggest lake with three gaps in it, and seven lakes strung
+round the outside. Grandfather Tseveen keeps the ovoos and gives four quests; three bosses (the Lus of the Eighth Lake,
+the Savdag of the Cone, the Taimen King), each with an epic, and a heroic-only neck.
+
+## Fixed along the way (9 Dec 2026)
+- The four skull zones built for these zones (the Wetlands', Badlands', Gorge's and Steppes') had their maps and content
+  but their doors were never cut into `data/world/secrets.json`, so none could be entered. Cut with
+  `tools/build_new_zone_secrets.py`; every new hidden zone needs that run.
+
 ## Left for later
-- The Steppes cave boss sheet.
+- The Steppes cave boss sheet (the three caves' nine bosses still borrow sprites).
 - Recruits for the Wetlands, Badlands, Searing Gorge and Burning Steppes.
 - Blackrock Mountain's dungeon.
 - Backlog (Kyle, 8 Dec 2026): more mounts that drop very rarely from heroic or dungeon bosses, "but not yet".
