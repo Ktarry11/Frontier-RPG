@@ -1,0 +1,420 @@
+{
+  "_notes": "Boss loot for the Searing Gorge's two caves (46-52). ONE item per kill from the boss's four; item_level = boss level + 2. Hand-authored in tools/build_searing_gorge_content.py.",
+  "The Chainmistress": [
+    {
+      "name": "Chainmistress's Barbed Whip",
+      "slot": "main_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 17,
+        "stamina": 17
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 87,
+      "weapon_damage_max": 117,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sgc_chainmistresss_barbed_whip"
+    },
+    {
+      "name": "Shackle-Key Pendant",
+      "slot": "neck",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "sgc_shackle_key_pendant"
+    },
+    {
+      "name": "Chained Gauntlets",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 13,
+        "stamina": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "item_id": "sgc_chained_gauntlets"
+    },
+    {
+      "name": "Second-Link Leggings",
+      "slot": "legs",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "stamina": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "armor_type": "cloth",
+      "armor_value": 80,
+      "stat_template": "spi_healer",
+      "item_id": "sgc_second_link_leggings"
+    }
+  ],
+  "Slag-Fed Golem": [
+    {
+      "name": "Slag-Core Shield",
+      "slot": "off_hand",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 22
+      },
+      "armor_value": 499,
+      "block_value": 58,
+      "stat_template": "str_physical",
+      "item_id": "sgc_slag_core_shield"
+    },
+    {
+      "name": "Golem-Feeder's Apron",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 29,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 80,
+      "stat_template": "int_caster",
+      "item_id": "sgc_golem_feeders_apron"
+    },
+    {
+      "name": "Overfed Hauberk",
+      "slot": "chest",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "attack_power": 23
+      },
+      "armor_type": "mail",
+      "armor_value": 257,
+      "stat_template": "agi_physical",
+      "item_id": "sgc_overfed_hauberk"
+    },
+    {
+      "name": "Molten-Spill Boots",
+      "slot": "feet",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 111,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sgc_molten_spill_boots"
+    }
+  ],
+  "Overseer Maltorius": [
+    {
+      "name": "Maltorius's Overseer Hammer",
+      "slot": "main_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 23
+      },
+      "weapon_damage_min": 119,
+      "weapon_damage_max": 162,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sgc_maltoriuss_overseer_hammer"
+    },
+    {
+      "name": "Overseer's Ledger-Robe",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 82,
+      "stat_template": "spi_healer",
+      "item_id": "sgc_overseers_ledger_robe"
+    },
+    {
+      "name": "Slave-Driver's Grips",
+      "slot": "hands",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "strength": 14,
+        "agility": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 113,
+      "stat_template": "agi_physical",
+      "item_id": "sgc_slave_drivers_grips"
+    },
+    {
+      "name": "Last Link Signet",
+      "slot": "ring",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "strength": 12,
+        "intellect": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "sgc_last_link_signet"
+    }
+  ],
+  "Emberwyrm": [
+    {
+      "name": "Emberwyrm Scale Bracers",
+      "slot": "wrist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 14,
+        "intellect": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 289,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sgc_emberwyrm_scale_bracers"
+    },
+    {
+      "name": "Wyrm-Tube Cowl",
+      "slot": "head",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 73,
+      "stat_template": "int_caster",
+      "item_id": "sgc_wyrm_tube_cowl"
+    },
+    {
+      "name": "Ember-Burned Leggings",
+      "slot": "legs",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "sgc_ember_burned_leggings"
+    },
+    {
+      "name": "Gout-of-Flame Loop",
+      "slot": "ring",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sgc_gout_of_flame_loop"
+    }
+  ],
+  "Lathoric the Black": [
+    {
+      "name": "Lathoric's Black Flame",
+      "slot": "ranged",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 8
+      },
+      "secondary_stats": {
+        "spell_power": 19,
+        "crit_chance_spell": 5
+      },
+      "weapon_damage_min": 79,
+      "weapon_damage_max": 107,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "sgc_lathorics_black_flame"
+    },
+    {
+      "name": "High Priest's Mantle",
+      "slot": "shoulder",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 11
+      },
+      "secondary_stats": {
+        "healing_power": 28
+      },
+      "armor_type": "cloth",
+      "armor_value": 73,
+      "stat_template": "spi_healer",
+      "item_id": "sgc_high_priests_mantle"
+    },
+    {
+      "name": "Altar-Guard Breastplate",
+      "slot": "chest",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 417,
+      "stat_template": "str_physical",
+      "item_id": "sgc_altar_guard_breastplate"
+    },
+    {
+      "name": "Brand-Marked Girdle",
+      "slot": "waist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "agility": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "attack_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 192,
+      "stat_template": "agi_physical",
+      "item_id": "sgc_brand_marked_girdle"
+    }
+  ],
+  "Obsidion": [
+    {
+      "name": "Obsidion's Glass Cleaver",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 41
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "weapon_damage_min": 128,
+      "weapon_damage_max": 173,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sgc_obsidions_glass_cleaver"
+    },
+    {
+      "name": "Lake of Fire Hauberk",
+      "slot": "chest",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "agility": 21,
+        "spirit": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 283,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sgc_lake_of_fire_hauberk"
+    },
+    {
+      "name": "Molten Glass Mantle",
+      "slot": "shoulder",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 15,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "spell_power": 16
+      },
+      "armor_type": "cloth",
+      "armor_value": 74,
+      "stat_template": "int_caster",
+      "item_id": "sgc_molten_glass_mantle"
+    },
+    {
+      "name": "Heart of the Ring",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "sgc_heart_of_the_ring"
+    }
+  ]
+}

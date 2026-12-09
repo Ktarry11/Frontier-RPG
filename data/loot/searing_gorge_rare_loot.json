@@ -1,0 +1,426 @@
+{
+  "_notes": "The Searing Gorge's open-world rares (44-52). ONE item per kill from the rare's four; item_level = the rare's level + 3. Hand-authored in tools/build_searing_gorge_content.py.",
+  "Scald": [
+    {
+      "name": "Scald's Boiling Core",
+      "slot": "neck",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 10,
+        "stamina": 10
+      },
+      "secondary_stats": {
+        "spell_power": 11
+      },
+      "stat_template": "int_caster",
+      "item_id": "sg_scalds_boiling_core"
+    },
+    {
+      "name": "Steam-Vent Leggings",
+      "slot": "legs",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 19
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 160,
+      "stat_template": "agi_physical",
+      "item_id": "sg_steam_vent_leggings"
+    },
+    {
+      "name": "Fumarole Gauntlets",
+      "slot": "hands",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "strength": 11,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "defense_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 267,
+      "stat_template": "str_physical",
+      "item_id": "sg_fumarole_gauntlets"
+    },
+    {
+      "name": "Sulphur-Stained Wraps",
+      "slot": "wrist",
+      "item_level": 49,
+      "rarity": "rare",
+      "required_level": 46,
+      "primary_stats": {
+        "intellect": 8,
+        "spirit": 8
+      },
+      "secondary_stats": {
+        "healing_power": 21
+      },
+      "armor_type": "cloth",
+      "armor_value": 55,
+      "stat_template": "spi_healer",
+      "item_id": "sg_sulphur_stained_wraps"
+    }
+  ],
+  "Old Hrimhorn": [
+    {
+      "name": "Hrimhorn's Glacier Club",
+      "slot": "main_hand",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "weapon_type": "mace_2h",
+      "primary_stats": {
+        "strength": 39,
+        "stamina": 39
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 119,
+      "weapon_damage_max": 162,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "sg_hrimhorns_glacier_club"
+    },
+    {
+      "name": "Meltwater Mantle",
+      "slot": "shoulder",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "intellect": 17,
+        "spirit": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 69,
+      "stat_template": "spi_healer",
+      "item_id": "sg_meltwater_mantle"
+    },
+    {
+      "name": "Yeti-Fur Hauberk",
+      "slot": "chest",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "agility": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 262,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sg_yeti_fur_hauberk"
+    },
+    {
+      "name": "Calving Ice Band",
+      "slot": "ring",
+      "item_level": 50,
+      "rarity": "rare",
+      "required_level": 47,
+      "primary_stats": {
+        "strength": 12,
+        "agility": 12
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_physical",
+      "item_id": "sg_calving_ice_band"
+    }
+  ],
+  "Highlord Mastrogonde": [
+    {
+      "name": "Mastrogonde's Ridge Hammer",
+      "slot": "main_hand",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "weapon_damage_min": 90,
+      "weapon_damage_max": 122,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "sg_mastrogondes_ridge_hammer"
+    },
+    {
+      "name": "Firewatch Commander's Helm",
+      "slot": "head",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "strength": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 339,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sg_firewatch_commanders_helm"
+    },
+    {
+      "name": "Highlord's Signal Rifle",
+      "slot": "ranged",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "weapon_type": "gun",
+      "primary_stats": {
+        "agility": 9,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "attack_power": 15
+      },
+      "weapon_damage_min": 76,
+      "weapon_damage_max": 103,
+      "attack_speed": 2.6,
+      "stat_template": "agi_physical",
+      "item_id": "sg_highlords_signal_rifle"
+    },
+    {
+      "name": "Ridge-Lord's Robe",
+      "slot": "chest",
+      "item_level": 51,
+      "rarity": "rare",
+      "required_level": 48,
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 30,
+        "crit_chance_spell": 8
+      },
+      "armor_type": "cloth",
+      "armor_value": 83,
+      "stat_template": "int_caster",
+      "item_id": "sg_ridge_lords_robe"
+    }
+  ],
+  "Smoldar": [
+    {
+      "name": "Smoldar's Smouldering Heart",
+      "slot": "off_hand",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {
+        "spell_power": 14
+      },
+      "stat_template": "int_caster",
+      "item_id": "sg_smoldars_smouldering_heart"
+    },
+    {
+      "name": "Coal-Bed Treads",
+      "slot": "feet",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 14,
+        "stamina": 14
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 289,
+      "stat_template": "str_physical",
+      "item_id": "sg_coal_bed_treads"
+    },
+    {
+      "name": "Flare-Up Jerkin",
+      "slot": "chest",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "strength": 21,
+        "agility": 21
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 173,
+      "stat_template": "agi_physical",
+      "item_id": "sg_flare_up_jerkin"
+    },
+    {
+      "name": "Ember-Lit Cuffs",
+      "slot": "wrist",
+      "item_level": 53,
+      "rarity": "rare",
+      "required_level": 50,
+      "primary_stats": {
+        "stamina": 10,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 192,
+      "stat_template": "spi_healer",
+      "item_id": "sg_ember_lit_cuffs"
+    }
+  ],
+  "Slagmaw": [
+    {
+      "name": "Slagmaw's Pincer Blade",
+      "slot": "main_hand",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 18,
+        "agility": 18
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 95,
+      "weapon_damage_max": 128,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "sg_slagmaws_pincer_blade"
+    },
+    {
+      "name": "Slag-Plated Girdle",
+      "slot": "waist",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "strength": 12
+      },
+      "secondary_stats": {
+        "hit_rating": 9,
+        "crit_chance_physical": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 294,
+      "stat_template": "str_physical",
+      "item_id": "sg_slag_plated_girdle"
+    },
+    {
+      "name": "Crawler-Shell Coif",
+      "slot": "head",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "agility": 18,
+        "spirit": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 239,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sg_crawler_shell_coif"
+    },
+    {
+      "name": "Molten Rage Choker",
+      "slot": "neck",
+      "item_level": 54,
+      "rarity": "rare",
+      "required_level": 51,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "sg_molten_rage_choker"
+    }
+  ],
+  "Brother Ashveil": [
+    {
+      "name": "Ashveil's Sermon Staff",
+      "slot": "main_hand",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 40
+      },
+      "secondary_stats": {
+        "spell_power": 50,
+        "crit_chance_spell": 13
+      },
+      "weapon_damage_min": 53,
+      "weapon_damage_max": 71,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "sg_ashveils_sermon_staff"
+    },
+    {
+      "name": "Firelord's Vestments",
+      "slot": "chest",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "intellect": 13,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 35
+      },
+      "armor_type": "cloth",
+      "armor_value": 90,
+      "stat_template": "spi_healer",
+      "item_id": "sg_firelords_vestments"
+    },
+    {
+      "name": "Zealot-Hunter's Leggings",
+      "slot": "legs",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "agility": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 26
+      },
+      "armor_type": "leather",
+      "armor_value": 180,
+      "stat_template": "agi_physical",
+      "item_id": "sg_zealot_hunters_leggings"
+    },
+    {
+      "name": "Stake-Burned Spaulders",
+      "slot": "shoulder",
+      "item_level": 55,
+      "rarity": "rare",
+      "required_level": 52,
+      "primary_stats": {
+        "strength": 18,
+        "intellect": 18
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 366,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sg_stake_burned_spaulders"
+    }
+  ]
+}
