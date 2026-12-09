@@ -1483,3 +1483,579 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # THE THIRTY-FIRST (56-58), eerie: Halcyon Rest and the Broad Isle, Keelstone, Moonglade, Ariden's Watch and the
+    # steps of Karazhan. Thirty-one Earthborn woke on the sky islands, and Kaisa Lehtonen has found all but two: Paz and
+    # Ignacio Valdivia, astronomers from the observatory in the Atacama. They saw a star that kept time wrong, its light
+    # arriving before it left, and they followed it down the World Tree and across the world to the tallest tower on the
+    # ground. Paz walked into the Stopped Places on Karazhan's steps and stopped. She's moving, a second a day. Ignacio
+    # has worked out when she'll take her next step, and he's staying until she does.
+    # =================================================================================================================
+    CHAINS["the_thirty_first"] = dict(
+        title=("{name}, Who Counted to Thirty-One", "Earned finding the last two Earthborn of the sky islands."),
+        people=[
+            ("wc_ignacio_valdivia", "Ignacio Valdivia", "Deadwind East", "Karazhan", None, "human", "male", 4,
+             "Thirty years I watched the sky from the Atacama, where there's no cloud and no light and no excuse. "
+             "Now I watch one woman on one stair, and I take the same care."),
+        ],
+        creatures={
+            "Late Light": dict(template="elemental_caster", level=(58, 58), kit="shard_wraith",
+                               sprite="dw_shard_wraith", zones=["Deadwind East"], subs=["Karazhan"], chance=0.4),
+        },
+        items={
+            "wc_31_chart": (
+                "A Chart of the Wrong Star",
+                "A star chart drawn on the back of an Aetherian survey map, in two hands, one neat and one hurried. "
+                "One star is circled again and again, with times written beside it that go backwards."),
+            "wc_31_chillies": (
+                "A Twist of Moonglade Chillies",
+                "A paper twist of small red chillies, grown on a balcony of a kind by Mei-Lin Zhou, wrapped up with a "
+                "note that says, for the Chilean, who asked."),
+            "wc_31_letter": (
+                "Ignacio's Letter to Kaisa",
+                "A letter on observatory log paper in a careful hand, folded once, with two names on the outside and a "
+                "tally of thirty-one strokes, the last one drawn very lightly."),
+        },
+        fights={},
+        quests=[
+            dict(id="wc_31_two", title="The Last Two", giver="ce_tether_lead", turn_in="ce_tether_lead",
+                 zone="Halcyon Rest", level=56, requires=["ceq_old_goldmane", "mg_the_first_morning"],
+                 desc=("Thirty-one Earthborn woke on the sky islands, and Kaisa Lehtonen, who ran search and rescue out "
+                       "of Rovaniemi, has found twenty-nine of them, the last a woman from Toronto who'd been living "
+                       "alone in the old observatory on the Broad Isle. Two are still missing. The Toronto woman told "
+                       "Kaisa something about them before she'd even eaten, and Kaisa hasn't been able to stop thinking "
+                       "about it. She keeps a tally on the inside of her door. Ask her about the last two."),
+                 objectives=[{"type": "dialogue", "topics": ["the_two", "the_observatory", "the_star"],
+                              "label": "Ask Kaisa Lehtonen about the last two"}],
+                 topics={
+                     "the_two": T(
+                         "Who are the last two?",
+                         "Paz and Ignacio Valdivia, a married couple, astronomers, from the big observatory in the Atacama "
+                         "in Chile. They woke on the Broad Isle the same morning as everybody else. The Toronto woman found "
+                         "the observatory empty when she got there, except for their things. She thought they'd died. I "
+                         "don't think they did."),
+                     "the_observatory": T(
+                         "What did they leave behind?",
+                         "Two coats, a kettle, a pair of reading glasses, and every wall covered in sums. They'd been "
+                         "watching the sky through the old Aetherian lens every night for months. The sums are all about one "
+                         "star. The Toronto woman said they'd circled it so many times that the chalk had gone through to the "
+                         "stone."),
+                     "the_star": T(
+                         "What's wrong with the star?",
+                         "She didn't know, she's a dental hygienist, she said, not a physicist. But she said there was one "
+                         "line on the wall in English, in big letters, underlined three times, and it said: the light "
+                         "arrives before it leaves. Then the observatory's skiff tether was cut, and they were gone. I've "
+                         "searched for lost people for twenty years, and I've never had one go missing after a star."),
+                 },
+                 accept=("Shut the door, my tally's on the back of it, twenty-nine strokes. I want to draw thirty-one "
+                         "before I sleep properly again."),
+                 done=("Go and look at the observatory for me, would you, with fresh eyes. And then take whatever you find "
+                       "to the star-reader at Keelstone, because he watches the sky for a living and he'll know what "
+                       "they were watching.")),
+            dict(id="wc_31_walls", title="Sums on the Walls", giver="ce_tether_lead", turn_in="af_star_reader",
+                 zone="Halcyon Rest", level=56,
+                 desc=("Paz and Ignacio Valdivia lived in the old observatory on the Broad Isle for months, watching one "
+                       "star through the Aetherian lens and covering every wall with sums about it. Then they cut the "
+                       "skiff tether and left. Kaisa Lehtonen wants the observatory searched with fresh eyes, and the lions "
+                       "on the Broad Isle still don't like visitors. Star-Reader Caelan Duir at Keelstone watches the sky "
+                       "for a living. Search the observatory, then take what you find to him."),
+                 objectives=[{"type": "explore", "target": "The Celestial Expanse", "sub": "The Broad Isle",
+                              "radius": 8, "count": 1, "label": "Search the old observatory on the Broad Isle"},
+                             {"type": "kill", "target": "Skymane Lion", "count": 4, "zone": "The Celestial Expanse",
+                              "label": "Drive off the lions round the observatory"},
+                             {"type": "dialogue", "topics": ["the_sums", "the_wrong_star", "the_skiff"],
+                              "label": "Ask Star-Reader Caelan Duir about the sums"}],
+                 topics={
+                     "the_sums": T(
+                         "What do the sums mean?",
+                         "They're timings, every night for months, of one star crossing one line in the lens. On a sane sky "
+                         "the times would drift a few heartbeats a season. These go the wrong way. Each night the star "
+                         "arrives a little earlier than it did the night before, as if its light were setting out before "
+                         "the star had made it."),
+                     "the_wrong_star": T(
+                         "Which star is it?",
+                         "That's the frightening part, it isn't a star. I took the bearing from their chart, and it points "
+                         "down, not up, at the ground, at the far edge of the eastern continent. Whatever they were watching "
+                         "was on the ground and shining up into our sky, and keeping time wrong. I've seen nothing like it "
+                         "in forty years."),
+                     "the_skiff": T(
+                         "Where would they have gone?",
+                         "Down, after it, the only way they could. A skiff came to Keelstone that spring and two Earthborn "
+                         "asked to ride it down the World Tree, and nobody here thought twice about it. They asked the "
+                         "skiffman where on the ground the sky was clearest. He told them Moonglade, because everybody "
+                         "says Moonglade."),
+                 },
+                 accept=("The lions on the Broad Isle are old and they're bored, which is worse than hungry. Kaisa says "
+                         "take a light, the observatory's dark inside."),
+                 done=("I've copied their chart, both hands of it, his neat and hers hurried. Take it to Moonglade and ask "
+                       "for whoever keeps the dreams there, because if those two sat by that lake watching a wrong star, "
+                       "someone there will have dreamed about it.")),
+            dict(id="wc_31_moonglade", title="A Chart for Moonglade", giver="af_star_reader", turn_in="mg_sandvik",
+                 zone="Keelstone", level=57, grant=["wc_31_chart"],
+                 desc=("Star-Reader Caelan Duir has copied Paz and Ignacio Valdivia's chart of the wrong star, both hands "
+                       "of it, and worked out that their star points down, at the ground, at the far edge of the eastern "
+                       "continent. The couple rode a skiff down the World Tree asking where the sky was clearest, and they "
+                       "were told Moonglade. Dr. Ingrid Sandvik studied sleep in Trondheim before she woke by Lake "
+                       "Elune'ara, and she writes down the dreams of everyone in the glade. If anyone saw the couple, she did. Take "
+                       "the chart to her."),
+                 objectives=[{"type": "deliver", "target": "wc_31_chart", "count": 1,
+                              "label": "Take the star chart to Dr. Ingrid Sandvik in Moonglade"}],
+                 accept=("Don't look at the circled star for too long, if you can help it. I did, last night, and I dreamed "
+                         "about a stair."),
+                 done=("You dreamed about a stair last night, didn't you? Everyone does who looks at this, I can see it on you. "
+                       "Sit down with me, because I've been writing down that stair since last spring.")),
+            dict(id="wc_31_dream", title="Everybody Dreams the Stair", giver="mg_sandvik", turn_in="mg_sandvik",
+                 zone="Moonglade", level=57,
+                 desc=("Dr. Ingrid Sandvik writes down the dreams of everyone who sleeps in Moonglade, and since last spring "
+                       "one dream has turned up again and again: a long stone stair, a tower above it, and a woman standing "
+                       "on the third step, not moving. It started the week two Earthborn astronomers sat by the lake for "
+                       "three nights watching the sky. Ingrid didn't think anything of it then. She does now. Ask her "
+                       "about the couple and the dream."),
+                 objectives=[{"type": "dialogue", "topics": ["the_couple", "the_stair", "the_tower"],
+                              "label": "Ask Dr. Ingrid Sandvik about the couple and the dream"}],
+                 topics={
+                     "the_couple": T(
+                         "Do you remember the couple?",
+                         "Very well, because they never slept, and I notice that. They sat on the pier for three nights with "
+                         "a brass lens and a lamp, whispering in Spanish and writing on each other's hands when the paper ran "
+                         "out. On the third morning they packed up and walked south, toward the tunnel. She was laughing, and he "
+                         "wasn't."),
+                     "the_stair": T(
+                         "What's the dream?",
+                         "A stair of old grey stone going up to a tower, with weeds in the cracks and the light coming from the "
+                         "wrong side. A woman on the third step, mid-stride, one foot lifted, her hair blown back by a wind "
+                         "that isn't blowing. Two hundred people have dreamed it this year, druids, tauren and Earthborn. "
+                         "Everyone says the same thing about her face, that she looks delighted."),
+                     "the_tower": T(
+                         "Do you know the tower?",
+                         "The druids do, and they didn't want to say it. A wizard's tower on the eastern continent, in a pass "
+                         "where time pools and goes bad, Karazhan, in Deadwind. The liquidators keep a camp there, and the "
+                         "people in it have learned to live beside things that are stopped. If they went anywhere, they went "
+                         "there."),
+                 },
+                 accept=("Pull up a cushion. I'm going to read you the dream as forty different people told it to me, and "
+                         "you'll see why I stopped sleeping in the spring."),
+                 done=("Before you go, Mei-Lin wants a word. A letter came for her from Deadwind in the summer, from a man "
+                       "asking for chillies, of all things, and she's been wondering who'd ask that from a place like that.")),
+            dict(id="wc_31_chillies", title="Chillies for the Chilean", giver="mg_gardener", turn_in="dw_innkeeper",
+                 zone="Moonglade", level=57, grant=["wc_31_chillies"],
+                 desc=("In the summer Mei-Lin Zhou had a letter from Ariden's Watch in Deadwind, from a man who'd heard "
+                       "she grew chillies in Moonglade and asked, very politely, if she could spare a few. He said his wife "
+                       "loved them and he'd promised her some, and he signed it I.V. Mei-Lin has grown a twist of small red "
+                       "chillies for him, the best she's managed. She never found anyone going that way. Take them to the "
+                       "innkeeper at Ariden's Watch, who'll know who sent for them."),
+                 objectives=[{"type": "deliver", "target": "wc_31_chillies", "count": 1,
+                              "label": "Take the chillies to Innkeeper Sela Crowe at Ariden's Watch"}],
+                 accept=("My grandmother said you should never send chillies without a note, so there's a note. Tell him "
+                         "they're hotter than they look, like everything worth growing."),
+                 done=("Chillies, for the Chilean? Oh, you've come for Ignacio. Sit down by the fire. I'm going to tell you "
+                       "about him and about his wife, and then you're going to decide whether you still want to go up there.")),
+            dict(id="wc_31_sela", title="The Couple on the Stair", giver="dw_innkeeper", turn_in="dw_innkeeper",
+                 zone="Ariden's Watch", level=58,
+                 desc=("Innkeeper Sela Crowe keeps the fire at Ariden's Watch, where the living sleep badly and the dead "
+                       "don't sleep at all. She knows Ignacio Valdivia, an Earthborn astronomer who came through Deadwind "
+                       "last spring with his wife, Paz, and their brass lens, following something only they could see. She "
+                       "knows what happened to them on the road up to Karazhan. She's told nobody, because nobody's asked. Sit by "
+                       "her fire and ask."),
+                 objectives=[{"type": "dialogue", "topics": ["ignacio", "paz", "the_stopped"],
+                              "label": "Ask Innkeeper Sela Crowe about the couple"}],
+                 topics={
+                     "ignacio": T(
+                         "Tell me about Ignacio.",
+                         "A quiet man with a beard going white, who measures everything, the soup, the fire, the time between "
+                         "the bells. He stayed here two nights and came down once a month after that for bread and paper and "
+                         "news. He asked me once whether I thought the dead could hear the living. I said yes, and he wrote "
+                         "it down."),
+                     "paz": T(
+                         "And his wife?",
+                         "Paz never came down. She went up the Karazhan stair the first morning, laughing, ahead of him, "
+                         "because she'd seen the light she'd followed across two worlds, and it was coming out of the "
+                         "tower's top window. On the third step she walked into the Stopped Places. She's still there. She's "
+                         "still laughing."),
+                     "the_stopped": T(
+                         "Is she alive?",
+                         "Kenji says she is, and his readings are never wrong. She's moving, a hair's breadth a day, the "
+                         "way the stopped things here move when they move at all. Ignacio sits beside her on the stair and "
+                         "measures her, every hour. The things that come out of the tower at night don't like him being "
+                         "there, and he doesn't care."),
+                 },
+                 accept=("Take the chair by the fire, it's the warm one. The living ought to get the warm chair. I'll tell "
+                         "you about the couple on the stair."),
+                 done=("If you go up, the tower's lights will come at you on the road, the wrong-time things, because they "
+                       "come at anyone walking toward the stopped. Take him the chillies. He'll pretend he doesn't care, and "
+                       "then he'll put one in her hand.")),
+            dict(id="wc_31_stair", title="Late Light", giver="dw_innkeeper", turn_in="wc_ignacio_valdivia",
+                 zone="Ariden's Watch", level=58,
+                 desc=("Paz Valdivia is standing on the third step of Karazhan's stair, stopped in time mid-stride and "
+                       "laughing, and her husband Ignacio sits beside her measuring how fast she isn't moving. The road up "
+                       "to the tower is walked by things the liquidators call Late Light, shapes made of light that arrived "
+                       "before it left, and they come at anyone walking toward the stopped. Innkeeper Sela Crowe says they "
+                       "only come when somebody's going up. Go up to Karazhan anyway. He'll be on the stair, beside her, where he always is."),
+                 objectives=[{"type": "kill", "target": "Late Light", "count": 4, "zone": "Deadwind East",
+                              "label": "Break the Late Light on the road to Karazhan"},
+                             {"type": "explore", "target": "Deadwind East", "sub": "Karazhan", "radius": 8, "count": 1,
+                              "label": "Climb to the foot of Karazhan's stair"}],
+                 accept=("They look like lamplight at a distance and like nothing at all up close. Don't stare into them, "
+                         "and don't let them get between you and the stair."),
+                 done=("You came up through the Late Light, for me? Nobody comes up through that. Mind the third step, "
+                       "please, don't touch her, and don't stand in her light. Are those chillies?")),
+            dict(id="wc_31_paz", title="One Second a Day", giver="wc_ignacio_valdivia",
+                 turn_in="wc_ignacio_valdivia", zone="Deadwind East", level=58,
+                 desc=("Ignacio Valdivia has sat on the third step of Karazhan's stair for most of a year, beside his wife, "
+                       "Paz, who walked into the Stopped Places mid-stride and laughing. He's put one of Mei-Lin's chillies "
+                       "in her lifted hand. He measures her every hour with the brass lens they brought down from the sky, "
+                       "and he's worked out exactly how long she'll take to finish her step. He'd like to tell you. Sit on "
+                       "the step below and listen."),
+                 objectives=[{"type": "dialogue", "topics": ["the_light", "the_measurement", "staying"],
+                              "label": "Sit on the stair with Ignacio Valdivia"}],
+                 topics={
+                     "the_light": T(
+                         "What was the star?",
+                         "The tower's top window, which shines into the sky over Caelora with light that left tomorrow. We "
+                         "saw it from the Broad Isle and couldn't leave it alone, because astronomers can't. Paz said, Nacho, "
+                         "it's a star that arrives before it leaves, we have to go and see. She ran up the stair. She was "
+                         "right, it's the most beautiful thing either of us ever saw."),
+                     "the_measurement": T(
+                         "How fast is she moving?",
+                         "One second of her time for every day of mine, I've measured it four thousand times. Her foot is "
+                         "coming down to the fourth step, and it'll land in forty-one years, three months and nine days. "
+                         "I'll be a hundred and six. I've decided to be a hundred and six, and that's the end of it."),
+                     "staying": T(
+                         "Will you stay here?",
+                         "Where else would I go? Kaisa will want to count us, and she should, we're the thirty and the "
+                         "thirty-one. Tell her both of us are found, and neither of us is lost. Paz would want her to know we "
+                         "weren't taken by anything, we went after something, which is different."),
+                 },
+                 accept=("Sit there, on the second step, that's safe, and talk quietly. I don't know if she can hear us, but "
+                         "I've decided she can, the same way I've decided about the hundred and six."),
+                 done=("Take a letter to Kaisa for me, she'll want it for her tally. And thank Mei-Lin, from both of us. "
+                       "Paz will taste one of these in forty-one years, and I'm going to be there to see her face.")),
+            dict(id="wc_31_tally", title="Thirty and Thirty-One", giver="wc_ignacio_valdivia",
+                 turn_in="ce_tether_lead", zone="Deadwind East", level=58, grant=["wc_31_letter"],
+                 desc=("Ignacio Valdivia isn't leaving Karazhan's stair, and Paz can't, for another forty-one years. He's "
+                       "written to Kaisa Lehtonen so that her tally can be finished, and he's drawn the thirty-one strokes "
+                       "himself on the outside of the letter, the last one very lightly. Kaisa searched for lost people for "
+                       "twenty years before the sky. She'll know what to do with a person who's found and not coming back. "
+                       "Carry the letter back up to Halcyon Rest."),
+                 objectives=[{"type": "deliver", "target": "wc_31_letter", "count": 1,
+                              "label": "Take Ignacio's letter to Kaisa Lehtonen at Halcyon Rest"}],
+                 accept=("Tell her the last stroke's light because she's still standing, not because she's gone. Kaisa "
+                         "will understand that. Search and rescue people understand that better than anyone."),
+                 done=("Thirty, and thirty-one. Found, both of them, and not coming home, and not lost either, because "
+                       "he's right, there's a difference, and I've spent my life on that difference. I'm going to draw the "
+                       "last stroke very lightly, the way he did. Take these, from all thirty-one of us."),
+                 rewards=[
+                     dict(slot="staff", kind="weapon", type="staff", ident="caster_crit", name="Atacama Sighting Staff",
+                          icon="gear_inv_staff_07",
+                          flavour="A staff tipped with the brass lens two astronomers carried down from the sky. Look "
+                                  "through it at night and one star is always a little early."),
+                     dict(slot="hands", kind="armor", type="cloth", ident="precise_caster",
+                          name="Paz's Observing Gloves", icon="gear_inv_gauntlets_09",
+                          flavour="Fingerless woollen gloves with sums written on the backs in faded ink. The last sum "
+                                  "is underlined three times, and it's correct."),
+                     dict(slot="neck", kind="armor", type=None, ident="hunter_crit", name="Kaisa's Tally Cord",
+                          icon="gear_inv_jewelry_necklace_09",
+                          flavour="A search-and-rescue lanyard from Rovaniemi with thirty-one knots in it, the last tied "
+                                  "loosely, because she's still standing."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE WEDDING (58-60), heartwarming chaos: Everlook, Winterspring North and South, Thorium Point, the Cauldron,
+    # Booty Bay and Aurelion. Bud Halvorsen panned Dawson City's creeks for fifty-one winters and Silas Okpik ran a
+    # trapline out of Aklavik for forty, and they've argued in Everlook about everything for three years. This morning
+    # Bud proposed, by accident, in the middle of an argument about gold, and Silas said yes to win it. Everlook would
+    # like a proper wedding: rings of creek gold and mammoth ivory forged in the Gorge, a sad song from a fado singer
+    # in Booty Bay, a cake the yetis steal, and a bouquet of gold apple blossom from a garden that would rather you didn't.
+    # =================================================================================================================
+    CHAINS["the_wedding"] = dict(
+        title=("{name}, Best Man of Everlook", "Earned standing up for Bud and Silas at the only wedding in Everlook."),
+        people=[],
+        creatures={},
+        items={
+            "wc_wed_gold_ivory": (
+                "Creek Gold and Mammoth Ivory",
+                "A pinch of coarse gold dust in a twist of paper from the Braided Flats, and a curl of old ivory off a "
+                "thawed mammoth, both tied up in a handkerchief with a knot that's clearly been argued over."),
+            "wc_wed_rings": (
+                "Two Wedding Rings",
+                "Two rings in a felt pouch, one of rough creek gold and one of pale mammoth ivory, each set with a thin "
+                "band of the other. Smith-Master Orvald has stamped a tiny anvil inside both."),
+            "wc_wed_song": (
+                "A Fado for Two Old Men",
+                "A song written out on the back of a Booty Bay bar tab, in Portuguese and then in English, with the "
+                "chords pencilled above. It's very sad, and it's meant to be sung at a very happy wedding."),
+            "wc_wed_blossom": (
+                "A Sprig of Gold Blossom",
+                "A sprig from a gold apple tree in Aurelion's Gardens, with three flowers on it that aren't quite gold "
+                "and aren't quite white, and one tiny apple that Gardener Tamsin has counted."),
+        },
+        fights={
+            "wc_wed_cake": dict(
+                zone="Winterspring South", sub="The Glacier Foot", level=59, scales=False,
+                waves=[["Icefall Yeti", "Icefall Yeti"],
+                       ["Meltwater Elemental", "Icefall Yeti", "Icefall Yeti"],
+                       ["Old Meltmaw", "Icefall Yeti"]],
+                intro=("The yetis have the wedding cake, all four tiers of it, on a flat rock at the foot of the glacier, "
+                       "and they're sitting round it in a ring looking at it with enormous respect. One of them is wearing "
+                       "the little sugar groom on his head. They see you, and they all stand up at once."),
+                between=["The first yetis go down in a spray of icing, and the meltwater rises off the glacier in a "
+                         "shape that's very protective of the cake.",
+                         "Old Meltmaw comes out from under the icefall with the sugar bride in his fist and the top tier "
+                         "under his arm."],
+                won=("The yetis are gone and so is the top tier, which Old Meltmaw ate on his way down, sugar bride and "
+                     "all. The other three tiers are intact, cold, and only slightly furry. Cookie is going to say it was "
+                     "always meant to be a three-tier cake."),
+                where="the foot of the glacier"),
+        },
+        quests=[
+            dict(id="wc_wed_hear_ye", title="Hear Ye, a Wedding", giver="ev_crier", turn_in="ev_bud",
+                 zone="Everlook", level=58, requires=["wq_the_trapline_wolves", "wq_claim_jumpers"],
+                 desc=("Gabby Sprocketmouth has news, and she's been shouting it from the crier's box since breakfast: Bud "
+                       "Halvorsen and Silas Okpik are getting married. Bud panned Dawson City's creeks for fifty-one winters "
+                       "and Silas ran a trapline out of Aklavik for forty, and they've argued about everything in Everlook "
+                       "for three years. This morning, in the middle of an argument about gold, Bud proposed by accident. "
+                       "Silas said yes to win the argument, and now neither of them will back down. Go and ask Bud what "
+                       "happened."),
+                 objectives=[{"type": "dialogue", "topics": ["the_proposal", "silas", "the_list"],
+                              "label": "Ask Bud Halvorsen about the proposal"}],
+                 topics={
+                     "the_proposal": T(
+                         "How did you propose?",
+                         "I didn't, not on purpose. Silas said there was no gold in the Braided Flats worth a damn, and I said "
+                         "there was enough to make him a ring, and he said I wouldn't dare, and I said I'd marry him tomorrow to "
+                         "prove it. And he said fine. And I said fine. And now the crier's told the whole town, so we're "
+                         "doing it."),
+                     "silas": T(
+                         "Do you love him?",
+                         "Course I do, you daft article, I've loved him since the first week when he told me my sourdough "
+                         "starter smelled like a dead fox. Nobody's argued with me like that since my Margaret, and she's been "
+                         "gone twenty years. At our age you don't get a lot of chances to be annoyed by somebody you like. I'm "
+                         "not wasting this one."),
+                     "the_list": T(
+                         "What do you need?",
+                         "A ring, gold from the flats, because I said so and I'm not backing down. Silas'll want ivory, he "
+                         "always wants the opposite of whatever I want. Silas'll want a sad song, and I want flowers, gold ones, "
+                         "if there's such a thing in this world, and Cookie's doing a cake. And I need a best man, and you'll do."),
+                 },
+                 accept=("Bud's at the prospectors' bench, pretending to sort gold and grinning at nothing. You can't miss "
+                         "him. He's never grinned before, and it's frightening the goblins."),
+                 done=("Go and see Silas, he'll have his own list, and it'll be longer than mine out of spite. Fizzwick's "
+                       "got him at the inn, being fitted for a suit he says he won't wear.")),
+            dict(id="wc_wed_silas", title="Silas Says Yes", giver="ev_innkeeper", turn_in="ev_silas",
+                 zone="Everlook", level=58,
+                 desc=("Innkeeper Fizzwick has Silas Okpik at the inn, standing on a chair while a goblin tailor measures "
+                       "him for a suit he insists he won't wear. Silas ran a trapline in the Mackenzie Delta for forty "
+                       "winters and hasn't worn a tie since his niece's christening, which he says nearly killed him. He "
+                       "said yes to Bud this morning to win an argument. Fizzwick thinks there's more to it than that. Go "
+                       "and ask Silas."),
+                 objectives=[{"type": "dialogue", "topics": ["why_yes", "the_ring", "the_song"],
+                              "label": "Ask Silas Okpik why he said yes"}],
+                 topics={
+                     "why_yes": T(
+                         "Why did you say yes?",
+                         "To win the argument, obviously, and to see his face, which was worth it. And because when the delta "
+                         "went and the snow came down the wrong colour, I thought I'd die alone up here with nobody to talk to "
+                         "but wolves. Then Bud turned up and wouldn't stop talking. That old goat has made the end of the world "
+                         "very noisy, and I've got used to it."),
+                     "the_ring": T(
+                         "What kind of ring do you want?",
+                         "Ivory, from one of the mammoths that walked out of the ice up north, because I'm not wearing his "
+                         "creek gold and admitting he was right. In Aklavik we carved ivory for things that matter. Get both, "
+                         "the gold and the ivory, and have somebody make two rings, one of each, with a bit of the other in "
+                         "it. That way we both win."),
+                     "the_song": T(
+                         "Do you want music?",
+                         "A sad song, a proper one, the kind that makes old men cry, because it's a wedding and nobody should "
+                         "be too happy at a wedding, it's bad luck. Bud wants a fiddle, and Bud's wrong. There's a woman in "
+                         "Booty Bay sings fado, the trappers coming through say, and she can make a stone weep. Get her to "
+                         "write us something."),
+                 },
+                 accept=("Mind the pins, Silas is on the chair and he bites. Fizzwick's laughing too hard to help."),
+                 done=("Gold from the flats and ivory from the mammoths, then, and a smith to put them together. Seamstress "
+                       "Vix knows every smith in three continents, because she owes them all money. Go and see her.")),
+            dict(id="wc_wed_ivory", title="Gold From the Flats, Ivory From the Ice", giver="pt_ev_cloth",
+                 turn_in="pt_ev_cloth", zone="Everlook", level=58,
+                 desc=("Bud Halvorsen wants a ring of creek gold from the Braided Flats, and Silas Okpik wants one of "
+                       "mammoth ivory, and Seamstress Vix Silkspindle has decided they're getting both in each ring, because "
+                       "it's the only way either of them will turn up. The gold has to be panned on the flats, where the "
+                       "grizzlies jump everybody's claims. The ivory has to come off the thawed mammoths, which are large and "
+                       "don't like being asked. Vix doesn't mind which you get first. Bring her both."),
+                 objectives=[{"type": "kill", "target": "Thawed Woolly Mammoth", "count": 4, "zone": "Winterspring North",
+                              "label": "Take ivory from the thawed mammoths"},
+                             {"type": "explore", "target": "Winterspring North", "sub": "The Braided Flats",
+                              "radius": 8, "count": 1, "label": "Pan creek gold on the Braided Flats"}],
+                 accept=("A pinch of gold and a curl of ivory, that's all a ring needs, and the rest is arguing. Don't let "
+                         "Bud come with you to pan, he'll want to show you how and you'll be there till spring."),
+                 done=("Gold and ivory, in my hanky, tied with a knot Bud and Silas have both retied twice. Now somebody has "
+                       "to forge them, and Everlook's smiths do horseshoes. You want the dwarves at Thorium Point, in the "
+                       "Gorge, where they forge with the mountain's own fire.")),
+            dict(id="wc_wed_forge", title="Rings for Two Old Men", giver="pt_ev_cloth", turn_in="pt_tp_works",
+                 zone="Everlook", level=58, grant=["wc_wed_gold_ivory"],
+                 desc=("Seamstress Vix Silkspindle has the creek gold and mammoth ivory tied in her handkerchief, and she's "
+                       "decided Everlook's smiths aren't good enough for this, because they do horseshoes. The Thorium "
+                       "Brotherhood forges with the Searing Gorge's own fire, and Smith-Master Orvald Thoriumhand is the best "
+                       "of them at fine work. It's a long way to go for two rings. Vix says that's the point. Take the "
+                       "handkerchief to Thorium Point."),
+                 objectives=[{"type": "deliver", "target": "wc_wed_gold_ivory", "count": 1,
+                              "label": "Take the gold and ivory to Smith-Master Orvald at Thorium Point"}],
+                 accept=("Don't untie the knot. They retied it twice, and if you untie it, they'll both say it's bad luck, "
+                         "and they'll both mean the other one did it."),
+                 done=("Gold and ivory, for a wedding, for two old Earthborn? I've never set ivory in gold in my life. Of "
+                       "course I'll do it. But I'll need the forge hotter than it's ever been, and for that I'll need a bit "
+                       "of the Seam.")),
+            dict(id="wc_wed_seam", title="Hot Enough for Ivory", giver="pt_tp_works", turn_in="pt_tp_works",
+                 zone="Thorium Point", level=58,
+                 desc=("Smith-Master Orvald Thoriumhand has agreed to forge two wedding rings, creek gold and mammoth ivory, "
+                       "each with a band of the other, and it's going to need a forge hotter than anything the Brotherhood "
+                       "has ever lit. Ivory scorches if you're slow, gold won't take it if you're cold, and the only fire hot "
+                       "and quick enough is the Seam's. The Seam elementals carry it in their cores. Break a few of them. Then "
+                       "bring Orvald their fire."),
+                 objectives=[{"type": "kill", "target": "Seam Elemental", "count": 5, "zone": "The Cauldron",
+                              "label": "Take the fire from the Seam's elementals"}],
+                 accept=("The Seam's down in the Cauldron, past the Firelord's camp. Bring the cores back quick, because "
+                         "they cool in a day, and then they're just rocks, and I've got enough rocks."),
+                 done=("That's fire, that's proper fire, so stand back. There, two rings, gold with ivory and ivory with gold, "
+                       "and my anvil stamped inside both, small, where only they'll see it. Best work I've done all year, "
+                       "and nobody will ever look at it but two old men. That's the best kind.")),
+            dict(id="wc_wed_rings", title="Two Rings", giver="pt_tp_works", turn_in="ev_bud",
+                 zone="Thorium Point", level=59, grant=["wc_wed_rings"],
+                 desc=("Smith-Master Orvald Thoriumhand has forged two wedding rings in the Seam's own fire, one of creek "
+                       "gold with a band of mammoth ivory and one of ivory with a band of gold. He's stamped a tiny anvil "
+                       "inside both. He refused payment, and then asked to be told how the wedding went. Bud Halvorsen is "
+                       "waiting in Everlook, and he says he isn't nervous. Take him the rings."),
+                 objectives=[{"type": "deliver", "target": "wc_wed_rings", "count": 1,
+                              "label": "Take the rings to Bud Halvorsen in Everlook"}],
+                 accept=("Tell them a dwarf made them and a dwarf's ring doesn't come off. That's not a threat, that's a "
+                         "guarantee. It might also be a threat."),
+                 done=("Ivory and gold, look at that. He's put a bit of mine in his and a bit of his in mine, so we'll both "
+                       "be right and both be wrong for the rest of our lives. I'm not crying, it's the cold. Silas has gone "
+                       "off to find his sad song, so you'd better go and help him, before he picks something cheerful by "
+                       "mistake.")),
+            dict(id="wc_wed_fado", title="A Song for a Happy Wedding", giver="ev_fireworks", turn_in="rq_tereza_lisboa",
+                 zone="Everlook", level=59,
+                 desc=("Silas Okpik wants a sad song at his wedding, a proper one, because nobody should be too happy at a "
+                       "wedding. The trappers coming through Everlook say there's a woman in Booty Bay who sings fado on "
+                       "Thursdays and can make a stone weep. Sparkle Fusebright has offered to set off fireworks during "
+                       "the song, which Silas has forbidden, which means she'll do it anyway. Go to Booty Bay and ask Tereza "
+                       "Lisboa to write them something. Silas says it had better make him cry."),
+                 objectives=[{"type": "dialogue", "topics": ["fado", "saudade", "the_song"],
+                              "label": "Ask Tereza Lisboa for a song for the wedding"}],
+                 topics={
+                     "fado": T(
+                         "What's fado, exactly?",
+                         "The songs of Lisbon, of the sailors' wives and the dockside bars, sung with your eyes shut and a "
+                         "guitar that weeps more than you do. My grandmother sang it in Alfama, and her mother before her. It's "
+                         "not sad, exactly. It's what you sing when you're happy and you know it won't last, which is most of "
+                         "the time."),
+                     "saudade": T(
+                         "Why would anyone want a sad song at a wedding?",
+                         "Because two old men who've lost their whole world and found each other at the end of it know exactly "
+                         "what saudade is. It's the longing for a thing you love that isn't here any more, and maybe never was. "
+                         "Your trapper knows the delta's gone. Your prospector knows his creeks are gone. A happy song would "
+                         "insult them."),
+                     "the_song": T(
+                         "Will you write them one?",
+                         "I've written it already, while you were talking, on the back of a bar tab. It's about two rivers "
+                         "that ran to two different seas and meet, at the very end, in a third sea neither of them knew. "
+                         "It's very sad and it ends with them laughing. Tell the trapper to learn the chorus, because "
+                         "everyone sings the chorus."),
+                 },
+                 accept=("The goblins in Booty Bay talk during the fado and Tereza hates them for it, so Sparkle says don't "
+                         "talk while she sings. Sparkle has never once in her life taken her own advice."),
+                 done=("Take the song. Tell them I'll sing it myself next Thursday, here, for nobody, at the same time as "
+                       "their wedding, so the song's being sung in two places at once. That's very fado, being in two places "
+                       "at once.")),
+            dict(id="wc_wed_song", title="The Chorus", giver="rq_tereza_lisboa", turn_in="ev_silas",
+                 zone="Booty Bay", level=59, grant=["wc_wed_song"],
+                 desc=("Tereza Lisboa has written a fado for Bud and Silas on the back of a Booty Bay bar tab: two rivers "
+                       "that ran to different seas and meet, at the very end, in a third sea neither of them knew. It's very "
+                       "sad, and it ends with them laughing. She'll sing it herself in Booty Bay on the night of the wedding, "
+                       "so it's sung in two places at once. Silas has to learn the chorus. Take the song to him in "
+                       "Everlook."),
+                 objectives=[{"type": "deliver", "target": "wc_wed_song", "count": 1,
+                              "label": "Take Tereza's song to Silas Okpik in Everlook"}],
+                 accept=("Sing it to him once, so he hears it before he reads it. You don't have to be good. Fado was never "
+                         "about being good."),
+                 done=("Two rivers and a third sea. Read me the chorus again. No, stop, don't, I'm not going to make it "
+                       "through the wedding if I hear it twice. That woman's a witch, and she's exactly right.")),
+            dict(id="wc_wed_cake", title="The Cake Incident", giver="ev_cook", turn_in="ev_cook",
+                 zone="Everlook", level=59,
+                 desc=("Cookie Grubsnout made a four-tier wedding cake, which took him three days and every egg in Everlook, "
+                       "and he left it to cool on the back step for one hour. The yetis from the foot of the glacier came up "
+                       "the south road and carried it off, all four tiers, sugar groom and sugar bride included. The trappers "
+                       "saw them going south with it held over their heads like a holy relic. Cookie says he's not making "
+                       "another. Get it back."),
+                 objectives=[{"type": "fight", "target": "wc_wed_cake", "count": 1,
+                              "label": "Take the wedding cake back from the yetis at the Glacier Foot"}],
+                 accept=("Four tiers, white icing, sugar men on top. If it's dented, I'll fix it. If it's eaten, I'll cry, "
+                         "and then I'll kill a yeti personally, and I've never killed anything bigger than a chicken."),
+                 done=("Only three tiers? Three tiers is fine. Three tiers is classic, very elegant, I always meant it to be three "
+                       "tiers. Is that fur? That's not fur, that's decoration. Nobody tell Bud.")),
+            dict(id="wc_wed_gold_apples", title="Flowers That Are Gold", giver="ev_emporium", turn_in="au_gardener",
+                 zone="Everlook", level=59,
+                 desc=("Bud Halvorsen wants gold flowers at his wedding, and Proprietor Gazlo Nickelnose, who can get anything "
+                       "by Tuesday, says there's only one place in the world where gold grows on trees: the gold apple "
+                       "orchard in Aurelion's Gardens, up in the sky. Gazlo has tried to buy a branch twice, and the gardener "
+                       "sent his agent back down the tree both times. She counts every apple. Go up to Aurelion. Ask her nicely, "
+                       "because Gazlo didn't."),
+                 objectives=[{"type": "dialogue", "topics": ["the_orchard", "the_wedding", "one_sprig"],
+                              "label": "Ask Gardener Tamsin Ashgrove for gold blossom"}],
+                 topics={
+                     "the_orchard": T(
+                         "Tell me about the gold apples.",
+                         "They were planted when the Inner Ring was laid, a thousand years ago, and there have never been more "
+                         "than nine hundred apples on all of them in a year. Every one is counted, every one is promised to a "
+                         "house or a feast or a funeral. A goblin's agent tried to buy a branch last spring, and the spring "
+                         "before. I sent him back down the tree with a seed in his ear."),
+                     "the_wedding": T(
+                         "It's for a wedding.",
+                         "Two old men from the ground, from a cold place that's gone, who've argued for three years and decided "
+                         "to marry to settle it? Nobody's asked me for gold blossom for a wedding in two hundred years. The "
+                         "houses marry for treaties. Nobody marries to win an argument. I like them already."),
+                     "one_sprig": T(
+                         "Could you spare one sprig?",
+                         "One sprig, from the oldest tree, the one that drops its blossom early, three flowers and one very small "
+                         "apple that I'll count as eaten at a wedding, which is a perfectly good use for an apple. Don't tell "
+                         "the House of the Patient Lens. They'll want one for the next treaty. And tell the goblin he still "
+                         "can't have one, not even by Tuesday."),
+                 },
+                 accept=("Gazlo says take your boots off before you walk on her lawn. Gazlo didn't, the first time, which "
+                         "may be why it went badly."),
+                 done=("There, cut clean, and wrapped in a leaf so it keeps. I've written in my book: one apple, eaten at a "
+                       "wedding, by two old men from a cold place. It's the nicest thing I've written in that book.")),
+            dict(id="wc_wed_wedding", title="The Wedding", giver="au_gardener", turn_in="ev_bud",
+                 zone="Aurelion", level=60, grant=["wc_wed_blossom"],
+                 desc=("You have the gold blossom from Aurelion's oldest tree, wrapped in a leaf. The rings are made, the song "
+                       "is learned, the cake is three tiers and only slightly furry. Seamstress Vix has got Silas into the suit "
+                       "and out of the tie, and Sparkle Fusebright has been told for the ninth time not to set anything off "
+                       "during the song. All of Everlook is crowded into the inn. Bud's best man is late. Get back to "
+                       "Everlook."),
+                 objectives=[{"type": "deliver", "target": "wc_wed_blossom", "count": 1,
+                              "label": "Bring the gold blossom to Bud Halvorsen and stand up with him"}],
+                 accept=("Tell the old men a gardener in the sky wishes them every happiness, and that she counted the "
+                         "apple. They'll understand that. People who've lost a world always understand being counted."),
+                 done=("You made it, you made it, stand there, no, there, by me. Gold flowers, Silas, look, I told you they "
+                       "existed, I win. And he's crying at the chorus, and I'm crying at him crying, and the cake's three "
+                       "tiers and nobody's said a word about the fur. Then Sparkle sets off every rocket she owns in the "
+                       "middle of the song, and the whole of Everlook sings the chorus with the windows lit up green and "
+                       "gold. That's me married. Take these with you, because you were a terrible best man, and I wouldn't have had any "
+                       "other."),
+                 rewards=[
+                     dict(slot="shield", kind="weapon", type="shield", ident="shield_tank", name="Bud's Gold Pan Buckler",
+                          icon="gear_inv_shield_14",
+                          flavour="A prospector's gold pan riveted onto a dwarven shield frame by a smith in the Gorge. "
+                                  "There's still a speck of creek gold caught in the rim."),
+                     dict(slot="chest", kind="armor", type="leather", ident="hunter", name="Silas's Wedding Parka",
+                          icon="gear_inv_chest_leather_04",
+                          flavour="A caribou-hide parka trimmed in wolf, worn once to a wedding over a suit its owner "
+                                  "swore he'd never put on. He didn't wear the tie."),
+                     dict(slot="neck", kind="armor", type=None, ident="spirit_healer",
+                          name="Best Man's Boutonniere", icon="gear_inv_jewelry_amulet_05",
+                          flavour="A sprig of gold blossom from the sky, pinned to a ribbon. One apple, eaten at a "
+                                  "wedding, by two old men from a cold place."),
+                 ]),
+        ],
+    )
