@@ -11,7 +11,7 @@ Kyle's art, each sliding at its own speed (ui/tilemap_renderer._draw_sky). Over 
              Strong in the shallows, fading with depth, gone in the abyss
   particles  bubbles rising (a negative fall), and in the abyss glowing motes
   life       fish passing: schools in the shallows and the kelp, a big one now and then in the deep
-  light      sun shafts from the surface in the shallows and the kelp; the abyss lights itself
+  light      sun shafts from the surface (light_underwater_rays) in the shallows and the kelp; the abyss lights itself
   glows      every glowing coral, anemone and pearl lights the water round it
 
 apply(zone, tier) puts one tier's look on a map. Maps call it from their generate_*() as the sky maps set their own.
@@ -49,6 +49,15 @@ def _caustics(strength, tile=9):
     ]
 
 
+def _plankton(strength, tile=12):
+    """Specks hanging in the water, drifting slowly up and across: the water has something in it."""
+    return {"layer": "uw_plankton", "strength": strength, "floor": 0.0, "tile": tile, "speed": (3, -5),
+            "parallax": 1.0}
+
+
+#: Kyle, 9 Dec 2026: "dont overdo it though with big moving things". Life picks one passer-by at random each time, so
+#: small fish fill the list and the tier's one big visitor (a turtle, a jellyfish, a manta) is one name among six: a
+#: rare sight, not a parade.
 _BUBBLES = {"sprites": ["p_bubble", "p_bubbles"], "size": 0.45, "fall": -26, "wind": 4, "sway": 14, "spin": 0}
 
 #: the abyss's own light: glowing coral, anemones and pearls light the black water round them
@@ -62,37 +71,42 @@ LOOKS = {
     # sunlit turquoise, the light rippling over everything, bubbles, schools of bright fish
     "shallows": {
         "shade": {"layer": "shade_underwater", "strength": 0.10},
-        "weather": _caustics(0.30),
+        "weather": _caustics(0.30) + [_plankton(0.16)],
         "particles": dict(_BUBBLES, count=9),
-        "life": {"flyers": ["life_fish_school", "life_fish"], "size": 1.3, "speed": 46.0, "every": (6, 14)},
-        "light": {"layer": "light_jungle_shafts", "strength": 0.26, "breathe": 0.16},
+        "life": {"flyers": ["life_fish_school"] * 3 + ["life_fish"] * 2 + ["life_sea_turtle"], "size": 1.3,
+                 "speed": 40.0, "every": (8, 18)},
+        "light": {"layer": "light_underwater_rays", "strength": 0.24, "breathe": 0.16},
         "glows": {"strength": 0.6},
     },
     # green-gold, the sun coming down in shafts between the fronds, caustics broken up by the canopy
     "kelp": {
         "shade": {"layer": "shade_underwater", "strength": 0.16},
-        "weather": _caustics(0.18, tile=11),
+        "weather": _caustics(0.18, tile=11) + [_plankton(0.18)],
         "particles": dict(_BUBBLES, count=7),
-        "life": {"flyers": ["life_fish_school", "life_fish"], "size": 1.3, "speed": 40.0, "every": (8, 18)},
-        "light": {"layer": "light_golden_canopy", "strength": 0.24, "breathe": 0.18},
+        "life": {"flyers": ["life_fish_school"] * 3 + ["life_fish"] * 2 + ["life_sea_turtle"], "size": 1.3,
+                 "speed": 36.0, "every": (10, 20)},
+        "light": {"layer": "light_underwater_rays", "strength": 0.2, "breathe": 0.18},
         "glows": {"strength": 0.65},
     },
     # sapphire, the sun far above: faint caustics, the first glows, a big fish now and then
     "coral": {
         "shade": [{"layer": "shade_underwater", "strength": 0.22}, {"layer": "shade_night", "strength": 0.06}],
-        "weather": _caustics(0.10, tile=13),
+        "weather": _caustics(0.10, tile=13) + [_plankton(0.2, tile=13)],
         "particles": dict(_BUBBLES, count=6),
-        "life": {"flyers": ["life_fish", "life_fish_big"], "size": 1.4, "speed": 34.0, "every": (10, 22)},
+        "life": {"flyers": ["life_fish"] * 3 + ["life_fish_school"] * 2 + ["life_manta"], "size": 1.4,
+                 "speed": 30.0, "every": (12, 24)},
         "light": {"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.12},
         "glows": {"strength": 0.8, "kinds": ABYSS_GLOWS},
     },
     # black velvet lit by its own life: no sun, no caustics, glowing motes and a few bubbles, the glows doing the work
     "abyss": {
         "shade": [{"layer": "shade_underwater", "strength": 0.20}, {"layer": "shade_night", "strength": 0.22}],
-        "weather": [],
-        "particles": {"sprites": ["p_wisp_light", "p_mote_arcane", "p_bubble"], "size": 0.4, "count": 12,
+        "weather": [{"layer": "uw_bio_motes", "strength": 0.32, "floor": 0.0, "tile": 14, "speed": (2, -3),
+                     "parallax": 1.0}],
+        "particles": {"sprites": ["p_wisp_light", "p_bubble"], "size": 0.4, "count": 8,
                       "fall": -8, "wind": 3, "sway": 18, "spin": 0},
-        "life": {"flyers": ["life_fish_big"], "size": 1.5, "speed": 26.0, "every": (16, 34)},
+        "life": {"flyers": ["life_fish_big"] * 5 + ["life_jellyfish"], "size": 1.4, "speed": 22.0,
+                 "every": (18, 36)},
         "light": {"layer": "light_arcane_shimmer", "strength": 0.12, "breathe": 0.2},
         "glows": {"strength": 0.95, "kinds": ABYSS_GLOWS},
     },
