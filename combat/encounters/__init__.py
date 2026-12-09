@@ -51,6 +51,7 @@ def _load():
     from combat.encounters import batch4  # noqa: F401  (batch 4: built from patterns.py)
     from combat.encounters import batch5  # noqa: F401  (batch 5: level 57-60, several mechanics a boss)
     from combat.encounters import winterspring  # noqa: F401  (Mazthoril and Darkwhisper Gorge, 58-60)
+    from combat.encounters import uldaman  # noqa: F401  (Uldaman, the Badlands' dungeon, 40-45)
 
 
 def scripted(name):
