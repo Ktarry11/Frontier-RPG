@@ -857,6 +857,12 @@ class Market:
         except Exception as e:          # a letter must never stop the clock
             import logging
             logging.getLogger(__name__).warning("recruit letters: %s", e)
+        try:
+            from world import quest_mail
+            quest_mail.process(self.clock, self.party, self.mail)
+        except Exception as e:          # nor must a quest's letter
+            import logging
+            logging.getLogger(__name__).warning("quest letters: %s", e)
 
     def on_play_seconds(self, seconds):
         """Overworld time. Whole market hours are worked as they accrue."""

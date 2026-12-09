@@ -98,6 +98,8 @@ class Mailbox:
         self.letters = []
         self.next_id = 1
         self.outgoing = []          # letters you sent, on their way to a recruit
+        #: mail starters already posted (world/quest_mail.py): each one comes once, ever
+        self.sent_starters = set()
 
     # ------------------------------------------------------------ in
     def deliver(self, letter):
@@ -242,7 +244,7 @@ class Mailbox:
     # ------------------------------------------------------------ save
     def to_dict(self):
         return {"letters": [x.to_dict() for x in self.letters], "next_id": self.next_id,
-                "outgoing": self.outgoing}
+                "outgoing": self.outgoing, "sent_starters": sorted(self.sent_starters)}
 
     @classmethod
     def from_dict(cls, d):
@@ -250,6 +252,7 @@ class Mailbox:
         box.letters = [Letter.from_dict(x) for x in (d or {}).get("letters", [])]
         box.next_id = int((d or {}).get("next_id", len(box.letters) + 1))
         box.outgoing = list((d or {}).get("outgoing", []))
+        box.sent_starters = set((d or {}).get("sent_starters", []))
         return box
 
 
