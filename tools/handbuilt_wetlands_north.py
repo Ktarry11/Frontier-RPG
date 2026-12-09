@@ -337,7 +337,7 @@ def dress(L):
     # ---- the Dragonmaw Watch: a scout camp at the creep's edge, chains for what they mean to catch
     B("orc_stockade_section", 144, 124, 5, solid="core")
     B("orc_signal_beacon", 156, 122, 7, solid="core")
-    B("tm_war_banner", 150, 132, 5, solid="core")
+    L.prop("war_banner", 150, 132, 5, path_dir="assets/tiles/orgrimmar/props/", solid="core")
     S_("stv_chain_heap", 158, 130, 3, solid="core")
     S_("stv_cookfire_orc", 150, 128, 3, solid="core")
     # ---- the creep: dead trees standing in black water, moss curtains, lily rafts

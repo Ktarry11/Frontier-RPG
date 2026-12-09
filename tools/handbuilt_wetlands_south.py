@@ -305,7 +305,7 @@ def dress(L):
     B("kh_chain_anchor", 156, 42, 4, solid="core")
     S_("stv_chain_heap", 132, 42, 3, solid="core")
     S_("stv_cookfire_orc", 146, 42, 3, solid="core")
-    B("tm_war_banner", 140, 32, 5, solid="core")
+    L.prop("war_banner", 140, 32, 5, path_dir="assets/tiles/orgrimmar/props/", solid="core")
     # ---- the Drowned Pens' mouth: chains running down into the water
     B("kh_chained_stone", 162, 72, 5, solid="core")
     S_("stv_chain_heap", 174, 74, 3, solid="core")
