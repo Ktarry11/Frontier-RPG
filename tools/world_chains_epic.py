@@ -4092,3 +4092,526 @@ def add_epic(CHAINS, T):
                  ]),
         ],
     )
+
+    # =================================================================================================================
+    # THE EMPTY CHAIR (24-30), bittersweet: Brill, Ratchet, Astranaar and Ashenvale, Undercity and Silverpine, Lumen
+    # Reach. The Cluj String Quartet was on a coach to Vienna when the world changed. Andrei the cellist woke in Tirisfal,
+    # Toni the violist in Ratchet, and Hana the second violin in Ashenvale, holding Elena's violin case instead of her own.
+    # Nobody knows where Elena is. Every Sunday Andrei sets out four chairs. They can't be in one room, so they agree to
+    # play the same slow movement at the same hour on every Sunday at dusk, wherever they are, and a Galway pub fiddler in
+    # the sky learns Elena's part by ear so the fourth chair isn't empty.
+    # =================================================================================================================
+    CHAINS["the_empty_chair"] = dict(
+        title=("{name} of the Fourth Chair", "Earned bringing the Cluj Quartet back together across the world."),
+        people=[
+            ("wc_hana_kovarova", "Hana Kovarova", "Astranaar", "The Lakeside Houses", None, "human", "female", 4,
+             "Second violin, Cluj String Quartet, though I'm from Brno, and I'll tell you about that if you ask. I play "
+             "by the water at night, because the lake listens better than most audiences did."),
+        ],
+        creatures={
+            "Old Grey Worg": dict(template="beast_fast", level=(27, 28), kit="wolf", sprite="worg",
+                                  zones=["Silverpine North"], subs=["Olsen's Farthing"], chance=0.45),
+        },
+        items={
+            "wc_ec_letter": (
+                "Andrei's Letter to Toni",
+                "A letter in Romanian and bad Catalan, folded round a sheet of music. On the front it says Toni Ferrer, "
+                "Ratchet, the viola player, he will be late, and underneath, underlined, please don't let him be late."),
+            "wc_ec_violin": (
+                "Elena's Violin",
+                "A violin in a battered black case with a Cluj conservatory sticker on the lid. The top is cracked from "
+                "the shoulder to the f-hole, and two of the strings are gone. Inside the case, in pencil, someone has "
+                "written E. Vasile, first violin, don't touch."),
+            "wc_ec_mended": (
+                "Elena's Violin, Mended",
+                "The same violin, the crack closed with a line of hide glue so fine you have to tilt it to the light. It "
+                "has four new strings of worg gut, and it smells of varnish and of the Undercity, faintly."),
+        },
+        fights={
+            "wc_ec_moonwell": dict(
+                zone="Ashenvale West", sub="The Moonwell", level=27, scales=False,
+                waves=[["Satyr Trickster", "Satyr Trickster"],
+                       ["Satyr Soulstealer", "Satyr Trickster", "Satyr Ravager"],
+                       ["Satyr Ravager", "Satyr Soulstealer"]],
+                intro=("Hana Kovarova sits on a stone by the moonwell with her violin under her chin, playing something slow "
+                       "and very sad, and she doesn't stop when she sees you. Out of the dark under the trees come the "
+                       "satyrs, drawn by the music the way moths come to a lamp. They're dancing, horribly, and they're "
+                       "getting closer to her with every bar."),
+                between=["The first of them fall, and Hana keeps playing, because she says if she stops they'll all come at "
+                         "once. Her bow hand is shaking.",
+                         "More of them come out of the trees, bigger ones, with their eyes on the violin. Hana moves on to "
+                         "the next movement, faster."],
+                won=("The last satyr runs back into the dark, and Hana plays the final chord and lets it ring over the "
+                     "water. Then she puts the violin down and sits with her head in her hands for a while. When she looks "
+                     "up, she asks who sent you, and when you tell her, she laughs and cries at once."),
+                where="the moonwell in Ashenvale"),
+        },
+        quests=[
+            dict(id="wc_ec_chairs", title="Four Chairs", giver="rq_andrei_dragomir", turn_in="rq_andrei_dragomir",
+                 zone="Brill", level=24,
+                 desc=("Andrei Dragomir teaches music to the Forsaken children of Brill who can't sleep, and every Sunday at "
+                       "dusk he sets out four chairs in the empty barn behind the inn, and plays the cello alone. He was "
+                       "the cellist of the Cluj String Quartet, on a coach to Vienna for a concert, when the world changed. "
+                       "He hasn't seen the other three since. Ask him about the chairs. The children of Brill already know not to sit on the fourth."),
+                 objectives=[{"type": "dialogue", "topics": ["the_quartet", "the_coach", "the_chairs"],
+                              "label": "Ask Andrei Dragomir about the four chairs"}],
+                 topics={
+                     "the_quartet": T(
+                         "Who were the quartet?",
+                         "Elena Vasile on first violin, who was the best of us and knew it, Hana Kovarova on second, from "
+                         "Brno, who was better than she knew. Toni Ferrer on viola, a Catalan, who was late for everything "
+                         "including his own wedding. Me on the cello, the old man, the one who carried the music stands. "
+                         "Twelve years together, and we never once had a fight that lasted past supper."),
+                     "the_coach": T(
+                         "What happened on the coach?",
+                         "We were on the motorway outside Budapest, at night, and Elena was asleep against the window with her "
+                         "violin case on her knees, and Hana was reading. Toni wasn't there, because he'd missed the coach, of "
+                         "course. Then there was a light, and I woke up in a field in Tirisfal with my cello, and nobody else. "
+                         "I've had three years to wonder where they woke up."),
+                     "the_chairs": T(
+                         "Why four chairs?",
+                         "Because we always set out four, every rehearsal, every Sunday, for twelve years, and I can't stop. I "
+                         "play my part of the Dvorak, the slow movement, and I hear the other three in my head, and the "
+                         "children come and sit on the floor. Last week a sailor came through from the docks. He said there's "
+                         "a man in Ratchet who plays the viola on the pier on Sundays, very late."),
+                 },
+                 accept=("Sit on one of the chairs, if you like, but not that one, that one's Elena's. I'll tell you about "
+                         "them while I tune."),
+                 done=("A man in Ratchet who plays the viola, very late, on a Sunday. It can only be Toni. I've written to "
+                       "him, if you'll carry it, because the post from here goes through Undercity and it takes a month.")),
+            dict(id="wc_ec_letter", title="Very Late, on a Sunday", giver="rq_andrei_dragomir", turn_in="rq_toni_ferrer",
+                 zone="Brill", level=25, grant=["wc_ec_letter"],
+                 desc=("A sailor told Andrei Dragomir there's a man in Ratchet who plays the viola on the pier on Sundays, "
+                       "very late, and Andrei is certain it's Toni Ferrer, the quartet's violist, who was late for "
+                       "everything. Toni missed the coach the night the world changed. Andrei has written him a letter and "
+                       "folded it round a sheet of music. Take it to Ratchet. Find Toni, and give it to him before he can be "
+                       "late for it."),
+                 objectives=[{"type": "deliver", "target": "wc_ec_letter", "count": 1,
+                              "label": "Take Andrei's letter to Toni Ferrer in Ratchet"},
+                             {"type": "dialogue", "topics": ["the_letter", "the_coach_missed", "hana"],
+                              "label": "Ask Toni Ferrer about the quartet"}],
+                 topics={
+                     "the_letter": T(
+                         "Andrei's alive, in Brill.",
+                         "Andrei, the old man, with his music stands, alive, teaching children, of course he is. Look, he's "
+                         "sent the second movement, with all his old pencil marks, slower here, Toni, watch Elena here. I'm "
+                         "sorry, I'm crying on it, give me a minute. He spelled my name wrong, the way he always did."),
+                     "the_coach_missed": T(
+                         "Why weren't you on the coach?",
+                         "Because I was late, because I'm always late, because I stopped for a coffee at the station and the "
+                         "coach went without me. I was standing on the pavement in Cluj shouting at a coach, and then there "
+                         "was the light, and I was standing on the pier here, still shouting. If I'd been on time, I'd have "
+                         "been with them. I've thought about that every day for three years."),
+                     "hana": T(
+                         "Do you know where the others are?",
+                         "Hana, I think, Hana's alive. A night elf sentinel came through on a ship last month, and I was "
+                         "playing on the pier, and she said there's a human woman at Astranaar who plays that same music by "
+                         "the lake. Nobody else in this world plays the Dvorak. I've been too frightened to go and look, in "
+                         "case it isn't her."),
+                 },
+                 accept=("Don't let him make you late, he'll try, he can't help it. Give it to him and wait while he reads it, "
+                         "because he'll want to talk."),
+                 done=("Go to Astranaar for me, please, I'll only be late and miss her. Tell her it's Toni, and that I'm "
+                       "sorry I missed the coach. She'll know what that means.")),
+            dict(id="wc_ec_moonwell", title="The Lake Listens", giver="rq_toni_ferrer", turn_in="wc_hana_kovarova",
+                 zone="Ratchet", level=27,
+                 desc=("A night elf sentinel told Toni Ferrer there's a human woman at Astranaar who plays the quartet's Dvorak "
+                       "by the lake at night, and Toni has been too frightened to go and look in case it isn't her. It's "
+                       "almost certainly Hana Kovarova, the quartet's second violin. The trouble is that she's taken to "
+                       "playing at the moonwell, and the satyrs come out of the trees to listen. Go to Ashenvale and keep "
+                       "them off her while she plays. Then tell her Toni's sorry he missed the coach."),
+                 objectives=[{"type": "fight", "target": "wc_ec_moonwell", "count": 1,
+                              "label": "Keep the satyrs off Hana at the moonwell"},
+                             {"type": "dialogue", "topics": ["the_moonwell", "the_case", "elena"],
+                              "label": "Tell Hana Kovarova who sent you"}],
+                 topics={
+                     "the_moonwell": T(
+                         "Why play at the moonwell?",
+                         "Because it's the only place in Ashenvale where the sound comes back right, off the water and the old "
+                         "stones, like the hall in Cluj. The night elves are very kind, and they come and listen, and they "
+                         "don't clap, which I like. The satyrs started coming a month ago. I couldn't stop playing, because "
+                         "it's the only thing I've got."),
+                     "the_case": T(
+                         "Is that your violin?",
+                         "No, and that's the thing, it's not mine, it's Elena's. When I woke in Ashenvale, I was holding her "
+                         "case, not mine, the one she was holding on the coach. I've been playing my own part on her violin "
+                         "for three years, and it's cracked, and it sounds like her. I've never once played her part on it."),
+                     "elena": T(
+                         "Do you know what happened to Elena?",
+                         "No, and I've asked everybody, the sentinels and the druids and every ship's crew that comes through. "
+                         "She was asleep against the window, and then I was in a forest holding her violin. I don't know if "
+                         "she's alive somewhere, with my violin, or if she isn't anywhere at all. So I keep it, and I keep it "
+                         "tuned, in case."),
+                 },
+                 accept=("Go now, she plays every night, and the satyrs come every night. I'll be at Pastor Lindo's service "
+                         "on Sunday, on time, I swear it, waiting for news."),
+                 done=("Toni, sorry he missed the coach, and Andrei with his four chairs. I knew they'd be alive, they're "
+                       "the kind who are. Elena's violin needs mending before it can play anything properly, and I know who "
+                       "should mend it.")),
+            dict(id="wc_ec_violin", title="Worg-Gut Strings", giver="wc_hana_kovarova", turn_in="rq_luthier_marrow",
+                 zone="Astranaar", level=28, grant=["wc_ec_violin"],
+                 desc=("Hana Kovarova woke in Ashenvale holding Elena Vasile's violin instead of her own, and it's been cracked "
+                       "from the shoulder to the f-hole for three years. Nobody knows where Elena is. Luthier Gideon Marlowe "
+                       "in Undercity made forty violins when he was alive, and the night elves say he's the only one on "
+                       "either continent who'd know what to do with it. He'll want proper gut for the strings, and the best "
+                       "comes from the old grey worgs in Silverpine. Take him the violin."),
+                 objectives=[{"type": "kill", "target": "Old Grey Worg", "count": 4, "zone": "Silverpine North",
+                              "label": "Hunt the old grey worgs in Silverpine for gut strings"},
+                             {"type": "deliver", "target": "wc_ec_violin", "count": 1,
+                              "label": "Take Elena's violin to Luthier Gideon Marlowe in Undercity"},
+                             {"type": "dialogue", "topics": ["the_crack", "the_strings", "the_part"],
+                              "label": "Ask Luthier Gideon what he can do"}],
+                 topics={
+                     "the_crack": T(
+                         "Can you mend it?",
+                         "A clean crack, along the grain, from a fall or a blow, three years old, and nobody's tried to glue it, "
+                         "thank the dark. Anybody who'd tried would have ruined it. It's a good Romanian instrument, eighty "
+                         "years old, and somebody loved it very much. Yes, I can mend it, and it'll sound better than it did."),
+                     "the_strings": T(
+                         "Why worg gut?",
+                         "Because it's the nearest thing this world has to the sheep gut of the old violins, and the old grey "
+                         "worgs are lean and long-lived, and their gut is fine and strong. Steel strings would be louder, and "
+                         "they'd be wrong for this one. I've spun them myself, while you watched. It's the first time I've "
+                         "done it since I died."),
+                     "the_part": T(
+                         "Who should play it?",
+                         "Not the second violin, she's right, she should keep her own part, and her own place. A violin like "
+                         "this wants its own part played on it again, the first violin's, the hard one. I've heard there's an "
+                         "Earthborn fiddler in the sky, in Lumen Reach, who plays in an inn. Pub fiddlers can't read a note, "
+                         "and they play better than anyone, when it matters."),
+                 },
+                 accept=("Wrap it in my shawl, it gets cold at night by the lake. Don't let anybody glue it, whatever they "
+                         "say, he'll know what to do."),
+                 done=("I'll write to the old man in Brill, the cellist, and tell him it's mended, because I want him to "
+                       "know who did it. I made forty violins, and I remember every one. I'll remember this one too.")),
+            dict(id="wc_ec_fiddler", title="By Ear", giver="rq_andrei_dragomir", turn_in="lr_tf_inn_musician_earth",
+                 zone="Brill", level=29, grant=["wc_ec_mended"],
+                 desc=("Luthier Gideon Marlowe has mended Elena Vasile's violin and strung it with worg gut, and he's written "
+                       "to Andrei Dragomir to say who should play it. Hana wants to keep her own part, so the first violin's "
+                       "chair needs somebody else. Gideon has heard of an Earthborn fiddler at the inn in Lumen Reach, Liam "
+                       "Doherty, who played twenty years of Thursdays in a pub in Galway and can't read a note. Andrei thinks "
+                       "that's exactly right. Take Liam the violin, and ask him."),
+                 objectives=[{"type": "deliver", "target": "wc_ec_mended", "count": 1,
+                              "label": "Take Elena's violin to Liam Doherty in Lumen Reach"},
+                             {"type": "dialogue", "topics": ["the_violin", "reading_music", "the_part"],
+                              "label": "Ask Liam Doherty to play Elena's part"}],
+                 topics={
+                     "the_violin": T(
+                         "This is Elena's violin.",
+                         "That's a lovely thing, that is, that's a proper instrument, not a fiddle at all. Feel the weight of "
+                         "it, and the neck's like silk. My fiddle's made of sky-wood, and it's out of tune in ways I can't "
+                         "describe. This one's in tune with something I didn't know I could hear."),
+                     "reading_music": T(
+                         "Can you read music?",
+                         "Not a note, never have, my father couldn't either and he was the best fiddler in Connemara. I learn "
+                         "by ear, I've got four hundred tunes in my head and not one on paper. If somebody plays me this slow "
+                         "movement once, I'll have it. Twice, and I'll have it right."),
+                     "the_part": T(
+                         "Will you play it on Sundays?",
+                         "At dusk, every Sunday, in the inn, at the same hour as the others play theirs a world away. I'll put "
+                         "a chair for Elena next to me, wherever she is, and I'll play her part on her fiddle. Tell the old "
+                         "man I'll do it properly. I've never once played anything properly in my life, and I'll do this."),
+                 },
+                 accept=("Carry it in both arms, like a baby, that's how Elena carried it. Ask him for me, and tell him "
+                         "there's a chair."),
+                 done=("Sunday at dusk, then, every Sunday, and Toni had better be on time. I'll have it by heart by next "
+                       "week, I promise you. Go and tell them.")),
+            dict(id="wc_ec_sunday", title="Sunday at Dusk", giver="rq_toni_ferrer", turn_in="rq_andrei_dragomir",
+                 zone="Ratchet", level=30,
+                 desc=("The Cluj String Quartet can't be in one room. Andrei is in Brill, Toni in Ratchet, Hana in Astranaar, "
+                       "and Elena is nowhere anyone knows. So they've agreed to play the slow movement of the Dvorak every "
+                       "Sunday at dusk, each of them where they are, and Liam Doherty in Lumen Reach will play Elena's part on "
+                       "her mended violin. Toni has sworn to be on time. Go back to Brill and sit with Andrei for the first "
+                       "Sunday."),
+                 objectives=[{"type": "dialogue", "topics": ["the_first_sunday", "the_fourth_chair", "elena"],
+                              "label": "Sit with Andrei for the first Sunday"}],
+                 topics={
+                     "the_first_sunday": T(
+                         "How was it?",
+                         "I set out the four chairs, and I tuned, and I waited for dusk, and I played. The children sat on the "
+                         "floor. Somewhere in the middle of it, I stopped hearing the others in my head and started hearing "
+                         "them for real, or I believed I did. That's the same thing, at my age."),
+                     "the_fourth_chair": T(
+                         "Is the fourth chair still empty?",
+                         "It's empty in Brill, and in Lumen Reach a pub fiddler from Galway is sitting next to one just like "
+                         "it, playing Elena's part on Elena's violin, by ear. Hana wrote to say he plays it wrong in two places "
+                         "and better in three. Elena would hate it, and then she'd laugh, and then she'd steal his tune. I've "
+                         "kept the chair, and I'll always keep it."),
+                     "elena": T(
+                         "Do you think she's out there?",
+                         "I think she's somewhere with Hana's violin, if she's anywhere, playing the second part, and wondering "
+                         "who's playing hers. I think if she is, she plays it on Sundays at dusk, because that's what we did. "
+                         "So every Sunday at dusk there are five of us, maybe. That's more than most quartets have."),
+                 },
+                 accept=("Sunday at dusk, I'll be on time, I swear on my viola, I've set three alarms and asked the pastor to "
+                         "shout. Go and sit with Andrei, and tell him I was on time."),
+                 done=("Toni was on time, I'm told, the pastor wrote to say so, and he'd never have believed it. Here, I "
+                       "want you to have these. They came through with us, and we've no use for them now, and the quartet "
+                       "owes you a great deal."),
+                 rewards=[
+                     dict(slot="staff", kind="weapon", type="staff", ident="caster",
+                          name="Andrei's Endpin Staff", icon="gear_inv_staff_15",
+                          flavour="A cellist's old steel endpin, lengthened into a staff by a Brill smith. It still leaves a "
+                                  "small round mark wherever it rests, the way it marked every stage in Europe."),
+                     dict(slot="back", kind="armor", type=None, ident="agility", name="Concert Black",
+                          icon="gear_inv_misc_cape_13",
+                          flavour="A long black concert coat from the Cluj Quartet's tour wardrobe, worn every Sunday at "
+                                  "dusk. Its pockets hold rosin and a folded set list."),
+                     dict(slot="ring", kind="armor", type=None, ident="healer", name="Elena's Tuning Ring",
+                          icon="gear_inv_jewelry_ring_27",
+                          flavour="A thin silver ring found in the lining of Elena's violin case. Held near a string, it hums "
+                                  "an A that's exactly in tune."),
+                 ]),
+        ],
+    )
+
+    # =================================================================================================================
+    # THE WATCH THAT RUNS BACKWARDS (46-50), weird and kind: Tanaris and Steamwheedle Port, Menethil Harbor, Fourth Peg,
+    # Highrest, Lenswatch. A Swiss pocket watch, its hands going the wrong way round, turns up in a scrapjaw's nest. Every
+    # one of its holders says the same strange thing: it counts down to the next time you see somebody you love, and it's
+    # never been wrong. Each of them passed it on when it reached zero. You follow it back to where it started, an
+    # Earthborn woman in the sky's survey annex, whose grandfather made it for her when she left home, so she'd know how
+    # long until Christmas. When it reaches her, it reads zero, and then for the first time it starts going forwards.
+    # =================================================================================================================
+    CHAINS["the_backwards_watch"] = dict(
+        title=("{name}, Keeper of the Backwards Watch", "Earned carrying a watch home the long way round."),
+        people=[
+            ("wc_lotte_brandli", "Lotte Brandli", "Lenswatch", "The Annex", None, "human", "female", 2,
+             "I'm from La Chaux-de-Fonds, where everybody's grandfather made watches, and mine made the best. I keep the "
+             "survey's instruments in time, which is a strange job in a place where the sun's so close."),
+        ],
+        creatures={},
+        items={
+            "wc_wb_watch": (
+                "A Watch That Runs Backwards",
+                "A silver pocket watch, Swiss, beautifully made, with its hands going round the wrong way at exactly the "
+                "right speed. Inside the case, in small engraved German, it says for Lotte, so you know how much longer. "
+                "The time it shows isn't any time of day."),
+        },
+        fights={},
+        quests=[
+            dict(id="wc_wb_found", title="The Wrong Way Round", giver="item:wc_wb_watch", turn_in="stw_smith",
+                 zone="Northern Tanaris", level=46,
+                 starter=dict(item="wc_wb_watch", drops={"Gadgetzan Scrapjaw": 0.05, "Thornback Scorpid": 0.03}),
+                 desc=("It was in the creature's nest of bright scrap, ticking, and when you pick it up the ticking doesn't "
+                       "change. It's a silver pocket watch, Swiss and beautifully made, and its hands are going round the "
+                       "wrong way, at exactly the right speed. Inside the case it says, in engraved German, for Lotte, so "
+                       "you know how much longer. The time it shows isn't any time of day. Smith Dorga Ironside at "
+                       "Steamwheedle Port mends anything with a spring in it."),
+                 objectives=[{"type": "deliver", "target": "wc_wb_watch", "count": 1,
+                              "label": "Take the watch to Smith Dorga Ironside at Steamwheedle Port"}],
+                 accept=("It ticks against your palm like a small heart. Dorga at the Port will know whether it's broken, "
+                         "or whether it's doing this on purpose."),
+                 done=("That's not broken, and I'll tell you how I know, because I've had it before. Sit down, out of the "
+                       "sun. This watch has been through my forge once already, and it's come back.")),
+            dict(id="wc_wb_dorga", title="Nine Hours", giver="stw_smith", turn_in="stw_smith",
+                 zone="Steamwheedle Port", level=46,
+                 desc=("Smith Dorga Ironside at Steamwheedle Port says the watch that runs backwards isn't broken. She's had "
+                       "it before, a year ago, and she knows exactly what it does. It was in her apron for one night, and in "
+                       "the morning it read nine hours. Nine hours later, something happened that she doesn't talk about to "
+                       "customers. Ask her what it counts down to."),
+                 objectives=[{"type": "dialogue", "topics": ["the_first_time", "nine_hours", "where_it_came_from"],
+                              "label": "Ask Smith Dorga what the watch counts down to"}],
+                 topics={
+                     "the_first_time": T(
+                         "Where did you get it before?",
+                         "A troll sailor sold it to me for a scrap price a year ago, because it ran backwards, and he said it "
+                         "was bad luck. I took it apart on that bench, every wheel, and put it back, and it ran backwards just "
+                         "the same. There's nothing wrong with it, not one tooth on one wheel. It just goes the wrong way "
+                         "round, very precisely."),
+                     "nine_hours": T(
+                         "What happened after nine hours?",
+                         "My son's ship came in, early, three weeks early, and I hadn't seen him in two years, since he went "
+                         "to sea. I looked at the watch while he was hugging me, and it said nothing, all the hands at the "
+                         "top. Then it started going backwards again from twelve hours. That's when I gave it away, because I "
+                         "didn't want to know what it was counting to next."),
+                     "where_it_came_from": T(
+                         "Who had it before the troll?",
+                         "He got it off a fiddler in Menethil Harbor, a human, a Cajun, who plays at the tavern for his supper. "
+                         "The troll said the fiddler cried when he sold it, and told him to give it away when it got to zero. "
+                         "I didn't, I gave it to a tinker, and the tinker must have lost it in the sand. I think it's been "
+                         "trying to get somewhere."),
+                 },
+                 accept=("Sit down, out of the sun, and put it on the bench where I can see it. Don't wind it, it doesn't "
+                         "need winding, it never has."),
+                 done=("Take it, I'm not keeping it, I've had my nine hours. Go and ask the fiddler in Menethil where he got "
+                       "it. I'd like to know where it's going, as long as it isn't here.")),
+            dict(id="wc_wb_dewey", title="The Fiddler Cried", giver="stw_smith", turn_in="mh_tf_earth_fiddler",
+                 zone="Steamwheedle Port", level=47,
+                 desc=("The watch that runs backwards came to Steamwheedle Port from a troll sailor, who got it from a Cajun "
+                       "fiddler in Menethil Harbor. The fiddler cried when he sold it, and told the troll to give it away "
+                       "when it got to zero. Smith Dorga had nine hours on it, and she won't say more. Dewey Arceneaux plays "
+                       "at the Deepwater Tavern for his supper. Ask him what the watch counted down to for him."),
+                 objectives=[{"type": "dialogue", "topics": ["his_count", "zero", "before_me"],
+                              "label": "Ask Dewey Arceneaux what the watch counted down to"}],
+                 topics={
+                     "his_count": T(
+                         "What did it count down to for you?",
+                         "Forty-one days, when I first got it, and I wound it and shook it and cussed at it, and it kept going "
+                         "backwards. I'd come through on my own, no wife, no band, three years in this damp, playing for "
+                         "supper. On the forty-first day, a Lafourche boy walked into the tavern with a washboard. He'd been my "
+                         "drummer for twenty years."),
+                     "zero": T(
+                         "What happened at zero?",
+                         "Remy's cousin, the boy with the washboard, came in the door just as I was tuning, and the watch in my "
+                         "pocket stopped ticking, all hands at the top. I didn't need to look. We played till the tavern threw "
+                         "us out, and then we played on the pier. Next morning, the watch was going backwards again, and I "
+                         "knew it wasn't mine to keep."),
+                     "before_me": T(
+                         "Who had it before you?",
+                         "An old Thai lady with a sweet cart, at Fourth Peg in the desert, who calls everybody child. She "
+                         "gave it to me on a supply boat when I was going north and crying about it. She said it would count "
+                         "to somebody, and she was right. She said it wasn't hers either, that it was going home the long way."),
+                 },
+                 accept=("Ask the fiddler about it, and listen to him play while you do. He'll tell you more if you let him "
+                         "finish the tune first."),
+                 done=("Going home the long way, that's what Yai said, and I believed her. Celeste down at the docks can get "
+                       "you on a boat to the desert. Tell Yai Dewey's still playing.")),
+            dict(id="wc_wb_malee", title="Going Home the Long Way", giver="pt_mh_fish", turn_in="rq_malee_srisuk",
+                 zone="Menethil Harbor", level=47,
+                 desc=("Dewey Arceneaux had the watch that runs backwards for forty-one days, until his drummer walked into "
+                       "the tavern, and he got it from an old Thai woman with a sweet cart at Fourth Peg, in the desert. She "
+                       "told him it wasn't hers either, and that it was going home the long way. Angler Celeste Boudreaux "
+                       "knows the boats south. Go to Fourth Peg and find Yai Malee Srisuk. Ask her where she got it, and buy "
+                       "a sweet, because she'll insist."),
+                 objectives=[{"type": "explore", "target": "Fourth Peg", "sub": "The Square", "radius": 8, "count": 1,
+                              "label": "Find Yai Malee's sweet cart in Fourth Peg"},
+                             {"type": "dialogue", "topics": ["her_count", "the_grandson", "before_her"],
+                              "label": "Ask Yai Malee Srisuk where she got the watch"}],
+                 topics={
+                     "her_count": T(
+                         "What did it count down to for you?",
+                         "Two hundred and six days, child, and I was so angry with it. Two hundred and six days is a long time "
+                         "to be an old woman alone in a desert with a cart. I sold sweets, and I looked at it every night, and "
+                         "every night it was one day less. I kept it under my pillow so I could hear it."),
+                     "the_grandson": T(
+                         "What happened at zero?",
+                         "My grandson Krit came up the road with a goblin caravan, thin as a stick, with sand in his hair. He'd "
+                         "walked from the coast, asking every camp for an old lady with a sweet cart. I gave him a sweet, and "
+                         "then I sat down in the dust and couldn't get up. The watch was quiet, all hands at the top, and I "
+                         "thought, ah, so that's what you were for."),
+                     "before_her": T(
+                         "Who had it before you?",
+                         "A Norwegian woman, very tall, very cross, who climbs trees for the weather, at the top of the great "
+                         "tree where the wyverns fly. She came down to buy sweets and saw me crying over my cart and gave it to "
+                         "me. She said she'd had her turn. She said, it's for a girl called Lotte, it's going home, pass it on."),
+                 },
+                 accept=("Fourth Peg's a long way, and Yai will feed you till you can't move. Tell her Dewey sent you, and "
+                         "that he's still playing."),
+                 done=("Take a sweet, child, take two, you'll need them for the climb. The tall woman is at the very top of "
+                       "the tree. Tell her the watch counted to my Krit, and she'll be glad.")),
+            dict(id="wc_wb_ingrid", title="Her Turn", giver="rq_malee_srisuk", turn_in="ub_transplant",
+                 zone="Fourth Peg", level=48,
+                 desc=("Yai Malee Srisuk had the watch that runs backwards for two hundred and six days, until her grandson "
+                       "walked up the road to her cart. She got it from a very tall, very cross Norwegian woman who climbs "
+                       "the great tree for the weather. The woman said the watch is for a girl called Lotte, and that it's "
+                       "going home. Ingrid Haugen keeps the weather post at Highrest, the last bed on the tree. Climb up and "
+                       "ask her about her turn."),
+                 objectives=[{"type": "explore", "target": "Highrest", "sub": "The Weather Post", "radius": 8, "count": 1,
+                              "label": "Climb to the weather post at Highrest"},
+                             {"type": "dialogue", "topics": ["her_turn", "lotte", "the_survey"],
+                              "label": "Ask Ingrid Haugen about her turn with the watch"}],
+                 topics={
+                     "her_turn": T(
+                         "What did it count down to for you?",
+                         "Eleven days, and I'm a scientist, so I wrote down every reading. It kept perfect time backwards, to "
+                         "the second, against my chronometer. On the eleventh day the storm that had pinned me on this tree for "
+                         "a month broke, and the wind dropped, and a wyvern came up out of the cloud with my brother on it. I "
+                         "hadn't known he was alive."),
+                     "lotte": T(
+                         "How do you know it's for Lotte?",
+                         "Because it says so, inside, in German, for Lotte, so you know how much longer, and because I asked. "
+                         "The surveyors of the Patient Lens found it before me, on an empty island, and they'd read the "
+                         "inscription. They said there's an Earthborn woman called Lotte in their annex. They thought it might "
+                         "be hers, and they're too polite to ask."),
+                     "the_survey": T(
+                         "Why didn't they give it to her?",
+                         "Because the surveyor-captain measured it for a month first, he couldn't help himself, and then he "
+                         "gave it to me to take down the tree, and I had my eleven days. Then I gave it to an old lady who was "
+                         "crying over a sweet cart, because she needed it more than Lotte did, that day. It's been going round "
+                         "like that ever since. Take it up to Lenswatch, it's time."),
+                 },
+                 accept=("It's a long climb, and the wind will try to take you off the bark. Tell her Krit came home."),
+                 done=("Go up to Lenswatch and see the surveyor-captain, and don't let him measure it again. He'll want to. "
+                       "Tell him I said it's time it went home.")),
+            dict(id="wc_wb_lens", title="Measured for a Month", giver="ub_transplant", turn_in="lw_surveyor",
+                 zone="Highrest", level=49,
+                 desc=("Ingrid Haugen had the watch that runs backwards for eleven days, until the storm broke and a wyvern "
+                       "brought her brother up through the cloud. She got it from the surveyors of the House of the Patient "
+                       "Lens, who found it on an empty island and measured it for a month. Surveyor-Captain Ilvaro Destren "
+                       "has spent his whole life measuring things. He knows there's an Earthborn woman named Lotte in his "
+                       "own annex. Go to Lenswatch and ask him why he never took it to her."),
+                 objectives=[{"type": "dialogue", "topics": ["the_measurements", "the_island", "lotte"],
+                              "label": "Ask Surveyor-Captain Ilvaro Destren about the watch"}],
+                 topics={
+                     "the_measurements": T(
+                         "What did you measure?",
+                         "Everything I could, for a month, against our best crystal clocks. It keeps perfect time, backwards, "
+                         "to a hair, and nothing in it should make it do that. Then it reached zero on the morning a skiff "
+                         "came in from the Reaches with my sister's boy, who we'd thought was lost. I stopped measuring "
+                         "after that."),
+                     "the_island": T(
+                         "Where did you find it?",
+                         "On an empty island in the low country, lying on a flat stone as if somebody had set it down to rest. "
+                         "There was nobody on the island, and no sign that anybody had ever been there. It was ticking. It "
+                         "was going backwards, and it had a girl's name inside."),
+                     "lotte": T(
+                         "Why didn't you take it to her?",
+                         "Because I'm a coward, and because I didn't know what it would say. If it said years, I couldn't "
+                         "bear to give her that. So I gave it to the Norwegian to take down the tree, and I told myself it "
+                         "would find its way. It seems it went the long way round, and it seems it's found it."),
+                 },
+                 accept=("He'll want to measure it again, I promise you, so hold onto it. Tell him the weather's broken, and "
+                         "it's time."),
+                 done=("Lotte Brandli keeps our instruments in time in the Annex, which is either very funny or very sad. "
+                       "Take it to her now, before I lose my nerve again. I'll stand at the door, if you don't mind.")),
+            dict(id="wc_wb_lotte", title="So You Know How Much Longer", giver="lw_surveyor", turn_in="wc_lotte_brandli",
+                 zone="Lenswatch", level=50, grant=["wc_wb_watch"],
+                 desc=("The watch that runs backwards has gone round the world the long way, counting down to a son's ship, a "
+                       "drummer with a washboard, a grandson on a desert road, a brother on a wyvern and a boy come home from "
+                       "the Reaches. Every holder passed it on at zero. Inside, it says for Lotte, so you know how much "
+                       "longer. Lotte Brandli keeps the survey's instruments in time in the Annex at Lenswatch. Take it to "
+                       "her."),
+                 objectives=[{"type": "deliver", "target": "wc_wb_watch", "count": 1,
+                              "label": "Take the watch to Lotte Brandli in the Annex"},
+                             {"type": "dialogue", "topics": ["the_watch", "grandfather", "forwards"],
+                              "label": "Give Lotte Brandli her watch"}],
+                 topics={
+                     "the_watch": T(
+                         "Is this yours?",
+                         "Oh, oh, that's Opa's, that's the watch Opa made me when I went to university in Zurich. He made it "
+                         "run backwards so I'd know how long until Christmas, until I came home to La Chaux-de-Fonds. It was "
+                         "in my coat pocket when the world changed, and when I woke up it was gone. I thought I'd lost it "
+                         "forever."),
+                     "grandfather": T(
+                         "Where's your grandfather?",
+                         "At home, I suppose, in his workshop, in the other world, with the cuckoo clocks he pretended to hate. "
+                         "He was ninety, and he didn't come through, and I'll never see him again. He always said a good watch "
+                         "finds its way home, and he said it about people too. I never thought he meant it so exactly."),
+                     "forwards": T(
+                         "The hands have stopped at the top.",
+                         "It's at zero, look, all the hands at the top, and now it's going forwards, listen to it. It's never "
+                         "gone forwards in its life, Opa built it not to. I think it's finished, I think it's done what he made "
+                         "it for. I'm home, as much as I'll ever be, and it knows."),
+                 },
+                 accept=("I'll stand at the door, I've earned that much and no more. Give it to her, and then come and tell "
+                         "me what it says."),
+                 done=("Take these, please, they're from the survey's stores and the captain says you're to have your "
+                       "pick. I'll keep the watch running forwards on my bench, next to the instruments, where I can hear "
+                       "it. It keeps perfect time, he'd be so cross."),
+                 rewards=[
+                     dict(slot="head", kind="armor", type="leather", ident="rogue_crit",
+                          name="Werner's Loupe Cap", icon="gear_inv_helmet_45",
+                          flavour="A watchmaker's leather cap with a brass loupe hinged over one eye. Through it, every "
+                                  "moving part of anything is perfectly clear."),
+                     dict(slot="feet", kind="armor", type="plate", ident="tank", name="Hands-Back Sabatons",
+                          icon="gear_inv_boots_plate_06",
+                          flavour="Heavy plate boots from the survey's stores, each with a little clock face set in the "
+                                  "heel. The hands go backwards until the wearer's needed."),
+                     dict(slot="ring", kind="armor", type=None, ident="caster", name="Lotte's Ring of Hours",
+                          icon="gear_inv_jewelry_ring_29",
+                          flavour="A silver ring with twelve tiny notches round the band, made by a watchmaker in La "
+                                  "Chaux-de-Fonds for a granddaughter going away to Zurich."),
+                 ]),
+        ],
+    )

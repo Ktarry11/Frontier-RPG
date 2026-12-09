@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 GROUPS = {
     # documents
-    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter wc_rts_letter wc_31_letter",
+    "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter wc_rts_letter wc_31_letter wc_ec_letter",
     "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders wc_gt_writ",
     "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet wc_rts_bundle wc_gr_reviews wc_eb_receipt",
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page wc_rts_warning wc_tm_note wc_wed_song wc_dc_words",
@@ -29,14 +29,14 @@ GROUPS = {
     "qi_key_iron": "captured_farmer_shackle_key",
     "qi_key_brass": "sps_servitor_key",
     "qi_shackle": "fen_cur_collar",
-    "qi_signet": "lordaeron_signet pd_noble_signet sp_crow_ring fen_noble_signet wc_wed_rings",
+    "qi_signet": "lordaeron_signet pd_noble_signet sp_crow_ring fen_noble_signet wc_wed_rings wc_wb_watch",
     "qi_ward_seal": "ward_seal_stone faols_seal_fragment sps_grave_token sps_gilnean_seal wc_l7_pass",
     "qi_dog_tag": "sps_deserter_tag wc_l7_tag",
     "qi_prayer_beads": "pilgrim_prayer_beads",
     "qi_coin_pouch": "cultist_hoarded_coin razormane_toll_pouch wc_wed_gold_ivory",
     # containers
     "qi_crate": "salvaged_caravan_crate salvaged_cargo_crate stolen_cargo sps_cargo_crate wc_l7_packet wc_rel_basket wc_eb_bells",
-    "qi_strongbox": "waterlogged_strongbox",
+    "qi_strongbox": "waterlogged_strongbox wc_ec_violin wc_ec_mended",
     "qi_powder_keg": "bandit_powder_keg powder_charge",
     "qi_seed_sack": "trampled_grain_sack groldom_seed_sack sp_seed_sack",
     "qi_flask": "crude_sludge_sample pd_vat_tissue sps_marsh_sample wc_gr_bottle",
