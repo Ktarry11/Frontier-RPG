@@ -306,7 +306,10 @@ ZONE_BACKGROUND = {
     # --- Winterspring (docs/winterspring_background_prompts.md, sheets WS1 and WS2, Kyle's art 4 Dec 2026) --------
     "Everlook": "ev_streets",                     # the boomtown street, the zeppelin tower and the aurora
     "Menethil Harbor": "mossy_forest",
-    "Wetlands North": "mossy_forest",             # the old marsh: wet grass, willows, grey light
+    "Wetlands North": "mossy_forest",
+    "Wetlands South": "jungle",                   # the bayou: cypress, moss and black water
+    "Thelgen Rock": "mossy_dungeon",              # the ooze cave under the crag
+    "The Drowned Pens": "mossy_dungeon",          # the flooded dragon pens under Grim Batol             # the old marsh: wet grass, willows, grey light
     "Winterspring West": "ws_spruce_snowfield",   # the snowfields: spruce, aspens and black peaks
     "The Snowfields": "ws_spruce_snowfield",
     "The Spruce Barrens": "ws_spruce_snowfield",

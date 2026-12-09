@@ -28259,6 +28259,505 @@
         "health": 1.0,
         "damage": 19.0
       }
+    },
+    "Bluegill Murloc": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "bluegill_murloc"
+    },
+    "Bluegill Tidehunter": {
+      "template": "humanoid_rogue",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "bluegill_tidehunter"
+    },
+    "Bluegill Oracle": {
+      "template": "humanoid_caster",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "bluegill_oracle"
+    },
+    "Wetlands Raptor": {
+      "template": "beast_fast",
+      "level_range": [
+        30,
+        31
+      ],
+      "is_boss": false,
+      "ability_kit": "wetlands_raptor"
+    },
+    "Sundown Ripper": {
+      "template": "beast_fast",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "sundown_ripper"
+    },
+    "Wetlands Crocolisk": {
+      "template": "beast_large",
+      "level_range": [
+        30,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "wetlands_crocolisk"
+    },
+    "Mosshide Gnoll": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "mosshide_gnoll"
+    },
+    "Mosshide Mystic": {
+      "template": "humanoid_caster",
+      "level_range": [
+        31,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "mosshide_mystic"
+    },
+    "Fen Creeper": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "fen_creeper"
+    },
+    "Dun Modr Squatter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "dun_modr_squatter"
+    },
+    "Dun Modr Firecaller": {
+      "template": "humanoid_caster",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "dun_modr_firecaller"
+    },
+    "Dragonmaw Scout": {
+      "template": "humanoid_ranged",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_scout"
+    },
+    "Dragonmaw Netter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_netter"
+    },
+    "Creep Gator": {
+      "template": "beast_large",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "creep_gator"
+    },
+    "Fen Mosquito Swarm": {
+      "template": "beast_fast",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "fen_mosquito_swarm"
+    },
+    "Gnawbone, Mosshide Alpha": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "gnawbone,_mosshide_alpha",
+      "boss_multiplier": 1.8
+    },
+    "Razormaw": {
+      "template": "beast_fast",
+      "level_range": [
+        32,
+        32
+      ],
+      "is_boss": true,
+      "ability_kit": "razormaw",
+      "boss_multiplier": 1.8
+    },
+    "Thane Grakkus the Squatter": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "thane_grakkus_the_squatter",
+      "boss_multiplier": 1.8
+    },
+    "Sawgrass Cottonmouth": {
+      "template": "beast_fast",
+      "level_range": [
+        33,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "sawgrass_cottonmouth"
+    },
+    "Bayou Heron": {
+      "template": "beast_fast",
+      "level_range": [
+        33,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "bayou_heron"
+    },
+    "Bayou Mosquito Swarm": {
+      "template": "beast_fast",
+      "level_range": [
+        33,
+        34
+      ],
+      "is_boss": false,
+      "ability_kit": "bayou_mosquito_swarm"
+    },
+    "Bayou Alligator": {
+      "template": "beast_large",
+      "level_range": [
+        34,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "bayou_alligator"
+    },
+    "Alligator Snapper": {
+      "template": "beast_large",
+      "level_range": [
+        34,
+        35
+      ],
+      "is_boss": false,
+      "ability_kit": "alligator_snapper"
+    },
+    "Black Water Lurker": {
+      "template": "beast_large",
+      "level_range": [
+        34,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "black_water_lurker"
+    },
+    "Cypress Bog Lord": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "cypress_bog_lord"
+    },
+    "Dragonmaw Grunt": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        34,
+        35
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_grunt"
+    },
+    "Dragonmaw Bonecrusher": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_bonecrusher"
+    },
+    "Dragonmaw Chain-Handler": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        34,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_chain_handler"
+    },
+    "Dragonmaw Flamebinder": {
+      "template": "humanoid_caster",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_flamebinder"
+    },
+    "Dragonmaw Whelp-Rider": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "dragonmaw_whelp_rider"
+    },
+    "Grim Batol Gatekeeper": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "grim_batol_gatekeeper"
+    },
+    "Loose Red Whelp": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "loose_red_whelp"
+    },
+    "Unchained Red Drake": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "unchained_red_drake"
+    },
+    "Red Broodguard": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "red_broodguard"
+    },
+    "Red Dragonspawn Renegade": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "red_dragonspawn_renegade"
+    },
+    "Algaz Trogg": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "algaz_trogg"
+    },
+    "Old Bonnie": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        36
+      ],
+      "is_boss": true,
+      "ability_kit": "old_bonnie",
+      "boss_multiplier": 1.8
+    },
+    "The Cottonmouth Queen": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        35
+      ],
+      "is_boss": true,
+      "ability_kit": "the_cottonmouth_queen",
+      "boss_multiplier": 1.8
+    },
+    "Warmaster Drogg Ashjaw": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        36
+      ],
+      "is_boss": true,
+      "ability_kit": "warmaster_drogg_ashjaw",
+      "boss_multiplier": 1.8
+    },
+    "Rustcollar": {
+      "template": "beast_large",
+      "level_range": [
+        37,
+        37
+      ],
+      "is_boss": true,
+      "ability_kit": "rustcollar",
+      "boss_multiplier": 1.8
+    },
+    "Thelgen Ooze": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "thelgen_ooze"
+    },
+    "Gelatinous Spawn": {
+      "template": "elemental_caster",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "gelatinous_spawn"
+    },
+    "Slime-Fed Rat": {
+      "template": "beast_fast",
+      "level_range": [
+        31,
+        32
+      ],
+      "is_boss": false,
+      "ability_kit": "slime_fed_rat"
+    },
+    "Lost Dark Iron Digger": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        32,
+        33
+      ],
+      "is_boss": false,
+      "ability_kit": "lost_dark_iron_digger"
+    },
+    "The Mother of Ooze": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "the_mother_of_ooze",
+      "boss_multiplier": 2.4
+    },
+    "Foreman Grisk": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        33,
+        33
+      ],
+      "is_boss": true,
+      "ability_kit": "foreman_grisk",
+      "boss_multiplier": 2.2
+    },
+    "The Slime-Glutted Lurker": {
+      "template": "beast_large",
+      "level_range": [
+        32,
+        32
+      ],
+      "is_boss": true,
+      "ability_kit": "the_slime_glutted_lurker",
+      "boss_multiplier": 2.2
+    },
+    "Pens Handler": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "pens_handler"
+    },
+    "Pens Flamebinder": {
+      "template": "humanoid_caster",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "pens_flamebinder"
+    },
+    "Drowned-Pen Whelp": {
+      "template": "beast_fast",
+      "level_range": [
+        35,
+        36
+      ],
+      "is_boss": false,
+      "ability_kit": "drowned_pen_whelp"
+    },
+    "Pen-Bred Drake": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        37
+      ],
+      "is_boss": false,
+      "ability_kit": "pen_bred_drake"
+    },
+    "Kaelthrasa the Unchained": {
+      "template": "beast_large",
+      "level_range": [
+        37,
+        37
+      ],
+      "is_boss": true,
+      "ability_kit": "kaelthrasa_the_unchained",
+      "boss_multiplier": 2.4
+    },
+    "Pen-Master Grukhar": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        36,
+        36
+      ],
+      "is_boss": true,
+      "ability_kit": "pen_master_grukhar",
+      "boss_multiplier": 2.4
+    },
+    "Chainscale": {
+      "template": "beast_large",
+      "level_range": [
+        36,
+        36
+      ],
+      "is_boss": true,
+      "ability_kit": "chainscale",
+      "boss_multiplier": 2.2
     }
   }
 }

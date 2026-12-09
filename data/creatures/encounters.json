@@ -10103,6 +10103,238 @@
           "safe_after_quest": "mq7_the_camp_holds"
         }
       }
+    },
+    "Wetlands North": {
+      "name": "Wetlands North",
+      "open_zone": {
+        "name": "Wetlands North",
+        "creatures": {
+          "Wetlands Raptor": 3,
+          "Wetlands Crocolisk": 3,
+          "Mosshide Gnoll": 2,
+          "Fen Mosquito Swarm": 2
+        }
+      },
+      "subzones": {
+        "The Wet Grass": {
+          "name": "The Wet Grass",
+          "creatures": {
+            "Wetlands Raptor": 3,
+            "Wetlands Crocolisk": 3,
+            "Mosshide Gnoll": 2,
+            "Fen Mosquito Swarm": 2
+          }
+        },
+        "The Thandol Span": {
+          "name": "The Thandol Span",
+          "creatures": {
+            "Wetlands Raptor": 5,
+            "Wetlands Crocolisk": 3
+          }
+        },
+        "Baradin Shore": {
+          "name": "Baradin Shore",
+          "creatures": {
+            "Bluegill Murloc": 4,
+            "Bluegill Tidehunter": 4,
+            "Wetlands Crocolisk": 2
+          }
+        },
+        "The Bluegill Huts": {
+          "name": "The Bluegill Huts",
+          "creatures": {
+            "Bluegill Murloc": 4,
+            "Bluegill Tidehunter": 3,
+            "Bluegill Oracle": 4
+          }
+        },
+        "Thelgen Rock": {
+          "name": "Thelgen Rock",
+          "creatures": {
+            "Fen Creeper": 4,
+            "Mosshide Mystic": 3
+          }
+        },
+        "Dun Modr": {
+          "name": "Dun Modr",
+          "creatures": {
+            "Dun Modr Squatter": 5,
+            "Dun Modr Firecaller": 4,
+            "Thane Grakkus the Squatter": 0
+          }
+        },
+        "The Mosshide Fen": {
+          "name": "The Mosshide Fen",
+          "creatures": {
+            "Mosshide Gnoll": 5,
+            "Mosshide Mystic": 4,
+            "Fen Creeper": 2,
+            "Gnawbone, Mosshide Alpha": 0
+          }
+        },
+        "Ironbeard's Tomb": {
+          "name": "Ironbeard's Tomb",
+          "creatures": {
+            "Fen Creeper": 4,
+            "Mosshide Gnoll": 3
+          }
+        },
+        "Sundown Marsh": {
+          "name": "Sundown Marsh",
+          "creatures": {
+            "Sundown Ripper": 5,
+            "Wetlands Raptor": 3,
+            "Razormaw": 0
+          }
+        },
+        "The Creep": {
+          "name": "The Creep",
+          "creatures": {
+            "Creep Gator": 4,
+            "Fen Mosquito Swarm": 4,
+            "Fen Creeper": 2
+          }
+        },
+        "The Dragonmaw Watch": {
+          "name": "The Dragonmaw Watch",
+          "creatures": {
+            "Dragonmaw Scout": 5,
+            "Dragonmaw Netter": 4
+          }
+        },
+        "The Menethil Road": {
+          "name": "The Menethil Road",
+          "creatures": {
+            "Wetlands Raptor": 3,
+            "Mosshide Gnoll": 3
+          }
+        }
+      },
+      "caves": {
+        "Thelgen Rock": {
+          "name": "Thelgen Rock",
+          "creatures": {
+            "Thelgen Ooze": 4,
+            "Gelatinous Spawn": 4,
+            "Slime-Fed Rat": 4,
+            "Lost Dark Iron Digger": 4,
+            "The Mother of Ooze": 0,
+            "Foreman Grisk": 0,
+            "The Slime-Glutted Lurker": 0
+          }
+        }
+      }
+    },
+    "Wetlands South": {
+      "name": "Wetlands South",
+      "open_zone": {
+        "name": "Wetlands South",
+        "creatures": {
+          "Bayou Heron": 3,
+          "Sawgrass Cottonmouth": 3,
+          "Bayou Alligator": 2,
+          "Bayou Mosquito Swarm": 2
+        }
+      },
+      "subzones": {
+        "The Bayou": {
+          "name": "The Bayou",
+          "creatures": {
+            "Bayou Heron": 3,
+            "Sawgrass Cottonmouth": 3,
+            "Bayou Alligator": 2,
+            "Bayou Mosquito Swarm": 2
+          }
+        },
+        "The Sawgrass Flats": {
+          "name": "The Sawgrass Flats",
+          "creatures": {
+            "Bayou Heron": 4,
+            "Sawgrass Cottonmouth": 4,
+            "Bayou Mosquito Swarm": 4
+          }
+        },
+        "The Families' Landing": {
+          "name": "The Families' Landing",
+          "safe": true,
+          "creatures": {}
+        },
+        "Black Water": {
+          "name": "Black Water",
+          "creatures": {
+            "Bayou Alligator": 4,
+            "Alligator Snapper": 4,
+            "Black Water Lurker": 3,
+            "The Cottonmouth Queen": 0
+          }
+        },
+        "The Angerfang Camp": {
+          "name": "The Angerfang Camp",
+          "creatures": {
+            "Dragonmaw Grunt": 5,
+            "Dragonmaw Chain-Handler": 4,
+            "Dragonmaw Flamebinder": 3,
+            "Dragonmaw Bonecrusher": 3,
+            "Dragonmaw Whelp-Rider": 2,
+            "Warmaster Drogg Ashjaw": 0
+          }
+        },
+        "The Drowned Pens": {
+          "name": "The Drowned Pens",
+          "creatures": {
+            "Dragonmaw Chain-Handler": 4,
+            "Loose Red Whelp": 4,
+            "Dragonmaw Flamebinder": 3
+          }
+        },
+        "Grim Batol's Door": {
+          "name": "Grim Batol's Door",
+          "creatures": {
+            "Grim Batol Gatekeeper": 4,
+            "Red Dragonspawn Renegade": 4,
+            "Dragonmaw Bonecrusher": 3
+          }
+        },
+        "The Nesting Isles": {
+          "name": "The Nesting Isles",
+          "creatures": {
+            "Loose Red Whelp": 4,
+            "Unchained Red Drake": 4,
+            "Red Broodguard": 3,
+            "Rustcollar": 0
+          }
+        },
+        "The Cypress Deeps": {
+          "name": "The Cypress Deeps",
+          "creatures": {
+            "Bayou Alligator": 4,
+            "Cypress Bog Lord": 4,
+            "Black Water Lurker": 3,
+            "Old Bonnie": 0
+          }
+        },
+        "The Dun Algaz Pass": {
+          "name": "The Dun Algaz Pass",
+          "creatures": {
+            "Algaz Trogg": 5,
+            "Red Dragonspawn Renegade": 2
+          }
+        }
+      },
+      "caves": {
+        "The Drowned Pens": {
+          "name": "The Drowned Pens",
+          "creatures": {
+            "Pens Handler": 4,
+            "Pens Flamebinder": 4,
+            "Drowned-Pen Whelp": 4,
+            "Pen-Bred Drake": 4,
+            "Kaelthrasa the Unchained": 0,
+            "Pen-Master Grukhar": 0,
+            "Chainscale": 0
+          }
+        }
+      }
     }
   }
 }
