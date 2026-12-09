@@ -1228,7 +1228,13 @@ class PortalManager:
             "The Cauldron": {
                 (100, 2): ("Thorium Point", 70, 105),        # back up to Thorium Point's south gate: arrive (70,105)
                 (184, 120): ("The Seam Below", 64, 105),     # down the fissure into the lava tube: arrive (64,105)
-                # (198,150) the Steppes road goes in with the Burning Steppes; it fails safe until then
+                (198, 150): ("The East Steppes", 5, 64),     # east out onto the Steppes road: arrive (5,64)
+            },
+            # ===== THE BURNING STEPPES (claude/badlands_gorge_steppes_brief.md, 8 Dec 2026): the East Steppes 51-54,
+            # Flame Crest, the West Steppes 54-57, the Scorch 58-60. Each way goes in as its map is built; until then
+            # its tile fails safe.
+            "The East Steppes": {
+                (2, 64): ("The Cauldron", 195, 150),         # back west into the Cauldron: arrive (195,150)
             },
             # the Searing Gorge's caves (tools/handbuilt_searing_gorge_caves.py)
             "The Slave Tunnels": {(10, 88): ("The Gorge Rim", 172, 21)},
