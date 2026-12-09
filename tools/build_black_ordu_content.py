@@ -290,7 +290,7 @@ POOLS = {
         ("Ghazrath's Patience", "main_hand", "of the Champion", ("w", "axe_2h"), "str_physical"),
         ("Bargain-Hall Mantle", "shoulder", "of the Sorcerer", ("a", "cloth"), "int_caster"),
         ("Scale of the Long Wait", "chest", "of the Wolf", ("a", "mail"), "agi_int_hybrid"),
-        ("Terms Written in Ash", "trinket", "of the Owl", None, "spi_healer")],
+        ("Terms Written in Ash", "ring", "of the Owl", None, "spi_healer")],
 }
 
 
