@@ -6418,6 +6418,9 @@ def _build_all_zones():
     from tools import handbuilt_badlands_caves as badcaves      # the Badlands' two caves (8 Dec 2026)
     for _cave in badcaves.CAVES:
         zones[_cave] = badcaves.generate(_cave)
+    from tools import handbuilt_searing_gorge_caves as sgcaves  # the Searing Gorge's two caves (8 Dec 2026)
+    for _cave in sgcaves.CAVES:
+        zones[_cave] = sgcaves.generate(_cave)
     from tools import handbuilt_uldaman as dulda                # Uldaman, the Badlands' dungeon, 40-45, two floors
     for _floor in dulda.FLOORS:
         zones[_floor] = dulda.generate_floor(_floor)
