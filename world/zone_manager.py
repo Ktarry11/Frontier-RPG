@@ -364,7 +364,7 @@ class ZoneManager:
         interaction = self.current_zone.get_interaction(self.player_x, self.player_y)
         return interaction
     
-    def trigger_encounter(self, player_level=1):
+    def trigger_encounter(self, player_level=1, allow_hunt=True):
         """Trigger a random encounter scaled to player level.
         
         Args:
@@ -380,6 +380,11 @@ class ZoneManager:
         zone_name = (self.current_zone.region if self.is_in_cave()
                      else self.current_zone.name)
         targets = self.active_kill_targets()
+        # A QUEST HUNT first: a creature that walks here only while a quest wants it (world/creature_manager.quest_hunt)
+        hunted = self.creature_manager.quest_hunt(zone_name, subzone_key, targets) if targets and allow_hunt else None
+        if hunted is not None:
+            hunted.location_type = location_type
+            return hunted
         enemy = self.creature_manager.get_random_creature(
             zone_name, location_type=location_type, subzone_name=subzone_key, quest_targets=targets,
             beast_lure=getattr(self, "beast_lure_pct", 0))
@@ -473,10 +478,14 @@ class ZoneManager:
             count += 1 if party_size >= 4 else 0
 
         enemies = []
+        hunt_ok = True
         for _ in range(count):
-            enemy = self.trigger_encounter(player_level)
+            enemy = self.trigger_encounter(player_level, allow_hunt=hunt_ok)
             if enemy:
                 enemies.append(enemy)
+                # a quest hunt's named creature comes once a pull (the rest are whatever lives here)
+                if self.creature_manager.creatures.get(enemy.name, {}).get("quest_only"):
+                    hunt_ok = False
         return enemies
 
     def get_location_context(self):

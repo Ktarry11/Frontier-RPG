@@ -42,6 +42,41 @@ class CreatureManager:
         if encounters_file.exists():
             with open(encounters_file, 'r', encoding="utf-8") as f:
                 self.encounters = json.load(f).get("zones", {})
+
+        # QUEST HUNTS (Kyle, 9 Dec 2026: "You can make mobs that only spawn during a quest?" / "so that way if a lvl 50
+        # or something thing needs to be killed in durotar it can be"): creature -> where it walks while a quest wants
+        # it dead, at its own level whatever the zone's. Written by tools/build_world_chains.py.
+        self.quest_spawns = {}
+        spawns_file = data_dir / "quest_spawns.json"
+        if spawns_file.exists():
+            with open(spawns_file, "r", encoding="utf-8") as f:
+                self.quest_spawns = json.load(f).get("spawns", {})
+
+    def quest_hunt(self, zone_name, subzone_name, quest_targets):
+        """A quest-only creature for this spot, or None. Only a creature an active quest still wants (quest_targets)
+        can come, only in the zone (and subzone, if it names one) data/creatures/quest_spawns.json gives it, and only on
+        its own chance a roll, so it's met while hunting it and never by anyone else."""
+        from world.zone_keys import zone_key
+        here = zone_key(str(zone_name or ""))
+        wanted = []
+        for name in quest_targets or ():
+            row = self.quest_spawns.get(name)
+            if not row or name not in self.creatures:
+                continue
+            if here not in {zone_key(z) for z in row.get("zones", [])}:
+                continue
+            subs = row.get("subzones")
+            if subs and subzone_name not in subs:
+                continue
+            wanted.append((name, float(row.get("chance", 0.3))))
+        for name, chance in wanted:
+            if random.random() < chance:
+                creature = self.spawn_creature(name, zone_name=zone_name)
+                if creature:
+                    from world.difficulty import apply_health
+                    apply_health(creature)
+                return creature
+        return None
     
     @staticmethod
     def _reject_dead_kit_key(path, creatures):
@@ -552,6 +587,8 @@ class CreatureManager:
         trash_table = {
             name: weight for name, weight in encounter_table.items()
             if not self.creatures.get(name, {}).get("is_boss", False)
+            # a quest-only creature never walks in an ordinary roll unless a quest still wants it
+            and (not self.creatures.get(name, {}).get("quest_only") or name in quest_targets)
         }
 
         # Subzone rares: named is_boss creatures in a SUBZONE's table

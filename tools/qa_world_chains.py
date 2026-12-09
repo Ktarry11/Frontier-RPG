@@ -193,6 +193,28 @@ def _play():
                     bad.append(f"{d['name']} shares its icon {d.get('icon_id')} with {sorted(others)[:3]}")
                 if not d.get("flavor_text"):
                     bad.append(f"{d['name']}: an epic without its line of lore")
+    # QUEST HUNTS: a chain's own monster walks only where it's put, only while a quest wants it, and never in any
+    # ordinary encounter table (world/creature_manager.quest_hunt)
+    import random as _r
+    from world.creature_manager import CreatureManager
+    cm = CreatureManager()
+    tables = json.dumps(cm.encounters)
+    for name, row in cm.quest_spawns.items():
+        if not row.get("world_chain"):
+            continue
+        if not cm.creatures.get(name, {}).get("quest_only"):
+            bad.append(f"hunt {name}: not marked quest_only")
+        if json.dumps(name) in tables:
+            bad.append(f"hunt {name}: sits in an ordinary encounter table")
+        zone = row["zones"][0]
+        sub = (row.get("subzones") or [None])[0]
+        _r.seed(7)
+        if any(cm.quest_hunt(zone, sub, set()) for _ in range(200)):
+            bad.append(f"hunt {name}: came without anybody hunting it")
+        if not any(cm.quest_hunt(zone, sub, {name}) for _ in range(200)):
+            bad.append(f"hunt {name}: never came while it was hunted in {zone}")
+        if any(cm.quest_hunt("Durotar" if zone != "Durotar" else "Mulgore", sub, {name}) for _ in range(50)):
+            bad.append(f"hunt {name}: came outside its own zone")
     for fid, f in fights().items():
         if f.get("chain") and f["chain"] not in chains:
             bad.append(f"fight {fid}: belongs to a chain that isn't in the file")
