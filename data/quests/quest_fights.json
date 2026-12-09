@@ -6055,6 +6055,108 @@
       "objective": "wc_dc_court",
       "where": "the drowned court of Zin-Azshari",
       "chain": "the_drowned_choir"
+    },
+    "wc_gt_lift": {
+      "zone": "The Aspen Wilderness",
+      "at": [
+        106,
+        4
+      ],
+      "radius": 3,
+      "level": 31,
+      "scales": false,
+      "waves": [
+        [
+          "Redscrub Scavenger",
+          "Redscrub Scavenger"
+        ],
+        [
+          "Ashcrown Raven",
+          "Redscrub Scavenger",
+          "Ashcrown Raven"
+        ],
+        [
+          "Seam-Struck Kodo",
+          "Redscrub Scavenger"
+        ]
+      ],
+      "intro": "A white goat with one bent horn is standing on the very top of the Broken Lift's tower, on a beam about as wide as a hand, chewing. The scavengers of the lift yard have her cornered, or think they do. They're circling the tower's foot and yapping up at her, and she's looking down at them the way a duchess looks at a puddle.",
+      "between": [
+        "The first of the scavengers go down. The goat hasn't stopped chewing, and she's moved one foot to get a better view.",
+        "Something big comes stamping out of the seam toward the tower, and the goat finally looks interested."
+      ],
+      "won": "The lift yard is quiet. You look up for the goat, and the beam is empty, and a moment later a stone rattles down the cliff from somewhere much higher up. She's on the rim, against the sky, and then she isn't.",
+      "objective": "wc_gt_lift",
+      "where": "the Broken Lift in the Aspen Wilderness",
+      "chain": "the_goat"
+    },
+    "wc_gt_span": {
+      "zone": "Freewind Post",
+      "at": [
+        74,
+        83
+      ],
+      "radius": 3,
+      "level": 32,
+      "scales": false,
+      "waves": [
+        [
+          "Sheerwing Harpy",
+          "Sheerwing Harpy"
+        ],
+        [
+          "Thermal Vulture",
+          "Sheerwing Harpy",
+          "Thermal Vulture"
+        ],
+        [
+          "Sheerwing Rooktender",
+          "Sheerwing Harpy"
+        ]
+      ],
+      "intro": "The goat is in the very middle of the third span, where the bridge sags lowest over nothing at all, eating the handrope. The Sheerwing harpies have spotted her from the Needle's Eye, and they think she's dinner. They come down out of the sun shrieking, and the goat doesn't even look up.",
+      "between": [
+        "The first harpies fall away down the Needles. The goat has eaten another foot of handrope.",
+        "The vultures are circling lower, and the harpies have sent for their rooktender. The goat bleats once, at you, as if you're late."
+      ],
+      "won": "The sky's clear. The goat walks off the far end of the span as if nothing happened, and climbs straight up the side of the goblin cargo balloon tethered at the Landing, and the balloon casts off for the coast. Bridge-Keeper Oda is staring at the chewed handrope as if it's personally insulted her.",
+      "objective": "wc_gt_span",
+      "where": "the rope bridges over Freewind",
+      "chain": "the_goat"
+    },
+    "wc_gt_quay": {
+      "zone": "Booty Bay",
+      "at": [
+        85,
+        26
+      ],
+      "radius": 3,
+      "level": 35,
+      "scales": false,
+      "waves": [
+        [
+          "Spit Scavenger Crab",
+          "Spit Scavenger Crab"
+        ],
+        [
+          "Bloodsail Swab",
+          "Bloodsail Swab"
+        ],
+        [
+          "Bloodsail Swab",
+          "Spit Scavenger Crab",
+          "Bloodsail Swab"
+        ]
+      ],
+      "intro": "The goat has come down off the crane at last, for a cabbage, and the whole East Quay wants her. The crabs off the spit want the cabbage, and a crew of Bloodsail swabs has rowed in under the pilings, because a ship's goat brings luck and a goat that climbs rigging is worth a fortune. They come up the ladders with a net.",
+      "between": [
+        "The crabs scuttle back off the quay. The goat finishes the cabbage and starts on the net.",
+        "More swabs come over the edge with a bigger net. The goat backs up onto a stack of crates, and then onto a higher stack, with great dignity."
+      ],
+      "won": "The Bloodsail are back in their boat, rowing hard, and their net's in the harbour. The goat is on top of the tallest crate on the quay, the one with the Steamwheedle crystal seal on it, the one the crane is about to lift. Durgo shouts something in orcish, and the crane lifts anyway.",
+      "objective": "wc_gt_quay",
+      "where": "the East Quay of Booty Bay",
+      "chain": "the_goat"
     }
   }
 }

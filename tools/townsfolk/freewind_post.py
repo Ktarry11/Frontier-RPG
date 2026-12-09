@@ -43,4 +43,6 @@ PEOPLE = [
      "The drum at the spirit lodge answers the wind on the far mesa. When the wind stops, the drum stops, and the whole mesa holds its breath."),
     ("fwp_tf_windward_watcher", "Kele Skyhorn", "tauren", F, "Windward",
      "Windward sees farther than anywhere else in the Needles, all the way to the salt pan on a clear day. The spirit-walker says the far horizon is where the ancestors walk."),
+    ("fwp_tf_rope_twister", "Twister Wapi", "tauren", M, "The Landing",
+     "Every rope on the three spans was twisted on this walk, strand by strand, from canyon grass. The Bridge-Keeper sends back any coil she doesn't like, and she doesn't like most of them."),
 ]

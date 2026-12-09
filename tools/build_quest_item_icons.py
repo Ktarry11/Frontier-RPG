@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 GROUPS = {
     # documents
     "qi_letter": "keep_dispatch scarlet_dispatch sps_deserter_letter rennick_dispatch sep_dispatch uc_oswin_reply wc_count_halyna_letter wc_l7_letter wc_rts_letter wc_31_letter",
-    "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders",
+    "qi_scroll": "burning_blade_orders scarlet_battle_orders plaguemaster_formula uc_sennarath_scroll sp_rite_scroll wc_l7_orders wc_gt_writ",
     "qi_papers": "crusade_orders sps_scout_report cult_ledger_bundle uc_sable_report wc_post_packet wc_rts_bundle",
     "qi_page": "dig_ledger_page cult_ledger_page pd_surgeon_notes uc_groundskeeper_scrap sps_tome_page fen_logbook_page wc_rts_warning wc_tm_note wc_wed_song wc_dc_words",
     "qi_ledger": "highwayman_ledger pd_courtier_ledger sps_helbrim_ledger",
