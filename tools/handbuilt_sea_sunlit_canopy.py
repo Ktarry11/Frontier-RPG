@@ -39,10 +39,9 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(1, 60): "The Outer Reef"}
-ARRIVALS = [(6, 60)]
-#: the Way Down into the Kelp Halls (the halls are built next)
-LATER_PORTALS = {(118, 116): "The Kelp Halls"}
+PORTALS = {(1, 60): "The Outer Reef", (118, 116): "The Kelp Halls"}
+ARRIVALS = [(6, 60), (118, 110)]
+LATER_PORTALS = {}
 START = (6, 60)
 
 #: the canopy's mats: (polygon), each a floating raft of kelp
