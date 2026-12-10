@@ -5859,6 +5859,7 @@ def _build_all_zones():
     from tools import handbuilt_sea_pearl_lagoon as dspl
     from tools import handbuilt_sea_outer_reef as dsor
     from tools import handbuilt_sea_sunlit_canopy as dssc
+    from tools import handbuilt_sea_kelp_halls as dskh
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
@@ -6113,6 +6114,7 @@ def _build_all_zones():
         "The Pearl Lagoon": dspl.generate_sea_pearl_lagoon(),     # the Shallows: the lagoon floor and the clam beds
         "The Outer Reef": dsor.generate_sea_outer_reef(),         # the Shallows: the wrecks, the spurs, the Drop-off
         "The Sunlit Canopy": dssc.generate_sea_sunlit_canopy(),   # the Kelp Forest: the mats on top of the kelp
+        "The Kelp Halls": dskh.generate_sea_kelp_halls(),         # the Kelp Forest: the halls, the eel-serpent's coil
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town
