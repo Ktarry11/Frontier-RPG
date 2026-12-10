@@ -101,6 +101,7 @@ TOWNS = {
     "thorium_point": "Thorium Point",
     "pearlwatch": "Pearlwatch",
     "bellmoor": "Bellmoor",
+    "tidelight": "Tidelight",
 }
 SPACING = 3          # nobody stands closer than this to anyone else, if the district has room
 

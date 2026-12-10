@@ -208,7 +208,7 @@ UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl
             frozenset(("The Kelp Halls", "The Holdfasts")), frozenset(("The Holdfasts", "The Reef Wall")),
             frozenset(("The Reef Wall", "The Coral Gardens")), frozenset(("The Reef Wall", "The Brine Marches")),
             frozenset(("The Coral Gardens", "The Glow Plains")), frozenset(("The Glow Plains", "The Lantern Trench")),
-            frozenset(("The Sunlit Canopy", "Bellmoor"))}
+            frozenset(("The Sunlit Canopy", "Bellmoor")), frozenset(("The Coral Gardens", "Tidelight"))}
 
 
 def side_posts(look):

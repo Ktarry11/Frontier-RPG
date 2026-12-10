@@ -5867,6 +5867,7 @@ def _build_all_zones():
     from tools import handbuilt_sea_glow_plains as dsgp
     from tools import handbuilt_sea_lantern_trench as dslt
     from tools import handbuilt_sea_bellmoor as dsbl
+    from tools import handbuilt_sea_tidelight as dstl
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
@@ -6129,6 +6130,7 @@ def _build_all_zones():
         "The Glow Plains": dsgp.generate_sea_glow_plains(),       # the Darklight Abyss: the glowfields, the vents, the rift
         "The Lantern Trench": dslt.generate_sea_lantern_trench(), # the Darklight Abyss: the bottom of the sea, the Lantern's door
         "Bellmoor": dsbl.generate_sea_bellmoor(),                 # the Kelp's town: goblin bells moored to the kelp mats
+        "Tidelight": dstl.generate_sea_tidelight(),               # the Coral's town: the Oaren's city
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town
