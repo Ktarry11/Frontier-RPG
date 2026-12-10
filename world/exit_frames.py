@@ -206,7 +206,7 @@ SKIFFS = {frozenset(("Lenswatch", "The Celestial Expanse")), frozenset(("Aurelio
 UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef")),
             frozenset(("The Outer Reef", "The Sunlit Canopy")), frozenset(("The Sunlit Canopy", "The Kelp Halls")),
             frozenset(("The Kelp Halls", "The Holdfasts")), frozenset(("The Holdfasts", "The Reef Wall")),
-            frozenset(("The Reef Wall", "The Coral Gardens"))}
+            frozenset(("The Reef Wall", "The Coral Gardens")), frozenset(("The Reef Wall", "The Brine Marches"))}
 
 
 def side_posts(look):

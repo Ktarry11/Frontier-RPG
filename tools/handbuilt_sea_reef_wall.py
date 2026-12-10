@@ -16,11 +16,12 @@ ORIENTATION FOLLOWS THE OVERWORLD: down from the Holdfasts' Brink, so you come i
     the Wall-Bell: the Deepcallers' waystation on the Lip, west
     the Fan Ledges, the Shark's Run: the second and third ledges, open blue between them
     the Swim-Through: a tunnel of coral from the third ledge down to the foot
-    the Foot of the Wall: the sand at the bottom (LATER_PORTALS: east to the Coral Gardens, south to the Brine Marches)
+    the Foot of the Wall: the sand at the bottom, east to the Coral Gardens and south to the Brine Marches
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (80,1) <-> The Holdfasts: arrive (80,6) here, (100,104) there
   portal   (158,108) <-> The Coral Gardens: arrive (152,108) here, (6,60) there
+  portal   (60,128) <-> The Brine Marches: arrive (60,122) here, (60,6) there
 """
 import numpy as np
 
@@ -36,10 +37,9 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(80, 1): "The Holdfasts", (158, 108): "The Coral Gardens"}
-ARRIVALS = [(80, 6), (152, 108)]
-#: south onto the Court's ground, the Deep Coral's third map (built next)
-LATER_PORTALS = {(60, 128): "The Brine Marches"}
+PORTALS = {(80, 1): "The Holdfasts", (158, 108): "The Coral Gardens", (60, 128): "The Brine Marches"}
+ARRIVALS = [(80, 6), (152, 108), (60, 122)]
+LATER_PORTALS = {}
 START = (80, 6)
 
 #: the four ledges down the wall: (points, half-width)
