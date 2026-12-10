@@ -49,6 +49,7 @@ MAPS = {
     SQ.PLAINS: ("tools.handbuilt_sea_glow_plains", "START", ("The Glow Plains",)),
     SQ.TRENCH: ("tools.handbuilt_sea_lantern_trench", "START", ("The Lantern Trench",)),
     SQ.PW: ("tools.handbuilt_pearlwatch", "START", None),                   # the town: reachability only
+    SQ.LG: ("tools.handbuilt_sea_lastglow", "START", None),                 # Lastglow: reachability only
 }
 CAVES = set()
 #: the hidden doors: none in the Abyss yet (Kyle: never point at hidden content)

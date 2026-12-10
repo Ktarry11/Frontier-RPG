@@ -146,6 +146,39 @@ TANARIS = {
 }
 # Merge, not update: a plain update would replace a shared icon's whole list with Tanaris's, which is how the
 # Barrens' and Lordaeron's mappings for qi_tablet, qi_ore, qi_crystal and the rest went missing (fixed 22 Nov 2026).
+# ---- The sea (claude/underwater_zone_brief.md, 10 Dec 2026): every quest item from Pearlwatch to Lastglow, dropped
+# ---- or carried. They shipped with no mapping (Kyle: every new item needs its icon), so they're all here at once.
+# ---- Laid on AFTER the automatic pass, not merged into GROUPS: a hand pick counts as a use of its icon, and the
+# ---- automatic pass hue-shifts by that count, so merging would re-tint a hundred other zones' items.
+SEA = {
+    # --- the Shallows and Pearlwatch
+    "qi_letter": "pwq_salvage_letter",
+    "cb_pearl": "pwq_chosen_pearl kfq_swallowed_pearl kcq_seed_pearl",
+    "qi_trophy_cord": "pwq_divers_cord",
+    "cb_scale_red": "pwq_crab_claw",
+    "cb_cut_crystal": "pwq_jelly_lens",
+    "cb_hide_grey": "pwq_ray_wing",
+    "cb_brass_fitting": "pwq_brass_fitting",
+    "cb_scale_pale": "pwq_spur_shell",
+    "qi_scroll": "pwq_brine_order",
+    # --- the Kelp
+    "cb_resin_sac": "kfq_gas_sac",
+    "qi_amber": "kfq_kelpheart_resin",
+    "cb_songstone": "kfq_song_shell",
+    # --- the Coral and Tidelight
+    "cb_ember_tin_dim": "kcq_bell_supplies",
+    "cb_pearl_storm": "kcq_well_pearl kcq_lamp_pearl",
+    "cb_phantom_lace": "kcq_pallid_tissue",
+    "qi_coral": "kcq_lightless_coral",
+    "cb_mote": "kcq_bleached_light",
+    "qi_ward_seal": "kcq_sentinel_sigil",
+    # --- the Abyss and Lastglow
+    "cb_scale": "kdq_scalded_carapace",
+    "cb_mote_gold": "kdq_darklight_spark",
+    "hf_kelp_journal": "kdq_divers_log",
+    "qi_prayer_beads": "kdq_ward_bead",
+    "cb_wisp_jar": "kdq_stolen_light",
+}
 for _icon, _ids in TANARIS.items():
     GROUPS[_icon] = (GROUPS.get(_icon, "") + " " + _ids).strip()
 
@@ -222,7 +255,7 @@ def _dominant_hue(icon, how="h"):
     return _HUES[key]
 
 
-def auto_icons(table):
+def auto_icons(table, skip=()):
     """Icons for every quest item GROUPS doesn't name (Kyle, 22 Nov 2026: "For quest icons we can just use existing
     icons and reuse, hue shift etc."). tools/quest_item_icon_rules.py picks the base icon by name; an icon's second
     and later items are hue shifted round the wheel, and a colour in the name turns it to that colour."""
@@ -232,7 +265,7 @@ def auto_icons(table):
         uses[icon] = uses.get(icon, 0) + 1
     auto = {}
     for item_id, (name, explicit) in sorted(_quest_items().items()):
-        if item_id in table or explicit:
+        if item_id in table or explicit or item_id in skip:
             continue
         base, _ = pick(item_id, name)
         n = uses.get(base, 0)
@@ -258,8 +291,14 @@ def main():
             if item_id in table and table[item_id] != icon:
                 raise SystemExit(f"{item_id} mapped twice: {table[item_id]} and {icon}")
             table[item_id] = icon
-    auto = auto_icons(table)
+    sea_ids = {i for ids in SEA.values() for i in ids.split()}
+    auto = auto_icons(table, skip=sea_ids)
     table.update(auto)
+    for icon, ids in SEA.items():
+        for item_id in ids.split():
+            if item_id in table and table[item_id] != icon:
+                raise SystemExit(f"{item_id} mapped twice: {table[item_id]} and {icon}")
+            table[item_id] = icon
     missing = sorted({i for i in table.values() if _icon_path(i.split("~")[0]) is None})
     if missing:
         raise SystemExit(f"missing icon files: {missing}")
