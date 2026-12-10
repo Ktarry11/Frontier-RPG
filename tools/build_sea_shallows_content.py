@@ -13,7 +13,7 @@ THE NUMBERS are the open world's (the Gorge's curve carried to 60: trash basic 4
 47 and a level and a half at a time after), and the sea sits above levelling through a per-zone row in
 data/balance/monster_difficulty.json "zones" (the Shallows' is the gentlest; the deeper tiers will each climb from it).
 
-SPRITES are the game's own until the sea's creature sheet (claude/underwater_art_prompts.md).
+SPRITES are Kyle's SC1 sheet (claude/underwater_art_prompts.md, 9 Dec 2026): assets/creatures/sea_*.png.
 
 LOOT. Rares: one item a kill from five, item level 66 (the brief: sea gear runs 66-69).
 
@@ -49,39 +49,39 @@ def B(level):
 #: name -> (template, lo, hi, multiplier or None, sprite, kit shape, school, [ability names], where)
 ROSTER = {
     # ================================================================ the Pearl Lagoon
-    "Clambed Crab":          ("beast_large", 60, 60, None, "crab_giant_1", "bruiser", "physical",
+    "Clambed Crab":          ("beast_large", 60, 60, None, "sea_clambed_crab", "bruiser", "physical",
                               ["Pinch", "Shell Crush", "Torn Tendon"], LAGOON),
-    "Lagoon Jelly":          ("elemental_caster", 60, 60, None, "sk_cloud_jelly", "caster", "nature",
+    "Lagoon Jelly":          ("elemental_caster", 60, 60, None, "sea_lagoon_jelly", "caster", "nature",
                               ["Sting", "Drifting Lash", "Lingering Venom"], LAGOON),
-    "Seagrass Ray":          ("beast_fast", 60, 60, None, "sk_sky_ray", "beast", "physical",
+    "Seagrass Ray":          ("beast_fast", 60, 60, None, "sea_seagrass_ray", "beast", "physical",
                               ["Barb", "Sand Flurry", "Barbed Wound"], LAGOON),
-    "Pearlthief Murloc":     ("humanoid_warrior", 60, 60, None, "murloc_2", "warrior", "physical",
+    "Pearlthief Murloc":     ("humanoid_warrior", 60, 60, None, "sea_pearlthief_murloc", "warrior", "physical",
                               ["Rusty Spear", "Clamshell Bash", "Hardened Scales"], LAGOON),
-    "Murloc Brinecaller":    ("humanoid_caster", 60, 60, None, "murloc_oracle", "caster", "frost",
+    "Murloc Brinecaller":    ("humanoid_caster", 60, 60, None, "sea_murloc_brinecaller", "caster", "frost",
                               ["Brine Bolt", "Tidal Splash", "Chilling Spray"], LAGOON),
-    "Blue Hole Moray":       ("beast_fast", 60, 60, None, "eel_electric_1", "beast", "nature",
+    "Blue Hole Moray":       ("beast_fast", 60, 60, None, "sea_blue_hole_moray", "beast", "nature",
                               ["Bite", "Lunge from the Dark", "Shocking Grip"], LAGOON),
     # ---- the Lagoon's rare
-    "Old Shellgrin":         ("beast_large", 60, 60, 1.8, "crab_giant_2", "rare", "physical",
+    "Old Shellgrin":         ("beast_large", 60, 60, 1.8, "sea_old_shellgrin", "rare", "physical",
                               ["Shellgrin's Claw", "Sand Burst", "Pinned to the Floor", "Older Than the Reef"],
                               LAGOON),
     # ================================================================ the Outer Reef
-    "Spur Crab":             ("beast_large", 60, 60, None, "wt_reef_crab", "bruiser", "physical",
+    "Spur Crab":             ("beast_large", 60, 60, None, "sea_spur_crab", "bruiser", "physical",
                               ["Pinch", "Coral Crush", "Cracked Shell"], REEF),
-    "Reef Moray":            ("beast_fast", 60, 60, None, "eel_electric_2", "beast", "nature",
+    "Reef Moray":            ("beast_fast", 60, 60, None, "sea_reef_moray", "beast", "nature",
                               ["Bite", "Lunge", "Shocking Grip"], REEF),
-    "Spur Serpent":          ("beast_fast", 60, 60, None, "az_serpent_hatchling", "beast", "nature",
+    "Spur Serpent":          ("beast_fast", 60, 60, None, "sea_spur_serpent", "beast", "nature",
                               ["Fangs", "Coil", "Reef Venom"], REEF),
-    "Wreck Lurker":          ("beast_large", 60, 60, None, "tide_lurker_1", "bruiser", "physical",
+    "Wreck Lurker":          ("beast_large", 60, 60, None, "sea_wreck_lurker", "bruiser", "physical",
                               ["Rend", "Hull-Slam", "Barnacle Rash"], REEF),
-    "Barnacled Lurker":      ("beast_large", 60, 60, None, "tide_lurker_3", "bruiser", "shadow",
+    "Barnacled Lurker":      ("beast_large", 60, 60, None, "sea_barnacled_lurker", "bruiser", "shadow",
                               ["Rend", "Silt Cloud", "Something Whispers"], REEF),
-    "Brine Court Scout":     ("humanoid_warrior", 60, 60, None, "fe_naga_raider", "warrior", "physical",
+    "Brine Court Scout":     ("humanoid_warrior", 60, 60, None, "sea_brine_court_scout", "warrior", "physical",
                               ["Trident Thrust", "Tail Sweep", "Scaled Guard"], REEF),
-    "Brine Court Sea-Witch": ("humanoid_caster", 60, 60, None, "az_naga_sea_witch", "caster", "frost",
+    "Brine Court Sea-Witch": ("humanoid_caster", 60, 60, None, "sea_brine_court_sea_witch", "caster", "frost",
                               ["Frost Lance", "Undertow", "Chill of the Deep"], REEF),
     # ---- the Reef's rare
-    "Ironjaw":               ("beast_fast", 60, 60, 1.8, "sk_sky_eel", "rare", "nature",
+    "Ironjaw":               ("beast_fast", 60, 60, 1.8, "sea_ironjaw", "rare", "nature",
                               ["Ironjaw's Bite", "Out of the Groove", "Locked Jaws", "Ninety Years Hungry"], REEF),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
