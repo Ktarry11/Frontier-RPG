@@ -118,6 +118,10 @@ NPC_POSITIONS = {
     "td_council_tablet": (64, 44), "td_warden_captain": (24, 44), "td_light_mage": (98, 46), "td_guest_keeper": (88, 68),
 }
 
+#: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the
+#: record and the node; Kyle, 10 Dec 2026: "maybe a way to move between them")
+KEEPERS = {"cur_tidelight": (66, 82)}
+
 
 def fields(gx, gy):
     return SPEC.fields(gx, gy)
@@ -160,7 +164,7 @@ def build_layout():
     AL = E.make_layout_class(SPEC, NAME,
                              "The Oaren's city: a reef table of old pale streets and planted terraces, light "
                              "everywhere, and the Court of Light at its heart.",
-                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, NPC_POSITIONS)
+                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, {**NPC_POSITIONS, **KEEPERS})
     L = AL()
     E.terrain(L)
     open_the_drop(L)

@@ -111,9 +111,14 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 #: the vigil's Oaren (tools/build_sea_lastglow_people.py); the townsfolk are placed by tools/build_townsfolk.py
 NPC_POSITIONS = {
+    "lg_guest_keeper": (76, 16),    # Keeper of the Guest Stones (the inn)
     "lg_door_keeper": (44, 36), "lg_vigil_warden": (20, 36), "lg_deep_hunter": (24, 46), "lg_ward_keeper": (58, 50),
     "lg_mourner": (80, 36), "lg_scout": (54, 66),
 }
+
+#: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the
+#: record and the node; Kyle, 10 Dec 2026: "maybe a way to move between them")
+KEEPERS = {"cur_lastglow": (58, 10)}
 
 
 def fields(gx, gy):
@@ -157,7 +162,7 @@ def build_layout():
     AL = E.make_layout_class(SPEC, NAME,
                              "The Oaren's vigil at the edge of the Glow Plains: a ring of old pale stone round a "
                              "watch-light, kept by wardens and mourners over the trench below.",
-                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, NPC_POSITIONS)
+                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, {**NPC_POSITIONS, **KEEPERS})
     L = AL()
     E.terrain(L)
     open_the_drop(L)

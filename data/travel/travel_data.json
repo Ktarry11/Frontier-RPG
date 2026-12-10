@@ -727,6 +727,46 @@
         124
       ],
       "continent": "eastern_kingdoms"
+    },
+    "sea_anchor_line": {
+      "name": "The Anchor Line",
+      "zone": "The Pearl Lagoon",
+      "master": "cur_anchor_line",
+      "pos": [
+        0,
+        0
+      ],
+      "continent": "sea"
+    },
+    "sea_bellmoor": {
+      "name": "Bellmoor",
+      "zone": "Bellmoor",
+      "master": "cur_bellmoor",
+      "pos": [
+        0,
+        55
+      ],
+      "continent": "sea"
+    },
+    "sea_tidelight": {
+      "name": "Tidelight",
+      "zone": "Tidelight",
+      "master": "cur_tidelight",
+      "pos": [
+        0,
+        110
+      ],
+      "continent": "sea"
+    },
+    "sea_lastglow": {
+      "name": "Lastglow",
+      "zone": "Lastglow",
+      "master": "cur_lastglow",
+      "pos": [
+        0,
+        170
+      ],
+      "continent": "sea"
     }
   },
   "flight_cost": {
@@ -1196,6 +1236,24 @@
       "inn"
     ],
     "db_bellmother": [
+      "inn"
+    ],
+    "cur_anchor_line": [
+      "flight"
+    ],
+    "cur_bellmoor": [
+      "flight"
+    ],
+    "cur_tidelight": [
+      "flight"
+    ],
+    "cur_lastglow": [
+      "flight"
+    ],
+    "lg_guest_keeper": [
+      "inn"
+    ],
+    "td_guest_keeper": [
       "inn"
     ]
   }

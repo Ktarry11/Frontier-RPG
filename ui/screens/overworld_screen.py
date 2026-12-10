@@ -2325,7 +2325,9 @@ class OverworldScreen(BaseScreen):
         for d in dests:
             groups.setdefault(d["continent"], []).append(d)
         rows = max((len(v) for v in groups.values()), default=1)
-        col_w, row_h, gap = 300, 30, 6
+        row_h, gap = 30, 6
+        # columns narrow to fit the screen once there are five of them (the sea's towns, 10 Dec 2026)
+        col_w = max(180, min(300, (SCREEN_WIDTH - 72) // max(1, len(groups)) - 24))
         step = row_h + gap
         # As many rows as fit on the screen; the rest scroll.
         visible = max(1, min(rows, (SCREEN_HEIGHT - 16 - 96 - 60) // step))

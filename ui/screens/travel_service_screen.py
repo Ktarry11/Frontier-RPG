@@ -54,7 +54,8 @@ class TravelServiceScreen(BaseScreen):
             node_id = self._current_node()
             if node_id and get_travel_manager().discover_node(node_id):
                 node = get_travel_manager().nodes()[node_id]
-                self._say(f"New flight path discovered: {node['name']}!", GOLD_OK)
+                what = "current" if node.get("continent") == "sea" else "flight path"
+                self._say(f"New {what} discovered: {node['name']}!", GOLD_OK)
 
     def _say(self, text, color=GREEN):
         self.message, self.message_color = text, color
@@ -82,18 +83,20 @@ class TravelServiceScreen(BaseScreen):
         rows = []
         if self.kind == "flight":
             here = self._current_node()
+            sea = travel.continent_of(here) == "sea"
             for node_id, node in travel.nodes().items():
                 if node_id == here or not travel.can_fly_between(here, node_id):
                     continue
                 known = node_id in travel.known_nodes
                 cost = travel.flight_cost(here, node_id) if here else 0
                 if not known:
-                    rows.append(dict(name="???", sub="Not discovered - speak to the flight master there.",
+                    rows.append(dict(name="???", sub=("Not discovered - speak to the current-keeper there." if sea
+                                          else "Not discovered - speak to the flight master there."),
                                      price=None, label="Locked", enabled=False, action="fly", arg=node_id))
                     continue
                 ok = copper >= cost
                 span = _hours_text(travel.flight_hours(here, node_id)) if here else ""
-                rows.append(dict(name=node["name"], sub=f"{node['zone']}, {span} in the air" if span else node["zone"],
+                rows.append(dict(name=node["name"], sub=f"{node['zone']}, {span} {'in the current' if sea else 'in the air'}" if span else node["zone"],
                                  price=cost, label="Fly", enabled=ok,
                                  reason=None if ok else "Not enough gold", action="fly", arg=node_id))
         elif self.kind == "riding":
@@ -331,6 +334,8 @@ class TravelServiceScreen(BaseScreen):
         if node is None or node_id not in travel.known_nodes:
             return self._say("You haven't discovered that flight path.", RED)
         if not travel.can_fly_between(here, node_id):
+            if "sea" in (travel.continent_of(here), travel.continent_of(node_id)):
+                return self._say("The currents don't reach the surface, and no windrider dives.", RED)
             return self._say("There is no flight path across the sea." if travel.continent_of(here) != "caelora"
                              and travel.continent_of(node_id) != "caelora"
                              else "The skiffs don't fly between the sky and the ground.", RED)
@@ -359,7 +364,11 @@ class TravelServiceScreen(BaseScreen):
         overworld = self.state_manager.states.get(GameState.OVERWORLD)
         if overworld is not None and hasattr(overworld, "_notify"):
             span = _hours_text(hours)
-            overworld._notify(f"You fly to {node['name']}, {span} in the air. ({format_copper(cost)})", GREEN)
+            if node.get("continent") == "sea":
+                overworld._notify(f"The current carries you to {node['name']}, {span} in the water. "
+                                  f"({format_copper(cost)})", GREEN)
+            else:
+                overworld._notify(f"You fly to {node['name']}, {span} in the air. ({format_copper(cost)})", GREEN)
 
     # ------------------------------------------------------------------ events
     def handle_event(self, event):
@@ -402,6 +411,8 @@ class TravelServiceScreen(BaseScreen):
             title = "Forsaken Bat Handler"
         elif _cont == "caelora":
             title = "Skiffmaster"
+        elif _cont == "sea":
+            title = "Current-Keeper"
         self.renderer.draw_text(screen, getattr(self.npc, "name", title), (40, 24), size="large", color=COLOR_GOLD)
         self.renderer.draw_text(screen, title, (40, 62), color=GREY)
         self.renderer.draw_text(screen, f"Your gold: {format_copper(self._copper())}", (SCREEN_WIDTH - 340, 30),
