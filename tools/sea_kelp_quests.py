@@ -1,0 +1,269 @@
+"""
+The Kelp Forest's quests (level 60): the pearl's second breath, the Air-Bell, the Sunlit Canopy, the Kelp Halls and the
+Holdfasts. Read by tools/build_sea_kelp_quests.py, which holds them to every rule before anything is written. The
+brief is claude/underwater_zone_brief.md, the writing bar docs/quest_writing_standard.md.
+
+Kyle's standing rules: first person, five sentences and up, contractions, nobody giving more than four (Nenek and Danilo
+count their Shallows quests too), about 70% given in a hub (Pearlwatch and the Air-Bell), no escorts, nothing in the
+world moves when a quest ends, a drop-started quest.
+
+THE THREADS:
+  THE BREATH. Nenek deepens the pearl with pearls the Blue Hole Morays swallowed (the second breath, the Long Drop),
+    and with the kelp's heart-resin from the Holdfasts (the third breath, the Brink and the Deep Coral beyond).
+  THE AIR-BELL. Fizzik's diving bell, the Kelp's waystation, and the four who work the forest from it.
+  THE COIL. Grandmother Coil, the Kelp's leviathan: Ama'zuri tracks her, and a group can take her.
+  THE COURT. The Brine Court's two outposts on the floor, and a siren's song-shell with Queen Sythara's voice on it.
+  THE DEEP (hinted only): the lurkers came down from the wrecks, and the whispering came with them.
+
+IN: the Long Drop off the Outer Reef. OUT: the Brink, toward the Deep Coral.
+"""
+from tools.build_durotar_quests import kill
+from tools.moonglade_quests import CYCLE
+
+PW, LAGOON = "pearlwatch", "pearl_lagoon"
+CAN, HALLS, HOLD = "sunlit_canopy", "kelp_halls", "holdfasts"
+
+NENEK, DANILO = "pw_elder_diver", "pw_pearl_reader"
+FIZZIK, RANGI, AMAZURI, PETE = "kb_bellwright", "kb_diver_rangi", "kb_shadow_hunter", "kb_bosun"
+HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE}
+#: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
+FACTION_BY_GIVER = {}
+
+# ---- places (each one is checked walkable from its map's way in)
+LANDING, SUNSHAFTS = (12, 58), (70, 84)
+CATHEDRAL = (76, 50)
+TIDE_SPIRE, BRINK = (116, 40), (96, 104)
+
+
+def k(target, n, zone):
+    return kill(target, n, zone=zone)
+
+
+def boss(target, zone):
+    return {"type": "kill_boss", "target": target, "count": 1, "zone": zone}
+
+
+def explore(xy, label, zone, radius=5):
+    return dict(type="explore", target=zone, target_x=xy[0], target_y=xy[1], radius=radius, label=label)
+
+
+def fetch(item, n, label):
+    return dict(type="fetch", target=item, count=n, label=label)
+
+
+def deliver(item, label, n=1):
+    return dict(type="deliver", target=item, count=n, label=label)
+
+
+#: creature -> [(item_id, name, description[, chance])], three in four unless a chance is given
+FETCH_DROPS = {
+    "Blue Hole Moray": [("kfq_swallowed_pearl", "Swallowed Pearl", "A pearl gone smoky grey from a moray's gut, cold "
+                         "as the bottom of the blue hole it came out of.", 0.35)],
+    "Bladder Jelly": [("kfq_gas_sac", "Bladder Gas Sac", "A swollen sac of the kelp's own gas, swallowed whole by a "
+                       "jelly and still taut. It bobs in your hand like it wants to go up.")],
+    "Holdfast Crawler": [("kfq_kelpheart_resin", "Kelpheart Resin", "A lump of amber resin from the heart of a "
+                          "holdfast, warm, sticky and smelling of the sea.")],
+}
+#: the golden "!": a dropped item that starts its own quest
+STARTER_DROPS = {
+    "Brine Court Siren": [("kfq_song_shell", "A Siren's Song-Shell", "A spiral shell that hums when you hold it to "
+                           "your ear. Under the hum, a woman's voice is speaking.", 0.12)],
+}
+STARTER_IDS = {"kfq_song_shell": "kfq_the_queens_voice"}
+FACTION_BY_STARTER = {}
+
+_cyc = [307]
+
+
+def _fits(r, prefix, lo, hi):
+    import build_sea_kelp_quests as B
+    q = dict(quest_id="probe", objectives=[{"type": "kill"}], level_min=lo, level_max=hi, _prefix=prefix, _rewards=r)
+    return not B.author_rewards(q, set())[3]
+
+
+def R(prefix=None, lo=None, hi=None):
+    r = None
+    for _ in range(len(CYCLE)):
+        r = list(CYCLE[_cyc[0] % len(CYCLE)])
+        _cyc[0] += 1
+        if prefix is None or _fits(r, prefix, lo, hi):
+            return r
+    return r
+
+
+def Q(qid, title, giver, prefix, desc, objs, accept, done, nxt=None, zone=CAN, rewards=None, **engine):
+    q = dict(quest_id=qid, title=title, giver_npc_id=giver, zone=zone, level_min=60, level_max=60,
+             description=desc, objectives=objs, accept_text=accept, turn_in_text=done, next_quest_id=nxt,
+             _prefix=prefix, _rewards=rewards or R(prefix, 60, 60))
+    q.update({kk: vv for kk, vv in engine.items() if vv})
+    return q
+
+
+def build():
+    _cyc[0] = 307
+    out = []
+    a = out.append
+    IN = ["kf_down_the_long_drop"]
+
+    # =================================================================== THE SECOND BREATH
+    a(Q("pw_the_second_breath", "The Second Breath", NENEK, "Deepbreath",
+        "You've looked down the wall, and now your pearl has to learn to go there. A pearl deepens by taking in "
+        "something that's already been deep, and in our lagoon that's the blue holes. The morays down there swallow "
+        "the pearls that fall in, and a pearl that's sat in a moray's belly at the bottom of a hole has learned "
+        "cold and dark. Bring me a few of those swallowed pearls from the Blue Hole Morays. I'll grind them into "
+        "yours, and the Long Drop will open to you.",
+        [fetch("kfq_swallowed_pearl", 3, "Swallowed Pearls")],
+        "Not every moray's eaten one, so be patient. The ones that have swim slower.",
+        "Grey as smoke and cold as the hole. Hold your pearl out, and breathe in when I say. There, it's deeper now, "
+        "and the wall won't stop you.", zone=LAGOON, requires_quests=["pw_the_edge_of_the_shallows"]))
+    a(Q("kf_down_the_long_drop", "Down the Long Drop", DANILO, "Longdrop",
+        "The goblins have a diving bell anchored on top of the kelp, at the foot of the wall below the Drop-off. "
+        "Fizzik built it out of a salvage tank, and against every rule of sense it's held air for three months. "
+        "It's where the divers rest when they work the forest, and there's a hearth in it. Go down the Long Drop "
+        "off the end of the middle spur and find the Air-Bell on the Landing. Tell Fizzik I sent you, "
+        "and he might give you the good chair.",
+        [explore(LANDING, "The Air-Bell, on the Landing", CAN)],
+        "It's a long way down, so don't look. Well, look a little, because it's beautiful.",
+        "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because there's only "
+        "the one chair. Grab some floor.", turn_in_npc_id=FIZZIK, requires_quests=["pw_the_second_breath"]))
+
+    # =================================================================== THE SUNLIT CANOPY
+    a(Q("kf_air_for_the_bell", "Air for the Bell", FIZZIK, "Bellwright's",
+        "The bell's air comes from the kelp's gas bladders, which is clever, and the jellies eat the bladders, "
+        "which isn't. Every bladder a jelly swallows is a breath I don't get to put in the tank. The jellies in "
+        "the Bladder Fields have been gorging, and they float round fat and smug with their bellies full of my "
+        "air. I want it back. Bring me the gas sacs out of the Bladder Jellies, and I'll bleed them into the bell.",
+        [fetch("kfq_gas_sac", 8, "Bladder Gas Sacs")],
+        "Pop one and it'll take you up a yard or two. Try not to do that.",
+        "Look at the needle on that gauge climb. That's a week of air you've brought me, and I've said nice "
+        "things about you to the bell.", requires_quests=IN))
+    a(Q("kf_tether_cutters", "Tether Cutters", FIZZIK, "Tetherwright's",
+        "The bell's tied to the kelp with four tethers, and the crabs on the Landing think the tethers are food. "
+        "They snip at them all night with those big claws, and every morning I'm out there splicing. If they cut "
+        "two at once, the bell goes up like a cork, and so does everybody in it. I'd rather it didn't. Clear the "
+        "Kelp Crabs off the Landing and the mats round it, so I can sleep through a night.",
+        [k("Kelp Crab", 10, CAN)],
+        "Watch the big claw. They'll snip fingers as happily as rope.",
+        "Not one fresh cut on the tethers this morning, and I slept till the stove went cold. You're good for a "
+        "bellwright's health.", requires_quests=IN))
+    a(Q("kf_light_in_the_sunshafts", "Light in the Sunshafts", RANGI, "Sunshaft",
+        "The sunshafts are where the light comes down through the canopy in pools, and they're the prettiest "
+        "place I've seen in two worlds. They're also where the rays bury themselves, flat under the fronds, and "
+        "wait. Two of our divers have taken barbs there this week. Nenek wants the pools charted, because a diver "
+        "lost in the kelp can steer by them. Swim out to the Sunshafts, chart them, and deal with the Frond Rays "
+        "while you're there.",
+        [explore(SUNSHAFTS, "The Sunshafts", CAN), k("Frond Ray", 8, CAN)],
+        "Shuffle your feet as you go. A ray you've kicked is a ray that swims away.",
+        "Every pool charted, and the rays thinned out. My grandfather would've liked these, because he steered by "
+        "light his whole life.", requires_quests=IN))
+    a(Q("kf_the_tangle_tribe", "The Tangle Tribe", RANGI, "Tanglewise",
+        "There's a murloc tribe living in the Tangle, the oldest and most knotted kelp on the canopy. They've been "
+        "cutting stalks to build their huts, and a cut stalk dies all the way down to its holdfast. Their "
+        "bladdercallers pop the gas bladders to frighten us off, and it works, because the noise travels for "
+        "miles. Nenek says the forest can't spare the stalks. Go into the Tangle and drive out the Kelpstrider "
+        "Murlocs and the Murloc Bladdercallers.",
+        [k("Kelpstrider Murloc", 10, CAN), k("Murloc Bladdercaller", 6, CAN)],
+        "The bladdercallers are the loud ones. Get to them first, and the rest'll lose heart.",
+        "The Tangle's quiet, and nobody's cutting. The kelp they took will grow back in a year, which is fast for "
+        "a forest.", requires_quests=IN))
+
+    # =================================================================== THE KELP HALLS
+    a(Q("kf_into_the_halls", "Into the Halls", RANGI, "Hallward",
+        "Below the canopy the forest closes in, and there are halls down there between walls of kelp you can't "
+        "swim through. The biggest one, the Cathedral, is as tall as anything on land, with light coming down in "
+        "threads. Nobody's mapped the halls, because nobody comes back from them with steady hands. I'll go if "
+        "you'll go first. Take the Way Down at the south-east of the canopy and find the Cathedral.",
+        [explore(CATHEDRAL, "The Cathedral", HALLS)],
+        "The Way Down's past the Sunshafts, to the south-east. You'll feel the water go cold.",
+        "You found it, and you came back with steady hands. That makes one of us. Ama'zuri will want to hear "
+        "what you saw moving in the walls.", turn_in_npc_id=AMAZURI, requires_quests=IN))
+    a(Q("kf_stalkers_in_the_stalks", "Stalkers in the Stalks", AMAZURI, "Stalkbane",
+        "Da naga have hunters in da halls, and dey wrap demselves in kelp so you see dem too late. Dey call "
+        "demselves stalkers, and dey're hunting da same t'ing I am. If dey find Grandmother first, dey'll lead "
+        "her up to us, and dat's a war we lose. I won't share my hunt wit' dem. Go down into da Kelp Halls and "
+        "kill da Kelp Stalkers before dey find her.",
+        [k("Kelp Stalker", 8, HALLS)],
+        "Look for kelp dat moves against da current. Dat's a stalker.",
+        "Dey won't find her now, not dis season. You hunt like a troll, and I mean dat kindly.",
+        zone=HALLS, requires_quests=["kf_into_the_halls"], nxt="kf_grandmother_coil"))
+    a(Q("kf_morays_and_coilspawn", "Morays and Coilspawn", AMAZURI, "Coilwatch",
+        "Grandmother lays her young in da halls, and da young don't stay young. Dey hunt in da corridors wit' da "
+        "morays, and between dem nothin' small lives down dere any more. Every coilspawn dat grows up is another "
+        "Grandmother in a hundred years. I can't stop dat, but I can slow it down. Go down into da halls and kill "
+        "da Hall Morays and da Coilspawn.",
+        [k("Hall Moray", 8, HALLS), k("Coilspawn", 8, HALLS)],
+        "Da coilspawn travel in pairs. If you see one, da other's behind you.",
+        "Fewer young in da corridors, and da little fish are comin' back. Grandmother won't know who to blame, "
+        "which is how I like it.", zone=HALLS, requires_quests=IN))
+    a(Q("kf_grandmother_coil", "Grandmother Coil", AMAZURI, "Coilsworn",
+        "I've tracked her for three months, and I know her ways now. She sleeps in da Serpent's Coil, but she "
+        "don't stay dere, and she comes up anywhere in da halls wit'out a sound. Da only warnin' you get is da "
+        "kelp goin' still. She's older dan Pearlwatch and bigger dan da bell, and one hunter can't take her. Bring "
+        "friends, go down into da halls and kill Grandmother Coil.",
+        [boss("Grandmother Coil", HALLS)],
+        "When da kelp goes still, don't run. Fight, or she'll take you from behind.",
+        "Grandmother's gone, and da halls are breathin' again. I'll carve one of her teeth for Zabari, so she "
+        "believes it.", zone=HALLS, elite=True))
+    a(Q("kf_what_the_bosun_saw", "What the Bosun Saw", PETE, "Bosun's",
+        "Those barnacled things in the wrecks, the ones that sit in the holds and listen, have come down into the "
+        "halls. I saw one in the Cathedral yesterday, sitting in the dark with its head cocked like it was "
+        "hearing music. The whispering's down here now too, and it's louder. I ran from those wrecks once, and "
+        "I'm not running again. Go into the Kelp Halls and kill the Kelp Lurkers before they settle in.",
+        [k("Kelp Lurker", 10, HALLS)],
+        "Don't stop to listen. That's how they get you, I'm sure of it.",
+        "The halls are quiet again, mostly. I'd like to say the whispering stopped, but it only got further "
+        "away.", zone=HALLS, requires_quests=IN))
+
+    # =================================================================== THE HOLDFASTS
+    a(Q("kf_the_crowned_eel_camp", "The Crowned Eel Camp", PETE, "Eelbreaker",
+        "There's a Brine Court camp on the forest floor, under the halls, with a shrine and a banner with the "
+        "crowned eel on it. The myrmidons drill there every morning, and the sirens sing over the shrine at "
+        "night. It's close enough to the Air-Bell that I can hear the singing when the water's still. I don't "
+        "like what it does to my sleep. Go down to the Crowned Eel Camp and break the Brine Court Myrmidons and "
+        "the Brine Court Sirens.",
+        [k("Brine Court Myrmidon", 10, HOLD), k("Brine Court Siren", 6, HOLD)],
+        "Stop up your ears if the sirens start. I'm serious, because their song pulls.",
+        "No singing last night, for the first time since I came down. I slept like a sailor in harbour.",
+        zone=HOLD, requires_quests=["kf_into_the_halls"]))
+    a(Q("kf_the_tide_spire", "The Tide-Spire", PETE, "Spirewatch",
+        "The naga have a second outpost on the floor, a watch round a spire of old columns to the east. Their "
+        "tidehunters go out from it every day, and they come back with maps of the floor scratched on shell. "
+        "They're charting the way down to the reef wall, and that means the Court's going deeper. I want to know "
+        "what they've seen. Get into the Tide-Spire Outpost and put down the Brine Court Tidehunters who chart "
+        "the floor.",
+        [explore(TIDE_SPIRE, "The Tide-Spire Outpost", HOLD), k("Brine Court Tidehunter", 8, HOLD)],
+        "The spire's columns are old, older than the naga. Don't let them tell you otherwise.",
+        "Their maps go all the way to the Brink and stop there, at the edge. Whatever's below, they haven't "
+        "dared it yet.", zone=HOLD, requires_quests=["kf_the_crowned_eel_camp"], nxt="kf_the_brink"))
+    a(Q("kfq_the_queens_voice", "The Queen's Voice", "item:kfq_song_shell", "Songshell",
+        "The shell hums against your ear, and under the hum a woman's voice speaks, low and patient. She calls "
+        "herself Queen Sythara, and she tells the siren who carried it to sing the surface people to sleep and "
+        "count them while they dream. Then she says something about the deep, and the light in it, and the voice "
+        "goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone at "
+        "the Air-Bell. Take the song-shell back up to her.",
+        [deliver("kfq_song_shell", "The song-shell taken to Shadow-Hunter Ama'zuri")],
+        "Ama'zuri's at the Air-Bell on the canopy's Landing. Don't listen to it on the way.",
+        "Count dem while dey dream, she says. Dat's a queen who wants to know what she's buyin'. I'll send dis "
+        "up to Zabari, and she'll want to hear it too.", turn_in_npc_id=AMAZURI, zone=HOLD))
+    a(Q("kf_the_brink", "The Brink", RANGI, "Brinkwalker",
+        "The tidehunters' maps stop at the Brink, at the south of the floor where the kelp ends. Past it the "
+        "great reef wall falls away, and somewhere down there's the Deep Coral, where Nenek says the old ones "
+        "live. My grandfather used to say you never steer for a reef you haven't looked at. Go down to the Brink "
+        "and look over it, and then come back and tell me what's below. Don't go over, because your pearl won't "
+        "take you there yet.",
+        [explore(BRINK, "The Brink", HOLD)],
+        "South across the floor, past the Silt Fields. You'll know the edge when the floor stops.",
+        "Lights down there, you say, in colours, moving slow. That's no fish I know of. We'll need the pearl "
+        "deeper again before anybody goes to see.", zone=HOLD, nxt="kf_the_third_breath"))
+    a(Q("kf_the_third_breath", "Heart of the Kelp", FIZZIK, "Kelpheart",
+        "Nenek sent word down the line, and she says your pearl needs the kelp's heart to go deeper. The giant "
+        "kelp grips the floor with holdfasts as big as my bell, and in the heart of every holdfast there's resin, "
+        "amber and warm. The crawlers on the floor chew the holdfasts open for it, so they carry it in their jaws. "
+        "Nenek wants the resin to set into your pearl. Bring the Kelpheart Resin off the Holdfast Crawlers up to "
+        "Nenek at Pearlwatch, and she'll give you your third breath.",
+        [fetch("kfq_kelpheart_resin", 5, "Kelpheart Resin")],
+        "The big crawlers carry the most. Nenek's on the Diving Platform, as ever.",
+        "The kelp's own heart, warm as the day it went into the holdfast. Hold still while I work it in. That's "
+        "your third breath, and the Brink is open to you, if you're brave enough to go over it.",
+        turn_in_npc_id=NENEK, zone=HOLD))
+    return out

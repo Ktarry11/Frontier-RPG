@@ -1,0 +1,1546 @@
+{
+  "quests": [
+    {
+      "quest_id": "pw_the_second_breath",
+      "title": "The Second Breath",
+      "giver_npc_id": "pw_elder_diver",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've looked down the wall, and now your pearl has to learn to go there. A pearl deepens by taking in something that's already been deep, and in our lagoon that's the blue holes. The morays down there swallow the pearls that fall in, and a pearl that's sat in a moray's belly at the bottom of a hole has learned cold and dark. Bring me a few of those swallowed pearls from the Blue Hole Morays. I'll grind them into yours, and the Long Drop will open to you.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_swallowed_pearl",
+          "count": 3,
+          "label": "Swallowed Pearls"
+        }
+      ],
+      "accept_text": "Not every moray's eaten one, so be patient. The ones that have swim slower.",
+      "turn_in_text": "Grey as smoke and cold as the hole. Hold your pearl out, and breathe in when I say. There, it's deeper now, and the wall won't stop you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_the_edge_of_the_shallows"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Deepbreath Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Deepbreath Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_07"
+        },
+        {
+          "name": "Deepbreath Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_down_the_long_drop",
+      "title": "Down the Long Drop",
+      "giver_npc_id": "pw_pearl_reader",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The goblins have a diving bell anchored on top of the kelp, at the foot of the wall below the Drop-off. Fizzik built it out of a salvage tank, and against every rule of sense it's held air for three months. It's where the divers rest when they work the forest, and there's a hearth in it. Go down the Long Drop off the end of the middle spur and find the Air-Bell on the Landing. Tell Fizzik I sent you, and he might give you the good chair.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "sunlit_canopy",
+          "target_x": 12,
+          "target_y": 58,
+          "radius": 5,
+          "label": "The Air-Bell, on the Landing"
+        }
+      ],
+      "accept_text": "It's a long way down, so don't look. Well, look a little, because it's beautiful.",
+      "turn_in_text": "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because there's only the one chair. Grab some floor.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "kb_bellwright",
+      "requires_quests": [
+        "pw_the_second_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Longdrop Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_12"
+        },
+        {
+          "name": "Longdrop Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_16"
+        },
+        {
+          "name": "Longdrop Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_air_for_the_bell",
+      "title": "Air for the Bell",
+      "giver_npc_id": "kb_bellwright",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The bell's air comes from the kelp's gas bladders, which is clever, and the jellies eat the bladders, which isn't. Every bladder a jelly swallows is a breath I don't get to put in the tank. The jellies in the Bladder Fields have been gorging, and they float round fat and smug with their bellies full of my air. I want it back. Bring me the gas sacs out of the Bladder Jellies, and I'll bleed them into the bell.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_gas_sac",
+          "count": 8,
+          "label": "Bladder Gas Sacs"
+        }
+      ],
+      "accept_text": "Pop one and it'll take you up a yard or two. Try not to do that.",
+      "turn_in_text": "Look at the needle on that gauge climb. That's a week of air you've brought me, and I've said nice things about you to the bell.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Bellwright's Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_25"
+        },
+        {
+          "name": "Bellwright's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_08"
+        },
+        {
+          "name": "Bellwright's Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_tether_cutters",
+      "title": "Tether Cutters",
+      "giver_npc_id": "kb_bellwright",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The bell's tied to the kelp with four tethers, and the crabs on the Landing think the tethers are food. They snip at them all night with those big claws, and every morning I'm out there splicing. If they cut two at once, the bell goes up like a cork, and so does everybody in it. I'd rather it didn't. Clear the Kelp Crabs off the Landing and the mats round it, so I can sleep through a night.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelp Crab",
+          "count": 10,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "Watch the big claw. They'll snip fingers as happily as rope.",
+      "turn_in_text": "Not one fresh cut on the tethers this morning, and I slept till the stove went cold. You're good for a bellwright's health.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tetherwright's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_27",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Tetherwright's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Tetherwright's Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_light_in_the_sunshafts",
+      "title": "Light in the Sunshafts",
+      "giver_npc_id": "kb_diver_rangi",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The sunshafts are where the light comes down through the canopy in pools, and they're the prettiest place I've seen in two worlds. They're also where the rays bury themselves, flat under the fronds, and wait. Two of our divers have taken barbs there this week. Nenek wants the pools charted, because a diver lost in the kelp can steer by them. Swim out to the Sunshafts, chart them, and deal with the Frond Rays while you're there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "sunlit_canopy",
+          "target_x": 70,
+          "target_y": 84,
+          "radius": 5,
+          "label": "The Sunshafts"
+        },
+        {
+          "type": "kill",
+          "target": "Frond Ray",
+          "count": 8,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "Shuffle your feet as you go. A ray you've kicked is a ray that swims away.",
+      "turn_in_text": "Every pool charted, and the rays thinned out. My grandfather would've liked these, because he steered by light his whole life.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sunshaft Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_21"
+        },
+        {
+          "name": "Sunshaft Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Sunshaft Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_tangle_tribe",
+      "title": "The Tangle Tribe",
+      "giver_npc_id": "kb_diver_rangi",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a murloc tribe living in the Tangle, the oldest and most knotted kelp on the canopy. They've been cutting stalks to build their huts, and a cut stalk dies all the way down to its holdfast. Their bladdercallers pop the gas bladders to frighten us off, and it works, because the noise travels for miles. Nenek says the forest can't spare the stalks. Go into the Tangle and drive out the Kelpstrider Murlocs and the Murloc Bladdercallers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelpstrider Murloc",
+          "count": 10,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "kill",
+          "target": "Murloc Bladdercaller",
+          "count": 6,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "The bladdercallers are the loud ones. Get to them first, and the rest'll lose heart.",
+      "turn_in_text": "The Tangle's quiet, and nobody's cutting. The kelp they took will grow back in a year, which is fast for a forest.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tanglewise Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Tanglewise Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Tanglewise Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_27"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_into_the_halls",
+      "title": "Into the Halls",
+      "giver_npc_id": "kb_diver_rangi",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Below the canopy the forest closes in, and there are halls down there between walls of kelp you can't swim through. The biggest one, the Cathedral, is as tall as anything on land, with light coming down in threads. Nobody's mapped the halls, because nobody comes back from them with steady hands. I'll go if you'll go first. Take the Way Down at the south-east of the canopy and find the Cathedral.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 76,
+          "target_y": 50,
+          "radius": 5,
+          "label": "The Cathedral"
+        }
+      ],
+      "accept_text": "The Way Down's past the Sunshafts, to the south-east. You'll feel the water go cold.",
+      "turn_in_text": "You found it, and you came back with steady hands. That makes one of us. Ama'zuri will want to hear what you saw moving in the walls.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "kb_shadow_hunter",
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Hallward Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_08",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Hallward Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Hallward Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_22"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_stalkers_in_the_stalks",
+      "title": "Stalkers in the Stalks",
+      "giver_npc_id": "kb_shadow_hunter",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da naga have hunters in da halls, and dey wrap demselves in kelp so you see dem too late. Dey call demselves stalkers, and dey're hunting da same t'ing I am. If dey find Grandmother first, dey'll lead her up to us, and dat's a war we lose. I won't share my hunt wit' dem. Go down into da Kelp Halls and kill da Kelp Stalkers before dey find her.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelp Stalker",
+          "count": 8,
+          "zone": "kelp_halls"
+        }
+      ],
+      "accept_text": "Look for kelp dat moves against da current. Dat's a stalker.",
+      "turn_in_text": "Dey won't find her now, not dis season. You hunt like a troll, and I mean dat kindly.",
+      "next_quest_id": "kf_grandmother_coil",
+      "requires_quests": [
+        "kf_into_the_halls"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Stalkbane Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Stalkbane Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_47"
+        },
+        {
+          "name": "Stalkbane Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_morays_and_coilspawn",
+      "title": "Morays and Coilspawn",
+      "giver_npc_id": "kb_shadow_hunter",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grandmother lays her young in da halls, and da young don't stay young. Dey hunt in da corridors wit' da morays, and between dem nothin' small lives down dere any more. Every coilspawn dat grows up is another Grandmother in a hundred years. I can't stop dat, but I can slow it down. Go down into da halls and kill da Hall Morays and da Coilspawn.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hall Moray",
+          "count": 8,
+          "zone": "kelp_halls"
+        },
+        {
+          "type": "kill",
+          "target": "Coilspawn",
+          "count": 8,
+          "zone": "kelp_halls"
+        }
+      ],
+      "accept_text": "Da coilspawn travel in pairs. If you see one, da other's behind you.",
+      "turn_in_text": "Fewer young in da corridors, and da little fish are comin' back. Grandmother won't know who to blame, which is how I like it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Coilwatch Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Coilwatch Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Coilwatch Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_26"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_grandmother_coil",
+      "title": "Grandmother Coil (Elite)",
+      "giver_npc_id": "kb_shadow_hunter",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've tracked her for three months, and I know her ways now. She sleeps in da Serpent's Coil, but she don't stay dere, and she comes up anywhere in da halls wit'out a sound. Da only warnin' you get is da kelp goin' still. She's older dan Pearlwatch and bigger dan da bell, and one hunter can't take her. Bring friends, go down into da halls and kill Grandmother Coil.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "Grandmother Coil",
+          "count": 1,
+          "zone": "kelp_halls"
+        }
+      ],
+      "accept_text": "When da kelp goes still, don't run. Fight, or she'll take you from behind.",
+      "turn_in_text": "Grandmother's gone, and da halls are breathin' again. I'll carve one of her teeth for Zabari, so she believes it.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "kf_stalkers_in_the_stalks"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Coilsworn Staff",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 33,
+            "stamina": 18
+          },
+          "secondary_stats": {
+            "attack_power": 85
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_23",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Coilsworn Belt",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Coilsworn Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "kf_what_the_bosun_saw",
+      "title": "What the Bosun Saw",
+      "giver_npc_id": "kb_bosun",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Those barnacled things in the wrecks, the ones that sit in the holds and listen, have come down into the halls. I saw one in the Cathedral yesterday, sitting in the dark with its head cocked like it was hearing music. The whispering's down here now too, and it's louder. I ran from those wrecks once, and I'm not running again. Go into the Kelp Halls and kill the Kelp Lurkers before they settle in.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelp Lurker",
+          "count": 10,
+          "zone": "kelp_halls"
+        }
+      ],
+      "accept_text": "Don't stop to listen. That's how they get you, I'm sure of it.",
+      "turn_in_text": "The halls are quiet again, mostly. I'd like to say the whispering stopped, but it only got further away.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Bosun's Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Bosun's Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_06"
+        },
+        {
+          "name": "Bosun's Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_crowned_eel_camp",
+      "title": "The Crowned Eel Camp",
+      "giver_npc_id": "kb_bosun",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a Brine Court camp on the forest floor, under the halls, with a shrine and a banner with the crowned eel on it. The myrmidons drill there every morning, and the sirens sing over the shrine at night. It's close enough to the Air-Bell that I can hear the singing when the water's still. I don't like what it does to my sleep. Go down to the Crowned Eel Camp and break the Brine Court Myrmidons and the Brine Court Sirens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Myrmidon",
+          "count": 10,
+          "zone": "holdfasts"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Siren",
+          "count": 6,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "Stop up your ears if the sirens start. I'm serious, because their song pulls.",
+      "turn_in_text": "No singing last night, for the first time since I came down. I slept like a sailor in harbour.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_into_the_halls"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Eelbreaker Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_05",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Eelbreaker Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_37"
+        },
+        {
+          "name": "Eelbreaker Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_tide_spire",
+      "title": "The Tide-Spire",
+      "giver_npc_id": "kb_bosun",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The naga have a second outpost on the floor, a watch round a spire of old columns to the east. Their tidehunters go out from it every day, and they come back with maps of the floor scratched on shell. They're charting the way down to the reef wall, and that means the Court's going deeper. I want to know what they've seen. Get into the Tide-Spire Outpost and put down the Brine Court Tidehunters who chart the floor.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "holdfasts",
+          "target_x": 116,
+          "target_y": 40,
+          "radius": 5,
+          "label": "The Tide-Spire Outpost"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Tidehunter",
+          "count": 8,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "The spire's columns are old, older than the naga. Don't let them tell you otherwise.",
+      "turn_in_text": "Their maps go all the way to the Brink and stop there, at the edge. Whatever's below, they haven't dared it yet.",
+      "next_quest_id": "kf_the_brink",
+      "requires_quests": [
+        "kf_the_crowned_eel_camp"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Spirewatch Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_07",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Spirewatch Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Spirewatch Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kfq_the_queens_voice",
+      "title": "The Queen's Voice",
+      "giver_npc_id": "item:kfq_song_shell",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The shell hums against your ear, and under the hum a woman's voice speaks, low and patient. She calls herself Queen Sythara, and she tells the siren who carried it to sing the surface people to sleep and count them while they dream. Then she says something about the deep, and the light in it, and the voice goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone at the Air-Bell. Take the song-shell back up to her.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kfq_song_shell",
+          "count": 1,
+          "label": "The song-shell taken to Shadow-Hunter Ama'zuri"
+        }
+      ],
+      "accept_text": "Ama'zuri's at the Air-Bell on the canopy's Landing. Don't listen to it on the way.",
+      "turn_in_text": "Count dem while dey dream, she says. Dat's a queen who wants to know what she's buyin'. I'll send dis up to Zabari, and she'll want to hear it too.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "kb_shadow_hunter",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Songshell Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Songshell Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_07"
+        },
+        {
+          "name": "Songshell Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_30"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_brink",
+      "title": "The Brink",
+      "giver_npc_id": "kb_diver_rangi",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The tidehunters' maps stop at the Brink, at the south of the floor where the kelp ends. Past it the great reef wall falls away, and somewhere down there's the Deep Coral, where Nenek says the old ones live. My grandfather used to say you never steer for a reef you haven't looked at. Go down to the Brink and look over it, and then come back and tell me what's below. Don't go over, because your pearl won't take you there yet.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "holdfasts",
+          "target_x": 96,
+          "target_y": 104,
+          "radius": 5,
+          "label": "The Brink"
+        }
+      ],
+      "accept_text": "South across the floor, past the Silt Fields. You'll know the edge when the floor stops.",
+      "turn_in_text": "Lights down there, you say, in colours, moving slow. That's no fish I know of. We'll need the pearl deeper again before anybody goes to see.",
+      "next_quest_id": "kf_the_third_breath",
+      "requires_quests": [
+        "kf_the_tide_spire"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Brinkwalker Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Brinkwalker Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Brinkwalker Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_third_breath",
+      "title": "Heart of the Kelp",
+      "giver_npc_id": "kb_bellwright",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nenek sent word down the line, and she says your pearl needs the kelp's heart to go deeper. The giant kelp grips the floor with holdfasts as big as my bell, and in the heart of every holdfast there's resin, amber and warm. The crawlers on the floor chew the holdfasts open for it, so they carry it in their jaws. Nenek wants the resin to set into your pearl. Bring the Kelpheart Resin off the Holdfast Crawlers up to Nenek at Pearlwatch, and she'll give you your third breath.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_kelpheart_resin",
+          "count": 5,
+          "label": "Kelpheart Resin"
+        }
+      ],
+      "accept_text": "The big crawlers carry the most. Nenek's on the Diving Platform, as ever.",
+      "turn_in_text": "The kelp's own heart, warm as the day it went into the holdfast. Hold still while I work it in. That's your third breath, and the Brink is open to you, if you're brave enough to go over it.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_elder_diver",
+      "requires_quests": [
+        "kf_the_brink"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Kelpheart Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_03",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Kelpheart Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Kelpheart Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_50"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

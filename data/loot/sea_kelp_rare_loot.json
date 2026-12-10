@@ -1,0 +1,367 @@
+{
+  "_notes": "The Kelp Forest's rares (60): ONE item per kill from the rare's five, item_level 66; Grandmother Coil, the leviathan: one from six at 68. Hand-authored in tools/build_sea_kelp_content.py.",
+  "The Drifting Queen": [
+    {
+      "name": "Veil of the Drifting Queen",
+      "slot": "back",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "spell_power": 24,
+        "crit_chance_spell": 6
+      },
+      "stat_template": "int_caster",
+      "item_id": "kelp_veil_of_the_drifting_queen"
+    },
+    {
+      "name": "Bladder-Silk Robe",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 42
+      },
+      "armor_type": "cloth",
+      "armor_value": 139,
+      "stat_template": "spi_healer",
+      "item_id": "kelp_bladder_silk_robe"
+    },
+    {
+      "name": "Tendril-Wrapped Grips",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "agi_physical",
+      "item_id": "kelp_tendril_wrapped_grips"
+    },
+    {
+      "name": "Canopy-Light Coif",
+      "slot": "head",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 378,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kelp_canopy_light_coif"
+    },
+    {
+      "name": "Gasbladder Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "kelp_gasbladder_girdle"
+    }
+  ],
+  "Seven-Fangs": [
+    {
+      "name": "Seventh Fang",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "kelp_seventh_fang"
+    },
+    {
+      "name": "Hallrunner's Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 193,
+      "stat_template": "agi_physical",
+      "item_id": "kelp_hallrunners_boots"
+    },
+    {
+      "name": "Serpentscale Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "spi_healer",
+      "item_id": "kelp_serpentscale_leggings"
+    },
+    {
+      "name": "Coilwatch Cuffs",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "int_caster",
+      "item_id": "kelp_coilwatch_cuffs"
+    },
+    {
+      "name": "Fangbreaker Pauldrons",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 29,
+        "intellect": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 567,
+      "stat_template": "str_int_hybrid",
+      "item_id": "kelp_fangbreaker_pauldrons"
+    }
+  ],
+  "Commander Ithrissa": [
+    {
+      "name": "Ithrissa's Crowned Trident",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 50,
+        "stamina": 66
+      },
+      "secondary_stats": {
+        "defense_rating": 39
+      },
+      "weapon_damage_min": 195,
+      "weapon_damage_max": 263,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "kelp_ithrissas_crowned_trident"
+    },
+    {
+      "name": "Brine Court Officer's Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 20
+      },
+      "armor_type": "cloth",
+      "armor_value": 118,
+      "stat_template": "int_caster",
+      "item_id": "kelp_brine_court_officers_mantle"
+    },
+    {
+      "name": "Tide-Spire Jerkin",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 34,
+        "spirit": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kelp_tide_spire_jerkin"
+    },
+    {
+      "name": "Court-Forged Gauntlets",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "kelp_court_forged_gauntlets"
+    },
+    {
+      "name": "Eel-Crest Hauberk",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "agility": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "agi_physical",
+      "item_id": "kelp_eel_crest_hauberk"
+    }
+  ],
+  "Grandmother Coil": [
+    {
+      "name": "Grandmother's Patience",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 58,
+        "stamina": 58
+      },
+      "secondary_stats": {
+        "spell_power": 74
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 119,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "kelp_grandmothers_patience"
+    },
+    {
+      "name": "Coilscale Battleplate",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 30,
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 23
+      },
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_physical",
+      "item_id": "kelp_coilscale_battleplate"
+    },
+    {
+      "name": "Fang of the Coil",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 33,
+        "agility": 33
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "kelp_fang_of_the_coil"
+    },
+    {
+      "name": "Coil-Hide Leggings",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 313,
+      "stat_template": "spi_healer",
+      "item_id": "kelp_coil_hide_leggings"
+    },
+    {
+      "name": "Shed Skin of the Coil",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "stat_template": "agi_int_hybrid",
+      "item_id": "kelp_shed_skin_of_the_coil"
+    },
+    {
+      "name": "Kelpwoven Coil Vestments",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "healing_power": 43
+      },
+      "armor_type": "cloth",
+      "armor_value": 156,
+      "stat_template": "spi_healer",
+      "item_id": "kelp_kelpwoven_coil_vestments"
+    }
+  ]
+}
