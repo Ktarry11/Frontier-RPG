@@ -29,6 +29,7 @@ ZONE_MIN_LEVEL = {
     "The Lantern Trench": 60,
     "Bellmoor": 60,
     "Tidelight": 60,
+    "Lastglow": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -54,6 +55,7 @@ ZONE_FALLBACK = {
     "The Lantern Trench": ("Booty Bay", 97, 36),
     "Bellmoor": ("Booty Bay", 97, 36),
     "Tidelight": ("Booty Bay", 97, 36),
+    "Lastglow": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
