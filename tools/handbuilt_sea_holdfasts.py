@@ -174,30 +174,32 @@ def dress(L):
 
     AZP, FEP, DHP = "assets/tiles/azshara/props/", "assets/tiles/feralas/props/", "assets/tiles/dawnhaven/props/"
     kelp_walls(L)
-    # stalks going up out of every holdfast, out of sight
+    # the giant holdfasts gripping the floor (Kyle's KP1), with stalks going up out of every one, out of sight
     for (cx, cy, rx, ry, _r) in MESAS:
-        for (dx, dy) in ((-rx, 0), (rx, 0), (0, -ry), (0, ry)):
-            P(DP if (dx + dy) % 2 else SEA, "grotto_kelp_stalks" if (dx + dy) % 2 else "sea_kelp_clump",
-              int(cx + dx * 1.1), int(cy + dy * 1.2), 8, nudge=2)
+        for k, (dx, dy) in enumerate(((-rx, 0), (rx, 0), (0, -ry), (0, ry))):
+            P(SEA, "kf_holdfast" if k % 2 == 0 else "kf_kelp_stalk", int(cx + dx * 1.1), int(cy + dy * 1.2),
+              6 if k % 2 == 0 else 9, nudge=2)
     # ---- the Crowned Eel Camp: the Brine Court's tents round a shrine
-    P(FEP, "fe_naga_tent", 22, 64, 6)
-    P(FEP, "fe_naga_tent", 36, 60, 6)
-    P(FEP, "fe_naga_shrine", 30, 72, 6)
-    P(AZP, "az_naga_banner", 26, 56, 5)
-    P(AZP, "az_naga_banner", 38, 70, 5)
+    P(SEA, "kf_naga_war_tent", 22, 64, 6)
+    P(SEA, "kf_naga_war_tent", 36, 60, 6)
+    P(SEA, "kf_naga_shrine", 30, 72, 6)
+    P(SEA, "kf_court_banner", 26, 56, 5)
+    P(SEA, "kf_court_banner", 38, 70, 5)
     P(DHP, "dh_naga_totem", 18, 72, 5)
     P(DP, "grotto_naga_rune_stone", 42, 64, 3)
     # ---- the Tide-Spire Outpost: a watch on the floor with a spire of naga columns
-    P(FEP, "fe_naga_tent", 108, 38, 6)
-    P(FEP, "fe_naga_tent", 124, 42, 6)
-    P(DP, "grotto_naga_column", 114, 32, 7)
-    P(DP, "grotto_naga_column", 120, 32, 7)
+    P(SEA, "kf_naga_war_tent", 108, 38, 6)
+    P(SEA, "kf_naga_war_tent", 124, 42, 6)
+    P(SEA, "kf_ancient_column", 114, 32, 7)
+    P(SEA, "kf_ancient_column", 120, 32, 7)
+    P(SEA, "kf_ancient_column", 117, 28, 8)
     P(DP, "grotto_naga_warrior_statue", 116, 48, 6)
-    P(AZP, "az_naga_banner", 104, 46, 5)
+    P(SEA, "kf_court_banner", 104, 46, 5)
     P(DHP, "dh_naga_totem", 128, 50, 5)
     # ---- the floor's life: barnacled rock, the odd clam, and the Silt Fields' anemones
     for (x, y, n, h) in [(30, 94, "sea_anemone_bed", 3), (52, 98, "sea_barnacle_rock", 3), (70, 46, "sea_glow_clam", 3),
-                         (92, 64, "sea_barnacle_rock", 3), (60, 74, "sea_sea_stars", 2), (84, 100, "sea_anemone_bed", 3)]:
+                         (92, 64, "kf_urchin_barren", 3), (60, 74, "kf_abalone", 3), (84, 100, "sea_anemone_bed", 3),
+                         (40, 88, "kf_fallen_stalk", 3), (56, 90, "kf_urchin_barren", 3), (78, 80, "kf_fallen_stalk", 3)]:
         P(SEA, n, x, y, h)
 
 
@@ -213,7 +215,7 @@ def kelp_walls(L, spacing=2.6, seed=917):
     walk = np.array([[z.is_walkable(x, y) for x in range(W)] for y in range(H)])
     from scipy import ndimage
     dist = ndimage.distance_transform_edt(~walk)          # tiles from the nearest walkable tile
-    looks = [(SEA + "sea_kelp_clump.png", 1.0), (DP + "grotto_kelp_stalks.png", 1.0)]
+    looks = [(SEA + "kf_kelp_stalk.png", 1.0), (SEA + "kf_kelp_stalk.png", 1.0), (SEA + "sea_kelp_clump.png", 1.0)]
     y = 0.5
     n = 0
     while y < H:
