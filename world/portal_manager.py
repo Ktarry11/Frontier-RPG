@@ -392,6 +392,16 @@ class PortalManager:
                 # this is here. tools/verify_return_voyage.py asserts BOTH directions, so a later
                 # tidy-up cannot quietly make them symmetrical again.
                 (64, 34): ("The Crossing", 98, 50),             # arrive aft, the way we came
+                # the goblin salvage boat out to Pearlwatch, off the far end of the long quay (opens with the letter
+                # at 60: world/zone_gates.PORTAL_NEEDS_QUEST)
+                (100, 36): ("Pearlwatch", 7, 52),
+            },
+
+            # ===== THE EASTERN SEA (claude/underwater_zone_brief.md) =====
+            # Pearlwatch, the atoll off the east coast: the salvage boat in from Booty Bay on the west, and the dive
+            # into the Shallows off the Diving Platform in the lagoon (gated by the breath-pearl).
+            "Pearlwatch": {
+                (2, 52): ("Booty Bay", 97, 36),                  # back to Booty Bay: arrive on the quay
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====

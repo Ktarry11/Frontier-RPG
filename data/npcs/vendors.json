@@ -44374,6 +44374,83 @@
           "craftsman_codex_waymark": 500
         }
       }
+    },
+    {
+      "vendor_id": "pw_innkeeper",
+      "name": "Innkeeper Mele Kahananui",
+      "zone": "pearlwatch",
+      "x": 16,
+      "y": 39,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "Welcome to the Driftwood. Every plank in it came off a wreck, and the roof's the hull of the ship that brought the castaways in. I'll bind your hearth here if you want to wake up to the sound of the lagoon.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "cook_flour",
+        "cook_honey",
+        "cook_spice",
+        "cook_fruit",
+        "cook_roots",
+        "cook_water"
+      ]
+    },
+    {
+      "vendor_id": "pw_flightmaster",
+      "name": "Skyhook Dazzle",
+      "zone": "pearlwatch",
+      "x": 74,
+      "y": 11,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "female",
+      "appearance_variant": 2,
+      "facing": "down",
+      "greeting": "Last stop before the edge of the map, pal. My birds fly anywhere there's land, and there's nothing under the water for them to land on. If you want to go down, you swim.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "healing_potion_major",
+        "mana_potion_major"
+      ]
+    },
+    {
+      "vendor_id": "pw_general",
+      "name": "Trader Wikket Saltspanner",
+      "zone": "pearlwatch",
+      "x": 28,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 3,
+      "facing": "right",
+      "greeting": "Arrows, bandages, salt pork and dry socks, all of it shipped in from Booty Bay at a very fair markup. The divers say the sea gives you everything you need. The sea doesn't take gold, though, and I do.",
+      "sells": [
+        "parchment",
+        "healing_potion_major",
+        "mana_potion_major",
+        "heavy_arrows",
+        "heavy_bolts",
+        "meal_spiced_haunch",
+        "drink_honeyed_mead"
+      ]
     }
   ]
 }
