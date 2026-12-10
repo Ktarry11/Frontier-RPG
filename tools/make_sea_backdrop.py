@@ -189,6 +189,20 @@ def caustics():
     return out
 
 
+def water_vignette():
+    """The water round you (Kyle, 9 Dec 2026: "try to really make it look underwater", and "obviously it gets 'more'
+    underwater as it goes down"): a screen-fixed field, multiplied, pale aqua where you are and deepening to blue at
+    the edges, the way visibility falls off in water. Each tier uses it harder (world/underwater_effects)."""
+    w, h = 494, 324
+    ys, xs = np.mgrid[0:h, 0:w].astype(np.float32)
+    r = np.sqrt(((xs - w / 2) / (w * 0.62)) ** 2 + ((ys - h / 2) / (h * 0.62)) ** 2)
+    k = np.clip(r, 0, 1) ** 1.6
+    centre = np.array((205, 238, 240), np.float32)
+    edge = np.array((20, 70, 120), np.float32)
+    rgb = centre * (1 - k[..., None]) + edge * k[..., None]
+    return Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB")
+
+
 def main(preview_dir=None):
     made = {}
     placeholders = "--placeholders" in sys.argv
@@ -203,6 +217,8 @@ def main(preview_dir=None):
         h.save(OUT / f"sea_{tier}_haze.png")
         made[(tier, "haze")] = h
         print("wrote sea_" + tier + "_{far,mid,near,haze}")
+    water_vignette().save(ROOT / "assets/effects/shade/shade_water_depth.png")
+    print("wrote shade_water_depth")
     wx = ROOT / "assets/effects/weather"
     for name, im in caustics().items():
         im.save(wx / f"{name}.png")

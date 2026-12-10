@@ -6,7 +6,9 @@ style of depth", and "i want vibrant and gorgeous bro". Every underwater map is 
 Kyle's art, each sliding at its own speed (ui/tilemap_renderer._draw_sky). Over all of it, the water:
 
   sky        the depth: sea_<tier>_far / _mid / _near, with the tier's haze (sea_<tier>_haze, added) between them
-  shade      the water's colour, multiplied: a blue-green cast in the shallows going to ink in the abyss
+  shade      the water's colour, multiplied: shade_underwater's teal, and shade_water_depth, pale aqua where you are
+             deepening to blue at the screen's edges the way visibility falls off. Both harder with every tier (Kyle:
+             "obviously it gets 'more' underwater as it goes down"): sunlit in the shallows, ink in the abyss
   weather    caustics: two light webs crossing at different scales and drifts, so the light on everything ripples.
              Strong in the shallows, fading with depth, gone in the abyss
   particles  bubbles rising (a negative fall), and in the abyss glowing motes
@@ -70,7 +72,7 @@ ABYSS_GLOWS = [
 LOOKS = {
     # sunlit turquoise, the light rippling over everything, bubbles, schools of bright fish
     "shallows": {
-        "shade": {"layer": "shade_underwater", "strength": 0.10},
+        "shade": [{"layer": "shade_underwater", "strength": 0.16}, {"layer": "shade_water_depth", "strength": 0.26}],
         "weather": _caustics(0.30) + [_plankton(0.16)],
         "particles": dict(_BUBBLES, count=9),
         "life": {"flyers": ["life_fish_school"] * 3 + ["life_fish"] * 2 + ["life_sea_turtle"], "size": 1.3,
@@ -80,7 +82,7 @@ LOOKS = {
     },
     # green-gold, the sun coming down in shafts between the fronds, caustics broken up by the canopy
     "kelp": {
-        "shade": {"layer": "shade_underwater", "strength": 0.16},
+        "shade": [{"layer": "shade_underwater", "strength": 0.40}, {"layer": "shade_water_depth", "strength": 0.45}],
         "weather": _caustics(0.18, tile=11) + [_plankton(0.18)],
         "particles": dict(_BUBBLES, count=7),
         "life": {"flyers": ["life_fish_school"] * 3 + ["life_fish"] * 2 + ["life_sea_turtle"], "size": 1.3,
@@ -90,7 +92,8 @@ LOOKS = {
     },
     # sapphire, the sun far above: faint caustics, the first glows, a big fish now and then
     "coral": {
-        "shade": [{"layer": "shade_underwater", "strength": 0.22}, {"layer": "shade_night", "strength": 0.06}],
+        "shade": [{"layer": "shade_underwater", "strength": 0.50}, {"layer": "shade_water_depth", "strength": 0.60},
+                  {"layer": "shade_night", "strength": 0.10}],
         "weather": _caustics(0.10, tile=13) + [_plankton(0.2, tile=13)],
         "particles": dict(_BUBBLES, count=6),
         "life": {"flyers": ["life_fish"] * 3 + ["life_fish_school"] * 2 + ["life_manta"], "size": 1.4,
@@ -100,7 +103,8 @@ LOOKS = {
     },
     # black velvet lit by its own life: no sun, no caustics, glowing motes and a few bubbles, the glows doing the work
     "abyss": {
-        "shade": [{"layer": "shade_underwater", "strength": 0.20}, {"layer": "shade_night", "strength": 0.22}],
+        "shade": [{"layer": "shade_underwater", "strength": 0.45}, {"layer": "shade_water_depth", "strength": 0.75},
+                  {"layer": "shade_night", "strength": 0.40}],
         "weather": [{"layer": "uw_bio_motes", "strength": 0.32, "floor": 0.0, "tile": 14, "speed": (2, -3),
                      "parallax": 1.0}],
         "particles": {"sprites": ["p_wisp_light", "p_bubble"], "size": 0.4, "count": 8,

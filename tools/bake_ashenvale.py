@@ -546,8 +546,8 @@ def _sg(name, off=0.5, rec=None, extra=None):
 
 SHALLOWS_SHEET = dict(ROOTWATER_SHEET)
 SHALLOWS_SHEET.update({
-    "av_forest_floor":   _sg("lit_sand"),
-    "av_forest_grass":   _sg("pale_sand"),
+    "av_forest_floor":   _sg("pale_sand"),
+    "av_forest_grass":   _sg("lit_sand"),
     "av_fern_floor":     _sg("pale_sand"),
     "av_root_earth":     _sg("pale_sand"),
     "av_needle_mulch":   _sg("pale_sand"),
@@ -567,7 +567,7 @@ SHALLOWS_SHEET.update({
     "av_wet_sand":       _sg("lit_sand"),
     "av_scorched":       _sg("coral_stone"),
     "av_burned_forest":  _sg("coral_stone"),
-    "av_corrupt_ground": _sg("seagrass"),
+    "av_corrupt_ground": _sg("kelp"),
     "av_satyr_earth":    _sg("lit_sand"),
 })
 #: The Lower Boughs (Kyle's sheet W1): bark underfoot, the river and rain pools on the Great Bough, the trunk as the north
