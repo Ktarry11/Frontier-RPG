@@ -28,7 +28,8 @@ LETTER, BERTH, BREATH = "pearlwatch_invite", "pw_a_berth_east", "pw_first_breath
 BOAT, DIVE = ("Booty Bay", 100, 36), ("Pearlwatch", 70, 52)
 #: the pearl's later breaths: (gate tile, the quest that opens it)
 BREATHS = [(("The Outer Reef", 130, 62), "pw_the_second_breath"), (("The Holdfasts", 100, 110), "kf_the_third_breath")]
-MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts")
+MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
+        "The Reef Wall")
 
 
 def _play(qm):
