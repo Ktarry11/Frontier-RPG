@@ -378,7 +378,7 @@ def dress(L):
     L.deco("boat_orc", 94, 46, 8)
     L.deco("boat_troll", 92, 15, 7)
     L.deco("boat_orc", 100, 25, 7)
-    L.deco("stv_raft", 102, 40, 4, path_dir=SP)          # the salvage boat's tender, off the quay's end
+    L.deco("pw_salvage_boat", 102, 41, 6, path_dir="assets/buildings/")   # Grindla's salvage boat, off the quay's end
     L.deco("stv_outrigger", 74, 56, 4, path_dir=SP)
     L.deco("stv_rowboat", 94, 54, 3, path_dir=SP)
     L.deco("stv_rowboat", 72, 30, 3, path_dir=SP)

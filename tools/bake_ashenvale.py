@@ -522,12 +522,16 @@ ROOTWATER_SHEET = {
 #: and the open sea round the atoll.
 PEARLWATCH_SHEET = dict(ROOTWATER_SHEET)
 PEARLWATCH_SHEET.update({
-    "av_forest_floor":   _wt("wt_reef_sand"),
-    "av_root_earth":     _wt("wt_reef_sand"),
-    "av_needle_mulch":   _wt("wt_root_sand"),
-    "av_road_centre":    _wt("wt_root_sand"),
-    "av_road_edge":      _wt("wt_reef_sand"),
-    "av_rocky_ground":   _wt("wt_root_sand"),
+    "av_forest_floor":   (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_forest_grass":   (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_fern_floor":     (T / "sea" / "ground" / "pw_beach_grass.png", 0.5, None, None),
+    "av_root_earth":     (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_needle_mulch":   (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_road_centre":    (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_road_edge":      (T / "sea" / "ground" / "pw_beach_grass.png", 0.5, None, None),
+    "av_rocky_ground":   (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_beach":          (T / "sea" / "ground" / "pw_coral_sand.png", 0.5, None, None),
+    "av_plaza_stone":    (T / "sea" / "ground" / "pw_boardwalk.png", 0.5, None, None),
     "av_lake_shallow":   _wt("wt_lagoon_shallow"),
     "av_sea_shallow":    _wt("wt_lagoon_shallow"),
 })
@@ -535,9 +539,12 @@ PEARLWATCH_SHEET.update({
 #: outer reef, from the game's own seabed textures. Pale reef sand underfoot, sunlit sand with caustics on it, seagrass
 #: meadows ("bluebell"), coral rubble on the reef tops ("rocky"), sand trails, and coral stone for the reef walls and
 #: the rock that hangs under the shelf's edge into the blue (sky_cut).
-_SEA_G = {"reef_sand": T / "worldtree" / "ground" / "wt_reef_sand.png", "lit_sand": T / "moonglade" / "ground" / "mg_shallows_sand.png",
-          "pale_sand": T / "echo_isles" / "materials" / "echo_sand.png", "seagrass": T / "azshara" / "ground" / "az_kelp_floor.png",
-          "coral_stone": T / "azshara" / "ground" / "az_coral_stone.png", "kelp": T / "caves" / "seamless" / "gro_kelp_floor_a.png"}
+_SEA_G = {"reef_sand": T / "worldtree" / "ground" / "wt_reef_sand.png", "pale_sand": T / "echo_isles" / "materials" / "echo_sand.png",
+          "coral_stone": T / "azshara" / "ground" / "az_coral_stone.png"}
+#: Kyle's ST1 (claude/underwater_art_prompts.md, 9 Dec 2026; tools/slice_sea_sheets.py)
+for _n in ("sea_lagoon_sand", "sea_lit_sand", "sea_seagrass", "sea_coral_rubble", "sea_reef_rock", "sea_kelp_bed",
+           "pw_coral_sand", "pw_beach_grass", "pw_boardwalk"):
+    _SEA_G[_n] = T / "sea" / "ground" / f"{_n}.png"
 
 
 def _sg(name, off=0.5, rec=None, extra=None):
@@ -546,29 +553,29 @@ def _sg(name, off=0.5, rec=None, extra=None):
 
 SHALLOWS_SHEET = dict(ROOTWATER_SHEET)
 SHALLOWS_SHEET.update({
-    "av_forest_floor":   _sg("pale_sand"),
-    "av_forest_grass":   _sg("lit_sand"),
-    "av_fern_floor":     _sg("pale_sand"),
-    "av_root_earth":     _sg("pale_sand"),
-    "av_needle_mulch":   _sg("pale_sand"),
-    "av_bluebell":       _sg("seagrass"),
-    "av_road_centre":    _sg("pale_sand"),
-    "av_road_edge":      _sg("reef_sand"),
-    "av_elven_paving":   _sg("coral_stone"),
-    "av_mossy_cobble":   _sg("coral_stone"),
-    "av_plaza_stone":    _sg("coral_stone"),
-    "av_rocky_ground":   _sg("coral_stone"),
-    "av_stream_bed":     _sg("lit_sand"),
-    "av_lake_mud":       _sg("reef_sand"),
-    "av_cliff_a":        _sg("coral_stone"),
-    "av_cliff_b":        _sg("coral_stone", 0.2),
-    "av_canopy":         _sg("kelp", extra="canopy"),
-    "av_beach":          _sg("reef_sand"),
-    "av_wet_sand":       _sg("lit_sand"),
-    "av_scorched":       _sg("coral_stone"),
-    "av_burned_forest":  _sg("coral_stone"),
-    "av_corrupt_ground": _sg("kelp"),
-    "av_satyr_earth":    _sg("lit_sand"),
+    "av_forest_floor":   _sg("sea_lagoon_sand"),
+    "av_forest_grass":   _sg("sea_lit_sand"),
+    "av_fern_floor":     _sg("sea_lagoon_sand"),
+    "av_root_earth":     _sg("sea_lagoon_sand"),
+    "av_needle_mulch":   _sg("sea_lagoon_sand"),
+    "av_bluebell":       _sg("sea_seagrass"),
+    "av_road_centre":    _sg("sea_lagoon_sand"),
+    "av_road_edge":      _sg("sea_lagoon_sand"),
+    "av_elven_paving":   _sg("sea_reef_rock"),
+    "av_mossy_cobble":   _sg("sea_reef_rock"),
+    "av_plaza_stone":    _sg("sea_reef_rock"),
+    "av_rocky_ground":   _sg("sea_reef_rock"),
+    "av_stream_bed":     _sg("sea_lit_sand"),
+    "av_lake_mud":       _sg("sea_lagoon_sand"),
+    "av_cliff_a":        _sg("sea_reef_rock"),
+    "av_cliff_b":        _sg("sea_reef_rock", 0.2),
+    "av_canopy":         _sg("sea_kelp_bed", extra="canopy"),
+    "av_beach":          _sg("sea_lagoon_sand"),
+    "av_wet_sand":       _sg("sea_lit_sand"),
+    "av_scorched":       _sg("sea_coral_rubble"),
+    "av_burned_forest":  _sg("sea_coral_rubble"),
+    "av_corrupt_ground": _sg("sea_kelp_bed"),
+    "av_satyr_earth":    _sg("sea_lit_sand"),
 })
 #: The Lower Boughs (Kyle's sheet W1): bark underfoot, the river and rain pools on the Great Bough, the trunk as the north
 #: wall, and the drop (the module's sea field) painted as the jungle canopy far below with haze toward the edges.

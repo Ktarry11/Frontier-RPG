@@ -200,6 +200,10 @@ SIZES_POST = [(2, 4), (2, 3)]
 
 #: Caelora's skiff links: the two ends are landings (DOCK), not a road gate.
 SKIFFS = {frozenset(("Lenswatch", "The Celestial Expanse")), frozenset(("Aurelion", "The Ascendant Bastions"))}
+#: THE SEA (claude/underwater_zone_brief.md): a dive isn't a door. Going down off Pearlwatch's Diving Platform, back up
+#: the anchor line and out through the lagoon's mouth onto the reef are swims, marked by the divers' buoys and the
+#: anchor, so no frame stands over them.
+UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef"))}
 
 
 def side_posts(look):
@@ -441,7 +445,7 @@ def frame_exits(zones, portal_manager, cave_names):
         turn = {}
         for dest in sorted(by_src[src]):
             tiles = by_src[src][dest]
-            if _framed(tilemap, tiles):
+            if _framed(tilemap, tiles) or frozenset((src, dest)) in UNFRAMED:
                 continue
             dest_map = zones.get(dest)
             boat = any(tilemap.get_interaction(x, y) == "boat" for (x, y) in tiles)

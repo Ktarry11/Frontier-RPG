@@ -17,9 +17,9 @@ dive into the Shallows is off the platform. Everything on land is round the ring
     the Stilt Village: the boardwalks, the divers' houses, the Diving Platform and the dive (70,52)
     the Troll Quarter on the south arm, the Castaways' Wreck on the north-east arm
 
-THE ART: built before Kyle's Pearlwatch sheet, from the stilt huts, palms, outriggers, wrecks and goblin buildings
-already in the game, on Rootwater Isle's tropical ground (reef sand, the lagoon, lashed-plank boardwalks).
-claude/underwater_art_prompts.md is Pearlwatch's own set.
+THE ART: Kyle's Pearlwatch sheets (claude/underwater_art_prompts.md PB1, PP1 and ST1, 9 Dec 2026; tools/slice_sea_sheets.py):
+the stilt houses, the Driftwood, the salvage yard and boat, the roost, the divers' hut, the trolls' tide-huts, the
+castaways' hull, the palms, boats, baskets and lanterns, and the coral sand, beach grass and lashed boardwalk underfoot.
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (2,52)  <-> Booty Bay: arrive (7,52) coming in
@@ -84,7 +84,7 @@ DECKS = [
 ]
 DECK_MAT = "pl_pier"
 #: the boardwalks are lashed planks, warm and tied with rope, not a harbour's tarred boards
-EXTRA_TILES = {"av_pier_planks": "assets/tiles/worldtree/ground/wt_lashed_planks.png"}
+EXTRA_TILES = {"av_pier_planks": "assets/tiles/sea/ground/pw_boardwalk.png"}       # Kyle's ST1
 CLEARING_GRASS = True
 GRADE = None
 EXTRA_PATCHES = {"rocky": [(70, 8, 7, 4, 0.8)]}
@@ -139,60 +139,67 @@ CHESTS = []
 
 
 def dress(L):
-    """Stand-ins from the game's tropical and goblin pieces until Pearlwatch's own sheet."""
+    """Kyle's Pearlwatch sheets (claude/underwater_art_prompts.md PB1 and PP1, 9 Dec 2026), and a few goblin pieces
+    from the game for the bank, the trading post and the shipwright."""
     A, B, V = L.p, L.b, L.v
-    # ---- the Salvage Pier
-    V("stv_dock_lantern", 6, 49, 4)
-    V("stv_bollard", 12, 55, 2)
-    V("stv_rowboat", 9, 57, 3)
-    B("stv_fish_crates", 26, 58, 3)
-    A("stv_cargo_net", 20, 47, 3)
-    # ---- the Driftwood (the inn) and the trading post
-    B("gob_inn", 16, 37, 9)
+    # ---- the Salvage Pier: the goblins' boat moored off the end, lanterns and the gear of the trade
+    V("pw_salvage_boat", 7, 60, 6)
+    V("pw_float_lantern", 6, 49, 4)
+    V("pw_float_lantern", 14, 49, 4)
+    A("pw_lobster_pots", 26, 58, 3)
+    A("pw_brass_heap", 20, 47, 3)
+    # ---- the Driftwood (the inn), the bank and the trading post
+    B("pw_driftwood_inn", 16, 37, 9)
     B("gob_dock_office", 28, 44, 6)
     B("gob_bank", 24, 38, 6)
     # ---- the Salvage Yard
-    B("gob_salvage_yard", 26, 72, 8)
-    B("gob_shipwright", 16, 68, 7)
-    A("stv_scrap_heap", 32, 78, 3)
-    A("stv_dock_crane", 12, 76, 6)
+    B("pw_salvage_yard", 26, 73, 8)
+    B("gob_shipwright", 14, 68, 7)
+    A("pw_brass_heap", 34, 78, 3)
+    V("pw_lepa_boat", 10, 82, 3)                     # pulled up on the yard's beach, half in the water
     # ---- the Roost
-    B("lh_flight_perch", 70, 8, 8, nudge=4)
+    B("pw_flight_roost", 70, 8, 9, nudge=4)
     # ---- the Stilt Village: houses off the boardwalks stand in the lagoon on their stilts
-    for (x, y, n, h) in [(57, 36, "troll_stilt_hut", 7), (64, 34, "stv_troll_hut", 7), (78, 34, "troll_stilt_hut", 7),
-                         (84, 36, "stv_troll_hut", 7), (57, 64, "stv_troll_hut", 7), (64, 64, "troll_stilt_hut", 7),
-                         (78, 64, "stv_troll_hut", 7), (84, 64, "troll_stilt_hut", 7), (92, 47, "troll_stilt_hut", 6)]:
+    for (x, y, n, h) in [(57, 36, "pw_stilt_house", 7), (64, 35, "pw_stilt_house_large", 7),
+                         (78, 35, "pw_stilt_house", 7), (85, 36, "pw_stilt_house_large", 7),
+                         (57, 65, "pw_stilt_house_large", 7), (64, 65, "pw_stilt_house", 7),
+                         (78, 65, "pw_stilt_house_large", 7), (85, 65, "pw_stilt_house", 7),
+                         (92, 47, "pw_divers_hut", 6)]:
         V(n, x, y, h)
-    V("outrigger_canoe", 52, 46, 3)
-    V("stv_outrigger", 82, 60, 3)
-    V("outrigger_canoe", 60, 74, 3)
-    V("stv_fish_rack", 66, 45, 3)
-    V("stv_dock_lantern", 58, 47, 4)
-    V("stv_dock_lantern", 80, 47, 4)
-    V("stv_lobster_pots", 76, 57, 2)
+    V("pw_lepa_boat", 52, 46, 3)
+    V("pw_outrigger", 82, 61, 3)
+    V("pw_outrigger", 60, 75, 3)
+    V("pw_dive_buoy", 77, 59, 3)
+    V("pw_dive_buoy", 96, 58, 3)
+    # the Diving Platform: the divers' baskets, the clam basin and the net
+    V("pw_pearl_basket", 62, 48, 2)
+    V("pw_clam_basin", 76, 48, 2)
+    V("pw_drying_net", 68, 57, 3)
+    V("pw_float_lantern", 58, 47, 4)
+    V("pw_float_lantern", 80, 47, 4)
     # ---- the Troll Quarter
-    B("stv_troll_hut", 62, 90, 7)
-    B("stv_troll_hut", 80, 88, 7)
-    A("stv_troll_totem", 72, 78, 5)
+    B("pw_troll_tide_hut", 62, 90, 7)
+    A("pw_tide_totem", 98, 80, 5)
+    A("pw_tide_totem", 72, 78, 5)
+    A("pw_tide_totem", 54, 82, 5)
     A("troll_cookfire", 76, 84, 2)
-    A("stv_troll_hide_rack", 94, 76, 3)
+    A("pw_drying_net", 94, 77, 3)
     # ---- the Castaways' Wreck
-    B("stv_wreck_hull", 96, 18, 8)
-    A("stv_broken_mast", 104, 26, 5)
-    A("stv_driftwood", 88, 26, 2)
-    A("stv_ships_bell", 92, 28, 3)
+    B("pw_castaway_hull", 96, 19, 8)
+    A("stv_broken_mast", 106, 27, 5)
+    A("stv_ships_bell", 90, 28, 3)
     # ---- the trainers' corner and the fishers' shed
-    A("stv_fish_rack", 44, 76, 3)
-    A("stv_crate_stack", 38, 32, 3)
+    A("pw_drying_net", 44, 76, 3)
+    A("pw_lobster_pots", 38, 32, 3)
+    A("pw_clam_basin", 46, 28, 2)
     # ---- the atoll's palms, round the ring
-    for (x, y, n, h) in [(10, 40, "stv_palm_young", 7), (10, 64, "palm_cluster", 7), (20, 24, "stv_palm_young", 7),
-                         (36, 16, "palm_cluster", 7), (56, 12, "stv_palm_young", 7), (86, 12, "palm_cluster", 7),
-                         (110, 28, "stv_palm_young", 7), (112, 72, "palm_cluster", 7), (88, 91, "stv_palm_young", 7),
-                         (50, 90, "palm_cluster", 7), (30, 86, "stv_palm_young", 7), (42, 60, "stv_palm_young", 6),
-                         (44, 42, "palm_cluster", 6)]:
+    for (x, y, n, h) in [(10, 40, "pw_palm", 7), (10, 64, "pw_palm_cluster", 7), (20, 24, "pw_palm", 7),
+                         (36, 16, "pw_palm_cluster", 7), (56, 12, "pw_palm", 7), (86, 12, "pw_palm_cluster", 7),
+                         (110, 28, "pw_palm", 7), (112, 72, "pw_palm_cluster", 7), (88, 91, "pw_palm", 7),
+                         (50, 90, "pw_palm_cluster", 7), (30, 86, "pw_palm", 7), (42, 60, "pw_palm", 6),
+                         (44, 42, "pw_palm_cluster", 6), (104, 78, "pw_palm", 6)]:
         A(n, x, y, h)
     A("hibiscus_bush", 34, 58, 2)
-    A("banana_plant", 104, 78, 3)
 
 
 AK.install(sys.modules[__name__])
