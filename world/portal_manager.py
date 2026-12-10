@@ -414,6 +414,7 @@ class PortalManager:
             },
             "The Sunlit Canopy": {
                 (1, 60): ("The Outer Reef", 124, 62),            # back up the wall to the Drop-off
+                (12, 44): ("Bellmoor", 55, 76),                  # up the strand to Bellmoor, the Kelp's town
                 (118, 116): ("The Kelp Halls", 24, 6),           # the Way Down, into the halls
             },
             "The Kelp Halls": {
@@ -440,6 +441,9 @@ class PortalManager:
             "The Glow Plains": {
                 (60, 1): ("The Coral Gardens", 140, 86),         # back up the shelf to the gardens
                 (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
+            },
+            "Bellmoor": {
+                (55, 82): ("The Sunlit Canopy", 14, 48),         # down the Landing Strand to the canopy
             },
             "The Lantern Trench": {
                 (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains

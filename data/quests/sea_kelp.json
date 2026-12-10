@@ -97,7 +97,7 @@
       "zone": "sunlit_canopy",
       "level_min": 60,
       "level_max": 60,
-      "description": "The goblins have a diving bell anchored on top of the kelp, at the foot of the wall below the Drop-off. Fizzik built it out of a salvage tank, and against every rule of sense it's held air for three months. It's where the divers rest when they work the forest, and there's a hearth in it. Go down the Long Drop off the end of the middle spur and find the Air-Bell on the Landing. Tell Fizzik I sent you, and he might give you the good chair.",
+      "description": "The goblins have moored a whole town of diving bells on top of the kelp, at the foot of the wall below the Drop-off. Fizzik built the first one out of a salvage tank, and against every rule of sense it's held air for three months. Now it's Bellmoor, where the divers live when they work the forest, and there's a hearth in the Air-Bell. Go down the Long Drop off the end of the middle spur, and take the strand up from the Landing to Bellmoor. Tell Fizzik I sent you, and he might give you the good chair.",
       "objectives": [
         {
           "type": "explore",
@@ -105,11 +105,11 @@
           "target_x": 12,
           "target_y": 58,
           "radius": 5,
-          "label": "The Air-Bell, on the Landing"
+          "label": "The Landing, below Bellmoor"
         }
       ],
       "accept_text": "It's a long way down, so don't look. Well, look a little, because it's beautiful.",
-      "turn_in_text": "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because there's only the one chair. Grab some floor.",
+      "turn_in_text": "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because every chair in Bellmoor is the same bad chair. Grab some floor.",
       "next_quest_id": null,
       "turn_in_npc_id": "kb_bellwright",
       "requires_quests": [
@@ -1057,7 +1057,7 @@
       "zone": "holdfasts",
       "level_min": 60,
       "level_max": 60,
-      "description": "There's a Brine Court camp on the forest floor, under the halls, with a shrine and a banner with the crowned eel on it. The myrmidons drill there every morning, and the sirens sing over the shrine at night. It's close enough to the Air-Bell that I can hear the singing when the water's still. I don't like what it does to my sleep. Go down to the Crowned Eel Camp and break the Brine Court Myrmidons and the Brine Court Sirens.",
+      "description": "There's a Brine Court camp on the forest floor, under the halls, with a shrine and a banner with the crowned eel on it. The myrmidons drill there every morning, and the sirens sing over the shrine at night. It's close enough to Bellmoor that I can hear the singing when the water's still. I don't like what it does to my sleep. Go down to the Crowned Eel Camp and break the Brine Court Myrmidons and the Brine Court Sirens.",
       "objectives": [
         {
           "type": "kill",
@@ -1261,7 +1261,7 @@
       "zone": "holdfasts",
       "level_min": 60,
       "level_max": 60,
-      "description": "The shell hums against your ear, and under the hum a woman's voice speaks, low and patient. She calls herself Queen Sythara, and she tells the siren who carried it to sing the surface people to sleep and count them while they dream. Then she says something about the deep, and the light in it, and the voice goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone at the Air-Bell. Take the song-shell back up to her.",
+      "description": "The shell hums against your ear, and under the hum a woman's voice speaks, low and patient. She calls herself Queen Sythara, and she tells the siren who carried it to sing the surface people to sleep and count them while they dream. Then she says something about the deep, and the light in it, and the voice goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone in Bellmoor. Take the song-shell back up to her.",
       "objectives": [
         {
           "type": "deliver",
@@ -1270,7 +1270,7 @@
           "label": "The song-shell taken to Shadow-Hunter Ama'zuri"
         }
       ],
-      "accept_text": "Ama'zuri's at the Air-Bell on the canopy's Landing. Don't listen to it on the way.",
+      "accept_text": "Ama'zuri's in Bellmoor, up the strand from the canopy's Landing. Don't listen to it on the way.",
       "turn_in_text": "Count dem while dey dream, she says. Dat's a queen who wants to know what she's buyin'. I'll send dis up to Zabari, and she'll want to hear it too.",
       "next_quest_id": null,
       "turn_in_npc_id": "kb_shadow_hunter",
