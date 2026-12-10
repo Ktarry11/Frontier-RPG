@@ -131,6 +131,10 @@ NPC_POSITIONS = {
     "bm_trader":        (94, 30),    # the Market Mat's trader (bm_: kb_ is Kael's Bastion's)
 }
 
+#: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the
+#: record and the node; Kyle, 10 Dec 2026: "maybe a way to move between them")
+KEEPERS = {"cur_bellmoor": (62, 78)}
+
 
 def fields(gx, gy):
     return SPEC.fields(gx, gy)
@@ -173,7 +177,7 @@ def build_layout():
     AL = E.make_layout_class(SPEC, NAME,
                              "The Kelp Forest's town: goblin diving bells moored to kelp mats on top of the forest, "
                              "joined by lashed strands, the Deepcallers' home in the green-gold light.",
-                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, NPC_POSITIONS)
+                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, {**NPC_POSITIONS, **KEEPERS})
     L = AL()
     E.terrain(L)
     open_the_drop(L)

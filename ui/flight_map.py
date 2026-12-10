@@ -10,7 +10,12 @@ What it shows, and what it keeps back:
   points still to find  a faint pin only where you've already walked the zone, never a name, and a count on the card
   here                  a pulsing pin
   fog                   the world map's own: zones you haven't stood in stay covered
+
+The sea's currents (tools/build_sea_currents.py) have no world map to sit on, so a current-keeper shows a depth chart
+instead: the sea's four depths as bands from the sunlit top to the dark, and the great current running down through
+them with a pin at each town. Same pins, same card, same click.
 """
+import math
 import pygame
 
 from config import SCREEN_WIDTH, SCREEN_HEIGHT
@@ -116,6 +121,12 @@ class FlightMap:
         """The node id to fly to, or None."""
         cid = travel.continent_of(here) or "kalimdor"
         self.view.continent = cid
+        if cid == "sea":
+            if event.type == pygame.MOUSEBUTTONUP and event.button == 1 and self.area.collidepoint(event.pos):
+                pin = self._pin_at(event.pos)
+                if pin and pin[2] == "known":
+                    return pin[0]
+            return None
         if event.type == pygame.MOUSEWHEEL and self.area.collidepoint(pygame.mouse.get_pos()):
             self.view.zoom_at(1 if event.y > 0 else -1, pygame.mouse.get_pos())
             return None
@@ -151,6 +162,8 @@ class FlightMap:
     def render(self, screen, travel, here, copper, hours_text, format_copper):
         cid = travel.continent_of(here) or "kalimdor"
         self.view.continent = cid
+        if cid == "sea":
+            return self._render_sea(screen, travel, here, copper, hours_text, format_copper)
         if getattr(self, "_opened_on", None) != here:
             self._opened_on = here
             self._focus = True
@@ -205,6 +218,91 @@ class FlightMap:
         pygame.draw.rect(screen, (90, 80, 60), self.area, 1)
         self._card(screen, travel, here, copper, hours_text, format_copper)
 
+    # ------------------------------------------------------------------ the sea's depth chart
+    #: (name, top colour, bottom colour) from the surface down: the four depths of claude/underwater_zone_brief.md
+    SEA_BANDS = (("The Shallows", (64, 170, 196), (40, 128, 160)),
+                 ("The Kelp", (34, 110, 112), (22, 78, 90)),
+                 ("The Coral", (30, 58, 118), (22, 36, 88)),
+                 ("The Abyss", (16, 20, 52), (4, 6, 18)))
+
+    def _sea_xy(self, depth, deepest):
+        a = self.area
+        t = depth / float(deepest or 1)
+        y = a.y + 46 + int(t * (a.h - 92))
+        x = a.centerx + int(math.sin(t * math.pi * 2.2) * a.w * 0.16)
+        return x, y
+
+    def _sea_pins(self, travel, here):
+        from world.travel_manager import find_flight_master
+        visited = self.view.visited()
+        sea = {nid: n for nid, n in travel.nodes().items() if n.get("continent") == "sea"}
+        deepest = max((n["pos"][1] for n in sea.values()), default=1)
+        out = []
+        for nid, node in sorted(sea.items(), key=lambda kv: kv[1]["pos"][1]):
+            master = find_flight_master(node)
+            if master is None:
+                continue
+            if nid == here:
+                state = "here"
+            elif nid in travel.known_nodes:
+                state = "known"
+            elif node["zone"] in visited:
+                state = "unknown"
+            else:
+                continue
+            out.append((nid, self._sea_xy(node["pos"][1], deepest), state))
+        return out, deepest
+
+    def _render_sea(self, screen, travel, here, copper, hours_text, format_copper):
+        a = self.area
+        bands = len(self.SEA_BANDS)
+        for i, (name, top, bottom) in enumerate(self.SEA_BANDS):
+            y0, y1 = a.y + a.h * i // bands, a.y + a.h * (i + 1) // bands
+            for y in range(y0, y1):
+                t = (y - y0) / max(1, y1 - y0 - 1)
+                c = tuple(int(top[k] + (bottom[k] - top[k]) * t) for k in range(3))
+                pygame.draw.line(screen, c, (a.x, y), (a.right - 1, y))
+            self.renderer.draw_text(screen, name, (a.x + 14, y0 + 10), size="small", color=(225, 240, 245))
+        # a few slow motes, rising, so the chart reads as water
+        tick = pygame.time.get_ticks() / 1000.0
+        for k in range(40):
+            mx = a.x + (k * 97) % a.w
+            my = a.bottom - int((tick * (6 + k % 5) + k * 53) % a.h)
+            pygame.draw.circle(screen, (180, 225, 240) if my < a.centery else (120, 140, 220), (mx, my), 1)
+        self.pins, deepest = self._sea_pins(travel, here)
+        # the great current: a ribbon of dashes flowing downward through every depth
+        steps = 90
+        pts = [self._sea_xy(deepest * i / steps, deepest) for i in range(steps + 1)]
+        phase = int(tick * 6) % 4
+        for i in range(steps):
+            if (i + phase) % 4 < 2:
+                pygame.draw.line(screen, (200, 240, 250), pts[i], pts[i + 1], 3)
+        mouse = pygame.mouse.get_pos()
+        self.hover = self._pin_at(mouse) if a.collidepoint(mouse) else None
+        font = self.renderer.font_small
+        for nid, (x, y), state in self.pins:
+            if state == "unknown":
+                pygame.draw.circle(screen, (20, 20, 26), (x, y), 7)
+                pygame.draw.circle(screen, (150, 160, 175), (x, y), 7, 1)
+                t = font.render("?", True, (170, 175, 190))
+                screen.blit(t, t.get_rect(center=(x, y)))
+                continue
+            on = self.hover is not None and self.hover[0] == nid
+            if state == "here":
+                pulse = 10 + (pygame.time.get_ticks() // 220) % 4
+                pygame.draw.circle(screen, (255, 255, 255), (x, y), pulse, 2)
+                pygame.draw.circle(screen, (255, 90, 60), (x, y), 7)
+            else:
+                pygame.draw.circle(screen, (10, 20, 30), (x, y), 10 if on else 8)
+                pygame.draw.circle(screen, GOLD, (x, y), 8 if on else 6)
+            name = travel.nodes()[nid]["name"]
+            t = font.render(name, True, INK)
+            box = t.get_rect(midleft=(x + 16, y))
+            screen.blit(font.render(name, True, (0, 0, 0)), (box.x + 1, box.y + 1))
+            screen.blit(t, box.topleft)
+        pygame.draw.rect(screen, (90, 80, 60), a, 1)
+        self._card(screen, travel, here, copper, hours_text, format_copper)
+
     @staticmethod
     def _route(screen, a, b):
         """A dotted line from here to the pin under the mouse."""
@@ -221,13 +319,15 @@ class FlightMap:
         x, y = self.card.x + 16, self.card.y + 14
         r = self.renderer
         cid = travel.continent_of(here) or "kalimdor"
-        title = (self.view.places.get(cid) or {}).get("title", cid.replace("_", " ").title())
+        sea = cid == "sea"
+        title = "The Currents" if sea else (self.view.places.get(cid) or {}).get("title", cid.replace("_", " ").title())
         r.draw_text(screen, title, (x, y), color=GOLD)
         y += 30
         known = sum(1 for _n, _xy, st in self.pins if st == "known")
         same = [nid for nid in travel.nodes() if nid != here and travel.can_fly_between(here, nid)]
         missing = sum(1 for nid in same if nid not in travel.known_nodes)
-        r.draw_text(screen, f"{known} flight point{'s' if known != 1 else ''} you can fly to.", (x, y),
+        what = "current" if sea else "flight point"
+        r.draw_text(screen, f"{known} {what}{'s' if known != 1 else ''} you can {'ride' if sea else 'fly'} to.", (x, y),
                     size="small", color=DIM)
         y += 22
         if missing:
@@ -237,8 +337,9 @@ class FlightMap:
         pygame.draw.line(screen, (70, 64, 50), (x, y), (self.card.right - 16, y))
         y += 16
         if self.hover is None or self.hover[2] == "here":
-            lines = ["Point at a gold pin to see the flight.", "Click it to fly.",
-                     "Scroll to zoom, drag to look around."]
+            lines = (["Point at a gold pin to see the ride.", "Click it to ride the current."] if sea else
+                     ["Point at a gold pin to see the flight.", "Click it to fly.",
+                      "Scroll to zoom, drag to look around."])
             if self.hover is not None:
                 lines = [f"You're at {travel.nodes()[here]['name']}."] + lines
             for line in lines:
@@ -246,9 +347,11 @@ class FlightMap:
                 y += 22
             return
         if self.hover[2] == "unknown":
-            r.draw_text(screen, "A flight point you haven't found.", (x, y), size="small", color=DIM)
+            r.draw_text(screen, f"A {'current' if sea else 'flight point'} you haven't found.", (x, y), size="small",
+                        color=DIM)
             y += 22
-            r.draw_text(screen, "Speak to its flight master first.", (x, y), size="small", color=DIM)
+            r.draw_text(screen, f"Speak to its {'current-keeper' if sea else 'flight master'} first.", (x, y),
+                        size="small", color=DIM)
             return
         node = travel.nodes()[self.hover[0]]
         cost = travel.flight_cost(here, self.hover[0]) if here else 0
@@ -257,10 +360,12 @@ class FlightMap:
         y += 28
         r.draw_text(screen, node["zone"], (x, y), size="small", color=DIM)
         y += 30
-        r.draw_text(screen, f"{hours_text(hours)} in the air", (x, y), size="small", color=INK)
+        r.draw_text(screen, f"{hours_text(hours)} {'in the current' if sea else 'in the air'}", (x, y), size="small",
+                    color=INK)
         y += 26
         ok = copper >= cost
         r.draw_text(screen, format_copper(cost), (x, y), color=GOLD if ok else RED)
         y += 32
-        r.draw_text(screen, "Click to fly." if ok else "Not enough gold.", (x, y), size="small",
+        r.draw_text(screen, ("Click to ride." if sea else "Click to fly.") if ok else "Not enough gold.", (x, y),
+                    size="small",
                     color=GREEN if ok else RED)

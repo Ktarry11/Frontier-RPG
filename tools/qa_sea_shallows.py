@@ -90,12 +90,22 @@ def _play(qm):
     return bad
 
 
+_ZM = []
+
+
+def _zm():
+    """One ZoneManager for every check here: building the world twice doubles the QA's time."""
+    if not _ZM:
+        from world.zone_manager import ZoneManager
+        with contextlib.redirect_stdout(io.StringIO()):
+            _ZM.append(ZoneManager())
+    return _ZM[0]
+
+
 def _portals():
-    from world.zone_manager import ZoneManager
     from world import zone_gates
     bad = []
-    with contextlib.redirect_stdout(io.StringIO()):
-        zm = ZoneManager()
+    zm = _zm()
     for name in MAPS + ("Booty Bay",):
         if zm.get_zone_by_name(name) is None:
             bad.append(f"{name} isn't a map")
@@ -120,6 +130,32 @@ def _portals():
     return bad
 
 
+def _currents():
+    """The currents between the towns going down (tools/build_sea_currents.py): one per town, each keeper standing on
+    walkable ground in their own town, offering the current, and no current reaching the surface."""
+    from world.travel_manager import TravelManager, travel_data, find_flight_master, services_for_npc
+    bad = []
+    zm = _zm()
+    nodes = {k: v for k, v in travel_data()["flight_nodes"].items() if v.get("continent") == "sea"}
+    for town in ("The Pearl Lagoon", "Bellmoor", "Tidelight", "Lastglow"):
+        if not any(n["zone"] == town for n in nodes.values()):
+            bad.append(f"no current reaches {town}")
+    for nid, n in nodes.items():
+        m = find_flight_master(n)
+        if m is None:
+            bad.append(f"current {nid}: no keeper {n.get('master')!r}")
+            continue
+        z = zm.get_zone_by_name(n["zone"])
+        t = z if z is not None else None
+        if t is None or not t.is_walkable(m.x, m.y):
+            bad.append(f"current {nid}: {m.name} isn't on walkable ground in {n['zone']}")
+        if "flight" not in services_for_npc(m):
+            bad.append(f"current {nid}: {m.name} doesn't offer the current")
+        if TravelManager.can_fly_between(nid, "pearlwatch"):
+            bad.append(f"current {nid} reaches the surface")
+    return bad
+
+
 def findings():
     import world.quest_manager as qmm
     saved = qmm._quest_manager
@@ -127,7 +163,7 @@ def findings():
         with contextlib.redirect_stdout(io.StringIO()):
             qmm._quest_manager = qmm.QuestManager()
             qm = qmm.get_quest_manager()
-        return _play(qm) + _portals()
+        return _play(qm) + _portals() + _currents()
     finally:
         qmm._quest_manager = saved
 
@@ -139,7 +175,7 @@ def main():
         for b in bad:
             print("  -", b)
         return 1
-    print("sea QA OK: the letter comes at 60, the boat sails on it, the pearl opens the dive, every portal lands")
+    print("sea QA OK: the letter comes at 60, the boat sails on it, the pearl opens the dive, every portal lands, the currents run")
     return 0
 
 
