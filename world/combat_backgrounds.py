@@ -537,6 +537,7 @@ ZONE_BACKGROUND.update({
     "The Pearl Lagoon": ("nautical", "Flooded"),   # the Shallows (claude/underwater_zone_brief.md)
     "The Outer Reef": ("nautical", "Flooded"),
     "The Sunlit Canopy": ("nautical", "Flooded"),
+    "The Kelp Halls": ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 

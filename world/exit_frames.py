@@ -204,7 +204,7 @@ SKIFFS = {frozenset(("Lenswatch", "The Celestial Expanse")), frozenset(("Aurelio
 #: the anchor line and out through the lagoon's mouth onto the reef are swims, marked by the divers' buoys and the
 #: anchor, so no frame stands over them.
 UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef")),
-            frozenset(("The Outer Reef", "The Sunlit Canopy"))}
+            frozenset(("The Outer Reef", "The Sunlit Canopy")), frozenset(("The Sunlit Canopy", "The Kelp Halls"))}
 
 
 def side_posts(look):

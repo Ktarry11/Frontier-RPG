@@ -414,7 +414,11 @@ class PortalManager:
             },
             "The Sunlit Canopy": {
                 (1, 60): ("The Outer Reef", 124, 62),            # back up the wall to the Drop-off
-                # (118,116) the Way Down into the Kelp Halls goes in with the halls; it fails safe until then
+                (118, 116): ("The Kelp Halls", 24, 6),           # the Way Down, into the halls
+            },
+            "The Kelp Halls": {
+                (24, 1): ("The Sunlit Canopy", 118, 110),        # up through the Gate of Stalks to the canopy
+                # (70,118) the way down to the forest floor goes in with the floor; it fails safe until then
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
