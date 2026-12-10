@@ -109,6 +109,10 @@ PORTAL_NEEDS_QUEST = {
     ("The Coral Gardens", 146, 88): ("cw_the_fourth_breath",
                                      "You look down off the end of the Shelf into the dark, and the pearl goes cold. "
                                      "Your pearl's breath stops at the coral, and the dark goes deeper than that."),
+    # the fifth and last: down from the Glow Plains' Trench Mouth into the Lantern Trench
+    ("The Glow Plains", 110, 128): ("db_a_spark_of_the_glow",
+                                    "You look down into the trench and the pearl goes cold as ice at your throat. "
+                                    "Nothing down there has ever seen light, and your pearl hasn't either."),
 }
 
 

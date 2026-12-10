@@ -1,0 +1,1343 @@
+{
+  "quests": [
+    {
+      "quest_id": "db_the_last_bell",
+      "title": "The Last Bell",
+      "giver_npc_id": "cw_bell_rigger",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You won't believe this, but there's a third bell, and it's at the bottom of the Lightless Shelf in the dark. Mother Gizzel built it, Fizzik and Noz's mother, to show her boys how a bell ought to be made. She lowered it down the shelf on a chain I rigged for her, and she rode down inside it, at her age. Hana Kaito's down there diving the plains, and she'll want company. Go down off the end of the Shelf and find the Last Bell.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 62,
+          "target_y": 10,
+          "radius": 5,
+          "label": "The Last Bell"
+        }
+      ],
+      "accept_text": "Your pearl will take you now. Don't look for the bottom of the Shelf, just go down till you're there.",
+      "turn_in_text": "Totes sent you down? Good, because I've been talking to myself for a week. My grandmother would've liked this place, I think. It's cold and dark and there's nobody to tell you how to dive.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "db_ama_hana",
+      "requires_quests": [
+        "cw_the_fourth_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lastbell Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_1",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Lastbell Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Lastbell Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_lights_in_the_dark",
+      "title": "Lights in the Dark",
+      "giver_npc_id": "db_ama_hana",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Down here, a light means something's alive, and most of the time it means something's hungry. The lanternfish swim in shoals over the glowfields, and a diver who sees them thinks it's the bell's lamp. My first night, I followed one for an hour before I knew I was lost. Ama dive by feel and by breath, and it's harder when the dark keeps lying to you. Go out into the Glowfields and kill the Abyssal Lanternfish.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Abyssal Lanternfish",
+          "count": 10,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "Their lights flash when they're about to bite. Watch the flash, not the fish.",
+      "turn_in_text": "The glowfields are quieter, and the lights out there are only the coral now. I'll find my way home by them tonight.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_last_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lanternbane Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_08",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Lanternbane Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Lanternbane Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_rift_crossings",
+      "title": "The Rift Crossings",
+      "giver_npc_id": "db_ama_hana",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a rift through the middle of the plains, and below it there's nothing my lamp can find. Two crossings go over it, narrow and old, and the gulper eels wait in the rift under them with their mouths open. They swallow anything that drifts off the edge, and that'll be a diver one day. I'd like it not to be me. Find the western crossing over the Rift and kill the Gulper Eels that hunt under it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 44,
+          "target_y": 66,
+          "radius": 5,
+          "label": "The western crossing over the Rift"
+        },
+        {
+          "type": "kill",
+          "target": "Gulper Eel",
+          "count": 8,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "It's south of the bell, down the path through the glowfields. Keep to the middle of the crossing.",
+      "turn_in_text": "The crossing's safe, or as safe as anything over a hole with no bottom. I walked it twice just to prove I could.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_last_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Riftcrosser Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_16",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Riftcrosser Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Riftcrosser Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_lure",
+      "title": "The Lure (Elite)",
+      "giver_npc_id": "db_ama_hana",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Halia told me the Oaren speak in light, and I've seen a light out on the plains that looks just like theirs, but it isn't theirs at all. It hangs on a stalk in front of a mouth wider than this bell, and when you swim toward it the mouth closes. Two divers swam to it before I understood. I'll never forgive myself for not understanding sooner. Bring your strongest friends, find the angler they call the Lure, and kill it.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Lure",
+          "count": 1,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "Fight her where the glowfields are brightest, so you'll see the jaws open before they close.",
+      "turn_in_text": "The light's gone out on the plains. I can't bring those divers back, but nobody else will follow it now, and that will have to be enough.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "db_lights_in_the_dark"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Lurewatcher Hauberk",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 15,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 353,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_11"
+        },
+        {
+          "name": "Lurewatcher Sash",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "spell_power": 32
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Lurewatcher Sabatons",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "db_specimens_from_the_vents",
+      "title": "Specimens from the Vents",
+      "giver_npc_id": "db_surgeon_ines",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a field of vents to the east, black chimneys pouring out water hot enough to cook you, and life all round them that shouldn't exist at all. The crawlers there have shells with metal growing in them, real metal, out of the water. I'm a surgeon, not a naturalist, but I know impossible when I see it. If I'm right, the goblins will want to know before anybody else does. Go to the Vent Fields, have a look at them for me, and bring me shells off the Vent Crawlers.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 124,
+          "target_y": 38,
+          "radius": 5,
+          "label": "The Vent Fields"
+        },
+        {
+          "type": "fetch",
+          "target": "kdq_scalded_carapace",
+          "count": 6,
+          "label": "Scalded Carapaces"
+        }
+      ],
+      "accept_text": "Don't touch the chimneys, whatever you do. The water coming out of them is hotter than a kettle.",
+      "turn_in_text": "Silver, and something darker under it that I can't name. The vents are making ore, and the crawlers are wearing it. The goblins are going to lose their minds when they hear.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_last_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Ventwise Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_19"
+        },
+        {
+          "name": "Ventwise Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_17"
+        },
+        {
+          "name": "Ventwise Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_smoke_and_fire",
+      "title": "Smoke and Fire",
+      "giver_npc_id": "db_surgeon_ines",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Some of the smoke from the vents doesn't drift away like smoke ought to. It gathers itself up and moves, and it's hot enough to scald a diver through a suit. I took a burn off one last week that I'm still dressing. Elementals, Tikka calls them, and she says they're angry about something. Go into the Vent Fields and put down the Smoker Elementals before they spread.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Smoker Elemental",
+          "count": 8,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "They're hard to see in the smoke, so watch for the water boiling round them.",
+      "turn_in_text": "The vents are just vents again. I'll still keep my distance, because I'm a doctor and I know what burns look like.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_specimens_from_the_vents"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Smokebreaker Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Smokebreaker Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_04"
+        },
+        {
+          "name": "Smokebreaker Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_01"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_drowned_deepcallers",
+      "title": "The Drowned Deepcallers",
+      "giver_npc_id": "db_bone_seer",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Dere are divers walkin' on da plains, mon, divers from Pearlwatch who went down years ago and never came up. Da whisper drowned dem and kept dem, and now dey walk da Sinkholes wit' deir knives still in deir hands. Nenek knew some of dem by name, and I've seen deir faces in da pictures on her wall. Dey can't rest, and dey'll take anyone who comes near. Go to da Sinkholes and put da Drowned Deepcallers to rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Deepcaller",
+          "count": 8,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "Don't look at deir faces too long. Some of dem you might know from da pictures in Pearlwatch.",
+      "turn_in_text": "Dey're restin' now, and I'll send deir names up to Nenek, every one I can read off deir gear. She'll want to sing for dem.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_last_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Drownedrest Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_56"
+        },
+        {
+          "name": "Drownedrest Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_23"
+        },
+        {
+          "name": "Drownedrest Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_a_spark_of_the_glow",
+      "title": "A Spark of the Glow",
+      "giver_npc_id": "db_ama_hana",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nenek sent the last word down the line, and the trench needs one more breath from your pearl. It wants the Abyss's own light set into it, a spark that's never come from the sun. The siphonophores carry chains of it, beads of light that stay lit even when the creature's gone. My grandmother used to say the sea gives you what you need if you're patient. Bring Darklight Sparks off the Darklight Siphonophores up to Nenek at Pearlwatch, and she'll give you your last breath.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kdq_darklight_spark",
+          "count": 4,
+          "label": "Darklight Sparks"
+        }
+      ],
+      "accept_text": "They're drifting over the glowfields and the rift. The beads that still glow after it dies are the ones you want.",
+      "turn_in_text": "It's cold as a star, child. Hold still while I work it in, and breathe slow, slower than that. That's your last breath, and there's nowhere in the sea it can't take you now. Come back to me.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_elder_diver",
+      "requires_quests": [
+        "db_the_rift_crossings"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Glowsparked Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Glowsparked Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Glowsparked Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_things_that_shouldnt_glow",
+      "title": "Things That Shouldn't Glow",
+      "giver_npc_id": "db_surgeon_ines",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Everything down here glows for a reason, to hunt or to hide or to find a mate. In the trench there are lights with no reason at all, no body under them, drifting and turning to follow you. I watched one lead a lanternfish off a ledge, and it didn't even eat it. That's not biology, and I don't have a word for what it is. Go down into the trench and destroy the Whisper Wisps.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisper Wisp",
+          "count": 8,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "They'll try to lead you off the ledges. Keep your eyes on your feet.",
+      "turn_in_text": "Gone, and the trench is darker for it, which is a strange thing to be glad of. I've started a new chapter in my notes, and it's titled things I can't explain.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_a_spark_of_the_glow"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wispbane Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_24"
+        },
+        {
+          "name": "Wispbane Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Wispbane Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_lantern_floor",
+      "title": "The Lantern Floor",
+      "giver_npc_id": "db_surgeon_ines",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Tikka says the trench goes all the way down to a floor of stone, laid by hand, with a door in it. She says the Oaren made it, and the Oaren lights round it have all gone dark. A door at the bottom of the sea is the most interesting thing I've ever heard of, and I'd give my right hand to see it. I'd rather keep my right hand, though, so I'm asking you. Go down the trench to the Lantern Floor and tell me what you find.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 70,
+          "target_y": 136,
+          "radius": 5,
+          "label": "The Lantern Floor"
+        }
+      ],
+      "accept_text": "It's at the very bottom, down every ledge. Count them as you go, so you can count them back up.",
+      "turn_in_text": "Shut from the inside, you say, and dark light-posts all round it. Somebody sealed themselves in down there, and I don't think they were hiding from the naga.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_things_that_shouldnt_glow"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Floorwalker Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_20",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Floorwalker Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Floorwalker Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_up_from_below",
+      "title": "Up From Below",
+      "giver_npc_id": "db_bone_seer",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Somet'ing's sendin' t'ings up da trench, mon. Little ones dat whisper, all mouths and arms, and big ones dat crawl up da ledges and pull divers off. Dey come from below da Whisperin' Ledges, and dey come more every night. Da loa won't answer me down here, so I'm askin' you instead. Go down to da Whisperin' Ledges and kill da Whisperspawn and da Trench Horrors.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisperspawn",
+          "count": 8,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "kill",
+          "target": "Trench Horror",
+          "count": 4,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "Da horrors come up from under da ledges, so don't stand near da edge when you fight dem.",
+      "turn_in_text": "Fewer of dem comin' up tonight. Whatever sends dem knows we're here now, and I can feel it lookin'.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_a_spark_of_the_glow"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Deepward Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Deepward Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Deepward Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_kept",
+      "title": "Kept",
+      "giver_npc_id": "db_bone_seer",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "In da trench dere are more drowned, and dese ones are older, mon, much older dan Pearlwatch. Sailors, fishermen, folk from ships dat sank before anybody up dere was born. Da whisper kept dem all dis time, walkin' up and down da ledges like dey're on watch. Dat's da cruelest t'ing I've ever seen. Go down da trench and set da Drowned Thralls free.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Thrall",
+          "count": 10,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "Dey don't feel pain no more, so don't wait for dem to fall, just keep swingin'.",
+      "turn_in_text": "Free, every one of dem, after all dis time. I'll sing for dem tonight, de old way, even if da loa don't listen.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_a_spark_of_the_glow"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Thrallbreaker Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_01",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Thrallbreaker Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_14"
+        },
+        {
+          "name": "Thrallbreaker Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_trench_ghost",
+      "title": "The Trench Ghost (Elite)",
+      "giver_npc_id": "db_bone_seer",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Dere's somet'ing in da trench as long as da trench, pale as bone, wit' fins like torn sails. It don't make a sound, mon, not one, and it comes up da ledges and takes whoever it likes. Da Oaren lights went dark round dat door, and I t'ink it's been guardin' it ever since. Nobody kills it alone, so bring friends. Go down da trench and kill da Trench Ghost.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Trench Ghost",
+          "count": 1,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "When da motes go dark round you, it's passin' over. Dat's your warnin', and it's da only one.",
+      "turn_in_text": "It's gone, and da trench is quiet for da first time since I came down. Da whisper's still dere, though, under everyt'ing, and now it's waitin' for us.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "db_up_from_below"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Ghostbane Legguards",
+          "slot": "legs",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "nature_spell_power": 51,
+            "haste": 15
+          },
+          "armor_value": 353,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Ghostbane Cloak",
+          "slot": "back",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 68,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Ghostbane Pauldrons",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 449,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_24"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "kdq_the_last_entry",
+      "title": "The Last Entry",
+      "giver_npc_id": "item:kdq_divers_log",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The log's oilskin has kept the pages dry for longer than you'd think possible. It belonged to a pearl diver from Pearlwatch, from a generation before Nenek, and the early entries are about pearls and weather and a girl he liked. Then he starts writing about a sound under the water, and the writing gets worse. The last page is the same three words over and over, and they're in no language you know. Bone-Seer Tikka at the Last Bell reads the old signs, so take the log to her.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kdq_divers_log",
+          "count": 1,
+          "label": "The log taken to Bone-Seer Tikka"
+        }
+      ],
+      "accept_text": "Tikka's at the Last Bell, at the foot of the Shelf. Don't read the last page aloud on the way.",
+      "turn_in_text": "I know dose words, mon, and I wish I didn't. Dey're not a language, dey're a name, and it's da name of what's down dere. I won't say it, and you shouldn't eider.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "db_bone_seer",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Logkeeper Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Logkeeper Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_07"
+        },
+        {
+          "name": "Logkeeper Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

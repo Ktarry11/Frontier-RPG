@@ -1,0 +1,389 @@
+{
+  "_notes": "The Darklight Abyss's rares (60): ONE item per kill from the rare's five, item_level 68; the Lure and the Trench Ghost, the leviathans: one from six at 68. Hand-authored in tools/build_sea_abyss_content.py.",
+  "The Vent King": [
+    {
+      "name": "Chimney-Claw Gauntlets",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 521,
+      "stat_template": "str_physical",
+      "item_id": "abyss_chimney_claw_gauntlets"
+    },
+    {
+      "name": "Vent King's Carapace",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "abyss_vent_kings_carapace"
+    },
+    {
+      "name": "Black Smoker Cowl",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 132,
+      "stat_template": "int_caster",
+      "item_id": "abyss_black_smoker_cowl"
+    },
+    {
+      "name": "Scalded Shell Spaulders",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 33,
+        "stamina": 33
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 265,
+      "stat_template": "agi_physical",
+      "item_id": "abyss_scalded_shell_spaulders"
+    },
+    {
+      "name": "Ventglass Rod",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 36
+      },
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "abyss_ventglass_rod"
+    }
+  ],
+  "The Hollow Diver": [
+    {
+      "name": "The Hollow Diver's Knife",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 33,
+        "agility": 33
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "abyss_the_hollow_divers_knife"
+    },
+    {
+      "name": "Drowned Diver's Weights",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 521,
+      "stat_template": "str_physical",
+      "item_id": "abyss_drowned_divers_weights"
+    },
+    {
+      "name": "Last Breath Wrappings",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "spell_power": 28,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 108,
+      "stat_template": "int_caster",
+      "item_id": "abyss_last_breath_wrappings"
+    },
+    {
+      "name": "Deepcaller's Sea-Silk Robe",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {
+        "healing_power": 43
+      },
+      "armor_type": "cloth",
+      "armor_value": 156,
+      "stat_template": "spi_healer",
+      "item_id": "abyss_deepcallers_sea_silk_robe"
+    },
+    {
+      "name": "Hollow Diver's Fins",
+      "slot": "feet",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 27,
+        "spirit": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 347,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "abyss_hollow_divers_fins"
+    }
+  ],
+  "The Lure": [
+    {
+      "name": "The Lure",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 58,
+        "stamina": 58
+      },
+      "secondary_stats": {
+        "spell_power": 74
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 119,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "abyss_the_lure"
+    },
+    {
+      "name": "Angler's Jawbone",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 58,
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "abyss_anglers_jawbone"
+    },
+    {
+      "name": "Darklight Lantern-Hide",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 313,
+      "stat_template": "agi_physical",
+      "item_id": "abyss_darklight_lantern_hide"
+    },
+    {
+      "name": "Drawn-In Grips",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 20,
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "armor_type": "leather",
+      "armor_value": 217,
+      "stat_template": "spi_healer",
+      "item_id": "abyss_drawn_in_grips"
+    },
+    {
+      "name": "Abyssal Angler Scales",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "abyss_abyssal_angler_scales"
+    },
+    {
+      "name": "Light-Eater Pauldrons",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 33,
+        "stamina": 33
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 637,
+      "stat_template": "str_physical",
+      "item_id": "abyss_light_eater_pauldrons"
+    }
+  ],
+  "The Trench Ghost": [
+    {
+      "name": "Trench Ghost's Spine",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 58,
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "abyss_trench_ghosts_spine"
+    },
+    {
+      "name": "Pale Coil Wrap",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 217,
+      "stat_template": "agi_physical",
+      "item_id": "abyss_pale_coil_wrap"
+    },
+    {
+      "name": "Ghostlight Mantle",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 132,
+      "stat_template": "int_caster",
+      "item_id": "abyss_ghostlight_mantle"
+    },
+    {
+      "name": "Taken Down Greaves",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 38,
+        "intellect": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_int_hybrid",
+      "item_id": "abyss_taken_down_greaves"
+    },
+    {
+      "name": "Fin of the Trench",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 23
+      },
+      "secondary_stats": {},
+      "stat_template": "spi_healer",
+      "item_id": "abyss_fin_of_the_trench"
+    },
+    {
+      "name": "Silent Coil Hauberk",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "abyss_silent_coil_hauberk"
+    }
+  ]
+}
