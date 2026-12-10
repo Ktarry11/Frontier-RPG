@@ -180,8 +180,7 @@ def dress(L):
         for i in range(n):
             t = 2 * math.pi * (i + 0.5) / n
             x, y = int(cx + math.cos(t) * (rx - 2)), int(cy + math.sin(t) * (ry - 2))
-            P(DP if i % 3 == 0 else SEA, "grotto_kelp_stalks" if i % 3 == 0 else "sea_kelp_clump", x, y, 7 if i % 2 else 6,
-              nudge=1)
+            P(SEA, ("kf_kelp_stalk", "sea_kelp_clump", "kf_kelp_stalk")[i % 3], x, y, 8 if i % 2 else 7, nudge=1)
     kelp_walls(L)
     # lone stands of kelp out in the big halls, so a hall's floor isn't bare
     import random
@@ -190,12 +189,15 @@ def dress(L):
         for _ in range(int(rx * ry / 55)):
             x, y = int(cx + rnd.uniform(-0.6, 0.6) * rx), int(cy + rnd.uniform(-0.6, 0.6) * ry)
             if float(road_dist(np.array([x + 0.5]), np.array([y + 0.5]))[0]) > 3.5:
-                P(SEA if rnd.random() < 0.6 else DP, "sea_kelp_clump" if rnd.random() < 0.6 else "grotto_kelp_stalks",
-                  x, y, rnd.choice((6, 7, 8)), nudge=1)
+                P(SEA, "kf_kelp_stalk" if rnd.random() < 0.6 else "sea_kelp_clump", x, y, rnd.choice((7, 8, 9)), nudge=1)
     # the halls' floors
     for (x, y, n, h) in [(74, 50, "sea_anemone_bed", 3), (94, 66, "sea_barnacle_rock", 3), (30, 66, "sea_glow_clam", 3),
-                         (36, 78, "sea_sea_stars", 2), (134, 52, "sea_anemone_bed", 3), (66, 108, "sea_barnacle_rock", 3)]:
+                         (36, 78, "kf_gas_bladders", 3), (134, 52, "sea_anemone_bed", 3), (66, 108, "sea_barnacle_rock", 3),
+                         (84, 58, "kf_fallen_stalk", 3), (60, 100, "kf_abalone", 3), (140, 34, "kf_fallen_stalk", 3)]:
         P(SEA, n, x, y, h)
+    # the Serpent's Coil: where Grandmother lays her young
+    for (x, y) in [(116, 96), (132, 104), (124, 90)]:
+        P(SEA, "kf_coilspawn_nest", x, y, 3)
 
 
 def kelp_walls(L, spacing=2.6, seed=917):
@@ -210,7 +212,7 @@ def kelp_walls(L, spacing=2.6, seed=917):
     walk = np.array([[z.is_walkable(x, y) for x in range(W)] for y in range(H)])
     from scipy import ndimage
     dist = ndimage.distance_transform_edt(~walk)          # tiles from the nearest walkable tile
-    looks = [(SEA + "sea_kelp_clump.png", 1.0), (DP + "grotto_kelp_stalks.png", 1.0)]
+    looks = [(SEA + "kf_kelp_stalk.png", 1.0), (SEA + "kf_kelp_stalk.png", 1.0), (SEA + "sea_kelp_clump.png", 1.0)]
     y = 0.5
     n = 0
     while y < H:
