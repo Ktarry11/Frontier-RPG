@@ -422,7 +422,11 @@ class PortalManager:
             },
             "The Holdfasts": {
                 (40, 1): ("The Kelp Halls", 70, 112),            # up the Root-Stair to the Hollow
-                # (100,110) over the Brink to the Deep Coral goes in with the Coral; it fails safe until then
+                (100, 110): ("The Reef Wall", 80, 6),            # over the Brink and down the wall (the third breath)
+            },
+            "The Reef Wall": {
+                (80, 1): ("The Holdfasts", 100, 104),            # back up over the Brink to the forest floor
+                # (158,108) to the Coral Gardens and (60,128) to the Brine Marches go in with those maps
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
