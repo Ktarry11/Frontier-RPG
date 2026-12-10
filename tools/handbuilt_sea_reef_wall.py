@@ -109,7 +109,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.15
 GRADE = None
 #: the blue: the green's gone, and the light comes from the coral as much as from above
-TINT = (0.78, 0.88, 1.04)
+TINT = (0.94, 0.97, 1.02)
 DROP = None
 GAPS = [("ell", 80, 6, 5, 4)]
 
@@ -190,33 +190,32 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Wall-Bell: the Deepcallers' second bell, anchored to the Lip
+    # ---- the Wall-Bell: the Deepcallers' second bell, anchored to the Lip (Kyle's KP1)
     P(SEA, "kf_air_bell", 30, 12, 7)
     P(SEA, "kf_air_pump", 22, 18, 4)
     P(SEA, "kf_supply_platform", 40, 18, 4)
     P(SEA, "kf_mooring_post", 20, 10, 4)
     P(SEA, "pw_float_lantern", 36, 10, 4, solid=False)
     P(SEA, "pw_dive_buoy", 44, 12, 3, solid=False)
-    # ---- the coral of the wall: fans and tables reaching out into the blue off every ledge
-    for (x, y, n, d, h) in [(60, 9, "sea_sea_fan", SEA, 5), (104, 12, "sea_table_coral", SEA, 5),
-                            (124, 8, "az_coral_cluster", AZ, 4), (146, 14, "sea_sea_fan", SEA, 5),
-                            (30, 42, "sea_table_coral", SEA, 5), (66, 40, "sea_sea_fan", SEA, 6),
-                            (104, 40, "az_coral_arch", AZ, 6), (124, 38, "sea_tube_sponges", SEA, 4),
-                            (36, 72, "sea_sea_fan", SEA, 6), (80, 76, "stv_brain_coral", SP, 4),
-                            (116, 74, "sea_table_coral", SEA, 5), (148, 74, "sea_sea_fan", SEA, 5),
-                            (20, 106, "az_coral_cluster", AZ, 5), (48, 104, "sea_sea_fan", SEA, 6),
-                            (96, 104, "sea_table_coral", SEA, 5), (128, 102, "stv_brain_coral", SP, 4),
-                            (150, 110, "sea_sea_fan", SEA, 5)]:
-        P(d, n, x, y, h)
+    # ---- the coral of the wall (Kyle's CP1): pillar coral, staghorn, barrel sponges and black coral reaching out into
+    # the blue off every ledge, an overhang with fish under it on each, glowing anemones where the light's going
+    for (x, y, n, h) in [(60, 9, "dc_staghorn_thicket", 5), (104, 12, "dc_pillar_coral", 5), (124, 8, "dc_barrel_sponge", 4),
+                         (146, 14, "dc_coral_overhang", 5), (30, 42, "dc_staghorn_thicket", 5),
+                         (66, 40, "dc_coral_overhang", 5), (104, 40, "dc_pillar_coral", 6), (124, 38, "dc_barrel_sponge", 4),
+                         (36, 72, "dc_black_coral_tree", 6), (80, 76, "dc_anemone_garden", 4),
+                         (116, 74, "dc_coral_overhang", 5), (148, 74, "dc_staghorn_thicket", 5),
+                         (20, 106, "dc_pillar_coral", 5), (48, 104, "dc_black_coral_tree", 6),
+                         (96, 104, "dc_barrel_sponge", 5), (128, 102, "dc_anemone_garden", 4),
+                         (150, 110, "dc_staghorn_thicket", 5)]:
+        P(SEA, n, x, y, h)
     # the Swim-Through's mouth
     P(AZ, "az_coral_arch", 70, 82, 6, solid=False)
-    # the life on the ledges: glow clams as the light goes, anemones, barnacled rock, abalone on the foot
-    for (x, y, n, h) in [(52, 14, "sea_glow_clam", 3), (96, 44, "sea_glow_clam", 3), (52, 76, "sea_glow_clam", 3),
+    # the life on the ledges: giant clams and glow clams as the light goes, anemones, abalone on the foot
+    for (x, y, n, h) in [(52, 14, "sea_glow_clam", 3), (96, 44, "dc_giant_clam", 3), (52, 76, "sea_glow_clam", 3),
                          (130, 76, "sea_anemone_bed", 3), (84, 42, "sea_anemone_bed", 3), (112, 14, "sea_barnacle_rock", 3),
-                         (74, 110, "kf_abalone", 3), (112, 108, "sea_anemone_bed", 3), (36, 110, "sea_glow_clam", 3),
+                         (74, 110, "kf_abalone", 3), (112, 108, "dc_giant_clam", 3), (36, 110, "sea_glow_clam", 3),
                          (140, 44, "sea_barnacle_rock", 3)]:
         P(SEA, n, x, y, h)
-
 
 def register_baked(zone):
     import os

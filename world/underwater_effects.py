@@ -12,6 +12,8 @@ Kyle's art, each sliding at its own speed (ui/tilemap_renderer._draw_sky). Over 
   weather    caustics: two light webs crossing at different scales and drifts, so the light on everything ripples.
              Strong in the shallows, fading with depth, gone in the abyss
   particles  bubbles rising (a negative fall), and in the abyss glowing motes
+  overhead   now and then something huge passes over and the view darkens (Kyle, 10 Dec 2026), from the Kelp down:
+             the Coil's serpent, the Pale Shark, the Abyss's angler and trench ghost. The Shallows stay the safe start.
   life       fish passing: schools in the shallows and the kelp, a big one now and then in the deep
   light      sun shafts from the surface (light_underwater_rays) in the shallows and the kelp; the abyss lights itself
   glows      every glowing coral, anemone and pearl lights the water round it
@@ -89,6 +91,8 @@ LOOKS = {
                  "speed": 36.0, "every": (10, 20)},
         "light": {"layer": "light_underwater_rays", "strength": 0.2, "breathe": 0.18},
         "glows": {"strength": 0.65},
+        "overhead": {"shapes": ["shadow_sea_serpent"], "every": (120, 240), "dur": (10, 14), "size": 1.2,
+                     "alpha": 0.6, "dim": 0.16},
     },
     # sapphire, the sun far above: faint caustics, the first glows, a big fish now and then
     "coral": {
@@ -100,6 +104,8 @@ LOOKS = {
                  "speed": 30.0, "every": (12, 24)},
         "light": {"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.12},
         "glows": {"strength": 0.8, "kinds": ABYSS_GLOWS},
+        "overhead": {"shapes": ["shadow_sea_shark"], "every": (100, 200), "dur": (9, 13), "size": 1.15,
+                     "alpha": 0.66, "dim": 0.2},
     },
     # black velvet lit by its own life: no sun, no caustics, glowing motes and a few bubbles, the glows doing the work
     "abyss": {
@@ -113,6 +119,8 @@ LOOKS = {
                  "every": (18, 36)},
         "light": {"layer": "light_arcane_shimmer", "strength": 0.12, "breathe": 0.2},
         "glows": {"strength": 0.95, "kinds": ABYSS_GLOWS},
+        "overhead": {"shapes": ["shadow_sea_angler", "shadow_sea_ghost"], "every": (90, 180), "dur": (11, 15),
+                     "size": 1.3, "alpha": 0.72, "dim": 0.24},
     },
 }
 

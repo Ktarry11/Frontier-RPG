@@ -9,6 +9,9 @@
   KC1  17 Kelp creatures (5x4, 3 empty)      -> assets/creatures/<name>.png (claude/underwater_kelp_art_prompts.md)
   KT1  9 Kelp ground tiles (3x3)             -> assets/tiles/sea/ground/<name>.png
   KP1  16 Kelp props and structures (4x4)    -> assets/tiles/sea/props/<name>.png
+  CC1  17 Deep Coral creatures (5x4, 3 empty) -> assets/creatures/<name>.png (claude/underwater_coral_art_prompts.md)
+  CT1  12 Deep Coral ground tiles (4x3)       -> assets/tiles/sea/ground/<name>.png
+  CP1  20 Deep Coral props and structures (5x4) -> assets/tiles/sea/props/<name>.png
 
 Buildings and props are keyed by magenta-ness (tools/slice_sea_backdrops.key_out), every piece of a sprite kept (a net
 between two poles, a lantern on its post), then trimmed to what's left. Sources in assets/source_art/sea/.
@@ -61,12 +64,12 @@ def _runs(mask):
     return out
 
 
-def tiles(sheet):
+def tiles(sheet, cols_n=3, rows_n=3):
     a = np.asarray(sheet.convert("RGB")).astype(np.float32)
     bg = magentaness(a) > 150
     cols = _runs(bg.mean(0) > 0.6)
     rows = _runs(bg.mean(1) > 0.6)
-    assert len(cols) == 3 and len(rows) == 3, (cols, rows)
+    assert len(cols) == cols_n and len(rows) == rows_n, (cols, rows)
     out = []
     for (y0, y1) in rows:
         for (x0, x1) in cols:
@@ -135,6 +138,40 @@ KELP_GREEN = {"kelp_bladder_jelly", "kelp_kelp_crab", "kelp_frond_ray", "kelp_ke
               "kf_holdfast", "kf_gas_bladders", "kf_coilspawn_nest", "kf_murloc_hut", "kf_fallen_stalk"}
 
 
+def _rim_dekey(k, width=4):
+    """The Coral's sheets are full of real violet, rose and purple, so the Kelp's rim despill would grey them out. Only
+    near the edge, and only where a pixel is close to the key itself (red and blue nearly equal, both well over green),
+    the halo is pulled down to the pixel's green, or cleared where it's barely there."""
+    from scipy import ndimage
+    a = np.asarray(k).astype(np.float32)
+    solid = a[..., 3] > 128
+    rim = solid & (ndimage.distance_transform_edt(solid) <= width)
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    keyish = (np.abs(r - b) < 45) & ((np.minimum(r, b) - g) > 55)
+    hit = rim & keyish
+    mid = (r + b) / 2
+    a[..., 0] = np.where(hit, np.minimum(r, g + 0.35 * (mid - g)), r)
+    a[..., 2] = np.where(hit, np.minimum(b, g + 0.55 * (mid - g)), b)
+    a[..., 3] = np.where((a[..., 3] <= 128) & keyish, 0, a[..., 3])
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+
+
+CORAL_CREATURES = ["coral_reef_shark", "coral_wall_grouper", "coral_banded_sea_krait", "coral_ledge_lionfish",
+                   "coral_old_hammerhead", "coral_crown_of_thorns_devourer", "coral_bumphead_brute",
+                   "coral_garden_octopus", "coral_pallid_polyp", "coral_brine_court_coral_cutter",
+                   "coral_mother_thornback", "coral_brine_court_royal_guard", "coral_brine_court_tidecaller",
+                   "coral_brine_court_eelmaster", "coral_crowned_eel", "coral_throne_sentinel", "coral_captain_nerezza"]
+CORAL_TILES = ["dc_ledge_rock", "dc_coral_rubble", "dc_living_coral", "dc_reef_sand", "dc_garden_bed",
+               "dc_garden_sand", "dc_glow_meadow", "dc_old_paving", "dc_black_coral", "dc_court_silt",
+               "dc_causeway", "dc_bleached_coral"]
+CORAL_PROPS = ["dc_oaren_lightpost", "dc_brain_coral_ring", "dc_trained_fan", "dc_oaren_lantern_shrine",
+               "dc_shell_bed", "dc_pillar_coral", "dc_staghorn_thicket", "dc_barrel_sponge", "dc_black_coral_tree",
+               "dc_bleached_cluster", "dc_naga_barracks", "dc_spawning_pen", "dc_guard_post", "dc_weapon_rack",
+               "dc_sythara_statue", "dc_throne_door", "dc_causeway_pillar", "dc_anemone_garden", "dc_giant_clam",
+               "dc_coral_overhang"]
+CORAL_NAMES = set(CORAL_CREATURES) | set(CORAL_PROPS)
+
+
 def grid(sheet, cols, rows, names=None):
     w, h = sheet.width / cols, sheet.height / rows
     out = []
@@ -145,7 +182,9 @@ def grid(sheet, cols, rows, names=None):
             if name is None and names:
                 break
             k = _drop_scraps(key_out(cell, feather=2, despill=30 if name in KELP_GREEN else None))
-            if names:
+            if name in CORAL_NAMES:
+                k = _rim_dekey(k)
+            elif names:
                 k = _rim_despill(k)
             bb = k.getbbox()
             out.append(k.crop(bb) if bb else k)
@@ -179,10 +218,19 @@ def main(preview=None):
     for name, im in zip(KELP_CREATURES, grid(Image.open(SRC / "kc1_creatures.png"), 5, 4, KELP_CREATURES)):
         im.save(cd / f"{name}.png")
         made[name] = im
-    print(f"{len(TILES) + len(KELP_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS)} props, "
-          f"{len(KELP_CREATURES)} creatures")
+    for name, im in zip(CORAL_TILES, tiles(Image.open(SRC / "ct1_tiles.png"), 4, 3)):
+        im.save(td / f"{name}.png")
+        made[name] = im
+    for name, im in zip(CORAL_PROPS, grid(Image.open(SRC / "cp1_props.png"), 5, 4, CORAL_PROPS)):
+        im.save(pd / f"{name}.png")
+        made[name] = im
+    for name, im in zip(CORAL_CREATURES, grid(Image.open(SRC / "cc1_creatures.png"), 5, 4, CORAL_CREATURES)):
+        im.save(cd / f"{name}.png")
+        made[name] = im
+    print(f"{len(TILES) + len(KELP_TILES) + len(CORAL_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS) + len(CORAL_PROPS)} props, "
+          f"{len(KELP_CREATURES) + len(CORAL_CREATURES)} creatures")
     if preview:
-        sheet = Image.new("RGBA", (8 * 160, 12 * 170), (50, 60, 70, 255))
+        sheet = Image.new("RGBA", (8 * 160, 19 * 170), (50, 60, 70, 255))
         for i, (n, im) in enumerate(made.items()):
             t = im.convert("RGBA")
             s = 150 / max(t.size)
