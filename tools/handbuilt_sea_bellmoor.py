@@ -129,6 +129,8 @@ NPC_POSITIONS = {
     "kb_bosun":         (90, 66),    # Bosun Pete Halloran, at the castaways' hull
     "kb_shadow_hunter": (16, 62),    # Shadow-Hunter Ama'zuri, on the Trolls' Raft
     "bm_trader":        (94, 30),    # the Market Mat's trader (bm_: kb_ is Kael's Bastion's)
+    "bm_weaver":        (56, 10),    # the Weaver of the Mat, Bellmoor's eldest Oaren
+    "bm_well_keeper":   (18, 62),    # the Keeper of the Lightwell
 }
 
 #: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the

@@ -165,6 +165,9 @@ SEA = {
     "cb_resin_sac": "kfq_gas_sac",
     "qi_amber": "kfq_kelpheart_resin",
     "cb_songstone": "kfq_song_shell",
+    "qi_gold_thread": "kfq_jelly_filament",
+    "cb_silk_spool": "kfq_tangle_weave",
+    "cb_gear": "kfq_wreck_salvage",
     # --- the Coral and Tidelight
     "cb_ember_tin_dim": "kcq_bell_supplies",
     "cb_pearl_storm": "kcq_well_pearl kcq_lamp_pearl",
