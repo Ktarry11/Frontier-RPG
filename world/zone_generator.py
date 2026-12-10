@@ -5855,6 +5855,7 @@ def _build_all_zones():
     from tools import handbuilt_badlands_south as dbls
     from tools import handbuilt_gorge_rim as dsgr
     from tools import handbuilt_thorium_point as dthp
+    from tools import handbuilt_pearlwatch as dpw
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
@@ -6105,6 +6106,7 @@ def _build_all_zones():
         "Badlands North": dbln.generate_badlands_north(),       # tools/handbuilt_badlands_north.py, the doubled land, 35-41
         "Kargath": dkar.generate_kargath(),                     # the Horde's canyon town, the Badlands' one town
         "Thorium Point": dthp.generate_thorium_point(),         # the Thorium Brotherhood's town, the Gorge's one town
+        "Pearlwatch": dpw.generate_pearlwatch(),                 # the sea's way in: the Deepcallers' stilt village (60)
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town

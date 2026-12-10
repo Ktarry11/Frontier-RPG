@@ -517,6 +517,20 @@ ROOTWATER_SHEET = {
     "av_corrupt_ground": _wt("wt_root_bark"),
     "av_satyr_earth":    _wt("wt_root_mud"),
 }
+#: Pearlwatch (9 Dec 2026, before its own sheet): Rootwater Isle's tropical set. Reef sand underfoot with jungle grass
+#: where the palms hold the soil, sand paths, lashed planks for the boardwalks and the platform, the turquoise lagoon
+#: and the open sea round the atoll.
+PEARLWATCH_SHEET = dict(ROOTWATER_SHEET)
+PEARLWATCH_SHEET.update({
+    "av_forest_floor":   _wt("wt_reef_sand"),
+    "av_root_earth":     _wt("wt_reef_sand"),
+    "av_needle_mulch":   _wt("wt_root_sand"),
+    "av_road_centre":    _wt("wt_root_sand"),
+    "av_road_edge":      _wt("wt_reef_sand"),
+    "av_rocky_ground":   _wt("wt_root_sand"),
+    "av_lake_shallow":   _wt("wt_lagoon_shallow"),
+    "av_sea_shallow":    _wt("wt_lagoon_shallow"),
+})
 #: The Lower Boughs (Kyle's sheet W1): bark underfoot, the river and rain pools on the Great Bough, the trunk as the north
 #: wall, and the drop (the module's sea field) painted as the jungle canopy far below with haze toward the edges.
 LOWER_BOUGHS_SHEET = {
@@ -1616,7 +1630,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,

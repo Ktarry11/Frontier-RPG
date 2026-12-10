@@ -99,6 +99,7 @@ TOWNS = {
     "kargath": "Kargath",
     "flame_crest": "Flame Crest",
     "thorium_point": "Thorium Point",
+    "pearlwatch": "Pearlwatch",
 }
 SPACING = 3          # nobody stands closer than this to anyone else, if the district has room
 

@@ -60,6 +60,9 @@ PORTALS = {(35, 4): "Southern Stranglethorn"}
 ARRIVALS = [(35, 6)]
 START = (35, 8)
 BOAT = (64, 34)
+#: the goblin salvage boat out to Pearlwatch, at the far end of the long quay (claude/underwater_zone_brief.md): it
+#: only takes you once the letter at level 60 has started the run (world/zone_gates.PORTAL_NEEDS_QUEST)
+SALVAGE_BOAT = (100, 36)
 
 ROADS = {
     # the headland shelf: in at the gate, east and down to the head of the ramp. This is the ONLY road,
@@ -269,6 +272,8 @@ def dress(L):
     # ---- the boat to Ratchet, at the head of the middle pier -------------------------------------
     z.collision_layer[BOAT[1]][BOAT[0]] = None
     z.set_tile(BOAT[0], BOAT[1], "boat", "interaction")
+    z.collision_layer[SALVAGE_BOAT[1]][SALVAGE_BOAT[0]] = None
+    z.set_tile(SALVAGE_BOAT[0], SALVAGE_BOAT[1], "boat", "interaction")
     # OFF THE DOCK AND INTO THE WATER. The boat was drawn across the head of the pier, on
     # top of the boarding tile it is supposed to mark. Kyle, 10 Nov: "boat portal from BB to
     # ratchet is blocked by a boat, move that prop off the dock and into the water." It now
@@ -373,6 +378,7 @@ def dress(L):
     L.deco("boat_orc", 94, 46, 8)
     L.deco("boat_troll", 92, 15, 7)
     L.deco("boat_orc", 100, 25, 7)
+    L.deco("stv_raft", 102, 40, 4, path_dir=SP)          # the salvage boat's tender, off the quay's end
     L.deco("stv_outrigger", 74, 56, 4, path_dir=SP)
     L.deco("stv_rowboat", 94, 54, 3, path_dir=SP)
     L.deco("stv_rowboat", 72, 30, 3, path_dir=SP)
