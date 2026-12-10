@@ -546,6 +546,7 @@ ZONE_BACKGROUND.update({
     "The Lantern Trench": ("nautical", "Flooded"),
     "Bellmoor": ("nautical", "Flooded"),
     "Tidelight": ("nautical", "Flooded"),
+    "Lastglow": ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 

@@ -441,7 +441,11 @@ class PortalManager:
             },
             "The Glow Plains": {
                 (60, 1): ("The Coral Gardens", 140, 86),         # back up the shelf to the gardens
+                (90, 12): ("Lastglow", 50, 6),                   # up the Shelf Stair to the Oaren's vigil
                 (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
+            },
+            "Lastglow": {
+                (50, 1): ("The Glow Plains", 90, 16),            # down the Shelf Stair to the plains
             },
             "Tidelight": {
                 (60, 88): ("The Coral Gardens", 84, 50),         # down the Grove Path to the Lantern Grove
