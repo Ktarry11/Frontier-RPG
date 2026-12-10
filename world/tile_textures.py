@@ -491,7 +491,8 @@ ZONE_BIOME = {
     "The Sunlit Canopy": "tropical",
     "The Kelp Halls": "tropical",
     "The Holdfasts": "tropical",
-    "The Reef Wall": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
+    "The Reef Wall": "tropical",
+    "The Coral Gardens": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
 
     # Savanna/scrubland (The Barrens - Central/Northern/Southern, Crossroads,
     # Camp Taurajo). Ratchet (port town) and Orgrimmar (urban capital) are
