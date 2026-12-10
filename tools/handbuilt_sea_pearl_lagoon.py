@@ -74,14 +74,33 @@ RIDGES = []
 WOODS = []
 BELTS = []
 CLEARINGS = [(70, 55, 80, 70)]
-CORRUPT_PATCHES = []
-#: coral rubble on the bommie field and round the holes' lips
-BURNED_PATCHES = [(112, 60, 10, 8), (96, 40, 6, 4)]
-#: the seagrass meadows, north, and a strip along the clam beds
-BLUEBELL_PATCHES = [(60, 22, 18, 8), (104, 20, 12, 6), (22, 60, 8, 6)]
+#: kelp tufts in the meadows and against the shelf's north edge
+CORRUPT_PATCHES = [(48, 16, 7, 4), (110, 14, 6, 3), (14, 40, 4, 6)]
+#: coral rubble round the gardens and the holes' lips (Kyle: "dont make it all...uniform. and boring")
+BURNED_PATCHES = [(112, 66, 12, 9), (96, 38, 9, 5), (24, 26, 6, 5), (80, 92, 8, 5), (54, 90, 7, 4), (110, 88, 7, 5)]
+#: the seagrass meadows, north, a strip along the clam beds, and tongues of it reaching into the sand: whole lawns
+def _lobes(cx, cy, rx, ry, n=4, seed=0):
+    """A meadow as overlapping lobes, so its edge looks grown and not stamped."""
+    import random
+    r = random.Random(seed * 97 + cx * 7 + cy)
+    out = [(cx, cy, rx * 0.7, ry * 0.7)]
+    for _ in range(n):
+        out.append((cx + r.uniform(-rx, rx) * 0.7, cy + r.uniform(-ry, ry) * 0.7, rx * r.uniform(0.35, 0.6),
+                    ry * r.uniform(0.35, 0.6)))
+    return out
+
+
+LAWN_PATCHES = [b for i, m in enumerate([(60, 22, 20, 9), (104, 20, 14, 7), (22, 60, 9, 7), (86, 74, 8, 5),
+                                         (40, 48, 6, 8), (126, 30, 5, 8)]) for b in _lobes(*m, n=5, seed=i)]
+BLUEBELL_PATCHES = []
 PAVED_PATCHES = []
-LUSH = 0.0
+#: the patches replace the sand under them rather than speckling it (the bake's suppress switches)
+BURN_SUPPRESS = 0.9
+DARK_SUPPRESS = 0.9
+LUSH = 0.2
 GRADE = None
+#: the seabed under water, not a beach: everything cooled toward aqua (Kyle: "try to really make it look underwater")
+TINT = (0.86, 0.99, 1.04)
 DROP = None
 GAPS = [("ell", 70, 54, 6, 4)]
 
@@ -178,6 +197,12 @@ def dress(L):
                             (16, 46, "coral_reef_outcrop", CP, 4), (20, 22, "az_coral_cluster", AZ, 4),
                             (76, 92, "az_coral_arch", AZ, 6), (62, 98, "stv_brain_coral", SP, 3)]:
         P(d, n, x, y, h)
+    # coral gardens: clumps of four or five round a big head, with sand between the gardens
+    for (cx, cy) in [(112, 66), (96, 38), (24, 26), (80, 92)]:
+        for (dx, dy, n, d, h) in [(0, 0, "az_coral_cluster", AZ, 5), (-4, 2, "stv_brain_coral", SP, 3),
+                                  (4, 3, "stv_sea_fans", SP, 4), (-2, -3, "stv_coral_outcrop", SP, 3),
+                                  (3, -2, "coral_reef_outcrop", CP, 3)]:
+            P(d, n, cx + dx, cy + dy, h, nudge=1)
     for (x, y) in [(66, 70), (90, 50), (106, 46), (36, 40), (58, 92), (120, 60)]:
         P(SP, "stv_urchins", x, y, 2, solid=False)
 
