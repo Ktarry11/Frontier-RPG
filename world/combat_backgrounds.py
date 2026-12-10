@@ -534,6 +534,8 @@ ZONE_BACKGROUND.update({
     "Naga Ruins": ("nautical", "Flooded"),      # Echo Isles
     "Shipwreck Cove": ("nautical", "Flooded"),  # Sunken Grotto of the Deep
     "The Kelp Garden": ("nautical", "Flooded"), # Sunken Grotto of the Deep
+    "The Pearl Lagoon": ("nautical", "Flooded"),   # the Shallows (claude/underwater_zone_brief.md)
+    "The Outer Reef": ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 

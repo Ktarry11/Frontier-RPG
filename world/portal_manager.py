@@ -402,6 +402,15 @@ class PortalManager:
             # into the Shallows off the Diving Platform in the lagoon (gated by the breath-pearl).
             "Pearlwatch": {
                 (2, 52): ("Booty Bay", 97, 36),                  # back to Booty Bay: arrive on the quay
+                (70, 52): ("The Pearl Lagoon", 70, 56),          # the dive, off the Diving Platform
+            },
+            "The Pearl Lagoon": {
+                (70, 52): ("Pearlwatch", 66, 52),                # up the anchor line to the platform
+                (138, 56): ("The Outer Reef", 6, 60),            # out through the lagoon's mouth
+            },
+            "The Outer Reef": {
+                (1, 60): ("The Pearl Lagoon", 134, 56),          # back in through the mouth
+                # (130,62) the Long Drop to the Kelp Forest goes in with the Kelp Forest; it fails safe until then
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
