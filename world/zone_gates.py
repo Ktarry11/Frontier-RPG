@@ -17,6 +17,8 @@ ZONE_MIN_LEVEL = {
     "The Fallen Bluff Approach": 60,
     # the eastern sea (claude/underwater_zone_brief.md): a level 60 zone from its first step ashore
     "Pearlwatch": 60,
+    "The Pearl Lagoon": 60,
+    "The Outer Reef": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -30,6 +32,8 @@ ZONE_FALLBACK = {
     "The Venture Co. Mine": ("Camp Taurajo", 3, 25),
     "The Fallen Bluff Approach": ("Camp Taurajo", 3, 25),
     "Pearlwatch": ("Booty Bay", 97, 36),
+    "The Pearl Lagoon": ("Booty Bay", 97, 36),
+    "The Outer Reef": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
@@ -73,6 +77,10 @@ PORTAL_NEEDS_QUEST = {
     ("Booty Bay", 100, 36): ("pw_a_berth_east",
                              "The salvage boat's goblin looks you up and down. \"Charter only, pal. If Grindla wanted "
                              "you out east, she'd have written.\"", "taken"),
+    # THE BREATH-PEARL (the brief's hard tier gates): the dive opens once Nenek Sari has given you your first pearl
+    ("Pearlwatch", 70, 52): ("pw_first_breath",
+                             "You look down into the lagoon. Without a breath-pearl you'd get as far as the clam beds "
+                             "and no further, and Nenek Sari won't let anyone go down without one."),
 }
 
 

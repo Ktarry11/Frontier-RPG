@@ -485,7 +485,9 @@ ZONE_BIOME = {
     "Southern Stranglethorn": "tropical",
     "Grom'gol": "tropical",
     "Booty Bay": "tropical",
-    "Pearlwatch": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
+    "Pearlwatch": "tropical",
+    "The Pearl Lagoon": "tropical",              # under the sea (painted ground; the look is world/underwater_effects)
+    "The Outer Reef": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
 
     # Savanna/scrubland (The Barrens - Central/Northern/Southern, Crossroads,
     # Camp Taurajo). Ratchet (port town) and Orgrimmar (urban capital) are
