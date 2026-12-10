@@ -21,6 +21,7 @@ ORIENTATION FOLLOWS THE OVERWORLD: east from the foot of the wall, so you come i
 HARD CONTRACTS (world/portal_manager.py)
   portal   (1,60) <-> The Reef Wall: arrive (6,60) here, (152,108) there
   portal   (146,88) <-> The Glow Plains: arrive (140,86) here, (60,6) there
+  portal   (84,46) <-> Tidelight, the Oaren's city: arrive (84,50) here, (60,82) there
 """
 import numpy as np
 
@@ -36,8 +37,8 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(1, 60): "The Reef Wall", (146, 88): "The Glow Plains"}
-ARRIVALS = [(6, 60), (140, 86)]
+PORTALS = {(1, 60): "The Reef Wall", (146, 88): "The Glow Plains", (84, 46): "Tidelight"}
+ARRIVALS = [(6, 60), (140, 86), (84, 50)]
 LATER_PORTALS = {}
 START = (6, 60)
 
