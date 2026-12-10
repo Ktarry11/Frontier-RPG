@@ -176,6 +176,9 @@ def main():
     # Quests that start by mail (tools/qa_quest_mail.py)
     from qa_quest_mail import findings as quest_mail_findings
     bad += [f"quest mail: {x}" for x in quest_mail_findings()]
+    # The sea's way in: the letter at 60, the salvage boat, the breath-pearl's dive (tools/qa_sea_shallows.py)
+    from qa_sea_shallows import findings as sea_findings
+    bad += [f"sea: {x}" for x in sea_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
