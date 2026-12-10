@@ -11424,6 +11424,196 @@
           }
         }
       }
+    },
+    "The Sunlit Canopy": {
+      "name": "The Sunlit Canopy",
+      "open_zone": {
+        "name": "The Sunlit Canopy",
+        "creatures": {
+          "Kelp Crab": 3,
+          "Frond Ray": 3,
+          "Bladder Jelly": 2
+        }
+      },
+      "subzones": {
+        "The Sunlit Canopy": {
+          "name": "The Sunlit Canopy",
+          "creatures": {
+            "Kelp Crab": 3,
+            "Frond Ray": 3,
+            "Bladder Jelly": 2
+          }
+        },
+        "The Air-Bell": {
+          "name": "The Air-Bell",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Landing": {
+          "name": "The Landing",
+          "creatures": {
+            "Kelp Crab": 4,
+            "Frond Ray": 3
+          }
+        },
+        "The Bladder Fields": {
+          "name": "The Bladder Fields",
+          "creatures": {
+            "Bladder Jelly": 5,
+            "Kelp Crab": 3,
+            "The Drifting Queen": 0
+          }
+        },
+        "The Sunshafts": {
+          "name": "The Sunshafts",
+          "creatures": {
+            "Frond Ray": 5,
+            "Kelpstrider Murloc": 3
+          }
+        },
+        "The Tangle": {
+          "name": "The Tangle",
+          "creatures": {
+            "Kelpstrider Murloc": 5,
+            "Murloc Bladdercaller": 4
+          }
+        },
+        "The Way Down": {
+          "name": "The Way Down",
+          "creatures": {
+            "Bladder Jelly": 3,
+            "Frond Ray": 3
+          }
+        }
+      }
+    },
+    "The Kelp Halls": {
+      "name": "The Kelp Halls",
+      "open_zone": {
+        "name": "The Kelp Halls",
+        "creatures": {
+          "Hall Moray": 3,
+          "Coilspawn": 3,
+          "Kelp Lurker": 2
+        }
+      },
+      "subzones": {
+        "The Kelp Halls": {
+          "name": "The Kelp Halls",
+          "creatures": {
+            "Hall Moray": 3,
+            "Coilspawn": 3,
+            "Kelp Lurker": 2,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Gate of Stalks": {
+          "name": "The Gate of Stalks",
+          "creatures": {
+            "Hall Moray": 4,
+            "Coilspawn": 3,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Cathedral": {
+          "name": "The Cathedral",
+          "creatures": {
+            "Kelp Lurker": 4,
+            "Hall Moray": 3,
+            "Kelp Stalker": 2,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Bladder Grotto": {
+          "name": "The Bladder Grotto",
+          "creatures": {
+            "Kelp Lurker": 4,
+            "Coilspawn": 3,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Long Hall": {
+          "name": "The Long Hall",
+          "creatures": {
+            "Kelp Stalker": 5,
+            "Hall Moray": 3,
+            "Seven-Fangs": 0,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Serpent's Coil": {
+          "name": "The Serpent's Coil",
+          "creatures": {
+            "Coilspawn": 5,
+            "Kelp Lurker": 3,
+            "Grandmother Coil": 0
+          }
+        },
+        "The Hollow": {
+          "name": "The Hollow",
+          "creatures": {
+            "Kelp Stalker": 4,
+            "Kelp Lurker": 3,
+            "Grandmother Coil": 0
+          }
+        }
+      }
+    },
+    "The Holdfasts": {
+      "name": "The Holdfasts",
+      "open_zone": {
+        "name": "The Holdfasts",
+        "creatures": {
+          "Silt Eel": 3,
+          "Holdfast Crawler": 3
+        }
+      },
+      "subzones": {
+        "The Holdfasts": {
+          "name": "The Holdfasts",
+          "creatures": {
+            "Silt Eel": 3,
+            "Holdfast Crawler": 3
+          }
+        },
+        "The Root-Stair": {
+          "name": "The Root-Stair",
+          "creatures": {
+            "Silt Eel": 4,
+            "Holdfast Crawler": 3
+          }
+        },
+        "The Crowned Eel Camp": {
+          "name": "The Crowned Eel Camp",
+          "creatures": {
+            "Brine Court Myrmidon": 5,
+            "Brine Court Siren": 4,
+            "Commander Ithrissa": 0
+          }
+        },
+        "The Tide-Spire Outpost": {
+          "name": "The Tide-Spire Outpost",
+          "creatures": {
+            "Brine Court Tidehunter": 5,
+            "Brine Court Siren": 3
+          }
+        },
+        "The Silt Fields": {
+          "name": "The Silt Fields",
+          "creatures": {
+            "Holdfast Crawler": 5,
+            "Silt Eel": 3
+          }
+        },
+        "The Brink": {
+          "name": "The Brink",
+          "creatures": {
+            "Brine Court Myrmidon": 3,
+            "Silt Eel": 3,
+            "Holdfast Crawler": 2
+          }
+        }
+      }
     }
   }
 }

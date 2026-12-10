@@ -26,7 +26,9 @@ os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 LETTER, BERTH, BREATH = "pearlwatch_invite", "pw_a_berth_east", "pw_first_breath"
 BOAT, DIVE = ("Booty Bay", 100, 36), ("Pearlwatch", 70, 52)
-MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef")
+#: the pearl's later breaths: (gate tile, the quest that opens it)
+BREATHS = [(("The Outer Reef", 130, 62), "pw_the_second_breath"), (("The Holdfasts", 100, 110), "kf_the_third_breath")]
+MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts")
 
 
 def _play(qm):
@@ -45,7 +47,8 @@ def _play(qm):
         return bad + [f"{BERTH} isn't a quest"]
     if q.giver_npc_id != "item:" + row["item"]["id"]:
         bad.append(f"{BERTH} is given by {q.giver_npc_id}, not the letter's item")
-    saved = {qid: x.status for qid, x in qm.quests.items() if qid in (BERTH, BREATH)}
+    saved = {qid: x.status for qid, x in qm.quests.items() if qid in (BERTH, BREATH) or qid in dict(
+        (q, 1) for _t, q in BREATHS)}
     try:
         for qid in saved:
             qm.quests[qid].status = QuestStatus.NOT_STARTED
@@ -66,6 +69,16 @@ def _play(qm):
         qm.quests[BREATH].status = QuestStatus.COMPLETED
         if zone_gates.door_refusal(*DIVE):
             bad.append("the dive stays shut with the first breath-pearl set")
+        for tile, qid in BREATHS:
+            if qid not in qm.quests:
+                bad.append(f"{qid} isn't a quest, so {tile} can never open")
+                continue
+            qm.quests[qid].status = QuestStatus.NOT_STARTED
+            if not zone_gates.door_refusal(*tile):
+                bad.append(f"{tile} opens before {qid}")
+            qm.quests[qid].status = QuestStatus.COMPLETED
+            if zone_gates.door_refusal(*tile):
+                bad.append(f"{tile} stays shut with {qid} done")
     finally:
         for qid, st in saved.items():
             qm.quests[qid].status = st

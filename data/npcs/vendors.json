@@ -44451,6 +44451,32 @@
         "meal_spiced_haunch",
         "drink_honeyed_mead"
       ]
+    },
+    {
+      "vendor_id": "kb_bell_cook",
+      "name": "Bell-Cook Marta Oyelaran",
+      "zone": "sunlit_canopy",
+      "x": 10,
+      "y": 58,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "There's air in the bell, a stove that runs on bladder gas and a pot that never empties. It's the only warm place in the kelp, so I'll bind your hearth here if you're staying down. Mind your head on the way in, because everybody hits it.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "healing_potion_major",
+        "mana_potion_major",
+        "cook_spice",
+        "cook_water"
+      ]
     }
   ]
 }

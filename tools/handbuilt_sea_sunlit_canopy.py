@@ -13,7 +13,8 @@ ORIENTATION FOLLOWS THE OVERWORLD: the Long Drop comes down the reef's east wall
 forest goes on down to the south-east.
 
     the Long Drop (1,60) <-> The Outer Reef (130,62): arrive (6,60) coming down
-    the Landing: where the wall meets the canopy
+    the Landing: where the wall meets the canopy, and the Air-Bell on it (the Kelp Forest's waystation: a goblin diving
+                 bell anchored in the kelp with air in it, a hearth, and the Deepcallers who work the forest)
     the Bladder Fields: the biggest mat, north, all gas bladders and sunlight
     the Sunshafts: south, where the light comes down in pools between the fronds
     the Tangle: east, the oldest and most knotted kelp
@@ -115,7 +116,14 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={}, gaps=GAPS, fords=FORDS, thicket=(0.99, 10.0, 2.0))
 
-NPC_POSITIONS = {}
+#: the Air-Bell's people (tools/build_sea_kelp_people.py writes their records)
+NPC_POSITIONS = {
+    "kb_bellwright":   (16, 54),    # Bellwright Fizzik Tallowbrass, who built the bell and keeps the air in it
+    "kb_bell_cook":    (10, 58),    # the bell's cook and hearth (the inn)
+    "kb_diver_rangi":  (22, 62),    # Rangi Tawhiri, the divers' scout in the kelp
+    "kb_shadow_hunter": (14, 66),   # Shadow-Hunter Ama'zuri, who tracks the Coil
+    "kb_bosun":        (24, 52),    # Bosun Pete Halloran of the Leeward Star
+}
 
 
 def fields(gx, gy):
@@ -133,6 +141,7 @@ def road_dist(gx, gy, names=None):
 CAVES = {}
 SUBZONES = [
     ("The Sunlit Canopy", 0, 0, W, H, None),
+    ("The Air-Bell", 4, 46, 24, 24, None),
     ("The Landing", 0, 38, 38, 44, None),
     ("The Bladder Fields", 36, 4, 66, 50, None),
     ("The Sunshafts", 40, 58, 62, 52, None),
@@ -175,8 +184,14 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
+    # ---- the Air-Bell: the goblins' diving bell anchored to the kelp, the divers' platform round it
+    P("assets/buildings/", "pw_divers_hut", 14, 50, 6)
+    P(SEA, "pw_float_lantern", 8, 52, 4, solid=False)
+    P(SEA, "pw_float_lantern", 26, 58, 4, solid=False)
+    P(SEA, "pw_brass_heap", 6, 64, 3)
+    P(SEA, "pw_pearl_basket", 20, 68, 2)
     # kelp crowns standing up out of every mat, thickest in the Tangle, with sunlit gaps in the Sunshafts
-    for (x, y, h) in [(10, 50, 6), (24, 46, 5), (14, 74, 6), (46, 30, 6), (54, 16, 7), (78, 14, 6), (92, 22, 6),
+    for (x, y, h) in [(24, 44, 5), (14, 76, 6), (46, 30, 6), (54, 16, 7), (78, 14, 6), (92, 22, 6),
                       (88, 42, 5), (58, 44, 5), (52, 74, 6), (90, 72, 6), (84, 100, 6), (60, 102, 5),
                       (112, 30, 7), (122, 24, 6), (138, 34, 7), (140, 52, 6), (116, 56, 6), (128, 60, 5),
                       (112, 92, 6), (136, 98, 6), (126, 112, 5)]:
