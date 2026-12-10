@@ -118,9 +118,9 @@ LOOKS = {
     },
     # black velvet lit by its own life: no sun, no caustics, glowing motes and a few bubbles, the glows doing the work
     "abyss": {
-        "shade": [{"layer": "shade_underwater", "strength": 0.45}, {"layer": "shade_water_depth", "strength": 0.75},
-                  {"layer": "shade_night", "strength": 0.40}],
-        "weather": [{"layer": "uw_bio_motes", "strength": 0.32, "floor": 0.0, "tile": 14, "speed": (2, -3),
+        "shade": [{"layer": "shade_underwater", "strength": 0.45}, {"layer": "shade_water_depth", "strength": 0.72},
+                  {"layer": "shade_night", "strength": 0.30}],
+        "weather": [{"layer": "uw_bio_motes", "strength": 0.22, "floor": 0.0, "tile": 14, "speed": (2, -3),
                      "parallax": 1.0}],
         "particles": {"sprites": ["p_wisp_light", "p_bubble"], "size": 0.4, "count": 8,
                       "fall": -8, "wind": 3, "sway": 18, "spin": 0},

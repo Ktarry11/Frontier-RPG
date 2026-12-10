@@ -106,7 +106,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.1
 GRADE = None
 #: near-black, blue, the glows doing the work
-TINT = (0.82, 0.86, 1.0)
+TINT = (0.96, 0.98, 1.03)
 DROP = None
 GAPS = [("ell", 60, 6, 5, 4)]
 
