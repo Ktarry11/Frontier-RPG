@@ -4,7 +4,7 @@ Holdfasts. Read by tools/build_sea_kelp_quests.py, which holds them to every rul
 brief is claude/underwater_zone_brief.md, the writing bar docs/quest_writing_standard.md.
 
 Kyle's standing rules: first person, five sentences and up, contractions, nobody giving more than four (Nenek and Danilo
-count their Shallows quests too), about 70% given in a hub (Pearlwatch and the Air-Bell), no escorts, nothing in the
+count their Shallows quests too), about 70% given in a hub (Pearlwatch and Bellmoor), no escorts, nothing in the
 world moves when a quest ends, a drop-started quest.
 
 THE THREADS:
@@ -117,15 +117,15 @@ def build():
         "Grey as smoke and cold as the hole. Hold your pearl out, and breathe in when I say. There, it's deeper now, "
         "and the wall won't stop you.", zone=LAGOON, requires_quests=["pw_the_edge_of_the_shallows"]))
     a(Q("kf_down_the_long_drop", "Down the Long Drop", DANILO, "Longdrop",
-        "The goblins have a diving bell anchored on top of the kelp, at the foot of the wall below the Drop-off. "
-        "Fizzik built it out of a salvage tank, and against every rule of sense it's held air for three months. "
-        "It's where the divers rest when they work the forest, and there's a hearth in it. Go down the Long Drop "
-        "off the end of the middle spur and find the Air-Bell on the Landing. Tell Fizzik I sent you, "
-        "and he might give you the good chair.",
-        [explore(LANDING, "The Air-Bell, on the Landing", CAN)],
+        "The goblins have moored a whole town of diving bells on top of the kelp, at the foot of the wall below "
+        "the Drop-off. Fizzik built the first one out of a salvage tank, and against every rule of sense it's held "
+        "air for three months. Now it's Bellmoor, where the divers live when they work the forest, and there's a "
+        "hearth in the Air-Bell. Go down the Long Drop off the end of the middle spur, and take the strand up from "
+        "the Landing to Bellmoor. Tell Fizzik I sent you, and he might give you the good chair.",
+        [explore(LANDING, "The Landing, below Bellmoor", CAN)],
         "It's a long way down, so don't look. Well, look a little, because it's beautiful.",
-        "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because there's only "
-        "the one chair. Grab some floor.", turn_in_npc_id=FIZZIK, requires_quests=["pw_the_second_breath"]))
+        "The pearl reader sent you, so you're either very good or very unlucky. There's no good chair, because "
+        "every chair in Bellmoor is the same bad chair. Grab some floor.", turn_in_npc_id=FIZZIK, requires_quests=["pw_the_second_breath"]))
 
     # =================================================================== THE SUNLIT CANOPY
     a(Q("kf_air_for_the_bell", "Air for the Bell", FIZZIK, "Bellwright's",
@@ -218,7 +218,7 @@ def build():
     a(Q("kf_the_crowned_eel_camp", "The Crowned Eel Camp", PETE, "Eelbreaker",
         "There's a Brine Court camp on the forest floor, under the halls, with a shrine and a banner with the "
         "crowned eel on it. The myrmidons drill there every morning, and the sirens sing over the shrine at "
-        "night. It's close enough to the Air-Bell that I can hear the singing when the water's still. I don't "
+        "night. It's close enough to Bellmoor that I can hear the singing when the water's still. I don't "
         "like what it does to my sleep. Go down to the Crowned Eel Camp and break the Brine Court Myrmidons and "
         "the Brine Court Sirens.",
         [k("Brine Court Myrmidon", 10, HOLD), k("Brine Court Siren", 6, HOLD)],
@@ -239,10 +239,10 @@ def build():
         "The shell hums against your ear, and under the hum a woman's voice speaks, low and patient. She calls "
         "herself Queen Sythara, and she tells the siren who carried it to sing the surface people to sleep and "
         "count them while they dream. Then she says something about the deep, and the light in it, and the voice "
-        "goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone at "
-        "the Air-Bell. Take the song-shell back up to her.",
+        "goes so cold you take the shell away from your ear. Ama'zuri reads the old signs better than anyone in "
+        "Bellmoor. Take the song-shell back up to her.",
         [deliver("kfq_song_shell", "The song-shell taken to Shadow-Hunter Ama'zuri")],
-        "Ama'zuri's at the Air-Bell on the canopy's Landing. Don't listen to it on the way.",
+        "Ama'zuri's in Bellmoor, up the strand from the canopy's Landing. Don't listen to it on the way.",
         "Count dem while dey dream, she says. Dat's a queen who wants to know what she's buyin'. I'll send dis "
         "up to Zabari, and she'll want to hear it too.", turn_in_npc_id=AMAZURI, zone=HOLD))
     a(Q("kf_the_brink", "The Brink", RANGI, "Brinkwalker",

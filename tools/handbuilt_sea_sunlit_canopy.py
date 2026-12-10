@@ -13,8 +13,8 @@ ORIENTATION FOLLOWS THE OVERWORLD: the Long Drop comes down the reef's east wall
 forest goes on down to the south-east.
 
     the Long Drop (1,60) <-> The Outer Reef (130,62): arrive (6,60) coming down
-    the Landing: where the wall meets the canopy, and the Air-Bell on it (the Kelp Forest's waystation: a goblin diving
-                 bell anchored in the kelp with air in it, a hearth, and the Deepcallers who work the forest)
+    the Landing: where the wall meets the canopy, and the strand up to Bellmoor (12,44), the Kelp's town, that the
+                 Air-Bell grew into
     the Bladder Fields: the biggest mat, north, all gas bladders and sunlight
     the Sunshafts: south, where the light comes down in pools between the fronds
     the Tangle: east, the oldest and most knotted kelp
@@ -22,6 +22,7 @@ forest goes on down to the south-east.
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (1,60)    <-> The Outer Reef: arrive (6,60) here, (124,62) there
+  portal   (12,44)   <-> Bellmoor: arrive (14,48) here, (55,76) there
   portal   (118,116) <-> The Kelp Halls (LATER_PORTALS until the halls are built)
 """
 
@@ -40,8 +41,8 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(1, 60): "The Outer Reef", (118, 116): "The Kelp Halls"}
-ARRIVALS = [(6, 60), (118, 110)]
+PORTALS = {(1, 60): "The Outer Reef", (118, 116): "The Kelp Halls", (12, 44): "Bellmoor"}
+ARRIVALS = [(6, 60), (118, 110), (14, 48)]
 LATER_PORTALS = {}
 START = (6, 60)
 
@@ -116,14 +117,8 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={}, gaps=GAPS, fords=FORDS, thicket=(0.99, 10.0, 2.0))
 
-#: the Air-Bell's people (tools/build_sea_kelp_people.py writes their records)
-NPC_POSITIONS = {
-    "kb_bellwright":   (16, 54),    # Bellwright Fizzik Tallowbrass, who built the bell and keeps the air in it
-    "kb_bell_cook":    (10, 58),    # the bell's cook and hearth (the inn)
-    "kb_diver_rangi":  (22, 62),    # Rangi Tawhiri, the divers' scout in the kelp
-    "kb_shadow_hunter": (14, 66),   # Shadow-Hunter Ama'zuri, who tracks the Coil
-    "kb_bosun":        (24, 52),    # Bosun Pete Halloran of the Leeward Star
-}
+#: the Air-Bell's people moved up to Bellmoor, the Kelp's town (10 Dec 2026); the Landing keeps the strand up to it
+NPC_POSITIONS = {}
 
 
 def fields(gx, gy):
