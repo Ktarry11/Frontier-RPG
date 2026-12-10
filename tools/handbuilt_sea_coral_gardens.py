@@ -112,7 +112,11 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={}, gaps=GAPS, fords=FORDS, thicket=(0.99, 10.0, 2.0))
 
-NPC_POSITIONS = {}
+#: the Oaren of the Lantern Grove (tools/build_sea_oaren_people.py)
+NPC_POSITIONS = {
+    "oa_grove_leader": (78, 58), "oa_light_speaker": (73, 61), "oa_garden_tender": (70, 56),
+    "oa_lantern_keeper": (85, 56), "oa_grove_warden": (82, 64), "oa_grove_elder": (75, 66),
+}
 
 
 def fields(gx, gy):

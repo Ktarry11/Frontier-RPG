@@ -116,6 +116,10 @@ _TROLL_VARIANTS = [f"troll_{i}" for i in range(1, 21)]
 # NPC-only.
 _FURBOLG_VARIANTS = [f"furbolg_{i}" for i in range(1, 7)]
 _TREANT_VARIANTS = [f"treant_{i}" for i in range(1, 3)]
+# The Oaren, the deep sea's old gentle people (10 Dec 2026, claude/oaren_art_prompts.md): Kyle's OA-1, the grove's 24
+# (oaren_1..24: tenders, elders, keepers), then OA-2, the 24 who defend and lead (oaren_w1..24: wardens, hunters,
+# light-mages, the council, the Keeper of the Sealed Door at place 45 and the First Light at 47). Front-only, NPC-only.
+_OAREN_VARIANTS = [f"oaren_{i}" for i in range(1, 25)] + [f"oaren_w{i}" for i in range(1, 25)]
 # Deadwind Pass's two who aren't people any more (18 Nov 2026, tools/build_deadwind.py), from Kyle's Deadwind creature
 # sheet: Grull the Younger, the ogre fused with the child he was, and the Bridge Echo, a liquidator caught mid-stride
 # on the broken bridge. NPC-only, one each, single-facing like the furbolgs.
@@ -220,6 +224,15 @@ RACE_OPTIONS = [
         genders=[GenderOption("male", "Male", "", _FURBOLG_VARIANTS),
                  GenderOption("female", "Female", "", _FURBOLG_VARIANTS)],
         available=False,      # NPC-only: the Timbermaw of the Emerald Reclamation
+    ),
+    RaceOption(
+        race_id="oaren",
+        label="Oaren",
+        race_folder="oaren",
+        genders=[GenderOption("male", "Male", "", _OAREN_VARIANTS),
+                 GenderOption("female", "Female", "", _OAREN_VARIANTS),
+                 GenderOption("unisex", "Oaren", "", _OAREN_VARIANTS)],
+        available=False,      # NPC-only: the old people of the deep sea
     ),
     RaceOption(
         race_id="treant",
