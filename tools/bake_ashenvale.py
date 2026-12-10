@@ -543,7 +543,10 @@ _SEA_G = {"reef_sand": T / "worldtree" / "ground" / "wt_reef_sand.png", "pale_sa
           "coral_stone": T / "azshara" / "ground" / "az_coral_stone.png"}
 #: Kyle's ST1 (claude/underwater_art_prompts.md, 9 Dec 2026; tools/slice_sea_sheets.py)
 for _n in ("sea_lagoon_sand", "sea_lit_sand", "sea_seagrass", "sea_coral_rubble", "sea_reef_rock", "sea_kelp_bed",
-           "pw_coral_sand", "pw_beach_grass", "pw_boardwalk"):
+           "pw_coral_sand", "pw_beach_grass", "pw_boardwalk",
+           # Kyle's KT1, the Kelp Forest (claude/underwater_kelp_art_prompts.md)
+           "kf_canopy_fronds", "kf_canopy_bladders", "kf_canopy_sunpool", "kf_hall_litter", "kf_kelp_wall",
+           "kf_hall_lightfall", "kf_silt", "kf_holdfast_roots", "kf_dark_rock"):
     _SEA_G[_n] = T / "sea" / "ground" / f"{_n}.png"
 
 
@@ -582,38 +585,58 @@ SHALLOWS_SHEET.update({
 #: edges into the green where the Shallows had reef rock (sky_cut's underside).
 KELP_SHEET = dict(SHALLOWS_SHEET)
 KELP_SHEET.update({
-    "av_forest_floor":   _sg("sea_seagrass"),
-    "av_forest_grass":   _sg("sea_kelp_bed"),
-    "av_fern_floor":     _sg("sea_seagrass"),
-    "av_root_earth":     _sg("sea_kelp_bed"),
-    "av_needle_mulch":   _sg("sea_seagrass"),
-    "av_bluebell":       _sg("sea_lit_sand"),
-    "av_road_centre":    _sg("sea_kelp_bed"),
-    "av_beach":          _sg("sea_kelp_bed"),
-    "av_wet_sand":       _sg("sea_seagrass"),
-    "av_road_edge":      _sg("sea_seagrass"),
-    "av_cliff_a":        _sg("sea_kelp_bed"),
-    "av_cliff_b":        _sg("sea_kelp_bed", 0.2),
-    "av_rocky_ground":   _sg("sea_kelp_bed"),
-    "av_corrupt_ground": _sg("sea_kelp_bed"),
+    # the canopy on Kyle's KT1: frond mats underfoot, bladder mats through them, sunpools as the speckle
+    "av_forest_floor":   _sg("kf_canopy_fronds"),
+    "av_forest_grass":   _sg("kf_canopy_bladders"),
+    "av_fern_floor":     _sg("kf_canopy_fronds", 0.3),
+    "av_root_earth":     _sg("kf_canopy_bladders"),
+    "av_needle_mulch":   _sg("kf_canopy_fronds"),
+    "av_bluebell":       _sg("kf_canopy_sunpool"),
+    "av_road_centre":    _sg("kf_canopy_bladders"),
+    "av_beach":          _sg("kf_canopy_fronds"),
+    "av_wet_sand":       _sg("kf_canopy_fronds"),
+    "av_road_edge":      _sg("kf_canopy_fronds"),
+    "av_cliff_a":        _sg("kf_kelp_wall"),
+    "av_cliff_b":        _sg("kf_kelp_wall", 0.2),
+    "av_rocky_ground":   _sg("kf_kelp_wall"),
+    "av_corrupt_ground": _sg("kf_canopy_bladders"),
+})
+#: The Kelp Halls: litter-and-sand floors, threads of light through them, and the kelp walls on Kyle's KT1
+HALLS_SHEET = dict(KELP_SHEET)
+HALLS_SHEET.update({
+    "av_forest_floor":   _sg("kf_hall_litter"),
+    "av_forest_grass":   _sg("kf_hall_lightfall"),
+    "av_fern_floor":     _sg("kf_hall_litter", 0.3),
+    "av_root_earth":     _sg("kf_hall_litter"),
+    "av_needle_mulch":   _sg("kf_hall_litter"),
+    "av_bluebell":       _sg("kf_hall_lightfall"),
+    "av_road_centre":    _sg("kf_hall_litter"),
+    "av_beach":          _sg("kf_hall_litter"),
+    "av_wet_sand":       _sg("kf_hall_litter"),
+    "av_road_edge":      _sg("kf_hall_litter"),
+    "av_corrupt_ground": _sg("kf_hall_lightfall"),
 })
 #: The Holdfasts, the kelp's floor (9 Dec 2026): dark kelp-rock underfoot with silt through it, silt fields
 #: ("corrupt"), the outposts' trampled rubble ("burned"), reef rock for the holdfasts themselves, and the module's TINT
 #: takes the light away.
 HOLDFAST_SHEET = dict(KELP_SHEET)
 HOLDFAST_SHEET.update({
-    "av_forest_floor":   _sg("sea_kelp_bed"),
-    "av_forest_grass":   _sg("sea_seagrass"),
-    "av_fern_floor":     _sg("sea_kelp_bed", 0.3),
-    "av_root_earth":     _sg("sea_lagoon_sand"),
-    "av_road_centre":    _sg("sea_lagoon_sand"),
-    "av_road_edge":      _sg("sea_kelp_bed"),
-    "av_cliff_a":        _sg("sea_reef_rock"),
-    "av_cliff_b":        _sg("sea_reef_rock", 0.2),
-    "av_rocky_ground":   _sg("sea_reef_rock"),
-    "av_corrupt_ground": _sg("sea_lagoon_sand"),
-    "av_burned_forest":  _sg("sea_coral_rubble"),
-    "av_scorched":       _sg("sea_coral_rubble"),
+    "av_forest_floor":   _sg("kf_dark_rock"),
+    "av_forest_grass":   _sg("kf_silt"),
+    "av_fern_floor":     _sg("kf_dark_rock", 0.3),
+    "av_root_earth":     _sg("kf_silt"),
+    "av_road_centre":    _sg("kf_silt"),
+    "av_road_edge":      _sg("kf_dark_rock"),
+    "av_cliff_a":        _sg("kf_holdfast_roots"),
+    "av_cliff_b":        _sg("kf_holdfast_roots", 0.2),
+    "av_rocky_ground":   _sg("kf_dark_rock"),
+    "av_corrupt_ground": _sg("kf_silt"),
+    "av_burned_forest":  _sg("kf_holdfast_roots"),
+    "av_scorched":       _sg("kf_silt"),
+    "av_bluebell":       _sg("kf_silt"),
+    "av_needle_mulch":   _sg("kf_dark_rock"),
+    "av_beach":          _sg("kf_silt"),
+    "av_wet_sand":       _sg("kf_silt"),
 })
 #: The Lower Boughs (Kyle's sheet W1): bark underfoot, the river and rain pools on the Great Bough, the trunk as the north
 #: wall, and the drop (the module's sea field) painted as the jungle canopy far below with haze toward the edges.
@@ -1714,7 +1737,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": KELP_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
