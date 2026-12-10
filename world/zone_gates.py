@@ -27,6 +27,7 @@ ZONE_MIN_LEVEL = {
     "The Brine Marches": 60,
     "The Glow Plains": 60,
     "The Lantern Trench": 60,
+    "Bellmoor": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -50,6 +51,7 @@ ZONE_FALLBACK = {
     "The Brine Marches": ("Booty Bay", 97, 36),
     "The Glow Plains": ("Booty Bay", 97, 36),
     "The Lantern Trench": ("Booty Bay", 97, 36),
+    "Bellmoor": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {

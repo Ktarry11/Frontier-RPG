@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Air-Bell's people: the Kelp Forest's waystation on the Sunlit Canopy's Landing (claude/underwater_zone_brief.md:
+"""Bellmoor's people: the Kelp Forest's town (moved up from the Air-Bell on the Sunlit Canopy's Landing, 10 Dec 2026) (claude/underwater_zone_brief.md:
 "air-pocket waystations in each tier (hearth or graveyard, vendors)"). Idempotent.
 
     PYTHONPATH=. python3 tools/build_sea_kelp_people.py
@@ -16,7 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from tools import handbuilt_sea_sunlit_canopy as KC  # noqa: E402
+from tools import handbuilt_sea_bellmoor as KC  # noqa: E402
 from tools.npc_data_guard import safe_update  # noqa: E402
 from world.zone_keys import zone_key  # noqa: E402
 
@@ -33,6 +33,12 @@ VENDORS = {
                      "There's air in the bell, a stove that runs on bladder gas and a pot that never empties. It's "
                      "the only warm place in the kelp, so I'll bind your hearth here if you're staying down. Mind "
                      "your head on the way in, because everybody hits it."),
+    "bm_trader": ("Trader Skeezle Brassbottom", "goblin", M, 5, "down", 60, False,
+                  ["healing_potion_major", "mana_potion_major", "cook_water", "cook_spice", "drink_honeyed_mead",
+                   "meal_spiced_haunch"],
+                  "Everything on this mat came down the Long Drop on somebody's back, so the prices include the "
+                  "climb. I've got potions, food and a very good rope. Ask me about the rope, because nobody ever "
+                  "does."),
 }
 #: npc_id -> (name, race, gender, variant, facing, greeting)
 AMBIENT = {
@@ -71,7 +77,7 @@ def people(bad):
         bad.append(f"roster and layout disagree: {sorted(roster ^ want)}")
     for k, v in list(VENDORS.items()) + list(AMBIENT.items()):
         bad += [f"{k}: {p}" for p in voice_problems(v[-1])]
-    z = KC.generate_sea_sunlit_canopy()
+    z = KC.generate_sea_bellmoor()
     for k, (x, y) in KC.NPC_POSITIONS.items():
         if not z.is_walkable(x, y):
             bad.append(f"{k} stands on an unwalkable tile ({x},{y})")
@@ -123,7 +129,7 @@ def main():
             print("  ", b)
         return 1
     made, moved = write_people()
-    print(f"The Air-Bell: {made} new records, {moved} updated")
+    print(f"Bellmoor: {made} new records, {moved} updated")
     return 0
 
 

@@ -613,7 +613,10 @@ TOWNSFOLK_LOOKS = {("human", "male"): ["earth_m", "town_m"], ("human", "female")
                    ("orc", "male"): ["orc_m"], ("orc", "female"): ["orc_w"],
                    ("troll", "male"): ["troll_m"], ("troll", "female"): ["troll_w"],
                    ("forsaken", "male"): ["forsaken_m"], ("forsaken", "female"): ["forsaken_w"],
-                   ("tauren", "male"): ["tauren_m"], ("tauren", "female"): ["tauren_w"]}
+                   ("tauren", "male"): ["tauren_m"], ("tauren", "female"): ["tauren_w"],
+                   # the Oaren's townsfolk are the grove's 24 (OA-1); the wardens and leaders (oaren_w) are for named
+                   # people, so a town's crowd never turns up a second First Light
+                   ("oaren", "male"): ["oaren_"], ("oaren", "female"): ["oaren_"]}
 
 
 def _add_townsfolk_looks():
