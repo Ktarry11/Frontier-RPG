@@ -44503,6 +44503,32 @@
         "cook_spice",
         "cook_water"
       ]
+    },
+    {
+      "vendor_id": "db_bellmother",
+      "name": "Mother Gizzel Tallowbrass",
+      "zone": "glow_plains",
+      "x": 62,
+      "y": 12,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "female",
+      "appearance_variant": 4,
+      "facing": "down",
+      "greeting": "My boys each built a bell and each one thinks his is the best, so I built this one to settle it. It's the deepest air in the sea, and it's never leaked a bubble. I'll bind your hearth here, and you can tell them both their mother won.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "healing_potion_major",
+        "mana_potion_major",
+        "cook_spice",
+        "cook_water"
+      ]
     }
   ]
 }
