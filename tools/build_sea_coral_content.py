@@ -12,7 +12,7 @@ THE PALE SHARK. The brief's leviathan for the Coral: "a pale ghost shark the len
 silent, a group's kill. Like Grandmother Coil, she's a named boss in EVERY ledge's table on the Reef Wall (the Wall-Bell
 excepted), so she can come up out of the blue anywhere on the wall. Kyle's LV1 art, six items at item level 68.
 
-SPRITES: game sprites stand in until the Coral's creature sheet (claude/underwater_coral_art_prompts.md, CC1).
+SPRITES: Kyle's CC1 (claude/underwater_coral_art_prompts.md), cut by tools/slice_sea_sheets.py.
 
 LOOT. Rares: one item a kill from five, item level 67. The Pale Shark: one from six, item level 68.
 """
@@ -48,45 +48,45 @@ def B(level):
 #: name -> (template, lo, hi, multiplier or None, sprite, kit shape, school, [ability names], where)
 ROSTER = {
     # ================================================================ the Reef Wall
-    "Reef Shark":             ("beast_fast", 60, 60, None, "sea_reef_moray", "beast", "physical",
+    "Reef Shark":             ("beast_fast", 60, 60, None, "coral_reef_shark", "beast", "physical",
                                ["Bite", "Out of the Blue", "Torn Open"], WALL),
-    "Wall Grouper":           ("beast_large", 60, 60, None, "crocolisk_2", "bruiser", "physical",
+    "Wall Grouper":           ("beast_large", 60, 60, None, "coral_wall_grouper", "bruiser", "physical",
                                ["Gulp", "Jaw-Snap", "Half-Swallowed"], WALL),
-    "Banded Sea Krait":       ("beast_fast", 60, 60, None, "serpent_1", "beast", "nature",
+    "Banded Sea Krait":       ("beast_fast", 60, 60, None, "coral_banded_sea_krait", "beast", "nature",
                                ["Fangs", "Banded Strike", "Krait Venom"], WALL),
-    "Ledge Lionfish":         ("beast_fast", 60, 60, None, "cs_cloud_ray_gold", "beast", "nature",
+    "Ledge Lionfish":         ("beast_fast", 60, 60, None, "coral_ledge_lionfish", "beast", "nature",
                                ["Spine", "Fan of Spines", "Lionfish Venom"], WALL),
-    "Old Hammerhead":         ("beast_large", 60, 60, 1.8, "thresher", "rare", "physical",
+    "Old Hammerhead":         ("beast_large", 60, 60, 1.8, "coral_old_hammerhead", "rare", "physical",
                                ["The Hammer", "Broadside", "Pinned to the Ledge", "The Hook Still In Him"], WALL),
     COIL:                     ("beast_large", 60, 60, 5.0, "lev_ghost_shark", "rare", "frost",
                                ["Out of the Pale", "The Length of a Ship", "Swallowed by the Blue", "Never a Sound"],
                                WALL),
     # ================================================================ the Coral Gardens
-    "Crown-of-Thorns Devourer": ("beast_large", 60, 60, None, "cs_bloom_horror", "bruiser", "nature",
+    "Crown-of-Thorns Devourer": ("beast_large", 60, 60, None, "coral_crown_of_thorns_devourer", "bruiser", "nature",
                                  ["Thorn", "Devour the Bed", "Thorn Venom"], GARD),
-    "Bumphead Brute":         ("beast_large", 60, 60, None, "crocolisk_1", "bruiser", "physical",
+    "Bumphead Brute":         ("beast_large", 60, 60, None, "coral_bumphead_brute", "bruiser", "physical",
                                ["Headbutt", "Coral-Crush", "Dazed"], GARD),
-    "Garden Octopus":         ("beast_fast", 60, 60, None, "tentacle_horror_1", "beast", "shadow",
+    "Garden Octopus":         ("beast_fast", 60, 60, None, "coral_garden_octopus", "beast", "shadow",
                                ["Grasp", "Ink Cloud", "Beak Wound"], GARD),
-    "Pallid Polyp":           ("elemental_caster", 60, 60, None, "tentacle_horror_2", "caster", "shadow",
+    "Pallid Polyp":           ("elemental_caster", 60, 60, None, "coral_pallid_polyp", "caster", "shadow",
                                ["Pale Lash", "Bleaching Pulse", "The Whisper Under the Coral"], GARD),
-    "Brine Court Coral-Cutter": ("humanoid_warrior", 60, 60, None, "fe_naga_digger", "warrior", "physical",
+    "Brine Court Coral-Cutter": ("humanoid_warrior", 60, 60, None, "coral_brine_court_coral_cutter", "warrior", "physical",
                                  ["Coral Saw", "Hack", "Cutter's Guard"], GARD),
-    "Mother Thornback":       ("beast_large", 60, 60, 1.8, "qg_bramble_horror", "rare", "nature",
+    "Mother Thornback":       ("beast_large", 60, 60, 1.8, "coral_mother_thornback", "rare", "nature",
                                ["Mother's Thorns", "The Slow Devouring", "Pinned in the Bed", "Older Than the Garden"],
                                GARD),
     # ================================================================ the Brine Marches
-    "Brine Court Royal Guard": ("humanoid_warrior", 60, 60, None, "naga_myrmidon_2", "warrior", "physical",
+    "Brine Court Royal Guard": ("humanoid_warrior", 60, 60, None, "coral_brine_court_royal_guard", "warrior", "physical",
                                 ["Glaive", "Sweep", "Pearl-Plated"], MARCH),
-    "Brine Court Tidecaller": ("humanoid_caster", 60, 60, None, "az_naga_sea_witch", "caster", "frost",
+    "Brine Court Tidecaller": ("humanoid_caster", 60, 60, None, "coral_brine_court_tidecaller", "caster", "frost",
                                ["Tide Bolt", "Undertow", "Drowning Cold"], MARCH),
-    "Brine Court Eelmaster":  ("humanoid_warrior", 60, 60, None, "fe_naga_guardian", "warrior", "nature",
+    "Brine Court Eelmaster":  ("humanoid_warrior", 60, 60, None, "coral_brine_court_eelmaster", "warrior", "nature",
                                ["Barbed Whip", "Set the Eels On", "Eel-Bound"], MARCH),
-    "Crowned Eel":            ("beast_fast", 60, 60, None, "eel_electric_1", "beast", "nature",
+    "Crowned Eel":            ("beast_fast", 60, 60, None, "coral_crowned_eel", "beast", "nature",
                                ["Bite", "Crown-Spark", "Shocking Grip"], MARCH),
-    "Throne Sentinel":        ("elemental_bruiser", 60, 60, None, "kh_temple_guardian", "bruiser", "physical",
+    "Throne Sentinel":        ("elemental_bruiser", 60, 60, None, "coral_throne_sentinel", "bruiser", "physical",
                                ["Coral Blade", "Sentinel's Sweep", "Sundered"], MARCH),
-    "Captain Nerezza":        ("humanoid_warrior", 60, 60, 1.8, "naga_warrior", "rare", "physical",
+    "Captain Nerezza":        ("humanoid_warrior", 60, 60, 1.8, "coral_captain_nerezza", "rare", "physical",
                                ["Twin Blades", "Red Coral Whirl", "Pinned to the Causeway", "For the Throne"], MARCH),
 }
 RARES = {n for n, r in ROSTER.items() if r[3]}
