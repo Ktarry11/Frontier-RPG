@@ -541,6 +541,7 @@ ZONE_BACKGROUND.update({
     "The Holdfasts": ("nautical", "Flooded"),
     "The Reef Wall": ("nautical", "Flooded"),
     "The Coral Gardens": ("nautical", "Flooded"),
+    "The Brine Marches": ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 
