@@ -12,8 +12,11 @@ Kyle's art, each sliding at its own speed (ui/tilemap_renderer._draw_sky). Over 
   weather    caustics: two light webs crossing at different scales and drifts, so the light on everything ripples.
              Strong in the shallows, fading with depth, gone in the abyss
   particles  bubbles rising (a negative fall), and in the abyss glowing motes
-  overhead   now and then something huge passes over and the view darkens (Kyle, 10 Dec 2026), from the Kelp down:
-             the Coil's serpent, the Pale Shark, the Abyss's angler and trench ghost. The Shallows stay the safe start.
+  overhead   now and then something passes over and the view darkens (Kyle, 10 Dec 2026), bigger every tier: small
+             fish and schools in the Shallows, rays, turtles and the far-off Coil in the Kelp, the Pale Shark in the
+             Coral, and in the Abyss the angler and the trench ghost blotting out the glow (no sun to cast a shadow).
+             Any heading, crossing near the middle of the view. Rarer the deeper you go (Kyle: "don't spam the shadows
+             deeper down"): the Shallows' fish every half-minute or so, the Abyss's once in four to eight minutes.
   life       fish passing: schools in the shallows and the kelp, a big one now and then in the deep
   light      sun shafts from the surface (light_underwater_rays) in the shallows and the kelp; the abyss lights itself
   glows      every glowing coral, anemone and pearl lights the water round it
@@ -81,6 +84,9 @@ LOOKS = {
                  "speed": 40.0, "every": (8, 18)},
         "light": {"layer": "light_underwater_rays", "strength": 0.24, "breathe": 0.16},
         "glows": {"strength": 0.6},
+        # small and often: a fish or a little school crossing the sun, crisp, the light barely dipping
+        "overhead": {"shapes": [["shadow_sea_fish", 0.22], ["shadow_sea_school", 0.38]], "every": (25, 55),
+                     "first": (8, 25), "dur": (4, 7), "alpha": 0.5, "dim": 0.03},
     },
     # green-gold, the sun coming down in shafts between the fronds, caustics broken up by the canopy
     "kelp": {
@@ -91,8 +97,10 @@ LOOKS = {
                  "speed": 36.0, "every": (10, 20)},
         "light": {"layer": "light_underwater_rays", "strength": 0.2, "breathe": 0.18},
         "glows": {"strength": 0.65},
-        "overhead": {"shapes": ["shadow_sea_serpent"], "every": (120, 240), "dur": (10, 14), "size": 1.2,
-                     "alpha": 0.6, "dim": 0.16},
+        # medium: a ray or a turtle over the canopy, and now and then the Coil, at half her size, far above
+        "overhead": {"shapes": [["shadow_sea_ray", 0.55], ["shadow_sea_ray", 0.6], ["shadow_sea_turtle", 0.5],
+                                ["shadow_sea_turtle", 0.55], ["shadow_sea_serpent", 0.8]],
+                     "every": (90, 180), "first": (40, 100), "dur": (7, 10), "alpha": 0.58, "dim": 0.08},
     },
     # sapphire, the sun far above: faint caustics, the first glows, a big fish now and then
     "coral": {
@@ -104,7 +112,8 @@ LOOKS = {
                  "speed": 30.0, "every": (12, 24)},
         "light": {"layer": "light_crystal_cave", "strength": 0.14, "breathe": 0.12},
         "glows": {"strength": 0.8, "kinds": ABYSS_GLOWS},
-        "overhead": {"shapes": ["shadow_sea_shark"], "every": (100, 200), "dur": (9, 13), "size": 1.15,
+        # big: the Pale Shark, the width of the view
+        "overhead": {"shapes": ["shadow_sea_shark"], "every": (180, 360), "first": (60, 150), "dur": (9, 13), "size": 1.15,
                      "alpha": 0.66, "dim": 0.2},
     },
     # black velvet lit by its own life: no sun, no caustics, glowing motes and a few bubbles, the glows doing the work
@@ -119,8 +128,11 @@ LOOKS = {
                  "every": (18, 36)},
         "light": {"layer": "light_arcane_shimmer", "strength": 0.12, "breathe": 0.2},
         "glows": {"strength": 0.95, "kinds": ABYSS_GLOWS},
-        "overhead": {"shapes": ["shadow_sea_angler", "shadow_sea_ghost"], "every": (90, 180), "dur": (11, 15),
-                     "size": 1.3, "alpha": 0.72, "dim": 0.24},
+        # the biggest, and there's no sun down here: nothing casts a shadow, so it's the glow that goes out as something
+        # vast passes in front of it, the motes and the coral lights blotted out in its shape (drawn over the glows)
+        "overhead": {"shapes": ["shadow_sea_angler", "shadow_sea_ghost"], "every": (240, 480), "first": (90, 200),
+                     "dur": (12, 16),
+                     "size": 1.6, "alpha": 0.85, "dim": 0.28},
     },
 }
 
