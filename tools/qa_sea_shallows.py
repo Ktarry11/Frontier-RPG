@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""QA for the sea's way in (claude/underwater_zone_brief.md): the letter at level 60, the salvage boat, the breath-pearl.
+
+    PYTHONPATH=. python3 tools/qa_sea_shallows.py
+
+Plays the opening through the real systems, not the data alone:
+  1. the letter (data/quests/mail_starters.json) names a real quest, starts it from its item, and its trigger is 60
+  2. the post sends it to a level 60 party and not to a level 59 one, and only once
+  3. Booty Bay's salvage boat refuses you until the letter's quest is taken, then takes you
+  4. the dive off Pearlwatch's Diving Platform refuses you until the first breath-pearl is set, then takes you
+  5. every portal in and out of the three maps leads to a walkable tile on a map that exists, and the maps are gated
+     to level 60
+"""
+import contextlib
+import io
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "tools"))
+os.chdir(ROOT)
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+
+LETTER, BERTH, BREATH = "pearlwatch_invite", "pw_a_berth_east", "pw_first_breath"
+BOAT, DIVE = ("Booty Bay", 100, 36), ("Pearlwatch", 70, 52)
+MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef")
+
+
+def _play(qm):
+    from qa_quest_mail import _Hero, _Party
+    from world import quest_mail, zone_gates
+    from world.mail import Mailbox
+    from world.quest import QuestStatus
+    bad = []
+    row = next((r for r in quest_mail.rows() if r.get("id") == LETTER), None)
+    if row is None:
+        return ["the level-60 letter isn't in the mail table"]
+    if row.get("quest_id") != BERTH or row.get("trigger") != {"level": 60}:
+        bad.append(f"the letter should start {BERTH} at level 60, not {row.get('quest_id')} at {row.get('trigger')}")
+    q = qm.quests.get(BERTH)
+    if q is None:
+        return bad + [f"{BERTH} isn't a quest"]
+    if q.giver_npc_id != "item:" + row["item"]["id"]:
+        bad.append(f"{BERTH} is given by {q.giver_npc_id}, not the letter's item")
+    saved = {qid: x.status for qid, x in qm.quests.items() if qid in (BERTH, BREATH)}
+    try:
+        for qid in saved:
+            qm.quests[qid].status = QuestStatus.NOT_STARTED
+        if quest_mail.process(1.0, _Party(_Hero(59)), Mailbox(), qm):
+            bad.append("the letter came at level 59")
+        box = Mailbox()
+        if LETTER not in (quest_mail.process(2.0, _Party(_Hero(60)), box, qm) or []):
+            bad.append("the letter didn't come at level 60")
+        if quest_mail.process(3.0, _Party(_Hero(60)), box, qm):
+            bad.append("the letter came twice")
+        if not zone_gates.door_refusal(*BOAT):
+            bad.append("the salvage boat sails before the letter's quest is taken")
+        qm.quests[BERTH].status = QuestStatus.ACTIVE
+        if zone_gates.door_refusal(*BOAT):
+            bad.append("the salvage boat refuses you with the letter's quest taken")
+        if not zone_gates.door_refusal(*DIVE):
+            bad.append("the dive opens before the first breath-pearl")
+        qm.quests[BREATH].status = QuestStatus.COMPLETED
+        if zone_gates.door_refusal(*DIVE):
+            bad.append("the dive stays shut with the first breath-pearl set")
+    finally:
+        for qid, st in saved.items():
+            qm.quests[qid].status = st
+    return bad
+
+
+def _portals():
+    from world.zone_manager import ZoneManager
+    from world import zone_gates
+    bad = []
+    with contextlib.redirect_stdout(io.StringIO()):
+        zm = ZoneManager()
+    for name in MAPS + ("Booty Bay",):
+        if zm.get_zone_by_name(name) is None:
+            bad.append(f"{name} isn't a map")
+    for name in MAPS:
+        if zone_gates.min_level(name) != 60:
+            bad.append(f"{name} isn't gated to level 60")
+        z = zm.get_zone_by_name(name)
+        for (x, y) in zm.portal_manager.get_portal_positions(name):
+            dest = zm.portal_manager.get_destination(name, x, y)
+            if not dest:
+                continue
+            d = zm.get_zone_by_name(dest[0])
+            if d is None:
+                bad.append(f"{name} ({x},{y}) leads to {dest[0]}, which isn't a map")
+            elif not d.is_walkable(dest[1], dest[2]):
+                bad.append(f"{name} ({x},{y}) lands you on an unwalkable tile in {dest[0]} {dest[1:]}")
+            if z is not None and z.get_interaction(x, y) not in ("portal", "boat"):
+                bad.append(f"{name} ({x},{y}) is in the portal table but isn't a portal tile")
+    dest = zm.portal_manager.get_destination(*BOAT)
+    if not dest or dest[0] != "Pearlwatch":
+        bad.append(f"Booty Bay's salvage berth leads to {dest}, not Pearlwatch")
+    return bad
+
+
+def findings():
+    import world.quest_manager as qmm
+    saved = qmm._quest_manager
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            qmm._quest_manager = qmm.QuestManager()
+            qm = qmm.get_quest_manager()
+        return _play(qm) + _portals()
+    finally:
+        qmm._quest_manager = saved
+
+
+def main():
+    bad = findings()
+    if bad:
+        print(f"FAILED ({len(bad)}):")
+        for b in bad:
+            print("  -", b)
+        return 1
+    print("sea QA OK: the letter comes at 60, the boat sails on it, the pearl opens the dive, every portal lands")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
