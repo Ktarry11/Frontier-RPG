@@ -97,10 +97,14 @@ PORTAL_NEEDS_QUEST = {
     ("The Outer Reef", 130, 62): ("pw_the_second_breath",
                                   "You look over the edge at the green far below and feel the pearl at your throat go "
                                   "tight. It's a Shallows pearl, and the wall goes deeper than it can take you."),
-    # the third breath: over the Brink to the Deep Coral (the portal goes in with the Coral)
+    # the third breath: over the Brink and down the reef wall to the Deep Coral
     ("The Holdfasts", 100, 110): ("kf_the_third_breath",
                                   "You lean out over the Brink and the pearl goes cold against your throat. The wall "
                                   "drops further than a Kelp pearl can carry you."),
+    # the fourth breath: off the Lightless Shelf down to the Darklight Abyss (the portal goes in with the Abyss)
+    ("The Coral Gardens", 146, 88): ("cw_the_fourth_breath",
+                                     "You look down off the end of the Shelf into the dark, and the pearl goes cold. "
+                                     "Your pearl's breath stops at the coral, and the dark goes deeper than that."),
 }
 
 

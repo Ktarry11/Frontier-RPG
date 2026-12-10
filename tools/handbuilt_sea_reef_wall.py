@@ -126,7 +126,10 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
               mesas=MESAS, ridges=RIDGES, woods=WOODS, belts=BELTS, clearings=CLEARINGS,
               rim={}, rock_rim={}, gaps=GAPS, fords=FORDS, thicket=(0.99, 10.0, 2.0))
 
-NPC_POSITIONS = {}
+NPC_POSITIONS = {
+    "cw_bellkeeper": (30, 20), "cw_diver_malia": (38, 15), "cw_witch_doctor": (24, 14),
+    "cw_light_reader": (34, 22), "cw_bell_rigger": (26, 22),
+}
 
 
 def fields(gx, gy):

@@ -1,0 +1,1632 @@
+{
+  "quests": [
+    {
+      "quest_id": "cw_the_wall_bell",
+      "title": "The Wall-Bell",
+      "giver_npc_id": "pw_pearl_reader",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Fizzik's brother Noz has hung a second bell off the top of the reef wall, below the Brink, and he swears it's better than Fizzik's. They haven't spoken since, which is how goblin brothers show they care. The divers working the Deep Coral rest there now, and Malia Fonoti scouts the ledges from it. Your pearl will carry you over the Brink, so go down and find the Wall-Bell on the Lip. Tell Malia I said the wall is hers to show you.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "reef_wall",
+          "target_x": 32,
+          "target_y": 18,
+          "radius": 5,
+          "label": "The Wall-Bell, on the Lip"
+        }
+      ],
+      "accept_text": "Over the Brink at the south of the Holdfasts. The bell's hanging off the cliff, so you can't miss it.",
+      "turn_in_text": "The pearl reader sent you, so you've got the breath for it. Good, because the wall's no place for anyone who's counting their air. Drop your things, and I'll show you the ledges.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "cw_diver_malia",
+      "requires_quests": [
+        "kf_the_third_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wallbell Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate07"
+        },
+        {
+          "name": "Wallbell Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Wallbell Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_13"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_mapping_the_ledges",
+      "title": "Mapping the Ledges",
+      "giver_npc_id": "cw_diver_malia",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There are four ledges down the wall, and the second one is where the fans grow out over the blue like hands. Nenek wants it charted, because a diver who knows the ledges can rest on them. The lionfish have taken it, though, and their spines put two divers in Noz's bunks this week. Back home we'd never swim near a lionfish, and here they come looking for you. Chart the Fan Ledges and thin out the Ledge Lionfish while you're down there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "reef_wall",
+          "target_x": 104,
+          "target_y": 42,
+          "radius": 5,
+          "label": "The Fan Ledges"
+        },
+        {
+          "type": "kill",
+          "target": "Ledge Lionfish",
+          "count": 8,
+          "zone": "reef_wall"
+        }
+      ],
+      "accept_text": "Go down the ramp at the east end of the Lip. Don't touch the spines, even the dead ones.",
+      "turn_in_text": "Charted, and the fans are safe to rest on again. Nenek will have that chart on her wall by tomorrow, next to the one of the lagoon.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Ledgewalker Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_12",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Ledgewalker Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Ledgewalker Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_sharks_on_the_run",
+      "title": "Sharks on the Run",
+      "giver_npc_id": "cw_diver_malia",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The third ledge is the one we call the Shark's Run, because the reef sharks patrol it end to end like they're paid to. One or two is just the reef, and they mostly leave a diver alone. This many means something's pushed them up off the deep, and they're hungry and they're not shy any more. I want to know what pushed them, but first I want them off my ledge. Go down to the Shark's Run and kill the Reef Sharks.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reef Shark",
+          "count": 10,
+          "zone": "reef_wall"
+        }
+      ],
+      "accept_text": "Face them when they come, and never turn your back. A shark that's seen your face thinks twice.",
+      "turn_in_text": "That's a lot quieter on the Run. They weren't fleeing anything with teeth, either, because sharks don't run from teeth. Something big and pale has been moving in the blue.",
+      "next_quest_id": "cw_the_pale_shark",
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sharkrunner Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_04",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Sharkrunner Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Sharkrunner Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_pale_shark",
+      "title": "The Pale Shark (Elite)",
+      "giver_npc_id": "cw_diver_malia",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've seen her twice now, out in the blue between the ledges, and she's the length of Rizzle's boat. She's white all over, like something that's lived in the dark, and she doesn't make a sound when she passes. She's why the reef sharks came up, and she'll take a diver off a ledge one day without anyone hearing a thing. Nobody takes her alone, so bring the strongest friends you've got. Go down the wall and kill the Pale Shark.",
+      "objectives": [
+        {
+          "type": "kill_boss",
+          "target": "The Pale Shark",
+          "count": 1,
+          "zone": "reef_wall"
+        }
+      ],
+      "accept_text": "She comes up out of the blue on any ledge. When the small fish all vanish at once, she's close.",
+      "turn_in_text": "She's gone, and the sharks are already drifting back down to the deep. I'll be telling my children about you, and they'll think I've made you up.",
+      "next_quest_id": null,
+      "elite": true,
+      "requires_quests": [
+        "cw_sharks_on_the_run"
+      ],
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Palewatcher Tome",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 9,
+            "intellect": 7
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Palewatcher Handguards",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "strength": 8
+          },
+          "secondary_stats": {
+            "defense_rating": 17
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Palewatcher Girdle",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_22"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cw_chains_and_kraits",
+      "title": "Chains and Kraits",
+      "giver_npc_id": "cw_bell_rigger",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The bell hangs off the Lip on four chains, and the sea kraits have decided the chain links are the best nests in the sea. They curl up in the links by the dozen, and they bite whoever comes to check the chains, which is me. Aunt Grindla says a rigger who's scared of snakes should find another trade. She's never been bitten by one, though. Clear the Banded Sea Kraits off the Lip and the ledges, so I can check my chains in peace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Banded Sea Krait",
+          "count": 10,
+          "zone": "reef_wall"
+        }
+      ],
+      "accept_text": "They're slow out of the water and fast in it, which is the only kind of water we've got down here.",
+      "turn_in_text": "Not one krait in the links this morning, and I checked every chain twice for fun. I'll tell Aunt Grindla it was all me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Chainrigger Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_11",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Chainrigger Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Chainrigger Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_grouper_trouble",
+      "title": "Grouper Trouble",
+      "giver_npc_id": "cw_bell_rigger",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "We drop the bell's supplies down the wall in tins, and the groupers have worked out that the tins have food in them. They swallow them whole as they sink, tins and all, and then they just sit on the ledges looking pleased with themselves. Noz has been rationing the stew, and nobody's happy about it. Those tins cost money, and they're sealed, so the stuff inside is fine. Get the swallowed supplies back out of the Wall Groupers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_bell_supplies",
+          "count": 6,
+          "label": "Swallowed Bell Supplies"
+        }
+      ],
+      "accept_text": "The fat ones have eaten the most. You'll know them by the dents in their bellies.",
+      "turn_in_text": "Six tins, slimy but sealed. Noz says the stew's back on, and he's even talking about dessert, which he's never once made.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Supplyrunner Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_30",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Supplyrunner Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Supplyrunner Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_good_morning_in_light",
+      "title": "Good Morning in Light",
+      "giver_npc_id": "cw_light_reader",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "East along the foot of the wall there's a reef that someone planted, with the coral in rows and the brain coral set out in rings. It's the Oaren's, and they tend it like my grandmother tended her taro. They're old and slow, and they speak in light, and they don't trust anybody who rushes. Go to their Lantern Grove in the middle of the gardens and just sit with them for a while. Don't do anything, and they'll decide about you.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 78,
+          "target_y": 58,
+          "radius": 5,
+          "label": "The Lantern Grove"
+        }
+      ],
+      "accept_text": "Go slowly, and keep your hands where they can see them. They'll watch your hands more than your face.",
+      "turn_in_text": "They glowed gold when you sat down, and that's the colour for a guest. It took me a week to get gold. You've got a gift, or they're getting used to us.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lightreader's Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_09"
+        },
+        {
+          "name": "Lightreader's Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_21"
+        },
+        {
+          "name": "Lightreader's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_02"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_thorns_in_the_beds",
+      "title": "Thorns in the Beds",
+      "giver_npc_id": "cw_light_reader",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The crown-of-thorns have come up into the Oaren's beds, and they eat coral the way a fire eats grass. A single one can strip a bed bare in a night, and there are dozens. The Oaren just watch it happen, because they're too slow to fight anything and too gentle to try. I asked them in light if they wanted help, and they glowed a colour I'd never seen. I think it was yes. Go into the Tended Beds and kill the Crown-of-Thorns Devourers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crown-of-Thorns Devourer",
+          "count": 10,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "Don't grab them, whatever you do. The thorns go through gloves.",
+      "turn_in_text": "The beds are safe, and the Oaren have been glowing that new colour all afternoon. I'm going to call it thank you until somebody tells me otherwise.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_good_morning_in_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Bedkeeper Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Bedkeeper Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Bedkeeper Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_coral_cutters",
+      "title": "The Coral-Cutters",
+      "giver_npc_id": "cw_light_reader",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Brine Court sends cutters into the gardens with coral saws, and they take the beds back to the Marches by the sackload. They're building something down there, and they're building it out of the Oaren's gardens. The Oaren won't fight them, and the naga know it, so they don't even post a guard. That's the part that makes me angry. Go into the gardens and kill the Brine Court Coral-Cutters.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Coral-Cutter",
+          "count": 8,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "They work the Tended Beds and the Spawning Terraces. Their saws are loud, so you'll hear them first.",
+      "turn_in_text": "No saws in the gardens today. The Oaren replanted two beds before I'd even finished my tea, and they glowed at me the whole time.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_good_morning_in_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Cuttersbane Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Cuttersbane Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Cuttersbane Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_something_pale",
+      "title": "Something Pale",
+      "giver_npc_id": "cw_witch_doctor",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Dere's t'ings growin' on da east edge of da gardens dat ain't coral, mon. Dey're pale like bone, wit' one dark eye, and when you stand near dem you hear da same whisper dat was in Zabari's song-shell. Da Oaren won't go near dem, and dey go near everyt'ing. I want to know what dey are before dey spread. Go to da Lightless Shelf, kill da Pallid Polyps, and bring me pieces of dem.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pallid Polyp",
+          "count": 6,
+          "zone": "coral_gardens"
+        },
+        {
+          "type": "fetch",
+          "target": "kcq_pallid_tissue",
+          "count": 5,
+          "label": "Pallid Tissue"
+        }
+      ],
+      "accept_text": "Don't listen to dem, mon. If you hear your name, kill dat one first.",
+      "turn_in_text": "Dis ain't from da sea. It's from somewhere under it, and it's lookin' up. I'll send pieces to Zabari, and she won't sleep tonight.",
+      "next_quest_id": "cw_the_lightless_shelf",
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Pallidbane Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_37"
+        },
+        {
+          "name": "Pallidbane Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_02"
+        },
+        {
+          "name": "Pallidbane Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_13"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_lightless_shelf",
+      "title": "The Lightless Shelf",
+      "giver_npc_id": "cw_witch_doctor",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Dose polyps grow on da Lightless Shelf, at da east end of da gardens, where da reef goes out over da deep. Below it dere's no light at all, except what da deep makes for itself. Halia says da Oaren call it a word she can't read, a flicker and den dark. I need to see where da whisper comes up from. Go out on da shelf to da very end and look down, and tell me what you see.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 132,
+          "target_y": 86,
+          "radius": 5,
+          "label": "The end of the Lightless Shelf"
+        }
+      ],
+      "accept_text": "Out to da very end of da tongue of reef. Don't lean, mon.",
+      "turn_in_text": "Lights down dere, movin' slow, in colours, and somet'ing big turnin' over in da dark. Da whisper's comin' up from under dat. We'll need your pearl deeper before anybody goes to see.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_something_pale"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Shelfwalker Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_21",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Shelfwalker Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Shelfwalker Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_fourth_breath",
+      "title": "Coral That's Never Seen the Sun",
+      "giver_npc_id": "cw_light_reader",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nenek sent word down the line, and your pearl's next deepening needs coral that's never seen the sun. There's only one place I know of where it grows, and that's under the Lightless Shelf, in the dark the pale things love. They've grown over all of it, so you'll have to cut it out from under them. The Oaren flickered when I asked, and I think they said be careful. Bring Lightless Coral off the Pallid Polyps up to Nenek at Pearlwatch, and she'll give you your fourth breath.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_lightless_coral",
+          "count": 4,
+          "label": "Lightless Coral"
+        }
+      ],
+      "accept_text": "The coral's under the polyps, so they have to die first. Nenek's on the Diving Platform, as ever.",
+      "turn_in_text": "It's warm, coral that's never seen the sun. Hold still while I work it in, and breathe slow. That's your fourth breath, child, and the dark below the Shelf is open to you.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_elder_diver",
+      "requires_quests": [
+        "cw_the_lightless_shelf"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lightless Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_26"
+        },
+        {
+          "name": "Lightless Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_01"
+        },
+        {
+          "name": "Lightless Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_pickets",
+      "title": "The Pickets",
+      "giver_npc_id": "cw_diver_malia",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "South from the foot of the wall is the Brine Court's own ground, and they've got a picket line across the north of it like a fence. Their royal guard walk it in pairs, all pearl plate and glaives, and they've started coming up the wall to look at the bell. I don't like being looked at by people with glaives. Somebody has to push them back before they push us. Go down onto the Brine Marches, look over the Pickets, and kill the Brine Court Royal Guard.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 84,
+          "target_y": 22,
+          "radius": 5,
+          "label": "The Pickets"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Royal Guard",
+          "count": 8,
+          "zone": "brine_marches"
+        }
+      ],
+      "accept_text": "The way down's at the west end of the foot. Watch their glaives, because they swing wide.",
+      "turn_in_text": "They've pulled back behind the first trench, and none of them have come up the wall today. That's a good trade for a morning's work.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Picketbreaker Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Picketbreaker Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_07"
+        },
+        {
+          "name": "Picketbreaker Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_21"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_eel_masters",
+      "title": "The Eel-Masters",
+      "giver_npc_id": "cw_witch_doctor",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da naga breed eels in pens on da west side of deir ground, and da eel-masters train dem wit' whips. Dey grow 'em big and give 'em crowns of gold, and den dey set 'em on anyt'ing dey don't like. Dat's us, mon. Zabari says a troll who leaves da beasts alive and kills only da master is a fool. Go into da Spawning Pens and kill da Brine Court Eelmasters and da Crowned Eels.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Eelmaster",
+          "count": 6,
+          "zone": "brine_marches"
+        },
+        {
+          "type": "kill",
+          "target": "Crowned Eel",
+          "count": 8,
+          "zone": "brine_marches"
+        }
+      ],
+      "accept_text": "Da eels spark when dey bite, so don't let 'em get a grip on you, mon.",
+      "turn_in_text": "Da pens are quiet. No eels comin' up da wall for a while, and I'll sleep better for it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_wall_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Eelbreaker Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_12",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Eelbreaker Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_06"
+        },
+        {
+          "name": "Eelbreaker Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_31"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_tidecallers_song",
+      "title": "The Tidecallers' Song",
+      "giver_npc_id": "cw_witch_doctor",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da tidecallers sing on da Crowned Way every night, and it's da same song dat was in da shell. Da queen's words on top, and da whisper underneat'. Dey don't know what dey're singin', I t'ink, or dey wouldn't sing it so loud. Dat song's callin' somet'ing, and I want it stopped. Go down da Crowned Way and kill da Brine Court Tidecallers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Tidecaller",
+          "count": 8,
+          "zone": "brine_marches"
+        }
+      ],
+      "accept_text": "Stop up your ears if dey start singin'. I mean it, mon.",
+      "turn_in_text": "No singin' tonight. Da whisper's still dere, but it's quieter wit'out da song to carry it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_something_pale"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Songbreaker Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Songbreaker Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_64"
+        },
+        {
+          "name": "Songbreaker Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_throne_door",
+      "title": "The Throne Door",
+      "giver_npc_id": "cw_bell_rigger",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "At the south of the Marches, down the Crowned Way, there's a door set into a cliff of coral, and Aunt Grindla wants to know how big it is. She's thinking about salvage, because she's always thinking about salvage. Malia says it's the Coral Throne, where the queen herself sits, and nobody comes out of it who wasn't born there. I'd rather you looked than me. Go down the Crowned Way to the Throne Door, take a good look and come back and tell me.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 80,
+          "target_y": 104,
+          "radius": 5,
+          "label": "The Throne Door"
+        }
+      ],
+      "accept_text": "It's down the middle of the Marches, over the second trench, and please don't knock.",
+      "turn_in_text": "Twice the height of the bell, black coral and pearl, and violet light between the doors. Aunt Grindla will be thrilled, and I'm going to tell her it's locked.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_pickets"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Doorwatch Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Doorwatch Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Doorwatch Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_22"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kcq_older_than_the_court",
+      "title": "Older Than the Court",
+      "giver_npc_id": "item:kcq_sentinel_sigil",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The sigil's pearl, carved with the Brine Court's crowned eel. Under the eel there's an older carving, scratched out but not quite gone, a spiral of small circles that glows faintly when you tilt it toward the light. The sentinels that guard the Crowned Way wear these, and the columns of the way are older than the naga too. Somebody was here before the Court. Take the sigil to Light-Reader Halia at the Wall-Bell, because she reads the Oaren's light.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kcq_sentinel_sigil",
+          "count": 1,
+          "label": "The sigil taken to Light-Reader Halia"
+        }
+      ],
+      "accept_text": "Halia's at the Wall-Bell on the Lip. Keep it out of the light on the way, or it'll keep glowing.",
+      "turn_in_text": "Those circles are Oaren light, frozen in pearl. That's their word for home. The Brine Court's sitting on an Oaren city, and they've scratched out the name.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "cw_light_reader",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sigilbearer Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_05",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Sigilbearer Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_08"
+        },
+        {
+          "name": "Sigilbearer Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}

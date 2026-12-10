@@ -11614,6 +11614,185 @@
           }
         }
       }
+    },
+    "The Reef Wall": {
+      "name": "The Reef Wall",
+      "open_zone": {
+        "name": "The Reef Wall",
+        "creatures": {
+          "Reef Shark": 3,
+          "Wall Grouper": 2,
+          "Banded Sea Krait": 3
+        }
+      },
+      "subzones": {
+        "The Reef Wall": {
+          "name": "The Reef Wall",
+          "creatures": {
+            "Reef Shark": 3,
+            "Wall Grouper": 2,
+            "Banded Sea Krait": 3,
+            "The Pale Shark": 0
+          }
+        },
+        "The Lip": {
+          "name": "The Lip",
+          "creatures": {
+            "Banded Sea Krait": 4,
+            "Ledge Lionfish": 3,
+            "The Pale Shark": 0
+          }
+        },
+        "The Wall-Bell": {
+          "name": "The Wall-Bell",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Fan Ledges": {
+          "name": "The Fan Ledges",
+          "creatures": {
+            "Ledge Lionfish": 4,
+            "Wall Grouper": 3,
+            "The Pale Shark": 0
+          }
+        },
+        "The Shark's Run": {
+          "name": "The Shark's Run",
+          "creatures": {
+            "Reef Shark": 5,
+            "Banded Sea Krait": 3,
+            "Old Hammerhead": 0,
+            "The Pale Shark": 0
+          }
+        },
+        "The Swim-Through": {
+          "name": "The Swim-Through",
+          "creatures": {
+            "Banded Sea Krait": 4,
+            "Wall Grouper": 3,
+            "The Pale Shark": 0
+          }
+        },
+        "The Foot of the Wall": {
+          "name": "The Foot of the Wall",
+          "creatures": {
+            "Wall Grouper": 4,
+            "Reef Shark": 3,
+            "The Pale Shark": 0
+          }
+        }
+      }
+    },
+    "The Coral Gardens": {
+      "name": "The Coral Gardens",
+      "open_zone": {
+        "name": "The Coral Gardens",
+        "creatures": {
+          "Bumphead Brute": 3,
+          "Garden Octopus": 3,
+          "Crown-of-Thorns Devourer": 2
+        }
+      },
+      "subzones": {
+        "The Coral Gardens": {
+          "name": "The Coral Gardens",
+          "creatures": {
+            "Bumphead Brute": 3,
+            "Garden Octopus": 3,
+            "Crown-of-Thorns Devourer": 2
+          }
+        },
+        "The Garden Gate": {
+          "name": "The Garden Gate",
+          "creatures": {
+            "Bumphead Brute": 4,
+            "Garden Octopus": 3
+          }
+        },
+        "The Tended Beds": {
+          "name": "The Tended Beds",
+          "creatures": {
+            "Crown-of-Thorns Devourer": 5,
+            "Brine Court Coral-Cutter": 3,
+            "Bumphead Brute": 2,
+            "Mother Thornback": 0
+          }
+        },
+        "The Lantern Grove": {
+          "name": "The Lantern Grove",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Spawning Terraces": {
+          "name": "The Spawning Terraces",
+          "creatures": {
+            "Garden Octopus": 4,
+            "Brine Court Coral-Cutter": 4
+          }
+        },
+        "The Lightless Shelf": {
+          "name": "The Lightless Shelf",
+          "creatures": {
+            "Pallid Polyp": 5,
+            "Garden Octopus": 2
+          }
+        }
+      }
+    },
+    "The Brine Marches": {
+      "name": "The Brine Marches",
+      "open_zone": {
+        "name": "The Brine Marches",
+        "creatures": {
+          "Brine Court Royal Guard": 3,
+          "Crowned Eel": 3
+        }
+      },
+      "subzones": {
+        "The Brine Marches": {
+          "name": "The Brine Marches",
+          "creatures": {
+            "Brine Court Royal Guard": 3,
+            "Crowned Eel": 3
+          }
+        },
+        "The Pickets": {
+          "name": "The Pickets",
+          "creatures": {
+            "Brine Court Royal Guard": 4,
+            "Crowned Eel": 3
+          }
+        },
+        "The Spawning Pens": {
+          "name": "The Spawning Pens",
+          "creatures": {
+            "Brine Court Eelmaster": 5,
+            "Crowned Eel": 4
+          }
+        },
+        "The Barracks of the Crowned Eel": {
+          "name": "The Barracks of the Crowned Eel",
+          "creatures": {
+            "Brine Court Royal Guard": 5,
+            "Brine Court Tidecaller": 3,
+            "Captain Nerezza": 0
+          }
+        },
+        "The Crowned Way": {
+          "name": "The Crowned Way",
+          "creatures": {
+            "Throne Sentinel": 4,
+            "Brine Court Tidecaller": 3
+          }
+        },
+        "The Throne Door": {
+          "name": "The Throne Door",
+          "creatures": {
+            "Throne Sentinel": 4,
+            "Brine Court Royal Guard": 3
+          }
+        }
+      }
     }
   }
 }
