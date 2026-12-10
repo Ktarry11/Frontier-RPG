@@ -19,6 +19,7 @@ ZONE_MIN_LEVEL = {
     "Pearlwatch": 60,
     "The Pearl Lagoon": 60,
     "The Outer Reef": 60,
+    "The Sunlit Canopy": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -34,6 +35,7 @@ ZONE_FALLBACK = {
     "Pearlwatch": ("Booty Bay", 97, 36),
     "The Pearl Lagoon": ("Booty Bay", 97, 36),
     "The Outer Reef": ("Booty Bay", 97, 36),
+    "The Sunlit Canopy": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
@@ -81,6 +83,10 @@ PORTAL_NEEDS_QUEST = {
     ("Pearlwatch", 70, 52): ("pw_first_breath",
                              "You look down into the lagoon. Without a breath-pearl you'd get as far as the clam beds "
                              "and no further, and Nenek Sari won't let anyone go down without one."),
+    # the second breath: down the Long Drop to the Kelp Forest
+    ("The Outer Reef", 130, 62): ("pw_the_second_breath",
+                                  "You look over the edge at the green far below and feel the pearl at your throat go "
+                                  "tight. It's a Shallows pearl, and the wall goes deeper than it can take you."),
 }
 
 

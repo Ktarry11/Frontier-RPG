@@ -410,7 +410,11 @@ class PortalManager:
             },
             "The Outer Reef": {
                 (1, 60): ("The Pearl Lagoon", 134, 56),          # back in through the mouth
-                # (130,62) the Long Drop to the Kelp Forest goes in with the Kelp Forest; it fails safe until then
+                (130, 62): ("The Sunlit Canopy", 6, 60),         # the Long Drop down the wall (the second breath)
+            },
+            "The Sunlit Canopy": {
+                (1, 60): ("The Outer Reef", 124, 62),            # back up the wall to the Drop-off
+                # (118,116) the Way Down into the Kelp Halls goes in with the halls; it fails safe until then
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
