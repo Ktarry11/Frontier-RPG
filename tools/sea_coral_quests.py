@@ -27,7 +27,13 @@ WALL, GARD, MARCH = "reef_wall", "coral_gardens", "brine_marches"
 
 NENEK, DANILO = "pw_elder_diver", "pw_pearl_reader"
 MALIA, JAHMU, HALIA, TOTES = "cw_diver_malia", "cw_witch_doctor", "cw_light_reader", "cw_bell_rigger"
-HUB_GIVERS = {NENEK, DANILO, MALIA, JAHMU, HALIA, TOTES}
+#: Tidelight, the Oaren's city (tools/build_sea_tidelight_people.py), and the grove's Light-Speaker who sends you there
+TIDE = "tidelight"
+SPEAKER = "oa_light_speaker"
+FIRST_LIGHT, WAR_LEADER, CAPTAIN = "td_first_light", "td_war_leader", "td_warden_captain"
+LIGHT_MAGE, ELDER_PEARL = "td_light_mage", "td_council_pearl"
+#: the town rule: a town on its own map is a hub (Kyle: about 70% of a tier's quests given in one)
+HUB_GIVERS = {NENEK, DANILO, MALIA, JAHMU, HALIA, TOTES, FIRST_LIGHT, WAR_LEADER, CAPTAIN, LIGHT_MAGE, ELDER_PEARL}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
 FACTION_BY_GIVER = {}
 
@@ -35,6 +41,7 @@ FACTION_BY_GIVER = {}
 WALL_BELL, FAN_LEDGES = (32, 18), (104, 42)
 GROVE, SHELF = (78, 58), (132, 86)
 PICKETS, THRONE_DOOR = (84, 22), (80, 104)
+COURT_OF_LIGHT, BARRACKS = (60, 40), (128, 58)
 
 
 def k(target, n, zone):
@@ -60,11 +67,19 @@ def deliver(item, label, n=1):
 #: creature -> [(item_id, name, description[, chance])], three in four unless a chance is given
 FETCH_DROPS = {
     "Wall Grouper": [("kcq_bell_supplies", "Swallowed Bell Supplies", "A tin of the Wall-Bell's supplies, dented and "
-                      "slimy, still sealed. It went down a grouper whole and came back up the hard way.", 0.6)],
+                      "slimy, still sealed. It went down a grouper whole and came back up the hard way.", 0.6),
+                     ("kcq_well_pearl", "Swallowed Well-Pearl", "One of the great pearls from Tidelight's Lightwell, "
+                      "dull from a grouper's belly, but the light inside it's still there.", 0.5)],
     "Pallid Polyp": [("kcq_pallid_tissue", "Pallid Tissue", "A scrap of the pale thing, cold and soft. Held close "
                       "to your ear, it seems to murmur.", 0.6),
                      ("kcq_lightless_coral", "Lightless Coral", "A branch of coral that's grown in the dark its whole "
-                      "life, black-blue and faintly warm, the polyps on it closed tight.", 0.5)],
+                      "life, black-blue and faintly warm, the polyps on it closed tight.", 0.5),
+                     ("kcq_bleached_light", "Bleached Light", "A knot of the polyp's glow that didn't go out when it "
+                      "died. It's the wrong colour for light, grey-white, and it flickers in a slow pattern.", 0.5)],
+    "Garden Octopus": [("kcq_lamp_pearl", "Stolen Lamp-Pearl", "A pearl the size of a plum with a soft light inside "
+                        "it, tucked away in an octopus's den with a heap of shells.", 0.6)],
+    "Crown-of-Thorns Devourer": [("kcq_seed_pearl", "Seed-Pearl", "A tiny pearl the Oaren plant in the beds to grow "
+                                  "coral round. This one's been swallowed and spat up, and it's still whole.", 0.6)],
 }
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
@@ -282,4 +297,93 @@ def build():
         "Halia's at the Wall-Bell on the Lip. Keep it out of the light on the way, or it'll keep glowing.",
         "Those circles are Oaren light, frozen in pearl. That's their word for home. The Brine Court's sitting on "
         "an Oaren city, and they've scratched out the name.", turn_in_npc_id=HALIA, zone=MARCH))
+    # =================================================================== TIDELIGHT (the Oaren's city, 10 Dec 2026)
+    a(Q("cw_the_city_of_light", "The City of Light", SPEAKER, "Citylight",
+        "You've walked in our grove and you've helped Halia's garden, so the Light-Speaker of the grove says you're "
+        "a friend, and a friend may see the city. There's a city of ours beyond the gardens, and we call it Tidelight. "
+        "Very few of the surface folk have seen it, and fewer have been asked. The First Light keeps the city, and "
+        "she's asked to meet the one who glows gold for a guest. Take the path out of the gardens to Tidelight, and "
+        "go to the Court of Light.",
+        [explore(COURT_OF_LIGHT, "The Court of Light", TIDE)],
+        "The path leaves the gardens past the Tended Beds. When the ground turns to pale stone, you're nearly there.",
+        "So you're the guest whose light the grove keeps talking about. Be welcome in Tidelight, and don't mind the "
+        "children staring at you. Surface folk are louder than they know, and the little ones think it's wonderful.",
+        turn_in_npc_id=FIRST_LIGHT, zone=TIDE, requires_quests=["cw_good_morning_in_light"]))
+    CITY = ["cw_the_city_of_light"]
+    a(Q("cw_bumpheads_in_the_beds", "Bumpheads in the Beds", CAPTAIN, "Bedwarden",
+        "The bumpheads come through the Tended Beds like a herd of cattle and butt the coral to pieces for the "
+        "polyps inside. Every bed they break takes a century to grow back, and we're not as many as we were. My "
+        "wardens can turn one away, but they come in herds now, and they don't turn easily. That's because the Court "
+        "has been driving them toward us, I think. Go out to the Tended Beds and kill the Bumphead Brutes.",
+        [k("Bumphead Brute", 8, GARD)],
+        "They'll charge with their heads down, so step aside and hit them as they pass.",
+        "The beds are quiet, and my wardens can rest their spears tonight. You fight like the old stories say "
+        "the surface folk fight, loudly and well.", zone=GARD, requires_quests=CITY))
+    a(Q("cw_ink_in_the_grove", "Ink in the Grove", CAPTAIN, "Inkchaser",
+        "Our lamps are pearls with light kept in them, and the octopuses have started stealing them from the "
+        "grove's posts. They drag them back to their dens and sit on them like hens on eggs. Every lamp they take "
+        "makes the grove darker, and darkness is where the pale things grow. A clever thief's still a thief, even with "
+        "eight arms. Find the Garden Octopuses in the gardens and bring back the lamp-pearls they've stolen.",
+        [fetch("kcq_lamp_pearl", 6, "Stolen Lamp-Pearls")],
+        "They'll ink when they're hurt, so wait for the water to clear before you follow.",
+        "Six lamps back on their posts, and the grove's as bright as it was when I was young. The octopuses will "
+        "find something else to sit on.", zone=GARD, requires_quests=["cw_bumpheads_in_the_beds"]))
+    a(Q("cw_the_pale_light", "The Pale Light", LIGHT_MAGE, "Palewise",
+        "Every light in the sea means something, and our whole speech is built on knowing what. The pale things "
+        "Jahmu's been hunting give off a light that means nothing, a slow grey pulse that isn't a word in any tongue "
+        "we know. That frightens me more than teeth do. When it doesn't die with them, it can be held and studied. "
+        "Bring me Bleached Light from the Pallid Polyps, so I can learn what it's trying to say.",
+        [fetch("kcq_bleached_light", 5, "Bleached Light")],
+        "It's not dangerous to carry, as far as I know. Don't stare into it for long, all the same.",
+        "It's a pattern, and it repeats, and it isn't ours. Something taught the polyps to glow this way. I'll "
+        "watch it every night until I understand it, or until it understands me.", zone=GARD,
+        requires_quests=["cw_something_pale"]))
+    a(Q("cw_the_wells_pearls", "The Well's Pearls", LIGHT_MAGE, "Wellkeeper",
+        "Tidelight's Lightwell holds the great pearls that light the whole city, and every year the current carries "
+        "a few out over the wall. The groupers on the ledges swallow anything that shines, and they've swallowed "
+        "more than their share. Without those pearls, the far streets go dark early, and the old ones can't read the "
+        "light to find their way home. Totes tells me you know the groupers well, and I'd rather ask you than my "
+        "wardens. Bring back the Swallowed Well-Pearls "
+        "from the Wall Groupers on the Reef Wall.",
+        [fetch("kcq_well_pearl", 5, "Swallowed Well-Pearls")],
+        "They're on the ledges below the Wall-Bell. The fat ones have swallowed the most.",
+        "Dull, but they'll brighten in the well after a night or two. The far streets will be lit by the next "
+        "tide, and the old ones will thank you in a light you won't understand.", zone=WALL, requires_quests=CITY))
+    a(Q("cw_seed_pearls", "Seed-Pearls", ELDER_PEARL, "Seedbearer",
+        "We grow the coral round seed-pearls, one in every bed, and it takes the coral a lifetime to close over "
+        "them. The crown-of-thorns swallow the seeds along with the coral and spit them up wherever they wander. "
+        "Every seed that's lost is a bed that won't be planted. The beds outlive all of us, and that's why we plant "
+        "them. Find the Crown-of-Thorns Devourers and bring back the Seed-Pearls they've swallowed.",
+        [fetch("kcq_seed_pearl", 6, "Seed-Pearls")],
+        "They're slow, and they'll still be eating when you reach them. Mind the thorns.",
+        "These will go back into the beds before the next tide turns. In a hundred years there'll be coral over "
+        "them, and somebody will wonder who planted it.", zone=GARD, requires_quests=CITY))
+    a(Q("cw_the_court_at_the_gate", "The Court at the Gate", WAR_LEADER, "Courtbreaker",
+        "The Brine Court's royal guard has started coming up the Crowned Way in full armour, and they don't come "
+        "to talk. Twice now they've reached the edge of the gardens before my wardens turned them back. We're not a "
+        "warlike people, but we've been at war with the Court since before your grandparents were born. Now we need "
+        "someone who fights the way they do. Go into the Brine Marches and kill the Brine Court Royal Guard.",
+        [k("Brine Court Royal Guard", 8, MARCH)],
+        "They're on the causeways in pairs, so pull one at a time if you can.",
+        "That will keep them behind their causeways for a while. My wardens tell me you didn't flinch once, "
+        "and they mean it as high praise.", zone=MARCH, requires_quests=CITY))
+    a(Q("cw_sentinels_of_a_stolen_door", "Sentinels of a Stolen Door", WAR_LEADER, "Sentinelbane",
+        "The sentinels that stand on the Crowned Way wear our carvings scratched over with the Court's eel. They "
+        "guard the old road as if it were theirs, and they stand where our wardens stood once. Every one of them is "
+        "an insult to the dead. The First Light won't say it aloud, but she wants them gone. Go down the Crowned Way "
+        "and kill the Throne Sentinels.",
+        [k("Throne Sentinel", 6, MARCH)],
+        "They're slow and heavy. Don't trade blows with them, wear them down.",
+        "The road's ours to walk again, for a little while. Some of my wardens went down to look at it, and they "
+        "came back without a word.", zone=MARCH, requires_quests=["cw_the_court_at_the_gate"]))
+    a(Q("cw_what_the_court_took", "What the Court Took", FIRST_LIGHT, "Courtsorrow",
+        "The sentinels you put down wore our word for home, scratched over with the Court's eel. Nobody in Tidelight "
+        "has said that word aloud in a very long time. There was a city before this one, and the Court is living in it now, "
+        "in our halls, under our carvings. Some of us remember why we left, and we don't speak of it. Go to the "
+        "Barracks of the Crowned Eel and see what they've done with our home.",
+        [explore(BARRACKS, "The Barracks of the Crowned Eel", MARCH)],
+        "Go quietly, and don't stay long. The queen's statue stands where ours stood.",
+        "So it's still standing, and they've hung their eel over every door. Thank you for looking, when none of us "
+        "could bear to. Don't ask me why we left it, friend, because that's the one thing I can't tell you.",
+        zone=MARCH, requires_quests=["cw_sentinels_of_a_stolen_door"]))
     return out

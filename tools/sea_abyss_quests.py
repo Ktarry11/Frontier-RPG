@@ -26,13 +26,18 @@ PLAINS, TRENCH = "glow_plains", "lantern_trench"
 
 NENEK, TOTES = "pw_elder_diver", "cw_bell_rigger"
 HANA, INES, TIKKA = "db_ama_hana", "db_surgeon_ines", "db_bone_seer"
-HUB_GIVERS = {NENEK, TOTES, HANA, INES, TIKKA}
+#: Lastglow, the Oaren's vigil (tools/build_sea_lastglow_people.py): a town on its own map, so a hub
+LG = "lastglow"
+GUEST, HUNTER, WARDEN = "lg_guest_keeper", "lg_deep_hunter", "lg_vigil_warden"
+WARD, MOURNER, SCOUT, DOOR = "lg_ward_keeper", "lg_mourner", "lg_scout", "lg_door_keeper"
+HUB_GIVERS = {NENEK, TOTES, HANA, INES, TIKKA, GUEST, HUNTER, WARDEN, WARD, MOURNER, SCOUT, DOOR}
 #: the Deepcallers' faction comes with the factions; until then nothing pays rep
 FACTION_BY_GIVER = {}
 
 # ---- places (each one is checked walkable from its map's way in)
 LAST_BELL, CROSSING, VENTS = (62, 10), (44, 66), (124, 38)
 LANTERN_FLOOR = (70, 136)
+TRENCH_WINDOW, EAST_CROSSING, GHOSTS_HOLLOW = (64, 70), (122, 66), (30, 60)
 
 
 def k(target, n, zone):
@@ -60,7 +65,11 @@ FETCH_DROPS = {
     "Vent Crawler": [("kdq_scalded_carapace", "Scalded Carapace", "A plate of a vent crawler's shell, still warm, "
                       "the inside crusted with something that glitters like metal.", 0.6)],
     "Darklight Siphonophore": [("kdq_darklight_spark", "Darklight Spark", "One bead of a siphonophore's chain, "
-                                "still glowing in your hand, cold and steady as a star.", 0.5)],
+                                "still glowing in your hand, cold and steady as a star.", 0.5),
+                               ("kdq_ward_bead", "Ward-Bead", "A cluster of a siphonophore's stinging beads, gone "
+                                "still. Held near the Watchfire's ward, it hums faintly.", 0.5)],
+    "Whisper Wisp": [("kdq_stolen_light", "Stolen Light", "A flicker of true Oaren light the wisp was carrying, "
+                      "soft and blue-gold, cupped in your hands like a moth.", 0.6)],
 }
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
@@ -246,4 +255,83 @@ def build():
         "Tikka's at the Last Bell, at the foot of the Shelf. Don't read the last page aloud on the way.",
         "I know dose words, mon, and I wish I didn't. Dey're not a language, dey're a name, and it's da name of "
         "what's down dere. I won't say it, and you shouldn't eider.", turn_in_npc_id=TIKKA, zone=TRENCH))
+    # =================================================================== LASTGLOW (the Oaren's vigil, 10 Dec 2026)
+    a(Q("db_the_trench_window", "The Trench Window", GUEST, "Vigilant",
+        "Everyone who reaches Lastglow is shown the Window first, before they're given a stone to rest on. It's the "
+        "lip of old stone at the south of the vigil, and from it you can see the trench go down and down. We keep "
+        "this vigil because of what's down there. You can't understand Lastglow until you've seen it, so go and "
+        "look. Walk to the Trench Window, look down, and then speak to the scout who keeps watch there.",
+        [explore(TRENCH_WINDOW, "The Trench Window", LG)],
+        "It's south of the Watchfire, past the stones. Don't lean too far over the edge.",
+        "You've seen it, then, and now you know why we're here. On a still night there's a light at the very "
+        "bottom, and it isn't ours. Count the lights with me sometime, and you'll see why I stopped sleeping.",
+        turn_in_npc_id=SCOUT, zone=LG, requires_quests=IN))
+    VIGIL = ["db_the_trench_window"]
+    a(Q("db_dim_your_light", "Dim Your Light", HUNTER, "Dimlight",
+        "The siphonophores drift over the plains in long chains, and every bead of them stings. They've started "
+        "drifting closer to Lastglow, toward our lights, and the young watchers keep swimming out to look at them. "
+        "Two of them came back stung so badly their light went out for a week. A hunter dims her light and waits, "
+        "and then she strikes. Go out on the Glow Plains and kill the Darklight Siphonophores.",
+        [k("Darklight Siphonophore", 8, PLAINS)],
+        "They'll sting anything that glows, so keep your own lamp shuttered.",
+        "The chains are thinner near the vigil now, and the young ones will have to find something else to stare "
+        "at. You hunt well for someone so bright.", requires_quests=VIGIL))
+    a(Q("db_hagfish_on_the_ledges", "Hagfish on the Ledges", HUNTER, "Hagbane",
+        "On the trench's ledges there are hagfish, and they knot themselves round anything that's fallen and slime "
+        "the water so thick a diver can't see. When a warden falls on the ledges, they're on him before he can "
+        "rise. We lost a warden that way at the turn of the year. They aren't clever, but there are a great many of "
+        "them. Go down into the Lantern Trench and kill the Trench Hagfish.",
+        [k("Trench Hagfish", 10, TRENCH)],
+        "When the water clouds, back away and let it clear. They're easy to hit once you can see them.",
+        "The ledges are cleaner, and the wardens can walk them without slipping. That warden's light is dimmed "
+        "for him on the Steps every night, and tonight it'll burn a little brighter.", zone=TRENCH,
+        requires_quests=DEEP + VIGIL))
+    a(Q("db_the_eastern_crossing", "The Eastern Crossing", WARDEN, "Crossingwatch",
+        "Hana watches the western crossing over the Rift, and the vigil watches the eastern one. It's narrower, and "
+        "the gulpers under it have grown fat on what falls. My wardens cross it every month on the way home to "
+        "Tidelight, and every month I count them across. Last month the count came up one short. Go to the eastern "
+        "crossing over the Rift and kill the Gulper Eels hunting under it.",
+        [explore(EAST_CROSSING, "The eastern crossing over the Rift", PLAINS), k("Gulper Eel", 6, PLAINS)],
+        "It's south-east of the Last Bell, past the vents. Keep to the middle and don't look down.",
+        "I'll count my wardens across again next month, and this time I think the count will hold. That's all a "
+        "warden ever wants.", requires_quests=VIGIL))
+    a(Q("db_beads_for_the_ward", "Beads for the Ward", WARD, "Wardbead",
+        "The pearls that circle me hold the Watchfire's ward, and the ward keeps the vigil safe. Lately something's "
+        "been pressing on it from below, and the pearls are wearing thin. A siphonophore's beads hum at the same "
+        "pitch as the ward, and they can be strung in among the pearls to bear some of the weight. It's an old "
+        "trick, older than me, and I'm very old. Bring me Ward-Beads off the Darklight Siphonophores.",
+        [fetch("kdq_ward_bead", 6, "Ward-Beads")],
+        "The beads that are still humming are the ones I need. The dead ones aren't any use to me.",
+        "There, and the ward's lighter already. Whatever's pressing on it from below will have to push a great deal "
+        "harder now. Don't tell the young watchers how heavy it was, because they'd worry.",
+        requires_quests=VIGIL))
+    a(Q("db_lights_for_the_lost", "Lights for the Lost", MOURNER, "Mourning",
+        "When one of us dies, our light doesn't go out at once, but drifts for a while. We gather it up and bring "
+        "it to the Steps. The wisps in the trench have been gathering our lights before we can, and carrying them "
+        "about like trophies. Those lights belong to the dead, and the dead belong to us. Go down into the trench "
+        "and take back the Stolen Light the Whisper Wisps are carrying.",
+        [fetch("kdq_stolen_light", 5, "Stolen Light")],
+        "Hold the lights gently when you've got them. They're all that's left of somebody.",
+        "Five of ours, home on the Steps where they ought to be. We'll sit with them tonight in silence, and "
+        "you're welcome to sit with us.", zone=TRENCH, requires_quests=DEEP + VIGIL))
+    a(Q("db_the_ghosts_hollow", "The Ghost's Hollow", SCOUT, "Hollowscout",
+        "There's a hollow on the trench's west side where the ghost used to rest between its hunts. I went down to "
+        "it once, with my light almost out, and I heard the whisper say a word I knew. I came back up faster than "
+        "I've ever swum. Now that the ghost's gone, I need to know if the hollow's empty or if something else has "
+        "moved in. Go down to the Ghost's Hollow in the trench and see what's there.",
+        [explore(GHOSTS_HOLLOW, "The Ghost's Hollow", TRENCH)],
+        "It's on the west side of the Descent, below the second ledge. Go dark before you go in.",
+        "Empty, you say, and the stone's scratched with marks you can't read. Those are our marks, and they're "
+        "warnings. Somebody went down there long before the ghost did, and they wanted us to stay away.",
+        zone=TRENCH, requires_quests=["db_the_trench_ghost", "db_the_trench_window"]))
+    a(Q("db_at_the_sealed_door", "At the Sealed Door", DOOR, "Doorkeeper",
+        "You've seen the door at the bottom, and you've seen the dark posts round it. Those posts were lit once, "
+        "every one, by the ones who went inside and shut it behind them. My light's been dim for them ever since, "
+        "because I'm the last who remembers their names. Go back down to the Lantern Floor and stand before the "
+        "door for me, because my light's too dim to make the journey now. Then come back and tell me it's still shut.",
+        [explore(LANTERN_FLOOR, "The Lantern Floor", TRENCH)],
+        "Don't touch the door, and don't call out. Just stand there a while, and then come home.",
+        "Still shut, and still quiet. That's what I needed to hear. One day it'll open, and on that day I hope "
+        "it's you standing there, because you came back when I asked.", zone=TRENCH,
+        requires_quests=["db_the_lantern_floor", "db_the_trench_window"]))
     return out

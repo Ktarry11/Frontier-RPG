@@ -1627,6 +1627,851 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_city_of_light",
+      "title": "The City of Light",
+      "giver_npc_id": "oa_light_speaker",
+      "zone": "tidelight",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've walked in our grove and you've helped Halia's garden, so the Light-Speaker of the grove says you're a friend, and a friend may see the city. There's a city of ours beyond the gardens, and we call it Tidelight. Very few of the surface folk have seen it, and fewer have been asked. The First Light keeps the city, and she's asked to meet the one who glows gold for a guest. Take the path out of the gardens to Tidelight, and go to the Court of Light.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "tidelight",
+          "target_x": 60,
+          "target_y": 40,
+          "radius": 5,
+          "label": "The Court of Light"
+        }
+      ],
+      "accept_text": "The path leaves the gardens past the Tended Beds. When the ground turns to pale stone, you're nearly there.",
+      "turn_in_text": "So you're the guest whose light the grove keeps talking about. Be welcome in Tidelight, and don't mind the children staring at you. Surface folk are louder than they know, and the little ones think it's wonderful.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "td_first_light",
+      "requires_quests": [
+        "cw_good_morning_in_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Citylight Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Citylight Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_02"
+        },
+        {
+          "name": "Citylight Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_19"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_bumpheads_in_the_beds",
+      "title": "Bumpheads in the Beds",
+      "giver_npc_id": "td_warden_captain",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The bumpheads come through the Tended Beds like a herd of cattle and butt the coral to pieces for the polyps inside. Every bed they break takes a century to grow back, and we're not as many as we were. My wardens can turn one away, but they come in herds now, and they don't turn easily. That's because the Court has been driving them toward us, I think. Go out to the Tended Beds and kill the Bumphead Brutes.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bumphead Brute",
+          "count": 8,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "They'll charge with their heads down, so step aside and hit them as they pass.",
+      "turn_in_text": "The beds are quiet, and my wardens can rest their spears tonight. You fight like the old stories say the surface folk fight, loudly and well.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_city_of_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Bedwarden Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_07",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Bedwarden Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_42"
+        },
+        {
+          "name": "Bedwarden Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_ink_in_the_grove",
+      "title": "Ink in the Grove",
+      "giver_npc_id": "td_warden_captain",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Our lamps are pearls with light kept in them, and the octopuses have started stealing them from the grove's posts. They drag them back to their dens and sit on them like hens on eggs. Every lamp they take makes the grove darker, and darkness is where the pale things grow. A clever thief's still a thief, even with eight arms. Find the Garden Octopuses in the gardens and bring back the lamp-pearls they've stolen.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_lamp_pearl",
+          "count": 6,
+          "label": "Stolen Lamp-Pearls"
+        }
+      ],
+      "accept_text": "They'll ink when they're hurt, so wait for the water to clear before you follow.",
+      "turn_in_text": "Six lamps back on their posts, and the grove's as bright as it was when I was young. The octopuses will find something else to sit on.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_bumpheads_in_the_beds"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Inkchaser Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_15",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Inkchaser Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_23"
+        },
+        {
+          "name": "Inkchaser Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_pale_light",
+      "title": "The Pale Light",
+      "giver_npc_id": "td_light_mage",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every light in the sea means something, and our whole speech is built on knowing what. The pale things Jahmu's been hunting give off a light that means nothing, a slow grey pulse that isn't a word in any tongue we know. That frightens me more than teeth do. When it doesn't die with them, it can be held and studied. Bring me Bleached Light from the Pallid Polyps, so I can learn what it's trying to say.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_bleached_light",
+          "count": 5,
+          "label": "Bleached Light"
+        }
+      ],
+      "accept_text": "It's not dangerous to carry, as far as I know. Don't stare into it for long, all the same.",
+      "turn_in_text": "It's a pattern, and it repeats, and it isn't ours. Something taught the polyps to glow this way. I'll watch it every night until I understand it, or until it understands me.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_something_pale"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Palewise Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_4",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Palewise Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_31"
+        },
+        {
+          "name": "Palewise Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_wells_pearls",
+      "title": "The Well's Pearls",
+      "giver_npc_id": "td_light_mage",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Tidelight's Lightwell holds the great pearls that light the whole city, and every year the current carries a few out over the wall. The groupers on the ledges swallow anything that shines, and they've swallowed more than their share. Without those pearls, the far streets go dark early, and the old ones can't read the light to find their way home. Totes tells me you know the groupers well, and I'd rather ask you than my wardens. Bring back the Swallowed Well-Pearls from the Wall Groupers on the Reef Wall.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_well_pearl",
+          "count": 5,
+          "label": "Swallowed Well-Pearls"
+        }
+      ],
+      "accept_text": "They're on the ledges below the Wall-Bell. The fat ones have swallowed the most.",
+      "turn_in_text": "Dull, but they'll brighten in the well after a night or two. The far streets will be lit by the next tide, and the old ones will thank you in a light you won't understand.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_city_of_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wellkeeper Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.6,
+          "block_value": 0
+        },
+        {
+          "name": "Wellkeeper Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Wellkeeper Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_seed_pearls",
+      "title": "Seed-Pearls",
+      "giver_npc_id": "td_council_pearl",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "We grow the coral round seed-pearls, one in every bed, and it takes the coral a lifetime to close over them. The crown-of-thorns swallow the seeds along with the coral and spit them up wherever they wander. Every seed that's lost is a bed that won't be planted. The beds outlive all of us, and that's why we plant them. Find the Crown-of-Thorns Devourers and bring back the Seed-Pearls they've swallowed.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_seed_pearl",
+          "count": 6,
+          "label": "Seed-Pearls"
+        }
+      ],
+      "accept_text": "They're slow, and they'll still be eating when you reach them. Mind the thorns.",
+      "turn_in_text": "These will go back into the beds before the next tide turns. In a hundred years there'll be coral over them, and somebody will wonder who planted it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_city_of_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Seedbearer Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_10",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Seedbearer Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_08"
+        },
+        {
+          "name": "Seedbearer Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_court_at_the_gate",
+      "title": "The Court at the Gate",
+      "giver_npc_id": "td_war_leader",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Brine Court's royal guard has started coming up the Crowned Way in full armour, and they don't come to talk. Twice now they've reached the edge of the gardens before my wardens turned them back. We're not a warlike people, but we've been at war with the Court since before your grandparents were born. Now we need someone who fights the way they do. Go into the Brine Marches and kill the Brine Court Royal Guard.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Royal Guard",
+          "count": 8,
+          "zone": "brine_marches"
+        }
+      ],
+      "accept_text": "They're on the causeways in pairs, so pull one at a time if you can.",
+      "turn_in_text": "That will keep them behind their causeways for a while. My wardens tell me you didn't flinch once, and they mean it as high praise.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_city_of_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Courtbreaker Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_06"
+        },
+        {
+          "name": "Courtbreaker Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Courtbreaker Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_sentinels_of_a_stolen_door",
+      "title": "Sentinels of a Stolen Door",
+      "giver_npc_id": "td_war_leader",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The sentinels that stand on the Crowned Way wear our carvings scratched over with the Court's eel. They guard the old road as if it were theirs, and they stand where our wardens stood once. Every one of them is an insult to the dead. The First Light won't say it aloud, but she wants them gone. Go down the Crowned Way and kill the Throne Sentinels.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Throne Sentinel",
+          "count": 6,
+          "zone": "brine_marches"
+        }
+      ],
+      "accept_text": "They're slow and heavy. Don't trade blows with them, wear them down.",
+      "turn_in_text": "The road's ours to walk again, for a little while. Some of my wardens went down to look at it, and they came back without a word.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_the_court_at_the_gate"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sentinelbane Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Sentinelbane Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Sentinelbane Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_what_the_court_took",
+      "title": "What the Court Took",
+      "giver_npc_id": "td_first_light",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The sentinels you put down wore our word for home, scratched over with the Court's eel. Nobody in Tidelight has said that word aloud in a very long time. There was a city before this one, and the Court is living in it now, in our halls, under our carvings. Some of us remember why we left, and we don't speak of it. Go to the Barracks of the Crowned Eel and see what they've done with our home.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 128,
+          "target_y": 58,
+          "radius": 5,
+          "label": "The Barracks of the Crowned Eel"
+        }
+      ],
+      "accept_text": "Go quietly, and don't stay long. The queen's statue stands where ours stood.",
+      "turn_in_text": "So it's still standing, and they've hung their eel over every door. Thank you for looking, when none of us could bear to. Don't ask me why we left it, friend, because that's the one thing I can't tell you.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_sentinels_of_a_stolen_door"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Courtsorrow Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Courtsorrow Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Courtsorrow Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
