@@ -1,0 +1,371 @@
+{
+  "_notes": "The Deep Coral's rares (60): ONE item per kill from the rare's five, item_level 67; the Pale Shark, the leviathan: one from six at 68. Hand-authored in tools/build_sea_coral_content.py.",
+  "Old Hammerhead": [
+    {
+      "name": "Hammerhead's Broken Hook",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 31,
+        "agility": 31
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "coral_hammerheads_broken_hook"
+    },
+    {
+      "name": "Sharkskin Ledge-Runner's Vest",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "agi_physical",
+      "item_id": "coral_sharkskin_ledge_runners_vest"
+    },
+    {
+      "name": "Wall-Diver's Wrap",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "coral_wall_divers_wrap"
+    },
+    {
+      "name": "Hammerhead Greaves",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 36,
+        "stamina": 36
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 710,
+      "stat_template": "str_physical",
+      "item_id": "coral_hammerhead_greaves"
+    },
+    {
+      "name": "Blue-Deep Coif",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 31,
+        "spirit": 31
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "spi_healer",
+      "item_id": "coral_blue_deep_coif"
+    }
+  ],
+  "Mother Thornback": [
+    {
+      "name": "Thornback's Crown",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {
+        "spell_power": 31
+      },
+      "armor_type": "cloth",
+      "armor_value": 125,
+      "stat_template": "int_caster",
+      "item_id": "coral_thornbacks_crown"
+    },
+    {
+      "name": "Garden-Keeper's Spaulders",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23,
+        "spirit": 23
+      },
+      "secondary_stats": {
+        "healing_power": 36
+      },
+      "armor_type": "leather",
+      "armor_value": 250,
+      "stat_template": "spi_healer",
+      "item_id": "coral_garden_keepers_spaulders"
+    },
+    {
+      "name": "Thorn-Studded Handguards",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "coral_thorn_studded_handguards"
+    },
+    {
+      "name": "Coralbed Sabatons",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 25,
+        "intellect": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_int_hybrid",
+      "item_id": "coral_coralbed_sabatons"
+    },
+    {
+      "name": "Mother's Thorn",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 31
+      },
+      "secondary_stats": {
+        "defense_rating": 12
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "coral_mothers_thorn"
+    }
+  ],
+  "Captain Nerezza": [
+    {
+      "name": "Nerezza's Red Coral Blade",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "sword_1h",
+      "primary_stats": {
+        "strength": 31,
+        "agility": 31
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "coral_nerezzas_red_coral_blade"
+    },
+    {
+      "name": "Captain's Crowned Cloak",
+      "slot": "back",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 19,
+        "stamina": 23
+      },
+      "secondary_stats": {
+        "defense_rating": 9
+      },
+      "stat_template": "str_physical",
+      "item_id": "coral_captains_crowned_cloak"
+    },
+    {
+      "name": "Causeway Captain's Hauberk",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 36,
+        "spirit": 36
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 473,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "coral_causeway_captains_hauberk"
+    },
+    {
+      "name": "Tidecaller's Sea-Silk Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "spi_healer",
+      "item_id": "coral_tidecallers_sea_silk_gloves"
+    },
+    {
+      "name": "Red Coral Bracers",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 25,
+        "stamina": 25
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "coral_red_coral_bracers"
+    }
+  ],
+  "The Pale Shark": [
+    {
+      "name": "Spine of the Pale Shark",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 58,
+        "stamina": 72
+      },
+      "secondary_stats": {
+        "defense_rating": 44
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "coral_spine_of_the_pale_shark"
+    },
+    {
+      "name": "Pale Shark's Hide",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "stamina": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 313,
+      "stat_template": "agi_physical",
+      "item_id": "coral_pale_sharks_hide"
+    },
+    {
+      "name": "Ghostfin Mantle",
+      "slot": "shoulder",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26,
+        "stamina": 26
+      },
+      "secondary_stats": {
+        "spell_power": 33
+      },
+      "armor_type": "cloth",
+      "armor_value": 132,
+      "stat_template": "int_caster",
+      "item_id": "coral_ghostfin_mantle"
+    },
+    {
+      "name": "Tooth of the Blue",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "intellect": 33,
+        "spirit": 33
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 2.6,
+      "stat_template": "spi_healer",
+      "item_id": "coral_tooth_of_the_blue"
+    },
+    {
+      "name": "Ship-Length Scale Leggings",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 38,
+        "spirit": 38
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "coral_ship_length_scale_leggings"
+    },
+    {
+      "name": "Pale Shark Battlegirdle",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 27
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 521,
+      "stat_template": "str_physical",
+      "item_id": "coral_pale_shark_battlegirdle"
+    }
+  ]
+}

@@ -44477,6 +44477,32 @@
         "cook_spice",
         "cook_water"
       ]
+    },
+    {
+      "vendor_id": "cw_bellkeeper",
+      "name": "Bellkeeper Noz Tallowbrass",
+      "zone": "reef_wall",
+      "x": 30,
+      "y": 20,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": false,
+      "race": "goblin",
+      "gender": "male",
+      "appearance_variant": 2,
+      "facing": "down",
+      "greeting": "Fizzik built the first bell, so naturally I built a better one. This one's got a second room and a stove that doesn't leak, and it hangs off a cliff, which he never thought of. I'll bind your hearth here if you're working the wall.",
+      "sells": [
+        "meal_spiced_haunch",
+        "drink_honeyed_mead",
+        "spiced_stew",
+        "healing_potion_major",
+        "mana_potion_major",
+        "cook_spice",
+        "cook_water"
+      ]
     }
   ]
 }
