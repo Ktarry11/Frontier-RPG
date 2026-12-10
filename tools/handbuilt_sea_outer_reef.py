@@ -85,15 +85,21 @@ RIDGES = []
 WOODS = []
 BELTS = []
 CLEARINGS = [(80, 60, 90, 70)]
-CORRUPT_PATCHES = []
+CORRUPT_PATCHES = [(20, 40, 6, 5), (46, 92, 5, 4)]
 #: living coral on the spurs (painted as coral stone), and rubble round the wrecks
 BURNED_PATCHES = [(84, 18, 18, 4), (88, 40, 18, 4), (96, 62, 22, 5), (90, 86, 18, 4), (82, 104, 16, 4),
                   (28, 94, 10, 7)]
-#: seagrass on the back reef
-BLUEBELL_PATCHES = [(30, 30, 12, 8), (24, 62, 8, 10)]
+#: seagrass meadows on the back reef
+LAWN_PATCHES = [(30, 30, 12, 8), (24, 62, 8, 10), (46, 14, 6, 4)]
+BLUEBELL_PATCHES = []
 PAVED_PATCHES = []
-LUSH = 0.0
+#: the patches replace the sand under them rather than speckling it (the bake's suppress switches)
+BURN_SUPPRESS = 0.9
+DARK_SUPPRESS = 0.9
+LUSH = 0.2
 GRADE = None
+#: the seabed under water, not a beach: everything cooled toward aqua (Kyle: "try to really make it look underwater")
+TINT = (0.86, 0.99, 1.04)
 DROP = None
 GAPS = [("ell", 6, 60, 5, 4)]
 
