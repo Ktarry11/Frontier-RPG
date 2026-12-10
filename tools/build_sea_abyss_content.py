@@ -13,7 +13,7 @@ lights" (the Lure) and "a ghost leviathan in the trench, the Subnautica nod" (th
 each a named boss in EVERY table of its map (the Last Bell excepted), so it can come out of the dark anywhere. Kyle's
 LV1 art, six items each at item level 68.
 
-SPRITES: game sprites stand in until the Abyss's creature sheet (claude/underwater_abyss_art_prompts.md).
+SPRITES: Kyle's AC1 (claude/underwater_abyss_art_prompts.md), cut by tools/slice_sea_sheets.py.
 
 LOOT. Rares: one item a kill from five, item level 68. The leviathans: one from six, item level 68.
 """
@@ -49,34 +49,34 @@ def B(level):
 #: name -> (template, lo, hi, multiplier or None, sprite, kit shape, school, [ability names], where)
 ROSTER = {
     # ================================================================ the Glow Plains
-    "Abyssal Lanternfish":    ("beast_fast", 60, 60, None, "coral_ledge_lionfish", "beast", "arcane",
+    "Abyssal Lanternfish":    ("beast_fast", 60, 60, None, "abyss_abyssal_lanternfish", "beast", "arcane",
                                ["Bite", "Lantern Flash", "Dazzled"], PLAINS),
-    "Gulper Eel":             ("beast_large", 60, 60, None, "ps_bog_eel", "bruiser", "physical",
+    "Gulper Eel":             ("beast_large", 60, 60, None, "abyss_gulper_eel", "bruiser", "physical",
                                ["Gulp", "Unhinged Jaw", "Swallowed Whole"], PLAINS),
-    "Vent Crawler":           ("beast_large", 60, 60, None, "kelp_holdfast_crawler", "bruiser", "fire",
+    "Vent Crawler":           ("beast_large", 60, 60, None, "abyss_vent_crawler", "bruiser", "fire",
                                ["Scalding Claw", "Vent-Heated Shell", "Scalded"], PLAINS),
-    "Darklight Siphonophore": ("beast_fast", 60, 60, None, "sea_lagoon_jelly", "caster", "arcane",
+    "Darklight Siphonophore": ("beast_fast", 60, 60, None, "abyss_darklight_siphonophore", "caster", "arcane",
                                ["Stinging Chain", "Darklight Pulse", "Paralysing Sting"], PLAINS),
-    "Drowned Deepcaller":     ("undead_warrior", 60, 60, None, "drowned_sailor_1", "warrior", "shadow",
+    "Drowned Deepcaller":     ("undead_warrior", 60, 60, None, "abyss_drowned_deepcaller", "warrior", "shadow",
                                ["Rusted Knife", "Drowning Grip", "The Whisper Speaks"], PLAINS),
-    "Smoker Elemental":       ("elemental_caster", 60, 60, None, "elemental_water", "caster", "fire",
+    "Smoker Elemental":       ("elemental_caster", 60, 60, None, "abyss_smoker_elemental", "caster", "fire",
                                ["Black Smoke", "Vent Burst", "Boiling Water"], PLAINS),
-    "The Vent King":          ("beast_large", 60, 60, 1.8, "crab_giant_2", "rare", "fire",
+    "The Vent King":          ("beast_large", 60, 60, 1.8, "abyss_the_vent_king", "rare", "fire",
                                ["Chimney Claw", "Black Smoker", "Scalded to the Shell", "King of the Vents"], PLAINS),
     LURE:                     ("beast_large", 60, 60, 5.0, "lev_abyssal_angler", "rare", "arcane",
                                ["The Lure's Light", "Jaws Out of the Dark", "Drawn In", "Never a Sound"], PLAINS),
     # ================================================================ the Lantern Trench
-    "Trench Hagfish":         ("beast_fast", 60, 60, None, "kelp_silt_eel", "beast", "nature",
+    "Trench Hagfish":         ("beast_fast", 60, 60, None, "abyss_trench_hagfish", "beast", "nature",
                                ["Rasp", "Slime Cloud", "Knotted"], TRENCH),
-    "Whisperspawn":           ("elemental_caster", 60, 60, None, "tentacle_horror_1",
+    "Whisperspawn":           ("elemental_caster", 60, 60, None, "abyss_whisperspawn",
                                "caster", "shadow", ["Grasping Murmur", "The Voice Under", "Whispered To"], TRENCH),
-    "Drowned Thrall":         ("undead_warrior", 60, 60, None, "drowned_sailor_2", "warrior", "shadow",
+    "Drowned Thrall":         ("undead_warrior", 60, 60, None, "abyss_drowned_thrall", "warrior", "shadow",
                                ["Drowned Fists", "Cold Embrace", "Kept"], TRENCH),
-    "Whisper Wisp":           ("elemental_caster", 60, 60, None, "cs_downward_wisp", "caster", "shadow",
+    "Whisper Wisp":           ("elemental_caster", 60, 60, None, "abyss_whisper_wisp", "caster", "shadow",
                                ["Wrong Light", "Lure Astray", "Lost in the Dark"], TRENCH),
-    "Trench Horror":          ("elemental_bruiser", 60, 60, None, "dw_boss_drowned_thing", "bruiser", "shadow",
+    "Trench Horror":          ("elemental_bruiser", 60, 60, None, "abyss_trench_horror", "bruiser", "shadow",
                                ["Crushing Coil", "Up From Below", "Pinned to the Ledge"], TRENCH),
-    "The Hollow Diver":       ("undead_warrior", 60, 60, 1.8, "drowned_sailor_3", "rare", "shadow",
+    "The Hollow Diver":       ("undead_warrior", 60, 60, 1.8, "abyss_the_hollow_diver", "rare", "shadow",
                                ["Diver's Knife", "Last Breath", "He Went Down First", "What He Heard"], TRENCH),
     GHOST:                    ("beast_large", 60, 60, 5.0, "lev_trench_ghost", "rare", "frost",
                                ["Out of the Trench", "Pale Coils", "Taken Down", "Never a Sound"], TRENCH),

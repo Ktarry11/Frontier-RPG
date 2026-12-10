@@ -549,7 +549,11 @@ for _n in ("sea_lagoon_sand", "sea_lit_sand", "sea_seagrass", "sea_coral_rubble"
            "kf_hall_lightfall", "kf_silt", "kf_holdfast_roots", "kf_dark_rock",
            # Kyle's CT1, the Deep Coral (claude/underwater_coral_art_prompts.md)
            "dc_ledge_rock", "dc_coral_rubble", "dc_living_coral", "dc_reef_sand", "dc_garden_bed", "dc_garden_sand",
-           "dc_glow_meadow", "dc_old_paving", "dc_black_coral", "dc_court_silt", "dc_causeway", "dc_bleached_coral"):
+           "dc_glow_meadow", "dc_old_paving", "dc_black_coral", "dc_court_silt", "dc_causeway", "dc_bleached_coral",
+           # Kyle's AT1, the Darklight Abyss (claude/underwater_abyss_art_prompts.md)
+           "ab_glow_silt", "ab_glow_meadow", "ab_glow_coral_rock", "ab_bacterial_mat", "ab_vent_basalt",
+           "ab_mineral_crust", "ab_vent_ash", "ab_tube_worm_bed", "ab_trench_rock", "ab_whisper_silt",
+           "ab_oaren_paving", "ab_bone_ooze"):
     _SEA_G[_n] = T / "sea" / "ground" / f"{_n}.png"
 
 
@@ -679,27 +683,48 @@ MARCHES_SHEET.update({
     "av_burned_forest":  _sg("dc_black_coral"),
     "av_scorched":       _sg("dc_black_coral"),
 })
-#: The Darklight Abyss (10 Dec 2026), a stand-in until its own sheet: dark silt and black coral underfoot, the glow
-#: meadow on the lawns, living coral where the glow grows thickest ("burned"), bleached ground round the vents
-#: ("corrupt"), dark rock for the cliffs.
+#: The Darklight Abyss on Kyle's AT1 (10 Dec 2026). The Glow Plains: glowing silt underfoot, the glow meadow on the
+#: lawns, bacterial mats through it, glowing coral rock where the glow's thickest ("burned"), vent ash and tube worms
+#: round the vents ("corrupt" and "scorched"), vent basalt for the cliffs and mineral crust for the rocky ground.
 ABYSS_SHEET = dict(CORAL_SHEET)
 ABYSS_SHEET.update({
-    "av_forest_floor":   _sg("dc_court_silt"),
-    "av_forest_grass":   _sg("dc_glow_meadow"),
-    "av_fern_floor":     _sg("kf_dark_rock", 0.3),
-    "av_root_earth":     _sg("kf_silt"),
-    "av_needle_mulch":   _sg("dc_court_silt"),
-    "av_bluebell":       _sg("dc_glow_meadow"),
-    "av_road_centre":    _sg("kf_silt"),
-    "av_road_edge":      _sg("dc_court_silt"),
-    "av_beach":          _sg("kf_silt"),
-    "av_wet_sand":       _sg("kf_silt"),
-    "av_cliff_a":        _sg("dc_black_coral"),
-    "av_cliff_b":        _sg("kf_dark_rock", 0.2),
-    "av_rocky_ground":   _sg("kf_dark_rock"),
-    "av_corrupt_ground": _sg("dc_bleached_coral"),
-    "av_burned_forest":  _sg("dc_living_coral"),
-    "av_scorched":       _sg("dc_living_coral"),
+    "av_forest_floor":   _sg("ab_glow_silt"),
+    "av_forest_grass":   _sg("ab_glow_meadow"),
+    "av_fern_floor":     _sg("ab_bacterial_mat", 0.3),
+    "av_root_earth":     _sg("ab_bacterial_mat"),
+    "av_needle_mulch":   _sg("ab_glow_silt"),
+    "av_bluebell":       _sg("ab_glow_meadow"),
+    "av_road_centre":    _sg("ab_bacterial_mat"),
+    "av_road_edge":      _sg("ab_glow_silt"),
+    "av_beach":          _sg("ab_glow_silt"),
+    "av_wet_sand":       _sg("ab_glow_silt"),
+    "av_cliff_a":        _sg("ab_vent_basalt"),
+    "av_cliff_b":        _sg("ab_vent_basalt", 0.2),
+    "av_rocky_ground":   _sg("ab_mineral_crust"),
+    "av_corrupt_ground": _sg("ab_vent_ash"),
+    "av_burned_forest":  _sg("ab_glow_coral_rock"),
+    "av_scorched":       _sg("ab_tube_worm_bed"),
+})
+#: The Lantern Trench: cold pale trench rock, whisper silt on the trails and drifts, the last glow on the upper ledges
+#: ("burned"), bones in the ooze ("scorched"), and the Oaren's old paving on the Lantern Floor (the speckle patch)
+TRENCH_SHEET = dict(ABYSS_SHEET)
+TRENCH_SHEET.update({
+    "av_forest_floor":   _sg("ab_trench_rock"),
+    "av_forest_grass":   _sg("ab_whisper_silt"),
+    "av_fern_floor":     _sg("ab_trench_rock", 0.3),
+    "av_root_earth":     _sg("ab_whisper_silt"),
+    "av_needle_mulch":   _sg("ab_trench_rock"),
+    "av_bluebell":       _sg("ab_oaren_paving"),
+    "av_road_centre":    _sg("ab_whisper_silt"),
+    "av_road_edge":      _sg("ab_trench_rock"),
+    "av_beach":          _sg("ab_trench_rock"),
+    "av_wet_sand":       _sg("ab_trench_rock"),
+    "av_cliff_a":        _sg("ab_trench_rock"),
+    "av_cliff_b":        _sg("ab_trench_rock", 0.2),
+    "av_rocky_ground":   _sg("ab_trench_rock"),
+    "av_corrupt_ground": _sg("ab_whisper_silt"),
+    "av_burned_forest":  _sg("ab_glow_coral_rock"),
+    "av_scorched":       _sg("ab_bone_ooze"),
 })
 #: The Holdfasts, the kelp's floor (9 Dec 2026): dark kelp-rock underfoot with silt through it, silt fields
 #: ("corrupt"), the outposts' trampled rubble ("burned"), reef rock for the holdfasts themselves, and the module's TINT
@@ -1822,7 +1847,7 @@ MULGORE_BLOODHOOF_SHEET.update({
     "av_stream_bed":     _mu("mu_red_hoof_mud"),
 })
 
-ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": ABYSS_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
+ZONE_SHEETS = {"pearlwatch": PEARLWATCH_SHEET, "sea_pearl_lagoon": SHALLOWS_SHEET, "sea_outer_reef": SHALLOWS_SHEET, "sea_sunlit_canopy": KELP_SHEET, "sea_kelp_halls": HALLS_SHEET, "sea_holdfasts": HOLDFAST_SHEET, "sea_reef_wall": CORAL_SHEET, "sea_coral_gardens": GARDENS_SHEET, "sea_brine_marches": MARCHES_SHEET, "sea_glow_plains": ABYSS_SHEET, "sea_lantern_trench": TRENCH_SHEET, "the_scorch": SCORCH_SHEET, "east_steppes": STEPPES_SHEET, "west_steppes": STEPPES_SHEET, "flame_crest": STEPPES_SHEET, "the_cauldron": CAULDRON_SHEET, "gorge_rim": GORGE_SHEET, "thorium_point": GORGE_SHEET, "badlands_north": BADLANDS_SHEET, "badlands_south": BADLANDS_SHEET, "kargath": BADLANDS_SHEET, "wetlands_north": WETLANDS_SHEET, "wetlands_south": WETLANDS_SOUTH_SHEET, "menethil_harbor": MENETHIL_SHEET, "mulgore_bloodhoof": MULGORE_BLOODHOOF_SHEET, "mulgore_west": MULGORE_NARACHE_SHEET, "mulgore_north": MULGORE_NARACHE_SHEET, "mulgore_narache": MULGORE_NARACHE_SHEET, "mulgore_quillboar_ground": MULGORE_SHEET, "wpl_south": WPL_SHEET, "wpl_north": WPL_SHEET, "epl_west": EPL_SHEET, "epl_east": EPL_SHEET, "felwood_north": NORTH_SHEET, "stonetalon_east": STONETALON_SHEET,
                "stonetalon_west": STONETALON_WEST_SHEET, "sun_rock": SUN_ROCK_SHEET,
                "azshara_west": AZSHARA_SHEET,
                "dawnhaven_amberleaf": AMBERLEAF_SHEET, "dawnhaven_duskfall": DUSKFALL_SHEET,
