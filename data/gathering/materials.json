@@ -18673,6 +18673,618 @@
       "sell_price": 3200,
       "icon_id": "enchant_scroll_chest_stats_greater",
       "description": "A scroll holding an enchantment for chests. Read it onto gear with the Enchant button in your bags."
+    },
+    "ore_brinesilver": {
+      "name": "Brinesilver Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 340,
+      "stack_limit": 20,
+      "icon_id": "brinesilver",
+      "description": "Silver grown into lagoon rock, tarnished green-blue wherever the sea has touched it.",
+      "sea": true
+    },
+    "bar_brinesilver": {
+      "name": "Brinesilver Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 680,
+      "stack_limit": 20,
+      "icon_id": "brinesilver",
+      "description": "Smelted bright, and the sea-green sheen never quite comes out of it.",
+      "sea": true
+    },
+    "ore_reefiron": {
+      "name": "Reefiron Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 380,
+      "stack_limit": 20,
+      "icon_id": "reefiron",
+      "description": "Red iron that grew through dead coral, branch by branch, like rust with a plan.",
+      "sea": true
+    },
+    "bar_reefiron": {
+      "name": "Reefiron Bar",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 760,
+      "stack_limit": 20,
+      "icon_id": "reefiron",
+      "description": "Dark iron with a rust-red glow in it. The coral's pattern still shows on the top.",
+      "sea": true
+    },
+    "ore_deepfire": {
+      "name": "Deepfire Ore",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "deepfire",
+      "description": "Metal crusted round the mouth of a black smoker, still hot enough to boil the water near it.",
+      "sea": true
+    },
+    "bar_deepfire": {
+      "name": "Deepfire Ingot",
+      "material_type": "bar",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 840,
+      "stack_limit": 20,
+      "icon_id": "deepfire",
+      "description": "Near-black metal with orange veins that never quite cool.",
+      "sea": true
+    },
+    "ore_giant_clam": {
+      "name": "Mother-of-Pearl",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 300,
+      "stack_limit": 20,
+      "icon_id": "giant_clam",
+      "description": "Pried from a giant clam's shell, rainbow-bright, and now and then there's a pearl with it.",
+      "sea": true
+    },
+    "ore_red_coral": {
+      "name": "Red Coral",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "red_coral",
+      "description": "Precious coral, deep red all the way through. Jewelcrafters cut it into cabochons.",
+      "sea": true
+    },
+    "ore_abalone": {
+      "name": "Abalone Shell",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 360,
+      "stack_limit": 20,
+      "icon_id": "abalone",
+      "description": "A heavy shell with a rainbow sheen inside, blue and green and violet, that never shows twice the same.",
+      "sea": true
+    },
+    "ore_deepglass": {
+      "name": "Deepglass",
+      "material_type": "ore",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 560,
+      "stack_limit": 20,
+      "icon_id": "deepglass",
+      "description": "Black volcanic glass from the vents, with a faint blue-green glow trapped inside.",
+      "sea": true
+    },
+    "herb_sunweed": {
+      "name": "Sunweed",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 310,
+      "stack_limit": 20,
+      "icon_id": "sunweed",
+      "description": "A golden frond from the shallows, the colour of the light it grew in.",
+      "sea": true
+    },
+    "herb_kelpheart": {
+      "name": "Kelpheart",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "kelpheart",
+      "description": "The resin core of a giant kelp, warm and amber and smelling of the sea.",
+      "sea": true
+    },
+    "herb_darklight_lily": {
+      "name": "Darklight Lily",
+      "material_type": "herb",
+      "profession": "herbalism",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 520,
+      "stack_limit": 20,
+      "icon_id": "darklight_lily",
+      "description": "An anemone-flower from the glow plains. It's still glowing in your bag.",
+      "sea": true
+    },
+    "wood_ironkelp_stalk": {
+      "name": "Ironkelp Stalk",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 300,
+      "stack_limit": 20,
+      "icon_id": "ironkelp_stalk",
+      "description": "A kelp stalk grown as stiff as timber. It takes an axe, not a knife.",
+      "sea": true
+    },
+    "plank_ironkelp": {
+      "name": "Ironkelp Plank",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 600,
+      "stack_limit": 20,
+      "icon_id": "ironkelp_plank",
+      "description": "Olive-bronze wood with a fine lengthwise grain that never warps in water.",
+      "sea": true
+    },
+    "wood_staghorn_coral": {
+      "name": "Staghorn Coral",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 360,
+      "stack_limit": 20,
+      "icon_id": "staghorn_coral",
+      "description": "Antler-shaped coral, hard and light, cut from the reef in branches.",
+      "sea": true
+    },
+    "plank_staghorn": {
+      "name": "Staghorn Timber",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 720,
+      "stack_limit": 20,
+      "icon_id": "staghorn_timber",
+      "description": "Coral squared into billets. Light as cork and harder than oak.",
+      "sea": true
+    },
+    "wood_black_coral": {
+      "name": "Black Coral",
+      "material_type": "wood",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 420,
+      "stack_limit": 20,
+      "icon_id": "black_coral",
+      "description": "Glossy black coral from the deep, with tiny polyps that still glow along it.",
+      "sea": true
+    },
+    "plank_black_coral": {
+      "name": "Black Coral Heartwood",
+      "material_type": "plank",
+      "profession": "woodcutting",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 840,
+      "stack_limit": 20,
+      "icon_id": "black_coral_heartwood",
+      "description": "Black heartwood with cyan specks in the grain, the finest wood in the sea.",
+      "sea": true
+    },
+    "leather_reefshark_hide": {
+      "name": "Reefshark Hide",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 330,
+      "stack_limit": 20,
+      "icon_id": "reefshark_hide",
+      "description": "Rough grey shark skin. Cured, it makes a leather like fine sandpaper.",
+      "sea": true
+    },
+    "leather_sharkskin": {
+      "name": "Sharkskin Leather",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 660,
+      "stack_limit": 20,
+      "icon_id": "sharkskin_leather",
+      "description": "Cured shark skin, smooth one way and rough the other.",
+      "sea": true
+    },
+    "leather_stingray_hide": {
+      "name": "Stingray Hide",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 380,
+      "stack_limit": 20,
+      "icon_id": "stingray_hide",
+      "description": "Sand-brown stingray skin with blue spots, beaded under the surface.",
+      "sea": true
+    },
+    "leather_stingray": {
+      "name": "Stingray Leather",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 760,
+      "stack_limit": 20,
+      "icon_id": "stingray_leather",
+      "description": "Tan leather pebbled with tiny pearly beads. It's what the old kings wrapped sword hilts in.",
+      "sea": true
+    },
+    "leather_leviathan_scale": {
+      "name": "Leviathan Scale",
+      "material_type": "leather",
+      "profession": "leatherworking",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 2400,
+      "stack_limit": 20,
+      "icon_id": "leviathan_scale",
+      "description": "A scale as wide as a dinner plate, bone-white and frost-blue, off something that should never have been killed.",
+      "sea": true
+    },
+    "gem_lagoon_pearl": {
+      "name": "Lagoon Pearl",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 900,
+      "stack_limit": 20,
+      "icon_id": "lagoon_pearl",
+      "description": "A flawless white pearl with a soft rainbow lustre. Found in giant clams.",
+      "sea": true
+    },
+    "gem_black_lip_pearl": {
+      "name": "Black-lip Pearl",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 1800,
+      "stack_limit": 20,
+      "icon_id": "black_lip_pearl",
+      "description": "A dark pearl, peacock green and grey. Found in giant clams, more rarely.",
+      "sea": true
+    },
+    "gem_darklight_pearl": {
+      "name": "Darklight Pearl",
+      "material_type": "gem",
+      "profession": "mining",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 3600,
+      "stack_limit": 20,
+      "icon_id": "darklight_pearl",
+      "description": "A deep blue pearl that glows from inside. Found in giant clams, almost never.",
+      "sea": true
+    },
+    "gem_red_coral_cabochon": {
+      "name": "Red Coral Cabochon",
+      "material_type": "gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 1100,
+      "stack_limit": 20,
+      "icon_id": "red_coral_cabochon",
+      "description": "Red coral polished into a glossy dome, ready for a setting.",
+      "sea": true
+    },
+    "gem_abalone_inlay": {
+      "name": "Abalone Inlay",
+      "material_type": "gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 800,
+      "stack_limit": 20,
+      "icon_id": "abalone_inlay",
+      "description": "A flat oval of polished abalone, its rainbow sheen ready to set into silver.",
+      "sea": true
+    },
+    "gem_deepglass_lens": {
+      "name": "Deepglass Lens",
+      "material_type": "gem",
+      "profession": "jewelcrafting",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 1300,
+      "stack_limit": 20,
+      "icon_id": "deepglass_lens",
+      "description": "A lens of polished deepglass in a brass ring, with a glow in its centre.",
+      "sea": true
+    },
+    "cloth_sea_silk": {
+      "name": "Sea Silk",
+      "material_type": "cloth",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 360,
+      "stack_limit": 20,
+      "icon_id": "sea_silk",
+      "description": "Golden-bronze threads the Brine Court spin from shells. Their naga carry it, and so do the deep's other folk.",
+      "sea": true
+    },
+    "bolt_sea_silk": {
+      "name": "Bolt of Sea Silk",
+      "material_type": "bolt",
+      "profession": "tailoring",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 1080,
+      "stack_limit": 20,
+      "icon_id": "sea_silk_bolt",
+      "description": "Sea silk woven into cloth that shimmers like the water over a reef.",
+      "sea": true
+    },
+    "pearl_dust": {
+      "name": "Pearl Dust",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "skill_range": [
+        305,
+        325,
+        340,
+        355
+      ],
+      "sell_price": 400,
+      "stack_limit": 20,
+      "icon_id": "pearl_dust",
+      "description": "Glittering white dust, left behind when sea-made gear is disenchanted.",
+      "sea": true
+    },
+    "tide_essence": {
+      "name": "Tide Essence",
+      "material_type": "enchant_mat",
+      "profession": "enchanting",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 900,
+      "stack_limit": 20,
+      "icon_id": "tide_essence",
+      "description": "A swirl of glowing water that holds itself together. The Abyss's lit things carry it.",
+      "sea": true
+    },
+    "part_pressure_valve": {
+      "name": "Pressure Valve",
+      "material_type": "part",
+      "profession": "engineering",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 700,
+      "stack_limit": 20,
+      "icon_id": "pressure_valve",
+      "description": "A goblin brass valve with a little dial gauge, built to keep the sea on the outside.",
+      "sea": true
+    },
+    "mob_ambergris": {
+      "name": "Ambergris",
+      "material_type": "mob_reagent",
+      "profession": "trade_goods",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 4000,
+      "stack_limit": 20,
+      "icon_id": "ambergris",
+      "description": "A waxy grey lump from the belly of something enormous. Cooks and alchemists fight over it.",
+      "sea": true
     }
   }
 }

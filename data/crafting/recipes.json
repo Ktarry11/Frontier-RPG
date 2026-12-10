@@ -574,6 +574,42 @@
             "kind": "material",
             "material_id": "plank_bloodbark"
           }
+        },
+        "plank_ironkelp": {
+          "name": "Ironkelp Plank",
+          "inputs": {
+            "wood_ironkelp_stalk": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "material",
+            "material_id": "plank_ironkelp"
+          },
+          "source": "trainer"
+        },
+        "plank_staghorn": {
+          "name": "Staghorn Timber",
+          "inputs": {
+            "wood_staghorn_coral": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "material",
+            "material_id": "plank_staghorn"
+          },
+          "source": "trainer"
+        },
+        "plank_black_coral": {
+          "name": "Black Coral Heartwood",
+          "inputs": {
+            "wood_black_coral": 1
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "material",
+            "material_id": "plank_black_coral"
+          },
+          "source": "trainer"
         }
       },
       "_staging_note": "staged_post_60 marks a recipe whose input material is authored, has art, and is deliberately NOT gatherable yet. Kyle, 2026-10-31: 'the last 20-25 items in leather, cloth, ore, wood are all POST-60 game... try to keep it 15 or less gatherables up until lvl 60.' Woodcutting's ladder is 40 woods; the first 15 are live (skill 0-170) and the remaining 25 go live when 60+ zones exist to hold them. validate_content skips these rather than reporting them as broken, because 'not built yet' and 'broken' look identical to a checker that only asks whether the input can be obtained today."
@@ -17415,6 +17451,24 @@
           "source": "vendor",
           "faction": "nine_banners",
           "_rare_ingredients_todo": true
+        },
+        "sea_bolt_sea_silk": {
+          "name": "Bolt of Sea Silk",
+          "skill_required": 305,
+          "skill_range": [
+            305,
+            320,
+            330,
+            340
+          ],
+          "source": "trainer",
+          "inputs": {
+            "cloth_sea_silk": 3
+          },
+          "output": {
+            "kind": "material",
+            "material_id": "bolt_sea_silk"
+          }
         }
       }
     },
