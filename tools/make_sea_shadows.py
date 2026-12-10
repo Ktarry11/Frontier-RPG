@@ -1,6 +1,7 @@
 """
 The deep's passing shadows (Kyle, 10 Dec 2026: "A large shadow going overhead once in a while", "Where the screen
-darkens a bit"). Soft top-down silhouettes of the sea's leviathans, seen from below as they pass over, written to
+darkens a bit"; "Shadows get bigger the further down we go"). Soft top-down silhouettes, small fish and schools for
+the Shallows, rays and turtles for the Kelp, and the sea's leviathans, seen from below as they pass over, written to
 assets/effects/life/shadow_sea_<shape>.png for world/underwater_effects' "overhead" look and the renderer's
 _draw_overhead. Every shape faces right; the renderer flips it for a pass going left.
 
@@ -80,10 +81,59 @@ def angler():
     return _finish(m)
 
 
+def _fish(d, cx, cy, L):
+    """One small fish, facing right: a body, a forked tail."""
+    d.ellipse((cx - L * 0.35, cy - L * 0.14, cx + L * 0.5, cy + L * 0.14), fill=255)
+    d.polygon([(cx - L * 0.3, cy), (cx - L * 0.55, cy - L * 0.18), (cx - L * 0.48, cy),
+               (cx - L * 0.55, cy + L * 0.18)], fill=255)
+
+
+def fish():
+    m = Image.new("L", (W, H), 0)
+    _fish(ImageDraw.Draw(m), 560, 256, 760)
+    return _finish(m, blur=10)
+
+
+def school():
+    import random
+    rnd = random.Random(7)
+    m = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(m)
+    for _ in range(26):
+        cx, cy = rnd.uniform(140, 900), 256 + rnd.gauss(0, 70)
+        _fish(d, cx, cy, rnd.uniform(70, 110))
+    return _finish(m, blur=6)
+
+
+def ray():
+    m = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(m)
+    d.polygon([(860, 256), (620, 40), (420, 200), (300, 256), (420, 312), (620, 472)], fill=255)   # the wings
+    d.ellipse((560, 200, 880, 312), fill=255)
+    d.line([(310, 256), (60, 262)], fill=255, width=12)                                           # the long tail
+    return _finish(m, blur=12)
+
+
+def turtle():
+    m = Image.new("L", (W, H), 0)
+    d = ImageDraw.Draw(m)
+    d.ellipse((330, 120, 730, 392), fill=255)                     # the shell
+    d.ellipse((720, 210, 840, 302), fill=255)                     # the head
+    d.polygon([(620, 160), (700, 30), (760, 50), (680, 190)], fill=255)     # the front flippers, swept
+    d.polygon([(620, 352), (700, 482), (760, 462), (680, 322)], fill=255)
+    d.polygon([(400, 170), (300, 120), (320, 190)], fill=255)    # the back flippers
+    d.polygon([(400, 342), (300, 392), (320, 322)], fill=255)
+    return _finish(m, blur=12)
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     made = {"shadow_sea_shark": shark(), "shadow_sea_serpent": serpent(),
-            "shadow_sea_angler": angler(), "shadow_sea_ghost": serpent(1.0, frills=True)}
+            "shadow_sea_angler": angler(), "shadow_sea_ghost": serpent(1.0, frills=True),
+            # Kyle, 10 Dec 2026: "small fish shadows in the shallows and medium size in kelp. Shadows get bigger the
+            # further down we go."
+            "shadow_sea_fish": fish(), "shadow_sea_school": school(), "shadow_sea_ray": ray(),
+            "shadow_sea_turtle": turtle()}
     for n, im in made.items():
         im.save(OUT / f"{n}.png")
     print("wrote", ", ".join(made))

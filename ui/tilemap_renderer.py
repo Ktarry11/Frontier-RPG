@@ -1815,9 +1815,10 @@ class TilemapRenderer:
         screen.set_clip(clip)
 
     # SOMETHING PASSING OVERHEAD (Kyle, 10 Dec 2026: "A large shadow going overhead once in a while", "Where the screen
-    # darkens a bit"). tilemap.overhead = {"shapes": ["shadow_sea_shark"], "every": (90, 180), "dur": (9, 13),
-    # "size": 1.15, "alpha": 0.5, "dim": 0.2}: now and then one huge silhouette (size is a fraction of the view's
-    # width) glides right across the view, and the whole view darkens as it passes, deepest when it's overhead.
+    # darkens a bit", "Shadows get bigger the further down we go"). tilemap.overhead = {"shapes": ["shadow_sea_shark"],
+    # "every": (90, 180), "dur": (9, 13), "size": 1.15, "alpha": 0.5, "dim": 0.2}: now and then one silhouette (size
+    # is a fraction of the view's width; a shape can carry its own as ["shadow_sea_ray", 0.6]) glides right across the
+    # view, and the whole view darkens as it passes, deepest when it's overhead.
     # Drawn over the light, so it blocks the rays too. Silent, like the leviathans it belongs to.
     _overhead_state = {}
 
@@ -1836,20 +1837,22 @@ class TilemapRenderer:
         if st["pass"] is None:
             if now < st["next"] or not cfg.get("shapes"):
                 return
-            name = random.choice(cfg["shapes"])
-            sw = int(w * cfg.get("size", 1.15))
+            pick = random.choice(cfg["shapes"])
+            name, size = (pick, cfg.get("size", 1.15)) if isinstance(pick, str) else pick
+            sw = int(w * size)
             img = get_landmark_sprite(f"{self.EFFECTS_DIR}life/{name}.png", sw, sw // 2)
             if img is None:
                 st["next"] = now + 60
                 return
-            right = random.random() < 0.5
-            if not right:
-                img = pygame.transform.flip(img, True, False)
-            y0, y1 = random.uniform(0.15, 0.85) * h, random.uniform(0.15, 0.85) * h
-            ang = math.degrees(math.atan2(-(y1 - y0), w + sw))
-            img = pygame.transform.rotate(img, ang if right else -ang)
-            x0, x1 = (-sw * 0.6, w + sw * 0.6) if right else (w + sw * 0.6, -sw * 0.6)
-            st["pass"] = {"img": img, "a": (x0, y0), "b": (x1, y1), "t0": now,
+            # any heading at all (Kyle: "make the shadows approach from different angles too... Not everything left
+            # to right"), its path crossing somewhere near the middle of the view; the shape faces along it
+            th = random.uniform(0, 2 * math.pi)
+            dx, dy = math.cos(th), math.sin(th)
+            img = pygame.transform.rotate(img, -math.degrees(th))
+            cx, cy = w * random.uniform(0.3, 0.7), h * random.uniform(0.3, 0.7)
+            reach = math.hypot(w, h) * 0.5 + max(img.get_width(), img.get_height()) * 0.5
+            st["pass"] = {"img": img, "a": (cx - dx * reach, cy - dy * reach), "b": (cx + dx * reach, cy + dy * reach),
+                          "t0": now,
                           "dur": random.uniform(*cfg.get("dur", (9, 13)))}
         p = st["pass"]
         u = (now - p["t0"]) / p["dur"]
