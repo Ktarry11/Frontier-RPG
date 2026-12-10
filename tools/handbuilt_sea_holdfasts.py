@@ -13,7 +13,8 @@ the Brink to the south.
     the Holdfasts: the root-knots in the middle of the floor
     the Crowned Eel Camp, west, and the Tide-Spire Outpost, east: the Brine Court's two outposts
     the Silt Fields, south-west
-    the Brink, south: the edge of the great reef wall (LATER_PORTALS: down to the Deep Coral, with the Coral)
+    the Brink, south: the edge of the great reef wall, and the way down it to the Deep Coral (100,110), gated on
+               the third breath
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (40,1) <-> The Kelp Halls: arrive (40,6) here, (70,112) there
@@ -36,10 +37,10 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(40, 1): "The Kelp Halls"}
-ARRIVALS = [(40, 6)]
-#: over the Brink and down the great reef wall to the Deep Coral (the Coral's first map, built next)
-LATER_PORTALS = {(100, 110): "The Reef Wall"}
+PORTALS = {(40, 1): "The Kelp Halls", (100, 110): "The Reef Wall"}
+ARRIVALS = [(40, 6), (100, 104)]
+#: over the Brink and down the great reef wall is a portal now (above), gated by the third breath
+LATER_PORTALS = {}
 START = (40, 6)
 
 #: the Brink: the floor ends and the reef wall falls away (south), and fissures in the silt
