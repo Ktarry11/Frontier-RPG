@@ -497,7 +497,8 @@ ZONE_BIOME = {
     "The Glow Plains": "tropical",
     "The Lantern Trench": "tropical",
     "Bellmoor": "tropical",
-    "Tidelight": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
+    "Tidelight": "tropical",
+    "Lastglow": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
 
     # Savanna/scrubland (The Barrens - Central/Northern/Southern, Crossroads,
     # Camp Taurajo). Ratchet (port town) and Orgrimmar (urban capital) are

@@ -32,7 +32,8 @@ BREATHS = [(("The Outer Reef", 130, 62), "pw_the_second_breath"), (("The Holdfas
            (("The Glow Plains", 110, 128), "db_a_spark_of_the_glow")]
 MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
         "The Reef Wall", "The Coral Gardens", "The Brine Marches",
-        "The Glow Plains", "The Lantern Trench", "Bellmoor", "Tidelight")
+        "The Glow Plains", "The Lantern Trench", "Bellmoor", "Tidelight",
+        "Lastglow")
 
 
 def _play(qm):

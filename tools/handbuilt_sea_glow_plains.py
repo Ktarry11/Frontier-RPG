@@ -24,6 +24,7 @@ ORIENTATION FOLLOWS THE OVERWORLD: down off the Coral Gardens' Lightless Shelf, 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (60,1) <-> The Coral Gardens: arrive (60,6) here, (140,86) there
   portal   (110,128) <-> The Lantern Trench: arrive (110,122) here, (70,6) there
+  portal   (90,12) <-> Lastglow, the Oaren's vigil: arrive (90,16) here, (50,6) there
 """
 import numpy as np
 
@@ -39,8 +40,8 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(60, 1): "The Coral Gardens", (110, 128): "The Lantern Trench"}
-ARRIVALS = [(60, 6), (110, 122)]
+PORTALS = {(60, 1): "The Coral Gardens", (110, 128): "The Lantern Trench", (90, 12): "Lastglow"}
+ARRIVALS = [(60, 6), (110, 122), (90, 16)]
 LATER_PORTALS = {}
 START = (60, 6)
 
