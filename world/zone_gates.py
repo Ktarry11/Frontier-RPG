@@ -21,6 +21,7 @@ ZONE_MIN_LEVEL = {
     "The Outer Reef": 60,
     "The Sunlit Canopy": 60,
     "The Kelp Halls": 60,
+    "The Holdfasts": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -38,6 +39,7 @@ ZONE_FALLBACK = {
     "The Outer Reef": ("Booty Bay", 97, 36),
     "The Sunlit Canopy": ("Booty Bay", 97, 36),
     "The Kelp Halls": ("Booty Bay", 97, 36),
+    "The Holdfasts": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
