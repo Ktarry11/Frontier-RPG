@@ -48,8 +48,12 @@ def _ladder(kind):
     from pathlib import Path
     mats = json.loads((Path(__file__).resolve().parent.parent / "data/gathering/materials.json").read_text(encoding="utf-8"))
     mats = mats.get("materials", mats)
+    # The sea's materials (tools/build_sea_materials.py, "sea": true) are the sea's own, by depth, and stand on no
+    # ladder: at skill 302-305 they'd otherwise become the "two lowest top-tier rungs" (LEVEL60_TOP) every heroic and
+    # guild contract is built on. They're still post-game by their skill (is_postgame).
     return sorted(((mid, m["skill_range"][0]) for mid, m in mats.items()
-                   if m.get("material_type") == kind and m.get("skill_range")), key=lambda t: (t[1], t[0]))
+                   if m.get("material_type") == kind and m.get("skill_range") and not m.get("sea")),
+                  key=lambda t: (t[1], t[0]))
 
 
 def pre60_ladder(kind):
@@ -127,10 +131,51 @@ def in_mulgore(zone_name=None):
 
 
 def mulgore_pool(kind, level, zone_name=None):
-    """{material id: weight} for a level 60 monster in Mulgore, or {} anywhere else."""
-    if int(level) < HIGH_TIER_FLOOR or not in_mulgore(zone_name):
+    """{material id: weight} for a level 60 monster in Mulgore or the sea, or {} anywhere else.
+
+    The sea (claude/underwater_zone_brief.md, 10 Dec 2026) has its own materials by depth, kept in
+    SEA_POOLS: Sea Silk off its humanoids, and reefshark and stingray hides off its beasts. One hook for
+    both, so the cloth and leather rolls ask the same question they always did."""
+    if int(level) < HIGH_TIER_FLOOR:
         return {}
-    return dict(MULGORE_POOLS.get(kind, {}))
+    if in_mulgore(zone_name):
+        return dict(MULGORE_POOLS.get(kind, {}))
+    return sea_pool(kind, zone_name)
+
+
+#: The sea's own cloth and leather, by depth (tools/build_sea_materials.py writes the materials). Kyle: "cloth
+#: is from humanoids... leather from beasts". Leviathan Scale isn't here: it comes off the leviathans and the
+#: Abyss's great beasts by name (data/creatures/sea_mob_materials.json).
+SEA_TIERS = {
+    "shallows": ("The Pearl Lagoon", "The Outer Reef"),
+    "kelp": ("The Sunlit Canopy", "The Kelp Halls", "The Holdfasts"),
+    "coral": ("The Reef Wall", "The Coral Gardens", "The Brine Marches"),
+    "abyss": ("The Glow Plains", "The Lantern Trench"),
+}
+SEA_POOLS = {
+    "shallows": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 3, "leather_stingray_hide": 1}},
+    "kelp": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 3, "leather_stingray_hide": 1}},
+    "coral": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 1, "leather_stingray_hide": 3}},
+    "abyss": {"cloth": {"cloth_sea_silk": 1}, "leather": {"leather_reefshark_hide": 1, "leather_stingray_hide": 3}},
+}
+
+
+def sea_tier(zone_name=None):
+    """'shallows', 'kelp', 'coral' or 'abyss' for a sea map, else None."""
+    z = zone_name if zone_name is not None else _ACTIVE_ZONE
+    if not z:
+        return None
+    from world.zone_keys import zone_key
+    k = zone_key(z)
+    for tier, maps in SEA_TIERS.items():
+        if k in {zone_key(m) for m in maps}:
+            return tier
+    return None
+
+
+def sea_pool(kind, zone_name=None):
+    tier = sea_tier(zone_name)
+    return dict(SEA_POOLS.get(tier, {}).get(kind, {})) if tier else {}
 
 
 def first_top_tiers():
@@ -168,6 +213,11 @@ def is_pure_60(zone_name):
         # combat passes a key ("eastern_plaguelands"), the bands are keyed by display name
         key = str(zone_name).lower().replace(" ", "_").replace("'", "")
         b = next((v for k, v in _load().items() if k.lower().replace(" ", "_").replace("'", "") == key), None)
+    if not b:
+        # ...or the game's zone key, which drops a leading "The" (node_pools.json: "The Pearl Lagoon" -> pearl_lagoon)
+        from world.zone_keys import zone_key
+        key = zone_key(zone_name)
+        b = next((v for k, v in _load().items() if zone_key(k) == key), None)
     return bool(b) and int(b[0]) >= HIGH_TIER_FLOOR and int(b[1]) >= HIGH_TIER_FLOOR
 
 
