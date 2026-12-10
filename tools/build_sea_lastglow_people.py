@@ -22,12 +22,16 @@ from world.zone_keys import zone_key  # noqa: E402
 M, F = "male", "female"
 HOME = zone_key(KC.NAME)
 
-SERVICES = {}
+SERVICES = {"lg_guest_keeper": ["inn"]}
 
 #: vendor_id -> (name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
 VENDORS = {}
 #: npc_id -> (name, race, gender, variant, facing, greeting); variant is the place in race_registry._OAREN_VARIANTS
 AMBIENT = {
+    "lg_guest_keeper": ("Keeper of the Guest Stones", "oaren", M, 8, "down",
+                        "Anyone who comes down this far gets a stone to rest on and a light kept on for them, and "
+                        "that's my work. The surface folk sleep badly here, because it's so quiet, so I hum for them "
+                        "until they drift off."),
     "lg_door_keeper": ("Keeper of the Sealed Door", "oaren", F, 45, "down",
                        "My light's nearly out, because I'm in mourning, and I've been in mourning a very long time. I "
                        "keep the memory of the door below, and of everyone who went behind it. Don't ask me to open "

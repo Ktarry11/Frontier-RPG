@@ -22,7 +22,7 @@ from world.zone_keys import zone_key  # noqa: E402
 M, F = "male", "female"
 HOME = zone_key(KC.NAME)
 
-SERVICES = {}
+SERVICES = {"td_guest_keeper": ["inn"]}    # the Guest Mat is the city's inn
 
 #: vendor_id -> (name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
 VENDORS = {}

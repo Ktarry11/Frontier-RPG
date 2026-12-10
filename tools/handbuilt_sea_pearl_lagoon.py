@@ -117,6 +117,10 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 
 NPC_POSITIONS = {}
 
+#: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the
+#: record and the node; Kyle, 10 Dec 2026: "maybe a way to move between them")
+KEEPERS = {"cur_anchor_line": (76, 50)}
+
 
 def fields(gx, gy):
     return SPEC.fields(gx, gy)
@@ -158,7 +162,7 @@ def build_layout():
     AL = E.make_layout_class(SPEC, NAME,
                              "The floor of Pearlwatch's lagoon: pale sand in the sun, seagrass meadows, coral heads and "
                              "the giant clam beds, with the reef falling away into the blue all round.",
-                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, NPC_POSITIONS)
+                             "Eastern Kingdoms - The Eastern Sea", PORTALS, ARRIVALS, {**NPC_POSITIONS, **KEEPERS})
     L = AL()
     E.terrain(L)
     open_the_drop(L)
