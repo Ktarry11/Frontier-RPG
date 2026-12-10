@@ -435,7 +435,15 @@ class PortalManager:
             },
             "The Coral Gardens": {
                 (1, 60): ("The Reef Wall", 152, 108),            # back west to the foot of the wall
-                # (146,88) off the Lightless Shelf to the Abyss goes in with the Abyss
+                (146, 88): ("The Glow Plains", 60, 6),           # off the Lightless Shelf into the dark (the fourth breath)
+            },
+            "The Glow Plains": {
+                (60, 1): ("The Coral Gardens", 140, 86),         # back up the shelf to the gardens
+                (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
+            },
+            "The Lantern Trench": {
+                (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains
+                # (70,148) the Drowned Lantern's door: the heroic dungeon, after all the sea's zones
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====

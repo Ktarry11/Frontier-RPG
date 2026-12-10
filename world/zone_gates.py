@@ -25,6 +25,8 @@ ZONE_MIN_LEVEL = {
     "The Reef Wall": 60,
     "The Coral Gardens": 60,
     "The Brine Marches": 60,
+    "The Glow Plains": 60,
+    "The Lantern Trench": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -46,6 +48,8 @@ ZONE_FALLBACK = {
     "The Reef Wall": ("Booty Bay", 97, 36),
     "The Coral Gardens": ("Booty Bay", 97, 36),
     "The Brine Marches": ("Booty Bay", 97, 36),
+    "The Glow Plains": ("Booty Bay", 97, 36),
+    "The Lantern Trench": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
@@ -101,7 +105,7 @@ PORTAL_NEEDS_QUEST = {
     ("The Holdfasts", 100, 110): ("kf_the_third_breath",
                                   "You lean out over the Brink and the pearl goes cold against your throat. The wall "
                                   "drops further than a Kelp pearl can carry you."),
-    # the fourth breath: off the Lightless Shelf down to the Darklight Abyss (the portal goes in with the Abyss)
+    # the fourth breath: off the Lightless Shelf down to the Darklight Abyss
     ("The Coral Gardens", 146, 88): ("cw_the_fourth_breath",
                                      "You look down off the end of the Shelf into the dark, and the pearl goes cold. "
                                      "Your pearl's breath stops at the coral, and the dark goes deeper than that."),

@@ -30,7 +30,8 @@ BOAT, DIVE = ("Booty Bay", 100, 36), ("Pearlwatch", 70, 52)
 BREATHS = [(("The Outer Reef", 130, 62), "pw_the_second_breath"), (("The Holdfasts", 100, 110), "kf_the_third_breath"),
            (("The Coral Gardens", 146, 88), "cw_the_fourth_breath")]
 MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
-        "The Reef Wall", "The Coral Gardens", "The Brine Marches")
+        "The Reef Wall", "The Coral Gardens", "The Brine Marches",
+        "The Glow Plains", "The Lantern Trench")
 
 
 def _play(qm):
