@@ -5863,6 +5863,7 @@ def _build_all_zones():
     from tools import handbuilt_sea_holdfasts as dsho
     from tools import handbuilt_sea_reef_wall as dsrw
     from tools import handbuilt_sea_coral_gardens as dscg
+    from tools import handbuilt_sea_brine_marches as dsbm
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
@@ -6121,6 +6122,7 @@ def _build_all_zones():
         "The Holdfasts": dsho.generate_sea_holdfasts(),           # the Kelp Forest: the floor, the Brine Court's outposts
         "The Reef Wall": dsrw.generate_sea_reef_wall(),           # the Deep Coral: the ledges down the great wall
         "The Coral Gardens": dscg.generate_sea_coral_gardens(),   # the Deep Coral: the Oaren's planted reef
+        "The Brine Marches": dsbm.generate_sea_brine_marches(),   # the Deep Coral: the Brine Court's ground, the Throne's door
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town

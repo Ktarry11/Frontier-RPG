@@ -427,7 +427,11 @@ class PortalManager:
             "The Reef Wall": {
                 (80, 1): ("The Holdfasts", 100, 104),            # back up over the Brink to the forest floor
                 (158, 108): ("The Coral Gardens", 6, 60),        # east along the foot to the gardens
-                # (60,128) to the Brine Marches goes in with that map
+                (60, 128): ("The Brine Marches", 60, 6),         # south onto the Brine Court's ground
+            },
+            "The Brine Marches": {
+                (60, 1): ("The Reef Wall", 60, 122),             # back up to the foot of the wall
+                # (80,116) the Coral Throne's door: the heroic dungeon, after all the sea's zones
             },
             "The Coral Gardens": {
                 (1, 60): ("The Reef Wall", 152, 108),            # back west to the foot of the wall
