@@ -12,6 +12,9 @@
   CC1  17 Deep Coral creatures (5x4, 3 empty) -> assets/creatures/<name>.png (claude/underwater_coral_art_prompts.md)
   CT1  12 Deep Coral ground tiles (4x3)       -> assets/tiles/sea/ground/<name>.png
   CP1  20 Deep Coral props and structures (5x4) -> assets/tiles/sea/props/<name>.png
+  AC1  13 Darklight Abyss creatures (4x4, 3 empty) -> assets/creatures/<name>.png (claude/underwater_abyss_art_prompts.md)
+  AT1  12 Darklight Abyss ground tiles (4x3)  -> assets/tiles/sea/ground/<name>.png
+  AP1  20 Darklight Abyss props (5x4)         -> assets/tiles/sea/props/<name>.png
 
 Buildings and props are keyed by magenta-ness (tools/slice_sea_backdrops.key_out), every piece of a sprite kept (a net
 between two poles, a lantern on its post), then trimmed to what's left. Sources in assets/source_art/sea/.
@@ -156,6 +159,23 @@ def _rim_dekey(k, width=4):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
 
 
+def _unmix_key(k):
+    """Smoke, slime, wisps and ghost-trails are drawn half see-through, so the magenta behind them is mixed into their
+    colour all through, not just at the rim. Wherever a pixel leans toward the key itself (red and blue nearly equal and
+    well over green), take that much magenta back out: c = a*fg + m*key, so the art's colour is (c - m*key)/(1 - m)
+    and its alpha drops by the same m. Real violet is bluer than the key, so it's left alone."""
+    a = np.asarray(k).astype(np.float32)
+    r, g, b, al = a[..., 0], a[..., 1], a[..., 2], a[..., 3]
+    keyish = np.abs(r - b) < 60
+    m = np.clip((np.minimum(r, b) - g) / 255.0 * 1.15, 0, 0.92) * keyish
+    keep = 1.0 - m
+    a[..., 0] = np.clip((r - m * 255.0) / keep, 0, 255)
+    a[..., 1] = np.clip(g / keep, 0, 255)
+    a[..., 2] = np.clip((b - m * 255.0) / keep, 0, 255)
+    a[..., 3] = al * keep
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+
+
 CORAL_CREATURES = ["coral_reef_shark", "coral_wall_grouper", "coral_banded_sea_krait", "coral_ledge_lionfish",
                    "coral_old_hammerhead", "coral_crown_of_thorns_devourer", "coral_bumphead_brute",
                    "coral_garden_octopus", "coral_pallid_polyp", "coral_brine_court_coral_cutter",
@@ -169,7 +189,23 @@ CORAL_PROPS = ["dc_oaren_lightpost", "dc_brain_coral_ring", "dc_trained_fan", "d
                "dc_bleached_cluster", "dc_naga_barracks", "dc_spawning_pen", "dc_guard_post", "dc_weapon_rack",
                "dc_sythara_statue", "dc_throne_door", "dc_causeway_pillar", "dc_anemone_garden", "dc_giant_clam",
                "dc_coral_overhang"]
-CORAL_NAMES = set(CORAL_CREATURES) | set(CORAL_PROPS)
+ABYSS_CREATURES = ["abyss_abyssal_lanternfish", "abyss_gulper_eel", "abyss_vent_crawler", "abyss_darklight_siphonophore",
+                   "abyss_drowned_deepcaller", "abyss_smoker_elemental", "abyss_the_vent_king", "abyss_trench_hagfish",
+                   "abyss_whisperspawn", "abyss_drowned_thrall", "abyss_whisper_wisp", "abyss_trench_horror",
+                   "abyss_the_hollow_diver"]
+ABYSS_TILES = ["ab_glow_silt", "ab_glow_meadow", "ab_glow_coral_rock", "ab_bacterial_mat", "ab_vent_basalt",
+               "ab_mineral_crust", "ab_vent_ash", "ab_tube_worm_bed", "ab_trench_rock", "ab_whisper_silt",
+               "ab_oaren_paving", "ab_bone_ooze"]
+ABYSS_PROPS = ["ab_black_smoker", "ab_vent_cluster", "ab_ore_vent", "ab_tube_worms", "ab_vent_rock", "ab_sea_pen",
+               "ab_glow_anemones", "ab_glow_fan", "ab_glass_sponge", "ab_deep_clam", "ab_trench_ledge",
+               "ab_bones_helmet", "ab_figurehead", "ab_whispering_crack", "ab_dead_veil", "ab_lantern_door",
+               "ab_dark_lightpost", "ab_fallen_lightpost", "ab_oaren_ring", "ab_oaren_shrine"]
+#: half see-through art (smoke, slime, wisps, ghost-trails): the magenta is unmixed all through, not just at the rim
+SMOKY = {"abyss_whisper_wisp", "abyss_smoker_elemental", "abyss_trench_hagfish", "abyss_darklight_siphonophore",
+         "abyss_the_hollow_diver", "abyss_drowned_deepcaller", "abyss_drowned_thrall", "abyss_trench_horror",
+         "abyss_whisperspawn", "abyss_gulper_eel", "ab_dead_veil"}
+#: the Coral's and the Abyss's sheets are full of real violet, rose and purple: the key-only rim cleanup
+CORAL_NAMES = set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | set(ABYSS_PROPS)
 
 
 def grid(sheet, cols, rows, names=None):
@@ -182,6 +218,8 @@ def grid(sheet, cols, rows, names=None):
             if name is None and names:
                 break
             k = _drop_scraps(key_out(cell, feather=2, despill=30 if name in KELP_GREEN else None))
+            if name in SMOKY:
+                k = _unmix_key(k)
             if name in CORAL_NAMES:
                 k = _rim_dekey(k)
             elif names:
@@ -227,10 +265,19 @@ def main(preview=None):
     for name, im in zip(CORAL_CREATURES, grid(Image.open(SRC / "cc1_creatures.png"), 5, 4, CORAL_CREATURES)):
         im.save(cd / f"{name}.png")
         made[name] = im
-    print(f"{len(TILES) + len(KELP_TILES) + len(CORAL_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS) + len(CORAL_PROPS)} props, "
-          f"{len(KELP_CREATURES) + len(CORAL_CREATURES)} creatures")
+    for name, im in zip(ABYSS_TILES, tiles(Image.open(SRC / "at1_tiles.png"), 4, 3)):
+        im.save(td / f"{name}.png")
+        made[name] = im
+    for name, im in zip(ABYSS_PROPS, grid(Image.open(SRC / "ap1_props.png"), 5, 4, ABYSS_PROPS)):
+        im.save(pd / f"{name}.png")
+        made[name] = im
+    for name, im in zip(ABYSS_CREATURES, grid(Image.open(SRC / "ac1_creatures.png"), 4, 4, ABYSS_CREATURES)):
+        im.save(cd / f"{name}.png")
+        made[name] = im
+    print(f"{len(TILES) + len(KELP_TILES) + len(CORAL_TILES) + len(ABYSS_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS) + len(CORAL_PROPS) + len(ABYSS_PROPS)} props, "
+          f"{len(KELP_CREATURES) + len(CORAL_CREATURES) + len(ABYSS_CREATURES)} creatures")
     if preview:
-        sheet = Image.new("RGBA", (8 * 160, 19 * 170), (50, 60, 70, 255))
+        sheet = Image.new("RGBA", (8 * 160, 25 * 170), (50, 60, 70, 255))
         for i, (n, im) in enumerate(made.items()):
             t = im.convert("RGBA")
             s = 150 / max(t.size)

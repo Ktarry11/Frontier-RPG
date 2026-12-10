@@ -188,27 +188,30 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Trench Lip: the last of the plains' glow
-    for (x, y, n, h) in [(30, 10, "dc_anemone_garden", 4), (96, 10, "dc_pillar_coral", 5), (118, 14, "sea_glow_clam", 3),
-                         (48, 16, "dc_black_coral_tree", 6)]:
+    # ---- the Trench Lip: the last of the plains' glow (Kyle's AP1)
+    for (x, y, n, h) in [(30, 10, "ab_glow_anemones", 4), (96, 10, "ab_sea_pen", 5), (118, 14, "ab_deep_clam", 3),
+                         (48, 16, "ab_glass_sponge", 5)]:
         P(SEA, n, x, y, h)
-    # ---- the Descent: bleached coral and black coral trees, the glow thinning
-    for (x, y, n, h) in [(54, 44, "dc_bleached_cluster", 4), (100, 46, "dc_black_coral_tree", 6), (32, 74, "sea_glow_clam", 3),
-                         (70, 76, "dc_bleached_cluster", 4), (104, 74, "dc_black_coral_tree", 6)]:
+    # ---- the Descent: the glow thinning, bones and an old wreck's figurehead, dead veils drifting
+    for (x, y, n, h) in [(54, 44, "ab_bones_helmet", 4), (100, 46, "ab_figurehead", 5), (32, 74, "ab_glow_fan", 4),
+                         (70, 76, "ab_bones_helmet", 4)]:
         P(SEA, n, x, y, h)
-    # ---- the Ghost's Hollow: bleached things round where it rests
-    for (x, y) in [(22, 56), (34, 58), (28, 62)]:
-        P(SEA, "dc_bleached_cluster", x, y, 4)
-    # ---- the Whispering Ledges: almost nothing lives here
-    for (x, y, n, h) in [(60, 108, "dc_bleached_cluster", 4), (98, 108, "sea_barnacle_rock", 3)]:
-        P(SEA, n, x, y, h)
-    # ---- the Lantern Floor: the old pale stone, the Oaren's light-posts dark and fallen, and their shrine before the door
-    for (x, y) in [(52, 128), (88, 128), (56, 140), (84, 140)]:
-        P(SEA, "dc_oaren_lightpost", x, y, 5)
-    P(SEA, "dc_oaren_lantern_shrine", 70, 128, 6)
-    P(SEA, "dc_giant_clam", 44, 138, 3)
-    P(SEA, "dc_bleached_cluster", 98, 138, 4)
-
+    for (x, y) in [(86, 40), (60, 70)]:
+        P(SEA, "ab_dead_veil", x, y, 4, solid=False)
+    # ---- the Ghost's Hollow: dead veils and bones where it rests
+    P(SEA, "ab_dead_veil", 26, 56, 5, solid=False)
+    P(SEA, "ab_bones_helmet", 34, 60, 4)
+    # ---- the Whispering Ledges: whispering cracks in the rock, the green light coming up out of them
+    for (x, y) in [(60, 108), (98, 108), (30, 104)]:
+        P(SEA, "ab_whispering_crack", x, y, 4)
+    # ---- the Lantern Floor: the Oaren's sealed door, their light-posts dark or fallen, a stone ring, the last shrine
+    P(SEA, "ab_lantern_door", 70, 145, 8)
+    for (x, y) in [(52, 128), (88, 128), (56, 140)]:
+        P(SEA, "ab_dark_lightpost", x, y, 5)
+    P(SEA, "ab_fallen_lightpost", 84, 140, 4)
+    P(SEA, "ab_oaren_ring", 70, 128, 4, solid=False)
+    P(SEA, "ab_oaren_shrine", 44, 136, 5)
+    P(SEA, "ab_bones_helmet", 98, 136, 4)
 
 def register_baked(zone):
     import os
