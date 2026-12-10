@@ -34,6 +34,7 @@ SP = "assets/tiles/stranglethorn/props/"
 AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
+SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
 PORTALS = {(1, 60): "The Pearl Lagoon"}
 ARRIVALS = [(6, 60)]
@@ -99,7 +100,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.2
 GRADE = None
 #: the seabed under water, not a beach: everything cooled toward aqua (Kyle: "try to really make it look underwater")
-TINT = (0.86, 0.99, 1.04)
+TINT = (0.93, 1.0, 1.02)
 DROP = None
 GAPS = [("ell", 6, 60, 5, 4)]
 
@@ -182,23 +183,29 @@ def dress(L):
     P(SP, "stv_strongbox", 18, 104, 2)
     # ---- the Back Reef: coral heads and seagrass
     for (x, y, n, d, h) in [(20, 24, "az_coral_cluster", AZ, 5), (40, 18, "stv_brain_coral", SP, 4),
-                            (14, 44, "coral_reef_outcrop", CP, 5), (44, 46, "stv_coral_outcrop", SP, 4),
-                            (34, 34, "grotto_kelp_stalks", DP, 5), (48, 74, "az_coral_cluster", AZ, 4),
-                            (16, 66, "stv_sea_fans", SP, 4), (50, 30, "stv_brain_coral", SP, 3)]:
+                            (14, 44, "sea_table_coral", SEA, 5), (44, 46, "sea_tube_sponges", SEA, 4),
+                            (34, 34, "sea_kelp_clump", SEA, 5), (48, 74, "az_coral_cluster", AZ, 4),
+                            (16, 66, "sea_sea_fan", SEA, 4), (50, 30, "stv_brain_coral", SP, 3)]:
         P(d, n, x, y, h)
     # ---- the Spurs: sea fans at the tips, coral all along them
-    for (x, y, n, d, h) in [(66, 16, "stv_coral_outcrop", SP, 4), (100, 18, "az_coral_cluster", AZ, 4),
-                            (116, 15, "stv_sea_fans", SP, 4), (70, 40, "az_coral_cluster", AZ, 4),
-                            (100, 38, "stv_brain_coral", SP, 4), (120, 39, "stv_sea_fans", SP, 4),
+    for (x, y, n, d, h) in [(66, 16, "sea_tube_sponges", SEA, 4), (100, 18, "az_coral_cluster", AZ, 4),
+                            (116, 15, "sea_sea_fan", SEA, 4), (70, 40, "az_coral_cluster", AZ, 4),
+                            (100, 38, "stv_brain_coral", SP, 4), (120, 39, "sea_sea_fan", SEA, 4),
                             (72, 62, "stv_brain_coral", SP, 3), (104, 66, "az_coral_cluster", AZ, 4),
-                            (68, 86, "coral_reef_outcrop", CP, 4), (110, 84, "stv_sea_fans", SP, 4),
-                            (64, 104, "az_coral_cluster", AZ, 4), (104, 104, "stv_sea_fans", SP, 4),
-                            (88, 104, "stv_coral_outcrop", SP, 3), (80, 42, "az_coral_arch", AZ, 6)]:
+                            (68, 86, "sea_table_coral", SEA, 4), (110, 84, "sea_sea_fan", SEA, 4),
+                            (64, 104, "az_coral_cluster", AZ, 4), (104, 104, "sea_sea_fan", SEA, 4),
+                            (88, 104, "sea_tube_sponges", SEA, 3), (80, 42, "az_coral_arch", AZ, 6)]:
         P(d, n, x, y, h)
     for (x, y) in [(60, 20), (86, 38), (110, 62), (92, 88), (70, 108), (32, 50)]:
-        P(SP, "stv_urchins", x, y, 2, solid=False)
+        P(SEA, "sea_sea_stars", x, y, 2, solid=False)
+    # barnacled rock round the wrecks, anemones and table coral out on the spurs
+    for (x, y) in [(10, 92), (34, 112), (46, 90)]:
+        P(SEA, "sea_barnacle_rock", x, y, 3)
+    for (x, y, n, h) in [(76, 16, "sea_anemone_bed", 3), (92, 42, "sea_table_coral", 4), (96, 60, "sea_anemone_bed", 3),
+                         (84, 86, "sea_table_coral", 4), (94, 106, "sea_anemone_bed", 3), (114, 40, "sea_tube_sponges", 3)]:
+        P(SEA, n, x, y, h)
     # ---- the Drop-off: the last coral before the wall
-    P(SP, "stv_sea_fans", 126, 58, 5)
+    P(SEA, "sea_sea_fan", 126, 58, 5)
     P(AZ, "az_coral_cluster", 124, 68, 4)
 
 

@@ -56,7 +56,9 @@ _DIRS = [AP, XP, GP, "assets/tiles/barrens/props/", "assets/tiles/dungeon_props/
          # the Searing Gorge's own (SG4, Kyle's art 8 Dec 2026): the turf houses and the wellhead
          "assets/tiles/searing_gorge/props/", "assets/tiles/burning_steppes/props/",
          # Pearlwatch (9 Dec 2026, before its sheet): the Echo Isles' palms
-         "assets/tiles/echo_isles/props/"]
+         "assets/tiles/echo_isles/props/",
+         # Pearlwatch's own (Kyle's PP1, 9 Dec 2026)
+         "assets/tiles/sea/props/"]
 INDEX = {}
 for _d in _DIRS:
     if os.path.isdir(_d):

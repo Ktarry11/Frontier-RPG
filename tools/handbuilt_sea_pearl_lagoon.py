@@ -36,6 +36,7 @@ SP = "assets/tiles/stranglethorn/props/"
 AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
+SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
 PORTALS = {(70, 52): "Pearlwatch", (138, 56): "The Outer Reef"}
 ARRIVALS = [(70, 56), (134, 56)]
@@ -100,7 +101,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.2
 GRADE = None
 #: the seabed under water, not a beach: everything cooled toward aqua (Kyle: "try to really make it look underwater")
-TINT = (0.86, 0.99, 1.04)
+TINT = (0.93, 1.0, 1.02)
 DROP = None
 GAPS = [("ell", 70, 54, 6, 4)]
 
@@ -178,33 +179,37 @@ def dress(L):
     # ---- the Anchor Line: the platform's anchor, its chain going up into the light
     P(SP, "stv_anchor", 74, 50, 3)
     # ---- the Clam Beds: the giant clams and the divers' marker stones
-    for (x, y, n, d, h) in [(24, 70, "az_giant_clam", AZ, 4), (34, 66, "grotto_giant_clam", DP, 4),
-                            (42, 78, "az_giant_clam", AZ, 4), (28, 84, "grotto_giant_clam", DP, 4),
-                            (18, 78, "az_giant_clam", AZ, 3), (40, 90, "az_giant_clam", AZ, 3),
+    for (x, y, n, d, h) in [(24, 70, "az_giant_clam", AZ, 4), (34, 66, "sea_glow_clam", SEA, 3),
+                            (42, 78, "az_giant_clam", AZ, 4), (28, 84, "sea_glow_clam", SEA, 3),
+                            (18, 78, "az_giant_clam", AZ, 3), (40, 90, "sea_glow_clam", SEA, 3),
                             (48, 70, "stv_clam", SP, 2), (30, 92, "stv_clam", SP, 2), (16, 66, "stv_shells", SP, 2)]:
         P(d, n, x, y, h)
     # ---- the Seagrass Meadows: kelp tufts and a few sea fans in the grass
-    for (x, y, n, d, h) in [(48, 18, "grotto_kelp_stalks", DP, 5), (72, 16, "grotto_kelp_stalks", DP, 5),
-                            (84, 24, "stv_sea_fans", SP, 4), (110, 16, "grotto_kelp_stalks", DP, 5),
-                            (40, 28, "stv_sea_fans", SP, 3)]:
+    for (x, y, n, d, h) in [(48, 18, "sea_kelp_clump", SEA, 5), (72, 16, "sea_kelp_clump", SEA, 5),
+                            (84, 24, "sea_sea_fan", SEA, 4), (110, 16, "sea_kelp_clump", SEA, 5),
+                            (40, 28, "sea_sea_fan", SEA, 3)]:
         P(d, n, x, y, h)
     # ---- the Bommie Field and the coral heads all over the floor
     for (x, y, n, d, h) in [(104, 66, "az_coral_cluster", AZ, 5), (116, 72, "stv_brain_coral", SP, 4),
-                            (100, 80, "coral_reef_outcrop", CP, 5), (122, 88, "stv_coral_outcrop", SP, 4),
+                            (100, 80, "sea_table_coral", SEA, 5), (122, 88, "sea_tube_sponges", SEA, 4),
                             (112, 92, "az_coral_cluster", AZ, 4), (96, 92, "stv_brain_coral", SP, 4),
-                            (88, 66, "stv_coral_outcrop", SP, 4), (124, 40, "az_coral_cluster", AZ, 4),
-                            (82, 44, "stv_brain_coral", SP, 3), (56, 44, "stv_coral_outcrop", SP, 3),
-                            (16, 46, "coral_reef_outcrop", CP, 4), (20, 22, "az_coral_cluster", AZ, 4),
+                            (88, 66, "sea_tube_sponges", SEA, 4), (124, 40, "az_coral_cluster", AZ, 4),
+                            (82, 44, "stv_brain_coral", SP, 3), (56, 44, "sea_tube_sponges", SEA, 3),
+                            (16, 46, "sea_table_coral", SEA, 4), (20, 22, "az_coral_cluster", AZ, 4),
                             (76, 92, "az_coral_arch", AZ, 6), (62, 98, "stv_brain_coral", SP, 3)]:
         P(d, n, x, y, h)
     # coral gardens: clumps of four or five round a big head, with sand between the gardens
     for (cx, cy) in [(112, 66), (96, 38), (24, 26), (80, 92)]:
         for (dx, dy, n, d, h) in [(0, 0, "az_coral_cluster", AZ, 5), (-4, 2, "stv_brain_coral", SP, 3),
-                                  (4, 3, "stv_sea_fans", SP, 4), (-2, -3, "stv_coral_outcrop", SP, 3),
-                                  (3, -2, "coral_reef_outcrop", CP, 3)]:
+                                  (4, 3, "sea_sea_fan", SEA, 4), (-2, -3, "sea_tube_sponges", SEA, 3),
+                                  (3, -2, "sea_anemone_bed", SEA, 3)]:
             P(d, n, cx + dx, cy + dy, h, nudge=1)
     for (x, y) in [(66, 70), (90, 50), (106, 46), (36, 40), (58, 92), (120, 60)]:
-        P(SP, "stv_urchins", x, y, 2, solid=False)
+        P(SEA, "sea_sea_stars", x, y, 2, solid=False)
+    for (x, y) in [(46, 58), (86, 86), (118, 50), (14, 30)]:
+        P(SEA, "sea_barnacle_rock", x, y, 3)
+    for (x, y) in [(30, 50), (100, 30), (70, 100)]:
+        P(SEA, "sea_anemone_bed", x, y, 3)
 
 
 def register_baked(zone):
