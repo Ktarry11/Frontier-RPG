@@ -6,6 +6,9 @@
   ST1  9 ground tiles (3x3, magenta gutters) -> assets/tiles/sea/ground/<name>.png, 512 px, made seamless
   PB1  9 Pearlwatch buildings (3x3)          -> assets/buildings/<name>.png
   PP1  20 props (5x4)                         -> assets/tiles/sea/props/<name>.png
+  KC1  17 Kelp creatures (5x4, 3 empty)      -> assets/creatures/<name>.png (claude/underwater_kelp_art_prompts.md)
+  KT1  9 Kelp ground tiles (3x3)             -> assets/tiles/sea/ground/<name>.png
+  KP1  16 Kelp props and structures (4x4)    -> assets/tiles/sea/props/<name>.png
 
 Buildings and props are keyed by magenta-ness (tools/slice_sea_backdrops.key_out), every piece of a sprite kept (a net
 between two poles, a lantern on its post), then trimmed to what's left. Sources in assets/source_art/sea/.
@@ -29,6 +32,18 @@ PROPS = ["pw_lepa_boat", "pw_outrigger", "pw_palm", "pw_palm_cluster", "pw_pearl
          "pw_drying_net", "pw_tide_totem", "pw_brass_heap", "pw_lobster_pots", "pw_dive_buoy", "pw_float_lantern",
          "sea_sea_stars", "sea_tube_sponges", "sea_table_coral", "sea_kelp_clump", "sea_anemone_bed", "sea_sea_fan",
          "sea_glow_clam", "sea_barnacle_rock"]
+
+KELP_CREATURES = ["kelp_bladder_jelly", "kelp_kelp_crab", "kelp_frond_ray", "kelp_kelpstrider_murloc",
+                  "kelp_murloc_bladdercaller", "kelp_the_drifting_queen", "kelp_hall_moray", "kelp_kelp_lurker",
+                  "kelp_coilspawn", "kelp_kelp_stalker", "kelp_seven_fangs", "kelp_silt_eel", "kelp_holdfast_crawler",
+                  "kelp_brine_court_myrmidon", "kelp_brine_court_siren", "kelp_brine_court_tidehunter",
+                  "kelp_commander_ithrissa"]
+KELP_TILES = ["kf_canopy_fronds", "kf_canopy_bladders", "kf_canopy_sunpool", "kf_hall_litter", "kf_kelp_wall",
+              "kf_hall_lightfall", "kf_silt", "kf_holdfast_roots", "kf_dark_rock"]
+KELP_PROPS = ["kf_air_bell", "kf_air_pump", "kf_supply_platform", "kf_mooring_post", "kf_naga_war_tent",
+              "kf_naga_shrine", "kf_court_banner", "kf_ancient_column", "kf_kelp_stalk", "kf_holdfast",
+              "kf_gas_bladders", "kf_coilspawn_nest", "kf_murloc_hut", "kf_urchin_barren", "kf_abalone",
+              "kf_fallen_stalk"]
 
 
 def _runs(mask):
@@ -94,13 +109,44 @@ def _unpink(k):
 MESH = {"pw_drying_net", "pw_lobster_pots"}
 
 
-def grid(sheet, cols, rows):
+def _rim_despill(k, width=6, lift=18):
+    """The Kelp sheets' fronds and streamers keep a magenta halo the key can't fully take. Only near the sprite's edge,
+    any pixel whose red and blue both stand over its green comes down toward the green, so the art's own violets and
+    blues inside the sprite (the Drifting Queen, a siren's shell, the Court's banners) are left alone."""
+    from scipy import ndimage
+    a = np.asarray(k).astype(np.float32)
+    solid = a[..., 3] > 128
+    rim = solid & (ndimage.distance_transform_edt(solid) <= width)
+    r, g, b = a[..., 0], a[..., 1], a[..., 2]
+    pink = rim & ((np.minimum(r, b) - g) > 12)
+    lim = g + lift
+    a[..., 0] = np.where(pink, np.minimum(r, lim), r)
+    a[..., 2] = np.where(pink, np.minimum(b, lim), b)
+    # the thinnest wisps that are still pink after that are halo, not art
+    soft = (a[..., 3] <= 128) & ((np.minimum(r, b) - g) > 12)
+    a[..., 3] = np.where(soft, 0, a[..., 3])
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+
+
+#: Kelp sprites with no violet or blue of their own: the full kelp despill (slice_sea_backdrops.DESPILL)
+KELP_GREEN = {"kelp_bladder_jelly", "kelp_kelp_crab", "kelp_frond_ray", "kelp_kelpstrider_murloc",
+              "kelp_murloc_bladdercaller", "kelp_hall_moray", "kelp_coilspawn", "kelp_seven_fangs",
+              "kelp_holdfast_crawler", "kf_air_pump", "kf_supply_platform", "kf_mooring_post", "kf_kelp_stalk",
+              "kf_holdfast", "kf_gas_bladders", "kf_coilspawn_nest", "kf_murloc_hut", "kf_fallen_stalk"}
+
+
+def grid(sheet, cols, rows, names=None):
     w, h = sheet.width / cols, sheet.height / rows
     out = []
     for r in range(rows):
         for c in range(cols):
             cell = sheet.crop((int(c * w), int(r * h), int((c + 1) * w), int((r + 1) * h)))
-            k = _drop_scraps(key_out(cell, feather=2))
+            name = names[len(out)] if names and len(out) < len(names) else None
+            if name is None and names:
+                break
+            k = _drop_scraps(key_out(cell, feather=2, despill=30 if name in KELP_GREEN else None))
+            if names:
+                k = _rim_despill(k)
             bb = k.getbbox()
             out.append(k.crop(bb) if bb else k)
     return out
@@ -123,9 +169,20 @@ def main(preview=None):
             im = _unpink(im)
         im.save(pd / f"{name}.png")
         made[name] = im
-    print(f"{len(TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS)} props")
+    for name, im in zip(KELP_TILES, tiles(Image.open(SRC / "kt1_tiles.png"))):
+        im.save(td / f"{name}.png")
+        made[name] = im
+    for name, im in zip(KELP_PROPS, grid(Image.open(SRC / "kp1_props.png"), 4, 4, KELP_PROPS)):
+        im.save(pd / f"{name}.png")
+        made[name] = im
+    cd = ROOT / "assets/creatures"
+    for name, im in zip(KELP_CREATURES, grid(Image.open(SRC / "kc1_creatures.png"), 5, 4, KELP_CREATURES)):
+        im.save(cd / f"{name}.png")
+        made[name] = im
+    print(f"{len(TILES) + len(KELP_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS)} props, "
+          f"{len(KELP_CREATURES)} creatures")
     if preview:
-        sheet = Image.new("RGBA", (8 * 160, 5 * 170), (50, 60, 70, 255))
+        sheet = Image.new("RGBA", (8 * 160, 12 * 170), (50, 60, 70, 255))
         for i, (n, im) in enumerate(made.items()):
             t = im.convert("RGBA")
             s = 150 / max(t.size)
