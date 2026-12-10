@@ -11793,6 +11793,137 @@
           }
         }
       }
+    },
+    "The Glow Plains": {
+      "name": "The Glow Plains",
+      "open_zone": {
+        "name": "The Glow Plains",
+        "creatures": {
+          "Abyssal Lanternfish": 3,
+          "Gulper Eel": 3,
+          "Darklight Siphonophore": 2
+        }
+      },
+      "subzones": {
+        "The Glow Plains": {
+          "name": "The Glow Plains",
+          "creatures": {
+            "Abyssal Lanternfish": 3,
+            "Gulper Eel": 3,
+            "Darklight Siphonophore": 2,
+            "The Lure": 0
+          }
+        },
+        "The Last Bell": {
+          "name": "The Last Bell",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Glowfields": {
+          "name": "The Glowfields",
+          "creatures": {
+            "Abyssal Lanternfish": 4,
+            "Darklight Siphonophore": 3,
+            "Gulper Eel": 2,
+            "The Lure": 0
+          }
+        },
+        "The Vent Fields": {
+          "name": "The Vent Fields",
+          "creatures": {
+            "Vent Crawler": 5,
+            "Smoker Elemental": 3,
+            "The Vent King": 0,
+            "The Lure": 0
+          }
+        },
+        "The Rift": {
+          "name": "The Rift",
+          "creatures": {
+            "Gulper Eel": 4,
+            "Darklight Siphonophore": 3,
+            "The Lure": 0
+          }
+        },
+        "The Sinkholes": {
+          "name": "The Sinkholes",
+          "creatures": {
+            "Drowned Deepcaller": 4,
+            "Gulper Eel": 3,
+            "The Lure": 0
+          }
+        },
+        "The Trench Mouth": {
+          "name": "The Trench Mouth",
+          "creatures": {
+            "Drowned Deepcaller": 4,
+            "Abyssal Lanternfish": 3,
+            "The Lure": 0
+          }
+        }
+      }
+    },
+    "The Lantern Trench": {
+      "name": "The Lantern Trench",
+      "open_zone": {
+        "name": "The Lantern Trench",
+        "creatures": {
+          "Trench Hagfish": 3,
+          "Drowned Thrall": 3
+        }
+      },
+      "subzones": {
+        "The Lantern Trench": {
+          "name": "The Lantern Trench",
+          "creatures": {
+            "Trench Hagfish": 3,
+            "Drowned Thrall": 3,
+            "The Trench Ghost": 0
+          }
+        },
+        "The Trench Lip": {
+          "name": "The Trench Lip",
+          "creatures": {
+            "Trench Hagfish": 4,
+            "Drowned Thrall": 3,
+            "The Trench Ghost": 0
+          }
+        },
+        "The Descent": {
+          "name": "The Descent",
+          "creatures": {
+            "Drowned Thrall": 4,
+            "Whisper Wisp": 3,
+            "Trench Hagfish": 2,
+            "The Trench Ghost": 0
+          }
+        },
+        "The Ghost's Hollow": {
+          "name": "The Ghost's Hollow",
+          "creatures": {
+            "Whisper Wisp": 4,
+            "Trench Horror": 2,
+            "The Trench Ghost": 0
+          }
+        },
+        "The Whispering Ledges": {
+          "name": "The Whispering Ledges",
+          "creatures": {
+            "Whisperspawn": 4,
+            "Trench Horror": 3,
+            "The Hollow Diver": 0,
+            "The Trench Ghost": 0
+          }
+        },
+        "The Lantern Floor": {
+          "name": "The Lantern Floor",
+          "creatures": {
+            "Whisperspawn": 4,
+            "Drowned Thrall": 3,
+            "The Trench Ghost": 0
+          }
+        }
+      }
     }
   }
 }

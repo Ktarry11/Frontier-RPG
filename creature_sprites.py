@@ -669,6 +669,22 @@ _RULES = [
     (r"^vaelathra,\ brood\ of\ the\ scorch$", "sb3_vaelathra"),
     # THE SEARING GORGE (tools/build_searing_gorge_content.py, 8 Dec 2026): exact names, the game's own art.
     (r"^gorge\ buzzard$", "vulture_2"),
+    # ---- the sea: the Darklight Abyss (tools/build_sea_abyss_content.py; stand-ins until its sheet, the leviathans LV1)
+    (r"^abyssal\ lanternfish$", "coral_ledge_lionfish"),
+    (r"^gulper\ eel$", "ps_bog_eel"),
+    (r"^vent\ crawler$", "kelp_holdfast_crawler"),
+    (r"^darklight\ siphonophore$", "sea_lagoon_jelly"),
+    (r"^drowned\ deepcaller$", "drowned_sailor_1"),
+    (r"^smoker\ elemental$", "elemental_water"),
+    (r"^the\ vent\ king$", "crab_giant_2"),
+    (r"^the\ lure$", "lev_abyssal_angler"),
+    (r"^trench\ hagfish$", "kelp_silt_eel"),
+    (r"^whisperspawn$", "tentacle_horror_1"),
+    (r"^drowned\ thrall$", "drowned_sailor_2"),
+    (r"^whisper\ wisp$", "cs_downward_wisp"),
+    (r"^trench\ horror$", "dw_boss_drowned_thing"),
+    (r"^the\ hollow\ diver$", "drowned_sailor_3"),
+    (r"^the\ trench\ ghost$", "lev_trench_ghost"),
     # ---- the sea: the Deep Coral (tools/build_sea_coral_content.py; Kyle's CC1, the Shark is LV1)
     (r"^reef\ shark$", "coral_reef_shark"),
     (r"^wall\ grouper$", "coral_wall_grouper"),
