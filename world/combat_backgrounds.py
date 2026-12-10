@@ -541,6 +541,7 @@ ZONE_BACKGROUND.update({
     # --- at sea and on deck, variant pinned (see VARIANT_FOLDERS["nautical"]) -------------
     "Ratchet": ("nautical", "Deck"),                     # crescent harbour, the only waterfront
     "The Crossing": ("nautical", "Deck"),                # the boat home from Booty Bay
+    "Pearlwatch": ("nautical", "Deck"),                  # the stilt village's boardwalks over the lagoon
     "The Bloodsail Anchorage": ("nautical", "Deck"),     # a cove, not a ship at all
     "The Bloodsail Raider": ("nautical", "Deck"),        # weather deck, stern to bow
     "The Galleon's Weather Deck": ("nautical", "Deck"),

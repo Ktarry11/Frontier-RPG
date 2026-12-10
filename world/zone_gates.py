@@ -15,6 +15,8 @@ ZONE_MIN_LEVEL = {
     "Western Mulgore": 60,
     "The Venture Co. Mine": 60,
     "The Fallen Bluff Approach": 60,
+    # the eastern sea (claude/underwater_zone_brief.md): a level 60 zone from its first step ashore
+    "Pearlwatch": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -27,6 +29,7 @@ ZONE_FALLBACK = {
     "Western Mulgore": ("Camp Taurajo", 3, 25),
     "The Venture Co. Mine": ("Camp Taurajo", 3, 25),
     "The Fallen Bluff Approach": ("Camp Taurajo", 3, 25),
+    "Pearlwatch": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {
@@ -65,6 +68,11 @@ PORTAL_NEEDS_QUEST = {
     ("The Bloodhoof Approach", 2, 86): ("mq5_a_town_standing",
                                         "Torvah's braves have the west road blocked. Thrall wants the south done "
                                         "before anyone goes west."),
+    # THE EASTERN SEA (claude/underwater_zone_brief.md). A third field, "taken", opens the door as soon as the quest is
+    # in your log rather than when it's done: the salvage boat sails for anyone the letter at level 60 has sent.
+    ("Booty Bay", 100, 36): ("pw_a_berth_east",
+                             "The salvage boat's goblin looks you up and down. \"Charter only, pal. If Grindla wanted "
+                             "you out east, she'd have written.\"", "taken"),
 }
 
 
@@ -79,7 +87,11 @@ def door_refusal(zone_name, x, y):
         q = get_quest_manager().quests.get(gate[0])
     except Exception:
         return None
-    return None if q is not None and q.status == QuestStatus.COMPLETED else gate[1]
+    if q is None:
+        return gate[1]
+    if len(gate) > 2 and gate[2] == "taken":
+        return None if q.status != QuestStatus.NOT_STARTED else gate[1]
+    return None if q.status == QuestStatus.COMPLETED else gate[1]
 
 
 def fallback_for(zone_name):

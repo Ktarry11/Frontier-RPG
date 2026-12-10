@@ -717,6 +717,16 @@
         140
       ],
       "continent": "eastern_kingdoms"
+    },
+    "pearlwatch": {
+      "name": "Pearlwatch",
+      "zone": "Pearlwatch",
+      "master": "pw_flightmaster",
+      "pos": [
+        196,
+        124
+      ],
+      "continent": "eastern_kingdoms"
     }
   },
   "flight_cost": {
@@ -1171,6 +1181,12 @@
       "inn"
     ],
     "fc_flightmaster": [
+      "flight"
+    ],
+    "pw_innkeeper": [
+      "inn"
+    ],
+    "pw_flightmaster": [
       "flight"
     ]
   }

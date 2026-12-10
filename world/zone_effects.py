@@ -287,7 +287,7 @@ for _p, _maps, _towns in (
               "The Upper Boughs", "The Cloudbreak"),
      ("Grom'gol", "Booty Bay", "Grom'gol Zeppelin Tower", "Camp Mojache", "Feathermoon Stronghold",
       "The Great Settlement")),
-    (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ()),
+    (ISLES, ("Echo Isles", "The Crossing", "The Bloodsail Anchorage"), ("Pearlwatch",)),
     (STORM, ("Tempest Shallows",), ()),
     (EMBERS, ("The Ashen Reach", "The Cauldron"), ("Cinderwharf",)),
     (GORGE_RIM, ("The Gorge Rim",), ("Thorium Point",)),
