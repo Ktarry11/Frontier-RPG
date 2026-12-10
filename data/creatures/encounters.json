@@ -11308,6 +11308,122 @@
           }
         }
       }
+    },
+    "The Pearl Lagoon": {
+      "name": "The Pearl Lagoon",
+      "open_zone": {
+        "name": "The Pearl Lagoon",
+        "creatures": {
+          "Clambed Crab": 3,
+          "Seagrass Ray": 3,
+          "Lagoon Jelly": 2
+        }
+      },
+      "subzones": {
+        "The Pearl Lagoon": {
+          "name": "The Pearl Lagoon",
+          "creatures": {
+            "Clambed Crab": 3,
+            "Seagrass Ray": 3,
+            "Lagoon Jelly": 2
+          }
+        },
+        "The Anchor Line": {
+          "name": "The Anchor Line",
+          "safe": true,
+          "creatures": {}
+        },
+        "The Clam Beds": {
+          "name": "The Clam Beds",
+          "creatures": {
+            "Clambed Crab": 4,
+            "Pearlthief Murloc": 5,
+            "Murloc Brinecaller": 3
+          }
+        },
+        "The Seagrass Meadows": {
+          "name": "The Seagrass Meadows",
+          "creatures": {
+            "Seagrass Ray": 5,
+            "Lagoon Jelly": 4
+          }
+        },
+        "The Blue Holes": {
+          "name": "The Blue Holes",
+          "creatures": {
+            "Blue Hole Moray": 5,
+            "Lagoon Jelly": 3
+          }
+        },
+        "The Bommie Field": {
+          "name": "The Bommie Field",
+          "creatures": {
+            "Clambed Crab": 4,
+            "Blue Hole Moray": 3,
+            "Seagrass Ray": 2,
+            "Old Shellgrin": 0
+          }
+        },
+        "The Lagoon Mouth": {
+          "name": "The Lagoon Mouth",
+          "creatures": {
+            "Lagoon Jelly": 4,
+            "Seagrass Ray": 3
+          }
+        }
+      }
+    },
+    "The Outer Reef": {
+      "name": "The Outer Reef",
+      "open_zone": {
+        "name": "The Outer Reef",
+        "creatures": {
+          "Spur Crab": 3,
+          "Reef Moray": 3,
+          "Spur Serpent": 2
+        }
+      },
+      "subzones": {
+        "The Outer Reef": {
+          "name": "The Outer Reef",
+          "creatures": {
+            "Spur Crab": 3,
+            "Reef Moray": 3,
+            "Spur Serpent": 2
+          }
+        },
+        "The Back Reef": {
+          "name": "The Back Reef",
+          "creatures": {
+            "Spur Crab": 4,
+            "Reef Moray": 3,
+            "Spur Serpent": 3
+          }
+        },
+        "The Brass Graveyard": {
+          "name": "The Brass Graveyard",
+          "creatures": {
+            "Wreck Lurker": 5,
+            "Barnacled Lurker": 4
+          }
+        },
+        "The Spurs": {
+          "name": "The Spurs",
+          "creatures": {
+            "Reef Moray": 4,
+            "Spur Serpent": 4,
+            "Brine Court Scout": 3,
+            "Ironjaw": 0
+          }
+        },
+        "The Drop-off": {
+          "name": "The Drop-off",
+          "creatures": {
+            "Brine Court Scout": 5,
+            "Brine Court Sea-Witch": 4
+          }
+        }
+      }
     }
   }
 }

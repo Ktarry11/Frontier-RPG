@@ -1,0 +1,174 @@
+{
+  "_notes": "The Shallows' open-world rares (60). ONE item per kill from the rare's five; item_level 66. Hand-authored in tools/build_sea_shallows_content.py.",
+  "Old Shellgrin": [
+    {
+      "name": "Shellgrin's Carapace Shield",
+      "slot": "off_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 38
+      },
+      "armor_value": 868,
+      "block_value": 101,
+      "stat_template": "str_int_hybrid",
+      "item_id": "sea_shellgrins_carapace_shield"
+    },
+    {
+      "name": "Clambed Diver's Wraps",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24,
+        "spirit": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "spi_healer",
+      "item_id": "sea_clambed_divers_wraps"
+    },
+    {
+      "name": "Pearlback Spaulders",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 29,
+        "spirit": 29
+      },
+      "secondary_stats": {},
+      "armor_type": "mail",
+      "armor_value": 378,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "sea_pearlback_spaulders"
+    },
+    {
+      "name": "Bommie-Plate Girdle",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 24,
+        "stamina": 24
+      },
+      "secondary_stats": {},
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "sea_bommie_plate_girdle"
+    },
+    {
+      "name": "Clamdigger's Jerkin",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 34,
+        "agility": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "agi_physical",
+      "item_id": "sea_clamdiggers_jerkin"
+    }
+  ],
+  "Ironjaw": [
+    {
+      "name": "Ironjaw's Tooth",
+      "slot": "main_hand",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "strength": 29,
+        "agility": 29
+      },
+      "secondary_stats": {},
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "sea_ironjaws_tooth"
+    },
+    {
+      "name": "Groove-Runner's Leggings",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 34,
+        "stamina": 34
+      },
+      "secondary_stats": {},
+      "armor_type": "leather",
+      "armor_value": 279,
+      "stat_template": "agi_physical",
+      "item_id": "sea_groove_runners_leggings"
+    },
+    {
+      "name": "Eelskin Gloves of the Spurs",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "crit_chance_spell": 7
+      },
+      "armor_type": "cloth",
+      "armor_value": 96,
+      "stat_template": "int_caster",
+      "item_id": "sea_eelskin_gloves_of_the_spurs"
+    },
+    {
+      "name": "Reef-Wall Greaves",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 21,
+        "stamina": 24
+      },
+      "secondary_stats": {
+        "defense_rating": 10
+      },
+      "armor_type": "plate",
+      "armor_value": 464,
+      "stat_template": "str_physical",
+      "item_id": "sea_reef_wall_greaves"
+    },
+    {
+      "name": "Moray-Scale Hauberk",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25,
+        "spirit": 25
+      },
+      "secondary_stats": {
+        "healing_power": 42
+      },
+      "armor_type": "mail",
+      "armor_value": 446,
+      "stat_template": "spi_healer",
+      "item_id": "sea_moray_scale_hauberk"
+    }
+  ]
+}

@@ -1,0 +1,1848 @@
+{
+  "quests": [
+    {
+      "quest_id": "pw_a_berth_east",
+      "title": "A Berth East",
+      "giver_npc_id": "item:pwq_salvage_letter",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Grindla Sprocketsea's letter is short and smells of engine grease. She runs the salvage on an atoll called Pearlwatch, out past the edge of every chart in the eastern sea. There are wrecks under the water there that nobody can date, and the divers who work the reef need somebody who can fight. Her boat ties up at the far end of Booty Bay's long quay, and this letter's your berth on it. Take the salvage boat east and hand the letter to Grindla when you're ashore.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_salvage_letter",
+          "count": 1,
+          "label": "Grindla's letter handed back to her at Pearlwatch"
+        }
+      ],
+      "accept_text": "The boat's at the far end of the long quay, and Rizzle doesn't wait for anybody.",
+      "turn_in_text": "So you came, and you didn't get seasick on my deck, or not much. Welcome to the edge of the map. Get your feet under you, because nobody here goes in the water until the divers say so.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_salvage_boss",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Salvager's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Salvager's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Salvager's Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_divers_eldest",
+      "title": "The Divers' Eldest",
+      "giver_npc_id": "pw_salvage_boss",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I run the salvage and the goblins, but I don't run the water, and anybody who thinks I do ends up floating. The water belongs to the divers, and the divers belong to Nenek Sari Laut. She's the oldest of them and the best, and she decides who goes under and who stays on the boardwalks. Walk out along the boardwalk to the Diving Platform in the middle of the lagoon. Find Nenek and tell her I sent you, and don't call her ma'am.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "pearlwatch",
+          "target_x": 70,
+          "target_y": 49,
+          "radius": 4,
+          "label": "The Diving Platform"
+        }
+      ],
+      "accept_text": "Straight out along the west boardwalk, and you'll see her on the platform mending a cord.",
+      "turn_in_text": "Grindla sent you, did she? She always sends me the ones with the most scars. Sit on the edge here and let me look at you, because the sea's going to.",
+      "next_quest_id": "pw_a_pearl_chosen",
+      "turn_in_npc_id": "pw_elder_diver",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Platform Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_08",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Platform Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_56"
+        },
+        {
+          "name": "Platform Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_a_pearl_chosen",
+      "title": "A Pearl Chosen",
+      "giver_npc_id": "pw_elder_diver",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nobody holds their breath long enough for this sea, not even me, and I was born on a boat. The giant clams in our lagoon grow pearls that hold a breath for you, if they're chosen right and worn right. Danilo keeps the tally of every pearl that's come up since the reef came through with us. He'll know which one is yours, because a pearl chooses back. Take him this cord I've knotted for you, and he'll know what it means.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_divers_cord",
+          "count": 1,
+          "label": "Nenek's cord taken to Danilo Tan"
+        }
+      ],
+      "accept_text": "Danilo's on the platform with his ledger. Don't let him talk you into the pretty one.",
+      "turn_in_text": "Nenek's knot, and she tied it tight. She likes you, then. Give me a moment with the tally, because a pearl that's wrong for you is worse than no pearl at all.",
+      "next_quest_id": "pw_first_breath",
+      "turn_in_npc_id": "pw_pearl_reader",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "pwq_divers_cord",
+            "name": "Nenek's Knotted Cord",
+            "description": "A cord of plaited fibre with a single knot tied in a way you couldn't undo if you tried. It's warm from her hands.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "pw_the_divers_eldest"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Cordwoven Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Cordwoven Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Cordwoven Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_15"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_first_breath",
+      "title": "The First Breath",
+      "giver_npc_id": "pw_pearl_reader",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "This one's yours, and you can argue with me if you like, but you'll lose. It came up from the clam beds last spring, small and grey and stubborn, and it's sat in my tally ever since waiting for somebody. A breath-pearl holds what you give it, and it gives back when you need it. It'll carry you as deep as the Shallows go, and no deeper, so don't test it at the Drop-off. Take it to Nenek, and she'll set it on the cord and show you how to breathe.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_chosen_pearl",
+          "count": 1,
+          "label": "The chosen pearl taken to Nenek Sari"
+        }
+      ],
+      "accept_text": "Carry it in your hand, not your bag. It's got to get used to you.",
+      "turn_in_text": "Ah, the grey one. Danilo's been saving it for somebody stubborn. Hold still while I set it, then breathe out, all of it, and let the pearl breathe in for you. The lagoon's open to you now.",
+      "next_quest_id": "pw_down_the_anchor_line",
+      "turn_in_npc_id": "pw_elder_diver",
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "pwq_chosen_pearl",
+            "name": "A Grey Pearl",
+            "description": "A small grey pearl, not round and not pretty, that feels heavier than it should and very slightly cold.",
+            "count": 1
+          }
+        ]
+      },
+      "requires_quests": [
+        "pw_a_pearl_chosen"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Firstbreath Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_28",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Firstbreath Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_01"
+        },
+        {
+          "name": "Firstbreath Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_down_the_anchor_line",
+      "title": "Down the Anchor Line",
+      "giver_npc_id": "pw_elder_diver",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Your first dive's for looking, not for fighting, whatever your hands are telling you. Go down the anchor line under the platform and swim the lagoon floor. Out to the south-west you'll find the Clam Beds, where we've worked the giant clams since the reef came through. To the north-east there are blue holes in the floor, and you'll want to look down one so you know what deep looks like. Come back up and tell me what you saw, and tell me true.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 30,
+          "target_y": 76,
+          "radius": 5,
+          "label": "The Clam Beds"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 94,
+          "target_y": 39,
+          "radius": 5,
+          "label": "The lip of a blue hole"
+        }
+      ],
+      "accept_text": "Breathe out on the way down. The pearl'll do the rest, if you let it.",
+      "turn_in_text": "You looked down the hole, didn't you, and it looked back up. Good, because now you'll respect it. The clam beds need you more than the holes do, so start there.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Anchorline Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate14"
+        },
+        {
+          "name": "Anchorline Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Anchorline Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_pearlthieves",
+      "title": "Pearlthieves",
+      "giver_npc_id": "pw_pearl_reader",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My tally's been short every week for a month, and it isn't the divers. Murlocs have come into the Clam Beds, prying the clams open with spears and leaving them gaping to die. A clam that's pried doesn't grow another pearl, and every one of them we lose is a breath somebody won't get. Their brinecallers sing the clams open, which is worse, because then the pearl comes out whole. Go down to the Clam Beds and drive off the Pearlthief Murlocs and the Murloc Brinecallers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pearlthief Murloc",
+          "count": 10,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "kill",
+          "target": "Murloc Brinecaller",
+          "count": 6,
+          "zone": "pearl_lagoon"
+        }
+      ],
+      "accept_text": "The brinecallers first, if you can. A clam that's been sung open doesn't close again.",
+      "turn_in_text": "The clams are closing again, I can see it in the colour of the water over the beds. My tally will be honest this week, for once.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tallykeeper's Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_08",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Tallykeeper's Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_15"
+        },
+        {
+          "name": "Tallykeeper's Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_cracking_the_crackers",
+      "title": "Cracking the Crackers",
+      "giver_npc_id": "pw_young_diver",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nenek won't let me take you to the deep spots yet, so we're going crab hunting instead. The big crabs in the Clam Beds have learned to crack the young clams, the ones too small to have a pearl. They sit on them and work the shell with their claws until it gives, and then the bed's poorer for twenty years. Zabari's people use the claws for bait, so they won't go to waste. Bring me claws off the Clambed Crabs, and the young clams can grow up.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_crab_claw",
+          "count": 8,
+          "label": "Clambed Crab Claws"
+        }
+      ],
+      "accept_text": "Go for the soft joint under the big claw. They can't stand that.",
+      "turn_in_text": "That's a good haul, and look at the chips on these from the shells. Kojo's going to be insufferable with this much bait.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Clamdiver's Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_throwingknife_01",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.8,
+          "block_value": 0
+        },
+        {
+          "name": "Clamdiver's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_14"
+        },
+        {
+          "name": "Clamdiver's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_stung_in_the_grass",
+      "title": "Stung in the Grass",
+      "giver_npc_id": "pw_net_mender",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My nets go out over the seagrass every morning and come back full of things that sting. The jellies drift into the mesh and the rays bury themselves under it, and then I'm sitting here till dark picking barbs out of rope. Sixty years I've mended nets, and these are the first that have fought me back. The meadows to the north of the lagoon are where it's worst. Thin out the Lagoon Jelly swarms and the Seagrass Rays in the Seagrass Meadows, so my old hands get some rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lagoon Jelly",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "kill",
+          "target": "Seagrass Ray",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        }
+      ],
+      "accept_text": "Mind the rays when they're buried. You won't see one until you've stood on it.",
+      "turn_in_text": "Not one barb in the mesh this morning, and only two jellies, both small. My hands feel ten years younger, which still makes them old.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Netmender's Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_8",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Netmender's Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Netmender's Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_holes_hum",
+      "title": "The Holes Hum",
+      "giver_npc_id": "pw_troll_elder",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My grandmother used to say da sea's quiet where it's deep, and she was right everywhere but here. Da blue holes in da lagoon floor hum at night, low, like somebody singin' wit' deir mouth closed. Da morays came up out of dem when da hummin' started, and dey bite anyt'ing dat swims over da lip. My people won't fish dere now, and dey were da best water we had. Go down to da Blue Holes and kill da Blue Hole Morays.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blue Hole Moray",
+          "count": 10,
+          "zone": "pearl_lagoon"
+        }
+      ],
+      "accept_text": "Don't look down da hole too long. You'll start listenin', and you won't want to stop.",
+      "turn_in_text": "Da morays are gone, and my nets can go back over da holes. Da hummin' is still dere, though, and it got louder last night. I don't like dat at all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tidespeaker's Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_15",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Tidespeaker's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Tidespeaker's Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_jelly_glass",
+      "title": "Jelly Glass",
+      "giver_npc_id": "pt_pw_trade",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Goblin goggles fog up after a minute under the water, and a diver who can't see is a diver who's lunch. The jellies in the lagoon have a clear disc in the middle of the bell, and it bends light better than any glass I've cut. Set in a brass rim with a pearl-dust seal, it'll never fog at all. Gemcutting's my trade, but I'll learn lens-making if the sea wants me to. Bring me lenses out of the Lagoon Jellies, and the divers get to keep their eyes.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_jelly_lens",
+          "count": 6,
+          "label": "Jelly Lenses"
+        }
+      ],
+      "accept_text": "Slice under the bell and lift. A torn lens isn't worth the swim.",
+      "turn_in_text": "Perfect discs, and not a scratch on them. The first pair of goggles goes to Ika, because she'll break them fastest and tell me why.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lensground Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_38",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Lensground Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Lensground Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_19"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_ray_wing_supper",
+      "title": "Ray Wing Supper",
+      "giver_npc_id": "pw_castaway_cook",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Sixty castaways ate fish stew every night for a year, and they've never let me forget it. Now there's a goblin with pepper and a troll with limes, and I want to make the supper I used to make on the Leeward Star. Ray wing, seared hot, with butter and capers, and I'll find something that passes for capers. The rays in the lagoon's seagrass are as good as any I bought in Cairns. Bring me wings off the Seagrass Rays, and the whole wreck eats like a ship again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_ray_wing",
+          "count": 6,
+          "label": "Seagrass Ray Wings"
+        }
+      ],
+      "accept_text": "Keep them cold if you can. I'll know if you didn't.",
+      "turn_in_text": "Lovely, firm and white. Captain Marsh is going to cry into her plate, and she'll deny it to her grave.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_first_breath"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Galley Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Galley Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_20"
+        },
+        {
+          "name": "Galley Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_brass_graveyard",
+      "title": "The Brass Graveyard",
+      "giver_npc_id": "pw_castaway_captain",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Leeward Star came through the rift with sixty of us aboard, and we woke up broken over this atoll. We weren't the first, though, because the reef outside the lagoon is covered in wrecks. My bosun swam out to them in the first week and came back white as paper, saying the ships were older than anything he'd ever seen. He wouldn't go back, and he wouldn't say why. Swim out through the lagoon's mouth to the Brass Graveyard, and tell me what's lying there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "outer_reef",
+          "target_x": 30,
+          "target_y": 97,
+          "radius": 5,
+          "label": "The Brass Graveyard"
+        }
+      ],
+      "accept_text": "Out through the lagoon's mouth and south along the back reef. You can't miss them.",
+      "turn_in_text": "No masts, no names and brass that hasn't gone green in who knows how long. My bosun was right to be frightened. Grindla's going to want every scrap of that brass, and I'm not sure she should have it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_down_the_anchor_line"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Leeward Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_26"
+        },
+        {
+          "name": "Leeward Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_11"
+        },
+        {
+          "name": "Leeward Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_brass_and_barnacles",
+      "title": "Brass and Barnacles",
+      "giver_npc_id": "pw_salvage_boss",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The wrecks on the outer reef are full of brass, and it's the best brass I've ever put a file to. It doesn't corrode and it doesn't fatigue, and it holds a thread like it wants to. The trouble is that something's nesting in the hulls, big things with barnacles on their backs. They come out at anybody who touches a fitting. Swim out to the Brass Graveyard and bring me fittings off the Wreck Lurkers and the Barnacled Lurkers, since they've grown into half of them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_brass_fitting",
+          "count": 8,
+          "label": "Barnacled Brass Fittings"
+        }
+      ],
+      "accept_text": "Chip the barnacles off on the boat, not down there. The noise'll bring more of them.",
+      "turn_in_text": "Look at those threads, cut finer than any goblin could manage. Whoever made this brass knew things we don't. I'll find out what, and then I'll sell it.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_the_brass_graveyard"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Brasswright's Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_04"
+        },
+        {
+          "name": "Brasswright's Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_12"
+        },
+        {
+          "name": "Brasswright's Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_what_whispers_in_the_hull",
+      "title": "What Whispers in the Hull",
+      "giver_npc_id": "pw_shipwright",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I went out to the wrecks to measure a hull for my boat, and I came back without my tape. The lurkers in the Brass Graveyard aren't the trouble, or they aren't all of it. When you're inside one of those hulls, something whispers, very low, in a language that sounds like water going down a drain. The barnacled ones seem to like it, and they sit in the dark holds listening. Go out to the Brass Graveyard and kill the Wreck Lurkers and the Barnacled Lurkers, so a goblin can measure a hull in peace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wreck Lurker",
+          "count": 8,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "kill",
+          "target": "Barnacled Lurker",
+          "count": 6,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "Don't go into the holds. Whatever's whispering, it's not talking to you.",
+      "turn_in_text": "The hulls are quiet, mostly. I'll fetch my tape tomorrow, in daylight, with you somewhere nearby.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_the_brass_graveyard"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Hullsworn Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_04"
+        },
+        {
+          "name": "Hullsworn Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_31"
+        },
+        {
+          "name": "Hullsworn Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_spur_runners",
+      "title": "Spur Runners",
+      "giver_npc_id": "pw_troll_hunter",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My shark won't swim out along da spurs, and she's afraid of nothin'. Da morays and da serpents have da grooves between da spurs, and dey come out at anyt'ing dat swims over. A shark's got to hunt somewhere, and da reef's where da fish are. I raised her from a pup, and I won't feed her to a moray. Go out onto da Spurs and kill da Reef Morays and da Spur Serpents.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reef Moray",
+          "count": 10,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "kill",
+          "target": "Spur Serpent",
+          "count": 8,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "Stay on top of da spurs. Down in da grooves, you're in deir house.",
+      "turn_in_text": "She went out along da middle spur dis mornin' and came back fat and pleased wit' herself. Dat's my girl, and she owes you one now.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_down_the_anchor_line"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sharkstalker's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_07",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.3,
+          "block_value": 0
+        },
+        {
+          "name": "Sharkstalker's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_01"
+        },
+        {
+          "name": "Sharkstalker's Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_shell_for_the_pilings",
+      "title": "Shell for the Pilings",
+      "giver_npc_id": "pw_dockmaster",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The boardwalks stand on palm pilings, and the shipworm's been eating them since the day we drove them in. The divers say the crabs on the outer reef wear a shell that nothing in the sea can bore through. Lash a plate of it round a piling at the waterline, and the shipworm goes hungry. I've done the sums, and it's cheaper than rebuilding the village every five years. Bring me shells off the Spur Crabs, and Pearlwatch stays standing.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_spur_shell",
+          "count": 6,
+          "label": "Spur Crab Shells"
+        }
+      ],
+      "accept_text": "The big ones are on the back reef. The small ones aren't worth the swim.",
+      "turn_in_text": "Good thick plates, these, and not a worm-hole in any of them. I'll have the Platform's pilings done before the next spring tide.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_down_the_anchor_line"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Pilingwright's Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Pilingwright's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_08"
+        },
+        {
+          "name": "Pilingwright's Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_17"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_scales_at_the_drop",
+      "title": "Scales at the Drop",
+      "giver_npc_id": "pw_troll_elder",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Ika came up from the outer reef last night shakin', and she don't shake. She saw naga at da Drop-off, where da reef ends and da wall goes down to da kelp. Dey had tridents and witches wit' dem, and dey were watchin' da reef like it already belonged to dem. My people know naga from da old stories, and none of dem end well for fishermen. Go out to da Drop-off and kill da Brine Court Scouts and da Brine Court Sea-Witches you find dere.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Scout",
+          "count": 8,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Sea-Witch",
+          "count": 6,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "Da witches freeze da water round you. Keep movin', and don't let dem get behind you.",
+      "turn_in_text": "Brine Court, dey called demselves, and dey wear a crowned eel on deir shields. Dat's no name from da old stories, and dat worries me more.",
+      "next_quest_id": "pw_the_edge_of_the_shallows",
+      "requires_quests": [
+        "pw_spur_runners"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Driftwatcher's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Driftwatcher's Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_06"
+        },
+        {
+          "name": "Driftwatcher's Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_33"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pwq_the_crowned_eel",
+      "title": "The Crowned Eel",
+      "giver_npc_id": "item:pwq_brine_order",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The order's written on sharkskin in a hand that flows like seaweed, and the seal's a crowned eel. Most of it's beyond you, but one name comes up again and again: Queen Sythara. Whoever she is, she's sent her Brine Court to count the reef, and she wants to know who lives above it. Tide-Speaker Zabari's people remember the old naga, so she might read more of it than you can. Take the order back to Pearlwatch and show it to Zabari.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_brine_order",
+          "count": 1,
+          "label": "The Brine Court's order shown to Tide-Speaker Zabari"
+        }
+      ],
+      "accept_text": "Zabari's in the Troll Quarter on the south arm. She'll want to see the seal.",
+      "turn_in_text": "Sythara, is it? My grandmother's grandmother never said dat name, and she said all of dem. Dis is somebody new, and she's countin' us. I'll keep dis, and I'll keep watchin'.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_troll_elder",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Eelsealed Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_10",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Eelsealed Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Eelsealed Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_04"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_edge_of_the_shallows",
+      "title": "The Edge of the Shallows",
+      "giver_npc_id": "pw_elder_diver",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Zabari tells me there are naga on the wall, and you tell me the holes hum. My grandmother's grandmother had a word for water that's paying attention, and I haven't needed it till now. Before anybody goes any deeper, I want you to see where the Shallows stop. Swim to the end of the middle spur, to the Drop-off, and look down the wall at the kelp. Don't go over, because your pearl will let you down long before the bottom does.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "outer_reef",
+          "target_x": 124,
+          "target_y": 62,
+          "radius": 5,
+          "label": "The Drop-off"
+        }
+      ],
+      "accept_text": "Look all you like from the lip, then swim home. I'll be on the platform, worrying.",
+      "turn_in_text": "Green, all the way down, with light in it like a church. That's the Kelp Forest, and your pearl's too shallow for it yet. We'll make it deeper, you and I, but not today.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_scales_at_the_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Edgewatch Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_02",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Edgewatch Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_46"
+        },
+        {
+          "name": "Edgewatch Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_02"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    }
+  ]
+}
