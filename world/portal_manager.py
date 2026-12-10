@@ -426,7 +426,12 @@ class PortalManager:
             },
             "The Reef Wall": {
                 (80, 1): ("The Holdfasts", 100, 104),            # back up over the Brink to the forest floor
-                # (158,108) to the Coral Gardens and (60,128) to the Brine Marches go in with those maps
+                (158, 108): ("The Coral Gardens", 6, 60),        # east along the foot to the gardens
+                # (60,128) to the Brine Marches goes in with that map
+            },
+            "The Coral Gardens": {
+                (1, 60): ("The Reef Wall", 152, 108),            # back west to the foot of the wall
+                # (146,88) off the Lightless Shelf to the Abyss goes in with the Abyss
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====

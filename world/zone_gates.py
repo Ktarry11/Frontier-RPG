@@ -23,6 +23,7 @@ ZONE_MIN_LEVEL = {
     "The Kelp Halls": 60,
     "The Holdfasts": 60,
     "The Reef Wall": 60,
+    "The Coral Gardens": 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -42,6 +43,7 @@ ZONE_FALLBACK = {
     "The Kelp Halls": ("Booty Bay", 97, 36),
     "The Holdfasts": ("Booty Bay", 97, 36),
     "The Reef Wall": ("Booty Bay", 97, 36),
+    "The Coral Gardens": ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {

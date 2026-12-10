@@ -20,6 +20,7 @@ ORIENTATION FOLLOWS THE OVERWORLD: down from the Holdfasts' Brink, so you come i
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (80,1) <-> The Holdfasts: arrive (80,6) here, (100,104) there
+  portal   (158,108) <-> The Coral Gardens: arrive (152,108) here, (6,60) there
 """
 import numpy as np
 
@@ -35,10 +36,10 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(80, 1): "The Holdfasts"}
-ARRIVALS = [(80, 6)]
-#: the Deep Coral's other two maps, built next: east along the foot to the gardens, south onto the Court's ground
-LATER_PORTALS = {(158, 108): "The Coral Gardens", (60, 128): "The Brine Marches"}
+PORTALS = {(80, 1): "The Holdfasts", (158, 108): "The Coral Gardens"}
+ARRIVALS = [(80, 6), (152, 108)]
+#: south onto the Court's ground, the Deep Coral's third map (built next)
+LATER_PORTALS = {(60, 128): "The Brine Marches"}
 START = (80, 6)
 
 #: the four ledges down the wall: (points, half-width)
