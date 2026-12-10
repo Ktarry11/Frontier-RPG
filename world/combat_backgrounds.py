@@ -540,6 +540,7 @@ ZONE_BACKGROUND.update({
     "The Kelp Halls": ("nautical", "Flooded"),
     "The Holdfasts": ("nautical", "Flooded"),
     "The Reef Wall": ("nautical", "Flooded"),
+    "The Coral Gardens": ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 
