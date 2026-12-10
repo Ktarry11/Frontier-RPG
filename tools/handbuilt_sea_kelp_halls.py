@@ -17,7 +17,7 @@ down to the south.
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (24,1)   <-> The Sunlit Canopy: arrive (24,6) here, (118,110) there
-  portal   (70,118) <-> the forest floor (LATER_PORTALS until it's built)
+  portal   (70,118) <-> The Holdfasts: arrive (70,112) here, (40,6) there
 """
 
 
@@ -36,10 +36,9 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(24, 1): "The Sunlit Canopy"}
-ARRIVALS = [(24, 6)]
-#: the way down to the forest floor (the third map, built next)
-LATER_PORTALS = {(70, 118): "The Kelpfloor"}
+PORTALS = {(24, 1): "The Sunlit Canopy", (70, 118): "The Holdfasts"}
+ARRIVALS = [(24, 6), (70, 112)]
+LATER_PORTALS = {}
 START = (24, 6)
 
 #: the chasms in the hall floors: (cx, cy, rx, ry), the dark below showing through

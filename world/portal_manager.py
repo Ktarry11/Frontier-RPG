@@ -418,7 +418,11 @@ class PortalManager:
             },
             "The Kelp Halls": {
                 (24, 1): ("The Sunlit Canopy", 118, 110),        # up through the Gate of Stalks to the canopy
-                # (70,118) the way down to the forest floor goes in with the floor; it fails safe until then
+                (70, 118): ("The Holdfasts", 40, 6),             # down out of the Hollow to the forest floor
+            },
+            "The Holdfasts": {
+                (40, 1): ("The Kelp Halls", 70, 112),            # up the Root-Stair to the Hollow
+                # (100,110) over the Brink to the Deep Coral goes in with the Coral; it fails safe until then
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
