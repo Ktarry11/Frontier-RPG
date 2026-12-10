@@ -1541,6 +1541,654 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_threads_of_light",
+      "title": "Threads of Light",
+      "giver_npc_id": "bm_weaver",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bellmoor's mats are woven from kelp, but the light in them comes from the jellies' threads. Each thread is fine as hair and lit along its whole length, and it keeps its light for a year if it's woven tight. The old mats are going dim, and the children can't find their way home after dark. It's a small thing to ask, but it's how we've always mended our town. Bring me Glowing Filaments from the Bladder Jellies on the canopy.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_jelly_filament",
+          "count": 8,
+          "label": "Glowing Filaments"
+        }
+      ],
+      "accept_text": "They're drifting over the Bladder Fields. Don't let the bells sting you, the threads are what I want.",
+      "turn_in_text": "These will light the whole north mat. When you walk across it tonight, you'll see your own work glowing under your feet.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_down_the_long_drop"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lightwoven Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_15"
+        },
+        {
+          "name": "Lightwoven Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Lightwoven Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_murloc_weaving",
+      "title": "Murloc Weaving",
+      "giver_npc_id": "bm_weaver",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Don't laugh, but the murlocs in the Tangle weave better than half the surface folk I've met. Their huts are knotted in a pattern we've never seen, tighter than ours, and it holds even when the current pulls. If I could learn it, our mats would last twice as long. Rangi says you've been among them already. Bring me pieces of Tangle Weave from the Kelpstrider Murlocs.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_tangle_weave",
+          "count": 6,
+          "label": "Tangle Weave"
+        }
+      ],
+      "accept_text": "They carry scraps of it everywhere. I'm sure they won't miss a few, though they'll complain loudly.",
+      "turn_in_text": "There, that knot, and that one under it. It's simple once you see it, and it'd taken me two hundred years not to. I'll teach the whole mat by the next tide.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_the_tangle_tribe"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Weaver's Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Weaver's Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_06"
+        },
+        {
+          "name": "Weaver's Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_silt_in_the_well",
+      "title": "Silt in the Well",
+      "giver_npc_id": "bm_well_keeper",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The silt falls all the time down here, and the Lightwell's the only thing that keeps the town from going dark. Lately the silt eels have been stirring up the floor round the holdfasts, and the clouds drift up and settle in the well. Every cloud I clear, two more come up behind it. Somebody has to stop them at the source. Go down to the Silt Fields in the Holdfasts and kill the Silt Eels.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Silt Eel",
+          "count": 10,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "They'll bury themselves in the silt, so watch for it moving. A still patch is a safe one.",
+      "turn_in_text": "The well's clearer than it's been all season, and the light's reaching the far mats again. You've spared me a great deal of sweeping.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_the_crowned_eel_camp"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wellclear Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_09"
+        },
+        {
+          "name": "Wellclear Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_01"
+        },
+        {
+          "name": "Wellclear Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_roots_of_the_holdfasts",
+      "title": "Roots of the Holdfasts",
+      "giver_npc_id": "bm_well_keeper",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bellmoor's moored to the kelp, and the kelp's moored to the holdfasts on the floor. The crawlers there are eating at the roots, and if enough of them go, a whole stalk will float off with a mat still tied to it. That's happened once in my lifetime, and we didn't find the mat for a month. Nobody on it was hurt, but nobody's forgotten it either. Go down to the Holdfasts and kill the Holdfast Crawlers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Holdfast Crawler",
+          "count": 8,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "They'll be wrapped round the biggest roots, chewing. Their shells are hard, so hit them where they bend.",
+      "turn_in_text": "The roots will hold, and the town's still tied to the sea floor where it belongs. I'll sleep a little better for it, and so will the weavers.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_the_crowned_eel_camp"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Rootguard Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_65"
+        },
+        {
+          "name": "Rootguard Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Rootguard Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_23"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_stinging_weather",
+      "title": "Stinging Weather",
+      "giver_npc_id": "kb_bellwright",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The jellies have been swarming the canopy like a storm, and they sting the bell's tethers till the rope rots. I've replaced three tethers this week, and I'm running out of rope. Skeezle wants a fortune for his, and he'll tell you about it for an hour. Thin them out, would you, before the bell floats off. Go up to the Bladder Fields and kill every Bladder Jelly that's drifting near the tethers.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bladder Jelly",
+          "count": 10,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "They drift, so don't chase them. Let them come to you and swat them.",
+      "turn_in_text": "Not a sting on the tethers since you went up. I'll buy a bit of Skeezle's rope anyway, just so he stops asking.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_air_for_the_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Stingproof Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_21",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Stingproof Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Stingproof Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_hollow",
+      "title": "The Hollow",
+      "giver_npc_id": "kb_shadow_hunter",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da Coil had a place she rested, mon, a hollow at da south of da halls where da kelp grows thin. I tracked her dere once and found her old skins piled up like a heap of sails. Since she's gone, somet'ing else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go down to da Hollow in da Kelp Halls and tell me what's dere.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 70,
+          "target_y": 104,
+          "radius": 5,
+          "label": "The Hollow"
+        }
+      ],
+      "accept_text": "It's south of da Cathedral, past da chasms. Go quiet, and don't touch da skins.",
+      "turn_in_text": "Scratches on da stalks, you say, in circles, like somet'ing countin'. Dat's da whisper's mark, mon. It's come up dis far, and I'll be watchin' da halls a lot closer now.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_grandmother_coil"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Hollowtracker Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Hollowtracker Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_02"
+        },
+        {
+          "name": "Hollowtracker Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_wreck_salvage",
+      "title": "Wreck Salvage",
+      "giver_npc_id": "kb_bosun",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The lurkers came down from the wrecks, and they brought bits of the wrecks with them. They carry brass fittings about like treasure, and every piece I've seen has marks scratched into it. They're the same marks, over and over, like somebody counting. I want to know if it's the same count on every piece. Bring me Wreck Salvage off the Kelp Lurkers in the halls.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_wreck_salvage",
+          "count": 5,
+          "label": "Wreck Salvage"
+        }
+      ],
+      "accept_text": "They hide in the kelp walls and grab whoever's passing. Keep your back to the open water.",
+      "turn_in_text": "The same count on every one, and it's going down, not up. I don't know what it's counting to, and I don't want to be here when it gets there.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_what_the_bosun_saw"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Salvager's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Salvager's Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Salvager's Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
