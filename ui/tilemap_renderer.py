@@ -1304,6 +1304,8 @@ class TilemapRenderer:
             self._draw_sun(screen, viewport_rect, _sky)
         elif getattr(tilemap, "light", None):
             self._draw_light(screen, viewport_rect, tilemap.light)
+        if getattr(tilemap, "overhead", None):
+            self._draw_overhead(screen, viewport_rect, tilemap)
 
         # Draw viewport border
         from ui import theme as _theme
@@ -1809,6 +1811,69 @@ class TilemapRenderer:
         img = fly["img"]
         clip = screen.get_clip()
         screen.set_clip(viewport_rect)
+        screen.blit(img, (viewport_rect.x + x - img.get_width() // 2, viewport_rect.y + y - img.get_height() // 2))
+        screen.set_clip(clip)
+
+    # SOMETHING PASSING OVERHEAD (Kyle, 10 Dec 2026: "A large shadow going overhead once in a while", "Where the screen
+    # darkens a bit"). tilemap.overhead = {"shapes": ["shadow_sea_shark"], "every": (90, 180), "dur": (9, 13),
+    # "size": 1.15, "alpha": 0.5, "dim": 0.2}: now and then one huge silhouette (size is a fraction of the view's
+    # width) glides right across the view, and the whole view darkens as it passes, deepest when it's overhead.
+    # Drawn over the light, so it blocks the rays too. Silent, like the leviathans it belongs to.
+    _overhead_state = {}
+
+    def _draw_overhead(self, screen, viewport_rect, tilemap):
+        import math
+        import random
+        import time
+        cfg = tilemap.overhead
+        now = time.time()
+        st = self._overhead_state.get(tilemap.name)
+        if st is None:
+            lo, hi = cfg.get("first", (25, 70))
+            st = {"next": now + random.uniform(lo, hi), "pass": None}
+            self._overhead_state[tilemap.name] = st
+        w, h = viewport_rect.width, viewport_rect.height
+        if st["pass"] is None:
+            if now < st["next"] or not cfg.get("shapes"):
+                return
+            name = random.choice(cfg["shapes"])
+            sw = int(w * cfg.get("size", 1.15))
+            img = get_landmark_sprite(f"{self.EFFECTS_DIR}life/{name}.png", sw, sw // 2)
+            if img is None:
+                st["next"] = now + 60
+                return
+            right = random.random() < 0.5
+            if not right:
+                img = pygame.transform.flip(img, True, False)
+            y0, y1 = random.uniform(0.15, 0.85) * h, random.uniform(0.15, 0.85) * h
+            ang = math.degrees(math.atan2(-(y1 - y0), w + sw))
+            img = pygame.transform.rotate(img, ang if right else -ang)
+            x0, x1 = (-sw * 0.6, w + sw * 0.6) if right else (w + sw * 0.6, -sw * 0.6)
+            st["pass"] = {"img": img, "a": (x0, y0), "b": (x1, y1), "t0": now,
+                          "dur": random.uniform(*cfg.get("dur", (9, 13)))}
+        p = st["pass"]
+        u = (now - p["t0"]) / p["dur"]
+        if u >= 1.0:
+            st["pass"] = None
+            lo, hi = cfg.get("every", (90, 180))
+            st["next"] = now + random.uniform(lo, hi)
+            return
+        bell = math.sin(math.pi * u)
+        clip = screen.get_clip()
+        screen.set_clip(viewport_rect)
+        dim = float(cfg.get("dim", 0.2)) * bell
+        if dim > 0.005:
+            veil = getattr(self, "_overhead_veil", None)
+            if veil is None or veil.get_size() != (w, h):
+                veil = pygame.Surface((w, h))
+                veil.fill((2, 6, 16))
+                self._overhead_veil = veil
+            veil.set_alpha(int(255 * dim))
+            screen.blit(veil, viewport_rect.topleft)
+        x = p["a"][0] + (p["b"][0] - p["a"][0]) * u
+        y = p["a"][1] + (p["b"][1] - p["a"][1]) * u + math.sin(now * 0.6) * h * 0.01
+        img = p["img"]
+        img.set_alpha(int(255 * float(cfg.get("alpha", 0.5)) * min(1.0, bell * 1.8)))
         screen.blit(img, (viewport_rect.x + x - img.get_width() // 2, viewport_rect.y + y - img.get_height() // 2))
         screen.set_clip(clip)
 

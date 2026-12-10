@@ -100,7 +100,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.1
 GRADE = None
 #: the coldest of the coral: deep blue, going violet toward the throne
-TINT = (0.76, 0.82, 1.02)
+TINT = (0.9, 0.93, 1.0)
 DROP = None
 GAPS = [("ell", 60, 6, 5, 4)]
 
@@ -176,37 +176,40 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Pickets: the Court's line along the north, banners and a tent at each end
+    # ---- the Pickets (Kyle's CP1): guard posts along the line, and a barracks at each end
     for (x, y) in [(44, 18), (84, 22), (116, 26)]:
-        P(SEA, "kf_court_banner", x, y, 5)
-    P(SEA, "kf_naga_war_tent", 28, 26, 6)
-    P(SEA, "kf_naga_war_tent", 112, 16, 6)
-    # banners at every causeway
+        P(SEA, "dc_guard_post", x, y, 5)
+    P(SEA, "dc_naga_barracks", 28, 26, 7)
+    P(SEA, "dc_naga_barracks", 112, 14, 7)
+    # a causeway pillar at the head of every causeway
     for (cx, cy), _hw in CAUSEWAYS:
-        P(SEA, "kf_court_banner", cx - 6, cy - 10, 5)
-    # ---- the Spawning Pens: coilspawn nests and the shrine that watches them
-    for (x, y) in [(14, 56), (22, 66), (38, 62), (12, 68)]:
-        P(SEA, "kf_coilspawn_nest", x, y, 3)
+        P(SEA, "dc_causeway_pillar", cx - 6, cy - 10, 5)
+    # ---- the Spawning Pens: the pens, and the shrine that watches them
+    for (x, y) in [(14, 56), (24, 66), (40, 64)]:
+        P(SEA, "dc_spawning_pen", x, y, 5)
     P(SEA, "kf_naga_shrine", 40, 52, 6)
-    # ---- the Barracks of the Crowned Eel: war-tents round a parade ground
-    for (x, y) in [(110, 50), (130, 48), (146, 62), (112, 68)]:
-        P(SEA, "kf_naga_war_tent", x, y, 6)
-    P(DP, "grotto_naga_warrior_statue", 120, 58, 6)
-    # ---- the Crowned Way: ancient columns down the avenue to the throne
+    # ---- the Barracks of the Crowned Eel: halls round a parade ground, weapon racks, the queen's statue
+    for (x, y) in [(110, 48), (132, 46), (148, 62)]:
+        P(SEA, "dc_naga_barracks", x, y, 7)
+    for (x, y) in [(112, 66), (128, 68)]:
+        P(SEA, "dc_weapon_rack", x, y, 4)
+    P(SEA, "dc_sythara_statue", 120, 58, 6)
+    # ---- the Crowned Way: ancient columns down the avenue to the throne, older than the Court
     for y in (68, 82, 96):
         P(SEA, "kf_ancient_column", 72, y, 7)
         P(SEA, "kf_ancient_column", 88, y, 7)
-    # ---- the Throne Door: the shrine before the gate and the Court's great banners
-    P(SEA, "kf_court_banner", 72, 106, 6)
-    P(SEA, "kf_court_banner", 88, 106, 6)
-    P(SEA, "kf_naga_shrine", 80, 102, 5, solid=False)
-    # the plain's coral, black and red, and the deep's glow clams
-    for (x, y, n, d, h) in [(50, 30, "az_coral_cluster", AZ, 4), (140, 32, "sea_sea_fan", SEA, 5),
-                            (20, 90, "sea_table_coral", SEA, 4), (46, 96, "sea_glow_clam", SEA, 3),
-                            (128, 96, "az_coral_cluster", AZ, 4), (148, 84, "sea_tube_sponges", SEA, 4),
-                            (96, 56, "sea_glow_clam", SEA, 3), (60, 92, "sea_barnacle_rock", SEA, 3)]:
-        P(d, n, x, y, h)
-
+    # ---- the Throne Door: the great gate in the cliff, guard posts and the Court's banners before it
+    P(SEA, "dc_throne_door", 80, 113, 9)
+    P(SEA, "dc_guard_post", 70, 104, 5)
+    P(SEA, "dc_guard_post", 90, 104, 5)
+    P(SEA, "kf_court_banner", 74, 100, 5)
+    P(SEA, "kf_court_banner", 86, 100, 5)
+    # the plain's coral, black and bleached, and the deep's glow clams
+    for (x, y, n, h) in [(50, 30, "dc_black_coral_tree", 6), (140, 32, "dc_staghorn_thicket", 5),
+                         (20, 90, "dc_bleached_cluster", 4), (46, 96, "sea_glow_clam", 3),
+                         (128, 96, "dc_black_coral_tree", 6), (148, 84, "dc_bleached_cluster", 4),
+                         (96, 56, "sea_glow_clam", 3), (60, 92, "dc_anemone_garden", 4)]:
+        P(SEA, n, x, y, h)
 
 def register_baked(zone):
     import os

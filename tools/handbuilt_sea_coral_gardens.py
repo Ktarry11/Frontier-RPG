@@ -97,7 +97,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.15
 GRADE = None
 #: the blue, warmed a little by the gardens' own light
-TINT = (0.82, 0.88, 1.04)
+TINT = (0.97, 0.98, 1.02)
 DROP = None
 GAPS = [("ell", 6, 60, 5, 4)]
 
@@ -172,33 +172,31 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Tended Beds: coral in rows, planted, the fans pruned and the brain coral set in rings
-    for row_y, x0, x1, kinds in [(18, 28, 60, ("sea_sea_fan", "sea_table_coral")), (26, 32, 58, ("sea_tube_sponges", "sea_anemone_bed")),
-                                 (14, 66, 86, ("sea_table_coral", "sea_sea_fan")), (94, 26, 58, ("sea_sea_fan", "sea_tube_sponges")),
-                                 (102, 46, 74, ("sea_table_coral", "sea_anemone_bed")), (22, 92, 110, ("sea_sea_fan", "sea_table_coral"))]:
-        for i, x in enumerate(range(x0, x1 + 1, 7)):
-            P(SEA, kinds[i % 2], x, row_y, 4 if kinds[i % 2] != "sea_anemone_bed" else 3, nudge=1)
+    # ---- the Tended Beds (Kyle's CP1): shell-edged beds and fans trained flat on shell frames, in rows
+    for row_y, x0, x1 in [(18, 28, 60), (26, 32, 58), (14, 66, 86), (94, 26, 58), (102, 46, 74), (22, 92, 110)]:
+        for i, x in enumerate(range(x0, x1 + 1, 8)):
+            P(SEA, ("dc_shell_bed", "dc_trained_fan")[i % 2], x, row_y, 4, nudge=1)
+    # brain coral set out in rings round the great heads
     for (cx, cy) in [(34, 36), (88, 30), (40, 86)]:
-        for (dx, dy) in ((-7, 0), (7, 0), (0, -6), (0, 6)):
-            P(SP, "stv_brain_coral", cx + dx, cy + dy, 3, nudge=1)
-    # ---- the Lantern Grove: where the glow's strongest, the Oaren's own
-    for (x, y) in [(70, 52), (86, 52), (68, 66), (88, 66), (78, 48)]:
+        for (dx, dy) in ((-8, 0), (8, 0)):
+            P(SEA, "dc_brain_coral_ring", cx + dx, cy + dy, 4, nudge=1)
+    # ---- the Lantern Grove: the Oaren's light-posts in a ring round their lantern-shrine
+    P(SEA, "dc_oaren_lantern_shrine", 78, 52, 6)
+    for (x, y) in [(66, 52), (90, 52), (66, 66), (90, 66), (78, 70)]:
+        P(SEA, "dc_oaren_lightpost", x, y, 5)
+    for (x, y) in [(70, 60), (86, 60)]:
         P(SEA, "sea_glow_clam", x, y, 3)
-    P(AZ, "az_coral_arch", 78, 70, 6, solid=False)
-    for (x, y) in [(64, 58), (92, 60)]:
-        P(SEA, "sea_sea_fan", x, y, 6)
-    # ---- the Spawning Terraces: steps of coral, and the reef's spawn drifting up off them
-    for (x, y, n, h) in [(104, 84, "sea_table_coral", 4), (120, 92, "sea_table_coral", 4), (100, 104, "az_coral_cluster", 4),
-                         (124, 106, "sea_sea_fan", 5), (110, 110, "sea_glow_clam", 3), (92, 86, "sea_anemone_bed", 3)]:
-        P(SEA if n.startswith("sea_") else AZ, n, x, y, h)
-    # ---- the Lightless Shelf: the coral that's never seen the sun
-    for (x, y, n, h) in [(134, 78, "sea_glow_clam", 3), (138, 92, "sea_barnacle_rock", 3), (128, 90, "sea_tube_sponges", 4)]:
+    # ---- the Spawning Terraces: pillar coral, staghorn and anemone gardens on the steps, a giant clam
+    for (x, y, n, h) in [(104, 84, "dc_pillar_coral", 5), (120, 92, "dc_staghorn_thicket", 5), (100, 104, "dc_anemone_garden", 4),
+                         (124, 106, "dc_barrel_sponge", 4), (110, 110, "dc_giant_clam", 3), (92, 86, "dc_anemone_garden", 4)]:
+        P(SEA, n, x, y, h)
+    # ---- the Lightless Shelf: bleached coral, the pale things' ground
+    for (x, y, n, h) in [(134, 78, "dc_bleached_cluster", 4), (138, 92, "dc_bleached_cluster", 4), (128, 90, "dc_black_coral_tree", 5)]:
         P(SEA, n, x, y, h)
     # the gate's coral and the odd abalone
-    for (x, y, n, h) in [(12, 50, "az_coral_cluster", 4), (14, 72, "sea_sea_fan", 5), (24, 54, "kf_abalone", 3),
-                         (120, 22, "kf_abalone", 3), (56, 72, "sea_barnacle_rock", 3)]:
-        P(SEA if not n.startswith("az_") else AZ, n, x, y, h)
-
+    for (x, y, n, h) in [(12, 50, "dc_staghorn_thicket", 5), (14, 72, "dc_pillar_coral", 5), (24, 54, "kf_abalone", 3),
+                         (120, 22, "dc_giant_clam", 3), (56, 72, "sea_barnacle_rock", 3)]:
+        P(SEA, n, x, y, h)
 
 def register_baked(zone):
     import os
