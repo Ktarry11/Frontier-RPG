@@ -36,10 +36,11 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(1, 60): "The Pearl Lagoon"}
-ARRIVALS = [(6, 60)]
-#: the Long Drop off the middle spur's end, down the wall to the Kelp Forest (build order step 4)
-LATER_PORTALS = {(130, 62): "The Sunlit Canopy"}
+PORTALS = {(1, 60): "The Pearl Lagoon", (130, 62): "The Sunlit Canopy"}
+ARRIVALS = [(6, 60), (124, 62)]
+#: the Long Drop off the middle spur's end is a portal now (above): down the wall to the Kelp Forest, gated by the
+#: pearl's second breath (world/zone_gates.PORTAL_NEEDS_QUEST)
+LATER_PORTALS = {}
 START = (6, 60)
 
 #: the back reef: the coral flats inside the spurs

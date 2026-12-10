@@ -203,7 +203,8 @@ SKIFFS = {frozenset(("Lenswatch", "The Celestial Expanse")), frozenset(("Aurelio
 #: THE SEA (claude/underwater_zone_brief.md): a dive isn't a door. Going down off Pearlwatch's Diving Platform, back up
 #: the anchor line and out through the lagoon's mouth onto the reef are swims, marked by the divers' buoys and the
 #: anchor, so no frame stands over them.
-UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef"))}
+UNFRAMED = {frozenset(("Pearlwatch", "The Pearl Lagoon")), frozenset(("The Pearl Lagoon", "The Outer Reef")),
+            frozenset(("The Outer Reef", "The Sunlit Canopy"))}
 
 
 def side_posts(look):
