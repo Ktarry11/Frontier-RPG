@@ -21,13 +21,13 @@ M1 = (ROOT / "assets/source_art/sea/sea_materials_m1.png", 6, 4, [
     "herbs/darklight_lily", "leather/reefshark_hide", "leather/stingray_hide", "leather/leviathan_scale",
     "gems/lagoon_pearl", "gems/black_lip_pearl",
     "gems/darklight_pearl", "fish/coral_trout", "fish/giant_trevally", "fish/abyssal_lanternfish", "cloth/sea_silk",
-    "reagents/ambergris",
+    "mob_reagents/ambergris",
 ])
 M2 = (ROOT / "assets/source_art/sea/sea_materials_m2.png", 5, 3, [
     "bars/brinesilver", "bars/reefiron", "bars/deepfire", "planks/ironkelp_plank", "planks/staghorn_timber",
     "planks/black_coral_heartwood", "leather/sharkskin_leather", "leather/stingray_leather", "gems/red_coral_cabochon",
     "gems/abalone_inlay",
-    "gems/deepglass_lens", "cloth/sea_silk_bolt", "enchanting/pearl_dust", "essences/tide_essence",
+    "gems/deepglass_lens", "cloth/sea_silk_bolt", "enchanting/pearl_dust", "enchanting/tide_essence",
     "parts/pressure_valve",
 ])
 

@@ -513,6 +513,10 @@ class GatheringNodeManager:
     }
     CRYSTAL_FROM_VEIN_CHANCE = 0.18
 
+    #: Mined, but not veins: the sea's shell and coral and glass (tools/build_sea_materials.py). A clam has pearls
+    #: in it (gem_drops.json), not crystals.
+    NO_VEIN_CRYSTAL = frozenset({"ore_giant_clam", "ore_red_coral", "ore_abalone", "ore_deepglass"})
+
     #: Crystals that come from ONE specific ore rather than from a whole tier,
     #: checked before CRYSTAL_FROM_VEIN and at their own rate.
     #:
@@ -557,7 +561,7 @@ class GatheringNodeManager:
         import random as _r
         rng = rng or _r
         data = self.materials.get(material_id) or {}
-        if data.get("material_type") != "ore":
+        if data.get("material_type") != "ore" or material_id in self.NO_VEIN_CRYSTAL:
             return None
         # A per-material crystal wins and ends the roll - see
         # roll_material_crystal. Called from in here rather than beside it so

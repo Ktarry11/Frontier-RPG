@@ -1,0 +1,81 @@
+{
+  "_about": "The sea's creature materials (tools/build_sea_materials.py). Read beside mob_materials.json by entities/mob_materials.py; kept apart because tools/build_mob_materials.py rewrites that file.",
+  "materials": {
+    "leather_leviathan_scale": {
+      "name": "Leviathan Scale",
+      "creatures": [
+        "Grandmother Coil",
+        "The Pale Shark",
+        "The Lure",
+        "The Trench Ghost",
+        "The Vent King",
+        "Gulper Eel",
+        "Trench Hagfish"
+      ],
+      "zones": [
+        "The Kelp Halls",
+        "The Reef Wall",
+        "The Glow Plains",
+        "The Lantern Trench"
+      ],
+      "levels": [
+        60,
+        60
+      ],
+      "chance": 0.04,
+      "boss_qty": [
+        2,
+        4
+      ]
+    },
+    "mob_ambergris": {
+      "name": "Ambergris",
+      "creatures": [
+        "Grandmother Coil",
+        "The Pale Shark",
+        "The Lure",
+        "The Trench Ghost",
+        "Bumphead Brute",
+        "Wall Grouper"
+      ],
+      "zones": [
+        "The Kelp Halls",
+        "The Reef Wall",
+        "The Coral Gardens",
+        "The Glow Plains",
+        "The Lantern Trench"
+      ],
+      "levels": [
+        60,
+        60
+      ],
+      "chance": 0.03,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "tide_essence": {
+      "name": "Tide Essence",
+      "creatures": [
+        "Darklight Siphonophore",
+        "Whisper Wisp",
+        "Smoker Elemental",
+        "Abyssal Lanternfish"
+      ],
+      "zones": [
+        "The Glow Plains",
+        "The Lantern Trench"
+      ],
+      "levels": [
+        60,
+        60
+      ],
+      "chance": 0.15,
+      "boss_qty": [
+        1,
+        2
+      ]
+    }
+  }
+}

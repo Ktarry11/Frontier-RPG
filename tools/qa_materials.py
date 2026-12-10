@@ -67,6 +67,7 @@ def recipe_graph():
 
 
 def obtainable():
+    from world.zone_keys import zone_key as _zk
     """{material_id: lowest level it can first be obtained}."""
     first = defaultdict(lambda: 999)
     pools = json.loads((ROOT / "data/gathering/node_pools.json").read_text(encoding="utf-8"))["zones"]
@@ -75,7 +76,9 @@ def obtainable():
 
     def zone_floor(zone_key):
         for zn, zd in enc.items():
-            if zn.lower().replace(" ", "_").replace("'", "") != zone_key:
+            # the game's own zone key, which drops a leading "The" ("The Pearl Lagoon" -> pearl_lagoon): the
+            # old hand-rolled match missed every "The ..." zone and read it as obtainable from level 1
+            if _zk(zn) != zone_key and zn.lower().replace(" ", "_").replace("'", "") != zone_key:
                 continue
             lv = []
             for t in [zd.get("open_zone", {})] + list(zd.get("subzones", {}).values()) \

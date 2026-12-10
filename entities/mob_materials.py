@@ -14,13 +14,20 @@ from pathlib import Path
 _PATH = Path(__file__).resolve().parent.parent / "data" / "creatures" / "mob_materials.json"
 
 
+_SEA_PATH = _PATH.parent / "sea_mob_materials.json"
+
+
 @lru_cache(maxsize=1)
 def _by_creature():
     """creature name -> [(material_id, chance, (boss_lo, boss_hi))]"""
-    try:
-        data = json.loads(_PATH.read_text(encoding="utf-8")).get("materials", {})
-    except (OSError, ValueError):
-        return {}
+    data = {}
+    # the sea's creature materials live in a file of their own (tools/build_sea_materials.py), because
+    # tools/build_mob_materials.py rewrites mob_materials.json from scratch every time it runs
+    for path in (_PATH, _SEA_PATH):
+        try:
+            data.update(json.loads(path.read_text(encoding="utf-8")).get("materials", {}))
+        except (OSError, ValueError):
+            pass
     out = {}
     for mid, d in data.items():
         for name in d.get("creatures", []):
@@ -30,10 +37,12 @@ def _by_creature():
 
 def sources(material_id):
     """(creature names, zone names) for a material, for its tooltip."""
-    try:
-        d = json.loads(_PATH.read_text(encoding="utf-8")).get("materials", {}).get(material_id)
-    except (OSError, ValueError):
-        d = None
+    d = None
+    for path in (_PATH, _SEA_PATH):
+        try:
+            d = d or json.loads(path.read_text(encoding="utf-8")).get("materials", {}).get(material_id)
+        except (OSError, ValueError):
+            pass
     return (list(d.get("creatures", [])), list(d.get("zones", []))) if d else ([], [])
 
 
