@@ -16,10 +16,11 @@ ORIENTATION FOLLOWS THE OVERWORLD: east from the foot of the wall, so you come i
     the Tended Beds: the rows of planted coral, north and south of the way in
     the Lantern Grove: the Oaren's glowing grove in the middle of the table
     the Spawning Terraces: steps of coral to the south-east, where the reef spawns
-    the Lightless Shelf: the east edge, over the Abyss (LATER_PORTALS: down to the Darklight Abyss)
+    the Lightless Shelf: the east edge, over the Abyss, and the way down into it (146,88), gated on the fourth breath
 
 HARD CONTRACTS (world/portal_manager.py)
   portal   (1,60) <-> The Reef Wall: arrive (6,60) here, (152,108) there
+  portal   (146,88) <-> The Glow Plains: arrive (140,86) here, (60,6) there
 """
 import numpy as np
 
@@ -35,10 +36,9 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(1, 60): "The Reef Wall"}
-ARRIVALS = [(6, 60)]
-#: down off the Lightless Shelf to the Darklight Abyss, with the Abyss and the pearl's fourth breath
-LATER_PORTALS = {(146, 88): "The Glow Plains"}
+PORTALS = {(1, 60): "The Reef Wall", (146, 88): "The Glow Plains"}
+ARRIVALS = [(6, 60), (140, 86)]
+LATER_PORTALS = {}
 START = (6, 60)
 
 #: the reef table: the gardens' ground, standing in the blue
