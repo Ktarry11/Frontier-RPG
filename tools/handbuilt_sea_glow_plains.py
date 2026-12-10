@@ -184,27 +184,27 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Last Bell: the Deepcallers' third bell, at the foot of the shelf
+    # ---- the Last Bell: the Deepcallers' third bell, at the foot of the shelf (Kyle's KP1)
     P(SEA, "kf_air_bell", 66, 8, 7)
     P(SEA, "kf_air_pump", 72, 12, 4)
     P(SEA, "kf_mooring_post", 54, 8, 4)
     P(SEA, "pw_float_lantern", 62, 14, 4, solid=False)
-    # ---- the Glowfields: glowing coral and anemones, giant clams with their pearls lit
-    for (x, y, n, h) in [(30, 26, "dc_anemone_garden", 4), (50, 26, "dc_pillar_coral", 5), (72, 34, "dc_anemone_garden", 4),
-                         (84, 44, "dc_giant_clam", 3), (24, 46, "dc_pillar_coral", 5), (60, 46, "dc_brain_coral_ring", 4),
-                         (88, 24, "dc_staghorn_thicket", 5), (36, 52, "sea_glow_clam", 3), (16, 30, "dc_black_coral_tree", 6),
-                         (96, 38, "sea_glow_clam", 3)]:
+    # ---- the Glowfields (Kyle's AP1): sea pens, glowing anemones, lace fans, glass sponges, clams with their pearls lit
+    for (x, y, n, h) in [(30, 26, "ab_glow_anemones", 4), (50, 26, "ab_sea_pen", 5), (72, 34, "ab_glow_fan", 5),
+                         (84, 44, "ab_deep_clam", 3), (24, 46, "ab_glass_sponge", 5), (60, 46, "ab_glow_anemones", 4),
+                         (88, 24, "ab_sea_pen", 5), (36, 52, "ab_deep_clam", 3), (16, 30, "ab_glass_sponge", 5),
+                         (96, 38, "ab_glow_fan", 4)]:
         P(SEA, n, x, y, h)
-    # ---- the Vent Fields: the chimneys (black coral trees stand in, dark and tall) and bleached ground round them
-    for (x, y, n, h) in [(118, 24, "dc_black_coral_tree", 6), (146, 30, "dc_black_coral_tree", 7), (140, 48, "dc_bleached_cluster", 4),
-                         (156, 40, "dc_black_coral_tree", 6), (116, 52, "dc_bleached_cluster", 4), (128, 18, "dc_bleached_cluster", 4)]:
+    # ---- the Vent Fields: black smokers and vent clusters, an ore vent, tube worms and hot rock round them
+    for (x, y, n, h) in [(118, 24, "ab_black_smoker", 6), (146, 30, "ab_vent_cluster", 6), (140, 48, "ab_tube_worms", 4),
+                         (156, 40, "ab_black_smoker", 6), (116, 52, "ab_ore_vent", 5), (128, 18, "ab_vent_rock", 4),
+                         (150, 18, "ab_tube_worms", 4)]:
         P(SEA, n, x, y, h)
-    # ---- the Sinkholes and the south: glow round the holes, the trench's mouth marked by black coral
-    for (x, y, n, h) in [(20, 80, "dc_anemone_garden", 4), (52, 86, "dc_giant_clam", 3), (72, 108, "dc_pillar_coral", 5),
-                         (96, 98, "dc_anemone_garden", 4), (140, 84, "dc_black_coral_tree", 6), (156, 112, "dc_bleached_cluster", 4),
-                         (100, 120, "dc_black_coral_tree", 6), (120, 120, "dc_black_coral_tree", 6), (34, 110, "sea_glow_clam", 3)]:
+    # ---- the Sinkholes and the south: glow round the holes, the Trench Mouth marked by vent rock and bones
+    for (x, y, n, h) in [(20, 80, "ab_glow_anemones", 4), (52, 86, "ab_deep_clam", 3), (72, 108, "ab_sea_pen", 5),
+                         (96, 98, "ab_glow_anemones", 4), (140, 84, "ab_glass_sponge", 5), (156, 112, "ab_vent_rock", 4),
+                         (100, 120, "ab_bones_helmet", 4), (120, 120, "ab_vent_rock", 4), (34, 110, "ab_glow_fan", 4)]:
         P(SEA, n, x, y, h)
-
 
 def register_baked(zone):
     import os
