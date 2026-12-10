@@ -184,23 +184,32 @@ def dress(L):
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
 
-    # ---- the Air-Bell: the goblins' diving bell anchored to the kelp, the divers' platform round it
-    P("assets/buildings/", "pw_divers_hut", 14, 50, 6)
-    P(SEA, "pw_float_lantern", 8, 52, 4, solid=False)
-    P(SEA, "pw_float_lantern", 26, 58, 4, solid=False)
-    P(SEA, "pw_brass_heap", 6, 64, 3)
-    P(SEA, "pw_pearl_basket", 20, 68, 2)
+    # ---- the Air-Bell (Kyle's KP1): the goblins' diving bell anchored to the kelp, its pump, the divers' platform
+    P(SEA, "kf_air_bell", 14, 50, 7)
+    P(SEA, "kf_air_pump", 6, 62, 4)
+    P(SEA, "kf_supply_platform", 22, 68, 4)
+    P(SEA, "kf_mooring_post", 6, 52, 4)
+    P(SEA, "kf_mooring_post", 24, 56, 4)
+    P(SEA, "pw_float_lantern", 10, 66, 4, solid=False)
+    P(SEA, "kf_gas_bladders", 4, 70, 3)
     # kelp crowns standing up out of every mat, thickest in the Tangle, with sunlit gaps in the Sunshafts
     for (x, y, h) in [(24, 44, 5), (14, 76, 6), (46, 30, 6), (54, 16, 7), (78, 14, 6), (92, 22, 6),
                       (88, 42, 5), (58, 44, 5), (52, 74, 6), (90, 72, 6), (84, 100, 6), (60, 102, 5),
                       (112, 30, 7), (122, 24, 6), (138, 34, 7), (140, 52, 6), (116, 56, 6), (128, 60, 5),
                       (112, 92, 6), (136, 98, 6), (126, 112, 5)]:
-        P(SEA, "sea_kelp_clump", x, y, h)
-    for (x, y) in [(64, 36), (80, 26), (98, 34), (76, 46)]:
-        P(DP, "grotto_kelp_stalks", x, y, 6)
+        P(SEA, "kf_kelp_stalk" if (x + y) % 3 else "sea_kelp_clump", x, y, h + 1)
+    # the Bladder Fields: the kelp's gas bladders in clusters across the mats
+    for (x, y) in [(64, 36), (80, 26), (98, 34), (76, 46), (50, 22), (88, 12)]:
+        P(SEA, "kf_gas_bladders", x, y, 3)
+    # the Tangle murlocs' huts, woven out of cut stalks, and the stalks they cut
+    for (x, y) in [(118, 40), (130, 34), (124, 50)]:
+        P(SEA, "kf_murloc_hut", x, y, 5)
+    for (x, y) in [(110, 44), (134, 46)]:
+        P(SEA, "kf_fallen_stalk", x, y, 3)
     # the life on the mats
     for (x, y, n, h) in [(28, 56, "sea_anemone_bed", 3), (66, 74, "sea_sea_stars", 2), (80, 94, "sea_anemone_bed", 3),
-                         (108, 48, "sea_barnacle_rock", 3), (132, 84, "sea_sea_stars", 2), (44, 90, "sea_glow_clam", 3)]:
+                         (108, 48, "sea_barnacle_rock", 3), (132, 84, "sea_sea_stars", 2), (44, 90, "kf_abalone", 3),
+                         (70, 92, "kf_urchin_barren", 3)]:
         P(SEA, n, x, y, h)
 
 
