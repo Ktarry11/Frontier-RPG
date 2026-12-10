@@ -113,7 +113,7 @@ DARK_SUPPRESS = 0.9
 LUSH = 0.05
 GRADE = None
 #: the darkest place in the sea
-TINT = (0.74, 0.78, 0.94)
+TINT = (0.9, 0.93, 1.0)
 DROP = None
 GAPS = [("ell", 70, 6, 5, 4)]
 
