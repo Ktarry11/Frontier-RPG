@@ -10791,6 +10791,13 @@
         "category": "quest",
         "description": "A tin of the Wall-Bell's supplies, dented and slimy, still sealed. It went down a grouper whole and came back up the hard way.",
         "chance": 0.6
+      },
+      {
+        "item_id": "kcq_well_pearl",
+        "name": "Swallowed Well-Pearl",
+        "category": "quest",
+        "description": "One of the great pearls from Tidelight's Lightwell, dull from a grouper's belly, but the light inside it's still there.",
+        "chance": 0.5
       }
     ],
     "Pallid Polyp": [
@@ -10806,6 +10813,13 @@
         "name": "Lightless Coral",
         "category": "quest",
         "description": "A branch of coral that's grown in the dark its whole life, black-blue and faintly warm, the polyps on it closed tight.",
+        "chance": 0.5
+      },
+      {
+        "item_id": "kcq_bleached_light",
+        "name": "Bleached Light",
+        "category": "quest",
+        "description": "A knot of the polyp's glow that didn't go out when it died. It's the wrong colour for light, grey-white, and it flickers in a slow pattern.",
         "chance": 0.5
       }
     ],
@@ -10835,6 +10849,13 @@
         "category": "quest",
         "description": "One bead of a siphonophore's chain, still glowing in your hand, cold and steady as a star.",
         "chance": 0.5
+      },
+      {
+        "item_id": "kdq_ward_bead",
+        "name": "Ward-Bead",
+        "category": "quest",
+        "description": "A cluster of a siphonophore's stinging beads, gone still. Held near the Watchfire's ward, it hums faintly.",
+        "chance": 0.5
       }
     ],
     "Drowned Thrall": [
@@ -10845,6 +10866,33 @@
         "description": "A diver's log in an oilskin pouch, the pages stuck together. The last entry is in a shaking hand, and it says the same three words over and over.",
         "chance": 0.12,
         "starts_quest_id": "kdq_the_last_entry"
+      }
+    ],
+    "Garden Octopus": [
+      {
+        "item_id": "kcq_lamp_pearl",
+        "name": "Stolen Lamp-Pearl",
+        "category": "quest",
+        "description": "A pearl the size of a plum with a soft light inside it, tucked away in an octopus's den with a heap of shells.",
+        "chance": 0.6
+      }
+    ],
+    "Crown-of-Thorns Devourer": [
+      {
+        "item_id": "kcq_seed_pearl",
+        "name": "Seed-Pearl",
+        "category": "quest",
+        "description": "A tiny pearl the Oaren plant in the beds to grow coral round. This one's been swallowed and spat up, and it's still whole.",
+        "chance": 0.6
+      }
+    ],
+    "Whisper Wisp": [
+      {
+        "item_id": "kdq_stolen_light",
+        "name": "Stolen Light",
+        "category": "quest",
+        "description": "A flicker of true Oaren light the wisp was carrying, soft and blue-gold, cupped in your hands like a moth.",
+        "chance": 0.6
       }
     ]
   }

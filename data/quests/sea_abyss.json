@@ -1338,6 +1338,773 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_trench_window",
+      "title": "The Trench Window",
+      "giver_npc_id": "lg_guest_keeper",
+      "zone": "lastglow",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Everyone who reaches Lastglow is shown the Window first, before they're given a stone to rest on. It's the lip of old stone at the south of the vigil, and from it you can see the trench go down and down. We keep this vigil because of what's down there. You can't understand Lastglow until you've seen it, so go and look. Walk to the Trench Window, look down, and then speak to the scout who keeps watch there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lastglow",
+          "target_x": 64,
+          "target_y": 70,
+          "radius": 5,
+          "label": "The Trench Window"
+        }
+      ],
+      "accept_text": "It's south of the Watchfire, past the stones. Don't lean too far over the edge.",
+      "turn_in_text": "You've seen it, then, and now you know why we're here. On a still night there's a light at the very bottom, and it isn't ours. Count the lights with me sometime, and you'll see why I stopped sleeping.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "lg_scout",
+      "requires_quests": [
+        "db_the_last_bell"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Vigilant Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate12"
+        },
+        {
+          "name": "Vigilant Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Vigilant Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_16"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_dim_your_light",
+      "title": "Dim Your Light",
+      "giver_npc_id": "lg_deep_hunter",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The siphonophores drift over the plains in long chains, and every bead of them stings. They've started drifting closer to Lastglow, toward our lights, and the young watchers keep swimming out to look at them. Two of them came back stung so badly their light went out for a week. A hunter dims her light and waits, and then she strikes. Go out on the Glow Plains and kill the Darklight Siphonophores.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Darklight Siphonophore",
+          "count": 8,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "They'll sting anything that glows, so keep your own lamp shuttered.",
+      "turn_in_text": "The chains are thinner near the vigil now, and the young ones will have to find something else to stare at. You hunt well for someone so bright.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Dimlight Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_01",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.9,
+          "block_value": 0
+        },
+        {
+          "name": "Dimlight Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_33"
+        },
+        {
+          "name": "Dimlight Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_hagfish_on_the_ledges",
+      "title": "Hagfish on the Ledges",
+      "giver_npc_id": "lg_deep_hunter",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "On the trench's ledges there are hagfish, and they knot themselves round anything that's fallen and slime the water so thick a diver can't see. When a warden falls on the ledges, they're on him before he can rise. We lost a warden that way at the turn of the year. They aren't clever, but there are a great many of them. Go down into the Lantern Trench and kill the Trench Hagfish.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Hagfish",
+          "count": 10,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "When the water clouds, back away and let it clear. They're easy to hit once you can see them.",
+      "turn_in_text": "The ledges are cleaner, and the wardens can walk them without slipping. That warden's light is dimmed for him on the Steps every night, and tonight it'll burn a little brighter.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_a_spark_of_the_glow",
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Hagbane Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_27",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Hagbane Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_25"
+        },
+        {
+          "name": "Hagbane Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_wolf"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_eastern_crossing",
+      "title": "The Eastern Crossing",
+      "giver_npc_id": "lg_vigil_warden",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Hana watches the western crossing over the Rift, and the vigil watches the eastern one. It's narrower, and the gulpers under it have grown fat on what falls. My wardens cross it every month on the way home to Tidelight, and every month I count them across. Last month the count came up one short. Go to the eastern crossing over the Rift and kill the Gulper Eels hunting under it.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 122,
+          "target_y": 66,
+          "radius": 5,
+          "label": "The eastern crossing over the Rift"
+        },
+        {
+          "type": "kill",
+          "target": "Gulper Eel",
+          "count": 6,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "It's south-east of the Last Bell, past the vents. Keep to the middle and don't look down.",
+      "turn_in_text": "I'll count my wardens across again next month, and this time I think the count will hold. That's all a warden ever wants.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Crossingwatch Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Crossingwatch Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_03"
+        },
+        {
+          "name": "Crossingwatch Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_beads_for_the_ward",
+      "title": "Beads for the Ward",
+      "giver_npc_id": "lg_ward_keeper",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The pearls that circle me hold the Watchfire's ward, and the ward keeps the vigil safe. Lately something's been pressing on it from below, and the pearls are wearing thin. A siphonophore's beads hum at the same pitch as the ward, and they can be strung in among the pearls to bear some of the weight. It's an old trick, older than me, and I'm very old. Bring me Ward-Beads off the Darklight Siphonophores.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kdq_ward_bead",
+          "count": 6,
+          "label": "Ward-Beads"
+        }
+      ],
+      "accept_text": "The beads that are still humming are the ones I need. The dead ones aren't any use to me.",
+      "turn_in_text": "There, and the ward's lighter already. Whatever's pressing on it from below will have to push a great deal harder now. Don't tell the young watchers how heavy it was, because they'd worry.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wardbead Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_12",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Wardbead Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Wardbead Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_lights_for_the_lost",
+      "title": "Lights for the Lost",
+      "giver_npc_id": "lg_mourner",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "When one of us dies, our light doesn't go out at once, but drifts for a while. We gather it up and bring it to the Steps. The wisps in the trench have been gathering our lights before we can, and carrying them about like trophies. Those lights belong to the dead, and the dead belong to us. Go down into the trench and take back the Stolen Light the Whisper Wisps are carrying.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kdq_stolen_light",
+          "count": 5,
+          "label": "Stolen Light"
+        }
+      ],
+      "accept_text": "Hold the lights gently when you've got them. They're all that's left of somebody.",
+      "turn_in_text": "Five of ours, home on the Steps where they ought to be. We'll sit with them tonight in silence, and you're welcome to sit with us.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_a_spark_of_the_glow",
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Mourning Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_41",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Mourning Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_05"
+        },
+        {
+          "name": "Mourning Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_38"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_ghosts_hollow",
+      "title": "The Ghost's Hollow",
+      "giver_npc_id": "lg_scout",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a hollow on the trench's west side where the ghost used to rest between its hunts. I went down to it once, with my light almost out, and I heard the whisper say a word I knew. I came back up faster than I've ever swum. Now that the ghost's gone, I need to know if the hollow's empty or if something else has moved in. Go down to the Ghost's Hollow in the trench and see what's there.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 30,
+          "target_y": 60,
+          "radius": 5,
+          "label": "The Ghost's Hollow"
+        }
+      ],
+      "accept_text": "It's on the west side of the Descent, below the second ledge. Go dark before you go in.",
+      "turn_in_text": "Empty, you say, and the stone's scratched with marks you can't read. Those are our marks, and they're warnings. Somebody went down there long before the ghost did, and they wanted us to stay away.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_trench_ghost",
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Hollowscout Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_05"
+        },
+        {
+          "name": "Hollowscout Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Hollowscout Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_at_the_sealed_door",
+      "title": "At the Sealed Door",
+      "giver_npc_id": "lg_door_keeper",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You've seen the door at the bottom, and you've seen the dark posts round it. Those posts were lit once, every one, by the ones who went inside and shut it behind them. My light's been dim for them ever since, because I'm the last who remembers their names. Go back down to the Lantern Floor and stand before the door for me, because my light's too dim to make the journey now. Then come back and tell me it's still shut.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 70,
+          "target_y": 136,
+          "radius": 5,
+          "label": "The Lantern Floor"
+        }
+      ],
+      "accept_text": "Don't touch the door, and don't call out. Just stand there a while, and then come home.",
+      "turn_in_text": "Still shut, and still quiet. That's what I needed to hear. One day it'll open, and on that day I hope it's you standing there, because you came back when I asked.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_the_lantern_floor",
+        "db_the_trench_window"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Doorkeeper Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_23"
+        },
+        {
+          "name": "Doorkeeper Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_29"
+        },
+        {
+          "name": "Doorkeeper Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
