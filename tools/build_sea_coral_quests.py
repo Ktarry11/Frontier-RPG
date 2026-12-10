@@ -41,7 +41,7 @@ HUB_SHARE = 0.7        # Kyle's ~70%: Pearlwatch and the Air-Bell give most of t
 FACTION_BY_GIVER = SQ.FACTION_BY_GIVER
 DEFAULT_FACTION = None
 FACTION_BY_STARTER = SQ.FACTION_BY_STARTER
-ID_PREFIX = "cw"
+ID_PREFIX = "cw_"
 ITEM_PREFIX = "cwr_"
 
 #: quest zone key -> (map module, start attribute, encounter path)
