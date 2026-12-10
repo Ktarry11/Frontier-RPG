@@ -25,13 +25,15 @@ CAN, HALLS, HOLD = "sunlit_canopy", "kelp_halls", "holdfasts"
 
 NENEK, DANILO = "pw_elder_diver", "pw_pearl_reader"
 FIZZIK, RANGI, AMAZURI, PETE = "kb_bellwright", "kb_diver_rangi", "kb_shadow_hunter", "kb_bosun"
-HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE}
+#: Bellmoor's own Oaren (tools/build_sea_kelp_people.py); Bellmoor is the Kelp's town, so they give in a hub
+WEAVER, WELL_KEEPER = "bm_weaver", "bm_well_keeper"
+HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE, WEAVER, WELL_KEEPER}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
 FACTION_BY_GIVER = {}
 
 # ---- places (each one is checked walkable from its map's way in)
 LANDING, SUNSHAFTS = (12, 58), (70, 84)
-CATHEDRAL = (76, 50)
+CATHEDRAL, HOLLOW = (76, 50), (70, 104)
 TIDE_SPIRE, BRINK = (116, 40), (96, 104)
 
 
@@ -60,7 +62,13 @@ FETCH_DROPS = {
     "Blue Hole Moray": [("kfq_swallowed_pearl", "Swallowed Pearl", "A pearl gone smoky grey from a moray's gut, cold "
                          "as the bottom of the blue hole it came out of.", 0.35)],
     "Bladder Jelly": [("kfq_gas_sac", "Bladder Gas Sac", "A swollen sac of the kelp's own gas, swallowed whole by a "
-                       "jelly and still taut. It bobs in your hand like it wants to go up.")],
+                       "jelly and still taut. It bobs in your hand like it wants to go up."),
+                      ("kfq_jelly_filament", "Glowing Filament", "A long thread off a bladder jelly's bell, fine as hair "
+                       "and lit along its whole length.", 0.6)],
+    "Kelpstrider Murloc": [("kfq_tangle_weave", "Tangle Weave", "A hand's width of the murlocs' woven kelp, knotted in "
+                            "a pattern that's cleverer than it looks.", 0.6)],
+    "Kelp Lurker": [("kfq_wreck_salvage", "Wreck Salvage", "A fistful of brass from a wreck's fittings, green with "
+                     "age. Something's scratched marks into it, over and over.", 0.6)],
     "Holdfast Crawler": [("kfq_kelpheart_resin", "Kelpheart Resin", "A lump of amber resin from the heart of a "
                           "holdfast, warm, sticky and smelling of the sea.")],
 }
@@ -266,4 +274,70 @@ def build():
         "The kelp's own heart, warm as the day it went into the holdfast. Hold still while I work it in. That's "
         "your third breath, and the Brink is open to you, if you're brave enough to go over it.",
         turn_in_npc_id=NENEK, zone=HOLD))
+    # =================================================================== BELLMOOR (the Kelp's town, 10 Dec 2026)
+    a(Q("kf_threads_of_light", "Threads of Light", WEAVER, "Lightwoven",
+        "Bellmoor's mats are woven from kelp, but the light in them comes from the jellies' threads. Each thread is "
+        "fine as hair and lit along its whole length, and it keeps its light for a year if it's woven tight. The "
+        "old mats are going dim, and the children can't find their way home after dark. It's a small thing to ask, "
+        "but it's how we've always mended our town. Bring me Glowing Filaments from the Bladder Jellies on the "
+        "canopy.",
+        [fetch("kfq_jelly_filament", 8, "Glowing Filaments")],
+        "They're drifting over the Bladder Fields. Don't let the bells sting you, the threads are what I want.",
+        "These will light the whole north mat. When you walk across it tonight, you'll see your own work glowing "
+        "under your feet.", requires_quests=IN))
+    a(Q("kf_murloc_weaving", "Murloc Weaving", WEAVER, "Weaver's",
+        "Don't laugh, but the murlocs in the Tangle weave better than half the surface folk I've met. Their huts are "
+        "knotted in a pattern we've never seen, tighter than ours, and it holds even when the current pulls. If I "
+        "could learn it, our mats would last twice as long. Rangi says you've been among them already. Bring me "
+        "pieces of Tangle Weave from the Kelpstrider Murlocs.",
+        [fetch("kfq_tangle_weave", 6, "Tangle Weave")],
+        "They carry scraps of it everywhere. I'm sure they won't miss a few, though they'll complain loudly.",
+        "There, that knot, and that one under it. It's simple once you see it, and it'd taken me two hundred years "
+        "not to. I'll teach the whole mat by the next tide.", requires_quests=["kf_the_tangle_tribe"]))
+    a(Q("kf_silt_in_the_well", "Silt in the Well", WELL_KEEPER, "Wellclear",
+        "The silt falls all the time down here, and the Lightwell's the only thing that keeps the town from going "
+        "dark. Lately the silt eels have been stirring up the floor round the holdfasts, and the clouds drift up "
+        "and settle in the well. Every cloud I clear, two more come up behind it. Somebody has to stop them at the "
+        "source. Go down to the Silt Fields in the Holdfasts and kill the Silt Eels.",
+        [k("Silt Eel", 10, HOLD)],
+        "They'll bury themselves in the silt, so watch for it moving. A still patch is a safe one.",
+        "The well's clearer than it's been all season, and the light's reaching the far mats again. You've "
+        "spared me a great deal of sweeping.", zone=HOLD, requires_quests=["kf_the_crowned_eel_camp"]))
+    a(Q("kf_roots_of_the_holdfasts", "Roots of the Holdfasts", WELL_KEEPER, "Rootguard",
+        "Bellmoor's moored to the kelp, and the kelp's moored to the holdfasts on the floor. The crawlers there "
+        "are eating at the roots, and if enough of them go, a whole stalk will float off with a mat still tied to "
+        "it. That's happened once in my lifetime, and we didn't find the mat for a month. Nobody on it was hurt, "
+        "but nobody's forgotten it either. Go down to the Holdfasts and kill the Holdfast Crawlers.",
+        [k("Holdfast Crawler", 8, HOLD)],
+        "They'll be wrapped round the biggest roots, chewing. Their shells are hard, so hit them where they bend.",
+        "The roots will hold, and the town's still tied to the sea floor where it belongs. I'll sleep a little "
+        "better for it, and so will the weavers.", zone=HOLD, requires_quests=["kf_the_crowned_eel_camp"]))
+    a(Q("kf_stinging_weather", "Stinging Weather", FIZZIK, "Stingproof",
+        "The jellies have been swarming the canopy like a storm, and they sting the bell's tethers till the "
+        "rope rots. I've replaced three tethers this week, and I'm running out of rope. Skeezle wants a fortune for "
+        "his, and he'll tell you about it for an hour. Thin them out, would you, before the bell floats off. Go up to "
+        "the Bladder Fields and kill every Bladder Jelly that's drifting near the tethers.",
+        [k("Bladder Jelly", 10, CAN)],
+        "They drift, so don't chase them. Let them come to you and swat them.",
+        "Not a sting on the tethers since you went up. I'll buy a bit of Skeezle's rope anyway, just so he stops "
+        "asking.", requires_quests=["kf_air_for_the_bell"]))
+    a(Q("kf_the_hollow", "The Hollow", AMAZURI, "Hollowtracker",
+        "Da Coil had a place she rested, mon, a hollow at da south of da halls where da kelp grows thin. I "
+        "tracked her dere once and found her old skins piled up like a heap of sails. Since she's gone, somet'ing "
+        "else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go "
+        "down to da Hollow in da Kelp Halls and tell me what's dere.",
+        [explore(HOLLOW, "The Hollow", HALLS)],
+        "It's south of da Cathedral, past da chasms. Go quiet, and don't touch da skins.",
+        "Scratches on da stalks, you say, in circles, like somet'ing countin'. Dat's da whisper's mark, mon. It's "
+        "come up dis far, and I'll be watchin' da halls a lot closer now.", zone=HALLS,
+        requires_quests=["kf_grandmother_coil"]))
+    a(Q("kf_wreck_salvage", "Wreck Salvage", PETE, "Salvager's",
+        "The lurkers came down from the wrecks, and they brought bits of the wrecks with them. They carry brass "
+        "fittings about like treasure, and every piece I've seen has marks scratched into it. They're the same marks, "
+        "over and over, like somebody counting. I want to know if it's the same count on every piece. Bring me Wreck "
+        "Salvage off the Kelp Lurkers in the halls.",
+        [fetch("kfq_wreck_salvage", 5, "Wreck Salvage")],
+        "They hide in the kelp walls and grab whoever's passing. Keep your back to the open water.",
+        "The same count on every one, and it's going down, not up. I don't know what it's counting to, and I don't "
+        "want to be here when it gets there.", zone=HALLS, requires_quests=["kf_what_the_bosun_saw"]))
     return out

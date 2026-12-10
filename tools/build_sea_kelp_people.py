@@ -42,6 +42,15 @@ VENDORS = {
 }
 #: npc_id -> (name, race, gender, variant, facing, greeting)
 AMBIENT = {
+    # Bellmoor's own Oaren (10 Dec 2026; Kyle: "underwater towns are mostly all Oaren people"). The variant is the
+    # place in world/race_registry._OAREN_VARIANTS.
+    "bm_weaver": ("Weaver of the Mat", "oaren", F, 6, "down",
+                  "Every mat in Bellmoor was woven by my hands or my mother's, out of kelp and light. The surface folk "
+                  "tie theirs down with rope, and we don't say anything, because they're trying their best. Mind the "
+                  "loose strands on your way past."),
+    "bm_well_keeper": ("Keeper of the Lightwell", "oaren", M, 13, "down",
+                       "The Lightwell's the reason there's a town here at all, because it's the only light the kelp "
+                       "can't shade. My work is to keep it clear. The silt never stops falling, and neither do I."),
     "kb_bellwright": ("Bellwright Fizzik Tallowbrass", "goblin", M, 3, "down",
                       "I built this bell out of a salvage tank and a lot of nerve, and it's held air for three months. "
                       "The kelp holds it down and the bladders keep it topped up. Don't poke anything that hisses, "
