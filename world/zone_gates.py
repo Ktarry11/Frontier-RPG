@@ -91,6 +91,10 @@ PORTAL_NEEDS_QUEST = {
     ("The Outer Reef", 130, 62): ("pw_the_second_breath",
                                   "You look over the edge at the green far below and feel the pearl at your throat go "
                                   "tight. It's a Shallows pearl, and the wall goes deeper than it can take you."),
+    # the third breath: over the Brink to the Deep Coral (the portal goes in with the Coral)
+    ("The Holdfasts", 100, 110): ("kf_the_third_breath",
+                                  "You lean out over the Brink and the pearl goes cold against your throat. The wall "
+                                  "drops further than a Kelp pearl can carry you."),
 }
 
 
