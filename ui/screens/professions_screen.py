@@ -873,7 +873,7 @@ class ProfessionsScreen(BaseScreen):
                 from world.enchanting import enchant as _enchant, label as _elabel
                 if _enchant(out.get("material_id")):
                     e = _enchant(out["material_id"])
-                    full = e["proc"]["describe"] if e.get("proc") else _elabel(out["material_id"])
+                    full = __import__("world.enchanting", fromlist=["proc_line"]).proc_line(e, self.state_manager.player) if e.get("proc") else _elabel(out["material_id"])
                     hover_rows.append((rect, recipe["name"], [full]))
                     effect = self.renderer.truncate(full, rect.right - 140 - (rect.x + 410), size="small")
             elif out.get("kind") == "prospect":

@@ -343,6 +343,8 @@ def enchantments():
                 prefix, level = TIERS[t][0], TIERS[t][1]
                 title = f"{prefix} {fname}".strip()
                 stats = J.stats_for(weights, budget(level, share, mult))
+                from world.enchanting import fill_armor          # armour at the enchantment price (8x)
+                fill_armor(stats, budget(level, share, mult))
                 eid = f"enchant_{group}_{slug(title)}"
                 out.append((eid, {"name": f"Enchant {label}: {title}", "title": title, "group": group,
                                   "family": family, "tier": t, "rank": rank, "level": level,

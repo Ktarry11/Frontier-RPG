@@ -1784,7 +1784,7 @@ class InventoryScreen(BaseScreen):
         # THE ENCHANTMENT (world/enchanting.py), green as in WoW: "Enchanted: +8 Strength", and a
         # proc enchantment's line saying what it does
         from world.enchanting import tooltip_lines as _enchant_lines
-        for text in _enchant_lines(item):
+        for text in _enchant_lines(item, self._get_subject()):
             for wrapped in self.renderer.wrap_text(text, 300 - 20):
                 green_lines.add(len(lines))
                 lines.append(wrapped)

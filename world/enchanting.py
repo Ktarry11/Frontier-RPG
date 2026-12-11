@@ -39,6 +39,22 @@ SLOT_GROUPS = {"wrist": "bracer", "feet": "boots", "hands": "gloves", "back": "c
 #: are missing! Like caster off hands (not weapons)")
 CASTER_OFF_HANDS = ("tome", "orb")
 DISENCHANTABLE = ("uncommon", "rare", "epic")
+#: ARMOUR ON AN ENCHANTMENT counts 8x its gear price (Kyle, 11 Dec 2026: "16 armor on a shield is actually laughable").
+#: Gear prices armour at 0.2 of a stat point, which is right for an item carrying a thousand of it; an enchantment
+#: buying armour at that price came out at +16 on a shield that already had 1,100. Every builder and the QA read this.
+ENCHANT_ARMOR_SCALE = 8
+
+
+def fill_armor(stats, points):
+    """An enchantment's armour, exactly: whatever of its points the other stats leave, bought at the enchantment
+    price of armour (gear's 0.2 a point over ENCHANT_ARMOR_SCALE). The builders and the QA agree to the point."""
+    if "armor" not in stats:
+        return stats
+    from world import jewelcrafting as J
+    costs = J.stat_costs()
+    rest = sum(v * costs.get(k, 1.0) for k, v in stats.items() if k != "armor")
+    stats["armor"] = max(1, round((points - rest) / (costs.get("armor", 0.2) / ENCHANT_ARMOR_SCALE)))
+    return stats
 
 
 @lru_cache(maxsize=1)
@@ -123,14 +139,23 @@ def label(enchant_id):
     return stat_text(e["stats"])
 
 
-def tooltip_lines(item):
-    """['Enchanted: +8 Strength'] or ['Enchanted: Crusader', '<what it does>'] or []."""
+def proc_line(e, wearer=None):
+    """A proc enchantment's line as the player reads it: real numbers, chance, cooldown (combat/proc_text)."""
+    from combat.proc_text import describe as _proc_text
+    return _proc_text(e["proc"], getattr(wearer, "level", None) or 60, wearer) if e.get("proc") else ""
+
+
+def tooltip_lines(item, wearer=None):
+    """['Enchanted: +8 Strength'] or ['Enchanted: Crusader', '<what it does>'] or []. A proc's line carries its real
+    numbers at the wearer's level (or 60), its chance and its cooldown (combat/proc_text.describe; Kyle, 11 Dec 2026:
+    "what is the chance for the proc to go off", "healing for 70 with crusader is also a joke")."""
     e = enchant(getattr(item, "enchant_id", None))
     if not e:
         return []
     out = [f"Enchanted: {label(item.enchant_id)}"]
     if e.get("proc"):
-        out.append(e["proc"].get("describe", ""))
+        from combat.proc_text import describe as _proc_text
+        out.append(_proc_text(e["proc"], getattr(wearer, "level", None) or 60, wearer))
     return out
 
 
