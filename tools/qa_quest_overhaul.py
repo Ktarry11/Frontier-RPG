@@ -188,6 +188,9 @@ def main():
     # Weapon enchantments in shapeshift forms (tools/qa_form_weapon_procs.py; Kyle: "MUST work in shape shift form")
     from qa_form_weapon_procs import findings as form_proc_findings
     bad += [f"form weapon procs: {x}" for x in form_proc_findings()]
+    # Soul resonances, capstone pacts, living runes (tools/qa_rune_resonances.py)
+    from qa_rune_resonances import findings as resonance_findings
+    bad += [f"rune resonances: {x}" for x in resonance_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
