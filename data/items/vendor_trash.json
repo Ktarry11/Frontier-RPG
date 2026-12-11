@@ -43,9 +43,19 @@
       "adjective": "Immaculate"
     },
     {
-      "max_level": 999,
+      "max_level": 55,
       "price_level": 82,
       "adjective": "Peerless"
+    },
+    {
+      "max_level": 59,
+      "price_level": 98,
+      "adjective": "Exquisite"
+    },
+    {
+      "max_level": 999,
+      "price_level": 116,
+      "adjective": "Resplendent"
     }
   ],
   "rates": {
@@ -709,7 +719,7 @@
       }
     ]
   },
-  "_tier_notes": "price_level = max_level - 3 through tier 5, which is the curve tiers 3-5 already drew and is calibrated so a trash item's mean value stays ~1.55x the coin a humanoid of the same level drops (coin.per_level * level). Tier 5 sat at max_level 999 while its price_level of 33 said 36: a placeholder from before 30+ content existed, which flattened levels 30-60 into one tier. Tiers 6-8 then ACCELERATE above that line (46/58/74 against the 40/47/57 the rule would give) because the rule alone left the 41-49 zones paying less per kill than Southern Stranglethorn at 38-42: those zones are 10-40% coin-droppers against Stranglethorn's 60%, and a coin mob pays every kill while a trash mob pays on 30% of them. Raising the top tiers is the lever that closes that without touching trash_chance.",
+  "_tier_notes": "price_level = max_level - 3 through tier 5, which is the curve tiers 3-5 already drew and is calibrated so a trash item's mean value stays ~1.55x the coin a humanoid of the same level drops (coin.per_level * level). Tier 5 sat at max_level 999 while its price_level of 33 said 36: a placeholder from before 30+ content existed, which flattened levels 30-60 into one tier. Tiers 6-8 then ACCELERATE above that line (46/58/74 against the 40/47/57 the rule would give) because the rule alone left the 41-49 zones paying less per kill than Southern Stranglethorn at 38-42: those zones are 10-40% coin-droppers against Stranglethorn's 60%, and a coin mob pays every kill while a trash mob pays on 30% of them. Raising the top tiers is the lever that closes that without touching trash_chance. Kyle, 11 Dec 2026: \"ensure vendor trash sells at an appropriate level\". Peerless was max_level 999, so levels 51-60 were one flat price and the level-60 sea paid a level-51 rate. Split into Peerless 51-55 (82), Exquisite 56-59 (98) and Resplendent 60+ (116): the same +16-18 a tier the 37-55 tiers already step by.",
   "icon_bands": [
     {
       "max_level": 29,

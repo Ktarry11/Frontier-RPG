@@ -156,7 +156,7 @@ EXALTED = {
     ],
     OAREN: [
         ("oa_glaive_of_the_slow_wardens", "Glaive of the Slow Wardens", "main_hand", "weapon", "polearm",
-         "agility", 310,
+         "hunter_crit", 310,   # not "agility": that copied Darkspear's Spear of the Last Island to the point
          "Long, pale and patient. The wardens train for a century before they're trusted to carry one."),
         ("oa_rod_of_the_first_light", "Rod of the First Light", "main_hand", "weapon", "mace_1h", "precise_caster",
          290, "A rod of white coral with a light in the tip that's older than any city on the surface."),
