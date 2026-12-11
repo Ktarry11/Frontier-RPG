@@ -19381,8 +19381,10 @@
           "sell_price": 22849,
           "flavor_text": "Smooth one way and rough the other, so nothing gets a grip on the wearer.",
           "identity": "agility",
-          "icon_id": "gear_inv_chest_leather_02"
-        }
+          "icon_id": "gear_inv_chest_leather_02",
+          "set_id": "craft_sharkskin_agility_6"
+        },
+        "set_id": "craft_sharkskin_agility_6"
       },
       "skill_range": [
         308,
@@ -19432,8 +19434,10 @@
           "sell_price": 15328,
           "flavor_text": "Pebbled with tiny pearly beads, the way the old kings wrapped their sword hilts.",
           "identity": "feral",
-          "icon_id": "gear_inv_gauntlets_30"
-        }
+          "icon_id": "gear_inv_gauntlets_30",
+          "set_id": "craft_stingray_agility_6"
+        },
+        "set_id": "craft_stingray_agility_6"
       },
       "skill_range": [
         315,
@@ -19534,8 +19538,10 @@
           "sell_price": 19462,
           "flavor_text": "Two scales off something that should never have been killed, and the tide still answers to them.",
           "identity": "tide_healer",
-          "icon_id": "gear_inv_shoulder_31"
-        }
+          "icon_id": "gear_inv_shoulder_31",
+          "set_id": "craft_leviathan_healer_6"
+        },
+        "set_id": "craft_leviathan_healer_6"
       },
       "skill_range": [
         322,
@@ -19688,6 +19694,1295 @@
       "source": "vendor",
       "faction": "oaren",
       "sea": true
+    },
+    "sea_sharkskin_hood": {
+      "name": "Sharkskin Hood",
+      "inputs": {
+        "leather_sharkskin": 8,
+        "bar_brinesilver": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Smooth from the front and rough from the back, like the shark it came off.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Sharkskin Hood",
+          "slot": "head",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 19,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 48
+          },
+          "armor_value": 236,
+          "required_level": 60,
+          "sell_price": 18279,
+          "flavor_text": "Smooth from the front and rough from the back, like the shark it came off.",
+          "identity": "agility",
+          "icon_id": "gear_inv_helmet_25",
+          "set_id": "craft_sharkskin_agility_6"
+        },
+        "set_id": "craft_sharkskin_agility_6"
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Ironjaw"
+    },
+    "sea_sharkskin_leggings": {
+      "name": "Sharkskin Leggings",
+      "inputs": {
+        "leather_sharkskin": 10,
+        "bar_brinesilver": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Cut for swimming and for running, and they don't much mind which.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Sharkskin Leggings",
+          "slot": "legs",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 22,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 57
+          },
+          "armor_value": 279,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "Cut for swimming and for running, and they don't much mind which.",
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_09",
+          "set_id": "craft_sharkskin_agility_6"
+        },
+        "set_id": "craft_sharkskin_agility_6"
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_sharkskin_boots": {
+      "name": "Sharkskin Boots",
+      "inputs": {
+        "leather_sharkskin": 7,
+        "bar_brinesilver": 1
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "The soles are ridged like a reef shark's skin, so they grip wet rock like dry.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Sharkskin Boots",
+          "slot": "feet",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 9
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 193,
+          "required_level": 60,
+          "sell_price": 14852,
+          "flavor_text": "The soles are ridged like a reef shark's skin, so they grip wet rock like dry.",
+          "identity": "agility",
+          "icon_id": "gear_inv_boots_08",
+          "set_id": "craft_sharkskin_agility_6"
+        },
+        "set_id": "craft_sharkskin_agility_6"
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Old Goldenwing"
+    },
+    "sea_stingray_helm": {
+      "name": "Stingray Helm",
+      "inputs": {
+        "leather_stingray": 10,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "Pebbled grey with blue spots. A druid in bear shape wears it like a second hide.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Stingray Helm",
+          "slot": "head",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 17,
+            "stamina": 14
+          },
+          "secondary_stats": {
+            "attack_power": 51
+          },
+          "armor_value": 250,
+          "required_level": 60,
+          "sell_price": 18865,
+          "flavor_text": "Pebbled grey with blue spots. A druid in bear shape wears it like a second hide.",
+          "identity": "feral",
+          "icon_id": "gear_inv_helmet_19",
+          "set_id": "craft_stingray_agility_6"
+        },
+        "set_id": "craft_stingray_agility_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_stingray_belt": {
+      "name": "Stingray Belt",
+      "inputs": {
+        "leather_stingray": 7,
+        "bar_reefiron": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "The buckle's a stingray's barb, filed blunt, which is the only safe way to wear one.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Stingray Belt",
+          "slot": "waist",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 42
+          },
+          "armor_value": 204,
+          "required_level": 60,
+          "sell_price": 12970,
+          "flavor_text": "The buckle's a stingray's barb, filed blunt, which is the only safe way to wear one.",
+          "identity": "feral",
+          "icon_id": "gear_inv_belt_22",
+          "set_id": "craft_stingray_agility_6"
+        },
+        "set_id": "craft_stingray_agility_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Kingband"
+    },
+    "sea_stingray_trousers": {
+      "name": "Stingray Trousers",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "Stitched with ray sinew that never rots, wet or dry.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Stingray Trousers",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 20,
+            "stamina": 16
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 296,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Stitched with ray sinew that never rots, wet or dry.",
+          "identity": "feral",
+          "icon_id": "gear_inv_pants_01",
+          "set_id": "craft_stingray_agility_6"
+        },
+        "set_id": "craft_stingray_agility_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_kelpweave_vest": {
+      "name": "Kelpweave Vest",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "Sharkskin panels laced with kelp cord the murlocs braided. It breathes like seagrass.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Kelpweave Vest",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 71
+          },
+          "armor_value": 296,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Sharkskin panels laced with kelp cord the murlocs braided. It breathes like seagrass.",
+          "identity": "healer",
+          "icon_id": "gear_inv_chest_leather_02",
+          "set_id": "craft_kelpweave_healer_6"
+        },
+        "set_id": "craft_kelpweave_healer_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Tangleking Mrrglash"
+    },
+    "sea_kelpweave_gloves": {
+      "name": "Kelpweave Gloves",
+      "inputs": {
+        "leather_stingray": 8,
+        "bar_reefiron": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "spi_healer",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "Soft leather with kelp-cord seams. They smell of the canopy for weeks.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Kelpweave Gloves",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 49
+          },
+          "armor_value": 204,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "Soft leather with kelp-cord seams. They smell of the canopy for weeks.",
+          "identity": "healer",
+          "icon_id": "gear_inv_gauntlets_04",
+          "set_id": "craft_kelpweave_healer_6"
+        },
+        "set_id": "craft_kelpweave_healer_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_kelpweave_boots": {
+      "name": "Kelpweave Boots",
+      "inputs": {
+        "leather_stingray": 8,
+        "bar_reefiron": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "Laced with kelp. A Bellmoor healer swears they make the walk to a wound shorter.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Kelpweave Boots",
+          "slot": "feet",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 49
+          },
+          "armor_value": 204,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "Laced with kelp. A Bellmoor healer swears they make the walk to a wound shorter.",
+          "identity": "healer",
+          "icon_id": "gear_inv_boots_06",
+          "set_id": "craft_kelpweave_healer_6"
+        },
+        "set_id": "craft_kelpweave_healer_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Chief Gurgleglint"
+    },
+    "sea_kelpweave_spaulders": {
+      "name": "Kelpweave Spaulders",
+      "inputs": {
+        "leather_stingray": 9,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "spi_healer",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "healer",
+        "flavor": "Two shoulder plates of cured stingray, edged in braided kelp.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Kelpweave Spaulders",
+          "slot": "shoulder",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 13,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 60
+          },
+          "armor_value": 250,
+          "required_level": 60,
+          "sell_price": 18865,
+          "flavor_text": "Two shoulder plates of cured stingray, edged in braided kelp.",
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_06",
+          "set_id": "craft_kelpweave_healer_6"
+        },
+        "set_id": "craft_kelpweave_healer_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_deephide_chestguard": {
+      "name": "Deephide Chestguard",
+      "inputs": {
+        "leather_stingray": 10,
+        "leather_leviathan_scale": 4,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Stingray leather backed with leviathan scale. Claws slide off it, and so do teeth.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Deephide Chestguard",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 39,
+            "agility": 26
+          },
+          "secondary_stats": {
+            "dodge_rating": 20
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Stingray leather backed with leviathan scale. Claws slide off it, and so do teeth.",
+          "identity": "bear",
+          "icon_id": "gear_inv_chest_leather_06",
+          "set_id": "craft_deephide_tank_6"
+        },
+        "set_id": "craft_deephide_tank_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Rootgrinder"
+    },
+    "sea_deephide_helm": {
+      "name": "Deephide Helm",
+      "inputs": {
+        "leather_stingray": 8,
+        "leather_leviathan_scale": 3,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Built for a bear's head as much as a person's, because in the Abyss that's often the same thing.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Deephide Helm",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 33,
+            "agility": 22
+          },
+          "secondary_stats": {
+            "dodge_rating": 17
+          },
+          "armor_value": 265,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Built for a bear's head as much as a person's, because in the Abyss that's often the same thing.",
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_29",
+          "set_id": "craft_deephide_tank_6"
+        },
+        "set_id": "craft_deephide_tank_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_deephide_leggings": {
+      "name": "Deephide Leggings",
+      "inputs": {
+        "leather_stingray": 10,
+        "leather_leviathan_scale": 4,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Heavy, layered and stubborn. They've stopped a horror's claw and kept walking.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Deephide Leggings",
+          "slot": "legs",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 39,
+            "agility": 26
+          },
+          "secondary_stats": {
+            "dodge_rating": 20
+          },
+          "armor_value": 313,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Heavy, layered and stubborn. They've stopped a horror's claw and kept walking.",
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_08",
+          "set_id": "craft_deephide_tank_6"
+        },
+        "set_id": "craft_deephide_tank_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Captain Abernathy Cole"
+    },
+    "sea_reefscale_coif": {
+      "name": "Reefscale Coif",
+      "inputs": {
+        "leather_stingray": 10,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Small red scales sewn edge to edge, so it looks like the reef from a distance.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Reefscale Coif",
+          "slot": "head",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 14
+          },
+          "secondary_stats": {
+            "attack_power": 51
+          },
+          "armor_value": 400,
+          "required_level": 60,
+          "sell_price": 18865,
+          "flavor_text": "Small red scales sewn edge to edge, so it looks like the reef from a distance.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_helmet_53",
+          "set_id": "craft_reefscale_agi_hybrid_6"
+        },
+        "set_id": "craft_reefscale_agi_hybrid_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Brass Widow"
+    },
+    "sea_reefscale_vest": {
+      "name": "Reefscale Vest",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Reefiron rings under stingray scale. Quiet in the water, which a hunter cares about.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Reefscale Vest",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Reefiron rings under stingray scale. Quiet in the water, which a hunter cares about.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_10",
+          "set_id": "craft_reefscale_agi_hybrid_6"
+        },
+        "set_id": "craft_reefscale_agi_hybrid_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_reefscale_gauntlets": {
+      "name": "Reefscale Gauntlets",
+      "inputs": {
+        "leather_stingray": 8,
+        "bar_reefiron": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Spined at the knuckle, so a hand that's grabbed is a hand that bites.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Reefscale Gauntlets",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 42
+          },
+          "armor_value": 327,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "Spined at the knuckle, so a hand that's grabbed is a hand that bites.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_gauntlets_30",
+          "set_id": "craft_reefscale_agi_hybrid_6"
+        },
+        "set_id": "craft_reefscale_agi_hybrid_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Duchess of Spines"
+    },
+    "sea_reefscale_leggings": {
+      "name": "Reefscale Leggings",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "They flex like a fish's flank and turn a ray's barb at the thigh.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Reefscale Leggings",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "They flex like a fish's flank and turn a ray's barb at the thigh.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_pants_03",
+          "set_id": "craft_reefscale_agi_hybrid_6"
+        },
+        "set_id": "craft_reefscale_agi_hybrid_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_leviathan_hauberk": {
+      "name": "Leviathan Scale Hauberk",
+      "inputs": {
+        "leather_stingray": 10,
+        "leather_leviathan_scale": 4,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "Scales off something that should never have been killed. The tide still listens to them.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Leviathan Scale Hauberk",
+          "slot": "chest",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 19
+          },
+          "secondary_stats": {
+            "healing_power": 71,
+            "mp5": 4
+          },
+          "armor_value": 502,
+          "required_level": 60,
+          "sell_price": 24327,
+          "flavor_text": "Scales off something that should never have been killed. The tide still listens to them.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_chest_chain_10",
+          "set_id": "craft_leviathan_healer_6"
+        },
+        "set_id": "craft_leviathan_healer_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Vent King"
+    },
+    "sea_leviathan_girdle": {
+      "name": "Leviathan Scale Girdle",
+      "inputs": {
+        "leather_stingray": 6,
+        "leather_leviathan_scale": 2,
+        "tide_essence": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "waist",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "A belt of overlapping scales, each one as wide as a hand.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Leviathan Scale Girdle",
+          "slot": "waist",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 56
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 13380,
+          "flavor_text": "A belt of overlapping scales, each one as wide as a hand.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_belt_33",
+          "set_id": "craft_leviathan_healer_6"
+        },
+        "set_id": "craft_leviathan_healer_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_leviathan_boots": {
+      "name": "Leviathan Scale Boots",
+      "inputs": {
+        "leather_stingray": 7,
+        "leather_leviathan_scale": 3,
+        "tide_essence": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "Heavy as anchors on land and light as anything in the water.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Leviathan Scale Boots",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 56
+          },
+          "armor_value": 347,
+          "required_level": 60,
+          "sell_price": 15813,
+          "flavor_text": "Heavy as anchors on land and light as anything in the water.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_boots_plate_01",
+          "set_id": "craft_leviathan_healer_6"
+        },
+        "set_id": "craft_leviathan_healer_6"
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_brinecall_vest": {
+      "name": "Brinecall Vest",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "int_caster",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "Mail cut the way the Court's tidecallers wear it, but sewn by somebody honest.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Brinecall Vest",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 61,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Mail cut the way the Court's tidecallers wear it, but sewn by somebody honest.",
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_chest_chain_10",
+          "set_id": "craft_brinecall_caster_6"
+        },
+        "set_id": "craft_brinecall_caster_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Tidehunter Zhaliss"
+    },
+    "sea_brinecall_gloves": {
+      "name": "Brinecall Gloves",
+      "inputs": {
+        "leather_stingray": 8,
+        "bar_reefiron": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "int_caster",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "The palms are lined with sea silk, so a spell slips out of them clean.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Brinecall Gloves",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 42,
+            "crit_chance_spell": 7
+          },
+          "armor_value": 327,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "The palms are lined with sea silk, so a spell slips out of them clean.",
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_gauntlets_30",
+          "set_id": "craft_brinecall_caster_6"
+        },
+        "set_id": "craft_brinecall_caster_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_brinecall_leggings": {
+      "name": "Brinecall Leggings",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "int_caster",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "mail_caster",
+        "flavor": "The scales are dyed the Court's blue. Wear them with a little irony.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Brinecall Leggings",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 23
+          },
+          "secondary_stats": {
+            "spell_power": 61,
+            "crit_chance_spell": 11
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "The scales are dyed the Court's blue. Wear them with a little irony.",
+          "identity": "mail_caster",
+          "icon_id": "gear_inv_pants_11",
+          "set_id": "craft_brinecall_caster_6"
+        },
+        "set_id": "craft_brinecall_caster_6"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Eelmaster Szoth"
+    },
+    "sea_raid_coil_scale_leggings": {
+      "name": "Coil-Scale Leggings",
+      "inputs": {
+        "leather_leviathan_scale": 10,
+        "leather_stingray": 8,
+        "tide_essence": 6,
+        "mob_ambergris": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Grandmother Coil's own scales, each one as old as Pearlwatch, sewn onto ray-sinew.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Coil-Scale Leggings",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 33,
+            "intellect": 27
+          },
+          "secondary_stats": {
+            "attack_power": 100
+          },
+          "armor_value": 820,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Grandmother Coil's own scales, each one as old as Pearlwatch, sewn onto ray-sinew.",
+          "identity": "hunter",
+          "icon_id": "gear_epic_legs_mail_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Grandmother Coil"
     }
   }
 }
