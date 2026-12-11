@@ -132,7 +132,7 @@ NPC_POSITIONS = {
     "mb_stonekeeper":    (24, 30),    # Stonekeeper Jo'than
     # the Rot Ward
     "mb_bark_doctor":    (23, 48),    # Bark-Doctor Ezzi
-    "mb_transplant":     (25, 58),    # Dr. Priya Raman
+    "mb_transplant":     (25, 58),    # Dr. Ananya Rao
     # the Bronze Shed
     "mb_scholar":        (57, 15),    # Scholar Nyara
     # the Outpost Market

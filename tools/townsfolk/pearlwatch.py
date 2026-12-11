@@ -44,7 +44,7 @@ PEOPLE = [
     ("pw_tf_troll_carver", "Carver Ozumba", "troll", M, "The Troll Quarter",
      "Da tide-totems dat keep da huts standin', I carve dem all. Da reef folk say dere's no spirits in da posts, and I say dey don't listen hard enough."),
     # ---- the Castaways' Wreck
-    ("pw_tf_earth_marine_biologist", "Dr. Priya Raman", "human", F, "The Castaways' Wreck",
+    ("pw_tf_earth_marine_biologist", "Dr. Meera Iyer", "human", F, "The Castaways' Wreck",
      "The Leeward Star took me out to count coral bleaching on the Great Barrier Reef. This reef isn't bleached at all, and half the species on it don't exist."),
     ("pw_tf_earth_deckhand", "Tommo Nguyen", "human", M, "The Castaways' Wreck",
      "The captain still runs a watch rota on a ship that'll never sail again. I stand mine every night, and I don't mind it, because somebody should."),

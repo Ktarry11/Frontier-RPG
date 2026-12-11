@@ -20,7 +20,7 @@ and the Scourge is building something out of bones in the Pestilent Scar.
                      Hope).
   DARROWSHIRE (3)    Pamela Redpath, a little girl's ghost who's still waiting for her father.
   OUT                Felwood (Ines's filters to Tomasz Wolny at the Emerald Sanctuary, Marisol's notes to Marcus
-                     Oyelaran at Talonbranch), the Bulwark (Dawnbringer to Rory, Greta to Priya, Pamela to Odile).
+                     Oyelaran at Talonbranch), the Bulwark (Dawnbringer to Rory, Greta to Lakshmi, Pamela to Odile).
   IN                 Arathi (Overlord Gath'rok's answer to Dawnbringer).
   CAVE               The Bone Mines, under the Scar (Ysolde: the miners; Faelis: the Overseer, then the Ossifier).
 
@@ -198,7 +198,7 @@ def build():
          ("ring", "armor", None, "healer")]))
     A(Q("ple_a_barrel_for_sorrow_hill", "A Barrel for the Order", GRETA, 56, 57, "Hearthside",
         None,
-        [deliver("pl_q_ale_barrel", "Bring Greta's barrel of ale to Priya Raman at the Bulwark")],
+        [deliver("pl_q_ale_barrel", "Bring Greta's barrel of ale to Lakshmi Menon at the Bulwark")],
         None,
         None,
         [("chest", "armor", "cloth", "high_healer"), ("hands", "armor", "plate", "tank"),

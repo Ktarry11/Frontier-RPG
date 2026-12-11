@@ -969,7 +969,7 @@
       "zone": "middle_boughs",
       "level_min": 46,
       "level_max": 47,
-      "description": "Ezzi wants splinters of rotted heartwood from the Rotheart Treants on the Rotting Bough taken to Dr. Priya Raman, who's been trying to work out what the rot is.",
+      "description": "Ezzi wants splinters of rotted heartwood from the Rotheart Treants on the Rotting Bough taken to Dr. Ananya Rao, who's been trying to work out what the rot is.",
       "objectives": [
         {
           "type": "fetch",
@@ -977,7 +977,7 @@
           "count": 6
         }
       ],
-      "accept_text": "Priya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are rotten right through, so their splinters will do. Bring them to her, not me, she knows what to look for.",
+      "accept_text": "Ananya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are rotten right through, so their splinters will do. Bring them to her, not me, she knows what to look for.",
       "turn_in_text": "These are perfect, and look at the white threads running through them.\n\nThat's mycelium, all of it. It's a fungus, or something that grows like one. Ezzi was right to send these to me.",
       "next_quest_id": null,
       "turn_in_npc_id": "mb_transplant",
@@ -1061,7 +1061,7 @@
       "zone": "middle_boughs",
       "level_min": 46,
       "level_max": 46,
-      "description": "Dr. Priya Raman is a plant pathologist from Bengaluru, and she wants spores from the Rotspore Clouds to see how the rot travels.",
+      "description": "Dr. Ananya Rao is a plant pathologist from Bengaluru, and she wants spores from the Rotspore Clouds to see how the rot travels.",
       "objectives": [
         {
           "type": "fetch",
@@ -1150,7 +1150,7 @@
       "zone": "middle_boughs",
       "level_min": 46,
       "level_max": 47,
-      "description": "Priya wants to see the rot's far end on the Rotting Bough for herself, but she's not a fighter. She'd like someone to go first and tell her what's there.",
+      "description": "Ananya wants to see the rot's far end on the Rotting Bough for herself, but she's not a fighter. She'd like someone to go first and tell her what's there.",
       "objectives": [
         {
           "type": "explore",
@@ -1254,7 +1254,7 @@
       "zone": "middle_boughs",
       "level_min": 47,
       "level_max": 47,
-      "description": "Priya thinks the rot is coming from somewhere inside the trunk. The harpies in Shriekhollow have been carrying grubs down into the hollow, and Scout Ree'na says they won't go past the eyrie.",
+      "description": "Ananya thinks the rot is coming from somewhere inside the trunk. The harpies in Shriekhollow have been carrying grubs down into the hollow, and Scout Ree'na says they won't go past the eyrie.",
       "objectives": [
         {
           "type": "kill",
@@ -1352,13 +1352,13 @@
       "zone": "middle_boughs",
       "level_min": 47,
       "level_max": 47,
-      "description": "Priya has written up everything she knows about the rot, and she wants it in Shadow Hunter Vokra's hands before the tribes decide what to do about the Heartwood Hollow.",
+      "description": "Ananya has written up everything she knows about the rot, and she wants it in Shadow Hunter Vokra's hands before the tribes decide what to do about the Heartwood Hollow.",
       "objectives": [
         {
           "type": "deliver",
           "target": "mb_q_priyas_notes",
           "count": 1,
-          "label": "Take Priya's notes to Shadow Hunter Vokra at Heartwatch"
+          "label": "Take Ananya's notes to Shadow Hunter Vokra at Heartwatch"
         }
       ],
       "accept_text": "I've written down everything, the spores, the splinters, the way it goes down instead of out. Vokra's the one who'll have to go through that door one day. Take her my notes, she'll want them more than I do.",
@@ -1373,7 +1373,7 @@
         "on_accept": [
           {
             "item_id": "mb_q_priyas_notes",
-            "name": "Priya's Notes on the Rot",
+            "name": "Ananya's Notes on the Rot",
             "description": "Pages of small, neat handwriting with sketches of spores and splinters, and one line underlined twice: it goes down, not out.",
             "count": 1
           }

@@ -101,7 +101,7 @@ AMBIENT = {
     "gs_scholar": ("Scholar Yenvaa", "troll", F, 12, "right",
                    "Every piece on this wall fell out of the clouds. Bronze, crystal, gears finer than any goblin "
                    "makes. Somebody up there's losing a great deal of something."),
-    "gs_transplant_a": ("Kofi Mensah", "human", M, 2, "down",
+    "gs_transplant_a": ("Yaw Boateng", "human", M, 2, "down",
                         "I ran a stall at Makola Market in Accra, back home, before the merge. A market's a market, "
                         "whether the customers have tusks or not. These ones haggle better."),
     "gs_transplant_b": ("Hana Sato", "human", F, 1, "down",
