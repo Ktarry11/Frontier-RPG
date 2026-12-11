@@ -41,7 +41,7 @@
         "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 4
+        "healing_power": 2
       },
       "identity": "healer",
       "stat_template": "spi_healer",
@@ -133,13 +133,18 @@
       "required_level": 5,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 7
+        "spirit": 3,
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12
+      },
       "weapon_damage_min": 12,
       "weapon_damage_max": 16,
-      "attack_speed": 3.4
+      "attack_speed": 3.4,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Spiderglass Wand",
@@ -164,11 +169,9 @@
       "required_level": 5,
       "primary_stats": {
         "stamina": 2,
-        "agility": 1
+        "agility": 3
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 18,
       "identity": "bear",
@@ -334,10 +337,10 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 6,
+        "healing_power": 3,
         "mp5": 1
       },
       "armor_type": "plate",
@@ -484,12 +487,9 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "stamina": 2
+        "stamina": 4
       },
-      "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 9,
       "identity": "tank_any",
@@ -601,10 +601,10 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "intellect": 2
+        "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 6,
+        "healing_power": 3,
         "mp5": 1
       },
       "armor_type": "plate",
@@ -656,7 +656,7 @@
         "stamina": 1
       },
       "secondary_stats": {
-        "attack_power": 7
+        "attack_power": 6
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 36,
