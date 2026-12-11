@@ -394,7 +394,10 @@ def main():
     for f in fd["factions"].values():
         qr = f.get("quest_rep")
         if qr and "also" in qr:
-            qr["also"] = [x for x in qr["also"] if not x.startswith(ID_PREFIX)]
+            # only this pass's own quests: an ID prefix is shared across tiers (pw_the_second_breath is the Kelp's),
+            # so stripping by prefix dropped another tier's links whenever this one was rebuilt (11 Dec 2026)
+            mine = {q["quest_id"] for q in qs}
+            qr["also"] = list(dict.fromkeys(x for x in qr["also"] if x not in mine))
     for q in qs:
         g = q["giver_npc_id"]
         fid = FACTION_BY_STARTER.get(q["quest_id"]) if g.startswith("item:") else FACTION_BY_GIVER.get(g, DEFAULT_FACTION)
