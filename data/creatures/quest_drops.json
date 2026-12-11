@@ -9656,6 +9656,13 @@
         "description": "A ring of mother-of-pearl grown round the edge of a crab's shell. It shines like oil on water.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_nenek_knife",
+        "name": "Nenek's Old Knife",
+        "category": "quest",
+        "description": "A short diving knife with a bone handle worn smooth by three generations of hands. A crab has had a go at the blade.",
+        "chance": 0.75
       }
     ],
     "Lagoon Jelly": [
@@ -9719,6 +9726,13 @@
         "description": "A brass fitting off a ship older than anything goblins have built, crusted green but sound.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_lifeboat_plate",
+        "name": "A Lifeboat's Nameplate",
+        "category": "quest",
+        "description": "A small brass plate off a lifeboat, stamped LEEWARD STAR 2. The screws are still in it.",
+        "chance": 0.75
       }
     ],
     "Barnacled Lurker": [
@@ -9737,6 +9751,21 @@
         "description": "A brass fitting off a ship older than anything goblins have built, crusted green but sound.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_lifeboat_plate",
+        "name": "A Lifeboat's Nameplate",
+        "category": "quest",
+        "description": "A small brass plate off a lifeboat, stamped LEEWARD STAR 2. The screws are still in it.",
+        "chance": 0.75
+      },
+      {
+        "item_id": "pwq_old_drawing",
+        "name": "A Drawing in a Bottle",
+        "category": "quest",
+        "description": "A sealed bottle with a sheet of old paper inside. Someone has drawn an atoll on it from above, very carefully.",
+        "chance": 0.1,
+        "starts_quest_id": "pwq_drawn_before"
       }
     ],
     "Spur Crab": [
@@ -11190,6 +11219,13 @@
         "description": "A lagoon pearl, a little scratched and very slimy. Danilo can still read it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_kelp_lashing",
+        "name": "Murloc Kelp Lashing",
+        "category": "quest",
+        "description": "A length of kelp cord, braided tight and soaked in something that makes it hard as rope.",
+        "chance": 0.75
       }
     ],
     "Murloc Brinecaller": [
@@ -11201,6 +11237,13 @@
         "description": "A lagoon pearl, a little scratched and very slimy. Danilo can still read it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_kelp_lashing",
+        "name": "Murloc Kelp Lashing",
+        "category": "quest",
+        "description": "A length of kelp cord, braided tight and soaked in something that makes it hard as rope.",
+        "chance": 0.75
       }
     ],
     "Brine Court Scout": [
@@ -11234,6 +11277,13 @@
         "description": "A scale as hard as horn and as sharp as a hook already. Hana will finish it.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "pwq_odd_fish",
+        "name": "A Fish With No Name",
+        "category": "quest",
+        "description": "A small, strange fish, swallowed whole and hardly the worse for it. It has more fins than it strictly needs.",
+        "chance": 0.75
       }
     ],
     "Frond Ray": [

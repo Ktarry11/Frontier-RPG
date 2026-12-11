@@ -80,13 +80,29 @@ FETCH_DROPS = {
     "Spur Crab": [("pwq_spur_shell", "Spur Crab Shell", "A curved plate of shell, ridged like the reef it hides on "
                    "and hard enough to turn a knife.")],
 }
+# THE SECOND TIDE (11 Dec 2026, Kyle: "abundant quests. Things to do"): the new quests' own drops
+FETCH_DROPS["Clambed Crab"].append(("pwq_nenek_knife", "Nenek's Old Knife", "A short diving knife with a bone handle "
+                                    "worn smooth by three generations of hands. A crab has had a go at the blade."))
+FETCH_DROPS["Wreck Lurker"].append(("pwq_lifeboat_plate", "A Lifeboat's Nameplate", "A small brass plate off a "
+                                    "lifeboat, stamped LEEWARD STAR 2. The screws are still in it."))
+FETCH_DROPS["Barnacled Lurker"].append(("pwq_lifeboat_plate", "A Lifeboat's Nameplate", "A small brass plate off a "
+                                        "lifeboat, stamped LEEWARD STAR 2. The screws are still in it."))
+FETCH_DROPS["Reef Moray"] = [("pwq_odd_fish", "A Fish With No Name", "A small, strange fish, swallowed whole and "
+                              "hardly the worse for it. It has more fins than it strictly needs.")]
+FETCH_DROPS["Pearlthief Murloc"] = [("pwq_kelp_lashing", "Murloc Kelp Lashing", "A length of kelp cord, braided "
+                                     "tight and soaked in something that makes it hard as rope.")]
+FETCH_DROPS["Murloc Brinecaller"] = [("pwq_kelp_lashing", "Murloc Kelp Lashing", "A length of kelp cord, braided "
+                                      "tight and soaked in something that makes it hard as rope.")]
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
     "Brine Court Sea-Witch": [("pwq_brine_order", "A Brine Court Order", "A strip of pale sharkskin inked in a "
                                "flowing hand, sealed with a stamp of a crowned eel.", 0.12)],
+    "Barnacled Lurker": [("pwq_old_drawing", "A Drawing in a Bottle", "A sealed bottle with a sheet of old paper "
+                          "inside. Someone has drawn an atoll on it from above, very carefully.", 0.1)],
 }
 #: the starter items: the dropped order, and the letter the post brings at level 60 (data/quests/mail_starters.json)
-STARTER_IDS = {"pwq_brine_order": "pwq_the_crowned_eel", "pwq_salvage_letter": "pw_a_berth_east"}
+STARTER_IDS = {"pwq_brine_order": "pwq_the_crowned_eel", "pwq_salvage_letter": "pw_a_berth_east",
+               "pwq_old_drawing": "pwq_drawn_before"}
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 except ImportError:
@@ -353,4 +369,158 @@ def build():
         "Look all you like from the lip, then swim home. I'll be on the platform, worrying.",
         "Green, all the way down, with light in it like a church. That's the Kelp Forest, and your pearl's too "
         "shallow for it yet. We'll make it deeper, you and I, but not today.", zone=REEF))
+
+    # =================================================================== THE SECOND TIDE (11 Dec 2026)
+    # Kyle: "abundant quests. Things to do... I want the zones to be fun". More of Pearlwatch's own people, in their
+    # own voices, about their own lives; every one is given in town.
+    a(Q("pw_pups_on_the_spurs", "Pups on the Spurs", KOJO, "Pupwatch",
+        "My shark had pups, mon, t'ree of dem, in a crack on da Spurs where da red coral grows. She won't leave dem, "
+        "and she won't let me near dem eider, which is fair, because I'd be da same. Every night da Spur Serpents "
+        "come pokin' into da crack, and da Reef Morays wait outside it for anyt'ing small enough to swallow. Da pups "
+        "be small enough to swallow. Go out to da Spurs and kill da serpents and morays round dat crack before my "
+        "shark has to choose between her pups and her supper.",
+        [k("Spur Serpent", 8, REEF), k("Reef Moray", 6, REEF)],
+        "Don't go near da crack itself. Deir mudder's in dere, and she don't know you yet.",
+        "All t'ree pups still swimmin', and deir mudder brought me a fish dis mornin', which she has never done. I "
+        "t'ink dat fish was meant for you.", zone=REEF, nxt="pw_teaching_teeth"))
+    a(Q("pw_teaching_teeth", "Teaching Teeth", KOJO, "Toothschool",
+        "Da pups be old enough to hunt now, or old enough to try, and dey try on everyt'ing. Yesterday one of dem bit "
+        "a Lagoon Jelly and came home wit' a face like a puffer fish. Deir mudder wants to teach dem in da Bommie "
+        "Field, where da water's warm and da prey's slow. Dat field is full of jellies dis week, though, and I'd "
+        "rader dey learn on fish. Clear da jellies out of da lagoon and swim down to da bommies so I know da way's "
+        "open.",
+        [k("Lagoon Jelly", 8, LAGOON), explore((105, 77), "The Bommie Field, where the pups will learn", LAGOON)],
+        "Leave da old crab in da bommies alone, mon. Da pups can learn about him on deir own, an' learn it da hard way.",
+        "Dey caught a trevally between dem dis mornin' and fought over it all da way home. I've never been so "
+        "proud of somet'ing wit' dat many teeth.", zone=LAGOON, requires_quests=["pw_pups_on_the_spurs"]))
+    a(Q("pw_five_minutes", "Five Minutes Without a Pearl", IKA, "Breathheld",
+        "Nenek held her breath for five whole minutes when she was my age, with no pearl at all, and she won't stop "
+        "mentioning it. So I'm going to do six, at the Blue Holes, where the water's deepest and the light's "
+        "prettiest. The trouble is that the Blue Hole Morays come up out of the holes whenever anyone sits still on "
+        "the lip. A diver who's counting to three hundred is sitting very still. Clear the morays from round the "
+        "holes and wait for me on the lip, so somebody's there if I go a bit wobbly.",
+        [k("Blue Hole Moray", 8, LAGOON), explore(BLUE_HOLE_LIP, "Wait on the lip of the Blue Holes", LAGOON)],
+        "If I go purple, pull me up. If I go blue, pull me up faster, and don't tell Nenek either way.",
+        "Six minutes and eleven seconds, and then I fainted, but the fainting came after the six minutes so it "
+        "counts. You saw it, so it's official. Nenek's never to know about the fainting part.", zone=LAGOON))
+    a(Q("pw_nenek_mustnt_know", "Nenek Mustn't Know", IKA, "Knifefinder",
+        "You can keep a secret, can't you? I borrowed Nenek's old diving knife to open a stubborn clam, and a "
+        "Clambed Crab came out of nowhere, grabbed it by the blade and walked off with it into the beds. That knife "
+        "belonged to her mother, and her mother's mother, and she checks it every single night before she sleeps. "
+        "I've got until sunset before she notices it's gone. Go down to the Clam Beds, find the crab that's got it "
+        "and get it back before then, please.",
+        [k("Clambed Crab", 6, LAGOON), fetch("pwq_nenek_knife", 1, "Nenek's Old Knife")],
+        "It's got a bone handle and a nick near the tip. The nick was there before, I promise.",
+        "It's back, and the new scratch on the blade is very small, so I'll say the crab did it, which is true. "
+        "Nenek checked it last night and said nothing at all, which either means she didn't notice or she did.",
+        zone=LAGOON))
+    a(Q("pw_sixty_mouths", "Sixty Mouths and One Pot", COOKIE, "Potluck",
+        "A year ago today the Leeward Star came apart on this atoll, and sixty of us woke up on the sand with one "
+        "pot and no salt. The captain says we're not to make a fuss, and I say a cook's job is to make a fuss in the "
+        "form of dinner. I want ray, and I want crab, and I want enough of both that everybody goes to bed too full "
+        "to be sad. The Seagrass Rays are fat in the meadows this month, and the Clambed Crabs are sweet if you get "
+        "the big ones. Bring me wings and claws, and I'll do the rest, mate.",
+        [fetch("pwq_ray_wing", 6, "Seagrass Ray Wings"), fetch("pwq_crab_claw", 6, "Clambed Crab Claws")],
+        "Don't tell the captain what it's for. She'll find out when she smells it, and by then it's too late.",
+        "Sixty plates, sixty full bellies, and Ottilie made a speech she said she wouldn't make. Half the beach "
+        "cried, and the other half asked for seconds. That's a good anniversary, I reckon.", zone=LAGOON))
+    a(Q("pw_the_second_lifeboat", "The Second Lifeboat", OTTILIE, "Lifeboat",
+        "The Leeward Star had two lifeboats, and only one of them reached the beach the night the sky tore. The "
+        "second had nine of my crew in it, and the current took it east over the reef while we watched. I've told "
+        "myself for a year that they made it somewhere else. Grindla's salvagers say there's a lifeboat in the Brass "
+        "Graveyard now, with things living in it. Go out to the graveyard, look for it, and bring me back its "
+        "nameplate, whatever else you find.",
+        [explore(BRASS_GRAVEYARD, "Look for the lifeboat in the Brass Graveyard", REEF),
+         fetch("pwq_lifeboat_plate", 1, "The lifeboat's nameplate")],
+        "The lurkers take bits of the wrecks into their shells. If the plate's not on the boat, it's in one of them.",
+        "Leeward Star Two, and nobody in it. No bones and no bodies, only the boat. That's better than I feared, and "
+        "it's still not an answer. I'll take it, because it's the only one I've got.", zone=REEF,
+        nxt="pw_names_on_the_pilings"))
+    a(Q("pw_names_on_the_pilings", "Names on the Pilings", OTTILIE, "Remembrance",
+        "I've had Nokko carve the nine names onto a board of the Star's own planking, and I'd like it put up where the "
+        "divers pass every morning. Nokko's the one to fix it to the pilings, because he won't use a nail and he "
+        "won't let anyone else use one either. My crew were sailors, and sailors want to be remembered where the "
+        "boats go out. I can't carry it down there myself without making a show of it, and I'm the captain, so I "
+        "don't make shows. Take the board to Nokko at the yard, please.",
+        [deliver("pwq_names_board", "The board of names taken to Shipwright Nokko")],
+        "It's heavier than it looks. That's the planking, not the names.",
+        "It's up on the third piling, facing the sunrise. Nokko lashed it on and then stood there for a while, "
+        "which isn't like him. Nine names, and the divers touch it as they go out now.", zone=PW,
+        turn_in_npc_id=NOKKO, requires_quests=["pw_the_second_lifeboat"],
+        grant_items=carry("pwq_names_board", "A Board of Names", "A board of the Leeward Star's planking with nine "
+                          "names carved into it, deep and careful.")))
+    a(Q("pw_salvage_rights", "Salvage Rights", GRINDLA, "Salvage-Right",
+        "The naga have discovered brass, and they've discovered it in my graveyard. Brine Court Scouts come up the "
+        "Drop-off every night and strip the fittings out of the old wrecks before my divers get to them. I don't "
+        "know what a naga wants with a pressure coupling, and I don't care, because it's mine. Salvage law is very "
+        "clear on this point, and the law is me. Go out to the reef, kill their scouts and bring back the "
+        "Barnacled Brass Fittings before the Court gets them.",
+        [k("Brine Court Scout", 8, REEF), fetch("pwq_brass_fitting", 6, "Barnacled Brass Fittings")],
+        "Rizzle's got a cart at the pier for the brass. Load it yourself, because he won't.",
+        "Six fittings in my crate and none in a naga's. That's a good night's business, and I've written to the "
+        "queen to tell her so. Rizzle says I can't post a letter to a naga, and Rizzle's wrong.", zone=REEF))
+    a(Q("pw_the_long_count", "The Long Count", ZABARI, "Countkeeper",
+        "My people kept a count of da tides on knotted cords, mon, one knot for every high water since before da "
+        "reef had a name. It's how we know when da clams will spawn and when da big fish come up. Da Murloc "
+        "Brinecallers sing da current wrong, and every time dey do, da tide comes in early and my count goes wrong "
+        "wit' it. A wrong count is a wrong year. Go to da Clam Beds and kill da brinecallers, and da Pearlthief "
+        "Murlocs dey sing for, so da tide comes when it's meant to.",
+        [k("Murloc Brinecaller", 8, LAGOON), k("Pearlthief Murloc", 6, LAGOON)],
+        "Da singers stand at da back, behind da Pearlthieves. Go round, and don't let 'em see you comin'.",
+        "Da tide came in on time dis mornin', and I tied da knot wit' my own hands. My grandmudder would say a "
+        "count dat's right is a prayer dat works.", zone=LAGOON, nxt="pw_offerings_at_the_mouth"))
+    a(Q("pw_offerings_at_the_mouth", "Offerings at the Mouth", ZABARI, "Tidegift",
+        "When da count is right, my people leave a gift at da Lagoon Mouth for da sea, to say t'anks for da tide. "
+        "It's only a shell wit' a knot in it, mon, nuttin' grand, and da sea don't need it. We do it anyway, "
+        "because we always have. Da Seagrass Rays have taken to sittin' in da mouth and swallowin' whatever drifts "
+        "in, gifts included, and dat's bad manners. Clear da rays from da meadows and take da gift out to da mouth "
+        "for me.",
+        [k("Seagrass Ray", 8, LAGOON), explore((126, 55), "Leave the gift at the Lagoon Mouth", LAGOON)],
+        "Leave it on da sand, not in da water. Da sea knows where to find it, an' it won't t'ank you for helpin'.",
+        "Da gift's on da sand and da tide took it out at noon, all proper. You've done somet'ing my people have "
+        "done for a t'ousand years, and dat makes you a bit of a troll now.", zone=LAGOON,
+        requires_quests=["pw_the_long_count"]))
+    a(Q("pw_fish_with_no_name", "A Fish With No Name", HANA, "Namefinder",
+        "Every fish I pull up out here is something I haven't seen before, and I name each one after a castaway "
+        "who annoys me. We've got a Brannigan, a Marsh and a very ugly one called Nokko. The Reef Morays on the "
+        "Spurs swallow the odd little fish whole, and they keep them in their bellies hardly hurt, which is handy "
+        "for a fisher who can't dive. I've run out of fish and I haven't run out of castaways. Bring me whatever "
+        "the morays have swallowed, and I'll find a name for every one.",
+        [k("Reef Moray", 6, REEF), fetch("pwq_odd_fish", 4, "Fish With No Name from the morays")],
+        "If it's still flapping, keep it wet. Nobody wants to name a fish that's dead before it's named.",
+        "This one's got too many fins, so it's a Grindla. This one sulks, so it's a Rizzle. The last one's pretty "
+        "and harmless, so I've named it after you, and that's the nicest thing I've done all week.", zone=REEF))
+    a(Q("pw_a_boat_without_nails", "A Boat Without Nails", NOKKO, "Lashwright",
+        "The divers build their outriggers without a single nail, and every one of them is better than anything I "
+        "ever built in Booty Bay. They lash them together with kelp cord, soaked and braided until it's tough as "
+        "rope. The murlocs in the Clam Beds braid the same cord, and they braid it better, which hurts my pride a "
+        "little. I'm building the divers a bigger boat for the deep runs, and I need more cord than the lagoon "
+        "can grow. The Pearlthief Murlocs and the Murloc Brinecallers wear it on their belts, so bring me theirs.",
+        [fetch("pwq_kelp_lashing", 8, "Murloc Kelp Lashings")],
+        "The good cord's dark green and smells like low tide. If it smells like anything else, leave it.",
+        "Murloc cord, braided by murlocs, holding a goblin's boat together for a troll's tribe of divers. Nobody "
+        "at Booty Bay would believe it, and I'm going to tell them anyway.", zone=LAGOON))
+    a(Q("pw_return_to_sender", "Return to Sender", PAZZIK, "Postmark",
+        "A whole sack of mail went off the end of the pier yesterday, and before you ask, it wasn't me, it was the "
+        "wind, and the wind's been spoken to. Letters for half of Pearlwatch, and two for Grindla that I'd rather she "
+        "got before she finds out they're wet. The current carried them out across the lagoon, and the divers say "
+        "they've seen envelopes in the Clam Beds, the Seagrass Meadows and the Lagoon Mouth. Paper doesn't last long "
+        "down there, even goblin paper. Swim out and gather up what you can find.",
+        [explore(CLAM_BEDS, "Letters in the Clam Beds", LAGOON),
+         explore((72, 19), "Letters in the Seagrass Meadows", LAGOON),
+         explore((126, 55), "Letters at the Lagoon Mouth", LAGOON)],
+        "If you find one that's already been opened, don't read it. The post's sacred, mostly.",
+        "Mostly dry, mostly readable, and one of Grindla's was a bill, which she can have wet. The post's back on "
+        "schedule, and the wind's on notice.", zone=LAGOON))
+    a(Q("pwq_drawn_before", "Drawn Before", "item:pwq_old_drawing", "Atoll-Drawn",
+        "The bottle's glass is old and thick, and the paper inside is dry. Someone has drawn an atoll from above, "
+        "with a lagoon in the middle, a platform, boardwalks and stilt houses, and a tiny figure diving off the "
+        "end. It's Pearlwatch, exactly as it stands now. The paper's older than Pearlwatch, and older than the "
+        "goblins, and the ink has gone brown with age. Nenek is the oldest person here, so she might know what "
+        "to make of it.",
+        [deliver("pwq_old_drawing", "The drawing shown to Nenek Sari Laut")],
+        "Nenek's on the Diving Platform at the end of the boardwalk. She'll want to hold it herself.",
+        "My grandmother told me about a drawing like this, of an island nobody had found yet, kept by the oldest "
+        "diver in a family from before the world turned over. I thought it was a story to make children behave. "
+        "I'll keep this, and I'll think about it for a long while.", turn_in_npc_id=NENEK, zone=REEF))
     return out
