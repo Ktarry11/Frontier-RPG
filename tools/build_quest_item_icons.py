@@ -155,7 +155,7 @@ SEA = {
     "qi_letter": "pwq_salvage_letter",
     "cb_pearl": "pwq_chosen_pearl kfq_swallowed_pearl kcq_seed_pearl",
     "qi_trophy_cord": "pwq_divers_cord",
-    "cb_scale_red": "pwq_crab_claw",
+    "cb_scale_red": "pwq_crab_claw kfq_sweet_crab",
     "cb_cut_crystal": "pwq_jelly_lens",
     "cb_hide_grey": "pwq_ray_wing",
     "cb_brass_fitting": "pwq_brass_fitting",
@@ -171,7 +171,9 @@ SEA = {
     "cb_songstone": "kfq_song_shell",
     "qi_gold_thread": "kfq_jelly_filament",
     "cb_silk_spool": "kfq_tangle_weave pwq_kelp_lashing",
-    "cb_gear": "kfq_wreck_salvage",
+    "cb_gear": "kfq_wreck_salvage kfq_bell_rivets",
+    "cb_scale_pale": "pwq_spur_shell cradle_moon_shell kfq_crawler_plate",
+    "qi_ledger": "kfq_stalker_tally",
     # --- the Coral and Tidelight
     "cb_ember_tin_dim": "kcq_bell_supplies",
     "cb_pearl_storm": "kcq_well_pearl kcq_lamp_pearl",
@@ -186,7 +188,6 @@ SEA = {
     "cb_wisp_jar": "kdq_stolen_light",
     # --- the sea's hidden maps (tools/build_hidden_content.py, step 7)
     "qi_coral": "kcq_lightless_coral whitereef_living_coral",
-    "cb_scale_pale": "pwq_spur_shell cradle_moon_shell",
     "qi_signet": "ryugu_palace_seal",
     "qi_heart_stone": "taniwha_stolen_pounamu",
     "cb_sealed_jar_pale": "challenger_held_breath",
