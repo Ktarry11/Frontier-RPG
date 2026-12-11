@@ -131,7 +131,7 @@ TABLES = {
             "The Wall-Bell": None,                                    # the waystation stays clear
             "The Fan Ledges": {"Ledge Lionfish": 4, "Wall Grouper": 3, COIL: 0},
             "The Shark's Run": {"Reef Shark": 5, "Banded Sea Krait": 3, "Old Hammerhead": 0, COIL: 0},
-            "The Swim-Through": {"Banded Sea Krait": 4, "Wall Grouper": 3, COIL: 0},
+            "The Swim-Through": {"Banded Sea Krait": 4, "Wall Grouper": 3, "Brine Court Scout": 2, COIL: 0},  # the Court scouts the wall (and drops cloth)
             "The Foot of the Wall": {"Wall Grouper": 4, "Reef Shark": 3, COIL: 0},
         },
     },

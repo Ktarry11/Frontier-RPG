@@ -131,7 +131,8 @@ PLANKS = {"plank_ironkelp": ("wood_ironkelp_stalk", 305), "plank_staghorn": ("wo
           "plank_black_coral": ("wood_black_coral", 325)}
 
 #: the ten sea maps' nodes, by depth: (slots, active_percent, table)
-SHALLOWS_T = {"ore_brinesilver": 3, "ore_giant_clam": 3, "ore_abalone": 1, "herb_sunweed": 4}
+#: young ironkelp grows at the reef's edge in the Shallows too, so Woodcutting has something from the first dive
+SHALLOWS_T = {"ore_brinesilver": 3, "ore_giant_clam": 3, "ore_abalone": 1, "herb_sunweed": 4, "wood_ironkelp_stalk": 2}
 KELP_T = {"ore_brinesilver": 2, "ore_giant_clam": 2, "ore_abalone": 2, "herb_sunweed": 1, "herb_kelpheart": 2,
           "wood_ironkelp_stalk": 4}
 CORAL_T = {"ore_reefiron": 3, "ore_red_coral": 2, "ore_giant_clam": 2, "herb_kelpheart": 3, "wood_staghorn_coral": 3}
