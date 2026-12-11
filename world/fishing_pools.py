@@ -111,6 +111,13 @@ ZONE_POOLS = {
     "orrery": ("pool_fresh", "pool_glowing"),
     "cloudwreck": ("pool_fresh",),
     "lost_tepui": ("pool_fresh", "pool_reeds"),
+    # the sea: pools out over the open blue off the ledges (claude/underwater_zone_brief.md)
+    "pearl_lagoon": ("pool_coast", "pool_brine"), "outer_reef": ("pool_coast", "pool_brine"),
+    # (the deep-sea pool is too dark to read against the underwater shading, so the brighter two)
+    "sunlit_canopy": ("pool_brine", "pool_whirlpool"), "kelp_halls": ("pool_brine", "pool_whirlpool"),
+    "holdfasts": ("pool_whirlpool",), "reef_wall": ("pool_whirlpool", "pool_brine"),
+    "coral_gardens": ("pool_whirlpool", "pool_brine"), "brine_marches": ("pool_whirlpool",),
+    "glow_plains": ("pool_glowing",), "lantern_trench": ("pool_glowing",),
 }
 
 

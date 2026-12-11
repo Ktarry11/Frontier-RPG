@@ -11,7 +11,9 @@ who dives can make something of every depth:
     grinding Mother-of-Pearl into Pearl Dust (enchanting). Disenchanting item level 66 and up already gives Mulgore's
     dust (world/enchanting.T1_BAND), so the sea's dust is ground, not disenchanted;
   * four enchantments a step under the Unbroken Horn's reputation ones, on boots, cloak, bracer and gloves.
-Brewing and cooking wait for their own art (one icon per item) and for how fishing works down here.
+  * brewing and cooking, twelve consumables on Kyle's C1 sheet (tools/slice_sea_materials.py), a step under the Horn's
+    reputation ones: potions, elixirs and flasks off the sea's herbs and Ambergris, and meals off the fish you cast for
+    off the ledges.
 """
 import json
 import sys
@@ -152,8 +154,95 @@ ENCHANTS = {
 }
 
 
+# --------------------------------------------------------------------------------------------------- consumables
+def _c(cid, name, ctype, desc, **kw):
+    rec = {"consumable_id": cid, "name": name, "consumable_type": ctype, "description": desc, "effect_value": 0,
+           "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 60, "cooldown_seconds": 5,
+           "stack_limit": 20, "vendor_price": 0, "sell_price": 200, "buff_category": None}
+    rec.update(kw)
+    return rec
+
+
+def _food(stats):
+    return ", ".join(f"+{v} {k.replace('_', ' ').title().replace('Mp5', 'Mana per turn')}" for k, v in stats.items())
+
+
+MEALS = {"sea_meal_coral_trout": {"stamina": 20, "spirit": 20}, "sea_meal_trevally_steak": {"strength": 20, "agility": 20},
+         "sea_meal_lanternfish_chowder": {"spell_power": 30, "intellect": 12},
+         "sea_feast_deepcaller": {"strength": 18, "agility": 18, "intellect": 18, "spirit": 18, "stamina": 18}}
+#: (category, record)
+CONSUMABLES = [
+    ("health_potions", _c("sea_potion_sunweed", "Sunweed Healing Potion", "health_potion",
+                          "Golden as the shallows it came from, and it brings you back almost as fast as the Horn's.",
+                          effect_value=1800, effect_duration=0, level_multiplier=2.2, sell_price=800)),
+    ("mana_potions", _c("sea_potion_kelpheart", "Kelpheart Mana Potion", "mana_potion",
+                        "A bead of kelpheart resin hangs in the middle and never sinks.",
+                        effect_value=1800, effect_duration=0, level_multiplier=2.0, sell_price=800)),
+    ("elixirs", _c("sea_elixir_tides", "Elixir of the Tides", "elixir",
+                   "+18 Strength and +18 Agility for 30 minutes. Battle elixir: one at a time.",
+                   buff_category="battle", sell_price=240, stat_bonuses={"strength": 18, "agility": 18})),
+    ("elixirs", _c("sea_elixir_deep_sight", "Elixir of Deep Sight", "elixir",
+                   "+30 Spell Power and +10 Intellect for 30 minutes. Battle elixir: one at a time.",
+                   buff_category="battle", sell_price=240, stat_bonuses={"spell_power": 30, "intellect": 10})),
+    ("elixirs", _c("sea_flask_deep", "Flask of the Deep", "elixir",
+                   "+50 Stamina and +18 Defense Rating for 30 minutes. Flask (guardian).",
+                   buff_category="guardian", sell_price=2200, stat_bonuses={"stamina": 50, "defense_rating": 18})),
+    ("elixirs", _c("sea_flask_darklight", "Flask of Darklight", "elixir",
+                   "+75 Spell Power and +75 Healing and +10 Intellect for 30 minutes. Flask (guardian).",
+                   buff_category="guardian", sell_price=2200,
+                   stat_bonuses={"spell_power": 75, "healing_power": 75, "intellect": 10})),
+    ("elixirs", _c("sea_tonic_ambergris", "Ambergris Tonic", "elixir",
+                   "+12 to Strength, Agility, Intellect, Spirit and Stamina for 30 minutes. Battle elixir: one at "
+                   "a time.", buff_category="battle", sell_price=900,
+                   stat_bonuses={"strength": 12, "agility": 12, "intellect": 12, "spirit": 12, "stamina": 12})),
+    ("cooked_drinks", _c("sea_drink_sunweed_tea", "Sunweed Tea", "drink",
+                         "Golden and a little salty. Restores mana over 36 seconds while you rest, and leaves you "
+                         "refreshed (+14 Spirit, +5 Mana per turn) for 30 minutes. A drink's buff stacks with a "
+                         "meal's.", effect_value=2400, effect_duration=36, cooldown_seconds=2, sell_price=120,
+                         buff_category="drink", stat_bonuses={"spirit": 14, "mp5": 5})),
+]
+for _cid, _name, _desc, _hp in [
+        ("sea_meal_coral_trout", "Grilled Coral Trout", "Charred on a leaf with a squeeze of lime, the way Pearlwatch "
+                                                        "does it.", 2200),
+        ("sea_meal_trevally_steak", "Trevally Steak", "A thick seared steak off the reef's hardest fighter.", 2200),
+        ("sea_meal_lanternfish_chowder", "Lanternfish Chowder", "The little fish keep glowing in the bowl, which "
+                                                               "puts some people off. Not divers.", 2200),
+        ("sea_feast_deepcaller", "Deepcaller's Feast", "Enough for the whole bell: three kinds of fish, golden "
+                                                       "seaweed and ambergris butter.", 2600)]:
+    CONSUMABLES.append(("cooked_meals", _c(
+        _cid, _name, "meal", f"{_desc} Restores health over 30 seconds while you rest, and leaves you well fed "
+                             f"({_food(MEALS[_cid])}) for 30 minutes.",
+        effect_value=_hp, effect_duration=30, cooldown_seconds=2, sell_price=130, buff_category="food",
+        stat_bonuses=dict(MEALS[_cid]))))
+#: (id, trade, makes, count, skill, inputs)
+CONSUMABLE_RECIPES = [
+    ("sea_brew_potion_sunweed", "alchemy", "sea_potion_sunweed", 1, 305, {"herb_sunweed": 2, "vial_crystal": 1}),
+    ("sea_brew_potion_kelpheart", "alchemy", "sea_potion_kelpheart", 1, 315,
+     {"herb_kelpheart": 2, "herb_sunweed": 1, "vial_crystal": 1}),
+    ("sea_brew_elixir_tides", "alchemy", "sea_elixir_tides", 1, 310, {"herb_sunweed": 3, "vial_crystal": 1}),
+    ("sea_brew_elixir_deep_sight", "alchemy", "sea_elixir_deep_sight", 1, 320,
+     {"herb_darklight_lily": 2, "herb_kelpheart": 1, "vial_crystal": 1}),
+    ("sea_brew_flask_deep", "alchemy", "sea_flask_deep", 1, 322,
+     {"herb_kelpheart": 4, "herb_darklight_lily": 2, "mob_ambergris": 1, "vial_crystal": 1}),
+    ("sea_brew_flask_darklight", "alchemy", "sea_flask_darklight", 1, 322,
+     {"herb_darklight_lily": 4, "herb_kelpheart": 2, "mob_ambergris": 1, "vial_crystal": 1}),
+    ("sea_brew_tonic_ambergris", "alchemy", "sea_tonic_ambergris", 1, 318,
+     {"mob_ambergris": 1, "herb_sunweed": 2, "vial_crystal": 1}),
+    ("sea_cook_sunweed_tea", "cooking", "sea_drink_sunweed_tea", 2, 305, {"herb_sunweed": 2, "salt": 1}),
+    ("sea_cook_coral_trout", "cooking", "sea_meal_coral_trout", 2, 305, {"fish_coral_trout": 2, "salt": 1}),
+    ("sea_cook_trevally_steak", "cooking", "sea_meal_trevally_steak", 2, 315,
+     {"fish_giant_trevally": 2, "cook_spice": 1}),
+    ("sea_cook_lanternfish_chowder", "cooking", "sea_meal_lanternfish_chowder", 2, 320,
+     {"fish_abyssal_lanternfish": 2, "herb_kelpheart": 1, "cook_water": 1}),
+    ("sea_cook_deepcaller_feast", "cooking", "sea_feast_deepcaller", 5, 322,
+     {"fish_coral_trout": 3, "fish_giant_trevally": 2, "fish_abyssal_lanternfish": 2, "herb_sunweed": 2,
+      "mob_ambergris": 1, "cook_spice": 2}),
+]
+
+
 def _book(docs, trade):
-    path = ROOT / "data" / {**BFR.TRADE_FILE, "enchanting": "enchanting"}[trade] / "recipes.json"
+    path = ROOT / "data" / {**BFR.TRADE_FILE, "enchanting": "enchanting", "alchemy": "crafting",
+                            "cooking": "crafting"}[trade] / "recipes.json"
     d = docs.setdefault(path, json.loads(path.read_text(encoding="utf-8")))
     return d["professions"][trade]["recipes"] if "professions" in d else d["recipes"]
 
@@ -226,12 +315,31 @@ def build(bad):
             "name": rec["name"], "inputs": dict(inputs), "skill_required": s,
             "output": {"kind": "material", "material_id": eid}, "tool": ["runed_arcanite_rod"],
             "skill_range": [s, s + 5, s + 10, s + 15], "source": "trainer", "sea": True}
-    return docs, picks, en, mats
+    # brewing and cooking
+    cd = load("data/consumables/consumable_types.json")
+    from world.consumable_prices import floor_for
+    from entities.consumable_icons import icon_for
+    for cat, rec in CONSUMABLES:
+        rec = dict(rec)
+        rec["vendor_price"] = max(rec.get("vendor_price") or 0, int(floor_for(cat, rec) or 0) * 5 // 4)
+        if icon_for(rec["consumable_id"]) != rec["consumable_id"]:
+            bad.append(f"{rec['consumable_id']}: no icon of its own")
+        cd[cat][:] = [x for x in cd[cat] if x.get("consumable_id") != rec["consumable_id"]] + [rec]
+    known |= {"vial_crystal", "salt", "cook_spice", "cook_water"}
+    names = {r["consumable_id"]: r["name"] for _c2, r in CONSUMABLES}
+    for (rid, trade, cid, n, skill, inputs) in CONSUMABLE_RECIPES:
+        bad += [f"{rid}: unknown {m}" for m in inputs if m not in known]
+        _book(docs, trade)[rid] = {"name": names[cid], "inputs": dict(inputs), "skill_required": skill,
+                                   "output": {"kind": "consumable", "consumable_id": cid, **({"count": n} if n > 1
+                                                                                              else {})},
+                                   "skill_range": [skill, skill + 5, skill + 10, skill + 15], "source": "trainer",
+                                   "sea": True}
+    return docs, picks, en, mats, cd
 
 
 def main():
     bad = []
-    docs, picks, en, mats = build(bad)
+    docs, picks, en, mats, cd = build(bad)
     if bad:
         print("PROBLEMS:")
         for b in bad:
@@ -242,6 +350,8 @@ def main():
     save("data/items/crafted_icons.json", picks)
     save("data/enchanting/enchants.json", en)
     save("data/gathering/materials.json", mats)
+    save("data/consumables/consumable_types.json", cd)
+    print(f"sea recipes: {len(CONSUMABLES)} consumables, {len(CONSUMABLE_RECIPES)} brewing and cooking; ", end="")
     print(f"sea recipes: {len(GEAR)} gear, {len(PROCESS)} processing, {len(ENCHANTS)} enchantments")
     return 0
 
