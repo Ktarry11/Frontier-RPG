@@ -305,17 +305,25 @@
       "zone": "glow_plains",
       "level_min": 60,
       "level_max": 60,
-      "description": "Halia told me the Oaren speak in light, and I've seen a light out on the plains that looks just like theirs, but it isn't theirs at all. It hangs on a stalk in front of a mouth wider than this bell, and when you swim toward it the mouth closes. Two divers swam to it before I understood. I'll never forgive myself for not understanding sooner. Bring your strongest friends, find the angler they call the Lure, and kill it.",
+      "description": "Halia told me the Oaren speak in light, and I've seen a light out on the plains that looks just like theirs, but it isn't theirs at all. It hangs on a stalk in front of a mouth wider than this bell, and when you swim toward it the mouth closes. Two divers swam to it before I understood, and I'll never forgive myself for not understanding sooner. The Oaren say it's too big for any small group, and I believe them now. Go out to the Glowfields, find where its light hangs, and kill the Abyssal Lanternfish that follow it about, so we know its hunting ground.",
       "objectives": [
         {
-          "type": "kill_boss",
-          "target": "The Lure",
-          "count": 1,
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 55,
+          "target_y": 35,
+          "radius": 5,
+          "label": "Find where the Lure's light hangs in the Glowfields"
+        },
+        {
+          "type": "kill",
+          "target": "Abyssal Lanternfish",
+          "count": 8,
           "zone": "glow_plains"
         }
       ],
-      "accept_text": "Fight her where the glowfields are brightest, so you'll see the jaws open before they close.",
-      "turn_in_text": "The light's gone out on the plains. I can't bring those divers back, but nobody else will follow it now, and that will have to be enough.",
+      "accept_text": "Don't swim toward any light that's alone. Swim round it, and count the teeth if you can.",
+      "turn_in_text": "So it hunts the brightest part of the fields, where a light like that blends in. Lastglow's Deep-Hunter wants it dead more than anybody does, and she says she'll go after it every week with anyone who'll come.",
       "next_quest_id": null,
       "elite": true,
       "requires_quests": [
@@ -1160,17 +1168,25 @@
       "zone": "lantern_trench",
       "level_min": 60,
       "level_max": 60,
-      "description": "Dere's somet'ing in da trench as long as da trench, pale as bone, wit' fins like torn sails. It don't make a sound, mon, not one, and it comes up da ledges and takes whoever it likes. Da Oaren lights went dark round dat door, and I t'ink it's been guardin' it ever since. Nobody kills it alone, so bring friends. Go down da trench and kill da Trench Ghost.",
+      "description": "Dere's somet'ing in da trench as long as da trench, pale as bone, wit' fins like torn sails. It don't make a sound, mon, not one, and it comes up da ledges and takes whoever it likes. Da Oaren lights went dark round dat door, and I t'ink it's been guardin' it ever since. My bones say it's too much for a handful of us, and my bones ain't been wrong yet. Go down to da Ghost's Hollow where it rests, and kill da Whisper Wisps dat drift round it, so we can see what it's guardin'.",
       "objectives": [
         {
-          "type": "kill_boss",
-          "target": "The Trench Ghost",
-          "count": 1,
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 28,
+          "target_y": 57,
+          "radius": 5,
+          "label": "Find the Trench Ghost's resting place in the Ghost's Hollow"
+        },
+        {
+          "type": "kill",
+          "target": "Whisper Wisp",
+          "count": 6,
           "zone": "lantern_trench"
         }
       ],
       "accept_text": "When da motes go dark round you, it's passin' over. Dat's your warnin', and it's da only one.",
-      "turn_in_text": "It's gone, and da trench is quiet for da first time since I came down. Da whisper's still dere, though, under everyt'ing, and now it's waitin' for us.",
+      "turn_in_text": "It rests in da Hollow, under da Oaren warnings, and now we know dat. Killin' it'll take a war party, and da Deep-Hunter in Lastglow is lookin' for one every week. Da whisper's still dere, under everyt'ing, and it's waitin' for us.",
       "next_quest_id": null,
       "elite": true,
       "requires_quests": [

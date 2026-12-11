@@ -191,6 +191,9 @@ def main():
     # Soul resonances, capstone pacts, living runes (tools/qa_rune_resonances.py)
     from qa_rune_resonances import findings as resonance_findings
     bad += [f"rune resonances: {x}" for x in resonance_findings()]
+    # The leviathans, raid level, and the sea's extra rares (tools/qa_leviathans.py)
+    from qa_leviathans import findings as lev_findings
+    bad += [f"leviathans: {x}" for x in lev_findings()]
     # Party feasts (tools/qa_party_feasts.py)
     from qa_party_feasts import findings as feast_findings
     bad += [f"party feasts: {x}" for x in feast_findings()]

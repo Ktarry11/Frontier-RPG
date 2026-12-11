@@ -31424,7 +31424,13 @@
       ],
       "is_boss": true,
       "ability_kit": "grandmother_coil",
-      "boss_multiplier": 5.0
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.6,
+        "damage": 2.9
+      }
     },
     "Silt Eel": {
       "template": "beast_fast",
@@ -31535,7 +31541,13 @@
       ],
       "is_boss": true,
       "ability_kit": "the_pale_shark",
-      "boss_multiplier": 5.0
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 2.0,
+        "damage": 4.5
+      }
     },
     "Crown-of-Thorns Devourer": {
       "template": "beast_large",
@@ -31719,7 +31731,13 @@
       ],
       "is_boss": true,
       "ability_kit": "the_lure",
-      "boss_multiplier": 5.0
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.6,
+        "damage": 3.7
+      }
     },
     "Trench Hagfish": {
       "template": "beast_fast",
@@ -31784,7 +31802,13 @@
       ],
       "is_boss": true,
       "ability_kit": "the_trench_ghost",
-      "boss_multiplier": 5.0
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.3,
+        "damage": 1.9
+      }
     },
     "Bleached Reef Shark": {
       "template": "beast_fast",
@@ -32642,6 +32666,326 @@
       "is_boss": true,
       "ability_kit": "the_first_lantern",
       "boss_multiplier": 3.0
+    },
+    "Chief Gurgleglint": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "chief_gurgleglint",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Pearl Lagoon",
+          "The Clam Beds"
+        ]
+      ]
+    },
+    "Old Mudsnout": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_mudsnout",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Pearl Lagoon",
+          "The Blue Holes"
+        ]
+      ]
+    },
+    "The Brass Widow": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_brass_widow",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Outer Reef",
+          "The Brass Graveyard"
+        ]
+      ]
+    },
+    "Sea-Witch Ilvenna": {
+      "template": "humanoid_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "sea_witch_ilvenna",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Outer Reef",
+          "The Drop-off"
+        ]
+      ]
+    },
+    "Tangleking Mrrglash": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tangleking_mrrglash",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Sunlit Canopy",
+          "The Tangle"
+        ]
+      ]
+    },
+    "Old Goldenwing": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "old_goldenwing",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Sunlit Canopy",
+          "The Sunshafts"
+        ]
+      ]
+    },
+    "Hymnback": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hymnback",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Kelp Halls",
+          "The Cathedral"
+        ]
+      ]
+    },
+    "Stalk-Mistress Vashra": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "stalk_mistress_vashra",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Kelp Halls",
+          "The Bladder Grotto"
+        ]
+      ]
+    },
+    "Tidehunter Zhaliss": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "tidehunter_zhaliss",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Holdfasts",
+          "The Tide-Spire Outpost"
+        ]
+      ]
+    },
+    "Rootgrinder": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "rootgrinder",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Holdfasts",
+          "The Silt Fields"
+        ]
+      ]
+    },
+    "The Duchess of Spines": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_duchess_of_spines",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Reef Wall",
+          "The Fan Ledges"
+        ]
+      ]
+    },
+    "Kingband": {
+      "template": "beast_fast",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "kingband",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Reef Wall",
+          "The Lip"
+        ]
+      ]
+    },
+    "Eight-Hands Ola": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "eight_hands_ola",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Coral Gardens",
+          "The Spawning Terraces"
+        ]
+      ]
+    },
+    "Barnaby the Bumphead": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "barnaby_the_bumphead",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Coral Gardens",
+          "The Garden Gate"
+        ]
+      ]
+    },
+    "Eelmaster Szoth": {
+      "template": "humanoid_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "eelmaster_szoth",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Brine Marches",
+          "The Spawning Pens"
+        ]
+      ]
+    },
+    "The Unbowed Sentinel": {
+      "template": "elemental_bruiser",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_unbowed_sentinel",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Brine Marches",
+          "The Crowned Way"
+        ]
+      ]
+    },
+    "The Long Lantern": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_long_lantern",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Glow Plains",
+          "The Rift"
+        ]
+      ]
+    },
+    "Captain Abernathy Cole": {
+      "template": "undead_warrior",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "captain_abernathy_cole",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Glow Plains",
+          "The Sinkholes"
+        ]
+      ]
+    },
+    "Hagmother": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "hagmother",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Lantern Trench",
+          "The Trench Lip"
+        ]
+      ]
+    },
+    "The Dimmed Lamp": {
+      "template": "elemental_caster",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_dimmed_lamp",
+      "boss_multiplier": 1.8,
+      "rare_in": [
+        [
+          "The Lantern Trench",
+          "The Descent"
+        ]
+      ]
     }
   }
 }
