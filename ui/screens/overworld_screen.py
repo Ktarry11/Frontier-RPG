@@ -810,11 +810,16 @@ class OverworldScreen(BaseScreen):
         if not needy:
             self._notify(f"Everyone is at full {bar}.", green)
             return 0
+        served = set()
         for member in needy:
+            if id(member) in served:
+                continue                  # a party feast already fed them
             choice = next((c for c in stock if c.quantity > 0 and c.can_use(member)), None)
             if choice is None:
                 continue
-            if choice.use(member):
+            if choice.use(member, party=self._rest_party()):
+                if getattr(choice, "party_feast", False):
+                    served |= {id(m) for m in self._rest_party()}
                 fed += 1
                 used[choice.name] = used.get(choice.name, 0) + 1
                 if choice.quantity <= 0 and choice in pool:

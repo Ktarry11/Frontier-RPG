@@ -180,7 +180,7 @@ class Consumable:
         return "Drank" if any(w in n for w in ("potion", "elixir", "draught", "tonic", "anti-venom", "flask")) \
             else "Used"
 
-    def use(self, character, combat_log=None, enemies=None):
+    def use(self, character, combat_log=None, enemies=None, party=None):
         """
         Apply consumable effect to character. Returns True if successful.
         This is called from combat engine or inventory screen.
@@ -217,6 +217,15 @@ class Consumable:
             log_msg = f"Ate {self.name}: {bonus_str} for {self.effect_duration}s"
         
         elif self.consumable_type in ("meal", "drink"):
+            # A PARTY FEAST sets the table for everyone: each living member gets the regen and the buff from one use
+            diners = [character]
+            if getattr(self, "party_feast", False) and party:
+                diners += [m for m in party if m is not character and getattr(m, "current_health", 0) > 0]
+            for _other in diners[1:]:
+                _other.start_consumable_regen("meal" if self.consumable_type == "meal" else "drink",
+                                              self.restore_amount(), self.effect_duration, self.name)
+                if self.stat_bonuses and self.buff_category in ("food", "drink"):
+                    _other.apply_consumable_buff(self.buff_category, self, seconds=WELL_FED_SECONDS)
             # Sit down and get the bar back. effect_value is the TOTAL restored and effect_duration
             # is how long it takes - the slowness is the cost, and it is why this is cheap and a
             # potion is not.
@@ -238,6 +247,8 @@ class Consumable:
                 character.apply_consumable_buff(self.buff_category, self, seconds=WELL_FED_SECONDS)
                 word = "Well fed" if self.buff_category == "food" else "Refreshed"
                 log_msg += f" {word}: {bonus_text(self.stat_bonuses)} for 30 minutes."
+            if len(diners) > 1:
+                log_msg += f" The whole party shares it ({len(diners)})."
 
         elif self.consumable_type in ("recruit_feast", "recruit_letters", "recruit_story"):
             # WAYMARK GOODS FOR THE PEOPLE YOU TRAVEL WITH (Kyle, 3 Dec 2026: "items to speed up friendship of
