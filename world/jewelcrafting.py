@@ -414,14 +414,20 @@ def tooltip_lines(item):
     if not ss:
         return []
     out = []
+    # a timewalking copy (world/timewalking.py) wears its gems and bonus at the run's scale, so its card says so
+    f = getattr(item, "tw_scale", None) or 1.0
     for s in ss:
         name, stats, _fits = describe_socket(s)
         if stats:
             g = cut(s.get("gem")) or {}
+            if f != 1.0:
+                stats = stat_text({k: max(1, int(round(v * f))) for k, v in (g.get("stats") or {}).items()}) or stats
             out.append((f"{name}: {stats}", f"gem:{g.get('color', '')}"))
         else:
             out.append((name, "empty"))
     bonus = getattr(item, "socket_bonus", None) or {}
+    if bonus and f != 1.0:
+        bonus = {k: max(1, int(round(v * f))) for k, v in bonus.items()}
     if bonus:
         out.append((f"Socket Bonus: {stat_text(bonus)}", "bonus_on" if bonus_active(item) else "bonus_off"))
     return out
