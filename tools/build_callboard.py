@@ -66,6 +66,9 @@ BOARD_TOWNS = {
     "Keelstone": "kl_innkeeper", "Dawnspear Wreck": "dw_steward",
     # Kyle, 9 Dec 2026: "we have callboard at lvl 60 but they can send to zones 52+": the Burning Steppes' town
     "Flame Crest": "fc_innkeeper",
+    # Kyle, 11 Dec 2026, on the sea: "Callboard quests" - every sea town, the surface's and the three below
+    "Pearlwatch": "pw_innkeeper", "Bellmoor": "kb_bell_cook", "Tidelight": "td_guest_keeper",
+    "Lastglow": "lg_guest_keeper",
 }
 #: each board's own look, by its people (the prompts: claude/callboard_art_prompts.md in the project). Until a board's picture
 #: is in assets/buildings/, it stands as the Talrendis notice board.
@@ -75,6 +78,7 @@ BOARD_ART = {
     "Ariden's Watch": "liquidator", "Cinderwharf": "dwarf", "Light's Hope Chapel": "argent", "Lastlight": "lastlight", "Everlook": "goblin",
     "The Bulwark": "forsaken", "Onyxhollow": "dwarf", "Halcyon Rest": "aetherian", "Keelstone": "warden",
     "Dawnspear Wreck": "wreck", "Flame Crest": "orc",
+    "Pearlwatch": "goblin", "Bellmoor": "goblin", "Tidelight": "oaren", "Lastglow": "oaren",
 }
 BOARD_PROP = "assets/buildings/tl_notice_board.png"
 #: each board's own last line, so no two boards read the same
@@ -97,6 +101,10 @@ BOARD_LOCAL = {
     "Keelstone": "A length of old anchor chain hangs off one corner, polished by everyone who touches it.",
     "Dawnspear Wreck": "It's a hatch cover off the ship, propped up on two spars and covered in notices.",
     "Flame Crest": "Half the notices are in orc and half in Kazakh, and somebody's pinned a cup of tea to the corner.",
+    "Pearlwatch": "It's nailed to a piling over the lagoon, and the notices at the bottom are always a little wet.",
+    "Bellmoor": "Fizzik has bolted it to the bell's own frame, and a hose hisses gently behind it.",
+    "Tidelight": "An Oaren has framed it in light-posts, so the notices glow faintly at night.",
+    "Lastglow": "It stands by the Watchfire, and the notices are weighted with small pale stones.",
 }
 BOARD_GREETING = ("The callboard: notices pinned three deep, from every town that's still standing. Today's work is "
                   "on the front, and every board in the world shows the same.")
@@ -183,6 +191,17 @@ ITEM_ICONS = {
     "cb_es_mica": "cut_crystal", "cb_es_fetish": "bone_charm", "cb_es_pelt": "hide_grey",
     "cb_ws_plaque": "highborne_silver", "cb_ws_ember": "ember_tin", "cb_ws_ash": "ash_pouch",
     "cb_sc_glass": "vent_glass", "cb_sc_scale": "scale_red", "cb_sc_orders": "cipher_letter",
+    # the sea (tools/callboard_zones_h.py, callboard_zones_i.py)
+    "cb_pl_cheek_pearl": "pearl", "cb_pl_jelly_bell": "sealed_jar_pale", "cb_pl_crab_nacre": "pearl_storm",
+    "cb_or_wreck_fitting": "brass_fitting", "cb_or_witch_charm": "bone_charm", "cb_or_serpent_scale": "scale_blue",
+    "cb_sc_gas_sac": "resin_sac", "cb_sc_glow_thread": "silk_spool", "cb_sc_crab_claw": "scale_red",
+    "cb_kh_hall_tooth": "bone_shard", "cb_kh_kelp_silk": "silk_spool", "cb_kh_wreck_coin": "highborne_silver",
+    "cb_hf_crawler_plate": "scale_pale", "cb_hf_song_shell": "songstone", "cb_hf_court_scale": "scale",
+    "cb_rw_supply_tin": "ember_tin_dim", "cb_rw_venom_sac": "vial_green", "cb_rw_shark_tooth": "bone_shard",
+    "cb_cg_lamp_pearl": "pearl", "cb_cg_thorn_spine": "finger_bone", "cb_cg_bleached_coral": "bone_charm",
+    "cb_bm_shell_order": "cipher_letter", "cb_bm_eel_crown": "highborne_silver", "cb_bm_carved_chip": "cut_crystal",
+    "cb_gp_vent_metal": "forge_slag", "cb_gp_lantern_light": "mote", "cb_gp_diver_tag": "ranger_badge",
+    "cb_lt_cold_light": "wisp_jar", "cb_lt_slime_jar": "lead_jar_grey", "cb_lt_old_buckle": "gear",
 }
 
 
