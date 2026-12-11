@@ -750,6 +750,14 @@ def _add_gear(out):
             it = make_recipe_scroll(rid)
             if it is not None:
                 add(it, "recipe", 0.03, 0.12)
+                e = out.get("g:" + str(it.item_id))
+                if e is not None:
+                    tier = recipe_prestige(rid)
+                    # Kyle, 11 Dec 2026: "have some of them be more expensive and rare". A scroll is worth what
+                    # it teaches: an epic pattern or a proc formula is a rare listing at a real price.
+                    e.value = int(e.value * PRESTIGE_PRICE[tier])
+                    e.weight = e.weight * PRESTIGE_STOCK[tier]
+                    e.rarity = PRESTIGE_RARITY[tier] or e.rarity
     except Exception:
         pass
     # bags: hand-priced, sold by vendors too, so few listings
@@ -760,6 +768,35 @@ def _add_gear(out):
         except Exception:
             it = None
         add(it, "bag", 0.03, 0.1)
+
+
+#: what a recipe scroll is worth on the auction house, by what it teaches (0 plain, 1 good, 2 fine, 3 prized)
+PRESTIGE_PRICE = {0: 1.0, 1: 1.6, 2: 4.0, 3: 30.0}
+PRESTIGE_STOCK = {0: 1.0, 1: 0.8, 2: 0.4, 3: 0.12}
+PRESTIGE_RARITY = {0: None, 1: None, 2: "rare", 3: "epic"}
+
+
+def recipe_prestige(recipe_id):
+    """0-3 for a recipe by what it makes: an epic item or a proc enchantment is prized (3), a rare item, a set
+    piece or a level-60 enchantment is fine (2), a hybrid enchantment or uncommon gear is good (1)."""
+    from world.recipe_manager import get_recipe_info
+    _prof, r = get_recipe_info(recipe_id)
+    out = (r or {}).get("output") or {}
+    item = out.get("item") or {}
+    rarity = item.get("rarity") or out.get("rarity")
+    if out.get("kind") == "material" and str(out.get("material_id", "")).startswith("enchant_"):
+        from world import enchanting as EN
+        e = EN.enchant(out["material_id"]) or {}
+        if e.get("proc"):
+            return 3
+        if e.get("tier", 0) >= 6:
+            return 2
+        return 1 if e.get("hybrid") else 0
+    if rarity == "epic":
+        return 3
+    if rarity == "rare" or out.get("set_id"):
+        return 2
+    return 1 if rarity == "uncommon" else 0
 
 
 @lru_cache(maxsize=1)
