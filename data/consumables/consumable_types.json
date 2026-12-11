@@ -5449,6 +5449,92 @@
       "vendor_price": 0,
       "sell_price": 1800,
       "damage_school": "shadow"
+    },
+    {
+      "consumable_id": "bomb_thorium_grenade",
+      "name": "Thorium Grenade",
+      "consumable_type": "explosive",
+      "description": "Heavy, cold and very final. Hits every enemy for 520 physical damage (more as you level) and staggers them for 1 turn. Uses your turn.",
+      "effect_value": 520,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 5200,
+      "sell_price": 1300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "damage_school": "physical",
+      "apply_effect_targets": {
+        "effect_id": "bomb_thorium_stagger",
+        "name": "Staggered",
+        "effect_type": "debuff",
+        "duration": 1,
+        "is_stun": true
+      }
+    },
+    {
+      "consumable_id": "bomb_goblin_sapper",
+      "name": "Goblin Sapper Charge",
+      "consumable_type": "explosive",
+      "description": "The timer's mostly for show. Hits every enemy for 820 fire damage (more as you level). Uses your turn.",
+      "effect_value": 820,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 5200,
+      "sell_price": 1300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "damage_school": "fire"
+    },
+    {
+      "consumable_id": "bomb_deepfire_charge",
+      "name": "Deepfire Charge",
+      "consumable_type": "explosive",
+      "description": "Packed with ore that keeps burning. Hits every enemy for 420 fire damage (more as you level) and leaves them burning for 3 turns. Uses your turn.",
+      "effect_value": 420,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 5200,
+      "sell_price": 1300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "damage_school": "fire",
+      "apply_effect_targets": {
+        "effect_id": "bomb_deepfire_burn",
+        "name": "Deepfire",
+        "effect_type": "dot",
+        "duration": 3,
+        "potency": 90,
+        "damage_school": "fire"
+      }
+    },
+    {
+      "consumable_id": "bomb_pressure_valve",
+      "name": "Pressure-Valve Bomb",
+      "consumable_type": "explosive",
+      "description": "Turn the valve. Throw. Don't wait for the hiss. Hits every enemy for 650 physical damage (more as you level) and staggers them for 2 turns. Uses your turn.",
+      "effect_value": 650,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 30,
+      "stack_limit": 20,
+      "vendor_price": 5200,
+      "sell_price": 1300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "damage_school": "physical",
+      "apply_effect_targets": {
+        "effect_id": "bomb_pressure_stagger",
+        "name": "Staggered",
+        "effect_type": "debuff",
+        "duration": 2,
+        "is_stun": true
+      }
     }
   ],
   "gadgets": [
@@ -6062,6 +6148,118 @@
       },
       "_source": "2 Dec 2026 specialisation exclusives (tools/build_specialisation_consumables.py)",
       "vendor_price": 0
+    },
+    {
+      "consumable_id": "device_deepglass_scope_goggles",
+      "name": "Deepglass Scope Goggles",
+      "consumable_type": "gadget",
+      "description": "A deepglass lens that sees through murk. Strap it on: +24 Crit Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "crit_chance_physical": 24
+      }
+    },
+    {
+      "consumable_id": "device_brinesilver_plating",
+      "name": "Brinesilver Bolt-On Plating",
+      "consumable_type": "gadget",
+      "description": "Bolted on over whatever you're wearing. Strap it on: +320 Armor, +12 Stamina for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "armor": 320,
+        "stamina": 12
+      }
+    },
+    {
+      "consumable_id": "device_overdrive_ticker",
+      "name": "Gnomish Overdrive Ticker",
+      "consumable_type": "gadget",
+      "description": "The needle's pinned. That's the point. Strap it on: +48 Haste Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "haste": 48
+      }
+    },
+    {
+      "consumable_id": "device_rocket_harness",
+      "name": "Goblin Rocket Harness",
+      "consumable_type": "gadget",
+      "description": "Two rockets and a prayer, for getting out of the way. Strap it on: +20 Dodge Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "dodge_rating": 20
+      }
+    },
+    {
+      "consumable_id": "device_arcanite_focus_lens",
+      "name": "Arcanite Focus Lens",
+      "consumable_type": "gadget",
+      "description": "Hold it up to the target and squint. Strap it on: +28 Spell Power, +12 Spell Crit Rating for 30 minutes. Gadget (one at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 300,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "gadget",
+      "stat_bonuses": {
+        "spell_power": 28,
+        "crit_chance_spell": 12
+      }
+    },
+    {
+      "consumable_id": "device_jumper_cables_xl",
+      "name": "Goblin Jumper Cables XL",
+      "consumable_type": "revive",
+      "description": "Bigger leads, a bigger crank and a bigger bang. Use it on a fallen ally: they get back up with 50% of their health.",
+      "effect_value": 50,
+      "effect_duration": 0,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 20,
+      "vendor_price": 6000,
+      "sell_price": 1500,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py"
     }
   ],
   "ammos": [
@@ -6425,6 +6623,44 @@
         "attack_power": 28
       },
       "_source": "16 Nov 2026 crafting expansion (tools/build_crafting_expansion_nov16.py)"
+    },
+    {
+      "consumable_id": "shot_brinesilver",
+      "name": "Brinesilver Shell",
+      "consumable_type": "ammo",
+      "description": "Sea-silver rounds. They don't rust. Grants +32 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 200,
+      "vendor_price": 4000,
+      "sell_price": 1000,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "ammo",
+      "stat_bonuses": {
+        "attack_power": 32
+      }
+    },
+    {
+      "consumable_id": "arrow_deepfire",
+      "name": "Deepfire Arrow",
+      "consumable_type": "ammo",
+      "description": "The head's still hot from the forge. Grants +32 Attack Power for 30 minutes. Ammo buff (one pouch at a time).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 0,
+      "stack_limit": 200,
+      "vendor_price": 4000,
+      "sell_price": 1000,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "ammo",
+      "stat_bonuses": {
+        "attack_power": 32
+      }
     }
   ],
   "meals": [
@@ -9855,6 +10091,127 @@
         "spirit": 18,
         "stamina": 18
       }
+    },
+    {
+      "consumable_id": "meal_lanternfish_fillet",
+      "name": "Lanternfish Fillet",
+      "consumable_type": "meal",
+      "description": "The lure's still lit when it comes off the grill. Restores health over 30 seconds while you rest, and leaves you well fed (+14 Spell Crit Rating, +8 Intellect) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "crit_chance_spell": 14,
+        "intellect": 8
+      }
+    },
+    {
+      "consumable_id": "meal_trevally_skewers",
+      "name": "Trevally Skewers",
+      "consumable_type": "meal",
+      "description": "Charred on a reef-coral fire. Restores health over 30 seconds while you rest, and leaves you well fed (+14 Hit Rating, +8 Stamina) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "hit_rating": 14,
+        "stamina": 8
+      }
+    },
+    {
+      "consumable_id": "meal_darkclaw_thermidor",
+      "name": "Darkclaw Thermidor",
+      "consumable_type": "meal",
+      "description": "Rich enough to make a priest forget their vows. Restores health over 30 seconds while you rest, and leaves you well fed (+40 Healing Power, +4 Mana per turn) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "healing_power": 40,
+        "mp5": 4
+      }
+    },
+    {
+      "consumable_id": "meal_thunder_bluff_roast",
+      "name": "Thunder Bluff Roast",
+      "consumable_type": "meal",
+      "description": "A tauren cut, roasted slow over an open fire. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Stamina, +16 Spirit) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 22,
+        "spirit": 16
+      }
+    },
+    {
+      "consumable_id": "meal_abyssal_lantern_stew",
+      "name": "Abyssal Lantern Stew",
+      "consumable_type": "meal",
+      "description": "Little lights float in it. Eat them anyway. Restores health over 30 seconds while you rest, and leaves you well fed (+20 Intellect, +16 Spirit) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "intellect": 20,
+        "spirit": 16
+      }
+    },
+    {
+      "consumable_id": "meal_seafarers_feast",
+      "name": "Seafarer's Feast",
+      "consumable_type": "meal",
+      "description": "Everything the nets brought in, on one platter. Restores health over 30 seconds while you rest, and leaves you well fed (+12 Crit Rating, +12 Spell Crit Rating, +10 Stamina) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "food",
+      "stat_bonuses": {
+        "crit_chance_physical": 12,
+        "crit_chance_spell": 12,
+        "stamina": 10
+      }
     }
   ],
   "lures": [
@@ -11576,6 +11933,122 @@
       "stat_bonuses": {
         "spirit": 14,
         "mp5": 5
+      }
+    },
+    {
+      "consumable_id": "drink_darklight_lily_tea",
+      "name": "Darklight Lily Tea",
+      "consumable_type": "drink",
+      "description": "Steeped from an Abyss lily. It glows faintly in the cup. Restores mana over 36 seconds while you rest, and leaves you refreshed (+8 Mana per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "mp5": 8
+      }
+    },
+    {
+      "consumable_id": "drink_kelpheart_tonic",
+      "name": "Kelpheart Tonic",
+      "consumable_type": "drink",
+      "description": "Bitter, green and good for you, the Oaren swear. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Spirit, +14 Intellect) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spirit": 14,
+        "intellect": 14
+      }
+    },
+    {
+      "consumable_id": "drink_everlook_frost_ale",
+      "name": "Everlook Frost Ale",
+      "consumable_type": "drink",
+      "description": "Brewed in Everlook and served colder than it should be. Restores mana over 36 seconds while you rest, and leaves you refreshed (+24 Stamina) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "stamina": 24
+      }
+    },
+    {
+      "consumable_id": "drink_glowwater_cordial",
+      "name": "Glowwater Cordial",
+      "consumable_type": "drink",
+      "description": "The Oaren's glowwater, sweetened for surface throats. Restores mana over 36 seconds while you rest, and leaves you refreshed (+30 Spell Power) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spell_power": 30
+      }
+    },
+    {
+      "consumable_id": "drink_booty_bay_black_rum",
+      "name": "Booty Bay Black Rum",
+      "consumable_type": "drink",
+      "description": "Nobody asks where the bottles come from. Restores mana over 36 seconds while you rest, and leaves you refreshed (+22 Agility) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "agility": 22
+      }
+    },
+    {
+      "consumable_id": "drink_bluff_plains_mead",
+      "name": "Bluff Plains Mead",
+      "consumable_type": "drink",
+      "description": "Honey from the plains, horn-poured the old way. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Strength, +14 Stamina) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "_source": "11 Dec 2026, tools/build_level60_consumables.py",
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "strength": 14,
+        "stamina": 14
       }
     }
   ],
