@@ -72,6 +72,10 @@ class Material:
         notification for it"). Soft green, matching the reagent colour the vendor
         screen already uses, so a reagent reads as a reagent wherever it appears.
         """
+        # a faction's Revered or Exalted scroll is blue or purple (tools/faction_enchants.py, 11 Dec 2026)
+        rarity = _rarity_of(getattr(self, "material_id", None))
+        if rarity:
+            return {"uncommon": (30, 255, 0), "rare": (0, 112, 221), "epic": (163, 53, 238)}.get(rarity, (180, 210, 180))
         return (180, 210, 180)
 
     def to_dict(self):
@@ -112,3 +116,21 @@ class Material:
 
     def __repr__(self):
         return f"<Material {self.name} x{self.quantity}>"
+
+
+_RARITY = None
+
+
+def _rarity_of(material_id):
+    """A material's own quality, where its data gives one (data/gathering/materials.json "rarity"); else None."""
+    global _RARITY
+    if _RARITY is None:
+        import json
+        from pathlib import Path
+        try:
+            doc = json.loads((Path(__file__).resolve().parent.parent / "data/gathering/materials.json")
+                             .read_text(encoding="utf-8"))
+            _RARITY = {k: v["rarity"] for k, v in doc.get("materials", {}).items() if v.get("rarity")}
+        except Exception:
+            _RARITY = {}
+    return _RARITY.get(material_id)

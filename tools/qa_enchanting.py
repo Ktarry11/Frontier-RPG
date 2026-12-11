@@ -75,6 +75,8 @@ def main():
             continue        # rep and sea rewards, authored a step above the trainers' formula on purpose
         share = d["groups"][e["group"]]["share"]
         mult = 1.6 if e["family"] == "stats" else 1.0
+        if e.get("quality") == "epic":
+            mult *= 1.3     # a faction's Exalted scroll (tools/faction_enchants.py)
         want = e["level"] * 0.36 * 1.3 * share * mult
         costs = dict(J.stat_costs())
         costs["armor"] = costs.get("armor", 1.0) / E.ENCHANT_ARMOR_SCALE      # armour on an enchantment, 8x
@@ -100,7 +102,8 @@ def main():
     procs = [e for e in enchants.values() if e.get("proc")]
     # a handful, then their greater ranks (Kyle, 11 Dec 2026: "Even things like 'greater crusader' or 'greater
     # mongoose'")
-    check(5 <= len(procs) <= 24, f"{len(procs)} proc enchantments")
+    # the sea's four weapon procs (tools/build_sea_recipes.py, 11 Dec 2026) took it past the old cap of 24
+    check(5 <= len(procs) <= 30, f"{len(procs)} proc enchantments")
 
     # 2
     for rid, r in recipes.items():
@@ -266,7 +269,7 @@ def main():
     from world.faction_manager import get_faction_manager
     get_faction_manager().award("argent_dawn", 30000, "qa")
     ok, msg = E.apply(hero, pads, "inscription_argent_warding")
-    check(ok and E.stats(pads).get("stamina") == 9, f"the inscription didn't go on at Revered: {msg}")
+    check(ok and E.stats(pads) == E.enchant("inscription_argent_warding")["stats"], f"the inscription didn't go on at Revered: {msg}")
     give("inscription_argent_warding", 1)
     ok, _m = E.apply(hero, bracer, "inscription_argent_warding")
     check(not ok and "only goes on shoulders" in _m, "a shoulder inscription went on bracers")

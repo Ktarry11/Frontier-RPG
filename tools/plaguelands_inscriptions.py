@@ -83,4 +83,7 @@ def install():
             n += 1
     ENCH.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     MATS.write_text(json.dumps(md, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # every faction's shoulders and legs (Kyle, 11 Dec 2026), which restat the Argent Dawn's four to the same numbers
+    from tools import faction_enchants
+    faction_enchants.install()
     return n

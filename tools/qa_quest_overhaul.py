@@ -203,6 +203,9 @@ def main():
     # The level 60 world epics (tools/qa_world_epics.py)
     from qa_world_epics import findings as world_epic_findings
     bad += [f"world epics: {x}" for x in world_epic_findings()]
+    # Every faction's shoulder and leg scrolls, blue at Revered, purple at Exalted (tools/qa_faction_enchants.py)
+    from qa_faction_enchants import findings as faction_enchant_findings
+    bad += [f"faction enchants: {x}" for x in faction_enchant_findings()]
     # Party feasts (tools/qa_party_feasts.py)
     from qa_party_feasts import findings as feast_findings
     bad += [f"party feasts: {x}" for x in feast_findings()]

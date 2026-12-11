@@ -1423,7 +1423,10 @@ class InventoryScreen(BaseScreen):
         for i, material in enumerate(shown):
             rect = self.materials_rects[i]
             self.renderer.draw_rect(screen, rect, (35, 35, 40))
-            self.renderer.draw_rect(screen, rect, (150, 150, 150), fill=False)
+            from entities.material import _rarity_of
+            frame = material.get_rarity_color() if _rarity_of(getattr(material, "material_id", None)) \
+                else (150, 150, 150)
+            self.renderer.draw_rect(screen, rect, frame, fill=False)
 
             icon_drawn = self._draw_material_icon(screen, material, rect, size=rect.width - 12)
             if not icon_drawn:
@@ -1492,7 +1495,13 @@ class InventoryScreen(BaseScreen):
         self.renderer.draw_rect(screen, rect, (20, 20, 24))
         self.renderer.draw_rect(screen, rect, COLOR_GOLD, fill=False)
         for i, line in enumerate(lines):
-            color = COLOR_GOLD if i == 0 else ((140, 210, 150) if i in source_rows else COLOR_LIGHT_GRAY)
+            if i == 0:
+                # a blue or purple scroll shows its quality (tools/faction_enchants.py); everything else stays gold
+                from entities.material import _rarity_of
+                color = material.get_rarity_color() if _rarity_of(getattr(material, "material_id", None)) \
+                    else COLOR_GOLD
+            else:
+                color = (140, 210, 150) if i in source_rows else COLOR_LIGHT_GRAY
             self.renderer.draw_text(screen, line, (x + padding, y + padding + i * line_height),
                                     size="small", color=color)
 
