@@ -29,16 +29,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 7
+        "stamina": 21,
+        "strength": 9
       },
       "secondary_stats": {
-        "attack_power": 32
+        "defense_rating": 17
       },
       "armor_type": "plate",
       "armor_value": 385,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Drover's Last Wraps",
@@ -104,16 +105,17 @@
       "rarity": "rare",
       "required_level": 46,
       "primary_stats": {
-        "agility": 11,
-        "stamina": 9
+        "stamina": 20,
+        "agility": 14
       },
       "secondary_stats": {
-        "attack_power": 33
+        "dodge_rating": 10
       },
       "armor_type": "leather",
       "armor_value": 160,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Teamster's Scaled Boots",
@@ -180,16 +182,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 8
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "hit_rating": 8
+        "healing_power": 28,
+        "mp5": 2
       },
       "armor_type": "plate",
       "armor_value": 333,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sink-Mother's Veil",
@@ -257,16 +260,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "strength": 13
+        "stamina": 22,
+        "strength": 9
       },
       "secondary_stats": {
-        "attack_power": 35,
-        "haste": 11
+        "defense_rating": 17
       },
       "armor_type": "plate",
       "armor_value": 393,
-      "identity": "strength_haste",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Fused-Face Leggings",
@@ -411,16 +415,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "stamina": 16,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 24
+        "defense_rating": 13
       },
       "armor_type": "plate",
       "armor_value": 278,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Collapse-Walker's Leggings",
@@ -500,16 +505,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 10,
-        "stamina": 8
+        "stamina": 18,
+        "agility": 12
       },
       "secondary_stats": {
-        "attack_power": 29
+        "dodge_rating": 9
       },
       "armor_type": "leather",
       "armor_value": 141,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Deep-Shine Gauntlets",

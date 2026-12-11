@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "strength": 10
+        "stamina": 20,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 25,
-        "hit_rating": 10
+        "defense_rating": 16
       },
       "armor_type": "plate",
       "armor_value": 370,
       "stat_template": "str_physical",
       "item_id": "khi_borer_chitin_breastplate",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Gnawmother's Silk Leggings",
@@ -149,17 +150,18 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 5
+        "stamina": 13,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 21
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 106,
       "stat_template": "agi_physical",
       "item_id": "khi_glut_glazed_treads",
-      "identity": "agility"
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ]
 }

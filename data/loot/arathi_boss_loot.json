@@ -65,15 +65,16 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "strength": 5
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "crit_chance_physical": 5
+        "healing_power": 18
       },
       "armor_value": null,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Brinemaw": [
@@ -124,15 +125,16 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 8
+        "stamina": 16,
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "crit_chance_physical": 8
+        "dodge_rating": 8
       },
       "armor_value": 119,
-      "identity": "rogue_crit",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Lure of the Pearl Floor",
@@ -179,15 +181,16 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 9
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 25,
-        "crit_chance_physical": 9
+        "healing_power": 35
       },
       "armor_value": 141,
-      "identity": "rogue_crit",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Reaver's Boarding Spurs",
@@ -255,15 +258,16 @@
       "required_level": 33,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 6
+        "stamina": 16,
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 26
+        "dodge_rating": 8
       },
       "armor_value": 118,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Deepden Treads",
@@ -273,15 +277,16 @@
       "required_level": 33,
       "armor_type": "mail",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 3
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 16
+        "healing_power": 18,
+        "mp5": 1
       },
       "armor_value": 130,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Trophy of the Standing Count",
@@ -322,15 +327,16 @@
       "required_level": 33,
       "armor_type": "plate",
       "primary_stats": {
-        "stamina": 13
+        "intellect": 6
       },
       "secondary_stats": {
-        "defense_rating": 9,
-        "dodge_rating": 6
+        "healing_power": 22,
+        "mp5": 1
       },
       "armor_value": 239,
-      "identity": "tank_any",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Warden's Chainmail Coif",
@@ -340,15 +346,16 @@
       "required_level": 33,
       "armor_type": "mail",
       "primary_stats": {
-        "stamina": 13
+        "intellect": 7
       },
       "secondary_stats": {
-        "defense_rating": 9,
-        "dodge_rating": 6
+        "spell_power": 20,
+        "crit_chance_spell": 5
       },
       "armor_value": 159,
-      "identity": "tank_any",
-      "stat_template": "str_physical"
+      "identity": "mail_caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Keyring of the Outer Ward",
@@ -395,15 +402,16 @@
       "required_level": 38,
       "armor_type": "cloth",
       "primary_stats": {
-        "intellect": 6
+        "intellect": 7,
+        "spirit": 5
       },
       "secondary_stats": {
-        "spell_power": 22,
-        "crit_chance_spell": 9
+        "healing_power": 29
       },
       "armor_value": 67,
-      "identity": "caster_crit",
-      "stat_template": "int_caster"
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Wick-Trimmer's Gloves",
@@ -489,15 +497,16 @@
       "required_level": 33,
       "armor_type": "plate",
       "primary_stats": {
-        "strength": 5
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "crit_chance_physical": 5
+        "healing_power": 18,
+        "mp5": 1
       },
       "armor_value": 196,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Stoneheart Pendant",
@@ -611,15 +620,16 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 9
+        "stamina": 17,
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "hit_rating": 9
+        "dodge_rating": 9
       },
       "armor_value": 141,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Shelf-Clerk's Cuffs",
@@ -687,15 +697,16 @@
       "required_level": 34,
       "armor_type": "plate",
       "primary_stats": {
-        "strength": 7
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 20,
-        "crit_chance_physical": 7
+        "healing_power": 26,
+        "mp5": 1
       },
       "armor_value": 291,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Mantle of the Third Claimant",
@@ -764,15 +775,16 @@
       "required_level": 37,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 7
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 7
+        "healing_power": 26
       },
       "armor_value": 111,
-      "identity": "rogue_crit",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Bone-Set Gauntlets",
@@ -841,15 +853,16 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 10,
-        "stamina": 6
+        "stamina": 16,
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 26
+        "dodge_rating": 8
       },
       "armor_value": 141,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Pickings Girdle",
@@ -859,15 +872,16 @@
       "required_level": 40,
       "armor_type": "mail",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 4
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 18
+        "healing_power": 20,
+        "mp5": 1
       },
       "armor_value": 156,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Keenest Eye",
@@ -893,18 +907,19 @@
       "required_level": 33,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 14,
-        "crit_chance_physical": 6
+        "healing_power": 22
       },
       "weapon_damage_min": 67,
       "weapon_damage_max": 90,
       "attack_speed": 2.8,
       "armor_value": null,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Overseer's Buckled Hauberk",
@@ -932,15 +947,16 @@
       "required_level": 33,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 7,
-        "stamina": 3
+        "stamina": 10,
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 16
+        "dodge_rating": 5
       },
       "armor_value": 81,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Signet of the Lost Rent",
@@ -990,15 +1006,16 @@
       "required_level": 39,
       "armor_type": "mail",
       "primary_stats": {
-        "strength": 8
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 20,
-        "crit_chance_physical": 8
+        "healing_power": 28,
+        "mp5": 2
       },
       "armor_value": 220,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Tally-Scratch Bracers",
@@ -1159,12 +1176,15 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "spirit": 8,
-        "intellect": 6
+        "stamina": 11
       },
       "secondary_stats": {
-        "mp5": 2
-      }
+        "defense_rating": 7,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Thane Aldric's Shade": [
@@ -1232,16 +1252,16 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 7,
-        "intellect": 3
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "healing_power": 23
       },
       "armor_value": null,
-      "identity": "crusader_crit",
-      "stat_template": "str_int_hybrid"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "The Barrow Warden": [
@@ -1267,15 +1287,16 @@
       "required_level": 40,
       "armor_type": "plate",
       "primary_stats": {
-        "stamina": 18,
-        "strength": 7
+        "strength": 10,
+        "stamina": 6
       },
       "secondary_stats": {
-        "defense_rating": 14
+        "attack_power": 27
       },
       "armor_value": 338,
-      "identity": "tank",
-      "stat_template": "str_physical"
+      "identity": "strength",
+      "stat_template": "str_physical",
+      "spread_role": "phys"
     },
     {
       "name": "Sepulchre Helm",
@@ -1362,15 +1383,16 @@
       "required_level": 40,
       "armor_type": "leather",
       "primary_stats": {
-        "agility": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "hit_rating": 6
+        "dodge_rating": 6
       },
       "armor_value": 97,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Nursery Candle-Stub",
@@ -1528,12 +1550,15 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 7
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 6
-      }
+        "healing_power": 19
+      },
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "The Vault-Thing": [
@@ -1598,15 +1623,16 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "stamina": 11
       },
       "secondary_stats": {
-        "spell_power": 14
+        "defense_rating": 7,
+        "dodge_rating": 5
       },
       "armor_value": null,
-      "identity": "sturdy_caster",
-      "stat_template": "int_caster"
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "The Wrack-Drowned": [

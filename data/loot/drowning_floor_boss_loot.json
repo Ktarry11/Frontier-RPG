@@ -47,16 +47,17 @@
       "rarity": "rare",
       "required_level": 35,
       "primary_stats": {
-        "strength": 11
+        "stamina": 18,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 28,
-        "haste": 9
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 299,
-      "identity": "strength_haste",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Yearmaw's Salt-Cured Hide",

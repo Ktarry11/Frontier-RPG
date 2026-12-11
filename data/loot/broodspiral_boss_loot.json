@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 4
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 10,
-        "hit_rating": 5
+        "healing_power": 16
       },
       "armor_type": "leather",
       "armor_value": 61,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Warden's Chitin Bands",
@@ -196,15 +197,15 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "spirit": 3,
-        "intellect": 2
+        "intellect": 5
       },
       "secondary_stats": {
-        "healing_power": 13
+        "spell_power": 11
       },
       "armor_value": null,
-      "identity": "healer",
-      "stat_template": "spi_healer"
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Larval Shell Buckler",
@@ -323,10 +324,15 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "stamina": 6,
-        "spirit": 6
+        "spirit": 3,
+        "intellect": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "healing_power": 11
+      },
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Brood-Mother's Stinger",
@@ -379,16 +385,17 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 5
+        "stamina": 11,
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 82,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Marrow-Cracker Band",
@@ -479,15 +486,17 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "intellect": 7
+        "intellect": 4,
+        "spirit": 3
       },
       "secondary_stats": {
-        "spell_power": 17
+        "healing_power": 19
       },
       "armor_type": "cloth",
       "armor_value": 36,
-      "identity": "caster",
-      "stat_template": "int_caster"
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Veil of a Thousand Legs",

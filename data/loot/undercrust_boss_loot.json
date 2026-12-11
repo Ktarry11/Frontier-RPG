@@ -81,12 +81,14 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 12,
-        "intellect": 12
+        "stamina": 13,
+        "strength": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 10
+      },
       "armor_value": 234,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -106,7 +108,9 @@
       "upgrade_deltas": null,
       "attachment": null,
       "recipe_id": null,
-      "recipe_profession": null
+      "recipe_profession": null,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "uc_chitinspine_rod",

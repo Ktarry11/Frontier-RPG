@@ -482,10 +482,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 18,
-        "spirit": 15
+        "stamina": 17,
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
       "armor_value": 121,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -505,7 +507,9 @@
       "upgrade_deltas": null,
       "attachment": null,
       "recipe_id": null,
-      "recipe_profession": null
+      "recipe_profession": null,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "rp_thin-air_bracers",

@@ -29,16 +29,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
+        "stamina": 11,
         "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "defense_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 212,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Winterwalker Legguards",
@@ -47,16 +48,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 6,
-        "intellect": 5
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 18
+        "healing_power": 21
       },
       "armor_type": "leather",
       "armor_value": 88,
-      "identity": "hunter",
-      "stat_template": "agi_int_hybrid"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Horn-Call Longbow",

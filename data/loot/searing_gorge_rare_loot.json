@@ -187,18 +187,18 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 5
+        "stamina": 18,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 22,
-        "crit_chance_physical": 7
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 339,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "sg_firewatch_commanders_helm",
-      "identity": "crusader_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Highlord's Signal Rifle",
@@ -349,17 +349,18 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 8
+        "stamina": 18,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 23,
-        "crit_chance_physical": 8
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 294,
       "stat_template": "str_physical",
       "item_id": "sg_slag_plated_girdle",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Crawler-Shell Coif",

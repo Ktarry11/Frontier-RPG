@@ -204,9 +204,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 34
+        "stamina": 22,
+        "agility": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 11
+      },
       "armor_value": 193,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -237,7 +240,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_farmhands_burial_shroud",
@@ -490,11 +495,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 13,
-        "agility": 10,
-        "stamina": 10
+        "stamina": 15,
+        "agility": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 7
+      },
       "armor_value": 144,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -529,7 +535,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_fang_of_the_plaguewood",
@@ -780,13 +788,13 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "intellect": 18
+        "stamina": 17,
+        "agility": 11
       },
       "secondary_stats": {
-        "frost_spell_power": 16,
-        "fire_spell_power": 16
+        "dodge_rating": 8
       },
       "armor_value": 166,
       "weapon_damage_min": 0,
@@ -822,7 +830,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_vale_rot_mantle",
@@ -832,13 +842,13 @@
       "rarity": "rare",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 10,
-        "intellect": 17
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "spell_power": 15
+        "healing_power": 32
       },
       "armor_value": 83,
       "weapon_damage_min": 0,
@@ -874,7 +884,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "pl_fungal_waders",
@@ -1182,13 +1194,14 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 20,
-        "agility": 13,
-        "stamina": 13
+        "intellect": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 37,
+        "mp5": 2
+      },
       "armor_value": 500,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -1223,7 +1236,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "pl_shade_touched_treads",
@@ -1478,9 +1493,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 34
+        "stamina": 22,
+        "agility": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 11
+      },
       "armor_value": 196,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -1511,7 +1529,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_drowners_hook",
@@ -1621,13 +1641,13 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "spirit": 20,
-        "intellect": 6
+        "stamina": 20,
+        "strength": 8
       },
       "secondary_stats": {
-        "healing_power": 21
+        "defense_rating": 16
       },
       "armor_value": 449,
       "weapon_damage_min": 0,
@@ -1663,7 +1683,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_abbey_bell_ringers_gloves",

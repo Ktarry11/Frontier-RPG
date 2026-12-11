@@ -25,6 +25,19 @@ SEA_MAPS = ["The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp
             "The Reef Wall", "The Coral Gardens", "The Brine Marches", "The Glow Plains", "The Lantern Trench"]
 
 
+def _role(i):
+    """tank, heal, cast or phys, from what the piece's stats spend on."""
+    s = {**(i.get("primary_stats") or {}), **(i.get("secondary_stats") or {})}
+    if s.get("healing_power"):
+        return "heal"
+    main = s.get("agility", 0) + s.get("strength", 0)
+    if s.get("defense_rating") or s.get("parry_rating") or s.get("dodge_rating") and s.get("stamina", 0) > main \
+            or s.get("stamina", 0) > main and not s.get("intellect"):
+        return "tank"
+    spell = s.get("intellect", 0) + sum(v for k, v in s.items() if k.endswith("spell_power"))
+    return "cast" if spell > main + s.get("attack_power", 0) else "phys"
+
+
 def findings():
     bad = []
     import glob
@@ -117,6 +130,14 @@ def findings():
             bad.append(f"{lev}: not 10 to 12 epics at 75")
         if boss_loot.MULTI_DROP.get(lev) != 3:
             bad.append(f"{lev}: doesn't drop three")
+        # Kyle, 11 Dec: "ensure that each boss doesnt lean too much to one style. the lure has all the healing shit"
+        from collections import Counter
+        roles = Counter(_role(i) for i in items)
+        for r, least in (("tank", 1), ("heal", 2), ("cast", 2), ("phys", 3)):
+            if roles[r] < least:
+                bad.append(f"{lev}: only {roles[r]} {r} pieces")
+        if max(roles.values()) > 5:
+            bad.append(f"{lev}: leans to one role {dict(roles)}")
         for i in items:
             pr = i.get("proc") or {}
             if pr and pr.get("trigger") not in ("on_kill",) and not (pr.get("chance") and "icd" in pr):

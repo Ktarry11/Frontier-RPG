@@ -27,16 +27,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 6
+        "stamina": 13
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 6
+        "defense_rating": 9,
+        "dodge_rating": 6
       },
       "stat_template": "str_physical",
       "item_id": "ubi_crest_bone_band",
       "armor_value": null,
-      "identity": "strength_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Cloudtop Rider's Gloves",
@@ -250,16 +251,17 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "agility": 6
+        "stamina": 13
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "hit_rating": 6
+        "defense_rating": 8,
+        "dodge_rating": 6
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "ubi_thunderbeak_cloak",
       "armor_value": null,
-      "identity": "assassin"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Storm-Feather Shoulderpads",

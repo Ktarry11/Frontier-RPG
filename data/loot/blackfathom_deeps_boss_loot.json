@@ -98,16 +98,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 6
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "hit_rating": 6
+        "healing_power": 20,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 152,
-      "identity": "hunter_precise",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sea-Witch's Circlet",
@@ -328,16 +329,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 4
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 19
+        "healing_power": 22
       },
       "armor_type": "leather",
       "armor_value": 95,
-      "identity": "agility",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Deepwater Legguards",
@@ -384,18 +386,19 @@
       "required_level": 26,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 10
+        "spirit": 10,
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 34,
-        "spell_hit_rating": 14
+        "healing_power": 46
       },
       "weapon_damage_min": 30,
       "weapon_damage_max": 41,
       "attack_speed": 3.4,
       "armor_value": null,
-      "identity": "precise_caster",
-      "stat_template": "int_caster"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gaze-Dreamer's Robes",

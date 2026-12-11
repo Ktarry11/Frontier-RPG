@@ -522,14 +522,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 28,
-        "agility": 28
+        "spirit": 12,
+        "intellect": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 53
+      },
       "armor_type": "leather",
       "armor_value": 234,
-      "stat_template": "agi_physical",
-      "item_id": "wsd_pit_fed_hide_vest"
+      "stat_template": "spi_healer",
+      "item_id": "wsd_pit_fed_hide_vest",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Chain-Broken Bracers",

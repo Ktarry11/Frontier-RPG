@@ -49,17 +49,18 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 8
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 229,
       "stat_template": "str_physical",
       "item_id": "badc_grease_slick_gauntlets",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Larder Keeper's Belt",

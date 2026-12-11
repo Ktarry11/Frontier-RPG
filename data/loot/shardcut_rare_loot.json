@@ -8,14 +8,18 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 4
+        "stamina": 4,
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 29,
       "stat_template": "agi_physical",
-      "item_id": "sci_glint_shell_bracers"
+      "item_id": "sci_glint_shell_bracers",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Brood-Mother's Facet",
@@ -107,14 +111,18 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "agility": 4,
-        "spirit": 4
+        "stamina": 4,
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 34,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "sci_spoil_bank_girdle"
+      "stat_template": "agi_physical",
+      "item_id": "sci_spoil_bank_girdle",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Waste-Rock Maul",
@@ -195,12 +203,16 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "strength": 4,
         "stamina": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
       "stat_template": "str_physical",
-      "item_id": "sci_road_agents_signet"
+      "item_id": "sci_road_agents_signet",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Two-Ton Brisca": [
@@ -375,16 +387,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 2
+        "spirit": 2,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 3,
-        "hit_rating": 5
+        "healing_power": 10
       },
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "sci_hoistfall_windcloak",
       "armor_value": null,
-      "identity": "assassin"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Plummet Gauntlets",

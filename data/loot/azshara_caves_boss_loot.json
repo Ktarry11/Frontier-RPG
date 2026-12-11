@@ -148,18 +148,18 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 4
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "crit_chance_physical": 6
+        "defense_rating": 13
       },
       "armor_type": "plate",
       "armor_value": 316,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "azc_broken_fetter_girdle",
-      "identity": "crusader_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     }
   ],
   "Tide-Priestess Sel'thira": [
@@ -296,14 +296,16 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 11
+        "stamina": 16
       },
       "secondary_stats": {
-        "hit_rating": 8,
-        "crit_chance_physical": 8
+        "defense_rating": 11,
+        "dodge_rating": 7
       },
       "stat_template": "str_physical",
-      "item_id": "azc_many_headed_signet"
+      "item_id": "azc_many_headed_signet",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ]
 }

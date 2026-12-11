@@ -31,17 +31,18 @@
       "required_level": 50,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 8
+        "stamina": 12,
+        "strength": 4
       },
       "armor_value": 324,
       "block_value": 37,
       "stat_template": "str_physical",
       "item_id": "gvi_vault_wardens_shield",
       "secondary_stats": {
-        "attack_power": 21,
-        "hit_rating": 8
+        "block_value": 11
       },
-      "identity": "strength_hit"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Sleeper's Stone Mantle",
@@ -50,17 +51,18 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 10,
-        "intellect": 10
+        "intellect": 9
       },
       "secondary_stats": {
-        "attack_power": 27
+        "healing_power": 32,
+        "mp5": 2
       },
       "armor_type": "plate",
       "armor_value": 353,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "spi_healer",
       "item_id": "gvi_sleepers_stone_mantle",
-      "identity": "crusader"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Knotwork Bracers",

@@ -197,14 +197,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "intellect": 14,
-        "stamina": 14
+        "stamina": 18
       },
       "secondary_stats": {
-        "spell_power": 15
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
-      "stat_template": "int_caster",
-      "item_id": "ffi_strip_it_all_signet"
+      "stat_template": "str_physical",
+      "item_id": "ffi_strip_it_all_signet",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "The Anvil-Thane": [

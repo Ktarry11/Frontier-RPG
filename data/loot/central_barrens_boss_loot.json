@@ -80,17 +80,19 @@
       "required_level": 17,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 13
+        "spirit": 7,
+        "intellect": 6
       },
       "secondary_stats": {
-        "spell_power": 27
+        "healing_power": 31
       },
       "weapon_damage_min": 22,
       "weapon_damage_max": 30,
       "attack_speed": 3.0,
       "armor_value": null,
-      "identity": "caster",
-      "stat_template": "int_caster"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Dreadmist Cultmaster's Robes",
@@ -178,16 +180,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "agility": 4
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "hit_rating": 5
+        "healing_power": 16
       },
       "armor_type": "leather",
       "armor_value": 65,
-      "identity": "hunter_precise",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Hound-Master's Chain Belt",
@@ -231,14 +234,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "stamina": 7,
+        "agility": 5
       },
       "secondary_stats": {
-        "armor_penetration_pct": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Hoofbeat Maul",
@@ -264,12 +270,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "strength": 5,
-        "stamina": 5
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 92
+      "armor_value": 92,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Stormwing the Skyrider": [
@@ -296,12 +307,17 @@
       "rarity": "rare",
       "required_level": 15,
       "primary_stats": {
-        "intellect": 6,
-        "stamina": 6
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 79
+      "armor_value": 79,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Cape of Charged Wings",
@@ -467,12 +483,15 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "intellect": 2
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 7,
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Hollowhorn": [
@@ -499,11 +518,17 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "stamina": 12
+        "intellect": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 14,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 149
+      "armor_value": 149,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Herd-Memory Pendant",
@@ -512,10 +537,14 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "stamina": 7,
-        "agility": 2
+        "intellect": 4
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "spell_power": 8
+      },
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     }
   ],
   "Warbringer Gorrak": [
@@ -547,16 +576,17 @@
       "rarity": "rare",
       "required_level": 17,
       "primary_stats": {
-        "strength": 5
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 14,
-        "haste": 5
+        "healing_power": 14,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 105,
-      "identity": "strength_haste",
-      "stat_template": "str_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Helm of the Hoofed Horde",
@@ -623,16 +653,17 @@
       "rarity": "rare",
       "required_level": 18,
       "primary_stats": {
-        "agility": 3,
-        "stamina": 2
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 10
+        "healing_power": 11
       },
       "armor_type": "leather",
       "armor_value": 47,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Quickfinger's Smuggled Pistol",
@@ -695,12 +726,17 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "strength": 5,
-        "stamina": 5
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 69
+      "armor_value": 69,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Razormane Thorn Bulwark",
@@ -797,14 +833,17 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "intellect": 9
+        "intellect": 3,
+        "spirit": 2
       },
       "secondary_stats": {
-        "spell_power": 4,
-        "haste": 5
+        "healing_power": 12
       },
       "armor_type": "cloth",
-      "armor_value": 26
+      "armor_value": 26,
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Hollow Ward Signet",
@@ -827,15 +866,17 @@
       "required_level": 15,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 7
+        "intellect": 5
       },
       "secondary_stats": {
-        "haste": 5
+        "spell_power": 11
       },
       "weapon_damage_min": 37,
       "weapon_damage_max": 51,
-      "attack_speed": 2.2
+      "attack_speed": 2.2,
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Vambraces of Valour Remembered",
@@ -891,14 +932,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 8
+        "healing_power": 13
       },
       "armor_type": "leather",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Scrap-Iron Signet",

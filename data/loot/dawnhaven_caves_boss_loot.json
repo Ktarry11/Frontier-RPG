@@ -9,14 +9,19 @@
       "required_level": 4,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "intellect": 4
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5
+      },
       "weapon_damage_min": 20,
       "weapon_damage_max": 27,
       "attack_speed": 2.5,
-      "stat_template": "int_caster",
-      "item_id": "dhc_tidecallers_coral_rod"
+      "stat_template": "spi_healer",
+      "item_id": "dhc_tidecallers_coral_rod",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Brinecoil Scale Vest",
@@ -90,13 +95,18 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "spirit": 5
+        "intellect": 1,
+        "spirit": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6
+      },
       "armor_type": "cloth",
       "armor_value": 13,
       "stat_template": "spi_healer",
-      "item_id": "dhc_cloister_robe"
+      "item_id": "dhc_cloister_robe",
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sentinel's Old Greaves",
@@ -188,12 +198,16 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "intellect": 3,
-        "spirit": 3
+        "stamina": 3
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "dhc_tide_pearl_ring"
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "dhc_tide_pearl_ring",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Old Saltspine": [
@@ -219,14 +233,18 @@
       "rarity": "rare",
       "required_level": 7,
       "primary_stats": {
-        "agility": 3,
-        "stamina": 3
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6
+      },
       "armor_type": "leather",
       "armor_value": 22,
-      "stat_template": "agi_physical",
-      "item_id": "dhc_crab_shell_bracers"
+      "stat_template": "spi_healer",
+      "item_id": "dhc_crab_shell_bracers",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Barnacle-Crusted Belt",
@@ -301,13 +319,18 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "strength": 5
+        "stamina": 3,
+        "strength": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5
+      },
       "armor_type": "plate",
       "armor_value": 59,
       "stat_template": "str_physical",
-      "item_id": "dhc_lightwardens_gauntlets"
+      "item_id": "dhc_lightwardens_gauntlets",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Hungerless Blade",
