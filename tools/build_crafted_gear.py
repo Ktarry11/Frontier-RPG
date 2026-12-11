@@ -159,6 +159,16 @@ IDENTITIES = {
     "physical": ({"attack_power": 0.5, "hit_rating": 0.25, "stamina": 0.25}, "agi_physical"),
     # ...and any tank: no strength or agility either, so a ring serves a Warrior, a Bloodmage and a Reaper alike
     "tank_any": ({"stamina": 0.5, "defense_rating": 0.25, "dodge_rating": 0.25}, "str_physical"),
+    # Kyle, 11 Dec 2026: "fix duplicates" - the faction shelves had more tank, ranged and strength pieces in one
+    # slot than there were identities to tell them apart, so five plate helms all rolled the same line.
+    "bulwark": ({"stamina": 0.45, "block_value": 0.3, "defense_rating": 0.25}, "str_physical"),
+    "warden": ({"stamina": 0.45, "parry_rating": 0.3, "strength": 0.25}, "str_physical"),
+    "warblade": ({"attack_power": 0.4, "strength": 0.25, "crit_chance_physical": 0.2, "hit_rating": 0.15}, "str_physical"),
+    "marksman": ({"attack_power": 0.4, "agility": 0.3, "haste": 0.3}, "agi_physical"),
+    "sharpshooter": ({"attack_power": 0.4, "agility": 0.25, "crit_chance_physical": 0.2, "hit_rating": 0.15}, "agi_physical"),
+    "vanguard": ({"attack_power": 0.35, "strength": 0.3, "stamina": 0.2, "hit_rating": 0.15}, "str_physical"),
+    "deadeye": ({"attack_power": 0.45, "agility": 0.25, "hit_rating": 0.3}, "agi_physical"),
+    "trailblazer": ({"attack_power": 0.35, "agility": 0.3, "stamina": 0.15, "crit_chance_physical": 0.2}, "agi_physical"),
 }
 
 # ---------------------------------------------------------------------------------------------

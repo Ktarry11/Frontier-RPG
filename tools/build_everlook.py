@@ -250,7 +250,7 @@ HONORED = [("ev_shareholders_medallion", "Everlook Shareholder's Medallion", "ne
             "One share in Everlook, stamped in brass. It pays a dividend every winter, and so far every winter has "
             "paid.")]
 REVERED = [
-    ("ev_toll_clerks_robe", "Toll Clerk's Robe", "chest", "armor", "cloth", "caster_crit", 64,
+    ("ev_toll_clerks_robe", "Toll Clerk's Robe", "chest", "armor", "cloth", "precise_caster", 64,
      "Lined with three layers of wool and one of ledger paper, because Nixa never stops working."),
     ("ev_snowdrift_treads", "Snowdrift Treads", "feet", "armor", "cloth", "spirit_healer", 52,
      "Dr. Mercier's own boots, copied by the town's cobbler. They've walked to every bed in Everlook."),
@@ -260,15 +260,15 @@ REVERED = [
      "Dazzle swears they make you faster. They certainly make you look faster."),
     ("ev_boilermans_gauntlets", "Boilerman's Gauntlets", "hands", "armor", "plate", "strength", 58,
      "Heavy enough to shovel coal into the town's boilers all night, and to hit things with all morning."),
-    ("ev_ironbelly_girdle", "Ironbelly Girdle", "waist", "armor", "plate", "tank", 52,
+    ("ev_ironbelly_girdle", "Ironbelly Girdle", "waist", "armor", "plate", "shield_tank", 52,
      "Riveted from the hull of a shredder that froze solid. Captain Boltjaw's guards wear them on the gates."),
 ]
 EXALTED = [
-    ("ev_frostcog_boomstick", "The Frostcog Boomstick", "ranged", "weapon", "gun", "hunter_crit", 290,
+    ("ev_frostcog_boomstick", "The Frostcog Boomstick", "ranged", "weapon", "gun", "wildheart", 290,
      "The Mayor's own rifle, built by Tazz Rivetsnap. It's loud, it's gold-plated, and it's never missed a bill."),
     ("ev_mayors_gavel", "The Mayor's Gavel", "main_hand", "weapon", "mace_1h", "healer", 300,
      "Grizzle Frostcog bangs it once at every town meeting and twice when he wins the vote."),
-    ("ev_avalanche_cleaver", "Avalanche Cleaver", "main_hand", "weapon", "axe_2h", "strength_crit", 310,
+    ("ev_avalanche_cleaver", "Avalanche Cleaver", "main_hand", "weapon", "axe_2h", "strength", 310,
      "Forged in the Works from ore out of Mazthoril's foothills, and heavy enough to start the thing it's named "
      "for."),
 ]

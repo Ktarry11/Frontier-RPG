@@ -101,7 +101,7 @@ FACTION = {
 
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
 REVERED = [
-    ("sc_sunreach_spellweave_robe", "Sunreach Spellweave Robe", "chest", "armor", "cloth", "caster", 66,
+    ("sc_sunreach_spellweave_robe", "Sunreach Spellweave Robe", "chest", "armor", "cloth", "spirit_caster", 66,
      "Red and gold silk the Conclave brought by ship from Quel'Thalas, before there was no Quel'Thalas to sail from."),
     ("sc_dawnwatch_spaulders", "Dawnwatch Spaulders", "shoulder", "armor", "plate", "plate_healer", 62,
      "Plate for the magisters' guards, chased with a sunburst that warms in the light."),
@@ -109,7 +109,7 @@ REVERED = [
      "Soft boots for walking the leylines, soled with a leather that never quite touches the ground."),
     ("sc_tidewarders_hauberk", "Tidewarder's Hauberk", "chest", "armor", "mail", "tide_healer", 68,
      "Mail the Conclave's wardens wear on the coast, its rings blessed against the salt."),
-    ("sc_spellbreakers_vambraces", "Spellbreaker's Vambraces", "wrist", "armor", "plate", "tank", 48,
+    ("sc_spellbreakers_vambraces", "Spellbreaker's Vambraces", "wrist", "armor", "plate", "tank_any", 48,
      "Worn by the Spellbreakers who watch the Landing's gate, and the orcs who argue with them."),
     ("sc_sunreach_signet", "Sunreach Signet", "ring", "armor", None, "caster_crit", 55,
      "The Grand Magister's house mark, a sun rising over a line of sea."),
@@ -117,7 +117,7 @@ REVERED = [
 EXALTED = [
     ("sc_staff_of_the_last_spire", "Staff of the Last Spire", "main_hand", "weapon", "staff", "caster", 320,
      "Cut from the top of a spire that fell into the sea, and carried out of Quel'Thalas by the Grand Magister herself."),
-    ("sc_dawnblade_of_the_conclave", "Dawnblade of the Conclave", "main_hand", "weapon", "sword_1h", "strength_crit", 300,
+    ("sc_dawnblade_of_the_conclave", "Dawnblade of the Conclave", "main_hand", "weapon", "sword_1h", "strength_hit", 300,
      "A Spellbreaker's sword, made for the Conclave's champion. The Conclave hasn't chosen one yet."),
     ("sc_tome_of_the_sunken_court", "Tome of the Sunken Court", "off_hand", "weapon", "tome", "high_healer", 275,
      "Highborne court records the dig brought up, rebound in Conclave red. The magisters still argue about what's in it."),
