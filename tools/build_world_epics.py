@@ -179,6 +179,8 @@ def main():
     bad, names, built = [], set(), []
     for row in ROWS:
         built.append(make(row, ILVL, PREFIX, bad, names, required_level=REQ))
+    from handbuilt_epic import assign_icons
+    assign_icons(built, PREFIX)
     data = json.loads(EPICS.read_text(encoding="utf-8"))
     old = {i["name"] for i in data["world"] if not str(i.get("item_id", "")).startswith(PREFIX)}
     old |= {i["name"] for i in data.get("dungeon", [])}
