@@ -45,7 +45,8 @@ LOCAL_TABS = {"callboard_bloodhoof_approach": (("bounty", "Horn Bounties"),),
               "callboard_bloodhoof": (("bounty", "Horn Bounties"),)}
 BOUNTY_SHOWN = 4
 #: daily repeats where a tab differs from REPEATS
-REPEATS_BY_TAB = {"bounty": 1, "guild": 1}
+#: a heroic or timewalking run can only be entered once a market day, so its daily can only be done once
+REPEATS_BY_TAB = {"bounty": 1, "guild": 1, "dungeon": 1, "timewalk": 1}
 
 
 #: THE CRAFTERS' GUILD (Kyle, 7 Dec 2026: "crafting should be on par with raids", "we can have entire crafter paths for
