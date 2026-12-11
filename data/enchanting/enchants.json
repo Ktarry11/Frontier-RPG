@@ -4033,6 +4033,298 @@
         "describe": "When you're struck, you have a chance to raise your armour by 22% for 3 turns."
       },
       "hybrid": false
+    },
+    "enchant_bracer_kelpgrip": {
+      "name": "Enchant Bracer: Kelpgrip",
+      "title": "Kelpgrip",
+      "group": "bracer",
+      "family": "sea_kelpgrip",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 308,
+      "stats": {
+        "stamina": 6,
+        "agility": 6
+      },
+      "hybrid": true
+    },
+    "enchant_boots_tideglide": {
+      "name": "Enchant Boots: Tideglide",
+      "title": "Tideglide",
+      "group": "boots",
+      "family": "sea_tideglide",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 312,
+      "stats": {
+        "intellect": 6,
+        "mp5": 2
+      },
+      "hybrid": true
+    },
+    "enchant_ring_abyssal_sight": {
+      "name": "Enchant Ring: Abyssal Sight",
+      "title": "Abyssal Sight",
+      "group": "ring",
+      "family": "sea_abyssal_sight",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 316,
+      "stats": {
+        "hit_rating": 10
+      },
+      "hybrid": true
+    },
+    "enchant_chest_brineguard": {
+      "name": "Enchant Chest: Brineguard",
+      "title": "Brineguard",
+      "group": "chest",
+      "family": "sea_brineguard",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 320,
+      "stats": {
+        "stamina": 10,
+        "defense_rating": 10
+      },
+      "hybrid": true
+    },
+    "enchant_gloves_harpooner": {
+      "name": "Enchant Gloves: Harpooner",
+      "title": "Harpooner",
+      "group": "gloves",
+      "family": "sea_harpooner",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 314,
+      "stats": {
+        "attack_power": 14,
+        "hit_rating": 6
+      },
+      "hybrid": true
+    },
+    "enchant_cloak_lanternlight": {
+      "name": "Enchant Cloak: Lanternlight",
+      "title": "Lanternlight",
+      "group": "cloak",
+      "family": "sea_lanternlight",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 314,
+      "stats": {
+        "spell_power": 9,
+        "intellect": 4
+      },
+      "hybrid": true
+    },
+    "enchant_ring_pearl_patience": {
+      "name": "Enchant Ring: Pearl of Patience",
+      "title": "Pearl of Patience",
+      "group": "ring",
+      "family": "sea_pearl_patience",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 316,
+      "stats": {
+        "healing_power": 8,
+        "mp5": 2
+      },
+      "hybrid": true
+    },
+    "enchant_shield_coralback": {
+      "name": "Enchant Shield: Coralback",
+      "title": "Coralback",
+      "group": "shield",
+      "family": "sea_coralback",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 316,
+      "stats": {
+        "block_value": 14,
+        "stamina": 4
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_darklight_focus": {
+      "name": "Enchant Off-Hand: Darklight Focus",
+      "title": "Darklight Focus",
+      "group": "off_hand",
+      "family": "sea_darklight_focus",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 318,
+      "stats": {
+        "spell_power": 9,
+        "spell_penetration": 8
+      },
+      "hybrid": true
+    },
+    "enchant_chest_deep_current": {
+      "name": "Enchant Chest: Deep Current",
+      "title": "Deep Current",
+      "group": "chest",
+      "family": "sea_deep_current",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 318,
+      "stats": {
+        "healing_power": 18,
+        "mp5": 3
+      },
+      "hybrid": true
+    },
+    "enchant_2h_leviathans_wake": {
+      "name": "Enchant 2H Weapon: Leviathan's Wake",
+      "title": "Leviathan's Wake",
+      "group": "2h",
+      "family": "sea_leviathans_wake",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 320,
+      "stats": {
+        "attack_power": 38,
+        "stamina": 8
+      },
+      "hybrid": true
+    },
+    "enchant_shield_pearlwall": {
+      "name": "Enchant Shield: Pearlwall",
+      "title": "Pearlwall",
+      "group": "shield",
+      "family": "sea_pearlwall",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 320,
+      "stats": {
+        "stamina": 6,
+        "armor": 120
+      },
+      "hybrid": true
+    },
+    "enchant_weapon_riptide": {
+      "name": "Enchant Weapon: Riptide",
+      "title": "Riptide",
+      "group": "weapon",
+      "family": "sea_riptide",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_sea_riptide",
+          "name": "Riptide",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 60,
+            "attack_power": 60
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to catch the Riptide: 60 Haste Rating and 60 attack power for 3 turns."
+      }
+    },
+    "enchant_weapon_lure_light": {
+      "name": "Enchant Weapon: Lure-Light",
+      "title": "Lure-Light",
+      "group": "weapon",
+      "family": "sea_lure_light",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "ench_sea_lure_light",
+          "name": "Lure-Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 90
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to kindle the Lure-Light: 90 spell power for 3 turns."
+      }
+    },
+    "enchant_weapon_swell_of_the_tide": {
+      "name": "Enchant Weapon: Swell of the Tide",
+      "title": "Swell of the Tide",
+      "group": "weapon",
+      "family": "sea_swell_tide",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "ench_sea_swell_tide",
+          "name": "Swell of the Tide",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "healing_power": 80
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to bring the Swell of the Tide: 80 healing power for 3 turns."
+      }
+    },
+    "enchant_weapon_undertow": {
+      "name": "Enchant Weapon: Undertow",
+      "title": "Undertow",
+      "group": "weapon",
+      "family": "sea_undertow",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "hybrid": false,
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 20,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_sea_undertow",
+          "name": "Undertow",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor_pct": 15
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge or parry, you have a chance to drag your attacker into the Undertow: 15% more armour for 3 turns."
+      }
     }
   },
   "disenchant": [

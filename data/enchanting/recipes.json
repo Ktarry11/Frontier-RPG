@@ -7182,6 +7182,392 @@
         337
       ],
       "source": "drop"
+    },
+    "sea_enchant_bracer_kelpgrip": {
+      "name": "Enchant Bracer: Kelpgrip",
+      "inputs": {
+        "pearl_dust": 8,
+        "gem_abalone_inlay": 1
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_kelpgrip"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_boots_tideglide": {
+      "name": "Enchant Boots: Tideglide",
+      "inputs": {
+        "pearl_dust": 8,
+        "gem_lagoon_pearl": 1
+      },
+      "skill_required": 312,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_tideglide"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        312,
+        317,
+        322,
+        327
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_ring_abyssal_sight": {
+      "name": "Enchant Ring: Abyssal Sight",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_deepglass_lens": 1
+      },
+      "skill_required": 316,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_abyssal_sight"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        316,
+        321,
+        326,
+        331
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_chest_brineguard": {
+      "name": "Enchant Chest: Brineguard",
+      "inputs": {
+        "pearl_dust": 12,
+        "leather_leviathan_scale": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_brineguard"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_gloves_harpooner": {
+      "name": "Enchant Gloves: Harpooner",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 314,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_harpooner"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        314,
+        319,
+        324,
+        329
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Old Bluejaw"
+    },
+    "sea_enchant_cloak_lanternlight": {
+      "name": "Enchant Cloak: Lanternlight",
+      "inputs": {
+        "pearl_dust": 10,
+        "tide_essence": 2
+      },
+      "skill_required": 314,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_lanternlight"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        314,
+        319,
+        324,
+        329
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Mrrgle the Hum-Struck"
+    },
+    "sea_enchant_ring_pearl_patience": {
+      "name": "Enchant Ring: Pearl of Patience",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_black_lip_pearl": 1
+      },
+      "skill_required": 316,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_pearl_patience"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        316,
+        321,
+        326,
+        331
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Gaspgill, Keeper of the Bladders"
+    },
+    "sea_enchant_shield_coralback": {
+      "name": "Enchant Shield: Coralback",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 316,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_coralback"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        316,
+        321,
+        326,
+        331
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Mother Swell"
+    },
+    "sea_enchant_off_hand_darklight_focus": {
+      "name": "Enchant Off-Hand: Darklight Focus",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_darklight_pearl": 1
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_darklight_focus"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Glowing Count"
+    },
+    "sea_enchant_chest_deep_current": {
+      "name": "Enchant Chest: Deep Current",
+      "inputs": {
+        "pearl_dust": 12,
+        "tide_essence": 2,
+        "gem_lagoon_pearl": 1
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_chest_deep_current"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Bleached Matron"
+    },
+    "sea_enchant_2h_leviathans_wake": {
+      "name": "Enchant 2H Weapon: Leviathan's Wake",
+      "inputs": {
+        "pearl_dust": 14,
+        "leather_leviathan_scale": 2,
+        "mob_ambergris": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_2h_leviathans_wake"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Gnawmaw the Hagfish Queen"
+    },
+    "sea_enchant_shield_pearlwall": {
+      "name": "Enchant Shield: Pearlwall",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_abalone_inlay": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_pearlwall"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "Morrow, the Last Flenser"
+    },
+    "sea_enchant_weapon_riptide": {
+      "name": "Enchant Weapon: Riptide",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 3,
+        "mob_ambergris": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_riptide"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "What Ate the Whale"
+    },
+    "sea_enchant_weapon_lure_light": {
+      "name": "Enchant Weapon: Lure-Light",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 3,
+        "gem_darklight_pearl": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_lure_light"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Pallid Heart"
+    },
+    "sea_enchant_weapon_swell_of_the_tide": {
+      "name": "Enchant Weapon: Swell of the Tide",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 3,
+        "gem_lagoon_pearl": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_swell_of_the_tide"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Sleeping Note"
+    },
+    "sea_enchant_weapon_undertow": {
+      "name": "Enchant Weapon: Undertow",
+      "inputs": {
+        "pearl_dust": 14,
+        "tide_essence": 3,
+        "leather_leviathan_scale": 1
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_undertow"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Listener in the Stem"
     }
   }
 }
