@@ -13,8 +13,8 @@ THE NUMBERS. Level 60 like the rest of the sea, on the land caves' formulas (a b
 are 2.6 too, before heroic's own scaling). Every boss carries several mechanics with class-tool answers (a dispel of a
 named kind, a stun, an interruptible heal, a spread). Tuned with tools/sim_dungeon_runs.py.
 
-THE SPRITES. Trash wear the sea's own creatures (Kyle's SC1, KC1, CC1, AC1). The twelve bosses wear recoloured,
-larger versions of them as stand-ins until Kyle's art (claude/sea_caves_art_prompts.md).
+THE SPRITES. Trash wear the sea's own creatures (Kyle's SC1, KC1, CC1, AC1). The twelve bosses are Kyle's SB1
+(11 Dec 2026, sliced by tools/slice_sea_sheets.py); STAND_INS below only fills a sprite that's missing.
 
 LOOT. Item level 67 on the first and optional bosses and 68 on the last (the sea's rares drop 66-68 and its heroics
 69). Four items a boss and five on the last, one for each of tank, healer, caster and physical on every boss, over

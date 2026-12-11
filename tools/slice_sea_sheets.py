@@ -217,6 +217,11 @@ CORAL_NAMES = (set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | 
 #: the five dungeons' bosses (claude/sea_dungeon_boss_prompts.md, Kyle's DG1-DG5, 11 Dec 2026), 4 x 2, in draw order
 #: the three more leviathans (Kyle's LV2, 11 Dec 2026): 3 x 1 -> assets/creatures/<name>.png
 LEVIATHAN_SHEETS = {"lv2_leviathans.png": ["lev_walking_hill", "lev_bell_mother", "lev_boiling_fist"]}
+#: the sea caves' twelve bosses (Kyle's SB1, 11 Dec 2026; claude/sea_caves_art_prompts.md): 4 x 3
+CAVE_BOSS_SHEETS = {"sb1_cave_bosses.png": [
+    "seacave_old_bluejaw", "seacave_mrrgle", "seacave_sleeping_note", "seacave_gaspgill",
+    "seacave_bloated_one", "seacave_listener", "seacave_bleached_matron", "seacave_glowing_count",
+    "seacave_pallid_heart", "seacave_gnawmaw", "seacave_morrow", "seacave_what_ate_the_whale"]}
 DUNGEON_SHEETS = {
     "dg1_drowned_fleet.png": ["dg_bosun_corrigan", "dg_weeping_figurehead", "dg_old_grindtooth", "dg_number_nine",
                               "dg_ezra_vane", "dg_drowned_chaplain", "dg_the_tallyman", "dg_admiral_grey"],
@@ -251,6 +256,9 @@ SMOKY |= {f"oaren_lantern_jellyfish_{f}" for f in FACINGS}
 #: LV2: the Bell Mother is see-through and the Fist's claws steam; the Fist's rainbow plates carry real violet and rose
 SMOKY |= {"lev_bell_mother", "lev_boiling_fist"}
 CORAL_NAMES |= {"lev_boiling_fist"}
+#: SB1: the see-through and glowing ones keep their soft edges; the violet and rose in the coral ones are real
+SMOKY |= {"seacave_bloated_one", "seacave_glowing_count", "seacave_pallid_heart", "seacave_listener"}
+CORAL_NAMES |= {"seacave_pallid_heart", "seacave_glowing_count", "seacave_bleached_matron", "seacave_gnawmaw"}
 
 
 def grid(sheet, cols, rows, names=None):
@@ -334,6 +342,11 @@ def main(preview=None):
                 cut[f"{m}_right"] = front.rotate(90, expand=True)
             for name, im in cut.items():
                 im.save(md / f"{name}.png")
+                made[name] = im
+    for src, names in CAVE_BOSS_SHEETS.items():
+        if (SRC / src).exists():
+            for name, im in zip(names, grid(Image.open(SRC / src), 4, 3, names)):
+                im.save(cd / f"{name}.png")
                 made[name] = im
     for src, names in LEVIATHAN_SHEETS.items():
         if (SRC / src).exists():
