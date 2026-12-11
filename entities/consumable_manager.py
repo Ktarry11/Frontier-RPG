@@ -73,6 +73,9 @@ class ConsumableManager:
             data.get("stat_bonuses"),
         )
         c.quantity = min(quantity, data["stack_limit"])
+        # a PARTY FEAST (Kyle, 11 Dec 2026: "so we can have party feasts, why not build that ability? For both food
+        # and drink"): one use feeds everyone in the party
+        c.party_feast = bool(data.get("party"))
         return c
     
     def get_all_consumable_ids(self):

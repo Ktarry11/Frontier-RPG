@@ -6972,7 +6972,7 @@
       "consumable_id": "meal_cooked_feast_roast",
       "name": "Feast Roast",
       "consumable_type": "meal",
-      "description": "Enough for a table. Cooked by somebody showing off. Restores health over 30 seconds while you rest, and leaves you well fed (+12 Stamina, +7 Strength, +5 Spirit) for 30 minutes.",
+      "description": "Enough for a table. Cooked by somebody showing off. Restores health over 30 seconds while you rest, and leaves you well fed (+12 Stamina, +7 Strength, +5 Spirit) for 30 minutes. Shared with the whole party.",
       "effect_value": 900,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -6986,7 +6986,8 @@
         "stamina": 12,
         "strength": 7,
         "spirit": 5
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_skewers",
@@ -7239,7 +7240,7 @@
       "consumable_id": "meal_cooked_feast_platter",
       "name": "Feast Platter",
       "consumable_type": "meal",
-      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+20 Stamina, +10 Spirit) for 30 minutes.",
+      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+20 Stamina, +10 Spirit) for 30 minutes. Shared with the whole party.",
       "effect_value": 1600,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -7252,7 +7253,8 @@
       "stat_bonuses": {
         "stamina": 20,
         "spirit": 10
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_select_cut_dinner",
@@ -7277,7 +7279,7 @@
       "consumable_id": "meal_cooked_banquet_service",
       "name": "Banquet Service",
       "consumable_type": "meal",
-      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+16 Agility, +16 Intellect) for 30 minutes.",
+      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+16 Agility, +16 Intellect) for 30 minutes. Shared with the whole party.",
       "effect_value": 2000,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -7290,13 +7292,14 @@
       "stat_bonuses": {
         "agility": 16,
         "intellect": 16
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_cooks_own_table",
       "name": "Cook's Own Table",
       "consumable_type": "meal",
-      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+18 Strength, +18 Agility, +18 Intellect, +18 Spirit, +18 Stamina) for 30 minutes.",
+      "description": "Restores health over 30 seconds while you rest, and leaves you well fed (+18 Strength, +18 Agility, +18 Intellect, +18 Spirit, +18 Stamina) for 30 minutes. Shared with the whole party.",
       "effect_value": 2400,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -7312,7 +7315,8 @@
         "intellect": 18,
         "spirit": 18,
         "stamina": 18
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_trail_dumplings",
@@ -7451,7 +7455,7 @@
       "consumable_id": "meal_cooked_bulwark_feast",
       "name": "Bulwark Feast",
       "consumable_type": "meal",
-      "description": "Heavy, hot, and it stays with you. Restores health over 34 seconds while you rest, and leaves you well fed (+20 Stamina, +16 Health per turn) for 30 minutes.",
+      "description": "Heavy, hot, and it stays with you. Restores health over 34 seconds while you rest, and leaves you well fed (+20 Stamina, +16 Health per turn) for 30 minutes. Shared with the whole party.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -7464,7 +7468,8 @@
       "stat_bonuses": {
         "stamina": 20,
         "hp5": 16
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_honey_cakes",
@@ -7603,7 +7608,7 @@
       "consumable_id": "meal_cooked_seer_s_table",
       "name": "Seer's Table",
       "consumable_type": "meal",
-      "description": "Sweet, and it clears the head. Restores health over 34 seconds while you rest, and leaves you well fed (+20 Spirit, +13 Mana per turn) for 30 minutes.",
+      "description": "Sweet, and it clears the head. Restores health over 34 seconds while you rest, and leaves you well fed (+20 Spirit, +13 Mana per turn) for 30 minutes. Shared with the whole party.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -7616,7 +7621,8 @@
       "stat_bonuses": {
         "spirit": 20,
         "mp5": 13
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_spiced_jerky",
@@ -8184,7 +8190,7 @@
       "consumable_id": "meal_cooked_old_guard_s_feast",
       "name": "Old Guard's Feast",
       "consumable_type": "meal",
-      "description": "Boiled in ale until it stops arguing. Restores health over 34 seconds while you rest, and leaves you well fed (+260 Armor, +20 Dodge Rating (2%)) for 30 minutes.",
+      "description": "Boiled in ale until it stops arguing. Restores health over 34 seconds while you rest, and leaves you well fed (+260 Armor, +20 Dodge Rating (2%)) for 30 minutes. Shared with the whole party.",
       "effect_value": 1800,
       "effect_duration": 34,
       "level_multiplier": 0.0,
@@ -8197,7 +8203,8 @@
       "stat_bonuses": {
         "armor": 260,
         "dodge": 20
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_emberproof_stew",
@@ -8477,7 +8484,7 @@
       "consumable_id": "meal_cooked_sagefish_feast",
       "name": "Sagefish Feast",
       "consumable_type": "meal",
-      "description": "The big one, done properly. Restores health over 28 seconds while you rest, and leaves you well fed (+13 Strength) for 30 minutes.",
+      "description": "The big one, done properly. Restores health over 28 seconds while you rest, and leaves you well fed (+13 Strength) for 30 minutes. Shared with the whole party.",
       "effect_value": 900,
       "effect_duration": 28,
       "level_multiplier": 0.0,
@@ -8489,7 +8496,8 @@
       "buff_category": "food",
       "stat_bonuses": {
         "strength": 13
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_cooked_grilled_yellowtail",
@@ -9955,7 +9963,7 @@
       "consumable_id": "horn_feast_warped_kodo",
       "name": "Warped Kodo Feast",
       "consumable_type": "meal",
-      "description": "Enough for the whole line. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility, +22 Intellect, +22 Spirit, +22 Stamina) for 30 minutes.",
+      "description": "Enough for the whole line. Restores health over 30 seconds while you rest, and leaves you well fed (+22 Strength, +22 Agility, +22 Intellect, +22 Spirit, +22 Stamina) for 30 minutes. Shared with the whole party.",
       "effect_value": 2800,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -9971,7 +9979,8 @@
         "intellect": 22,
         "spirit": 22,
         "stamina": 22
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "horn_meal_eclipse_kodo_steak",
@@ -10074,7 +10083,7 @@
       "consumable_id": "sea_feast_deepcaller",
       "name": "Deepcaller's Feast",
       "consumable_type": "meal",
-      "description": "Enough for the whole bell: three kinds of fish, golden seaweed and ambergris butter. Restores health over 30 seconds while you rest, and leaves you well fed (+18 Strength, +18 Agility, +18 Intellect, +18 Spirit, +18 Stamina) for 30 minutes.",
+      "description": "Enough for the whole bell: three kinds of fish, golden seaweed and ambergris butter. Restores health over 30 seconds while you rest, and leaves you well fed (+18 Strength, +18 Agility, +18 Intellect, +18 Spirit, +18 Stamina) for 30 minutes. Shared with the whole party.",
       "effect_value": 2600,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -10090,7 +10099,8 @@
         "intellect": 18,
         "spirit": 18,
         "stamina": 18
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "meal_lanternfish_fillet",
@@ -10196,7 +10206,7 @@
       "consumable_id": "meal_seafarers_feast",
       "name": "Seafarer's Feast",
       "consumable_type": "meal",
-      "description": "Everything the nets brought in, on one platter. Restores health over 30 seconds while you rest, and leaves you well fed (+12 Crit Rating, +12 Spell Crit Rating, +10 Stamina) for 30 minutes.",
+      "description": "Everything the nets brought in, on one platter. Restores health over 30 seconds while you rest, and leaves you well fed (+12 Crit Rating, +12 Spell Crit Rating, +10 Stamina) for 30 minutes. Shared with the whole party.",
       "effect_value": 2600,
       "effect_duration": 30,
       "level_multiplier": 0.0,
@@ -10211,7 +10221,8 @@
         "crit_chance_physical": 12,
         "crit_chance_spell": 12,
         "stamina": 10
-      }
+      },
+      "party": true
     }
   ],
   "lures": [
@@ -11978,7 +11989,7 @@
       "consumable_id": "drink_everlook_frost_ale",
       "name": "Everlook Frost Ale",
       "consumable_type": "drink",
-      "description": "Brewed in Everlook and served colder than it should be. Restores mana over 36 seconds while you rest, and leaves you refreshed (+24 Stamina) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Brewed in Everlook and served colder than it should be. Restores mana over 36 seconds while you rest, and leaves you refreshed (+24 Stamina) for 30 minutes. A drink's buff stacks with a meal's. Shared with the whole party.",
       "effect_value": 2400,
       "effect_duration": 36,
       "level_multiplier": 0.0,
@@ -11991,7 +12002,8 @@
       "buff_category": "drink",
       "stat_bonuses": {
         "stamina": 24
-      }
+      },
+      "party": true
     },
     {
       "consumable_id": "drink_glowwater_cordial",
@@ -12035,7 +12047,7 @@
       "consumable_id": "drink_bluff_plains_mead",
       "name": "Bluff Plains Mead",
       "consumable_type": "drink",
-      "description": "Honey from the plains, horn-poured the old way. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Strength, +14 Stamina) for 30 minutes. A drink's buff stacks with a meal's.",
+      "description": "Honey from the plains, horn-poured the old way. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Strength, +14 Stamina) for 30 minutes. A drink's buff stacks with a meal's. Shared with the whole party.",
       "effect_value": 2400,
       "effect_duration": 36,
       "level_multiplier": 0.0,
@@ -12049,7 +12061,8 @@
       "stat_bonuses": {
         "strength": 14,
         "stamina": 14
-      }
+      },
+      "party": true
     }
   ],
   "curios": [

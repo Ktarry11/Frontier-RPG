@@ -485,7 +485,8 @@ class InventoryScreen(BaseScreen):
             self.equip_error_timer = 3.0
             return
 
-        if consumable.use(subject):
+        _party = getattr(self.state_manager.get_party(), "members", None) if hasattr(self.state_manager, "get_party") else None
+        if consumable.use(subject, party=_party):
             self.equip_error = f"Used {consumable.name}."
             # use() decrements the stack; an empty one leaves a dead slot in the
             # grid that still hovers and still accepts clicks, so it goes here.
