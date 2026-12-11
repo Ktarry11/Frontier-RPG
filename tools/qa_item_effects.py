@@ -74,7 +74,10 @@ def findings():
         for st, v in mods.items():
             # a percentage is judged at its full stack (Den-Mother's Tooth: 3% armour, five times), and 5% is no sliver
             if st.endswith("_pct"):
-                if v * stacks < 5:
+                # damage_taken_pct is a fraction (entities/character: taken_mult += it, so -0.25 is a quarter less
+                # damage taken), every other _pct here a whole percent; a reduction is negative, so judge its size
+                size = abs(v) * (100 if st == "damage_taken_pct" else 1)
+                if size * stacks < 5:
                     bad.append(f"{name} hands out a sliver: +{v}% {st}")
                 continue
             floor = il // 2 if st in POWER else (il // 5 if st in PRIMARY else (il * 3 if st == "armor" else il // 5))
