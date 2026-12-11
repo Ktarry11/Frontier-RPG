@@ -1111,7 +1111,7 @@
       ],
       "levels": [
         4,
-        16
+        51
       ],
       "chance": 0.3,
       "boss_qty": [
@@ -1405,6 +1405,907 @@
       "levels": [
         53,
         54
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_dragonmaw_chain_link": {
+      "name": "Dragonmaw Chain-Link",
+      "creatures": [
+        "Dragonmaw Netter",
+        "Dragonmaw Scout",
+        "Dragonmaw Bonecrusher",
+        "Dragonmaw Chain-Handler",
+        "Dragonmaw Flamebinder",
+        "Dragonmaw Grunt",
+        "Dragonmaw Whelp-Rider"
+      ],
+      "zones": [
+        "Wetlands North",
+        "Wetlands South"
+      ],
+      "levels": [
+        32,
+        36
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_red_whelp_scale": {
+      "name": "Red Whelp Scale",
+      "creatures": [
+        "Loose Red Whelp",
+        "Pen-Bred Drake",
+        "Red Broodguard",
+        "Red Dragonspawn Renegade",
+        "Unchained Red Drake"
+      ],
+      "zones": [
+        "Wetlands South"
+      ],
+      "levels": [
+        35,
+        37
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_ogre_knucklebone": {
+      "name": "Ogre Knucklebone",
+      "creatures": [
+        "Dustbelch Brute",
+        "Dustbelch Feaster",
+        "Dustbelch Mauler",
+        "Dustbelch Ogre",
+        "Dustbelch Ogre-Mage",
+        "Dustbelch Pit Fighter",
+        "Gordunni Brute",
+        "Gordunni Mauler",
+        "Gordunni Ogre Mage",
+        "Gordunni Shaman",
+        "Gordunni Warlord",
+        "Isildien Brute",
+        "Isildien Digger",
+        "Isildien Ogre Mage"
+      ],
+      "zones": [
+        "Badlands North",
+        "The High Wilderness",
+        "The Forgotten Coast"
+      ],
+      "levels": [
+        39,
+        47
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_titan_rune_chip": {
+      "name": "Titan Rune-Chip",
+      "creatures": [
+        "Awakened Stone Sentry",
+        "Keeper's Stone Sentry",
+        "Petrified Wanderer",
+        "Titan Stone Keeper",
+        "Angor Warden",
+        "Catalogue Keeper",
+        "Cataloguing Construct",
+        "Keeper's Stoneward",
+        "Petrified Husk",
+        "War Golem"
+      ],
+      "zones": [
+        "Badlands North",
+        "Badlands South"
+      ],
+      "levels": [
+        38,
+        46
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_scar_drake_scale": {
+      "name": "Scar Drake Scale",
+      "creatures": [
+        "Scar Dragonspawn",
+        "Scar Drake",
+        "Scar Flamecaller",
+        "Scar Whelp"
+      ],
+      "zones": [
+        "Badlands South"
+      ],
+      "levels": [
+        45,
+        47
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_silkwood_thread": {
+      "name": "Silkwood Thread",
+      "creatures": [
+        "Mother Lattice",
+        "Silkwood Stalker",
+        "Silkwood Weaver"
+      ],
+      "zones": [
+        "The Lower Boughs"
+      ],
+      "levels": [
+        44,
+        45
+      ],
+      "chance": 0.35,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_bloodscalp_juju": {
+      "name": "Bloodscalp Juju",
+      "creatures": [
+        "Bloodscalp Bough-Shaman",
+        "Bloodscalp Hexer",
+        "Bloodscalp Reaver",
+        "Bloodscalp Ropecutter",
+        "Bloodscalp Skull-Taker",
+        "Bloodscalp Spear-Hurler"
+      ],
+      "zones": [
+        "The Lower Boughs"
+      ],
+      "levels": [
+        44,
+        45
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_zukkash_carapace": {
+      "name": "Zukk'ash Carapace",
+      "creatures": [
+        "Zukk'ash Hive Warrior",
+        "Zukk'ash Hive Worker",
+        "Zukk'ash Ravager",
+        "Zukk'ash Resin-Spitter",
+        "Zukk'ash Swarmer",
+        "Zukk'ash Tunneler",
+        "Zukk'ash Wasp"
+      ],
+      "zones": [
+        "The High Wilderness"
+      ],
+      "levels": [
+        45,
+        49
+      ],
+      "chance": 0.35,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_meltwater_core": {
+      "name": "Meltwater Core",
+      "creatures": [
+        "Fumarole Steamwalker",
+        "Meltwater Elemental",
+        "Mossrock Elemental",
+        "Moraine Stone Elemental"
+      ],
+      "zones": [
+        "The Gorge Rim",
+        "Winterspring South"
+      ],
+      "levels": [
+        44,
+        59
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_dark_iron_rivet": {
+      "name": "Dark Iron Rivet",
+      "creatures": [
+        "Dark Iron Slaver",
+        "Dark Iron Taskmaster",
+        "Firewatch Rifleman",
+        "Firewatch Sentry",
+        "Pit Slag Golem"
+      ],
+      "zones": [
+        "The Gorge Rim"
+      ],
+      "levels": [
+        46,
+        48
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_rotspore_pod": {
+      "name": "Rotspore Pod",
+      "creatures": [
+        "Blightgrub",
+        "Rotheart Treant",
+        "Rotspore Cloud",
+        "Sap-Blight Ooze"
+      ],
+      "zones": [
+        "The Middle Boughs"
+      ],
+      "levels": [
+        46,
+        47
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_hatecrest_coral": {
+      "name": "Hatecrest Coral Shard",
+      "creatures": [
+        "Hatecrest Coral Guardian",
+        "Hatecrest Makrura",
+        "Hatecrest Raider",
+        "Hatecrest Ruin-Digger",
+        "Hatecrest Tide Priestess"
+      ],
+      "zones": [
+        "The Forgotten Coast"
+      ],
+      "levels": [
+        46,
+        48
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_hydra_bile": {
+      "name": "Hydra Bile",
+      "creatures": [
+        "Sardor Hydra",
+        "Ravenwind Hydra"
+      ],
+      "zones": [
+        "The Forgotten Coast",
+        "The Twin Colossals"
+      ],
+      "levels": [
+        47,
+        49
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_thunderhawk_quill": {
+      "name": "Thunderhawk Quill",
+      "creatures": [
+        "Cloudtop Wyvern",
+        "Old Thunderbeak",
+        "Stormcrest",
+        "Thunderhawk",
+        "Stormbank Thunderbird"
+      ],
+      "zones": [
+        "The Upper Boughs",
+        "The Sunward Crown"
+      ],
+      "levels": [
+        47,
+        49
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_walkers_heartwood": {
+      "name": "Walker's Heartwood",
+      "creatures": [
+        "Colossal Land Walker",
+        "Colossal Sea Walker",
+        "Dream-Touched Treant",
+        "The Old Walker"
+      ],
+      "zones": [
+        "The Twin Colossals"
+      ],
+      "levels": [
+        48,
+        49
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_ascendancy_gear_spring": {
+      "name": "Ascendancy Gear-Spring",
+      "creatures": [
+        "Ascendancy Shield Drone",
+        "Construct Hound",
+        "Ascendancy Scout Construct",
+        "Forge Guardian",
+        "Waking War-Golem"
+      ],
+      "zones": [
+        "The Sunward Crown",
+        "The Celestial Expanse"
+      ],
+      "levels": [
+        48,
+        51
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_crystalback_shard": {
+      "name": "Crystalback Shard",
+      "creatures": [
+        "Crystal Crab",
+        "Crystalback Boar",
+        "Molten Crystal Elemental",
+        "Young Crystalback"
+      ],
+      "zones": [
+        "The Celestial Expanse"
+      ],
+      "levels": [
+        49,
+        51
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_cloud_jelly_membrane": {
+      "name": "Cloud-Jelly Membrane",
+      "creatures": [
+        "Cloud Jelly",
+        "Drift Ray",
+        "Sky Whale",
+        "Deep-Sky Whale",
+        "Skimming Ray",
+        "Cinder Ray",
+        "Smoke Jelly"
+      ],
+      "zones": [
+        "The Sunward Crown",
+        "The Celestial Expanse",
+        "The Ascendant Bastions"
+      ],
+      "levels": [
+        48,
+        55
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_cauldron_slag_glass": {
+      "name": "Cauldron Slag-Glass",
+      "creatures": [
+        "Basalt Shambler",
+        "Cinder Elemental",
+        "Magma Hound",
+        "Molten Elemental",
+        "Rising Inferno",
+        "Seam Ash Elemental",
+        "Seam Cultist",
+        "Seam Elemental",
+        "Slag Crawler"
+      ],
+      "zones": [
+        "The Cauldron"
+      ],
+      "levels": [
+        48,
+        52
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_black_whelp_emberscale": {
+      "name": "Black Whelp Ember-Scale",
+      "creatures": [
+        "Camp-Raiding Whelp",
+        "Black Dragonspawn Burner",
+        "Burn Line Whelp",
+        "Kiln Whelp"
+      ],
+      "zones": [
+        "The East Steppes",
+        "The West Steppes"
+      ],
+      "levels": [
+        51,
+        58
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_kurgan_grave_gold": {
+      "name": "Kurgan Grave-Gold",
+      "creatures": [
+        "Burn Line Wraith",
+        "Kurgan Archer",
+        "Kurgan Barrow-Shade",
+        "Kurgan Bone-Guard",
+        "Kurgan Shade",
+        "Kurgan Wight",
+        "Smoke-Choked Wraith"
+      ],
+      "zones": [
+        "The West Steppes",
+        "The East Steppes"
+      ],
+      "levels": [
+        52,
+        57
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_aether_cell": {
+      "name": "Aether-Cell",
+      "creatures": [
+        "Ascendancy Bomber Construct",
+        "Ascendancy Crystal-Weaver",
+        "Ascendancy Engineer",
+        "Ascendancy Warden",
+        "Engine Seven",
+        "Garden Repair-Drone",
+        "Overloaded Construct",
+        "Aegis Drone",
+        "Ascendancy Gunship",
+        "Assembly Construct",
+        "Bastion Shield Drone",
+        "Causeway Construct Hound",
+        "Gun Construct",
+        "Keel Construct",
+        "Proving Construct",
+        "Slipway Repair-Drone"
+      ],
+      "zones": [
+        "The Anchorfields",
+        "The Ascendant Bastions"
+      ],
+      "levels": [
+        51,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_scarlet_insignia": {
+      "name": "Scarlet Insignia",
+      "creatures": [
+        "Hearthglen Arbalest",
+        "Hearthglen Cleric",
+        "Hearthglen Field Medic",
+        "Hearthglen Inquisitor",
+        "Hearthglen Mastiff",
+        "Hearthglen Templar",
+        "Hearthglen Zealot",
+        "Scarlet Commander Marjhan",
+        "Scarlet Crossbowman",
+        "Scarlet Lumberjack",
+        "Scarlet Sawyer",
+        "Scarlet Sentry",
+        "Scarlet War Hound",
+        "Scarlet Woodsman Archer",
+        "Scarlet Field Chaplain",
+        "Scarlet Outrider",
+        "Tyr's Hand Abbot",
+        "Tyr's Hand Crusader",
+        "Tyr's Hand Houndmaster",
+        "Tyr's Hand Marksman"
+      ],
+      "zones": [
+        "Western Plaguelands North",
+        "Western Plaguelands South",
+        "Eastern Plaguelands East"
+      ],
+      "levels": [
+        53,
+        59
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_putrid_ichor": {
+      "name": "Putrid Ichor",
+      "creatures": [
+        "Carrion Grub",
+        "Crossing Abomination",
+        "Spore-Walker",
+        "The Fungal Mass",
+        "Vale Plague Slime",
+        "Andorhal Abomination",
+        "Felstone Cauldron Lord"
+      ],
+      "zones": [
+        "Eastern Plaguelands West",
+        "Western Plaguelands South"
+      ],
+      "levels": [
+        52,
+        57
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_legash_fel_blood": {
+      "name": "Legash Fel-Blood",
+      "creatures": [
+        "Haldarr Cursed",
+        "Haldarr Fel-Sorcerer",
+        "Haldarr Felsworn",
+        "Haldarr Houndmaster",
+        "Haldarr Rogue",
+        "Haldarr Trickster",
+        "Haldarr the Hornlord",
+        "Forlorn Doomguard",
+        "Forlorn Eredar",
+        "Forlorn Imp",
+        "Legash Felhound",
+        "Legash Satyr",
+        "Legash Shadowcaster"
+      ],
+      "zones": [
+        "West Azshara",
+        "Central Azshara"
+      ],
+      "levels": [
+        54,
+        57
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_leyline_essence": {
+      "name": "Leyline Essence",
+      "creatures": [
+        "Eldarath Construct",
+        "Eldarath Shade",
+        "Leyline Prowler",
+        "Mennar Mana Wyrm",
+        "Eldara Arcane Guardian",
+        "Eldara Mana Wyrm",
+        "Mana Wyrm"
+      ],
+      "zones": [
+        "Central Azshara",
+        "East Azshara"
+      ],
+      "levels": [
+        55,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_court_pearl_comb": {
+      "name": "Court Pearl-Comb",
+      "creatures": [
+        "Stormbay Myrmidon",
+        "Stormbay Siren",
+        "Stormbay Tidehunter",
+        "Bitter Reaches Brute",
+        "Bitter Reaches Raider",
+        "Bitter Reaches Wavecaller",
+        "Court Naga Guard",
+        "Promenade Handmaiden",
+        "Promenade Noble",
+        "Zin-Malor Myrmidon",
+        "Zin-Malor Priestess",
+        "Zin-Malor Warden"
+      ],
+      "zones": [
+        "Central Azshara",
+        "East Azshara"
+      ],
+      "levels": [
+        55,
+        59
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_azure_dragonscale": {
+      "name": "Azure Dragonscale",
+      "creatures": [
+        "Azurmaw, Eldest of Mazthoril",
+        "Mazthoril Crystal Guardian",
+        "Mazthoril Dragonspawn",
+        "Mazthoril Drake",
+        "Mazthoril Frostguard",
+        "Mazthoril Whelp",
+        "Azure Dragonspawn",
+        "Azure Whelp",
+        "Azurewing"
+      ],
+      "zones": [
+        "Winterspring South",
+        "Central Azshara"
+      ],
+      "levels": [
+        55,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_glowsac_venom": {
+      "name": "Glowsac Venom",
+      "creatures": [
+        "Deadwind Widow",
+        "Funnel Widow",
+        "Glowsac Broodmother",
+        "Nest Hatchlings",
+        "Widow Hatchlings"
+      ],
+      "zones": [
+        "Deadwind West"
+      ],
+      "levels": [
+        55,
+        57
+      ],
+      "chance": 0.35,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_spectral_ink": {
+      "name": "Spectral Ink",
+      "creatures": [
+        "Arcane Anomaly",
+        "Archive Anomaly",
+        "Ballroom Phantom",
+        "Book Flock",
+        "Shard Wraith",
+        "Spectral Servant",
+        "Spectral Stablehand"
+      ],
+      "zones": [
+        "Deadwind East"
+      ],
+      "levels": [
+        56,
+        59
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_winterfall_spirit_bead": {
+      "name": "Winterfall Spirit Bead",
+      "creatures": [
+        "Winterfall Hotspring Shaman",
+        "Winterfall Mystic",
+        "Winterfall Ravager",
+        "Winterfall Runner",
+        "Winterfall Steam-Rager",
+        "Winterfall Den Watcher",
+        "Winterfall Shaman",
+        "Winterfall Ursa",
+        "Winterfall Denkeeper",
+        "Winterfall Doorguard",
+        "Winterfall Pathfinder",
+        "Winterfall Rot-Tender",
+        "Winterfall Rotcaller"
+      ],
+      "zones": [
+        "Winterspring West",
+        "Winterspring East",
+        "Winterspring North"
+      ],
+      "levels": [
+        55,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_frost_giant_rime": {
+      "name": "Frost Giant's Rime",
+      "creatures": [
+        "Frostmaul Giant",
+        "Frostwhisper Wraith",
+        "Ragecrag the Frostmaul",
+        "Glacier Revenant",
+        "High Glacier Giant"
+      ],
+      "zones": [
+        "Winterspring East",
+        "Winterspring North"
+      ],
+      "levels": [
+        57,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_scorchglass_scale": {
+      "name": "Scorchglass Scale",
+      "creatures": [
+        "Brood Whelp",
+        "Dragonspawn Hunter",
+        "Glass Golem",
+        "Glasshide Crawler",
+        "Scorch Drake"
+      ],
+      "zones": [
+        "The Scorch"
+      ],
+      "levels": [
+        58,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_fading_starglass": {
+      "name": "Fading Starglass",
+      "creatures": [
+        "Dead-Crystal Golem",
+        "Fading Wisp",
+        "The Unmade",
+        "Unmade Wisp",
+        "Unmoored Stone",
+        "Void-Touched Drifter"
+      ],
+      "zones": [
+        "The Fading Firmament"
+      ],
+      "levels": [
+        57,
+        60
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_hookwright_seamwire": {
+      "name": "Hookwright Seamwire",
+      "creatures": [
+        "Chainwarden",
+        "Hookwright",
+        "Hookwright Pilgrim",
+        "Patchwork Kodo",
+        "Seam Hound",
+        "Stitched Brute",
+        "Stitched Pair",
+        "The Horned Hookwright",
+        "Unfinished Hulk",
+        "Boneknit Kodo"
+      ],
+      "zones": [
+        "Narache",
+        "The Bloodhoof Approach",
+        "Western Mulgore",
+        "The Fallen Bluff Approach"
+      ],
+      "levels": [
+        60,
+        61
+      ],
+      "chance": 0.3,
+      "boss_qty": [
+        1,
+        2
+      ]
+    },
+    "mob_bramble_barb": {
+      "name": "Bramble-Barb",
+      "creatures": [
+        "Bramble Horror",
+        "Bramble War-Boar",
+        "Brambleblade Ravager",
+        "Bramblesow",
+        "Bristleback Gorger",
+        "Ravine Thornguard",
+        "Thornspitter"
+      ],
+      "zones": [
+        "The Quillboar Ground"
+      ],
+      "levels": [
+        60,
+        61
       ],
       "chance": 0.3,
       "boss_qty": [

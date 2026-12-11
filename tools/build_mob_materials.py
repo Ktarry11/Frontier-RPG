@@ -286,6 +286,141 @@ M += [
 ]
 
 
+# ---------------------------------------------------------------- SHEET 2 (Kyle, 11 Dec 2026: "expand crafting out a bit
+# for drops to integrate into crafting... the un'goro guardian stone idea... another single prompt of 36 icons").
+# One material for every land zone built after the first sheet that had none (38 zones, 30-61); the sea has its own
+# (data/creatures/sea_mob_materials.json). Art: claude/mob_material_icon_prompts_2.md, sliced into the same folder.
+M2 = [
+    ("mob_dragonmaw_chain_link", "Dragonmaw Chain-Link", "A heavy link of black iron off a Dragonmaw whelp-chain.",
+     "vt_slag", 33, [("Wetlands North", r"dragonmaw"), ("Wetlands South", r"dragonmaw")], 0.30,
+     [("blacksmithing", 2, 1, "chain|mail|bracer|gauntlet"), ("engineering", 2, 1, "")]),
+    ("mob_red_whelp_scale", "Red Whelp Scale", "A small scale, still warm, shed by a red whelp that got loose.",
+     "vt_dried_scales", 36, [("Wetlands South", r"red whelp|red broodguard|red drake|red dragonspawn")], 0.30,
+     [("leatherworking", 2, 1, "scale|dragon|mail"), ("jewelcrafting", 2, 1, "")]),
+    ("mob_ogre_knucklebone", "Ogre Knucklebone", "A knucklebone the size of a fist. Ogres wear them as charms.",
+     "vt_bone", 42, [("Badlands North", r"dustbelch"), ("The High Wilderness", r"gordunni"),
+                     ("The Forgotten Coast", r"isildien")], 0.30,
+     [("leatherworking", 2, 1, "gauntlet|glove|belt"), ("blacksmithing", 2, 1, "mace|hammer|gauntlet")]),
+    ("mob_titan_rune_chip", "Titan Rune-Chip", "A chip of carved stone with half a rune on it, still faintly lit.",
+     "vt_sigil", 42, [("Badlands North", r"stone sentry|stone keeper|petrified"),
+                      ("Badlands South", r"stoneward|angor warden|catalogu|war golem|petrified")], 0.30,
+     [("enchanting", 2, 1, ""), ("jewelcrafting", 2, 1, "")]),
+    ("mob_scar_drake_scale", "Scar Drake Scale", "A sooty black scale off a drake from the Scar.", "vt_charred_claw",
+     45, [("Badlands South", r"scar drake|scar whelp|scar dragonspawn|scar flamecaller")], 0.30,
+     [("leatherworking", 2, 1, "scale|mail|dragon"), ("blacksmithing", 2, 1, "shield|plate")]),
+    ("mob_silkwood_thread", "Silkwood Thread", "Green-gold spider thread that smells of sap.", "vt_silk_ball", 44,
+     [("The Lower Boughs", r"silkwood|mother lattice")], 0.35,
+     [("tailoring", 2, 1, "robe|cloak|gloves"), ("leatherworking", 1, 1, "")]),
+    ("mob_bloodscalp_juju", "Bloodscalp Juju", "A knot of feathers, teeth and dried blood that a hexer swore by.",
+     "vt_idol", 44, [("The Lower Boughs", r"bloodscalp")], 0.30,
+     [("enchanting", 2, 1, ""), ("alchemy", 2, 1, "shadow|elixir")]),
+    ("mob_zukkash_carapace", "Zukk'ash Carapace", "A curved plate of silithid shell, hard as fired clay.",
+     "vt_chitin_plate", 45, [("The High Wilderness", r"zukk'ash")], 0.35,
+     [("leatherworking", 2, 1, "shoulder|chest|mail"), ("blacksmithing", 2, 1, "shield|plate")]),
+    ("mob_meltwater_core", "Meltwater Core", "The cold, clear heart of a meltwater elemental. It never stops "
+     "dripping.", "vt_core_water", 47, [("The Gorge Rim", r"meltwater|fumarole|mossrock"),
+                                         ("Winterspring South", r"meltwater|moraine stone")], 0.30,
+     [("alchemy", 2, 1, "water|frost|mana"), ("enchanting", 2, 1, "")]),
+    ("mob_dark_iron_rivet", "Dark Iron Rivet", "A dull black rivet, prised out of a Dark Iron's armour.", "vt_slag",
+     46, [("The Gorge Rim", r"dark iron|firewatch|pit slag")], 0.30,
+     [("blacksmithing", 2, 1, "plate|helm|gauntlet"), ("engineering", 2, 1, "")]),
+    ("mob_rotspore_pod", "Rotspore Pod", "A soft grey pod that puffs spores when you squeeze it.", "vt_spore_cap", 46,
+     [("The Middle Boughs", r"rotheart|rotspore|blightgrub|sap-blight")], 0.30,
+     [("alchemy", 2, 1, "nature|poison|cure"), ("enchanting", 1, 1, "")]),
+    ("mob_hatecrest_coral", "Hatecrest Coral Shard", "Red coral the Hatecrest carve into charms and blades.",
+     "vt_shard_water", 47, [("The Forgotten Coast", r"hatecrest")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("alchemy", 2, 1, "water")]),
+    ("mob_hydra_bile", "Hydra Bile", "Green bile from one of a hydra's stomachs. It has more than one.",
+     "vt_venom_gland", 48, [("The Forgotten Coast", r"hydra"), ("The Twin Colossals", r"hydra")], 0.30,
+     [("alchemy", 2, 1, "poison|nature|elixir"), ("leatherworking", 2, 1, "")]),
+    ("mob_thunderhawk_quill", "Thunderhawk Quill", "A long blue-grey quill that crackles when you run a finger "
+     "down it.", "vt_feathers", 48, [("The Upper Boughs", r"thunderhawk|stormcrest|cloudtop|thunderbeak"),
+                                      ("The Sunward Crown", r"thunderbird")], 0.30,
+     [("woodworking", 2, 1, "bow|arrow|staff"), ("tailoring", 2, 1, "hat|hood|mantle")]),
+    ("mob_walkers_heartwood", "Walker's Heartwood", "Dense old wood from a colossus's leg, ringed like a tree.",
+     "vt_bark", 48, [("The Twin Colossals", r"colossal|old walker|dream-touched treant")], 0.30,
+     [("woodworking", 2, 1, "staff|shield|bow"), ("enchanting", 1, 1, "")]),
+    ("mob_ascendancy_gear_spring", "Ascendancy Gear-Spring", "A tight brass spring out of an Ascendancy "
+     "construct. It still wants to unwind.", "vt_slag", 50,
+     [("The Sunward Crown", r"construct|drone"), ("The Celestial Expanse", r"construct|war-golem|forge guardian")],
+     0.30, [("engineering", 2, 1, ""), ("blacksmithing", 2, 1, "")]),
+    ("mob_crystalback_shard", "Crystalback Shard", "A blue crystal spine snapped off a crystalback's shoulder.",
+     "vt_shard_arcane", 50, [("The Celestial Expanse", r"crystalback|crystal crab|molten crystal")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("blacksmithing", 1, 1, "")]),
+    ("mob_cloud_jelly_membrane", "Cloud-Jelly Membrane", "A clear sheet of jelly skin, light enough to float.",
+     "vt_wing_membrane", 51, [("The Sunward Crown", r"cloud jelly|drift ray|sky whale"),
+                              ("The Celestial Expanse", r"whale|skimming ray"),
+                              ("The Ascendant Bastions", r"smoke jelly|cinder ray")], 0.30,
+     [("tailoring", 2, 1, "robe|cloak|mantle"), ("alchemy", 2, 1, "")]),
+    ("mob_cauldron_slag_glass", "Cauldron Slag-Glass", "Black glass that cooled around an elemental's heart.",
+     "vt_slag_fire", 50, [("The Cauldron", r"cinder elemental|molten elemental|seam|basalt shambler|inferno|"
+                                          r"slag crawler|magma hound")], 0.30,
+     [("blacksmithing", 2, 1, "plate|mace|axe"), ("enchanting", 2, 1, "")]),
+    ("mob_black_whelp_emberscale", "Black Whelp Ember-Scale", "A black scale with an orange glow at the edge.",
+     "vt_charred_claw", 54, [("The East Steppes", r"whelp"), ("The West Steppes", r"whelp|dragonspawn burner")],
+     0.30, [("leatherworking", 2, 1, "scale|dragon|mail"), ("alchemy", 2, 1, "fire")]),
+    ("mob_kurgan_grave_gold", "Kurgan Grave-Gold", "A thin gold plaque from a barrow. The wights don't like you "
+     "taking it.", "vt_grave_ring", 55, [("The West Steppes", r"kurgan|burn line wraith"),
+                                          ("The East Steppes", r"wraith")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("enchanting", 2, 1, "")]),
+    ("mob_aether_cell", "Aether-Cell", "A humming glass cell out of an Ascendancy engine. Don't drop it.",
+     "vt_core_arcane", 55, [("The Anchorfields", r"ascendancy|construct|drone|engine seven"),
+                            ("The Ascendant Bastions", r"construct|drone|gunship|gun construct")], 0.30,
+     [("engineering", 2, 1, ""), ("enchanting", 2, 1, "")]),
+    ("mob_scarlet_insignia", "Scarlet Insignia", "A red cloth badge with the Crusade's flame stitched on it.",
+     "vt_rags", 56, [("Western Plaguelands North", r"scarlet|hearthglen"),
+                     ("Western Plaguelands South", r"scarlet"), ("Eastern Plaguelands East", r"tyr's hand")], 0.30,
+     [("tailoring", 2, 1, "cloak|tabard|robe"), ("blacksmithing", 2, 1, "plate|shield")]),
+    ("mob_putrid_ichor", "Putrid Ichor", "Black-green ichor out of something the plague stitched together.",
+     "vt_venom_gland", 56, [("Eastern Plaguelands West", r"abomination|plague slime|fungal|spore-walker|grub"),
+                            ("Western Plaguelands South", r"abomination|cauldron lord")], 0.30,
+     [("alchemy", 2, 1, "shadow|poison|cure"), ("leatherworking", 2, 1, "")]),
+    ("mob_legash_fel_blood", "Legash Fel-Blood", "Satyr blood, green and sticky, that fizzes on stone.",
+     "vt_brimstone", 55, [("West Azshara", r"haldarr"), ("Central Azshara", r"legash|forlorn|felhound")], 0.30,
+     [("alchemy", 2, 1, "fire|shadow"), ("enchanting", 2, 1, "")]),
+    ("mob_leyline_essence", "Leyline Essence", "Raw arcane light from a mana wyrm, coiled up like a snake.",
+     "vt_mote_arcane", 56, [("Central Azshara", r"mana wyrm|eldarath|leyline"),
+                            ("East Azshara", r"mana wyrm|eldara")], 0.30,
+     [("enchanting", 2, 1, ""), ("tailoring", 2, 1, "robe|hood|mantle")]),
+    ("mob_court_pearl_comb", "Court Pearl-Comb", "A naga noble's hair-comb set with little pearls.", "vt_pearl", 57,
+     [("Central Azshara", r"stormbay"), ("East Azshara", r"bitter reaches|zin-malor|court naga|promenade")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("tailoring", 2, 1, "hood|robe")]),
+    ("mob_azure_dragonscale", "Azure Dragonscale", "A blue scale, cold as ice, off a young blue dragon.",
+     "vt_dried_scales", 56, [("Winterspring South", r"mazthoril"), ("Central Azshara", r"azure")], 0.30,
+     [("leatherworking", 2, 1, "scale|dragon|mail"), ("jewelcrafting", 1, 1, "")]),
+    ("mob_glowsac_venom", "Glowsac Venom", "A pale sac of venom that glows faintly green in the dark.",
+     "vt_egg_sac", 56, [("Deadwind West", r"widow|glowsac|hatchling")], 0.35,
+     [("alchemy", 2, 1, "poison|nature"), ("leatherworking", 2, 1, "")]),
+    ("mob_spectral_ink", "Spectral Ink", "A thin black ink that drips out of a ghost. It fades if you leave it "
+     "in the light.", "vt_ghost_vial", 57, [("Deadwind East", r"phantom|spectral|book flock|shard wraith|anomaly")],
+     0.30, [("tailoring", 2, 1, "robe|hood|mantle"), ("enchanting", 2, 1, "")]),
+    ("mob_winterfall_spirit_bead", "Winterfall Spirit Bead", "A carved bone bead from a furbolg's necklace.",
+     "vt_idol", 57, [("Winterspring West", r"winterfall"), ("Winterspring East", r"winterfall"),
+                     ("Winterspring North", r"winterfall")], 0.30,
+     [("enchanting", 2, 1, ""), ("leatherworking", 2, 1, "belt|bracer|glove")]),
+    ("mob_frost_giant_rime", "Frost Giant's Rime", "A crust of blue ice off a giant's shoulder. It doesn't melt.",
+     "vt_shard_ice", 59, [("Winterspring East", r"frostmaul|frostwhisper"),
+                          ("Winterspring North", r"glacier giant|glacier revenant")], 0.30,
+     [("blacksmithing", 2, 1, "plate|helm|shield"), ("enchanting", 2, 1, "")]),
+    ("mob_scorchglass_scale", "Scorchglass Scale", "A scale fused to glass in the heat of the Scorch.",
+     "vt_shard_fire", 59, [("The Scorch", r"glasshide|glass golem|scorch drake|brood whelp|dragonspawn")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("blacksmithing", 2, 1, "plate|shield")]),
+    ("mob_fading_starglass", "Fading Starglass", "A sliver of crystal that's slowly going dark.", "vt_shard",
+     59, [("The Fading Firmament", r"dead-crystal|unmoored|unmade|fading wisp|void-touched")], 0.30,
+     [("jewelcrafting", 2, 1, ""), ("enchanting", 2, 1, "")]),
+    ("mob_hookwright_seamwire", "Hookwright Seamwire", "A coil of the wire the Hookwrights stitch flesh with.",
+     "vt_thorn_vine", 60, [("Narache", r"stitched|patchwork|unfinished|seam hound|hookwright|chainwarden"),
+                           ("The Bloodhoof Approach", r"stitched|patchwork|seam hound|hookwright|chainwarden"),
+                           ("Western Mulgore", r"stitched|patchwork|boneknit|unfinished|seam hound"),
+                           ("The Fallen Bluff Approach", r"seam hound")], 0.30,
+     [("tailoring", 2, 1, "robe|gloves|belt"), ("engineering", 2, 1, "")]),
+    ("mob_bramble_barb", "Bramble-Barb", "A hooked thorn as long as a dagger, off a bramble-grown quillboar.",
+     "vt_thorn_vine", 60, [("The Quillboar Ground", r"bramble|thornspitter|thornguard|bristleback gorger")], 0.30,
+     [("leatherworking", 2, 1, "shoulder|chest|belt"), ("woodworking", 2, 1, "bow|arrow|staff")]),
+]
+M += M2
+
+
 def recolor(src, dst, hue, sat, val, colourise=False):
     """The same icon in another colour: every coloured pixel takes the new hue, greys and blacks stay put. With
     colourise, EVERY pixel takes the hue and sat becomes an absolute saturation (0-255): for a base that's
@@ -358,7 +493,7 @@ def main():
     nested, flat = _recipe_files()
     ids = [m[0] for m in M]
     assert len(ids) == len(set(ids)), "a material id is used twice"
-    assert sum(1 for m in M if not m[3].startswith("recolor:")) == 48, "the sheet holds 48"
+    assert sum(1 for m in M if not m[3].startswith("recolor:")) == 48 + 36, "sheet one holds 48, sheet two 36"
 
     # take every creature material back off every recipe first, so a rerun picks afresh
     mob_ids = set(ids) | {k for k, v in mats["materials"].items() if v.get("material_type") == "mob_reagent"}
