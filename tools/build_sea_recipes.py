@@ -140,7 +140,7 @@ ENCHANTS = {
         "enchant_scroll_boots_swift_greater", {"pearl_dust": 8, "ore_abalone": 2}),
     "enchant_cloak_tidewall": (
         {"name": "Enchant Cloak: Tidewall", "title": "Tidewall", "group": "cloak", "family": "sea_tidewall",
-         "tier": 6, "rank": 1, "level": 60, "skill": 315, "stats": {"stamina": 8, "armor": 30}, "hybrid": True},
+         "tier": 6, "rank": 1, "level": 60, "skill": 315, "stats": {"stamina": 8, "armor": 240}, "hybrid": True},
         None, {"pearl_dust": 10, "gem_red_coral_cabochon": 1}),
     "enchant_bracer_pearlglow": (
         {"name": "Enchant Bracer: Pearlglow", "title": "Pearlglow", "group": "bracer", "family": "sea_pearlglow",
@@ -324,6 +324,12 @@ def build(bad):
         rec["vendor_price"] = max(rec.get("vendor_price") or 0, int(floor_for(cat, rec) or 0) * 5 // 4)
         if icon_for(rec["consumable_id"]) != rec["consumable_id"]:
             bad.append(f"{rec['consumable_id']}: no icon of its own")
+        # a party feast stays one (tools/build_party_feasts.py, 11 Dec 2026)
+        from build_party_feasts import FEASTS, NOTE
+        if rec["consumable_id"] in FEASTS:
+            rec["party"] = True
+            if NOTE.strip() not in rec["description"]:
+                rec["description"] = rec["description"].rstrip() + NOTE
         cd[cat][:] = [x for x in cd[cat] if x.get("consumable_id") != rec["consumable_id"]] + [rec]
     known |= {"vial_crystal", "salt", "cook_spice", "cook_water"}
     names = {r["consumable_id"]: r["name"] for _c2, r in CONSUMABLES}

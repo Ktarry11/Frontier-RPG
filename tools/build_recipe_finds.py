@@ -142,7 +142,17 @@ def main():
     uses = collections.Counter()
     creatures, caches = {}, {}
     misses = 0
+    # PLACED BY HAND ("found_on": the sea's patterns, tools/build_sea_patterns.py): each on its own creature, and out of
+    # the pool for everyone else
+    for rid, (_prof, r) in sorted(pool.items()):
+        if r.get("found_on"):
+            creatures[r["found_on"]] = rid
+            uses[rid] += 1
+    placed = set(creatures)
+    pool = {rid: v for rid, v in pool.items() if not v[1].get("found_on")}
     for kind, key, name, level, template in holders():
+        if key in placed:
+            continue
         target = min(300, level * SKILL_PER_LEVEL) if level < HIGH_TIER_FLOOR else 300
         want = trades_for(name, template) if kind != "cache" else []
         best = None
@@ -171,9 +181,10 @@ def main():
             continue
         uses[best[2]] += 1
         (creatures if kind != "cache" else caches)[key] = best[2]
+    _all = all_recipes_by_source("drop")
     OUT.write_text(json.dumps({"_notes": "tools/build_recipe_finds.py writes this; world/recipe_finds.py reads it. "
                                          "Don't hand-edit: rerun the builder.",
-                               "exclusive": sorted(rid for rid in uses if quality(pool[rid][1]) >= 3),
+                               "exclusive": sorted(rid for rid in uses if quality(_all[rid][1]) >= 3),
                                "creatures": dict(sorted(creatures.items())),
                                "caches": dict(sorted(caches.items()))}, indent=1) + "\n", encoding="utf-8")
     kinds = collections.Counter(k for k, *_r in holders())

@@ -89,6 +89,54 @@
         "head": "caster"
       }
     },
+    "craft_darklight_caster_6": {
+      "name": "Darklight Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Darklight",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "head": "Darklight Cowl",
+        "hands": "Darklight Handwraps",
+        "legs": "Darklight Leggings",
+        "chest": "Darklight Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Darklight for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "head": "sea_darklight_cowl",
+        "hands": "sea_darklight_handwraps",
+        "legs": "sea_darklight_leggings",
+        "chest": "sea_darklight_robe"
+      },
+      "roles": {
+        "head": "caster",
+        "hands": "caster",
+        "legs": "caster",
+        "chest": "caster"
+      }
+    },
     "craft_darkweave_caster_2": {
       "name": "Darkweave Regalia",
       "crafted": true,
@@ -681,6 +729,54 @@
         "shoulder": "caster"
       }
     },
+    "craft_sea_caster_6": {
+      "name": "Sea Silk Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Sea",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "head": "Sea Silk Hood",
+        "shoulder": "Sea Silk Mantle",
+        "chest": "Sea Silk Robe",
+        "feet": "Sea Silk Slippers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Sea for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "head": "sea_silk_hood",
+        "shoulder": "sea_silk_mantle",
+        "chest": "sea_silk_robe",
+        "feet": "sea_silk_slippers"
+      },
+      "roles": {
+        "head": "caster",
+        "shoulder": "caster",
+        "chest": "caster",
+        "feet": "caster"
+      }
+    },
     "craft_shadowsilk_caster_4": {
       "name": "Shadowsilk Regalia",
       "crafted": true,
@@ -903,6 +999,56 @@
         "chest": "caster",
         "hands": "caster",
         "waist": "caster"
+      }
+    },
+    "craft_tidewoven_healer_6": {
+      "name": "Tidewoven Raiment",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Tidewoven",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "head": "Tidewoven Cowl",
+        "hands": "Tidewoven Gloves",
+        "chest": "Tidewoven Robe",
+        "waist": "Tidewoven Sash"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "head": "sea_tidewoven_cowl",
+        "hands": "sea_tidewoven_gloves",
+        "chest": "sea_tidewoven_robe",
+        "waist": "sea_tidewoven_sash"
+      },
+      "roles": {
+        "head": "healer",
+        "hands": "healer",
+        "chest": "healer",
+        "waist": "healer"
       }
     },
     "craft_umbral_caster_6": {
@@ -1175,6 +1321,45 @@
         "shoulder": "agility"
       }
     },
+    "craft_deephide_tank_6": {
+      "name": "Deephide Bulwark",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Deephide",
+      "lean": "tank",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Deephide Chestguard",
+        "head": "Deephide Helm",
+        "legs": "Deephide Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 24
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_dodge",
+            "chance": 25,
+            "icd": 3,
+            "heal_flat": 44,
+            "describe": "When you dodge, you have a chance to shake it off and heal for 44."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "sea_deephide_chestguard",
+        "head": "sea_deephide_helm",
+        "legs": "sea_deephide_leggings"
+      },
+      "roles": {
+        "chest": "tank",
+        "head": "tank",
+        "legs": "tank"
+      }
+    },
     "craft_duskfang_agility_5": {
       "name": "Duskfang Harness",
       "crafted": true,
@@ -1432,6 +1617,56 @@
         "hands": "agi_hybrid",
         "head": "agility",
         "legs": "agi_hybrid"
+      }
+    },
+    "craft_kelpweave_healer_6": {
+      "name": "Kelpweave Raiment",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Kelpweave",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "feet": "Kelpweave Boots",
+        "hands": "Kelpweave Gloves",
+        "shoulder": "Kelpweave Spaulders",
+        "chest": "Kelpweave Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "sea_kelpweave_boots",
+        "hands": "sea_kelpweave_gloves",
+        "shoulder": "sea_kelpweave_spaulders",
+        "chest": "sea_kelpweave_vest"
+      },
+      "roles": {
+        "feet": "healer",
+        "hands": "healer",
+        "shoulder": "healer",
+        "chest": "healer"
       }
     },
     "craft_lifebinder_healer_6": {
@@ -1750,6 +1985,53 @@
         "head": "agility"
       }
     },
+    "craft_sharkskin_agility_6": {
+      "name": "Sharkskin Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Sharkskin",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "feet": "Sharkskin Boots",
+        "head": "Sharkskin Hood",
+        "chest": "Sharkskin Jerkin",
+        "legs": "Sharkskin Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "sea_sharkskin_boots",
+        "head": "sea_sharkskin_hood",
+        "chest": "sea_sharkskin_jerkin",
+        "legs": "sea_sharkskin_leggings"
+      },
+      "roles": {
+        "feet": "agility",
+        "head": "agility",
+        "chest": "agility",
+        "legs": "agility"
+      }
+    },
     "craft_soulbrand_agi_hybrid_6": {
       "name": "Soulbrand Garb",
       "crafted": true,
@@ -1787,6 +2069,53 @@
         "hands": "agi_hybrid",
         "shoulder": "agi_hybrid",
         "waist": "agi_hybrid"
+      }
+    },
+    "craft_stingray_agility_6": {
+      "name": "Stingray Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Stingray",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "waist": "Stingray Belt",
+        "hands": "Stingray Grips",
+        "head": "Stingray Helm",
+        "legs": "Stingray Trousers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "waist": "sea_stingray_belt",
+        "hands": "sea_stingray_grips",
+        "head": "sea_stingray_helm",
+        "legs": "sea_stingray_trousers"
+      },
+      "roles": {
+        "waist": "agility",
+        "hands": "agility",
+        "head": "agility",
+        "legs": "agility"
       }
     },
     "craft_thick_agility_3": {
@@ -1999,6 +2328,46 @@
         "shoulder": "agi_hybrid",
         "chest": "agility",
         "wrist": "agility"
+      }
+    },
+    "craft_brinecall_caster_6": {
+      "name": "Brinecall Regalia",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Brinecall",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "hands": "Brinecall Gloves",
+        "legs": "Brinecall Leggings",
+        "chest": "Brinecall Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Brinecall for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "sea_brinecall_gloves",
+        "legs": "sea_brinecall_leggings",
+        "chest": "sea_brinecall_vest"
+      },
+      "roles": {
+        "hands": "caster",
+        "legs": "caster",
+        "chest": "caster"
       }
     },
     "craft_bronze_agility_2": {
@@ -2505,6 +2874,56 @@
         "head": "str_hybrid"
       }
     },
+    "craft_leviathan_healer_6": {
+      "name": "Leviathan Scale Raiment",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Leviathan",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "feet": "Leviathan Scale Boots",
+        "waist": "Leviathan Scale Girdle",
+        "chest": "Leviathan Scale Hauberk",
+        "shoulder": "Leviathan Scale Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "sea_leviathan_boots",
+        "waist": "sea_leviathan_girdle",
+        "chest": "sea_leviathan_hauberk",
+        "shoulder": "sea_leviathan_mantle"
+      },
+      "roles": {
+        "feet": "healer",
+        "waist": "healer",
+        "chest": "healer",
+        "shoulder": "healer"
+      }
+    },
     "craft_living_healer_2": {
       "name": "Living Copper Raiment",
       "crafted": true,
@@ -2728,6 +3147,53 @@
         "waist": "str_hybrid",
         "legs": "str_hybrid",
         "feet": "str_hybrid"
+      }
+    },
+    "craft_reefscale_agi_hybrid_6": {
+      "name": "Reefscale Garb",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Reefscale",
+      "lean": "agi_hybrid",
+      "required_level": 60,
+      "pieces": {
+        "head": "Reefscale Coif",
+        "hands": "Reefscale Gauntlets",
+        "legs": "Reefscale Leggings",
+        "chest": "Reefscale Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 40
+          }
+        },
+        "3": {
+          "stats": {
+            "intellect": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "head": "sea_reefscale_coif",
+        "hands": "sea_reefscale_gauntlets",
+        "legs": "sea_reefscale_leggings",
+        "chest": "sea_reefscale_vest"
+      },
+      "roles": {
+        "head": "agi_hybrid",
+        "hands": "agi_hybrid",
+        "legs": "agi_hybrid",
+        "chest": "agi_hybrid"
       }
     },
     "craft_tidemother_healer_6": {
@@ -3055,6 +3521,53 @@
         "feet": "strength"
       }
     },
+    "craft_brinesilver_tank_6": {
+      "name": "Brinesilver Bulwark",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Brinesilver",
+      "lean": "tank",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Brinesilver Breastplate",
+        "head": "Brinesilver Helm",
+        "legs": "Brinesilver Legguards",
+        "feet": "Brinesilver Sabatons"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 24
+          }
+        },
+        "3": {
+          "stats": {
+            "defense_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_dodge",
+            "chance": 25,
+            "icd": 3,
+            "heal_flat": 44,
+            "describe": "When you dodge, you have a chance to shake it off and heal for 44."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "sea_brinesilver_breastplate",
+        "head": "sea_brinesilver_helm",
+        "legs": "sea_brinesilver_legguards",
+        "feet": "sea_brinesilver_sabatons"
+      },
+      "roles": {
+        "chest": "tank",
+        "head": "tank",
+        "legs": "tank",
+        "feet": "tank"
+      }
+    },
     "craft_bronze_strength_2": {
       "name": "Bronze Battlegear",
       "crafted": true,
@@ -3189,6 +3702,45 @@
         "shoulder": "tank"
       }
     },
+    "craft_coralforged_str_hybrid_6": {
+      "name": "Coralforged Warplate",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Coralforged",
+      "lean": "str_hybrid",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Coralforged Breastplate",
+        "hands": "Coralforged Gauntlets",
+        "head": "Coralforged Helm"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 40
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "sea_coralforged_breastplate",
+        "hands": "sea_coralforged_gauntlets",
+        "head": "sea_coralforged_helm"
+      },
+      "roles": {
+        "chest": "str_hybrid",
+        "hands": "str_hybrid",
+        "head": "str_hybrid"
+      }
+    },
     "craft_dark_strength_4": {
       "name": "Dark Iron Battlegear",
       "crafted": true,
@@ -3290,6 +3842,56 @@
         "hands": "str_hybrid",
         "waist": "str_hybrid",
         "wrist": "str_hybrid"
+      }
+    },
+    "craft_deepfire_healer_6": {
+      "name": "Deepfire Raiment",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Deepfire",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "head": "Deepfire Crown",
+        "hands": "Deepfire Gauntlets",
+        "legs": "Deepfire Greaves",
+        "chest": "Deepfire Vestplate"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "head": "sea_deepfire_crown",
+        "hands": "sea_deepfire_gauntlets",
+        "legs": "sea_deepfire_greaves",
+        "chest": "sea_deepfire_vestplate"
+      },
+      "roles": {
+        "head": "healer",
+        "hands": "healer",
+        "legs": "healer",
+        "chest": "healer"
       }
     },
     "craft_elementium_strength_5": {
@@ -3555,12 +4157,12 @@
         "feet": "strength"
       }
     },
-    "craft_iron_strength_3": {
-      "name": "Iron Battlegear",
+    "craft_iron_str_hybrid_3": {
+      "name": "Iron Warplate",
       "crafted": true,
       "armor_type": "plate",
       "material": "Iron",
-      "lean": "strength",
+      "lean": "str_hybrid",
       "required_level": 32,
       "pieces": {
         "legs": "Iron Crusader Leggings",
@@ -3571,30 +4173,21 @@
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 30
+            "attack_power": 21
           }
         },
         "3": {
           "stats": {
-            "hit_rating": 6
+            "intellect": 6
           }
         },
         "4": {
           "proc": {
-            "trigger": "on_weapon_swing",
+            "trigger": "on_damage_cast",
             "chance": 10,
             "icd": 3,
-            "apply_effect": {
-              "effect_id": "cs_craft_iron_strength_3",
-              "name": "Deep Cut",
-              "effect_type": "dot",
-              "duration": 3,
-              "potency": 9,
-              "damage_school": "physical",
-              "power_coef": 0.2,
-              "on_target": true
-            },
-            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
           }
         }
       },
@@ -3611,8 +4204,8 @@
         "hands": "strength"
       }
     },
-    "craft_iron_strength_3_2": {
-      "name": "Iron Warplate",
+    "craft_iron_strength_3": {
+      "name": "Iron Battlegear",
       "crafted": true,
       "armor_type": "plate",
       "material": "Iron",
@@ -3641,7 +4234,7 @@
             "chance": 10,
             "icd": 3,
             "apply_effect": {
-              "effect_id": "cs_craft_iron_strength_3_2",
+              "effect_id": "cs_craft_iron_strength_3",
               "name": "Deep Cut",
               "effect_type": "dot",
               "duration": 3,
@@ -3745,6 +4338,62 @@
         "chest": "caster",
         "head": "caster",
         "legs": "caster"
+      }
+    },
+    "craft_reefiron_strength_6": {
+      "name": "Reefiron Battlegear",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Reefiron",
+      "lean": "strength",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Reefiron Breastplate",
+        "hands": "Reefiron Gauntlets",
+        "head": "Reefiron Helm",
+        "legs": "Reefiron Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "cs_craft_reefiron_strength_6",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 16,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "sea_reefiron_breastplate",
+        "hands": "sea_reefiron_gauntlets",
+        "head": "sea_reefiron_helm",
+        "legs": "sea_reefiron_legplates"
+      },
+      "roles": {
+        "chest": "strength",
+        "hands": "strength",
+        "head": "strength",
+        "legs": "strength"
       }
     },
     "craft_sanctified_healer_3": {
@@ -3876,12 +4525,12 @@
         "feet": "strength"
       }
     },
-    "craft_truesilver_strength_4": {
-      "name": "Truesilver Battlegear",
+    "craft_truesilver_str_hybrid_4": {
+      "name": "Truesilver Warplate",
       "crafted": true,
       "armor_type": "plate",
       "material": "Truesilver",
-      "lean": "strength",
+      "lean": "str_hybrid",
       "required_level": 48,
       "pieces": {
         "head": "Truesilver Helm",
@@ -3892,30 +4541,21 @@
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 45
+            "attack_power": 32
           }
         },
         "3": {
           "stats": {
-            "hit_rating": 10
+            "intellect": 10
           }
         },
         "4": {
           "proc": {
-            "trigger": "on_weapon_swing",
+            "trigger": "on_damage_cast",
             "chance": 10,
             "icd": 3,
-            "apply_effect": {
-              "effect_id": "cs_craft_truesilver_strength_4",
-              "name": "Deep Cut",
-              "effect_type": "dot",
-              "duration": 3,
-              "potency": 13,
-              "damage_school": "physical",
-              "power_coef": 0.2,
-              "on_target": true
-            },
-            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
           }
         }
       },
