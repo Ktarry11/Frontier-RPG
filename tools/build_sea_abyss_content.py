@@ -124,7 +124,7 @@ TABLES = {
             "The Vent Fields": {"Vent Crawler": 5, "Smoker Elemental": 3, "The Vent King": 0, LURE: 0},
             "The Rift": {"Gulper Eel": 4, "Darklight Siphonophore": 3, LURE: 0},
             "The Sinkholes": {"Drowned Deepcaller": 4, "Gulper Eel": 3, LURE: 0},
-            "The Trench Mouth": {"Drowned Deepcaller": 4, "Abyssal Lanternfish": 3, LURE: 0},
+            "The Trench Mouth": {"Drowned Deepcaller": 4, "Abyssal Lanternfish": 3, "Drowned Thrall": 2, LURE: 0},  # thralls climb up out of the trench (and drop cloth)
         },
     },
     TRENCH: {
