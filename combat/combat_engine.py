@@ -1920,7 +1920,13 @@ class CombatEngine:
             from entities.skinning_drops import roll_leather
             from world.gathering_manager import get_gathering_node_manager, TIER_SKILL_CAPS
             gm = get_gathering_node_manager()
+            from entities.skinning_drops import skill_to_skin, SKINNABLE, classify as _skin_class
             for enemy in self.enemies:
+                _need = skill_to_skin(getattr(enemy, "level", 1))
+                if (self.player.knows_profession("skinning") and _skin_class(getattr(enemy, "name", ""))[0] in SKINNABLE
+                        and self.player.profession_skills.get("skinning", 0) < _need):
+                    self.combat_log.append(f"Requires Skinning ({_need}) to skin {enemy.name}.")
+                    continue
                 for material_id, qty in roll_leather(enemy, player=self.player):
                     mat = gm.make_material_instance(material_id)
                     if mat is None:
