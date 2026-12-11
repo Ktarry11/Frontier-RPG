@@ -1,5 +1,5 @@
 {
-  "_notes": "The leviathans, raid level (tools/build_leviathan_raids.py): two of eight a kill, every piece epic at item level 75.",
+  "_notes": "The leviathans, raid level (tools/build_leviathan_raids.py): three of eleven a kill, every piece epic at item level 75.",
   "Grandmother Coil": [
     {
       "name": "Grandmother's Patience",
@@ -130,7 +130,7 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
         "stamina": 56
       },
@@ -297,6 +297,85 @@
         },
         "describe": "Your critical strikes have a chance to restore 90 mana as the Eye looks back."
       }
+    },
+    {
+      "name": "The Hundred-Year Heart",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 44
+      },
+      "secondary_stats": {
+        "defense_rating": 36,
+        "nature_resistance": 6
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "Her heart, or a stone that grew where it used to be. It beats about once an hour.",
+      "identity": "tank",
+      "icon_id": "gear_epic_trinket_2",
+      "item_id": "lev_the_hundred_year_heart",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 6,
+        "heal_flat": 300,
+        "describe": "When you're struck, you have a chance to take a Slow, Old Breath that heals you for 300."
+      }
+    },
+    {
+      "name": "Coilback Spaulders",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 51,
+        "intellect": 37
+      },
+      "secondary_stats": {
+        "attack_power": 66,
+        "haste": 17,
+        "nature_resistance": 8
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Two of her ridge-plates, still green at the edges where the kelp grew into them.",
+      "identity": "earthen",
+      "icon_id": "gear_epic_shoulder_mail_1",
+      "item_id": "lev_coilback_spaulders"
+    },
+    {
+      "name": "Bellmoor Mourning Cuffs",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 34,
+        "spirit": 28
+      },
+      "secondary_stats": {
+        "spell_power": 69,
+        "nature_resistance": 5
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 25900,
+      "flavor_text": "Bellmoor's weavers wore these to ring the drowned bell. They'd like you to keep them now.",
+      "identity": "spirit_caster",
+      "icon_id": "gear_epic_wrist_cloth_1",
+      "item_id": "lev_bellmoor_mourning_cuffs"
     }
   ],
   "The Pale Shark": [
@@ -390,7 +469,7 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
         "stamina": 37
       },
@@ -596,6 +675,102 @@
         "school": "physical",
         "describe": "Your critical strikes have a chance to open a Bleeding Bite for 70 physical damage."
       }
+    },
+    {
+      "name": "Ampulla of the Pale Shark",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {},
+      "secondary_stats": {
+        "attack_power": 60,
+        "hit_rating": 20,
+        "frost_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "The little jelly-filled pore she felt your heartbeat through. Now it feels theirs.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_trinket_3",
+      "item_id": "lev_ampulla_of_the_pale_shark",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 6,
+        "apply_effect": {
+          "effect_id": "lev_smell_blood",
+          "name": "Smell Blood",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "crit_chance_physical": 60
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to make you Smell Blood: 60 Crit Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Reef Wall Legplates",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 59,
+        "stamina": 46
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 38,
+        "frost_resistance": 10
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Cut to climb the wall in. The knees are scraped white from a hundred switchbacks.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_legs_plate_1",
+      "item_id": "lev_reef_wall_legplates"
+    },
+    {
+      "name": "Finless Grips",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "frost_spell_power": 72,
+        "crit_chance_spell": 24,
+        "frost_resistance": 6
+      },
+      "armor_value": 211,
+      "required_level": 60,
+      "sell_price": 33670,
+      "flavor_text": "Sewn from the stub where the Deepcallers took her fin. They're never quite warm.",
+      "identity": "frost",
+      "icon_id": "gear_epic_hands_cloth_1",
+      "item_id": "lev_finless_grips",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 200
+        },
+        "describe": "Your killing blows restore 200 mana as you feed."
+      }
     }
   ],
   "The Lure": [
@@ -714,7 +889,7 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "shield",
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
         "intellect": 26
       },
@@ -879,6 +1054,106 @@
         },
         "describe": "Your spells have a chance to give back 150 mana of Borrowed Light."
       }
+    },
+    {
+      "name": "The Second Light",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 8,
+        "arcane_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "She had two. Nobody ever saw the second one, because everybody who did was already swimming toward it.",
+      "identity": "healer",
+      "icon_id": "gear_epic_trinket_2",
+      "item_id": "lev_the_second_light",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_flicker_faster",
+          "name": "Flicker Faster",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 60
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to make you Flicker Faster: 60 Haste Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Angler's Veil",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 111,
+        "spell_penetration": 40,
+        "arcane_resistance": 8
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A hood of her lit skin. Lastglow's children say whoever wears it is easy to find in the dark.",
+      "identity": "arcane",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "lev_anglers_veil",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 8,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 100
+        },
+        "describe": "Your damaging spells have a chance to light a Lamp in the Dark, restoring 100 mana."
+      }
+    },
+    {
+      "name": "Filament Needle",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 33
+      },
+      "secondary_stats": {
+        "spell_power": 112,
+        "haste": 37,
+        "arcane_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 49210,
+      "flavor_text": "A single lit thread from her lure, hardened in deepglass. It hums when you cast.",
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_dagger_3",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "lev_filament_needle"
     }
   ],
   "The Trench Ghost": [
@@ -1096,7 +1371,7 @@
       "rarity": "epic",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
         "stamina": 49
       },
@@ -1152,6 +1427,101 @@
       "identity": "strength_hit",
       "icon_id": "gear_epic_ring_3",
       "item_id": "lev_pale_lamp_band"
+    },
+    {
+      "name": "Lantern Swallowed Whole",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 84,
+        "spell_penetration": 38,
+        "shadow_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "The Oaren lamp she swallowed, still burning in a twist of her gut. It's warmer than you'd think.",
+      "identity": "shadow",
+      "icon_id": "gear_epic_trinket_2",
+      "item_id": "lev_lantern_swallowed_whole",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "damage_flat": 120,
+        "school": "shadow",
+        "describe": "Your damaging spells have a chance to let out the Swallowed Light for 120 shadow damage."
+      }
+    },
+    {
+      "name": "Pale Ribcage Pauldrons",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 20,
+        "block_value": 30,
+        "frost_resistance": 6,
+        "shadow_resistance": 6
+      },
+      "armor_value": 1240,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Two of her ribs, bent round a steel frame. When something hits them, they close.",
+      "identity": "tank",
+      "icon_id": "gear_epic_shoulder_plate_1",
+      "item_id": "lev_pale_ribcage_pauldrons",
+      "proc": {
+        "trigger": "on_block",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_ribs_close",
+          "name": "The Ribs Close",
+          "effect_type": "buff",
+          "duration": 2,
+          "stat_mods": {
+            "armor_pct": 20
+          },
+          "on_target": false
+        },
+        "describe": "When you block, you have a chance to close The Ribs: 20% more armour for 2 turns."
+      }
+    },
+    {
+      "name": "Trench-Walker Breeches",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 37,
+        "spirit": 37
+      },
+      "secondary_stats": {
+        "healing_power": 120,
+        "shadow_resistance": 8
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Lastglow's wardens wear them to walk the trench floor. They've never been dry.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_legs_leather_1",
+      "item_id": "lev_trench_walker_breeches"
     }
   ]
 }
