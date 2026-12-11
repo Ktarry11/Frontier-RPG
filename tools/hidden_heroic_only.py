@@ -121,4 +121,16 @@ HIDDEN_HEROIC_ONLY = {
                "Black and white flight feathers, wide enough to ride the wind on.", "frontier"),
     "The Ash-Flow": ("hh_ash_flow_greaves", "Ash-Flow Greaves", "feet", "armor", "leather", "strength",
                      "The soles are still hot. You'll want thick socks.", "frontier"),
+    # ---- the sea's skull zones (68)
+    "The Abaia": ("hh_abaias_coil", "Abaia's Coil", "waist", "armor", "mail", "mail_caster",
+                  "Eel-hide wound three times round, and it still flexes when there's water near.", "skull"),
+    "The Bakunawa": ("hh_moon_eaters_grips", "Moon-Eater's Grips", "hands", "armor", "leather", "wildheart",
+                     "Pale scale on the palms, and they're never warmer than moonlight.", "skull"),
+    "The Umibozu": ("hh_sea_monks_bindings", "Sea-Monk's Bindings", "wrist", "armor", "cloth", "shadow",
+                    "Black silk that never dries, and the ink comes off on your hands.", "skull"),
+    "The Taniwha": ("hh_taniwha_scale_legguards", "Taniwha-Scale Legguards", "legs", "armor", "plate",
+                    "plate_healer", "Green as pounamu, and no current has ever moved them an inch.", "skull"),
+    # ---- the sea's frontier (69)
+    "The Bloop": ("hh_hush_of_the_hadal_deep", "Hush of the Hadal Deep", "chest", "armor", "cloth", "frost",
+                  "Cold enough to hold a sound in, and now and then it lets one out.", "frontier"),
 }
