@@ -61,12 +61,13 @@ def _play(qm):
     try:
         for qid in saved:
             qm.quests[qid].status = QuestStatus.NOT_STARTED
-        if quest_mail.process(1.0, _Party(_Hero(59)), Mailbox(), qm):
+        # other letters (tools/build_mail_calls.py, levels 31-51) rightly arrive at 59; only Grindla's must wait
+        if LETTER in (quest_mail.process(1.0, _Party(_Hero(59)), Mailbox(), qm) or []):
             bad.append("the letter came at level 59")
         box = Mailbox()
         if LETTER not in (quest_mail.process(2.0, _Party(_Hero(60)), box, qm) or []):
             bad.append("the letter didn't come at level 60")
-        if quest_mail.process(3.0, _Party(_Hero(60)), box, qm):
+        if LETTER in (quest_mail.process(3.0, _Party(_Hero(60)), box, qm) or []):
             bad.append("the letter came twice")
         if not zone_gates.door_refusal(*BOAT):
             bad.append("the salvage boat sails before the letter's quest is taken")
