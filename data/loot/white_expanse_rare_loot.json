@@ -9,11 +9,9 @@
       "required_level": 3,
       "primary_stats": {
         "stamina": 2,
-        "agility": 1
+        "agility": 2
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 16,
       "stat_template": "agi_physical",
@@ -45,14 +43,18 @@
       "rarity": "rare",
       "required_level": 3,
       "primary_stats": {
-        "intellect": 2,
-        "spirit": 3
+        "intellect": 1,
+        "spirit": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5
+      },
       "armor_type": "cloth",
       "armor_value": 9,
       "stat_template": "spi_healer",
-      "item_id": "wei_faded_field_robe"
+      "item_id": "wei_faded_field_robe",
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Crystal-Eyed Wristguards",
@@ -163,7 +165,7 @@
         "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 5,
+        "healing_power": 2,
         "mp5": 1
       },
       "armor_type": "plate",
@@ -231,12 +233,9 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "stamina": 2
+        "stamina": 4
       },
-      "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "stat_template": "str_physical",
       "item_id": "wei_thunderwing_cloak",
       "identity": "tank_any",

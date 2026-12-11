@@ -505,29 +505,37 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 46,
-        "intellect": 27
+        "intellect": 36
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "hit_rating": 24,
+        "healing_power": 95,
+        "mp5": 8,
         "frost_resistance": 10
       },
       "armor_value": 977,
       "required_level": 60,
       "sell_price": 51800,
       "flavor_text": "Scale as white as she was. On the wall it's very hard to see the wearer against the blue.",
-      "identity": "hunter",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_chest_mail_1",
       "item_id": "lev_ghost_shark_hauberk",
       "proc": {
-        "trigger": "on_kill",
-        "chance": 100,
-        "icd": 2,
-        "heal_flat": 220,
-        "describe": "Your killing blows set off a Feeding Frenzy that heals you for 220."
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_feeding_frenzy",
+          "name": "Feeding Frenzy",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to set off a Feeding Frenzy: 45 Haste Rating for 3 turns."
       }
     },
     {
@@ -650,30 +658,28 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 24,
-        "stamina": 7
+        "intellect": 22
       },
       "secondary_stats": {
-        "attack_power": 42,
-        "crit_chance_physical": 17,
+        "healing_power": 63,
+        "mp5": 4,
         "frost_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 31080,
       "flavor_text": "Three teeth on a sealskin cord. Malia wears the fourth.",
-      "identity": "rogue_crit",
+      "identity": "healer",
       "icon_id": "gear_epic_neck_3",
       "item_id": "lev_sharks_tooth_choker",
       "proc": {
-        "trigger": "on_crit",
-        "chance": 20,
-        "icd": 3,
-        "damage_flat": 70,
-        "school": "physical",
-        "describe": "Your critical strikes have a chance to open a Bleeding Bite for 70 physical damage."
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "smart_heal_pct": 25,
+        "describe": "Your heals have a chance to Pass the Tooth, sending 25% as much again to your most wounded ally."
       }
     },
     {
@@ -965,37 +971,29 @@
       "rarity": "epic",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "intellect": 36
+        "stamina": 72
       },
       "secondary_stats": {
-        "healing_power": 95,
-        "mp5": 8,
+        "defense_rating": 53,
+        "parry_rating": 38,
         "arcane_resistance": 10
       },
       "armor_value": 1465,
       "required_level": 60,
       "sell_price": 51800,
       "flavor_text": "Hinged like her jaw, so they open wide and close tight.",
-      "identity": "plate_healer",
+      "identity": "tank",
       "icon_id": "gear_epic_legs_plate_1",
       "item_id": "lev_gulf_jaw_greaves",
       "proc": {
-        "trigger": "on_heal_cast",
-        "chance": 10,
-        "icd": 3,
-        "apply_effect": {
-          "effect_id": "lev_open_wide",
-          "name": "Open Wide",
-          "effect_type": "buff",
-          "duration": 3,
-          "stat_mods": {
-            "haste": 45
-          },
-          "on_target": false
-        },
-        "describe": "Your heals have a chance to grant 45 Haste Rating for 3 turns."
+        "trigger": "on_parry",
+        "chance": 25,
+        "icd": 2,
+        "damage_flat": 90,
+        "school": "physical",
+        "describe": "When you parry, you have a chance to Snap Shut on your attacker for 90 physical damage."
       }
     },
     {
@@ -1005,20 +1003,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "intellect": 31
+        "agility": 40,
+        "intellect": 27
       },
       "secondary_stats": {
-        "healing_power": 93,
-        "haste": 14,
+        "attack_power": 62,
         "arcane_resistance": 6
       },
       "armor_value": 676,
       "required_level": 60,
       "sell_price": 28490,
       "flavor_text": "The stalk she dangled her light from, braided into a belt that never tangles.",
-      "identity": "tide_healer",
+      "identity": "hunter",
       "icon_id": "gear_epic_waist_mail_1",
       "item_id": "lev_bait_line_cord"
     },
@@ -1029,30 +1027,37 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "int_caster",
-      "primary_stats": {},
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 32
+      },
       "secondary_stats": {
-        "spell_power": 82,
-        "haste": 40,
-        "spell_penetration": 34,
+        "attack_power": 56,
+        "haste": 16,
         "arcane_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 31080,
       "flavor_text": "A tiny lit pearl from her throat. It flickers faster when there's danger.",
-      "identity": "haste_caster",
+      "identity": "agility",
       "icon_id": "gear_epic_ring_2",
       "item_id": "lev_lure_lit_signet",
       "proc": {
-        "trigger": "on_cast",
-        "chance": 8,
-        "icd": 4,
-        "grant_resource": {
-          "resource": "mana",
-          "amount": 150
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_borrowed_light",
+          "name": "Borrowed Light",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 45
+          },
+          "on_target": false
         },
-        "describe": "Your spells have a chance to give back 150 mana of Borrowed Light."
+        "describe": "Your critical strikes have a chance to flicker with Borrowed Light: 45 Haste Rating for 3 turns."
       }
     },
     {
@@ -1347,20 +1352,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 36,
-        "intellect": 31
+        "intellect": 38
       },
       "secondary_stats": {
-        "attack_power": 61,
+        "healing_power": 86,
+        "haste": 14,
         "frost_resistance": 8
       },
       "armor_value": 676,
       "required_level": 60,
       "sell_price": 33670,
       "flavor_text": "Lastglow's wardens made them from her fin-bones, and they gave them away because nobody would wear them.",
-      "identity": "earthen",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_hands_mail_1",
       "item_id": "lev_trench_wardens_gauntlets"
     },
@@ -1411,20 +1416,20 @@
       "rarity": "epic",
       "armor_type": "accessory",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "strength": 37
+        "intellect": 32
       },
       "secondary_stats": {
-        "hit_rating": 26,
-        "attack_power": 37,
+        "spell_power": 74,
+        "haste": 27,
         "shadow_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 31080,
       "flavor_text": "A ring of her bone round a speck of Oaren light that she swallowed and never put out.",
-      "identity": "strength_hit",
+      "identity": "haste_caster",
       "icon_id": "gear_epic_ring_3",
       "item_id": "lev_pale_lamp_band"
     },

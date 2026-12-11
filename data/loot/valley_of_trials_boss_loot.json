@@ -68,12 +68,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "intellect": 3,
-        "stamina": 3
+        "intellect": 1,
+        "spirit": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6
+      },
       "armor_type": "cloth",
-      "armor_value": 13
+      "armor_value": 13,
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Coven Ritual Dagger",
@@ -99,11 +104,9 @@
       "required_level": 5,
       "primary_stats": {
         "stamina": 2,
-        "strength": 1
+        "strength": 3
       },
-      "secondary_stats": {
-        "defense_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "plate",
       "armor_value": 43,
       "identity": "tank",
@@ -154,7 +157,7 @@
         "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 5,
+        "healing_power": 2,
         "mp5": 1
       },
       "armor_type": "mail",
@@ -297,11 +300,9 @@
       "required_level": 5,
       "primary_stats": {
         "stamina": 2,
-        "agility": 1
+        "agility": 3
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 18,
       "identity": "bear",
@@ -315,9 +316,12 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "spirit": 3
+        "stamina": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {},
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Sandfang": [
@@ -329,11 +333,9 @@
       "required_level": 5,
       "primary_stats": {
         "stamina": 3,
-        "agility": 2
+        "agility": 3
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 22,
       "identity": "bear",
@@ -365,7 +367,7 @@
         "intellect": 1
       },
       "secondary_stats": {
-        "healing_power": 4,
+        "healing_power": 1,
         "mp5": 1
       },
       "armor_type": "mail",
@@ -413,12 +415,9 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "stamina": 3
+        "stamina": 4
       },
-      "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "identity": "tank_any",
       "stat_template": "str_physical",
       "spread_role": "tank"
