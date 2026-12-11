@@ -5285,6 +5285,1903 @@
       ],
       "source": "trainer",
       "sea": true
+    },
+    "ench_ring_greater_strength": {
+      "name": "Enchant Ring: Greater Strength",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 174,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_strength"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        174,
+        179,
+        184,
+        189
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_agility": {
+      "name": "Enchant Ring: Greater Agility",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 176,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_agility"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        176,
+        181,
+        186,
+        191
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_intellect": {
+      "name": "Enchant Ring: Greater Intellect",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 178,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_intellect"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        178,
+        183,
+        188,
+        193
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_spell_power": {
+      "name": "Enchant Ring: Greater Spell Power",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 180,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_spell_power"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        180,
+        185,
+        190,
+        195
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_healing": {
+      "name": "Enchant Ring: Greater Healing",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 182,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_healing"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        182,
+        187,
+        192,
+        197
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_stamina": {
+      "name": "Enchant Ring: Greater Stamina",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 184,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_stamina"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        184,
+        189,
+        194,
+        199
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_greater_valor": {
+      "name": "Enchant Ring: Greater Valor",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 186,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_valor"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        186,
+        191,
+        196,
+        201
+      ],
+      "source": "drop"
+    },
+    "ench_ring_greater_wildheart": {
+      "name": "Enchant Ring: Greater Wildheart",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 188,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_greater_wildheart"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        188,
+        193,
+        198,
+        203
+      ],
+      "source": "drop"
+    },
+    "ench_ring_superior_strength": {
+      "name": "Enchant Ring: Superior Strength",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 229,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_strength"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        229,
+        234,
+        239,
+        244
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_agility": {
+      "name": "Enchant Ring: Superior Agility",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 231,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_agility"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        231,
+        236,
+        241,
+        246
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_intellect": {
+      "name": "Enchant Ring: Superior Intellect",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 233,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_intellect"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        233,
+        238,
+        243,
+        248
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_spell_power": {
+      "name": "Enchant Ring: Superior Spell Power",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 235,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_spell_power"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        235,
+        240,
+        245,
+        250
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_healing": {
+      "name": "Enchant Ring: Superior Healing",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 237,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_healing"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        237,
+        242,
+        247,
+        252
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_stamina": {
+      "name": "Enchant Ring: Superior Stamina",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 239,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_stamina"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        239,
+        244,
+        249,
+        254
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_superior_valor": {
+      "name": "Enchant Ring: Superior Valor",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 241,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_valor"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        241,
+        246,
+        251,
+        256
+      ],
+      "source": "drop"
+    },
+    "ench_ring_superior_wildheart": {
+      "name": "Enchant Ring: Superior Wildheart",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 243,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_superior_wildheart"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        243,
+        248,
+        253,
+        258
+      ],
+      "source": "drop"
+    },
+    "ench_ring_major_strength": {
+      "name": "Enchant Ring: Major Strength",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 284,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_strength"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        284,
+        289,
+        294,
+        299
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_agility": {
+      "name": "Enchant Ring: Major Agility",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 286,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_agility"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        286,
+        291,
+        296,
+        301
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_intellect": {
+      "name": "Enchant Ring: Major Intellect",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_intellect"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        288,
+        293,
+        298,
+        303
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_spell_power": {
+      "name": "Enchant Ring: Major Spell Power",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 290,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_spell_power"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        290,
+        295,
+        300,
+        305
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_healing": {
+      "name": "Enchant Ring: Major Healing",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 292,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_healing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        292,
+        297,
+        302,
+        307
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_stamina": {
+      "name": "Enchant Ring: Major Stamina",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 294,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_stamina"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        294,
+        299,
+        304,
+        309
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_major_valor": {
+      "name": "Enchant Ring: Major Valor",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 296,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_valor"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        296,
+        301,
+        306,
+        311
+      ],
+      "source": "drop"
+    },
+    "ench_ring_major_wildheart": {
+      "name": "Enchant Ring: Major Wildheart",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 298,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_major_wildheart"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        298,
+        303,
+        308,
+        313
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_strength": {
+      "name": "Enchant Ring: Sovereign Strength",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_frost_giant_rime": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_strength"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_agility": {
+      "name": "Enchant Ring: Sovereign Agility",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_scorchglass_scale": 1
+      },
+      "skill_required": 307,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_agility"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        307,
+        312,
+        317,
+        322
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_intellect": {
+      "name": "Enchant Ring: Sovereign Intellect",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_fading_starglass": 1
+      },
+      "skill_required": 309,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_intellect"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        309,
+        314,
+        319,
+        324
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_sovereign_spell_power": {
+      "name": "Enchant Ring: Sovereign Spell Power",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_leyline_essence": 1
+      },
+      "skill_required": 311,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_spell_power"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        311,
+        316,
+        321,
+        326
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_healing": {
+      "name": "Enchant Ring: Sovereign Healing",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_court_pearl_comb": 1
+      },
+      "skill_required": 313,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_healing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        313,
+        318,
+        323,
+        328
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_stamina": {
+      "name": "Enchant Ring: Sovereign Stamina",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_winterfall_spirit_bead": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_stamina"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer"
+    },
+    "ench_ring_sovereign_valor": {
+      "name": "Enchant Ring: Sovereign Valor",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_frost_giant_rime": 1
+      },
+      "skill_required": 317,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_valor"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        317,
+        322,
+        327,
+        332
+      ],
+      "source": "drop"
+    },
+    "ench_ring_sovereign_wildheart": {
+      "name": "Enchant Ring: Sovereign Wildheart",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_scorchglass_scale": 1
+      },
+      "skill_required": 319,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_ring_sovereign_wildheart"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        319,
+        324,
+        329,
+        334
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_intellect": {
+      "name": "Enchant Off-Hand: Intellect",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 119,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_intellect"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        119,
+        124,
+        129,
+        134
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_spirit": {
+      "name": "Enchant Off-Hand: Spirit",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 121,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_spirit"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        121,
+        126,
+        131,
+        136
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_spell_power": {
+      "name": "Enchant Off-Hand: Spell Power",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 123,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_spell_power"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        123,
+        128,
+        133,
+        138
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_healing": {
+      "name": "Enchant Off-Hand: Healing",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 125,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_healing"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        125,
+        130,
+        135,
+        140
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_mana_regeneration": {
+      "name": "Enchant Off-Hand: Mana Regeneration",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 127,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_mana_regeneration"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        127,
+        132,
+        137,
+        142
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_sagacity": {
+      "name": "Enchant Off-Hand: Sagacity",
+      "inputs": {
+        "soul_dust": 4,
+        "greater_astral_essence": 1,
+        "large_glimmering_shard": 1
+      },
+      "skill_required": 129,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sagacity"
+      },
+      "tool": [
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        129,
+        134,
+        139,
+        144
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_greater_intellect": {
+      "name": "Enchant Off-Hand: Greater Intellect",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 174,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_intellect"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        174,
+        179,
+        184,
+        189
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_greater_spirit": {
+      "name": "Enchant Off-Hand: Greater Spirit",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 176,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_spirit"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        176,
+        181,
+        186,
+        191
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_greater_spell_power": {
+      "name": "Enchant Off-Hand: Greater Spell Power",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 178,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_spell_power"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        178,
+        183,
+        188,
+        193
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_greater_healing": {
+      "name": "Enchant Off-Hand: Greater Healing",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 180,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_healing"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        180,
+        185,
+        190,
+        195
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_greater_mana_regeneration": {
+      "name": "Enchant Off-Hand: Greater Mana Regeneration",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 182,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_mana_regeneration"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        182,
+        187,
+        192,
+        197
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_greater_sagacity": {
+      "name": "Enchant Off-Hand: Greater Sagacity",
+      "inputs": {
+        "vision_dust": 5,
+        "greater_mystic_essence": 1,
+        "large_glowing_shard": 1
+      },
+      "skill_required": 184,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_greater_sagacity"
+      },
+      "tool": [
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        184,
+        189,
+        194,
+        199
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_superior_intellect": {
+      "name": "Enchant Off-Hand: Superior Intellect",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 229,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_intellect"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        229,
+        234,
+        239,
+        244
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_superior_spirit": {
+      "name": "Enchant Off-Hand: Superior Spirit",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 231,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_spirit"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        231,
+        236,
+        241,
+        246
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_superior_spell_power": {
+      "name": "Enchant Off-Hand: Superior Spell Power",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 233,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_spell_power"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        233,
+        238,
+        243,
+        248
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_superior_healing": {
+      "name": "Enchant Off-Hand: Superior Healing",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 235,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_healing"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        235,
+        240,
+        245,
+        250
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_superior_mana_regeneration": {
+      "name": "Enchant Off-Hand: Superior Mana Regeneration",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 237,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_mana_regeneration"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        237,
+        242,
+        247,
+        252
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_superior_sagacity": {
+      "name": "Enchant Off-Hand: Superior Sagacity",
+      "inputs": {
+        "dream_dust": 6,
+        "greater_nether_essence": 1,
+        "large_radiant_shard": 1
+      },
+      "skill_required": 239,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_superior_sagacity"
+      },
+      "tool": [
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        239,
+        244,
+        249,
+        254
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_major_intellect": {
+      "name": "Enchant Off-Hand: Major Intellect",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 284,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_intellect"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        284,
+        289,
+        294,
+        299
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_major_spirit": {
+      "name": "Enchant Off-Hand: Major Spirit",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 286,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_spirit"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        286,
+        291,
+        296,
+        301
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_major_spell_power": {
+      "name": "Enchant Off-Hand: Major Spell Power",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_spell_power"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        288,
+        293,
+        298,
+        303
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_major_healing": {
+      "name": "Enchant Off-Hand: Major Healing",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 290,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_healing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        290,
+        295,
+        300,
+        305
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_major_mana_regeneration": {
+      "name": "Enchant Off-Hand: Major Mana Regeneration",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 292,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_mana_regeneration"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        292,
+        297,
+        302,
+        307
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_major_sagacity": {
+      "name": "Enchant Off-Hand: Major Sagacity",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1
+      },
+      "skill_required": 294,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_major_sagacity"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        294,
+        299,
+        304,
+        309
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_sovereign_intellect": {
+      "name": "Enchant Off-Hand: Sovereign Intellect",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_fading_starglass": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_intellect"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_sovereign_spirit": {
+      "name": "Enchant Off-Hand: Sovereign Spirit",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_spectral_ink": 1
+      },
+      "skill_required": 307,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_spirit"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        307,
+        312,
+        317,
+        322
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_sovereign_spell_power": {
+      "name": "Enchant Off-Hand: Sovereign Spell Power",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_leyline_essence": 1
+      },
+      "skill_required": 309,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_spell_power"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        309,
+        314,
+        319,
+        324
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_sovereign_healing": {
+      "name": "Enchant Off-Hand: Sovereign Healing",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_court_pearl_comb": 1
+      },
+      "skill_required": 311,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_healing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        311,
+        316,
+        321,
+        326
+      ],
+      "source": "drop"
+    },
+    "ench_off_hand_sovereign_mana_regeneration": {
+      "name": "Enchant Off-Hand: Sovereign Mana Regeneration",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_aether_cell": 1
+      },
+      "skill_required": 313,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_mana_regeneration"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        313,
+        318,
+        323,
+        328
+      ],
+      "source": "trainer"
+    },
+    "ench_off_hand_sovereign_sagacity": {
+      "name": "Enchant Off-Hand: Sovereign Sagacity",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_fading_starglass": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_off_hand_sovereign_sagacity"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "drop"
+    },
+    "ench_shield_sovereign_stamina": {
+      "name": "Enchant Shield: Sovereign Stamina",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_winterfall_spirit_bead": 1
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_sovereign_stamina"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "trainer"
+    },
+    "ench_shield_sovereign_blocking": {
+      "name": "Enchant Shield: Sovereign Blocking",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_dark_iron_rivet": 1
+      },
+      "skill_required": 307,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_sovereign_blocking"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        307,
+        312,
+        317,
+        322
+      ],
+      "source": "trainer"
+    },
+    "ench_shield_sovereign_warding": {
+      "name": "Enchant Shield: Sovereign Warding",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "mob_dark_iron_rivet": 1
+      },
+      "skill_required": 309,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_shield_sovereign_warding"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        309,
+        314,
+        319,
+        324
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_fiery": {
+      "name": "Enchant Weapon: Greater Fiery Weapon",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "crystal_emberglass": 3,
+        "mob_cauldron_slag_glass": 2
+      },
+      "skill_required": 306,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_fiery"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        306,
+        311,
+        316,
+        321
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_bladesong": {
+      "name": "Enchant Weapon: Greater Bladesong",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "crystal_azure": 3,
+        "mob_leyline_essence": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_bladesong"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_spellblade": {
+      "name": "Enchant Weapon: Greater Spellblade",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "crystal_arcane": 2,
+        "mob_aether_cell": 2
+      },
+      "skill_required": 310,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_spellblade"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        310,
+        315,
+        320,
+        325
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_lifestealing": {
+      "name": "Enchant Weapon: Greater Lifestealing",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "crystal_voidglass": 3,
+        "mob_putrid_ichor": 2
+      },
+      "skill_required": 312,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_lifestealing"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        312,
+        317,
+        322,
+        327
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_spellsurge": {
+      "name": "Enchant Weapon: Greater Spellsurge",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "crystal_tideglass": 3,
+        "mob_meltwater_core": 2
+      },
+      "skill_required": 314,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_spellsurge"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        314,
+        319,
+        324,
+        329
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_battlemaster": {
+      "name": "Enchant Weapon: Greater Battlemaster",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "herb_golden_sansam": 6,
+        "mob_ogre_knucklebone": 2
+      },
+      "skill_required": 316,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_battlemaster"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        316,
+        321,
+        326,
+        331
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_mongoose": {
+      "name": "Enchant Weapon: Mongoose",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1,
+        "herb_golden_sansam": 2,
+        "mob_hydra_bile": 1
+      },
+      "skill_required": 286,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_mongoose"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        286,
+        291,
+        296,
+        301
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_lifeward": {
+      "name": "Enchant Weapon: Lifeward",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1,
+        "herb_golden_sansam": 2,
+        "mob_court_pearl_comb": 1
+      },
+      "skill_required": 288,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_lifeward"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        288,
+        293,
+        298,
+        303
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_guardian": {
+      "name": "Enchant Weapon: Guardian",
+      "inputs": {
+        "illusion_dust": 7,
+        "greater_eternal_essence": 1,
+        "large_brilliant_shard": 1,
+        "herb_golden_sansam": 2,
+        "mob_dark_iron_rivet": 2
+      },
+      "skill_required": 289,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_guardian"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        289,
+        294,
+        299,
+        304
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_crusader": {
+      "name": "Enchant Weapon: Greater Crusader",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "herb_black_lotus": 2,
+        "mob_scarlet_insignia": 2
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_crusader"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_mongoose": {
+      "name": "Enchant Weapon: Greater Mongoose",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "herb_black_lotus": 1,
+        "mob_scorchglass_scale": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_mongoose"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_lifeward": {
+      "name": "Enchant Weapon: Greater Lifeward",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "herb_black_lotus": 1,
+        "mob_court_pearl_comb": 2
+      },
+      "skill_required": 321,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_lifeward"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        321,
+        326,
+        331,
+        336
+      ],
+      "source": "drop"
+    },
+    "ench_weapon_greater_guardian": {
+      "name": "Enchant Weapon: Greater Guardian",
+      "inputs": {
+        "umbral_dust": 8,
+        "eclipse_essence": 2,
+        "eclipse_shard": 1,
+        "herb_black_lotus": 1,
+        "mob_frost_giant_rime": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_weapon_greater_guardian"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "drop"
     }
   }
 }

@@ -185,6 +185,9 @@ def main():
     # Crafted gear sets: 3-4 pieces, never a class, bonuses on in order (tools/qa_crafted_sets.py)
     from qa_crafted_sets import findings as crafted_set_findings
     bad += [f"crafted sets: {x}" for x in crafted_set_findings()]
+    # Weapon enchantments in shapeshift forms (tools/qa_form_weapon_procs.py; Kyle: "MUST work in shape shift form")
+    from qa_form_weapon_procs import findings as form_proc_findings
+    bad += [f"form weapon procs: {x}" for x in form_proc_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
