@@ -33,6 +33,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ARMOR_KIT_SLOTS = ("chest", "legs", "hands", "feet")
 SLOT_GROUPS = {"wrist": "bracer", "feet": "boots", "hands": "gloves", "back": "cloak", "chest": "chest",
                "shoulder": "shoulder",
+               # every faction sells leg wraps at Revered and Exalted (tools/faction_enchants.py, 11 Dec 2026)
+               "legs": "legs",
                # Kyle, 11 Dec 2026: "Ring enchanting is fine" (tools/build_endgame_enchants.py)
                "ring": "ring", "ring1": "ring", "ring2": "ring"}
 #: a caster's off-hand that isn't a weapon takes its own enchantments (Kyle, 11 Dec 2026: "off hand enchants we
@@ -194,7 +196,7 @@ def label_of(e):
 def _where(group):
     return {"bracer": "bracers", "boots": "boots", "gloves": "gloves", "cloak": "cloaks",
             "chest": "chest armour", "shield": "shields", "weapon": "weapons",
-            "2h": "two-handed weapons", "shoulder": "shoulders",
+            "2h": "two-handed weapons", "shoulder": "shoulders", "legs": "legs",
             "armor_kit": "chest armour, legs, gloves or boots"}.get(group, group)
 
 
