@@ -232,6 +232,19 @@ DUNGEON_SHEETS = {
 CORAL_NAMES |= set(DUNGEON_SHEETS["dg2_tide_spire.png"] + DUNGEON_SHEETS["dg3_coral_throne.png"]
                    + DUNGEON_SHEETS["dg5_drowned_lantern.png"])
 SMOKY |= {"dg_ezra_vane", "dg_long_chain", "dg_smoulderheart", "dg_kettleheart", "dg_scald_sprite"}
+#: the sea mounts (Kyle's SM1 and SM2, 11 Dec 2026): 4 x 4, a column per mount, rows facing down, left, right, up,
+#: written to assets/mounts/<id>_<facing>.png. The manta's side rows came out as a whale, so its left and right are its
+#: top-down front view turned on the spot (it's seen from above, so a turned manta is still a manta).
+MOUNT_SHEETS = {
+    "sm1_deepcaller_mounts.png": ["deepcallers_green_sea_turtle", "deepcallers_bottlenose_dolphin",
+                                  "deepcallers_salvage_skiff", "deepcallers_tame_reef_shark"],
+    "sm2_oaren_mounts.png": ["oaren_great_seahorse", "oaren_lantern_jellyfish", "oaren_whale_calf",
+                             "oaren_glowing_manta"],
+}
+FACINGS = ("down", "left", "right", "up")
+TURNED = {"oaren_glowing_manta"}
+CORAL_NAMES |= {f"{m}_{f}" for ms in MOUNT_SHEETS.values() for m in ms for f in FACINGS}
+SMOKY |= {f"oaren_lantern_jellyfish_{f}" for f in FACINGS}
 
 
 def grid(sheet, cols, rows, names=None):
@@ -304,6 +317,18 @@ def main(preview=None):
         for name, im in zip(names, grid(Image.open(SRC / src), 3, 2, names)):
             im.save(cd / f"{name}.png")
             made[name] = im
+    md = ROOT / "assets/mounts"
+    for src, mounts in MOUNT_SHEETS.items():
+        if (SRC / src).exists():
+            names = [f"{m}_{f}" for f in FACINGS for m in mounts]
+            cut = dict(zip(names, grid(Image.open(SRC / src), 4, 4, names)))
+            for m in TURNED & set(mounts):
+                front = cut[f"{m}_down"]
+                cut[f"{m}_left"] = front.rotate(-90, expand=True)
+                cut[f"{m}_right"] = front.rotate(90, expand=True)
+            for name, im in cut.items():
+                im.save(md / f"{name}.png")
+                made[name] = im
     for src, names in DUNGEON_SHEETS.items():
         if (SRC / src).exists():
             for name, im in zip(names, grid(Image.open(SRC / src), 4, 2, names)):
