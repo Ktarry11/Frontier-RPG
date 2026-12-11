@@ -1843,6 +1843,1375 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_pups_on_the_spurs",
+      "title": "Pups on the Spurs",
+      "giver_npc_id": "pw_troll_hunter",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My shark had pups, mon, t'ree of dem, in a crack on da Spurs where da red coral grows. She won't leave dem, and she won't let me near dem eider, which is fair, because I'd be da same. Every night da Spur Serpents come pokin' into da crack, and da Reef Morays wait outside it for anyt'ing small enough to swallow. Da pups be small enough to swallow. Go out to da Spurs and kill da serpents and morays round dat crack before my shark has to choose between her pups and her supper.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Spur Serpent",
+          "count": 8,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "kill",
+          "target": "Reef Moray",
+          "count": 6,
+          "zone": "outer_reef"
+        }
+      ],
+      "accept_text": "Don't go near da crack itself. Deir mudder's in dere, and she don't know you yet.",
+      "turn_in_text": "All t'ree pups still swimmin', and deir mudder brought me a fish dis mornin', which she has never done. I t'ink dat fish was meant for you.",
+      "next_quest_id": "pw_teaching_teeth",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Pupwatch Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Pupwatch Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_06"
+        },
+        {
+          "name": "Pupwatch Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_teaching_teeth",
+      "title": "Teaching Teeth",
+      "giver_npc_id": "pw_troll_hunter",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da pups be old enough to hunt now, or old enough to try, and dey try on everyt'ing. Yesterday one of dem bit a Lagoon Jelly and came home wit' a face like a puffer fish. Deir mudder wants to teach dem in da Bommie Field, where da water's warm and da prey's slow. Dat field is full of jellies dis week, though, and I'd rader dey learn on fish. Clear da jellies out of da lagoon and swim down to da bommies so I know da way's open.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Lagoon Jelly",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 105,
+          "target_y": 77,
+          "radius": 5,
+          "label": "The Bommie Field, where the pups will learn"
+        }
+      ],
+      "accept_text": "Leave da old crab in da bommies alone, mon. Da pups can learn about him on deir own, an' learn it da hard way.",
+      "turn_in_text": "Dey caught a trevally between dem dis mornin' and fought over it all da way home. I've never been so proud of somet'ing wit' dat many teeth.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_pups_on_the_spurs"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Toothschool Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_13",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Toothschool Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_15"
+        },
+        {
+          "name": "Toothschool Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_five_minutes",
+      "title": "Five Minutes Without a Pearl",
+      "giver_npc_id": "pw_young_diver",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Nenek held her breath for five whole minutes when she was my age, with no pearl at all, and she won't stop mentioning it. So I'm going to do six, at the Blue Holes, where the water's deepest and the light's prettiest. The trouble is that the Blue Hole Morays come up out of the holes whenever anyone sits still on the lip. A diver who's counting to three hundred is sitting very still. Clear the morays from round the holes and wait for me on the lip, so somebody's there if I go a bit wobbly.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Blue Hole Moray",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 94,
+          "target_y": 39,
+          "radius": 5,
+          "label": "Wait on the lip of the Blue Holes"
+        }
+      ],
+      "accept_text": "If I go purple, pull me up. If I go blue, pull me up faster, and don't tell Nenek either way.",
+      "turn_in_text": "Six minutes and eleven seconds, and then I fainted, but the fainting came after the six minutes so it counts. You saw it, so it's official. Nenek's never to know about the fainting part.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Breathheld Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate09"
+        },
+        {
+          "name": "Breathheld Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_03"
+        },
+        {
+          "name": "Breathheld Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_nenek_mustnt_know",
+      "title": "Nenek Mustn't Know",
+      "giver_npc_id": "pw_young_diver",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "You can keep a secret, can't you? I borrowed Nenek's old diving knife to open a stubborn clam, and a Clambed Crab came out of nowhere, grabbed it by the blade and walked off with it into the beds. That knife belonged to her mother, and her mother's mother, and she checks it every single night before she sleeps. I've got until sunset before she notices it's gone. Go down to the Clam Beds, find the crab that's got it and get it back before then, please.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Clambed Crab",
+          "count": 6,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "fetch",
+          "target": "pwq_nenek_knife",
+          "count": 1,
+          "label": "Nenek's Old Knife"
+        }
+      ],
+      "accept_text": "It's got a bone handle and a nick near the tip. The nick was there before, I promise.",
+      "turn_in_text": "It's back, and the new scratch on the blade is very small, so I'll say the crab did it, which is true. Nenek checked it last night and said nothing at all, which either means she didn't notice or she did.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Knifefinder Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_11",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Knifefinder Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_26"
+        },
+        {
+          "name": "Knifefinder Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_sixty_mouths",
+      "title": "Sixty Mouths and One Pot",
+      "giver_npc_id": "pw_castaway_cook",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A year ago today the Leeward Star came apart on this atoll, and sixty of us woke up on the sand with one pot and no salt. The captain says we're not to make a fuss, and I say a cook's job is to make a fuss in the form of dinner. I want ray, and I want crab, and I want enough of both that everybody goes to bed too full to be sad. The Seagrass Rays are fat in the meadows this month, and the Clambed Crabs are sweet if you get the big ones. Bring me wings and claws, and I'll do the rest, mate.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_ray_wing",
+          "count": 6,
+          "label": "Seagrass Ray Wings"
+        },
+        {
+          "type": "fetch",
+          "target": "pwq_crab_claw",
+          "count": 6,
+          "label": "Clambed Crab Claws"
+        }
+      ],
+      "accept_text": "Don't tell the captain what it's for. She'll find out when she smells it, and by then it's too late.",
+      "turn_in_text": "Sixty plates, sixty full bellies, and Ottilie made a speech she said she wouldn't make. Half the beach cried, and the other half asked for seconds. That's a good anniversary, I reckon.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Potluck Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_20",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Potluck Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_04"
+        },
+        {
+          "name": "Potluck Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_03"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_second_lifeboat",
+      "title": "The Second Lifeboat",
+      "giver_npc_id": "pw_castaway_captain",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Leeward Star had two lifeboats, and only one of them reached the beach the night the sky tore. The second had nine of my crew in it, and the current took it east over the reef while we watched. I've told myself for a year that they made it somewhere else. Grindla's salvagers say there's a lifeboat in the Brass Graveyard now, with things living in it. Go out to the graveyard, look for it, and bring me back its nameplate, whatever else you find.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "outer_reef",
+          "target_x": 30,
+          "target_y": 97,
+          "radius": 5,
+          "label": "Look for the lifeboat in the Brass Graveyard"
+        },
+        {
+          "type": "fetch",
+          "target": "pwq_lifeboat_plate",
+          "count": 1,
+          "label": "The lifeboat's nameplate"
+        }
+      ],
+      "accept_text": "The lurkers take bits of the wrecks into their shells. If the plate's not on the boat, it's in one of them.",
+      "turn_in_text": "Leeward Star Two, and nobody in it. No bones and no bodies, only the boat. That's better than I feared, and it's still not an answer. I'll take it, because it's the only one I've got.",
+      "next_quest_id": "pw_names_on_the_pilings",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lifeboat Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_5",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Lifeboat Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_14"
+        },
+        {
+          "name": "Lifeboat Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_01"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_names_on_the_pilings",
+      "title": "Names on the Pilings",
+      "giver_npc_id": "pw_castaway_captain",
+      "zone": "pearlwatch",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've had Nokko carve the nine names onto a board of the Star's own planking, and I'd like it put up where the divers pass every morning. Nokko's the one to fix it to the pilings, because he won't use a nail and he won't let anyone else use one either. My crew were sailors, and sailors want to be remembered where the boats go out. I can't carry it down there myself without making a show of it, and I'm the captain, so I don't make shows. Take the board to Nokko at the yard, please.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_names_board",
+          "count": 1,
+          "label": "The board of names taken to Shipwright Nokko"
+        }
+      ],
+      "accept_text": "It's heavier than it looks. That's the planking, not the names.",
+      "turn_in_text": "It's up on the third piling, facing the sunrise. Nokko lashed it on and then stood there for a while, which isn't like him. Nine names, and the divers touch it as they go out now.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_shipwright",
+      "requires_quests": [
+        "pw_the_second_lifeboat"
+      ],
+      "grant_items": {
+        "on_accept": [
+          {
+            "item_id": "pwq_names_board",
+            "name": "A Board of Names",
+            "description": "A board of the Leeward Star's planking with nine names carved into it, deep and careful.",
+            "count": 1
+          }
+        ]
+      },
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Remembrance Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.7,
+          "block_value": 0
+        },
+        {
+          "name": "Remembrance Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Remembrance Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_salvage_rights",
+      "title": "Salvage Rights",
+      "giver_npc_id": "pw_salvage_boss",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The naga have discovered brass, and they've discovered it in my graveyard. Brine Court Scouts come up the Drop-off every night and strip the fittings out of the old wrecks before my divers get to them. I don't know what a naga wants with a pressure coupling, and I don't care, because it's mine. Salvage law is very clear on this point, and the law is me. Go out to the reef, kill their scouts and bring back the Barnacled Brass Fittings before the Court gets them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Scout",
+          "count": 8,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "fetch",
+          "target": "pwq_brass_fitting",
+          "count": 6,
+          "label": "Barnacled Brass Fittings"
+        }
+      ],
+      "accept_text": "Rizzle's got a cart at the pier for the brass. Load it yourself, because he won't.",
+      "turn_in_text": "Six fittings in my crate and none in a naga's. That's a good night's business, and I've written to the queen to tell her so. Rizzle says I can't post a letter to a naga, and Rizzle's wrong.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Salvage-Right Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_34",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.6,
+          "block_value": 0
+        },
+        {
+          "name": "Salvage-Right Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_13"
+        },
+        {
+          "name": "Salvage-Right Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_23"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_long_count",
+      "title": "The Long Count",
+      "giver_npc_id": "pw_troll_elder",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My people kept a count of da tides on knotted cords, mon, one knot for every high water since before da reef had a name. It's how we know when da clams will spawn and when da big fish come up. Da Murloc Brinecallers sing da current wrong, and every time dey do, da tide comes in early and my count goes wrong wit' it. A wrong count is a wrong year. Go to da Clam Beds and kill da brinecallers, and da Pearlthief Murlocs dey sing for, so da tide comes when it's meant to.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Murloc Brinecaller",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "kill",
+          "target": "Pearlthief Murloc",
+          "count": 6,
+          "zone": "pearl_lagoon"
+        }
+      ],
+      "accept_text": "Da singers stand at da back, behind da Pearlthieves. Go round, and don't let 'em see you comin'.",
+      "turn_in_text": "Da tide came in on time dis mornin', and I tied da knot wit' my own hands. My grandmudder would say a count dat's right is a prayer dat works.",
+      "next_quest_id": "pw_offerings_at_the_mouth",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Countkeeper Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_13"
+        },
+        {
+          "name": "Countkeeper Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_32"
+        },
+        {
+          "name": "Countkeeper Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_offerings_at_the_mouth",
+      "title": "Offerings at the Mouth",
+      "giver_npc_id": "pw_troll_elder",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "When da count is right, my people leave a gift at da Lagoon Mouth for da sea, to say t'anks for da tide. It's only a shell wit' a knot in it, mon, nuttin' grand, and da sea don't need it. We do it anyway, because we always have. Da Seagrass Rays have taken to sittin' in da mouth and swallowin' whatever drifts in, gifts included, and dat's bad manners. Clear da rays from da meadows and take da gift out to da mouth for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Seagrass Ray",
+          "count": 8,
+          "zone": "pearl_lagoon"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 126,
+          "target_y": 55,
+          "radius": 5,
+          "label": "Leave the gift at the Lagoon Mouth"
+        }
+      ],
+      "accept_text": "Leave it on da sand, not in da water. Da sea knows where to find it, an' it won't t'ank you for helpin'.",
+      "turn_in_text": "Da gift's on da sand and da tide took it out at noon, all proper. You've done somet'ing my people have done for a t'ousand years, and dat makes you a bit of a troll now.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "pw_the_long_count"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tidegift Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Tidegift Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Tidegift Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_fish_with_no_name",
+      "title": "A Fish With No Name",
+      "giver_npc_id": "pt_pw_fish",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every fish I pull up out here is something I haven't seen before, and I name each one after a castaway who annoys me. We've got a Brannigan, a Marsh and a very ugly one called Nokko. The Reef Morays on the Spurs swallow the odd little fish whole, and they keep them in their bellies hardly hurt, which is handy for a fisher who can't dive. I've run out of fish and I haven't run out of castaways. Bring me whatever the morays have swallowed, and I'll find a name for every one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Reef Moray",
+          "count": 6,
+          "zone": "outer_reef"
+        },
+        {
+          "type": "fetch",
+          "target": "pwq_odd_fish",
+          "count": 4,
+          "label": "Fish With No Name from the morays"
+        }
+      ],
+      "accept_text": "If it's still flapping, keep it wet. Nobody wants to name a fish that's dead before it's named.",
+      "turn_in_text": "This one's got too many fins, so it's a Grindla. This one sulks, so it's a Rizzle. The last one's pretty and harmless, so I've named it after you, and that's the nicest thing I've done all week.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Namefinder Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Namefinder Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_14"
+        },
+        {
+          "name": "Namefinder Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_a_boat_without_nails",
+      "title": "A Boat Without Nails",
+      "giver_npc_id": "pw_shipwright",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The divers build their outriggers without a single nail, and every one of them is better than anything I ever built in Booty Bay. They lash them together with kelp cord, soaked and braided until it's tough as rope. The murlocs in the Clam Beds braid the same cord, and they braid it better, which hurts my pride a little. I'm building the divers a bigger boat for the deep runs, and I need more cord than the lagoon can grow. The Pearlthief Murlocs and the Murloc Brinecallers wear it on their belts, so bring me theirs.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "pwq_kelp_lashing",
+          "count": 8,
+          "label": "Murloc Kelp Lashings"
+        }
+      ],
+      "accept_text": "The good cord's dark green and smells like low tide. If it smells like anything else, leave it.",
+      "turn_in_text": "Murloc cord, braided by murlocs, holding a goblin's boat together for a troll's tribe of divers. Nobody at Booty Bay would believe it, and I'm going to tell them anyway.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lashwright Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_43"
+        },
+        {
+          "name": "Lashwright Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        },
+        {
+          "name": "Lashwright Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_14"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_return_to_sender",
+      "title": "Return to Sender",
+      "giver_npc_id": "pw_dockmaster",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "A whole sack of mail went off the end of the pier yesterday, and before you ask, it wasn't me, it was the wind, and the wind's been spoken to. Letters for half of Pearlwatch, and two for Grindla that I'd rather she got before she finds out they're wet. The current carried them out across the lagoon, and the divers say they've seen envelopes in the Clam Beds, the Seagrass Meadows and the Lagoon Mouth. Paper doesn't last long down there, even goblin paper. Swim out and gather up what you can find.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 30,
+          "target_y": 76,
+          "radius": 5,
+          "label": "Letters in the Clam Beds"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 72,
+          "target_y": 19,
+          "radius": 5,
+          "label": "Letters in the Seagrass Meadows"
+        },
+        {
+          "type": "explore",
+          "target": "pearl_lagoon",
+          "target_x": 126,
+          "target_y": 55,
+          "radius": 5,
+          "label": "Letters at the Lagoon Mouth"
+        }
+      ],
+      "accept_text": "If you find one that's already been opened, don't read it. The post's sacred, mostly.",
+      "turn_in_text": "Mostly dry, mostly readable, and one of Grindla's was a bill, which she can have wet. The post's back on schedule, and the wind's on notice.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Postmark Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_15",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Postmark Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_08"
+        },
+        {
+          "name": "Postmark Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_20"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pwq_drawn_before",
+      "title": "Drawn Before",
+      "giver_npc_id": "item:pwq_old_drawing",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The bottle's glass is old and thick, and the paper inside is dry. Someone has drawn an atoll from above, with a lagoon in the middle, a platform, boardwalks and stilt houses, and a tiny figure diving off the end. It's Pearlwatch, exactly as it stands now. The paper's older than Pearlwatch, and older than the goblins, and the ink has gone brown with age. Nenek is the oldest person here, so she might know what to make of it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "pwq_old_drawing",
+          "count": 1,
+          "label": "The drawing shown to Nenek Sari Laut"
+        }
+      ],
+      "accept_text": "Nenek's on the Diving Platform at the end of the boardwalk. She'll want to hold it herself.",
+      "turn_in_text": "My grandmother told me about a drawing like this, of an island nobody had found yet, kept by the oldest diver in a family from before the world turned over. I thought it was a story to make children behave. I'll keep this, and I'll think about it for a long while.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "pw_elder_diver",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Atoll-Drawn Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Atoll-Drawn Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_09"
+        },
+        {
+          "name": "Atoll-Drawn Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }
