@@ -182,6 +182,9 @@ def main():
     # The sea's factions: shelves, mounts that only swim, quest rep, the faction dailies (tools/qa_sea_factions.py)
     from qa_sea_factions import findings as sea_faction_findings
     bad += [f"sea factions: {x}" for x in sea_faction_findings()]
+    # Crafted gear sets: 3-4 pieces, never a class, bonuses on in order (tools/qa_crafted_sets.py)
+    from qa_crafted_sets import findings as crafted_set_findings
+    bad += [f"crafted sets: {x}" for x in crafted_set_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
