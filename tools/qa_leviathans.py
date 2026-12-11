@@ -5,7 +5,7 @@
 
 Holds: no leviathan ever comes up in an ordinary roll, each is fought at a walkable lair by a weekly that waits on its
 scouting quest and can't be done twice in a week (but can the next), the story never asks for a leviathan kill, each
-drops two of eight epics at item level 75 and has its boss script; every sea map has three rares, each with a sprite,
+drops three of 10 to 12 epics at item level 75 and has its boss script; every sea map has three rares, each with a sprite,
 five pieces of loot and a place it can actually come up.
 """
 import json
@@ -113,10 +113,14 @@ def findings():
     loot = json.loads((ROOT / "data/loot/sea_leviathan_loot.json").read_text(encoding="utf-8"))
     for lev in LEVS:
         items = loot.get(lev) or []
-        if len(items) != 8 or any(i["rarity"] != "epic" or i["item_level"] != 75 for i in items):
-            bad.append(f"{lev}: not eight epics at 75")
-        if boss_loot.MULTI_DROP.get(lev) != 2:
-            bad.append(f"{lev}: doesn't drop two")
+        if not 10 <= len(items) <= 12 or any(i["rarity"] != "epic" or i["item_level"] != 75 for i in items):
+            bad.append(f"{lev}: not 10 to 12 epics at 75")
+        if boss_loot.MULTI_DROP.get(lev) != 3:
+            bad.append(f"{lev}: doesn't drop three")
+        for i in items:
+            pr = i.get("proc") or {}
+            if pr and pr.get("trigger") not in ("on_kill",) and not (pr.get("chance") and "icd" in pr):
+                bad.append(f"{i['name']}: a proc without its chance and cooldown")
         if not scripted(lev):
             bad.append(f"{lev}: no boss script")
     # three rares a map, each with a sprite, five items and a place to come up
