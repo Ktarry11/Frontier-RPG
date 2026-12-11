@@ -304,8 +304,9 @@ class QuestDialogScreen(BaseScreen):
             x += 166
         hrs = int(_cb.hours_left())
         g = pygame.font.Font(theme.FONT_ITALIC, 14).render(
-            f"The board turns over in {hrs} market hour{'s' if hrs != 1 else ''}.  "
-            f"Each notice can be done {_cb.REPEATS} times a day.", True, theme.TEXT_DIM)
+            f"The board turns over in {hrs} market hour{'s' if hrs != 1 else ''}.  " +
+            (f"Each notice can be done {_cb.REPEATS} times a day." if _cb.repeats(self.board_tab) == _cb.REPEATS
+             else "One a day: its run can only be entered once each market day."), True, theme.TEXT_DIM)
         screen.blit(g, (SCREEN_WIDTH - 40 - g.get_width(), 44))
         return y + 46
 
