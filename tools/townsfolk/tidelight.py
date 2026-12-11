@@ -4,7 +4,8 @@ finishing list's step 3).
 Kyle, 10 Dec 2026: "underwater towns are mostly all Oaren people. Some surface dwellers are allowed down there but very
 few". Tidelight is the Oaren's own city, so it's nearly all Oaren, with three surface folk on the Guest Mat. The Oaren
 speak in light, so what they say is what their light says, the way the surface folk have learned to read it. None of
-them gives a quest, sells or trains. The Earthborn carry "_earth" in the id.
+them sells or trains; since the second tide (11 Dec 2026) seven give quests (tools/sea_coral_quests.py), so
+five more live here to keep the city full. The Earthborn carry "_earth" in the id.
 """
 M, F = "male", "female"
 
@@ -79,4 +80,20 @@ PEOPLE = [
     ("td_tf_oaren_guest_tender", "Guest-Tender", "oaren", F, "The Guest Mat",
      "I bring the surface folk food they can't eat and silk they can't wear, because that's how we welcome guests. "
      "They thank me every time, and I think they mean it."),
+    # ---- the second tide's five (11 Dec 2026)
+    ("td_tf_oaren_drill_partner", "Drill-Partner", "oaren", M, "The Wardens' Ring",
+     "Every morning I spar with the recruit, slowly, so she can see what's coming. She's getting quicker, and I'm "
+     "pretending not to notice so she keeps trying."),
+    ("td_tf_oaren_silk_gatherer", "Silk-Gatherer", "oaren", F, "The Weavers' Terraces",
+     "Before dawn, one strand at a time, I gather the silk the little shells spin. A whole season's work fits in my "
+     "two hands, and I carry it up to the weavers like it might break."),
+    ("td_tf_oaren_pearl_counter", "Pearl-Counter", "oaren", M, "The Pearl Beds",
+     "Every pearl in the beds has a name, and I know all of them. The goblin broker asked me to sell her one, and I "
+     "told her its name instead, and she looked very confused."),
+    ("td_tf_oaren_court_sweeper", "Court-Sweeper", "oaren", F, "The Court of Light",
+     "The silt falls on the Court of Light all day, and I sweep it off all day. The council says it's important "
+     "work, and I've decided to believe them."),
+    ("td_tf_oaren_lamp_child", "Lamp-Child", "oaren", M, "The Lightwell of Tidelight",
+     "The smallest lamps are mine to carry, the ones for the doorways. When I'm old I'll carry the big ones, and "
+     "when I'm very old I'll sit by the well and tell the lamp-children what to do."),
 ]

@@ -2480,6 +2480,1276 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_armour_too_big",
+      "title": "Armour Too Big",
+      "giver_npc_id": "td_tf_oaren_recruit",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My armour's too big, my spear's too long, and tomorrow's my first watch at the Garden Gate. The captain says I'll grow into both, but I won't grow by tomorrow, and the Bumphead Brutes at the Gate are the size of a council hall. My light flickers when I'm frightened, and they'll see me flickering from across the gardens. Could you go to the Gate first and make it a little less frightening? Kill the bumpheads and the Garden Octopuses round my post, and stand where I'll be standing, so I know somebody has.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bumphead Brute",
+          "count": 6,
+          "zone": "coral_gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Garden Octopus",
+          "count": 6,
+          "zone": "coral_gardens"
+        },
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 11,
+          "target_y": 59,
+          "radius": 5,
+          "label": "Stand the recruit's post at the Garden Gate"
+        }
+      ],
+      "accept_text": "My post's the light-post with the dent in it. Somebody before me must have been frightened too.",
+      "turn_in_text": "I stood my whole watch, and my light only flickered twice, both times at a fish. The captain glowed at me afterwards, a short one, and Halia says it means adequate. That's the best word I've ever been called.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Recruit's Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_34"
+        },
+        {
+          "name": "Recruit's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_04"
+        },
+        {
+          "name": "Recruit's Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_four_hundred_years",
+      "title": "Four Hundred Years",
+      "giver_npc_id": "td_tf_oaren_veteran",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The last time the naga came as far as the Pickets, my light was as bright as that recruit's. That was four hundred years ago, and I held the line there for a season with a spear and a shield of shell. My spear arm's slow now, and the captain won't put me on the Marches, and she's right not to. Somebody still ought to stand where I stood. Go to the Pickets and break the Brine Court Royal Guard who hold them now, for an old warden who can't.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Royal Guard",
+          "count": 8,
+          "zone": "brine_marches"
+        },
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 84,
+          "target_y": 22,
+          "radius": 5,
+          "label": "Stand where the old warden stood at the Pickets"
+        }
+      ],
+      "accept_text": "They'll come at you in pairs and leave a gap on the left, the same gap I found when my light was young.",
+      "turn_in_text": "Still the gap on the left? Then they've learned nothing, and neither have we, but we're still here. I'll sleep tonight like a young warden, which means badly and with my spear beside me.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Veteran's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.1,
+          "block_value": 0
+        },
+        {
+          "name": "Veteran's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_05"
+        },
+        {
+          "name": "Veteran's Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_stolen_silk",
+      "title": "Stolen Silk",
+      "giver_npc_id": "td_tf_oaren_silk_weaver",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Sea-silk comes from a little shell that spins it, and it takes a year to gather enough for one sash. The naga steal our sashes from the terraces, unpick them and weave them again into something for themselves, badly. The Brine Court Royal Guard wear them as rank-sashes, and the Brine Court Tidecallers wind them round their staves. It's like watching someone wear your grandmother's best robe inside out. Bring the sashes back from the Marches, and I'll unpick them properly and begin again.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kcq_stolen_silk",
+          "count": 6,
+          "label": "Stolen Sea-Silk Sashes"
+        }
+      ],
+      "accept_text": "Don't cut them off. Silk that's been cut remembers it, and it never lies flat again.",
+      "turn_in_text": "A whole season's silk, and the light-dye still there under the naga knots. I'll unpick them slowly, and one of the new sashes will say your name when its wearer sleeps.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Silkwoven Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_15"
+        },
+        {
+          "name": "Silkwoven Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Silkwoven Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_songs_for_the_clams",
+      "title": "Songs for the Clams",
+      "giver_npc_id": "td_tf_oaren_clam_singer",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The clams open wider when you glow at them gently, so I glow at them all day. Lately they've been closing up tight, even for me, and I didn't understand why until I saw the Garden Octopuses on the terraces. They prise the clams open while they're listening and eat what's inside, so now no clam in the gardens will listen to anyone. A clam that won't listen won't grow a pearl. Clear the octopuses off the Spawning Terraces, and I'll start singing again from the beginning.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Octopus",
+          "count": 10,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "They hide in the coral with their colour changed. Look for coral that's breathing.",
+      "turn_in_text": "Three clams opened for me this morning, just a little, like they were checking. I sang them the oldest song I know, and they stayed open till noon. That's the start of a pearl, a hundred years from now.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Clamsung Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_19",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Clamsung Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Clamsung Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_37"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_a_grammar_of_light",
+      "title": "A Grammar of Light",
+      "giver_npc_id": "td_tf_earth_linguist",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I taught linguistics in Accra, and now I'm writing down a language made of light, and Halia's beating me at it. I've worked out that the Oaren glow differently in different places, the way a person speaks differently at a funeral and a market. The grove, the beds and the terraces each have their own manner. If I know what each place sounds like, I'll be able to read the rest. Swim to the Lantern Grove, the Tended Beds and the Spawning Terraces, watch the Oaren there and tell me what their light is doing.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 78,
+          "target_y": 58,
+          "radius": 5,
+          "label": "Watch the light in the Lantern Grove"
+        },
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 74,
+          "target_y": 25,
+          "radius": 5,
+          "label": "Watch the light in the Tended Beds"
+        },
+        {
+          "type": "explore",
+          "target": "coral_gardens",
+          "target_x": 107,
+          "target_y": 92,
+          "radius": 5,
+          "label": "Watch the light on the Spawning Terraces"
+        }
+      ],
+      "accept_text": "Watch the edges of their glow, not the middle. The edges are where the grammar lives, I'm nearly sure.",
+      "turn_in_text": "Slow and warm in the grove, quick and bright in the beds, and in pulses on the terraces. That's three registers, and I'd guessed two. Halia owes me a drink, and she knows it.",
+      "next_quest_id": "cw_the_word_for_home",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Grammarian's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_21",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Grammarian's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_07"
+        },
+        {
+          "name": "Grammarian's Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_word_for_home",
+      "title": "The Word for Home",
+      "giver_npc_id": "td_tf_earth_linguist",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's one word I can't read, and it's on every old carving the Oaren have, from the grove to the Marches. The Oaren won't say it aloud, or glow it, or tell me what it means. The Throne Sentinels on the Crowned Way are carved all over with it, under the Court's eels. If I had chips of the carving to put side by side, I could work it out without asking anyone. Bring me Carved Sentinel Chips from the Throne Sentinels, and don't tell Halia, because I want to beat her to this one.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Throne Sentinel",
+          "count": 6,
+          "zone": "brine_marches"
+        },
+        {
+          "type": "fetch",
+          "target": "kcq_carved_chip",
+          "count": 5,
+          "label": "Carved Sentinel Chips"
+        }
+      ],
+      "accept_text": "Keep the carved faces up. The spirals are so shallow that a scratch'll change a word.",
+      "turn_in_text": "The word on every carving means home, and the Brine Court is sitting on all of them. I've told nobody but you, and I'm not sure I'm going to tell Halia after all.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "cw_a_grammar_of_light"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Homeword Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_02",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Homeword Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_03"
+        },
+        {
+          "name": "Homeword Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_sitting_for_a_pearl",
+      "title": "Sitting for a Pearl",
+      "giver_npc_id": "td_tf_goblin_pearl_broker",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Oaren won't sell me a single pearl, not for any price, and I've tried prices that would buy Booty Bay. They'll give me one if I sit with them for a day, though, and I've learned to sit, which nobody in my family has ever managed. The trouble is that the octopuses keep stealing the lamp-pearls out of the posts, and every Oaren I sit with spends the day worrying about it. A worried Oaren doesn't give presents. Get the Stolen Lamp-Pearls back from the Garden Octopuses, and I'll sit with them while they're in a better mood.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Octopus",
+          "count": 6,
+          "zone": "coral_gardens"
+        },
+        {
+          "type": "fetch",
+          "target": "kcq_lamp_pearl",
+          "count": 5,
+          "label": "Stolen Lamp-Pearls"
+        }
+      ],
+      "accept_text": "I don't want them for me. They go back in the posts, every one. I'm a broker, not a thief.",
+      "turn_in_text": "I sat with the Pearl-Keeper for a whole day while the lamps were relit, and she gave me a pearl at sunset. It's the first thing I've ever been given that I couldn't sell. I'm not going to try.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Broker's Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_14"
+        },
+        {
+          "name": "Broker's Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Broker's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_25"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_quiet_loa",
+      "title": "Da Quiet Loa",
+      "giver_npc_id": "td_tf_troll_seer",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Da loa be quiet down here, mon, quieter dan anywhere I've ever been, and I've been to some very quiet places. At first I t'ought dey just didn't like da deep. Now I t'ink dey be keepin' quiet because somet'ing else is talkin', and it's comin' up out of da Lightless Shelf in da Pallid Polyps. I want da polyps cut back, so I can hear if da loa start talkin' again. Go to da Shelf and kill dem for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pallid Polyp",
+          "count": 10,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "Don't listen to what dey murmur, mon. Don't even try to make out da words.",
+      "turn_in_text": "One loa spoke to me last night, just a whisper, and den it went quiet again like it was scared. Dat's more dan I've had in a month. Somet'ing down dere is louder dan gods, and I don't like it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Loa-Listener Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_13",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Loa-Listener Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_17"
+        },
+        {
+          "name": "Loa-Listener Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_patience",
+      "title": "Patience",
+      "giver_npc_id": "td_council_indigo",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I sit on the council because I'm old enough to remember why we made the rules, and most of them are about patience. The petitioner in the Court has waited eleven days to ask us about the coral-cutters, and I already know what the council will say. We'll say patience, because we always do, and the cutters will take more branches while we're being patient. I'd like to give the petitioner a different answer for once. Go to the Tended Beds and kill the Brine Court Coral-Cutters, so I can tell her it's been dealt with.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Coral-Cutter",
+          "count": 10,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "Don't tell the other elders I asked. They'll call it impatience, and they'll be right.",
+      "turn_in_text": "I told the petitioner, and she glowed so brightly that two elders woke up. The council has called it a most irregular answer. I've never been prouder of anything I've done in council.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Patient Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate08"
+        },
+        {
+          "name": "Patient Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Patient Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_14"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_the_carved_tablets",
+      "title": "The Carved Tablets",
+      "giver_npc_id": "td_council_tablet",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Everything we remember is carved on our tablets, in spirals of light, and some of them were carved on the Marches before we left them. The old columns along the Crowned Way and the walls of the Barracks have our carvings on them still, under the Court's paint. I'd like to know if they can still be read. Swim to the Crowned Way and the Barracks of the Crowned Eel, look closely at the old carvings, and tell me what's left. Don't touch them, and don't let the Court see you looking.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 80,
+          "target_y": 69,
+          "radius": 5,
+          "label": "Read the carvings on the Crowned Way"
+        },
+        {
+          "type": "explore",
+          "target": "brine_marches",
+          "target_x": 128,
+          "target_y": 58,
+          "radius": 5,
+          "label": "Read the carvings at the Barracks"
+        }
+      ],
+      "accept_text": "Look for spirals under the paint. If the paint's flaking, the spiral underneath is still bright.",
+      "turn_in_text": "Still bright under the paint, on both. Then we haven't forgotten them, and they haven't forgotten us. I'll carve that on a new tablet, slowly, so it lasts.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tabletkeeper Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_06",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Tabletkeeper Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_29"
+        },
+        {
+          "name": "Tabletkeeper Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_loud_guests",
+      "title": "Loud Guests",
+      "giver_npc_id": "td_guest_keeper",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The surface folk who stay on the Guest Mat are loud and quick and kind, and most of them don't know they're shouting. They've started shouting more since the Bumphead Brutes took to crunching coral outside the gardens all night. The crunching keeps them awake, so they talk, and the talking keeps everyone else awake. I'd like a quiet night on the mat for everyone, my guests included. Go to the Coral Gardens and see to the bumpheads, and to the Crown-of-Thorns Devourers they follow about.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bumphead Brute",
+          "count": 8,
+          "zone": "coral_gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Crown-of-Thorns Devourer",
+          "count": 6,
+          "zone": "coral_gardens"
+        }
+      ],
+      "accept_text": "Please don't tell my guests why. They'd apologise for an hour, loudly.",
+      "turn_in_text": "Silence on the Guest Mat, all night long, and the surface folk woke up surprised to have slept. One of them thanked me at a whisper. I think it was the first whisper of his life.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Guestwarden's Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_07",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.7,
+          "block_value": 0
+        },
+        {
+          "name": "Guestwarden's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_08"
+        },
+        {
+          "name": "Guestwarden's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "cw_lights_on_the_wall",
+      "title": "Lights on the Wall",
+      "giver_npc_id": "td_tf_oaren_veteran",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Before the Deepcallers came, our wardens set little light-posts on the ledges of the great wall, so the young ones swimming up could see the way. I set three of them myself, a long time ago. The Banded Sea Kraits nest round the posts now, and the Ledge Lionfish sit on the ledges in front of them, so nobody goes near enough to see if they're lit. A post that nobody sees is a post that might as well be dark. Go to the Reef Wall, clear the kraits and lionfish, and see whether my posts on the Fan Ledges still glow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Banded Sea Krait",
+          "count": 6,
+          "zone": "reef_wall"
+        },
+        {
+          "type": "kill",
+          "target": "Ledge Lionfish",
+          "count": 6,
+          "zone": "reef_wall"
+        },
+        {
+          "type": "explore",
+          "target": "reef_wall",
+          "target_x": 104,
+          "target_y": 42,
+          "radius": 5,
+          "label": "Look for the old warden's light-posts on the Fan Ledges"
+        }
+      ],
+      "accept_text": "Small and pale, at the back of the ledge. If one's still lit, it'll be very faint.",
+      "turn_in_text": "Two still lit after all this time. My light's gone slow, but they haven't. Tell the recruit, will you? She'll want to know that what you set down can last.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lightbearer's Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_7",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Lightbearer's Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Lightbearer's Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kcq_a_pearl_gone_white",
+      "title": "A Pearl Gone White",
+      "giver_npc_id": "item:kcq_bleached_pearl",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The pearl's as white as bone and cold enough to ache. There's a light inside it, flickering in a pattern that almost repeats and never quite does. It isn't the Oaren's gold or blue, and it isn't any colour you'd call a colour. The Light-Mage of the Well has been studying the pallid light, so she'll want to see this. Take it to her in Tidelight.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kcq_bleached_pearl",
+          "count": 1,
+          "label": "The white pearl shown to the Light-Mage of the Well"
+        }
+      ],
+      "accept_text": "The Light-Mage keeps to the Lightwell in Tidelight. Keep the pearl wrapped till you're there.",
+      "turn_in_text": "It's the same pattern as the polyps, the same as the bleached light, only stronger. Something is speaking through it, and it isn't speaking to us. I'll keep it in the dark, where it can't talk to anyone.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "td_light_mage",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Whitepearl Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_16",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Whitepearl Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_02"
+        },
+        {
+          "name": "Whitepearl Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

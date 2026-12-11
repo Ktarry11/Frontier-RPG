@@ -9938,6 +9938,14 @@
         "description": "A twist of coral gone white as bone. It glows, very faintly, in a pattern you don't recognise.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kcq_bleached_pearl",
+        "name": "A Pearl Gone White",
+        "category": "quest",
+        "description": "A pearl as white as bone, cold to the touch. Inside it, very faintly, a light is flickering in a pattern that never quite repeats.",
+        "chance": 0.1,
+        "starts_quest_id": "kcq_a_pearl_gone_white"
       }
     ],
     "Throne Sentinel": [
@@ -9957,6 +9965,13 @@
         "description": "A chip of pale stone carved with part of a pattern. It's older than the Court.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kcq_carved_chip",
+        "name": "Carved Sentinel Chip",
+        "category": "quest",
+        "description": "A chip of pale stone off a sentinel, carved with a shallow spiral that catches the light.",
+        "chance": 0.6
       }
     ],
     "Vent Crawler": [
@@ -10028,6 +10043,13 @@
         "description": "A buckle off a diving harness, green with age, with a maker's mark you can almost read.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kdq_carved_stone",
+        "name": "Carved Old Stone",
+        "category": "quest",
+        "description": "A flat stone carved with Oaren spirals, worn soft. The thralls carry them up from somewhere below, clutched like they mean something.",
+        "chance": 0.6
       }
     ],
     "Garden Octopus": [
@@ -11505,6 +11527,13 @@
         "description": "A chip of pale stone carved with part of a pattern. It's older than the Court.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kcq_stolen_silk",
+        "name": "Stolen Sea-Silk Sash",
+        "category": "quest",
+        "description": "An Oaren sash of sea-silk, rewoven by naga hands into something lumpy. The light-dye still shows through.",
+        "chance": 0.6
       }
     ],
     "Brine Court Tidecaller": [
@@ -11516,6 +11545,13 @@
         "description": "A thin plate of shell scratched with the Brine Court's script and stamped with the crowned eel.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kcq_stolen_silk",
+        "name": "Stolen Sea-Silk Sash",
+        "category": "quest",
+        "description": "An Oaren sash of sea-silk, rewoven by naga hands into something lumpy. The light-dye still shows through.",
+        "chance": 0.6
       }
     ],
     "Crowned Eel": [
@@ -11560,6 +11596,13 @@
         "description": "A soft glowing bead that keeps its light for a month in a jar.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kdq_soft_light",
+        "name": "A Soft Light",
+        "category": "quest",
+        "description": "The little lamp from a lanternfish's brow, still glowing a warm, kind gold.",
+        "chance": 0.6
       }
     ],
     "Drowned Deepcaller": [
@@ -11571,6 +11614,14 @@
         "description": "A brass tag stamped with a name and a number. Somebody missed this person once.",
         "chance": 0.75,
         "callboard": true
+      },
+      {
+        "item_id": "kdq_engraved_ring",
+        "name": "An Engraved Ring",
+        "category": "quest",
+        "description": "A diver's ring of tarnished silver, engraved inside the band: To Tomas, come home. M.",
+        "chance": 0.12,
+        "starts_quest_id": "kdq_come_home"
       }
     ],
     "Whisperspawn": [
@@ -11613,6 +11664,15 @@
         "description": "A sealed jar of clear, very thick slime. The doctor says it's medicine.",
         "chance": 0.75,
         "callboard": true
+      }
+    ],
+    "Gulper Eel": [
+      {
+        "item_id": "kdq_sketchbook",
+        "name": "Kenji's Sketchbook",
+        "category": "quest",
+        "description": "A waterproofed sketchbook, very slightly digested. The drawings inside are beautiful, and one of them is of the eel that swallowed it.",
+        "chance": 0.5
       }
     ]
   }
