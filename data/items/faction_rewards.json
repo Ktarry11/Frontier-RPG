@@ -6131,17 +6131,17 @@
       "weapon_type": "polearm",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 78,
-        "stamina": 64
+        "agility": 99
       },
       "secondary_stats": {
-        "attack_power": 85
+        "attack_power": 78,
+        "crit_chance_physical": 28
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 387500,
       "flavor_text": "Long, pale and patient. The wardens train for a century before they're trusted to carry one.",
-      "identity": "agility",
+      "identity": "hunter_crit",
       "icon_id": "gear_epic_polearm_3",
       "weapon_damage_min": 281,
       "weapon_damage_max": 381,
