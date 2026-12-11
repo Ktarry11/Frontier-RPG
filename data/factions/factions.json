@@ -681,11 +681,10 @@
         "line": "We were not given our freedom. I took it, and I will not be asked to be grateful for a thing I had to tear loose."
       },
       "lore": [
-        "The Scourge raised Lordaeron's dead and set them walking. Then its hold on them slipped, and what straightened up in the ruins remembered everything: names, houses, the faces of their families, and exactly what had been done to them.",
-        "They took the undercroft beneath the palace and made a country of it. The throne room overhead still has the old king's blood dried into the floor, and nobody down there calls that a tragedy. It's theirs now.",
-        "The Apothecarium sits at the heart of the city and worries everyone, allies included. It's the only place on the continent studying the plague that made them. Ask the apothecaries why and they'll tell you it's for a cure. Read their ledgers and you may come to another answer.",
-        "What they won't forgive is the Scarlet Crusade, who kill them on sight for the crime of having been murdered, and the cults still working for the thing that did it. Standing with the Forsaken is mostly a tally of how many of either you've put back in the ground.",
-        "They're tired, blackly funny and very hard to impress. They've been dead a while, and there isn't much left that surprises them."
+        "The Scourge raised Lordaeron's dead and set them walking. Then its hold on them slipped, and what straightened up in the ruins remembered everything: their names, their houses, the faces of their families, and exactly what had been done to them. Most of the families they remembered were still alive, and almost none of them wanted their dead back.",
+        "They took the undercroft beneath the old palace and made a city of it, a ring of sewers, crypts and canals lit green by the Apothecarium's vats. The throne room overhead still has the old king's blood dried into the floor. Lady Sylvanas Windrunner, the ranger-general who died defending Quel'Thalas and woke as something else, rules from the Royal Quarter below it, and the Forsaken follow her because she was the first of them to say no.",
+        "The Horde took them in because both peoples were short of friends, and the alliance is honest about being exactly that. Orcs trade in the Undercity's markets, Forsaken deathguards walk the Barrens road, and neither side pretends to understand the other. The Apothecarium worries everyone, allies included, because it's the only place on the continent studying the plague that made the Forsaken, and its apothecaries say that's for a cure.",
+        "What the Forsaken won't forgive is the Scarlet Crusade, who kill them on sight for the crime of having been murdered, and the cults still serving the thing that did the murdering. Standing with the Undercity is mostly a tally of how many of either you've put back in the ground."
       ],
       "quest_rep": {
         "default": 150,
@@ -843,8 +842,18 @@
         "hf_meat_for_the_fire",
         "hf_by_the_measure"
       ],
-      "lore_revered": "The Apothecarium's ledgers say what the apothecaries won't. They aren't only looking for a cure. They're looking for a plague that would answer to the Forsaken instead of to whatever made the first one, and they've come closer than the Dark Lady's allies would like. The ones who've earned the Undercity's trust are told the truth about that, and are expected to keep it.",
-      "lore_exalted": "The Dark Lady knows more about the change than she tells her people, and the handful who serve closest to her know some of it too. She doesn't speak of it in court. She speaks of it in the throne room overhead, at night, to people she's decided are worth the risk, and what she tells them is that she knows why the world changed, and that it isn't over. She has never told anyone the rest. The ones she trusts have learned not to ask."
+      "lore_revered": [
+        "Every Forsaken has a walk they don't talk about: the first time they went home. Most of them made it within a month of waking, to a farm in Tirisfal or a house in Brill, and most of them found the door barred, or the family gone south, or a widow who screamed and wouldn't stop. The few who were let in rarely stayed. The Undercity is full of people who made that walk and came back down the stairs, and nobody there asks how it went.",
+        "Some never stopped trying. Apothecary Merrow Vane writes every week to a friend in Brill, a living woman who isn't Horde and has never once asked him what he is. Chaplain Ewen Blackwood still keeps a chapel in Tarren Mill and still prays to a Light that, by every Forsaken account, burns, and he has never explained to anyone why he goes on doing it.",
+        "The Apothecarium's ledgers say what its apothecaries won't. They aren't only looking for a cure. They're looking for a plague that would answer to the Forsaken instead of to whatever made the first one, and they've come closer than the Dark Lady's allies would like. Samples come in from everywhere the dead misbehave: the Scarlet Monastery's graveyard, the risen tauren of Mulgore and the Seep in Deadwind Pass, though the reports from Ariden's Watch have been arriving thinner than the Society expected.",
+        "The transplants changed the city in a way nobody planned. Three years ago the Undercity had no reason to think the living would ever choose to walk its avenues. Now there are Earth faces in the Trade Quarter who come because the Forsaken don't ask where they're from or what they lost, and a few who stay because they've found the only people in the world who understand what it is to wake up somewhere that doesn't want you."
+      ],
+      "lore_exalted": [
+        "The Dark Lady knows more about the change than she tells her people. She doesn't speak of it in court. She speaks of it at night in the throne room overhead, to the few she has decided are worth the risk, and what she tells them is that she knows why the world changed, and that it isn't finished.",
+        "She has also told them what she's afraid of. The Forsaken are the only people in the world who have already been remade by a power they didn't choose, and she believes whatever joined the worlds is the same kind of power on a larger scale. Her deathstalkers have standing orders to watch for any sign that it's taking an interest in the dead. Deathstalker Vessa Morrow keeps those orders in the middle of Deadwind Pass, and the liquidators believe she's there to watch them.",
+        "The plague the Apothecarium is building is meant as an answer to that, not to the Alliance. Sylvanas has told her trusted few that if anything ever reaches for the Forsaken again the way the Lich King did, there will be nothing left in them for it to take hold of. Very few apothecaries know the full shape of the work, and the ones who don't are being kept from it on purpose.",
+        "Not all of her own people would forgive her for it. There are Forsaken in the Apothecarium, Morwen Ashgrave among them, who remember dying in a plague somebody else designed and have sworn quietly never to help design another. Sylvanas knows who they are. So far she has let them be, and the people closest to her have noticed that she keeps a list."
+      ]
     },
     "steamwheedle_cartel": {
       "name": "The Steamwheedle Cartel",
@@ -859,10 +868,10 @@
         "line": "Neutral ain't a principle, friend. It's a business model, and it's the only one that keeps a port open when everyone on both sides wants it."
       },
       "lore": [
-        "The Cartel isn't a nation and has never pretended to be. It's a company with harbours, and those harbours are the only stretches of coast where a Horde ship and an Alliance ship tie up at the same pier and nothing happens.",
-        "The neutrality is what it sells. Bring a war into Ratchet and the goblins won't take a side. They'll put you on a boat, bill your faction for the trouble, and have the dock working again by the evening tide.",
-        "Gazlowe runs the port, and runs it better than its margins deserve. He's turned down three offers to move the whole operation somewhere richer, and nobody in Ratchet knows why.",
-        "Their regard is bought rather than earned, and they're honest about it. Pirates on the water and bandits on the Barrens road cost the Cartel money. Anyone who brings that number down is good for business, and in Ratchet that's as close to friendship as it gets."
+        "The Cartel isn't a nation and has never pretended to be one. It's a company with harbours, and those harbours are the only stretches of coast in the world where a Horde ship and an Alliance ship can tie up at the same pier and nothing happens.",
+        "Neutrality is the product. Bring a war into Ratchet and the goblins won't take a side. They'll put you on a boat, bill your faction for the damage, and have the dock working again by the evening tide. Customs Officer Prynn searches every wagon that comes through the gate, finds something every single day, and gets paid the same whether you declare it or not.",
+        "Gazlowe runs Ratchet, and runs it better than its margins deserve. The port is goblin piers and orc dockhands, troll boatmen up from the Echo Isles, a human or two who got bored of Stormwind, and the boats and zeppelins that keep all of it moving. Granny Gizzle, who was here when Ratchet was three shacks and a pier, says he's the best boss it's ever had, and she'll deny saying so if he asks.",
+        "The Cartel's regard is bought rather than earned, and it's honest about that. Pirates on the water and the Venture Company's crews on the Barrens cost the Cartel money, and anyone who brings those numbers down is good for business. In Ratchet, that's as close to friendship as it gets."
       ],
       "quest_rep": {
         "default": 225,
@@ -947,8 +956,18 @@
           "Sunken Grotto of the Deep"
         ]
       },
-      "lore_revered": "Gazlowe turned down three offers to move the operation because all three came from the same buyer under three different names, and he wants to know who. He's been keeping the letters. The Cartel's best customers get to see the signatures, and so far nobody has recognised the hand.",
-      "lore_exalted": "The Cartel kept running through the change because it never stopped keeping books. Gazlowe has the shipping records for every port on the continent from the week the world moved, and he's the only person alive who has noticed that three of those ports received cargo that week from ships that don't exist on any register. He hasn't told anyone but his best partners. He's waiting to see who comes asking for the records."
+      "lore_revered": [
+        "The Cartel made a great deal of money out of the end of the world. In the first months after the Integration, Ratchet was the only working port on the Barrens coast, and the people walking out of the grass toward it had nothing but what was in their pockets. The goblins fed them, at Ratchet prices.",
+        "There's a warehouse behind the counting-house that the Cartel doesn't show visitors. It holds what the transplants paid with when they had no coin: wristwatches, wedding rings, car keys, reading glasses, photographs in plastic sleeves, and a child's shoe with lights in the heel that stopped working the first week. Every item carries a tag with a name, a date and what it bought, which was usually a meal or a night under a roof. Clerk Ledgerwick keeps the ledger. Gazlowe has never sold a single piece of it, and he has never said why.",
+        "The Cartel also has a long war with the Venture Company that it prefers to call a competitive disagreement. Plenty of Venture men used to be Cartel, and the defections run both ways. Nozzle Quickspan ran a Venture saw crew for years before he quit over the living giants and came to work for Pixie Brightcog, undoing what he'd done. Krizzle, who runs the Venture salvage yard, walked out of a Cartel warehouse with a key and a crate of blasting caps on the day he resigned. The Cartel has billed both of them, in the hope of collecting someday.",
+        "Gazlowe has turned down three offers to sell the whole Ratchet operation, from buyers who could have doubled its fortunes. Partners who've earned it get told the reason: all three offers came from the same buyer under three different names, and he wants to know who it is. He has kept the letters. So far nobody he's shown them to has recognised the hand."
+      ],
+      "lore_exalted": [
+        "The Cartel kept running through the change because it never stopped keeping books. Gazlowe holds the shipping records for every Cartel port on the continent from the week the worlds came together, and he's the only person alive who has read them side by side.",
+        "That week, three ports logged cargo from ships that appear on no register anywhere, under captains nobody in any harbour can name. The manifests list sealed crates consigned to no one. Every crate was gone from its warehouse by the next morning, past locked doors and paid watchmen, and every manifest is signed in the same hand as the three letters offering to buy Ratchet.",
+        "Gazlowe believes someone knew the worlds were about to move and used the Cartel's own ports to put something in place before they did. He doesn't know what was in the crates. He does know that whoever sent them still wants Ratchet badly enough to keep asking, and that the price named in each letter has been higher than the last.",
+        "He has told his best partners one more thing. He has never sold the transplants' keepsakes in the back warehouse because he's waiting for their owners to buy them back, and he has held every one of them at the price it was taken for. Nobody has come yet. He reads through the ledger once a month anyway, in case one of the names turns up at the counter."
+      ]
     },
     "thunder_bluff": {
       "name": "Thunder Bluff",
@@ -969,11 +988,10 @@
       },
       "_leader_note": "Longtread speaks for the tauren and holds no title. Cairne was LOST when the city fell - never found, never buried - so the office is not vacant so much as unresolved, and taking it would be a ruling nobody is willing to make.",
       "lore": [
-        "Thunder Bluff stood on four rock spires above Mulgore, and no army ever took it. When the world changed, the ground under the spires gave way, and the city went down with it.",
-        "Mulgore's still there, after a fashion. The grass grows and the sky's where it should be, but the plain itself is wrong now, and the things that walk it kill war parties without slowing down. The tauren have gone back for the spires four times. Three of those war parties came home.",
-        "Cairne Bloodhoof was in the city when it fell, and nothing of him has been found. There's no body to burn and nothing to bury, so the chieftain's seat stands empty. Elder Longtread speaks for the tauren, and he's turned the title down every time it's been offered, because taking it would mean Cairne is dead, and nobody's proved that.",
-        "They live as guests now: at Camp Taurajo, with the warbands in the southern Barrens, and in other people's towns, more of them every season. Every nation that took them in asked nothing for it. The tauren pay it back in work, on every wall and every road they're given.",
-        "They still call themselves Thunder Bluff. It's the name of a people now, not of a place, and it'll stay that way until they stand on the spires again."
+        "Thunder Bluff stood on four mesas above Mulgore, and no army ever took it. On the night the worlds came together the sun went out over Mulgore, and it hasn't come back. The tauren who were up on the rises that night never came down, and the plains around them have been dark for three years.",
+        "Mulgore is still there, after a fashion. The grass grows in the dark and the mesas still stand against the sky, but the things that walk the plain kill war parties without slowing down, and the tauren who die there don't stay dead. The tribes have gone back for the city four times. Three of those war parties came home.",
+        "Cairne Bloodhoof was in the city when it fell, and nothing of him has been found. There's no body to burn and nothing to sing into the earth, so the chieftain's seat stands empty. Elder Longtread speaks for the tauren from Camp Taurajo, and he has turned the title down every time it's been offered, because taking it would mean Cairne is dead, and nobody has proved that.",
+        "They live as guests now: at Camp Taurajo in the southern Barrens, on Sun Rock in Stonetalon, where Elder Muhana Windhoof has more people than roofs, and in other peoples' towns, more of them every season. Every nation that took them in asked nothing for it, and the tauren pay it back anyway, in work, on every wall and road they're given. They still call themselves Thunder Bluff. It's the name of a people now, and not of a place."
       ],
       "quest_rep": {
         "default": 225,
@@ -1120,8 +1138,18 @@
           "Wailing Caverns"
         ]
       },
-      "lore_revered": "The war parties that went back for the spires didn't all come home the same. The ones who did say Mulgore isn't empty and isn't dead. Something holds it, something that doesn't hunt the way animals hunt, and the fallen tauren get up again afterwards and keep walking with it. Longtread doesn't let the young warriors hear that. The ones who've earned the people's trust are told, so they'll know why he keeps saying no.",
-      "lore_exalted": "Longtread has never taken the chieftain's title because the spirit-walkers can't find Cairne among the dead. Enu has looked for three years. A chieftain who died in the fall would have gone to the ancestors, and Cairne hasn't. Longtread won't say what that means. He only says that the tauren will stand on the spires again, and that when they do they'll find out what happened to their chieftain, and that he hopes he's wrong about it."
+      "lore_revered": [
+        "The ones who got out came down the eastern road in the first hours of the dark, carrying calves and elders and whatever totems they could lift. Most of what the tauren know about the fall comes from them, and they don't agree. Some say the ground split around the mesas. Some say the dark came first and the screaming came after. Some say they heard Cairne's voice from the high rise, calling the people to the lifts, and that he was still calling when the last lift went down without him.",
+        "Before the fourth war party went in, the eleven braves who led it carved their names into the stones of a well, because they knew they might not be there when the others came for them. None of the eleven came home. The calves of Camp Taurajo learn those names before they learn the names of the four winds.",
+        "The war parties that did come home didn't come home the same. They say Mulgore isn't empty and isn't dead. Something holds it, something that doesn't hunt the way animals hunt, and the fallen get up afterward and walk with it. Longtread doesn't let the young warriors hear that. He tells the ones the people have learned to trust, so they'll understand why he keeps saying no to every chieftain who wants to go back.",
+        "The hardest thing at Camp Taurajo isn't the fear. It's the waiting. There are mothers who set a bowl outside their tents every evening for sons who walked into the dark, and Drum-Keeper Rohan keeps the war drums oiled and tuned for a march nobody has called. Each season, more of the young braves stop asking when the tauren are going home and start asking whether there's anything left to go home to."
+      ],
+      "lore_exalted": [
+        "The spirit-walkers can't find Cairne among the dead. Spirit-Walker Enu has looked for three years, through every rite the tauren know and a few they had to borrow. A chieftain who died in the fall would have gone to the ancestors, and Cairne hasn't. Neither have most of the people who were up on the rises that night.",
+        "Enu has found where some of them are. A Forsaken traveller who came up the ramp to Taurajo told him about a place where the dead don't sleep, and Enu has felt them since, a long way off and under the dark, packed close together like cattle in a winter pen. He believes the dark over Mulgore is keeping them the way a hunter keeps meat through the cold months.",
+        "Longtread knows what that means for Cairne, and he has never once said it aloud. He has only told the few he trusts most that the tauren will stand on the mesas again, that when they do they'll learn what became of their chieftain, and that he has asked the Earth Mother every night for three years to let him be wrong.",
+        "Torvah Gloomwalker came back alone from the fourth attempt, after Taurajo had already sung him into the earth. Longtread took him in without a single question and has never asked him what he saw on the rises. People in the camp think the elder is being kind. The few who are close to him know he hasn't asked because he's afraid Torvah would answer."
+      ]
     },
     "booty_bay_authority": {
       "name": "The Booty Bay Port Authority",
@@ -1137,10 +1165,10 @@
       },
       "_lore_note": "Shown on the faction's detail panel. Written from the harbour's side of the argument, because the harbour is the one winning it.",
       "lore": [
-        "There's no road into Stranglethorn. The range closed the land route and never opened it again, which left two ways in: an airship berth the Horde flew in over the top, and this cove.",
-        "That made Booty Bay the only deep-water harbour still joining anything to anything, and a harbour in that position stops taking instructions. The Baron didn't declare anything. He just started deciding which hulls left on which tide, and after the third season nobody was asking Ratchet.",
-        "The Steamwheedle Cartel hasn't formally lost the port, and it'll tell you so at length. Factor Weezel still signs the manifests and still files them, and the Baron still decides what sails.",
-        "What the Authority sells is what the Cartel always sold, a pier where two enemies can tie up and nothing happens, except that here it's enforced rather than negotiated. The bruisers are the law, the Baron is the court, and the tariff isn't up for discussion. People complain about the landing fee until the first time they need the harbour to hold."
+        "There's no road into Stranglethorn any more. When the worlds came together, the range along the jungle's northern edge buckled and closed the land route, and it has never opened again. That left two ways in: an airship berth the Horde built on the far side of the jungle, and this cove.",
+        "That made Booty Bay the only deep-water harbour still joining Stranglethorn to anything, and a harbour in that position stops taking instructions. Baron Revilgaz never declared anything. He simply started deciding which hulls left on which tide, and after the third season nobody in the cove was asking Ratchet for permission.",
+        "The Steamwheedle Cartel hasn't formally lost the port, and it will tell you so at length. Factor Weezel still signs the manifests and files them in triplicate. Nobody reads them, and the Baron still decides what sails.",
+        "What the Authority sells is what the Cartel always sold, a pier where enemies tie up side by side and nothing happens, except that here it's enforced rather than negotiated. The bruisers are the law, the Baron is the court, and the landing fee isn't up for discussion. People complain about it right up until the first time they need the harbour to hold, and after that they pay without being asked."
       ],
       "quest_rep": {
         "_comment": "Honored is the ceiling on quests alone. Everything below is authored in Booty Bay and the southern jungle - the Authority does not pay for work done north of the Gurbashi, because north of the Gurbashi is Orgrimmar's problem.",
@@ -1222,8 +1250,18 @@
           "Gurbashi Arena"
         ]
       },
-      "lore_revered": "Baron Revilgaz keeps a book that isn't the manifest. It lists every hull that has left Booty Bay since the range closed, where it said it was going and where it actually went. Most of the differences are smuggling. A few aren't, and the Baron has been quietly turning those ships away for two years without telling anyone why.",
-      "lore_exalted": "The Baron didn't take the port because it was profitable. He took it because he was the only one who saw, in the first week after the range closed, that whoever controlled the last deep-water harbour would decide who could leave the jungle and who couldn't. He decided it should be someone who'd let everyone go. He'd deny that to anyone who asked. The people who've earned his trust don't need to ask."
+      "lore_revered": [
+        "The first season after the range closed was the worst Booty Bay has ever had. The jungle was full of transplants who had come through among the trees and walked south looking for anything that looked like a town, and the cove filled with them faster than the goblins could count. Every captain on the coast knew it. Ships that had never put in at Booty Bay started arriving with empty holds and asking how many passengers they could take.",
+        "Some of them were honest, and a good number weren't. There are islands in the South Seas where a strong back is worth more than the name of the person it belongs to, and that season people who couldn't speak the language were signing papers they couldn't read, for passage they were never going to get. The Bloodsail Buccaneers ran the worst of it. Captains flying the Cartel's own colours ran the rest.",
+        "Baron Revilgaz ended it in a week. He closed the harbour to any ship carrying more passengers than it had berths, put bruisers on every gangway, and hanged two captains from the crane on the lower shelf, one of them Cartel. The Cartel has never formally objected, because it would have to put in writing what that captain had been doing. Dagger-Hand Oona, who sailed with the Bloodsails that year, is still in the Baron's custody. He hasn't hanged her and he hasn't let her go, and he has never said what he's waiting for.",
+        "The Baron keeps a book that isn't the manifest. It lists every hull that has left Booty Bay since the range closed, where it said it was going and where it actually went. Most of the differences are ordinary smuggling, and the Baron lets those go for a fee. A few aren't, and those ships have been turned away at the cape for two years without anybody being told why."
+      ],
+      "lore_exalted": [
+        "Revilgaz knows exactly what those captains were doing because he did it himself, a long time ago. As a young goblin he ran indentured crews for the Cartel's mines on Kezan, and he was good at it, and the money that bought his first ship came out of other people's contracts. He doesn't talk about those years. His most trusted friends have heard him talk about them exactly once.",
+        "He took the port because he saw, in the first week after the range closed, that whoever held the last deep-water harbour would decide who got out of the jungle and on what terms. He decided it would be somebody who knew what the worst terms looked like.",
+        "The Cartel knows more than it puts on paper. There's an offer on the Baron's desk, renewed every quarter, to return Booty Bay to the company in exchange for a seat on the Cartel's board and a share of every passenger fare on the coast. He has kept every copy and answered none of them.",
+        "What keeps him awake isn't the Cartel. It's the ships he turned away. Lookout Minzi still reports sails off the cape that won't come in, and some of them are hulls from his book that never reached anywhere they said they were going. The Baron doesn't know where those ships put their passengers ashore, and he has started paying the Quiet Man to find out."
+      ]
     },
     "the_ashclaim": {
       "name": "The Ashclaim",
