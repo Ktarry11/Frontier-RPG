@@ -161,6 +161,16 @@ MULTI_DROP = {
     # (tools/build_plaguelands_dungeons_content.py).
     "Lord Alexei Barov": 3,
 }
+# THE SEA'S FIVE HEROIC-ONLY DUNGEONS (tools/sea_dungeons_data.py, 10 Dec 2026: "variety of loot for all classes/spec"):
+# two of each boss's four, so a party of five sees ten pieces a dungeon.
+try:
+    import json as _json
+    from pathlib import Path as _Path
+    _SEA = _json.loads((_Path(__file__).resolve().parent.parent / "data/loot/sea_dungeons_boss_loot.json")
+                       .read_text(encoding="utf-8"))
+    MULTI_DROP.update({b: 2 for b in _SEA if not b.startswith("_")})
+except (OSError, ValueError):
+    pass
 
 #: Bosses whose loot IS another boss's loot. The Admiral and the
 #: Fleet-Captain are one encounter standing in one cabin, so they share one

@@ -30,6 +30,12 @@ TRASH_ITEM_LEVEL = 63
 COIN_MULT = 1.5
 #: the heroics of the two special kinds of place (Kyle, 18 Nov 2026; built 4 Dec 2026, see hidden_place below)
 SPECIAL_ITEM_LEVEL = {"skull": 68, "frontier": 69}
+#: HEROIC-ONLY DUNGEONS (Kyle, 9 Dec 2026, on the sea: "Two dungeons, heroic only" at "Item level 69, no set"; then 10
+#: Dec 2026: "5 unique Dungeons each with 7+ bosses"). No Normal: the door starts the heroic run itself, at level 60.
+#: Their bosses drop at this level and their trash three under, like the hidden places. A party that leaves and comes
+#: back the same market day picks its run up again rather than being turned away.
+HEROIC_ONLY = {"The Drowned Fleet": 69, "The Tide-Spire": 69, "The Coral Throne": 69, "The Black Chimneys": 69,
+               "The Drowned Lantern": 69}
 #: a market day is 24 market hours (world/market/market.py's clock)
 DAY_HOURS = 24.0
 
@@ -89,8 +95,23 @@ def special_kind(zone_name):
     return "frontier" if kind(place) == "frontier" else "skull"
 
 
+def heroic_only(zone_name):
+    """The heroic-only dungeon this zone is (a display name or a combat key), or None."""
+    if not zone_name:
+        return None
+    if zone_name in HEROIC_ONLY:
+        return zone_name
+    from world.zone_classification import dungeon_name
+    name = dungeon_name(zone_name)
+    return name if name in HEROIC_ONLY else None
+
+
 def item_level_for(zone_name):
-    """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone."""
+    """What a heroic boss drops here: 66 in a dungeon, 68 in a skull zone or hidden level, 69 in a frontier zone, and a
+    heroic-only dungeon's own level."""
+    only = heroic_only(zone_name)
+    if only:
+        return HEROIC_ONLY[only]
     return SPECIAL_ITEM_LEVEL.get(special_kind(zone_name), ITEM_LEVEL)
 
 
@@ -108,7 +129,29 @@ def offers_choice(dest_zone, from_zone, leader):
     place = hidden_place(dest_zone)
     if place:
         return place != hidden_place(from_zone)
+    if heroic_only(dest_zone):
+        return False                    # no choice to make: walk_in_heroic_only starts it
     return is_heroic_dungeon(dest_zone) and not is_dungeon(from_zone or "")
+
+
+def walks_in_heroic_only(dest_zone, from_zone, leader):
+    """True when this door leads into a heroic-only dungeon from outside it, with a level-60 leader."""
+    from world.zone_classification import is_dungeon
+    if (getattr(leader, "level", 0) or 0) < OPEN_LEVEL:
+        return False
+    return bool(heroic_only(dest_zone)) and not is_dungeon(from_zone or "")
+
+
+def walk_in_heroic_only(run, clock, tm=None):
+    """The heroic-only door: start the run, or pick it back up if it was started today. -> (ok, message)."""
+    tm = tm or _tm()
+    if locked_today(run, clock, tm):
+        tm.heroic_run = run
+        return True, f"Heroic {run}: you pick up where you left off today."
+    tm.heroic_locks[run] = day_of(clock)
+    tm.heroic_run = run
+    return True, (f"Heroic {run}: there's no other way in. Everything inside is level 60 and elite, and its bosses "
+                  f"drop item level {item_level_for(run)}. Good luck.")
 
 
 def locked_today(run, clock, tm=None):

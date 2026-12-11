@@ -35,7 +35,9 @@ MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy",
         "The Glow Plains", "The Lantern Trench", "Bellmoor", "Tidelight",
         "Lastglow",
         # the hidden maps (world/hidden_zones.py): their doors are secrets, and every link still has to land walkable
-        "The White Reef", "The Bakunawa's Cradle", "Ryugu's Ruin", "The Taniwha's Deep", "The Challenger Deep")
+        "The White Reef", "The Bakunawa's Cradle", "Ryugu's Ruin", "The Taniwha's Deep", "The Challenger Deep",
+        # the five heroic-only dungeons (tools/handbuilt_sea_dungeons.py): every door and fast exit lands walkable
+        "The Drowned Fleet", "The Tide-Spire", "The Coral Throne", "The Black Chimneys", "The Drowned Lantern")
 
 
 def _play(qm):

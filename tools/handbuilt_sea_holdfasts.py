@@ -37,8 +37,8 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(40, 1): "The Kelp Halls", (100, 110): "The Reef Wall"}
-ARRIVALS = [(40, 6), (100, 104)]
+PORTALS = {(40, 1): "The Kelp Halls", (100, 110): "The Reef Wall", (126, 34): "The Tide-Spire"}
+ARRIVALS = [(40, 6), (100, 104), (126, 31)]
 #: over the Brink and down the great reef wall is a portal now (above), gated by the third breath
 LATER_PORTALS = {}
 START = (40, 6)
@@ -174,6 +174,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Tide-Spire's door (tools/handbuilt_sea_dungeons.py): two old columns either side of the way in
+    P(SEA, "kf_ancient_column", 122, 33, 7, solid=False)
+    P(SEA, "kf_ancient_column", 130, 33, 7, solid=False)
 
     AZP, FEP, DHP = "assets/tiles/azshara/props/", "assets/tiles/feralas/props/", "assets/tiles/dawnhaven/props/"
     kelp_walls(L)

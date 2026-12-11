@@ -12,6 +12,7 @@ Checks:
   3. the mounts: a ground mount won't come out underwater, a sea mount won't come out on land, R picks the right kind
      on each side, crossing the surface takes the wrong one off you, and a sea mount swims faster in the sea;
   4. the quest mounts are learned when their quests are handed in;
+  6. the five heroic-only dungeons: no Normal, the door starts the run at 60, item level 69, two drops of four;
   5. the dailies: four a day from each giver, the same four all day, a different set on another day, once a day each,
      150 standing to the giver's faction, and the giver wears blue markers.
 """
@@ -241,8 +242,39 @@ def _dailies(bad):
         CB.CLOCK_OVERRIDE = saved
 
 
+def _dungeons(bad):
+    """The five heroic-only dungeons: no Normal, the door starts the run at 60 (not 59), the same day picks it back
+    up, every boss drops two of four at 69, seven bosses or more each."""
+    from world import heroic as H
+    from entities import boss_loot as BL
+    import sea_dungeons_data as SD
+    lead60, lead59 = SimpleNamespace(level=60), SimpleNamespace(level=59)
+    for f, (outside, _d, _a) in __import__("handbuilt_sea_dungeons").OUTSIDE.items():
+        if H.offers_choice(f, outside, lead60):
+            bad.append(f"{f} asks Normal or Heroic")
+        if not H.walks_in_heroic_only(f, outside, lead60) or H.walks_in_heroic_only(f, outside, lead59):
+            bad.append(f"{f}'s door doesn't start a heroic run at 60 only")
+        if H.item_level_for(f) != 69:
+            bad.append(f"{f} drops item level {H.item_level_for(f)}, not 69")
+        tm = SimpleNamespace(heroic_run=None, heroic_outer=None, heroic_locks={})
+        ok1, _m = H.walk_in_heroic_only(f, 5 * H.DAY_HOURS, tm)
+        tm.heroic_run = None
+        ok2, m2 = H.walk_in_heroic_only(f, 5 * H.DAY_HOURS + 3, tm)
+        if not (ok1 and ok2 and tm.heroic_run == f and "pick up" in m2):
+            bad.append(f"{f}: walking back in the same day didn't pick the run up")
+        if len(SD.ORDER[f]) < 7:
+            bad.append(f"{f} has {len(SD.ORDER[f])} bosses, under 7")
+    table = BL._load_boss_loot_tables()
+    for b in SD.BOSSES:
+        if len(table.get(b) or []) != 4 or BL.MULTI_DROP.get(b) != 2:
+            bad.append(f"{b} doesn't drop two of four")
+        elif any(d.get("item_level") != 69 for d in table[b]):
+            bad.append(f"{b} has loot off item level 69")
+
+
 def findings():
     bad = []
+    _dungeons(bad)
     _shelves(bad)
     _walkable(bad)
     _quest_rep(bad)
