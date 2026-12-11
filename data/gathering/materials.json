@@ -20535,6 +20535,23 @@
       "sell_price": 7200,
       "icon_id": "enchant_scroll_shield_warding_greater",
       "description": "A scroll holding an enchantment for weapons. Read it onto gear with the Enchant button in your bags."
+    },
+    "mob_ambergris": {
+      "name": "Ambergris",
+      "material_type": "mob_reagent",
+      "profession": "trade_goods",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 4000,
+      "stack_limit": 20,
+      "icon_id": "ambergris",
+      "description": "A waxy grey lump from the belly of something enormous. Cooks and alchemists fight over it.",
+      "sea": true
     }
   }
 }

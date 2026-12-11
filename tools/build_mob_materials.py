@@ -496,12 +496,16 @@ def main():
     assert sum(1 for m in M if not m[3].startswith("recolor:")) == 48 + 36, "sheet one holds 48, sheet two 36"
 
     # take every creature material back off every recipe first, so a rerun picks afresh
-    mob_ids = set(ids) | {k for k, v in mats["materials"].items() if v.get("material_type") == "mob_reagent"}
+    # other builders' creature materials aren't this one's to take back (the sea's Ambergris, tools/build_sea_materials.py,
+    # was wiped off the materials and off its recipes by a rerun of this on 11 Dec 2026)
+    theirs = set(json.loads((ROOT / "data/creatures/sea_mob_materials.json").read_text(encoding="utf-8"))["materials"])
+    mob_ids = (set(ids) | {k for k, v in mats["materials"].items() if v.get("material_type") == "mob_reagent"}) - theirs
     for _p, _rid, r in _all_recipes(nested, flat):
         for k in list((r.get("inputs") or {})):
             if k in mob_ids:
                 del r["inputs"][k]
-    for k in [k for k, v in mats["materials"].items() if v.get("material_type") == "mob_reagent" and k not in ids]:
+    for k in [k for k, v in mats["materials"].items() if v.get("material_type") == "mob_reagent" and k not in ids
+              and k not in theirs]:
         del mats["materials"][k]
 
     drops, uses, bad = {}, {}, []

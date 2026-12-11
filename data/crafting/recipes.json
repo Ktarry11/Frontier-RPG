@@ -5483,6 +5483,7 @@
           "inputs": {
             "herb_kelpheart": 4,
             "herb_darklight_lily": 2,
+            "mob_ambergris": 1,
             "vial_crystal": 1
           },
           "skill_required": 322,
@@ -5504,6 +5505,7 @@
           "inputs": {
             "herb_darklight_lily": 4,
             "herb_kelpheart": 2,
+            "mob_ambergris": 1,
             "vial_crystal": 1
           },
           "skill_required": 322,
@@ -5523,6 +5525,7 @@
         "sea_brew_tonic_ambergris": {
           "name": "Ambergris Tonic",
           "inputs": {
+            "mob_ambergris": 1,
             "herb_sunweed": 2,
             "vial_crystal": 1
           },
@@ -17828,8 +17831,10 @@
               "sell_price": 22849,
               "flavor_text": "It shimmers like the water over a reef and dries the moment you surface.",
               "identity": "caster",
-              "icon_id": "gear_inv_chest_cloth_11"
-            }
+              "icon_id": "gear_inv_chest_cloth_11",
+              "set_id": "craft_sea_caster_6"
+            },
+            "set_id": "craft_sea_caster_6"
           },
           "skill_range": [
             308,
@@ -17981,8 +17986,10 @@
               "sell_price": 19462,
               "flavor_text": "Lined with deepglass threads. In the dark, your eyes are the only thing anyone sees.",
               "identity": "shadow",
-              "icon_id": "gear_inv_helmet_13"
-            }
+              "icon_id": "gear_inv_helmet_13",
+              "set_id": "craft_darklight_caster_6"
+            },
+            "set_id": "craft_darklight_caster_6"
           },
           "skill_range": [
             322,
@@ -18817,6 +18824,593 @@
             },
             "set_id": "craft_voidweave_caster_5"
           }
+        },
+        "sea_silk_hood": {
+          "name": "Sea Silk Hood",
+          "inputs": {
+            "bolt_sea_silk": 7,
+            "gem_abalone_inlay": 1
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "Cut close to the head, so it doesn't drag in the water. The hem shimmers when you turn.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea Silk Hood",
+              "slot": "head",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 22
+              },
+              "secondary_stats": {
+                "spell_power": 50
+              },
+              "armor_value": 118,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "Cut close to the head, so it doesn't drag in the water. The hem shimmers when you turn.",
+              "identity": "caster",
+              "icon_id": "gear_inv_helmet_61",
+              "set_id": "craft_sea_caster_6"
+            },
+            "set_id": "craft_sea_caster_6"
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Sea-Witch Ilvenna"
+        },
+        "sea_silk_mantle": {
+          "name": "Sea Silk Mantle",
+          "inputs": {
+            "bolt_sea_silk": 6,
+            "gem_abalone_inlay": 1
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "armor",
+            "slot": "shoulder",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "Two folds of silk pinned with abalone. They lift and settle with the current like gills.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea Silk Mantle",
+              "slot": "shoulder",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 22
+              },
+              "secondary_stats": {
+                "spell_power": 50
+              },
+              "armor_value": 118,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "Two folds of silk pinned with abalone. They lift and settle with the current like gills.",
+              "identity": "caster",
+              "icon_id": "gear_inv_shoulder_02",
+              "set_id": "craft_sea_caster_6"
+            },
+            "set_id": "craft_sea_caster_6"
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_silk_slippers": {
+          "name": "Sea Silk Slippers",
+          "inputs": {
+            "bolt_sea_silk": 6,
+            "gem_abalone_inlay": 1
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "armor",
+            "slot": "feet",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "Soft enough to swim in, which the Deepcallers say is the only test a shoe should have to pass.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea Silk Slippers",
+              "slot": "feet",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 18
+              },
+              "secondary_stats": {
+                "spell_power": 41
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "Soft enough to swim in, which the Deepcallers say is the only test a shoe should have to pass.",
+              "identity": "caster",
+              "icon_id": "gear_inv_boots_plate_05",
+              "set_id": "craft_sea_caster_6"
+            },
+            "set_id": "craft_sea_caster_6"
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Old Mudsnout"
+        },
+        "sea_tidewoven_robe": {
+          "name": "Tidewoven Robe",
+          "inputs": {
+            "bolt_sea_silk": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "The Oaren weavers' pattern, copied stitch for stitch. It glows faintly when someone near it is hurt.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Tidewoven Robe",
+              "slot": "chest",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 16,
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "healing_power": 71
+              },
+              "armor_value": 148,
+              "required_level": 60,
+              "sell_price": 23582,
+              "flavor_text": "The Oaren weavers' pattern, copied stitch for stitch. It glows faintly when someone near it is hurt.",
+              "identity": "healer",
+              "icon_id": "gear_inv_chest_cloth_11",
+              "set_id": "craft_tidewoven_healer_6"
+            },
+            "set_id": "craft_tidewoven_healer_6"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Eight-Hands Ola"
+        },
+        "sea_tidewoven_gloves": {
+          "name": "Tidewoven Gloves",
+          "inputs": {
+            "bolt_sea_silk": 8,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "spi_healer",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "The fingertips are left open, so a healer can feel the water move round a wound.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Tidewoven Gloves",
+              "slot": "hands",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 11,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 49
+              },
+              "armor_value": 102,
+              "required_level": 60,
+              "sell_price": 15328,
+              "flavor_text": "The fingertips are left open, so a healer can feel the water move round a wound.",
+              "identity": "healer",
+              "icon_id": "gear_inv_gauntlets_12",
+              "set_id": "craft_tidewoven_healer_6"
+            },
+            "set_id": "craft_tidewoven_healer_6"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_tidewoven_cowl": {
+          "name": "Tidewoven Cowl",
+          "inputs": {
+            "bolt_sea_silk": 10,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "spi_healer",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Lined with red coral beads that clink softly. The Oaren find the noise very soothing.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Tidewoven Cowl",
+              "slot": "head",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 13,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "healing_power": 60
+              },
+              "armor_value": 125,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "Lined with red coral beads that clink softly. The Oaren find the noise very soothing.",
+              "identity": "healer",
+              "icon_id": "gear_inv_helmet_61",
+              "set_id": "craft_tidewoven_healer_6"
+            },
+            "set_id": "craft_tidewoven_healer_6"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "The Long Lantern"
+        },
+        "sea_tidewoven_sash": {
+          "name": "Tidewoven Sash",
+          "inputs": {
+            "bolt_sea_silk": 7,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "spi_healer",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Light-dyed by an Oaren dyer. It says, if you can read it, that its wearer mends things.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Tidewoven Sash",
+              "slot": "waist",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 11,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 49
+              },
+              "armor_value": 102,
+              "required_level": 60,
+              "sell_price": 12970,
+              "flavor_text": "Light-dyed by an Oaren dyer. It says, if you can read it, that its wearer mends things.",
+              "identity": "healer",
+              "icon_id": "gear_inv_belt_10",
+              "set_id": "craft_tidewoven_healer_6"
+            },
+            "set_id": "craft_tidewoven_healer_6"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_darklight_robe": {
+          "name": "Darklight Robe",
+          "inputs": {
+            "bolt_sea_silk": 14,
+            "gem_deepglass_lens": 1,
+            "tide_essence": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "Woven with deepglass thread that drinks the light. In the Abyss the wearer is a shape with eyes.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Darklight Robe",
+              "slot": "chest",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 30
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 80
+              },
+              "armor_value": 156,
+              "required_level": 60,
+              "sell_price": 24327,
+              "flavor_text": "Woven with deepglass thread that drinks the light. In the Abyss the wearer is a shape with eyes.",
+              "identity": "shadow",
+              "icon_id": "gear_inv_chest_cloth_49",
+              "set_id": "craft_darklight_caster_6"
+            },
+            "set_id": "craft_darklight_caster_6"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "The Dimmed Lamp"
+        },
+        "sea_darklight_handwraps": {
+          "name": "Darklight Handwraps",
+          "inputs": {
+            "bolt_sea_silk": 10,
+            "gem_deepglass_lens": 1,
+            "tide_essence": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "Wound tight round the fingers, black on black. Spells cast through them come out cold.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Darklight Handwraps",
+              "slot": "hands",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 21
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 56
+              },
+              "armor_value": 108,
+              "required_level": 60,
+              "sell_price": 15813,
+              "flavor_text": "Wound tight round the fingers, black on black. Spells cast through them come out cold.",
+              "identity": "shadow",
+              "icon_id": "gear_inv_gauntlets_09",
+              "set_id": "craft_darklight_caster_6"
+            },
+            "set_id": "craft_darklight_caster_6"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_darklight_leggings": {
+          "name": "Darklight Leggings",
+          "inputs": {
+            "bolt_sea_silk": 14,
+            "gem_deepglass_lens": 1,
+            "tide_essence": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "The silk's been dyed in vent smoke, and it still smells faintly of it.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Darklight Leggings",
+              "slot": "legs",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 30
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 80
+              },
+              "armor_value": 156,
+              "required_level": 60,
+              "sell_price": 24327,
+              "flavor_text": "The silk's been dyed in vent smoke, and it still smells faintly of it.",
+              "identity": "shadow",
+              "icon_id": "gear_inv_pants_08",
+              "set_id": "craft_darklight_caster_6"
+            },
+            "set_id": "craft_darklight_caster_6"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Hagmother"
+        },
+        "sea_raid_pale_shark_shroud": {
+          "name": "Pale Shark Shroud",
+          "inputs": {
+            "bolt_sea_silk": 16,
+            "leather_leviathan_scale": 6,
+            "tide_essence": 6,
+            "mob_ambergris": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "Sea silk dyed in the white of her belly. In the blue, the wearer simply isn't there.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Pale Shark Shroud",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 24
+              },
+              "secondary_stats": {
+                "spell_power": 90,
+                "crit_chance_spell": 35
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Sea silk dyed in the white of her belly. In the blue, the wearer simply isn't there.",
+              "identity": "caster_crit",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "The Pale Shark"
         }
       }
     },
@@ -34957,6 +35551,229 @@
           "source": "vendor",
           "faction": "oaren",
           "sea": true
+        },
+        "sea_staghorn_wand": {
+          "name": "Staghorn Wand",
+          "inputs": {
+            "plank_staghorn": 10,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "frost",
+            "flavor": "A tine of staghorn coral, hollowed and sealed. It fires a thread of cold water that stings.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "wand",
+            "item": {
+              "name": "Staghorn Wand",
+              "slot": "ranged",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 17
+              },
+              "secondary_stats": {
+                "frost_spell_power": 47
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "A tine of staghorn coral, hollowed and sealed. It fires a thread of cold water that stings.",
+              "identity": "frost",
+              "icon_id": "gear_inv_wand_03",
+              "weapon_damage_min": 129,
+              "weapon_damage_max": 175,
+              "attack_speed": 2.1,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Mother Thornback"
+        },
+        "sea_black_coral_spellblade": {
+          "name": "Black Coral Spellblade",
+          "inputs": {
+            "plank_black_coral": 14,
+            "tide_essence": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "caster_crit",
+            "flavor": "A blade of polished black coral, sharper than it has any right to be.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "sword_1h",
+            "item": {
+              "name": "Black Coral Spellblade",
+              "slot": "main_hand",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "sword_1h",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 13
+              },
+              "secondary_stats": {
+                "spell_power": 48,
+                "crit_chance_spell": 19
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 23111,
+              "flavor_text": "A blade of polished black coral, sharper than it has any right to be.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_sword_34",
+              "weapon_damage_min": 161,
+              "weapon_damage_max": 218,
+              "attack_speed": 2.6,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Commander Ithrissa"
+        },
+        "sea_ironkelp_crossbow": {
+          "name": "Ironkelp Crossbow",
+          "inputs": {
+            "plank_ironkelp": 8,
+            "bar_brinesilver": 2
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_physical",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "deadeye",
+            "flavor": "Ironkelp limbs and a brinesilver trigger. It never warps, which a crossbow in the sea must not.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "crossbow",
+            "item": {
+              "name": "Ironkelp Crossbow",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "crossbow",
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 9
+              },
+              "secondary_stats": {
+                "attack_power": 32,
+                "hit_rating": 11
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "Ironkelp limbs and a brinesilver trigger. It never warps, which a crossbow in the sea must not.",
+              "identity": "deadeye",
+              "icon_id": "gear_inv_weapon_crossbow_01",
+              "weapon_damage_min": 122,
+              "weapon_damage_max": 166,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "Captain Nerezza"
+        },
+        "sea_staghorn_greatstaff": {
+          "name": "Staghorn Greatstaff",
+          "inputs": {
+            "plank_staghorn": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "storm",
+            "flavor": "Branched like lightning at the head. It crackles when the water's warm.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Staghorn Greatstaff",
+              "slot": "main_hand",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 45
+              },
+              "secondary_stats": {
+                "nature_spell_power": 150,
+                "haste": 45
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29477,
+              "flavor_text": "Branched like lightning at the head. It crackles when the water's warm.",
+              "identity": "storm",
+              "icon_id": "gear_inv_staff_01",
+              "weapon_damage_min": 83,
+              "weapon_damage_max": 113,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "The Drifting Queen"
         }
       }
     },
@@ -48161,6 +48978,7 @@
             "fish_giant_trevally": 2,
             "fish_abyssal_lanternfish": 2,
             "herb_sunweed": 2,
+            "mob_ambergris": 1,
             "cook_spice": 2
           },
           "skill_required": 322,
