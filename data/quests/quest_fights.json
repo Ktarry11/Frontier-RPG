@@ -6603,6 +6603,86 @@
       "objective": "wc_rw_relief",
       "where": "the Far Cairn",
       "chain": "relief_of_the_watch"
+    },
+    "lev_grandmother_coil": {
+      "zone": "The Kelp Halls",
+      "at": [
+        123,
+        95
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "Grandmother Coil"
+        ]
+      ],
+      "intro": "The kelp round the Serpent's Coil goes still, all of it at once. Grandmother Coil comes down out of the stalks without a sound, and she's bigger than the bell.",
+      "between": [],
+      "won": "Grandmother Coil sinks into her own bed and doesn't move again. Her brood scatters into the halls.",
+      "objective": "lev_grandmother_coil",
+      "where": "Grandmother Coil's bed in the Serpent's Coil",
+      "scales": false
+    },
+    "lev_the_pale_shark": {
+      "zone": "The Reef Wall",
+      "at": [
+        81,
+        74
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Pale Shark"
+        ]
+      ],
+      "intro": "Every small fish on the Shark's Run vanishes in the same moment. The Pale Shark comes up out of the blue, white as bone and the length of Rizzle's boat.",
+      "between": [],
+      "won": "The Pale Shark rolls over and sinks into the blue, slowly, until even her white is gone.",
+      "objective": "lev_the_pale_shark",
+      "where": "the Shark's Run",
+      "scales": false
+    },
+    "lev_the_lure": {
+      "zone": "The Glow Plains",
+      "at": [
+        55,
+        35
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Lure"
+        ]
+      ],
+      "intro": "A light like an Oaren's drifts toward you across the Glowfields. Behind it, the dark opens into a mouth.",
+      "between": [],
+      "won": "The light on the stalk flickers out, and the plains are only as bright as their own glowfields again.",
+      "objective": "lev_the_lure",
+      "where": "the brightest of the Glowfields",
+      "scales": false
+    },
+    "lev_the_trench_ghost": {
+      "zone": "The Lantern Trench",
+      "at": [
+        28,
+        57
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Trench Ghost"
+        ]
+      ],
+      "intro": "The motes round the Ghost's Hollow go dark one by one. Something pale and long as the trench slides down the ledges toward you, and it doesn't make a sound.",
+      "between": [],
+      "won": "The Trench Ghost drifts down past the ledges, into the dark it came from, and the motes come back on.",
+      "objective": "lev_the_trench_ghost",
+      "where": "the Ghost's Hollow",
+      "scales": false
     }
   }
 }

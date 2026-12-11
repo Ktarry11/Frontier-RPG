@@ -147,6 +147,10 @@ def _encounter_index():
         if isinstance(oz, dict):
             for c in oz.get("creatures", {}):
                 where[zone_key(zname)].add(c)
+    # rares placed from their own side ("rare_in", world/creature_manager._rares_in), e.g. the sea's second and third
+    for n, c in json.loads((ROOT / "data/creatures/creatures.json").read_text(encoding="utf-8"))["creatures"].items():
+        for zname, _sub in c.get("rare_in") or ():
+            where[zone_key(zname)].add(n)
     return where
 
 
