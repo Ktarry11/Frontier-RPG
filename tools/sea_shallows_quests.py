@@ -523,4 +523,17 @@ def build():
         "My grandmother told me about a drawing like this, of an island nobody had found yet, kept by the oldest "
         "diver in a family from before the world turned over. I thought it was a story to make children behave. "
         "I'll keep this, and I'll think about it for a long while.", turn_in_npc_id=NENEK, zone=REEF))
+    # THE HUMMING HOLE (11 Dec 2026, Kyle: "build some caves"): the Shallows' cave (tools/handbuilt_sea_caves.py)
+    a(Q("pw_the_humming_hole", "The Humming Hole", LOLO, "Holemender",
+        "Three of my nets have gone down the blue hole this month, and the murlocs who took them went down after "
+        "them and never came back up. I dived to the lip to look, and I could feel a hum in my teeth that I can't "
+        "shake even now. The murlocs down there sway to it like they're drunk, and the morays have come up out of "
+        "the walls to feed on them. The Sleeping Note sits at the bottom, and it's been asleep a long time, humming "
+        "in its sleep. Go down the crack in the Blue Holes, kill the Hum-Drunk Murlocs and put it to rest for "
+        "good.",
+        [k("Hum-Drunk Murloc", 8, "humming_hole"),
+         {"type": "kill_boss", "target": "The Sleeping Note", "count": 1, "zone": "humming_hole"}],
+        "Take a party, and plug your ears with wax if you've got any. I wish I'd had some.",
+        "The hum's stopped, and I can think straight for the first time in a month. I'll be mending nets for a week, "
+        "but at least they'll stay where I put them.", zone=LAGOON, elite=True))
     return out

@@ -583,4 +583,16 @@ def build():
         "Four chains and a gate of old coral, and the Eelmasters feed it naga who've failed them. That tells me what the "
         "Court thinks of its own. The Old Warden swears he'll pay a war party every week to put it down, and I won't "
         "stop him.", zone=MARCH, requires_quests=["cw_the_court_at_the_gate"], elite=True))
+    # THE PALE MEANDER (11 Dec 2026, Kyle: "build some caves"): the Coral's cave (tools/handbuilt_sea_caves.py)
+    a(Q("cw_the_pale_meander", "The Pale Meander", LIGHT_MAGE, "Foldwarden",
+        "Off the Lightless Shelf there's a brain coral as big as a hill, and the pallid polyps have grown into its "
+        "grooves so thickly that it glows. I've studied our lights my whole life, and that glow isn't ours. It "
+        "counts, I think, though I couldn't tell you what, and the count goes up each time I look. Something at the "
+        "far end of the folds is feeding it, and I'd rather not wait to find out what the count is counting toward. "
+        "The Pallid Heart sits at the end of the last fold. Go into the Pale Meander, kill the Pallid Blooms in the "
+        "folds, and put it out.",
+        [k("Pallid Bloom", 8, "pale_meander"), boss("The Pallid Heart", "pale_meander")],
+        "Don't count along with it. I did, for a moment, and it was a very long night after.",
+        "The folds are dark again, and the right kind of dark. I still don't know what it was counting, and I've "
+        "decided I don't want to.", zone=GARD, elite=True))
     return out

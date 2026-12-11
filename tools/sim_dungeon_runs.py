@@ -129,7 +129,10 @@ def main():
 
     only = [s.strip() for s in args.only.split(",") if s.strip()]
     k, n = (int(x) for x in args.shard.split("/"))
-    names = [d for d in DUNGEONS if d in zones and (not only or d in only)]
+    # --only may also name a cave (11 Dec 2026, the sea's caves): its trash is laid out the way a dungeon's is, which
+    # stands in for the trash a party meets walking through it
+    names = ([d for d in only if d in zones and getattr(zones[d], "is_cave", False)] if only
+             else [d for d in DUNGEONS if d in zones])
     names = sorted(names)[k::n]
     out = {}
     for name in names:

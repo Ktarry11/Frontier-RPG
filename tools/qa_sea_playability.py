@@ -101,6 +101,43 @@ def findings():
                      "The Bell Mother", "The Boiling Fist"]:
         if not str(finds.get(n, "")).startswith("sea_"):
             bad.append(f"{n} holds no sea pattern")
+    # the caves (tools/handbuilt_sea_caves.py; Kyle: "build some caves", "Ensure good loot distribution and difficulty"):
+    # one off each tier, its doors both ways, its table under its map, its bosses' loot spread across the roles, and
+    # a quest that sends you in
+    from tools import handbuilt_sea_caves as SC
+    from world.portal_manager import PortalManager
+    from spread_boss_loot import leans
+    enc = _load("data/creatures/encounters.json")["zones"]
+    loot = _load("data/loot/sea_caves_boss_loot.json")
+    pm = PortalManager()
+    links = pm._links
+    if sorted(SC.TIER[c] for c in SC.CAVES) != sorted(["shallows", "kelp", "coral", "abyss"]):
+        bad.append("not one cave off each tier")
+    quests = [q for f in ("sea_shallows", "sea_kelp", "sea_coral", "sea_abyss")
+              for q in _load(f"data/quests/{f}.json")["quests"]]
+    for c in SC.CAVES:
+        parent, door, back = SC.OUTSIDE[c]
+        table = (enc.get(parent, {}).get("caves") or {}).get(c)
+        if not table:
+            bad.append(f"{c}: no table under {parent}")
+            continue
+        bosses = [n for n, w in table["creatures"].items() if w == 0]
+        if len(bosses) < 3:
+            bad.append(f"{c}: {len(bosses)} bosses")
+        for b in bosses:
+            if b not in loot:
+                bad.append(f"{c}: {b} drops nothing")
+            elif leans(loot[b]):
+                bad.append(f"{c}: {b}'s loot leans to one role")
+        if links:
+            out = (links.get(parent) or {}).get(tuple(door))
+            if not out or out[0] != c:
+                bad.append(f"{c}: {parent}'s door at {door} doesn't lead in")
+            if not any(v[0] == parent for v in (links.get(c) or {}).values()):
+                bad.append(f"{c}: no way back out to {parent}")
+        if not any(o.get("type") == "kill_boss" and o.get("target") in bosses for q in quests
+                   for o in q.get("objectives", [])):
+            bad.append(f"{c}: no quest sends you in")
     return bad
 
 

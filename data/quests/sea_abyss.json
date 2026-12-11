@@ -3381,6 +3381,106 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_whale_fall",
+      "title": "The Whale Fall (Elite)",
+      "giver_npc_id": "lg_tf_earth_photographer",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a whale on the Whispering Ledges that sank before Lastglow was built, and I've wanted to photograph it since the day I got here. A whole ecosystem eats it, hagfish and bone-worms and things that don't have names, and it's the best picture this sea has. The trouble is that something else is in there now, something big enough to have eaten whatever ate the whale. The drowned whalers who came for its ambergris still work the carcass, and they don't like visitors. Go in through the tail, kill the Drowned Flensers, and kill What Ate the Whale so I can get my shot.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Flenser",
+          "count": 8,
+          "zone": "whale_fall"
+        },
+        {
+          "type": "kill_boss",
+          "target": "What Ate the Whale",
+          "count": 1,
+          "zone": "whale_fall"
+        }
+      ],
+      "accept_text": "Bring a light and a party, because the ribs make a maze in there and the dark between them's always moving.",
+      "turn_in_text": "I got it, the whole skeleton lit from the skull end. It's the best photo I've ever taken, and I'm going to put your name on the back.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Bonewalker Mace",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 45
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 19036,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_07",
+          "weapon_damage_min": 116,
+          "weapon_damage_max": 157,
+          "attack_speed": 2.8,
+          "block_value": 0
+        },
+        {
+          "name": "Bonewalker Jerkin",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 18,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 38
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_10"
+        },
+        {
+          "name": "Bonewalker Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 10,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_07"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

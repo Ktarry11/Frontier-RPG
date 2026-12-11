@@ -505,6 +505,10 @@ ZONE_BIOME = {
     "The Coral Throne": "tropical",
     "The Black Chimneys": "tropical",
     "The Drowned Lantern": "tropical",
+    "The Humming Hole": "tropical",          # the sea's four caves (tools/handbuilt_sea_caves.py)
+    "The Bladder Grotto": "tropical",
+    "The Pale Meander": "tropical",
+    "The Whale Fall": "tropical",
     "The Bakunawa's Cradle": "tropical",
     "Ryugu's Ruin": "tropical",
     "The Taniwha's Deep": "tropical",
