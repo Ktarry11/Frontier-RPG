@@ -119,8 +119,8 @@ def recipes():
                 if not base:
                     continue
                 mat = max(base, key=lambda m: ins[m])
-                ident = o.get("identity") or it.get("identity")
-                role = role_of(ident, o.get("stat_template") or (C.IDENTITIES.get(ident) or (0, ""))[1])
+                ident = it.get("identity") or o.get("identity")      # the item it makes, not the label
+                role = role_of(ident, (C.IDENTITIES.get(ident) or (0, it.get("stat_template") or ""))[1])
                 name = r.get("name") or it.get("name") or ""
                 # one look: the pieces share a name ("Duskfang Boots", "Duskfang Pants"), one rarity, and a crafter
                 # can learn them (a heroic-only pattern is a reward, not a path)
@@ -171,7 +171,7 @@ def main():
                 (o.get("item") or {}).pop("set_id", None)
     groups = defaultdict(list)
     for g in rows:
-        groups[(g["arm"], g["mat"], FAMILY[g["role"]], g["rarity"], g["stem"])].append(g)
+        groups[(g["arm"], g["stem"], FAMILY[g["role"]], g["rarity"], g["stem"])].append(g)
     sets, names = {}, set()
     chosen = []
     for (arm, mat, fam, _rar, stem), group in sorted(groups.items()):
