@@ -13,7 +13,7 @@ into just one type"; pet stats on gear and small procs are in.
 
 SO, PER FACTION: two shoulder designs and two leg designs (DESIGNS), each sold as a blue at Revered and a purple at
 Exalted. Four designs a faction, a hundred in all, each aimed at a kind of spec (its "for"), lore first, never four of
-one role. The purple is worth 1.3 times the blue's points and either gives more of the same, adds a stat, or adds a
+one role. The purple is worth 1.5 times the blue's points and either gives more of the same, adds a stat, or adds a
 small proc (exact chance, cooldown and numbers; the purple's stats give up a tenth for it, as an item's do).
 
 NUMBERS. The formula every enchantment is held to (tools/qa_enchanting.py): level 60 x 0.36 x 1.3 x the slot's share.
@@ -39,11 +39,13 @@ FACS = ROOT / "data/factions/factions.json"
 LEVEL = 60
 ARMOR_SCALE = 8         # armour on an enchantment is priced 8x cheaper (world/enchanting.ENCHANT_ARMOR_SCALE)
 SHARES = {"shoulder": 0.5, "legs": 0.65}
-EPIC = 1.3
+EPIC = 1.5           # Kyle, 11 Dec 2026: "Raise purples to 1.5x"
+GROW = 1.2           # every stat a purple shares with its blue grows this much; the rest buys its extra
+DRIP = 0.125         # no stat worth under an eighth of its scroll's points ("Don't do drip stats bro")
 PROC_TAKES = 0.9        # a purple with a proc gives up a tenth of its stats for it
 #: (slot, quality) -> price in copper. Legs carry more points than shoulders, so they cost a step more.
-PRICE = {("shoulder", "rare"): 200000, ("shoulder", "epic"): 400000,     # 20 gold, 40 gold
-         ("legs", "rare"): 250000, ("legs", "epic"): 500000}             # 25 gold, 50 gold
+PRICE = {("shoulder", "rare"): 200000, ("shoulder", "epic"): 500000,     # 20 gold, 50 gold
+         ("legs", "rare"): 250000, ("legs", "epic"): 600000}             # 25 gold, 60 gold
 SELL = {"rare": 2500, "epic": 5000}
 #: the old Revered shoulder inscriptions (tools/plaguelands_inscriptions.py), now off the shelves
 LEGACY = ("inscription_argent_vengeance", "inscription_argent_discipline", "inscription_argent_faith",
@@ -159,7 +161,7 @@ DESIGNS = {
     ]),
     "sunreach_conclave": ("Lit at Firstlight Spire, and meant for the coast they lost.", [
         ("shoulder", "Firstlight", ("caster",), "arcane1 fire1 haste1", "scrit"),
-        ("shoulder", "the Blood Knight", ("str_int_tank", "str_int_melee"), "sta1 str1 int1 def1", "block"),
+        ("shoulder", "the Blood Knight", ("str_int_tank", "str_int_melee"), "sta2 str1 int1 def2", "block"),
         ("legs", "the Spellbreaker", ("agi_melee", "str_melee"), "ap2 hit1 crit1", "agi"),
         ("legs", "the Dawnwell", ("healer",), "hp2 haste1 int1", "spi"),
     ]),
@@ -275,8 +277,8 @@ def mix(weights):
 
 
 def stats_for(slot, weights, purple, quality, costs=None):
-    """Whole-number stats worth the slot's points. A purple is worth 1.3 times its blue, and every stat the blue has
-    grows (at least a point, about 15% on the big ones); what's left buys the purple's extra stat (Kyle: "purple
+    """Whole-number stats worth the slot's points. A purple is worth 1.5 times its blue, and every stat the blue has
+    grows (at least a point, about 20%); what's left buys the purple's extra stat (Kyle: "purple
     will give more stats than blue and sometimes even an additional stat"), or the proc, or more of the same."""
     costs = costs or _costs()
     pts = LEVEL * 0.36 * 1.3 * SHARES[slot]
@@ -286,12 +288,22 @@ def stats_for(slot, weights, purple, quality, costs=None):
         return blue
     if purple is None:
         return {k: max(v + 1, round(pts * EPIC * m[k] / costs.get(k, 1.0))) for k, v in blue.items()}
-    grown = {k: max(v + 1, round(v * 1.15)) for k, v in blue.items()}
+    import math
+    grown = {k: math.ceil(v * GROW - 1e-9) if v * GROW > v + 0.5 else v + 1 for k, v in blue.items()}
     if isinstance(purple, tuple):
         return grown                    # the proc is the rest
     extra = ABBR[purple]
     left = pts * EPIC - sum(v * costs.get(k, 1.0) for k, v in grown.items())
+    left = max(left, pts * (EPIC - GROW) * 0.9)        # never a drip: at least most of its share of the points
     grown[extra] = grown.get(extra, 0) + max(1, round(left / costs.get(extra, 1.0)))
+    # back on the formula: trim the biggest grown stat, never down to the blue's number
+    worth = lambda st: sum(v * costs.get(k, 1.0) for k, v in st.items())
+    while worth(grown) - pts * EPIC > 0.5:
+        room = [k for k in blue if k != extra and grown[k] > blue[k] + 1]
+        if not room:
+            break
+        k = max(room, key=lambda k: grown[k] * costs.get(k, 1.0))
+        grown[k] -= 1
     return grown
 
 
