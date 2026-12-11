@@ -287,6 +287,8 @@ def main():
     out.update(loot)
     LOOT.write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_lore()
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT, stdout=subprocess.DEVNULL)
     print(f"{len(ros)} creatures ({len(SD.BOSSES)} bosses in {len(D.FLOORS)} dungeons); "
           f"{sum(len(v) for v in loot.values())} boss items at {ILVL}; "
           f"{len(set(r[5] for r in rows))} stat identities")
