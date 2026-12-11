@@ -41918,6 +41918,21 @@
       "facing": "down",
       "is_callboard": true,
       "callboard": true
+    },
+    {
+      "npc_id": "callboard_bloodhoof",
+      "name": "The Horn's Bounty Board",
+      "zone": "bloodhoof_approach",
+      "x": 86,
+      "y": 56,
+      "greeting": "The Horn's bounty board, a slab of a fallen lodge's door stood up by the totem. Tracker Windmane pins a fresh notice every morning, because the dead out here keep rising. The other boards' work is on it too.",
+      "prop": "assets/buildings/cb_board_field.png",
+      "facing": "down",
+      "is_callboard": true,
+      "callboard": true,
+      "appears_after": [
+        "mq4_the_count"
+      ]
     }
   ]
 }
