@@ -4110,9 +4110,10 @@
       },
       "_lore_note": "Kyle, 19-20 Nov 2026: the Aetherian split (rep with the scholar houses, the Ascendancy is the enemy), Aurelion ruled by a council of houses, the houses divided on what's killing their world. docs/worldtree_brief.md.",
       "lore": [
-        "Above the clouds there's a continent nobody on the ground knew about. The Aetherians call it Caelora, and they've lived on its floating islands for as long as their records go back. They're tall and pale, with crystal growing along their arms and light in their eyes, and Aurelion, their capital, floats on engines of crystal older than any kingdom below.",
-        "Their sky has been dying for centuries, slowly, the way a fire goes out. The engines fail one by one, islands fall and the cloud thins, and lately it's all been going faster. The council of the scholar houses can't agree on why. Some houses say the World Tree should be studied before anyone touches it. The Ascendancy, their army, says the tree is the only thing in the sky still rising, and should simply be taken.",
-        "The House of the Patient Lens sent a survey down to the tree to meet the people living on it. It's the first time in their history the Aetherians have come down to the ground, and most of them still think the ground is primitive. The ones who've met it are starting to change their minds."
+        "Above the clouds there's a continent nobody on the ground knew about. The Aetherians call it Caelora, and they've lived on its floating islands for as long as their records go back. They're tall and pale, with crystal growing along their arms and light in their eyes, and their capital, Aurelion, is a city of rings built around a single ancient spire, floating on crystal engines older than any kingdom below.",
+        "Their sky has been dying for centuries, slowly, the way a fire goes out. The engines fail one by one, islands fall, and the cloud they stand on thins, and in the last three years all of it has been happening faster. The Eighth Ring was Aurelion's outermost for nine hundred years until it fell within living memory, and its survivors still live on soup and charity in a corner of the city, waiting to be told where home is now.",
+        "Aurelion is governed by a council of scholar houses who have argued for a hundred years about what the ground is worth. The House of the Patient Lens sent a survey down the World Tree to find out, the first time in their history the Aetherians have come down to the ground. The Ascendancy, their army, sent soldiers. The houses and the Ascendancy are no longer on speaking terms.",
+        "Most Aetherians still think the ground is primitive. The ones who've met it are starting to change their minds. Aurelion opened its gates to the ground the week the seal cracked, in the shortest proclamation in nine hundred years of council records, and the Ground Embassy still smells of fresh mortar."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_sunward_crown_quests.py, tools/build_celestial_expanse_quests.py). Only Lenswatch is a zone here: a zone pays for every quest in it, and the Crown and the Expanse have Earthborn givers who pay nobody, so their Aetherian quests are listed one by one.",
@@ -4571,8 +4572,18 @@
           "The Meridian Athenaeum: The Sealed Wing"
         ]
       },
-      "lore_revered": "The scholar houses don't only disagree about why the sky is dying. They disagree about whether they're allowed to say what the oldest records show. First Speaker Aldren Sorvaine has read them, and he tells the people the council trusts most that Caelora wasn't always the Aetherians' alone. Something happened, a long time ago, and the houses have kept the details locked away ever since.",
-      "lore_exalted": "The council knows the sky started dying faster when the worlds came together, and the oldest houses believe it isn't a coincidence. Aldren Sorvaine has said it aloud only to the few the council trusts above all others: whatever changed the world below also reached up into the sky, and the Aetherians can't stop it alone. That's why Aurelion opened its gates. It isn't generosity. It's the first time in their history the Aetherians have needed anyone."
+      "lore_revered": [
+        "The Aetherians found Earth people long before they met anyone else from below. In the first days of the Integration, transplants woke on sky islands, frozen and frightened and speaking languages no scholar had ever heard, and the houses took them in, fed them, taught them and studied them. For three years the Earthborn of Caelora were kept, kindly and carefully, as subjects of research, and most of them were never allowed past the survey camp at Lenswatch.",
+        "Some of the Earthborn are grateful. The scholar houses saved their lives, and the Aetherians' respect for anyone with a trained mind is real: an interpreter from Tehran now works in the Ground Embassy, where he says the Aetherians have eleven words for respect and none of them mean quite the same thing. Others remember being measured, catalogued and told what they were for. Leandro Arrieta spent three years being told about Aurelion and never allowed to see it, and on the day he finally walked onto its plaza the herald bowed to him. He still isn't sure how he feels about that.",
+        "The houses don't only disagree about why the sky is dying. They disagree about whether they're allowed to say what the oldest records show. First Speaker Aldren Sorvaine has read them, and he tells the people the council trusts most that Caelora wasn't always the Aetherians' alone. Something happened a very long time ago, and the houses have kept the details locked away ever since. The House of Long Memory has always said so, and its councillor's granddaughter has found the proof standing on the Golem Fields.",
+        "The Ascendancy's war isn't the houses' war, but the houses paid for its weapons. Its general was a scholar of the Academy before she was a soldier, and she reached the same conclusion as many of her old colleagues by a shorter road: the World Tree is the only thing in the sky still rising, and a dying people doesn't have time to ask permission. A great many Aetherians agree with her in private."
+      ],
+      "lore_exalted": [
+        "The council knows the sky began dying faster the moment the worlds came together, and the oldest houses don't believe that's a coincidence. Whatever changed the world below reached up into the sky as well. The engines that failed that week failed all at once, across every island, as though something had pulled on all of them from underneath.",
+        "Aldren Sorvaine has told only the few the council trusts above everyone else what the locked records describe. The Aetherians didn't build Caelora alone. They held it up together with the Veyr and the Kharad, three peoples sharing one great work, until the alliance broke and each people taught its children that the other two had betrayed it. The houses have taught their own version for so long that most of the council no longer knows it isn't true.",
+        "Nobody knows who raised the Spire at the centre of Aurelion. The keepers have tended it for a thousand years, and the rings were built around it one at a time. Sorvaine believes it was raised by all three peoples together, that it's the last piece of the old work still standing, and he has asked the Keeper of the Spire to tell him the moment it begins to fail.",
+        "That's why Aurelion opened its gates. It isn't generosity. For the first time in their history the Aetherians need someone, and Sorvaine knows that the peoples they need most are the two they've spent a thousand years teaching their children to hate. He has asked the council's most trusted friends to help him find a way to say so in the Council Hall without being thrown off the Ring."
+      ]
     },
     "everlook": {
       "name": "Everlook",
@@ -4588,10 +4599,10 @@
       },
       "_lore_note": "Kyle, 4 Dec 2026: 'Everlook is new rep'; Everlook is 'intact, booming'.",
       "lore": [
-        "Everlook was a Steamwheedle trading post at the top of the world, selling furs and ore to anyone who'd make the climb. Then the Integration dropped a whole new country into Winterspring, spruce forest and rivers and all, and the post became a boomtown overnight.",
-        "Mayor Grizzle Frostcog runs it from the counting house. He'll tell anyone who listens that the newcomers ruined the weather, and then he'll sell them a coat.",
-        "Transplants live here too, on Sourdough Row: trappers, mushers and prospectors from the Yukon and Alaska, who found the cold here familiar and the goblins strange.",
-        "Everlook has three troubles at its gates: the Winterfall furbolgs gone mad in the east, the blue dragonflight's caves at Mazthoril, and something stirring in Darkwhisper Gorge. None of them have anything to do with each other, and the Mayor finds that very inconvenient."
+        "Everlook was a Steamwheedle trading post at the top of the world, selling furs and ore to anyone willing to make the climb. Then the Integration dropped a whole new country into Winterspring, spruce forest and braided rivers and frozen muskeg, and the post became a boomtown overnight. Wicket Gearspanner, who had drawn every map of Winterspring there ever was, tore up all of them in a week.",
+        "Mayor Grizzle Frostcog runs it from the counting house on the Exchange. He'll tell anyone who listens that the newcomers ruined the weather, and then he'll sell them a coat. The town has doubled in three years and is still growing, and everything in it runs on steam, coal and goblin optimism, all three of which freeze if you leave them out overnight.",
+        "Transplants live here too, mostly on Sourdough Row: trappers, mushers and prospectors from the Yukon and Alaska, who found the cold familiar and the goblins strange. Silas Okpik ran a trapline out of Aklavik for forty winters before the Mackenzie Delta vanished from under him one morning. Rosalie Kassi's people followed the caribou along the Porcupine River at Old Crow for longer than anyone has counted, and when the Integration came, the caribou came with them.",
+        "Everlook has three troubles at its gates: the Winterfall furbolgs gone mad in the east, the blue dragonflight's caves at Mazthoril, and something stirring in Darkwhisper Gorge. None of them has anything to do with the others, and the Mayor finds that very inconvenient."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_winterspring_quests.py).",
@@ -4839,7 +4850,19 @@
             "revered"
           ]
         }
-      }
+      },
+      "lore_revered": [
+        "Postmaster Quill Sparkfeather sorts the mail that comes up the mountain once a week, and half of what goes back down is written by transplants to the places they came from: a cabin outside Whitehorse, a street in Anchorage, a sister in Dawson City. He can't deliver any of it, and he won't throw it away. There's a room behind the post office stacked to the ceiling with those letters, and on bad nights people from Sourdough Row come in and sit with their own for a while.",
+        "Rosalie Kassi hasn't stopped following the caribou. The herd that came through with her people is still out there somewhere in Winterspring, on a migration route that no longer leads anywhere, and every spring she and a handful of others go after it. They've found it twice. Both times it was walking in a great slow circle around Darkwhisper Gorge, and both times it wouldn't be turned.",
+        "Grizzle isn't as heartless as he sounds. Everlook's prices are brutal, but the Mayor pays for every transplant's first winter coat out of the town's own accounts, quietly, through Pip Ledgerwhistle's book, where it's entered as inventory shrinkage. Every goblin on the Exchange knows, and not one of them would ever tell him so.",
+        "The Everlook Guard is stretched thin. Captain Rusk Boltjaw has three fronts and a town full of people who came to get rich, and the Winterfall raids have grown worse since the Timbermaw passage to Winterspring collapsed in the Integration. The Winterfall used to trade at that end of the tunnel. Now they don't trade with anyone."
+      ],
+      "lore_exalted": [
+        "Warden Shaela Frostbrand of the Watchers has told the Mayor what's under Darkwhisper Gorge, because she needed his coal to keep the wards lit, and Grizzle has told almost nobody else. The gorge holds a demon the night elves sealed there long ago. It has been pushing at the seal since the Integration, and it has been winning.",
+        "Magister Ilana Coldspark has worked out why the blue dragonflight's magic at Mazthoril turned colder that same week. The dragons aren't attacking anything. They're reinforcing something. Every cold wind out of Mazthoril runs south and down toward the gorge, as though the blues were pouring their own power into the seal the Watchers are holding. Nobody has asked the dragons about it, and nobody wants to.",
+        "The caribou circle the gorge because the ground there is warm. Rosalie has walked close enough to feel it through her boots. And the Winterfall went mad in the week the Timbermaw tunnel fell, after their shamans had been drinking from the springs that rise near the gorge's mouth.",
+        "Grizzle Frostcog has done the sums. If the seal goes, Everlook goes with it, and the goblins who've made fortunes here will be the first ones on the zeppelin out. He has told his most trusted friends that he intends to be the last one on it, and he has quietly bought every crate of ward-coal in Winterspring so the Watchers never run short. He sells it to them at cost and enters it in the book as an investment."
+      ]
     },
     "unbroken_horn": {
       "name": "The Unbroken Horn",
