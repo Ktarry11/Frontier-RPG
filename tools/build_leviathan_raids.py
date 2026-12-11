@@ -272,6 +272,10 @@ def main():
 
     save(LOOT, dict({"_notes": "The leviathans, raid level (tools/build_leviathan_raids.py): two of eight a kill, every "
                                "piece epic at item level 75."}, **loot))
+    # the armour line (fit_to_curve sets the stats; the curve pass sets armour the way every other item's is)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     print(f"{len(LAIRS)} lairs, {len(quests)} weeklies, {sum(len(v) for v in loot.values())} items at {ILVL}")
     return 0
 

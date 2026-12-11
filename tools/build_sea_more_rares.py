@@ -141,7 +141,7 @@ POOLS = {
         ("Hymnback's Hide Leggings", "legs", A, "leather", "bear"),
         ("Chorister's Robe", "chest", A, "cloth", "void"),
         ("Plate of the Still Listener", "hands", A, "plate", "warden"),
-        ("Hymn-Bone Idol", "ranged", W, "idol", "nature")],
+        ("Hymnal of the Cathedral", "off_hand", W, "tome", "nature")],
     "Stalk-Mistress Vashra": [
         ("Vashra's Venomed Trident", "main_hand", W, "polearm", "strength_haste"),
         ("Huntress's Kelp Cowl", "head", A, "cloth", "precise_caster"),
@@ -337,6 +337,10 @@ def main():
     LOOT.write_text(json.dumps(dict({"_notes": "The sea's second and third rares a map (tools/build_sea_more_rares.py): "
                                                "one of five a kill, at the tier's rare item level."}, **loot),
                                indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # the armour line (fit_to_curve sets the stats; the curve pass sets armour the way every other item's is)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": str(ROOT)}, stdout=subprocess.DEVNULL)
     print(f"{len(RARES)} rares, {sum(len(v) for v in loot.values())} items")
     return 0
 
