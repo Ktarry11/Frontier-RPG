@@ -3538,10 +3538,10 @@
       },
       "_lore_note": "Kyle, 18 Nov 2026: 'the cenarion circle is still there' and 'true to lore'.",
       "lore": [
-        "The Cenarion Circle is the druids' order, night elf and tauren together, and Moonglade is its home. Keeper Remulos stands at his shrine on the lake's north-west shore, and the druids who walk the Emerald Dream sleep in the Barrow Dens.",
-        "When Thunder Bluff fell, the tauren druids who survived came up the mountain to the glade, and the Circle took them in. Archdruid Hamuul Runetotem leads them. The tauren half of Nighthaven is crowded and grieving and still makes room for anyone who comes.",
-        "The Circle watches the sick lands: Felwood, Azshara's rot, the Plaguelands and the wound in Deadwind. Lately it's been watching its own glade too, because something in Moonglade is waking up.",
-        "It's in good standing with the Wakened, the transplants who woke on its shore, and it argues with them about the Dream the way old friends argue."
+        "The Cenarion Circle is the druids' order, night elf and tauren together, and Moonglade has been its home for ten thousand years. Keeper Remulos stands at his shrine on the lake shore, the great moonwell has never once run dry, and the druids who walk the Emerald Dream sleep in the Barrow Dens under the hills while their minds are elsewhere.",
+        "When Thunder Bluff fell, the tauren druids who survived came up the mountain to the glade, and Archdruid Hamuul Runetotem led them. They carried the ones who couldn't walk and left behind the ones they couldn't carry. The tauren half of Nighthaven is crowded and grieving, and it still makes room for anyone who comes. Elder Mahala Dawnhorn keeps the totems they carried out of the city wrapped in hides and won't let anyone raise them, because raising them here would mean the tauren had stopped hoping to go home.",
+        "The Circle watches over the sick lands: Felwood, Azshara's rot, the Plaguelands and the wound in Deadwind. Since the Integration it has been watching its own glade as well, because something in Moonglade is waking up.",
+        "It's on good terms with the Wakened, the transplants who woke on its shore, and it argues with them about the Dream the way old friends argue. Rabine Saturna, who keeps Nighthaven, has decided the Circle owes them more than politeness, and the young druids are learning more from an Earth sleep doctor than any of them expected to."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_moonglade_quests.py).",
@@ -3624,8 +3624,18 @@
         ],
         "quests": {}
       },
-      "lore_revered": "Keeper Remulos walks the Dream more often than the Circle admits, and he comes back from it quieter each time. He has told Rabine and Hamuul that the Dream bled into Moonglade when the worlds came together because something on the other side pushed, not because the walls were thin. The Circle's oldest friends are told that much, and asked to keep their eyes on the glade.",
-      "lore_exalted": "The Circle's archdruids believe the change didn't only bring Earth's people here. It brought Earth's dreaming too, millions of minds that had never touched the Dream, all at once, and the Emerald Dream is still trying to make room for them. What's waking in Moonglade may be the Dream itself, learning to dream differently. Remulos doesn't know whether that's a danger or a gift. He has asked the people the Circle trusts most to stand with the Wakened while it finds out."
+      "lore_revered": [
+        "Moonglade looks the way it always has, and that's exactly what worries Rabine Saturna. The moonwell runs over at night now, a finger's width above its stone, and settles again by morning, and Moonwell Keeper Aedris Silverbrook has started writing down the hours. The stones of the great arch, cold for ten thousand years, are warm after dark. Nobody in the Circle will tell Dreamwatcher Lethiel why, so she sits with them every night.",
+        "The Barrow Dens are closed. The sleepers inside have started talking in their sleep, all of them at once and in the same rhythm, and the Circle has posted wardens at the doors to make sure nobody listens until it knows who the sleepers are talking to. One of the wardens is a tauren who knew some of them on the plains and stands there so they won't be alone.",
+        "Keeper Remulos walks the Dream more often than the Circle admits, and he comes back quieter each time. He has told Rabine and Hamuul that the Dream bled into Moonglade when the worlds came together because something on the other side pushed, not because the walls had worn thin. The Circle's oldest friends are told that much and asked to keep their eyes on the glade.",
+        "Hamuul hasn't forgiven himself for the ones left on the mountain road. Once a season he walks down the passage toward the Timbermaw's spring, to the place where the last of them fell behind, and he stands there for a while. He has never taken anyone with him."
+      ],
+      "lore_exalted": [
+        "The archdruids believe the Integration didn't only bring Earth's people here. It brought Earth's dreaming as well: millions of minds that had never touched the Emerald Dream, arriving in it all at once on a single night. The Dream has been trying to make room for them ever since, the way a riverbed has to change when a second river is poured into it.",
+        "Dr. Ingrid Sandvik, who studied sleep in Trondheim for twenty years, has been recording what the Wakened dream with the Circle's help, and her transcripts frighten Remulos more than anything in the Barrow Dens. The transplants dream of their own world in perfect detail, streets and kitchens and faces, and the details don't fade the way memories do. They sharpen. Somewhere in the Dream, something is keeping Earth exactly as it was.",
+        "Danny Kowalczyk, who left a wife and two boys in Buffalo, tries every night to fall asleep the right way and wake up back there. Ingrid tells him it doesn't work like that. The Circle has never told him that a few of the Barrow sleepers have described a city beside a great lake, with snow on its streets, in more detail than any of them could possibly know.",
+        "What's waking in Moonglade may be the Dream itself, learning to dream differently, or it may be whatever pushed. Remulos doesn't know whether it's a danger or a gift. He has asked the people the Circle trusts most to stand with the Wakened while he finds out, and to keep Danny away from the Barrow Dens."
+      ]
     },
     "the_wakened": {
       "name": "The Wakened",
@@ -3641,10 +3651,10 @@
       },
       "_lore_note": "Kyle, 18 Nov 2026: 'the Wakened ... transplant led ... in good standing' with the Circle.",
       "lore": [
-        "When the worlds came together, the Emerald Dream bled into Moonglade for a moment, and every transplant who came through anywhere near the glade arrived asleep. The druids found them lying in the grass round the lake and woke them one at a time.",
-        "Most of them stayed. They built a settlement on the west shore with their own hands, badly at first, and they carved the last thing each of them remembered from Earth into a wall that's now longer than their longhouse.",
-        "Not everyone woke. The ones who didn't sleep on in the Barrow Dens beside the druids, and the Wakened visit them.",
-        "Dr. Ingrid Sandvik leads them. She spent twenty years in Trondheim studying what people's brains do at night, and now she's studying the Dream from the only angle the druids never had: the outside."
+        "When the worlds came together, the Emerald Dream bled into Moonglade for a moment, and every transplant who came through anywhere near the glade arrived asleep. The druids found them lying in the grass around the lake, hundreds of them, and woke them one at a time over the following weeks. Some woke screaming, and some woke asking for people who weren't there. Nurse Adaeze Okafor, who worked nights on a ward in Lagos, went looking for the sick before she'd even asked where she was, and she still sits with everyone who wakes badly until they're sure which world they're in.",
+        "Most of them stayed. They built a settlement on the west shore with their own hands, badly at first and then carefully. Hamish MacLeod woke remembering his mother's kitchen on Lewis and carved it into a plank so he wouldn't lose it, and now everybody carves the last thing they remember from Earth. The wall is longer than the longhouse, and nobody has ever suggested taking a plank down.",
+        "Not everyone woke. The ones who didn't sleep on in the Barrow Dens beside the druids, and the Wakened visit them the way you'd visit someone in hospital, with news and small gifts and the stubborn belief that they can hear.",
+        "Dr. Ingrid Sandvik leads them. She spent twenty years in Trondheim studying what the brain does at night, and now she studies the Dream from the one angle the druids never had: the outside. The Circle argues with her about everything, and it has started taking notes when she answers."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_moonglade_quests.py).",
@@ -3726,8 +3736,18 @@
         ],
         "quests": {}
       },
-      "lore_revered": "Ingrid Sandvik keeps a list of what every Wakened person dreamed while they slept in the grass, before the druids woke them. Most of them dreamed of home. A few dreamed of the same place, a door in a hill they'd never seen, and those few are the ones who've started sleepwalking toward the Barrow Dens at night. Ingrid tells the people who've earned the settlement's trust, because she needs help watching them.",
-      "lore_exalted": "The ones who didn't wake aren't only asleep. Ingrid has spent three years measuring them, and their brains are working harder than any waking person's. They're doing something in the Dream, all of them, together, and they started doing it the same night. Ingrid doesn't know what it is. She tells the Wakened's closest friends that she thinks the sleepers are trying to tell the rest of them something, and that she means to learn how to listen."
+      "lore_revered": [
+        "Ingrid keeps a register of what every Wakened person dreamed while they slept in the grass, before the druids woke them. Most of them dreamed of home. A few dreamed of the same place, a door in a hill none of them had ever seen, and those few are the ones who have started sleepwalking toward the Barrow Dens at night. The longhouse takes turns sitting up with them.",
+        "Some of the Wakened dream true. It started small: a campfire seen going out in a dream that went out the next night, footprints dreamed in the south and found there. Now a handful of them dream of places before they've been, and of things before they happen, and Ingrid has stopped calling it nerves. The Horde has started asking for Wakened scouts on the march into Mulgore, and the dreamers have started dreaming about Mulgore whether they're asked to or not.",
+        "It costs them. The ones who dream true sleep badly and wake worse, and two of them have asked Ingrid to find a way to make it stop. She hasn't found one yet. Mei-Lin Zhou plants chillies the way her grandmother did on a balcony in Chengdu, though nothing in Moonglade needs her help to grow, because putting her hands in the soil is the only way she can be sure she's awake.",
+        "The Wakened don't call themselves survivors. They call themselves the ones who were woken, and every one of them remembers the face of the druid who was standing over them when they opened their eyes. They are loyal to the Circle in a way the Circle finds touching and slightly alarming."
+      ],
+      "lore_exalted": [
+        "The ones in the Barrow Dens aren't only asleep. Ingrid has spent three years measuring them with whatever instruments she could build out of Earth memory and druid magic, and their minds are working harder than any waking person's. They're doing something in the Dream, all of them together, and they began doing it on the same night.",
+        "Her register has shown her what. The Wakened who dream true don't dream the future out of nowhere. They dream what the sleepers have already seen, a few nights after the sleepers see it, as though the sleepers were scouting the Dream ahead of everyone and the dreamers were catching the echo. The door in the hill is the place the sleepers keep going back to.",
+        "Ingrid believes the sleepers are trying to tell the rest of them something, and that the door is part of the message. The Circle's wardens say the sleepers have begun speaking in the same rhythm. Ingrid has recorded it, and inside the rhythm, very faintly, there are words in English, Norwegian, Mandarin and Yoruba, saying the same thing in each.",
+        "She has told the Wakened's closest friends what the words are, and asked them not to repeat it, even to the Circle, until she's certain. It's a set of directions. It describes the way to a door in a hill, and in every language it ends with an instruction not to open it yet."
+      ]
     },
     "feathermoon_sentinels": {
       "name": "The Feathermoon Sentinels",
