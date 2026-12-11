@@ -95,7 +95,7 @@ ELITES = {
         "Down again. He'll get up again, too, and when he does, he'll be back on the board. Your pouch is under it.",
         [("Thornmaw's Risen War-Tusk", "main_hand", "of the Bear", ("w", "polearm"), "Brambles grow from the haft."),
          ("Bramble-Grown Legguards", "legs", "of the Monkey", ("a", "mail"), "The thorns grow back every night."),
-         ("Twice-Fallen Chieftain's Crown", "head", "of the Physician", ("a", "plate"), "It was his. It is again.")]),
+         ("Twice-Fallen Chieftain's Crown", "head", "of the Prophet", ("a", "plate"), "It was his. It is again.")]),
     # ---------------------------------------------------------------- Narache
     "The Chain-Father": (
         "Chainwarden", "humanoid_warrior", "Narache", "The Hook Orchard", 61, 2.2,
@@ -157,7 +157,7 @@ ELITES = {
         "The pickets slept last night, every one of them. That's the first time since we crossed.",
         [("Seam-Mother's Fang", "main_hand", "of the Assassin", ("w", "dagger"), "Still sharp at the seam."),
          ("Gaunt-Hide Leggings", "legs", "of the Wolf", ("a", "leather"), "Stitched up the middle, like her."),
-         ("Pack-Mother's Hood", "head", "of the Physician", ("a", "mail"), "It hears what you can't.")]),
+         ("Pack-Mother's Hood", "head", "of the Restorer", ("a", "mail"), "It hears what you can't.")]),
     "The Penitent Chief": (
         "Penitent Brave", "undead_warrior", "The Bloodhoof Approach", "The Approach", 61, 2.2,
         "A notice in tauren script, with a horn painted beside it: one of the Penitents on the approach still wears a "
@@ -200,7 +200,7 @@ ELITES = {
         "He's down again, and the lamp's out. He'll get up again too, and the board will have him when he does.",
         [("Geologist's Risen Rock-Hammer", "main_hand", "of the Champion", ("w", "mace_2h"), "Still flecked with ore."),
          ("Ore-Veined Breastplate", "chest", "of the Defender", ("a", "plate"), "The veins in it still glow, faintly."),
-         ("Cracked-Lamp Coif", "head", "of the Physician", ("a", "mail"), "There's a dead lamp at the brow.")]),
+         ("Cracked-Lamp Coif", "head", "of the Wellspring", ("a", "mail"), "There's a dead lamp at the brow.")]),
     # ---------------------------------------------------------------- the Fallen Bluff Approach (Act 7)
     "The Hornbreaker, Risen": (
         "The Hornbreaker", "elemental_bruiser", "The Fallen Bluff Approach", "The Foot", 62, 2.4,
@@ -227,7 +227,7 @@ RARES = {
         ("Gorefield Crawler Leggings", "legs", "of the Hunt", ("a", "mail"), "The plates overlap like a shell."),
         ("Ring of the Brood", "ring", "of the Owl", None, "There's a tiny tooth set in it.")],
     "The Torn Elder": [
-        ("Torn Elder's Spirit-Staff", "main_hand", "of the Physician", ("w", "staff"), "It still answers to a name."),
+        ("Torn Elder's Spirit-Staff", "main_hand", "of the Wellspring", ("w", "staff"), "It still answers to a name."),
         ("Wrapping of the Torn Elder", "chest", "of the Owl", ("a", "leather"), "Burial wraps, unwrapped."),
         ("Torn Edge Spaulders", "shoulder", "of the Bear", ("a", "plate"), "Pulled off the chasm's lip."),
         ("Elder's Bone-Bead Necklace", "neck", "of the Sorcerer", None, "Each bead is a different bone.")],
@@ -250,7 +250,7 @@ RARES = {
         ("Never-Finished Hand-Axe", "main_hand", "of the Champion", ("w", "axe_1h"), "It grew out of something."),
         ("Unfinished Flesh-Weave Robe", "chest", "of the Sorcerer", ("a", "cloth"), "Some threads aren't thread."),
         ("Pit-Grown Grips", "hands", "of the Monkey", ("a", "leather"), "There are too many fingers' worth."),
-        ("Halfmade Pendant", "neck", "of the Physician", None, "Half a shape, and it won't finish.")],
+        ("Halfmade Pendant", "neck", "of the Prophet", None, "Half a shape, and it won't finish.")],
     "Kyle the Frenzied": [
         ("Kyle's Collar", "neck", "of the Monkey", None, "Worn leather, with a little brass tag that still says KYLE."),
         ("Lakeshore Fetching Gloves", "hands", "of the Hunt", ("a", "mail"), "Chewed at the fingertips, lovingly."),
@@ -259,7 +259,7 @@ RARES = {
     "The Breach-Born": [
         ("Breach-Born Doorsplitter", "main_hand", "of the Champion", ("w", "axe_2h"), "It came through the door with it."),
         ("Threshold Silk Robe", "chest", "of the Invoker", ("a", "cloth"), "It shimmers like the door does."),
-        ("Light-Hungry Grips", "hands", "of the Physician", ("a", "leather"), "They lean toward any lamp."),
+        ("Light-Hungry Grips", "hands", "of the Restorer", ("a", "leather"), "They lean toward any lamp."),
         ("Conclave Doorwarden's Band", "ring", "of the Defender", None, "Paid out to whoever held the door.")],
     "The Windfury Matriarch": [
         ("Matriarch's Hooked Talon", "main_hand", "of the Tiger", ("w", "fist_weapon"), "Hooked iron, grown into bone."),
@@ -279,7 +279,7 @@ TEMPLATE = {
     "of the Monkey": "agi_physical", "of the Tiger": "agi_physical", "of the Hunt": "agi_physical",
     "of the Assassin": "agi_physical", "of the Wolf": "agi_int_hybrid", "of the Sorcerer": "int_caster",
     "of the Invoker": "int_caster", "of the Prophet": "spi_healer", "of the Owl": "spi_healer",
-    "of the Physician": "spi_healer",
+    "of the Physician": "spi_healer", "of the Wellspring": "spi_healer", "of the Restorer": "spi_healer",
 }
 
 
@@ -307,6 +307,9 @@ def _items(rows, ilvl, prefix):
         import curve_pass as CP
         CP.fit_stats(d)
         CP.fix_armour(d)
+        # whole numbers on every stat (Kyle, 11 Dec 2026: a healer staff read "80.8 healing")
+        for key in ("primary_stats", "secondary_stats"):
+            d[key] = {k: int(round(v)) if isinstance(v, float) else v for k, v in (d.get(key) or {}).items()}
         out.append(d)
     return out
 
