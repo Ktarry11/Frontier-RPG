@@ -73,6 +73,9 @@ SHEETS = {
                 'abyss_the_hollow_diver'],
     'sea_lv1': ['lev_kelp_serpent', 'lev_ghost_shark', 'lev_abyssal_angler', 'lev_trench_ghost'],
     'sea_lv2': ['lev_walking_hill', 'lev_bell_mother', 'lev_boiling_fist'],
+    'sea_sb1': ['seacave_old_bluejaw', 'seacave_mrrgle', 'seacave_sleeping_note', 'seacave_gaspgill',
+                'seacave_bloated_one', 'seacave_listener', 'seacave_bleached_matron', 'seacave_glowing_count',
+                'seacave_pallid_heart', 'seacave_gnawmaw', 'seacave_morrow', 'seacave_what_ate_the_whale'],
     'badlands_ul1': ['uld_revelosh', 'uld_galgann_firehammer', 'uld_ironaya', 'uld_obsidian_sentinel',
                      'uld_the_archivist', 'uld_archaedas'],
     # ---- the Burning Steppes' cave bosses (claude/steppes_cave_boss_prompts.md, SB3, Kyle's art 9 Dec 2026)
@@ -751,7 +754,7 @@ _RULES = [
     (r"^commander\ ithrissa$", "kelp_commander_ithrissa"),
     (r"^grandmother\ coil$", "lev_kelp_serpent"),
     # the three more leviathans (tools/build_leviathan_raids.py NEW; Kyle's LV2, tools/slice_sea_sheets.py)
-    # the sea's four caves (tools/build_sea_caves_content.py; the bosses are stand-ins until Kyle's art)
+    # the sea's four caves (tools/build_sea_caves_content.py; the bosses are Kyle's SB1, tools/slice_sea_sheets.py)
     (r"^hole\ moray$", "sea_blue_hole_moray"),
     (r"^hum\-drunk\ murloc$", "sea_pearlthief_murloc"),
     (r"^hum\-drunk\ brinecaller$", "sea_murloc_brinecaller"),
