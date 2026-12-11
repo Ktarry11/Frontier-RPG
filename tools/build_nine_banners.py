@@ -137,7 +137,7 @@ REVERED = [
      "Long silk scarves wound round the wrists, the way the shamans wear them to call the wind."),
 ]
 EXALTED = [
-    ("nb_aigerims_horn_bow", "Aigerim's Horn Bow", "ranged", "weapon", "bow", "agility", 310,
+    ("nb_aigerims_horn_bow", "Aigerim's Horn Bow", "ranged", "weapon", "bow", "skirmisher", 310,
      "A short recurve of horn, sinew and birch, strung to be drawn from the saddle at a gallop."),
     ("nb_ninth_banner_sabre", "Sabre of the Ninth Banner", "main_hand", "weapon", "sword_1h", "assassin", 300,
      "A curved rider's sabre. The hilt is wrapped in a strip of the ninth banner, the one that came through torn."),
