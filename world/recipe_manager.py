@@ -87,6 +87,38 @@ def get_recipe_info(recipe_id: str) -> tuple[str, dict] | tuple[None, None]:
     return result
 
 
+def recipe_rarity(recipe) -> str:
+    """The rarity of what a recipe teaches: its item's, or for an enchanting formula its enchantment's standing."""
+    out = (recipe or {}).get("output") or {}
+    mid = str(out.get("material_id", ""))
+    if out.get("kind") == "material" and mid.startswith("enchant_"):
+        try:
+            from world import enchanting as EN
+            e = EN.enchant(mid) or {}
+        except Exception:
+            e = {}
+        if e.get("proc"):
+            return "epic"
+        if e.get("tier", 0) >= 6:
+            return "rare"
+        return "uncommon" if e.get("hybrid") else "common"
+    if out.get("kind") == "material":
+        # a rune script takes its rune's standing: a capstone is epic, the third rank rare, the second uncommon
+        try:
+            import json as _json
+            runes = _json.loads((Path(__file__).resolve().parent.parent / "data/runecrafting/runes.json")
+                                .read_text(encoding="utf-8"))
+            rune = (runes.get("runes", runes) or {}).get(mid)
+        except Exception:
+            rune = None
+        if isinstance(rune, dict):
+            if rune.get("capstone"):
+                return "epic"
+            return {3: "rare", 2: "uncommon"}.get(int(rune.get("rank") or 1), "common")
+    r = (out.get("item") or {}).get("rarity") or out.get("rarity") or "common"
+    return r if r in ("poor", "common", "uncommon", "rare", "epic", "legendary") else "common"
+
+
 def make_recipe_scroll(recipe_id: str) -> "Item | None":
     """Build an Item that represents a learnable recipe scroll.
 
@@ -113,15 +145,10 @@ def make_recipe_scroll(recipe_id: str) -> "Item | None":
 
     # Scroll rarity: one step below the gear it teaches (common gear → poor scroll is too harsh,
     # use common for everything up through uncommon gear, uncommon scroll for rare gear).
-    output_rarity = out.get("rarity", "common")
-    scroll_rarity_map = {
-        "poor": "poor",
-        "common": "common",
-        "uncommon": "common",
-        "rare": "uncommon",
-        "epic": "uncommon",
-    }
-    scroll_rarity = scroll_rarity_map.get(output_rarity, "common")
+    # Scroll rarity is the rarity of what it teaches (Kyle, 11 Dec 2026: "Recipe scrolls should 100% be priced by
+    # what it makes and also rarity"): an epic pattern is an epic scroll. A formula takes its enchantment's standing:
+    # a proc enchantment is epic, a level-60 one rare, a hybrid uncommon.
+    scroll_rarity = recipe_rarity(recipe)
 
     # item_level proxy: map skill_required to effective ilvl so the scroll
     # appears in appropriately-levelled loot pools / vendor lists.
