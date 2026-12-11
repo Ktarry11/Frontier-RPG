@@ -38,12 +38,25 @@ WANT = {"Rootwater Isle": 2, "The Lower Boughs": 2, "The Middle Boughs": 2, "The
         # the 1-24 sky's hidden maps (29 Nov 2026): a cache where there's rock thick enough, and the parents listed so
         # their doors are cut
         "The Amber Run": 2, "The Salar": 1, "The Hedgewild": 1, "The Coil": 0, "The Splitlight": 0,
-        "The Gilded Canopy": 0, "The South Shardcut": 0, "The Lenswold": 0, "The Crownlands": 0}
+        "The Gilded Canopy": 0, "The South Shardcut": 0, "The Lenswold": 0, "The Crownlands": 0,
+        # the sea (10 Dec 2026, the finishing list's step 7): two caches a map, cut into rock, never into the open blue
+        "The Pearl Lagoon": 2, "The Outer Reef": 2, "The Sunlit Canopy": 2, "The Kelp Halls": 2, "The Holdfasts": 2, "The Reef Wall": 2, "The Coral Gardens": 2, "The Brine Marches": 2, "The Glow Plains": 2, "The Lantern Trench": 2}
 
 
 #: maps that stand over a drop (a module with DROP): their collision is mostly the void, and a hidden place cut into
 #: that would be a room of open air. On these a secret has to be cut into the tree itself.
-OVER_THE_DROP = {"The Lower Boughs": "tools.handbuilt_worldtree_lower_boughs",
+OVER_THE_DROP = {
+    # the sea's maps are built like sky maps (claude/underwater_zone_brief.md): sea() > 0 is the open blue
+    "The Pearl Lagoon": "tools.handbuilt_sea_pearl_lagoon",
+    "The Outer Reef": "tools.handbuilt_sea_outer_reef",
+    "The Sunlit Canopy": "tools.handbuilt_sea_sunlit_canopy",
+    "The Kelp Halls": "tools.handbuilt_sea_kelp_halls",
+    "The Holdfasts": "tools.handbuilt_sea_holdfasts",
+    "The Reef Wall": "tools.handbuilt_sea_reef_wall",
+    "The Coral Gardens": "tools.handbuilt_sea_coral_gardens",
+    "The Brine Marches": "tools.handbuilt_sea_brine_marches",
+    "The Glow Plains": "tools.handbuilt_sea_glow_plains",
+    "The Lantern Trench": "tools.handbuilt_sea_lantern_trench","The Lower Boughs": "tools.handbuilt_worldtree_lower_boughs",
                  "The Middle Boughs": "tools.handbuilt_worldtree_middle_boughs",
                  "The Upper Boughs": "tools.handbuilt_worldtree_upper_boughs",
                  "The Sunward Crown": "tools.handbuilt_worldtree_sunward_crown",
@@ -150,6 +163,8 @@ def main():
     print(f"{doors} hidden door(s) cut")
     print(f"{added} secrets added over {len(WANT)} maps{' (check only)' if check else ''}"
           + (f"; no room on {len(short)} map(s)" if short else "") + f"; {len(secrets)} secrets in all")
+    if short:
+        print("  short:", ", ".join(sorted(set(short))))
     return 0
 
 
