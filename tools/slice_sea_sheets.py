@@ -15,6 +15,7 @@
   AC1  13 Darklight Abyss creatures (4x4, 3 empty) -> assets/creatures/<name>.png (claude/underwater_abyss_art_prompts.md)
   AT1  12 Darklight Abyss ground tiles (4x3)  -> assets/tiles/sea/ground/<name>.png
   AP1  20 Darklight Abyss props (5x4)         -> assets/tiles/sea/props/<name>.png
+  LV2  3 more leviathans (3x1)                -> assets/creatures/lev_*.png
 
 Buildings and props are keyed by magenta-ness (tools/slice_sea_backdrops.key_out), every piece of a sprite kept (a net
 between two poles, a lantern on its post), then trimmed to what's left. Sources in assets/source_art/sea/.
@@ -214,6 +215,8 @@ CORAL_NAMES = (set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | 
                | (set(HIDDEN_BOSSES_1) | set(HIDDEN_BOSSES_2)) - {"ss_abaia", "ss_moha_moha"})
 #: (the turtle's coral and the eel's weed have no real violet in them, so they take the full rim despill)
 #: the five dungeons' bosses (claude/sea_dungeon_boss_prompts.md, Kyle's DG1-DG5, 11 Dec 2026), 4 x 2, in draw order
+#: the three more leviathans (Kyle's LV2, 11 Dec 2026): 3 x 1 -> assets/creatures/<name>.png
+LEVIATHAN_SHEETS = {"lv2_leviathans.png": ["lev_walking_hill", "lev_bell_mother", "lev_boiling_fist"]}
 DUNGEON_SHEETS = {
     "dg1_drowned_fleet.png": ["dg_bosun_corrigan", "dg_weeping_figurehead", "dg_old_grindtooth", "dg_number_nine",
                               "dg_ezra_vane", "dg_drowned_chaplain", "dg_the_tallyman", "dg_admiral_grey"],
@@ -245,6 +248,9 @@ FACINGS = ("down", "left", "right", "up")
 TURNED = {"oaren_glowing_manta"}
 CORAL_NAMES |= {f"{m}_{f}" for ms in MOUNT_SHEETS.values() for m in ms for f in FACINGS}
 SMOKY |= {f"oaren_lantern_jellyfish_{f}" for f in FACINGS}
+#: LV2: the Bell Mother is see-through and the Fist's claws steam; the Fist's rainbow plates carry real violet and rose
+SMOKY |= {"lev_bell_mother", "lev_boiling_fist"}
+CORAL_NAMES |= {"lev_boiling_fist"}
 
 
 def grid(sheet, cols, rows, names=None):
@@ -328,6 +334,11 @@ def main(preview=None):
                 cut[f"{m}_right"] = front.rotate(90, expand=True)
             for name, im in cut.items():
                 im.save(md / f"{name}.png")
+                made[name] = im
+    for src, names in LEVIATHAN_SHEETS.items():
+        if (SRC / src).exists():
+            for name, im in zip(names, grid(Image.open(SRC / src), 3, 1, names)):
+                im.save(cd / f"{name}.png")
                 made[name] = im
     for src, names in DUNGEON_SHEETS.items():
         if (SRC / src).exists():

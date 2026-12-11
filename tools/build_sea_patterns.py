@@ -169,6 +169,12 @@ RAID = [
      "The Lure", "A crown set with the lamp off her stalk, relit with an Oaren's light this time."),
     ("sea_raid_ghostbone_pauldrons", "blacksmithing", "Ghostbone Pauldrons", "shoulder", A, "plate", "strength",
      "The Trench Ghost", "Two plates of the Ghost's pale bone, bolted to deepfire. They never make a sound."),
+    ("sea_raid_hillshell_legguards", "leatherworking", "Hillshell Legguards", "legs", A, "leather", "bear",
+     "The Walking Hill", "Leather from under the Walking Hill's shell, plated with moss-grown scale. Bears love them."),
+    ("sea_raid_bell_silk_vestments", "tailoring", "Bell-Silk Vestments", "chest", A, "cloth", "high_healer",
+     "The Bell Mother", "Sea silk spun through with threads of her bell. It glows when someone near you is hurt."),
+    ("sea_raid_boiling_fist_warplate", "blacksmithing", "Boiling Fist Warplate", "chest", A, "plate", "strength_crit",
+     "The Boiling Fist", "Reefiron hammered over its rainbow plates while they were still hot from the pen."),
 ]
 RAID_INPUTS = {"leatherworking": {"leather_leviathan_scale": 10, "leather_stingray": 8, "tide_essence": 6,
                                   "mob_ambergris": 2},

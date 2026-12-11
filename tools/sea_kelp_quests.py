@@ -505,4 +505,18 @@ def build():
         "Dey be countin' us, mon, every diver who goes down da Root-Stair. One notch each. Dis is how da Court "
         "knows how many of us dere are. I'll keep dis, and I'll start countin' dem back.",
         turn_in_npc_id=AMAZURI, zone=HALLS))
+    # THE WALKING HILL (11 Dec 2026, Kyle: "how about we add 3 new leviathans"): this one finds its bed, and the kill
+    # is Riveter Pocket's weekly (tools/build_leviathan_raids.py)
+    a(Q("kf_the_walking_hill", "The Walking Hill", WELL_KEEPER, "Shellwise",
+        "There's a hill on the Silt Fields that wasn't there when I was young, and last spring it moved. It's a turtle "
+        "older than the kelp, with a whole forest of holdfasts grown up on its shell, and the crawlers live in that "
+        "forest like fleas in a coat. When it turns over in its sleep, the silt rises and the Lightwell goes grey for "
+        "days. The old keepers called it the Walking Hill, and not one of them ever tried to wake it. I'm not asking "
+        "you to wake it either, not yet. Go out to the Silt Fields, find where it lies, and kill the Holdfast Crawlers "
+        "living on its shell so we can see how it sleeps.",
+        [explore((40, 96), "Find where the Walking Hill lies in the Silt Fields", HOLD), k("Holdfast Crawler", 6, HOLD)],
+        "Walk softly on its shell. If the ground under you breathes, you're standing on its back.",
+        "So it sleeps with its head toward Bellmoor, and it hasn't moved in a month. That's a comfort and a worry at "
+        "once. Riveter Pocket wants the plates off its shell, and she'll pay a war party every week to go and take "
+        "them.", zone=HOLD, requires_quests=["kf_roots_of_the_holdfasts"], elite=True))
     return out

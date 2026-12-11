@@ -3469,6 +3469,107 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_walking_hill",
+      "title": "The Walking Hill (Elite)",
+      "giver_npc_id": "bm_well_keeper",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There's a hill on the Silt Fields that wasn't there when I was young, and last spring it moved. It's a turtle older than the kelp, with a whole forest of holdfasts grown up on its shell, and the crawlers live in that forest like fleas in a coat. When it turns over in its sleep, the silt rises and the Lightwell goes grey for days. The old keepers called it the Walking Hill, and not one of them ever tried to wake it. I'm not asking you to wake it either, not yet. Go out to the Silt Fields, find where it lies, and kill the Holdfast Crawlers living on its shell so we can see how it sleeps.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "holdfasts",
+          "target_x": 40,
+          "target_y": 96,
+          "radius": 5,
+          "label": "Find where the Walking Hill lies in the Silt Fields"
+        },
+        {
+          "type": "kill",
+          "target": "Holdfast Crawler",
+          "count": 6,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "Walk softly on its shell. If the ground under you breathes, you're standing on its back.",
+      "turn_in_text": "So it sleeps with its head toward Bellmoor, and it hasn't moved in a month. That's a comfort and a worry at once. Riveter Pocket wants the plates off its shell, and she'll pay a war party every week to go and take them.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_roots_of_the_holdfasts"
+      ],
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Shellwise Cap",
+          "slot": "head",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 22,
+            "agility": 16
+          },
+          "secondary_stats": {
+            "dodge_rating": 12
+          },
+          "armor_value": 187,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_17"
+        },
+        {
+          "name": "Shellwise Band",
+          "slot": "ring",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_32"
+        },
+        {
+          "name": "Shellwise Gauntlets",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 11,
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "attack_power": 28
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_26"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

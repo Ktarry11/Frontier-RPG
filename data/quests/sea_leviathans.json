@@ -132,6 +132,105 @@
         "kind": "leviathan",
         "weekly": true
       }
+    },
+    {
+      "quest_id": "lev_wk_the_walking_hill",
+      "title": "Plates Off the Hill",
+      "giver_npc_id": "bm_tf_goblin_riveter",
+      "turn_in_npc_id": "bm_tf_goblin_riveter",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every rivet in Bellmoor's mine, and every plate they hold together came off something I had to fight for. That old turtle on the Silt Fields grows plates thicker than a hull, and it sheds a new set every week when the crawlers chew the old ones loose. I can't get them off it while it's alive, and I can't kill it with a hammer. So I'm hiring a war party every week, for as long as it keeps growing them. Go out to the Silt Fields and kill the Walking Hill.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_walking_hill",
+          "count": 1,
+          "label": "Kill The Walking Hill at the Walking Hill's bed in the Silt Fields"
+        }
+      ],
+      "accept_text": "It pulls into its shell when it's hurt. Hit the crawlers on its back while it hides, and it'll come out angry.",
+      "turn_in_text": "Look at the thickness on that. I'll have plates for every mat in Bellmoor by spring. Same time next week, and bring the same crew, because that one knew what it was doing.",
+      "requires_quests": [
+        "kf_the_walking_hill"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "bm_tf_goblin_riveter",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "lev_wk_the_bell_mother",
+      "title": "The Ringing Light",
+      "giver_npc_id": "td_tf_oaren_clam_singer",
+      "turn_in_npc_id": "td_tf_oaren_clam_singer",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I sing to the clams all day so they'll open, and every time the Bell Mother rings on the terraces, every clam in the gardens snaps shut for a day. I used to think her light was beautiful, and it still is, but she grows a new bell every week and rings it louder. The young singers can't work, and the pearl-takers have nothing to take. I've never asked anyone to kill anything before. Please gather a war party, go to the Spawning Terraces and quiet the Bell Mother.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_bell_mother",
+          "count": 1,
+          "label": "Kill The Bell Mother at the Bell Mother's circle over the Spawning Terraces"
+        }
+      ],
+      "accept_text": "When she rings, her threads drift loose and look for something to hold. Cut them before they find you.",
+      "turn_in_text": "The clams opened this morning, every one of them, and I sang until my light hurt. Thank you. She'll ring again by next week, and I'm sorry to ask, but I will.",
+      "requires_quests": [
+        "cw_the_bell_mother"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_tf_oaren_clam_singer",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "lev_wk_the_boiling_fist",
+      "title": "Break the Fist",
+      "giver_npc_id": "td_tf_oaren_veteran",
+      "turn_in_npc_id": "td_tf_oaren_veteran",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Four hundred years ago the Court had no beast like this, and we held the Pickets with spears. Now they loose the Boiling Fist on my wardens every week, and every week we carry somebody home who'll never glow again. The captain says it can't be chained by us and can't be killed by a few. Then bring more than a few. The Eelmasters heal it in the pens after every fight, so I'll pay every week it comes back. Go down to the Spawning Pens and kill the Boiling Fist.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_boiling_fist",
+          "count": 1,
+          "label": "Kill The Boiling Fist at the Court's pen in the Spawning Pens"
+        }
+      ],
+      "accept_text": "Its strike boils the water round you. Get out of the steam before the second one comes.",
+      "turn_in_text": "The pens went quiet, and the Court's guards stood at the Pickets without their beast behind them. They looked smaller. I'll be there next week with the coin, and I'll be watching from the wall.",
+      "requires_quests": [
+        "cw_the_boiling_fist"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_tf_oaren_veteran",
+        "kind": "leviathan",
+        "weekly": true
+      }
     }
   ]
 }

@@ -97,7 +97,8 @@ def findings():
         bad.append(f"only {len(sea_sets)} sea crafted sets")
     finds = _load("data/professions/recipe_finds.json")["creatures"]
     more = [n for n in _load("data/loot/sea_more_rares_loot.json") if not n.startswith("_")]
-    for n in more + ["Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost"]:
+    for n in more + ["Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost", "The Walking Hill",
+                     "The Bell Mother", "The Boiling Fist"]:
         if not str(finds.get(n, "")).startswith("sea_"):
             bad.append(f"{n} holds no sea pattern")
     return bad

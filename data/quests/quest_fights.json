@@ -6683,6 +6683,66 @@
       "objective": "cb_de_rupture_fence",
       "where": "the fence at the Rupture",
       "callboard": true
+    },
+    "lev_the_walking_hill": {
+      "zone": "The Holdfasts",
+      "at": [
+        40,
+        96
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Walking Hill"
+        ]
+      ],
+      "intro": "The hill in the Silt Fields lifts its head. The Walking Hill rises out of the silt with a whole forest still growing on its back, and the floor tilts under you.",
+      "between": [],
+      "won": "The Walking Hill settles into the silt and goes still. The crawlers on its shell scatter into the holdfasts.",
+      "objective": "lev_the_walking_hill",
+      "where": "the Walking Hill's bed in the Silt Fields",
+      "scales": false
+    },
+    "lev_the_bell_mother": {
+      "zone": "The Coral Gardens",
+      "at": [
+        107,
+        92
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Bell Mother"
+        ]
+      ],
+      "intro": "A ring of gold light pulses over the Spawning Terraces, and you hear it in your teeth before you see it. The Bell Mother drifts down, trailing a hundred threads.",
+      "between": [],
+      "won": "The Bell Mother's light goes out ring by ring, and her bell drifts down onto the terraces like a fallen lantern.",
+      "objective": "lev_the_bell_mother",
+      "where": "the Bell Mother's circle over the Spawning Terraces",
+      "scales": false
+    },
+    "lev_the_boiling_fist": {
+      "zone": "The Brine Marches",
+      "at": [
+        34,
+        58
+      ],
+      "radius": 3,
+      "level": 60,
+      "waves": [
+        [
+          "The Boiling Fist"
+        ]
+      ],
+      "intro": "The Eelmasters drop the chains. The Boiling Fist uncurls in a flash of every colour, and the water round its claws starts to boil.",
+      "between": [],
+      "won": "The Boiling Fist folds its claws and sinks to the floor of the pen. The steam clears, and the Eelmasters are gone.",
+      "objective": "lev_the_boiling_fist",
+      "where": "the Court's pen in the Spawning Pens",
+      "scales": false
     }
   }
 }

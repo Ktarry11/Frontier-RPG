@@ -19411,6 +19411,60 @@
           "source": "drop",
           "sea": true,
           "found_on": "The Pale Shark"
+        },
+        "sea_raid_bell_silk_vestments": {
+          "name": "Bell-Silk Vestments",
+          "inputs": {
+            "bolt_sea_silk": 16,
+            "leather_leviathan_scale": 6,
+            "tide_essence": 6,
+            "mob_ambergris": 2
+          },
+          "skill_required": 325,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "spi_healer",
+            "item_level": 72,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "high_healer",
+            "flavor": "Sea silk spun through with threads of her bell. It glows when someone near you is hurt.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Bell-Silk Vestments",
+              "slot": "chest",
+              "item_level": 72,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "intellect": 26,
+                "spirit": 21
+              },
+              "secondary_stats": {
+                "healing_power": 118
+              },
+              "armor_value": 256,
+              "required_level": 60,
+              "sell_price": 47544,
+              "flavor_text": "Sea silk spun through with threads of her bell. It glows when someone near you is hurt.",
+              "identity": "high_healer",
+              "icon_id": "gear_epic_chest_cloth_1"
+            }
+          },
+          "skill_range": [
+            325,
+            330,
+            335,
+            340
+          ],
+          "source": "drop",
+          "sea": true,
+          "found_on": "The Bell Mother"
         }
       }
     },
