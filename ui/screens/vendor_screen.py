@@ -1170,7 +1170,7 @@ class VendorScreen(BaseScreen):
         if is_gear or is_trash or not getattr(item, "is_sellable", True):
             name_color = item.get_rarity_color()
         elif is_mat:
-            name_color = (180, 210, 180)  # soft green for reagents — distinguishable from white consumables
+            name_color = item.get_rarity_color() if hasattr(item, "get_rarity_color") else (180, 210, 180)  # soft green for reagents (a faction's scroll: blue or purple) — distinguishable from white consumables
         else:
             name_color = COLOR_WHITE
 

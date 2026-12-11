@@ -58,7 +58,7 @@ def _table():
                         for key in (uid, d.get("name")):
                             if key:
                                 need[key] = (fid, tier)
-                    elif entry.startswith("inscription_"):
+                    elif entry.startswith(("inscription_", "legwrap_")):
                         need[entry] = (fid, tier)
                     elif entry.startswith("collection:"):
                         # a mount on a faction's shelf before Exalted (the sea's, 10 Dec 2026): bought for standing,
