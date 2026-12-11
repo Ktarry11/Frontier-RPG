@@ -121,6 +121,13 @@ def holders():
         for z, _sub in d.get("rare_in") or ():
             if z in sea:
                 where[n].add((z, False))
+    # the sea's raid-level leviathans live at their lairs (tools/build_leviathan_raids.py), the three added later
+    # (11 Dec 2026) in no encounter table at all
+    fights = json.loads((ROOT / "data/quests/quest_fights.json").read_text(encoding="utf-8"))["fights"]
+    for f in fights.values():
+        for n in (f.get("waves") or [[]])[0]:
+            if f.get("zone") in sea and (cr.get(n) or {}).get("raid_boss"):
+                where[n].add((f["zone"], False))
     hk = creature_kinds()
     db = set(dungeon_bosses())
     out = []
