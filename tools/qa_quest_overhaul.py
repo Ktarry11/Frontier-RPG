@@ -206,6 +206,9 @@ def main():
     # Every faction's shoulder and leg scrolls, blue at Revered, purple at Exalted (tools/qa_faction_enchants.py)
     from qa_faction_enchants import findings as faction_enchant_findings
     bad += [f"faction enchants: {x}" for x in faction_enchant_findings()]
+    # Faction lore: three tiers, house rules (tools/qa_faction_lore.py)
+    from qa_faction_lore import findings as faction_lore_findings
+    bad += [f"faction lore: {x}" for x in faction_lore_findings()]
     # Party feasts (tools/qa_party_feasts.py)
     from qa_party_feasts import findings as feast_findings
     bad += [f"party feasts: {x}" for x in feast_findings()]
