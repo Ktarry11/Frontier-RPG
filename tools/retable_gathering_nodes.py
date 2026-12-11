@@ -39,7 +39,12 @@ def load():
 
 
 #: Tables designed by hand with Kyle (claude/tempest_isle_gathering_and_vendors.md) - left alone.
-DESIGNED = {"tempest_shallows", "ashen_reach", "cinderwharf", "khaz_varun_the_black_hollow", "emberdeep"}
+DESIGNED = {"tempest_shallows", "ashen_reach", "cinderwharf", "khaz_varun_the_black_hollow", "emberdeep",
+            # Mulgore's T1 tables (tools/build_mulgore_t1.py, docs/mulgore_t1_tier_plan.md): the heroic rungs and
+            # Mulgore's own, all above 300 on purpose. tools/build_hidden_content.py runs this with --apply, and on
+            # 10 Dec 2026 it was found swapping every one of them for Thorium and Icecap.
+            "the_quillboar_ground", "quillboar_ground", "narache", "bloodhoof_approach", "the_bloodhoof_approach",
+            "western_mulgore", "the_fallen_bluff_approach", "fallen_bluff_approach"}
 
 
 def quest_materials():
@@ -63,7 +68,7 @@ def unfit(pools, levels, skill, kind, zone_key):
     out = []
     for zone, pool in pools.items():
         lv = levels.get(zone_key(zone))
-        if not lv:
+        if not lv or pool.get("sea"):
             continue
         s_lo, s_hi = window(*lv)
         for mat in pool.get("table", {}):
@@ -86,7 +91,9 @@ def main():
     before = unfit(pools, levels, skill, kind, zone_key)
     for zone, pool in pools.items():
         lv = levels.get(zone_key(zone))
-        if not lv:
+        # the sea's tables are designed by depth at skill 302-325 (tools/build_sea_materials.py; Kyle, 9 Dec 2026: "sea
+        # is fine 300-325"), and its hidden maps copy them, so they're left alone like DESIGNED
+        if not lv or pool.get("sea"):
             continue
         s_lo, s_hi = window(*lv)
         mid = (max(s_lo, (lv[0] - 6) * 5) + s_hi) / 2

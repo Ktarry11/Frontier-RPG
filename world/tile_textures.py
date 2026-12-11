@@ -499,6 +499,11 @@ ZONE_BIOME = {
     "Bellmoor": "tropical",
     "Tidelight": "tropical",
     "Lastglow": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
+    'The White Reef': "tropical",
+    "The Bakunawa's Cradle": "tropical",
+    "Ryugu's Ruin": "tropical",
+    "The Taniwha's Deep": "tropical",
+    'The Challenger Deep': "tropical",
 
     # Savanna/scrubland (The Barrens - Central/Northern/Southern, Crossroads,
     # Camp Taurajo). Ratchet (port town) and Orgrimmar (urban capital) are
