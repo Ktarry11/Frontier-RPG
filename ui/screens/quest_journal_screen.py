@@ -629,7 +629,9 @@ class QuestJournalScreen(BaseScreen):
         text(screen, f.name, (20, 76), color=COLOR_WHITE, size="large")
         if f.home_name:
             text(screen, f.home_name, (20, 112), color=(196, 196, 206), font_size=16)
-        led = f.leader or {}
+        # before Friendly the page is bare: who they are and where, nothing about their people or their story
+        # (Kyle, 11 Dec 2026: "To prevent a lvl 1 from seeing details about each faction without even meeting them")
+        led = (f.leader or {}) if self._knows_faction(f) else {}
         if led.get("name"):
             who = " ".join(x for x in (led.get("title"), led.get("name")) if x)
             where = led.get("location")
@@ -748,9 +750,32 @@ class QuestJournalScreen(BaseScreen):
             self.renderer.draw_text(screen, text, (x + dx, y + dy), color=dark, **kw)
         self.renderer.draw_text(screen, text, (x, y), color=color, **kw)
 
+    @staticmethod
+    def _knows_faction(f):
+        """Friendly or better: the player has met these people. Before that the page is bare."""
+        try:
+            return f.tier_index() >= f.tier_index("friendly")
+        except Exception:
+            return True
+
     def _draw_faction_body(self, screen, f, y, width, shadow=False):
         """Lay out the faction's background. Called twice per frame - once on a scratch surface to
-        measure, once on the real one to draw - so it must be free of side effects."""
+        measure, once on the real one to draw - so it must be free of side effects.
+
+        THREE OPENINGS (Kyle, 11 Dec 2026: "Unlocks at friendly, then revered, then Exalted. That way people who
+        don't even know the faction won't have a lot of detail"): before Friendly, only the one-line description;
+        at Friendly the leader's words and the background; then what they tell their trusted friends at Revered and
+        at Exalted."""
+        if not self._knows_faction(f):
+            if getattr(f, "description", ""):
+                y = self._draw_wrapped_text(screen, f.description, (20, y), max_width=width,
+                                            color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
+                                            shadow=shadow)
+                y += 16
+            return self._draw_wrapped_text(screen, "You don't know these people yet. More opens at Friendly.",
+                                           (20, y), max_width=width,
+                                           color=(150, 150, 160) if shadow else (120, 120, 128), line_height=22,
+                                           shadow=shadow)
         line = (f.leader or {}).get("line")
         if line:
             y = self._draw_wrapped_text(screen, f'"{line}"', (20, y), max_width=width,
