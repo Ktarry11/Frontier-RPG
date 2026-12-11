@@ -142,13 +142,17 @@ def creature_forms():
         sid = CS.sprite_file(name, c.get("template"))
         if sid in used or not CS.sprite_path(sid).exists():
             continue
-        by.setdefault(sid, []).append((bool(c.get("is_boss")), lo, len(name), name))
+        # the creature the picture was drawn for comes first (its name is in the sprite's id): a picture lent to a
+        # stand-in, like a dungeon's trash before its own art, keeps its owner's name on the charm
+        slug = re.sub(r"[^a-z0-9]+", "_", name.lower().replace("the ", "")).strip("_")
+        owns = -len(slug) if slug in sid else 0             # the closest match wins: Brine Court Tidecaller over
+        by.setdefault(sid, []).append((bool(c.get("is_boss")), owns, lo, len(name), name))   # Court Tidecaller
     taken = {e["name"] for e in ITEMS}
     out = []
     for sid in sorted(by):
         rows = sorted(by[sid])
         boss_only = all(r[0] for r in rows)
-        for boss, lo, _n, name in rows:
+        for boss, _lent, lo, _n, name in rows:
             if f"Charm of the {name}" not in taken:
                 break
         else:
