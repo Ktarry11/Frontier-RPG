@@ -298,17 +298,25 @@
       "zone": "reef_wall",
       "level_min": 60,
       "level_max": 60,
-      "description": "I've seen her twice now, out in the blue between the ledges, and she's the length of Rizzle's boat. She's white all over, like something that's lived in the dark, and she doesn't make a sound when she passes. She's why the reef sharks came up, and she'll take a diver off a ledge one day without anyone hearing a thing. Nobody takes her alone, so bring the strongest friends you've got. Go down the wall and kill the Pale Shark.",
+      "description": "I've seen her twice now, out in the blue between the ledges, and she's the length of Rizzle's boat. She's white all over, like something that's lived in the dark, and she doesn't make a sound when she passes. Noz says the old Deepcallers killed her once with a whole crew, and she came back up the wall the next season. I'm not sending you after her with a few friends and a hope. Go down to the Shark's Run where she hunts, watch for her from the ledge, and kill the Reef Sharks riding in her wake so we can see her coming.",
       "objectives": [
         {
-          "type": "kill_boss",
-          "target": "The Pale Shark",
-          "count": 1,
+          "type": "explore",
+          "target": "reef_wall",
+          "target_x": 81,
+          "target_y": 74,
+          "radius": 5,
+          "label": "Watch for the Pale Shark on the Shark's Run"
+        },
+        {
+          "type": "kill",
+          "target": "Reef Shark",
+          "count": 6,
           "zone": "reef_wall"
         }
       ],
-      "accept_text": "She comes up out of the blue on any ledge. When the small fish all vanish at once, she's close.",
-      "turn_in_text": "She's gone, and the sharks are already drifting back down to the deep. I'll be telling my children about you, and they'll think I've made you up.",
+      "accept_text": "When the small fish all vanish at once, she's close. Get your back against the wall and stay there.",
+      "turn_in_text": "So she turns at the end of the Run and comes back along the same ledge every time. That's the first thing anybody's learned about her that's worth knowing. Noz is putting money on her every week now, if you can find a crew big enough.",
       "next_quest_id": null,
       "elite": true,
       "requires_quests": [

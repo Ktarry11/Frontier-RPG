@@ -151,16 +151,21 @@ def build():
         "It's south of the bell, down the path through the glowfields. Keep to the middle of the crossing.",
         "The crossing's safe, or as safe as anything over a hole with no bottom. I walked it twice just to prove I "
         "could.", requires_quests=IN))
+    # RAID LEVEL since 11 Dec 2026 (Kyle: "Make leviathan raid level perhaps"): this one finds where she hunts, and the
+    # kill is Lastglow's Deep-Hunter's weekly (tools/build_leviathan_raids.py)
     a(Q("db_the_lure", "The Lure", HANA, "Lurewatcher",
         "Halia told me the Oaren speak in light, and I've seen a light out on the plains that looks just like "
         "theirs, but it isn't theirs at all. It hangs on a stalk in front of a mouth wider than this bell, and when "
-        "you swim toward it "
-        "the mouth closes. Two divers swam to it before I understood. I'll never forgive myself for not "
-        "understanding sooner. Bring your strongest friends, find the angler they call the Lure, and kill it.",
-        [boss("The Lure", PLAINS)],
-        "Fight her where the glowfields are brightest, so you'll see the jaws open before they close.",
-        "The light's gone out on the plains. I can't bring those divers back, but nobody else will follow it now, "
-        "and that will have to be enough.", elite=True, requires_quests=["db_lights_in_the_dark"]))
+        "you swim toward it the mouth closes. Two divers swam to it before I understood, and I'll never forgive "
+        "myself for not understanding sooner. The Oaren say it's too big for any small group, and I believe them now. "
+        "Go out to the Glowfields, find where its light hangs, and kill the Abyssal Lanternfish that follow it about, so we "
+        "know its hunting ground.",
+        [explore((55, 35), "Find where the Lure's light hangs in the Glowfields", PLAINS),
+         k("Abyssal Lanternfish", 8, PLAINS)],
+        "Don't swim toward any light that's alone. Swim round it, and count the teeth if you can.",
+        "So it hunts the brightest part of the fields, where a light like that blends in. Lastglow's Deep-Hunter "
+        "wants it dead more than anybody does, and she says she'll go after it every week with anyone who'll come.",
+        elite=True, requires_quests=["db_lights_in_the_dark"]))
     a(Q("db_specimens_from_the_vents", "Specimens from the Vents", INES, "Ventwise",
         "There's a field of vents to the east, black chimneys pouring out water hot enough to cook you, and life "
         "all round them that shouldn't exist at all. The crawlers there have shells with metal growing in them, "
@@ -241,15 +246,20 @@ def build():
         "Dey don't feel pain no more, so don't wait for dem to fall, just keep swingin'.",
         "Free, every one of dem, after all dis time. I'll sing for dem tonight, de old way, even if da loa don't "
         "listen.", zone=TRENCH, requires_quests=DEEP))
+    # RAID LEVEL since 11 Dec 2026 (Kyle: "Make leviathan raid level perhaps"): this one finds its hollow, and the kill
+    # is Lastglow's Deep-Hunter's weekly (tools/build_leviathan_raids.py)
     a(Q("db_the_trench_ghost", "The Trench Ghost", TIKKA, "Ghostbane",
         "Dere's somet'ing in da trench as long as da trench, pale as bone, wit' fins like torn sails. It don't make "
         "a sound, mon, not one, and it comes up da ledges and takes whoever it likes. Da Oaren lights went dark "
-        "round dat door, and I t'ink it's been guardin' it ever since. Nobody kills it alone, so bring friends. Go "
-        "down da trench and kill da Trench Ghost.",
-        [boss("The Trench Ghost", TRENCH)],
+        "round dat door, and I t'ink it's been guardin' it ever since. My bones say it's too much for a handful of "
+        "us, and my bones ain't been wrong yet. Go down to da Ghost's Hollow where it rests, and kill da Whisper "
+        "Wisps dat drift round it, so we can see what it's guardin'.",
+        [explore((28, 57), "Find the Trench Ghost's resting place in the Ghost's Hollow", TRENCH),
+         k("Whisper Wisp", 6, TRENCH)],
         "When da motes go dark round you, it's passin' over. Dat's your warnin', and it's da only one.",
-        "It's gone, and da trench is quiet for da first time since I came down. Da whisper's still dere, though, "
-        "under everyt'ing, and now it's waitin' for us.", zone=TRENCH, elite=True,
+        "It rests in da Hollow, under da Oaren warnings, and now we know dat. Killin' it'll take a war party, and "
+        "da Deep-Hunter in Lastglow is lookin' for one every week. Da whisper's still dere, under everyt'ing, and "
+        "it's waitin' for us.", zone=TRENCH, elite=True,
         requires_quests=["db_up_from_below"]))
     a(Q("kdq_the_last_entry", "The Last Entry", "item:kdq_divers_log", "Logkeeper",
         "The log's oilskin has kept the pages dry for longer than you'd think possible. It belonged to a pearl "

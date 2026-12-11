@@ -1,0 +1,137 @@
+{
+  "_about": "The leviathans' weekly hunts (tools/build_leviathan_raids.py).",
+  "quests": [
+    {
+      "quest_id": "lev_wk_grandmother_coil",
+      "title": "Grandmother's Week",
+      "giver_npc_id": "bm_trader",
+      "turn_in_npc_id": "bm_trader",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "That serpent ate a crate of my best deepglass on its way through the halls, and she's been eating my porters' nerve ever since. Ama'zuri found where she sleeps, and Ama'zuri also says nobody's going to kill her with fewer friends than a war party. I'll pay for a war party, because leviathan scale sells for more than pearls up top. She heals up and comes back every week, so I'll pay every week too. Go down to the Serpent's Coil and put Grandmother Coil in the ground.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_grandmother_coil",
+          "count": 1,
+          "label": "Kill Grandmother Coil at Grandmother Coil's bed in the Serpent's Coil"
+        }
+      ],
+      "accept_text": "Take flasks, take food, and take a healer who doesn't panic. I'm not paying for funerals, I'm paying for scale.",
+      "turn_in_text": "You did it, and the porters are carrying again without being bribed. Same time next week, friend? She'll be back, and so will my money.",
+      "requires_quests": [
+        "kf_grandmother_coil"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "bm_trader",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "lev_wk_the_pale_shark",
+      "title": "White in the Blue",
+      "giver_npc_id": "cw_bellkeeper",
+      "turn_in_npc_id": "cw_bellkeeper",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My brother rings his bell up in the kelp, and I ring mine here, and twice this month I've rung it for a diver who didn't come back up the wall. It's her, the Pale Shark, every time. Malia's learned her run and I've learned that she doesn't stay dead, because the old Deepcallers killed her once and she came back the next season. Fine, then we'll kill her every week. Take a proper crew down to the Shark's Run and kill the Pale Shark.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_pale_shark",
+          "count": 1,
+          "label": "Kill The Pale Shark at the Shark's Run"
+        }
+      ],
+      "accept_text": "When she drags somebody out into the blue, hit her hard and fast. That's the only thing that makes her let go.",
+      "turn_in_text": "The bell's quiet tonight, and I like it quiet. I'll ring it once for you, which is a thing I never do for anybody alive.",
+      "requires_quests": [
+        "cw_the_pale_shark"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "cw_bellkeeper",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "lev_wk_the_lure",
+      "title": "The False Light",
+      "giver_npc_id": "lg_deep_hunter",
+      "turn_in_npc_id": "lg_deep_hunter",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I hunt with my light dimmed so the deep forgets I'm here, and the Lure hunts with a light like mine turned up as bright as it'll go. It's taken eleven of my people since the winter, and it took them because they thought it was one of us calling. It grows the light back every week, the way a weed grows back. Bring every friend you trust and kill the Lure out on the Glowfields, before somebody else swims toward it.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_lure",
+          "count": 1,
+          "label": "Kill The Lure at the brightest of the Glowfields"
+        }
+      ],
+      "accept_text": "When its light breaks into little lights, they're the ones it's sending to fetch you. Put them out first.",
+      "turn_in_text": "The plains are dark the right way again. I'll go out tonight with my light dimmed, and nothing will be pretending to be me.",
+      "requires_quests": [
+        "db_the_lure"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "lg_deep_hunter",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    },
+    {
+      "quest_id": "lev_wk_the_trench_ghost",
+      "title": "Long as the Trench",
+      "giver_npc_id": "lg_deep_hunter",
+      "turn_in_npc_id": "lg_deep_hunter",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Tikka thinks the Ghost guards the sealed door, and I think it guards nothing and is simply hungry. Either way it comes up the ledges every week, it takes whoever's on them, and our scouts have stopped going past the Hollow. I won't send them into the trench while it's there. Gather a war party, go down to the Ghost's Hollow and kill the Trench Ghost.",
+      "objectives": [
+        {
+          "type": "fight",
+          "target": "lev_the_trench_ghost",
+          "count": 1,
+          "label": "Kill The Trench Ghost at the Ghost's Hollow"
+        }
+      ],
+      "accept_text": "Listen for the whisper getting louder. When it does, the Ghost goes for whoever is keeping you all alive.",
+      "turn_in_text": "The scouts went past the Hollow this morning, and every one of them came back. That's the best thing I've heard all week.",
+      "requires_quests": [
+        "db_the_trench_ghost"
+      ],
+      "repeatable": true,
+      "reward_gold": 300000,
+      "reward_exp": 0,
+      "elite": true,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "lg_deep_hunter",
+        "kind": "leviathan",
+        "weekly": true
+      }
+    }
+  ]
+}

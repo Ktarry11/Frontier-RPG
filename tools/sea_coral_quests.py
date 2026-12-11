@@ -162,16 +162,19 @@ def build():
         "Face them when they come, and never turn your back. A shark that's seen your face thinks twice.",
         "That's a lot quieter on the Run. They weren't fleeing anything with teeth, either, because sharks don't run from teeth. "
         "Something big and pale has been moving in the blue.", requires_quests=IN, nxt="cw_the_pale_shark"))
+    # RAID LEVEL since 11 Dec 2026 (Kyle: "Make leviathan raid level perhaps"): this one learns her run, and the kill
+    # is Bellkeeper Noz's weekly (tools/build_leviathan_raids.py)
     a(Q("cw_the_pale_shark", "The Pale Shark", MALIA, "Palewatcher",
         "I've seen her twice now, out in the blue between the ledges, and she's the length of Rizzle's boat. She's "
         "white all over, like something that's lived in the dark, and she doesn't make a sound when she passes. "
-        "She's why the reef sharks came up, and she'll take a diver off a ledge one day without anyone hearing a "
-        "thing. Nobody takes her alone, so bring the strongest friends you've got. Go down the wall and kill the "
-        "Pale Shark.",
-        [boss("The Pale Shark", WALL)],
-        "She comes up out of the blue on any ledge. When the small fish all vanish at once, she's close.",
-        "She's gone, and the sharks are already drifting back down to the deep. I'll be telling my children about "
-        "you, and they'll think I've made you up.", elite=True))
+        "Noz says the old Deepcallers killed her once with a whole crew, and she came back up the wall the next "
+        "season. I'm not sending you after her with a few friends and a hope. Go down to the Shark's Run where she "
+        "hunts, watch for her from the ledge, and kill the Reef Sharks riding in her wake so we can see her coming.",
+        [explore((81, 74), "Watch for the Pale Shark on the Shark's Run", WALL), k("Reef Shark", 6, WALL)],
+        "When the small fish all vanish at once, she's close. Get your back against the wall and stay there.",
+        "So she turns at the end of the Run and comes back along the same ledge every time. That's the first thing "
+        "anybody's learned about her that's worth knowing. Noz is putting money on her every week now, if you can "
+        "find a crew big enough.", elite=True))
     a(Q("cw_chains_and_kraits", "Chains and Kraits", TOTES, "Chainrigger",
         "The bell hangs off the Lip on four chains, and the sea kraits have decided the chain links are the best "
         "nests in the sea. They curl up in the links by the dozen, and they bite whoever comes to check the chains, "

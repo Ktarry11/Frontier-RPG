@@ -15,6 +15,17 @@ import random
 import zlib
 
 SHOWN = 4
+#: A WEEKLY ("weekly": true in the block): the leviathans' hunts (tools/build_leviathan_raids.py; Kyle, 11 Dec 2026:
+#: "Make leviathan raid level perhaps"). Always on offer, never part of the day's pick, and once a week, not once a day.
+WEEK_DAYS = 7
+
+
+def is_weekly(quest):
+    return bool(info(quest).get("weekly"))
+
+
+def _week(d=None):
+    return (_day() if d is None else d) // WEEK_DAYS
 
 
 def info(quest):
@@ -35,11 +46,15 @@ def _pools(qm):
     cache = getattr(qm, "_faction_daily_pools", None)
     if cache is None or cache[0] != len(qm.quests):
         pools = {}
+        weekly = {}
         for qid, q in qm.quests.items():
             g = info(q).get("giver")
             if g:
-                pools.setdefault(g, []).append(qid)
-        cache = (len(qm.quests), {g: sorted(v) for g, v in pools.items()}, {})
+                (weekly if is_weekly(q) else pools).setdefault(g, []).append(qid)
+        for g in weekly:
+            pools.setdefault(g, [])
+        cache = (len(qm.quests), {g: sorted(v) for g, v in pools.items()}, {},
+                 {g: sorted(v) for g, v in weekly.items()})
         qm._faction_daily_pools = cache
     return cache
 
@@ -61,13 +76,18 @@ def today(qm, giver, on_day=None):
         ids = pool(qm, giver)
         rng = random.Random(zlib.crc32(f"faction_daily:{giver}:{d}".encode("utf-8")))
         memo[key] = frozenset(rng.sample(ids, min(SHOWN, len(ids))))
-    return set(memo[key])
+    return set(memo[key]) | set(_pools(qm)[3].get(giver, ()))
 
 
 def done_today(qm, quest_id, on_day=None):
     d = _day() if on_day is None else on_day
     rec = (getattr(qm, "daily_done", {}) or {}).get(quest_id)
-    return isinstance(rec, (list, tuple)) and len(rec) == 2 and int(rec[0]) == d
+    if not (isinstance(rec, (list, tuple)) and len(rec) == 2):
+        return False
+    q = (getattr(qm, "quests", {}) or {}).get(quest_id)
+    if q is not None and is_weekly(q):
+        return _week(int(rec[0])) == _week(d)
+    return int(rec[0]) == d
 
 
 def why_not(qm, quest):
@@ -78,6 +98,8 @@ def why_not(qm, quest):
     if quest.quest_id not in today(qm, fd.get("giver")):
         return "That isn't wanted today."
     if done_today(qm, quest.quest_id):
+        if is_weekly(quest):
+            return "You've done that this week. It'll be back when the week turns over."
         return "You've done that one today. There'll be new work tomorrow."
     return None
 

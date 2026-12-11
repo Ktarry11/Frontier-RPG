@@ -209,15 +209,20 @@ def build():
         "Da coilspawn travel in pairs. If you see one, da other's behind you.",
         "Fewer young in da corridors, and da little fish are comin' back. Grandmother won't know who to blame, "
         "which is how I like it.", zone=HALLS, requires_quests=IN))
+    # RAID LEVEL since 11 Dec 2026 (Kyle: "Make leviathan raid level perhaps"): this one finds her bed, and the kill is
+    # Trader Skeezle's weekly (tools/build_leviathan_raids.py)
     a(Q("kf_grandmother_coil", "Grandmother Coil", AMAZURI, "Coilsworn",
-        "I've tracked her for three months, and I know her ways now. She sleeps in da Serpent's Coil, but she "
-        "don't stay dere, and she comes up anywhere in da halls wit'out a sound. Da only warnin' you get is da "
-        "kelp goin' still. She's older dan Pearlwatch and bigger dan da bell, and one hunter can't take her. Bring "
-        "friends, go down into da halls and kill Grandmother Coil.",
-        [boss("Grandmother Coil", HALLS)],
-        "When da kelp goes still, don't run. Fight, or she'll take you from behind.",
-        "Grandmother's gone, and da halls are breathin' again. I'll carve one of her teeth for Zabari, so she "
-        "believes it.", zone=HALLS, elite=True))
+        "I've tracked her for t'ree months, and I know her ways now. She sleeps in da Serpent's Coil, curled round "
+        "da oldest stalks, and when she wakes she comes up anywhere in da halls wit'out a sound. I sent five good "
+        "hunters after her at da last moon, and two of dem came back to da bell. She's older dan Pearlwatch and "
+        "bigger dan da bell, and a few brave friends ain't gonna be enough. Go down to da Serpent's Coil while she's "
+        "out huntin', find her bed, and kill da Coilspawn dat keep it, so we know dat ground before anybody tries her "
+        "again.",
+        [explore((123, 95), "Find Grandmother Coil's bed in the Serpent's Coil", HALLS), k("Coilspawn", 6, HALLS)],
+        "If da kelp goes still while you're in her bed, she's come home early. Don't fight her, swim.",
+        "Now we know her bed, and dat's more dan anybody knew yesterday. Killin' her is a job for a war party, not a "
+        "hunt. When you've got one, Skeezle's payin' for her scales every week, and I'll be dere to watch.",
+        zone=HALLS, elite=True))
     a(Q("kf_what_the_bosun_saw", "What the Bosun Saw", PETE, "Bosun's",
         "Those barnacled things in the wrecks, the ones that sit in the holds and listen, have come down into the "
         "halls. I saw one in the Cathedral yesterday, sitting in the dark with its head cocked like it was "

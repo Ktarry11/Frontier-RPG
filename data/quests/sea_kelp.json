@@ -870,17 +870,25 @@
       "zone": "kelp_halls",
       "level_min": 60,
       "level_max": 60,
-      "description": "I've tracked her for three months, and I know her ways now. She sleeps in da Serpent's Coil, but she don't stay dere, and she comes up anywhere in da halls wit'out a sound. Da only warnin' you get is da kelp goin' still. She's older dan Pearlwatch and bigger dan da bell, and one hunter can't take her. Bring friends, go down into da halls and kill Grandmother Coil.",
+      "description": "I've tracked her for t'ree months, and I know her ways now. She sleeps in da Serpent's Coil, curled round da oldest stalks, and when she wakes she comes up anywhere in da halls wit'out a sound. I sent five good hunters after her at da last moon, and two of dem came back to da bell. She's older dan Pearlwatch and bigger dan da bell, and a few brave friends ain't gonna be enough. Go down to da Serpent's Coil while she's out huntin', find her bed, and kill da Coilspawn dat keep it, so we know dat ground before anybody tries her again.",
       "objectives": [
         {
-          "type": "kill_boss",
-          "target": "Grandmother Coil",
-          "count": 1,
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 123,
+          "target_y": 95,
+          "radius": 5,
+          "label": "Find Grandmother Coil's bed in the Serpent's Coil"
+        },
+        {
+          "type": "kill",
+          "target": "Coilspawn",
+          "count": 6,
           "zone": "kelp_halls"
         }
       ],
-      "accept_text": "When da kelp goes still, don't run. Fight, or she'll take you from behind.",
-      "turn_in_text": "Grandmother's gone, and da halls are breathin' again. I'll carve one of her teeth for Zabari, so she believes it.",
+      "accept_text": "If da kelp goes still while you're in her bed, she's come home early. Don't fight her, swim.",
+      "turn_in_text": "Now we know her bed, and dat's more dan anybody knew yesterday. Killin' her is a job for a war party, not a hunt. When you've got one, Skeezle's payin' for her scales every week, and I'll be dere to watch.",
       "next_quest_id": null,
       "elite": true,
       "requires_quests": [
