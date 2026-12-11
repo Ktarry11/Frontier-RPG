@@ -5,7 +5,8 @@ exhaulted", "For ALL factions").
     PYTHONPATH=. python3 tools/qa_faction_enchants.py
 
 Every faction with a quartermaster sells all five roles on both slots, blue at Revered and purple at Exalted; each
-role is as strong at one faction as at any other; a purple is stronger than its blue on every stat; every scroll has
+faction mixes its own stats and names its own roles (Kyle: "They should all be different right. Don't cheap out"), at
+the same points as every other; a purple is never weaker than its blue on any stat and is worth more; every scroll has
 an icon, a rarity and a price; nobody makes one; and in play a leg wrap needs its standing, goes on legs and nothing
 else, and is used up.
 """
@@ -58,15 +59,31 @@ def findings():
         if sid in made:
             bad.append(f"a formula makes {sid}")
         by_role.setdefault((slot, role, q), set()).add(json.dumps(e["stats"], sort_keys=True))
-    for key, variants in by_role.items():
-        if len(variants) != 1:
-            bad.append(f"{key} differs between factions: {sorted(variants)}")
-    for slot in FE.SHARES:
+    # every faction's scroll is worth the same points (tools/qa_enchanting.py holds each to the formula); here: each
+    # faction's mix is its own (Kyle: "They should all be different right. Don't cheap out")
+    seen = {}
+    for fid in FE.WORDS:
         for role in FE.ROLES:
-            a = ench["enchants"].get(FE.scroll_id("oaren", slot, role, "rare"), {}).get("stats", {})
-            b = ench["enchants"].get(FE.scroll_id("oaren", slot, role, "epic"), {}).get("stats", {})
-            if not all(b.get(k, 0) > v for k, v in a.items()):
-                bad.append(f"{slot} {role}: the purple isn't stronger than the blue on every stat")
+            sh, lg = FE.mix(fid, "shoulder", role), FE.mix(fid, "legs", role)
+            if sh == lg:
+                bad.append(f"{fid} {role}: the shoulders and the legs give the same mix")
+            key = (role, json.dumps(sh, sort_keys=True), json.dumps(lg, sort_keys=True))
+            if key in seen:
+                bad.append(f"{fid} and {seen[key]} sell the same {role} scrolls")
+            seen.setdefault(key, fid)
+        titles = [FE.title(fid, r) for r in FE.ROLES]
+        if len(set(titles)) != len(titles):
+            bad.append(f"{fid}: two roles share a name")
+    costs = FE._costs()
+    costs["armor"] /= FE.ARMOR_SCALE
+    worth = lambda st: sum(v * costs.get(k, 1.0) for k, v in st.items())
+    for (fid, slot, role, q, sid) in FE.rows():
+        if q != "epic":
+            continue
+        a = ench["enchants"].get(FE.scroll_id(fid, slot, role, "rare"), {}).get("stats", {})
+        b = ench["enchants"].get(sid, {}).get("stats", {})
+        if not all(b.get(k, 0) >= v for k, v in a.items()) or worth(b) <= worth(a):
+            bad.append(f"{sid}: the purple isn't stronger than the blue")
     bad += _in_play()
     return bad
 
