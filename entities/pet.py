@@ -218,6 +218,20 @@ class Pet(StatusEffectMixin):
             arm = owner.get_talent_effect("pet_armor", 0.0) or 0.0
             if arm:
                 self.base_armor = int(self.base_armor * (1.0 + arm))
+        # ...and its owner's gear: pet damage and pet health in percent, off the factions' shoulder and leg scrolls
+        # (tools/faction_enchants.py; Kyle, 11 Dec 2026: "a caster pet based shoulders envhant")
+        gear = {}
+        try:
+            gear = owner.equipment.get_total_stat_bonuses() if owner is not None else {}
+        except Exception:
+            gear = {}
+        gdmg = float(gear.get("pet_damage_pct", 0) or 0) / 100.0
+        if gdmg:
+            self.attack_power = int(self.attack_power * (1.0 + gdmg))
+            self.spell_power = int(self.spell_power * (1.0 + gdmg))
+        ghp = float(gear.get("pet_health_pct", 0) or 0) / 100.0
+        if ghp:
+            self.max_health = int(self.max_health * (1.0 + ghp))
         if fresh:
             # the owner's pet_health talent raised the maximum after the current was set (2443/2919 on summoning)
             self.current_health = self.max_health

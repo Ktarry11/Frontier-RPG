@@ -294,7 +294,8 @@ def main():
         rw["vendor_stock"] = {qm: {
             "friendly": list(SUPPLIES[fid]["friendly"]),
             "honored": list(SUPPLIES[fid]["honored"]) + MOVED[fid]["honored"],
-            "revered": MOVED[fid]["revered"] + [f"unique:{r[0]}" for r in REVERED[fid]] + INS.ids(fid),
+            "revered": MOVED[fid]["revered"] + [f"unique:{r[0]}" for r in REVERED[fid]],
+            # the old inscriptions left the shelves for tools/faction_enchants.py's (installed by INS.install above)
             "exalted": [f"unique:{r[0]}" for r in EXALTED[fid]] + [r[0] for r in EXALTED_RECIPES[fid]],
         }}
         rw["_comment"] = ["Gates, not a displayed ladder (the faction panel stays information only).",
@@ -306,6 +307,9 @@ def main():
             if (fid == "argent_dawn") == (zone == "eastern_plaguelands_east"):
                 caps[qid] = _r[3]
     fp.write_text(json.dumps(fd, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    # every faction's shoulder and leg scrolls go back on the shelves this just rewrote (tools/faction_enchants.py)
+    from tools import faction_enchants
+    faction_enchants.install()
 
     vp = ROOT / "data/npcs/vendors.json"
     vd = json.loads(vp.read_text(encoding="utf-8"))
