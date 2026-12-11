@@ -424,16 +424,17 @@
       "rarity": "rare",
       "required_level": 36,
       "primary_stats": {
-        "spirit": 7,
-        "intellect": 5
+        "agility": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "healing_power": 32
+        "attack_power": 27
       },
       "armor_type": "mail",
       "armor_value": 204,
-      "identity": "healer",
-      "stat_template": "spi_healer"
+      "identity": "hunter",
+      "stat_template": "agi_int_hybrid",
+      "spread_role": "phys"
     },
     {
       "name": "Drowned-Light Slippers",
@@ -460,15 +461,13 @@
       "rarity": "rare",
       "required_level": 36,
       "primary_stats": {
-        "stamina": 11
+        "intellect": 6,
+        "stamina": 8
       },
       "secondary_stats": {
-        "defense_rating": 7,
-        "dodge_rating": 5
-      },
-      "identity": "tank_any",
-      "stat_template": "str_physical",
-      "spread_role": "tank"
+        "mp5": 1,
+        "crit_chance_spell": 5
+      }
     }
   ],
   "Archivist Thelun, Unlisted": [

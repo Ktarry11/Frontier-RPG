@@ -89,16 +89,14 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "stamina": 15
+        "intellect": 12,
+        "stamina": 12
       },
       "secondary_stats": {
-        "defense_rating": 10,
-        "dodge_rating": 7
+        "spell_power": 12
       },
-      "stat_template": "str_physical",
-      "item_id": "kli_keel_heart_crystal",
-      "identity": "tank_any",
-      "spread_role": "tank"
+      "stat_template": "int_caster",
+      "item_id": "kli_keel_heart_crystal"
     },
     {
       "name": "Keel-Forged Chestguard",
@@ -107,17 +105,18 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "stamina": 24,
+        "strength": 9
       },
       "secondary_stats": {
-        "attack_power": 32
+        "defense_rating": 19
       },
       "armor_type": "plate",
       "armor_value": 441,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "kli_keel_forged_chestguard",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Cracked Keel Leggings",

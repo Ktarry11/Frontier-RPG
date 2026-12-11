@@ -110,7 +110,8 @@ def _effect_names():
     global _EFFECTS
     if _EFFECTS is None:
         try:
-            _EFFECTS = set(json.loads((ROOT / "data/items/item_effects.json").read_text(encoding="utf-8")))
+            _d = json.loads((ROOT / "data/items/item_effects.json").read_text(encoding="utf-8"))
+            _EFFECTS = set(_d.get("effects", _d))
         except (OSError, ValueError):
             _EFFECTS = set()
     return _EFFECTS
