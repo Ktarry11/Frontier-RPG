@@ -419,6 +419,7 @@ class Character(StatusEffectMixin):
         self.oil_buff = None       # (consumable, remaining_duration) - weapon oils (Enchanting)
         self.gadget_buff = None    # (consumable, remaining_duration) - an Engineering gadget (15 Nov 2026)
         self.soul_runes = [None, None, None, None]   # Runecrafting: three runes and a Capstone
+        self.rune_growth = {}                         # living runes: kills each rune has seen on this soul
         #: Seconds of Beast Lure left. While anyone in the party has it, beasts turn up half
         #: again as often (world/creature_manager.BEAST_LURE_BOOST) - the skinner's consumable.
         self.beast_lure_seconds = 0.0
@@ -4730,6 +4731,7 @@ class Character(StatusEffectMixin):
             "rework_research": dict(getattr(self, "rework_research", None) or {}),
             "rework_known": sorted(getattr(self, "rework_known", None) or ()),
             "soul_runes": list(getattr(self, "soul_runes", None) or [None] * 4),
+            "rune_growth": dict(getattr(self, "rune_growth", None) or {}),
             "profession_tiers": dict(self.profession_tiers),
             "codices": int(getattr(self, "codices", 0) or 0),
             "harvest_log": dict(getattr(self, "harvest_log", None) or {}),
@@ -4914,6 +4916,7 @@ class Character(StatusEffectMixin):
         else:
             char._migrate_known_recipes()
         char.soul_runes = (list(data.get("soul_runes") or []) + [None] * 4)[:4]
+        char.rune_growth = {k: int(v) for k, v in (data.get("rune_growth") or {}).items()}
         char.consumable_cooldown = data.get("consumable_cooldown", 0.0)
         char.transmute_day = data.get("transmute_day")
         char.guardian_buff = _buff_from_data(data.get("guardian_buff"))

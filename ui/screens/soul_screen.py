@@ -140,6 +140,9 @@ class SoulScreen(BaseScreen):
                 if icon is not None:
                     screen.blit(icon, (rect.x + 8, rect.y + (rect.height - 76) // 2))
                     tx = rect.x + 92
+            _gname, _gb = R.growth_step(who, soul[i]) if (rn and not cap) else (None, 0)
+            if rn and not cap:
+                label += f"   {_gname or 'Dormant'} ({R.growth_kills(who, soul[i])} kills)"
             self.renderer.draw_text(screen, label, (tx, rect.y + 8), font_size=14, color=edge)
             if rn:
                 self.renderer.draw_text(screen, self.renderer.truncate(rn["name"], rect.right - tx - 12),
@@ -150,6 +153,25 @@ class SoulScreen(BaseScreen):
             else:
                 self.renderer.draw_text(screen, "Empty", (tx, rect.y + 34), color=(110, 110, 120))
             self.slot_rects.append((i, rect))
+
+        # WHAT THE SOUL WAKES (world/runes.resonances / pact): shown under the slots
+        py = SLOT_Y + R.SLOTS * (SLOT_H + 12) + 4
+        lines = []
+        for _k, res, scale in R.resonances(who):
+            lines.append((f"Resonance: {res['name']}" + ("" if scale >= 1 else f" ({int(scale * 100)}%)"), res["text"],
+                          (150, 200, 240)))
+        _p = R.pact(who)
+        if _p:
+            lines.append(("Capstone pact", _p["text"], CAPSTONE_COLOUR))
+        if not lines:
+            lines.append(("No resonance", "Three runes of one role, one of each role, or a named trio wake a "
+                                          "resonance.", (120, 120, 130)))
+        for title, text, col in lines[:4]:
+            self.renderer.draw_text(screen, title, (SLOT_X, py), font_size=14, color=col)
+            wrapped = self.renderer.wrap_text(text, SLOT_W, font_size=13)[:2]
+            for j, line in enumerate(wrapped):
+                self.renderer.draw_text(screen, line, (SLOT_X, py + 18 + j * 16), font_size=13, color=(170, 180, 190))
+            py += 26 + 16 * len(wrapped)
 
         # the runes in the bags
         cap = self.slot == R.CAPSTONE_SLOT
@@ -201,5 +223,10 @@ class SoulScreen(BaseScreen):
             ok, why = R.can_imprint(who, self.slot, hovered)
             role = "Capstone" if rn["capstone"] else {"tank": "Tanking", "damage": "Damage", "healing": "Healing"}.get(rn.get("role"), "Anyone")
             from ui.hover_text import draw_hover
+            joins = [] if rn["capstone"] else [
+                f"{res['name']}: with " + ", ".join(R.data()["runes"].get(f"rune_{f}_1", {}).get("name", f).replace("Rune of ", "").replace("the ", "")
+                                                   for f in res["families"] if f != rn["family"])
+                for res in R.resonance_data()["named"].values() if rn["family"] in res["families"]]
             draw_hover(screen, self.renderer, rn["name"],
-                       [f"{role} rune, level {rn['level']}", rn["text"]] + ([] if ok or hovered in soul else [why]), mouse)
+                       [f"{role} rune, level {rn['level']}", rn["text"]] + ([] if ok or hovered in soul else [why])
+                       + (["Resonates in:"] + joins[:5] if joins else []), mouse)

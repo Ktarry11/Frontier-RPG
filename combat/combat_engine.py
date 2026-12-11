@@ -1468,6 +1468,14 @@ class CombatEngine:
 
         defeated = ", ".join(e.name for e in self.enemies)
         self.combat_log.append(f"Victory! The party defeated {defeated}!")
+        # LIVING RUNES (world/runes.record_kills): every rune on a soul counts the kills, trivial ones aside
+        try:
+            from world.runes import record_kills as _rune_kills
+            for _m in (self.party.members if self.party else [self.player]):
+                _n = sum(1 for _e in self.enemies if int(getattr(_e, "level", 1) or 1) >= int(getattr(_m, "level", 1) or 1) - 5)
+                _rune_kills(_m, _n)
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"WARNING: rune growth failed: {exc}")
 
         # Advance any active quest tracking these kills - real
         # QuestManager.record_kill call per enemy, not a batch, since
