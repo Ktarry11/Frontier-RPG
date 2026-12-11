@@ -43837,6 +43837,252 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "eng300_deepglass_scope_goggles": {
+          "name": "Deepglass Scope Goggles",
+          "skill_required": 312,
+          "skill_range": [
+            312,
+            322,
+            332,
+            342
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_brinesilver": 2,
+            "gem_deepglass_lens": 1,
+            "part_gear_assembly": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_deepglass_scope_goggles"
+          },
+          "count": 1
+        },
+        "eng300_brinesilver_plating": {
+          "name": "Brinesilver Bolt-On Plating",
+          "skill_required": 305,
+          "skill_range": [
+            305,
+            315,
+            325,
+            335
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_brinesilver": 4,
+            "part_coiled_spring": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_brinesilver_plating"
+          },
+          "count": 1
+        },
+        "eng300_overdrive_ticker": {
+          "name": "Gnomish Overdrive Ticker",
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "vendor",
+          "inputs": {
+            "bar_arcanite": 1,
+            "part_gear_assembly": 2,
+            "part_coiled_spring": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_overdrive_ticker"
+          },
+          "count": 1
+        },
+        "eng300_rocket_harness": {
+          "name": "Goblin Rocket Harness",
+          "skill_required": 308,
+          "skill_range": [
+            308,
+            318,
+            328,
+            338
+          ],
+          "source": "drop",
+          "inputs": {
+            "bar_thorium": 4,
+            "part_unstable_trigger": 1,
+            "leather_rugged": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_rocket_harness"
+          },
+          "count": 1
+        },
+        "eng300_arcanite_focus_lens": {
+          "name": "Arcanite Focus Lens",
+          "skill_required": 315,
+          "skill_range": [
+            315,
+            325,
+            335,
+            345
+          ],
+          "source": "drop",
+          "inputs": {
+            "bar_arcanite": 1,
+            "crystal_arcane": 1,
+            "gem_deepglass_lens": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_arcanite_focus_lens"
+          },
+          "count": 1
+        },
+        "eng300_thorium_grenade": {
+          "name": "Thorium Grenade",
+          "skill_required": 300,
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_thorium": 2,
+            "part_unstable_trigger": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "bomb_thorium_grenade"
+          },
+          "count": 2
+        },
+        "eng300_goblin_sapper": {
+          "name": "Goblin Sapper Charge",
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "vendor",
+          "inputs": {
+            "bar_thorium": 3,
+            "part_unstable_trigger": 2,
+            "crystal_arcane": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "bomb_goblin_sapper"
+          },
+          "count": 1
+        },
+        "eng300_deepfire_charge": {
+          "name": "Deepfire Charge",
+          "skill_required": 318,
+          "skill_range": [
+            318,
+            328,
+            338,
+            348
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_deepfire": 1,
+            "part_unstable_trigger": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "bomb_deepfire_charge"
+          },
+          "count": 2
+        },
+        "eng300_pressure_valve_bomb": {
+          "name": "Pressure-Valve Bomb",
+          "skill_required": 316,
+          "skill_range": [
+            316,
+            326,
+            336,
+            346
+          ],
+          "source": "trainer",
+          "inputs": {
+            "part_pressure_valve": 1,
+            "bar_brinesilver": 1,
+            "part_unstable_trigger": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "bomb_pressure_valve"
+          },
+          "count": 2
+        },
+        "eng300_brinesilver_shell": {
+          "name": "Brinesilver Shell",
+          "skill_required": 302,
+          "skill_range": [
+            302,
+            312,
+            322,
+            332
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_brinesilver": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "shot_brinesilver"
+          },
+          "count": 200
+        },
+        "eng300_deepfire_arrow": {
+          "name": "Deepfire Arrow",
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_deepfire": 1,
+            "wood_ironkelp_stalk": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "arrow_deepfire"
+          },
+          "count": 200
+        },
+        "eng300_jumper_cables_xl": {
+          "name": "Goblin Jumper Cables XL",
+          "skill_required": 314,
+          "skill_range": [
+            314,
+            324,
+            334,
+            344
+          ],
+          "source": "trainer",
+          "inputs": {
+            "bar_brinesilver": 3,
+            "part_gear_assembly": 1,
+            "crystal_arcane": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "device_jumper_cables_xl"
+          },
+          "count": 1
         }
       }
     },
@@ -47931,6 +48177,253 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "cook300_darklight_lily_tea": {
+          "name": "Darklight Lily Tea",
+          "skill_required": 300,
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ],
+          "source": "trainer",
+          "inputs": {
+            "herb_darklight_lily": 1,
+            "cook_water": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_darklight_lily_tea"
+          },
+          "count": 2
+        },
+        "cook300_kelpheart_tonic": {
+          "name": "Kelpheart Tonic",
+          "skill_required": 302,
+          "skill_range": [
+            302,
+            312,
+            322,
+            332
+          ],
+          "source": "trainer",
+          "inputs": {
+            "herb_kelpheart": 2,
+            "cook_water": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_kelpheart_tonic"
+          },
+          "count": 2
+        },
+        "cook300_everlook_frost_ale": {
+          "name": "Everlook Frost Ale",
+          "skill_required": 305,
+          "skill_range": [
+            305,
+            315,
+            325,
+            335
+          ],
+          "source": "vendor",
+          "inputs": {
+            "herb_icecap": 1,
+            "cook_water": 2,
+            "cook_spice": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_everlook_frost_ale"
+          },
+          "count": 2
+        },
+        "cook300_glowwater_cordial": {
+          "name": "Glowwater Cordial",
+          "skill_required": 310,
+          "skill_range": [
+            310,
+            320,
+            330,
+            340
+          ],
+          "source": "vendor",
+          "inputs": {
+            "herb_darklight_lily": 1,
+            "herb_kelpheart": 1,
+            "cook_water": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_glowwater_cordial"
+          },
+          "count": 2
+        },
+        "cook300_black_rum": {
+          "name": "Booty Bay Black Rum",
+          "skill_required": 306,
+          "skill_range": [
+            306,
+            316,
+            326,
+            336
+          ],
+          "source": "drop",
+          "inputs": {
+            "herb_sunweed": 2,
+            "cook_spice": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_booty_bay_black_rum"
+          },
+          "count": 2
+        },
+        "cook300_bluff_plains_mead": {
+          "name": "Bluff Plains Mead",
+          "skill_required": 304,
+          "skill_range": [
+            304,
+            314,
+            324,
+            334
+          ],
+          "source": "trainer",
+          "inputs": {
+            "meat_select": 1,
+            "cook_spice": 1,
+            "cook_water": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "drink_bluff_plains_mead"
+          },
+          "count": 2
+        },
+        "cook300_lanternfish_fillet": {
+          "name": "Lanternfish Fillet",
+          "skill_required": 318,
+          "skill_range": [
+            318,
+            328,
+            338,
+            348
+          ],
+          "source": "trainer",
+          "inputs": {
+            "fish_abyssal_lanternfish": 1,
+            "salt": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_lanternfish_fillet"
+          },
+          "count": 1
+        },
+        "cook300_trevally_skewers": {
+          "name": "Trevally Skewers",
+          "skill_required": 312,
+          "skill_range": [
+            312,
+            322,
+            332,
+            342
+          ],
+          "source": "trainer",
+          "inputs": {
+            "fish_giant_trevally": 1,
+            "cook_spice": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_trevally_skewers"
+          },
+          "count": 1
+        },
+        "cook300_darkclaw_thermidor": {
+          "name": "Darkclaw Thermidor",
+          "skill_required": 300,
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ],
+          "source": "vendor",
+          "inputs": {
+            "fish_darkclaw_lobster": 2,
+            "cook_spice": 1,
+            "salt": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_darkclaw_thermidor"
+          },
+          "count": 1
+        },
+        "cook300_thunder_bluff_roast": {
+          "name": "Thunder Bluff Roast",
+          "skill_required": 300,
+          "skill_range": [
+            300,
+            310,
+            320,
+            330
+          ],
+          "source": "trainer",
+          "inputs": {
+            "meat_select": 2,
+            "salt": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_thunder_bluff_roast"
+          },
+          "count": 1
+        },
+        "cook300_abyssal_lantern_stew": {
+          "name": "Abyssal Lantern Stew",
+          "skill_required": 320,
+          "skill_range": [
+            320,
+            330,
+            340,
+            350
+          ],
+          "source": "drop",
+          "inputs": {
+            "fish_abyssal_lanternfish": 1,
+            "herb_darklight_lily": 1,
+            "cook_water": 1
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_abyssal_lantern_stew"
+          },
+          "count": 1
+        },
+        "cook300_seafarers_feast": {
+          "name": "Seafarer's Feast",
+          "skill_required": 322,
+          "skill_range": [
+            322,
+            332,
+            342,
+            352
+          ],
+          "source": "drop",
+          "inputs": {
+            "fish_coral_trout": 1,
+            "fish_giant_trevally": 1,
+            "fish_darkclaw_lobster": 1,
+            "cook_spice": 2
+          },
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "meal_seafarers_feast"
+          },
+          "count": 1
         }
       }
     }
