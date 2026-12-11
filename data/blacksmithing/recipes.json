@@ -20139,6 +20139,215 @@
       "source": "vendor",
       "faction": "thorium_brotherhood",
       "_rare_ingredients_todo": true
+    },
+    "sea_brinesilver_breastplate": {
+      "name": "Brinesilver Breastplate",
+      "inputs": {
+        "bar_brinesilver": 10,
+        "gem_abalone_inlay": 1
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "str_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "tank",
+        "flavor": "The sea-green never quite comes out of it, and the dents never quite go in.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Brinesilver Breastplate",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 38,
+            "strength": 14
+          },
+          "secondary_stats": {
+            "defense_rating": 30
+          },
+          "armor_value": 670,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "The sea-green never quite comes out of it, and the dents never quite go in.",
+          "identity": "tank",
+          "icon_id": "gear_inv_chest_plate09"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_reefiron_legplates": {
+      "name": "Reefiron Legplates",
+      "inputs": {
+        "bar_reefiron": 12,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "str_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "The coral's branching pattern still shows on the greaves, like rust with a plan.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Reefiron Legplates",
+          "slot": "legs",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 23,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 710,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "The coral's branching pattern still shows on the greaves, like rust with a plan.",
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_03"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_deepfire_greatsword": {
+      "name": "Deepfire Greatsword",
+      "inputs": {
+        "bar_deepfire": 14,
+        "gem_deepglass_lens": 1,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "weapon",
+        "slot": "main_hand",
+        "stat_template": "str_physical",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "Quenched in a black smoker's mouth. The orange veins in the blade never cool.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "weapon_type": "sword_2h",
+        "item": {
+          "name": "Deepfire Greatsword",
+          "slot": "main_hand",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 47,
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "attack_power": 118
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 30409,
+          "flavor_text": "Quenched in a black smoker's mouth. The orange veins in the blade never cool.",
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_38",
+          "weapon_damage_min": 217,
+          "weapon_damage_max": 294,
+          "attack_speed": 3.5,
+          "block_value": 0
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_deepfire_crown": {
+      "name": "Deepfire Crown",
+      "inputs": {
+        "bar_deepfire": 14,
+        "gem_deepglass_lens": 1,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "A ring of dark metal set with a lens of deepglass that holds a little of the Abyss's light.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Deepfire Crown",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "healing_power": 69
+          },
+          "armor_value": 637,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "A ring of dark metal set with a lens of deepglass that holds a little of the Abyss's light.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_helmet_08"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
     }
   }
 }

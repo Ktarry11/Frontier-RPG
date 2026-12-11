@@ -8667,6 +8667,274 @@
       "source": "vendor",
       "faction": "thorium_brotherhood",
       "_rare_ingredients_todo": true
+    },
+    "sea_lagoon_pearl_necklace": {
+      "name": "Lagoon Pearl Necklace",
+      "inputs": {
+        "bar_brinesilver": 3,
+        "gem_lagoon_pearl": 2,
+        "ore_giant_clam": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "caster",
+        "flavor": "A string of white pearls from Pearlwatch's own clams, each one chosen by Danilo's rules.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Lagoon Pearl Necklace",
+          "slot": "neck",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "spell_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "A string of white pearls from Pearlwatch's own clams, each one chosen by Danilo's rules.",
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_04"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_black_lip_pearl_ring": {
+      "name": "Black-lip Pearl Ring",
+      "inputs": {
+        "bar_reefiron": 3,
+        "gem_black_lip_pearl": 2,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "agility",
+        "flavor": "A single dark pearl in reefiron, peacock green where the light catches it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Black-lip Pearl Ring",
+          "slot": "ring",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14149,
+          "flavor_text": "A single dark pearl in reefiron, peacock green where the light catches it.",
+          "identity": "agility",
+          "icon_id": "gear_inv_jewelry_ring_27"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_red_coral_band": {
+      "name": "Red Coral Band",
+      "inputs": {
+        "bar_reefiron": 3,
+        "gem_black_lip_pearl": 2,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "str_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "strength",
+        "flavor": "Red coral polished to a dome and set in a heavy band. It's warm to the touch.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Red Coral Band",
+          "slot": "ring",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 15,
+            "stamina": 8
+          },
+          "secondary_stats": {
+            "attack_power": 36
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14149,
+          "flavor_text": "Red coral polished to a dome and set in a heavy band. It's warm to the touch.",
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_darklight_pearl_choker": {
+      "name": "Darklight Pearl Choker",
+      "inputs": {
+        "bar_deepfire": 3,
+        "gem_darklight_pearl": 2,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "healer",
+        "flavor": "A deep blue pearl that glows from inside, brightest when someone near it needs it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Darklight Pearl Choker",
+          "slot": "neck",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 46
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 14596,
+          "flavor_text": "A deep blue pearl that glows from inside, brightest when someone near it needs it.",
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_cut_abalone_inlay": {
+      "name": "Abalone Inlay",
+      "inputs": {
+        "ore_abalone": 2
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "gem_abalone_inlay"
+      },
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
+    },
+    "sea_cut_red_coral_cabochon": {
+      "name": "Red Coral Cabochon",
+      "inputs": {
+        "ore_red_coral": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "gem_red_coral_cabochon"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
+    },
+    "sea_cut_deepglass_lens": {
+      "name": "Deepglass Lens",
+      "inputs": {
+        "ore_deepglass": 2,
+        "bar_brinesilver": 1
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "material",
+        "material_id": "gem_deepglass_lens"
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "trainer",
+      "sea": true,
+      "tool": "jewelers_kit"
     }
   }
 }
