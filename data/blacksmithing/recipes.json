@@ -20348,6 +20348,110 @@
       ],
       "source": "trainer",
       "sea": true
+    },
+    "rep_dc_salvaged_brass_bracers": {
+      "name": "Salvaged Brass Bracers",
+      "inputs": {
+        "bar_reefiron": 12,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "wrist",
+        "stat_template": "spi_healer",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "plate_healer",
+        "flavor": "Hammered out of a wreck's brass fittings. The rivets are still the old ship's.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Salvaged Brass Bracers",
+          "slot": "wrist",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 75
+          },
+          "armor_value": 464,
+          "required_level": 60,
+          "sell_price": 11424,
+          "flavor_text": "Hammered out of a wreck's brass fittings. The rivets are still the old ship's.",
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "vendor",
+      "faction": "deepcallers",
+      "sea": true
+    },
+    "rep_dc_wreck_divers_helm": {
+      "name": "Wreck-Diver's Helm",
+      "inputs": {
+        "bar_deepfire": 14,
+        "gem_deepglass_lens": 1,
+        "tide_essence": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "head",
+        "stat_template": "str_int_hybrid",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "crusader",
+        "flavor": "A brass diving helm, cut down and armoured. The little round window's thick enough to stop a spear.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "plate",
+        "item": {
+          "name": "Wreck-Diver's Helm",
+          "slot": "head",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 78
+          },
+          "armor_value": 824,
+          "required_level": 60,
+          "sell_price": 33733,
+          "flavor_text": "A brass diving helm, cut down and armoured. The little round window's thick enough to stop a spear.",
+          "identity": "crusader",
+          "icon_id": "gear_epic_head_plate_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "deepcallers",
+      "sea": true
     }
   }
 }

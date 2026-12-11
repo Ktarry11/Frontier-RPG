@@ -183,6 +183,8 @@ class QuestManager:
         quest.completes_bond = q_def.get("completes_bond")
         # Callboard dailies (world/callboard.py): which tab, zone, set and slot, and the marks it pays
         quest.callboard = q_def.get("callboard")
+        # a faction's own daily (world/faction_dailies.py): its giver, its faction; standing via quest_rep capstones
+        quest.faction_daily = q_def.get("faction_daily")
         return quest
 
     # ---------- Giver-facing queries (what does this NPC have to offer right now) ----------
@@ -223,6 +225,10 @@ class QuestManager:
                     continue        # not on today's board, done today, or one like it already held
                 if getattr(quest, "callboard", None) and not _cb.posts_here(board, quest):
                     continue        # a guild contract only at a guild desk, and a guild desk shows nothing else
+                if getattr(quest, "faction_daily", None):
+                    from world import faction_dailies as _fd
+                    if _fd.why_not(self, quest):
+                        continue    # not wanted today, or already done today
                 result.append(quest)
         return result
 
@@ -556,6 +562,9 @@ class QuestManager:
                     self.marks_message += f" Your tabard earned {rep[1]} reputation with {rep[0]}."
             elif n:
                 self.marks_message = f"You received {n} Waymark{'s' if n != 1 else ''}."
+        if getattr(quest, "faction_daily", None):
+            from world import faction_dailies as _fd
+            _fd.on_turned_in(self, quest)
         if getattr(quest, "recruit", None):
             from world import recruit_quests as RQ
             RQ.advance(quest)
@@ -868,7 +877,8 @@ class QuestManager:
         """
         # A callboard (world/callboard.py) wears the daily markers, blue like WoW's (Kyle, 3 Dec 2026)
         from world import callboard as _cb
-        if _cb.is_board(npc_id):
+        from world import faction_dailies as _fdm
+        if _cb.is_board(npc_id) or _fdm.is_giver(self, npc_id):
             if self.get_turn_in_ready_quests(npc_id):
                 return "blue_question"
             if any(self.is_quest_available_to_player(q, player_level)

@@ -29,7 +29,10 @@ FIZZIK, RANGI, AMAZURI, PETE = "kb_bellwright", "kb_diver_rangi", "kb_shadow_hun
 WEAVER, WELL_KEEPER = "bm_weaver", "bm_well_keeper"
 HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE, WEAVER, WELL_KEEPER}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
-FACTION_BY_GIVER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_GIVER  # noqa: E402
 
 # ---- places (each one is checked walkable from its map's way in)
 LANDING, SUNSHAFTS = (12, 58), (70, 84)
@@ -78,7 +81,10 @@ STARTER_DROPS = {
                            "your ear. Under the hum, a woman's voice is speaking.", 0.12)],
 }
 STARTER_IDS = {"kfq_song_shell": "kfq_the_queens_voice"}
-FACTION_BY_STARTER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 
 _cyc = [307]
 

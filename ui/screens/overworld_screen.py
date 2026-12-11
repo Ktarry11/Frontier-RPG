@@ -550,7 +550,8 @@ class OverworldScreen(BaseScreen):
 
     def _toggle_mount(self):
         from world.travel_manager import get_travel_manager
-        mounted, message = get_travel_manager().toggle_mount(self.zone_manager.is_in_cave())
+        mounted, message = get_travel_manager().toggle_mount(self.zone_manager.is_in_cave(),
+                                                                self.zone_manager.is_underwater())
         self._notify(message, (140, 220, 160) if mounted or message == "You dismount." else (240, 140, 140))
 
     def _pick_mount(self, mount_id):
@@ -562,7 +563,8 @@ class OverworldScreen(BaseScreen):
                 travel.force_dismount()
                 self._notify("You dismount.", (140, 220, 160))
             return
-        mounted, message = travel.choose_mount(mount_id, self.zone_manager.is_in_cave())
+        mounted, message = travel.choose_mount(mount_id, self.zone_manager.is_in_cave(),
+                                                self.zone_manager.is_underwater())
         self._notify(message, (140, 220, 160) if mounted else (240, 200, 140))
 
     def _render_mount_picker(self, screen):
@@ -588,7 +590,7 @@ class OverworldScreen(BaseScreen):
             if y + row_h > panel.bottom - 8:
                 break
             r = pygame.Rect(panel.x + 12, y, w - 24, row_h - 6)
-            picked = m is not None and m["id"] == travel.active_mount
+            picked = m is not None and m["id"] in (travel.active_mount, travel.active_sea_mount)
             bg = (52, 60, 44) if picked else (44, 48, 60) if r.collidepoint(mouse) else (34, 37, 47)
             pygame.draw.rect(screen, bg, r, border_radius=6)
             if picked:

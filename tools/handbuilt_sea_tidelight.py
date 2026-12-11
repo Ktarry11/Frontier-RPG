@@ -116,6 +116,9 @@ SPEC = E.Spec(NAME, W, H, ROADS, rivers=RIVERS, lakes=LAKES, deep_shrink=DEEP_SH
 NPC_POSITIONS = {
     "td_first_light": (60, 34), "td_war_leader": (66, 38), "td_council_indigo": (52, 36), "td_council_pearl": (56, 44),
     "td_council_tablet": (64, 44), "td_warden_captain": (24, 44), "td_light_mage": (98, 46), "td_guest_keeper": (88, 68),
+    # the Oaren's quartermaster at the foot of the Court, and the day's work from the Wardens' Ring
+    # (tools/build_sea_factions.py)
+    "td_oaren_quartermaster": (60, 50), "td_day_warden": (30, 50),
 }
 
 #: the current-keeper who sends you down the sea's currents to the other towns (tools/build_sea_currents.py writes the

@@ -61,6 +61,12 @@ VENDORS = {
                    "Arrows, bandages, salt pork and dry socks, all of it shipped in from Booty Bay at a very fair "
                    "markup. The divers say the sea gives you everything you need. The sea doesn't take gold, though, "
                    "and I do."),
+    # the Deepcallers' quartermaster (tools/build_sea_factions.py writes the faction and the shelf)
+    "pw_deepcallers_quartermaster": ("Quartermaster Ayu Wulandari", "human", F, 3, "down", 60, True,
+                                     ["healing_potion_major", "mana_potion_major", "heavy_arrows", "heavy_bolts"],
+                                     "I keep the Deepcallers' stores: the divers' knives, the goblins' brass and "
+                                     "the trolls' beads, all on one shelf. Earn a name with us down there and "
+                                     "I'll open the good boxes for you."),
 }
 #: npc_id -> (name, race, gender, variant, facing, greeting)
 AMBIENT = {
@@ -124,6 +130,10 @@ AMBIENT = {
                     "Pearls, coral, shell and the black glass from the vents, and goblin brass to set them in. I train "
                     "jewelcrafting and engineering both, because out here you need a lens and a valve in the same "
                     "afternoon."),
+    # ---- the Deepcallers' day's work (world/faction_dailies.py, tools/build_sea_dailies.py)
+    "pw_tide_captain": ("Tide-Captain Mosese Tupou", "human", M, 4, "down",
+                        "I hand out the Deepcallers' work for the day, and there's always more of it than hands. "
+                        "Come and see me every morning, and I'll tell you where we need you."),
     "pw_banker": ("MerchantTusk", "troll", M, 3, "down", "Dere is only one bank, mon, and dere is only one me. Do not ask "
                   "how dat works. Hand me ya things and go be a hero."),
 }

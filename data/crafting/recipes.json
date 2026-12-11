@@ -17819,6 +17819,162 @@
           ],
           "source": "trainer",
           "sea": true
+        },
+        "rep_dc_net_menders_gloves": {
+          "name": "Net-Mender's Gloves",
+          "inputs": {
+            "bolt_sea_silk": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Lolo's pattern, cut so the fingers bend the way his do after sixty years of knots.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Net-Mender's Gloves",
+              "slot": "hands",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 13,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "healing_power": 59
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 14852,
+              "flavor_text": "Lolo's pattern, cut so the fingers bend the way his do after sixty years of knots.",
+              "identity": "healer",
+              "icon_id": "gear_inv_gauntlets_11"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "deepcallers",
+          "sea": true
+        },
+        "rep_oa_sea_silk_sash": {
+          "name": "Sea-Silk Sash",
+          "inputs": {
+            "bolt_sea_silk": 8,
+            "gem_abalone_inlay": 1
+          },
+          "skill_required": 310,
+          "output": {
+            "kind": "armor",
+            "slot": "waist",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster_crit",
+            "flavor": "Wound three times and tied the Oaren way, which takes surface folk a week to learn.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea-Silk Sash",
+              "slot": "waist",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "spell_power": 40,
+                "crit_chance_spell": 16
+              },
+              "armor_value": 96,
+              "required_level": 60,
+              "sell_price": 12567,
+              "flavor_text": "Wound three times and tied the Oaren way, which takes surface folk a week to learn.",
+              "identity": "caster_crit",
+              "icon_id": "gear_inv_belt_31"
+            }
+          },
+          "skill_range": [
+            310,
+            315,
+            320,
+            325
+          ],
+          "source": "vendor",
+          "faction": "oaren",
+          "sea": true
+        },
+        "rep_oa_lightweave_cowl": {
+          "name": "Lightweave Cowl",
+          "inputs": {
+            "bolt_sea_silk": 14,
+            "gem_deepglass_lens": 1,
+            "tide_essence": 2
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "epic",
+            "material_tier": "chronoweave",
+            "identity": "spirit_caster",
+            "flavor": "Woven with threads that hold the light, so the wearer's face is always a little lit.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Lightweave Cowl",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "epic",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "spirit": 43
+              },
+              "secondary_stats": {
+                "spell_power": 78
+              },
+              "armor_value": 171,
+              "required_level": 60,
+              "sell_price": 33733,
+              "flavor_text": "Woven with threads that hold the light, so the wearer's face is always a little lit.",
+              "identity": "spirit_caster",
+              "icon_id": "gear_epic_head_cloth_1"
+            }
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "vendor",
+          "faction": "oaren",
+          "sea": true
         }
       }
     },
@@ -33896,6 +34052,62 @@
             337
           ],
           "source": "trainer",
+          "sea": true
+        },
+        "rep_oa_staghorn_light_wand": {
+          "name": "Staghorn Light-Wand",
+          "inputs": {
+            "plank_staghorn": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "spi_healer",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "A fallen branch of staghorn with a seed-pearl in the tip. It's never cut from a living reef.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "wand",
+            "item": {
+              "name": "Staghorn Light-Wand",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "wand",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 12,
+                "intellect": 9
+              },
+              "secondary_stats": {
+                "healing_power": 52
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "A fallen branch of staghorn with a seed-pearl in the tip. It's never cut from a living reef.",
+              "identity": "healer",
+              "icon_id": "gear_inv_wand_03",
+              "weapon_damage_min": 122,
+              "weapon_damage_max": 166,
+              "attack_speed": 1.7,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "vendor",
+          "faction": "oaren",
           "sea": true
         }
       }

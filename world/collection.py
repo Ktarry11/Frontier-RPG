@@ -163,7 +163,7 @@ def mount_def(mount_id):
     if e is None or e["kind"] != "mount":
         return None
     return {"id": mount_id, "name": e["effect"].get("mount_name") or e["name"], "tier": e["effect"].get("tier", 1),
-            "price": 0, "vendors": [], "blurb": e["blurb"], "collection": True}
+            "price": 0, "vendors": [], "blurb": e["blurb"], "collection": True, "sea": bool(e["effect"].get("sea"))}
 
 
 def collection_mount_ids():

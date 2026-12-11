@@ -5734,6 +5734,505 @@
       "block_value": 0,
       "price": 2900000,
       "faction": "nine_banners"
+    },
+    "dc_cowrie_string": {
+      "name": "Cowrie String",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "Cowrie shells on a cord of braided fibre, the kind Nenek ties on every new diver.",
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_jewelry_amulet_05",
+      "price": 400000,
+      "faction": "deepcallers"
+    },
+    "dc_pearl_divers_wrap": {
+      "name": "Pearl-Diver's Wrap",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 62
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "A faded batik sarong, knotted at the hip the way the divers tie them before they go down.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_pants_01",
+      "price": 640000,
+      "faction": "deepcallers"
+    },
+    "dc_salvagers_harness": {
+      "name": "Salvager's Harness",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 27,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 70
+      },
+      "armor_value": 446,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Brass buckles, canvas straps and a hook for every tool. Grindla's own design, and she'll tell you so.",
+      "identity": "strength",
+      "icon_id": "gear_inv_chest_chain_10",
+      "price": 640000,
+      "faction": "deepcallers"
+    },
+    "dc_shark_tooth_bracers": {
+      "name": "Shark-Tooth Bracers",
+      "slot": "wrist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Kojo's work: a row of reef-shark teeth sewn edge-out along each cuff.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_bracer_16",
+      "price": 520000,
+      "faction": "deepcallers"
+    },
+    "dc_castaways_oilskin": {
+      "name": "Castaway's Oilskin Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 59
+      },
+      "armor_value": 236,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "Cut down from the Leeward Star's foul-weather coats. It still smells of the hold.",
+      "identity": "feral",
+      "icon_id": "gear_inv_shoulder_06",
+      "price": 580000,
+      "faction": "deepcallers"
+    },
+    "dc_tide_speakers_sash": {
+      "name": "Tide-Speaker's Sash",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "healing_power": 75
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Zabari's people knot a bead into it for every tide they've read right.",
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_belt_10",
+      "price": 520000,
+      "faction": "deepcallers"
+    },
+    "dc_pressure_plated_gauntlets": {
+      "name": "Pressure-Plated Gauntlets",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 21
+      },
+      "armor_value": 464,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Riveted for the depth. The goblins swear they'll hold at the bottom of the trench, and nobody's tested it.",
+      "identity": "tank",
+      "icon_id": "gear_inv_gauntlets_30",
+      "price": 520000,
+      "faction": "deepcallers"
+    },
+    "dc_nenek_s_pearl_knife": {
+      "name": "Nenek's Pearl Knife",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 24
+      },
+      "secondary_stats": {
+        "attack_power": 65,
+        "hit_rating": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 375000,
+      "flavor_text": "A diver's short blade with a pearl in the pommel. She's opened ten thousand clams with it and never once cut a pearl.",
+      "identity": "assassin",
+      "icon_id": "gear_epic_dagger_2",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "price": 3000000,
+      "faction": "deepcallers"
+    },
+    "dc_brass_salvage_gaff": {
+      "name": "Brass Salvage Gaff",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "crit_chance_physical": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "A long brass gaff for hooking wreckage out of the holds. It works on other things just as well.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_polearm_2",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "deepcallers"
+    },
+    "dc_tide_speakers_conch": {
+      "name": "Tide-Speaker's Conch",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 22,
+        "spirit": 17
+      },
+      "secondary_stats": {
+        "healing_power": 95
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "Hold it to your ear and you'll hear the tide coming in, wherever you are.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_tome_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "deepcallers"
+    },
+    "oa_lantern_pearl": {
+      "name": "Lantern Pearl",
+      "slot": "neck",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 43
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 50000,
+      "flavor_text": "A pearl that holds a little of the Oaren's light. It brightens when you're kind to someone, which is embarrassing.",
+      "identity": "caster",
+      "icon_id": "gear_inv_jewelry_necklace_08",
+      "price": 400000,
+      "faction": "oaren"
+    },
+    "oa_sea_silk_vestments": {
+      "name": "Sea-Silk Vestments",
+      "slot": "chest",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 31
+      },
+      "secondary_stats": {
+        "holy_spell_power": 84
+      },
+      "armor_value": 139,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Woven on the Weavers' Terraces over a whole season, slowly, the only way the Oaren do anything.",
+      "identity": "holy",
+      "icon_id": "gear_inv_chest_cloth_11",
+      "price": 640000,
+      "faction": "oaren"
+    },
+    "oa_wardens_scaled_legguards": {
+      "name": "Warden's Scaled Legguards",
+      "slot": "legs",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "defense_rating": 26,
+        "dodge_rating": 18
+      },
+      "armor_value": 670,
+      "required_level": 60,
+      "sell_price": 80000,
+      "flavor_text": "Pale plates overlapping like a fish's scales. A warden wears them for a century before they're worn in.",
+      "identity": "tank_any",
+      "icon_id": "gear_inv_pants_11",
+      "price": 640000,
+      "faction": "oaren"
+    },
+    "oa_glow_script_mantle": {
+      "name": "Glow-Script Mantle",
+      "slot": "shoulder",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 71
+      },
+      "armor_value": 118,
+      "required_level": 60,
+      "sell_price": 72500,
+      "flavor_text": "Lines of their writing run along the seams, and they light up when someone says your name.",
+      "identity": "arcane",
+      "icon_id": "gear_inv_shoulder_28",
+      "price": 580000,
+      "faction": "oaren"
+    },
+    "oa_bed_tenders_gloves": {
+      "name": "Bed-Tender's Gloves",
+      "slot": "hands",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 58
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Soft as a ray's underside, for handling coral that's still growing.",
+      "identity": "nature",
+      "icon_id": "gear_inv_gauntlets_04",
+      "price": 520000,
+      "faction": "oaren"
+    },
+    "oa_current_riders_boots": {
+      "name": "Current-Rider's Boots",
+      "slot": "feet",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 16,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "armor_value": 309,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Finned at the heel, so the current carries you a little further each stride.",
+      "identity": "hunter",
+      "icon_id": "gear_inv_boots_plate_01",
+      "price": 520000,
+      "faction": "oaren"
+    },
+    "oa_lightwell_cord": {
+      "name": "Lightwell Cord",
+      "slot": "waist",
+      "item_level": 66,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 19,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 193,
+      "required_level": 60,
+      "sell_price": 65000,
+      "flavor_text": "Braided from the threads that hang in the Lightwell. They glow when you move quickly.",
+      "identity": "agility",
+      "icon_id": "gear_inv_belt_06",
+      "price": 520000,
+      "faction": "oaren"
+    },
+    "oa_glaive_of_the_slow_wardens": {
+      "name": "Glaive of the Slow Wardens",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 78,
+        "hit_rating": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "Long, pale and patient. The wardens train for a century before they're trusted to carry one.",
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_polearm_3",
+      "weapon_damage_min": 281,
+      "weapon_damage_max": 381,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "oaren"
+    },
+    "oa_rod_of_the_first_light": {
+      "name": "Rod of the First Light",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 72,
+        "spell_hit_rating": 28
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 362500,
+      "flavor_text": "A rod of white coral with a light in the tip that's older than any city on the surface.",
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_mace_1h_1",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "price": 2900000,
+      "faction": "oaren"
+    },
+    "oa_lantern_keepers_wand": {
+      "name": "Lantern-Keeper's Wand",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 62,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 350000,
+      "flavor_text": "It doesn't shoot so much as remember being a light, very suddenly, at whatever you point it at.",
+      "identity": "arcane_crit",
+      "icon_id": "gear_epic_wand_3",
+      "weapon_damage_min": 177,
+      "weapon_damage_max": 239,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "price": 2800000,
+      "faction": "oaren"
     }
   }
 }

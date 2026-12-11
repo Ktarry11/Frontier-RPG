@@ -134,6 +134,10 @@ NPC_POSITIONS = {
     "pt_pw_fish":          (40, 74),    # cooking and fishing
     "pt_pw_trade":         (34, 42),    # the sea's crafts
     "pw_banker":           (24, 40),    # MerchantTusk
+    # the Deepcallers (tools/build_sea_factions.py): their quartermaster by the trading post, the day's work on the
+    # platform
+    "pw_deepcallers_quartermaster": (32, 46),
+    "pw_tide_captain":     (69, 55),
 }
 CHESTS = []
 
