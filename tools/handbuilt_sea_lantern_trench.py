@@ -36,10 +36,10 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(70, 1): "The Glow Plains"}
-ARRIVALS = [(70, 6)]
+PORTALS = {(70, 1): "The Glow Plains", (70, 148): "The Drowned Lantern"}
+ARRIVALS = [(70, 6), (70, 145)]
 #: the Drowned Lantern, the Oaren's sealed city: a heroic dungeon (built after all the sea's zones)
-LATER_PORTALS = {(70, 148): "The Drowned Lantern"}
+LATER_PORTALS = {}
 START = (70, 6)
 
 #: the ledges down the trench's wall: (points, half-width), narrowing as they go down

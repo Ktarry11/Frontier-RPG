@@ -53,6 +53,7 @@ def _load():
     from combat.encounters import winterspring  # noqa: F401  (Mazthoril and Darkwhisper Gorge, 58-60)
     from combat.encounters import uldaman  # noqa: F401  (Uldaman, the Badlands' dungeon, 40-45)
     from combat.encounters import black_ordu  # noqa: F401  (the Black Ordu, the Steppes' home brew, 55-58)
+    from combat.encounters import sea_dungeons  # noqa: F401  (the sea's five, heroic only, item level 69)
 
 
 def scripted(name):

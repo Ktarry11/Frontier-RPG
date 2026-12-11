@@ -98,6 +98,8 @@ DUNGEONS = [
     "The Meridian Athenaeum", "The Meridian Athenaeum: The Sealed Wing",   # the Lenswold's, 18-23, nine bosses
     "Uldaman", "Uldaman: The Hall of Records",                       # the Badlands', 40-45 (tools/build_uldaman_content.py)
     "The Black Ordu", "The Black Ordu: The Kiln Below",              # the Steppes' home brew, 55-58 (tools/build_black_ordu_content.py)
+    # the sea's five, heroic only at item level 69 (tools/build_sea_dungeons.py, world/heroic.HEROIC_ONLY; 10 Dec 2026)
+    "The Drowned Fleet", "The Tide-Spire", "The Coral Throne", "The Black Chimneys", "The Drowned Lantern",
     "The Exclusion Zone", "The Exclusion Zone: The Reactor Hall", "The Exclusion Zone: The Foot",   # Deadwind's,
                                      # under the wheel, three floors: the last T0 token (tools/handbuilt_exclusion_zone.py)
     # Added 2026-11-21 (Kyle: "ensure all Dungeons are counting as Dungeons"): the boss maps that were dungeons in all but

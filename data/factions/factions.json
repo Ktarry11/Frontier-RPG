@@ -5131,9 +5131,11 @@
         ]
       },
       "dungeon_rep": {
-        "_comment": "The Coral Throne, the Brine Court's stronghold, when it's built.",
+        "_comment": "The Drowned Fleet, the Tide-Spire and the Coral Throne (tools/build_sea_dungeons.py).",
         "per_boss": 75,
         "dungeons": [
+          "The Drowned Fleet",
+          "The Tide-Spire",
           "The Coral Throne"
         ]
       },
@@ -5297,9 +5299,10 @@
         ]
       },
       "dungeon_rep": {
-        "_comment": "The Drowned Lantern, the Oaren's sealed city, when it's built.",
+        "_comment": "The Black Chimneys and the Drowned Lantern (tools/build_sea_dungeons.py).",
         "per_boss": 75,
         "dungeons": [
+          "The Black Chimneys",
           "The Drowned Lantern"
         ]
       },

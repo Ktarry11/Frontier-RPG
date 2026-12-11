@@ -34,10 +34,10 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(60, 1): "The Reef Wall"}
-ARRIVALS = [(60, 6)]
+PORTALS = {(60, 1): "The Reef Wall", (80, 116): "The Coral Throne"}
+ARRIVALS = [(60, 6), (80, 112)]
 #: the Coral Throne, the Brine Court's stronghold: a heroic dungeon (built after all the sea's zones)
-LATER_PORTALS = {(80, 116): "The Coral Throne"}
+LATER_PORTALS = {}
 START = (60, 6)
 
 #: the reef plain the Court holds, standing in the blue

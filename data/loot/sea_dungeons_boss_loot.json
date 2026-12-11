@@ -1,0 +1,3578 @@
+{
+  "_notes": "Boss loot for the sea's five heroic-only dungeons. TWO items per kill from the boss's four (entities/boss_loot.MULTI_DROP); item level 69. Hand-authored in tools/sea_dungeons_data.py, built by tools/build_sea_dungeons.py.",
+  "Bosun Corrigan, the Barnacle-Bound": [
+    {
+      "name": "Corrigan's Boarding Axe",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 62,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_axe_02",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "sdg_corrigans_boarding_axe"
+    },
+    {
+      "name": "Barnacle-Crusted Breastplate",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 44,
+        "strength": 17
+      },
+      "secondary_stats": {
+        "defense_rating": 36
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "tank",
+      "icon_id": "gear_inv_chest_plate12",
+      "item_id": "sdg_barnacle_crusted_breastplate"
+    },
+    {
+      "name": "Bosun's Pea Coat",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 23,
+        "stamina": 19
+      },
+      "secondary_stats": {
+        "attack_power": 67
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "feral",
+      "icon_id": "gear_inv_chest_leather_09",
+      "item_id": "sdg_bosuns_pea_coat"
+    },
+    {
+      "name": "Pearl-Eye Pendant",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_jewelry_necklace_07",
+      "item_id": "sdg_pearl_eye_pendant"
+    }
+  ],
+  "The Weeping Figurehead": [
+    {
+      "name": "Figurehead's Lament",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 66
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_tome_8",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_figureheads_lament"
+    },
+    {
+      "name": "Flaking Gilt Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "frost_spell_power": 72
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "frost",
+      "icon_id": "gear_inv_shoulder_28",
+      "item_id": "sdg_flaking_gilt_mantle"
+    },
+    {
+      "name": "Figurehead's Broken Shackles",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "crusader",
+      "icon_id": "gear_inv_bracer_08",
+      "item_id": "sdg_figureheads_broken_shackles"
+    },
+    {
+      "name": "Bow-Wave Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 68,
+        "crit_chance_spell": 13
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_pants_12",
+      "item_id": "sdg_bow_wave_leggings"
+    }
+  ],
+  "Old Grindtooth": [
+    {
+      "name": "Grindtooth's Broken Fang",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "hit_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "assassin",
+      "icon_id": "gear_inv_throwingknife_01",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "item_id": "sdg_grindtooths_broken_fang"
+    },
+    {
+      "name": "Moray-Skin Jerkin",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 67
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "agility",
+      "icon_id": "gear_inv_chest_leather_02",
+      "item_id": "sdg_moray_skin_jerkin"
+    },
+    {
+      "name": "Cannon-Deck Greaves",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 18,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 46
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "strength",
+      "icon_id": "gear_inv_boots_plate_01",
+      "item_id": "sdg_cannon_deck_greaves"
+    },
+    {
+      "name": "Hooked-Lip Ring",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "item_id": "sdg_hooked_lip_ring"
+    }
+  ],
+  "Number Nine": [
+    {
+      "name": "Salvage Drill Arm",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_weapon_shortblade_03",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_salvage_drill_arm"
+    },
+    {
+      "name": "Riveted Diving Helm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 26,
+        "strength": 10
+      },
+      "secondary_stats": {
+        "block_value": 25
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_crown_02",
+      "item_id": "sdg_riveted_diving_helm"
+    },
+    {
+      "name": "Pressure-Suit Gauntlets",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_gauntlets_30",
+      "item_id": "sdg_pressure_suit_gauntlets"
+    },
+    {
+      "name": "Cut Air Hose Belt",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "attack_power": 39
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_belt_06",
+      "item_id": "sdg_cut_air_hose_belt"
+    }
+  ],
+  "Ezra Vane, the Whaler's Ghost": [
+    {
+      "name": "Vane's Whaling Harpoon",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 49,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 127
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "agility",
+      "icon_id": "gear_inv_spear_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_vanes_whaling_harpoon"
+    },
+    {
+      "name": "Oilskin of the Lost Whaler",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 67
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "hunter",
+      "icon_id": "gear_inv_chest_chain_10",
+      "item_id": "sdg_oilskin_of_the_lost_whaler"
+    },
+    {
+      "name": "Try-Pot Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "fire_spell_power": 60
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "fire",
+      "icon_id": "gear_inv_gauntlets_08",
+      "item_id": "sdg_try_pot_gloves"
+    },
+    {
+      "name": "Scrimshaw Charm",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_jewelry_necklace_08",
+      "item_id": "sdg_scrimshaw_charm"
+    }
+  ],
+  "The Drowned Chaplain": [
+    {
+      "name": "Chaplain's Bell-Clapper",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "holy_spell_power": 72
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "holy",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "sdg_chaplains_bell_clapper"
+    },
+    {
+      "name": "Weed-Green Cassock",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 18,
+        "spirit": 14
+      },
+      "secondary_stats": {
+        "healing_power": 79
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_shirt_guildtabard_01",
+      "item_id": "sdg_weed_green_cassock"
+    },
+    {
+      "name": "Burial-at-Sea Sandals",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "healer",
+      "icon_id": "gear_inv_boots_plate_05",
+      "item_id": "sdg_burial_at_sea_sandals"
+    },
+    {
+      "name": "Hooded Lantern Cowl",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 72
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shadow",
+      "icon_id": "gear_inv_helmet_02",
+      "item_id": "sdg_hooded_lantern_cowl"
+    }
+  ],
+  "The Tallyman": [
+    {
+      "name": "The Tallyman's Nail",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "void",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "item_id": "sdg_the_tallymans_nail"
+    },
+    {
+      "name": "Rope-Knotted Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "crit_chance_physical": 21
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_pants_09",
+      "item_id": "sdg_rope_knotted_leggings"
+    },
+    {
+      "name": "Tally-Scratched Pauldrons",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 18
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "hit_rating": 18
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_shoulder_31",
+      "item_id": "sdg_tally_scratched_pauldrons"
+    },
+    {
+      "name": "Sackcloth Shroud",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_misc_cape_19",
+      "item_id": "sdg_sackcloth_shroud"
+    }
+  ],
+  "Admiral Halloway Grey": [
+    {
+      "name": "The Admiral's Cutlass",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 59,
+        "crit_chance_physical": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41305,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_sword_1h_3",
+      "weapon_damage_min": 220,
+      "weapon_damage_max": 298,
+      "attack_speed": 2.3,
+      "block_value": 0,
+      "item_id": "sdg_the_admirals_cutlass"
+    },
+    {
+      "name": "Grey's Brass Spyglass",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16
+      },
+      "secondary_stats": {
+        "attack_power": 42,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_gun_3",
+      "weapon_damage_min": 187,
+      "weapon_damage_max": 253,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_greys_brass_spyglass"
+    },
+    {
+      "name": "Coral-Crusted Dress Coat",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 106
+      },
+      "armor_value": 215,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "arcane",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_coral_crusted_dress_coat"
+    },
+    {
+      "name": "Epaulettes of the Lost Fleet",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 79,
+        "mp5": 4
+      },
+      "armor_value": 582,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_shoulder_mail_1",
+      "item_id": "sdg_epaulettes_of_the_lost_fleet"
+    }
+  ],
+  "Spire-Captain Nethiss": [
+    {
+      "name": "Nethiss's Shell Shield",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_02",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_nethisss_shell_shield"
+    },
+    {
+      "name": "Four-Arm Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 46
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "agility",
+      "icon_id": "gear_inv_bracer_08",
+      "item_id": "sdg_four_arm_bracers"
+    },
+    {
+      "name": "Myrmidon Captain's Helm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "strength",
+      "icon_id": "gear_inv_helmet_19",
+      "item_id": "sdg_myrmidon_captains_helm"
+    },
+    {
+      "name": "Crowned-Eel Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "spell_power": 37,
+        "spell_hit_rating": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_jewelry_ring_23",
+      "item_id": "sdg_crowned_eel_signet"
+    }
+  ],
+  "Hisska the Brood-Tender": [
+    {
+      "name": "Brood-Tender's Hooked Staff",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 59
+      },
+      "secondary_stats": {
+        "nature_spell_power": 162
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "nature",
+      "icon_id": "gear_inv_staff_17",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "sdg_brood_tenders_hooked_staff"
+    },
+    {
+      "name": "Egg-Sac Harness",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_chest_leather_02",
+      "item_id": "sdg_egg_sac_harness"
+    },
+    {
+      "name": "Venom-Stained Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "assassin",
+      "icon_id": "gear_inv_gauntlets_20",
+      "item_id": "sdg_venom_stained_gloves"
+    },
+    {
+      "name": "Hatchling-Coil Bracelet",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 45
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_bracer_12",
+      "item_id": "sdg_hatchling_coil_bracelet"
+    }
+  ],
+  "The Holdfast Colossus": [
+    {
+      "name": "Holdfast Root-Maul",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 49,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 127
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "bruiser",
+      "icon_id": "gear_inv_hammer_18",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_holdfast_root_maul"
+    },
+    {
+      "name": "Kelp-Woven Legguards",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 41,
+        "agility": 28
+      },
+      "secondary_stats": {
+        "dodge_rating": 21
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "bear",
+      "icon_id": "gear_inv_pants_01",
+      "item_id": "sdg_kelp_woven_legguards"
+    },
+    {
+      "name": "Gas-Bladder Girdle",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 9
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_belt_22",
+      "item_id": "sdg_gas_bladder_girdle"
+    },
+    {
+      "name": "Amber-Eye Pendant",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27
+      },
+      "secondary_stats": {
+        "defense_rating": 19,
+        "dodge_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_jewelry_necklace_05",
+      "item_id": "sdg_amber_eye_pendant"
+    }
+  ],
+  "Siren Lyssara": [
+    {
+      "name": "Lyssara's Spiral Conch",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_tome_8",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_lyssaras_spiral_conch"
+    },
+    {
+      "name": "Siren-Silk Robe",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 73,
+        "crit_chance_spell": 25
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "arcane_crit",
+      "icon_id": "gear_inv_shirt_guildtabard_01",
+      "item_id": "sdg_siren_silk_robe"
+    },
+    {
+      "name": "Veil-Fin Treads",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "healer",
+      "icon_id": "gear_inv_boots_plate_04",
+      "item_id": "sdg_veil_fin_treads"
+    },
+    {
+      "name": "Gold Circlet of the Song",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 63,
+        "mp5": 4
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_helmet_49",
+      "item_id": "sdg_gold_circlet_of_the_song"
+    }
+  ],
+  "Tidehunter Vashaal": [
+    {
+      "name": "Vashaal's Barbed Harpoon",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 42,
+        "intellect": 35
+      },
+      "secondary_stats": {
+        "attack_power": 129
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "hunter",
+      "icon_id": "gear_inv_weapon_halberd_03",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_vashaals_barbed_harpoon"
+    },
+    {
+      "name": "Weighted Net Launcher",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "crossbow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 35,
+        "hit_rating": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_weapon_crossbow_05",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_weighted_net_launcher"
+    },
+    {
+      "name": "Shark-Hood Cowl",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "agility",
+      "icon_id": "gear_inv_helmet_25",
+      "item_id": "sdg_shark_hood_cowl"
+    },
+    {
+      "name": "Shark-Tooth Necklace",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_jewelry_amulet_05",
+      "item_id": "sdg_shark_tooth_necklace"
+    }
+  ],
+  "The Column-Warden": [
+    {
+      "name": "Spiral-Carved Column Staff",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 162
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "arcane",
+      "icon_id": "gear_inv_staff_goldfeathered_01",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_spiral_carved_column_staff"
+    },
+    {
+      "name": "Pale Stone Gauntlets",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 31,
+        "strength": 13
+      },
+      "secondary_stats": {
+        "defense_rating": 24
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "tank",
+      "icon_id": "gear_inv_gauntlets_10",
+      "item_id": "sdg_pale_stone_gauntlets"
+    },
+    {
+      "name": "Glyph-Lit Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 67
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "healer",
+      "icon_id": "gear_inv_shoulder_06",
+      "item_id": "sdg_glyph_lit_mantle"
+    },
+    {
+      "name": "Cold Cyan Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "haste": 13
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "haste_caster",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "item_id": "sdg_cold_cyan_band"
+    }
+  ],
+  "Lady Iskarra, the Queen's Hand": [
+    {
+      "name": "The Queen's Hand",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "frost_spell_power": 202
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "frost",
+      "icon_id": "gear_epic_staff_1",
+      "weapon_damage_min": 121,
+      "weapon_damage_max": 164,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_the_queens_hand"
+    },
+    {
+      "name": "Gold-Scale Gown",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 73,
+        "spell_hit_rating": 30
+      },
+      "armor_value": 215,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "precise_caster",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "sdg_gold_scale_gown"
+    },
+    {
+      "name": "Iskarra's Coral Greaves",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 30,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 20
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "crusader_crit",
+      "icon_id": "gear_epic_legs_plate_1",
+      "item_id": "sdg_iskarras_coral_greaves"
+    },
+    {
+      "name": "Violet Tide Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 50
+      },
+      "armor_value": 132,
+      "required_level": 60,
+      "sell_price": 23914,
+      "identity": "agility",
+      "icon_id": "gear_epic_back_cloth_1",
+      "item_id": "sdg_violet_tide_cloak"
+    }
+  ],
+  "Gate-Captain Zhaal": [
+    {
+      "name": "Zhaal's Gate-Spear",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 40
+      },
+      "secondary_stats": {
+        "attack_power": 110,
+        "hit_rating": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_spear_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_zhaals_gate_spear"
+    },
+    {
+      "name": "Coral Tower Shield",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_10",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_coral_tower_shield"
+    },
+    {
+      "name": "Fin-Crested Greathelm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "defense_rating": 26,
+        "dodge_rating": 18
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "tank_any",
+      "icon_id": "gear_inv_crown_02",
+      "item_id": "sdg_fin_crested_greathelm"
+    },
+    {
+      "name": "Gate-Captain's Sabatons",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_boots_plate_01",
+      "item_id": "sdg_gate_captains_sabatons"
+    }
+  ],
+  "Eelmaster Ssorvek": [
+    {
+      "name": "Ssorvek's Hooked Rod",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 62,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_mace_08",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "sdg_ssorveks_hooked_rod"
+    },
+    {
+      "name": "Eel-Handler's Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "feral",
+      "icon_id": "gear_inv_gauntlets_04",
+      "item_id": "sdg_eel_handlers_gloves"
+    },
+    {
+      "name": "Kessa's Shed Skin",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_misc_cape_11",
+      "item_id": "sdg_kessas_shed_skin"
+    },
+    {
+      "name": "Pit-Keeper's Belt",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "plate_healer",
+      "icon_id": "gear_inv_belt_33",
+      "item_id": "sdg_pit_keepers_belt"
+    }
+  ],
+  "Tidecaller Nyssa": [
+    {
+      "name": "Nyssa's Great Conch",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "healing_power": 144,
+        "mp5": 7
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_staff_13",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_nyssas_great_conch"
+    },
+    {
+      "name": "Pearl-Braided Cowl",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 30
+      },
+      "secondary_stats": {
+        "spell_power": 55
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_helmet_15",
+      "item_id": "sdg_pearl_braided_cowl"
+    },
+    {
+      "name": "Song-Light Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 9
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_bracer_09",
+      "item_id": "sdg_song_light_bracers"
+    },
+    {
+      "name": "Choir-Ring of the Court",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 11,
+        "spirit": 9
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_jewelry_ring_15",
+      "item_id": "sdg_choir_ring_of_the_court"
+    }
+  ],
+  "The Coral Executioner": [
+    {
+      "name": "The Headsman's Coral Axe",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 39
+      },
+      "secondary_stats": {
+        "attack_power": 107,
+        "crit_chance_physical": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_axe_10",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "item_id": "sdg_the_headsmans_coral_axe"
+    },
+    {
+      "name": "Executioner's Black Hood",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "hit_rating": 18
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "assassin",
+      "icon_id": "gear_inv_helmet_13",
+      "item_id": "sdg_executioners_black_hood"
+    },
+    {
+      "name": "Chain-Wrapped Legplates",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 26,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 67
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "strength",
+      "icon_id": "gear_inv_pants_07",
+      "item_id": "sdg_chain_wrapped_legplates"
+    },
+    {
+      "name": "Block-Side Wristwraps",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 60
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "shadow",
+      "icon_id": "gear_inv_bracer_16",
+      "item_id": "sdg_block_side_wristwraps"
+    }
+  ],
+  "Court Sorceress Ilvaree": [
+    {
+      "name": "Ilvaree's Pearl Wand",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 45,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "arcane_crit",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.0,
+      "block_value": 0,
+      "item_id": "sdg_ilvarees_pearl_wand"
+    },
+    {
+      "name": "Sea-Silk Court Robes",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 76,
+        "haste": 21
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "haste_caster",
+      "icon_id": "gear_inv_chest_cloth_11",
+      "item_id": "sdg_sea_silk_court_robes"
+    },
+    {
+      "name": "Fin-Crown of the Library",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "fire_spell_power": 72
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "fire",
+      "icon_id": "gear_inv_helmet_16",
+      "item_id": "sdg_fin_crown_of_the_library"
+    },
+    {
+      "name": "Pearl-Sealed Girdle",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 12,
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "healing_power": 55
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "healer",
+      "icon_id": "gear_inv_belt_10",
+      "item_id": "sdg_pearl_sealed_girdle"
+    }
+  ],
+  "The First Sentinel": [
+    {
+      "name": "Sentinel-Script Greatsword",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 50
+      },
+      "secondary_stats": {
+        "attack_power": 138,
+        "haste": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_haste",
+      "icon_id": "gear_inv_sword_35",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_sentinel_script_greatsword"
+    },
+    {
+      "name": "Old City Stonemail",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 21
+      },
+      "secondary_stats": {
+        "attack_power": 54,
+        "crit_chance_physical": 21
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "hunter_crit",
+      "icon_id": "gear_inv_chest_chain_10",
+      "item_id": "sdg_old_city_stonemail"
+    },
+    {
+      "name": "Gauntlets of the Older City",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 16,
+        "intellect": 16
+      },
+      "secondary_stats": {
+        "attack_power": 43
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "crusader",
+      "icon_id": "gear_inv_gauntlets_02",
+      "item_id": "sdg_gauntlets_of_the_older_city"
+    },
+    {
+      "name": "Cyan Script Choker",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "arcane",
+      "icon_id": "gear_inv_jewelry_amulet_04",
+      "item_id": "sdg_cyan_script_choker"
+    }
+  ],
+  "Prince Thalassar": [
+    {
+      "name": "Thalassar's Left Blade",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "agility",
+      "icon_id": "gear_inv_sword_01",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "sdg_thalassars_left_blade"
+    },
+    {
+      "name": "Thalassar's Right Blade",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18
+      },
+      "secondary_stats": {
+        "attack_power": 47,
+        "crit_chance_physical": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_throwingknife_01",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "item_id": "sdg_thalassars_right_blade"
+    },
+    {
+      "name": "Princely Gold Hauberk",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "hit_rating": 22
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_chest_chain_03",
+      "item_id": "sdg_princely_gold_hauberk"
+    },
+    {
+      "name": "Heir's Coral Circlet",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 24,
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "attack_power": 48
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_helmet_17",
+      "item_id": "sdg_heirs_coral_circlet"
+    }
+  ],
+  "Queen Sythara": [
+    {
+      "name": "Trident of the Brine Court",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 49
+      },
+      "secondary_stats": {
+        "attack_power": 131,
+        "crit_chance_physical": 49
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_polearm_2",
+      "weapon_damage_min": 297,
+      "weapon_damage_max": 402,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "item_id": "sdg_trident_of_the_brine_court"
+    },
+    {
+      "name": "Sythara's Crowned-Eel Crown",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 33
+      },
+      "secondary_stats": {
+        "frost_spell_power": 90
+      },
+      "armor_value": 182,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "frost",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "sdg_sytharas_crowned_eel_crown"
+    },
+    {
+      "name": "Six-Armed Regalia",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "healing_power": 93,
+        "mp5": 5
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_chest_plate_1",
+      "item_id": "sdg_six_armed_regalia"
+    },
+    {
+      "name": "Signet of the Queen",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 50
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "identity": "agility",
+      "icon_id": "gear_epic_ring_3",
+      "item_id": "sdg_signet_of_the_queen"
+    }
+  ],
+  "Chimney-Mother": [
+    {
+      "name": "Yeti-Crab Pincer",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22,
+        "stamina": 12
+      },
+      "secondary_stats": {
+        "attack_power": 57
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "agility",
+      "icon_id": "gear_inv_weapon_shortblade_03",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_yeti_crab_pincer"
+    },
+    {
+      "name": "Bacteria-Furred Bracers",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 21
+      },
+      "secondary_stats": {
+        "nature_spell_power": 60
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "nature",
+      "icon_id": "gear_inv_bracer_01",
+      "item_id": "sdg_bacteria_furred_bracers"
+    },
+    {
+      "name": "Egg-Clutch Legguards",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "healing_power": 73,
+        "mp5": 4
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_pants_10",
+      "item_id": "sdg_egg_clutch_legguards"
+    },
+    {
+      "name": "Pale Shell Pauldrons",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 37,
+        "strength": 16
+      },
+      "secondary_stats": {
+        "defense_rating": 30
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "tank",
+      "icon_id": "gear_inv_shoulder_31",
+      "item_id": "sdg_pale_shell_pauldrons"
+    }
+  ],
+  "Smoulderheart": [
+    {
+      "name": "Smoker's Black Maul",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 49,
+        "stamina": 29
+      },
+      "secondary_stats": {
+        "attack_power": 127
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength",
+      "icon_id": "gear_inv_hammer_18",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.7,
+      "block_value": 0,
+      "item_id": "sdg_smokers_black_maul"
+    },
+    {
+      "name": "Sulphur-Crust Shoulders",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 58
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter",
+      "icon_id": "gear_inv_shoulder_22",
+      "item_id": "sdg_sulphur_crust_shoulders"
+    },
+    {
+      "name": "Smoke-Hair Cowl",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "fire_spell_power": 72
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "fire",
+      "icon_id": "gear_inv_helmet_37",
+      "item_id": "sdg_smoke_hair_cowl"
+    },
+    {
+      "name": "Glowing Crack Band",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 10
+      },
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 15
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_jewelry_ring_23",
+      "item_id": "sdg_glowing_crack_band"
+    }
+  ],
+  "Expedition Leader Sefa Tuilagi": [
+    {
+      "name": "Sefa's Pressure Harpoon Gun",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 14,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "attack_power": 41
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter",
+      "icon_id": "gear_inv_weapon_rifle_05",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 2.6,
+      "block_value": 0,
+      "item_id": "sdg_sefas_pressure_harpoon_gun"
+    },
+    {
+      "name": "Brass Deep-Diving Suit",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "hit_rating": 22
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "strength_hit",
+      "icon_id": "gear_inv_chest_plate03",
+      "item_id": "sdg_brass_deep_diving_suit"
+    },
+    {
+      "name": "Expedition Log Satchel Strap",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 17,
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "healing_power": 45
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_belt_35",
+      "item_id": "sdg_expedition_log_satchel_strap"
+    },
+    {
+      "name": "Tatau-Wrapped Handguards",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 14
+      },
+      "secondary_stats": {
+        "attack_power": 39,
+        "crit_chance_physical": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "rogue_crit",
+      "icon_id": "gear_inv_gauntlets_03",
+      "item_id": "sdg_tatau_wrapped_handguards"
+    }
+  ],
+  "The Gulper King": [
+    {
+      "name": "Gulper's Hinged Jaw",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_02",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_gulpers_hinged_jaw"
+    },
+    {
+      "name": "Tail-Light Wand",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "fire_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "fire",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_tail_light_wand"
+    },
+    {
+      "name": "Gullet-Hide Boots",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 16,
+        "stamina": 13
+      },
+      "secondary_stats": {
+        "attack_power": 47
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "feral",
+      "icon_id": "gear_inv_boots_08",
+      "item_id": "sdg_gullet_hide_boots"
+    },
+    {
+      "name": "Gulper-Skin Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 13
+      },
+      "secondary_stats": {
+        "attack_power": 34,
+        "crit_chance_physical": 13
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_misc_cape_15",
+      "item_id": "sdg_gulper_skin_cloak"
+    }
+  ],
+  "The Long Chain": [
+    {
+      "name": "Siphonophore Lash",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 73,
+        "haste": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "dark_haste",
+      "icon_id": "gear_inv_throwingknife_02",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 1.7,
+      "block_value": 0,
+      "item_id": "sdg_siphonophore_lash"
+    },
+    {
+      "name": "Bell-Light Robe",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 18,
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "healing_power": 79
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "healer",
+      "icon_id": "gear_inv_shirt_11",
+      "item_id": "sdg_bell_light_robe"
+    },
+    {
+      "name": "Stinging Tendril Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 17
+      },
+      "secondary_stats": {
+        "spell_power": 47,
+        "crit_chance_spell": 9
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "mail_caster",
+      "icon_id": "gear_inv_gauntlets_30",
+      "item_id": "sdg_stinging_tendril_gloves"
+    },
+    {
+      "name": "Chain of Glowing Bells",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 20
+      },
+      "secondary_stats": {
+        "nature_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "nature",
+      "icon_id": "gear_inv_jewelry_necklace_05",
+      "item_id": "sdg_chain_of_glowing_bells"
+    }
+  ],
+  "The Deepglass Warden": [
+    {
+      "name": "Deepglass Blade",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "sword_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 39
+      },
+      "secondary_stats": {
+        "attack_power": 107,
+        "crit_chance_physical": 39
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_sword_29",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_deepglass_blade"
+    },
+    {
+      "name": "Faceted Glass Greaves",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 32,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "block_value": 29
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_pants_11",
+      "item_id": "sdg_faceted_glass_greaves"
+    },
+    {
+      "name": "Glass-Shard Jerkin",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 22
+      },
+      "secondary_stats": {
+        "attack_power": 56,
+        "hit_rating": 22
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "assassin",
+      "icon_id": "gear_inv_chest_leather_10",
+      "item_id": "sdg_glass_shard_jerkin"
+    },
+    {
+      "name": "Light-Through-Glass Lens",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "spell_power": 46,
+        "spell_hit_rating": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_tome_4",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_light_through_glass_lens"
+    }
+  ],
+  "Kettleheart, the Vent's Core": [
+    {
+      "name": "Heart of the Kettle",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 73
+      },
+      "secondary_stats": {
+        "fire_spell_power": 202
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "fire",
+      "icon_id": "gear_epic_staff_2",
+      "weapon_damage_min": 121,
+      "weapon_damage_max": 164,
+      "attack_speed": 3.3,
+      "block_value": 0,
+      "item_id": "sdg_heart_of_the_kettle"
+    },
+    {
+      "name": "Magma-Forged Warplate",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 34
+      },
+      "secondary_stats": {
+        "attack_power": 89,
+        "haste": 28
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_chest_plate_1",
+      "item_id": "sdg_magma_forged_warplate"
+    },
+    {
+      "name": "Chimney-Ring Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 27,
+        "stamina": 16
+      },
+      "secondary_stats": {
+        "attack_power": 71
+      },
+      "armor_value": 364,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "agility",
+      "icon_id": "gear_epic_shoulder_leather_1",
+      "item_id": "sdg_chimney_ring_mantle"
+    },
+    {
+      "name": "Pressure-Seal Hauberk",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 26
+      },
+      "armor_value": 688,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "hunter_crit",
+      "icon_id": "gear_epic_chest_mail_1",
+      "item_id": "sdg_pressure_seal_hauberk"
+    }
+  ],
+  "The Door-Warden Who Waited": [
+    {
+      "name": "The Warden's Pale Glaive",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "polearm",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 87
+      },
+      "secondary_stats": {
+        "hit_rating": 37,
+        "defense_rating": 43
+      },
+      "armor_value": 233,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "tank_weapon",
+      "icon_id": "gear_inv_spear_01",
+      "weapon_damage_min": 230,
+      "weapon_damage_max": 311,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "item_id": "sdg_the_wardens_pale_glaive"
+    },
+    {
+      "name": "Silt-Crusted Scale Leggings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26,
+        "stamina": 15
+      },
+      "secondary_stats": {
+        "attack_power": 67
+      },
+      "armor_value": 532,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "agility",
+      "icon_id": "gear_inv_pants_01",
+      "item_id": "sdg_silt_crusted_scale_leggings"
+    },
+    {
+      "name": "Pale Scale Breastplate",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 24,
+        "intellect": 12
+      },
+      "secondary_stats": {
+        "attack_power": 55,
+        "crit_chance_physical": 16
+      },
+      "armor_value": 798,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "crusader_crit",
+      "icon_id": "gear_inv_chest_plate12",
+      "item_id": "sdg_pale_scale_breastplate"
+    },
+    {
+      "name": "Door-Warden's Seal",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 27,
+        "strength": 11
+      },
+      "secondary_stats": {
+        "defense_rating": 22
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "tank",
+      "icon_id": "gear_inv_jewelry_ring_28",
+      "item_id": "sdg_door_wardens_seal"
+    }
+  ],
+  "The Last Lamplighter": [
+    {
+      "name": "Lamplighter's Long Pole",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 59
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 162
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31355,
+      "identity": "shadow",
+      "icon_id": "gear_inv_staff_goldfeathered_01",
+      "weapon_damage_min": 93,
+      "weapon_damage_max": 126,
+      "attack_speed": 3.2,
+      "block_value": 0,
+      "item_id": "sdg_lamplighters_long_pole"
+    },
+    {
+      "name": "Pearl-Cage Lantern",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 28
+      },
+      "secondary_stats": {
+        "spell_power": 50
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "spirit_caster",
+      "icon_id": "gear_inv_tome_8",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_pearl_cage_lantern"
+    },
+    {
+      "name": "Grey Lamplighter's Gloves",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 54
+      },
+      "armor_value": 115,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hex",
+      "icon_id": "gear_inv_gauntlets_04",
+      "item_id": "sdg_grey_lamplighters_gloves"
+    },
+    {
+      "name": "Moth-Light Wristguards",
+      "slot": "wrist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 18,
+        "stamina": 11
+      },
+      "secondary_stats": {
+        "attack_power": 46
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 12542,
+      "identity": "agility",
+      "icon_id": "gear_inv_bracer_01",
+      "item_id": "sdg_moth_light_wristguards"
+    }
+  ],
+  "The Dimmed Chorister": [
+    {
+      "name": "Stitched-Song Wand",
+      "slot": "ranged",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shadow",
+      "icon_id": "gear_inv_wand_03",
+      "weapon_damage_min": 144,
+      "weapon_damage_max": 195,
+      "attack_speed": 1.8,
+      "block_value": 0,
+      "item_id": "sdg_stitched_song_wand"
+    },
+    {
+      "name": "Chorister's Fin-Robes",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 25,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "healing_power": 63
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_shirt_12",
+      "item_id": "sdg_choristers_fin_robes"
+    },
+    {
+      "name": "Throat-Light Choker",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "holy_spell_power": 52
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "holy",
+      "icon_id": "gear_inv_jewelry_necklace_08",
+      "item_id": "sdg_throat_light_choker"
+    },
+    {
+      "name": "Hushed Treads",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 15
+      },
+      "secondary_stats": {
+        "attack_power": 40,
+        "hit_rating": 15
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_boots_plate_02",
+      "item_id": "sdg_hushed_treads"
+    }
+  ],
+  "The Hollow Archivist": [
+    {
+      "name": "Archivist's Spiral Tablet",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 66
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "arcane",
+      "icon_id": "gear_inv_tome_4",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_archivists_spiral_tablet"
+    },
+    {
+      "name": "Hollow-Shell Mantle",
+      "slot": "shoulder",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 14
+      },
+      "secondary_stats": {
+        "spell_power": 50,
+        "spell_hit_rating": 20
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "precise_caster",
+      "icon_id": "gear_inv_shoulder_13",
+      "item_id": "sdg_hollow_shell_mantle"
+    },
+    {
+      "name": "Leaking-Light Girdle",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 368,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_belt_18",
+      "item_id": "sdg_leaking_light_girdle"
+    },
+    {
+      "name": "Record-Keeper's Boots",
+      "slot": "feet",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "healing_power": 59
+      },
+      "armor_value": 552,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "plate_healer",
+      "icon_id": "gear_inv_boots_plate_01",
+      "item_id": "sdg_record_keepers_boots"
+    }
+  ],
+  "The Keeper Who Stayed": [
+    {
+      "name": "Kept Light",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 15,
+        "spirit": 13
+      },
+      "secondary_stats": {
+        "healing_power": 67
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "high_healer",
+      "icon_id": "gear_inv_mace_12",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "sdg_kept_light"
+    },
+    {
+      "name": "Swollen Gold Raiment",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 28,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "attack_power": 56
+      },
+      "armor_value": 332,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "wildheart",
+      "icon_id": "gear_inv_chest_leather_08",
+      "item_id": "sdg_swollen_gold_raiment"
+    },
+    {
+      "name": "Fin-Crest Crown",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 19,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "attack_power": 58
+      },
+      "armor_value": 450,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "hunter",
+      "icon_id": "gear_inv_helmet_53",
+      "item_id": "sdg_fin_crest_crown"
+    },
+    {
+      "name": "Stored-Light Cloak",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "holy_spell_power": 52
+      },
+      "armor_value": 102,
+      "required_level": 60,
+      "sell_price": 13796,
+      "identity": "holy",
+      "icon_id": "gear_inv_misc_cape_15",
+      "item_id": "sdg_stored_light_cloak"
+    }
+  ],
+  "The Thrall-Mother": [
+    {
+      "name": "Many-Handed Cleaver",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 17
+      },
+      "secondary_stats": {
+        "attack_power": 48,
+        "crit_chance_physical": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 23830,
+      "identity": "strength_crit",
+      "icon_id": "gear_inv_axe_04",
+      "weapon_damage_min": 170,
+      "weapon_damage_max": 230,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "sdg_many_handed_cleaver"
+    },
+    {
+      "name": "Drowned-Bodies Bulwark",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 22,
+        "strength": 8
+      },
+      "secondary_stats": {
+        "block_value": 20
+      },
+      "armor_value": 1033,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "shield_tank",
+      "icon_id": "gear_inv_shield_08",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 120,
+      "item_id": "sdg_drowned_bodies_bulwark"
+    },
+    {
+      "name": "Silt-Grey Wrappings",
+      "slot": "legs",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 27,
+        "stamina": 17
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 80
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "void",
+      "icon_id": "gear_inv_pants_01",
+      "item_id": "sdg_silt_grey_wrappings"
+    },
+    {
+      "name": "Grasping Gauntlets",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 29,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_value": 230,
+      "required_level": 60,
+      "sell_price": 16305,
+      "identity": "bear",
+      "icon_id": "gear_inv_gauntlets_08",
+      "item_id": "sdg_grasping_gauntlets"
+    }
+  ],
+  "The Elder of the Unlit Light": [
+    {
+      "name": "Council Tablet of the Unlit",
+      "slot": "off_hand",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": null,
+      "weapon_type": "tome",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 61
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "hex",
+      "icon_id": "gear_inv_tome_1",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "sdg_council_tablet_of_the_unlit"
+    },
+    {
+      "name": "Unlit Council Robes",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 27
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 88,
+        "haste": 27
+      },
+      "armor_value": 166,
+      "required_level": 60,
+      "sell_price": 25084,
+      "identity": "dark_haste",
+      "icon_id": "gear_inv_shirt_guildtabard_01",
+      "item_id": "sdg_unlit_council_robes"
+    },
+    {
+      "name": "Grey-Violet Circlet",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "strength": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 53
+      },
+      "armor_value": 675,
+      "required_level": 60,
+      "sell_price": 20067,
+      "identity": "crusader",
+      "icon_id": "gear_inv_helmet_57",
+      "item_id": "sdg_grey_violet_circlet"
+    },
+    {
+      "name": "Elder's Cold Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "rare",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 15,
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "healing_power": 40
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 15051,
+      "identity": "spirit_healer",
+      "icon_id": "gear_inv_jewelry_ring_26",
+      "item_id": "sdg_elders_cold_signet"
+    }
+  ],
+  "The First Lantern": [
+    {
+      "name": "The First Lantern's Bar",
+      "slot": "main_hand",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "spirit": 84
+      },
+      "secondary_stats": {
+        "spell_power": 155
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 54349,
+      "identity": "spirit_caster",
+      "icon_id": "gear_epic_staff_2",
+      "weapon_damage_min": 121,
+      "weapon_damage_max": 164,
+      "attack_speed": 3.4,
+      "block_value": 0,
+      "item_id": "sdg_the_first_lanterns_bar"
+    },
+    {
+      "name": "Bone-Coral Cage Helm",
+      "slot": "head",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 47
+      },
+      "secondary_stats": {
+        "defense_rating": 32,
+        "dodge_rating": 21
+      },
+      "armor_value": 874,
+      "required_level": 60,
+      "sell_price": 34784,
+      "identity": "tank_any",
+      "icon_id": "gear_epic_head_plate_1",
+      "item_id": "sdg_bone_coral_cage_helm"
+    },
+    {
+      "name": "Tendril-Hung Vestments",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 26
+      },
+      "secondary_stats": {
+        "attack_power": 68,
+        "crit_chance_physical": 26
+      },
+      "armor_value": 430,
+      "required_level": 60,
+      "sell_price": 43479,
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_chest_leather_1",
+      "item_id": "sdg_tendril_hung_vestments"
+    },
+    {
+      "name": "Pulse of Cold Light",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "spell_power": 58,
+        "haste": 16
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "identity": "haste_caster",
+      "icon_id": "gear_epic_neck_4",
+      "item_id": "sdg_pulse_of_cold_light"
+    }
+  ]
+}

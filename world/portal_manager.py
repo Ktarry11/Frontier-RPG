@@ -411,6 +411,7 @@ class PortalManager:
             "The Outer Reef": {
                 (1, 60): ("The Pearl Lagoon", 134, 56),          # back in through the mouth
                 (130, 62): ("The Sunlit Canopy", 6, 60),         # the Long Drop down the wall (the second breath)
+                (24, 100): ("The Drowned Fleet", 100, 144),      # into the wrecks: the heroic-only dungeon
             },
             "The Sunlit Canopy": {
                 (1, 60): ("The Outer Reef", 124, 62),            # back up the wall to the Drop-off
@@ -424,6 +425,7 @@ class PortalManager:
             "The Holdfasts": {
                 (40, 1): ("The Kelp Halls", 70, 112),            # up the Root-Stair to the Hollow
                 (100, 110): ("The Reef Wall", 80, 6),            # over the Brink and down the wall (the third breath)
+                (126, 34): ("The Tide-Spire", 90, 164),          # into the Tide-Spire: the heroic-only dungeon
             },
             "The Reef Wall": {
                 (80, 1): ("The Holdfasts", 100, 104),            # back up over the Brink to the forest floor
@@ -432,7 +434,7 @@ class PortalManager:
             },
             "The Brine Marches": {
                 (60, 1): ("The Reef Wall", 60, 122),             # back up to the foot of the wall
-                # (80,116) the Coral Throne's door: the heroic dungeon, after all the sea's zones
+                (80, 116): ("The Coral Throne", 85, 184),        # through the Throne Door: the heroic-only dungeon
             },
             "The Coral Gardens": {
                 (1, 60): ("The Reef Wall", 152, 108),            # back west to the foot of the wall
@@ -443,7 +445,16 @@ class PortalManager:
                 (60, 1): ("The Coral Gardens", 140, 86),         # back up the shelf to the gardens
                 (90, 12): ("Lastglow", 50, 6),                   # up the Shelf Stair to the Oaren's vigil
                 (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
+                (158, 22): ("The Black Chimneys", 20, 154),      # under the vents: the heroic-only dungeon
             },
+            # THE SEA'S FIVE DUNGEONS (tools/handbuilt_sea_dungeons.py), heroic only: a door and a fast exit each,
+            # both out to the map they open off
+            "The Drowned Fleet": {(100, 148): ("The Outer Reef", 24, 97), (186, 8): ("The Outer Reef", 24, 97)},
+            "The Tide-Spire": {(90, 168): ("The Holdfasts", 126, 31), (174, 152): ("The Holdfasts", 126, 31)},
+            "The Coral Throne": {(85, 188): ("The Brine Marches", 80, 112), (85, 2): ("The Brine Marches", 80, 112)},
+            "The Black Chimneys": {(20, 158): ("The Glow Plains", 158, 19), (186, 8): ("The Glow Plains", 158, 19)},
+            "The Drowned Lantern": {(95, 188): ("The Lantern Trench", 70, 145),
+                                    (95, 70): ("The Lantern Trench", 70, 145)},
             "Lastglow": {
                 (50, 1): ("The Glow Plains", 90, 16),            # down the Shelf Stair to the plains
             },
@@ -455,7 +466,7 @@ class PortalManager:
             },
             "The Lantern Trench": {
                 (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains
-                # (70,148) the Drowned Lantern's door: the heroic dungeon, after all the sea's zones
+                (70, 148): ("The Drowned Lantern", 95, 184),     # through the sealed door: the heroic-only dungeon
             },
 
             # ===== THE SHIMMERING FLATS, and the hive under it =====
