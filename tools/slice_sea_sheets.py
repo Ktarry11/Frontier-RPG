@@ -213,6 +213,25 @@ SMOKY |= {"ss_pressure_wraith", "ss_deepest_light", "ss_ponaturi_matriarch", "ss
 CORAL_NAMES = (set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | set(ABYSS_PROPS)
                | (set(HIDDEN_BOSSES_1) | set(HIDDEN_BOSSES_2)) - {"ss_abaia", "ss_moha_moha"})
 #: (the turtle's coral and the eel's weed have no real violet in them, so they take the full rim despill)
+#: the five dungeons' bosses (claude/sea_dungeon_boss_prompts.md, Kyle's DG1-DG5, 11 Dec 2026), 4 x 2, in draw order
+DUNGEON_SHEETS = {
+    "dg1_drowned_fleet.png": ["dg_bosun_corrigan", "dg_weeping_figurehead", "dg_old_grindtooth", "dg_number_nine",
+                              "dg_ezra_vane", "dg_drowned_chaplain", "dg_the_tallyman", "dg_admiral_grey"],
+    "dg2_tide_spire.png": ["dg_spire_captain_nethiss", "dg_hisska", "dg_holdfast_colossus", "dg_siren_lyssara",
+                           "dg_tidehunter_vashaal", "dg_column_warden", "dg_lady_iskarra", "dg_spire_ward_stone"],
+    "dg3_coral_throne.png": ["dg_gate_captain_zhaal", "dg_eelmaster_ssorvek", "dg_tidecaller_nyssa",
+                             "dg_coral_executioner", "dg_court_sorceress_ilvaree", "dg_first_sentinel",
+                             "dg_prince_thalassar", "dg_queen_sythara"],
+    "dg4_black_chimneys.png": ["dg_chimney_mother", "dg_smoulderheart", "dg_sefa_tuilagi", "dg_gulper_king",
+                               "dg_long_chain", "dg_deepglass_warden", "dg_kettleheart", "dg_scald_sprite"],
+    "dg5_drowned_lantern.png": ["dg_door_warden", "dg_lamplighter", "dg_dimmed_chorister", "dg_hollow_archivist",
+                                "dg_keeper_who_stayed", "dg_thrall_mother", "dg_elder_unlit_light",
+                                "dg_first_lantern"],
+}
+#: the naga sheets and the Oaren's are full of real violet: the key-only rim cleanup; the see-through ones unmix
+CORAL_NAMES |= set(DUNGEON_SHEETS["dg2_tide_spire.png"] + DUNGEON_SHEETS["dg3_coral_throne.png"]
+                   + DUNGEON_SHEETS["dg5_drowned_lantern.png"])
+SMOKY |= {"dg_ezra_vane", "dg_long_chain", "dg_smoulderheart", "dg_kettleheart", "dg_scald_sprite"}
 
 
 def grid(sheet, cols, rows, names=None):
@@ -285,6 +304,11 @@ def main(preview=None):
         for name, im in zip(names, grid(Image.open(SRC / src), 3, 2, names)):
             im.save(cd / f"{name}.png")
             made[name] = im
+    for src, names in DUNGEON_SHEETS.items():
+        if (SRC / src).exists():
+            for name, im in zip(names, grid(Image.open(SRC / src), 4, 2, names)):
+                im.save(cd / f"{name}.png")
+                made[name] = im
     print(f"{len(TILES) + len(KELP_TILES) + len(CORAL_TILES) + len(ABYSS_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS) + len(CORAL_PROPS) + len(ABYSS_PROPS)} props, "
           f"{len(KELP_CREATURES) + len(CORAL_CREATURES) + len(ABYSS_CREATURES)} creatures")
     if preview:

@@ -238,7 +238,12 @@ def main():
         # over" scrim instead of the thing we want to look at.
         from entities.monster import Monster
         from ui.screens.combat_screen import CombatScreen
-        sm.current_enemy = Monster("Mangy Wolf", "beast_basic", level=max(1, lvl))
+        _foe = os.environ.get("SHOT_ENEMY")          # SHOT_ENEMY="Queen Sythara": fight a named creature
+        if _foe:
+            from world.creature_manager import CreatureManager
+            sm.current_enemy = CreatureManager().spawn_creature(_foe, level=max(1, lvl))
+        else:
+            sm.current_enemy = Monster("Mangy Wolf", "beast_basic", level=max(1, lvl))
         sm.current_enemies = [sm.current_enemy]
         sm.current_zone = None
         scr = CombatScreen(sm)
