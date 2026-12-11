@@ -19080,6 +19080,248 @@
       "source": "vendor",
       "faction": "nine_banners",
       "_rare_ingredients_todo": true
+    },
+    "sea_sharkskin_jerkin": {
+      "name": "Sharkskin Jerkin",
+      "inputs": {
+        "leather_sharkskin": 10,
+        "bar_brinesilver": 2
+      },
+      "skill_required": 308,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "agility",
+        "flavor": "Smooth one way and rough the other, so nothing gets a grip on the wearer.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Sharkskin Jerkin",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 22,
+            "stamina": 12
+          },
+          "secondary_stats": {
+            "attack_power": 57
+          },
+          "armor_value": 279,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "Smooth one way and rough the other, so nothing gets a grip on the wearer.",
+          "identity": "agility",
+          "icon_id": "gear_inv_chest_leather_02"
+        }
+      },
+      "skill_range": [
+        308,
+        313,
+        318,
+        323
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_stingray_grips": {
+      "name": "Stingray Grips",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "hands",
+        "stat_template": "agi_physical",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "feral",
+        "flavor": "Pebbled with tiny pearly beads, the way the old kings wrapped their sword hilts.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Stingray Grips",
+          "slot": "hands",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 14,
+            "stamina": 11
+          },
+          "secondary_stats": {
+            "attack_power": 42
+          },
+          "armor_value": 204,
+          "required_level": 60,
+          "sell_price": 15328,
+          "flavor_text": "Pebbled with tiny pearly beads, the way the old kings wrapped their sword hilts.",
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_30"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_stingray_hauberk": {
+      "name": "Stingray Hauberk",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_int_hybrid",
+        "item_level": 67,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter",
+        "flavor": "Sand-brown scale with blue spots. On the reef floor it's very hard to see.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Stingray Hauberk",
+          "slot": "chest",
+          "item_level": 67,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "attack_power": 60
+          },
+          "armor_value": 473,
+          "required_level": 60,
+          "sell_price": 23582,
+          "flavor_text": "Sand-brown scale with blue spots. On the reef floor it's very hard to see.",
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_10"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_leviathan_mantle": {
+      "name": "Leviathan Scale Mantle",
+      "inputs": {
+        "leather_stingray": 10,
+        "leather_leviathan_scale": 4,
+        "tide_essence": 2
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "armor",
+        "slot": "shoulder",
+        "stat_template": "spi_healer",
+        "item_level": 68,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "tide_healer",
+        "flavor": "Two scales off something that should never have been killed, and the tide still answers to them.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Leviathan Scale Mantle",
+          "slot": "shoulder",
+          "item_level": 68,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "healing_power": 69
+          },
+          "armor_value": 424,
+          "required_level": 60,
+          "sell_price": 19462,
+          "flavor_text": "Two scales off something that should never have been killed, and the tide still answers to them.",
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_31"
+        }
+      },
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_cure_sharkskin": {
+      "name": "Cure Sharkskin",
+      "inputs": {
+        "leather_reefshark_hide": 2
+      },
+      "skill_required": 302,
+      "output": {
+        "kind": "material",
+        "material_id": "leather_sharkskin"
+      },
+      "skill_range": [
+        302,
+        307,
+        312,
+        317
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_cure_stingray": {
+      "name": "Cure Stingray Leather",
+      "inputs": {
+        "leather_stingray_hide": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "leather_stingray"
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
     }
   }
 }
