@@ -1627,9 +1627,9 @@
       },
       "_lore_note": "Kyle, 16 Nov 2026: 'the leader and top fighters are FROM EARTH' and 'The leader WAS part of the Scarlet Crusade though! that is Important!'. A mix of the Argent Dawn and the Crusade.",
       "lore": [
-        "In the first year of the Integration, the Scarlet Crusade was the only army in Lordaeron killing what was killing everyone. A lot of transplants joined it, because it was there and it was winning.",
-        "Rory Callahan was one of them. He was an ironworker from Boston by way of Cork, and he was good at it. He lasted a year. He left the night the Crusade burned a camp of transplants for keeping company with the Forsaken, and the best of the people around him left with him.",
-        "They kept the flame and scraped the red out of it. The Order of the Pale Flame hunts the mindless dead, the Cult of the Damned, and the Crusade's fanatics. It doesn't hunt the Forsaken, and some of its members hate that rule more than any other.",
+        "In the first year after the Integration, the Scarlet Crusade was the only army in Lordaeron killing what was killing everyone. A great many transplants joined it, because it was there, it fed them, and it was winning.",
+        "Rory Callahan was one of them, an ironworker born in Cork who had spent twenty years laying steel in Boston, and he was good at the work. He lasted a year. He left the night the Crusade burned a camp of transplants at Darrowmere for keeping company with the Forsaken, and the best of the people around him walked out with him.",
+        "They kept the flame and scraped the red out of it. The Order of the Pale Flame hunts the mindless dead, the Cult of the Damned and the Crusade's fanatics, and it doesn't hunt the Forsaken. Some of its own members hate that rule more than any other, and they keep it anyway, because it's the reason the Order exists. Since Sorrow Hill was given up, the Order has lived in its own quarter of the Bulwark, behind a Forsaken wall, where the Deathguard at the gate check its papers with visible enjoyment.",
         "The Argent Dawn calls them Scarlets with better manners. The Order calls the Argent Dawn slow. They share what they learn about Scholomance and Stratholme anyway, because neither can afford not to."
       ],
       "quest_rep": {
@@ -2014,8 +2014,18 @@
           "TBC-style shelves (tools/build_plaguelands_rewards.py, 16 Nov 2026): friendly supplies, honored patterns, revered six ilvl 67 blues, exalted three ilvl 73 epics (250-350g) and two epic recipes."
         ]
       },
-      "lore_revered": "Rory Callahan doesn't tell the Order everything about the night he walked out. Victor Hale was standing next to him when Stane gave the order at Darrowmere, and Hale was the one who lit the first torch. Rory has carried that for three years. He tells the people he trusts most, because he wants someone besides him to remember it when the Order finally reaches Hearthglen.",
-      "lore_exalted": "The Order has started finding transplants in the Crusade's camps who don't believe in the Light at all. They joined because they'd been told the change was a judgment and the Crusade was the only one punishing the guilty. Rory thinks someone in the Crusade's high command is telling them that on purpose, and that it's the same someone who told Hale. He means to find out who, and he wants the Order's best beside him when he does."
+      "lore_revered": [
+        "Not everyone in the Order walked out for the same reason. Ser Aldren Holt held Andorhal for the King and then for the Crusade, and he left because he couldn't stand to watch Lordaeron burn people for being born somewhere else. Scout Agata Wrobel guided climbers in the Tatras before the Integration, and she left after a week in a cell under the Scarlet Monastery that she has never described. Chaplain Odile Marchand kept Uther's Tomb while the Order held Sorrow Hill, and she still walks out to it when she can, to tell him what his Light is being used for.",
+        "The Order keeps a book of names. Odile writes into it every camp the Crusade has burned, every village it has purged and every transplant who died in its cells, as far as anyone can piece them together. Inside the Monastery's library, Archivist Dana Mercer keeps the Crusade's own record of the same things, and the Order has spent three years trying to get hold of it so the two books can be laid side by side.",
+        "Half the Order's recruits came out of the Crusade and the other half came in off the road, and making them one order has been harder than leaving the Crusade was. Defectors flinch at Forsaken faces for months. Road recruits don't trust anyone who ever wore the red, and some of them have good reason. The drillmaster puts them in the same squads anyway and doesn't separate them when they fight.",
+        "Rory doesn't tell the Order everything about the night he walked out. Captain Stane gave the order at Darrowmere, but the first torch was lit by Victor Hale, who had stood beside Rory in the line every day for a year and was the nearest thing to a brother he had there. Rory has carried that for three years. He tells the people he trusts most, because he wants someone besides him to remember it when the Order finally reaches Hearthglen."
+      ],
+      "lore_exalted": [
+        "The Order has started finding transplants in the Crusade's camps who don't believe in the Light at all. They joined because someone told them the Integration was a judgment, that the people who came through were sent here to be tested, and that the Crusade was the only power in the world punishing the ones who failed. Most of them can repeat it word for word.",
+        "Rory believes someone in the Crusade's high command is teaching it on purpose, in the same words, to every camp, and that it's the same someone who taught it to Hale. It isn't Light doctrine. The Crusade's own chaplains don't preach it, and some of the older ones have been quietly purged for objecting to it.",
+        "What troubles him most is that the doctrine knows things. Its preachers tell recruits about the Integration in more detail than any transplant could have worked out alone: that it was done to the worlds rather than something that happened to them, and that it isn't finished. Rory has heard those same two claims, more quietly, from Orgrimmar's envoys and from the Undercity, and he doesn't like who else seems to know them.",
+        "He means to find out who wrote the doctrine, and he wants the Order's best beside him when he does. He has told them plainly that if the trail leads somewhere the Order can't follow without becoming what it walked away from, he'll go on alone, and that they're to let him."
+      ]
     },
     "argent_dawn": {
       "name": "The Argent Dawn",
@@ -2030,9 +2040,10 @@
         "line": "We don't ask where you came from. We ask whether you'll stand on the wall tonight, and most people say yes."
       },
       "lore": [
-        "The Argent Dawn was holding the line against the Scourge before the Integration, and it's still holding it. It takes anyone who'll stand on the wall, which these days means a lot of transplants.",
-        "Light's Hope Chapel is the order's heart: a chapel on holy ground the dead can't cross, and the last place in the east where you can sleep without someone on watch.",
-        "It trades in Scourgestones, the shards of necromancy the dead carry, and it pays well for them. It doesn't much like the Order of the Pale Flame, and it works with them every week."
+        "The Argent Dawn was holding the line against the Scourge long before the Integration, and it's still holding it. It's an order of knights, priests, scholars and farmers' sons who decided somebody had to stand between the Plaguelands and everything west of them, and it takes anyone who will stand on the wall. These days that means a great many transplants.",
+        "Light's Hope Chapel is its heart: a chapel on ground so holy the dead can't cross it, and the last place in the east where you can sleep without someone keeping watch. Since Crown Guard was given up, its people have moved inside the chapel's walls, and the square is crowded with soldiers and volunteers. A paramedic from Monterrey runs the infirmary, a water engineer from Lisbon keeps the wells clean, and a coal miner from the Rhondda surveys the old mines for the Dawn.",
+        "The Dawn trades in Scourgestones, the shards of necromancy the dead carry inside them, and it pays well for them. Archmage Lysander Hale buys every stone that's brought to him, and he remembers who brought it.",
+        "It doesn't much like the Order of the Pale Flame, and it works beside them every week. It doesn't ask its soldiers where they came from, what they believed before, or whether they're still alive, and Commander Eligor Dawnbringer has dismissed officers who tried."
       ],
       "quest_rep": {
         "_comment": "Per quest, by shape. Matches the other factions' rates.",
@@ -2635,8 +2646,18 @@
           "TBC-style shelves (tools/build_plaguelands_rewards.py, 16 Nov 2026): friendly supplies, honored patterns, revered six ilvl 67 blues, exalted three ilvl 73 epics (250-350g) and two epic recipes."
         ]
       },
-      "lore_revered": "Eligor Dawnbringer hasn't seen Stratholme since it fell because he was one of the knights who refused to go in the morning the prince came. He has never told the Dawn that. He tells it to the people he trusts, because he wants them to understand that the Dawn exists for men like him: people who said no once and have spent the rest of their lives trying to deserve it.",
-      "lore_exalted": "The Scourgestones the Dawn buys don't all go to the forge. The oldest and coldest are sent to Light's Hope's crypt, where the order's priests have been studying them for years, and lately the stones have started to change. Since the worlds came together, the necromancy in them has been answering to something that isn't the Lich King. The Dawn hasn't said so publicly. Its most trusted friends are being asked to watch the Plaguelands for whatever it is."
+      "lore_revered": [
+        "Everyone at Light's Hope knows someone out in the fields. Ser Roland Ashcombe watches Stratholme for the Dawn and tries not to recognise the faces at its gate. Ranger Faelis Dawnreach served at Quel'Lithien Lodge, and everyone she served with is still there, and none of them are resting. Edda Marris comes up from the west so she doesn't have to watch her husband's family working their farm the way they did before they died, and the Dawn has never asked her to go back and put them down.",
+        "That's what the Dawn's soldiers carry, and it's why the chapel prays for every one of the dead, the Scourge's included. Lightwarden Ysolde Carrow holds a service every evening for anyone the Plaguelands took, by name wherever a name is known. Gravewarden Osric Vey has set himself the task of burying Terrordale one body at a time, and the soldiers who laugh at him for it go out with him on their days off.",
+        "The east has its own ghosts as well. On the road below Darrowshire, a little girl named Pamela Redpath asks every traveller whether they've seen her father. She died at Darrowshire years ago and doesn't know it, and the Dawn has made a rule that nobody is to tell her until somebody can bring him home.",
+        "Eligor Dawnbringer hasn't been inside Stratholme since it fell, because he was one of the knights who refused to go in on the morning the prince came. He has never told the Dawn that. He tells the people he trusts, so they'll understand that the Dawn exists for people like him, who said no once and have stood on the wall every night since as though enough nights there might square it."
+      ],
+      "lore_exalted": [
+        "The Scourgestones the Dawn buys don't all go to the forge. The oldest and coldest go down to the crypt under Light's Hope, where the order's priests have studied them for years, and since the worlds came together the stones have begun to change. The necromancy in them still moves the dead, but it has started answering to something that isn't the Lich King.",
+        "Archmage Hale has mapped where the changed stones come from. They don't gather around Naxxramas or Stratholme, where the Scourge is strongest. They gather around the places where the Plaguelands changed in the Integration: the vale in the west where Dr. Sun Li's fungi grow in shapes no laboratory in Kunming ever catalogued, and the old mine Ruth Calloway was asked to survey and won't go back into.",
+        "The priests have a word for what they've found, and they don't use it outside the crypt. They believe the Scourge has a rival for its own dead, something that came through with the transplants or was woken by them, and that it has been taking the Lich King's soldiers one stone at a time, quietly enough that the Lich King may not have noticed yet.",
+        "Eligor has decided the Dawn will say nothing in public until it knows what the rival is. His most trusted friends are asked to watch the Plaguelands for it and to bring every changed stone to the crypt instead of the forge. He has also asked them, in private, what the Dawn should do if the thing taking the Scourge's dead turns out to be worse than the Scourge."
+      ]
     },
     "timbermaw_hold": {
       "name": "Timbermaw Hold",
