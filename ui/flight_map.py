@@ -253,15 +253,44 @@ class FlightMap:
             out.append((nid, self._sea_xy(node["pos"][1], deepest), state))
         return out, deepest
 
+    _SEA_ART = {}
+
+    def _sea_band_art(self, i, name, w, h):
+        """Kyle's SC1 (assets/ui/sea_chart/band_<tier>.png, 11 Dec 2026): a painted strip per depth, cropped to
+        cover the band. None until it's there, and the band keeps its gradient."""
+        key = (i, w, h)
+        if key not in self._SEA_ART:
+            from pathlib import Path
+            slug = name.split()[-1].lower()
+            path = Path(__file__).resolve().parent.parent / "assets" / "ui" / "sea_chart" / f"band_{slug}.png"
+            surf = None
+            if path.exists():
+                try:
+                    img = pygame.image.load(str(path)).convert()
+                    scale = max(w / img.get_width(), h / img.get_height())
+                    img = pygame.transform.smoothscale(img, (int(img.get_width() * scale) + 1,
+                                                             int(img.get_height() * scale) + 1))
+                    surf = pygame.Surface((w, h))
+                    surf.blit(img, (-(img.get_width() - w) // 2, -(img.get_height() - h) // 2))
+                except (pygame.error, OSError):
+                    surf = None
+            self._SEA_ART[key] = surf
+        return self._SEA_ART[key]
+
     def _render_sea(self, screen, travel, here, copper, hours_text, format_copper):
         a = self.area
         bands = len(self.SEA_BANDS)
         for i, (name, top, bottom) in enumerate(self.SEA_BANDS):
             y0, y1 = a.y + a.h * i // bands, a.y + a.h * (i + 1) // bands
-            for y in range(y0, y1):
-                t = (y - y0) / max(1, y1 - y0 - 1)
-                c = tuple(int(top[k] + (bottom[k] - top[k]) * t) for k in range(3))
-                pygame.draw.line(screen, c, (a.x, y), (a.right - 1, y))
+            art = self._sea_band_art(i, name, a.w, y1 - y0)
+            if art is not None:
+                screen.blit(art, (a.x, y0))
+            else:
+                for y in range(y0, y1):
+                    t = (y - y0) / max(1, y1 - y0 - 1)
+                    c = tuple(int(top[k] + (bottom[k] - top[k]) * t) for k in range(3))
+                    pygame.draw.line(screen, c, (a.x, y), (a.right - 1, y))
+            self.renderer.draw_text(screen, name, (a.x + 15, y0 + 11), size="small", color=(8, 16, 24))
             self.renderer.draw_text(screen, name, (a.x + 14, y0 + 10), size="small", color=(225, 240, 245))
         # a few slow motes, rising, so the chart reads as water
         tick = pygame.time.get_ticks() / 1000.0
