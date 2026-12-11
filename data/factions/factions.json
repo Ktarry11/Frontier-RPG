@@ -5275,9 +5275,9 @@
       },
       "_lore_note": "Kyle, 8 Dec 2026: named the Nine Banners, led by Aigerim, a Kazakh eagle huntress.",
       "lore": [
-        "The Nine Banners take their name from the nine white horsehair standards the Mongols once carried before them. The herders brought the old standards through with them, and they plant them wherever the main camp stands.",
-        "They came through with their grass. One night a whole steppe came down round Blackrock Mountain, with its families, their felt tents, their horses and their eagles. By morning the black dragonflight had found it.",
-        "Aigerim was an eagle huntress from the Altai before she was anyone's leader. The families chose her because her eagle could see the fire coming before anyone else, and because she never once told them to stand and fight it.",
+        "One night three years ago, a whole steppe came down around Blackrock Mountain: open grass to the horizon, felt tents, families, horse herds and the eagles that hunt with them, Mongolian and Kazakh herders who had gone to sleep in the Altai and woke at the foot of a volcano. By morning the black dragonflight had found them.",
+        "The Nine Banners take their name from the nine white horsehair standards the Mongols once carried before them. The herders brought the old standards through with them, and they plant them wherever the main camp stands. The first camp, where they stopped on the night the sky changed, still has a fire burning in it, and somebody always keeps it lit.",
+        "Aigerim was an eagle huntress from the Altai before she was anyone's leader. The families chose her because her eagle could see the fire coming before anyone else, and because she never once told them to stand and fight it. The Banners don't fight the fire. They move, and they let it go hungry.",
         "Flame Crest needs the Banners' riders, who see more of the steppe in a day than the Horde's wolves see in a week. The Banners need the Horde's walls when the dragons come low. Neither side has said so out loud."
       ],
       "quest_rep": {
@@ -5430,7 +5430,19 @@
           "TBC-style shelf (tools/build_nine_banners.py, 8 Dec 2026): friendly the Banners' airag, honored a neck piece and a leatherworking pattern, revered six blues and two patterns (leatherworking, tailoring), exalted three epics and two recipes (leatherworking, tailoring)."
         ],
         "quests": {}
-      }
+      },
+      "lore_revered": [
+        "The Banners lost almost everything in the first season. The Dreadmaul ogres raided the camp before the tents were even up and stole the felt the families had carried through with them, and felt takes a family a whole summer to make. The black whelps found the first camp within a week. The grass burned, the herds burned with it, and the families walked on with what they could carry, the way their grandparents had walked out of worse.",
+        "They're still here because they refuse to be anywhere else. The steppe came through with them, and it's theirs, and the herders say a people that leaves its grass stops being a people. Every morning Shaman Enkhjin ties a blue scarf to the cairn and asks the sky to keep the fire away. She says the sky is listening, but that something else is louder.",
+        "Rider Daulet rides the burn line every day to see where it has moved. He says it moves like a herd, slow and then all at once, and that it always turns toward the grass the Banners need next. Fire doesn't do that. Aigerim has started moving the camp at night, in directions she tells nobody until the tents are already folded.",
+        "The kurgans came through with the grass, the old burial mounds that dot the steppe at home, and the families never dug into them there, because you don't. Grandmother Zhanar keeps watch over the ones near the camp. Here, something has dug its way out of them."
+      ],
+      "lore_exalted": [
+        "The dragons aren't burning the steppe at random. Aigerim's eagle has flown high enough to see the pattern the fire makes from above, and it's a ring, drawn a little tighter every season, around the oldest kurgans on the grass. The black dragonflight is herding the Banners away from them.",
+        "The things that dug out of the kurgans are the dead who were buried in them thousands of years ago, on the other side of the world: horse-lords in gold and felt, with their horses beside them. On Earth they were only bones. Here something has given them back their feet, and they ride at night along the burn line with their faces covered, toward the mountain.",
+        "Grandmother Zhanar believes the dragons want them, to raise an army out of Earth's oldest dead, and that the fire is clearing the grass so nothing living stands between the kurgans and Blackrock. Shaman Enkhjin believes the opposite: that the riders are going to the mountain to fight, as they did in life, and that the dragons are trying to keep them from reaching it.",
+        "Aigerim doesn't know which of them is right, and she has told her most trusted friends that it doesn't change what the Banners will do. The kurgans hold their ancestors, or somebody's ancestors, and the Banners won't let the black dragonflight have them. For the first time since the steppe came down, she has asked the families to stop moving."
+      ]
     },
     "deepcallers": {
       "name": "The Deepcallers",
@@ -5446,10 +5458,10 @@
       },
       "_lore_note": "Kyle, 9 Dec 2026: two factions, the Deepcallers (Pearlwatch's) and the Oaren, met deeper.",
       "lore": [
-        "The Deepcallers aren't one people. They're the divers, the goblins, the trolls and the castaways who all washed up on the same atoll, and found that the only way any of them would get under the sea was together.",
-        "They take their name from the bells. Every one they hang under the water calls the next diver down: the Air-Bell in the kelp, the Wall-Bell on the reef, and the Last Bell at the foot of the shelf.",
-        "Nenek Sari Laut speaks for them because she's the oldest and because she taught the rest to breathe. Grindla runs the money, Zabari reads the tides, and Captain Marsh keeps everyone fed.",
-        "The Brine Court wants the sea for its queen. The Deepcallers just want to keep diving, and they've found they'll have to fight for that."
+        "The Deepcallers aren't one people. They're the pearl divers, the goblins, the trolls and the castaways who all washed up on the same atoll and found that the only way any of them would get under the sea was together. Nenek Sari Laut says they didn't choose each other: the sea threw them onto the same rock, and they decided not to drown out of spite.",
+        "Nenek's people were born on boats and buried from them long before the world turned over, sea nomads who could dive deeper on one breath than anyone else alive, and when their reef came through with them they already knew how to live on it. The goblins came for the wrecks, and Boss Grindla Sprocketsea says there are more under this sea than in the whole of the South Seas, all of them older than any chart. Tide-Speaker Zabari's trolls have fished these waters since before they had a name. The Leeward Star sailed out of Cairns with sixty souls aboard when the sky tore, and its hull now holds up the inn's roof.",
+        "They take their name from the bells. Every bell they hang under the water calls the next diver down: the Air-Bell in the kelp, the Wall-Bell on the reef and the Last Bell at the foot of the shelf. Fizzik and his brother Noz each hung one of them, and they haven't spoken since about whose is better.",
+        "Nenek speaks for them because she's the oldest and because she taught the rest of them to breathe. Grindla runs the money, Zabari reads the tides and Captain Ottilie Marsh keeps everyone fed. The Brine Court wants the sea for its queen. The Deepcallers just want to keep diving, and they've found they'll have to fight for it."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/sea_faction_map.py); dailies by capstone.",
@@ -5684,7 +5696,19 @@
           "TBC-style shelf (tools/build_sea_factions.py, 10 Dec 2026): friendly the tabard and the faction's supply, honored a neck piece, a pattern and a mount, revered six blues, two patterns and a mount, exalted three epics, two recipes and the showpiece mount."
         ],
         "quests": {}
-      }
+      },
+      "lore_revered": [
+        "Diving under the bells is dangerous, and the Deepcallers have buried more of their own than Pearlwatch admits to visitors. The inn keeps a pole by the door hung with small brass bells, one for every diver who went down and didn't come up, and on still nights you can hear them from the pier. A goblin hung the first one, and the trolls have hung the most.",
+        "The four peoples don't always love each other. The goblins sell what comes up, and the divers think some of what comes up belongs to the sea. The castaways want a way home to Australia and still ask every ship that docks whether it's heard of one. The trolls think everyone else talks too much. But every one of them will go down after a diver who doesn't come back on time, and nobody ever asks whose diver it was.",
+        "The pearls are coming up darker. Danilo Tan keeps the tally of every pearl the lagoon gives up, and he says you can read a clam's whole life in its pearl if you know how to look. Lately the lives he reads end in something cold and lightless, and the darkest pearls come from the beds nearest the shelf.",
+        "Kojo Sharkstalker rides a reef shark he raised from a pup and hunts anything in the kelp, except the great ones. Nobody at Pearlwatch hunts the great ones. The leviathans came through with the sea, or woke when it did, and the Deepcallers have an understanding with them that nobody ever wrote down: the divers keep away from their lairs, and the leviathans keep away from the bells."
+      ],
+      "lore_exalted": [
+        "Zabari says the sea doesn't mind the newcomers, but that something under her does. The Tide-Speaker has heard it for three years, a sound below the reef too deep to come from any whale, and lately it comes up through the hull of every boat at the same hour of the night, as though something very large were turning over in its sleep.",
+        "Grindla's divers have found out what's sinking the old wrecks. They aren't sinking. They're being pulled, slowly, toward the trench beyond the shelf, every one of them in the same direction, and the oldest wrecks are the ones nearest its edge. Some of them are ships that nobody on Azeroth or Earth ever built.",
+        "Nenek has been down to the Last Bell, at the foot of the shelf, more times than anyone else alive. She has told only Pearlwatch's most trusted friends what she heard there on her last dive: the bell rang on its own, with no current to move it, three times, the way Deepcallers ring a bell to call the next diver down.",
+        "She believes something in the trench has learned the Deepcallers' signal, and that it's calling. She has forbidden anyone to answer it, and she has started teaching the young divers to breathe deeper than she has ever taught anyone before, because she doesn't believe the forbidding will hold forever."
+      ]
     },
     "oaren": {
       "name": "The Oaren",
