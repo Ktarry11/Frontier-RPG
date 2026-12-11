@@ -1,11 +1,139 @@
 {
   "_doc": "Crafted gear sets, 20-60: three or four pieces from one material, never for one class. Built by tools/build_crafted_sets.py.",
   "sets": {
+    "craft_archweaver_caster_6": {
+      "name": "Archweaver's Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Archweaver",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Archweaver's Robe",
+        "legs": "Archweaver's Pants",
+        "shoulder": "Archweaver's Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Archweaver for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_spx_spellweaver_chest_60_6",
+        "legs": "m60_spx_spellweaver_legs_60_7",
+        "shoulder": "m60_spx_spellweaver_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "caster",
+        "legs": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_bloodsilk_caster_5": {
+      "name": "Bloodsilk Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Bloodsilk",
+      "lean": "caster",
+      "required_level": 50,
+      "pieces": {
+        "hands": "Bloodsilk Gloves",
+        "legs": "Bloodsilk Leggings",
+        "feet": "Bloodsilk Slippers",
+        "head": "Bloodsilk Hood"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 27
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 50,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Bloodsilk for 50 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_ta_bloodsilk_hands_set",
+        "legs": "p300_ta_bloodsilk_legs",
+        "feet": "p300_ta_bloodsilk_feet",
+        "head": "p300_ta_bloodsilk_head"
+      },
+      "roles": {
+        "hands": "caster",
+        "legs": "caster",
+        "feet": "caster",
+        "head": "caster"
+      }
+    },
+    "craft_darkweave_caster_2": {
+      "name": "Darkweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Darkweave",
+      "lean": "caster",
+      "required_level": 22,
+      "pieces": {
+        "shoulder": "Darkweave Spaulders",
+        "head": "Darkweave Hood",
+        "chest": "Darkweave Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 12
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 22,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Darkweave for 22 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "shoulder": "tai_wool_agint_spaulders",
+        "head": "tai_wool_agint_helm",
+        "chest": "tai_wool_agint_vest"
+      },
+      "roles": {
+        "shoulder": "caster",
+        "head": "caster",
+        "chest": "caster"
+      }
+    },
     "craft_dreamsilk_caster_6": {
       "name": "Dreamsilk Regalia",
       "crafted": true,
       "armor_type": "cloth",
-      "material": "bolt_dreamsilk",
+      "material": "Dreamsilk",
       "lean": "caster",
       "required_level": 60,
       "pieces": {
@@ -53,7 +181,7 @@
       "name": "Dreamsilk Vestments",
       "crafted": true,
       "armor_type": "cloth",
-      "material": "bolt_dreamsilk",
+      "material": "Dreamsilk",
       "lean": "caster",
       "required_level": 60,
       "pieces": {
@@ -97,500 +225,28 @@
         "feet": "caster"
       }
     },
-    "craft_netherweave_caster_3": {
-      "name": "Netherweave Regalia",
+    "craft_emberweave_caster_3": {
+      "name": "Emberweave Regalia",
       "crafted": true,
       "armor_type": "cloth",
-      "material": "bolt_netherweave",
+      "material": "Emberweave",
       "lean": "caster",
-      "required_level": 31,
-      "pieces": {
-        "head": "Netherweave Hood",
-        "shoulder": "Netherweave Mantle",
-        "chest": "Netherweave Robe"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 17
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 31,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Netherweave for 31 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "head": "p300_ta_netherweave_head",
-        "shoulder": "p300_ta_netherweave_shoulder",
-        "chest": "p300_ta_netherweave_chest"
-      },
-      "roles": {
-        "head": "caster",
-        "shoulder": "caster",
-        "chest": "caster"
-      }
-    },
-    "craft_silk_caster_2": {
-      "name": "Silk Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_silk",
-      "lean": "caster",
-      "required_level": 26,
-      "pieces": {
-        "waist": "Silk Belt",
-        "wrist": "Silk Bracers",
-        "hands": "Silk Gloves",
-        "chest": "Silk Robe"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 14
-          }
-        },
-        "3": {
-          "stats": {
-            "crit_chance_spell": 6
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 26,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Silk for 26 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "waist": "tail_silk_belt",
-        "wrist": "tail_silk_bracers",
-        "hands": "tail_silk_gloves",
-        "chest": "tail_silk_robe"
-      },
-      "roles": {
-        "waist": "caster",
-        "wrist": "caster",
-        "hands": "caster",
-        "chest": "caster"
-      }
-    },
-    "craft_darkweave_caster_2": {
-      "name": "Darkweave Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_wool",
-      "lean": "caster",
-      "required_level": 22,
-      "pieces": {
-        "shoulder": "Darkweave Spaulders",
-        "head": "Darkweave Hood",
-        "chest": "Darkweave Robe"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 12
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 22,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Wool for 22 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "shoulder": "tai_wool_agint_spaulders",
-        "head": "tai_wool_agint_helm",
-        "chest": "tai_wool_agint_vest"
-      },
-      "roles": {
-        "shoulder": "caster",
-        "head": "caster",
-        "chest": "caster"
-      }
-    },
-    "craft_bloodtanned_agi_hybrid_5": {
-      "name": "Bloodtanned Garb",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_bloodtanned",
-      "lean": "agi_hybrid",
-      "required_level": 59,
-      "pieces": {
-        "chest": "Bloodtanned Vest",
-        "head": "Bloodtanned Helm",
-        "shoulder": "Bloodtanned Spaulders"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 39
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 10,
-            "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "p300_le_bloodtanned_chest",
-        "head": "p300_le_bloodtanned_head",
-        "shoulder": "p300_le_bloodtanned_shoulder"
-      },
-      "roles": {
-        "chest": "agi_hybrid",
-        "head": "agi_hybrid",
-        "shoulder": "agility"
-      }
-    },
-    "craft_duskfang_agility_5": {
-      "name": "Duskfang Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_duskfang",
-      "lean": "agility",
-      "required_level": 59,
-      "pieces": {
-        "hands": "Duskfang Gloves",
-        "legs": "Duskfang Pants",
-        "waist": "Duskfang Belt",
-        "wrist": "Duskfang Bracers"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 55
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 12
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "p300_le_duskfang_hands",
-        "legs": "p300_le_duskfang_legs",
-        "waist": "p300_le_duskfang_waist",
-        "wrist": "p300_le_duskfang_wrist"
-      },
-      "roles": {
-        "hands": "agi_hybrid",
-        "legs": "agility",
-        "waist": "agility",
-        "wrist": "agility"
-      }
-    },
-    "craft_fiendish_agi_hybrid_3": {
-      "name": "Fiendish Garb",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_fiendish",
-      "lean": "agi_hybrid",
       "required_level": 38,
       "pieces": {
-        "head": "Fiendish Helm",
-        "shoulder": "Fiendish Spaulders",
-        "chest": "Fiendish Vest"
+        "hands": "Emberweave Gloves",
+        "head": "Emberweave Hood",
+        "shoulder": "Emberweave Mantle",
+        "chest": "Emberweave Robe"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 25
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 10,
-            "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
-          }
-        }
-      },
-      "recipes": {
-        "head": "p300_le_fiendish_head",
-        "shoulder": "p300_le_fiendish_shoulder",
-        "chest": "p300_le_fiendish_chest"
-      },
-      "roles": {
-        "head": "agi_hybrid",
-        "shoulder": "agility",
-        "chest": "agi_hybrid"
-      }
-    },
-    "craft_heavy_agility_3": {
-      "name": "Heavy Leather Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_heavy",
-      "lean": "agility",
-      "required_level": 30,
-      "pieces": {
-        "feet": "Heavy Leather Boots",
-        "hands": "Heavy Leather Gloves",
-        "legs": "Heavy Leather Pants",
-        "chest": "Heavy Leather Vest"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 28
+            "spell_power": 20
           }
         },
         "3": {
           "stats": {
-            "hit_rating": 6
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "feet": "lw_heavy_leather_boots",
-        "hands": "lw_heavy_leather_gloves",
-        "legs": "lw_heavy_leather_pants",
-        "chest": "lw_heavy_leather_vest"
-      },
-      "roles": {
-        "feet": "agility",
-        "hands": "agility",
-        "legs": "agility",
-        "chest": "agility"
-      }
-    },
-    "craft_manticore_agility_6": {
-      "name": "Manticore Hide Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
-      "lean": "agility",
-      "required_level": 60,
-      "pieces": {
-        "waist": "Manticore Hide Belt",
-        "feet": "Manticore Hide Boots",
-        "wrist": "Manticore Hide Bracers",
-        "hands": "Manticore Hide Grips"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 56
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 12
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "waist": "m60_manticore_belt",
-        "feet": "m60_manticore_boots",
-        "wrist": "m60_manticore_bracers",
-        "hands": "m60_manticore_grips"
-      },
-      "roles": {
-        "waist": "agility",
-        "feet": "agility",
-        "wrist": "agility",
-        "hands": "agility"
-      }
-    },
-    "craft_manticore_agility_6_2": {
-      "name": "Manticore Hide Gear",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
-      "lean": "agility",
-      "required_level": 60,
-      "pieces": {
-        "head": "Manticore Hide Helm",
-        "legs": "Manticore Hide Leggings",
-        "shoulder": "Manticore Hide Spaulders",
-        "chest": "Manticore Hide Tunic"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 56
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 12
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "head": "m60_manticore_helm",
-        "legs": "m60_manticore_leggings",
-        "shoulder": "m60_manticore_spaulders",
-        "chest": "m60_manticore_tunic"
-      },
-      "roles": {
-        "head": "agility",
-        "legs": "agility",
-        "shoulder": "agility",
-        "chest": "agility"
-      }
-    },
-    "craft_primal_agility_6": {
-      "name": "Primal Tribe Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
-      "lean": "agility",
-      "required_level": 60,
-      "pieces": {
-        "legs": "Primal Tribe Leggings",
-        "shoulder": "Primal Tribe Shoulderpads",
-        "waist": "Primal Tribe Belt"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 56
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "legs": "m60_spx_tribal_legs_60_7",
-        "shoulder": "m60_spx_tribal_shoulder_60_9",
-        "waist": "m60_spx_tribal_waist_60_10"
-      },
-      "roles": {
-        "legs": "agility",
-        "shoulder": "agility",
-        "waist": "agi_hybrid"
-      }
-    },
-    "craft_soulbrand_agi_hybrid_6": {
-      "name": "Soulbrand Garb",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
-      "lean": "agi_hybrid",
-      "required_level": 60,
-      "pieces": {
-        "hands": "Soulbrand Gloves",
-        "shoulder": "Soulbrand Shoulderpads",
-        "waist": "Soulbrand Belt"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 40
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 10,
-            "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "m60_path_le_leather_agi_int_hybrid_hands_60",
-        "shoulder": "m60_path_le_leather_agi_int_hybrid_shoulder_60",
-        "waist": "m60_path_le_leather_agi_int_hybrid_waist_60"
-      },
-      "roles": {
-        "hands": "agi_hybrid",
-        "shoulder": "agi_hybrid",
-        "waist": "agi_hybrid"
-      }
-    },
-    "craft_evergrove_caster_6": {
-      "name": "Evergrove Regalia",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
-      "lean": "caster",
-      "required_level": 60,
-      "pieces": {
-        "chest": "Evergrove Tunic",
-        "feet": "Evergrove Boots",
-        "hands": "Evergrove Gloves",
-        "legs": "Evergrove Leggings"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 32
-          }
-        },
-        "3": {
-          "stats": {
-            "crit_chance_spell": 14
+            "crit_chance_spell": 9
           }
         },
         "4": {
@@ -598,36 +254,264 @@
             "trigger": "on_damage_cast",
             "chance": 8,
             "icd": 4,
-            "damage_flat": 60,
+            "damage_flat": 38,
             "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Manticore for 60 arcane damage."
+            "describe": "Your damaging spells have a chance to loose a spark of Emberweave for 38 arcane damage."
           }
         }
       },
       "recipes": {
-        "chest": "m60_path_le_leather_int_caster_chest_60",
-        "feet": "m60_path_le_leather_int_caster_feet_60",
-        "hands": "m60_path_le_leather_int_caster_hands_60",
-        "legs": "m60_path_le_leather_int_caster_legs_60"
+        "hands": "p300_ta_emberweave_hands_set",
+        "head": "p300_ta_emberweave_head",
+        "shoulder": "p300_ta_emberweave_shoulder",
+        "chest": "p300_ta_emberweave_chest"
+      },
+      "roles": {
+        "hands": "caster",
+        "head": "caster",
+        "shoulder": "caster",
+        "chest": "caster"
+      }
+    },
+    "craft_felcloth_caster_5": {
+      "name": "Felcloth Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Felcloth",
+      "lean": "caster",
+      "required_level": 54,
+      "pieces": {
+        "chest": "Felcloth Robe",
+        "legs": "Felcloth Leggings",
+        "wrist": "Felcloth Cuffs",
+        "hands": "Felcloth Gloves"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 29
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 13
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 54,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Felcloth for 54 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "p300_ta_felcloth_chest",
+        "legs": "p300_ta_felcloth_legs_set",
+        "wrist": "p300_ta_felcloth_wrist",
+        "hands": "p300_ta_felcloth_hands"
       },
       "roles": {
         "chest": "caster",
-        "feet": "caster",
+        "legs": "caster",
+        "wrist": "caster",
+        "hands": "caster"
+      }
+    },
+    "craft_frostweave_caster_3": {
+      "name": "Frostweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Frostweave",
+      "lean": "caster",
+      "required_level": 33,
+      "pieces": {
+        "hands": "Frostweave Gloves",
+        "head": "Frostweave Hood",
+        "waist": "Frostweave Sash",
+        "wrist": "Frostweave Cuffs"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 18
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 8
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 33,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Frostweave for 33 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_ta_frostweave_hands",
+        "head": "p300_ta_frostweave_head_set",
+        "waist": "p300_ta_frostweave_waist",
+        "wrist": "p300_ta_frostweave_wrist_set"
+      },
+      "roles": {
+        "hands": "caster",
+        "head": "caster",
+        "waist": "caster",
+        "wrist": "caster"
+      }
+    },
+    "craft_gloamweave_caster_4": {
+      "name": "Gloamweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Gloamweave",
+      "lean": "caster",
+      "required_level": 46,
+      "pieces": {
+        "chest": "Gloamweave Robe",
+        "hands": "Gloamweave Gloves",
+        "legs": "Gloamweave Pants"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 25
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 46,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Gloamweave for 46 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "spx_shadowweaver_chest_45_0",
+        "hands": "spx_shadowweaver_hands_45_2",
+        "legs": "spx_shadowweaver_legs_45_1"
+      },
+      "roles": {
+        "chest": "caster",
         "hands": "caster",
         "legs": "caster"
       }
     },
-    "craft_lifebinder_healer_6": {
-      "name": "Lifebinder's Raiment",
+    "craft_imperial_healer_5": {
+      "name": "Imperial Silk Raiment",
       "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_manticore",
+      "armor_type": "cloth",
+      "material": "Imperial",
+      "lean": "healer",
+      "required_level": 58,
+      "pieces": {
+        "hands": "Imperial Silk Gloves",
+        "head": "Imperial Silk Hood",
+        "chest": "Imperial Silk Robe",
+        "waist": "Imperial Silk Sash"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 54
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_ta_imperial_silk_hands",
+        "head": "p300_ta_imperial_silk_head_set",
+        "chest": "p300_ta_imperial_silk_chest_set",
+        "waist": "p300_ta_imperial_silk_waist"
+      },
+      "roles": {
+        "hands": "healer",
+        "head": "healer",
+        "chest": "healer",
+        "waist": "healer"
+      }
+    },
+    "craft_moonglow_healer_5": {
+      "name": "Moonglow Raiment",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Moonglow",
+      "lean": "healer",
+      "required_level": 53,
+      "pieces": {
+        "feet": "Moonglow Slippers",
+        "hands": "Moonglow Gloves",
+        "head": "Moonglow Circlet"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 49
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "spx_moonweaver_feet_52_5",
+        "hands": "spx_moonweaver_hands_52_4",
+        "head": "spx_moonweaver_head_52_3"
+      },
+      "roles": {
+        "feet": "healer",
+        "hands": "healer",
+        "head": "healer"
+      }
+    },
+    "craft_moonshadow_healer_6": {
+      "name": "Moonshadow Raiment",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Moonshadow",
       "lean": "healer",
       "required_level": 60,
       "pieces": {
-        "feet": "Lifebinder's Boots",
-        "head": "Lifebinder's Cap",
-        "wrist": "Lifebinder's Bracers"
+        "chest": "Moonshadow Robe",
+        "legs": "Moonshadow Trousers",
+        "shoulder": "Moonshadow Mantle"
       },
       "bonuses": {
         "2": {
@@ -649,21 +533,519 @@
         }
       },
       "recipes": {
-        "feet": "m60_path_le_leather_spi_healer_feet_60",
-        "head": "m60_path_le_leather_spi_healer_head_60",
-        "wrist": "m60_path_le_leather_spi_healer_wrist_60"
+        "chest": "m60_spx_moonweaver_chest_60_6",
+        "legs": "m60_spx_moonweaver_legs_60_7",
+        "shoulder": "m60_spx_moonweaver_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "healer",
+        "legs": "healer",
+        "shoulder": "healer"
+      }
+    },
+    "craft_moonsilk_healer_4": {
+      "name": "Moonsilk Raiment",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Moonsilk",
+      "lean": "healer",
+      "required_level": 41,
+      "pieces": {
+        "feet": "Moonsilk Slippers",
+        "wrist": "Moonsilk Cuffs",
+        "hands": "Moonsilk Gloves",
+        "legs": "Moonsilk Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 38
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 4
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "p300_ta_moonsilk_feet_set",
+        "wrist": "p300_ta_moonsilk_wrist",
+        "hands": "p300_ta_moonsilk_hands",
+        "legs": "p300_ta_moonsilk_legs"
       },
       "roles": {
         "feet": "healer",
-        "head": "healer",
-        "wrist": "healer"
+        "wrist": "healer",
+        "hands": "healer",
+        "legs": "healer"
+      }
+    },
+    "craft_netherweave_caster_3": {
+      "name": "Netherweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Netherweave",
+      "lean": "caster",
+      "required_level": 32,
+      "pieces": {
+        "head": "Netherweave Hood",
+        "shoulder": "Netherweave Mantle",
+        "chest": "Netherweave Robe",
+        "wrist": "Netherweave Cuffs"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 17
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 7
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 32,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Netherweave for 32 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "head": "p300_ta_netherweave_head",
+        "shoulder": "p300_ta_netherweave_shoulder",
+        "chest": "p300_ta_netherweave_chest",
+        "wrist": "p300_ta_netherweave_wrist"
+      },
+      "roles": {
+        "head": "caster",
+        "shoulder": "caster",
+        "chest": "caster",
+        "wrist": "caster"
+      }
+    },
+    "craft_nightshroud_caster_5": {
+      "name": "Nightshroud Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Nightshroud",
+      "lean": "caster",
+      "required_level": 53,
+      "pieces": {
+        "feet": "Nightshroud Slippers",
+        "head": "Nightshroud Cowl",
+        "shoulder": "Nightshroud Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 28
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 53,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Nightshroud for 53 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "spx_shadowweaver_feet_52_5",
+        "head": "spx_shadowweaver_head_52_3",
+        "shoulder": "spx_shadowweaver_shoulder_52_4"
+      },
+      "roles": {
+        "feet": "caster",
+        "head": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_shadowsilk_caster_4": {
+      "name": "Shadowsilk Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Shadowsilk",
+      "lean": "caster",
+      "required_level": 44,
+      "pieces": {
+        "feet": "Shadowsilk Slippers",
+        "hands": "Shadowsilk Gloves",
+        "head": "Shadowsilk Hood",
+        "shoulder": "Shadowsilk Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 23
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 10
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 44,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Shadowsilk for 44 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "p300_ta_shadowsilk_feet",
+        "hands": "p300_ta_shadowsilk_hands_set",
+        "head": "p300_ta_shadowsilk_head",
+        "shoulder": "p300_ta_shadowsilk_shoulder"
+      },
+      "roles": {
+        "feet": "caster",
+        "hands": "caster",
+        "head": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_silk_caster_2": {
+      "name": "Silk Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Silk",
+      "lean": "caster",
+      "required_level": 27,
+      "pieces": {
+        "waist": "Silk Belt",
+        "wrist": "Silk Bracers",
+        "chest": "Silk Robe",
+        "head": "Silk Hood"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 14
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 27,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Silk for 27 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "waist": "tail_silk_belt",
+        "wrist": "tail_silk_bracers",
+        "chest": "tail_silk_robe",
+        "head": "tail_silk_hood"
+      },
+      "roles": {
+        "waist": "caster",
+        "wrist": "caster",
+        "chest": "caster",
+        "head": "caster"
+      }
+    },
+    "craft_soulcloth_caster_5": {
+      "name": "Soulcloth Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Soulcloth",
+      "lean": "caster",
+      "required_level": 55,
+      "pieces": {
+        "waist": "Soulcloth Sash",
+        "hands": "Soulcloth Gloves",
+        "legs": "Soulcloth Leggings",
+        "feet": "Soulcloth Slippers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 29
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 13
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 55,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Soulcloth for 55 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "waist": "p300_ta_soulcloth_waist",
+        "hands": "p300_ta_soulcloth_hands_set",
+        "legs": "p300_ta_soulcloth_legs",
+        "feet": "p300_ta_soulcloth_feet"
+      },
+      "roles": {
+        "waist": "caster",
+        "hands": "caster",
+        "legs": "caster",
+        "feet": "caster"
+      }
+    },
+    "craft_soulthread_caster_3": {
+      "name": "Soulthread Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Soulthread",
+      "lean": "caster",
+      "required_level": 38,
+      "pieces": {
+        "shoulder": "Soulthread Spaulders",
+        "head": "Soulthread Hood",
+        "chest": "Soulthread Robe"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 20
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 38,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Soulthread for 38 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "shoulder": "tai_silk_agint_spaulders",
+        "head": "tai_silk_agint_helm",
+        "chest": "tai_silk_agint_vest"
+      },
+      "roles": {
+        "shoulder": "caster",
+        "head": "caster",
+        "chest": "caster"
+      }
+    },
+    "craft_starweave_caster_4": {
+      "name": "Starweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Starweave",
+      "lean": "caster",
+      "required_level": 47,
+      "pieces": {
+        "chest": "Starweave Robe",
+        "hands": "Starweave Gloves",
+        "waist": "Starweave Sash"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 25
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 47,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Starweave for 47 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "p300_ta_starweave_chest",
+        "hands": "p300_ta_starweave_hands",
+        "waist": "p300_ta_starweave_waist"
+      },
+      "roles": {
+        "chest": "caster",
+        "hands": "caster",
+        "waist": "caster"
+      }
+    },
+    "craft_umbral_caster_6": {
+      "name": "Umbral Shadoweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Umbral",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Umbral Shadoweave Robe",
+        "legs": "Umbral Shadoweave Pants",
+        "shoulder": "Umbral Shadoweave Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Umbral for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_spx_shadowweaver_chest_60_6",
+        "legs": "m60_spx_shadowweaver_legs_60_7",
+        "shoulder": "m60_spx_shadowweaver_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "caster",
+        "legs": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_voidweave_caster_5": {
+      "name": "Voidweave Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Voidweave",
+      "lean": "caster",
+      "required_level": 59,
+      "pieces": {
+        "chest": "Voidweave Robe",
+        "head": "Voidweave Hood",
+        "legs": "Voidweave Leggings",
+        "shoulder": "Voidweave Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 31
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 59,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Voidweave for 59 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "p300_ta_voidweave_chest",
+        "head": "p300_ta_voidweave_head",
+        "legs": "p300_ta_voidweave_legs_set",
+        "shoulder": "p300_ta_voidweave_shoulder"
+      },
+      "roles": {
+        "chest": "caster",
+        "head": "caster",
+        "legs": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_windwool_caster_5": {
+      "name": "Windwool Regalia",
+      "crafted": true,
+      "armor_type": "cloth",
+      "material": "Windwool",
+      "lean": "caster",
+      "required_level": 56,
+      "pieces": {
+        "head": "Windwool Hood",
+        "legs": "Windwool Leggings",
+        "hands": "Windwool Gloves",
+        "shoulder": "Windwool Mantle"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 30
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 13
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 56,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Windwool for 56 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "head": "p300_ta_windwool_head",
+        "legs": "p300_ta_windwool_legs_set",
+        "hands": "p300_ta_windwool_hands_set",
+        "shoulder": "p300_ta_windwool_shoulder"
+      },
+      "roles": {
+        "head": "caster",
+        "legs": "caster",
+        "hands": "caster",
+        "shoulder": "caster"
       }
     },
     "craft_bloodhorn_strength_6": {
       "name": "Bloodhorn Battlegear",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_manticore",
+      "material": "Bloodhorn",
       "lean": "strength",
       "required_level": 60,
       "pieces": {
@@ -715,31 +1097,25 @@
         "waist": "strength"
       }
     },
-    "craft_medium_agility_2": {
-      "name": "Medium Leather Harness",
+    "craft_bloodtanned_agility_5": {
+      "name": "Bloodtanned Harness",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_medium",
+      "material": "Bloodtanned",
       "lean": "agility",
-      "required_level": 22,
+      "required_level": 59,
       "pieces": {
-        "legs": "Medium Leather Pants",
-        "chest": "Medium Leather Vest",
-        "head": "Medium Leather Helm",
-        "shoulder": "Medium Leather Spaulders"
+        "chest": "Bloodtanned Vest",
+        "head": "Bloodtanned Helm",
+        "shoulder": "Bloodtanned Spaulders"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 21
+            "attack_power": 55
           }
         },
         "3": {
-          "stats": {
-            "hit_rating": 4
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_crit",
             "chance": 10,
@@ -750,40 +1126,77 @@
         }
       },
       "recipes": {
-        "legs": "lw_medium_leather_pants",
-        "chest": "lw_medium_leather_vest",
-        "head": "lw_medium_leather_helm",
-        "shoulder": "lw_medium_leather_shoulders"
+        "chest": "p300_le_bloodtanned_chest",
+        "head": "p300_le_bloodtanned_head",
+        "shoulder": "p300_le_bloodtanned_shoulder"
       },
       "roles": {
-        "legs": "agility",
         "chest": "agility",
         "head": "agility",
         "shoulder": "agility"
       }
     },
-    "craft_pristine_agility_4": {
-      "name": "Pristine Harness",
+    "craft_bonecharm_agility_2": {
+      "name": "Bonecharm Harness",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_pristine",
+      "material": "Bonecharm",
       "lean": "agility",
-      "required_level": 48,
+      "required_level": 26,
       "pieces": {
-        "chest": "Pristine Vest",
-        "wrist": "Pristine Bracers",
-        "hands": "Pristine Gloves",
-        "waist": "Pristine Belt"
+        "chest": "Bonecharm Tunic",
+        "feet": "Bonecharm Boots",
+        "shoulder": "Bonecharm Shoulderpads"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 45
+            "attack_power": 24
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "path_le_leather_agi_int_hybrid_chest_26",
+        "feet": "path_le_leather_agi_int_hybrid_feet_26",
+        "shoulder": "path_le_leather_agi_int_hybrid_shoulder_26"
+      },
+      "roles": {
+        "chest": "agility",
+        "feet": "agi_hybrid",
+        "shoulder": "agility"
+      }
+    },
+    "craft_duskfang_agility_5": {
+      "name": "Duskfang Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Duskfang",
+      "lean": "agility",
+      "required_level": 59,
+      "pieces": {
+        "hands": "Duskfang Gloves",
+        "legs": "Duskfang Pants",
+        "waist": "Duskfang Belt",
+        "wrist": "Duskfang Bracers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 55
           }
         },
         "3": {
           "stats": {
-            "hit_rating": 10
+            "hit_rating": 12
           }
         },
         "4": {
@@ -797,101 +1210,71 @@
         }
       },
       "recipes": {
-        "chest": "p300_le_pristine_chest",
-        "wrist": "p300_le_pristine_wrist",
-        "hands": "p300_le_pristine_hands",
-        "waist": "p300_le_pristine_waist"
+        "hands": "p300_le_duskfang_hands",
+        "legs": "p300_le_duskfang_legs",
+        "waist": "p300_le_duskfang_waist",
+        "wrist": "p300_le_duskfang_wrist"
       },
       "roles": {
-        "chest": "agility",
-        "wrist": "agi_hybrid",
         "hands": "agility",
-        "waist": "agility"
-      }
-    },
-    "craft_rugged_agility_4": {
-      "name": "Rugged Leather Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_rugged",
-      "lean": "agility",
-      "required_level": 40,
-      "pieces": {
-        "feet": "Rugged Leather Boots",
-        "hands": "Rugged Leather Gloves",
-        "legs": "Rugged Leather Pants"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 37
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "feet": "lw_rugged_leather_boots",
-        "hands": "lw_rugged_leather_gloves",
-        "legs": "lw_rugged_leather_pants"
-      },
-      "roles": {
-        "feet": "agility",
-        "hands": "agility",
-        "legs": "agility"
-      }
-    },
-    "craft_savage_agility_5": {
-      "name": "Savage Harness",
-      "crafted": true,
-      "armor_type": "leather",
-      "material": "leather_savage",
-      "lean": "agility",
-      "required_level": 51,
-      "pieces": {
-        "legs": "Savage Pants",
-        "feet": "Savage Boots",
-        "head": "Savage Helm"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 48
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "legs": "p300_le_savage_legs",
-        "feet": "p300_le_savage_feet",
-        "head": "p300_le_savage_head"
-      },
-      "roles": {
         "legs": "agility",
-        "feet": "agi_hybrid",
-        "head": "agility"
+        "waist": "agility",
+        "wrist": "agility"
+      }
+    },
+    "craft_evergrove_caster_6": {
+      "name": "Evergrove Regalia",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Evergrove",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Evergrove Tunic",
+        "feet": "Evergrove Boots",
+        "hands": "Evergrove Gloves",
+        "legs": "Evergrove Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Evergrove for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_path_le_leather_int_caster_chest_60",
+        "feet": "m60_path_le_leather_int_caster_feet_60",
+        "hands": "m60_path_le_leather_int_caster_hands_60",
+        "legs": "m60_path_le_leather_int_caster_legs_60"
+      },
+      "roles": {
+        "chest": "caster",
+        "feet": "caster",
+        "hands": "caster",
+        "legs": "caster"
       }
     },
     "craft_felbrand_agi_hybrid_3": {
       "name": "Felbrand Garb",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_thick",
+      "material": "Felbrand",
       "lean": "agi_hybrid",
       "required_level": 36,
       "pieces": {
@@ -934,11 +1317,483 @@
         "head": "agi_hybrid"
       }
     },
+    "craft_fiendish_agility_3": {
+      "name": "Fiendish Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Fiendish",
+      "lean": "agility",
+      "required_level": 38,
+      "pieces": {
+        "head": "Fiendish Helm",
+        "shoulder": "Fiendish Spaulders",
+        "chest": "Fiendish Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 35
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "head": "p300_le_fiendish_head",
+        "shoulder": "p300_le_fiendish_shoulder",
+        "chest": "p300_le_fiendish_chest"
+      },
+      "roles": {
+        "head": "agility",
+        "shoulder": "agility",
+        "chest": "agility"
+      }
+    },
+    "craft_heavy_agi_hybrid_2": {
+      "name": "Heavy Leather Garb",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Heavy",
+      "lean": "agi_hybrid",
+      "required_level": 29,
+      "pieces": {
+        "feet": "Heavy Leather Boots",
+        "hands": "Heavy Leather Gloves",
+        "legs": "Heavy Leather Pants"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 19
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "lw_heavy_leather_boots",
+        "hands": "lw_heavy_leather_gloves",
+        "legs": "lw_heavy_leather_pants"
+      },
+      "roles": {
+        "feet": "agility",
+        "hands": "agi_hybrid",
+        "legs": "agi_hybrid"
+      }
+    },
+    "craft_hexwarden_agi_hybrid_4": {
+      "name": "Hexwarden's Garb",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Hexwarden",
+      "lean": "agi_hybrid",
+      "required_level": 46,
+      "pieces": {
+        "hands": "Hexwarden's Gloves",
+        "head": "Hexwarden's Cap",
+        "legs": "Hexwarden's Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 31
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "path_le_leather_agi_int_hybrid_hands_46",
+        "head": "path_le_leather_agi_int_hybrid_head_46",
+        "legs": "path_le_leather_agi_int_hybrid_legs_46"
+      },
+      "roles": {
+        "hands": "agi_hybrid",
+        "head": "agility",
+        "legs": "agi_hybrid"
+      }
+    },
+    "craft_lifebinder_healer_6": {
+      "name": "Lifebinder's Raiment",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Lifebinder",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "feet": "Lifebinder's Boots",
+        "head": "Lifebinder's Cap",
+        "wrist": "Lifebinder's Bracers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "m60_path_le_leather_spi_healer_feet_60",
+        "head": "m60_path_le_leather_spi_healer_head_60",
+        "wrist": "m60_path_le_leather_spi_healer_wrist_60"
+      },
+      "roles": {
+        "feet": "healer",
+        "head": "healer",
+        "wrist": "healer"
+      }
+    },
+    "craft_manticore_agility_6": {
+      "name": "Manticore Hide Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Manticore",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "waist": "Manticore Hide Belt",
+        "feet": "Manticore Hide Boots",
+        "wrist": "Manticore Hide Bracers",
+        "hands": "Manticore Hide Grips"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "waist": "m60_manticore_belt",
+        "feet": "m60_manticore_boots",
+        "wrist": "m60_manticore_bracers",
+        "hands": "m60_manticore_grips"
+      },
+      "roles": {
+        "waist": "agility",
+        "feet": "agility",
+        "wrist": "agility",
+        "hands": "agility"
+      }
+    },
+    "craft_manticore_agility_6_2": {
+      "name": "Manticore Hide Gear",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Manticore",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "head": "Manticore Hide Helm",
+        "legs": "Manticore Hide Leggings",
+        "shoulder": "Manticore Hide Spaulders",
+        "chest": "Manticore Hide Tunic"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "head": "m60_manticore_helm",
+        "legs": "m60_manticore_leggings",
+        "shoulder": "m60_manticore_spaulders",
+        "chest": "m60_manticore_tunic"
+      },
+      "roles": {
+        "head": "agility",
+        "legs": "agility",
+        "shoulder": "agility",
+        "chest": "agility"
+      }
+    },
+    "craft_medium_agility_2": {
+      "name": "Medium Leather Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Medium",
+      "lean": "agility",
+      "required_level": 22,
+      "pieces": {
+        "legs": "Medium Leather Pants",
+        "chest": "Medium Leather Vest",
+        "head": "Medium Leather Helm",
+        "shoulder": "Medium Leather Spaulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 21
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 4
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "legs": "lw_medium_leather_pants",
+        "chest": "lw_medium_leather_vest",
+        "head": "lw_medium_leather_helm",
+        "shoulder": "lw_medium_leather_shoulders"
+      },
+      "roles": {
+        "legs": "agility",
+        "chest": "agility",
+        "head": "agility",
+        "shoulder": "agility"
+      }
+    },
+    "craft_primal_agility_6": {
+      "name": "Primal Tribe Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Primal",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Primal Tribe Tunic",
+        "legs": "Primal Tribe Leggings",
+        "shoulder": "Primal Tribe Shoulderpads",
+        "waist": "Primal Tribe Belt"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_spx_tribal_chest_60_6",
+        "legs": "m60_spx_tribal_legs_60_7",
+        "shoulder": "m60_spx_tribal_shoulder_60_9",
+        "waist": "m60_spx_tribal_waist_60_10"
+      },
+      "roles": {
+        "chest": "agility",
+        "legs": "agility",
+        "shoulder": "agility",
+        "waist": "agi_hybrid"
+      }
+    },
+    "craft_pristine_agility_4": {
+      "name": "Pristine Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Pristine",
+      "lean": "agility",
+      "required_level": 48,
+      "pieces": {
+        "chest": "Pristine Vest",
+        "wrist": "Pristine Bracers",
+        "hands": "Pristine Gloves",
+        "waist": "Pristine Belt"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 45
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 10
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "p300_le_pristine_chest",
+        "wrist": "p300_le_pristine_wrist",
+        "hands": "p300_le_pristine_hands",
+        "waist": "p300_le_pristine_waist"
+      },
+      "roles": {
+        "chest": "agility",
+        "wrist": "agility",
+        "hands": "agility",
+        "waist": "agility"
+      }
+    },
+    "craft_savage_agility_5": {
+      "name": "Savage Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Savage",
+      "lean": "agility",
+      "required_level": 51,
+      "pieces": {
+        "legs": "Savage Pants",
+        "feet": "Savage Boots",
+        "head": "Savage Helm"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 48
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "legs": "p300_le_savage_legs",
+        "feet": "p300_le_savage_feet",
+        "head": "p300_le_savage_head"
+      },
+      "roles": {
+        "legs": "agility",
+        "feet": "agility",
+        "head": "agility"
+      }
+    },
+    "craft_soulbrand_agi_hybrid_6": {
+      "name": "Soulbrand Garb",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Soulbrand",
+      "lean": "agi_hybrid",
+      "required_level": 60,
+      "pieces": {
+        "hands": "Soulbrand Gloves",
+        "shoulder": "Soulbrand Shoulderpads",
+        "waist": "Soulbrand Belt"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 40
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "m60_path_le_leather_agi_int_hybrid_hands_60",
+        "shoulder": "m60_path_le_leather_agi_int_hybrid_shoulder_60",
+        "waist": "m60_path_le_leather_agi_int_hybrid_waist_60"
+      },
+      "roles": {
+        "hands": "agi_hybrid",
+        "shoulder": "agi_hybrid",
+        "waist": "agi_hybrid"
+      }
+    },
     "craft_thick_agility_3": {
       "name": "Thick Leather Harness",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_thick",
+      "material": "Thick",
       "lean": "agility",
       "required_level": 33,
       "pieces": {
@@ -985,13 +1840,12 @@
       "name": "Thick Harness",
       "crafted": true,
       "armor_type": "leather",
-      "material": "leather_thick",
+      "material": "Thick",
       "lean": "agility",
       "required_level": 42,
       "pieces": {
         "wrist": "Thick Bracers",
         "hands": "Thick Gloves",
-        "waist": "Thick Belt",
         "legs": "Thick Pants"
       },
       "bonuses": {
@@ -1001,11 +1855,6 @@
           }
         },
         "3": {
-          "stats": {
-            "hit_rating": 8
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_crit",
             "chance": 10,
@@ -1018,22 +1867,107 @@
       "recipes": {
         "wrist": "p300_le_thick_wrist",
         "hands": "p300_le_thick_hands",
-        "waist": "p300_le_thick_waist",
         "legs": "p300_le_thick_legs"
       },
       "roles": {
-        "wrist": "agility",
-        "hands": "agi_hybrid",
-        "waist": "agility",
-        "legs": "agi_hybrid"
+        "wrist": "agi_hybrid",
+        "hands": "agility",
+        "legs": "agility"
       }
     },
-    "craft_ashen_agi_hybrid_5": {
-      "name": "Ashen Steel Garb",
+    "craft_totemhide_agility_4": {
+      "name": "Totemhide Harness",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Totemhide",
+      "lean": "agility",
+      "required_level": 46,
+      "pieces": {
+        "chest": "Totemhide Tunic",
+        "hands": "Totemhide Gloves",
+        "legs": "Totemhide Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 43
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "spx_tribal_chest_45_0",
+        "hands": "spx_tribal_hands_45_2",
+        "legs": "spx_tribal_legs_45_1"
+      },
+      "roles": {
+        "chest": "agility",
+        "hands": "agility",
+        "legs": "agility"
+      }
+    },
+    "craft_warbrand_strength_4": {
+      "name": "Warbrand Battlegear",
+      "crafted": true,
+      "armor_type": "leather",
+      "material": "Warbrand",
+      "lean": "strength",
+      "required_level": 46,
+      "pieces": {
+        "hands": "Warbrand Gloves",
+        "head": "Warbrand Cap",
+        "legs": "Warbrand Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 43
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "cs_craft_warbrand_strength_4",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 12,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "path_le_leather_str_physical_hands_46",
+        "head": "path_le_leather_str_physical_head_46",
+        "legs": "path_le_leather_str_physical_legs_46"
+      },
+      "roles": {
+        "hands": "strength",
+        "head": "strength",
+        "legs": "strength"
+      }
+    },
+    "craft_ashen_agility_5": {
+      "name": "Ashen Steel Harness",
       "crafted": true,
       "armor_type": "mail",
-      "material": "bar_ashen_steel",
-      "lean": "agi_hybrid",
+      "material": "Ashen",
+      "lean": "agility",
       "required_level": 54,
       "pieces": {
         "shoulder": "Ashen Steel Spaulders",
@@ -1043,7 +1977,132 @@
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 36
+            "attack_power": 50
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "shoulder": "bs300_ashen_steel_shoulder",
+        "chest": "bs300_ashen_steel_chest",
+        "wrist": "bs300_ashen_steel_wrist"
+      },
+      "roles": {
+        "shoulder": "agi_hybrid",
+        "chest": "agility",
+        "wrist": "agility"
+      }
+    },
+    "craft_bronze_agility_2": {
+      "name": "Bronze Harness",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Bronze",
+      "lean": "agility",
+      "required_level": 21,
+      "pieces": {
+        "chest": "Bronze Vein Hauberk",
+        "hands": "Bronze Hunter's Gauntlets",
+        "wrist": "Bronze Vein Wristguards"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 20
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "bs300_bronze_vein_chest",
+        "hands": "bs_bronze_hunter_gauntlets",
+        "wrist": "bs300_bronze_vein_wrist"
+      },
+      "roles": {
+        "chest": "agility",
+        "hands": "agility",
+        "wrist": "agility"
+      }
+    },
+    "craft_deepearth_agi_hybrid_4": {
+      "name": "Deepearth Garb",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Deepearth",
+      "lean": "agi_hybrid",
+      "required_level": 46,
+      "pieces": {
+        "head": "Deepearth Coif",
+        "shoulder": "Deepearth Spaulders",
+        "chest": "Deepearth Hauberk",
+        "wrist": "Deepearth Wristguards"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 31
+          }
+        },
+        "3": {
+          "stats": {
+            "intellect": 9
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "head": "bs300_deepearth_head",
+        "shoulder": "bs300_deepearth_shoulder",
+        "chest": "bs300_deepearth_chest",
+        "wrist": "bs300_deepearth_wrist"
+      },
+      "roles": {
+        "head": "agi_hybrid",
+        "shoulder": "agility",
+        "chest": "agility",
+        "wrist": "agi_hybrid"
+      }
+    },
+    "craft_detonator_agi_hybrid_6": {
+      "name": "Detonator's Garb",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Detonator",
+      "lean": "agi_hybrid",
+      "required_level": 60,
+      "pieces": {
+        "hands": "Detonator's Gloves",
+        "shoulder": "Detonator's Spaulders",
+        "waist": "Detonator's Belt"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 40
           }
         },
         "3": {
@@ -1057,21 +2116,306 @@
         }
       },
       "recipes": {
-        "shoulder": "bs300_ashen_steel_shoulder",
-        "chest": "bs300_ashen_steel_chest",
-        "wrist": "bs300_ashen_steel_wrist"
+        "hands": "m60_path_le_mail_agi_int_hybrid_hands_60",
+        "shoulder": "m60_path_le_mail_agi_int_hybrid_shoulder_60",
+        "waist": "m60_path_le_mail_agi_int_hybrid_waist_60"
       },
       "roles": {
+        "hands": "agi_hybrid",
         "shoulder": "agi_hybrid",
-        "chest": "agi_hybrid",
+        "waist": "agi_hybrid"
+      }
+    },
+    "craft_dragonscale_agility_6": {
+      "name": "Dragonscale Harness",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Dragonscale",
+      "lean": "agility",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Dragonscale Hauberk",
+        "legs": "Dragonscale Leggings",
+        "shoulder": "Dragonscale Spaulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 56
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_spx_scaleworker_chest_60_6",
+        "legs": "m60_spx_scaleworker_legs_60_7",
+        "shoulder": "m60_spx_scaleworker_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "agility",
+        "legs": "agility",
+        "shoulder": "agi_hybrid"
+      }
+    },
+    "craft_drakehide_agility_5": {
+      "name": "Drakehide Harness",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Drakehide",
+      "lean": "agility",
+      "required_level": 53,
+      "pieces": {
+        "feet": "Drakehide Greaves",
+        "head": "Drakehide Coif",
+        "shoulder": "Drakehide Spaulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 49
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "spx_scaleworker_feet_52_4",
+        "head": "spx_scaleworker_head_52_3",
+        "shoulder": "spx_scaleworker_shoulder_52_5"
+      },
+      "roles": {
+        "feet": "agility",
+        "head": "agi_hybrid",
+        "shoulder": "agility"
+      }
+    },
+    "craft_dredged_healer_3": {
+      "name": "Dredged Raiment",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Dredged",
+      "lean": "healer",
+      "required_level": 35,
+      "pieces": {
+        "hands": "Dredged Gloves",
+        "waist": "Dredged Belt",
+        "legs": "Dredged Pants",
+        "feet": "Dredged Boots"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 33
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 4
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_le_dredged_hands",
+        "waist": "p300_le_dredged_waist",
+        "legs": "p300_le_dredged_legs",
+        "feet": "p300_le_dredged_feet"
+      },
+      "roles": {
+        "hands": "healer",
+        "waist": "healer",
+        "legs": "healer",
+        "feet": "healer"
+      }
+    },
+    "craft_earthbound_str_hybrid_2": {
+      "name": "Earthbound Mail Warplate",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Earthbound",
+      "lean": "str_hybrid",
+      "required_level": 28,
+      "pieces": {
+        "feet": "Earthbound Mail Boots",
+        "head": "Earthbound Mail Helm",
+        "chest": "Earthbound Mail Vest"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 19
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "lw_heavy_stint_mail_boots",
+        "head": "lw_heavy_stint_mail_helm",
+        "chest": "lw_heavy_stint_mail_vest"
+      },
+      "roles": {
+        "feet": "str_hybrid",
+        "head": "str_hybrid",
+        "chest": "str_hybrid"
+      }
+    },
+    "craft_frostscale_caster_5": {
+      "name": "Frostscale Regalia",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Frostscale",
+      "lean": "caster",
+      "required_level": 59,
+      "pieces": {
+        "feet": "Frostscale Boots",
+        "head": "Frostscale Helm",
+        "shoulder": "Frostscale Spaulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 31
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 59,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Frostscale for 59 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "p300_le_frostscale_feet",
+        "head": "p300_le_frostscale_head",
+        "shoulder": "p300_le_frostscale_shoulder"
+      },
+      "roles": {
+        "feet": "caster",
+        "head": "caster",
+        "shoulder": "caster"
+      }
+    },
+    "craft_heavy_agi_hybrid_3": {
+      "name": "Heavy Garb",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Heavy",
+      "lean": "agi_hybrid",
+      "required_level": 32,
+      "pieces": {
+        "head": "Heavy Helm",
+        "shoulder": "Heavy Spaulders",
+        "wrist": "Heavy Bracers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 21
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "head": "p300_le_heavy_head",
+        "shoulder": "p300_le_heavy_shoulder",
+        "wrist": "p300_le_heavy_wrist"
+      },
+      "roles": {
+        "head": "agi_hybrid",
+        "shoulder": "agility",
         "wrist": "agi_hybrid"
+      }
+    },
+    "craft_hydra_agility_4": {
+      "name": "Hydra Harness",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Hydra",
+      "lean": "agility",
+      "required_level": 45,
+      "pieces": {
+        "feet": "Hydra Boots",
+        "head": "Hydra Helm",
+        "shoulder": "Hydra Spaulders"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 42
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_crit",
+            "chance": 10,
+            "icd": 5,
+            "extra_attack": true,
+            "describe": "Your critical strikes have a chance to grant a free attack at once."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "p300_le_hydra_feet",
+        "head": "p300_le_hydra_head",
+        "shoulder": "p300_le_hydra_shoulder"
+      },
+      "roles": {
+        "feet": "agility",
+        "head": "agility",
+        "shoulder": "agi_hybrid"
       }
     },
     "craft_iron_agility_3": {
       "name": "Iron Scale Harness",
       "crafted": true,
       "armor_type": "mail",
-      "material": "bar_bronze",
+      "material": "Iron",
       "lean": "agility",
       "required_level": 33,
       "pieces": {
@@ -1114,28 +2458,28 @@
         "legs": "agility"
       }
     },
-    "craft_deepearth_agi_hybrid_4": {
-      "name": "Deepearth Garb",
+    "craft_ironweave_str_hybrid_2": {
+      "name": "Ironweave Mail Warplate",
       "crafted": true,
       "armor_type": "mail",
-      "material": "bar_deepearth",
-      "lean": "agi_hybrid",
-      "required_level": 46,
+      "material": "Ironweave",
+      "lean": "str_hybrid",
+      "required_level": 28,
       "pieces": {
-        "head": "Deepearth Coif",
-        "shoulder": "Deepearth Spaulders",
-        "chest": "Deepearth Hauberk",
-        "wrist": "Deepearth Wristguards"
+        "feet": "Ironweave Mail Boots",
+        "waist": "Ironweave Mail Belt",
+        "hands": "Ironweave Mail Gloves",
+        "head": "Ironweave Mail Helm"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 31
+            "attack_power": 19
           }
         },
         "3": {
           "stats": {
-            "intellect": 9
+            "intellect": 6
           }
         },
         "4": {
@@ -1149,110 +2493,27 @@
         }
       },
       "recipes": {
-        "head": "bs300_deepearth_head",
-        "shoulder": "bs300_deepearth_shoulder",
-        "chest": "bs300_deepearth_chest",
-        "wrist": "bs300_deepearth_wrist"
+        "feet": "lw_heavy_int_mail_boots",
+        "waist": "lw_heavy_int_mail_belt",
+        "hands": "lw_heavy_int_mail_gloves",
+        "head": "lw_heavy_int_mail_helm"
       },
       "roles": {
-        "head": "agi_hybrid",
-        "shoulder": "agi_hybrid",
-        "chest": "agility",
-        "wrist": "agi_hybrid"
-      }
-    },
-    "craft_wavecaller_healer_4": {
-      "name": "Wavecaller's Raiment",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "bar_deepearth",
-      "lean": "healer",
-      "required_level": 46,
-      "pieces": {
-        "chest": "Wavecaller's Hauberk",
-        "head": "Wavecaller's Coif",
-        "legs": "Wavecaller's Leggings"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "healing_power": 43
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_heal_cast",
-            "chance": 10,
-            "icd": 3,
-            "splash_heal": {
-              "pct": 0.2,
-              "max_targets": 1
-            },
-            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "path_bl_mail_spi_healer_chest_46",
-        "head": "path_bl_mail_spi_healer_head_46",
-        "legs": "path_bl_mail_spi_healer_legs_46"
-      },
-      "roles": {
-        "chest": "healer",
-        "head": "healer",
-        "legs": "healer"
-      }
-    },
-    "craft_tidemother_healer_6": {
-      "name": "Tidemother's Raiment",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "bar_frostforged_silver",
-      "lean": "healer",
-      "required_level": 60,
-      "pieces": {
-        "hands": "Tidemother's Gloves",
-        "head": "Tidemother's Coif",
-        "wrist": "Tidemother's Bracers"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "healing_power": 56
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_heal_cast",
-            "chance": 10,
-            "icd": 3,
-            "splash_heal": {
-              "pct": 0.2,
-              "max_targets": 1
-            },
-            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "m60_path_bl_mail_spi_healer_hands_60",
-        "head": "m60_path_bl_mail_spi_healer_head_60",
-        "wrist": "m60_path_bl_mail_spi_healer_wrist_60"
-      },
-      "roles": {
-        "hands": "healer",
-        "head": "healer",
-        "wrist": "healer"
+        "feet": "strength",
+        "waist": "str_hybrid",
+        "hands": "str_hybrid",
+        "head": "str_hybrid"
       }
     },
     "craft_living_healer_2": {
       "name": "Living Copper Raiment",
       "crafted": true,
       "armor_type": "mail",
-      "material": "bar_living_copper",
+      "material": "Living",
       "lean": "healer",
       "required_level": 25,
       "pieces": {
+        "hands": "Living Copper Grips",
         "waist": "Living Copper Belt",
         "legs": "Living Copper Leggings",
         "feet": "Living Copper Boots"
@@ -1264,6 +2525,11 @@
           }
         },
         "3": {
+          "stats": {
+            "mp5": 2
+          }
+        },
+        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1277,315 +2543,23 @@
         }
       },
       "recipes": {
+        "hands": "bs300_living_copper_hands",
         "waist": "bs300_living_copper_waist",
         "legs": "bs300_living_copper_legs",
         "feet": "bs300_living_copper_feet"
       },
       "roles": {
+        "hands": "healer",
         "waist": "healer",
         "legs": "healer",
         "feet": "healer"
-      }
-    },
-    "craft_verdant_caster_3": {
-      "name": "Verdant Iron Regalia",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "bar_verdant_iron",
-      "lean": "caster",
-      "required_level": 34,
-      "pieces": {
-        "hands": "Verdant Iron Grips",
-        "waist": "Verdant Iron Belt",
-        "legs": "Verdant Iron Leggings"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 18
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 34,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Verdant Iron for 34 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "bs300_verdant_iron_hands",
-        "waist": "bs300_verdant_iron_waist",
-        "legs": "bs300_verdant_iron_legs"
-      },
-      "roles": {
-        "hands": "caster",
-        "waist": "caster",
-        "legs": "caster"
-      }
-    },
-    "craft_dredged_healer_3": {
-      "name": "Dredged Raiment",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_dredged",
-      "lean": "healer",
-      "required_level": 35,
-      "pieces": {
-        "waist": "Dredged Belt",
-        "legs": "Dredged Pants",
-        "feet": "Dredged Boots"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "healing_power": 33
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_heal_cast",
-            "chance": 10,
-            "icd": 3,
-            "splash_heal": {
-              "pct": 0.2,
-              "max_targets": 1
-            },
-            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
-          }
-        }
-      },
-      "recipes": {
-        "waist": "p300_le_dredged_waist",
-        "legs": "p300_le_dredged_legs",
-        "feet": "p300_le_dredged_feet"
-      },
-      "roles": {
-        "waist": "healer",
-        "legs": "healer",
-        "feet": "healer"
-      }
-    },
-    "craft_emberscale_agility_5": {
-      "name": "Emberscale Harness",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_emberscale",
-      "lean": "agility",
-      "required_level": 59,
-      "pieces": {
-        "head": "Emberscale Helm",
-        "shoulder": "Emberscale Spaulders",
-        "chest": "Emberscale Vest",
-        "wrist": "Emberscale Bracers"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 55
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 12
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "head": "p300_le_emberscale_head",
-        "shoulder": "p300_le_emberscale_shoulder",
-        "chest": "p300_le_emberscale_chest",
-        "wrist": "p300_le_emberscale_wrist"
-      },
-      "roles": {
-        "head": "agility",
-        "shoulder": "agi_hybrid",
-        "chest": "agility",
-        "wrist": "agi_hybrid"
-      }
-    },
-    "craft_frostscale_caster_5": {
-      "name": "Frostscale Regalia",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_frostscale",
-      "lean": "caster",
-      "required_level": 59,
-      "pieces": {
-        "feet": "Frostscale Boots",
-        "head": "Frostscale Helm",
-        "shoulder": "Frostscale Spaulders"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 31
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 59,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Frostscale for 59 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "feet": "p300_le_frostscale_feet",
-        "head": "p300_le_frostscale_head",
-        "shoulder": "p300_le_frostscale_shoulder"
-      },
-      "roles": {
-        "feet": "caster",
-        "head": "caster",
-        "shoulder": "caster"
-      }
-    },
-    "craft_heavy_agility_3_2": {
-      "name": "Heavy Harness",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_heavy",
-      "lean": "agility",
-      "required_level": 32,
-      "pieces": {
-        "head": "Heavy Helm",
-        "shoulder": "Heavy Spaulders",
-        "chest": "Heavy Vest",
-        "wrist": "Heavy Bracers"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 30
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 6
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "head": "p300_le_heavy_head",
-        "shoulder": "p300_le_heavy_shoulder",
-        "chest": "p300_le_heavy_chest",
-        "wrist": "p300_le_heavy_wrist"
-      },
-      "roles": {
-        "head": "agility",
-        "shoulder": "agi_hybrid",
-        "chest": "agility",
-        "wrist": "agi_hybrid"
-      }
-    },
-    "craft_detonator_agi_hybrid_6": {
-      "name": "Detonator's Garb",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_manticore",
-      "lean": "agi_hybrid",
-      "required_level": 60,
-      "pieces": {
-        "hands": "Detonator's Gloves",
-        "shoulder": "Detonator's Spaulders",
-        "waist": "Detonator's Belt"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 40
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 10,
-            "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "m60_path_le_mail_agi_int_hybrid_hands_60",
-        "shoulder": "m60_path_le_mail_agi_int_hybrid_shoulder_60",
-        "waist": "m60_path_le_mail_agi_int_hybrid_waist_60"
-      },
-      "roles": {
-        "hands": "agi_hybrid",
-        "shoulder": "agi_hybrid",
-        "waist": "agi_hybrid"
-      }
-    },
-    "craft_dragonscale_agility_6": {
-      "name": "Dragonscale Harness",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_manticore",
-      "lean": "agility",
-      "required_level": 60,
-      "pieces": {
-        "chest": "Dragonscale Hauberk",
-        "legs": "Dragonscale Leggings",
-        "shoulder": "Dragonscale Spaulders"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 56
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_crit",
-            "chance": 10,
-            "icd": 5,
-            "extra_attack": true,
-            "describe": "Your critical strikes have a chance to grant a free attack at once."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "m60_spx_scaleworker_chest_60_6",
-        "legs": "m60_spx_scaleworker_legs_60_7",
-        "shoulder": "m60_spx_scaleworker_shoulder_60_9"
-      },
-      "roles": {
-        "chest": "agility",
-        "legs": "agility",
-        "shoulder": "agi_hybrid"
       }
     },
     "craft_manticore_scale_agi_hybrid_6": {
       "name": "Manticore-Scale Garb",
       "crafted": true,
       "armor_type": "mail",
-      "material": "leather_manticore",
+      "material": "Manticore-Scale",
       "lean": "agi_hybrid",
       "required_level": 60,
       "pieces": {
@@ -1632,7 +2606,7 @@
       "name": "Manticore-Scale Harness",
       "crafted": true,
       "armor_type": "mail",
-      "material": "leather_manticore",
+      "material": "Manticore-Scale",
       "lean": "agility",
       "required_level": 60,
       "pieces": {
@@ -1667,62 +2641,111 @@
         "shoulder": "agility"
       }
     },
-    "craft_ironweave_caster_2": {
-      "name": "Ironweave Mail Regalia",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_medium",
-      "lean": "caster",
-      "required_level": 28,
-      "pieces": {
-        "waist": "Ironweave Mail Belt",
-        "hands": "Ironweave Mail Gloves",
-        "head": "Ironweave Mail Helm"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 15
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 28,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Medium for 28 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "waist": "lw_heavy_int_mail_belt",
-        "hands": "lw_heavy_int_mail_gloves",
-        "head": "lw_heavy_int_mail_helm"
-      },
-      "roles": {
-        "waist": "caster",
-        "hands": "caster",
-        "head": "caster"
-      }
-    },
     "craft_mossback_healer_5": {
       "name": "Mossback Raiment",
       "crafted": true,
       "armor_type": "mail",
-      "material": "leather_mossback",
+      "material": "Mossback",
       "lean": "healer",
       "required_level": 59,
       "pieces": {
         "hands": "Mossback Gloves",
         "feet": "Mossback Boots",
+        "legs": "Mossback Pants",
         "waist": "Mossback Belt"
       },
       "bonuses": {
         "2": {
           "stats": {
             "healing_power": 55
+          }
+        },
+        "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "p300_le_mossback_hands",
+        "feet": "p300_le_mossback_feet",
+        "legs": "p300_le_mossback_legs",
+        "waist": "p300_le_mossback_waist"
+      },
+      "roles": {
+        "hands": "healer",
+        "feet": "healer",
+        "legs": "healer",
+        "waist": "healer"
+      }
+    },
+    "craft_netherdrake_str_hybrid_5": {
+      "name": "Netherdrake Warplate",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Netherdrake",
+      "lean": "str_hybrid",
+      "required_level": 56,
+      "pieces": {
+        "waist": "Netherdrake Belt",
+        "legs": "Netherdrake Pants",
+        "feet": "Netherdrake Boots"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 37
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "waist": "p300_le_netherdrake_waist",
+        "legs": "p300_le_netherdrake_legs",
+        "feet": "p300_le_netherdrake_feet"
+      },
+      "roles": {
+        "waist": "str_hybrid",
+        "legs": "str_hybrid",
+        "feet": "str_hybrid"
+      }
+    },
+    "craft_tidemother_healer_6": {
+      "name": "Tidemother's Raiment",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Tidemother",
+      "lean": "healer",
+      "required_level": 60,
+      "pieces": {
+        "hands": "Tidemother's Gloves",
+        "head": "Tidemother's Coif",
+        "wrist": "Tidemother's Bracers"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 56
           }
         },
         "3": {
@@ -1739,21 +2762,111 @@
         }
       },
       "recipes": {
-        "hands": "p300_le_mossback_hands",
-        "feet": "p300_le_mossback_feet",
-        "waist": "p300_le_mossback_waist"
+        "hands": "m60_path_bl_mail_spi_healer_hands_60",
+        "head": "m60_path_bl_mail_spi_healer_head_60",
+        "wrist": "m60_path_bl_mail_spi_healer_wrist_60"
       },
       "roles": {
         "hands": "healer",
-        "feet": "healer",
-        "waist": "healer"
+        "head": "healer",
+        "wrist": "healer"
+      }
+    },
+    "craft_verdant_caster_3": {
+      "name": "Verdant Iron Regalia",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Verdant",
+      "lean": "caster",
+      "required_level": 35,
+      "pieces": {
+        "hands": "Verdant Iron Grips",
+        "waist": "Verdant Iron Belt",
+        "legs": "Verdant Iron Leggings",
+        "feet": "Verdant Iron Boots"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 19
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 8
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 35,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Verdant for 35 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "bs300_verdant_iron_hands",
+        "waist": "bs300_verdant_iron_waist",
+        "legs": "bs300_verdant_iron_legs",
+        "feet": "bs300_verdant_iron_feet"
+      },
+      "roles": {
+        "hands": "caster",
+        "waist": "caster",
+        "legs": "caster",
+        "feet": "caster"
+      }
+    },
+    "craft_wavecaller_healer_4": {
+      "name": "Wavecaller's Raiment",
+      "crafted": true,
+      "armor_type": "mail",
+      "material": "Wavecaller",
+      "lean": "healer",
+      "required_level": 46,
+      "pieces": {
+        "chest": "Wavecaller's Hauberk",
+        "head": "Wavecaller's Coif",
+        "legs": "Wavecaller's Leggings"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 43
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "path_bl_mail_spi_healer_chest_46",
+        "head": "path_bl_mail_spi_healer_head_46",
+        "legs": "path_bl_mail_spi_healer_legs_46"
+      },
+      "roles": {
+        "chest": "healer",
+        "head": "healer",
+        "legs": "healer"
       }
     },
     "craft_wyrmscale_agility_4": {
       "name": "Wyrmscale Harness",
       "crafted": true,
       "armor_type": "mail",
-      "material": "leather_rugged",
+      "material": "Wyrmscale",
       "lean": "agility",
       "required_level": 46,
       "pieces": {
@@ -1792,10 +2905,11 @@
       "name": "Arcanite Raiment",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_arcanite",
+      "material": "Arcanite",
       "lean": "healer",
       "required_level": 58,
       "pieces": {
+        "hands": "Arcanite Gauntlets",
         "waist": "Arcanite Girdle",
         "legs": "Arcanite Legplates",
         "feet": "Arcanite Sabatons"
@@ -1807,6 +2921,11 @@
           }
         },
         "3": {
+          "stats": {
+            "mp5": 6
+          }
+        },
+        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1820,21 +2939,71 @@
         }
       },
       "recipes": {
+        "hands": "bs300_arcanite_hands",
         "waist": "bs300_arcanite_waist",
         "legs": "bs300_arcanite_legs",
         "feet": "bs300_arcanite_feet"
       },
       "roles": {
+        "hands": "healer",
         "waist": "healer",
         "legs": "healer",
         "feet": "healer"
+      }
+    },
+    "craft_astral_caster_6": {
+      "name": "Astral Sentinel's Regalia",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Astral",
+      "lean": "caster",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Astral Sentinel's Breastplate",
+        "feet": "Astral Sentinel's Sabatons",
+        "hands": "Astral Sentinel's Gauntlets",
+        "legs": "Astral Sentinel's Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 32
+          }
+        },
+        "3": {
+          "stats": {
+            "crit_chance_spell": 14
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 60,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Astral for 60 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "m60_path_bl_plate_int_caster_chest_60",
+        "feet": "m60_path_bl_plate_int_caster_feet_60",
+        "hands": "m60_path_bl_plate_int_caster_hands_60",
+        "legs": "m60_path_bl_plate_int_caster_legs_60"
+      },
+      "roles": {
+        "chest": "caster",
+        "feet": "caster",
+        "hands": "caster",
+        "legs": "caster"
       }
     },
     "craft_bloodiron_strength_4": {
       "name": "Bloodiron Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_bloodiron",
+      "material": "Bloodiron",
       "lean": "strength",
       "required_level": 43,
       "pieces": {
@@ -1881,250 +3050,16 @@
       },
       "roles": {
         "hands": "strength",
-        "waist": "str_hybrid",
-        "legs": "strength",
-        "feet": "strength"
-      }
-    },
-    "craft_nightfall_caster_3": {
-      "name": "Nightfall Regalia",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "caster",
-      "required_level": 36,
-      "pieces": {
-        "chest": "Nightfall Breastplate",
-        "head": "Nightfall Helm",
-        "legs": "Nightfall Legplates"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 19
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 36,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Bronze for 36 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "path_bl_plate_int_caster_chest_36",
-        "head": "path_bl_plate_int_caster_head_36",
-        "legs": "path_bl_plate_int_caster_legs_36"
-      },
-      "roles": {
-        "chest": "caster",
-        "head": "caster",
-        "legs": "caster"
-      }
-    },
-    "craft_lunar_etched_caster_2": {
-      "name": "Lunar-Etched Regalia",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "caster",
-      "required_level": 26,
-      "pieces": {
-        "chest": "Lunar-Etched Breastplate",
-        "head": "Lunar-Etched Helm",
-        "legs": "Lunar-Etched Legplates"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 14
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 26,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Bronze for 26 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "path_bl_plate_int_caster_chest_26",
-        "head": "path_bl_plate_int_caster_head_26",
-        "legs": "path_bl_plate_int_caster_legs_26"
-      },
-      "roles": {
-        "chest": "caster",
-        "head": "caster",
-        "legs": "caster"
-      }
-    },
-    "craft_sanctified_healer_3": {
-      "name": "Sanctified Raiment",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "healer",
-      "required_level": 36,
-      "pieces": {
-        "hands": "Sanctified Gauntlets",
-        "head": "Sanctified Helm",
-        "legs": "Sanctified Legplates"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "healing_power": 34
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_heal_cast",
-            "chance": 10,
-            "icd": 3,
-            "splash_heal": {
-              "pct": 0.2,
-              "max_targets": 1
-            },
-            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "path_bl_plate_spi_healer_hands_36",
-        "head": "path_bl_plate_spi_healer_head_36",
-        "legs": "path_bl_plate_spi_healer_legs_36"
-      },
-      "roles": {
-        "hands": "healer",
-        "head": "healer",
-        "legs": "healer"
-      }
-    },
-    "craft_iron_strength_3": {
-      "name": "Iron Battlegear",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "strength",
-      "required_level": 32,
-      "pieces": {
-        "legs": "Iron Crusader Leggings",
-        "feet": "Iron Plate Boots",
-        "wrist": "Iron Plate Bracers",
-        "hands": "Iron Plate Gloves"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 30
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 6
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_weapon_swing",
-            "chance": 10,
-            "icd": 3,
-            "apply_effect": {
-              "effect_id": "cs_craft_iron_strength_3",
-              "name": "Deep Cut",
-              "effect_type": "dot",
-              "duration": 3,
-              "potency": 9,
-              "damage_school": "physical",
-              "power_coef": 0.2,
-              "on_target": true
-            },
-            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
-          }
-        }
-      },
-      "recipes": {
-        "legs": "bs_iron_crusader_leggings",
-        "feet": "bs_iron_plate_boots",
-        "wrist": "bs_iron_plate_bracers",
-        "hands": "bs_iron_plate_gloves"
-      },
-      "roles": {
+        "waist": "strength",
         "legs": "str_hybrid",
-        "feet": "strength",
-        "wrist": "strength",
-        "hands": "strength"
-      }
-    },
-    "craft_iron_strength_3_2": {
-      "name": "Iron Warplate",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "strength",
-      "required_level": 38,
-      "pieces": {
-        "legs": "Iron Plate Leggings",
-        "shoulder": "Iron Plate Spaulders",
-        "chest": "Iron Plate Cuirass",
-        "head": "Iron Crusader Helm"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 35
-          }
-        },
-        "3": {
-          "stats": {
-            "hit_rating": 8
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_weapon_swing",
-            "chance": 10,
-            "icd": 3,
-            "apply_effect": {
-              "effect_id": "cs_craft_iron_strength_3_2",
-              "name": "Deep Cut",
-              "effect_type": "dot",
-              "duration": 3,
-              "potency": 10,
-              "damage_school": "physical",
-              "power_coef": 0.2,
-              "on_target": true
-            },
-            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
-          }
-        }
-      },
-      "recipes": {
-        "legs": "bs_iron_plate_leggings",
-        "shoulder": "bs_iron_plate_spaulders",
-        "chest": "bs_iron_plate_cuirass",
-        "head": "bs_iron_crusader_helm"
-      },
-      "roles": {
-        "legs": "strength",
-        "shoulder": "strength",
-        "chest": "strength",
-        "head": "str_hybrid"
+        "feet": "strength"
       }
     },
     "craft_bronze_strength_2": {
       "name": "Bronze Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_bronze",
+      "material": "Bronze",
       "lean": "strength",
       "required_level": 22,
       "pieces": {
@@ -2180,7 +3115,7 @@
       "name": "Bronze Warplate",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_bronze",
+      "material": "Bronze",
       "lean": "str_hybrid",
       "required_level": 25,
       "pieces": {
@@ -2219,7 +3154,7 @@
       "name": "Bronze Bulwark",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_bronze",
+      "material": "Bronze",
       "lean": "tank",
       "required_level": 24,
       "pieces": {
@@ -2258,7 +3193,7 @@
       "name": "Dark Iron Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_dark_iron",
+      "material": "Dark",
       "lean": "strength",
       "required_level": 48,
       "pieces": {
@@ -2307,14 +3242,61 @@
         "hands": "strength",
         "waist": "strength",
         "legs": "strength",
-        "feet": "str_hybrid"
+        "feet": "strength"
+      }
+    },
+    "craft_dawnsworn_str_hybrid_6": {
+      "name": "Dawnsworn Warplate",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Dawnsworn",
+      "lean": "str_hybrid",
+      "required_level": 60,
+      "pieces": {
+        "feet": "Dawnsworn Sabatons",
+        "hands": "Dawnsworn Gauntlets",
+        "waist": "Dawnsworn Girdle",
+        "wrist": "Dawnsworn Vambraces"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 40
+          }
+        },
+        "3": {
+          "stats": {
+            "intellect": 12
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 10,
+            "icd": 3,
+            "smart_heal_pct": 20,
+            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+          }
+        }
+      },
+      "recipes": {
+        "feet": "m60_path_bl_plate_str_int_hybrid_feet_60",
+        "hands": "m60_path_bl_plate_str_int_hybrid_hands_60",
+        "waist": "m60_path_bl_plate_str_int_hybrid_waist_60",
+        "wrist": "m60_path_bl_plate_str_int_hybrid_wrist_60"
+      },
+      "roles": {
+        "feet": "str_hybrid",
+        "hands": "str_hybrid",
+        "waist": "str_hybrid",
+        "wrist": "str_hybrid"
       }
     },
     "craft_elementium_strength_5": {
       "name": "Elementium Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_elementium",
+      "material": "Elementium",
       "lean": "strength",
       "required_level": 59,
       "pieces": {
@@ -2363,14 +3345,14 @@
         "head": "strength",
         "shoulder": "strength",
         "chest": "strength",
-        "wrist": "str_hybrid"
+        "wrist": "strength"
       }
     },
     "craft_felslag_strength_4": {
       "name": "Felslag Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_felslag",
+      "material": "Felslag",
       "lean": "strength",
       "required_level": 40,
       "pieces": {
@@ -2417,111 +3399,16 @@
       },
       "roles": {
         "head": "strength",
-        "shoulder": "str_hybrid",
+        "shoulder": "strength",
         "chest": "strength",
-        "wrist": "str_hybrid"
-      }
-    },
-    "craft_astral_caster_6": {
-      "name": "Astral Sentinel's Regalia",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_frostforged_silver",
-      "lean": "caster",
-      "required_level": 60,
-      "pieces": {
-        "chest": "Astral Sentinel's Breastplate",
-        "feet": "Astral Sentinel's Sabatons",
-        "hands": "Astral Sentinel's Gauntlets",
-        "legs": "Astral Sentinel's Legplates"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 32
-          }
-        },
-        "3": {
-          "stats": {
-            "crit_chance_spell": 14
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 60,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Frostforged Silver for 60 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "m60_path_bl_plate_int_caster_chest_60",
-        "feet": "m60_path_bl_plate_int_caster_feet_60",
-        "hands": "m60_path_bl_plate_int_caster_hands_60",
-        "legs": "m60_path_bl_plate_int_caster_legs_60"
-      },
-      "roles": {
-        "chest": "caster",
-        "feet": "caster",
-        "hands": "caster",
-        "legs": "caster"
-      }
-    },
-    "craft_dawnsworn_str_hybrid_6": {
-      "name": "Dawnsworn Warplate",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_frostforged_silver",
-      "lean": "str_hybrid",
-      "required_level": 60,
-      "pieces": {
-        "feet": "Dawnsworn Sabatons",
-        "hands": "Dawnsworn Gauntlets",
-        "waist": "Dawnsworn Girdle",
-        "wrist": "Dawnsworn Vambraces"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "attack_power": 40
-          }
-        },
-        "3": {
-          "stats": {
-            "intellect": 12
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 10,
-            "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
-          }
-        }
-      },
-      "recipes": {
-        "feet": "m60_path_bl_plate_str_int_hybrid_feet_60",
-        "hands": "m60_path_bl_plate_str_int_hybrid_hands_60",
-        "waist": "m60_path_bl_plate_str_int_hybrid_waist_60",
-        "wrist": "m60_path_bl_plate_str_int_hybrid_wrist_60"
-      },
-      "roles": {
-        "feet": "str_hybrid",
-        "hands": "str_hybrid",
-        "waist": "str_hybrid",
-        "wrist": "str_hybrid"
+        "wrist": "strength"
       }
     },
     "craft_frostforged_str_hybrid_6": {
       "name": "Frostforged Warplate",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_frostforged_silver",
+      "material": "Frostforged",
       "lean": "str_hybrid",
       "required_level": 60,
       "pieces": {
@@ -2568,7 +3455,7 @@
       "name": "Frostforged Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_frostforged_silver",
+      "material": "Frostforged",
       "lean": "strength",
       "required_level": 60,
       "pieces": {
@@ -2624,7 +3511,7 @@
       "name": "Frostforged Warplate II",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_frostforged_silver",
+      "material": "Frostforged",
       "lean": "strength",
       "required_level": 60,
       "pieces": {
@@ -2668,22 +3555,256 @@
         "feet": "strength"
       }
     },
-    "craft_unbroken_tank_6": {
-      "name": "Unbroken Bulwark",
+    "craft_iron_strength_3": {
+      "name": "Iron Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_frostforged_silver",
-      "lean": "tank",
-      "required_level": 60,
+      "material": "Iron",
+      "lean": "strength",
+      "required_level": 32,
       "pieces": {
-        "chest": "Unbroken Breastplate",
-        "legs": "Unbroken Legplates",
-        "shoulder": "Unbroken Pauldrons"
+        "legs": "Iron Crusader Leggings",
+        "feet": "Iron Plate Boots",
+        "wrist": "Iron Plate Bracers",
+        "hands": "Iron Plate Gloves"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "stamina": 24
+            "attack_power": 30
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 6
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "cs_craft_iron_strength_3",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 9,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+          }
+        }
+      },
+      "recipes": {
+        "legs": "bs_iron_crusader_leggings",
+        "feet": "bs_iron_plate_boots",
+        "wrist": "bs_iron_plate_bracers",
+        "hands": "bs_iron_plate_gloves"
+      },
+      "roles": {
+        "legs": "str_hybrid",
+        "feet": "strength",
+        "wrist": "str_hybrid",
+        "hands": "strength"
+      }
+    },
+    "craft_iron_strength_3_2": {
+      "name": "Iron Warplate",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Iron",
+      "lean": "strength",
+      "required_level": 38,
+      "pieces": {
+        "legs": "Iron Plate Leggings",
+        "shoulder": "Iron Plate Spaulders",
+        "chest": "Iron Plate Cuirass",
+        "head": "Iron Crusader Helm"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "attack_power": 35
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 8
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "cs_craft_iron_strength_3_2",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 10,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+          }
+        }
+      },
+      "recipes": {
+        "legs": "bs_iron_plate_leggings",
+        "shoulder": "bs_iron_plate_spaulders",
+        "chest": "bs_iron_plate_cuirass",
+        "head": "bs_iron_crusader_helm"
+      },
+      "roles": {
+        "legs": "strength",
+        "shoulder": "strength",
+        "chest": "strength",
+        "head": "str_hybrid"
+      }
+    },
+    "craft_lunar_etched_caster_2": {
+      "name": "Lunar-Etched Regalia",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Lunar-Etched",
+      "lean": "caster",
+      "required_level": 26,
+      "pieces": {
+        "chest": "Lunar-Etched Breastplate",
+        "head": "Lunar-Etched Helm",
+        "legs": "Lunar-Etched Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 14
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 26,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Lunar-etched for 26 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "path_bl_plate_int_caster_chest_26",
+        "head": "path_bl_plate_int_caster_head_26",
+        "legs": "path_bl_plate_int_caster_legs_26"
+      },
+      "roles": {
+        "chest": "caster",
+        "head": "caster",
+        "legs": "caster"
+      }
+    },
+    "craft_nightfall_caster_3": {
+      "name": "Nightfall Regalia",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Nightfall",
+      "lean": "caster",
+      "required_level": 36,
+      "pieces": {
+        "chest": "Nightfall Breastplate",
+        "head": "Nightfall Helm",
+        "legs": "Nightfall Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 19
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 36,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Nightfall for 36 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "path_bl_plate_int_caster_chest_36",
+        "head": "path_bl_plate_int_caster_head_36",
+        "legs": "path_bl_plate_int_caster_legs_36"
+      },
+      "roles": {
+        "chest": "caster",
+        "head": "caster",
+        "legs": "caster"
+      }
+    },
+    "craft_sanctified_healer_3": {
+      "name": "Sanctified Raiment",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Sanctified",
+      "lean": "healer",
+      "required_level": 36,
+      "pieces": {
+        "hands": "Sanctified Gauntlets",
+        "head": "Sanctified Helm",
+        "legs": "Sanctified Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "healing_power": 34
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_heal_cast",
+            "chance": 10,
+            "icd": 3,
+            "splash_heal": {
+              "pct": 0.2,
+              "max_targets": 1
+            },
+            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
+          }
+        }
+      },
+      "recipes": {
+        "hands": "path_bl_plate_spi_healer_hands_36",
+        "head": "path_bl_plate_spi_healer_head_36",
+        "legs": "path_bl_plate_spi_healer_legs_36"
+      },
+      "roles": {
+        "hands": "healer",
+        "head": "healer",
+        "legs": "healer"
+      }
+    },
+    "craft_stonewarden_tank_5": {
+      "name": "Stonewarden Bulwark",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Stonewarden",
+      "lean": "tank",
+      "required_level": 53,
+      "pieces": {
+        "feet": "Stonewarden Sabatons",
+        "hands": "Stonewarden Gauntlets",
+        "head": "Stonewarden Greathelm"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 21
           }
         },
         "3": {
@@ -2691,27 +3812,27 @@
             "trigger": "on_dodge",
             "chance": 25,
             "icd": 3,
-            "heal_flat": 44,
-            "describe": "When you dodge, you have a chance to shake it off and heal for 44."
+            "heal_flat": 39,
+            "describe": "When you dodge, you have a chance to shake it off and heal for 39."
           }
         }
       },
       "recipes": {
-        "chest": "m60_spx_armorsmith_chest_60_6",
-        "legs": "m60_spx_armorsmith_legs_60_7",
-        "shoulder": "m60_spx_armorsmith_shoulder_60_9"
+        "feet": "spx_armorsmith_feet_52_5",
+        "hands": "spx_armorsmith_hands_52_4",
+        "head": "spx_armorsmith_head_52_3"
       },
       "roles": {
-        "chest": "tank",
-        "legs": "tank",
-        "shoulder": "tank"
+        "feet": "tank",
+        "hands": "tank",
+        "head": "tank"
       }
     },
     "craft_thorium_strength_5": {
       "name": "Thorium Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_thorium",
+      "material": "Thorium",
       "lean": "strength",
       "required_level": 51,
       "pieces": {
@@ -2750,27 +3871,83 @@
         "feet": "bs300_thorium_feet"
       },
       "roles": {
-        "waist": "str_hybrid",
-        "legs": "strength",
+        "waist": "strength",
+        "legs": "str_hybrid",
         "feet": "strength"
       }
     },
-    "craft_stonewarden_tank_5": {
-      "name": "Stonewarden Bulwark",
+    "craft_truesilver_strength_4": {
+      "name": "Truesilver Battlegear",
       "crafted": true,
       "armor_type": "plate",
-      "material": "bar_thorium",
-      "lean": "tank",
-      "required_level": 53,
+      "material": "Truesilver",
+      "lean": "strength",
+      "required_level": 48,
       "pieces": {
-        "feet": "Stonewarden Sabatons",
-        "hands": "Stonewarden Gauntlets",
-        "head": "Stonewarden Greathelm"
+        "head": "Truesilver Helm",
+        "shoulder": "Truesilver Pauldrons",
+        "chest": "Truesilver Breastplate",
+        "wrist": "Truesilver Bracers"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "stamina": 21
+            "attack_power": 45
+          }
+        },
+        "3": {
+          "stats": {
+            "hit_rating": 10
+          }
+        },
+        "4": {
+          "proc": {
+            "trigger": "on_weapon_swing",
+            "chance": 10,
+            "icd": 3,
+            "apply_effect": {
+              "effect_id": "cs_craft_truesilver_strength_4",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 13,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
+          }
+        }
+      },
+      "recipes": {
+        "head": "bs300_truesilver_head",
+        "shoulder": "bs300_truesilver_shoulder",
+        "chest": "bs300_truesilver_chest",
+        "wrist": "bs300_truesilver_wrist"
+      },
+      "roles": {
+        "head": "str_hybrid",
+        "shoulder": "strength",
+        "chest": "strength",
+        "wrist": "str_hybrid"
+      }
+    },
+    "craft_unbroken_tank_6": {
+      "name": "Unbroken Bulwark",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "Unbroken",
+      "lean": "tank",
+      "required_level": 60,
+      "pieces": {
+        "chest": "Unbroken Breastplate",
+        "legs": "Unbroken Legplates",
+        "shoulder": "Unbroken Pauldrons"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "stamina": 24
           }
         },
         "3": {
@@ -2778,20 +3955,20 @@
             "trigger": "on_dodge",
             "chance": 25,
             "icd": 3,
-            "heal_flat": 39,
-            "describe": "When you dodge, you have a chance to shake it off and heal for 39."
+            "heal_flat": 44,
+            "describe": "When you dodge, you have a chance to shake it off and heal for 44."
           }
         }
       },
       "recipes": {
-        "feet": "spx_armorsmith_feet_52_5",
-        "hands": "spx_armorsmith_hands_52_4",
-        "head": "spx_armorsmith_head_52_3"
+        "chest": "m60_spx_armorsmith_chest_60_6",
+        "legs": "m60_spx_armorsmith_legs_60_7",
+        "shoulder": "m60_spx_armorsmith_shoulder_60_9"
       },
       "roles": {
-        "feet": "tank",
-        "hands": "tank",
-        "head": "tank"
+        "chest": "tank",
+        "legs": "tank",
+        "shoulder": "tank"
       }
     }
   }
