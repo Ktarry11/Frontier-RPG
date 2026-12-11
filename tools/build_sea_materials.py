@@ -14,8 +14,9 @@ Writes, all from the tables below:
 
 Cloth and leather come from entities/material_tiers.SEA_POOLS (Kyle: "Silk from humanoids, yup"; leather from beasts).
 Skill climbs with depth: the Shallows and the Kelp 302-310 (above 300, so entities/material_tiers holds every one of them
-to level 60), the Coral 315, the Abyss 320-325. The three fish (art in assets/gathering_nodes/fish/) wait for stage 2:
-the sea has no water tiles to cast into, so how fishing works down here is Kyle's call, and they come with their meals.
+to level 60), the Coral 315, the Abyss 320-325. Fishing is casting off a ledge into the open blue: each sea map
+records its drop (tilemap.sea_drop) and world/gathering_manager.is_water counts it as water, so the pools float out over
+the deep.
 """
 import json
 import sys
@@ -96,6 +97,13 @@ MATERIALS = {
                           "A flat oval of polished abalone, its rainbow sheen ready to set into silver."),
     "gem_deepglass_lens": ("Deepglass Lens", "gem", "jewelcrafting", DEEP, 1300, "deepglass_lens",
                            "A lens of polished deepglass in a brass ring, with a glow in its centre."),
+    # ---- fish: cast off a ledge into the open blue (world/gathering_manager.is_water, each map's sea_drop)
+    "fish_coral_trout": ("Coral Trout", "fish", "fishing", SHALLOW, 90, "coral_trout",
+                         "Orange-red with tiny blue spots, and the best eating on the reef."),
+    "fish_giant_trevally": ("Giant Trevally", "fish", "fishing", CORAL, 130, "giant_trevally",
+                            "A heavy silver hunter with a dark blue back. It fights the whole way up."),
+    "fish_abyssal_lanternfish": ("Abyssal Lanternfish", "fish", "fishing", DEEP, 180, "abyssal_lanternfish",
+                                 "A small dark fish with rows of blue lights along its side. They stay lit for hours."),
     # ---- tailoring, enchanting, engineering, the rare reagent
     "cloth_sea_silk": ("Sea Silk", "cloth", "tailoring", KELP, 360, "sea_silk",
                        "Golden-bronze threads the Brine Court spin from shells. Their naga carry it, and so do the "
@@ -135,6 +143,14 @@ POOLS = {
     "The Reef Wall": (24, 0.5, CORAL_T), "The Coral Gardens": (24, 0.5, CORAL_T), "The Brine Marches": (22, 0.45, CORAL_T),
     "The Glow Plains": (26, 0.5, ABYSS_T), "The Lantern Trench": (24, 0.5, ABYSS_T),
 }
+
+#: fishing, by depth (node_pools.json "fishing", the shape tools/build_fishing.py writes) and the pools' art
+FISHING = {"shallows": {"fish_coral_trout": 1}, "kelp": {"fish_coral_trout": 1},
+           "coral": {"fish_giant_trevally": 3, "fish_coral_trout": 1},
+           "abyss": {"fish_abyssal_lanternfish": 3, "fish_giant_trevally": 1}}
+TIER_OF = {"The Pearl Lagoon": "shallows", "The Outer Reef": "shallows", "The Sunlit Canopy": "kelp",
+           "The Kelp Halls": "kelp", "The Holdfasts": "kelp", "The Reef Wall": "coral", "The Coral Gardens": "coral",
+           "The Brine Marches": "coral", "The Glow Plains": "abyss", "The Lantern Trench": "abyss"}
 
 #: pearls out of the clam, rarer with the colour, one at most a swing (world/gathering_manager.roll_vein_gem)
 CLAM_PEARLS = [["gem_lagoon_pearl", 0.3], ["gem_black_lip_pearl", 0.1], ["gem_darklight_pearl", 0.03]]
@@ -209,7 +225,9 @@ def write():
 
     np_ = load("data/gathering/node_pools.json")
     for zone, (slots, active, table) in POOLS.items():
-        np_["zones"][zone_key(zone)] = {"slots": slots, "active_percent": active, "table": dict(table), "sea": True}
+        np_["zones"][zone_key(zone)] = {"slots": slots, "active_percent": active, "table": dict(table), "sea": True,
+                                        "fishing": {"slots": 8, "active_percent": 0.5,
+                                                    "table": dict(FISHING[TIER_OF[zone]])}}
     save("data/gathering/node_pools.json", np_)
 
     gd = load("data/gathering/gem_drops.json")
