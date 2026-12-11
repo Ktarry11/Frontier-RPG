@@ -169,6 +169,8 @@ IDENTITIES = {
     "vanguard": ({"attack_power": 0.35, "strength": 0.3, "stamina": 0.2, "hit_rating": 0.15}, "str_physical"),
     "deadeye": ({"attack_power": 0.45, "agility": 0.25, "hit_rating": 0.3}, "agi_physical"),
     "trailblazer": ({"attack_power": 0.35, "agility": 0.3, "stamina": 0.15, "crit_chance_physical": 0.2}, "agi_physical"),
+    "skirmisher": ({"attack_power": 0.4, "agility": 0.3, "stamina": 0.15, "hit_rating": 0.15}, "agi_physical"),
+    "mender": ({"healing_power": 0.5, "intellect": 0.25, "crit_chance_spell": 0.25}, "spi_healer"),
 }
 
 # ---------------------------------------------------------------------------------------------

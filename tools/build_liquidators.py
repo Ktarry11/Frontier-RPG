@@ -81,7 +81,7 @@ REVERED = [
      "Oilcloth over silk, sealed at every seam with wax. The Forsaken think the living wear far too many layers."),
     ("liq_pyre_tenders_gauntlets", "Pyre-Tender's Gauntlets", "hands", "armor", "plate", "healer", 60,
      "Old Tobiah's spare pair. He says the green fire doesn't burn plate, only the hands inside it."),
-    ("liq_wireline_boots", "Wireline Boots", "feet", "armor", "leather", "rogue_crit", 58,
+    ("liq_wireline_boots", "Wireline Boots", "feet", "armor", "leather", "marksman", 58,
      "Corporal Delgado's patrols wear through a pair a week walking the fence."),
     ("liq_sample_runners_hauberk", "Sample-Runner's Hauberk", "chest", "armor", "mail", "healer", 68,
      "Mail for the runners who carry Morwen's samples back across the pass, washed at the troughs every time."),
