@@ -767,11 +767,6 @@ ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
-                # the sea's mounts until SM1 and SM2 bring their own reins
-                "deepcallers_green_sea_turtle": "turtle", "deepcallers_bottlenose_dolphin": "tide",
-                "deepcallers_salvage_skiff": "runabout", "deepcallers_tame_reef_shark": "abyssal_lurker",
-                "oaren_great_seahorse": "tide", "oaren_lantern_jellyfish": "spring", "oaren_whale_calf": "tide",
-                "oaren_glowing_manta": "twilight",
                 "dread_elk_of_felwood": "elk", "sunreach_hawkstrider": "hawkstrider", "ashen_nightmare": "nightmare",
                 # the fishing mounts' reins, on the harvest finds sheet H1 (docs/archive/harvest_fishing_art_prompts.md)
                 "brine_crab": "brine_crab", "river_otter": "river_otter", "glimmer_frog": "glimmer_frog",
