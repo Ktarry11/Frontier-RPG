@@ -49,6 +49,9 @@ def findings():
             if o.get("slot") != slot:
                 bad.append(f"{sid}: {rid} is not a {slot}")
             arms.add(o.get("armor_type"))
+        roles = set((s.get("roles") or {}).values())
+        if "caster" in roles and "healer" in roles:
+            bad.append(f"{sid}: mixes caster and healer pieces")
         if len(arms) != 1:
             bad.append(f"{sid}: mixes armour types {arms}")
         seen = set()

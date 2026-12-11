@@ -131,7 +131,8 @@ def recipes():
     return docs, rows, mats
 
 
-FAMILY = {"caster": "spell", "healer": "spell", "agility": "agility", "agi_hybrid": "agility",
+# caster and healer never share a set (Kyle, 11 Dec 2026, on a shadow robe in a healing set: "Bro....")
+FAMILY = {"caster": "caster", "healer": "healer", "agility": "agility", "agi_hybrid": "agility",
           "strength": "strength", "str_hybrid": "strength", "tank": "tank"}
 #: the other side of a family, for a mixed set's second bonus (Kyle: "favor... but not 100% pigeon hole it")
 OTHER = {"caster": "healer", "healer": "caster", "agility": "agi_hybrid", "agi_hybrid": "agility",
@@ -201,8 +202,13 @@ def main():
             common.append(ws[0])
         lead = " ".join(common) or stem
         name = f"{lead} {SUFFIX[role]}"
-        if name in names:
-            name = f"{name} of the {['Journeyman', 'Expert', 'Artisan', 'Master', 'Grandmaster'][min(4, band - 2)]}"
+        if name in names:        # a second set of the same look takes the other word for it
+            alt = {"Regalia": "Vestments", "Raiment": "Vestments", "Harness": "Gear", "Battlegear": "Warplate",
+                   "Bulwark": "Wardplate", "Garb": "Gear", "Warplate": "Battlegear"}[SUFFIX[role]]
+            name = f"{lead} {alt}"
+        k = 2
+        while name in names:
+            name, k = f"{lead} {alt} {'II III IV V'.split()[k - 2]}", k + 1
         names.add(name)
         n = len(pieces)
         bonuses = {"2": {"stats": stats_bonus(role, lvl)}}
@@ -215,7 +221,8 @@ def main():
         bonuses[str(n)] = {"proc": proc(role, lvl, sid, mat_word(mat, mats))}
         sets[sid] = {"name": name, "crafted": True, "armor_type": arm, "material": mat, "lean": role,
                      "required_level": lvl, "pieces": {x["slot"]: x["name"] for x in pieces}, "bonuses": bonuses,
-                     "recipes": {x["slot"]: x["rid"] for x in pieces}}
+                     "recipes": {x["slot"]: x["rid"] for x in pieces},
+                     "roles": {x["slot"]: x["role"] for x in pieces}}
         for x in pieces:
             o = x["r"]["output"]
             o["set_id"] = sid
