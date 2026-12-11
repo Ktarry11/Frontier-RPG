@@ -120,26 +120,26 @@ KILL_REP_REVERED = ["Scorch Drake", "Dragonspawn Hunter", "Dragonflight Flamecal
                     "Clutch Guardian", "Egg-Tender Flamecaller"]
 
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
-HONORED = [("nb_blue_scarf_pendant", "Blue Scarf Pendant", "neck", "armor", None, "agility", 40,
+HONORED = [("nb_blue_scarf_pendant", "Blue Scarf Pendant", "neck", "armor", None, "physical", 40,
             "A twist of pale blue silk round a silver bead, the kind the Banners tie to the cairn every morning.")]
 REVERED = [
-    ("nb_felt_riding_coat", "Felt Riding Coat", "chest", "armor", "leather", "agility", 64,
+    ("nb_felt_riding_coat", "Felt Riding Coat", "chest", "armor", "leather", "marksman", 64,
      "Thick white felt under a silk shell. It turns the wind and most sparks, and it smells of horse."),
     ("nb_eagle_gauntlet", "Eagle-Hunter's Gauntlet", "hands", "armor", "leather", "hunter", 52,
      "One heavy glove for the eagle's perch, one light one for the bow. Aigerim had these made for friends."),
     ("nb_herders_boots", "Herder's Riding Boots", "feet", "armor", "mail", "hunter_crit", 52,
      "Upturned toes so they don't catch in the stirrup, and iron rings sewn down the shin."),
-    ("nb_shamans_cap", "Shaman's Fur Cap", "head", "armor", "cloth", "spirit_healer", 58,
+    ("nb_shamans_cap", "Shaman's Fur Cap", "head", "armor", "cloth", "healer", 58,
      "Fox fur round a felt crown, with blue ribbons hanging at the back."),
     ("nb_nine_standard_mail", "Standard-Bearer's Mail", "chest", "armor", "mail", "tank", 64,
      "Worn by whoever carries the tallest of the nine banners, which means whoever's in front."),
-    ("nb_wind_scarf_wraps", "Wind-Scarf Wraps", "wrist", "armor", "cloth", "caster_crit", 52,
+    ("nb_wind_scarf_wraps", "Wind-Scarf Wraps", "wrist", "armor", "cloth", "haste_caster", 52,
      "Long silk scarves wound round the wrists, the way the shamans wear them to call the wind."),
 ]
 EXALTED = [
     ("nb_aigerims_horn_bow", "Aigerim's Horn Bow", "ranged", "weapon", "bow", "agility", 310,
      "A short recurve of horn, sinew and birch, strung to be drawn from the saddle at a gallop."),
-    ("nb_ninth_banner_sabre", "Sabre of the Ninth Banner", "main_hand", "weapon", "sword_1h", "rogue_crit", 300,
+    ("nb_ninth_banner_sabre", "Sabre of the Ninth Banner", "main_hand", "weapon", "sword_1h", "assassin", 300,
      "A curved rider's sabre. The hilt is wrapped in a strip of the ninth banner, the one that came through torn."),
     ("nb_sky_drum_mace", "Sky-Drum Mace", "main_hand", "weapon", "mace_1h", "high_healer", 290,
      "A shaman's drumstick weighted with silver. Beat it on the drum and the grass bends toward you, a little."),

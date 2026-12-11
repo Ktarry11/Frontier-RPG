@@ -77,25 +77,25 @@ HONORED = [
      "in Deadwind is most places."),
 ]
 REVERED = [
-    ("liq_decon_suit_robe", "Decontamination Suit", "chest", "armor", "cloth", "caster", 66,
+    ("liq_decon_suit_robe", "Decontamination Suit", "chest", "armor", "cloth", "sturdy_caster", 66,
      "Oilcloth over silk, sealed at every seam with wax. The Forsaken think the living wear far too many layers."),
-    ("liq_pyre_tenders_gauntlets", "Pyre-Tender's Gauntlets", "hands", "armor", "plate", "plate_healer", 60,
+    ("liq_pyre_tenders_gauntlets", "Pyre-Tender's Gauntlets", "hands", "armor", "plate", "healer", 60,
      "Old Tobiah's spare pair. He says the green fire doesn't burn plate, only the hands inside it."),
-    ("liq_wireline_boots", "Wireline Boots", "feet", "armor", "leather", "agility", 58,
+    ("liq_wireline_boots", "Wireline Boots", "feet", "armor", "leather", "rogue_crit", 58,
      "Corporal Delgado's patrols wear through a pair a week walking the fence."),
-    ("liq_sample_runners_hauberk", "Sample-Runner's Hauberk", "chest", "armor", "mail", "tide_healer", 68,
+    ("liq_sample_runners_hauberk", "Sample-Runner's Hauberk", "chest", "armor", "mail", "healer", 68,
      "Mail for the runners who carry Morwen's samples back across the pass, washed at the troughs every time."),
-    ("liq_quarantine_wardens_girdle", "Quarantine Warden's Girdle", "waist", "armor", "plate", "tank", 52,
+    ("liq_quarantine_wardens_girdle", "Quarantine Warden's Girdle", "waist", "armor", "plate", "bulwark", 52,
      "Deathguard Harrow's own design, with a hook for the gate key and another for the ledger."),
-    ("liq_board_of_names_band", "Band of the Board", "ring", "armor", None, "caster_crit", 55,
+    ("liq_board_of_names_band", "Band of the Board", "ring", "armor", None, "caster", 55,
      "Every name on the board by the pyre is scratched inside it, very small, and there's room for more."),
 ]
 EXALTED = [
-    ("liq_staff_of_the_long_shift", "Staff of the Long Shift", "main_hand", "weapon", "staff", "high_healer", 300,
+    ("liq_staff_of_the_long_shift", "Staff of the Long Shift", "main_hand", "weapon", "staff", "healer", 300,
      "Cut from a dead Deadwind oak and capped with Seep-glass. It glows when the wound is close, so you'll know."),
     ("liq_liquidators_shovel", "The Liquidator's Spade", "main_hand", "weapon", "axe_2h", "strength_crit", 320,
      "The men on the reactor roof cleared the graphite with spades, ninety seconds at a time. This one's for the pass."),
-    ("liq_fence_runners_knife", "Fence-Runner's Knife", "main_hand", "weapon", "dagger", "rogue_crit", 290,
+    ("liq_fence_runners_knife", "Fence-Runner's Knife", "main_hand", "weapon", "dagger", "physical", 290,
      "Ray Delgado's, from before he came over. He won't say what he used it for in Utah, only that it was legal."),
 ]
 #: (id, trade, name, slot, kind, type, identity, flavour, icon): the icon is the pack's, for no crafted epic shares one

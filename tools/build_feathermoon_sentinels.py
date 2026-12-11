@@ -28,27 +28,27 @@ FID = "feathermoon_sentinels"
 
 FACTIONS = {FID: {k: v for k, v in SENTINELS.items() if k != "rewards"}}
 QM = {FID: "fm_quartermaster"}
-HONORED = {FID: [("fms_feathermoon_crescent", "Feathermoon Crescent", "neck", "armor", None, "agility", 34,
+HONORED = {FID: [("fms_feathermoon_crescent", "Feathermoon Crescent", "neck", "armor", None, "assassin", 34,
                   "A silver crescent on a cord of braided hippogryph feather. Every Sentinel on the walls wears one.")]}
 REVERED = {FID: [
-    ("fms_huntress_jerkin", "Feathermoon Huntress Jerkin", "chest", "armor", "leather", "agility", 58,
+    ("fms_huntress_jerkin", "Feathermoon Huntress Jerkin", "chest", "armor", "leather", "assassin", 58,
      "Cut close for running the coast at night, and dyed the deep violet of the island's banners."),
-    ("fms_moonsilk_cowl", "Sentinel's Moonsilk Cowl", "head", "armor", "cloth", "caster", 52,
+    ("fms_moonsilk_cowl", "Sentinel's Moonsilk Cowl", "head", "armor", "cloth", "caster_crit", 52,
      "Worn by the priestesses who keep the moonwell, with a hood deep enough to hide the face in a storm."),
-    ("fms_tidewatch_greaves", "Tidewatch Greaves", "legs", "armor", "plate", "tank", 56,
+    ("fms_tidewatch_greaves", "Tidewatch Greaves", "legs", "armor", "plate", "tank_any", 56,
      "Pale plate for the Sentinels who hold the sandbar to Sardor Isle, built to stand in the surf."),
     ("fms_owlfeather_spaulders", "Owlfeather Spaulders", "shoulder", "armor", "mail", "hunter", 52,
      "Mail trimmed with owl feathers, so a huntress can turn her head without a sound."),
-    ("fms_band_of_the_island", "Band of the Island", "ring", "armor", None, "healer", 48,
+    ("fms_band_of_the_island", "Band of the Island", "ring", "armor", None, "high_healer", 48,
      "Carved from the pale stone of Feathermoon's walls. It's said the island never lets its sisters drown."),
     ("fms_sardor_watch_bracers", "Sardor Watch Bracers", "wrist", "armor", "mail", "tide_healer", 46,
      "The healers who wade out to the sandbar wear these, so the sea can't take the tools from their hands."),
 ]}
 EXALTED = {FID: [
-    ("fms_feathermoon_greatbow", "Feathermoon Moonbolt Crossbow", "ranged", "weapon", "crossbow", "hunter_crit", 300,
+    ("fms_feathermoon_greatbow", "Feathermoon Moonbolt Crossbow", "ranged", "weapon", "crossbow", "marksman", 300,
      "The Sentinels on the walls of Feathermoon keep these for the long shots out over the water, where a bow "
      "can't reach."),
-    ("fms_crescent_glaive", "Crescent Moonblade", "main_hand", "weapon", "sword_1h", "rogue_crit", 290,
+    ("fms_crescent_glaive", "Crescent Moonblade", "main_hand", "weapon", "sword_1h", "physical", 290,
      "A curved Sentinel blade, light enough to throw and balanced to come back to the hand that knows it."),
     ("fms_staff_of_the_watchful_moon", "Staff of the Watchful Moon", "main_hand", "weapon", "staff", "high_healer",
      310, "Kindal Moonweaver's own staff, or one cut to the same pattern. It hums when the tide turns."),

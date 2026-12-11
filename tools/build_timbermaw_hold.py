@@ -244,19 +244,19 @@ FACTION = {
 # ---------------------------------------------------------------------------------------------- the shelf
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
 REVERED = [
-    ("tm_honeywood_bulwark_helm", "Honeywood Bulwark Helm", "head", "armor", "plate", "tank", 70,
+    ("tm_honeywood_bulwark_helm", "Honeywood Bulwark Helm", "head", "armor", "plate", "warden", 70,
      "Plate beaten over a cap of carved honeywood. The Hold's smiths line everything with wood."),
     ("tm_windtalkers_shoulderwraps", "Windtalker's Shoulderwraps", "shoulder", "armor", "cloth", "healer", 60,
      "Woven by the spring, from wool the Timbermaw trade for with the night elves."),
-    ("tm_pathfinders_jerkin", "Pathfinder's Jerkin", "chest", "armor", "leather", "agility", 68,
+    ("tm_pathfinders_jerkin", "Pathfinder's Jerkin", "chest", "armor", "leather", "hunter", 68,
      "Worn soft by a lot of mornings walking the tunnel down to Felwood."),
-    ("tm_featherkeepers_cord", "Featherkeeper's Cord", "waist", "armor", "cloth", "caster", 48,
+    ("tm_featherkeepers_cord", "Featherkeeper's Cord", "waist", "armor", "cloth", "caster_crit", 48,
      "A belt of braided hide with one clean feather tied at the knot, for every one that's burned."),
     # leather and Strength: until this piece no rep shelf had one, which left Barbarian's two strength specs with only
     # weapons and rings (tools/audit_rep_coverage.py, 17 Nov 2026)
     ("tm_totemcarved_bracers", "Totem-Carved Bracers", "wrist", "armor", "leather", "strength", 46,
      "Thick hide bracers with a bear's head carved into the wooden backing of each one."),
-    ("tm_mossmane_signet", "Mossmane Signet", "ring", "armor", None, "strength_crit", 55,
+    ("tm_mossmane_signet", "Mossmane Signet", "ring", "armor", None, "vanguard", 55,
      "Elder Haldor's own family mark, a bear's paw pressed into dark amber."),
 ]
 EXALTED = [
