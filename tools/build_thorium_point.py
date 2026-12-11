@@ -202,21 +202,21 @@ REVERED = [
      "Icelandic wool, Dark Iron thread, and a hood for when the steam gets in your eyes."),
     ("tp_driller_s_gloves", "Driller's Thermal Gloves", "hands", "armor", "cloth", "caster_crit", 52,
      "Gunnar's own pattern. He's held a drill bit fresh out of the ground in them, and still has all his fingers."),
-    ("tp_lava_walker_boots", "Lava-Walker Boots", "feet", "armor", "leather", "agility", 52,
+    ("tp_lava_walker_boots", "Lava-Walker Boots", "feet", "armor", "leather", "assassin", 52,
      "Lava hound hide, soled with pumice. They'll take you across cooling rock that would melt anything else."),
-    ("tp_seam_survey_coif", "Seam-Survey Coif", "head", "armor", "mail", "hunter", 58,
+    ("tp_seam_survey_coif", "Seam-Survey Coif", "head", "armor", "mail", "agility", 58,
      "Dr. Bjarnadottir's field helm, with a slot over the brow for her measuring glass."),
-    ("tp_forge_clan_breastplate", "Forge-Clan Breastplate", "chest", "armor", "plate", "tank", 64,
+    ("tp_forge_clan_breastplate", "Forge-Clan Breastplate", "chest", "armor", "plate", "shield_tank", 64,
      "Forged on the terrace from the first thorium the clan dug after they walked out."),
     ("tp_quench_tempered_bracers", "Quench-Tempered Vambraces", "wrist", "armor", "plate", "strength", 52,
      "Quenched in the hot spring, which the forgemaster swears is better than any oil."),
 ]
 EXALTED = [
-    ("tp_coalbeards_hammer", "Coalbeard's Hammer of Walking Out", "main_hand", "weapon", "mace_1h", "strength_crit", 310,
+    ("tp_coalbeards_hammer", "Coalbeard's Hammer of Walking Out", "main_hand", "weapon", "mace_1h", "vanguard", 310,
      "The Thane's own forge hammer, the one she carried up out of the Cauldron. She'll lend the pattern to a friend."),
-    ("tp_krafla_drillstaff", "Krafla Drill-Staff", "main_hand", "weapon", "staff", "healer", 300,
+    ("tp_krafla_drillstaff", "Krafla Drill-Staff", "main_hand", "weapon", "staff", "tide_healer", 300,
      "A drill rod from the well that started it all, bound in thorium and still warm at the tip."),
-    ("tp_seam_venting_rifle", "Seam-Venting Rifle", "ranged", "weapon", "gun", "hunter_crit", 290,
+    ("tp_seam_venting_rifle", "Seam-Venting Rifle", "ranged", "weapon", "gun", "trailblazer", 290,
      "Built by the Brotherhood's engineers to crack pressure pockets from a safe distance. It works on most things."),
 ]
 #: (id, trade, name, slot, kind, type, identity, flavour, icon): the icon is the pack's, for no crafted epic shares one

@@ -110,21 +110,21 @@ KILL_REP = {
 HONORED = {
     DEEPCALLERS: [("dc_cowrie_string", "Cowrie String", "neck", "armor", None, "hunter_crit", 40,
                    "Cowrie shells on a cord of braided fibre, the kind Nenek ties on every new diver.")],
-    OAREN: [("oa_lantern_pearl", "Lantern Pearl", "neck", "armor", None, "caster", 40,
+    OAREN: [("oa_lantern_pearl", "Lantern Pearl", "neck", "armor", None, "haste_caster", 40,
              "A pearl that holds a little of the Oaren's light. It brightens when you're kind to someone, which is "
              "embarrassing.")],
 }
 REVERED = {
     DEEPCALLERS: [
-        ("dc_pearl_divers_wrap", "Pearl-Diver's Wrap", "legs", "armor", "cloth", "spirit_healer", 64,
+        ("dc_pearl_divers_wrap", "Pearl-Diver's Wrap", "legs", "armor", "cloth", "healer", 64,
          "A faded batik sarong, knotted at the hip the way the divers tie them before they go down."),
         ("dc_salvagers_harness", "Salvager's Harness", "chest", "armor", "mail", "strength", 64,
          "Brass buckles, canvas straps and a hook for every tool. Grindla's own design, and she'll tell you so."),
         ("dc_shark_tooth_bracers", "Shark-Tooth Bracers", "wrist", "armor", "leather", "rogue_crit", 52,
          "Kojo's work: a row of reef-shark teeth sewn edge-out along each cuff."),
-        ("dc_castaways_oilskin", "Castaway's Oilskin Mantle", "shoulder", "armor", "leather", "feral", 58,
+        ("dc_castaways_oilskin", "Castaway's Oilskin Mantle", "shoulder", "armor", "leather", "rogue_crit", 58,
          "Cut down from the Leeward Star's foul-weather coats. It still smells of the hold."),
-        ("dc_tide_speakers_sash", "Tide-Speaker's Sash", "waist", "armor", "mail", "tide_healer", 52,
+        ("dc_tide_speakers_sash", "Tide-Speaker's Sash", "waist", "armor", "mail", "healer", 52,
          "Zabari's people knot a bead into it for every tide they've read right."),
         ("dc_pressure_plated_gauntlets", "Pressure-Plated Gauntlets", "hands", "armor", "plate", "tank", 52,
          "Riveted for the depth. The goblins swear they'll hold at the bottom of the trench, and nobody's tested it."),
@@ -132,15 +132,15 @@ REVERED = {
     OAREN: [
         ("oa_sea_silk_vestments", "Sea-Silk Vestments", "chest", "armor", "cloth", "holy", 64,
          "Woven on the Weavers' Terraces over a whole season, slowly, the only way the Oaren do anything."),
-        ("oa_wardens_scaled_legguards", "Warden's Scaled Legguards", "legs", "armor", "plate", "tank_any", 64,
+        ("oa_wardens_scaled_legguards", "Warden's Scaled Legguards", "legs", "armor", "plate", "shield_tank", 64,
          "Pale plates overlapping like a fish's scales. A warden wears them for a century before they're worn in."),
         ("oa_glow_script_mantle", "Glow-Script Mantle", "shoulder", "armor", "cloth", "arcane", 58,
          "Lines of their writing run along the seams, and they light up when someone says your name."),
         ("oa_bed_tenders_gloves", "Bed-Tender's Gloves", "hands", "armor", "leather", "nature", 52,
          "Soft as a ray's underside, for handling coral that's still growing."),
-        ("oa_current_riders_boots", "Current-Rider's Boots", "feet", "armor", "mail", "hunter", 52,
+        ("oa_current_riders_boots", "Current-Rider's Boots", "feet", "armor", "mail", "agility", 52,
          "Finned at the heel, so the current carries you a little further each stride."),
-        ("oa_lightwell_cord", "Lightwell Cord", "waist", "armor", "leather", "agility", 52,
+        ("oa_lightwell_cord", "Lightwell Cord", "waist", "armor", "leather", "rogue_crit", 52,
          "Braided from the threads that hang in the Lightwell. They glow when you move quickly."),
     ],
 }

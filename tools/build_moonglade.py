@@ -207,7 +207,7 @@ QM = {CIRCLE: "mg_circle_qm", WAKENED: "mg_wakened_qm"}
 HONORED = {
     CIRCLE: [("cc_moonbough_pendant", "Moonwell Rim Pendant", "neck", "armor", None, "healer", 40,
               "A sliver of the great moonwell's rim, set in living wood. It's warm in the morning and cold at night.")],
-    WAKENED: [("wk_locket_of_the_last_memory", "Locket of the Last Memory", "neck", "armor", None, "tank_any", 40,
+    WAKENED: [("wk_locket_of_the_last_memory", "Locket of the Last Memory", "neck", "armor", None, "tank", 40,
                "Every Wakened carries one. There's nothing inside it until you put something there.")],
 }
 REVERED = {
@@ -226,13 +226,13 @@ REVERED = {
          "Warden Grayhoof's own pattern. He says they're for leaning on a door all night, and he isn't joking."),
     ],
     WAKENED: [
-        ("wk_longhouse_jerkin", "Longhouse Jerkin", "chest", "armor", "leather", "agility", 64,
+        ("wk_longhouse_jerkin", "Longhouse Jerkin", "chest", "armor", "leather", "wildheart", 64,
          "Cut by people who'd never cut leather before, and refitted until it was right."),
-        ("wk_night_nurses_robes", "Night Nurse's Robes", "chest", "armor", "cloth", "high_healer", 66,
+        ("wk_night_nurses_robes", "Night Nurse's Robes", "chest", "armor", "cloth", "healer", 66,
          "Adaeze Okafor's pattern: deep pockets, no loose sleeves, and a hood for sitting up through the night."),
         ("wk_boots_of_the_first_morning", "Boots of the First Morning", "feet", "armor", "mail", "tide_healer", 56,
          "The Wakened all remember their first morning here. These are for walking into the next one."),
-        ("wk_carvers_gauntlets", "Carver's Gauntlets", "hands", "armor", "plate", "strength", 58,
+        ("wk_carvers_gauntlets", "Carver's Gauntlets", "hands", "armor", "plate", "strength_hit", 58,
          "Hamish MacLeod's, worn thin at the fingertips from carving the wall of last memories."),
         ("wk_sleepwalkers_cord", "Sleepwalker's Cord", "waist", "armor", "cloth", "caster", 52,
          "Tied round the waist of anyone who walks in their sleep, so the night watch can find them by morning."),
@@ -246,7 +246,7 @@ EXALTED = {
          "Cut from the great tree with Remulos's leave, and it still grows a leaf in spring."),
         ("cc_thornheart_maul", "Thornheart Maul", "main_hand", "weapon", "mace_2h", "bear_weapon", 310,
          "Hamuul Runetotem carried it out of Thunder Bluff. He says it's for a bear's paw, not a tauren's hand."),
-        ("cc_nighthaven_longbow", "Nighthaven Longbow", "ranged", "weapon", "bow", "hunter_crit", 290,
+        ("cc_nighthaven_longbow", "Nighthaven Longbow", "ranged", "weapon", "bow", "agility", 290,
          "Strung with moonwell-soaked gut. The Circle's wardens have never once missed a shot at night with one."),
     ],
     WAKENED: [
@@ -254,7 +254,7 @@ EXALTED = {
          "Ingrid Sandvik's notebook of every dream the Wakened have told her. She made a copy for you."),
         ("wk_ribeiros_hammer", "Ribeiro's Hammer", "main_hand", "weapon", "mace_1h", "tank_weapon", 300,
          "Tomas Ribeiro made it with the first iron the Wakened ever smelted. It's ugly and it's never broken."),
-        ("wk_blade_of_the_wakeful", "Blade of the Wakeful", "main_hand", "weapon", "sword_1h", "rogue_crit", 300,
+        ("wk_blade_of_the_wakeful", "Blade of the Wakeful", "main_hand", "weapon", "sword_1h", "warblade", 300,
          "For the ones who keep the night watch. It's light enough to hold all night and sharp enough to matter."),
     ],
 }

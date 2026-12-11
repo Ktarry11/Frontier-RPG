@@ -30,25 +30,25 @@ import build_feathermoon_sentinels as SEN  # noqa: E402
 
 FID = "highbough_tribes"
 QM = {FID: "gs_quartermaster"}
-HONORED = {FID: [("hbt_loa_tooth_necklace", "Loa-Tooth Necklace", "neck", "armor", None, "agility", 34,
+HONORED = {FID: [("hbt_loa_tooth_necklace", "Loa-Tooth Necklace", "neck", "armor", None, "feral", 34,
                   "A crocolisk's tooth from the lagoons, strung on braided bark fibre and painted with the tribes' "
                   "teal. Every climber wears one.")]}
 REVERED = {FID: [
-    ("hbt_bough_hunters_jerkin", "Bough-Hunter's Jerkin", "chest", "armor", "leather", "agility", 58,
+    ("hbt_bough_hunters_jerkin", "Bough-Hunter's Jerkin", "chest", "armor", "leather", "physical", 58,
      "Python skin over ape hide, cut for running along a branch with nothing either side of you."),
     ("hbt_rivercallers_kilt", "Rivercaller's Scaled Kilt", "legs", "armor", "mail", "tide_healer", 56,
      "Worn by the shamans who listen to the river on the Great Bough. The scales are from fish nobody can name."),
-    ("hbt_treetop_spaulders", "Treetop Spaulders", "shoulder", "armor", "mail", "hunter", 52,
+    ("hbt_treetop_spaulders", "Treetop Spaulders", "shoulder", "armor", "mail", "agility", 52,
      "Mail trimmed with leaves that never wilt. A hunter in these disappears into the boughs."),
-    ("hbt_heartwood_guard_helm", "Heartwood Guard Helm", "head", "armor", "plate", "tank", 56,
+    ("hbt_heartwood_guard_helm", "Heartwood Guard Helm", "head", "armor", "plate", "shield_tank", 56,
      "The Settlement's gatewardens wear these, plate lined with heartwood that's harder than the iron over it."),
-    ("hbt_loa_speakers_cuffs", "Loa-Speaker's Cuffs", "wrist", "armor", "cloth", "caster", 46,
+    ("hbt_loa_speakers_cuffs", "Loa-Speaker's Cuffs", "wrist", "armor", "cloth", "caster_crit", 46,
      "Woven in the loa temple from Silkwood silk, and blessed with a drop of sap from the tree's heart."),
-    ("hbt_band_of_the_high_chieftain", "Band of the High Chieftain", "ring", "armor", None, "strength_crit", 48,
+    ("hbt_band_of_the_high_chieftain", "Band of the High Chieftain", "ring", "armor", None, "strength", 48,
      "Zan'kaji gives these to the ones he trusts with the bridges. It's carved from a single knot of the tree."),
 ]}
 EXALTED = {FID: [
-    ("hbt_treetop_longbow", "Treetop Longbow", "ranged", "weapon", "bow", "hunter_crit", 300,
+    ("hbt_treetop_longbow", "Treetop Longbow", "ranged", "weapon", "bow", "sharpshooter", 300,
      "Strung with Silkwood silk and carved from a branch the tree let fall. It shoots farther than it should, the "
      "way everything from the tree grows bigger than it should."),
     ("hbt_bough_breaker_greataxe", "Bough-Breaker Greataxe", "main_hand", "weapon", "axe_2h", "strength", 320,

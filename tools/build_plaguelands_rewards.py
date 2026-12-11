@@ -40,17 +40,17 @@ QM = {"pale_flame": "wpl_pf_quartermaster", "argent_dawn": "epl_lh_quartermaster
 #: (id, name, slot, kind, type, identity, price in gold, flavour)
 REVERED = {
     "pale_flame": [
-        ("pf_sorrow_hill_bulwark_helm", "Sorrow Hill Bulwark Helm", "head", "armor", "plate", "tank", 70,
+        ("pf_sorrow_hill_bulwark_helm", "Sorrow Hill Bulwark Helm", "head", "armor", "plate", "bulwark", 70,
          "Plain grey plate. The Crusade's flame was ground off the brow and nothing was put back."),
         ("pf_flamewardens_mantle", "Flamewarden's Mantle", "shoulder", "armor", "cloth", "caster", 62,
          "The Order's pale flame, stitched white on grey over both shoulders."),
-        ("pf_defectors_brigandine", "Defector's Brigandine", "chest", "armor", "leather", "agility", 68,
+        ("pf_defectors_brigandine", "Defector's Brigandine", "chest", "armor", "leather", "sharpshooter", 68,
          "Crusade leather with the tabard torn off. The stitch holes are still there."),
         ("pf_uthers_vigil_gauntlets", "Uther's Vigil Gauntlets", "hands", "armor", "mail", "tide_healer", 52,
          "Worn by the Order's healers who keep the night watch at the tomb."),
         ("pf_ironworkers_girdle", "Ironworker's Girdle", "waist", "armor", "plate", "strength", 50,
          "The Flamekeeper makes a few of these himself in the evenings, and he won't say why."),
-        ("pf_pale_flame_signet", "Pale Flame Signet", "ring", "armor", None, "hunter_crit", 55,
+        ("pf_pale_flame_signet", "Pale Flame Signet", "ring", "armor", None, "hunter", 55,
          "A white flame on a steel band. There was a red one there once."),
     ],
     "argent_dawn": [
@@ -72,9 +72,9 @@ EXALTED = {
     "pale_flame": [
         ("pf_callahans_rivet_maul", "Callahan's Rivet Maul", "main_hand", "weapon", "mace_2h", "strength", 340,
          "Rory Callahan forged it from the rivets of a Crusade gate he helped tear down."),
-        ("pf_shield_of_the_walkout", "Shield of the Walkout", "off_hand", "weapon", "shield", "tank", 295,
+        ("pf_shield_of_the_walkout", "Shield of the Walkout", "off_hand", "weapon", "shield", "healer", 295,
          "Carried out of the Crusade the night the Order left, and never repainted."),
-        ("pf_staff_of_the_pale_flame", "Staff of the Pale Flame", "main_hand", "weapon", "staff", "high_healer", 310,
+        ("pf_staff_of_the_pale_flame", "Staff of the Pale Flame", "main_hand", "weapon", "staff", "spirit_healer", 310,
          "A white flame burns at the head of it, and it has never once burned anyone."),
     ],
     "argent_dawn": [
