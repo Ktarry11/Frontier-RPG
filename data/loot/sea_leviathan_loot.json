@@ -336,21 +336,20 @@
       "rarity": "epic",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 51,
-        "intellect": 37
+        "stamina": 61,
+        "agility": 42
       },
       "secondary_stats": {
-        "attack_power": 66,
-        "haste": 17,
+        "dodge_rating": 29,
         "nature_resistance": 8
       },
       "armor_value": 826,
       "required_level": 60,
       "sell_price": 41440,
-      "flavor_text": "Two of her ridge-plates, still green at the edges where the kelp grew into them.",
-      "identity": "earthen",
+      "flavor_text": "Two of her ridge-plates, still green at the edges where the kelp grew into them. Mail tanks swear by them.",
+      "identity": "bear",
       "icon_id": "gear_epic_shoulder_mail_1",
       "item_id": "lev_coilback_spaulders"
     },
@@ -377,6 +376,46 @@
       "identity": "spirit_caster",
       "icon_id": "gear_epic_wrist_cloth_1",
       "item_id": "lev_bellmoor_mourning_cuffs"
+    },
+    {
+      "name": "Coilhide Warharness",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 48
+      },
+      "secondary_stats": {
+        "attack_power": 60,
+        "crit_chance_physical": 30,
+        "nature_resistance": 10
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Straps of her shed hide, cut wide for a fighter who doesn't believe in plate. Ama'zuri wore one like it once.",
+      "identity": "strength",
+      "icon_id": "gear_epic_chest_leather_1",
+      "item_id": "lev_coilhide_warharness",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_coil_strength",
+          "name": "The Coil's Grip",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "strength": 100
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to tighten The Coil's Grip: 100 Strength for 3 turns."
+      }
     }
   ],
   "The Pale Shark": [
@@ -780,6 +819,34 @@
         },
         "describe": "Your killing blows restore 200 mana as you feed."
       }
+    },
+    {
+      "name": "Blue-Water Staff",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 99
+      },
+      "secondary_stats": {
+        "attack_power": 162,
+        "crit_chance_physical": 58,
+        "frost_resistance": 8
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 64750,
+      "flavor_text": "A diver's pole of ironkelp, capped with one of her teeth. The Deepcallers herd sharks with these.",
+      "identity": "agility",
+      "icon_id": "gear_epic_staff_1",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 3.7,
+      "block_value": 0,
+      "item_id": "lev_blue_water_staff"
     }
   ],
   "The Lure": [
@@ -2217,6 +2284,34 @@
       "item_id": "lev_bell_glass_wand"
     },
     {
+      "name": "Mirror of the Bell",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "spell_power": 61,
+        "crit_chance_spell": 23,
+        "holy_resistance": 8
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A round of her bell, polished until it mirrors whoever's casting behind it.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shield_3",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 221,
+      "item_id": "lev_mirror_of_the_bell"
+    },
+    {
       "name": "Gilded Ribbon Girdle",
       "slot": "waist",
       "item_level": 75,
@@ -2572,7 +2667,7 @@
       "slot": "feet",
       "item_level": 75,
       "rarity": "epic",
-      "armor_type": "leather",
+      "armor_type": "mail",
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
@@ -2583,12 +2678,12 @@
         "dodge_rating": 24,
         "fire_resistance": 5
       },
-      "armor_value": 422,
+      "armor_value": 676,
       "required_level": 60,
       "sell_price": 33670,
       "flavor_text": "Its belly plates, made to take a hit from something that hits faster than sight.",
       "identity": "bear",
-      "icon_id": "gear_epic_feet_leather_1",
+      "icon_id": "gear_epic_feet_mail_1",
       "item_id": "lev_strike_plate_treads"
     }
   ]

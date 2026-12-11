@@ -176,16 +176,9 @@ WEEKLIES = {
 #: thinking cool epics I think like this. Like wild shit". So no identity stat lines here: each piece has its own mix
 #: (shares of its budget, priced by world/jewelcrafting.stat_costs, then fitted to the item level curve), a resistance
 #: that suits the beast it came off, and most carry an Equip: proc with exact numbers. A piece with a proc is fitted a
-#: little under the curve (PROC_TAKES) to pay for it. Procs suit the stats (frontier loot rules).
-PROC_TAKES = 0.9
-#: what a flat point of resistance costs a piece out of the rest of its stats
-RES_PRICE = 1.5
-
-
-def _buff(eid, name, trig, chance, icd, stats, turns=3):
-    return {"trigger": trig, "chance": chance, "icd": icd,
-            "apply_effect": {"effect_id": eid, "name": name, "effect_type": "buff", "duration": turns,
-                             "stat_mods": stats, "on_target": False}}
+#: little under the curve (PROC_TAKES) to pay for it. Procs suit the stats (frontier loot rules). The item maker is
+#: shared with tools/build_world_epics.py (tools/handbuilt_epic.py).
+from handbuilt_epic import buff as _buff, template as _template, PROC_TAKES, RES_PRICE  # noqa: E402
 
 
 LOOT_ROWS = {
@@ -242,12 +235,17 @@ LOOT_ROWS = {
          {"stamina": .6, "defense_rating": .4, "nature_resistance": 6},
          {"trigger": "on_damage_taken", "chance": 10, "icd": 6, "heal_flat": 300,
           "describe": "When you're struck, you have a chance to take a Slow, Old Breath that heals you for 300."}),
-        ("Coilback Spaulders", "shoulder", A, "mail", "earthen",
-         "Two of her ridge-plates, still green at the edges where the kelp grew into them.",
-         {"agility": .35, "intellect": .25, "attack_power": .25, "haste": .15, "nature_resistance": 8}, None),
+        ("Coilback Spaulders", "shoulder", A, "mail", "bear",
+         "Two of her ridge-plates, still green at the edges where the kelp grew into them. Mail tanks swear by them.",
+         {"stamina": .45, "agility": .3, "dodge_rating": .25, "nature_resistance": 8}, None),
         ("Bellmoor Mourning Cuffs", "wrist", A, "cloth", "spirit_caster",
          "Bellmoor's weavers wore these to ring the drowned bell. They'd like you to keep them now.",
          {"spell_power": .45, "intellect": .3, "spirit": .25, "nature_resistance": 5}, None),
+        ("Coilhide Warharness", "chest", A, "leather", "strength",
+         "Straps of her shed hide, cut wide for a fighter who doesn't believe in plate. Ama'zuri wore one like it once.",
+         {"strength": .4, "attack_power": .3, "crit_chance_physical": .3, "nature_resistance": 10},
+         dict(_buff("lev_coil_strength", "The Coil's Grip", "on_crit", 15, 4, {"strength": 100}),
+              describe="Your critical strikes have a chance to tighten The Coil's Grip: 100 Strength for 3 turns.")),
     ],
     SHARK: [
         ("Pale Hunter's Spear", "main_hand", W, "polearm", "trailblazer",
@@ -307,6 +305,9 @@ LOOT_ROWS = {
          {"frost_spell_power": .3, "shadow_spell_power": .2, "crit_chance_spell": .3, "intellect": .2, "frost_resistance": 6},
          {"trigger": "on_kill", "chance": 100, "icd": 2, "grant_resource": {"resource": "mana", "amount": 200},
           "describe": "Your killing blows restore 200 mana as you feed."}),
+        ("Blue-Water Staff", "main_hand", W, "staff", "agility",
+         "A diver's pole of ironkelp, capped with one of her teeth. The Deepcallers herd sharks with these.",
+         {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "frost_resistance": 8}, None),
     ],
     LURE: [
         ("The Lure's Own Light", "off_hand", W, "tome", "arcane_crit",
@@ -511,6 +512,9 @@ LOOT_ROWS = {
         ("Bell-Glass Wand", "ranged", W, "wand", "holy",
          "A sliver of her bell, sealed in deepglass. It glows gold when it's pointed at something hurt.",
          {"holy_spell_power": .3, "shadow_spell_power": .2, "intellect": .3, "haste": .2, "holy_resistance": 5}, None),
+        ("Mirror of the Bell", "off_hand", W, "shield", "caster",
+         "A round of her bell, polished until it mirrors whoever's casting behind it.",
+         {"spell_power": .45, "intellect": .3, "crit_chance_spell": .25, "holy_resistance": 8}, None),
         ("Gilded Ribbon Girdle", "waist", A, "plate", "strength",
          "Gold-washed links hung with ribbons of her bell. They ring when you swing.",
          {"strength": .4, "attack_power": .3, "crit_chance_physical": .3, "holy_resistance": 5}, None),
@@ -559,7 +563,7 @@ LOOT_ROWS = {
         ("Marshglass Rifle", "ranged", W, "gun", "deadeye",
          "A goblin barrel with a sight cut from its eye-lens. You can see through the steam with it.",
          {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "fire_resistance": 5}, None),
-        ("Strike-Plate Treads", "feet", A, "leather", "bear",
+        ("Strike-Plate Treads", "feet", A, "mail", "bear",
          "Its belly plates, made to take a hit from something that hits faster than sight.",
          {"stamina": .45, "agility": .3, "dodge_rating": .25, "fire_resistance": 5}, None),
     ],
@@ -575,84 +579,14 @@ def save(p, d):
     p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def _template(mix):
-    """The stat family an epic's own mix leans toward, so its sockets and socket bonus suit it (a healer's shield
-    took +5 Strength from its base's line): healing first, then caster, agility, strength; a stamina piece with no
-    main stat (a tank's cloak, a tank's trinket) takes the stamina bonus."""
-    g = mix.get
-    if g("healing_power") or g("mp5") or g("spirit", 0) >= .2 and not g("strength"):
-        return "spi_healer"
-    caster = g("intellect", 0) + sum(v for k, v in mix.items() if k.endswith("spell_power"))
-    if g("strength") and g("intellect"):
-        return "str_int_hybrid"
-    if g("agility") and g("intellect", 0) >= .2:
-        return "agi_int_hybrid"
-    if caster >= max(g("agility", 0), g("strength", 0), .01):
-        return "int_caster"
-    if g("agility"):
-        return "agi_physical"
-    if g("strength"):
-        return "str_physical"
-    return "str_int_hybrid" if g("stamina") else "str_physical"
-
 
 def build_loot(bad):
-    import build_crafted_gear as C
-    import build_faction_rewards as BFR
-    from crafted_icon_palette import Picker
-    from tools.reward_icons import unclash
-    from entities.item_budget import fit_to_curve
-    from tools.build_return_voyage_content import kit_slug
-    C.PICKER = Picker()
+    from handbuilt_epic import make
     out, names = {}, set()
     for lev, rows in LOOT_ROWS.items():
         if not 10 <= len(rows) <= 12:
             bad.append(f"{lev}: 10 to 12 pieces (Kyle), not {len(rows)}")
-        built = []
-        for (name, slot, kind, typ, ident, flavour, mix, proc) in rows:
-            if name in names:
-                bad.append(f"{name}: twice")
-            names.add(name)
-            iid = "lev_" + kit_slug(name)
-            d, b = BFR.author_unique(iid, name, slot, kind, typ, ident, ILVL, "epic", flavour, 0)
-            bad += [f"{lev}: {x}" for x in b]
-            for k in ("price", "faction"):
-                d.pop(k, None)
-            d["item_id"] = iid
-            d["flavor_text"] = flavour
-            d["sell_price"] = max(d.get("sell_price", 0), ILVL * 80)
-            # the hand-built mix in place of the identity's line: shares of the budget, each stat bought at its own
-            # price; a resistance is a flat number (its price is steep, so it comes out of the rest of the budget)
-            from world import jewelcrafting as J
-            from entities.item_budget import PRIMARY, budget_ratio
-            costs = J.stat_costs()
-            res = {k: v for k, v in mix.items() if k.endswith("_resistance")}
-            shares = {k: v for k, v in mix.items() if k not in res}
-            bad += [f"{name}: no price for {k}" for k in shares if k not in costs]
-            if abs(sum(shares.values()) - 1.0) > 0.01:
-                bad.append(f"{name}: the mix comes to {sum(shares.values()):.2f}")
-            d["primary_stats"] = {k: 100 * v / costs[k] for k, v in shares.items() if k in PRIMARY}
-            d["secondary_stats"] = {k: 100 * v / costs[k] for k, v in shares.items() if k not in PRIMARY}
-            if proc:
-                d["proc"] = dict(proc)
-            d["stat_template"] = _template(shares)
-            unclash(d)
-            target = PROC_TAKES if proc else 1.0
-            fit_to_curve(d, target)
-            full = sum(v * costs.get(k, 1.0) for g in ("primary_stats", "secondary_stats") for k, v in d[g].items())
-            # the item curve doesn't price resistances (entities/item_budget: "not priced"), and the stat table's 10
-            # a point is the price of a resistance gem; a raid epic's flavour resistance is charged RES_PRICE a point
-            taken = sum(n * RES_PRICE for k, n in res.items())
-            if taken > 0.3 * full:
-                bad.append(f"{name}: its resistances take {taken / full:.0%} of the budget")
-            f = (full - taken) / full
-            for grp in ("primary_stats", "secondary_stats"):
-                d[grp] = {k: v * f for k, v in d[grp].items()}
-            d["secondary_stats"].update(res)
-            for grp in ("primary_stats", "secondary_stats"):
-                d[grp] = {k: int(round(v)) for k, v in d[grp].items()}
-            built.append(d)
-        out[lev] = built
+        out[lev] = [make(row, ILVL, "lev_", bad, names) for row in rows]
     return out
 
 

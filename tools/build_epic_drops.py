@@ -52,6 +52,7 @@ SPREAD IS CHECKED, NOT ASSUMED, because Kyle's standing rule is that loot must n
 toward one armour class or weapon type. The audit() at the bottom fails the build if it is.
 """
 import json
+import os
 import sys
 from collections import Counter
 from pathlib import Path
@@ -414,6 +415,11 @@ def main():
     if off:
         print(f"  off the item curve: {', '.join(off)}")
     print(f"wrote {p.relative_to(ROOT)}")
+    # the hand-built level 60 world epics live in the same pool (tools/build_world_epics.py, 11 Dec 2026), and this
+    # file is rewritten above, so put them back (that also runs the curve pass, which settles every epic's line)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/build_world_epics.py")], check=True, cwd=ROOT,
+                   env={**os.environ, "PYTHONPATH": f"{ROOT}:{ROOT / 'tools'}"})
     return 0
 
 
