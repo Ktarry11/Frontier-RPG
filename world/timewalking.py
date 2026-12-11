@@ -331,8 +331,29 @@ def save_dict(char):
 
 
 # ----------------------------------------------------------------------------------------------- scaling the gear
+#: STRONGER GEAR STAYS STRONGER (Kyle, 11 Dec 2026: "I want to ensure time walking drops it down BUT stronger starting
+#: gear is still stronger when reduced"). Scaling every piece to exactly the run's budget made an ilvl 69 staff come out
+#: weaker than an ilvl 66 one. Now a piece keeps a compressed share of what it had over the run's level: a little over
+#: the run's own budget up to fresh level-60 gear (REF_ITEM_LEVEL), and a larger share above that, so 66 < 69 < 72 < 75
+#: in a run as they are outside one, with the gap squeezed and nothing ever below a native piece of the run's level.
+REF_ITEM_LEVEL = 66
+EDGE_KEEP = 0.12          # share kept between the run's level and REF_ITEM_LEVEL
+TOP_KEEP = 0.6            # share kept above REF_ITEM_LEVEL
+
+
+def scaled_budget(own_budget, run_budget, ref_budget):
+    """The budget a piece is worn at in the run: monotone in its own budget, never under the run's."""
+    if own_budget <= run_budget:
+        return own_budget
+    ref = max(ref_budget, run_budget)
+    if own_budget <= ref:
+        return run_budget * (own_budget / run_budget) ** EDGE_KEEP
+    at_ref = run_budget * (ref / run_budget) ** EDGE_KEEP
+    return at_ref * (own_budget / ref) ** TOP_KEEP
+
+
 def item_scale(item, lvl):
-    """The item curve's budget at `lvl` over the item's own, or None when the item is at or under it."""
+    """The factor a piece above the run's level is worn at, or None when it's at or under it."""
     from entities.item_budget import budget_level
     own = getattr(item, "item_level", None) or getattr(item, "required_level", None) or 0
     if not own or own <= lvl:
@@ -342,7 +363,7 @@ def item_scale(item, lvl):
     want = budget_level(lvl, rarity)
     if not have or want >= have:
         return None
-    return want / float(have)
+    return scaled_budget(have, want, budget_level(REF_ITEM_LEVEL, rarity)) / float(have)
 
 
 def _scaled(item, f, lvl):
