@@ -32986,6 +32986,54 @@
           "The Descent"
         ]
       ]
+    },
+    "The Walking Hill": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_walking_hill",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.8,
+        "damage": 6.0
+      }
+    },
+    "The Bell Mother": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_bell_mother",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.6,
+        "damage": 2.9
+      }
+    },
+    "The Boiling Fist": {
+      "template": "beast_large",
+      "level_range": [
+        60,
+        60
+      ],
+      "is_boss": true,
+      "ability_kit": "the_boiling_fist",
+      "boss_multiplier": 5.0,
+      "quest_only": true,
+      "raid_boss": true,
+      "tune": {
+        "health": 1.9,
+        "damage": 8.0
+      }
     }
   }
 }

@@ -1,5 +1,5 @@
 """
-The sea's four leviathans as raid-level world bosses (tools/build_leviathan_raids.py).
+The sea's seven leviathans as raid-level world bosses (tools/build_leviathan_raids.py).
 
 Kyle, 11 Dec 2026: "Make leviathan raid level perhaps". They were rare-roll elites at item level 68; now each is a
 fight you go looking for, at its lair, once a week, harder than any heroic's last boss, with item level 75 loot (the
@@ -79,3 +79,57 @@ class TheTrenchGhost(Leviathan):
              M("cast", "The Whisper Answers", phase=3, every=6, at="healer", effect="silence", turns=2),
              M("ramp", "The Trench Remembers", phase=3, per=9, cap=6),
              M("soak", "Passing Over", every=6, turns=2, power=1.6, school="frost")]
+
+
+# ---- the three more (Kyle, 11 Dec 2026: "how about we add 3 new leviathans")
+
+@boss("The Walking Hill")
+class TheWalkingHill(Leviathan):
+    """The slow one: it shuts itself in its shell (burst it open after), and the forest on its back wakes up."""
+    PHASE_LINES = ("The forest on the Walking Hill's back shakes, and the crawlers living in it come down the shell "
+                   "toward you.",
+                   "The Walking Hill is wide awake now, for the first time in a hundred years, and it's angry about it.")
+    MECHS = [M("blow", "The Shell Comes Down", every=4, at="tank", turns=2, power=0.9, answer="defensive cooldown"),
+             M("wall", "Into the Shell", every=6, power=-0.6, turns=2),
+             M("hold", "Pinned Under a Flipper", every=6, count=2, turns=1, power=0.15),
+             M("remove", "Pulled Under the Silt", every=7, first=4, turns=2, free=0.05, dot=0.05, school="nature"),
+             M("row", "Flipper Sweep", every=5, turns=2, power=0.5),
+             M("stack", "Silt in the Lungs", every=3, at="other", cap=4, power=0.035, school="nature"),
+             M("summon", "The Forest on Its Back", phase=2, every=1, creature="Holdfast Crawler", count=2, hp=0.05,
+               damage=0.6),
+             M("ramp", "A Hundred Years Awake", phase=3, per=9, cap=6),
+             M("soak", "The Floor Tilts", every=6, turns=2, power=1.6, school="nature")]
+
+
+@boss("The Bell Mother")
+class TheBellMother(Leviathan):
+    """The bright one: her threads poison and hold, and when she rings, the healer can't cast."""
+    PHASE_LINES = ("The Bell Mother's light pulses faster, and the little jellies she's been carrying drift out from "
+                   "under her bell.",
+                   "Her bell rings without stopping now, and the light pulls upward at everything alive.")
+    MECHS = [M("blow", "Bell-Weight", every=4, at="tank", turns=2, power=0.85, school="holy",
+               answer="defensive cooldown"),
+             M("spread", "Stinging Threads", every=4, power=0.045, school="nature", dispel="poison"),
+             M("hold", "Tangled in Threads", every=6, count=2, turns=1),
+             M("summon", "Her Budding Young", phase=2, every=1, creature="Bladder Jelly", count=2, hp=0.05,
+               damage=0.6),
+             M("cast", "The Bell Rings", phase=2, every=6, at="healer", effect="silence", turns=2),
+             M("drain", "Light Drawn Upward", phase=3, every=4, at="lowest", power=0.45, school="holy"),
+             M("soak", "Toll", every=6, turns=2, power=1.6, school="holy")]
+
+
+@boss("The Boiling Fist")
+class TheBoilingFist(Leviathan):
+    """The fast one: every strike scalds the tank a little more, and once the water boils the clock is running."""
+    PHASE_LINES = ("The Eelmasters come back down into the pen with their goads, shouting their beast on.",
+                   "The water in the pen starts to boil, and the Boiling Fist strikes faster than you can see.")
+    MECHS = [M("blow", "The Fist", every=4, at="tank", turns=1, power=1.05, open=0.25, answer="defensive cooldown"),
+             M("hold", "Shackle Snap", every=6, count=2, turns=1, power=0.15),
+             M("stack", "Scalded", every=3, at="tank", cap=5, power=0.05, school="fire"),
+             M("spread", "Boiling Water", every=4, power=0.05, school="fire", dispel="magic"),
+             M("row", "Cavitation", every=5, turns=2, power=0.65, school="fire"),
+             M("remove", "Speared and Dragged", every=7, first=4, turns=2, free=0.05, dot=0.05),
+             M("summon", "The Keepers Come", phase=2, every=1, creature="Brine Court Eelmaster", count=2, hp=0.05,
+               damage=0.6),
+             M("timer", "The Water Boils", phase=3, after=3, per=6, cap=6),
+             M("soak", "Shell-Crack Shockwave", every=5, turns=2, power=1.9, school="fire")]

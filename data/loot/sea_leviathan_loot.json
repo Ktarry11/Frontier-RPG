@@ -10,12 +10,13 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 61
+        "intellect": 73
       },
       "secondary_stats": {
-        "nature_spell_power": 276,
-        "haste": 38,
-        "spell_penetration": 46,
+        "nature_spell_power": 199,
+        "arcane_spell_power": 132,
+        "haste": 45,
+        "spell_penetration": 55,
         "nature_resistance": 10
       },
       "armor_value": 0,
@@ -588,11 +589,12 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 31
+        "intellect": 37
       },
       "secondary_stats": {
-        "frost_spell_power": 113,
-        "spell_penetration": 31,
+        "frost_spell_power": 81,
+        "fire_spell_power": 54,
+        "spell_penetration": 37,
         "frost_resistance": 8
       },
       "armor_value": 258,
@@ -753,11 +755,12 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 16
+        "intellect": 18
       },
       "secondary_stats": {
-        "frost_spell_power": 72,
-        "crit_chance_spell": 24,
+        "frost_spell_power": 49,
+        "shadow_spell_power": 33,
+        "crit_chance_spell": 27,
         "frost_resistance": 6
       },
       "armor_value": 211,
@@ -789,11 +792,12 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 28
+        "intellect": 25
       },
       "secondary_stats": {
-        "arcane_spell_power": 72,
-        "crit_chance_spell": 26,
+        "arcane_spell_power": 45,
+        "fire_spell_power": 36,
+        "crit_chance_spell": 29,
         "arcane_resistance": 8
       },
       "armor_value": 0,
@@ -825,11 +829,12 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 27
+        "intellect": 30
       },
       "secondary_stats": {
-        "arcane_spell_power": 98,
-        "spell_penetration": 33,
+        "arcane_spell_power": 71,
+        "frost_spell_power": 47,
+        "spell_penetration": 39,
         "arcane_resistance": 5
       },
       "armor_value": 0,
@@ -1110,7 +1115,7 @@
         "intellect": 34
       },
       "secondary_stats": {
-        "arcane_spell_power": 111,
+        "spell_power": 92,
         "spell_penetration": 40,
         "arcane_resistance": 8
       },
@@ -1527,6 +1532,1066 @@
       "identity": "spirit_healer",
       "icon_id": "gear_epic_legs_leather_1",
       "item_id": "lev_trench_walker_breeches"
+    }
+  ],
+  "The Walking Hill": [
+    {
+      "name": "Hillbreaker Maul",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 107,
+        "agility": 80
+      },
+      "secondary_stats": {
+        "dodge_rating": 73,
+        "nature_resistance": 10
+      },
+      "armor_value": 214,
+      "required_level": 60,
+      "sell_price": 64750,
+      "flavor_text": "A root of the oldest holdfast on its back, gone as hard as iron. Bears, and the druids who become them, swing it like a twig.",
+      "identity": "bear_weapon",
+      "icon_id": "gear_epic_mace_2h_1",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.6,
+      "block_value": 0,
+      "item_id": "lev_hillbreaker_maul",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_into_the_shell",
+          "name": "Into the Shell",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor_pct": 20
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to pull Into the Shell: 20% more armour for 3 turns."
+      }
+    },
+    {
+      "name": "Holdfast Keeper's Blade",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "sword_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 65,
+        "strength": 34
+      },
+      "secondary_stats": {
+        "defense_rating": 42,
+        "parry_rating": 26,
+        "nature_resistance": 5
+      },
+      "armor_value": 428,
+      "required_level": 60,
+      "sell_price": 49210,
+      "flavor_text": "Forged in Bellmoor from a holdfast plate and a brinesilver edge. It's heavy for its size, so it stays where you put it.",
+      "identity": "tank_weapon",
+      "icon_id": "gear_epic_sword_1h_2",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "lev_holdfast_keepers_blade"
+    },
+    {
+      "name": "Carapace of the Walking Hill",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "shield",
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 37
+      },
+      "secondary_stats": {
+        "block_value": 27,
+        "defense_rating": 12,
+        "nature_resistance": 8
+      },
+      "armor_value": 1898,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A plate off its shell, cut round and backed with ironkelp. Moss still grows on the front.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shield_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 221,
+      "item_id": "lev_carapace_of_the_walking_hill",
+      "proc": {
+        "trigger": "on_block",
+        "chance": 20,
+        "icd": 3,
+        "heal_flat": 120,
+        "describe": "When you block, you have a chance to Hold Fast and heal for 120."
+      }
+    },
+    {
+      "name": "Silt-Stride Sabatons",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 40
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 25,
+        "hit_rating": 25,
+        "nature_resistance": 5
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 33670,
+      "flavor_text": "Made for walking the Silt Fields without sinking. They leave a print that's still there a week later.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_feet_plate_1",
+      "item_id": "lev_silt_stride_sabatons"
+    },
+    {
+      "name": "Idol of the Walking Hill",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "idol",
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 8,
+        "nature_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A knot of holdfast root carved into a turtle with a forest on its back. It's always a little damp.",
+      "identity": "healer",
+      "icon_id": "gear_inv_idol_1",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "lev_idol_of_the_walking_hill",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 90
+        },
+        "describe": "Your heals have a chance to draw on Old Growth, restoring 90 mana."
+      }
+    },
+    {
+      "name": "Rootwoven Wristwraps",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 30,
+        "spirit": 22
+      },
+      "secondary_stats": {
+        "healing_power": 83,
+        "nature_resistance": 5
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 25900,
+      "flavor_text": "Holdfast fibre woven by Bellmoor's Oaren. They tighten a little when someone near you is hurt.",
+      "identity": "healer",
+      "icon_id": "gear_epic_wrist_leather_1",
+      "item_id": "lev_rootwoven_wristwraps"
+    },
+    {
+      "name": "Mossback Mantle",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "nature_spell_power": 62,
+        "fire_spell_power": 42,
+        "crit_chance_spell": 23,
+        "nature_resistance": 8
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Two pads of living moss off its shell, stitched to sea silk. Nobody's found a way to stop it growing.",
+      "identity": "nature",
+      "icon_id": "gear_epic_shoulder_cloth_1",
+      "item_id": "lev_mossback_mantle",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 8,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_slow_tide",
+          "name": "Slow Tide",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to catch the Slow Tide: 45 Haste Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Stone-Heart Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "spell_power": 64,
+        "crit_chance_spell": 24,
+        "nature_resistance": 5
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 28490,
+      "flavor_text": "Linked from the little stones it swallows to keep itself on the floor.",
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_waist_mail_1",
+      "item_id": "lev_stone_heart_girdle"
+    },
+    {
+      "name": "The Hill's Long Memory",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 34,
+        "agility": 21
+      },
+      "secondary_stats": {
+        "dodge_rating": 27,
+        "nature_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "A ring of its shell, one band for every year. Somebody stopped counting at four hundred.",
+      "identity": "bear",
+      "icon_id": "gear_epic_trinket_3",
+      "item_id": "lev_the_hills_long_memory",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 15,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_old_footing",
+          "name": "Old Footing",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "dodge_rating": 60
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge or parry, you have a chance to find Old Footing: 60 Dodge Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Barnacle-Strung Longbow",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "bow",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 30
+      },
+      "secondary_stats": {
+        "attack_power": 46,
+        "hit_rating": 13,
+        "nature_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Ironkelp limbs and a string of its own sinew. The barnacles on the grip are still alive.",
+      "identity": "deadeye",
+      "icon_id": "gear_epic_bow_2",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.9,
+      "block_value": 0,
+      "item_id": "lev_barnacle_strung_longbow",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 10,
+        "icd": 2,
+        "damage_flat": 90,
+        "school": "nature",
+        "describe": "Your attacks have a chance to loose Barnacle Shards for 90 nature damage."
+      }
+    },
+    {
+      "name": "Turtleback Hauberk",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 58,
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "attack_power": 88,
+        "nature_resistance": 10
+      },
+      "armor_value": 977,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Scale cut from the soft plates under its shell. It bends where a hauberk shouldn't, which is the point.",
+      "identity": "hunter",
+      "icon_id": "gear_epic_chest_mail_1",
+      "item_id": "lev_turtleback_hauberk"
+    }
+  ],
+  "The Bell Mother": [
+    {
+      "name": "Clapper of the Bell Mother",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_1h",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "healing_power": 90,
+        "mp5": 6,
+        "holy_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 49210,
+      "flavor_text": "The weight that hung in the middle of her bell. It still hums when you hold it still.",
+      "identity": "healer",
+      "icon_id": "gear_epic_mace_1h_2",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.5,
+      "block_value": 0,
+      "item_id": "lev_clapper_of_the_bell_mother",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "smart_heal_pct": 30,
+        "describe": "Your heals have a chance to make The Bell Ring, sending 30% as much again to your most wounded ally."
+      }
+    },
+    {
+      "name": "Tolling Greatstaff",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "staff",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 80
+      },
+      "secondary_stats": {
+        "holy_spell_power": 146,
+        "fire_spell_power": 97,
+        "crit_chance_spell": 53,
+        "holy_resistance": 10
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 64750,
+      "flavor_text": "A rod of gold-white coral from the terraces, hung with a ring of her bell. It tolls when you cast.",
+      "identity": "holy",
+      "icon_id": "gear_epic_staff_3",
+      "weapon_damage_min": 169,
+      "weapon_damage_max": 229,
+      "attack_speed": 3.1,
+      "block_value": 0,
+      "item_id": "lev_tolling_greatstaff",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 3,
+        "damage_flat": 110,
+        "school": "holy",
+        "describe": "Your damaging spells have a chance to Toll for 110 holy damage."
+      }
+    },
+    {
+      "name": "Bell-Gold Breastplate",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 36
+      },
+      "secondary_stats": {
+        "healing_power": 95,
+        "mp5": 8,
+        "holy_resistance": 10
+      },
+      "armor_value": 1465,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Plate washed in the gold of her bell. It glows faintly when the wearer heals, the way she did.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_chest_plate_1",
+      "item_id": "lev_bell_gold_breastplate",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 120
+        },
+        "describe": "Your heals have a chance to Ring Out, restoring 120 mana."
+      }
+    },
+    {
+      "name": "Libram of the Ringing Light",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "libram",
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 70,
+        "holy_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "The hymns Tidelight's singers wrote for her before she started stinging. The pages glow at the edges.",
+      "identity": "healer",
+      "icon_id": "gear_epic_libram_2",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "lev_libram_of_the_ringing_light",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_hymn_rises",
+          "name": "The Hymn Rises",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to make The Hymn Rise: 50 Haste Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Glasswing Cowl",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 32,
+        "intellect": 32
+      },
+      "secondary_stats": {
+        "healing_power": 100,
+        "holy_resistance": 8
+      },
+      "armor_value": 258,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Cut from the edge of her bell, as clear as glass. You can almost see what the wearer's thinking.",
+      "identity": "high_healer",
+      "icon_id": "gear_epic_head_cloth_1",
+      "item_id": "lev_glasswing_cowl"
+    },
+    {
+      "name": "Stinging Thread",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "dagger",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 33
+      },
+      "secondary_stats": {
+        "attack_power": 59,
+        "hit_rating": 21,
+        "nature_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31080,
+      "flavor_text": "One of her trailing threads, dried and stiffened into a blade. It still stings.",
+      "identity": "assassin",
+      "icon_id": "gear_epic_dagger_1",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "lev_stinging_thread",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 70,
+        "school": "nature",
+        "describe": "Your attacks have a chance to Sting for 70 nature damage."
+      }
+    },
+    {
+      "name": "Trailing Tendril Leggings",
+      "slot": "legs",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 58
+      },
+      "secondary_stats": {
+        "attack_power": 70,
+        "crit_chance_physical": 35,
+        "holy_resistance": 8
+      },
+      "armor_value": 610,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Long and loose like her threads, and just as hard to get hold of.",
+      "identity": "rogue_crit",
+      "icon_id": "gear_epic_legs_leather_1",
+      "item_id": "lev_trailing_tendril_leggings"
+    },
+    {
+      "name": "Bellward Pauldrons",
+      "slot": "shoulder",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "defense_rating": 22,
+        "block_value": 40,
+        "holy_resistance": 8
+      },
+      "armor_value": 1240,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "Two curved plates of her bell, backed with reefiron. Blows ring off them.",
+      "identity": "shield_tank",
+      "icon_id": "gear_epic_shoulder_plate_1",
+      "item_id": "lev_bellward_pauldrons"
+    },
+    {
+      "name": "The Ringing Pearl",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {},
+      "secondary_stats": {
+        "spell_power": 56,
+        "crit_chance_spell": 25,
+        "holy_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "A pearl that formed inside her bell and rang every time she did. It still does, quietly.",
+      "identity": "caster_crit",
+      "icon_id": "gear_epic_trinket_1",
+      "item_id": "lev_the_ringing_pearl",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_resonance",
+          "name": "Resonance",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 100
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to set up Resonance: 100 spell power for 3 turns."
+      }
+    },
+    {
+      "name": "Bell-Glass Wand",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "wand",
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 38
+      },
+      "secondary_stats": {
+        "holy_spell_power": 62,
+        "shadow_spell_power": 41,
+        "haste": 19,
+        "holy_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A sliver of her bell, sealed in deepglass. It glows gold when it's pointed at something hurt.",
+      "identity": "holy",
+      "icon_id": "gear_epic_wand_3",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "lev_bell_glass_wand"
+    },
+    {
+      "name": "Gilded Ribbon Girdle",
+      "slot": "waist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 39
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "crit_chance_physical": 25,
+        "holy_resistance": 5
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 28490,
+      "flavor_text": "Gold-washed links hung with ribbons of her bell. They ring when you swing.",
+      "identity": "strength",
+      "icon_id": "gear_epic_waist_plate_1",
+      "item_id": "lev_gilded_ribbon_girdle"
+    }
+  ],
+  "The Boiling Fist": [
+    {
+      "name": "Cavitation Knuckles",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "fist_weapon",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 63,
+        "crit_chance_physical": 22,
+        "fire_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 49210,
+      "flavor_text": "Two of its club-plates riveted to a brass grip. Punch hard enough and the water flashes.",
+      "identity": "agility",
+      "icon_id": "gear_epic_fist_weapon_1",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 1.9,
+      "block_value": 0,
+      "item_id": "lev_cavitation_knuckles",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 100,
+        "school": "fire",
+        "describe": "Your attacks have a chance to land a Boiling Strike for 100 fire damage."
+      }
+    },
+    {
+      "name": "Club of the Boiling Fist",
+      "slot": "main_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "mace_2h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 83
+      },
+      "secondary_stats": {
+        "attack_power": 125,
+        "crit_chance_physical": 62,
+        "fire_resistance": 8
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 64750,
+      "flavor_text": "Its whole striking claw, hafted on reefiron. Swing it underwater and they'll hear the crack a mile off.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_mace_2h_3",
+      "weapon_damage_min": 415,
+      "weapon_damage_max": 562,
+      "attack_speed": 3.5,
+      "block_value": 0,
+      "item_id": "lev_club_of_the_boiling_fist",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 3,
+        "damage_flat": 120,
+        "school": "fire",
+        "describe": "Your critical strikes have a chance to make The Water Boil for 120 fire damage."
+      }
+    },
+    {
+      "name": "Eelmaster's Feeding Axe",
+      "slot": "off_hand",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 43
+      },
+      "secondary_stats": {
+        "hit_rating": 29,
+        "attack_power": 57,
+        "fire_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 31080,
+      "flavor_text": "The Court's keepers cut its food with this. It's never been cleaned, and it never needed to be.",
+      "identity": "strength_hit",
+      "icon_id": "gear_epic_axe_1h_2",
+      "weapon_damage_min": 307,
+      "weapon_damage_max": 416,
+      "attack_speed": 2.8,
+      "block_value": 0,
+      "item_id": "lev_eelmasters_feeding_axe"
+    },
+    {
+      "name": "Kettle-Shell Gauntlets",
+      "slot": "hands",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "str_int_hybrid",
+      "primary_stats": {
+        "stamina": 49
+      },
+      "secondary_stats": {
+        "parry_rating": 26,
+        "defense_rating": 36,
+        "fire_resistance": 8
+      },
+      "armor_value": 1014,
+      "required_level": 60,
+      "sell_price": 33670,
+      "flavor_text": "Cut from the plates over its eyes. They're hot to the touch, always.",
+      "identity": "tank",
+      "icon_id": "gear_epic_hands_plate_1",
+      "item_id": "lev_kettle_shell_gauntlets",
+      "proc": {
+        "trigger": "on_parry",
+        "chance": 25,
+        "icd": 2,
+        "damage_flat": 80,
+        "school": "fire",
+        "describe": "When you parry, you have a chance to Counterpunch for 80 fire damage."
+      }
+    },
+    {
+      "name": "Sixteen-Colour Gaze",
+      "slot": "head",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "fire_spell_power": 62,
+        "nature_spell_power": 42,
+        "crit_chance_spell": 23,
+        "fire_resistance": 8
+      },
+      "armor_value": 826,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A helm set with lenses from its eyes. It sees colours nobody has names for, and so do you.",
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_head_mail_1",
+      "item_id": "lev_sixteen_colour_gaze",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_every_colour",
+          "name": "Every Colour",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "crit_chance_spell": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to show you Every Colour: 50 Spell Crit Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Brinepool Robes",
+      "slot": "chest",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 56
+      },
+      "secondary_stats": {
+        "fire_spell_power": 105,
+        "shadow_spell_power": 70,
+        "haste": 40,
+        "fire_resistance": 10
+      },
+      "armor_value": 305,
+      "required_level": 60,
+      "sell_price": 51800,
+      "flavor_text": "Sea silk soaked in the boiling water round its pen. It's never been cold since.",
+      "identity": "fire",
+      "icon_id": "gear_epic_chest_cloth_1",
+      "item_id": "lev_brinepool_robes"
+    },
+    {
+      "name": "Totem of the Boiling Marsh",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "totem",
+      "stat_template": "spi_healer",
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 58,
+        "mp5": 8,
+        "fire_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A plate of its shell carved with the Oaren's old warding. It stays warm in your hand.",
+      "identity": "tide_healer",
+      "icon_id": "gear_inv_wand_10",
+      "weapon_damage_min": 0,
+      "weapon_damage_max": 0,
+      "attack_speed": 0.0,
+      "block_value": 0,
+      "item_id": "lev_totem_of_the_boiling_marsh",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 100
+        },
+        "describe": "Your heals have a chance to Draw the Heat, restoring 100 mana."
+      }
+    },
+    {
+      "name": "Rainbow-Plate Bracers",
+      "slot": "wrist",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 34
+      },
+      "secondary_stats": {
+        "healing_power": 90,
+        "haste": 15,
+        "fire_resistance": 5
+      },
+      "armor_value": 676,
+      "required_level": 60,
+      "sell_price": 25900,
+      "flavor_text": "Two plates off its tail, each a different colour depending on the light.",
+      "identity": "tide_healer",
+      "icon_id": "gear_epic_wrist_mail_1",
+      "item_id": "lev_rainbow_plate_bracers"
+    },
+    {
+      "name": "The Fist's Last Strike",
+      "slot": "trinket",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 29
+      },
+      "secondary_stats": {
+        "crit_chance_physical": 29,
+        "fire_resistance": 4
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 36260,
+      "flavor_text": "The flash it made the moment it died, caught in a twist of deepglass.",
+      "identity": "strength_crit",
+      "icon_id": "gear_epic_trinket_4",
+      "item_id": "lev_the_fists_last_strike",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 10,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_faster_than_sight",
+          "name": "Faster Than Sight",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 60
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to strike Faster Than Sight: 60 Haste Rating for 3 turns."
+      }
+    },
+    {
+      "name": "Marshglass Rifle",
+      "slot": "ranged",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "gun",
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 50,
+        "crit_chance_physical": 18,
+        "fire_resistance": 5
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 41440,
+      "flavor_text": "A goblin barrel with a sight cut from its eye-lens. You can see through the steam with it.",
+      "identity": "deadeye",
+      "icon_id": "gear_epic_gun_1",
+      "weapon_damage_min": 261,
+      "weapon_damage_max": 353,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "item_id": "lev_marshglass_rifle"
+    },
+    {
+      "name": "Strike-Plate Treads",
+      "slot": "feet",
+      "item_level": 75,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "stamina": 50,
+        "agility": 34
+      },
+      "secondary_stats": {
+        "dodge_rating": 24,
+        "fire_resistance": 5
+      },
+      "armor_value": 422,
+      "required_level": 60,
+      "sell_price": 33670,
+      "flavor_text": "Its belly plates, made to take a hit from something that hits faster than sight.",
+      "identity": "bear",
+      "icon_id": "gear_epic_feet_leather_1",
+      "item_id": "lev_strike_plate_treads"
     }
   ]
 }

@@ -41,11 +41,23 @@ ILVL = 75
 A, W = "armor", "weapon"
 G = 10000
 COIL, SHARK, LURE, GHOST = "Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost"
+#: three more (Kyle, 11 Dec: "how about we add 3 new leviathans. We also need like druid tank weapon etc."), each in a map
+#: that had none and none in the Shallows (the brief): a turtle with a forest on its back in the Holdfasts, a bell-jelly
+#: that rings with light over the Coral Gardens, and the Brine Court's chained mantis shrimp in the Brine Marches
+HILL, BELL, FIST = "The Walking Hill", "The Bell Mother", "The Boiling Fist"
+#: the new three's creature rows, kits and stand-in sprites until Kyle's LV2 art: name -> (kit id, sprite id, school,
+#: stand-in source sprite, hue shift (or, negative, a hue to set outright), saturation)
+NEW = {
+    HILL: ("the_walking_hill", "lev_walking_hill", "nature", "turtle_snapping", 0.08, 1.15),
+    BELL: ("the_bell_mother", "lev_bell_mother", "holy", "sea_lagoon_jelly", -0.13, 1.3),
+    FIST: ("the_boiling_fist", "lev_boiling_fist", "fire", "sea_spur_crab", 0.0, 1.5),
+}
 
 #: leviathan -> its health and damage on top of its rare row and multiplier, fitted with tools/sim_quest_fight.py
 #: (11 Dec 2026, 10-12 fights a config: heroic gear prepared wins about one fight in five, T1 every time; the Coil, the first, a little more)
 TUNE = {COIL: {"health": 1.6, "damage": 2.9}, SHARK: {"health": 2.0, "damage": 4.5},
-        LURE: {"health": 1.6, "damage": 3.7}, GHOST: {"health": 1.3, "damage": 1.9}}
+        LURE: {"health": 1.6, "damage": 3.7}, GHOST: {"health": 1.3, "damage": 1.9},
+        HILL: {"health": 1.8, "damage": 6.0}, BELL: {"health": 1.6, "damage": 2.9}, FIST: {"health": 1.9, "damage": 8.0}}
 
 #: the lair fights: id -> (leviathan, map, lair spot (tools: build_recruit_quests._sub_spot), where, intro, won)
 LAIRS = {
@@ -68,6 +80,23 @@ LAIRS = {
         "The motes round the Ghost's Hollow go dark one by one. Something pale and long as the trench slides down the "
         "ledges toward you, and it doesn't make a sound.",
         "The Trench Ghost drifts down past the ledges, into the dark it came from, and the motes come back on."),
+    "lev_the_walking_hill": (
+        HILL, "The Holdfasts", (40, 96), "the Walking Hill's bed in the Silt Fields",
+        "The hill in the Silt Fields lifts its head. The Walking Hill rises out of the silt with a whole forest still "
+        "growing on its back, and the floor tilts under you.",
+        "The Walking Hill settles into the silt and goes still. The crawlers on its shell scatter into the holdfasts."),
+    "lev_the_bell_mother": (
+        BELL, "The Coral Gardens", (107, 92), "the Bell Mother's circle over the Spawning Terraces",
+        "A ring of gold light pulses over the Spawning Terraces, and you hear it in your teeth before you see it. The "
+        "Bell Mother drifts down, trailing a hundred threads.",
+        "The Bell Mother's light goes out ring by ring, and her bell drifts down onto the terraces like a fallen "
+        "lantern."),
+    "lev_the_boiling_fist": (
+        FIST, "The Brine Marches", (34, 58), "the Court's pen in the Spawning Pens",
+        "The Eelmasters drop the chains. The Boiling Fist uncurls in a flash of every colour, and the water round its "
+        "claws starts to boil.",
+        "The Boiling Fist folds its claws and sinks to the floor of the pen. The steam clears, and the Eelmasters are "
+        "gone."),
 }
 
 #: the weeklies: id -> (title, leviathan's fight, giver, faction, scouting quest it waits on, desc, accept, done)
@@ -110,6 +139,36 @@ WEEKLIES = {
         "Listen for the whisper getting louder. When it does, the Ghost goes for whoever is keeping you all alive.",
         "The scouts went past the Hollow this morning, and every one of them came back. That's the best thing I've "
         "heard all week."),
+    "lev_wk_the_walking_hill": (
+        "Plates Off the Hill", "lev_the_walking_hill", "bm_tf_goblin_riveter", "deepcallers", "kf_the_walking_hill",
+        "Every rivet in Bellmoor's mine, and every plate they hold together came off something I had to fight for. "
+        "That old turtle on the Silt Fields grows plates thicker than a hull, and it sheds a new set every week when "
+        "the crawlers chew the old ones loose. I can't get them off it while it's alive, and I can't kill it with a "
+        "hammer. So I'm hiring a war party every week, for as long as it keeps growing them. Go out to the Silt Fields "
+        "and kill the Walking Hill.",
+        "It pulls into its shell when it's hurt. Hit the crawlers on its back while it hides, and it'll come out angry.",
+        "Look at the thickness on that. I'll have plates for every mat in Bellmoor by spring. Same time next week, and "
+        "bring the same crew, because that one knew what it was doing."),
+    "lev_wk_the_bell_mother": (
+        "The Ringing Light", "lev_the_bell_mother", "td_tf_oaren_clam_singer", "oaren", "cw_the_bell_mother",
+        "I sing to the clams all day so they'll open, and every time the Bell Mother rings on the terraces, every clam "
+        "in the gardens snaps shut for a day. I used to think her light was beautiful, and it still is, but she grows "
+        "a new bell every week and rings it louder. The young singers can't work, and the pearl-takers have nothing to "
+        "take. I've never asked anyone to kill anything before. Please gather a war party, go to the Spawning Terraces "
+        "and quiet the Bell Mother.",
+        "When she rings, her threads drift loose and look for something to hold. Cut them before they find you.",
+        "The clams opened this morning, every one of them, and I sang until my light hurt. Thank you. She'll ring "
+        "again by next week, and I'm sorry to ask, but I will."),
+    "lev_wk_the_boiling_fist": (
+        "Break the Fist", "lev_the_boiling_fist", "td_tf_oaren_veteran", "oaren", "cw_the_boiling_fist",
+        "Four hundred years ago the Court had no beast like this, and we held the Pickets with spears. Now they loose "
+        "the Boiling Fist on my wardens every week, and every week we carry somebody home who'll never glow again. The "
+        "captain says it can't be chained by us and can't be killed by a few. Then bring more than a few. The "
+        "Eelmasters heal it in the pens after every fight, so I'll pay every week it comes back. Go down to the "
+        "Spawning Pens and kill the Boiling Fist.",
+        "Its strike boils the water round you. Get out of the steam before the second one comes.",
+        "The pens went quiet, and the Court's guards stood at the Pickets without their beast behind them. They looked "
+        "smaller. I'll be there next week with the coin, and I'll be watching from the wall."),
 }
 
 #: leviathan -> 10 to 12 hand-built epics (name, slot, kind, type, identity for the base, flavour, mix, proc or None).
@@ -133,7 +192,7 @@ LOOT_ROWS = {
     COIL: [
         ("Grandmother's Patience", "main_hand", W, "staff", "nature",
          "Cut from a stalk she'd coiled round for a hundred years. It still bends toward warm water.",
-         {"nature_spell_power": .5, "intellect": .2, "haste": .15, "spell_penetration": .15, "nature_resistance": 10},
+         {"nature_spell_power": .3, "arcane_spell_power": .2, "intellect": .2, "haste": .15, "spell_penetration": .15, "nature_resistance": 10},
          {"trigger": "on_damage_cast", "chance": 5, "icd": 8, "reset_cooldown": {"all": True},
           "describe": "Your damaging spells have a chance to finish every cooldown you have waiting. She waited a "
                       "hundred years, so you needn't."}),
@@ -221,7 +280,7 @@ LOOT_ROWS = {
               describe="Your damaging spells have a chance to grant 45 Spell Crit Rating for 3 turns.")),
         ("Pale Fin Mantle", "shoulder", A, "cloth", "frost",
          "Two fin-tips of a shark the length of a boat, and they're still cold.",
-         {"frost_spell_power": .5, "intellect": .25, "spell_penetration": .25, "frost_resistance": 8},
+         {"frost_spell_power": .3, "fire_spell_power": .2, "intellect": .25, "spell_penetration": .25, "frost_resistance": 8},
          {"trigger": "on_damage_cast", "chance": 10, "icd": 2, "damage_flat": 75, "school": "frost",
           "describe": "Your damaging spells have a chance to drag a Cold Wake behind them for 75 frost damage."}),
         ("Wallrunner Treads", "feet", A, "leather", "bear",
@@ -245,19 +304,19 @@ LOOT_ROWS = {
          {"strength": .4, "stamina": .3, "crit_chance_physical": .3, "frost_resistance": 10}, None),
         ("Finless Grips", "hands", A, "cloth", "frost",
          "Sewn from the stub where the Deepcallers took her fin. They're never quite warm.",
-         {"frost_spell_power": .5, "crit_chance_spell": .3, "intellect": .2, "frost_resistance": 6},
+         {"frost_spell_power": .3, "shadow_spell_power": .2, "crit_chance_spell": .3, "intellect": .2, "frost_resistance": 6},
          {"trigger": "on_kill", "chance": 100, "icd": 2, "grant_resource": {"resource": "mana", "amount": 200},
           "describe": "Your killing blows restore 200 mana as you feed."}),
     ],
     LURE: [
         ("The Lure's Own Light", "off_hand", W, "tome", "arcane_crit",
          "The lamp off her stalk, bound in black coral. It still glows like an Oaren saying hello.",
-         {"arcane_spell_power": .45, "intellect": .25, "crit_chance_spell": .3, "arcane_resistance": 8},
+         {"arcane_spell_power": .25, "fire_spell_power": .2, "intellect": .25, "crit_chance_spell": .3, "arcane_resistance": 8},
          {"trigger": "on_damage_cast", "chance": 10, "icd": 3, "damage_flat": 100, "school": "arcane",
           "describe": "Your damaging spells have a chance to make the Lure Flicker for 100 arcane damage."}),
         ("Deeplight Wand", "ranged", W, "wand", "arcane",
          "A filament from the lure's edge, sealed in deepglass. It points at whatever is hiding.",
-         {"arcane_spell_power": .5, "spell_penetration": .3, "intellect": .2, "arcane_resistance": 5}, None),
+         {"arcane_spell_power": .3, "frost_spell_power": .2, "spell_penetration": .3, "intellect": .2, "arcane_resistance": 5}, None),
         ("Abyssal Crossbow", "ranged", W, "crossbow", "deadeye",
          "Strung with her jaw sinew. It has never once missed a light in the dark.",
          {"agility": .4, "attack_power": .35, "hit_rating": .25, "arcane_resistance": 5},
@@ -295,7 +354,7 @@ LOOT_ROWS = {
               describe="Your heals have a chance to make you Flicker Faster: 60 Haste Rating for 3 turns.")),
         ("Angler's Veil", "head", A, "cloth", "arcane",
          "A hood of her lit skin. Lastglow's children say whoever wears it is easy to find in the dark.",
-         {"arcane_spell_power": .45, "intellect": .25, "spell_penetration": .3, "arcane_resistance": 8},
+         {"spell_power": .45, "intellect": .25, "spell_penetration": .3, "arcane_resistance": 8},
          {"trigger": "on_damage_cast", "chance": 8, "icd": 4, "grant_resource": {"resource": "mana", "amount": 100},
           "describe": "Your damaging spells have a chance to light a Lamp in the Dark, restoring 100 mana."}),
         ("Filament Needle", "main_hand", W, "dagger", "haste_caster",
@@ -358,6 +417,153 @@ LOOT_ROWS = {
          "Lastglow's wardens wear them to walk the trench floor. They've never been dry.",
          {"healing_power": .5, "intellect": .25, "spirit": .25, "shadow_resistance": 8}, None),
     ],
+    HILL: [
+        ("Hillbreaker Maul", "main_hand", W, "mace_2h", "bear_weapon",
+         "A root of the oldest holdfast on its back, gone as hard as iron. Bears, and the druids who become them, "
+         "swing it like a twig.",
+         {"stamina": .4, "agility": .3, "dodge_rating": .3, "nature_resistance": 10},
+         dict(_buff("lev_into_the_shell", "Into the Shell", "on_damage_taken", 10, 5, {"armor_pct": 20}),
+              describe="When you're struck, you have a chance to pull Into the Shell: 20% more armour for 3 turns.")),
+        ("Holdfast Keeper's Blade", "main_hand", W, "sword_1h", "tank",
+         "Forged in Bellmoor from a holdfast plate and a brinesilver edge. It's heavy for its size, so it stays where "
+         "you put it.",
+         {"stamina": .4, "strength": .2, "defense_rating": .2, "parry_rating": .2, "nature_resistance": 5}, None),
+        ("Carapace of the Walking Hill", "off_hand", W, "shield", "shield_tank",
+         "A plate off its shell, cut round and backed with ironkelp. Moss still grows on the front.",
+         {"stamina": .5, "block_value": .3, "defense_rating": .2, "nature_resistance": 8},
+         {"trigger": "on_block", "chance": 20, "icd": 3, "heal_flat": 120,
+          "describe": "When you block, you have a chance to Hold Fast and heal for 120."}),
+        ("Silt-Stride Sabatons", "feet", A, "plate", "strength_crit",
+         "Made for walking the Silt Fields without sinking. They leave a print that's still there a week later.",
+         {"strength": .4, "crit_chance_physical": .3, "hit_rating": .3, "nature_resistance": 5}, None),
+        ("Idol of the Walking Hill", "ranged", W, "idol", "healer",
+         "A knot of holdfast root carved into a turtle with a forest on its back. It's always a little damp.",
+         {"healing_power": .6, "mp5": .4, "nature_resistance": 4},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 90},
+          "describe": "Your heals have a chance to draw on Old Growth, restoring 90 mana."}),
+        ("Rootwoven Wristwraps", "wrist", A, "leather", "healer",
+         "Holdfast fibre woven by Bellmoor's Oaren. They tighten a little when someone near you is hurt.",
+         {"healing_power": .5, "intellect": .3, "spirit": .2, "nature_resistance": 5}, None),
+        ("Mossback Mantle", "shoulder", A, "cloth", "nature",
+         "Two pads of living moss off its shell, stitched to sea silk. Nobody's found a way to stop it growing.",
+         {"nature_spell_power": .3, "fire_spell_power": .2, "intellect": .3, "crit_chance_spell": .2, "nature_resistance": 8},
+         dict(_buff("lev_slow_tide", "Slow Tide", "on_damage_cast", 8, 4, {"haste": 45}),
+              describe="Your damaging spells have a chance to catch the Slow Tide: 45 Haste Rating for 3 turns.")),
+        ("Stone-Heart Girdle", "waist", A, "mail", "mail_caster",
+         "Linked from the little stones it swallows to keep itself on the floor.",
+         {"spell_power": .45, "intellect": .3, "crit_chance_spell": .25, "nature_resistance": 5}, None),
+        ("The Hill's Long Memory", "trinket", A, None, "bear",
+         "A ring of its shell, one band for every year. Somebody stopped counting at four hundred.",
+         {"stamina": .4, "dodge_rating": .35, "agility": .25, "nature_resistance": 4},
+         dict(_buff("lev_old_footing", "Old Footing", "on_avoid", 15, 5, {"dodge_rating": 60}),
+              describe="When you dodge or parry, you have a chance to find Old Footing: 60 Dodge Rating for 3 "
+                       "turns.")),
+        ("Barnacle-Strung Longbow", "ranged", W, "bow", "deadeye",
+         "Ironkelp limbs and a string of its own sinew. The barnacles on the grip are still alive.",
+         {"agility": .45, "attack_power": .35, "hit_rating": .2, "nature_resistance": 5},
+         {"trigger": "on_weapon_swing", "chance": 10, "icd": 2, "damage_flat": 90, "school": "nature",
+          "describe": "Your attacks have a chance to loose Barnacle Shards for 90 nature damage."}),
+        ("Turtleback Hauberk", "chest", A, "mail", "hunter",
+         "Scale cut from the soft plates under its shell. It bends where a hauberk shouldn't, which is the point.",
+         {"agility": .4, "attack_power": .35, "intellect": .25, "nature_resistance": 10}, None),
+    ],
+    BELL: [
+        ("Clapper of the Bell Mother", "main_hand", W, "mace_1h", "healer",
+         "The weight that hung in the middle of her bell. It still hums when you hold it still.",
+         {"healing_power": .55, "intellect": .25, "mp5": .2, "holy_resistance": 5},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "smart_heal_pct": 30,
+          "describe": "Your heals have a chance to make The Bell Ring, sending 30% as much again to your most "
+                      "wounded ally."}),
+        ("Tolling Greatstaff", "main_hand", W, "staff", "holy",
+         "A rod of gold-white coral from the terraces, hung with a ring of her bell. It tolls when you cast.",
+         {"holy_spell_power": .3, "fire_spell_power": .2, "intellect": .3, "crit_chance_spell": .2, "holy_resistance": 10},
+         {"trigger": "on_damage_cast", "chance": 10, "icd": 3, "damage_flat": 110, "school": "holy",
+          "describe": "Your damaging spells have a chance to Toll for 110 holy damage."}),
+        ("Bell-Gold Breastplate", "chest", A, "plate", "plate_healer",
+         "Plate washed in the gold of her bell. It glows faintly when the wearer heals, the way she did.",
+         {"healing_power": .5, "intellect": .3, "mp5": .2, "holy_resistance": 10},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 120},
+          "describe": "Your heals have a chance to Ring Out, restoring 120 mana."}),
+        ("Libram of the Ringing Light", "ranged", W, "libram", "healer",
+         "The hymns Tidelight's singers wrote for her before she started stinging. The pages glow at the edges.",
+         {"healing_power": .6, "intellect": .4, "holy_resistance": 4},
+         dict(_buff("lev_hymn_rises", "The Hymn Rises", "on_heal_cast", 12, 5, {"haste": 50}),
+              describe="Your heals have a chance to make The Hymn Rise: 50 Haste Rating for 3 turns.")),
+        ("Glasswing Cowl", "head", A, "cloth", "high_healer",
+         "Cut from the edge of her bell, as clear as glass. You can almost see what the wearer's thinking.",
+         {"healing_power": .5, "spirit": .25, "intellect": .25, "holy_resistance": 8}, None),
+        ("Stinging Thread", "off_hand", W, "dagger", "assassin",
+         "One of her trailing threads, dried and stiffened into a blade. It still stings.",
+         {"agility": .4, "attack_power": .35, "hit_rating": .25, "nature_resistance": 5},
+         {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 70, "school": "nature",
+          "describe": "Your attacks have a chance to Sting for 70 nature damage."}),
+        ("Trailing Tendril Leggings", "legs", A, "leather", "rogue_crit",
+         "Long and loose like her threads, and just as hard to get hold of.",
+         {"agility": .4, "attack_power": .3, "crit_chance_physical": .3, "holy_resistance": 8}, None),
+        ("Bellward Pauldrons", "shoulder", A, "plate", "shield_tank",
+         "Two curved plates of her bell, backed with reefiron. Blows ring off them.",
+         {"stamina": .45, "defense_rating": .25, "block_value": .3, "holy_resistance": 8}, None),
+        ("The Ringing Pearl", "trinket", A, None, "caster_crit",
+         "A pearl that formed inside her bell and rang every time she did. It still does, quietly.",
+         {"spell_power": .6, "crit_chance_spell": .4, "holy_resistance": 4},
+         dict(_buff("lev_resonance", "Resonance", "on_crit", 15, 5, {"spell_power": 100}),
+              describe="Your critical strikes have a chance to set up Resonance: 100 spell power for 3 turns.")),
+        ("Bell-Glass Wand", "ranged", W, "wand", "holy",
+         "A sliver of her bell, sealed in deepglass. It glows gold when it's pointed at something hurt.",
+         {"holy_spell_power": .3, "shadow_spell_power": .2, "intellect": .3, "haste": .2, "holy_resistance": 5}, None),
+        ("Gilded Ribbon Girdle", "waist", A, "plate", "strength",
+         "Gold-washed links hung with ribbons of her bell. They ring when you swing.",
+         {"strength": .4, "attack_power": .3, "crit_chance_physical": .3, "holy_resistance": 5}, None),
+    ],
+    FIST: [
+        ("Cavitation Knuckles", "main_hand", W, "fist_weapon", "agility",
+         "Two of its club-plates riveted to a brass grip. Punch hard enough and the water flashes.",
+         {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "fire_resistance": 5},
+         {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 100, "school": "fire",
+          "describe": "Your attacks have a chance to land a Boiling Strike for 100 fire damage."}),
+        ("Club of the Boiling Fist", "main_hand", W, "mace_2h", "strength_crit",
+         "Its whole striking claw, hafted on reefiron. Swing it underwater and they'll hear the crack a mile off.",
+         {"strength": .4, "attack_power": .3, "crit_chance_physical": .3, "fire_resistance": 8},
+         {"trigger": "on_crit", "chance": 20, "icd": 3, "damage_flat": 120, "school": "fire",
+          "describe": "Your critical strikes have a chance to make The Water Boil for 120 fire damage."}),
+        ("Eelmaster's Feeding Axe", "off_hand", W, "axe_1h", "strength_hit",
+         "The Court's keepers cut its food with this. It's never been cleaned, and it never needed to be.",
+         {"strength": .4, "hit_rating": .3, "attack_power": .3, "fire_resistance": 5}, None),
+        ("Kettle-Shell Gauntlets", "hands", A, "plate", "tank",
+         "Cut from the plates over its eyes. They're hot to the touch, always.",
+         {"stamina": .45, "parry_rating": .3, "defense_rating": .25, "fire_resistance": 8},
+         {"trigger": "on_parry", "chance": 25, "icd": 2, "damage_flat": 80, "school": "fire",
+          "describe": "When you parry, you have a chance to Counterpunch for 80 fire damage."}),
+        ("Sixteen-Colour Gaze", "head", A, "mail", "mail_caster",
+         "A helm set with lenses from its eyes. It sees colours nobody has names for, and so do you.",
+         {"fire_spell_power": .3, "nature_spell_power": .2, "intellect": .3, "crit_chance_spell": .2, "fire_resistance": 8},
+         dict(_buff("lev_every_colour", "Every Colour", "on_damage_cast", 10, 4, {"crit_chance_spell": 50}),
+              describe="Your damaging spells have a chance to show you Every Colour: 50 Spell Crit Rating for 3 "
+                       "turns.")),
+        ("Brinepool Robes", "chest", A, "cloth", "fire",
+         "Sea silk soaked in the boiling water round its pen. It's never been cold since.",
+         {"fire_spell_power": .3, "shadow_spell_power": .2, "intellect": .25, "haste": .25, "fire_resistance": 10}, None),
+        ("Totem of the Boiling Marsh", "ranged", W, "totem", "tide_healer",
+         "A plate of its shell carved with the Oaren's old warding. It stays warm in your hand.",
+         {"healing_power": .6, "mp5": .4, "fire_resistance": 4},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 100},
+          "describe": "Your heals have a chance to Draw the Heat, restoring 100 mana."}),
+        ("Rainbow-Plate Bracers", "wrist", A, "mail", "tide_healer",
+         "Two plates off its tail, each a different colour depending on the light.",
+         {"healing_power": .5, "intellect": .3, "haste": .2, "fire_resistance": 5}, None),
+        ("The Fist's Last Strike", "trinket", A, None, "strength_crit",
+         "The flash it made the moment it died, caught in a twist of deepglass.",
+         {"strength": .5, "crit_chance_physical": .5, "fire_resistance": 4},
+         dict(_buff("lev_faster_than_sight", "Faster Than Sight", "on_weapon_swing", 10, 5, {"haste": 60}),
+              describe="Your attacks have a chance to strike Faster Than Sight: 60 Haste Rating for 3 turns.")),
+        ("Marshglass Rifle", "ranged", W, "gun", "deadeye",
+         "A goblin barrel with a sight cut from its eye-lens. You can see through the steam with it.",
+         {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "fire_resistance": 5}, None),
+        ("Strike-Plate Treads", "feet", A, "leather", "bear",
+         "Its belly plates, made to take a hit from something that hits faster than sight.",
+         {"stamina": .45, "agility": .3, "dodge_rating": .25, "fire_resistance": 5}, None),
+    ],
+
 }
 
 
@@ -450,8 +656,54 @@ def build_loot(bad):
     return out
 
 
+#: the new three's kits, on the Coil's shape (the boss scripts carry the real fight): name -> [(ability, school), ...]
+NEW_KITS = {
+    HILL: [("The Shell Comes Down", "physical"), ("Flipper Sweep", "physical"), ("Pulled Under the Silt", "nature"),
+           ("The Floor Tilts", "nature"), ("A Hundred Years Awake", "nature")],
+    BELL: [("Bell-Weight", "holy"), ("Stinging Threads", "nature"), ("Tangled in Threads", "nature"),
+           ("The Bell Rings", "holy"), ("Light Drawn Upward", "holy")],
+    FIST: [("The Fist", "physical"), ("Cavitation", "fire"), ("Speared and Dragged", "physical"),
+           ("The Water Boils", "fire"), ("Faster Than Sight", "fire")],
+}
+
+
+def ensure_new():
+    """The new three's creature rows, kits and stand-in sprites. A sprite that's already there (Kyle's LV2 art, once
+    it's sliced in) is never touched."""
+    from PIL import Image, ImageEnhance
+    import colorsys
+    cr = load(CREATURES)
+    kits = load(ROOT / "data/creatures/ability_kits.json")
+    base = kits["kits"]["grandmother_coil"]
+    for lev, (kid, spr, school, src, hue, sat) in NEW.items():
+        cr["creatures"][lev] = dict(cr["creatures"].get(lev) or {}, template="beast_large", level_range=[60, 60],
+                                    is_boss=True, ability_kit=kid, boss_multiplier=5.0)
+        kit = []
+        for (row, (name, sch)) in zip(base, NEW_KITS[lev]):
+            a = json.loads(json.dumps(row))
+            a["name"], a["school"] = name, sch
+            kit.append(a)
+        kits["kits"][kid] = kit
+        out = ROOT / "assets/creatures" / f"{spr}.png"
+        if not out.exists():
+            im = Image.open(ROOT / "assets/creatures" / f"{src}.png").convert("RGBA")
+            big = im.resize((600, int(600 * im.height / im.width)), Image.LANCZOS)
+            px = big.load()
+            for y in range(big.height):
+                for x in range(big.width):
+                    r, g, b, a = px[x, y]
+                    if a:
+                        h, l, sv = colorsys.rgb_to_hls(r / 255, g / 255, b / 255)
+                        r2, g2, b2 = colorsys.hls_to_rgb(-hue if hue < 0 else (h + hue) % 1.0, l, min(1.0, sv * sat))
+                        px[x, y] = (int(r2 * 255), int(g2 * 255), int(b2 * 255), a)
+            big.save(out)
+    save(CREATURES, cr)
+    save(ROOT / "data/creatures/ability_kits.json", kits)
+
+
 def main():
     bad = []
+    ensure_new()
     loot = build_loot(bad)
     if bad:
         print("FAILED:\n  - " + "\n  - ".join(bad))

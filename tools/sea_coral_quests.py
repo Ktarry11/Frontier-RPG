@@ -555,4 +555,32 @@ def build():
         "It's the same pattern as the polyps, the same as the bleached light, only stronger. Something is speaking "
         "through it, and it isn't speaking to us. I'll keep it in the dark, where it can't talk to anyone.",
         turn_in_npc_id=LIGHT_MAGE, zone=GARD))
+    # THE BELL MOTHER and THE BOILING FIST (11 Dec 2026, Kyle: "how about we add 3 new leviathans"): these learn
+    # their ways, and the kills are the Clam-Singer's and the Old Warden's weeklies (tools/build_leviathan_raids.py)
+    a(Q("cw_the_bell_mother", "The Bell Mother", CAPTAIN, "Bellwatch",
+        "On the Spawning Terraces there's a light that rings, and I don't know how else to say it. When it pulses, you "
+        "hear it in your teeth before you see it. My wardens call her the Bell Mother, a jelly as wide as Tidelight's "
+        "square with a bell of gold and a hundred trailing threads. The Garden Octopuses on the terraces have learned "
+        "to hide under her, because nothing that hunts them dares follow. Twice now a warden's gone close to look and "
+        "come back stung so badly she couldn't glow for a week. Go to the Spawning Terraces, watch how she drifts, and "
+        "kill the Garden Octopuses sheltering under her bell.",
+        [explore((107, 92), "Watch the Bell Mother drift over the Spawning Terraces", GARD),
+         k("Garden Octopus", 6, GARD)],
+        "Don't let her threads touch you. If you hear the ring, swim under her, because she can't sting what's below.",
+        "She drifts the same circle every tide, and she rings before she stings. That's worth knowing. The Clam-Singer "
+        "has begged somebody to quiet her for a year, and she'll pay a war party every week if one will go.",
+        zone=GARD, requires_quests=["cw_bumpheads_in_the_beds"], elite=True))
+    a(Q("cw_the_boiling_fist", "The Boiling Fist", WAR_LEADER, "Fistwatch",
+        "The Brine Court keeps something in the Spawning Pens that isn't an eel. It's a mantis shrimp as big as a "
+        "war-barge, plated in every colour there is, and when it strikes, the water boils and the flash lights the "
+        "whole march. The Eelmasters keep it chained and hungry, and when they loose it on my wardens, it doesn't stop "
+        "until there's nothing left to hit. They call it their Fist, and my people call it the Boiling Fist. I won't "
+        "send you to fight it with a handful of friends. Go down to the Spawning Pens, see how they hold it, and kill "
+        "the Brine Court Eelmasters who keep its chains.",
+        [explore((34, 58), "See how the Court holds the Boiling Fist in the Spawning Pens", MARCH),
+         k("Brine Court Eelmaster", 6, MARCH)],
+        "When the water flashes, look away and move. It's already hit by the time you hear it.",
+        "Four chains and a gate of old coral, and the Eelmasters feed it naga who've failed them. That tells me what the "
+        "Court thinks of its own. The Old Warden swears he'll pay a war party every week to put it down, and I won't "
+        "stop him.", zone=MARCH, requires_quests=["cw_the_court_at_the_gate"], elite=True))
     return out

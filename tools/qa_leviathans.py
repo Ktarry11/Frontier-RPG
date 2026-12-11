@@ -20,7 +20,8 @@ os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
 LEVS = {"Grandmother Coil": "The Kelp Halls", "The Pale Shark": "The Reef Wall", "The Lure": "The Glow Plains",
-        "The Trench Ghost": "The Lantern Trench"}
+        "The Trench Ghost": "The Lantern Trench", "The Walking Hill": "The Holdfasts",
+        "The Bell Mother": "The Coral Gardens", "The Boiling Fist": "The Brine Marches"}
 SEA_MAPS = ["The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
             "The Reef Wall", "The Coral Gardens", "The Brine Marches", "The Glow Plains", "The Lantern Trench"]
 
@@ -136,6 +137,17 @@ def findings():
         for r, least in (("tank", 1), ("heal", 2), ("cast", 2), ("phys", 3)):
             if roles[r] < least:
                 bad.append(f"{lev}: only {roles[r]} {r} pieces")
+        # Kyle, 11 Dec: "dont go hard with single spell schools bro, use 1-2 in a set if you do"
+        schooled = [i["name"] for i in items
+                    if any(k.endswith("_spell_power") for k in (i.get("secondary_stats") or {}))]
+        if len(schooled) > 2:
+            bad.append(f"{lev}: {len(schooled)} single-school pieces {schooled}")
+        # and a school piece boosts two schools a class casts together (Kyle: "nature alone would fuck ele shamans
+        # who use lavaburst"): nature and fire, fire and frost, holy and shadow, and so on
+        for i in items:
+            sch = [k for k in (i.get("secondary_stats") or {}) if k.endswith("_spell_power") and k != "spell_power"]
+            if len(sch) == 1:
+                bad.append(f"{i['name']}: boosts {sch[0]} alone")
         if max(roles.values()) > 5:
             bad.append(f"{lev}: leans to one role {dict(roles)}")
         for i in items:
