@@ -69,7 +69,9 @@ def main():
     # 1
     for eid, e in enchants.items():
         if e.get("proc"):
-            check(e["proc"].get("describe") and e["group"] == "weapon", f"{eid}: a proc without words, or off a weapon")
+            # a faction's purple shoulder or leg scroll may carry a small proc (tools/faction_enchants.py)
+            check(e["proc"].get("describe") and (e["group"] == "weapon" or e.get("faction")),
+                  f"{eid}: a proc without words, or off a weapon")
             continue
         if e["family"].startswith(("horn_", "sea_")):
             continue        # rep and sea rewards, authored a step above the trainers' formula on purpose
@@ -103,7 +105,9 @@ def main():
     # a handful, then their greater ranks (Kyle, 11 Dec 2026: "Even things like 'greater crusader' or 'greater
     # mongoose'")
     # the sea's four weapon procs (tools/build_sea_recipes.py, 11 Dec 2026) took it past the old cap of 24
-    check(5 <= len(procs) <= 30, f"{len(procs)} proc enchantments")
+    # weapon procs only: a faction's purple shoulder or leg scroll may carry its own (tools/faction_enchants.py)
+    weapon_procs = [e for e in procs if not e.get("faction")]
+    check(5 <= len(weapon_procs) <= 30, f"{len(weapon_procs)} weapon proc enchantments")
 
     # 2
     for rid, r in recipes.items():
@@ -256,23 +260,20 @@ def main():
     check(E.groups_for(pads) == {"shoulder"}, f"shoulders take {E.groups_for(pads)}, not the inscriptions")
     check(not any(E.fits(pads, eid) for eid, e in enchants.items() if e["group"] != "shoulder"),
           "an enchanter's enchantment fits shoulders")
-    for fid, rows in INS.INSCRIPTIONS.items():
-        shelf = json.loads((ROOT / "data/factions/factions.json").read_text(encoding="utf-8"))["factions"][fid]
-        revered = [i for tier in shelf["rewards"]["vendor_stock"].values() for i in tier.get("revered", [])]
-        for (iid, *_rest) in rows:
-            check(iid in revered, f"{iid} isn't on the {fid} quartermaster's Revered shelf")
-            check(not any(r["output"].get("material_id") == iid for r in recipes.values()), f"a formula makes {iid}")
-    give("inscription_argent_warding", 1)
+    # the faction scrolls (tools/faction_enchants.py; the old Plaguelands inscriptions left the shelves)
+    from tools import faction_enchants as FE
+    sid = FE.scroll_id("argent_dawn", "shoulder", "the Dawnblade", "rare")
+    give(sid, 1)
     # it needs the standing it's sold at (world/rep_items.py)
-    ok, msg = E.apply(hero, pads, "inscription_argent_warding")
-    check(not ok and "Revered" in msg, f"an inscription went on without the standing: {msg}")
+    ok, msg = E.apply(hero, pads, sid)
+    check(not ok and "Revered" in msg, f"a faction scroll went on without the standing: {msg}")
     from world.faction_manager import get_faction_manager
     get_faction_manager().award("argent_dawn", 30000, "qa")
-    ok, msg = E.apply(hero, pads, "inscription_argent_warding")
-    check(ok and E.stats(pads) == E.enchant("inscription_argent_warding")["stats"], f"the inscription didn't go on at Revered: {msg}")
-    give("inscription_argent_warding", 1)
-    ok, _m = E.apply(hero, bracer, "inscription_argent_warding")
-    check(not ok and "only goes on shoulders" in _m, "a shoulder inscription went on bracers")
+    ok, msg = E.apply(hero, pads, sid)
+    check(ok and E.stats(pads) == E.enchant(sid)["stats"], f"the scroll didn't go on at Revered: {msg}")
+    give(sid, 1)
+    ok, _m = E.apply(hero, bracer, sid)
+    check(not ok and "only goes on shoulders" in _m, "a shoulder scroll went on bracers")
     # a proc on a weapon
     sword = gen.generate_weapon("main_hand", "sword_2h", "str_physical", 55, "rare")
     check({"weapon", "2h"} <= E.groups_for(sword), "a two-hander doesn't take 2H enchantments")

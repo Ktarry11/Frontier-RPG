@@ -1,31 +1,34 @@
 """
 Every faction's shoulder inscriptions and leg wraps. Kyle, 11 Dec 2026: "Shoulder enchants and legs can be from rep,
-one use items. All around similar strength. Blue at revered and purple at exhaulted", then "For ALL factions".
+one use items. All around similar strength. Blue at revered and purple at exhaulted", "For ALL factions", then:
 
-Each quartermaster sells ten scrolls at Revered (blue) and ten at Exalted (purple): five roles, on the shoulders and on
-the legs. A scroll is used up when it's read onto the gear (world/enchanting.apply), and it needs the standing it's
-sold at (world/rep_items.py).
+    "each faction will be as follows. 4 legging and 4 shoulders (2 blue and 2 purple). The legging and shoulders can
+    be different. We won't deal with tank stuff being all Stam or caster stuff being int. We will have variety. ...
+    the Pale Flame could have a spirit based healer legging, a agi based tank legging, then a caster pet based
+    shoulders envhant, and a plate based hybrid dps shoulder"
 
-ROLES. Every faction covers the same five, so nobody is pigeonholed: a fighter's (attack power at the core, so
-strength and agility both use it), a caster's (spell power, or two schools a class casts together), a healer's, a
-tank's (stamina at the core, nothing a bear or a shieldless tank can't use) and a hybrid's (attack power and spell
-power together). Kyle, then: "They should all be different right. Don't cheap out." So each faction names its own
-roles, mixes its own stats on the shoulders and again on the legs, and writes its own line on the scroll (DESIGNS).
+and his answers: a purple is the stronger version of a blue ("purple will give more stats than blue and sometimes even
+an additional stat"), it doesn't upgrade the blue; stats only, any armour; "Lore first but DONT pigeonhole factions
+into just one type"; pet stats on gear and small procs are in.
+
+SO, PER FACTION: two shoulder designs and two leg designs (DESIGNS), each sold as a blue at Revered and a purple at
+Exalted. Four designs a faction, a hundred in all, each aimed at a kind of spec (its "for"), lore first, never four of
+one role. The purple is worth 1.3 times the blue's points and either gives more of the same, adds a stat, or adds a
+small proc (exact chance, cooldown and numbers; the purple's stats give up a tenth for it, as an item's do).
 
 NUMBERS. The formula every enchantment is held to (tools/qa_enchanting.py): level 60 x 0.36 x 1.3 x the slot's share.
-Shoulders keep their share of 0.5 (14 points); legs take 0.65 (18 points). The Exalted purple is 1.3 times the
-Revered blue. Every faction's scroll is worth the same points; only the mix differs.
-
-The Argent Dawn's four classic inscriptions (tools/plaguelands_inscriptions.py) are its Revered Vengeance, Discipline,
-Faith and Warding shoulders, restatted here to the same numbers. The Pale Flame keeps its four hybrids beside these.
+Shoulders 0.5 (14 points), legs 0.65 (18). Pet damage and pet health are percent, priced a point each (the formula's
+default), and read by entities/pet.py off the owner's gear.
 
     PYTHONPATH=. python3 tools/faction_enchants.py
 
 install() is idempotent. plaguelands_inscriptions.install() calls it, so tools/build_enchanting.py and
 tools/build_plaguelands_rewards.py keep these. The shelves are written by many builders; tools/qa_faction_enchants.py
-(in the gate) fails if a rebuild drops them, and rerunning this puts them back.
+(in the gate) fails if a rebuild drops them, and rerunning this puts them back. The Argent Dawn's and the Pale Flame's
+old Revered inscriptions stay in enchants.json (gear already wearing one keeps it) but leave the shelves.
 """
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,263 +40,292 @@ LEVEL = 60
 ARMOR_SCALE = 8         # armour on an enchantment is priced 8x cheaper (world/enchanting.ENCHANT_ARMOR_SCALE)
 SHARES = {"shoulder": 0.5, "legs": 0.65}
 EPIC = 1.3
+PROC_TAKES = 0.9        # a purple with a proc gives up a tenth of its stats for it
 #: (slot, quality) -> price in copper. Legs carry more points than shoulders, so they cost a step more.
 PRICE = {("shoulder", "rare"): 200000, ("shoulder", "epic"): 400000,     # 20 gold, 40 gold
          ("legs", "rare"): 250000, ("legs", "epic"): 500000}             # 25 gold, 50 gold
 SELL = {"rare": 2500, "epic": 5000}
+#: the old Revered shoulder inscriptions (tools/plaguelands_inscriptions.py), now off the shelves
+LEGACY = ("inscription_argent_vengeance", "inscription_argent_discipline", "inscription_argent_faith",
+          "inscription_argent_warding", "inscription_pale_crusader", "inscription_pale_pathfinder",
+          "inscription_pale_ember", "inscription_pale_zealot")
 
-#: role -> (default title word, hybrid). Each faction names its own and mixes its own stats (DESIGNS).
-ROLES = {
-    "vengeance": ("Vengeance", False),      # fighters: attack power at the core, so strength and agility both use it
-    "discipline": ("Discipline", False),    # casters: spell power, or two schools a class casts together
-    "faith": ("Faith", False),              # healers: healing at the core
-    "warding": ("Warding", False),          # tanks: stamina at the core, nothing a bear or a shieldless tank can't use
-    "concord": ("Concord", True),           # hybrids: attack power and spell power together
-}
 #: stat shorthand in DESIGNS
 ABBR = {"ap": "attack_power", "str": "strength", "agi": "agility", "sta": "stamina", "int": "intellect",
         "spi": "spirit", "sp": "spell_power", "hp": "healing_power", "mp5": "mp5", "hit": "hit_rating",
         "crit": "crit_chance_physical", "scrit": "crit_chance_spell", "haste": "haste", "pen": "spell_penetration",
-        "def": "defense_rating", "dodge": "dodge_rating", "armor": "armor", "fire": "fire_spell_power",
-        "frost": "frost_spell_power", "arcane": "arcane_spell_power", "shadow": "shadow_spell_power",
-        "nature": "nature_spell_power", "holy": "holy_spell_power"}
-#: faction -> (the word its scrolls carry, its line on every scroll,
-#:             {role: (title, shoulder mix, legs mix)}). A mix's weights are its shares of the points.
-#: Kyle, 11 Dec 2026: "They should all be different right. Don't cheap out." Same points everywhere ("All around
-#: similar strength"); the stats, the names and the words are each faction's own. Two-school casters only.
+        "def": "defense_rating", "dodge": "dodge_rating", "parry": "parry_rating", "block": "block_value",
+        "armor": "armor", "fire": "fire_spell_power", "frost": "frost_spell_power",
+        "arcane": "arcane_spell_power", "shadow": "shadow_spell_power", "nature": "nature_spell_power",
+        "holy": "holy_spell_power", "pet": "pet_damage_pct", "pethp": "pet_health_pct"}
+
+#: what a design is for: the kinds of spec (data/items/spec_gear.json, by role and stat template, plus the pet specs)
+FOR = {
+    "caster": "spell casters (int)", "healer": "healers", "agi_melee": "agility melee", "str_melee": "strength melee",
+    "agi_ranged": "agility ranged", "agi_tank": "agility tanks", "str_tank": "strength tanks",
+    "str_int_tank": "strength and intellect tanks", "str_int_melee": "strength and intellect melee",
+    "str_int_ranged": "strength and intellect casters", "agi_int_melee": "agility and intellect melee",
+    "agi_int_ranged": "agility and intellect ranged", "int_melee": "intellect melee",
+    "pet_phys": "beast and gadget pets", "pet_caster": "demon and undead pets", "pet_hybrid": "nature pets",
+}
+
+
+def P(trigger, chance, icd, name, stats, turns=3):
+    """A purple's small proc: (trigger, chance %, cooldown turns, buff name, {stat: amount}, turns)."""
+    return (trigger, chance, icd, name, stats, turns)
+
+
+#: faction -> (the line every scroll of theirs carries,
+#:             [(slot, title, for, blue mix, purple: an extra stat, a proc, or None for just stronger)])
+#: A mix's weights are its shares of the points. Every faction's four are its own, and never four of one role.
 DESIGNS = {
-    "crimson_codex": ("Crimson", "Written in a hand that's still arguing with itself.", {
-        "vengeance": ("Bloodquill", "ap3 crit1", "ap3 hit1 sta1"),
-        "discipline": ("Marginalia", "arcane1 fire1 int1", "sp3 scrit1 pen1"),
-        "faith": ("Rubric", "hp3 int1", "hp3 mp5 1 spi1"),
-        "warding": ("Bound Spine", "sta2 def2 armor1", "sta2 dodge1 def1"),
-        "concord": ("Illumination", "ap1 sp1 int1", "ap2 sp2 haste1")}),
-    "orgrimmar": ("Orgrimmar", "Stamped in red clay by a quartermaster who's seen everything.", {
-        "vengeance": ("Red Stone", "ap2 sta1 crit1", "ap3 haste1"),
-        "discipline": ("Spirit-Fire", "fire1 nature1 int1", "sp3 hit1"),
-        "faith": ("Far Seer", "hp3 spi1", "hp3 mp5 1 sta1"),
-        "warding": ("Timber Wall", "sta3 armor1", "sta2 def2 dodge1"),
-        "concord": ("Warsong", "ap2 sp1 sta1", "ap1 sp1 str1 int1")}),
-    "darkspear_tribe": ("Darkspear", "Smells faintly of the islands, and of whoever tried to take them.", {
-        "vengeance": ("Headhunter", "ap2 hit1", "ap2 agi1 crit1"),
-        "discipline": ("Hex", "shadow1 nature1 scrit1", "sp2 haste1 int1"),
-        "faith": ("Loa's Breath", "hp2 haste1", "hp3 spi1 int1"),
-        "warding": ("Echo Isle", "sta2 dodge2", "sta2 def1 dodge1 armor1"),
-        "concord": ("Shadow Hunter", "ap1 sp1 haste1", "ap2 sp1 agi1 int1")}),
-    "the_forsaken": ("Forsaken", "The ink is an apothecary's, and you'd rather not ask what's in it.", {
-        "vengeance": ("Deathstalker", "ap2 crit1", "ap2 hit1 haste1"),
-        "discipline": ("Apothecary", "shadow1 frost1 int1", "sp2 pen1 scrit1"),
-        "faith": ("Grim Mercy", "hp2 int1 mp5 1", "hp3 spi1 sta1"),
-        "warding": ("Grave-Cold", "sta2 def1 armor1", "sta3 dodge1"),
-        "concord": ("Royal Will", "ap1 sp1 sta1 int1", "ap1 sp1 sta1 hit1")}),
-    "steamwheedle_cartel": ("Cartel", "Comes with a receipt, and the receipt has terms.", {
-        "vengeance": ("Hired Gun", "ap2 hit1 sta1", "ap3 crit1"),
-        "discipline": ("Dividend", "sp2 haste1", "sp2 int1 spi1"),
-        "faith": ("Insurance", "hp2 sta1 mp5 1", "hp3 haste1"),
-        "warding": ("Liability", "sta2 armor2", "sta2 def1 dodge1 hit1"),
-        "concord": ("Middleman", "ap1 sp1 crit1", "ap1 sp1 int1 agi1")}),
-    "thunder_bluff": ("Earthmother", "Blessed on the mesa, by people who still call it home.", {
-        "vengeance": ("Plainsrunner", "ap2 sta2", "ap3 haste1"),
-        "discipline": ("Mesa Storm", "nature1 arcane1 int1", "sp2 scrit1 hit1"),
-        "faith": ("Mulgore Rain", "hp2 spi2", "hp3 mp5 1"),
-        "warding": ("Bloodhoof", "sta3 dodge1", "sta2 armor1 def2"),
-        "concord": ("Sunwalker", "ap1 sp1 str1 int1", "ap1 sp1 sta1 haste1")}),
-    "booty_bay_authority": ("Harbour", "Port Authority seal, three signatures, one of them forged.", {
-        "vengeance": ("Cutlass", "ap2 crit1", "ap2 agi1 hit1"),
-        "discipline": ("Lighthouse", "fire1 arcane1 scrit1", "sp3 int1"),
-        "faith": ("Harbour Surgeon", "hp3 mp5 1", "hp2 int1 haste1"),
-        "warding": ("Breakwater", "sta2 def1 dodge1", "sta3 armor1"),
-        "concord": ("Port Authority", "ap1 sp1 hit1", "ap2 sp2 sta1")}),
-    "the_ashclaim": ("Ashclaim", "Still warm from the forge, and legally somebody else's.", {
-        "vengeance": ("Forgeclaim", "ap2 str1", "ap2 crit1 sta1"),
-        "discipline": ("Slagfire", "fire1 shadow1 int1", "sp2 haste1 pen1"),
-        "faith": ("Ember Mender", "hp2 int1 spi1", "hp3 sta1"),
-        "warding": ("Anvil", "sta2 armor1 def1", "sta2 def2 dodge1"),
-        "concord": ("Deed-Holder", "ap2 sp1 str1", "ap1 sp1 crit1 sta1")}),
-    "emerald_reclamation": ("Emerald", "Pressed from a leaf off a grove the Legion doesn't have any more.", {
-        "vengeance": ("Groveguard", "ap2 agi1", "ap2 haste1 sta1"),
-        "discipline": ("Purge", "fire1 nature1 scrit1", "sp2 int1 hit1"),
-        "faith": ("Sapling", "hp2 mp5 1", "hp2 spi1 int1"),
-        "warding": ("Treant Bark", "sta2 armor2", "sta2 dodge1 def1"),
-        "concord": ("Reclaimer", "ap1 sp1 agi1 int1", "ap1 sp1 haste1")}),
-    "pale_flame": ("Pale", "It stays warm, and it doesn't burn the thinking dead.", {
-        "vengeance": ("Pale Blade", "ap2 crit1", "ap2 hit1 sta1"),
-        "discipline": ("Pale Pyre", "holy1 fire1 int1", "sp2 scrit1 spi1"),
-        "faith": ("Pale Candle", "hp3 int1", "hp2 mp5 1 haste1"),
-        "warding": ("Pale Bastion", "sta2 def2", "sta2 armor1 dodge1"),
-        "concord": ("Pale Oath", "ap1 sp1 sta1 crit1", "ap1 sp1 int1 haste1")}),
-    "argent_dawn": ("Argent", "Light's Hope doesn't ask who you used to be, and neither does this.", {
-        "vengeance": ("Vengeance", "ap2 sta1", "ap2 crit1 hit1"),
-        "discipline": ("Discipline", "sp2 int1", "holy1 shadow1 scrit1"),
-        "faith": ("Faith", "hp3 mp5 1", "hp2 int1 spi1"),
-        "warding": ("Warding", "sta2 armor1 def1", "sta3 def1"),
-        "concord": ("Valor", "ap1 sp1 str1 int1", "ap1 sp1 sta1 crit1")}),
-    "timbermaw_hold": ("Timbermaw", "Smells of pine and honey and a cousin you mean to bring home.", {
-        "vengeance": ("Deadwood Bane", "ap2 str1 sta1", "ap2 haste1 hit1"),
-        "discipline": ("Totem-Fire", "nature1 frost1 int1", "sp2 spi1 scrit1"),
-        "faith": ("Hold Mender", "hp2 sta1 spi1", "hp3 haste1"),
-        "warding": ("Furbolg Hide", "sta2 dodge1 armor1", "sta2 dodge2"),
-        "concord": ("Den Mother", "ap1 sp1 agi1 int1", "ap1 sp1 sta1 hit1")}),
-    "sunreach_conclave": ("Sunreach", "Lit at Firstlight Spire, and meant for the coast they lost.", {
-        "vengeance": ("Spellbreaker", "ap2 hit1", "ap2 crit1 haste1"),
-        "discipline": ("Firstlight", "arcane1 fire1 haste1", "sp2 int1 scrit1"),
-        "faith": ("Dawnlight", "hp2 haste1", "hp2 int1 mp5 1"),
-        "warding": ("Spire Ward", "sta2 def1 hit1", "sta2 armor1 dodge1"),
-        "concord": ("Blood Knight", "ap1 sp1 str1 int1", "ap1 sp2 haste1 int1")}),
-    "the_liquidators": ("Liquidator", "Checked with a counter before it left the pass. It clicks a little.", {
-        "vengeance": ("Hazmat", "ap2 sta2", "ap2 crit1 hit1"),
-        "discipline": ("Half-Life", "shadow1 nature1 pen1", "sp2 haste1 int1"),
-        "faith": ("Decon", "hp2 sta1 mp5 1", "hp2 spi1 haste1"),
-        "warding": ("Lead-Lined", "sta2 armor2", "sta3 def1 dodge1"),
-        "concord": ("Containment", "ap1 sp1 sta2", "ap1 sp1 hit1 int1")}),
-    "cenarion_circle": ("Cenarion", "Moonglade's dew, for whoever's still keeping the sick lands.", {
-        "vengeance": ("Claw of Cenarius", "ap2 agi1", "ap2 haste1 crit1"),
-        "discipline": ("Moonfire", "arcane1 nature1 int1", "sp2 spi1 hit1"),
-        "faith": ("Glade", "hp2 spi2", "hp2 int1 mp5 1"),
-        "warding": ("Ursoc", "sta2 armor1 dodge1", "sta3 def1"),
-        "concord": ("Shapeshifter", "ap1 sp1 agi1 int1", "ap1 sp1 sta1 haste1")}),
-    "the_wakened": ("Wakened", "You'll swear the writing moved while you weren't looking.", {
-        "vengeance": ("Dreamwalker", "ap2 haste1", "ap2 hit1 sta1"),
-        "discipline": ("Waking Dream", "nature1 shadow1 scrit1", "sp2 int1 spi1"),
-        "faith": ("Lucid", "hp2 spi1 int1", "hp2 haste1 mp5 1"),
-        "warding": ("Sleepless", "sta2 dodge1 def1", "sta2 armor2"),
-        "concord": ("Half-Asleep", "ap1 sp1 spi1 sta1", "ap1 sp1 crit1 int1")}),
-    "feathermoon_sentinels": ("Feathermoon", "Sealed with a Sentinel's feather, older than the merge.", {
-        "vengeance": ("Sentinel's Arrow", "ap2 hit1 agi1", "ap2 crit1 sta1"),
-        "discipline": ("Moonwell", "frost1 arcane1 int1", "sp2 hit1 haste1"),
-        "faith": ("Priestess", "hp3 int1", "hp2 mp5 1 spi1"),
-        "warding": ("Glaive Wall", "sta2 def1 dodge1", "sta2 armor1 def1"),
-        "concord": ("Huntress", "ap1 sp1 agi1 hit1", "ap1 sp1 sta1 int1")}),
-    "highbough_tribes": ("Highbough", "Carved into bark from the Great Settlement, high up the Tree.", {
-        "vengeance": ("Canopy Spear", "ap2 crit1", "ap3 sta1"),
-        "discipline": ("Sky-Root", "nature1 frost1 scrit1", "sp2 int1 spi1"),
-        "faith": ("Sap of the Tree", "hp2 sta1 spi1", "hp2 haste1 int1"),
-        "warding": ("Heartwood", "sta3 armor1", "sta2 dodge1 def1"),
-        "concord": ("Climber", "ap1 sp1 haste1 sta1", "ap1 sp1 agi1 int1")}),
-    "aetherians": ("Aetherian", "Annotated by the House of the Patient Lens, in three colours.", {
-        "vengeance": ("Cloudstrider", "ap2 haste1 hit1", "ap2 crit1 sta1"),
-        "discipline": ("Patient Lens", "sp2 hit1", "arcane1 frost1 scrit1"),
-        "faith": ("Upper Air", "hp2 int1 haste1", "hp2 spi1 mp5 1"),
-        "warding": ("Skyward", "sta2 def2 hit1", "sta2 dodge1 armor1"),
-        "concord": ("Scholar-Knight", "ap1 sp1 int1 crit1", "ap1 sp1 sta2")}),
-    "everlook": ("Everlook", "Kept by the stove so the ink doesn't freeze.", {
-        "vengeance": ("Trapper", "ap2 agi1", "ap2 hit1 haste1"),
-        "discipline": ("Frostfire Lantern", "frost1 fire1 int1", "sp2 scrit1 sta1"),
-        "faith": ("Hearth", "hp2 sta2", "hp2 mp5 1 int1"),
-        "warding": ("Everlook Guard", "sta2 armor1 dodge1", "sta2 def2"),
-        "concord": ("Boomtown", "ap1 sp1 sta1 haste1", "ap1 sp1 crit1 agi1")}),
-    "unbroken_horn": ("Unbroken", "Sworn at Eclipsed Taurajo, for the climb up the bluff.", {
-        "vengeance": ("Up the Bluff", "ap2 crit1", "ap2 str1 haste1"),
-        "discipline": ("Eclipse", "shadow1 holy1 scrit1", "sp2 int1 haste1"),
-        "faith": ("Gloomwalker's Mercy", "hp2 mp5 1", "hp2 sta1 haste1"),
-        "warding": ("Taurajo Wall", "sta2 def1 armor1", "sta3 dodge1 def1"),
-        "concord": ("Sworn", "ap1 sp1 str1 int1", "ap1 sp1 sta1 hit1")}),
-    "thorium_brotherhood": ("Thorium", "Etched by a Brotherhood smith, checked by an Icelandic engineer.", {
-        "vengeance": ("Thorium Edge", "ap2 hit1 sta1", "ap2 crit1 haste1"),
-        "discipline": ("Vent", "fire1 frost1 haste1", "sp2 pen1 int1"),
-        "faith": ("Steam Poultice", "hp2 mp5 1 sta1", "hp2 int1 scrit1"),
-        "warding": ("Thorium Plate", "sta2 armor2", "sta2 def1 armor1"),
-        "concord": ("Engineer", "ap1 sp1 hit1 sta1", "ap1 sp1 haste1 int1")}),
-    "nine_banners": ("Banner", "Stitched with horsehair, and blessed under an eagle.", {
-        "vengeance": ("Eagle Rider", "ap2 haste1", "ap2 agi1 crit1"),
-        "discipline": ("Steppe Fire", "fire1 nature1 haste1", "sp2 int1 hit1"),
-        "faith": ("Shaman's Drum", "hp2 spi1 sta1", "hp2 mp5 1 haste1"),
-        "warding": ("Felt Wall", "sta2 dodge1 def1", "sta2 armor1 hit1"),
-        "concord": ("Khan's Will", "ap1 sp1 agi1 int1", "ap1 sp1 crit1 sta1")}),
-    "deepcallers": ("Deepcaller", "Rung under the sea before it was sold. It hums when you're near water.", {
-        "vengeance": ("Diver's Knife", "ap2 hit1", "ap2 haste1 sta1"),
-        "discipline": ("Bell-Tone", "arcane1 frost1 int1", "sp2 scrit1 haste1"),
-        "faith": ("Diver's Breath", "hp2 mp5 1", "hp2 spi2"),
-        "warding": ("Salvage Plate", "sta2 armor1 def1", "sta2 dodge2"),
-        "concord": ("Bellhanger", "ap1 sp1 haste1 int1", "ap1 sp1 sta1 agi1")}),
-    "oaren": ("Oaren", "It glows softly in the dark, the way the Oaren talk.", {
-        "vengeance": ("Coral Spine", "ap3 crit1", "ap2 hit1 sta1"),
-        "discipline": ("Speaks-in-Light", "holy1 arcane1 int1", "sp2 haste1 spi1"),
-        "faith": ("Garden Tender", "hp2 spi1 int1", "hp3 mp5 1"),
-        "warding": ("Trench Watch", "sta2 def1 dodge1 armor1", "sta3 armor1"),
-        "concord": ("Slow Tide", "ap1 sp1 sta1 spi1", "ap1 sp1 haste1 hit1")}),
+    "crimson_codex": ("Written in a hand that's still arguing with itself.", [
+        ("shoulder", "Margin of Error", ("caster",), "arcane2 fire2 int1", "scrit"),
+        ("shoulder", "the Bloodbound Quill", ("str_int_ranged", "str_int_tank"), "sp2 str1 int1", "sta"),
+        ("legs", "the Stacks Runner", ("agi_melee",), "ap2 agi1 haste1", "crit"),
+        ("legs", "the Archivist's Patience", ("healer",), "hp3 spi1 int1",
+         P("on_heal_cast", 10, 4, "Second Reading", {"spirit": 45})),
+    ]),
+    "orgrimmar": ("Stamped in red clay by a quartermaster who's seen everything.", [
+        ("shoulder", "Grommash's Due", ("str_melee",), "ap2 str1 crit1", "hit"),
+        ("shoulder", "the Far Seer", ("healer",), "hp2 mp5 1 int1", "haste"),
+        ("legs", "the Kor'kron Stance", ("str_tank", "str_int_tank"), "sta2 parry1 def1", "block"),
+        ("legs", "the Wolfbond", ("pet_phys", "agi_ranged"), "ap2 agi1 pet1", "pethp"),
+    ]),
+    "darkspear_tribe": ("Smells faintly of the islands, and of whoever tried to take them.", [
+        ("shoulder", "the Shadow Hunter", ("agi_int_ranged", "agi_int_melee"), "ap1 sp1 agi1 int1", "haste"),
+        ("shoulder", "the Echo Isle Raptor", ("agi_tank",), "agi2 sta1 dodge1", "armor"),
+        ("legs", "the Voodoo Stitch", ("caster",), "shadow1 nature1 int1",
+         P("on_damage_cast", 10, 4, "Loa's Whisper", {"spell_power": 70})),
+        ("legs", "Troll's Blood", ("healer",), "hp2 spi2 sta1", "mp5"),
+    ]),
+    "the_forsaken": ("The ink is an apothecary's, and you'd rather not ask what's in it.", [
+        ("shoulder", "the Plague Cauldron", ("pet_caster",), "shadow1 frost1 pet1", "int"),
+        ("shoulder", "the Deathstalker", ("agi_melee",), "ap2 agi1 crit1", "haste"),
+        ("legs", "the Grave Chill", ("caster", "int_melee"), "shadow1 frost1 pen1", "scrit"),
+        ("legs", "the Royal Apothecary", ("str_int_tank",), "sta2 int1 def1", "sp"),
+    ]),
+    "steamwheedle_cartel": ("Comes with a receipt, and the receipt has terms.", [
+        ("shoulder", "the Hired Gun", ("agi_ranged",), "ap2 agi1 hit1", "crit"),
+        ("shoulder", "the Insured Shipment", ("healer",), "hp2 sta1 haste1", "spi"),
+        ("legs", "the Clockwork Escort", ("pet_phys",), "ap2 pet1 haste1", "pethp"),
+        ("legs", "the Bulk Discount", ("agi_int_ranged", "agi_int_melee"), "ap1 sp1 agi1 hit1", "int"),
+    ]),
+    "thunder_bluff": ("Blessed on the mesa, by people who still call it home.", [
+        ("shoulder", "the Earthmother's Rain", ("healer",), "hp2 spi1 mp5 1", "int"),
+        ("shoulder", "the Bloodhoof Charge", ("str_int_melee", "str_int_tank"), "ap1 sp1 str1 int1", "crit"),
+        ("legs", "the Plainstrider", ("agi_tank",), "agi1 sta2 armor1", "dodge"),
+        ("legs", "Mesa Thunder", ("caster",), "nature1 arcane1 int1", "haste"),
+    ]),
+    "booty_bay_authority": ("Port Authority seal, three signatures, one of them forged.", [
+        ("shoulder", "the Cutlass", ("agi_melee",), "ap2 agi2 hit1",
+         P("on_crit", 15, 3, "Plunder", {"agility": 60})),
+        ("shoulder", "the Harbour Light", ("caster",), "fire1 arcane1 scrit1", "int"),
+        ("legs", "the Dockmaster's Hold", ("str_tank",), "sta2 str1 def1", "parry"),
+        ("legs", "the Ship's Surgeon", ("healer",), "hp3 int1", "mp5"),
+    ]),
+    "the_ashclaim": ("Still warm from the forge, and legally somebody else's.", [
+        ("shoulder", "Slagforged", ("str_melee",), "ap2 str1 sta1", "crit"),
+        ("shoulder", "the Molten Deed", ("str_int_ranged", "pet_hybrid"), "fire2 str1 sta1", "int"),
+        ("legs", "the Firewatch", ("caster",), "fire1 shadow1 int1",
+         P("on_damage_cast", 10, 4, "Slagstorm", {"haste": 60})),
+        ("legs", "the Anvilback", ("str_int_tank",), "sta2 str1 int1", "def"),
+    ]),
+    "emerald_reclamation": ("Pressed from a leaf off a grove the Legion doesn't have any more.", [
+        ("shoulder", "the Grovewarden", ("healer",), "hp2 spi1 int1", "haste"),
+        ("shoulder", "the Treant's Bark", ("agi_tank", "str_tank"), "sta2 armor1 dodge1", "agi"),
+        ("legs", "the Felbane", ("agi_int_melee", "agi_int_ranged"), "ap1 sp1 agi1 crit1", "int"),
+        ("legs", "Wild Growth", ("pet_hybrid",), "ap1 sp1 pet1 sta1", "pethp"),
+    ]),
+    "pale_flame": ("It stays warm, and it doesn't burn the thinking dead.", [
+        ("shoulder", "the Pale Servitor", ("pet_caster",), "sp2 pet1 int1", "pethp"),
+        ("shoulder", "the Pale Crusader", ("str_int_melee", "str_int_tank"), "ap2 sp1 str1",
+         P("on_weapon_swing", 10, 3, "Pale Zeal", {"strength": 45, "spell_power": 35})),
+        ("legs", "the Pale Candle", ("healer",), "hp2 spi2", "mp5"),
+        ("legs", "the Pale Watch", ("agi_tank",), "agi2 sta2 dodge1", "def"),
+    ]),
+    "argent_dawn": ("Light's Hope doesn't ask who you used to be, and neither does this.", [
+        ("shoulder", "the Light's Hope Vigil", ("str_int_tank",), "sta2 def2 int1", "block"),
+        ("shoulder", "the Dawnblade", ("str_melee",), "ap2 str1 hit1", "crit"),
+        ("legs", "Argent Mercy", ("healer",), "hp3 int1 mp5 1",
+         P("on_heal_cast", 10, 4, "Dawn's Mercy", {"healing_power": 70})),
+        ("legs", "the Scourgebane", ("caster",), "holy1 shadow1 int1", "scrit"),
+    ]),
+    "timbermaw_hold": ("Smells of pine and honey and a cousin you mean to bring home.", [
+        ("shoulder", "the Furbolg's Hide", ("agi_tank",), "sta2 agi1 dodge1", "armor"),
+        ("shoulder", "the Totemkeeper", ("healer",), "hp2 spi1 sta1", "mp5"),
+        ("legs", "the Deadwood Hunter", ("agi_ranged",), "ap2 agi1 crit1 sta1", "hit"),
+        ("legs", "the Hold Shaman", ("caster",), "nature1 frost1 spi1", "int"),
+    ]),
+    "sunreach_conclave": ("Lit at Firstlight Spire, and meant for the coast they lost.", [
+        ("shoulder", "Firstlight", ("caster",), "arcane1 fire1 haste1", "scrit"),
+        ("shoulder", "the Blood Knight", ("str_int_tank", "str_int_melee"), "sta1 str1 int1 def1", "block"),
+        ("legs", "the Spellbreaker", ("agi_melee", "str_melee"), "ap2 hit1 crit1", "agi"),
+        ("legs", "the Dawnwell", ("healer",), "hp2 haste1 int1", "spi"),
+    ]),
+    "the_liquidators": ("Checked with a counter before it left the pass. It clicks a little.", [
+        ("shoulder", "the Hazmat Seal", ("str_tank", "agi_tank"), "sta3 armor1", "parry"),
+        ("shoulder", "Half-Life", ("caster",), "shadow1 nature1 pen1", "int"),
+        ("legs", "the Decon Crew", ("healer",), "hp2 sta1 mp5 1", "spi"),
+        ("legs", "the Scavenger", ("agi_ranged", "agi_melee"), "ap2 agi1 sta1", "haste"),
+    ]),
+    "cenarion_circle": ("Moonglade's dew, for whoever's still keeping the sick lands.", [
+        ("shoulder", "the Moonkin Feather", ("caster",), "arcane1 nature1 spi1", "scrit"),
+        ("shoulder", "the Claw of Cenarius", ("agi_melee",), "ap2 agi2 sta1",
+         P("on_crit", 15, 3, "Feral Instinct", {"attack_power": 80})),
+        ("legs", "Ursoc's Hide", ("agi_tank",), "sta2 agi1 hit1", "dodge"),
+        ("legs", "the Glade Keeper", ("healer",), "hp3 spi1", "haste"),
+    ]),
+    "the_wakened": ("You'll swear the writing moved while you weren't looking.", [
+        ("shoulder", "the Lucid Dream", ("healer",), "hp2 spi1 scrit1", "int"),
+        ("shoulder", "the Dreamstalker", ("agi_int_ranged",), "ap1 sp1 agi1 haste1", "int"),
+        ("legs", "the Sleepwalker", ("int_melee", "str_int_melee"), "sp2 int1 sta1", "haste"),
+        ("legs", "the Emerald Nightmare", ("caster",), "nature1 shadow1 haste1", "pen"),
+    ]),
+    "feathermoon_sentinels": ("Sealed with a Sentinel's feather, older than the merge.", [
+        ("shoulder", "the Sentinel's Arrow", ("agi_ranged",), "ap3 agi1 haste1", "crit"),
+        ("shoulder", "the Moonglaive", ("agi_tank",), "agi1 sta1 dodge1 def1", "armor"),
+        ("legs", "the Priestess of Elune", ("healer",), "hp2 int1 haste1 spi1", "mp5"),
+        ("legs", "the Huntress's Owl", ("pet_phys",), "ap1 agi1 pet1 hit1", "pethp"),
+    ]),
+    "highbough_tribes": ("Carved into bark from the Great Settlement, high up the Tree.", [
+        ("shoulder", "the Canopy Leap", ("agi_melee", "str_melee"), "ap2 crit1 haste1", "agi"),
+        ("shoulder", "the Sky-Root", ("str_int_ranged", "pet_hybrid"), "sp2 str1 haste1", "int"),
+        ("legs", "the Heartwood", ("str_tank",), "sta2 armor1 str1", "def"),
+        ("legs", "the Sap-Tender", ("healer",), "hp2 mp5 1 haste1", "int"),
+    ]),
+    "aetherians": ("Annotated by the House of the Patient Lens, in three colours.", [
+        ("shoulder", "the Patient Lens", ("caster", "int_melee"), "arcane1 frost1 hit1", "scrit"),
+        ("shoulder", "the Cloudstrider", ("agi_int_melee", "agi_int_ranged"), "ap1 sp1 agi2", "haste"),
+        ("legs", "the Scholar-Knight", ("str_int_melee",), "ap1 sp1 str1 crit1", "int"),
+        ("legs", "the Upper Air Familiar", ("pet_caster",), "sp2 pet1 haste1", "int"),
+    ]),
+    "everlook": ("Kept by the stove so the ink doesn't freeze.", [
+        ("shoulder", "the Trapper's Wolf", ("pet_phys",), "ap2 pet1 sta1", "agi"),
+        ("shoulder", "the Everlook Guard", ("str_tank", "str_int_tank"), "sta2 def2 str1", "parry"),
+        ("legs", "the Frostfire Lantern", ("caster",), "frost1 fire1 int1",
+         P("on_damage_cast", 10, 4, "Lantern Flare", {"haste": 60})),
+        ("legs", "the Hearthfire", ("healer",), "hp2 sta2", "mp5"),
+    ]),
+    "unbroken_horn": ("Sworn at Eclipsed Taurajo, for the climb up the bluff.", [
+        ("shoulder", "Up the Bluff", ("str_melee",), "ap2 str1 haste1", "crit"),
+        ("shoulder", "the Eclipse Mender", ("healer",), "hp2 int1 sta1", "spi"),
+        ("legs", "the Taurajo Wall", ("str_int_tank",), "sta2 int1 block1", "def"),
+        ("legs", "the Gloomwalker", ("caster",), "shadow1 holy1 haste1", "int"),
+    ]),
+    "thorium_brotherhood": ("Etched by a Brotherhood smith, checked by an Icelandic engineer.", [
+        ("shoulder", "the Vent Rune", ("caster",), "fire1 frost1 pen1", "scrit"),
+        ("shoulder", "Thorium Plating", ("str_tank",), "sta2 armor2", "block"),
+        ("legs", "the Brotherhood Smith", ("str_melee",), "ap1 str1 crit1 sta1", "hit"),
+        ("legs", "the Engineer's Remote", ("pet_phys",), "ap1 agi1 pet2", "pethp"),
+    ]),
+    "nine_banners": ("Stitched with horsehair, and blessed under an eagle.", [
+        ("shoulder", "the Eagle Rider", ("agi_ranged", "pet_phys"), "ap1 agi2 hit1", "crit"),
+        ("shoulder", "the Steppe Shaman", ("healer",), "hp2 spi1 haste1", "mp5"),
+        ("legs", "the Khan's Charge", ("str_melee",), "ap3 str1",
+         P("on_weapon_swing", 10, 3, "Thundering Hooves", {"haste": 60})),
+        ("legs", "the Felt Wall", ("agi_tank",), "agi1 sta2 def1", "dodge"),
+    ]),
+    "deepcallers": ("Rung under the sea before it was sold. It hums when you're near water.", [
+        ("shoulder", "the Diver's Knife", ("agi_melee",), "ap1 agi1 hit1 haste1", "crit"),
+        ("shoulder", "the Bell-Tone", ("caster", "int_melee"), "arcane1 frost1 spi1", "int"),
+        ("legs", "the Salvage Rig", ("str_int_ranged", "str_int_melee"), "sp2 str1 hit1", "int"),
+        ("legs", "the Pearl Diver's Lung", ("healer",), "hp2 spi2 mp5 1", "int"),
+    ]),
+    "oaren": ("It glows softly in the dark, the way the Oaren talk.", [
+        ("shoulder", "Speaks-in-Light", ("healer",), "hp3 haste1", "spi"),
+        ("shoulder", "the Trench Watch", ("agi_tank",), "agi2 sta2", "dodge"),
+        ("legs", "the Coral Gardener", ("pet_hybrid", "pet_caster"), "ap1 sp1 pet1 int1", "pethp"),
+        ("legs", "the Slow Tide", ("caster",), "holy1 arcane1 int1",
+         P("on_damage_cast", 10, 4, "Lightspeak", {"spell_power": 70})),
+    ]),
 }
-WORDS = {fid: d[0] for fid, d in DESIGNS.items()}
-#: the Argent Dawn's existing scrolls stand in for these
-ARGENT = {"vengeance": "inscription_argent_vengeance", "discipline": "inscription_argent_discipline",
-          "faith": "inscription_argent_faith", "warding": "inscription_argent_warding"}
-#: (slot, role) -> scroll icon (scrolls share icons, picked so the roles read apart)
-ICONS = {
-    ("shoulder", "vengeance"): "enchant_scroll_bracer_str_greater",
-    ("shoulder", "discipline"): "enchant_scroll_bracer_int_greater",
-    ("shoulder", "faith"): "enchant_scroll_bracer_heal_greater",
-    ("shoulder", "warding"): "enchant_scroll_bracer_sta_greater",
-    ("shoulder", "concord"): "enchant_scroll_bracer_valor_greater",
-    ("legs", "vengeance"): "enchant_scroll_gloves_str_greater",
-    ("legs", "discipline"): "enchant_scroll_gloves_sp_greater",
-    ("legs", "faith"): "enchant_scroll_gloves_heal_greater",
-    ("legs", "warding"): "enchant_scroll_boots_sta_greater",
-    ("legs", "concord"): "enchant_scroll_gloves_battlemage_greater",
-}
+WORDS = {fid: fid for fid in DESIGNS}
 
 
 def _costs():
     import sys
     sys.path.insert(0, str(ROOT))
     from world.jewelcrafting import stat_costs
-    return dict(stat_costs())
+    c = dict(stat_costs())
+    c["armor"] = c.get("armor", 1.0) / ARMOR_SCALE
+    return c
 
 
-def mix(fid, slot, role):
-    """{stat: share of the points} for this faction's scroll."""
-    raw = DESIGNS[fid][2][role][1 if slot == "shoulder" else 2].replace("mp5 ", "mp5:").split()
+def _parse(text):
     out = {}
-    for tok in raw:
+    for tok in text.replace("mp5 ", "mp5:").split():
         if tok.startswith("mp5:"):
             k, w = "mp5", float(tok[4:])
         else:
             n = len(tok.rstrip("0123456789"))
             k, w = tok[:n], float(tok[n:])
         out[ABBR[k]] = out.get(ABBR[k], 0) + w
-    tot = sum(out.values())
-    return {k: w / tot for k, w in out.items()}
+    return out
 
 
-def stats_for(fid, slot, role, quality, costs=None):
-    """Whole-number stats worth the slot's points, split by the faction's mix."""
-    costs = dict(costs or _costs())
-    costs["armor"] = costs.get("armor", 1.0) / ARMOR_SCALE
+def designs():
+    """[(faction, index, slot, title, for, blue weights, purple)] for all hundred."""
+    return [(fid, i, *row) for fid, (_line, rows) in DESIGNS.items() for i, row in enumerate(rows)]
+
+
+def mix(weights):
+    tot = sum(weights.values())
+    return {k: w / tot for k, w in weights.items()}
+
+
+def stats_for(slot, weights, purple, quality, costs=None):
+    """Whole-number stats worth the slot's points. A purple with an extra stat spends a fifth of its points on it."""
+    costs = costs or _costs()
     pts = LEVEL * 0.36 * 1.3 * SHARES[slot] * (EPIC if quality == "epic" else 1.0)
-    return {k: max(1, round(pts * share / costs.get(k, 1.0))) for k, share in mix(fid, slot, role).items()}
+    w = dict(weights)
+    if quality == "epic" and isinstance(purple, str):
+        w[ABBR[purple]] = w.get(ABBR[purple], 0) + sum(weights.values()) / 4
+    if quality == "epic" and isinstance(purple, tuple):
+        pts *= PROC_TAKES
+    return {k: max(1, round(pts * share / costs.get(k, 1.0))) for k, share in mix(w).items()}
 
 
-def scroll_id(fid, slot, role, quality):
-    if fid == "argent_dawn" and slot == "shoulder" and quality == "rare" and role in ARGENT:
-        return ARGENT[role]
+def slug(title):
+    return re.sub(r"[^a-z0-9]+", "_", title.lower().replace("the ", "", 1).replace("'", "")).strip("_")
+
+
+def scroll_id(fid, slot, title, quality):
     base = "inscription" if slot == "shoulder" else "legwrap"
-    return f"{base}_{fid}_{role}" + ("_greater" if quality == "epic" else "")
+    return f"{base}_{fid}_{slug(title)}" + ("_greater" if quality == "epic" else "")
 
 
-def title(fid, role):
-    """The faction's own name for the role (DESIGNS)."""
-    return DESIGNS[fid][2][role][0]
-
-
-def scroll_name(fid, slot, role, quality):
-    t = title(fid, role)
-    what = f"{WORDS[fid]} {t}" if fid == "argent_dawn" else t
+def scroll_name(slot, title, quality):
     greater = "Greater " if quality == "epic" else ""
-    return f"{greater}Inscription of {what}" if slot == "shoulder" else f"{greater}Runic Legwrap of {what}"
+    return f"{greater}Inscription of {title}" if slot == "shoulder" else f"{greater}Runic Legwrap of {title}"
 
 
 def rows():
-    """[(faction, slot, role, quality, id)] for every scroll."""
-    return [(fid, slot, role, q, scroll_id(fid, slot, role, q))
-            for fid in WORDS for q in ("rare", "epic") for slot in SHARES for role in ROLES]
+    """[(faction, slot, title, quality, id)] for every scroll."""
+    return [(fid, slot, title, q, scroll_id(fid, slot, title, q))
+            for (fid, _i, slot, title, *_r) in designs() for q in ("rare", "epic")]
+
+
+def _proc(fid, title, purple):
+    trig, chance, icd, name, stats, turns = purple
+    when = {"on_heal_cast": "Your heals", "on_damage_cast": "Your damaging spells", "on_crit": "Your critical hits",
+            "on_weapon_swing": "Your attacks"}[trig]
+    from world.jewelcrafting import stat_text
+    eid = f"ench_{fid}_{slug(title)}"
+    return {"trigger": trig, "chance": chance, "icd": icd,
+            "apply_effect": {"effect_id": eid, "name": name, "effect_type": "buff", "duration": turns,
+                             "stat_mods": dict(stats), "on_target": False},
+            "describe": f"{when} have a {chance}% chance to grant {name}: {stat_text(stats)} for {turns} turns "
+                        f"({icd}-turn cooldown)."}
 
 
 def shelf_ids(fid, tier):
     q = "rare" if tier == "revered" else "epic"
-    return [scroll_id(fid, s, r, q) for s in SHARES for r in ROLES]
+    return [scroll_id(fid, slot, title, q) for (f, _i, slot, title, *_r) in designs() if f == fid]
 
 
 def install():
-    """Upsert the groups, every faction's scrolls and their shelf entries. -> number of scrolls."""
+    """Upsert the groups, every faction's scrolls and their shelf entries; clear the earlier pass's. -> scrolls."""
     costs = _costs()
     d = json.loads(ENCH.read_text(encoding="utf-8"))
     d["groups"]["shoulder"] = {"label": "Shoulder", "share": SHARES["shoulder"]}
@@ -301,27 +333,42 @@ def install():
     md = json.loads(MATS.read_text(encoding="utf-8"))
     mats = md["materials"]
     fd = json.loads(FACS.read_text(encoding="utf-8"))
+    keep = {sid for *_r, sid in rows()}
+    stale = {k for k, v in d["enchants"].items() if str(v.get("family", "")).startswith("rep_") and k not in keep}
+    for k in stale:
+        d["enchants"].pop(k, None)
+        mats.pop(k, None)
     n = 0
-    for (fid, slot, role, q, sid) in rows():
-        name = scroll_name(fid, slot, role, q)
-        hybrid = ROLES[role][1]
-        d["enchants"][sid] = {
-            "name": name, "title": title(fid, role),
-            "group": slot, "family": f"rep_{fid}_{slot}_{role}", "tier": 6 if q == "epic" else 5,
-            "rank": 2 if q == "epic" else 1, "level": LEVEL, "skill": 1, "stats": stats_for(fid, slot, role, q, costs),
-            "hybrid": hybrid, "faction": fid, "quality": q}
-        tier = "exalted" if q == "epic" else "revered"
-        where = "shoulders" if slot == "shoulder" else "legs"
+    for (fid, _i, slot, title, for_, blue, purple) in designs():
+        weights = _parse(blue)
         f = fd["factions"][fid]
-        mats[sid] = {"name": d["enchants"][sid]["name"], "material_type": "enchant_scroll",
-                     "profession": "enchanting", "tier": "endgame", "rarity": q,
-                     "description": f"{DESIGNS[fid][1]} {f['name']} sells this to those it holds {tier.title()}. "
-                                    f"Read it onto your {where} with the Enchant button in your bags; the scroll "
-                                    f"is used up.",
-                     "stack_limit": 20, "sell_price": SELL[q], "vendor_price": PRICE[(slot, q)],
-                     "icon_id": ICONS[(slot, role)]}
-        n += 1
-    for fid in WORDS:
+        for q in ("rare", "epic"):
+            sid = scroll_id(fid, slot, title, q)
+            rec = {"name": scroll_name(slot, title, q), "title": title[4:] if title.startswith("the ") else title,
+                   "group": slot, "family": f"rep_{fid}_{slug(title)}", "tier": 6 if q == "epic" else 5,
+                   "rank": 2 if q == "epic" else 1, "level": LEVEL, "skill": 1,
+                   "stats": stats_for(slot, weights, purple, q, costs),
+                   "hybrid": len({"attack_power", "spell_power"} & set(weights)) == 2 or
+                             ("intellect" in weights and ("strength" in weights or "agility" in weights)),
+                   "faction": fid, "quality": q, "for": list(for_)}
+            if q == "epic" and isinstance(purple, tuple):
+                rec["proc"] = _proc(fid, title, purple)
+            d["enchants"][sid] = rec
+            tier = "exalted" if q == "epic" else "revered"
+            where = "shoulders" if slot == "shoulder" else "legs"
+            mats[sid] = {"name": rec["name"], "material_type": "enchant_scroll", "profession": "enchanting",
+                         "tier": "endgame", "rarity": q,
+                         "description": f"{DESIGNS[fid][0]} {f['name']} sells this to those it holds "
+                                        f"{tier.title()}. Read it onto your {where} with the Enchant button in your "
+                                        f"bags; the scroll is used up.",
+                         "stack_limit": 20, "sell_price": SELL[q], "vendor_price": PRICE[(slot, q)],
+                         "icon_id": icon_for(slot, weights)}
+            n += 1
+    for fid, fac in fd["factions"].items():
+        for vid, tiers in ((fac.get("rewards") or {}).get("vendor_stock") or {}).items():
+            for tier, items in tiers.items():
+                items[:] = [i for i in items if i not in stale and i not in LEGACY]
+    for fid in DESIGNS:
         stock = fd["factions"][fid].setdefault("rewards", {}).setdefault("vendor_stock", {})
         qm = next(iter(stock))
         for tier in ("revered", "exalted"):
@@ -333,5 +380,35 @@ def install():
     return n
 
 
+#: the scroll's icon by its leading stat (scrolls share icons; these read the role at a glance)
+_ICON_BY_STAT = {
+    "attack_power": "str", "strength": "str", "agility": "agi", "stamina": "sta", "defense_rating": "sta",
+    "dodge_rating": "agi", "parry_rating": "str", "armor": "sta", "block_value": "sta", "intellect": "int",
+    "spirit": "spi", "spell_power": "sp", "healing_power": "heal", "mp5": "mp5", "pet_damage_pct": "wild",
+    "pet_health_pct": "wild", "hit_rating": "valor", "haste": "agi"}
+
+
+def icon_for(slot, weights):
+    lead = max(weights, key=weights.get)
+    kind = _ICON_BY_STAT.get(lead, "sp" if lead.endswith("_spell_power") else "valor")
+    group = "bracer" if slot == "shoulder" else "gloves"
+    for g in (group, "bracer", "weapon"):
+        icon = f"enchant_scroll_{g}_{kind}_greater"
+        if icon in _scroll_icons():
+            return icon
+    return "enchant_scroll_bracer_sta_greater"
+
+
+_ICONS = None
+
+
+def _scroll_icons():
+    global _ICONS
+    if _ICONS is None:
+        mats = json.loads(MATS.read_text(encoding="utf-8"))["materials"]
+        _ICONS = {v.get("icon_id") for v in mats.values() if v.get("material_type") == "enchant_scroll"}
+    return _ICONS
+
+
 if __name__ == "__main__":
-    print(f"faction enchants: {install()} scrolls across {len(WORDS)} factions")
+    print(f"faction enchants: {install()} scrolls across {len(DESIGNS)} factions")
