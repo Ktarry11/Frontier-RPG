@@ -290,7 +290,7 @@ LOOT = {
         ("Glyph-Lit Mantle", "shoulder", A, "leather", "healer"),
         ("Cold Cyan Band", "ring", A, None, "haste_caster")],
     "Lady Iskarra, the Queen's Hand": [
-        ("The Queen's Hand", "main_hand", W, "staff", "frost"),
+        ("Staff of the Queen's Hand", "main_hand", W, "staff", "frost"),
         ("Gold-Scale Gown", "chest", A, "cloth", "precise_caster"),
         ("Iskarra's Coral Greaves", "legs", A, "plate", "crusader_crit"),
         ("Violet Tide Cloak", "back", A, None, "agility")],
@@ -411,7 +411,7 @@ LOOT = {
         ("The First Lantern's Bar", "main_hand", W, "staff", "spirit_caster"),
         ("Bone-Coral Cage Helm", "head", A, "plate", "tank_any"),
         ("Tendril-Hung Vestments", "chest", A, "leather", "rogue_crit"),
-        ("Pulse of Cold Light", "neck", A, None, "haste_caster")],
+        ("Cold-Light Pendant", "neck", A, None, "haste_caster")],
 }
 #: two of a boss's four drop each kill
 DROPS_PER_KILL = 2

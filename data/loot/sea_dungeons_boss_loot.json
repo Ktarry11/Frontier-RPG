@@ -742,7 +742,7 @@
         "healing_power": 79,
         "mp5": 4
       },
-      "armor_value": 582,
+      "armor_value": 1085,
       "required_level": 60,
       "sell_price": 34784,
       "identity": "tide_healer",
@@ -792,7 +792,7 @@
       "secondary_stats": {
         "attack_power": 46
       },
-      "armor_value": 368,
+      "armor_value": 686,
       "required_level": 60,
       "sell_price": 12542,
       "identity": "agility",
@@ -1318,7 +1318,7 @@
   ],
   "Lady Iskarra, the Queen's Hand": [
     {
-      "name": "The Queen's Hand",
+      "name": "Staff of the Queen's Hand",
       "slot": "main_hand",
       "item_level": 69,
       "rarity": "epic",
@@ -1335,12 +1335,12 @@
       "required_level": 60,
       "sell_price": 54349,
       "identity": "frost",
-      "icon_id": "gear_epic_staff_1",
+      "icon_id": "gear_epic_staff_3",
       "weapon_damage_min": 121,
       "weapon_damage_max": 164,
-      "attack_speed": 3.4,
+      "attack_speed": 3.0,
       "block_value": 0,
-      "item_id": "sdg_the_queens_hand"
+      "item_id": "sdg_staff_of_the_queens_hand"
     },
     {
       "name": "Gold-Scale Gown",
@@ -1736,7 +1736,7 @@
         "attack_power": 49,
         "hit_rating": 18
       },
-      "armor_value": 281,
+      "armor_value": 669,
       "required_level": 60,
       "sell_price": 20067,
       "identity": "assassin",
@@ -2773,7 +2773,7 @@
         "attack_power": 89,
         "haste": 28
       },
-      "armor_value": 1033,
+      "armor_value": 1182,
       "required_level": 60,
       "sell_price": 43479,
       "identity": "strength_haste",
@@ -2817,7 +2817,7 @@
         "attack_power": 68,
         "crit_chance_physical": 26
       },
-      "armor_value": 688,
+      "armor_value": 896,
       "required_level": 60,
       "sell_price": 43479,
       "identity": "hunter_crit",
@@ -3553,7 +3553,7 @@
       "item_id": "sdg_tendril_hung_vestments"
     },
     {
-      "name": "Pulse of Cold Light",
+      "name": "Cold-Light Pendant",
       "slot": "neck",
       "item_level": 69,
       "rarity": "epic",
@@ -3571,8 +3571,8 @@
       "required_level": 60,
       "sell_price": 26088,
       "identity": "haste_caster",
-      "icon_id": "gear_epic_neck_4",
-      "item_id": "sdg_pulse_of_cold_light"
+      "icon_id": "gear_epic_neck_1",
+      "item_id": "sdg_cold_light_pendant"
     }
   ]
 }
