@@ -43,14 +43,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "stamina": 17,
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 14
+      },
       "armor_type": "plate",
       "armor_value": 327,
-      "stat_template": "str_int_hybrid",
-      "item_id": "pld_talon_scored_bracers"
+      "stat_template": "str_physical",
+      "item_id": "pld_talon_scored_bracers",
+      "identity": "tank",
+      "spread_role": "tank"
     }
   ],
   "Jandice Barov": [
@@ -151,16 +155,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 12,
-        "stamina": 12
+        "spirit": 7,
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 21
+        "healing_power": 33
       },
       "armor_type": "leather",
       "armor_value": 144,
-      "stat_template": "agi_physical",
-      "item_id": "pld_bone_lacquered_gauntlets"
+      "stat_template": "spi_healer",
+      "item_id": "pld_bone_lacquered_gauntlets",
+      "identity": "healer",
+      "spread_role": "heal"
     }
   ],
   "Marduk Blackpool": [
@@ -209,16 +215,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 18,
-        "intellect": 18
+        "intellect": 13
       },
       "secondary_stats": {
-        "attack_power": 30
+        "healing_power": 46,
+        "mp5": 3
       },
       "armor_type": "mail",
       "armor_value": 333,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "pld_grave_chain_leggings"
+      "stat_template": "spi_healer",
+      "item_id": "pld_grave_chain_leggings",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "Vectus": [
@@ -284,15 +292,20 @@
       "rarity": "rare",
       "required_level": 58,
       "weapon_type": "staff",
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 22,
+        "intellect": 18
+      },
       "secondary_stats": {
-        "frost_spell_power": 137
+        "healing_power": 98
       },
       "weapon_damage_min": 60,
       "weapon_damage_max": 82,
       "attack_speed": 3.4,
-      "stat_template": "int_caster",
-      "item_id": "pld_frostwhispers_embrace"
+      "stat_template": "spi_healer",
+      "item_id": "pld_frostwhispers_embrace",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Laboratory Chill Mantle",
@@ -301,16 +314,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 14,
-        "stamina": 19
+        "agility": 11,
+        "intellect": 9
       },
       "secondary_stats": {
-        "mp5": 3
+        "attack_power": 32
       },
       "armor_type": "mail",
       "armor_value": 282,
-      "stat_template": "spi_healer",
-      "item_id": "pld_laboratory_chill_mantle"
+      "stat_template": "agi_int_hybrid",
+      "item_id": "pld_laboratory_chill_mantle",
+      "identity": "hunter",
+      "spread_role": "phys"
     },
     {
       "name": "Frozen Phylactery Shard",
@@ -428,16 +443,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 13,
-        "stamina": 16
+        "intellect": 9
       },
       "secondary_stats": {
-        "crit_chance_physical": 7
+        "healing_power": 32,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 245,
-      "stat_template": "agi_physical",
-      "item_id": "pld_butchers_apron_belt"
+      "stat_template": "spi_healer",
+      "item_id": "pld_butchers_apron_belt",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Shadow Vault Gauntlets",
@@ -501,16 +518,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "spirit": 20,
-        "intellect": 9
+        "stamina": 23,
+        "agility": 15
       },
       "secondary_stats": {
-        "healing_power": 31
+        "dodge_rating": 12
       },
       "armor_type": "leather",
       "armor_value": 187,
-      "stat_template": "spi_healer",
-      "item_id": "pld_hall_of_the_damned_mantle"
+      "stat_template": "agi_physical",
+      "item_id": "pld_hall_of_the_damned_mantle",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "The Ravenian": [
@@ -559,12 +578,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 16,
-        "stamina": 16
+        "spirit": 7,
+        "intellect": 6
       },
-      "secondary_stats": {},
-      "stat_template": "agi_physical",
-      "item_id": "pld_ravenous_fang_pendant"
+      "secondary_stats": {
+        "healing_power": 30
+      },
+      "stat_template": "spi_healer",
+      "item_id": "pld_ravenous_fang_pendant",
+      "identity": "healer",
+      "spread_role": "heal"
     }
   ],
   "Lord Alexei Barov": [
@@ -875,14 +898,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 15,
-        "spirit": 15
+        "stamina": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
       "armor_type": "cloth",
       "armor_value": 60,
-      "stat_template": "spi_healer",
-      "item_id": "pld_hearthsingers_cloak"
+      "stat_template": "str_physical",
+      "item_id": "pld_hearthsingers_cloak",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Songweaver Leggings",
@@ -985,16 +1012,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "stamina": 26,
+        "agility": 17
       },
       "secondary_stats": {
-        "attack_power": 30
+        "dodge_rating": 13
       },
       "armor_type": "leather",
       "armor_value": 208,
       "stat_template": "agi_physical",
-      "item_id": "pld_side_street_leggings"
+      "item_id": "pld_side_street_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Crusaders' Square Bracers",
@@ -1270,16 +1299,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 14,
-        "intellect": 14
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 25
+        "healing_power": 37,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 282,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "pld_gauntlet_stone_pauldrons"
+      "stat_template": "spi_healer",
+      "item_id": "pld_gauntlet_stone_pauldrons",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gargoyle-Hide Cloak",
@@ -1323,16 +1354,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 21,
-        "stamina": 26
+        "intellect": 16
       },
       "secondary_stats": {
-        "hit_rating": 11
+        "spell_power": 45,
+        "crit_chance_spell": 8
       },
       "armor_type": "mail",
       "armor_value": 353,
-      "stat_template": "agi_physical",
-      "item_id": "pld_scarab_shell_leggings"
+      "stat_template": "int_caster",
+      "item_id": "pld_scarab_shell_leggings",
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Encasing Web Wraps",
@@ -1415,17 +1448,19 @@
       "required_level": 59,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 45,
-        "stamina": 45
+        "spirit": 22,
+        "intellect": 18
       },
       "secondary_stats": {
-        "spell_power": 36
+        "healing_power": 98
       },
       "weapon_damage_min": 64,
       "weapon_damage_max": 86,
       "attack_speed": 2.9,
-      "stat_template": "int_caster",
-      "item_id": "pld_pallid_frostcaller"
+      "stat_template": "spi_healer",
+      "item_id": "pld_pallid_frostcaller",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ziggurat Frost-Mail Belt",
@@ -1490,16 +1525,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 15
+        "spirit": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "hit_rating": 11,
-        "crit_chance_physical": 11
+        "healing_power": 39
       },
       "armor_type": "leather",
       "armor_value": 162,
-      "stat_template": "agi_physical",
-      "item_id": "pld_slaughter_square_gauntlets"
+      "stat_template": "spi_healer",
+      "item_id": "pld_slaughter_square_gauntlets",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gorger's Stitched Girdle",
@@ -1671,16 +1708,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "stamina": 26,
+        "agility": 17
       },
       "secondary_stats": {
-        "attack_power": 30
+        "dodge_rating": 13
       },
       "armor_type": "leather",
       "armor_value": 208,
       "stat_template": "agi_physical",
-      "item_id": "pld_kennel_masters_jerkin"
+      "item_id": "pld_kennel_masters_jerkin",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Houndstooth Gloves",
@@ -1689,14 +1728,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 18,
-        "intellect": 18
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32,
+        "mp5": 2
+      },
       "armor_type": "mail",
       "armor_value": 231,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "pld_houndstooth_gloves"
+      "stat_template": "spi_healer",
+      "item_id": "pld_houndstooth_gloves",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "Chirurgeon Maeve Ostrowski": [
@@ -1707,16 +1750,19 @@
       "rarity": "rare",
       "required_level": 58,
       "weapon_type": "dagger",
-      "primary_stats": {},
+      "primary_stats": {
+        "intellect": 16
+      },
       "secondary_stats": {
-        "healing_power": 41,
-        "mp5": 3
+        "spell_power": 36
       },
       "weapon_damage_min": 110,
       "weapon_damage_max": 149,
       "attack_speed": 1.8,
-      "stat_template": "spi_healer",
-      "item_id": "pld_chirurgeons_lancet"
+      "stat_template": "int_caster",
+      "item_id": "pld_chirurgeons_lancet",
+      "identity": "caster",
+      "spread_role": "cast"
     },
     {
       "name": "Infirmary Surgical Gown",
@@ -1763,15 +1809,20 @@
       "rarity": "rare",
       "required_level": 59,
       "weapon_type": "mace_1h",
-      "primary_stats": {},
+      "primary_stats": {
+        "spirit": 10,
+        "intellect": 8
+      },
       "secondary_stats": {
-        "holy_spell_power": 63
+        "healing_power": 45
       },
       "weapon_damage_min": 116,
       "weapon_damage_max": 157,
       "attack_speed": 2.9,
-      "stat_template": "int_caster",
-      "item_id": "pld_hendricks_flame_censer"
+      "stat_template": "spi_healer",
+      "item_id": "pld_hendricks_flame_censer",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Chapel of the Flame Vestments",
@@ -1798,12 +1849,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "intellect": 16,
-        "spirit": 16
+        "stamina": 17
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "pld_clerists_holy_signet"
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "pld_clerists_holy_signet",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "High Protector Lorik": [
@@ -1852,16 +1907,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 13
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "hit_rating": 10,
-        "crit_chance_physical": 10
+        "healing_power": 35
       },
       "armor_type": "cloth",
       "armor_value": 68,
-      "stat_template": "agi_physical",
-      "item_id": "pld_protectors_crimson_cloak"
+      "stat_template": "spi_healer",
+      "item_id": "pld_protectors_crimson_cloak",
+      "identity": "healer",
+      "spread_role": "heal"
     }
   ],
   "Scarlet Commander Marjhan": [
@@ -1943,16 +2000,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 15,
-        "stamina": 18
+        "intellect": 9
       },
       "secondary_stats": {
-        "hit_rating": 7
+        "healing_power": 34,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 245,
-      "stat_template": "agi_physical",
-      "item_id": "pld_rack_polished_wristguards"
+      "stat_template": "spi_healer",
+      "item_id": "pld_rack_polished_wristguards",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Armsmaster's Whetstone",
@@ -2016,16 +2075,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 19,
-        "intellect": 19
+        "intellect": 13
       },
       "secondary_stats": {
-        "attack_power": 33
+        "healing_power": 49,
+        "mp5": 3
       },
       "armor_type": "mail",
       "armor_value": 375,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "pld_barracks_mail_hauberk"
+      "stat_template": "spi_healer",
+      "item_id": "pld_barracks_mail_hauberk",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Parade Sash of the Keep",
@@ -2148,16 +2209,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "stamina": 24,
+        "agility": 16
       },
       "secondary_stats": {
-        "attack_power": 28
+        "dodge_rating": 12
       },
       "armor_type": "leather",
       "armor_value": 198,
       "stat_template": "agi_physical",
-      "item_id": "pld_grand_crusaders_shoulderguards"
+      "item_id": "pld_grand_crusaders_shoulderguards",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ]
 }

@@ -185,17 +185,18 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 12
+        "stamina": 24,
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 30,
-        "hit_rating": 12
+        "defense_rating": 19
       },
       "armor_type": "plate",
       "armor_value": 441,
       "stat_template": "str_physical",
       "item_id": "afi_gearwork_breastplate",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Coolant-Stained Jerkin",
@@ -204,17 +205,18 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 11
+        "spirit": 9,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 29,
-        "crit_chance_physical": 11
+        "healing_power": 42
       },
       "armor_type": "leather",
       "armor_value": 183,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "afi_coolant_stained_jerkin",
-      "identity": "rogue_crit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Engine Seven's Governor",
@@ -497,17 +499,18 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "strength": 7
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 20,
-        "crit_chance_physical": 7
+        "healing_power": 26,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 305,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "afi_tilt_walker_boots",
-      "identity": "strength_crit"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Stubborn Hide Vest",

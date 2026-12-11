@@ -99,12 +99,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "stamina": 17
       },
-      "secondary_stats": {},
-      "stat_template": "agi_int_hybrid",
-      "item_id": "dpl_ring_of_the_palace_keys"
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "dpl_ring_of_the_palace_keys",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Steward's Drowned Gloves",

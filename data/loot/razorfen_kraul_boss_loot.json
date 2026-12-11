@@ -256,16 +256,17 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "stamina": 13,
-        "strength": 5
+        "intellect": 6
       },
       "secondary_stats": {
-        "defense_rating": 11
+        "healing_power": 22,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 233,
-      "identity": "tank",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Overlord's Warcleaver",
@@ -357,16 +358,17 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "stamina": 15,
+        "agility": 10
       },
       "secondary_stats": {
-        "attack_power": 24
+        "dodge_rating": 8
       },
       "armor_type": "leather",
       "armor_value": 114,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Raging Pelt Cloak",
@@ -514,16 +516,17 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "agility": 5,
-        "intellect": 4
+        "stamina": 9,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 15
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 72,
-      "identity": "hunter",
-      "stat_template": "agi_int_hybrid"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Hunter's Bone Signet",
@@ -626,16 +629,17 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "hit_rating": 6
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 94,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Gorger's Claw-Knuckles",
@@ -665,15 +669,16 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 5
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 10,
-        "crit_chance_physical": 5
+        "healing_power": 17
       },
       "armor_value": null,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Rootfang Spine",

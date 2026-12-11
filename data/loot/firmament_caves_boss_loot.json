@@ -114,14 +114,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 18,
-        "stamina": 18
+        "stamina": 19,
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 15
+      },
       "armor_type": "plate",
       "armor_value": 346,
       "stat_template": "str_physical",
-      "item_id": "fci_crew_boss_girdle"
+      "item_id": "fci_crew_boss_girdle",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Cut-It-All-Out Cloak",
@@ -369,14 +373,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 25,
-        "intellect": 25
+        "stamina": 27,
+        "strength": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 21
+      },
       "armor_type": "plate",
       "armor_value": 500,
-      "stat_template": "str_int_hybrid",
-      "item_id": "fci_dead_core_chestguard"
+      "stat_template": "str_physical",
+      "item_id": "fci_dead_core_chestguard",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Lattice-Grown Spear",

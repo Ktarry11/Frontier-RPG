@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "agility": 7
+        "stamina": 14
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 7
+        "defense_rating": 10,
+        "dodge_rating": 7
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "bs_greymane_pelt_cloak",
       "armor_value": null,
-      "identity": "rogue_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Pack-Leader's Treads",
@@ -186,17 +187,18 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "agility": 14,
-        "stamina": 8
+        "stamina": 22,
+        "agility": 15
       },
       "secondary_stats": {
-        "attack_power": 35
+        "dodge_rating": 11
       },
       "armor_type": "leather",
       "armor_value": 187,
       "stat_template": "agi_physical",
       "item_id": "bs_ogre_hide_jerkin",
-      "identity": "agility"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Stormcalled Robe",
@@ -419,14 +421,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "strength": 24,
-        "intellect": 24
+        "stamina": 26,
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 21
+      },
       "armor_type": "plate",
       "armor_value": 472,
-      "stat_template": "str_int_hybrid",
-      "item_id": "bs_ancestor_bound_leggings"
+      "stat_template": "str_physical",
+      "item_id": "bs_ancestor_bound_leggings",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Grave-Shaman's Bracers",

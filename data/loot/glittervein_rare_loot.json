@@ -120,16 +120,17 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 11,
-        "stamina": 9
+        "spirit": 9,
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 33
+        "healing_power": 39
       },
       "armor_type": "leather",
       "armor_value": 164,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Old Riser's Tooth",
@@ -341,16 +342,17 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 11,
-        "stamina": 6
+        "stamina": 19,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 29
+        "defense_rating": 15
       },
       "armor_type": "plate",
       "armor_value": 346,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Deep-Still Treads",

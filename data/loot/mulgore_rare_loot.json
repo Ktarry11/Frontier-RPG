@@ -548,16 +548,18 @@
       "required_level": 60,
       "flavor_text": "Chewed at the fingertips, lovingly.",
       "primary_stats": {
-        "agility": 19,
-        "intellect": 19
+        "intellect": 12
       },
       "secondary_stats": {
-        "attack_power": 21.6
+        "healing_power": 43,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 309,
-      "stat_template": "agi_physical",
-      "item_id": "mr_lakeshore_fetching_gloves"
+      "stat_template": "spi_healer",
+      "item_id": "mr_lakeshore_fetching_gloves",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ahab's Wide-Brimmed Hat",
@@ -740,12 +742,16 @@
       "required_level": 60,
       "flavor_text": "A single black feather, bound in wire.",
       "primary_stats": {
-        "intellect": 21,
-        "spirit": 21
+        "stamina": 23
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "mr_windfury_aerie_pendant"
+      "secondary_stats": {
+        "defense_rating": 15,
+        "dodge_rating": 10
+      },
+      "stat_template": "str_physical",
+      "item_id": "mr_windfury_aerie_pendant",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "The Pit-Warden": [
@@ -852,14 +858,18 @@
       "required_level": 60,
       "flavor_text": "Barbed, and wound round twice.",
       "primary_stats": {
-        "agility": 24,
-        "stamina": 24
+        "stamina": 24,
+        "agility": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_physical",
-      "item_id": "mb_gorefield_fence_wire_belt"
+      "item_id": "mb_gorefield_fence_wire_belt",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Hog-Hide Hauberk",
@@ -911,14 +921,18 @@
       "required_level": 60,
       "flavor_text": "It smells of sap and old blood.",
       "primary_stats": {
-        "strength": 29,
-        "agility": 29
+        "stamina": 29,
+        "agility": 19
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 15
+      },
       "armor_type": "leather",
       "armor_value": 236,
       "stat_template": "agi_physical",
-      "item_id": "mb_bramble_ravine_stalker_hood"
+      "item_id": "mb_bramble_ravine_stalker_hood",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Thornspit Sash",
@@ -987,16 +1001,18 @@
       "required_level": 60,
       "flavor_text": "Heavy as the bull was.",
       "primary_stats": {
-        "stamina": 36
+        "intellect": 14
       },
       "secondary_stats": {
-        "defense_rating": 15.8,
-        "dodge_rating": 10.8
+        "healing_power": 52,
+        "mp5": 3
       },
       "armor_type": "plate",
       "armor_value": 567,
-      "stat_template": "str_physical",
-      "item_id": "mb_old_bull_s_shoulderguards"
+      "stat_template": "spi_healer",
+      "item_id": "mb_old_bull_s_shoulderguards",
+      "identity": "plate_healer",
+      "spread_role": "heal"
     }
   ],
   "Hesk Thornmaw, Risen": [
@@ -1027,14 +1043,18 @@
       "required_level": 60,
       "flavor_text": "The thorns grow back every night.",
       "primary_stats": {
-        "agility": 38,
-        "stamina": 38
+        "intellect": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 62,
+        "crit_chance_spell": 11
+      },
       "armor_type": "mail",
       "armor_value": 502,
-      "stat_template": "agi_physical",
-      "item_id": "mb_bramble_grown_legguards"
+      "stat_template": "int_caster",
+      "item_id": "mb_bramble_grown_legguards",
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Twice-Fallen Chieftain's Crown",
@@ -1066,17 +1086,19 @@
       "flavor_text": "Three chains, and no handle left.",
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 25,
-        "stamina": 30
+        "spirit": 13,
+        "intellect": 10
       },
       "secondary_stats": {
-        "defense_rating": 11.7
+        "healing_power": 56
       },
       "weapon_damage_min": 144,
       "weapon_damage_max": 195,
       "attack_speed": 2.8,
-      "stat_template": "str_physical",
-      "item_id": "mb_chain_father_s_flail"
+      "stat_template": "spi_healer",
+      "item_id": "mb_chain_father_s_flail",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Links of the Chain-Father",
@@ -1166,16 +1188,18 @@
       "required_level": 60,
       "flavor_text": "Your fingers feel very quiet.",
       "primary_stats": {
-        "intellect": 21,
-        "stamina": 21
+        "stamina": 24,
+        "agility": 16
       },
       "secondary_stats": {
-        "spell_power": 16.2
+        "dodge_rating": 12
       },
       "armor_type": "leather",
       "armor_value": 193,
-      "stat_template": "int_caster",
-      "item_id": "mb_hymn_hushed_gloves"
+      "stat_template": "agi_physical",
+      "item_id": "mb_hymn_hushed_gloves",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "The Kennel-Master": [
@@ -1206,14 +1230,18 @@
       "required_level": 60,
       "flavor_text": "There's a cut leash still knotted to one.",
       "primary_stats": {
-        "strength": 24,
-        "stamina": 24
+        "stamina": 26,
+        "strength": 10
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 21
+      },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_physical",
-      "item_id": "mb_leash_cut_gauntlets"
+      "item_id": "mb_leash_cut_gauntlets",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Keeper's Hide Mantle",
@@ -1341,14 +1369,18 @@
       "required_level": 60,
       "flavor_text": "Hooked at the hem, and heavy.",
       "primary_stats": {
-        "agility": 38,
-        "stamina": 38
+        "stamina": 38,
+        "agility": 26
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 19
+      },
       "armor_type": "leather",
       "armor_value": 313,
       "stat_template": "agi_physical",
-      "item_id": "mb_midwife_s_iron_apron"
+      "item_id": "mb_midwife_s_iron_apron",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "Gaunt Seam-Mother": [
@@ -1381,14 +1413,18 @@
       "required_level": 60,
       "flavor_text": "Stitched up the middle, like her.",
       "primary_stats": {
-        "agility": 34,
-        "spirit": 34
+        "stamina": 34,
+        "agility": 23
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 17
+      },
       "armor_type": "leather",
       "armor_value": 279,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "mb_gaunt_hide_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "mb_gaunt_hide_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Pack-Mother's Hood",
@@ -1575,14 +1611,18 @@
       "required_level": 60,
       "flavor_text": "Small skulls, very light, very many.",
       "primary_stats": {
-        "intellect": 24,
-        "spirit": 24
+        "intellect": 10,
+        "spirit": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 46
+      },
       "armor_type": "cloth",
       "armor_value": 96,
       "stat_template": "spi_healer",
-      "item_id": "mb_skull_strung_girdle"
+      "item_id": "mb_skull_strung_girdle",
+      "identity": "high_healer",
+      "spread_role": "heal"
     }
   ],
   "The Thing Under Bael'dun, Risen": [
@@ -1595,17 +1635,19 @@
       "flavor_text": "Still flecked with ore.",
       "weapon_type": "mace_2h",
       "primary_stats": {
-        "strength": 58,
-        "stamina": 72
+        "strength": 47,
+        "stamina": 27
       },
       "secondary_stats": {
-        "defense_rating": 44
+        "attack_power": 120
       },
       "weapon_damage_min": 217,
       "weapon_damage_max": 294,
       "attack_speed": 3.6,
       "stat_template": "str_physical",
-      "item_id": "mb_geologist_s_risen_rock_hammer"
+      "item_id": "mb_geologist_s_risen_rock_hammer",
+      "identity": "strength",
+      "spread_role": "phys"
     },
     {
       "name": "Ore-Veined Breastplate",
@@ -1676,16 +1718,18 @@
       "required_level": 60,
       "flavor_text": "Broken war-horns, grown into iron.",
       "primary_stats": {
-        "stamina": 33
+        "intellect": 16
       },
       "secondary_stats": {
-        "defense_rating": 26,
-        "dodge_rating": 18
+        "healing_power": 60,
+        "mp5": 3
       },
       "armor_type": "plate",
       "armor_value": 637,
-      "stat_template": "str_physical",
-      "item_id": "mb_horn_plated_pauldrons"
+      "stat_template": "spi_healer",
+      "item_id": "mb_horn_plated_pauldrons",
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Grenna's Vengeance",

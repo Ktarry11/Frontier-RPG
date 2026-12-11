@@ -111,17 +111,18 @@
       "rarity": "rare",
       "required_level": 48,
       "primary_stats": {
-        "strength": 8,
-        "intellect": 7
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 22
+        "spell_power": 23,
+        "crit_chance_spell": 5
       },
       "armor_type": "mail",
       "armor_value": 185,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "int_caster",
       "item_id": "zkh_undermined_mail_girdle",
-      "identity": "crusader"
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Tunnel-Dust Cowl",

@@ -267,16 +267,17 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "intellect": 10,
-        "stamina": 10
+        "intellect": 7,
+        "spirit": 5
       },
       "secondary_stats": {
-        "spell_power": 20
+        "healing_power": 29
       },
       "armor_type": "cloth",
       "armor_value": 62,
-      "identity": "sturdy_caster",
-      "stat_template": "int_caster"
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Pitch-Shattered Buckler",
@@ -322,13 +323,18 @@
       "rarity": "rare",
       "required_level": 52,
       "primary_stats": {
-        "stamina": 35
+        "intellect": 11
       },
       "secondary_stats": {
+        "healing_power": 40,
+        "mp5": 2,
         "frost_resistance": 23
       },
       "armor_type": "plate",
-      "armor_value": 433
+      "armor_value": 433,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Lift-and-Pull Scale Belt",
@@ -461,15 +467,16 @@
       "required_level": 54,
       "weapon_type": "tome",
       "primary_stats": {
-        "intellect": 12
+        "spirit": 8,
+        "intellect": 7
       },
       "secondary_stats": {
-        "spell_power": 34,
-        "haste": 10
+        "healing_power": 36
       },
       "armor_value": null,
-      "identity": "haste_caster",
-      "stat_template": "int_caster"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Thirst-Denying Battleplate",

@@ -26,14 +26,18 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "agility": 23,
-        "stamina": 23
+        "stamina": 23,
+        "agility": 15
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 190,
       "stat_template": "agi_physical",
-      "item_id": "bo_horse_line_jerkin"
+      "item_id": "bo_horse_line_jerkin",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Stolen-Herd Wristwraps",
@@ -184,14 +188,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 16,
-        "intellect": 16
+        "stamina": 17,
+        "strength": 7
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 14
+      },
       "armor_type": "plate",
       "armor_value": 321,
-      "stat_template": "str_int_hybrid",
-      "item_id": "bo_draw_hand_bracers"
+      "stat_template": "str_physical",
+      "item_id": "bo_draw_hand_bracers",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Fletcher's Black Cowl",
@@ -483,14 +491,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 16,
-        "spirit": 16
+        "stamina": 16,
+        "agility": 11
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 8
+      },
       "armor_type": "leather",
       "armor_value": 136,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "bo_bellows_hide_belt"
+      "stat_template": "agi_physical",
+      "item_id": "bo_bellows_hide_belt",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "Ashmaw the Broodguard": [

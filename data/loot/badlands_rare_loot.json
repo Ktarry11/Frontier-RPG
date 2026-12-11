@@ -89,16 +89,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "hit_rating": 6
+        "healing_power": 20
       },
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "bad_rumblers_heartstone",
       "armor_value": null,
-      "identity": "strength_hit"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Slot Canyon Greaves",
@@ -287,17 +288,18 @@
       "rarity": "rare",
       "required_level": 43,
       "primary_stats": {
-        "strength": 7
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "hit_rating": 7
+        "defense_rating": 11
       },
       "armor_type": "plate",
       "armor_value": 250,
       "stat_template": "str_physical",
       "item_id": "bad_stone_gazed_sabatons",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Basilisk-Hide Hood",
@@ -408,17 +410,18 @@
       "required_level": 46,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 9
+        "stamina": 11,
+        "strength": 4
       },
       "armor_value": 299,
       "block_value": 34,
       "stat_template": "str_physical",
       "item_id": "bad_anathemuss_boulder_fist",
       "secondary_stats": {
-        "attack_power": 24,
-        "haste": 8
+        "block_value": 10
       },
-      "identity": "strength_haste"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Mountain-Walker's Girdle",

@@ -318,12 +318,13 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 19
+        "spirit": 7,
+        "intellect": 6
       },
       "secondary_stats": {
-        "dodge_rating": 11
+        "healing_power": 30
       },
       "armor_value": 127,
       "weapon_damage_min": 0,
@@ -346,7 +347,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "bst_drowned_shore_legplates",
@@ -474,13 +477,13 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 13,
-        "stamina": 19
+        "intellect": 11
       },
       "secondary_stats": {
-        "hit_rating": 15
+        "healing_power": 42,
+        "mp5": 2
       },
       "armor_value": 441,
       "weapon_damage_min": 0,
@@ -503,7 +506,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "bst_castouts_chain_hood",
@@ -790,13 +795,13 @@
       "rarity": "rare",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 18
+        "intellect": 9,
+        "spirit": 7
       },
       "secondary_stats": {
-        "spell_power": 17,
-        "crit_chance_spell": 11
+        "healing_power": 38
       },
       "armor_value": 80,
       "weapon_damage_min": 0,
@@ -819,7 +824,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "bst_royal_cell_pauldrons",

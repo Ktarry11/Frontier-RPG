@@ -8,14 +8,18 @@
       "rarity": "rare",
       "required_level": 3,
       "primary_stats": {
-        "strength": 2,
-        "stamina": 2
+        "stamina": 2,
+        "agility": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 16,
-      "stat_template": "str_physical",
-      "item_id": "wei_chaff_kings_straw_crown"
+      "stat_template": "agi_physical",
+      "item_id": "wei_chaff_kings_straw_crown",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Crooked Harvest Scythe",
@@ -156,14 +160,18 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "strength": 3,
-        "stamina": 3
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5,
+        "mp5": 1
+      },
       "armor_type": "plate",
       "armor_value": 53,
-      "stat_template": "str_physical",
-      "item_id": "wei_rust_bitten_shoulderplates"
+      "stat_template": "spi_healer",
+      "item_id": "wei_rust_bitten_shoulderplates",
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Order-Etched Bulwark",
@@ -223,12 +231,16 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "intellect": 2,
-        "spirit": 2
+        "stamina": 2
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "wei_thunderwing_cloak"
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "wei_thunderwing_cloak",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Stormskin Jerkin",

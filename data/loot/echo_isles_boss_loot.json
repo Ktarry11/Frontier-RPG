@@ -340,12 +340,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 7
+        "stamina": 7,
+        "agility": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Pack-Bound Spaulders",
@@ -354,13 +359,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "strength": 4,
-        "agility": 5,
-        "stamina": 5
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 75
+      "armor_value": 75,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Whistle of the Kennelmaster",
@@ -460,12 +469,17 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "stamina": 7,
-        "agility": 2
+        "spirit": 2,
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9
+      },
       "armor_type": "leather",
-      "armor_value": 36
+      "armor_value": 36,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Tide-Bound Troll Ring",
@@ -537,12 +551,15 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "intellect": 2
+        "stamina": 5
       },
       "secondary_stats": {
-        "spell_power": 5,
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Shellcrusher Kragg": [

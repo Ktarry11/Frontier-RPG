@@ -86,14 +86,17 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 5
+        "healing_power": 8,
+        "mp5": 1
       },
       "armor_type": "mail",
-      "armor_value": 57
+      "armor_value": 57,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Stormwrecked Flintlock",
@@ -147,12 +150,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "strength": 5,
-        "agility": 5
+        "stamina": 5,
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 38
+      "armor_value": 38,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Fireblade's Warkilt",
@@ -501,12 +509,17 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "stamina": 6,
+        "agility": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 44
+      "armor_value": 44,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Sunken Officer's Vestment",

@@ -139,14 +139,18 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 6
+        "stamina": 6,
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5
+      },
       "armor_type": "plate",
       "armor_value": 110,
       "stat_template": "str_physical",
-      "item_id": "hdl_anchor_wardens_plate"
+      "item_id": "hdl_anchor_wardens_plate",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Chain-Lash Flail",
@@ -208,14 +212,18 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "agility": 5,
-        "stamina": 5
+        "stamina": 5,
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 41,
       "stat_template": "agi_physical",
-      "item_id": "hdl_brood_chitin_shoulders"
+      "item_id": "hdl_brood_chitin_shoulders",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Skarn's Gnawing Fang",

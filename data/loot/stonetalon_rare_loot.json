@@ -101,20 +101,21 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 6,
-        "stamina": 3
+        "stamina": 9,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 15
+        "dodge_rating": 5
       },
       "armor_value": 70,
       "required_level": 29,
       "sell_price": 3038,
-      "identity": "strength",
+      "identity": "bear",
       "icon_id": "gear_inv_gauntlets_16",
-      "item_id": "st_salvage_boss_gauntlets"
+      "item_id": "st_salvage_boss_gauntlets",
+      "spread_role": "tank"
     },
     {
       "name": "Rigging-Chain Leggings",
@@ -314,20 +315,21 @@
       "rarity": "rare",
       "armor_type": "mail",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "int_caster",
       "primary_stats": {
-        "stamina": 4
+        "intellect": 7
       },
       "secondary_stats": {
-        "attack_power": 18,
-        "hit_rating": 5
+        "spell_power": 18,
+        "crit_chance_spell": 5
       },
       "armor_value": 137,
       "required_level": 29,
       "sell_price": 3739,
-      "identity": "physical",
+      "identity": "mail_caster",
       "icon_id": "gear_inv_helmet_13",
-      "item_id": "st_grove_runners_coif"
+      "item_id": "st_grove_runners_coif",
+      "spread_role": "cast"
     },
     {
       "name": "Broadpaw's Claw",
@@ -388,18 +390,19 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 7
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 7
+        "defense_rating": 11
       },
       "armor_value": 252,
       "required_level": 30,
       "sell_price": 4996,
-      "identity": "strength_crit",
+      "identity": "tank",
       "icon_id": "gear_inv_chest_plate02",
-      "item_id": "st_bloodhorn_breastplate"
+      "item_id": "st_bloodhorn_breastplate",
+      "spread_role": "tank"
     },
     {
       "name": "Grimtotem Spirit Mantle",
@@ -483,20 +486,21 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 8,
-        "intellect": 8
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 19
+        "defense_rating": 11
       },
       "armor_value": 252,
       "required_level": 30,
       "sell_price": 4996,
-      "identity": "crusader",
+      "identity": "tank",
       "icon_id": "gear_inv_pants_wolf",
-      "item_id": "st_rim_walkers_legplates"
+      "item_id": "st_rim_walkers_legplates",
+      "spread_role": "tank"
     },
     {
       "name": "Dead Hunter's Longbow",
@@ -770,20 +774,21 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 8,
-        "intellect": 7
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 17
+        "dodge_rating": 6
       },
       "armor_value": 97,
       "required_level": 33,
       "sell_price": 4824,
-      "identity": "wildheart",
+      "identity": "bear",
       "icon_id": "gear_inv_helmet_40",
-      "item_id": "st_feathered_serpent_hood"
+      "item_id": "st_feathered_serpent_hood",
+      "spread_role": "tank"
     },
     {
       "name": "Skyreach Scale Legguards",

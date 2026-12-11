@@ -110,14 +110,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 24,
-        "stamina": 24
+        "stamina": 24,
+        "agility": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 193,
       "stat_template": "agi_physical",
-      "item_id": "kelp_hallrunners_boots"
+      "item_id": "kelp_hallrunners_boots",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Serpentscale Leggings",

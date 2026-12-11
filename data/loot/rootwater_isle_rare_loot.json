@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "agility": 10
+        "stamina": 19,
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 25,
-        "hit_rating": 10
+        "dodge_rating": 10
       },
       "armor_type": "leather",
       "armor_value": 154,
       "stat_template": "agi_physical",
       "item_id": "rwi_rootmaw_hide_jerkin",
-      "identity": "assassin"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Barnacle-Crusted Pauldrons",
@@ -90,19 +91,20 @@
       "required_level": 44,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "spirit": 7,
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 26
+        "healing_power": 31
       },
       "weapon_damage_min": 83,
       "weapon_damage_max": 113,
       "attack_speed": 2.6,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "rwi_grells_iron_tap",
       "armor_value": null,
-      "identity": "strength"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sap-Stained Gauntlets",
@@ -190,17 +192,18 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "agility": 7
+        "stamina": 13,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 7
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 106,
       "stat_template": "agi_physical",
       "item_id": "rwi_climbers_hooked_bracers",
-      "identity": "hunter_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Bloodscalp Scalp-Belt",
@@ -290,17 +293,18 @@
       "rarity": "rare",
       "required_level": 44,
       "primary_stats": {
-        "strength": 11,
-        "intellect": 11
+        "stamina": 20,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 28
+        "defense_rating": 16
       },
       "armor_type": "plate",
       "armor_value": 370,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "rwi_saproot_greaves",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Rootbark Hauberk",

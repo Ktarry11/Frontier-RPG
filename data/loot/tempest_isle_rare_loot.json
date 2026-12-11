@@ -403,13 +403,13 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "intellect": 14
+        "stamina": 21,
+        "strength": 9
       },
       "secondary_stats": {
-        "spell_power": 21,
-        "spell_hit_rating": 12
+        "defense_rating": 17
       },
       "armor_value": 386,
       "weapon_damage_min": 0,
@@ -432,7 +432,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "ti_sootwings_fang",
@@ -484,11 +486,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 17
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "armor_penetration_pct": 22,
-        "attack_power": 21
+        "defense_rating": 14
       },
       "armor_value": 310,
       "weapon_damage_min": 0,
@@ -511,7 +513,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "ti_tidepool_robe",
@@ -825,13 +829,14 @@
       "rarity": "rare",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "int_caster",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 14,
-        "spirit": 11,
-        "intellect": 14
+        "intellect": 7,
+        "spirit": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 33
+      },
       "armor_value": 68,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -853,7 +858,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "ti_ashplain_hauberk",
@@ -943,13 +950,13 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 17,
-        "agility": 17,
-        "intellect": 17
+        "stamina": 22,
+        "agility": 15
       },
       "secondary_stats": {
+        "dodge_rating": 11,
         "nature_resistance": 1
       },
       "armor_value": 176,
@@ -973,7 +980,9 @@
       "attachment": null,
       "recipe_id": null,
       "recipe_profession": null,
-      "proc": null
+      "proc": null,
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "item_id": "ti_emberdeep_approach_legplates",

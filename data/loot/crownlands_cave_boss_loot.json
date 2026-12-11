@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 3
+        "stamina": 7
       },
       "secondary_stats": {
-        "attack_power": 5,
-        "hit_rating": 5
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "clb_sovereigns_gilded_mane",
       "armor_value": null,
-      "identity": "hunter_precise"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Menagerie Keeper's Boots",

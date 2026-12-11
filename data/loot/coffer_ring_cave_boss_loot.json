@@ -26,17 +26,18 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "strength": 4
+        "stamina": 8,
+        "strength": 3
       },
       "secondary_stats": {
-        "attack_power": 9,
-        "hit_rating": 5
+        "defense_rating": 7
       },
       "armor_type": "plate",
       "armor_value": 146,
       "stat_template": "str_physical",
       "item_id": "crb_underhang_spaulders",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Drop-Walker's Boots",

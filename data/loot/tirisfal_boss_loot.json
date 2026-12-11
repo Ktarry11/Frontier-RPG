@@ -250,12 +250,15 @@
       "rarity": "rare",
       "required_level": 9,
       "primary_stats": {
-        "intellect": 1
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 3,
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Meven Korgal": [
@@ -386,13 +389,17 @@
       "required_level": 10,
       "weapon_type": "sword_1h",
       "primary_stats": {
-        "strength": 3,
-        "stamina": 5
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 7
+      },
       "weapon_damage_min": 29,
       "weapon_damage_max": 40,
-      "attack_speed": 2.5
+      "attack_speed": 2.5,
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Crypt-Captain's Hauberk",
@@ -401,11 +408,17 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "stamina": 9
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 10,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 68
+      "armor_value": 68,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ancestral Signet",
@@ -457,15 +470,17 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "agility": 5,
-        "intellect": 5
+        "spirit": 2,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 4,
-        "spell_penetration": 5
+        "healing_power": 11
       },
       "armor_type": "leather",
-      "armor_value": 42
+      "armor_value": 42,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gnawed Bone Necklace",
@@ -598,12 +613,15 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "intellect": 2,
-        "stamina": 2
+        "stamina": 4
       },
       "secondary_stats": {
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Rimed Gauntlets",
@@ -665,12 +683,17 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "strength": 5,
-        "stamina": 6
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 10,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 102
+      "armor_value": 102,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Rallying Banner Cloak",
@@ -738,11 +761,17 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "stamina": 7
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 8,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 57
+      "armor_value": 57,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Oath-Bound Bracers",
@@ -815,14 +844,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "stamina": 5,
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 6
+        "dodge_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 38
+      "armor_value": 38,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Cocoon-Wrapped Cloak",
@@ -863,11 +895,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "stamina": 9
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 10,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 73
+      "armor_value": 73,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Pitted Captain's Pauldrons",
@@ -938,12 +976,15 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "intellect": 2,
-        "stamina": 3
+        "stamina": 4
       },
       "secondary_stats": {
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Damned Vestment Mantle",
@@ -1015,12 +1056,15 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "intellect": 3,
-        "spirit": 3
+        "stamina": 4
       },
       "secondary_stats": {
-        "healing_power": 5
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Scourge Abomination": [
@@ -1047,13 +1091,17 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "stamina": 9
+        "intellect": 3
       },
       "secondary_stats": {
-        "defense_rating": 5
+        "healing_power": 12,
+        "mp5": 1
       },
       "armor_type": "plate",
-      "armor_value": 126
+      "armor_value": 126,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Scourge Sinew Cord",
@@ -1062,12 +1110,17 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 5
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 7,
+        "crit_chance_spell": 5
+      },
       "armor_type": "mail",
-      "armor_value": 58
+      "armor_value": 58,
+      "identity": "mail_caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Ring of Borrowed Bone",
@@ -1105,14 +1158,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "agility": 3,
-        "stamina": 3
+        "spirit": 2,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 6
+        "healing_power": 9
       },
       "armor_type": "leather",
-      "armor_value": 38
+      "armor_value": 38,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gnawed Femur Cudgel",
@@ -1152,14 +1208,18 @@
       "required_level": 12,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 11
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "spell_power": 17
+        "healing_power": 22
       },
       "weapon_damage_min": 18,
       "weapon_damage_max": 24,
-      "attack_speed": 3.3
+      "attack_speed": 3.3,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Alchemist's Stained Apron",
@@ -1200,12 +1260,15 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "intellect": 2
+        "stamina": 4
       },
       "secondary_stats": {
-        "spell_power": 4,
-        "mp5": 1
-      }
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ]
 }

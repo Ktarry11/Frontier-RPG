@@ -8,14 +8,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 24,
-        "stamina": 24
+        "stamina": 24,
+        "agility": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 196,
       "stat_template": "agi_physical",
-      "item_id": "wsw_spruceback_hide_vest"
+      "item_id": "wsw_spruceback_hide_vest",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Barrens Bearclaw Gauntlets",
@@ -76,16 +80,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 17,
-        "stamina": 17
+        "intellect": 9,
+        "spirit": 7
       },
       "secondary_stats": {
-        "spell_power": 18
+        "healing_power": 39
       },
       "armor_type": "cloth",
       "armor_value": 83,
-      "stat_template": "int_caster",
-      "item_id": "wsw_vaelthass_frozen_cowl"
+      "stat_template": "spi_healer",
+      "item_id": "wsw_vaelthass_frozen_cowl",
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Kel'Theril Spellstaff",
@@ -166,14 +172,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 24,
-        "spirit": 24
+        "stamina": 24,
+        "agility": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 196,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "wsw_steam_cured_leggings"
+      "stat_template": "agi_physical",
+      "item_id": "wsw_steam_cured_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Twin-Fang Ripper",
@@ -431,12 +441,16 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 17,
-        "stamina": 17
+        "stamina": 18
       },
-      "secondary_stats": {},
-      "stat_template": "agi_physical",
-      "item_id": "wsw_pale_queens_pelt"
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "wsw_pale_queens_pelt",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Frostsaber Fang Blade",
@@ -499,14 +513,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 26,
-        "stamina": 26
+        "stamina": 26,
+        "agility": 17
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 13
+      },
       "armor_type": "leather",
       "armor_value": 221,
       "stat_template": "agi_physical",
-      "item_id": "wsw_scarbacks_torn_hide"
+      "item_id": "wsw_scarbacks_torn_hide",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "River-Crossing Waders",
@@ -693,14 +711,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 19,
-        "stamina": 19
+        "stamina": 19,
+        "agility": 13
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 10
+      },
       "armor_type": "leather",
       "armor_value": 162,
       "stat_template": "agi_physical",
-      "item_id": "wsw_dragon_watchers_boots"
+      "item_id": "wsw_dragon_watchers_boots",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "Vathrax the Gatebreaker": [
@@ -785,14 +807,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "strength": 22,
-        "stamina": 22
+        "stamina": 24,
+        "strength": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 19
+      },
       "armor_type": "plate",
       "armor_value": 449,
       "stat_template": "str_physical",
-      "item_id": "wsw_meltmaws_shaggy_mantle"
+      "item_id": "wsw_meltmaws_shaggy_mantle",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Icefall Walker's Boots",

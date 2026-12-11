@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 3
+        "spirit": 3,
+        "intellect": 2
       },
       "secondary_stats": {
-        "attack_power": 11
+        "healing_power": 13
       },
       "armor_type": "leather",
       "armor_value": 56,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Manaburnt Fang",
@@ -257,16 +258,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 5
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 5
+        "healing_power": 19,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 141,
-      "identity": "hunter_crit",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Fel-Scorched Handwraps",
@@ -334,16 +336,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 5
+        "stamina": 11,
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 5
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 91,
-      "identity": "hunter_crit",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Timberling Root Sandals",
@@ -429,16 +432,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 19
+        "healing_power": 23
       },
       "armor_type": "leather",
       "armor_value": 98,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ragged Highlands Coif",
@@ -506,16 +510,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "spirit": 6,
-        "intellect": 6
+        "stamina": 10,
+        "agility": 7
       },
       "secondary_stats": {
-        "healing_power": 15
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 83,
-      "identity": "spirit_healer",
-      "stat_template": "spi_healer"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Moonwhisper Band",

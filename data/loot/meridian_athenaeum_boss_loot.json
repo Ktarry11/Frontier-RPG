@@ -164,17 +164,18 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 5
+        "stamina": 10,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "crit_chance_physical": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 75,
       "stat_template": "agi_physical",
       "item_id": "mai_index_card_vest",
-      "identity": "rogue_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Cross-Reference Ring",
@@ -518,17 +519,18 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "strength": 5
+        "stamina": 10,
+        "strength": 4
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "crit_chance_physical": 5
+        "defense_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 196,
       "stat_template": "str_physical",
       "item_id": "mai_underclimbers_leggings",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Acid-Etched Band",

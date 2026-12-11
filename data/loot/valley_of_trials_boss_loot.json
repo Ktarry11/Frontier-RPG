@@ -98,12 +98,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "strength": 2,
-        "stamina": 2
+        "stamina": 2,
+        "strength": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5
+      },
       "armor_type": "plate",
-      "armor_value": 43
+      "armor_value": 43,
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Soul-Siphon Hexwand",
@@ -146,12 +151,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 35
+      "armor_value": 35,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Egg-Mother's Locket",
@@ -204,9 +214,15 @@
       "rarity": "rare",
       "required_level": 3,
       "primary_stats": {
-        "strength": 2
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "healing_power": 2
+      },
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Old Gulpjaw": [
@@ -231,12 +247,17 @@
       "rarity": "rare",
       "required_level": 4,
       "primary_stats": {
-        "intellect": 2,
-        "spirit": 2
+        "intellect": 1,
+        "spirit": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 4
+      },
       "armor_type": "cloth",
-      "armor_value": 7
+      "armor_value": 7,
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Reedwoven Band",
@@ -275,12 +296,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "agility": 2,
-        "spirit": 2
+        "stamina": 2,
+        "agility": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 18
+      "armor_value": 18,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Sagewood Heart-Amulet",
@@ -302,12 +328,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "strength": 3,
-        "agility": 3
+        "stamina": 3,
+        "agility": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 22
+      "armor_value": 22,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Dunestalker's Crossbow",
@@ -331,12 +362,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "agility": 2,
-        "stamina": 2
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 4,
+        "mp5": 1
+      },
       "armor_type": "mail",
-      "armor_value": 29
+      "armor_value": 29,
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Smolderhide": [
@@ -377,9 +413,15 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "intellect": 4
+        "stamina": 3
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ]
 }
