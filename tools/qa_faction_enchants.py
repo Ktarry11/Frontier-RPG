@@ -116,6 +116,11 @@ def findings():
             bad.append(f"{sid}: needs rarity {q}, a scroll icon and a price")
         if sid in made:
             bad.append(f"a formula makes {sid}")
+        # no drip stats (Kyle: "Don't do drip stats bro"): every stat carries a real share of the scroll
+        total = worth(e["stats"])
+        for k, v in e["stats"].items():
+            if v * costs.get(k, 1.0) < FE.DRIP * total:
+                bad.append(f"{sid}: +{v} {k} is a drip stat ({v * costs.get(k, 1.0):.1f} of {total:.1f} points)")
         pr = e.get("proc")
         if pr and not (pr.get("chance") and pr.get("icd") and pr.get("describe") and
                        f"{pr['chance']}%" in pr["describe"] and "cooldown" in pr["describe"]):

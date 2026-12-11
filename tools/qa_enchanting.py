@@ -78,7 +78,8 @@ def main():
         share = d["groups"][e["group"]]["share"]
         mult = 1.6 if e["family"] == "stats" else 1.0
         if e.get("quality") == "epic":
-            mult *= 1.3     # a faction's Exalted scroll (tools/faction_enchants.py)
+            from tools import faction_enchants as _FE
+            mult *= _FE.EPIC     # a faction's Exalted scroll (tools/faction_enchants.py)
         want = e["level"] * 0.36 * 1.3 * share * mult
         costs = dict(J.stat_costs())
         costs["armor"] = costs.get("armor", 1.0) / E.ENCHANT_ARMOR_SCALE      # armour on an enchantment, 8x
