@@ -32,7 +32,12 @@ ROOT = Path(__file__).resolve().parent.parent
 #: equipment slot -> enchantment group
 ARMOR_KIT_SLOTS = ("chest", "legs", "hands", "feet")
 SLOT_GROUPS = {"wrist": "bracer", "feet": "boots", "hands": "gloves", "back": "cloak", "chest": "chest",
-               "shoulder": "shoulder"}
+               "shoulder": "shoulder",
+               # Kyle, 11 Dec 2026: "Ring enchanting is fine" (tools/build_endgame_enchants.py)
+               "ring": "ring", "ring1": "ring", "ring2": "ring"}
+#: a caster's off-hand that isn't a weapon takes its own enchantments (Kyle, 11 Dec 2026: "off hand enchants we
+#: are missing! Like caster off hands (not weapons)")
+CASTER_OFF_HANDS = ("tome", "orb")
 DISENCHANTABLE = ("uncommon", "rare", "epic")
 
 
@@ -67,6 +72,8 @@ def groups_for(item):
     wt = getattr(item, "weapon_type", None)
     if wt == "shield":
         return {"shield"}
+    if wt in CASTER_OFF_HANDS:
+        return {"off_hand"}
     if wt:
         hand = _hand(wt)
         if hand == "two_hand":

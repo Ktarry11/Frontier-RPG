@@ -71,6 +71,8 @@ def main():
         if e.get("proc"):
             check(e["proc"].get("describe") and e["group"] == "weapon", f"{eid}: a proc without words, or off a weapon")
             continue
+        if e["family"].startswith(("horn_", "sea_")):
+            continue        # rep and sea rewards, authored a step above the trainers' formula on purpose
         share = d["groups"][e["group"]]["share"]
         mult = 1.6 if e["family"] == "stats" else 1.0
         want = e["level"] * 0.36 * 1.3 * share * mult
@@ -95,7 +97,9 @@ def main():
         hybrids = {e["family"] for e in enchants.values() if e["group"] == group and e["hybrid"]}
         check(hybrids, f"no hybrid enchantment for {group}")
     procs = [e for e in enchants.values() if e.get("proc")]
-    check(5 <= len(procs) <= 8, f"{len(procs)} proc enchantments; Kyle asked for a handful")
+    # a handful, then their greater ranks (Kyle, 11 Dec 2026: "Even things like 'greater crusader' or 'greater
+    # mongoose'")
+    check(5 <= len(procs) <= 24, f"{len(procs)} proc enchantments")
 
     # 2
     for rid, r in recipes.items():
@@ -104,13 +108,15 @@ def main():
         out = r["output"]
         if out["kind"] == "material" and "_essence" in rid:
             continue                                  # the essence swaps, checked in play below
+        if out["kind"] == "material" and mats.get(out["material_id"], {}).get("material_type") != "enchant_scroll":
+            continue                                  # enchanting that makes a material (the sea's Pearl Dust)
         if out["kind"] == "material":
             check(out["material_id"] in enchants, f"{rid}: makes {out['material_id']}, which isn't an enchantment")
             rods = r.get("tool") or []
             check(rods and all(t in mats and mats[t]["material_type"] == "rod" for t in rods), f"{rid}: no rod")
             tier = E.enchant(out["material_id"])["tier"]
             need = ["runed_copper_rod", "runed_copper_rod", "runed_silver_rod", "runed_golden_rod",
-                    "runed_truesilver_rod", "runed_arcanite_rod"][tier]
+                    "runed_truesilver_rod", "runed_arcanite_rod", "runed_arcanite_rod"][tier]
             check(rods and rods[0] == need and rods[-1] == "runed_arcanite_rod", f"{rid}: takes {rods}, should start at {need}")
     share = sum(1 for r in recipes.values() if r["source"] == "trainer") / len(recipes)
     check(0.50 <= share <= 0.55, f"{share:.0%} of formulas are trainer-taught (Kyle: 50 to 55%)")
