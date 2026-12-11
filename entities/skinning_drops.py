@@ -106,6 +106,16 @@ def _pick_material(level: int, rng, heroic: bool = False) -> str:
     return rng.choices(list(pool), weights=list(pool.values()), k=1)[0]
 
 
+def skill_to_skin(level):
+    """Skinning a beast of this level needs (WoW): anyone to 10, (level - 10) x 10 to 20, then level x 5, to 300."""
+    level = max(1, int(level or 1))
+    if level <= 10:
+        return 1
+    if level <= 20:
+        return (level - 10) * 10
+    return min(300, level * 5)
+
+
 def roll_leather(enemy, player=None, rng=random):
     """Return [(material_id, quantity)] from skinning a defeated beast.
 
@@ -126,6 +136,10 @@ def roll_leather(enemy, player=None, rng=random):
     family, _coin = classify(name)
     if family not in SKINNABLE:
         return []
+    # SKINNING TIERS (Kyle, 11 Dec 2026: "a lvl 1 skinner shouldn't work in a lvl 20 zone"): WoW's rule
+    if player is not None and getattr(player, "profession_skills", None) is not None:
+        if player.profession_skills.get("skinning", 0) < skill_to_skin(getattr(enemy, "level", 1)):
+            return []
 
     level = tier_level(max(1, int(getattr(enemy, "level", 1))))      # held at 59 outside pure 60 zones
     _heroic = bool(getattr(enemy, "_heroic", False))
