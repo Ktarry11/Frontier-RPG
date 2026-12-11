@@ -1833,17 +1833,17 @@
     },
     {
       "id": "form_ab_slag_colossus",
-      "name": "Charm of Slag-Fed Golem",
+      "name": "Charm of The Slag Colossus",
       "kind": "form",
-      "price": 3200000,
+      "price": 3240000,
       "rarity": "epic",
-      "blurb": "Walk the map as Slag-Fed Golem, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Slag Colossus, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_ab_slag_colossus",
-        "form_name": "Slag-Fed Golem",
+        "form_name": "The Slag Colossus",
         "sprite": "assets/creatures/ab_slag_colossus.png"
       },
-      "icon_id": "col_charm_elemental",
+      "icon_id": "col_charm_giant",
       "art": "col_form_ab_slag_colossus",
       "needs_art": false
     },
@@ -1928,6 +1928,214 @@
       "needs_art": false
     },
     {
+      "id": "form_abyss_abyssal_lanternfish",
+      "name": "Charm of the Abyssal Lanternfish",
+      "kind": "form",
+      "price": 3120000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Abyssal Lanternfish.",
+      "effect": {
+        "form_id": "form_abyss_abyssal_lanternfish",
+        "form_name": "Abyssal Lanternfish",
+        "sprite": "assets/creatures/abyss_abyssal_lanternfish.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_abyssal_lanternfish",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_darklight_siphonophore",
+      "name": "Charm of the Darklight Siphonophore",
+      "kind": "form",
+      "price": 2370000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Darklight Siphonophore.",
+      "effect": {
+        "form_id": "form_abyss_darklight_siphonophore",
+        "form_name": "Darklight Siphonophore",
+        "sprite": "assets/creatures/abyss_darklight_siphonophore.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_darklight_siphonophore",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_drowned_deepcaller",
+      "name": "Charm of the Drowned Deepcaller",
+      "kind": "form",
+      "price": 3400000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowned Deepcaller.",
+      "effect": {
+        "form_id": "form_abyss_drowned_deepcaller",
+        "form_name": "Drowned Deepcaller",
+        "sprite": "assets/creatures/abyss_drowned_deepcaller.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_abyss_drowned_deepcaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_drowned_thrall",
+      "name": "Charm of the Drowned Thrall",
+      "kind": "form",
+      "price": 2430000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Drowned Thrall.",
+      "effect": {
+        "form_id": "form_abyss_drowned_thrall",
+        "form_name": "Drowned Thrall",
+        "sprite": "assets/creatures/abyss_drowned_thrall.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_abyss_drowned_thrall",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_gulper_eel",
+      "name": "Charm of the Gulper Eel",
+      "kind": "form",
+      "price": 2280000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Gulper Eel.",
+      "effect": {
+        "form_id": "form_abyss_gulper_eel",
+        "form_name": "Gulper Eel",
+        "sprite": "assets/creatures/abyss_gulper_eel.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_gulper_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_smoker_elemental",
+      "name": "Charm of the Smoker Elemental",
+      "kind": "form",
+      "price": 2340000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Smoker Elemental.",
+      "effect": {
+        "form_id": "form_abyss_smoker_elemental",
+        "form_name": "Smoker Elemental",
+        "sprite": "assets/creatures/abyss_smoker_elemental.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_abyss_smoker_elemental",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_the_hollow_diver",
+      "name": "Charm of The Hollow Diver",
+      "kind": "form",
+      "price": 5150000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hollow Diver, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_abyss_the_hollow_diver",
+        "form_name": "The Hollow Diver",
+        "sprite": "assets/creatures/abyss_the_hollow_diver.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_the_hollow_diver",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_the_vent_king",
+      "name": "Charm of The Vent King",
+      "kind": "form",
+      "price": 3260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Vent King, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_abyss_the_vent_king",
+        "form_name": "The Vent King",
+        "sprite": "assets/creatures/abyss_the_vent_king.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_the_vent_king",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_trench_hagfish",
+      "name": "Charm of the Trench Hagfish",
+      "kind": "form",
+      "price": 2200000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Trench Hagfish.",
+      "effect": {
+        "form_id": "form_abyss_trench_hagfish",
+        "form_name": "Trench Hagfish",
+        "sprite": "assets/creatures/abyss_trench_hagfish.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_trench_hagfish",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_trench_horror",
+      "name": "Charm of the Trench Horror",
+      "kind": "form",
+      "price": 2800000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Trench Horror.",
+      "effect": {
+        "form_id": "form_abyss_trench_horror",
+        "form_name": "Trench Horror",
+        "sprite": "assets/creatures/abyss_trench_horror.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_trench_horror",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_vent_crawler",
+      "name": "Charm of the Vent Crawler",
+      "kind": "form",
+      "price": 2350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Vent Crawler.",
+      "effect": {
+        "form_id": "form_abyss_vent_crawler",
+        "form_name": "Vent Crawler",
+        "sprite": "assets/creatures/abyss_vent_crawler.png"
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_abyss_vent_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_whisper_wisp",
+      "name": "Charm of the Whisper Wisp",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Whisper Wisp.",
+      "effect": {
+        "form_id": "form_abyss_whisper_wisp",
+        "form_name": "Whisper Wisp",
+        "sprite": "assets/creatures/abyss_whisper_wisp.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_abyss_whisper_wisp",
+      "needs_art": false
+    },
+    {
+      "id": "form_abyss_whisperspawn",
+      "name": "Charm of the Whisperspawn",
+      "kind": "form",
+      "price": 2510000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Whisperspawn.",
+      "effect": {
+        "form_id": "form_abyss_whisperspawn",
+        "form_name": "Whisperspawn",
+        "sprite": "assets/creatures/abyss_whisperspawn.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_abyss_whisperspawn",
+      "needs_art": false
+    },
+    {
       "id": "form_ae_artillerist",
       "name": "Charm of the Ascendancy Artillerist",
       "kind": "form",
@@ -1977,17 +2185,17 @@
     },
     {
       "id": "form_ae_broken_construct",
-      "name": "Charm of the Scrap-Walker",
+      "name": "Charm of the Broken Construct",
       "kind": "form",
       "price": 3420000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Scrap-Walker.",
+      "blurb": "Walk the map as a Broken Construct.",
       "effect": {
         "form_id": "form_ae_broken_construct",
-        "form_name": "Scrap-Walker",
+        "form_name": "Broken Construct",
         "sprite": "assets/creatures/ae_broken_construct.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_ae_broken_construct",
       "needs_art": false
     },
@@ -2009,17 +2217,17 @@
     },
     {
       "id": "form_ae_construct_hound",
-      "name": "Charm of the Gearhound",
+      "name": "Charm of the Construct Hound",
       "kind": "form",
-      "price": 50000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Gearhound.",
+      "price": 1630000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Construct Hound.",
       "effect": {
         "form_id": "form_ae_construct_hound",
-        "form_name": "Gearhound",
+        "form_name": "Construct Hound",
         "sprite": "assets/creatures/ae_construct_hound.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_elemental",
       "art": "col_form_ae_construct_hound",
       "needs_art": false
     },
@@ -2441,17 +2649,17 @@
     },
     {
       "id": "form_az_autumn_treant",
-      "name": "Charm of the Amberwood Wanderer",
+      "name": "Charm of the Autumn Treant",
       "kind": "form",
-      "price": 60000,
-      "rarity": "common",
-      "blurb": "Walk the map as an Amberwood Wanderer.",
+      "price": 2980000,
+      "rarity": "rare",
+      "blurb": "Walk the map as an Autumn Treant.",
       "effect": {
         "form_id": "form_az_autumn_treant",
-        "form_name": "Amberwood Wanderer",
+        "form_name": "Autumn Treant",
         "sprite": "assets/creatures/az_autumn_treant.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_plant",
       "art": "col_form_az_autumn_treant",
       "needs_art": false
     },
@@ -2665,30 +2873,30 @@
     },
     {
       "id": "form_az_ley_beast",
-      "name": "Charm of the Leyline Prowler",
+      "name": "Charm of the Ley Beast",
       "kind": "form",
       "price": 2350000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Leyline Prowler.",
+      "blurb": "Walk the map as a Ley Beast.",
       "effect": {
         "form_id": "form_az_ley_beast",
-        "form_name": "Leyline Prowler",
+        "form_name": "Ley Beast",
         "sprite": "assets/creatures/az_ley_beast.png"
       },
-      "icon_id": "col_charm_bird",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_az_ley_beast",
       "needs_art": false
     },
     {
       "id": "form_az_mana_wyrm_leader",
-      "name": "Charm of the Mana-Starved Wyrm",
+      "name": "Charm of the Mana Wyrm",
       "kind": "form",
-      "price": 30000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Mana-Starved Wyrm.",
+      "price": 2390000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Mana Wyrm.",
       "effect": {
         "form_id": "form_az_mana_wyrm_leader",
-        "form_name": "Mana-Starved Wyrm",
+        "form_name": "Mana Wyrm",
         "sprite": "assets/creatures/az_mana_wyrm_leader.png"
       },
       "icon_id": "col_charm_dragonkin",
@@ -2857,14 +3065,14 @@
     },
     {
       "id": "form_az_russet_boar",
-      "name": "Charm of the Sunmane Boar",
+      "name": "Charm of the Russet Boar",
       "kind": "form",
-      "price": 60000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Sunmane Boar.",
+      "price": 3130000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Russet Boar.",
       "effect": {
         "form_id": "form_az_russet_boar",
-        "form_name": "Sunmane Boar",
+        "form_name": "Russet Boar",
         "sprite": "assets/creatures/az_russet_boar.png"
       },
       "icon_id": "col_charm_beast",
@@ -3145,14 +3353,14 @@
     },
     {
       "id": "form_bayou_alligator",
-      "name": "Charm of the Creep Gator",
+      "name": "Charm of the Bayou Alligator",
       "kind": "form",
       "price": 760000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Creep Gator.",
+      "blurb": "Walk the map as a Bayou Alligator.",
       "effect": {
         "form_id": "form_bayou_alligator",
-        "form_name": "Creep Gator",
+        "form_name": "Bayou Alligator",
         "sprite": "assets/creatures/bayou_alligator.png"
       },
       "icon_id": "col_charm_wolf",
@@ -3816,6 +4024,278 @@
       "needs_art": false
     },
     {
+      "id": "form_coral_banded_sea_krait",
+      "name": "Charm of the Banded Sea Krait",
+      "kind": "form",
+      "price": 3130000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Banded Sea Krait.",
+      "effect": {
+        "form_id": "form_coral_banded_sea_krait",
+        "form_name": "Banded Sea Krait",
+        "sprite": "assets/creatures/coral_banded_sea_krait.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_banded_sea_krait",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_brine_court_coral_cutter",
+      "name": "Charm of the Brine Court Coral-Cutter",
+      "kind": "form",
+      "price": 2230000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Coral-Cutter.",
+      "effect": {
+        "form_id": "form_coral_brine_court_coral_cutter",
+        "form_name": "Brine Court Coral-Cutter",
+        "sprite": "assets/creatures/coral_brine_court_coral_cutter.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_brine_court_coral_cutter",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_brine_court_eelmaster",
+      "name": "Charm of the Brine Court Eelmaster",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Eelmaster.",
+      "effect": {
+        "form_id": "form_coral_brine_court_eelmaster",
+        "form_name": "Brine Court Eelmaster",
+        "sprite": "assets/creatures/coral_brine_court_eelmaster.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_brine_court_eelmaster",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_brine_court_royal_guard",
+      "name": "Charm of the Brine Court Royal Guard",
+      "kind": "form",
+      "price": 3450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Royal Guard.",
+      "effect": {
+        "form_id": "form_coral_brine_court_royal_guard",
+        "form_name": "Brine Court Royal Guard",
+        "sprite": "assets/creatures/coral_brine_court_royal_guard.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_brine_court_royal_guard",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_brine_court_tidecaller",
+      "name": "Charm of the Brine Court Tidecaller",
+      "kind": "form",
+      "price": 3390000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Tidecaller.",
+      "effect": {
+        "form_id": "form_coral_brine_court_tidecaller",
+        "form_name": "Brine Court Tidecaller",
+        "sprite": "assets/creatures/coral_brine_court_tidecaller.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_brine_court_tidecaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_bumphead_brute",
+      "name": "Charm of the Bumphead Brute",
+      "kind": "form",
+      "price": 3470000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bumphead Brute.",
+      "effect": {
+        "form_id": "form_coral_bumphead_brute",
+        "form_name": "Bumphead Brute",
+        "sprite": "assets/creatures/coral_bumphead_brute.png"
+      },
+      "icon_id": "col_charm_giant",
+      "art": "col_form_coral_bumphead_brute",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_captain_nerezza",
+      "name": "Charm of Captain Nerezza",
+      "kind": "form",
+      "price": 4100000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Captain Nerezza, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_coral_captain_nerezza",
+        "form_name": "Captain Nerezza",
+        "sprite": "assets/creatures/coral_captain_nerezza.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_coral_captain_nerezza",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_crown_of_thorns_devourer",
+      "name": "Charm of the Crown-of-Thorns Devourer",
+      "kind": "form",
+      "price": 3380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Crown-of-Thorns Devourer.",
+      "effect": {
+        "form_id": "form_coral_crown_of_thorns_devourer",
+        "form_name": "Crown-of-Thorns Devourer",
+        "sprite": "assets/creatures/coral_crown_of_thorns_devourer.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_coral_crown_of_thorns_devourer",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_crowned_eel",
+      "name": "Charm of the Crowned Eel",
+      "kind": "form",
+      "price": 2730000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Crowned Eel.",
+      "effect": {
+        "form_id": "form_coral_crowned_eel",
+        "form_name": "Crowned Eel",
+        "sprite": "assets/creatures/coral_crowned_eel.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_coral_crowned_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_garden_octopus",
+      "name": "Charm of the Garden Octopus",
+      "kind": "form",
+      "price": 2600000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Garden Octopus.",
+      "effect": {
+        "form_id": "form_coral_garden_octopus",
+        "form_name": "Garden Octopus",
+        "sprite": "assets/creatures/coral_garden_octopus.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_coral_garden_octopus",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_ledge_lionfish",
+      "name": "Charm of the Ledge Lionfish",
+      "kind": "form",
+      "price": 2570000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Ledge Lionfish.",
+      "effect": {
+        "form_id": "form_coral_ledge_lionfish",
+        "form_name": "Ledge Lionfish",
+        "sprite": "assets/creatures/coral_ledge_lionfish.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_coral_ledge_lionfish",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_mother_thornback",
+      "name": "Charm of Mother Thornback",
+      "kind": "form",
+      "price": 4270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Mother Thornback, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_coral_mother_thornback",
+        "form_name": "Mother Thornback",
+        "sprite": "assets/creatures/coral_mother_thornback.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_coral_mother_thornback",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_old_hammerhead",
+      "name": "Charm of Old Hammerhead",
+      "kind": "form",
+      "price": 4640000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Hammerhead, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_coral_old_hammerhead",
+        "form_name": "Old Hammerhead",
+        "sprite": "assets/creatures/coral_old_hammerhead.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_coral_old_hammerhead",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_pallid_polyp",
+      "name": "Charm of the Pallid Polyp",
+      "kind": "form",
+      "price": 3460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pallid Polyp.",
+      "effect": {
+        "form_id": "form_coral_pallid_polyp",
+        "form_name": "Pallid Polyp",
+        "sprite": "assets/creatures/coral_pallid_polyp.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_coral_pallid_polyp",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_reef_shark",
+      "name": "Charm of the Reef Shark",
+      "kind": "form",
+      "price": 2530000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Reef Shark.",
+      "effect": {
+        "form_id": "form_coral_reef_shark",
+        "form_name": "Reef Shark",
+        "sprite": "assets/creatures/coral_reef_shark.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_coral_reef_shark",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_throne_sentinel",
+      "name": "Charm of the Throne Sentinel",
+      "kind": "form",
+      "price": 3310000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Throne Sentinel.",
+      "effect": {
+        "form_id": "form_coral_throne_sentinel",
+        "form_name": "Throne Sentinel",
+        "sprite": "assets/creatures/coral_throne_sentinel.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_coral_throne_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_coral_wall_grouper",
+      "name": "Charm of the Wall Grouper",
+      "kind": "form",
+      "price": 3300000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Wall Grouper.",
+      "effect": {
+        "form_id": "form_coral_wall_grouper",
+        "form_name": "Wall Grouper",
+        "sprite": "assets/creatures/coral_wall_grouper.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_coral_wall_grouper",
+      "needs_art": false
+    },
+    {
       "id": "form_crab_giant_1",
       "name": "Charm of the Hollow Crab",
       "kind": "form",
@@ -4009,14 +4489,14 @@
     },
     {
       "id": "form_crystal_shardling_2",
-      "name": "Charm of the Grey-Cored Shard",
+      "name": "Charm of the Shardling",
       "kind": "form",
-      "price": 50000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Grey-Cored Shard.",
+      "price": 920000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Shardling.",
       "effect": {
         "form_id": "form_crystal_shardling_2",
-        "form_name": "Grey-Cored Shard",
+        "form_name": "Shardling",
         "sprite": "assets/creatures/crystal_shardling_2.png"
       },
       "icon_id": "col_charm_wolf",
@@ -5065,17 +5545,17 @@
     },
     {
       "id": "form_cs_escaped_homunculus",
-      "name": "Charm of the Vault Homunculus",
+      "name": "Charm of the Escaped Homunculus",
       "kind": "form",
       "price": 110000,
       "rarity": "common",
-      "blurb": "Walk the map as a Vault Homunculus.",
+      "blurb": "Walk the map as an Escaped Homunculus.",
       "effect": {
         "form_id": "form_cs_escaped_homunculus",
-        "form_name": "Vault Homunculus",
+        "form_name": "Escaped Homunculus",
         "sprite": "assets/creatures/cs_escaped_homunculus.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_beast",
       "art": "col_form_cs_escaped_homunculus",
       "needs_art": false
     },
@@ -5257,14 +5737,14 @@
     },
     {
       "id": "form_cs_gnawer_climber",
-      "name": "Charm of the Rim Gnawer Climber",
+      "name": "Charm of the Gnawer Climber",
       "kind": "form",
       "price": 200000,
       "rarity": "common",
-      "blurb": "Walk the map as a Rim Gnawer Climber.",
+      "blurb": "Walk the map as a Gnawer Climber.",
       "effect": {
         "form_id": "form_cs_gnawer_climber",
-        "form_name": "Rim Gnawer Climber",
+        "form_name": "Gnawer Climber",
         "sprite": "assets/creatures/cs_gnawer_climber.png"
       },
       "icon_id": "col_charm_wolf",
@@ -5273,14 +5753,14 @@
     },
     {
       "id": "form_cs_gnawer_drone",
-      "name": "Charm of the Vein Gnawer",
+      "name": "Charm of the Gnawer Drone",
       "kind": "form",
-      "price": 30000,
+      "price": 100000,
       "rarity": "common",
-      "blurb": "Walk the map as a Vein Gnawer.",
+      "blurb": "Walk the map as a Gnawer Drone.",
       "effect": {
         "form_id": "form_cs_gnawer_drone",
-        "form_name": "Vein Gnawer",
+        "form_name": "Gnawer Drone",
         "sprite": "assets/creatures/cs_gnawer_drone.png"
       },
       "icon_id": "col_charm_wolf",
@@ -7653,6 +8133,646 @@
       },
       "icon_id": "col_charm_demon",
       "art": "col_form_demon_brute_1",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_admiral_grey",
+      "name": "Charm of Admiral Halloway Grey",
+      "kind": "form",
+      "price": 7220000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Admiral Halloway Grey, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_admiral_grey",
+        "form_name": "Admiral Halloway Grey",
+        "sprite": "assets/creatures/dg_admiral_grey.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_admiral_grey",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_bosun_corrigan",
+      "name": "Charm of Bosun Corrigan, the Barnacle-Bound",
+      "kind": "form",
+      "price": 3300000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Bosun Corrigan, the Barnacle-Bound, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_bosun_corrigan",
+        "form_name": "Bosun Corrigan, the Barnacle-Bound",
+        "sprite": "assets/creatures/dg_bosun_corrigan.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_bosun_corrigan",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_chimney_mother",
+      "name": "Charm of Chimney-Mother",
+      "kind": "form",
+      "price": 6110000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Chimney-Mother, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_chimney_mother",
+        "form_name": "Chimney-Mother",
+        "sprite": "assets/creatures/dg_chimney_mother.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_dg_chimney_mother",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_column_warden",
+      "name": "Charm of The Column-Warden",
+      "kind": "form",
+      "price": 6940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Column-Warden, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_column_warden",
+        "form_name": "The Column-Warden",
+        "sprite": "assets/creatures/dg_column_warden.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_column_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_coral_executioner",
+      "name": "Charm of The Coral Executioner",
+      "kind": "form",
+      "price": 5830000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Coral Executioner, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_coral_executioner",
+        "form_name": "The Coral Executioner",
+        "sprite": "assets/creatures/dg_coral_executioner.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_coral_executioner",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_court_sorceress_ilvaree",
+      "name": "Charm of Court Sorceress Ilvaree",
+      "kind": "form",
+      "price": 4180000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Court Sorceress Ilvaree, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_court_sorceress_ilvaree",
+        "form_name": "Court Sorceress Ilvaree",
+        "sprite": "assets/creatures/dg_court_sorceress_ilvaree.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dg_court_sorceress_ilvaree",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_deepglass_warden",
+      "name": "Charm of The Deepglass Warden",
+      "kind": "form",
+      "price": 5740000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Deepglass Warden, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_deepglass_warden",
+        "form_name": "The Deepglass Warden",
+        "sprite": "assets/creatures/dg_deepglass_warden.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_deepglass_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_dimmed_chorister",
+      "name": "Charm of The Dimmed Chorister",
+      "kind": "form",
+      "price": 5560000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Dimmed Chorister, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_dimmed_chorister",
+        "form_name": "The Dimmed Chorister",
+        "sprite": "assets/creatures/dg_dimmed_chorister.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_dimmed_chorister",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_door_warden",
+      "name": "Charm of The Door-Warden Who Waited",
+      "kind": "form",
+      "price": 5940000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Door-Warden Who Waited, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_door_warden",
+        "form_name": "The Door-Warden Who Waited",
+        "sprite": "assets/creatures/dg_door_warden.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_door_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_drowned_chaplain",
+      "name": "Charm of The Drowned Chaplain",
+      "kind": "form",
+      "price": 4090000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Drowned Chaplain, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_drowned_chaplain",
+        "form_name": "The Drowned Chaplain",
+        "sprite": "assets/creatures/dg_drowned_chaplain.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_drowned_chaplain",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_eelmaster_ssorvek",
+      "name": "Charm of Eelmaster Ssorvek",
+      "kind": "form",
+      "price": 5130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Eelmaster Ssorvek, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_eelmaster_ssorvek",
+        "form_name": "Eelmaster Ssorvek",
+        "sprite": "assets/creatures/dg_eelmaster_ssorvek.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_eelmaster_ssorvek",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_elder_unlit_light",
+      "name": "Charm of The Elder of the Unlit Light",
+      "kind": "form",
+      "price": 3720000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Elder of the Unlit Light, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_elder_unlit_light",
+        "form_name": "The Elder of the Unlit Light",
+        "sprite": "assets/creatures/dg_elder_unlit_light.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_elder_unlit_light",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_ezra_vane",
+      "name": "Charm of Ezra Vane, the Whaler's Ghost",
+      "kind": "form",
+      "price": 4270000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ezra Vane, the Whaler's Ghost, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_ezra_vane",
+        "form_name": "Ezra Vane, the Whaler's Ghost",
+        "sprite": "assets/creatures/dg_ezra_vane.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_dg_ezra_vane",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_first_lantern",
+      "name": "Charm of The First Lantern",
+      "kind": "form",
+      "price": 5260000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Lantern, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_first_lantern",
+        "form_name": "The First Lantern",
+        "sprite": "assets/creatures/dg_first_lantern.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_first_lantern",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_first_sentinel",
+      "name": "Charm of The First Sentinel",
+      "kind": "form",
+      "price": 6000000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The First Sentinel, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_first_sentinel",
+        "form_name": "The First Sentinel",
+        "sprite": "assets/creatures/dg_first_sentinel.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_first_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_gate_captain_zhaal",
+      "name": "Charm of Gate-Captain Zhaal",
+      "kind": "form",
+      "price": 7130000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Gate-Captain Zhaal, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_gate_captain_zhaal",
+        "form_name": "Gate-Captain Zhaal",
+        "sprite": "assets/creatures/dg_gate_captain_zhaal.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dg_gate_captain_zhaal",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_gulper_king",
+      "name": "Charm of The Gulper King",
+      "kind": "form",
+      "price": 7380000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Gulper King, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_gulper_king",
+        "form_name": "The Gulper King",
+        "sprite": "assets/creatures/dg_gulper_king.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_gulper_king",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_hisska",
+      "name": "Charm of Hisska the Brood-Tender",
+      "kind": "form",
+      "price": 6140000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Hisska the Brood-Tender, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_hisska",
+        "form_name": "Hisska the Brood-Tender",
+        "sprite": "assets/creatures/dg_hisska.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_hisska",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_holdfast_colossus",
+      "name": "Charm of The Holdfast Colossus",
+      "kind": "form",
+      "price": 4770000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Holdfast Colossus, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_holdfast_colossus",
+        "form_name": "The Holdfast Colossus",
+        "sprite": "assets/creatures/dg_holdfast_colossus.png"
+      },
+      "icon_id": "col_charm_giant",
+      "art": "col_form_dg_holdfast_colossus",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_hollow_archivist",
+      "name": "Charm of The Hollow Archivist",
+      "kind": "form",
+      "price": 7310000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Hollow Archivist, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_hollow_archivist",
+        "form_name": "The Hollow Archivist",
+        "sprite": "assets/creatures/dg_hollow_archivist.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_hollow_archivist",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_keeper_who_stayed",
+      "name": "Charm of The Keeper Who Stayed",
+      "kind": "form",
+      "price": 3340000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Keeper Who Stayed, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_keeper_who_stayed",
+        "form_name": "The Keeper Who Stayed",
+        "sprite": "assets/creatures/dg_keeper_who_stayed.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_keeper_who_stayed",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_kettleheart",
+      "name": "Charm of Kettleheart, the Vent's Core",
+      "kind": "form",
+      "price": 3210000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Kettleheart, the Vent's Core, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_kettleheart",
+        "form_name": "Kettleheart, the Vent's Core",
+        "sprite": "assets/creatures/dg_kettleheart.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_kettleheart",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_lady_iskarra",
+      "name": "Charm of Lady Iskarra, the Queen's Hand",
+      "kind": "form",
+      "price": 3620000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Lady Iskarra, the Queen's Hand, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_lady_iskarra",
+        "form_name": "Lady Iskarra, the Queen's Hand",
+        "sprite": "assets/creatures/dg_lady_iskarra.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_lady_iskarra",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_lamplighter",
+      "name": "Charm of The Last Lamplighter",
+      "kind": "form",
+      "price": 7180000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Last Lamplighter, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_lamplighter",
+        "form_name": "The Last Lamplighter",
+        "sprite": "assets/creatures/dg_lamplighter.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_lamplighter",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_long_chain",
+      "name": "Charm of The Long Chain",
+      "kind": "form",
+      "price": 4200000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Long Chain, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_long_chain",
+        "form_name": "The Long Chain",
+        "sprite": "assets/creatures/dg_long_chain.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_long_chain",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_number_nine",
+      "name": "Charm of Number Nine",
+      "kind": "form",
+      "price": 3480000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Number Nine, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_number_nine",
+        "form_name": "Number Nine",
+        "sprite": "assets/creatures/dg_number_nine.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_number_nine",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_old_grindtooth",
+      "name": "Charm of Old Grindtooth",
+      "kind": "form",
+      "price": 6020000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Grindtooth, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_old_grindtooth",
+        "form_name": "Old Grindtooth",
+        "sprite": "assets/creatures/dg_old_grindtooth.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_old_grindtooth",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_prince_thalassar",
+      "name": "Charm of Prince Thalassar",
+      "kind": "form",
+      "price": 4630000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Prince Thalassar, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_prince_thalassar",
+        "form_name": "Prince Thalassar",
+        "sprite": "assets/creatures/dg_prince_thalassar.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_prince_thalassar",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_queen_sythara",
+      "name": "Charm of Queen Sythara",
+      "kind": "form",
+      "price": 3910000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Queen Sythara, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_queen_sythara",
+        "form_name": "Queen Sythara",
+        "sprite": "assets/creatures/dg_queen_sythara.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_queen_sythara",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_scald_sprite",
+      "name": "Charm of the Scald Sprite",
+      "kind": "form",
+      "price": 2980000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Scald Sprite.",
+      "effect": {
+        "form_id": "form_dg_scald_sprite",
+        "form_name": "Scald Sprite",
+        "sprite": "assets/creatures/dg_scald_sprite.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_scald_sprite",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_sefa_tuilagi",
+      "name": "Charm of Expedition Leader Sefa Tuilagi",
+      "kind": "form",
+      "price": 4370000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Expedition Leader Sefa Tuilagi, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_sefa_tuilagi",
+        "form_name": "Expedition Leader Sefa Tuilagi",
+        "sprite": "assets/creatures/dg_sefa_tuilagi.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_sefa_tuilagi",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_siren_lyssara",
+      "name": "Charm of Siren Lyssara",
+      "kind": "form",
+      "price": 4970000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Siren Lyssara, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_siren_lyssara",
+        "form_name": "Siren Lyssara",
+        "sprite": "assets/creatures/dg_siren_lyssara.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_siren_lyssara",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_smoulderheart",
+      "name": "Charm of Smoulderheart",
+      "kind": "form",
+      "price": 4490000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Smoulderheart, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_smoulderheart",
+        "form_name": "Smoulderheart",
+        "sprite": "assets/creatures/dg_smoulderheart.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_smoulderheart",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_spire_captain_nethiss",
+      "name": "Charm of Spire-Captain Nethiss",
+      "kind": "form",
+      "price": 6500000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Spire-Captain Nethiss, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_spire_captain_nethiss",
+        "form_name": "Spire-Captain Nethiss",
+        "sprite": "assets/creatures/dg_spire_captain_nethiss.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_dg_spire_captain_nethiss",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_spire_ward_stone",
+      "name": "Charm of the Spire Ward-Stone",
+      "kind": "form",
+      "price": 2900000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spire Ward-Stone.",
+      "effect": {
+        "form_id": "form_dg_spire_ward_stone",
+        "form_name": "Spire Ward-Stone",
+        "sprite": "assets/creatures/dg_spire_ward_stone.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_dg_spire_ward_stone",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_the_tallyman",
+      "name": "Charm of The Tallyman",
+      "kind": "form",
+      "price": 5000000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Tallyman, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_the_tallyman",
+        "form_name": "The Tallyman",
+        "sprite": "assets/creatures/dg_the_tallyman.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_the_tallyman",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_thrall_mother",
+      "name": "Charm of The Thrall-Mother",
+      "kind": "form",
+      "price": 6980000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Thrall-Mother, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_thrall_mother",
+        "form_name": "The Thrall-Mother",
+        "sprite": "assets/creatures/dg_thrall_mother.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_dg_thrall_mother",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_tidecaller_nyssa",
+      "name": "Charm of Tidecaller Nyssa",
+      "kind": "form",
+      "price": 3060000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Tidecaller Nyssa, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_tidecaller_nyssa",
+        "form_name": "Tidecaller Nyssa",
+        "sprite": "assets/creatures/dg_tidecaller_nyssa.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_tidecaller_nyssa",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_tidehunter_vashaal",
+      "name": "Charm of Tidehunter Vashaal",
+      "kind": "form",
+      "price": 5460000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Tidehunter Vashaal, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_tidehunter_vashaal",
+        "form_name": "Tidehunter Vashaal",
+        "sprite": "assets/creatures/dg_tidehunter_vashaal.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_dg_tidehunter_vashaal",
+      "needs_art": false
+    },
+    {
+      "id": "form_dg_weeping_figurehead",
+      "name": "Charm of The Weeping Figurehead",
+      "kind": "form",
+      "price": 4740000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Weeping Figurehead, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_dg_weeping_figurehead",
+        "form_name": "The Weeping Figurehead",
+        "sprite": "assets/creatures/dg_weeping_figurehead.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_dg_weeping_figurehead",
       "needs_art": false
     },
     {
@@ -11080,6 +12200,278 @@
       "needs_art": false
     },
     {
+      "id": "form_kelp_bladder_jelly",
+      "name": "Charm of the Bladder Jelly",
+      "kind": "form",
+      "price": 2900000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Bladder Jelly.",
+      "effect": {
+        "form_id": "form_kelp_bladder_jelly",
+        "form_name": "Bladder Jelly",
+        "sprite": "assets/creatures/kelp_bladder_jelly.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_bladder_jelly",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_brine_court_myrmidon",
+      "name": "Charm of the Brine Court Myrmidon",
+      "kind": "form",
+      "price": 2770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Myrmidon.",
+      "effect": {
+        "form_id": "form_kelp_brine_court_myrmidon",
+        "form_name": "Brine Court Myrmidon",
+        "sprite": "assets/creatures/kelp_brine_court_myrmidon.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_kelp_brine_court_myrmidon",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_brine_court_siren",
+      "name": "Charm of the Brine Court Siren",
+      "kind": "form",
+      "price": 2940000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Siren.",
+      "effect": {
+        "form_id": "form_kelp_brine_court_siren",
+        "form_name": "Brine Court Siren",
+        "sprite": "assets/creatures/kelp_brine_court_siren.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_kelp_brine_court_siren",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_brine_court_tidehunter",
+      "name": "Charm of the Brine Court Tidehunter",
+      "kind": "form",
+      "price": 2790000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Tidehunter.",
+      "effect": {
+        "form_id": "form_kelp_brine_court_tidehunter",
+        "form_name": "Brine Court Tidehunter",
+        "sprite": "assets/creatures/kelp_brine_court_tidehunter.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_kelp_brine_court_tidehunter",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_coilspawn",
+      "name": "Charm of the Coilspawn",
+      "kind": "form",
+      "price": 3380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Coilspawn.",
+      "effect": {
+        "form_id": "form_kelp_coilspawn",
+        "form_name": "Coilspawn",
+        "sprite": "assets/creatures/kelp_coilspawn.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_coilspawn",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_commander_ithrissa",
+      "name": "Charm of Commander Ithrissa",
+      "kind": "form",
+      "price": 3890000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Commander Ithrissa, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kelp_commander_ithrissa",
+        "form_name": "Commander Ithrissa",
+        "sprite": "assets/creatures/kelp_commander_ithrissa.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_commander_ithrissa",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_frond_ray",
+      "name": "Charm of the Frond Ray",
+      "kind": "form",
+      "price": 2740000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Frond Ray.",
+      "effect": {
+        "form_id": "form_kelp_frond_ray",
+        "form_name": "Frond Ray",
+        "sprite": "assets/creatures/kelp_frond_ray.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_frond_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_hall_moray",
+      "name": "Charm of the Hall Moray",
+      "kind": "form",
+      "price": 2290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Hall Moray.",
+      "effect": {
+        "form_id": "form_kelp_hall_moray",
+        "form_name": "Hall Moray",
+        "sprite": "assets/creatures/kelp_hall_moray.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_hall_moray",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_holdfast_crawler",
+      "name": "Charm of the Holdfast Crawler",
+      "kind": "form",
+      "price": 2830000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Holdfast Crawler.",
+      "effect": {
+        "form_id": "form_kelp_holdfast_crawler",
+        "form_name": "Holdfast Crawler",
+        "sprite": "assets/creatures/kelp_holdfast_crawler.png"
+      },
+      "icon_id": "col_charm_insect",
+      "art": "col_form_kelp_holdfast_crawler",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_kelp_crab",
+      "name": "Charm of the Kelp Crab",
+      "kind": "form",
+      "price": 2280000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kelp Crab.",
+      "effect": {
+        "form_id": "form_kelp_kelp_crab",
+        "form_name": "Kelp Crab",
+        "sprite": "assets/creatures/kelp_kelp_crab.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kelp_kelp_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_kelp_lurker",
+      "name": "Charm of the Kelp Lurker",
+      "kind": "form",
+      "price": 2290000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kelp Lurker.",
+      "effect": {
+        "form_id": "form_kelp_kelp_lurker",
+        "form_name": "Kelp Lurker",
+        "sprite": "assets/creatures/kelp_kelp_lurker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_kelp_lurker",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_kelp_stalker",
+      "name": "Charm of the Kelp Stalker",
+      "kind": "form",
+      "price": 2300000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kelp Stalker.",
+      "effect": {
+        "form_id": "form_kelp_kelp_stalker",
+        "form_name": "Kelp Stalker",
+        "sprite": "assets/creatures/kelp_kelp_stalker.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_kelp_kelp_stalker",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_kelpstrider_murloc",
+      "name": "Charm of the Kelpstrider Murloc",
+      "kind": "form",
+      "price": 3160000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Kelpstrider Murloc.",
+      "effect": {
+        "form_id": "form_kelp_kelpstrider_murloc",
+        "form_name": "Kelpstrider Murloc",
+        "sprite": "assets/creatures/kelp_kelpstrider_murloc.png"
+      },
+      "icon_id": "col_charm_murloc",
+      "art": "col_form_kelp_kelpstrider_murloc",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_murloc_bladdercaller",
+      "name": "Charm of the Murloc Bladdercaller",
+      "kind": "form",
+      "price": 2320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Murloc Bladdercaller.",
+      "effect": {
+        "form_id": "form_kelp_murloc_bladdercaller",
+        "form_name": "Murloc Bladdercaller",
+        "sprite": "assets/creatures/kelp_murloc_bladdercaller.png"
+      },
+      "icon_id": "col_charm_murloc",
+      "art": "col_form_kelp_murloc_bladdercaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_seven_fangs",
+      "name": "Charm of Seven-Fangs",
+      "kind": "form",
+      "price": 5920000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Seven-Fangs, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kelp_seven_fangs",
+        "form_name": "Seven-Fangs",
+        "sprite": "assets/creatures/kelp_seven_fangs.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_seven_fangs",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_silt_eel",
+      "name": "Charm of the Silt Eel",
+      "kind": "form",
+      "price": 3360000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Silt Eel.",
+      "effect": {
+        "form_id": "form_kelp_silt_eel",
+        "form_name": "Silt Eel",
+        "sprite": "assets/creatures/kelp_silt_eel.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_silt_eel",
+      "needs_art": false
+    },
+    {
+      "id": "form_kelp_the_drifting_queen",
+      "name": "Charm of The Drifting Queen",
+      "kind": "form",
+      "price": 3210000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Drifting Queen, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_kelp_the_drifting_queen",
+        "form_name": "The Drifting Queen",
+        "sprite": "assets/creatures/kelp_the_drifting_queen.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_kelp_the_drifting_queen",
+      "needs_art": false
+    },
+    {
       "id": "form_kh_ancestral_spirit",
       "name": "Charm of the Ancestral Smith",
       "kind": "form",
@@ -11369,17 +12761,17 @@
     },
     {
       "id": "form_lattice_grown_1",
-      "name": "Charm of the Lattice Sentry",
+      "name": "Charm of the Lattice-Grown",
       "kind": "form",
-      "price": 880000,
-      "rarity": "uncommon",
-      "blurb": "Walk the map as a Lattice Sentry.",
+      "price": 1670000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lattice-Grown.",
       "effect": {
         "form_id": "form_lattice_grown_1",
-        "form_name": "Lattice Sentry",
+        "form_name": "Lattice-Grown",
         "sprite": "assets/creatures/lattice_grown_1.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_wolf",
       "art": "col_form_lattice_grown_1",
       "needs_art": false
     },
@@ -11397,6 +12789,70 @@
       },
       "icon_id": "col_charm_wolf",
       "art": "col_form_lattice_grown_2",
+      "needs_art": false
+    },
+    {
+      "id": "form_lev_abyssal_angler",
+      "name": "Charm of The Lure",
+      "kind": "form",
+      "price": 5500000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Lure, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_lev_abyssal_angler",
+        "form_name": "The Lure",
+        "sprite": "assets/creatures/lev_abyssal_angler.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_lev_abyssal_angler",
+      "needs_art": false
+    },
+    {
+      "id": "form_lev_ghost_shark",
+      "name": "Charm of The Pale Shark",
+      "kind": "form",
+      "price": 7480000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Pale Shark, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_lev_ghost_shark",
+        "form_name": "The Pale Shark",
+        "sprite": "assets/creatures/lev_ghost_shark.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_lev_ghost_shark",
+      "needs_art": false
+    },
+    {
+      "id": "form_lev_kelp_serpent",
+      "name": "Charm of Grandmother Coil",
+      "kind": "form",
+      "price": 4710000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Grandmother Coil, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_lev_kelp_serpent",
+        "form_name": "Grandmother Coil",
+        "sprite": "assets/creatures/lev_kelp_serpent.png"
+      },
+      "icon_id": "col_charm_bird",
+      "art": "col_form_lev_kelp_serpent",
+      "needs_art": false
+    },
+    {
+      "id": "form_lev_trench_ghost",
+      "name": "Charm of The Trench Ghost",
+      "kind": "form",
+      "price": 5530000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Trench Ghost, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_lev_trench_ghost",
+        "form_name": "The Trench Ghost",
+        "sprite": "assets/creatures/lev_trench_ghost.png"
+      },
+      "icon_id": "col_charm_spirit",
+      "art": "col_form_lev_trench_ghost",
       "needs_art": false
     },
     {
@@ -11897,17 +13353,17 @@
     },
     {
       "id": "form_naga_myrmidon_1",
-      "name": "Charm of the Saltspine Warrior",
+      "name": "Charm of the Naga Myrmidon",
       "kind": "form",
       "price": 30000,
       "rarity": "common",
-      "blurb": "Walk the map as a Saltspine Warrior.",
+      "blurb": "Walk the map as a Naga Myrmidon.",
       "effect": {
         "form_id": "form_naga_myrmidon_1",
-        "form_name": "Saltspine Warrior",
+        "form_name": "Naga Myrmidon",
         "sprite": "assets/creatures/naga_myrmidon_1.png"
       },
-      "icon_id": "col_charm_humanoid",
+      "icon_id": "col_charm_serpent",
       "art": "col_form_naga_myrmidon_1",
       "needs_art": false
     },
@@ -12345,14 +13801,14 @@
     },
     {
       "id": "form_pl_carrion_grub",
-      "name": "Charm of the Haunt Larva",
+      "name": "Charm of the Carrion Grub",
       "kind": "form",
       "price": 3320000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Haunt Larva.",
+      "blurb": "Walk the map as a Carrion Grub.",
       "effect": {
         "form_id": "form_pl_carrion_grub",
-        "form_name": "Haunt Larva",
+        "form_name": "Carrion Grub",
         "sprite": "assets/creatures/pl_carrion_grub.png"
       },
       "icon_id": "col_charm_wolf",
@@ -13481,17 +14937,17 @@
     },
     {
       "id": "form_red_broodguard_drake",
-      "name": "Charm of the Pen-Bred Drake",
+      "name": "Charm of the Red Broodguard",
       "kind": "form",
       "price": 1020000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Pen-Bred Drake.",
+      "blurb": "Walk the map as a Red Broodguard.",
       "effect": {
         "form_id": "form_red_broodguard_drake",
-        "form_name": "Pen-Bred Drake",
+        "form_name": "Red Broodguard",
         "sprite": "assets/creatures/red_broodguard_drake.png"
       },
-      "icon_id": "col_charm_dragonkin",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_red_broodguard_drake",
       "needs_art": false
     },
@@ -13669,6 +15125,166 @@
       },
       "icon_id": "col_charm_demon",
       "art": "col_form_satyr",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_ashwing_twins",
+      "name": "Charm of The Ashwing Twins",
+      "kind": "form",
+      "price": 4570000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Ashwing Twins, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_ashwing_twins",
+        "form_name": "The Ashwing Twins",
+        "sprite": "assets/creatures/sb3_ashwing_twins.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_ashwing_twins",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_balbal_warden",
+      "name": "Charm of The Balbal Warden",
+      "kind": "form",
+      "price": 3950000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Balbal Warden, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_balbal_warden",
+        "form_name": "The Balbal Warden",
+        "sprite": "assets/creatures/sb3_balbal_warden.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_balbal_warden",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_horse_queen",
+      "name": "Charm of The Horse Queen",
+      "kind": "form",
+      "price": 7160000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Horse Queen, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_horse_queen",
+        "form_name": "The Horse Queen",
+        "sprite": "assets/creatures/sb3_horse_queen.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_horse_queen",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_krull_dreadmaul",
+      "name": "Charm of Warlord Krull Dreadmaul",
+      "kind": "form",
+      "price": 4310000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Warlord Krull Dreadmaul, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_krull_dreadmaul",
+        "form_name": "Warlord Krull Dreadmaul",
+        "sprite": "assets/creatures/sb3_krull_dreadmaul.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_krull_dreadmaul",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_mokgash",
+      "name": "Charm of Stormcaller Mok'gash",
+      "kind": "form",
+      "price": 5010000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Stormcaller Mok'gash, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_mokgash",
+        "form_name": "Stormcaller Mok'gash",
+        "sprite": "assets/creatures/sb3_mokgash.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_sb3_mokgash",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_old_spit",
+      "name": "Charm of Old Spit",
+      "kind": "form",
+      "price": 4590000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Spit, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_old_spit",
+        "form_name": "Old Spit",
+        "sprite": "assets/creatures/sb3_old_spit.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_old_spit",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_scaldmaw",
+      "name": "Charm of Scaldmaw the Clutchkeeper",
+      "kind": "form",
+      "price": 5200000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Scaldmaw the Clutchkeeper, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_scaldmaw",
+        "form_name": "Scaldmaw the Clutchkeeper",
+        "sprite": "assets/creatures/sb3_scaldmaw.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_scaldmaw",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_tarqitai",
+      "name": "Charm of Tarqitai, the Gilded Rider",
+      "kind": "form",
+      "price": 4500000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Tarqitai, the Gilded Rider, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_tarqitai",
+        "form_name": "Tarqitai, the Gilded Rider",
+        "sprite": "assets/creatures/sb3_tarqitai.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sb3_tarqitai",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb3_vaelathra",
+      "name": "Charm of Vaelathra, Brood of the Scorch",
+      "kind": "form",
+      "price": 4670000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Vaelathra, Brood of the Scorch, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb3_vaelathra",
+        "form_name": "Vaelathra, Brood of the Scorch",
+        "sprite": "assets/creatures/sb3_vaelathra.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_sb3_vaelathra",
+      "needs_art": false
+    },
+    {
+      "id": "form_sb4_unegen",
+      "name": "Charm of Unegen the Grave-Shaman",
+      "kind": "form",
+      "price": 7010000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Unegen the Grave-Shaman, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sb4_unegen",
+        "form_name": "Unegen the Grave-Shaman",
+        "sprite": "assets/creatures/sb4_unegen.png"
+      },
+      "icon_id": "col_charm_humanoid",
+      "art": "col_form_sb4_unegen",
       "needs_art": false
     },
     {
@@ -14792,6 +16408,230 @@
       "needs_art": false
     },
     {
+      "id": "form_sea_barnacled_lurker",
+      "name": "Charm of the Barnacled Lurker",
+      "kind": "form",
+      "price": 2770000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Barnacled Lurker.",
+      "effect": {
+        "form_id": "form_sea_barnacled_lurker",
+        "form_name": "Barnacled Lurker",
+        "sprite": "assets/creatures/sea_barnacled_lurker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_barnacled_lurker",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_blue_hole_moray",
+      "name": "Charm of the Blue Hole Moray",
+      "kind": "form",
+      "price": 2450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Blue Hole Moray.",
+      "effect": {
+        "form_id": "form_sea_blue_hole_moray",
+        "form_name": "Blue Hole Moray",
+        "sprite": "assets/creatures/sea_blue_hole_moray.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_blue_hole_moray",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_brine_court_scout",
+      "name": "Charm of the Brine Court Scout",
+      "kind": "form",
+      "price": 2510000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Scout.",
+      "effect": {
+        "form_id": "form_sea_brine_court_scout",
+        "form_name": "Brine Court Scout",
+        "sprite": "assets/creatures/sea_brine_court_scout.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_sea_brine_court_scout",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_brine_court_sea_witch",
+      "name": "Charm of the Brine Court Sea-Witch",
+      "kind": "form",
+      "price": 3460000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Brine Court Sea-Witch.",
+      "effect": {
+        "form_id": "form_sea_brine_court_sea_witch",
+        "form_name": "Brine Court Sea-Witch",
+        "sprite": "assets/creatures/sea_brine_court_sea_witch.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_sea_brine_court_sea_witch",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_clambed_crab",
+      "name": "Charm of the Clambed Crab",
+      "kind": "form",
+      "price": 2380000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Clambed Crab.",
+      "effect": {
+        "form_id": "form_sea_clambed_crab",
+        "form_name": "Clambed Crab",
+        "sprite": "assets/creatures/sea_clambed_crab.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_sea_clambed_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_ironjaw",
+      "name": "Charm of Ironjaw",
+      "kind": "form",
+      "price": 6280000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ironjaw, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sea_ironjaw",
+        "form_name": "Ironjaw",
+        "sprite": "assets/creatures/sea_ironjaw.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_ironjaw",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_lagoon_jelly",
+      "name": "Charm of the Lagoon Jelly",
+      "kind": "form",
+      "price": 3350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Lagoon Jelly.",
+      "effect": {
+        "form_id": "form_sea_lagoon_jelly",
+        "form_name": "Lagoon Jelly",
+        "sprite": "assets/creatures/sea_lagoon_jelly.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_lagoon_jelly",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_murloc_brinecaller",
+      "name": "Charm of the Murloc Brinecaller",
+      "kind": "form",
+      "price": 2400000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Murloc Brinecaller.",
+      "effect": {
+        "form_id": "form_sea_murloc_brinecaller",
+        "form_name": "Murloc Brinecaller",
+        "sprite": "assets/creatures/sea_murloc_brinecaller.png"
+      },
+      "icon_id": "col_charm_murloc",
+      "art": "col_form_sea_murloc_brinecaller",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_old_shellgrin",
+      "name": "Charm of Old Shellgrin",
+      "kind": "form",
+      "price": 3370000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Old Shellgrin, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_sea_old_shellgrin",
+        "form_name": "Old Shellgrin",
+        "sprite": "assets/creatures/sea_old_shellgrin.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_old_shellgrin",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_pearlthief_murloc",
+      "name": "Charm of the Pearlthief Murloc",
+      "kind": "form",
+      "price": 2450000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Pearlthief Murloc.",
+      "effect": {
+        "form_id": "form_sea_pearlthief_murloc",
+        "form_name": "Pearlthief Murloc",
+        "sprite": "assets/creatures/sea_pearlthief_murloc.png"
+      },
+      "icon_id": "col_charm_murloc",
+      "art": "col_form_sea_pearlthief_murloc",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_reef_moray",
+      "name": "Charm of the Reef Moray",
+      "kind": "form",
+      "price": 3220000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Reef Moray.",
+      "effect": {
+        "form_id": "form_sea_reef_moray",
+        "form_name": "Reef Moray",
+        "sprite": "assets/creatures/sea_reef_moray.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_sea_reef_moray",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_seagrass_ray",
+      "name": "Charm of the Seagrass Ray",
+      "kind": "form",
+      "price": 2930000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Seagrass Ray.",
+      "effect": {
+        "form_id": "form_sea_seagrass_ray",
+        "form_name": "Seagrass Ray",
+        "sprite": "assets/creatures/sea_seagrass_ray.png"
+      },
+      "icon_id": "col_charm_drowned",
+      "art": "col_form_sea_seagrass_ray",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_spur_crab",
+      "name": "Charm of the Spur Crab",
+      "kind": "form",
+      "price": 2350000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spur Crab.",
+      "effect": {
+        "form_id": "form_sea_spur_crab",
+        "form_name": "Spur Crab",
+        "sprite": "assets/creatures/sea_spur_crab.png"
+      },
+      "icon_id": "col_charm_beast",
+      "art": "col_form_sea_spur_crab",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_spur_serpent",
+      "name": "Charm of the Spur Serpent",
+      "kind": "form",
+      "price": 3240000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Spur Serpent.",
+      "effect": {
+        "form_id": "form_sea_spur_serpent",
+        "form_name": "Spur Serpent",
+        "sprite": "assets/creatures/sea_spur_serpent.png"
+      },
+      "icon_id": "col_charm_serpent",
+      "art": "col_form_sea_spur_serpent",
+      "needs_art": false
+    },
+    {
       "id": "form_sea_witch",
       "name": "Charm of the Naga Siren",
       "kind": "form",
@@ -14805,6 +16645,22 @@
       },
       "icon_id": "col_charm_serpent",
       "art": "col_form_sea_witch",
+      "needs_art": false
+    },
+    {
+      "id": "form_sea_wreck_lurker",
+      "name": "Charm of the Wreck Lurker",
+      "kind": "form",
+      "price": 3320000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Wreck Lurker.",
+      "effect": {
+        "form_id": "form_sea_wreck_lurker",
+        "form_name": "Wreck Lurker",
+        "sprite": "assets/creatures/sea_wreck_lurker.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_sea_wreck_lurker",
       "needs_art": false
     },
     {
@@ -15129,17 +16985,17 @@
     },
     {
       "id": "form_sk_fading_wisp",
-      "name": "Charm of the Ward-Spark",
+      "name": "Charm of the Fading Wisp",
       "kind": "form",
-      "price": 2110000,
+      "price": 3390000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Ward-Spark.",
+      "blurb": "Walk the map as a Fading Wisp.",
       "effect": {
         "form_id": "form_sk_fading_wisp",
-        "form_name": "Ward-Spark",
+        "form_name": "Fading Wisp",
         "sprite": "assets/creatures/sk_fading_wisp.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_sk_fading_wisp",
       "needs_art": false
     },
@@ -15273,14 +17129,14 @@
     },
     {
       "id": "form_sk_lightning_elemental",
-      "name": "Charm of the Bolt-Born Elemental",
+      "name": "Charm of the Lightning Elemental",
       "kind": "form",
-      "price": 1690000,
+      "price": 2840000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Bolt-Born Elemental.",
+      "blurb": "Walk the map as a Lightning Elemental.",
       "effect": {
         "form_id": "form_sk_lightning_elemental",
-        "form_name": "Bolt-Born Elemental",
+        "form_name": "Lightning Elemental",
         "sprite": "assets/creatures/sk_lightning_elemental.png"
       },
       "icon_id": "col_charm_elemental",
@@ -15497,17 +17353,17 @@
     },
     {
       "id": "form_sk_thistle_beetle",
-      "name": "Charm of the Shardlight Mite",
+      "name": "Charm of the Thistle Beetle",
       "kind": "form",
-      "price": 70000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Shardlight Mite.",
+      "price": 1970000,
+      "rarity": "rare",
+      "blurb": "Walk the map as a Thistle Beetle.",
       "effect": {
         "form_id": "form_sk_thistle_beetle",
-        "form_name": "Shardlight Mite",
+        "form_name": "Thistle Beetle",
         "sprite": "assets/creatures/sk_thistle_beetle.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_insect",
       "art": "col_form_sk_thistle_beetle",
       "needs_art": false
     },
@@ -16201,14 +18057,14 @@
     },
     {
       "id": "form_st_bull_elk",
-      "name": "Charm of the Grey Elk",
+      "name": "Charm of the Bull Elk",
       "kind": "form",
       "price": 560000,
       "rarity": "uncommon",
-      "blurb": "Walk the map as a Grey Elk.",
+      "blurb": "Walk the map as a Bull Elk.",
       "effect": {
         "form_id": "form_st_bull_elk",
-        "form_name": "Grey Elk",
+        "form_name": "Bull Elk",
         "sprite": "assets/creatures/st_bull_elk.png"
       },
       "icon_id": "col_charm_beast",
@@ -17144,6 +19000,102 @@
       "needs_art": false
     },
     {
+      "id": "form_uld_archaedas",
+      "name": "Charm of Archaedas",
+      "kind": "form",
+      "price": 6070000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Archaedas, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_archaedas",
+        "form_name": "Archaedas",
+        "sprite": "assets/creatures/uld_archaedas.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_uld_archaedas",
+      "needs_art": false
+    },
+    {
+      "id": "form_uld_galgann_firehammer",
+      "name": "Charm of Galgann Firehammer",
+      "kind": "form",
+      "price": 3670000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Galgann Firehammer, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_galgann_firehammer",
+        "form_name": "Galgann Firehammer",
+        "sprite": "assets/creatures/uld_galgann_firehammer.png"
+      },
+      "icon_id": "col_charm_elemental",
+      "art": "col_form_uld_galgann_firehammer",
+      "needs_art": false
+    },
+    {
+      "id": "form_uld_ironaya",
+      "name": "Charm of Ironaya",
+      "kind": "form",
+      "price": 4110000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Ironaya, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_ironaya",
+        "form_name": "Ironaya",
+        "sprite": "assets/creatures/uld_ironaya.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_uld_ironaya",
+      "needs_art": false
+    },
+    {
+      "id": "form_uld_obsidian_sentinel",
+      "name": "Charm of The Obsidian Sentinel",
+      "kind": "form",
+      "price": 3730000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Obsidian Sentinel, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_obsidian_sentinel",
+        "form_name": "The Obsidian Sentinel",
+        "sprite": "assets/creatures/uld_obsidian_sentinel.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_uld_obsidian_sentinel",
+      "needs_art": false
+    },
+    {
+      "id": "form_uld_revelosh",
+      "name": "Charm of Revelosh",
+      "kind": "form",
+      "price": 4120000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Revelosh, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_revelosh",
+        "form_name": "Revelosh",
+        "sprite": "assets/creatures/uld_revelosh.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_uld_revelosh",
+      "needs_art": false
+    },
+    {
+      "id": "form_uld_the_archivist",
+      "name": "Charm of The Archivist",
+      "kind": "form",
+      "price": 4280000,
+      "rarity": "epic",
+      "blurb": "Walk the map as The Archivist, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_uld_the_archivist",
+        "form_name": "The Archivist",
+        "sprite": "assets/creatures/uld_the_archivist.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_uld_the_archivist",
+      "needs_art": false
+    },
+    {
       "id": "form_vine_strangler_1",
       "name": "Charm of the Grave Moss Creeper",
       "kind": "form",
@@ -17321,17 +19273,17 @@
     },
     {
       "id": "form_vz_boss_revenant",
-      "name": "Charm of Tarqitai, the Gilded Rider",
+      "name": "Charm of The Moonguard Revenant",
       "kind": "form",
-      "price": 4020000,
+      "price": 4070000,
       "rarity": "epic",
-      "blurb": "Walk the map as Tarqitai, the Gilded Rider, which most people only ever see at the end of a dungeon.",
+      "blurb": "Walk the map as The Moonguard Revenant, which most people only ever see at the end of a dungeon.",
       "effect": {
         "form_id": "form_vz_boss_revenant",
-        "form_name": "Tarqitai, the Gilded Rider",
+        "form_name": "The Moonguard Revenant",
         "sprite": "assets/creatures/vz_boss_revenant.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_humanoid",
       "art": "col_form_vz_boss_revenant",
       "needs_art": false
     },
@@ -17397,6 +19349,22 @@
       },
       "icon_id": "col_charm_bird",
       "art": "col_form_wasp",
+      "needs_art": false
+    },
+    {
+      "id": "form_wc_admiral_squawks",
+      "name": "Charm of Admiral Squawks",
+      "kind": "form",
+      "price": 3680000,
+      "rarity": "epic",
+      "blurb": "Walk the map as Admiral Squawks, which most people only ever see at the end of a dungeon.",
+      "effect": {
+        "form_id": "form_wc_admiral_squawks",
+        "form_name": "Admiral Squawks",
+        "sprite": "assets/creatures/wc_admiral_squawks.png"
+      },
+      "icon_id": "col_charm_wolf",
+      "art": "col_form_wc_admiral_squawks",
       "needs_art": false
     },
     {
@@ -17609,17 +19577,17 @@
     },
     {
       "id": "form_wisp_2",
-      "name": "Charm of the Wildmana Sprite",
+      "name": "Charm of the Wisp",
       "kind": "form",
-      "price": 60000,
-      "rarity": "common",
-      "blurb": "Walk the map as a Wildmana Sprite.",
+      "price": 460000,
+      "rarity": "uncommon",
+      "blurb": "Walk the map as a Wisp.",
       "effect": {
         "form_id": "form_wisp_2",
-        "form_name": "Wildmana Sprite",
+        "form_name": "Wisp",
         "sprite": "assets/creatures/wisp_2.png"
       },
-      "icon_id": "col_charm_wolf",
+      "icon_id": "col_charm_spirit",
       "art": "col_form_wisp_2",
       "needs_art": false
     },
@@ -17849,14 +19817,14 @@
     },
     {
       "id": "form_wt_blighted_harpy",
-      "name": "Charm of the Brood-Harpy",
+      "name": "Charm of the Blighted Harpy",
       "kind": "form",
       "price": 1260000,
       "rarity": "rare",
-      "blurb": "Walk the map as a Brood-Harpy.",
+      "blurb": "Walk the map as a Blighted Harpy.",
       "effect": {
         "form_id": "form_wt_blighted_harpy",
-        "form_name": "Brood-Harpy",
+        "form_name": "Blighted Harpy",
         "sprite": "assets/creatures/wt_blighted_harpy.png"
       },
       "icon_id": "col_charm_bird",
@@ -25603,6 +27571,158 @@
       "source": "exalted:nine_banners"
     },
     {
+      "id": "deepcallers_green_sea_turtle",
+      "name": "Reins of the Green Sea Turtle",
+      "kind": "mount",
+      "price": 400000,
+      "rarity": "rare",
+      "blurb": "Nenek's old turtle, olive and amber, with a woven pandanus saddle and a string of cowries at the bridle. Slow to look at, and the fastest thing in the lagoon. Swims only, and swims fast. Given by a quest.",
+      "effect": {
+        "mount_id": "deepcallers_green_sea_turtle",
+        "mount_name": "Green Sea Turtle",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_deepcallers_green_sea_turtle",
+      "art": "col_deepcallers_green_sea_turtle",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:pw_down_the_anchor_line"
+    },
+    {
+      "id": "deepcallers_bottlenose_dolphin",
+      "name": "Reins of the Bottlenose Dolphin",
+      "kind": "mount",
+      "price": 600000,
+      "rarity": "rare",
+      "blurb": "A grey bottlenose in a turquoise and white sash who laughs at everything, including you. Swims only, and swims fast. Sold at Honored with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_bottlenose_dolphin",
+        "mount_name": "Bottlenose Dolphin",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_deepcallers_bottlenose_dolphin",
+      "art": "col_deepcallers_bottlenose_dolphin",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:deepcallers:honored"
+    },
+    {
+      "id": "deepcallers_salvage_skiff",
+      "name": "Reins of the Salvage Skiff",
+      "kind": "mount",
+      "price": 800000,
+      "rarity": "epic",
+      "blurb": "A goblin outrigger patched with brass, a glass bubble over the seat and a propeller that shouldn't work underwater, but does. Swims only, and swims fast. Sold at Revered with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_salvage_skiff",
+        "mount_name": "Salvage Skiff",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_deepcallers_salvage_skiff",
+      "art": "col_deepcallers_salvage_skiff",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:deepcallers:revered"
+    },
+    {
+      "id": "deepcallers_tame_reef_shark",
+      "name": "Reins of the Tame Reef Shark",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A black-tipped reef shark raised by Kojo's people, under a troll saddle hung with beads and tusk charms. It bites everybody but you. Swims only, and swims fast. Sold at Exalted with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_tame_reef_shark",
+        "mount_name": "Tame Reef Shark",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_deepcallers_tame_reef_shark",
+      "art": "col_deepcallers_tame_reef_shark",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:deepcallers:exalted"
+    },
+    {
+      "id": "oaren_great_seahorse",
+      "name": "Reins of the Great Seahorse",
+      "kind": "mount",
+      "price": 400000,
+      "rarity": "rare",
+      "blurb": "A teal seahorse as tall as a horse, its frills lit at the edges, with a seat of sea silk behind its head. The Oaren lend one to every guest they trust. Swims only, and swims fast. Given by a quest.",
+      "effect": {
+        "mount_id": "oaren_great_seahorse",
+        "mount_name": "Great Seahorse",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_oaren_great_seahorse",
+      "art": "col_oaren_great_seahorse",
+      "needs_art": false,
+      "found_only": true,
+      "source": "quest:cw_the_city_of_light"
+    },
+    {
+      "id": "oaren_lantern_jellyfish",
+      "name": "Reins of the Lantern Jellyfish",
+      "kind": "mount",
+      "price": 600000,
+      "rarity": "rare",
+      "blurb": "A great jellyfish lit gold from inside, with a sea-silk saddle netted onto its bell. Swims only, and swims fast. Sold at Honored with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_lantern_jellyfish",
+        "mount_name": "Lantern Jellyfish",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_oaren_lantern_jellyfish",
+      "art": "col_oaren_lantern_jellyfish",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:oaren:honored"
+    },
+    {
+      "id": "oaren_whale_calf",
+      "name": "Reins of the Whale-Calf",
+      "kind": "mount",
+      "price": 800000,
+      "rarity": "epic",
+      "blurb": "A young humpback with glowing freckles along its flanks. It follows the Oaren's light the way it would follow its mother. Swims only, and swims fast. Sold at Revered with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_whale_calf",
+        "mount_name": "Whale-Calf",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_oaren_whale_calf",
+      "art": "col_oaren_whale_calf",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:oaren:revered"
+    },
+    {
+      "id": "oaren_glowing_manta",
+      "name": "Reins of the Glowing Manta",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A great manta written over in lines of cyan light, the Oaren's own script. Only their oldest friends ride one. Swims only, and swims fast. Sold at Exalted with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_glowing_manta",
+        "mount_name": "Glowing Manta",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_oaren_glowing_manta",
+      "art": "col_oaren_glowing_manta",
+      "needs_art": false,
+      "found_only": true,
+      "source": "rep:oaren:exalted"
+    },
+    {
       "id": "keepsake_kesten_the_catalogued",
       "name": "Kesten's First Volume",
       "kind": "keepsake",
@@ -28092,158 +30212,6 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:mq7_the_horn"
-    },
-    {
-      "id": "deepcallers_green_sea_turtle",
-      "name": "Reins of the Green Sea Turtle",
-      "kind": "mount",
-      "price": 400000,
-      "rarity": "rare",
-      "blurb": "Nenek's old turtle, olive and amber, with a woven pandanus saddle and a string of cowries at the bridle. Slow to look at, and the fastest thing in the lagoon. Swims only, and swims fast. Given by a quest.",
-      "effect": {
-        "mount_id": "deepcallers_green_sea_turtle",
-        "mount_name": "Green Sea Turtle",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_deepcallers_green_sea_turtle",
-      "art": "col_deepcallers_green_sea_turtle",
-      "found_only": true,
-      "source": "quest:pw_down_the_anchor_line",
-      "needs_art": false
-    },
-    {
-      "id": "deepcallers_bottlenose_dolphin",
-      "name": "Reins of the Bottlenose Dolphin",
-      "kind": "mount",
-      "price": 600000,
-      "rarity": "rare",
-      "blurb": "A grey bottlenose in a turquoise and white sash who laughs at everything, including you. Swims only, and swims fast. Sold at Honored with the Deepcallers.",
-      "effect": {
-        "mount_id": "deepcallers_bottlenose_dolphin",
-        "mount_name": "Bottlenose Dolphin",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_deepcallers_bottlenose_dolphin",
-      "art": "col_deepcallers_bottlenose_dolphin",
-      "found_only": true,
-      "source": "rep:deepcallers:honored",
-      "needs_art": false
-    },
-    {
-      "id": "deepcallers_salvage_skiff",
-      "name": "Reins of the Salvage Skiff",
-      "kind": "mount",
-      "price": 800000,
-      "rarity": "epic",
-      "blurb": "A goblin outrigger patched with brass, a glass bubble over the seat and a propeller that shouldn't work underwater, but does. Swims only, and swims fast. Sold at Revered with the Deepcallers.",
-      "effect": {
-        "mount_id": "deepcallers_salvage_skiff",
-        "mount_name": "Salvage Skiff",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_deepcallers_salvage_skiff",
-      "art": "col_deepcallers_salvage_skiff",
-      "found_only": true,
-      "source": "rep:deepcallers:revered",
-      "needs_art": false
-    },
-    {
-      "id": "deepcallers_tame_reef_shark",
-      "name": "Reins of the Tame Reef Shark",
-      "kind": "mount",
-      "price": 1000000,
-      "rarity": "epic",
-      "blurb": "A black-tipped reef shark raised by Kojo's people, under a troll saddle hung with beads and tusk charms. It bites everybody but you. Swims only, and swims fast. Sold at Exalted with the Deepcallers.",
-      "effect": {
-        "mount_id": "deepcallers_tame_reef_shark",
-        "mount_name": "Tame Reef Shark",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_deepcallers_tame_reef_shark",
-      "art": "col_deepcallers_tame_reef_shark",
-      "found_only": true,
-      "source": "rep:deepcallers:exalted",
-      "needs_art": false
-    },
-    {
-      "id": "oaren_great_seahorse",
-      "name": "Reins of the Great Seahorse",
-      "kind": "mount",
-      "price": 400000,
-      "rarity": "rare",
-      "blurb": "A teal seahorse as tall as a horse, its frills lit at the edges, with a seat of sea silk behind its head. The Oaren lend one to every guest they trust. Swims only, and swims fast. Given by a quest.",
-      "effect": {
-        "mount_id": "oaren_great_seahorse",
-        "mount_name": "Great Seahorse",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_oaren_great_seahorse",
-      "art": "col_oaren_great_seahorse",
-      "found_only": true,
-      "source": "quest:cw_the_city_of_light",
-      "needs_art": false
-    },
-    {
-      "id": "oaren_lantern_jellyfish",
-      "name": "Reins of the Lantern Jellyfish",
-      "kind": "mount",
-      "price": 600000,
-      "rarity": "rare",
-      "blurb": "A great jellyfish lit gold from inside, with a sea-silk saddle netted onto its bell. Swims only, and swims fast. Sold at Honored with the Oaren.",
-      "effect": {
-        "mount_id": "oaren_lantern_jellyfish",
-        "mount_name": "Lantern Jellyfish",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_oaren_lantern_jellyfish",
-      "art": "col_oaren_lantern_jellyfish",
-      "found_only": true,
-      "source": "rep:oaren:honored",
-      "needs_art": false
-    },
-    {
-      "id": "oaren_whale_calf",
-      "name": "Reins of the Whale-Calf",
-      "kind": "mount",
-      "price": 800000,
-      "rarity": "epic",
-      "blurb": "A young humpback with glowing freckles along its flanks. It follows the Oaren's light the way it would follow its mother. Swims only, and swims fast. Sold at Revered with the Oaren.",
-      "effect": {
-        "mount_id": "oaren_whale_calf",
-        "mount_name": "Whale-Calf",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_oaren_whale_calf",
-      "art": "col_oaren_whale_calf",
-      "found_only": true,
-      "source": "rep:oaren:revered",
-      "needs_art": false
-    },
-    {
-      "id": "oaren_glowing_manta",
-      "name": "Reins of the Glowing Manta",
-      "kind": "mount",
-      "price": 1000000,
-      "rarity": "epic",
-      "blurb": "A great manta written over in lines of cyan light, the Oaren's own script. Only their oldest friends ride one. Swims only, and swims fast. Sold at Exalted with the Oaren.",
-      "effect": {
-        "mount_id": "oaren_glowing_manta",
-        "mount_name": "Glowing Manta",
-        "tier": 1,
-        "sea": true
-      },
-      "icon_id": "col_reins_oaren_glowing_manta",
-      "art": "col_oaren_glowing_manta",
-      "found_only": true,
-      "source": "rep:oaren:exalted",
-      "needs_art": false
     }
   ]
 }
