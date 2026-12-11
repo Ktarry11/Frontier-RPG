@@ -5148,6 +5148,117 @@
       ],
       "source": "vendor",
       "faction": "unbroken_horn"
+    },
+    "sea_grind_pearl_dust": {
+      "name": "Grind Mother-of-Pearl",
+      "inputs": {
+        "ore_giant_clam": 2
+      },
+      "skill_required": 305,
+      "output": {
+        "kind": "material",
+        "material_id": "pearl_dust"
+      },
+      "skill_range": [
+        305,
+        310,
+        315,
+        320
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_boots_current_rider": {
+      "name": "Enchant Boots: Current-Rider",
+      "inputs": {
+        "pearl_dust": 8,
+        "ore_abalone": 2
+      },
+      "skill_required": 310,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_boots_current_rider"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        310,
+        315,
+        320,
+        325
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_cloak_tidewall": {
+      "name": "Enchant Cloak: Tidewall",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_red_coral_cabochon": 1
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_cloak_tidewall"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_bracer_pearlglow": {
+      "name": "Enchant Bracer: Pearlglow",
+      "inputs": {
+        "pearl_dust": 10,
+        "gem_lagoon_pearl": 1
+      },
+      "skill_required": 318,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_bracer_pearlglow"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        318,
+        323,
+        328,
+        333
+      ],
+      "source": "trainer",
+      "sea": true
+    },
+    "sea_enchant_gloves_darklight": {
+      "name": "Enchant Gloves: Darklight",
+      "inputs": {
+        "pearl_dust": 12,
+        "tide_essence": 3
+      },
+      "skill_required": 322,
+      "output": {
+        "kind": "material",
+        "material_id": "enchant_gloves_darklight"
+      },
+      "tool": [
+        "runed_arcanite_rod"
+      ],
+      "skill_range": [
+        322,
+        327,
+        332,
+        337
+      ],
+      "source": "trainer",
+      "sea": true
     }
   }
 }

@@ -17469,6 +17469,209 @@
             "kind": "material",
             "material_id": "bolt_sea_silk"
           }
+        },
+        "sea_silk_robe": {
+          "name": "Sea Silk Robe",
+          "inputs": {
+            "bolt_sea_silk": 8,
+            "gem_abalone_inlay": 1
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "armor",
+            "slot": "chest",
+            "stat_template": "int_caster",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "caster",
+            "flavor": "It shimmers like the water over a reef and dries the moment you surface.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea Silk Robe",
+              "slot": "chest",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 27
+              },
+              "secondary_stats": {
+                "spell_power": 59
+              },
+              "armor_value": 139,
+              "required_level": 60,
+              "sell_price": 22849,
+              "flavor_text": "It shimmers like the water over a reef and dries the moment you surface.",
+              "identity": "caster",
+              "icon_id": "gear_inv_chest_cloth_11"
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_silk_leggings": {
+          "name": "Sea Silk Leggings",
+          "inputs": {
+            "bolt_sea_silk": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "legs",
+            "stat_template": "spi_healer",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "healer",
+            "flavor": "Woven loose enough to swim in, which is the first thing a Deepcaller asks of any cloth.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Sea Silk Leggings",
+              "slot": "legs",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 16,
+                "intellect": 12
+              },
+              "secondary_stats": {
+                "healing_power": 71
+              },
+              "armor_value": 148,
+              "required_level": 60,
+              "sell_price": 23582,
+              "flavor_text": "Woven loose enough to swim in, which is the first thing a Deepcaller asks of any cloth.",
+              "identity": "healer",
+              "icon_id": "gear_inv_pants_14"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_coralweave_gloves": {
+          "name": "Coralweave Gloves",
+          "inputs": {
+            "bolt_sea_silk": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "hands",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "arcane_crit",
+            "flavor": "Sea silk stitched with red coral beads at every knuckle.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Coralweave Gloves",
+              "slot": "hands",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "arcane_spell_power": 45,
+                "crit_chance_spell": 15
+              },
+              "armor_value": 102,
+              "required_level": 60,
+              "sell_price": 15328,
+              "flavor_text": "Sea silk stitched with red coral beads at every knuckle.",
+              "identity": "arcane_crit",
+              "icon_id": "gear_inv_gauntlets_19"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_darklight_cowl": {
+          "name": "Darklight Cowl",
+          "inputs": {
+            "bolt_sea_silk": 14,
+            "gem_deepglass_lens": 1,
+            "tide_essence": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "chronoweave",
+            "identity": "shadow",
+            "flavor": "Lined with deepglass threads. In the dark, your eyes are the only thing anyone sees.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "cloth",
+            "item": {
+              "name": "Darklight Cowl",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "cloth",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 25
+              },
+              "secondary_stats": {
+                "shadow_spell_power": 68
+              },
+              "armor_value": 132,
+              "required_level": 60,
+              "sell_price": 19462,
+              "flavor_text": "Lined with deepglass threads. In the dark, your eyes are the only thing anyone sees.",
+              "identity": "shadow",
+              "icon_id": "gear_inv_helmet_13"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -33328,6 +33531,225 @@
           ],
           "source": "vendor",
           "faction": "unbroken_horn"
+        },
+        "sea_ironkelp_longbow": {
+          "name": "Ironkelp Longbow",
+          "inputs": {
+            "plank_ironkelp": 10,
+            "bar_brinesilver": 2
+          },
+          "skill_required": 308,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 66,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "hunter",
+            "flavor": "Kelp grown as stiff as timber. It never warps, wet or dry.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "bow",
+            "item": {
+              "name": "Ironkelp Longbow",
+              "slot": "ranged",
+              "item_level": 66,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "bow",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 11,
+                "intellect": 10
+              },
+              "secondary_stats": {
+                "attack_power": 35
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 18279,
+              "flavor_text": "Kelp grown as stiff as timber. It never warps, wet or dry.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_weapon_bow_01",
+              "weapon_damage_min": 122,
+              "weapon_damage_max": 166,
+              "attack_speed": 2.9,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            308,
+            313,
+            318,
+            323
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_staghorn_staff": {
+          "name": "Staghorn Staff",
+          "inputs": {
+            "plank_staghorn": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "caster",
+            "flavor": "Branched at the top like an antler, light as cork and harder than oak.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Staghorn Staff",
+              "slot": "main_hand",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 53
+              },
+              "secondary_stats": {
+                "spell_power": 119
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29477,
+              "flavor_text": "Branched at the top like an antler, light as cork and harder than oak.",
+              "identity": "caster",
+              "icon_id": "gear_inv_staff_27",
+              "weapon_damage_min": 83,
+              "weapon_damage_max": 113,
+              "attack_speed": 3.0,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_staghorn_war_spear": {
+          "name": "Staghorn War-Spear",
+          "inputs": {
+            "plank_staghorn": 12,
+            "gem_red_coral_cabochon": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "str_physical",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "strength_crit",
+            "flavor": "Long enough to keep a reef shark at a distance, which is never quite far enough.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "polearm",
+            "item": {
+              "name": "Staghorn War-Spear",
+              "slot": "main_hand",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "polearm",
+              "stat_template": "str_physical",
+              "primary_stats": {
+                "strength": 35
+              },
+              "secondary_stats": {
+                "attack_power": 93,
+                "crit_chance_physical": 35
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 29477,
+              "flavor_text": "Long enough to keep a reef shark at a distance, which is never quite far enough.",
+              "identity": "strength_crit",
+              "icon_id": "gear_inv_spear_01",
+              "weapon_damage_min": 206,
+              "weapon_damage_max": 278,
+              "attack_speed": 3.1,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_black_coral_rootstaff": {
+          "name": "Black Coral Rootstaff",
+          "inputs": {
+            "plank_black_coral": 14,
+            "tide_essence": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "weapon",
+            "slot": "main_hand",
+            "stat_template": "spi_healer",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "dreamwillow",
+            "identity": "healer",
+            "flavor": "The polyps along it still glow, faintly, when someone near it is hurt.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "staff",
+            "item": {
+              "name": "Black Coral Rootstaff",
+              "slot": "main_hand",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "staff",
+              "stat_template": "spi_healer",
+              "primary_stats": {
+                "spirit": 32,
+                "intellect": 25
+              },
+              "secondary_stats": {
+                "healing_power": 142
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 30409,
+              "flavor_text": "The polyps along it still glow, faintly, when someone near it is hurt.",
+              "identity": "healer",
+              "icon_id": "gear_inv_staff_04",
+              "weapon_damage_min": 88,
+              "weapon_damage_max": 119,
+              "attack_speed": 3.2,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -42018,6 +42440,186 @@
           "source": "vendor",
           "faction": "thorium_brotherhood",
           "_rare_ingredients_todo": true
+        },
+        "sea_deepglass_goggles": {
+          "name": "Deepglass Goggles",
+          "inputs": {
+            "bar_reefiron": 6,
+            "part_pressure_valve": 3,
+            "gem_deepglass_lens": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "int_caster",
+            "item_level": 67,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "mail_caster",
+            "flavor": "Goblin brass, two deepglass lenses and a pressure valve so your eyes don't pop on the way down.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "mail",
+            "item": {
+              "name": "Deepglass Goggles",
+              "slot": "head",
+              "item_level": 67,
+              "rarity": "rare",
+              "armor_type": "mail",
+              "weapon_type": null,
+              "stat_template": "int_caster",
+              "primary_stats": {
+                "intellect": 19
+              },
+              "secondary_stats": {
+                "spell_power": 52,
+                "crit_chance_spell": 9
+              },
+              "armor_value": 400,
+              "required_level": 60,
+              "sell_price": 18865,
+              "flavor_text": "Goblin brass, two deepglass lenses and a pressure valve so your eyes don't pop on the way down.",
+              "identity": "mail_caster",
+              "icon_id": "gear_inv_helmet_61"
+            }
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_pressure_harpoon": {
+          "name": "Pressure Harpoon",
+          "inputs": {
+            "bar_deepfire": 8,
+            "part_pressure_valve": 4,
+            "gem_deepglass_lens": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "weapon",
+            "slot": "ranged",
+            "stat_template": "agi_int_hybrid",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "hunter",
+            "flavor": "It fires a barbed bolt on a jet of trapped water. Fizzik insists it's not a gun. It's a gun.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "weapon_type": "gun",
+            "item": {
+              "name": "Pressure Harpoon",
+              "slot": "ranged",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": null,
+              "weapon_type": "gun",
+              "stat_template": "agi_int_hybrid",
+              "primary_stats": {
+                "agility": 13,
+                "intellect": 11
+              },
+              "secondary_stats": {
+                "attack_power": 39
+              },
+              "armor_value": 0,
+              "required_level": 60,
+              "sell_price": 19462,
+              "flavor_text": "It fires a barbed bolt on a jet of trapped water. Fizzik insists it's not a gun. It's a gun.",
+              "identity": "hunter",
+              "icon_id": "gear_inv_weapon_rifle_05",
+              "weapon_damage_min": 137,
+              "weapon_damage_max": 185,
+              "attack_speed": 2.5,
+              "block_value": 0
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_divers_lenses": {
+          "name": "Diver's Lenses",
+          "inputs": {
+            "bar_deepfire": 8,
+            "part_pressure_valve": 4,
+            "gem_deepglass_lens": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "armor",
+            "slot": "head",
+            "stat_template": "agi_physical",
+            "item_level": 68,
+            "rarity": "rare",
+            "material_tier": "sylvanite",
+            "identity": "agility",
+            "flavor": "One lens sees through the dark, the other through the silt. Nobody's sure which is which.",
+            "fixed_item_level": true,
+            "required_level": 60,
+            "armor_type": "leather",
+            "item": {
+              "name": "Diver's Lenses",
+              "slot": "head",
+              "item_level": 68,
+              "rarity": "rare",
+              "armor_type": "leather",
+              "weapon_type": null,
+              "stat_template": "agi_physical",
+              "primary_stats": {
+                "agility": 21,
+                "stamina": 12
+              },
+              "secondary_stats": {
+                "attack_power": 53
+              },
+              "armor_value": 265,
+              "required_level": 60,
+              "sell_price": 19462,
+              "flavor_text": "One lens sees through the dark, the other through the silt. Nobody's sure which is which.",
+              "identity": "agility",
+              "icon_id": "gear_inv_helmet_25"
+            }
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_pressure_valve": {
+          "name": "Pressure Valve",
+          "inputs": {
+            "bar_brinesilver": 3,
+            "ore_deepglass": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "material",
+            "material_id": "part_pressure_valve"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
