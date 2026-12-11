@@ -587,6 +587,8 @@ def build_loot(bad):
         if not 10 <= len(rows) <= 12:
             bad.append(f"{lev}: 10 to 12 pieces (Kyle), not {len(rows)}")
         out[lev] = [make(row, ILVL, "lev_", bad, names) for row in rows]
+    from handbuilt_epic import assign_icons
+    assign_icons([i for v in out.values() for i in v], "lev_")
     return out
 
 

@@ -105,3 +105,49 @@ def make(row, ilvl, prefix, bad, names, required_level=None):
     for grp in ("primary_stats", "secondary_stats"):
         d[grp] = {k: int(round(v)) for k, v in d[grp].items()}
     return d
+
+
+# ---- icons (Kyle, 11 Dec 2026: "epics dont need unique icons....too many icons", "just minimize overlap")
+
+def _icon_key(o):
+    """What an icon has to fit: a weapon's type in any hand, armour's slot and type, an accessory's slot."""
+    if o.get("weapon_type"):
+        return ("weapon", o["weapon_type"])
+    return (o.get("slot"), o.get("armor_type") or "accessory")
+
+
+def assign_icons(items, own_prefix):
+    """Give each built item the least-used icon among those the game already draws for its slot and type, none twice
+    in this batch. Usage is counted over every item in data/ except this builder's own (`own_prefix`), so the other
+    hand-built epics count too. Deterministic: ties go by a hash of the item's name."""
+    import collections
+    import json
+    import zlib
+    use = collections.Counter()
+    pool = collections.defaultdict(set)
+
+    def walk(o):
+        if isinstance(o, dict):
+            ic = o.get("icon_id")
+            if isinstance(ic, str) and ic.startswith("gear_") and o.get("name") and o.get("slot"):
+                pool[_icon_key(o)].add(ic)
+                if not str(o.get("item_id", "")).startswith(own_prefix):
+                    use[ic] += 1
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    for f in sorted((ROOT / "data").rglob("*.json")):
+        try:
+            walk(json.loads(f.read_text(encoding="utf-8")))
+        except (OSError, ValueError):
+            pass
+    taken = set()
+    for it in items:
+        cands = [c for c in pool.get(_icon_key(it), ()) if c not in taken] or [it.get("icon_id")]
+        best = min(cands, key=lambda c: (use[c], zlib.crc32(f"{it['name']}|{c}".encode())))
+        it["icon_id"] = best
+        taken.add(best)
+        use[best] += 1
+    return items
