@@ -4878,8 +4878,10 @@
       },
       "_lore_note": "Kyle, 30 Nov 2026: the Unbroken Horn is Bloodhoof's raid faction. Kyle, 5 Dec 2026: quest rep and quest lore stop a quarter of the way into Honored, 'This forces raids'. The Revered and Exalted lore (docs/mulgore_brief.md) is raid-only and is NOT written here.",
       "lore": [
-        "A war chief of the Gloomwalker tribe walked out of the dark to Eclipsed Taurajo's west gate, three years after the camp had sung him into the earth. He carries a war horn nobody had seen before, and he hasn't sounded it.",
-        "He calls himself the Unbroken Horn, as though he were a whole war band, and within a week of his coming he was one. The braves who follow him don't ask where he's been. Neither does anyone else, twice."
+        "Three years after Camp Taurajo had sung him into the earth, a war chief of the Gloomwalker tribe walked out of the dark to Eclipsed Taurajo's west gate, gaunt as a winter wolf and carrying a war horn nobody had ever seen. Every bow on the wall was drawn on him. Elder Longtread walked out alone and brought him in.",
+        "His name is Torvah Gloomwalker, and he calls himself the Unbroken Horn, as though he were a whole war band. Within a week of his coming, he was one. Braves who had given up on going home, transplants who lost everyone in the dark, a few Forsaken who wanted a closer look at the eclipse, and anyone else who would stand: the Horn takes them all and asks them nothing.",
+        "The Horn's mark is a broken horn burned into leather and iron, and it turns up all over Mulgore's plains on bracers, buckles and spearheads, mostly in the hands of quillboar who took them off the dead. It's the mark of the fourth war party, the one that didn't come home, and Torvah wants every piece of it back.",
+        "He hasn't sounded the horn. He carries it everywhere, and his braves have learned not to ask when he means to. The council at Eclipsed Taurajo has its plans for the bluffs, and Torvah goes along with every one of them. He has only asked that when the army finally goes up, the Horn goes first."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_mulgore_act2_quests.py). cap_standing: quests stop paying at a quarter of the way into Honored (Kyle, 5 Dec 2026).",
@@ -5016,7 +5018,20 @@
           "Gates, not a displayed ladder (the faction panel stays information only).",
           "The Horn's shelf (tools/build_unbroken_horn.py, 7 Dec 2026): friendly the army's stores, honored item level 70 blues and the Horn's everyday recipes, revered 72 epics and recipes, exalted 75 epics and recipes. Quest rep stops a quarter into Honored; the rest waits on the raid, and shows locked."
         ]
-      }
+      },
+      "lore_revered": [
+        "Torvah led the fourth attempt. The first three war parties went straight across Mulgore toward the bluffs and were cut apart on the way. He took a different road, along the western cliffs behind the ridge, and he got further than anyone before or since: all the way to the foot of the bluffs and up the lifts. He came back down them alone.",
+        "He doesn't talk about what's at the top. He talks about the climb, and about the braves who went with him, by name, and where each one fell. He has given Longtread the name of every one of them except one. The braves who've stood with the Horn longest have noticed that whenever the young of the Gloomwalker tribe are mentioned at the fire, Torvah gets up and leaves it.",
+        "His wife is alive. Sinaya Gloomwalker was found in a pocket of survivors in western Mulgore during the push, after three years in the dark, and she was carried back to Eclipsed Taurajo on a litter. Torvah sat with her for one night, and in the morning he moved his tent to the far side of the camp. She asks for him every day, and he has not gone back.",
+        "The fury the camp sees in him is real, and so is the grief, and both come at strange moments: on a clear night, at a calf's laughter, at the sight of a druid taking another shape. His braves follow him anyway, because nobody alive knows the way up the bluffs except him, and because when he fights, he fights like a man who has already paid for it."
+      ],
+      "lore_exalted": [
+        "On the fourth attempt, the Horn's war party reached the top of the bluffs and found Cairne Bloodhoof. He was alive. He had been kept alive for the whole of the dark, in the high place where his seat had been, and the thing that wore him had had a long time to learn how tauren break.",
+        "It knew Torvah's daughter was in the war party. Neyani Gloomwalker was a druid in her first year of the Earth Mother's training, too young to be there and too stubborn to be left behind, and her father brought her because she'd have followed him anyway. The thing spoke to Torvah in Cairne's voice and gave him a choice: his own life or his daughter's, by his own hand, before his next breath. It told him that if he refused, it would take them both, and the rest of the war party with them.",
+        "Torvah made his choice. He killed his daughter where she stood, and the thing kept its word and let him go, and he ran down the lifts in the dark with her blood on his hands and didn't stop until he reached the west gate. Nobody else from the fourth war party came down.",
+        "He has seen her since. The eclipse doesn't let its dead rest, and Neyani is up there on the bluffs, grown through with roots and thorns into something that never got to flower, still wearing her first druid's charm. That's why the Horn will go first. Torvah doesn't mean to save Cairne. He means to reach his daughter before anyone else does and give her the rest he took from her, and only then does he mean to sound the horn.",
+        "He has told this to nobody but the few who stand with the Horn above everyone else, and he has asked them never to tell Sinaya. Whether he means to come back down the bluffs a second time, he hasn't said."
+      ]
     },
     "thorium_brotherhood": {
       "name": "The Thorium Brotherhood",
@@ -5032,10 +5047,10 @@
       },
       "_lore_note": "Kyle, 8 Dec 2026: 'thorium brotherhood and The Herders can be new factions, yes'.",
       "lore": [
-        "The Thorium Brotherhood was a guild of Dark Iron smiths before it was anything else, the best forge-clans under Blackrock Mountain. When the Integration came and the Searing Gorge started to split, Ragnaros's priests welcomed it as their lord pushing through.",
-        "Thane Hagra Coalbeard didn't. She took her clan and every smith who'd follow her up onto the rim and built Thorium Point on a shelf of black rock over the Seam.",
-        "A crew of Earthborn geothermal engineers from Iceland came through with the rift itself. Dr. Sigrun Hallsdottir's people know volcanoes the way the dwarves know metal, and the two of them have been arguing and drinking together ever since.",
-        "Their plan is to vent the Seam's pressure before it opens the Cauldron all the way. The loyalists below have the opposite plan, and the slave pits on the rim keep both sides supplied with hands."
+        "The Thorium Brotherhood was a guild of Dark Iron smiths before it was anything else, the best forge-clans under Blackrock Mountain, and every one of them worked for Ragnaros. When the Integration came and the Searing Gorge began to split along a line the dwarves now call the Seam, the Firelord's priests welcomed it as their lord pushing through to the surface.",
+        "Thane Hagra Coalbeard didn't. She took her clan and every smith who would follow her up onto the rim, and they built Thorium Point on a shelf of black rock above the Seam. Old Mother Tharga spent two hundred years at the Firelord's anvils before she walked out with them, and the first thing she ever made for herself was a teapot. It's ugly, and she uses it every day.",
+        "A crew of geothermal engineers from Iceland came through with the rift itself, out of a well they were drilling at Krafla when the ground opened under them and kept opening. Dr. Sigrun Hallsdottir's people know volcanoes the way the dwarves know metal, and the two peoples have been arguing and drinking together ever since. The Icelanders built a sauna in the first month, and the dwarves pretended to disapprove of it for nearly a year.",
+        "Their plan is to vent the Seam's pressure before it opens the Cauldron all the way. The loyalists below have the opposite plan, and the slave pits on the rim keep both sides supplied with hands. Every week a few more of those hands climb up out of the pits to Thorium Point's gate, and the Thane takes in every one of them."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_searing_gorge_quests.py).",
@@ -5232,7 +5247,19 @@
           "TBC-style shelf (tools/build_thorium_point.py, 8 Dec 2026): friendly the Brotherhood's supply, honored a neck piece and a smithing pattern, revered six blues and two patterns (jewelcrafting, engineering), exalted three epics and two recipes (smithing, engineering)."
         ],
         "quests": {}
-      }
+      },
+      "lore_revered": [
+        "Walking out on Ragnaros wasn't a small thing. The clans who stayed below call the Brotherhood oathbreakers, and in the old law of Blackrock that's a death sentence for the oathbreaker's whole line. Hagra's own brother stayed. He leads the loyalist forge-priests in the Cauldron now, and she has seen him across the Seam from the lookout more than once. Neither of them has ever raised a hand to wave.",
+        "The deserters come up from the pits with nothing, and some of them can't stop flinching. Brannagh Slagwick carried slag for the loyalists a month ago and carries it for the Thane now, and she says the work is the same and everything else is better. The Brotherhood's rule is that nobody who comes through the gate is ever asked to hold a whip, even over an enemy, and the deserters keep that rule more fiercely than the smiths who wrote it.",
+        "The Seam is wider every morning. Dr. Elin Bjarnadottir measures it at dawn, and her figures and the dwarves' old forge-lore agree on one thing, which is that something below is pushing. The Icelanders talk about magma chambers and pressure, and the dwarves talk about their old lord. Hagra listens to both and has stopped saying which she believes.",
+        "The Brotherhood isn't sure what it is now that it isn't the Firelord's. Its smiths spent three hundred years making weapons for a god's wars, and now they make tools, wards, valves for the Icelanders' vents and pots for tea. Forgemaster Durn Blackanvil says thorium doesn't care who you used to bow to, and the younger smiths have taken that as the Brotherhood's motto, though Durn insists he only meant it about thorium."
+      ],
+      "lore_exalted": [
+        "Sigrun's instruments say the Seam isn't a crack. It's a channel, too straight and too even to be any natural fault, running from the Cauldron north-west under the Gorge toward Blackrock Mountain, and it opened in the same hour as the Krafla well her crew was standing over. She believes the two were joined, Iceland's fire and Ragnaros's, and that the Integration laid one volcano on top of another.",
+        "Hagra understands what that means better than the Icelanders do. Ragnaros is held beneath Blackrock by bindings made long ago to contain the fire of one world, and they were never made to hold against two. The loyalist priests know it as well. That's why they've been feeding the Seam with slave labour and every ounce of ore they can dig: they aren't trying to free their lord. They're trying to make him strong enough to draw on what came through.",
+        "The venting plan won't close the Seam. Sigrun and the Thane both know it, and they've told only their most trusted friends. At best it buys time, years if they're lucky, before the Firelord can drink from the second fire. So the Brotherhood has begun something else in secret, in a forge cut into the rim where no deserter goes: a binding of its own, the first the Dark Iron have ever tried to make, worked in thorium and Icelandic basalt together.",
+        "Old Mother Tharga is the oldest smith in the Brotherhood, and the only one alive who ever worked on the forge-wards that kept the Firelord's fire inside the mountain. She has asked to be the one who strikes the binding's last fold, and Hagra has said yes."
+      ]
     },
     "nine_banners": {
       "name": "The Nine Banners",
