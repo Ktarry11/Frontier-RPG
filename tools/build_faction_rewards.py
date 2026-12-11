@@ -248,7 +248,7 @@ EXALTED = {
          "A matched pair, balanced the old way. They come back to the hand if you know how to ask."),
     ],
     "the_forsaken": [
-        ("fs_banshees_lament", "Banshee's Lament", "ranged", "weapon", "bow", "hunter_crit", 300,
+        ("fs_banshees_lament", "Banshee's Lament", "ranged", "weapon", "bow", "feral", 300,
          "A dark ranger's longbow. The string sighs when it's drawn."),
         ("fs_blade_of_the_wakened", "Blade of the Wakened", "main_hand", "weapon", "dagger", "rogue_crit", 290,
          "Taken out of a Scourge armoury by the first of the dead to wake. It never went back."),

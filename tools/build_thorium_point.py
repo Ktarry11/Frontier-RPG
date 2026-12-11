@@ -214,7 +214,7 @@ REVERED = [
 EXALTED = [
     ("tp_coalbeards_hammer", "Coalbeard's Hammer of Walking Out", "main_hand", "weapon", "mace_1h", "vanguard", 310,
      "The Thane's own forge hammer, the one she carried up out of the Cauldron. She'll lend the pattern to a friend."),
-    ("tp_krafla_drillstaff", "Krafla Drill-Staff", "main_hand", "weapon", "staff", "tide_healer", 300,
+    ("tp_krafla_drillstaff", "Krafla Drill-Staff", "main_hand", "weapon", "staff", "mender", 300,
      "A drill rod from the well that started it all, bound in thorium and still warm at the tip."),
     ("tp_seam_venting_rifle", "Seam-Venting Rifle", "ranged", "weapon", "gun", "trailblazer", 290,
      "Built by the Brotherhood's engineers to crack pressure pockets from a safe distance. It works on most things."),
