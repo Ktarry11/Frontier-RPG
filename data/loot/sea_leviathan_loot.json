@@ -10,10 +10,13 @@
       "weapon_type": "staff",
       "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 105
+        "intellect": 61
       },
       "secondary_stats": {
-        "nature_spell_power": 285
+        "nature_spell_power": 276,
+        "haste": 38,
+        "spell_penetration": 46,
+        "nature_resistance": 10
       },
       "armor_value": 0,
       "required_level": 60,
@@ -25,7 +28,16 @@
       "weapon_damage_max": 229,
       "attack_speed": 2.9,
       "block_value": 0,
-      "item_id": "lev_grandmothers_patience"
+      "item_id": "lev_grandmothers_patience",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 5,
+        "icd": 8,
+        "reset_cooldown": {
+          "all": true
+        },
+        "describe": "Your damaging spells have a chance to finish every cooldown you have waiting. She waited a hundred years, so you needn't."
+      }
     },
     {
       "name": "Fang of the Coil",
@@ -36,11 +48,13 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 32
+        "agility": 40
       },
       "secondary_stats": {
-        "attack_power": 86,
-        "hit_rating": 32
+        "attack_power": 60,
+        "hit_rating": 15,
+        "crit_chance_physical": 15,
+        "nature_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -52,7 +66,16 @@
       "weapon_damage_max": 416,
       "attack_speed": 1.8,
       "block_value": 0,
-      "item_id": "lev_fang_of_the_coil"
+      "item_id": "lev_fang_of_the_coil",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 90,
+        "school": "nature",
+        "heal_flat": 45,
+        "describe": "Your attacks have a chance to inject Ancient Venom for 90 nature damage and heal you for 45 as she feeds."
+      }
     },
     {
       "name": "Coilbreaker Greataxe",
@@ -63,11 +86,13 @@
       "weapon_type": "axe_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 70
+        "strength": 82,
+        "stamina": 35
       },
       "secondary_stats": {
-        "attack_power": 185,
-        "crit_chance_physical": 70
+        "attack_power": 140,
+        "crit_chance_physical": 47,
+        "nature_resistance": 8
       },
       "armor_value": 0,
       "required_level": 60,
@@ -79,7 +104,24 @@
       "weapon_damage_max": 562,
       "attack_speed": 3.5,
       "block_value": 0,
-      "item_id": "lev_coilbreaker_greataxe"
+      "item_id": "lev_coilbreaker_greataxe",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "apply_effect": {
+          "effect_id": "lev_coilbreaker",
+          "name": "Grandmother's Hunger",
+          "effect_type": "buff",
+          "duration": 4,
+          "stat_mods": {
+            "strength": 160,
+            "haste": 30
+          },
+          "on_target": false
+        },
+        "describe": "Your killing blows fill you with Grandmother's Hunger: 160 Strength and 30 Haste Rating for 4 turns."
+      }
     },
     {
       "name": "Coilscale Battleplate",
@@ -90,11 +132,13 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 78,
-        "strength": 32
+        "stamina": 56
       },
       "secondary_stats": {
-        "defense_rating": 62
+        "defense_rating": 30,
+        "parry_rating": 18,
+        "block_value": 33,
+        "nature_resistance": 10
       },
       "armor_value": 1465,
       "required_level": 60,
@@ -102,7 +146,24 @@
       "flavor_text": "Her scales overlap the way good plate should, and they've taken worse hits than yours.",
       "identity": "tank",
       "icon_id": "gear_epic_chest_plate_1",
-      "item_id": "lev_coilscale_battleplate"
+      "item_id": "lev_coilscale_battleplate",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "lev_old_scales",
+          "name": "The Coil Closes",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor_pct": 15,
+            "damage_taken_pct": -0.08
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to coil up: 15% more armour and 8% less damage taken for 3 turns."
+      }
     },
     {
       "name": "Coil-Hide Leggings",
@@ -113,11 +174,13 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 32,
-        "intellect": 26
+        "spirit": 25,
+        "intellect": 21
       },
       "secondary_stats": {
-        "healing_power": 139
+        "healing_power": 102,
+        "mp5": 6,
+        "nature_resistance": 10
       },
       "armor_value": 610,
       "required_level": 60,
@@ -125,7 +188,14 @@
       "flavor_text": "Soft as kelp and as tough as her. Healers who wear them say the halls feel smaller.",
       "identity": "healer",
       "icon_id": "gear_epic_legs_leather_1",
-      "item_id": "lev_coil_hide_leggings"
+      "item_id": "lev_coil_hide_leggings",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 3,
+        "smart_heal_pct": 25,
+        "describe": "Your heals have a chance to coil out to your most wounded ally for 25% as much again."
+      }
     },
     {
       "name": "Kelpwoven Coil Vestments",
@@ -136,11 +206,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 32,
-        "spirit": 26
+        "intellect": 35
       },
       "secondary_stats": {
-        "healing_power": 139
+        "healing_power": 100,
+        "mp5": 7,
+        "nature_resistance": 10
       },
       "armor_value": 305,
       "required_level": 60,
@@ -148,7 +219,17 @@
       "flavor_text": "Bellmoor's weavers used her shed skin for the lining. They wouldn't take money for it.",
       "identity": "high_healer",
       "icon_id": "gear_epic_chest_cloth_1",
-      "item_id": "lev_kelpwoven_coil_vestments"
+      "item_id": "lev_kelpwoven_coil_vestments",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 120
+        },
+        "describe": "Your heals have a chance to restore 120 mana."
+      }
     },
     {
       "name": "Shed Skin of the Coil",
@@ -159,11 +240,13 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 30,
-        "intellect": 26
+        "agility": 35,
+        "intellect": 25,
+        "stamina": 25
       },
       "secondary_stats": {
-        "attack_power": 61
+        "haste": 11,
+        "nature_resistance": 12
       },
       "armor_value": 187,
       "required_level": 60,
@@ -171,7 +254,14 @@
       "flavor_text": "A whole season's shed skin, light enough to swim in and old enough to remember the bell going down.",
       "identity": "wildheart",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "lev_shed_skin_of_the_coil"
+      "item_id": "lev_shed_skin_of_the_coil",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 8,
+        "icd": 5,
+        "heal_flat": 160,
+        "describe": "When you're struck, you have a chance to slough the wound off like an old skin, healing you for 160."
+      }
     },
     {
       "name": "Eye of the Old Serpent",
@@ -182,11 +272,13 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 18
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 66,
-        "crit_chance_spell": 26
+        "spell_power": 55,
+        "crit_chance_spell": 24,
+        "spell_penetration": 21,
+        "nature_resistance": 6
       },
       "armor_value": 0,
       "required_level": 60,
@@ -194,7 +286,17 @@
       "flavor_text": "Pearl-white and as big as a fist. If you look into it long enough, it looks back.",
       "identity": "caster_crit",
       "icon_id": "gear_epic_neck_2",
-      "item_id": "lev_eye_of_the_old_serpent"
+      "item_id": "lev_eye_of_the_old_serpent",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 90
+        },
+        "describe": "Your critical strikes have a chance to restore 90 mana as the Eye looks back."
+      }
     }
   ],
   "The Pale Shark": [
@@ -207,12 +309,13 @@
       "weapon_type": "polearm",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 79,
-        "stamina": 39
+        "agility": 91,
+        "stamina": 23
       },
       "secondary_stats": {
-        "attack_power": 184,
-        "crit_chance_physical": 53
+        "attack_power": 137,
+        "crit_chance_physical": 46,
+        "frost_resistance": 8
       },
       "armor_value": 0,
       "required_level": 60,
@@ -224,7 +327,24 @@
       "weapon_damage_max": 562,
       "attack_speed": 3.2,
       "block_value": 0,
-      "item_id": "lev_pale_hunters_spear"
+      "item_id": "lev_pale_hunters_spear",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 25,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_blood_in_the_water",
+          "name": "Blood in the Water",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 45,
+            "attack_power": 90
+          },
+          "on_target": false
+        },
+        "describe": "Your critical strikes have a chance to put Blood in the Water: 45 Haste Rating and 90 attack power for 3 turns."
+      }
     },
     {
       "name": "Shark-Jaw Knuckles",
@@ -235,11 +355,13 @@
       "weapon_type": "fist_weapon",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 38,
-        "stamina": 22
+        "agility": 46,
+        "stamina": 10
       },
       "secondary_stats": {
-        "attack_power": 100
+        "attack_power": 61,
+        "hit_rating": 15,
+        "frost_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -251,7 +373,15 @@
       "weapon_damage_max": 416,
       "attack_speed": 2.0,
       "block_value": 0,
-      "item_id": "lev_shark_jaw_knuckles"
+      "item_id": "lev_shark_jaw_knuckles",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 80,
+        "school": "physical",
+        "describe": "Your attacks have a chance to bite with Rows of Teeth for 80 physical damage."
+      }
     },
     {
       "name": "Sharkskin Bulwark",
@@ -262,11 +392,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 39,
-        "strength": 14
+        "stamina": 37
       },
       "secondary_stats": {
-        "block_value": 35
+        "block_value": 27,
+        "defense_rating": 12,
+        "frost_resistance": 8
       },
       "armor_value": 1898,
       "required_level": 60,
@@ -278,7 +409,15 @@
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
       "block_value": 221,
-      "item_id": "lev_sharkskin_bulwark"
+      "item_id": "lev_sharkskin_bulwark",
+      "proc": {
+        "trigger": "on_block",
+        "chance": 20,
+        "icd": 3,
+        "damage_flat": 70,
+        "school": "physical",
+        "describe": "When you block, you have a chance to rake your attacker with sharkskin for 70 physical damage."
+      }
     },
     {
       "name": "Ghost-Shark Hauberk",
@@ -289,11 +428,13 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 40,
-        "intellect": 33
+        "agility": 46,
+        "intellect": 27
       },
       "secondary_stats": {
-        "attack_power": 118
+        "attack_power": 60,
+        "hit_rating": 24,
+        "frost_resistance": 10
       },
       "armor_value": 977,
       "required_level": 60,
@@ -301,7 +442,14 @@
       "flavor_text": "Scale as white as she was. On the wall it's very hard to see the wearer against the blue.",
       "identity": "hunter",
       "icon_id": "gear_epic_chest_mail_1",
-      "item_id": "lev_ghost_shark_hauberk"
+      "item_id": "lev_ghost_shark_hauberk",
+      "proc": {
+        "trigger": "on_kill",
+        "chance": 100,
+        "icd": 2,
+        "heal_flat": 220,
+        "describe": "Your killing blows set off a Feeding Frenzy that heals you for 220."
+      }
     },
     {
       "name": "Ampullae Circlet",
@@ -312,11 +460,13 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 37
+        "intellect": 25
       },
       "secondary_stats": {
-        "spell_power": 102,
-        "crit_chance_spell": 18
+        "spell_power": 75,
+        "crit_chance_spell": 25,
+        "haste": 21,
+        "frost_resistance": 8
       },
       "armor_value": 826,
       "required_level": 60,
@@ -324,7 +474,23 @@
       "flavor_text": "Set with the little pores she felt you through. The wearer feels the water move before anything comes.",
       "identity": "mail_caster",
       "icon_id": "gear_epic_head_mail_1",
-      "item_id": "lev_ampullae_circlet"
+      "item_id": "lev_ampullae_circlet",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_ampullae",
+          "name": "Feel the Water Move",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "crit_chance_spell": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 45 Spell Crit Rating for 3 turns."
+      }
     },
     {
       "name": "Pale Fin Mantle",
@@ -335,10 +501,12 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 47
+        "intellect": 31
       },
       "secondary_stats": {
-        "frost_spell_power": 127
+        "frost_spell_power": 113,
+        "spell_penetration": 31,
+        "frost_resistance": 8
       },
       "armor_value": 258,
       "required_level": 60,
@@ -346,7 +514,15 @@
       "flavor_text": "Two fin-tips of a shark the length of a boat, and they're still cold.",
       "identity": "frost",
       "icon_id": "gear_epic_shoulder_cloth_1",
-      "item_id": "lev_pale_fin_mantle"
+      "item_id": "lev_pale_fin_mantle",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 2,
+        "damage_flat": 75,
+        "school": "frost",
+        "describe": "Your damaging spells have a chance to drag a Cold Wake behind them for 75 frost damage."
+      }
     },
     {
       "name": "Wallrunner Treads",
@@ -357,11 +533,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "stamina": 51,
-        "agility": 34
+        "stamina": 38,
+        "agility": 29
       },
       "secondary_stats": {
-        "dodge_rating": 26
+        "dodge_rating": 25,
+        "frost_resistance": 8
       },
       "armor_value": 422,
       "required_level": 60,
@@ -369,7 +546,23 @@
       "flavor_text": "Made for the switchbacks on the wall, so you can stand on a ledge and not be knocked off it.",
       "identity": "bear",
       "icon_id": "gear_epic_feet_leather_1",
-      "item_id": "lev_wallrunner_treads"
+      "item_id": "lev_wallrunner_treads",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 20,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_off_the_wall",
+          "name": "Off the Wall",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": 90
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge or parry, you have a chance to kick Off the Wall for 90 Agility over 3 turns."
+      }
     },
     {
       "name": "Shark's-Tooth Choker",
@@ -380,11 +573,13 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 22
+        "agility": 24,
+        "stamina": 7
       },
       "secondary_stats": {
-        "attack_power": 60,
-        "crit_chance_physical": 22
+        "attack_power": 42,
+        "crit_chance_physical": 17,
+        "frost_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -392,7 +587,15 @@
       "flavor_text": "Three teeth on a sealskin cord. Malia wears the fourth.",
       "identity": "rogue_crit",
       "icon_id": "gear_epic_neck_3",
-      "item_id": "lev_sharks_tooth_choker"
+      "item_id": "lev_sharks_tooth_choker",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 20,
+        "icd": 3,
+        "damage_flat": 70,
+        "school": "physical",
+        "describe": "Your critical strikes have a chance to open a Bleeding Bite for 70 physical damage."
+      }
     }
   ],
   "The Lure": [
@@ -405,11 +608,12 @@
       "weapon_type": "tome",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 22
+        "intellect": 28
       },
       "secondary_stats": {
-        "arcane_spell_power": 99,
-        "crit_chance_spell": 33
+        "arcane_spell_power": 72,
+        "crit_chance_spell": 26,
+        "arcane_resistance": 8
       },
       "armor_value": 0,
       "required_level": 60,
@@ -421,7 +625,15 @@
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
       "block_value": 0,
-      "item_id": "lev_the_lures_own_light"
+      "item_id": "lev_the_lures_own_light",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 3,
+        "damage_flat": 100,
+        "school": "arcane",
+        "describe": "Your damaging spells have a chance to make the Lure Flicker for 100 arcane damage."
+      }
     },
     {
       "name": "Deeplight Wand",
@@ -432,10 +644,12 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 34
+        "intellect": 27
       },
       "secondary_stats": {
-        "arcane_spell_power": 93
+        "arcane_spell_power": 98,
+        "spell_penetration": 33,
+        "arcane_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -458,11 +672,12 @@
       "weapon_type": "crossbow",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 19
+        "agility": 26
       },
       "secondary_stats": {
-        "attack_power": 67,
-        "hit_rating": 22
+        "attack_power": 46,
+        "hit_rating": 16,
+        "arcane_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -474,7 +689,23 @@
       "weapon_damage_max": 353,
       "attack_speed": 2.7,
       "block_value": 0,
-      "item_id": "lev_abyssal_crossbow"
+      "item_id": "lev_abyssal_crossbow",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_lure_sighted",
+          "name": "Lure-Sighted",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 140
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to grant 140 attack power for 3 turns."
+      }
     },
     {
       "name": "Lanternfish Aegis",
@@ -485,11 +716,12 @@
       "weapon_type": "shield",
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 39,
-        "strength": 14
+        "intellect": 26
       },
       "secondary_stats": {
-        "block_value": 35
+        "healing_power": 67,
+        "mp5": 5,
+        "arcane_resistance": 8
       },
       "armor_value": 1898,
       "required_level": 60,
@@ -501,7 +733,14 @@
       "weapon_damage_max": 0,
       "attack_speed": 0.0,
       "block_value": 221,
-      "item_id": "lev_lanternfish_aegis"
+      "item_id": "lev_lanternfish_aegis",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 3,
+        "smart_heal_pct": 30,
+        "describe": "Your heals have a chance to send 30% as much again to your most wounded ally."
+      }
     },
     {
       "name": "Anglerhide Jerkin",
@@ -512,12 +751,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 42,
-        "stamina": 21
+        "agility": 49
       },
       "secondary_stats": {
-        "attack_power": 111,
-        "hit_rating": 21
+        "attack_power": 72,
+        "hit_rating": 26,
+        "arcane_resistance": 10
       },
       "armor_value": 610,
       "required_level": 60,
@@ -525,7 +764,24 @@
       "flavor_text": "Black hide that drinks light. In the Abyss the wearer is a shadow among shadows.",
       "identity": "skirmisher",
       "icon_id": "gear_epic_chest_leather_1",
-      "item_id": "lev_anglerhide_jerkin"
+      "item_id": "lev_anglerhide_jerkin",
+      "proc": {
+        "trigger": "on_avoid",
+        "chance": 20,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_into_the_dark",
+          "name": "Into the Dark",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 120,
+            "crit_chance_physical": 30
+          },
+          "on_target": false
+        },
+        "describe": "When you dodge or parry, you have a chance to slip Into the Dark for 120 attack power and 30 Crit Rating over 3 turns."
+      }
     },
     {
       "name": "Gulf-Jaw Greaves",
@@ -539,8 +795,9 @@
         "intellect": 36
       },
       "secondary_stats": {
-        "healing_power": 132,
-        "mp5": 7
+        "healing_power": 95,
+        "mp5": 8,
+        "arcane_resistance": 10
       },
       "armor_value": 1465,
       "required_level": 60,
@@ -548,7 +805,23 @@
       "flavor_text": "Hinged like her jaw, so they open wide and close tight.",
       "identity": "plate_healer",
       "icon_id": "gear_epic_legs_plate_1",
-      "item_id": "lev_gulf_jaw_greaves"
+      "item_id": "lev_gulf_jaw_greaves",
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 10,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_open_wide",
+          "name": "Open Wide",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "haste": 45
+          },
+          "on_target": false
+        },
+        "describe": "Your heals have a chance to grant 45 Haste Rating for 3 turns."
+      }
     },
     {
       "name": "Bait-Line Cord",
@@ -559,11 +832,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 25
+        "intellect": 31
       },
       "secondary_stats": {
-        "healing_power": 91,
-        "mp5": 5
+        "healing_power": 93,
+        "haste": 14,
+        "arcane_resistance": 6
       },
       "armor_value": 676,
       "required_level": 60,
@@ -581,12 +855,12 @@
       "armor_type": "accessory",
       "weapon_type": null,
       "stat_template": "int_caster",
-      "primary_stats": {
-        "intellect": 28
-      },
+      "primary_stats": {},
       "secondary_stats": {
         "spell_power": 82,
-        "haste": 23
+        "haste": 40,
+        "spell_penetration": 34,
+        "arcane_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -594,7 +868,17 @@
       "flavor_text": "A tiny lit pearl from her throat. It flickers faster when there's danger.",
       "identity": "haste_caster",
       "icon_id": "gear_epic_ring_2",
-      "item_id": "lev_lure_lit_signet"
+      "item_id": "lev_lure_lit_signet",
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 8,
+        "icd": 4,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 150
+        },
+        "describe": "Your spells have a chance to give back 150 mana of Borrowed Light."
+      }
     }
   ],
   "The Trench Ghost": [
@@ -607,12 +891,14 @@
       "weapon_type": "sword_2h",
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 83,
-        "stamina": 56
+        "strength": 91,
+        "stamina": 23
       },
       "secondary_stats": {
-        "attack_power": 192,
-        "hit_rating": 40
+        "attack_power": 136,
+        "hit_rating": 45,
+        "frost_resistance": 6,
+        "shadow_resistance": 6
       },
       "armor_value": 0,
       "required_level": 60,
@@ -624,7 +910,15 @@
       "weapon_damage_max": 562,
       "attack_speed": 3.4,
       "block_value": 0,
-      "item_id": "lev_ghostbone_greatsword"
+      "item_id": "lev_ghostbone_greatsword",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 110,
+        "school": "frost",
+        "describe": "Your attacks have a chance to cut with the Pale Edge for 110 frost damage."
+      }
     },
     {
       "name": "Ghost-Light Glaives",
@@ -635,12 +929,12 @@
       "weapon_type": "thrown",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 20
+        "agility": 25
       },
       "secondary_stats": {
-        "attack_power": 63,
+        "attack_power": 45,
         "crit_chance_physical": 16,
-        "hit_rating": 12
+        "shadow_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
@@ -652,7 +946,17 @@
       "weapon_damage_max": 353,
       "attack_speed": 1.9,
       "block_value": 0,
-      "item_id": "lev_ghost_light_glaives"
+      "item_id": "lev_ghost_light_glaives",
+      "proc": {
+        "trigger": "on_crit",
+        "chance": 15,
+        "icd": 3,
+        "reset_cooldown": {
+          "all": true,
+          "turns": 2
+        },
+        "describe": "Your critical strikes have a chance to knock 2 turns off every cooldown you have."
+      }
     },
     {
       "name": "Translucent Shroud",
@@ -663,10 +967,14 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 55
+        "intellect": 33
       },
       "secondary_stats": {
-        "shadow_spell_power": 151
+        "shadow_spell_power": 106,
+        "frost_spell_power": 67,
+        "spell_penetration": 29,
+        "shadow_resistance": 8,
+        "frost_resistance": 8
       },
       "armor_value": 305,
       "required_level": 60,
@@ -674,7 +982,24 @@
       "flavor_text": "You can see through it, mostly. What you can't see through moves.",
       "identity": "shadow",
       "icon_id": "gear_epic_chest_cloth_1",
-      "item_id": "lev_translucent_shroud"
+      "item_id": "lev_translucent_shroud",
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 10,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "lev_through_the_veil",
+          "name": "Through the Veil",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 90,
+            "spell_penetration": 20
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to pull you Through the Veil: 90 spell power and 20 spell penetration for 3 turns."
+      }
     },
     {
       "name": "Trench-Ghost Visage",
@@ -685,11 +1010,13 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 35,
-        "intellect": 35
+        "strength": 30,
+        "intellect": 26
       },
       "secondary_stats": {
-        "attack_power": 93
+        "attack_power": 51,
+        "crit_chance_physical": 21,
+        "shadow_resistance": 8
       },
       "armor_value": 1240,
       "required_level": 60,
@@ -697,7 +1024,14 @@
       "flavor_text": "A helm cut from the front of her skull. The eye-holes were her eye-holes.",
       "identity": "crusader",
       "icon_id": "gear_epic_head_plate_1",
-      "item_id": "lev_trench_ghost_visage"
+      "item_id": "lev_trench_ghost_visage",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 10,
+        "icd": 2,
+        "heal_flat": 100,
+        "describe": "Your attacks have a chance to mend you with Ghostly Light for 100."
+      }
     },
     {
       "name": "Hollowed Grips",
@@ -708,11 +1042,12 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 25
+        "agility": 28
       },
       "secondary_stats": {
-        "attack_power": 67,
-        "crit_chance_physical": 25
+        "attack_power": 50,
+        "crit_chance_physical": 18,
+        "frost_resistance": 6
       },
       "armor_value": 422,
       "required_level": 60,
@@ -720,7 +1055,15 @@
       "flavor_text": "Cold, always, as cold as the bottom of the trench. Your hands get used to it.",
       "identity": "rogue_crit",
       "icon_id": "gear_epic_hands_leather_1",
-      "item_id": "lev_hollowed_grips"
+      "item_id": "lev_hollowed_grips",
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 10,
+        "icd": 0,
+        "damage_flat": 60,
+        "school": "frost",
+        "describe": "Your attacks have a chance to leave Trench-Cold in the wound for 60 frost damage."
+      }
     },
     {
       "name": "Trench Warden's Gauntlets",
@@ -731,11 +1074,12 @@
       "weapon_type": null,
       "stat_template": "str_int_hybrid",
       "primary_stats": {
-        "strength": 29,
-        "intellect": 29
+        "strength": 36,
+        "intellect": 31
       },
       "secondary_stats": {
-        "attack_power": 76
+        "attack_power": 61,
+        "frost_resistance": 8
       },
       "armor_value": 676,
       "required_level": 60,
@@ -754,11 +1098,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 48
+        "stamina": 49
       },
       "secondary_stats": {
-        "defense_rating": 33,
-        "dodge_rating": 23
+        "dodge_rating": 21,
+        "frost_resistance": 7,
+        "shadow_resistance": 7
       },
       "armor_value": 187,
       "required_level": 60,
@@ -766,7 +1111,23 @@
       "flavor_text": "A sheet of her torn-sail fin. Water runs off it, and so do most other things.",
       "identity": "tank_any",
       "icon_id": "gear_epic_back_cloth_1",
-      "item_id": "lev_cold_water_cloak"
+      "item_id": "lev_cold_water_cloak",
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 8,
+        "icd": 5,
+        "apply_effect": {
+          "effect_id": "lev_fade",
+          "name": "Fade Into the Trench",
+          "effect_type": "buff",
+          "duration": 2,
+          "stat_mods": {
+            "damage_taken_pct": -0.2
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to Fade Into the Trench and take 20% less damage for 2 turns."
+      }
     },
     {
       "name": "Pale Lamp Band",
@@ -777,11 +1138,12 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 23
+        "strength": 37
       },
       "secondary_stats": {
-        "attack_power": 62,
-        "hit_rating": 23
+        "hit_rating": 26,
+        "attack_power": 37,
+        "shadow_resistance": 5
       },
       "armor_value": 0,
       "required_level": 60,
