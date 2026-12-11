@@ -230,7 +230,14 @@ def describe(bonus):
                          for k, v in (bonus.get("stats") or {}).items())
         return (lead + ". " if lead else "") + _proc(bonus["proc"], 60)
     parts = []
+    from entities.power_scale import RATING_KEYS, ITEM_LABELS, RATING_PER_PCT
     for stat, value in (bonus.get("stats") or {}).items():
+        if stat in RATING_KEYS:
+            # a set's ratings become percent exactly as gear's do (Character: ratings_to_percent), so the line
+            # reads like an item card's: "+14 Spell Crit Rating (1.4%)", never "+14%"
+            label = ITEM_LABELS.get(stat, stat.replace("_", " ").title())
+            parts.append(f"+{value:g} {label} ({value / RATING_PER_PCT:.1f}%)")
+            continue
         label = _PRETTY.get(stat, stat.replace("_pct", "").replace("_", " ").title())
         pct = "%" if (stat in _PERCENT or stat.endswith("_pct")) else ""
         parts.append(f"+{value:g}{pct} {label}")
