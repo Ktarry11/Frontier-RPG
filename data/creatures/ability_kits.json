@@ -137642,6 +137642,1153 @@
         "absorb": 434,
         "authored_mechanic": "shield"
       }
+    ],
+    "hidden_bleached_reef_shark": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Circle and Strike",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Blood in the Water",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -50
+        }
+      }
+    ],
+    "hidden_bonewhite_polyp": [
+      {
+        "name": "Bleach",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "nature"
+      },
+      {
+        "name": "Stinging Dust",
+        "kind": "dot",
+        "amount": 105,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Whiteout",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_shellpicker_crab": [
+      {
+        "name": "Pincer",
+        "kind": "damage",
+        "amount": 246,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Bleached Shell",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      },
+      {
+        "name": "Crush",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_pale_stingray": [
+      {
+        "name": "Barb",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Barb Venom",
+        "kind": "dot",
+        "amount": 105,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Numbing Sting",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18
+        }
+      }
+    ],
+    "hidden_the_mohamoha": [
+      {
+        "name": "Turtle's Beak",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Shell Slam",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Plated Back",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 140
+        },
+        "self_only": true
+      },
+      {
+        "name": "Stirs the Sand",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24,
+          "intellect": -24
+        }
+      },
+      {
+        "name": "Rolls Over the Reef",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_abaia": [
+      {
+        "name": "Eel's Jaw",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "The Flood Comes",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Drowning Coils",
+        "kind": "dot",
+        "amount": 246,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Guards the Pool",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -80
+        }
+      },
+      {
+        "name": "Pulls You Under",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_moonhungry_eel": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lunge at the Light",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swallowed Glow",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -20
+        }
+      }
+    ],
+    "hidden_siyokoy_raider": [
+      {
+        "name": "Scale-Edged Spear",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Gills Flare",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Finned Hide",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_siyokoy_shellcaller": [
+      {
+        "name": "Conch Blast",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Tide Song",
+        "kind": "heal",
+        "amount": 351,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Dragged by the Current",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20
+        }
+      }
+    ],
+    "hidden_cradle_lurker": [
+      {
+        "name": "Grab",
+        "kind": "damage",
+        "amount": 246,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Wrapped in Kelp",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hidden in the Fronds",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_the_bakunawa": [
+      {
+        "name": "Serpent's Jaws",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Swallows the Moon",
+        "kind": "damage",
+        "amount": 902,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Moonless Dark",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 5
+      },
+      {
+        "name": "Seven Moons Eaten",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 120,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      },
+      {
+        "name": "Coils Tighten",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_siyokoy_chief_dalisay": [
+      {
+        "name": "Chief's Trident",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rally the Village",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Tide Song",
+        "kind": "heal",
+        "amount": 820,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Net of Kelp",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -26,
+          "strength": -26
+        }
+      },
+      {
+        "name": "Strike From Below",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_isonade_pup": [
+      {
+        "name": "Bite",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Barbed Tail",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hooked",
+        "kind": "dot",
+        "amount": 105,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      }
+    ],
+    "hidden_palace_octopus": [
+      {
+        "name": "Grasp",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ink Cloud",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -20,
+          "intellect": -20
+        }
+      },
+      {
+        "name": "Eight Arms",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_drowned_courtier": [
+      {
+        "name": "Court Blade",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "A Courtier's Bow",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -50
+        }
+      },
+      {
+        "name": "Long-Kept Grudge",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_red_coral_warden": [
+      {
+        "name": "Coral Fist",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Palace Stone",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Gate Closes",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_umibozu": [
+      {
+        "name": "The Monk's Bow",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Asks for a Barrel",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Fills Your Lungs",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 4
+      },
+      {
+        "name": "Black as the Sea",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      },
+      {
+        "name": "Capsizes the Boat",
+        "kind": "damage",
+        "amount": 902,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_the_isonade": [
+      {
+        "name": "Barbed Tail",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hooks You Off the Deck",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Flayed",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 4
+      },
+      {
+        "name": "Unseen in the Swell",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -24
+        }
+      },
+      {
+        "name": "Thrashing in the Moat",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_ponaturi_raider": [
+      {
+        "name": "Bone Patu",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Night Raid",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Hates the Light",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -20
+        }
+      }
+    ],
+    "hidden_ponaturi_nightcaller": [
+      {
+        "name": "Dark Chant",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Night Without Dawn",
+        "kind": "dot",
+        "amount": 105,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 3
+      },
+      {
+        "name": "Call the House",
+        "kind": "heal",
+        "amount": 351,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic"
+      }
+    ],
+    "hidden_guardianspawn": [
+      {
+        "name": "Jaws",
+        "kind": "damage",
+        "amount": 246,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Coil the Shelf",
+        "kind": "damage",
+        "amount": 351,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Old Scales",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 90
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_glowless_hagfish": [
+      {
+        "name": "Rasp",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Slime",
+        "kind": "dot",
+        "amount": 105,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "nature",
+        "duration": 3
+      },
+      {
+        "name": "Blinding Slime",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -18,
+          "intellect": -18
+        }
+      }
+    ],
+    "hidden_the_taniwha": [
+      {
+        "name": "Guardian's Jaws",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Rises From the Deep",
+        "kind": "damage",
+        "amount": 902,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pulled Down",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 5
+      },
+      {
+        "name": "Kaitiaki",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 130,
+          "magic_resistance": 40
+        },
+        "self_only": true
+      },
+      {
+        "name": "The Whole Shelf Shakes",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_ponaturi_matriarch": [
+      {
+        "name": "Mother's Curse",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "Shut Out the Dawn",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "shadow"
+      },
+      {
+        "name": "The House Sleeps",
+        "kind": "heal",
+        "amount": 820,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "Dark Houses",
+        "kind": "dot",
+        "amount": 246,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "shadow",
+        "duration": 4
+      },
+      {
+        "name": "Fear of the Light",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -26,
+          "spirit": -26
+        }
+      }
+    ],
+    "hidden_hadal_snailfish": [
+      {
+        "name": "Soft Bite",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pressure",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -60
+        }
+      },
+      {
+        "name": "Too Deep to Kill",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_amphipod_swarm": [
+      {
+        "name": "Thousand Mouths",
+        "kind": "damage",
+        "amount": 246,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Stripped to the Bone",
+        "kind": "dot",
+        "amount": 117,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3
+      },
+      {
+        "name": "Endless",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 80
+        },
+        "self_only": true
+      }
+    ],
+    "hidden_pressure_wraith": [
+      {
+        "name": "Crush",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "Eleven Thousand Metres",
+        "kind": "dot",
+        "amount": 117,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 3
+      },
+      {
+        "name": "Lungs Like Lead",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "agility": -22,
+          "intellect": -22
+        }
+      }
+    ],
+    "hidden_xenophyophore": [
+      {
+        "name": "Engulf",
+        "kind": "damage",
+        "amount": 234,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "One Cell, Very Large",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110
+        },
+        "self_only": true
+      },
+      {
+        "name": "Settle",
+        "kind": "damage",
+        "amount": 328,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      }
+    ],
+    "hidden_the_bloop": [
+      {
+        "name": "Heard Across the Ocean",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Ultra-Low Frequency",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "frost"
+      },
+      {
+        "name": "The Sound Goes Through You",
+        "kind": "dot",
+        "amount": 246,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "frost",
+        "duration": 5
+      },
+      {
+        "name": "Bigger Than a Whale",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 140,
+          "magic_resistance": 50
+        },
+        "self_only": true
+      },
+      {
+        "name": "It Answers",
+        "kind": "damage",
+        "amount": 984,
+        "cooldown": 4,
+        "mana_cost": 0,
+        "school": "frost"
+      }
+    ],
+    "hidden_the_hadal_king": [
+      {
+        "name": "King's Jaw",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Lives Where Nothing Lives",
+        "kind": "damage",
+        "amount": 779,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "physical"
+      },
+      {
+        "name": "Pressure Wound",
+        "kind": "dot",
+        "amount": 226,
+        "cooldown": 3,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 4
+      },
+      {
+        "name": "Soft as Glass",
+        "kind": "buff",
+        "amount": 0,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "physical",
+        "duration": 3,
+        "stat_mods": {
+          "armor": 110
+        },
+        "self_only": true
+      },
+      {
+        "name": "Crush Depth",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "armor": -90
+        }
+      }
+    ],
+    "hidden_the_deepest_light": [
+      {
+        "name": "A Light Not Ours",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 0,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Counted",
+        "kind": "damage",
+        "amount": 410,
+        "cooldown": 5,
+        "mana_cost": 0,
+        "school": "arcane"
+      },
+      {
+        "name": "Lured Down",
+        "kind": "dot",
+        "amount": 246,
+        "cooldown": 3,
+        "mana_cost": 0,
+        "school": "arcane",
+        "duration": 5
+      },
+      {
+        "name": "Burns Without Fuel",
+        "kind": "heal",
+        "amount": 820,
+        "cooldown": 5,
+        "mana_cost": 12,
+        "school": "magic"
+      },
+      {
+        "name": "You Can't Look Away",
+        "kind": "debuff",
+        "amount": 0,
+        "cooldown": 4,
+        "mana_cost": 12,
+        "school": "magic",
+        "duration": 3,
+        "stat_mods": {
+          "intellect": -28,
+          "spirit": -28
+        }
+      }
     ]
   }
 }

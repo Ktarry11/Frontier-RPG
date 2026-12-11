@@ -204,8 +204,15 @@ ABYSS_PROPS = ["ab_black_smoker", "ab_vent_cluster", "ab_ore_vent", "ab_tube_wor
 SMOKY = {"abyss_whisper_wisp", "abyss_smoker_elemental", "abyss_trench_hagfish", "abyss_darklight_siphonophore",
          "abyss_the_hollow_diver", "abyss_drowned_deepcaller", "abyss_drowned_thrall", "abyss_trench_horror",
          "abyss_whisperspawn", "abyss_gulper_eel", "ab_dead_veil"}
+#: the hidden maps' bosses (claude/underwater_hidden_boss_prompts.md, Kyle's SS1 and SS2, 10 Dec 2026), in draw order
+HIDDEN_BOSSES_1 = ["ss_moha_moha", "ss_abaia", "ss_bakunawa", "ss_dalisay", "ss_umibozu", "ss_isonade"]
+HIDDEN_BOSSES_2 = ["ss_taniwha", "ss_ponaturi_matriarch", "ss_bloop", "ss_hadal_king", "ss_deepest_light",
+                   "ss_pressure_wraith"]
+SMOKY |= {"ss_pressure_wraith", "ss_deepest_light", "ss_ponaturi_matriarch", "ss_abaia"}
 #: the Coral's and the Abyss's sheets are full of real violet, rose and purple: the key-only rim cleanup
-CORAL_NAMES = set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | set(ABYSS_PROPS)
+CORAL_NAMES = (set(CORAL_CREATURES) | set(CORAL_PROPS) | set(ABYSS_CREATURES) | set(ABYSS_PROPS)
+               | (set(HIDDEN_BOSSES_1) | set(HIDDEN_BOSSES_2)) - {"ss_abaia", "ss_moha_moha"})
+#: (the turtle's coral and the eel's weed have no real violet in them, so they take the full rim despill)
 
 
 def grid(sheet, cols, rows, names=None):
@@ -274,6 +281,10 @@ def main(preview=None):
     for name, im in zip(ABYSS_CREATURES, grid(Image.open(SRC / "ac1_creatures.png"), 4, 4, ABYSS_CREATURES)):
         im.save(cd / f"{name}.png")
         made[name] = im
+    for src, names in (("ss1_hidden_bosses.png", HIDDEN_BOSSES_1), ("ss2_hidden_bosses.png", HIDDEN_BOSSES_2)):
+        for name, im in zip(names, grid(Image.open(SRC / src), 3, 2, names)):
+            im.save(cd / f"{name}.png")
+            made[name] = im
     print(f"{len(TILES) + len(KELP_TILES) + len(CORAL_TILES) + len(ABYSS_TILES)} tiles, {len(BUILDINGS)} buildings, {len(PROPS) + len(KELP_PROPS) + len(CORAL_PROPS) + len(ABYSS_PROPS)} props, "
           f"{len(KELP_CREATURES) + len(CORAL_CREATURES) + len(ABYSS_CREATURES)} creatures")
     if preview:

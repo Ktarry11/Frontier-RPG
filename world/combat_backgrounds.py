@@ -547,6 +547,11 @@ ZONE_BACKGROUND.update({
     "Bellmoor": ("nautical", "Flooded"),
     "Tidelight": ("nautical", "Flooded"),
     "Lastglow": ("nautical", "Flooded"),
+    'The White Reef': ("nautical", "Flooded"),
+    "The Bakunawa's Cradle": ("nautical", "Flooded"),
+    "Ryugu's Ruin": ("nautical", "Flooded"),
+    "The Taniwha's Deep": ("nautical", "Flooded"),
+    'The Challenger Deep': ("nautical", "Flooded"),
     "The Drowned Crypt": ("nautical", "Flooded"),  # Sunken Temple Grotto
 })
 

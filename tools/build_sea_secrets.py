@@ -31,6 +31,12 @@ TAG = "sea"
 WANT = {"The Pearl Lagoon": ("pearl_lagoon", 2), "The Outer Reef": ("outer_reef", 2),
         "The Sunlit Canopy": ("sunlit_canopy", 2), "The Reef Wall": ("reef_wall", 2),
         "The Lantern Trench": ("lantern_trench", 2)}
+#: the sea's hidden maps (world/hidden_zones.py): hidden map -> (its parent's module, its own module). Each door is a
+#: headland swim like the caches, with the way down where the cache would be (world/portal_manager links it both ways
+#: with the hidden map's one exit, EXIT in its module)
+DOORS = {"The White Reef": ("outer_reef", "white_reef"), "The Bakunawa's Cradle": ("sunlit_canopy", "bakunawa_cradle"),
+         "Ryugu's Ruin": ("reef_wall", "ryugu_ruin"), "The Taniwha's Deep": ("lantern_trench", "taniwha_deep"),
+         "The Challenger Deep": ("taniwha_deep", "challenger_deep")}
 SWIM, POCKET = 4, 1          # the swim's length out from the point, and the pocket's radius round the cache
 FOUND = ["The water should drop away here, and it doesn't. Something's been kept out here.",
          "Out past the point the current goes still, and there's something resting in it.",
@@ -54,7 +60,7 @@ def _keep_clear(m, z):
     return pts, road
 
 
-def candidates(m, z, taken):
+def candidates(m, z, taken, sides_needed=3, alone=True):
     """Headlands: a walkable point with open blue on three sides, and a clear swim straight out from it."""
     drop = z.sea_drop
     pts, road = _keep_clear(m, z)
@@ -67,7 +73,7 @@ def candidates(m, z, taken):
             if any(abs(x - px) + abs(y - py) < 10 for px, py in pts):
                 continue
             sides = [(dx, dy) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)) if (x + dx, y + dy) in drop]
-            if len(sides) < 3:
+            if len(sides) < sides_needed:
                 continue
             for dx, dy in sides:
                 passage = [(x + dx * k, y + dy * k) for k in range(1, SWIM + 1)]
@@ -80,12 +86,49 @@ def candidates(m, z, taken):
                     continue
                 # out in the blue for real: nothing walkable beside the swim or the pocket but the point itself
                 ring = {(tx + a, ty + b) for tx, ty in tiles for a in (-1, 0, 1) for b in (-1, 0, 1)} - set(tiles)
-                if any(z.is_walkable(*t) for t in ring - {(x, y)}):
+                if alone and any(z.is_walkable(*t) for t in ring - {(x, y)}):
                     continue
                 # how far out the point is: the more open blue round it, the more it reads as a headland
                 depth = sum(1 for a in range(-4, 5) for b in range(-4, 5) if (x + a, y + b) in drop)
                 out.append({"point": (x, y), "passage": passage, "area": area, "cache": (cx, cy), "depth": depth})
     return out
+
+
+def cut_doors(secrets, have):
+    """One door a hidden map, out past a headland of its parent. Counts only, never where."""
+    n = 0
+    for hidden, (pmod, hmod) in DOORS.items():
+        sid = "door_" + "".join(ch for ch in hidden.lower().replace(" ", "_") if ch.isalnum() or ch == "_")
+        if sid in have:
+            continue
+        m, z = _zone(pmod)
+        # a door takes the best headland left, or else a point with the blue on two sides (a ledge's corner)
+        cands = (candidates(m, z, taken_tiles(secrets, m.NAME))
+                 or candidates(m, z, taken_tiles(secrets, m.NAME), sides_needed=2)
+                 # last, across a narrow stretch of blue between ledges, or out over a sinkhole: it still looks like
+                 # the open deep, whatever's beside it
+                 or candidates(m, z, taken_tiles(secrets, m.NAME), sides_needed=2, alone=False))
+        if not cands:
+            print(f"  no headland for a door on {m.NAME}")
+            continue
+        c = max(cands, key=lambda c: (c["depth"], c["point"][1], c["point"][0]))
+        ex = importlib.import_module(f"tools.handbuilt_sea_{hmod}").EXIT
+        reg = json.loads((ROOT / "data/world/hidden_zones.json").read_text(encoding="utf-8"))["zones"]
+        deep = (reg.get(hidden) or {}).get("kind") == "frontier"
+        # coming home you're set down two tiles north of the door (world/portal_manager), so the pocket reaches there
+        dx, dy = c["cache"]
+        area = list(dict.fromkeys([tuple(t) for t in c["area"]] + [(dx + i, dy - j) for i in (-1, 0, 1) for j in (1, 2)]))
+        secrets.append({"id": sid, "zone": m.NAME, "kind": "glade",
+                        "passage": [list(t) for t in c["passage"]], "area": [list(t) for t in area],
+                        "mask": "cliff", "ground": "grass", "vendor": None, "cache": None,
+                        "door": {"x": c["cache"][0], "y": c["cache"][1], "to": hidden, "tx": ex[0], "ty": ex[1]},
+                        "found_text": ("Down here the deep goes further than any deep should. Nobody has ever been "
+                                       "where this goes." if deep else
+                                       "The water opens under you, and there's a way down. It goes a long way down."),
+                        TAG: True})
+        have.add(sid)
+        n += 1
+    return n
 
 
 def taken_tiles(secrets, zone):
@@ -107,6 +150,7 @@ def main():
     have = {s["id"] for s in secrets}
     levels = json.loads((ROOT / "data/zones/zone_levels.json").read_text(encoding="utf-8"))["zones"]
     added, short = 0, []
+    doors = cut_doors(secrets, have)
     for zone, (mod, n) in WANT.items():
         m, z = _zone(mod)
         stem = f"secret_sea_{mod}_"
@@ -132,7 +176,7 @@ def main():
             added += 1
     if not check:
         SECRETS.write_text(json.dumps(doc, ensure_ascii=False) + "\n", encoding="utf-8")   # one line, like build_secrets
-    print(f"{added} sea caches out in the blue{' (check only)' if check else ''}"
+    print(f"{doors} hidden door(s) cut, {added} sea caches out in the blue{' (check only)' if check else ''}"
           + (f"; no room on {len(set(short))} map(s)" if short else ""))
     return 0
 

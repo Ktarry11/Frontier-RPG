@@ -30,6 +30,11 @@ ZONE_MIN_LEVEL = {
     "Bellmoor": 60,
     "Tidelight": 60,
     "Lastglow": 60,
+    'The White Reef': 60,
+    "The Bakunawa's Cradle": 60,
+    "Ryugu's Ruin": 60,
+    "The Taniwha's Deep": 60,
+    'The Challenger Deep': 60,
 }
 
 #: Where a player who is in a gated zone without the level for it (prestige) is put: outside its front door.
@@ -56,6 +61,11 @@ ZONE_FALLBACK = {
     "Bellmoor": ("Booty Bay", 97, 36),
     "Tidelight": ("Booty Bay", 97, 36),
     "Lastglow": ("Booty Bay", 97, 36),
+    'The White Reef': ("Booty Bay", 97, 36),
+    "The Bakunawa's Cradle": ("Booty Bay", 97, 36),
+    "Ryugu's Ruin": ("Booty Bay", 97, 36),
+    "The Taniwha's Deep": ("Booty Bay", 97, 36),
+    'The Challenger Deep': ("Booty Bay", 97, 36),
 }
 
 _REFUSALS = {

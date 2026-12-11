@@ -33,7 +33,9 @@ BREATHS = [(("The Outer Reef", 130, 62), "pw_the_second_breath"), (("The Holdfas
 MAPS = ("Pearlwatch", "The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
         "The Reef Wall", "The Coral Gardens", "The Brine Marches",
         "The Glow Plains", "The Lantern Trench", "Bellmoor", "Tidelight",
-        "Lastglow")
+        "Lastglow",
+        # the hidden maps (world/hidden_zones.py): their doors are secrets, and every link still has to land walkable
+        "The White Reef", "The Bakunawa's Cradle", "Ryugu's Ruin", "The Taniwha's Deep", "The Challenger Deep")
 
 
 def _play(qm):
@@ -102,6 +104,13 @@ def _zm():
     return _ZM[0]
 
 
+def _secret_ground(zone, x, y):
+    """A hidden map's way home lands on its door, on secret ground that's only walkable once the secrets are opened
+    (world/secrets.apply_all), which this QA's bare zone manager never does."""
+    from world.secrets import get_secrets
+    return get_secrets().is_secret_tile(zone, x, y)
+
+
 def _portals():
     from world import zone_gates
     bad = []
@@ -120,13 +129,40 @@ def _portals():
             d = zm.get_zone_by_name(dest[0])
             if d is None:
                 bad.append(f"{name} ({x},{y}) leads to {dest[0]}, which isn't a map")
-            elif not d.is_walkable(dest[1], dest[2]):
+            elif not d.is_walkable(dest[1], dest[2]) and not _secret_ground(dest[0], dest[1], dest[2]):
                 bad.append(f"{name} ({x},{y}) lands you on an unwalkable tile in {dest[0]} {dest[1:]}")
             if z is not None and z.get_interaction(x, y) not in ("portal", "boat"):
                 bad.append(f"{name} ({x},{y}) is in the portal table but isn't a portal tile")
     dest = zm.portal_manager.get_destination(*BOAT)
     if not dest or dest[0] != "Pearlwatch":
         bad.append(f"Booty Bay's salvage berth leads to {dest}, not Pearlwatch")
+    return bad
+
+
+def _hidden():
+    """The sea's hidden maps: each has its door, the door lands on its one way out, and the way out leads home."""
+    from world.portal_manager import PortalManager
+    from world.secrets import get_secrets
+    want = {"The White Reef": "The Outer Reef", "The Bakunawa's Cradle": "The Sunlit Canopy",
+            "Ryugu's Ruin": "The Reef Wall", "The Taniwha's Deep": "The Lantern Trench",
+            "The Challenger Deep": "The Taniwha's Deep"}
+    bad = []
+    doors = {to: (zone, x, y, tx, ty) for (zone, x, y, to, tx, ty) in get_secrets().doors()}
+    pm = PortalManager()
+    zm = _zm()
+    for hidden, parent in want.items():
+        if hidden not in doors:
+            bad.append(f"{hidden} has no door")
+            continue
+        zone, x, y, tx, ty = doors[hidden]
+        if zone != parent:
+            bad.append(f"{hidden}'s door is on {zone}, not {parent}")
+        z = zm.get_zone_by_name(hidden)
+        if z is None or z.get_tile(tx, ty, "interaction") != "portal":
+            bad.append(f"{hidden}: its door lands on ({tx},{ty}), which isn't its way out")
+        back = pm.get_destination(hidden, tx, ty) if hasattr(pm, "get_destination") else None
+        if back is not None and tuple(back[:1]) != (parent,):
+            bad.append(f"{hidden}'s way out leads to {back}, not {parent}")
     return bad
 
 
@@ -163,7 +199,7 @@ def findings():
         with contextlib.redirect_stdout(io.StringIO()):
             qmm._quest_manager = qmm.QuestManager()
             qm = qmm.get_quest_manager()
-        return _play(qm) + _portals() + _currents()
+        return _play(qm) + _portals() + _currents() + _hidden()
     finally:
         qmm._quest_manager = saved
 
