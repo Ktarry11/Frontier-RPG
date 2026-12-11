@@ -40,6 +40,14 @@
     "armor_kit": {
       "label": "Armor Kit",
       "share": 0.5
+    },
+    "ring": {
+      "label": "Ring",
+      "share": 0.2
+    },
+    "off_hand": {
+      "label": "Off-Hand",
+      "share": 0.24
     }
   },
   "enchants": {
@@ -2782,6 +2790,1249 @@
         "spell_power": 14
       },
       "hybrid": true
+    },
+    "enchant_ring_greater_strength": {
+      "name": "Enchant Ring: Greater Strength",
+      "title": "Greater Strength",
+      "group": "ring",
+      "family": "str",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 174,
+      "stats": {
+        "strength": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_agility": {
+      "name": "Enchant Ring: Greater Agility",
+      "title": "Greater Agility",
+      "group": "ring",
+      "family": "agi",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 176,
+      "stats": {
+        "agility": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_intellect": {
+      "name": "Enchant Ring: Greater Intellect",
+      "title": "Greater Intellect",
+      "group": "ring",
+      "family": "int",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 178,
+      "stats": {
+        "intellect": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_spell_power": {
+      "name": "Enchant Ring: Greater Spell Power",
+      "title": "Greater Spell Power",
+      "group": "ring",
+      "family": "sp",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 180,
+      "stats": {
+        "spell_power": 5
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_healing": {
+      "name": "Enchant Ring: Greater Healing",
+      "title": "Greater Healing",
+      "group": "ring",
+      "family": "heal",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 182,
+      "stats": {
+        "healing_power": 7
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_stamina": {
+      "name": "Enchant Ring: Greater Stamina",
+      "title": "Greater Stamina",
+      "group": "ring",
+      "family": "sta",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 184,
+      "stats": {
+        "stamina": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_greater_valor": {
+      "name": "Enchant Ring: Greater Valor",
+      "title": "Greater Valor",
+      "group": "ring",
+      "family": "valor",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 186,
+      "stats": {
+        "strength": 2,
+        "intellect": 2
+      },
+      "hybrid": true
+    },
+    "enchant_ring_greater_wildheart": {
+      "name": "Enchant Ring: Greater Wildheart",
+      "title": "Greater Wildheart",
+      "group": "ring",
+      "family": "wild",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 188,
+      "stats": {
+        "agility": 2,
+        "intellect": 2
+      },
+      "hybrid": true
+    },
+    "enchant_ring_superior_strength": {
+      "name": "Enchant Ring: Superior Strength",
+      "title": "Superior Strength",
+      "group": "ring",
+      "family": "str",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 229,
+      "stats": {
+        "strength": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_agility": {
+      "name": "Enchant Ring: Superior Agility",
+      "title": "Superior Agility",
+      "group": "ring",
+      "family": "agi",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 231,
+      "stats": {
+        "agility": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_intellect": {
+      "name": "Enchant Ring: Superior Intellect",
+      "title": "Superior Intellect",
+      "group": "ring",
+      "family": "int",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 233,
+      "stats": {
+        "intellect": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_spell_power": {
+      "name": "Enchant Ring: Superior Spell Power",
+      "title": "Superior Spell Power",
+      "group": "ring",
+      "family": "sp",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 235,
+      "stats": {
+        "spell_power": 7
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_healing": {
+      "name": "Enchant Ring: Superior Healing",
+      "title": "Superior Healing",
+      "group": "ring",
+      "family": "heal",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 237,
+      "stats": {
+        "healing_power": 9
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_stamina": {
+      "name": "Enchant Ring: Superior Stamina",
+      "title": "Superior Stamina",
+      "group": "ring",
+      "family": "sta",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 239,
+      "stats": {
+        "stamina": 4
+      },
+      "hybrid": false
+    },
+    "enchant_ring_superior_valor": {
+      "name": "Enchant Ring: Superior Valor",
+      "title": "Superior Valor",
+      "group": "ring",
+      "family": "valor",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 241,
+      "stats": {
+        "strength": 2,
+        "intellect": 2
+      },
+      "hybrid": true
+    },
+    "enchant_ring_superior_wildheart": {
+      "name": "Enchant Ring: Superior Wildheart",
+      "title": "Superior Wildheart",
+      "group": "ring",
+      "family": "wild",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 243,
+      "stats": {
+        "agility": 2,
+        "intellect": 2
+      },
+      "hybrid": true
+    },
+    "enchant_ring_major_strength": {
+      "name": "Enchant Ring: Major Strength",
+      "title": "Major Strength",
+      "group": "ring",
+      "family": "str",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 284,
+      "stats": {
+        "strength": 5
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_agility": {
+      "name": "Enchant Ring: Major Agility",
+      "title": "Major Agility",
+      "group": "ring",
+      "family": "agi",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 286,
+      "stats": {
+        "agility": 5
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_intellect": {
+      "name": "Enchant Ring: Major Intellect",
+      "title": "Major Intellect",
+      "group": "ring",
+      "family": "int",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 288,
+      "stats": {
+        "intellect": 5
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_spell_power": {
+      "name": "Enchant Ring: Major Spell Power",
+      "title": "Major Spell Power",
+      "group": "ring",
+      "family": "sp",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 290,
+      "stats": {
+        "spell_power": 8
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_healing": {
+      "name": "Enchant Ring: Major Healing",
+      "title": "Major Healing",
+      "group": "ring",
+      "family": "heal",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 292,
+      "stats": {
+        "healing_power": 11
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_stamina": {
+      "name": "Enchant Ring: Major Stamina",
+      "title": "Major Stamina",
+      "group": "ring",
+      "family": "sta",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 294,
+      "stats": {
+        "stamina": 5
+      },
+      "hybrid": false
+    },
+    "enchant_ring_major_valor": {
+      "name": "Enchant Ring: Major Valor",
+      "title": "Major Valor",
+      "group": "ring",
+      "family": "valor",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 296,
+      "stats": {
+        "strength": 3,
+        "intellect": 3
+      },
+      "hybrid": true
+    },
+    "enchant_ring_major_wildheart": {
+      "name": "Enchant Ring: Major Wildheart",
+      "title": "Major Wildheart",
+      "group": "ring",
+      "family": "wild",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 298,
+      "stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "hybrid": true
+    },
+    "enchant_ring_sovereign_strength": {
+      "name": "Enchant Ring: Sovereign Strength",
+      "title": "Sovereign Strength",
+      "group": "ring",
+      "family": "str",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 305,
+      "stats": {
+        "strength": 6
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_agility": {
+      "name": "Enchant Ring: Sovereign Agility",
+      "title": "Sovereign Agility",
+      "group": "ring",
+      "family": "agi",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 307,
+      "stats": {
+        "agility": 6
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_intellect": {
+      "name": "Enchant Ring: Sovereign Intellect",
+      "title": "Sovereign Intellect",
+      "group": "ring",
+      "family": "int",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 309,
+      "stats": {
+        "intellect": 6
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_spell_power": {
+      "name": "Enchant Ring: Sovereign Spell Power",
+      "title": "Sovereign Spell Power",
+      "group": "ring",
+      "family": "sp",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 311,
+      "stats": {
+        "spell_power": 8
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_healing": {
+      "name": "Enchant Ring: Sovereign Healing",
+      "title": "Sovereign Healing",
+      "group": "ring",
+      "family": "heal",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 313,
+      "stats": {
+        "healing_power": 11
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_stamina": {
+      "name": "Enchant Ring: Sovereign Stamina",
+      "title": "Sovereign Stamina",
+      "group": "ring",
+      "family": "sta",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 315,
+      "stats": {
+        "stamina": 6
+      },
+      "hybrid": false
+    },
+    "enchant_ring_sovereign_valor": {
+      "name": "Enchant Ring: Sovereign Valor",
+      "title": "Sovereign Valor",
+      "group": "ring",
+      "family": "valor",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 317,
+      "stats": {
+        "strength": 3,
+        "intellect": 3
+      },
+      "hybrid": true
+    },
+    "enchant_ring_sovereign_wildheart": {
+      "name": "Enchant Ring: Sovereign Wildheart",
+      "title": "Sovereign Wildheart",
+      "group": "ring",
+      "family": "wild",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 319,
+      "stats": {
+        "agility": 3,
+        "intellect": 3
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_intellect": {
+      "name": "Enchant Off-Hand: Intellect",
+      "title": "Intellect",
+      "group": "off_hand",
+      "family": "int",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 119,
+      "stats": {
+        "intellect": 3
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_spirit": {
+      "name": "Enchant Off-Hand: Spirit",
+      "title": "Spirit",
+      "group": "off_hand",
+      "family": "spi",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 121,
+      "stats": {
+        "spirit": 3
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_spell_power": {
+      "name": "Enchant Off-Hand: Spell Power",
+      "title": "Spell Power",
+      "group": "off_hand",
+      "family": "sp",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 123,
+      "stats": {
+        "spell_power": 5
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_healing": {
+      "name": "Enchant Off-Hand: Healing",
+      "title": "Healing",
+      "group": "off_hand",
+      "family": "heal",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 125,
+      "stats": {
+        "healing_power": 6
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_mana_regeneration": {
+      "name": "Enchant Off-Hand: Mana Regeneration",
+      "title": "Mana Regeneration",
+      "group": "off_hand",
+      "family": "mp5",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 127,
+      "stats": {
+        "mp5": 1
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sagacity": {
+      "name": "Enchant Off-Hand: Sagacity",
+      "title": "Sagacity",
+      "group": "off_hand",
+      "family": "sagacity",
+      "tier": 2,
+      "rank": 1,
+      "level": 28,
+      "skill": 129,
+      "stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_greater_intellect": {
+      "name": "Enchant Off-Hand: Greater Intellect",
+      "title": "Greater Intellect",
+      "group": "off_hand",
+      "family": "int",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 174,
+      "stats": {
+        "intellect": 4
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_greater_spirit": {
+      "name": "Enchant Off-Hand: Greater Spirit",
+      "title": "Greater Spirit",
+      "group": "off_hand",
+      "family": "spi",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 176,
+      "stats": {
+        "spirit": 4
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_greater_spell_power": {
+      "name": "Enchant Off-Hand: Greater Spell Power",
+      "title": "Greater Spell Power",
+      "group": "off_hand",
+      "family": "sp",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 178,
+      "stats": {
+        "spell_power": 6
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_greater_healing": {
+      "name": "Enchant Off-Hand: Greater Healing",
+      "title": "Greater Healing",
+      "group": "off_hand",
+      "family": "heal",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 180,
+      "stats": {
+        "healing_power": 9
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_greater_mana_regeneration": {
+      "name": "Enchant Off-Hand: Greater Mana Regeneration",
+      "title": "Greater Mana Regeneration",
+      "group": "off_hand",
+      "family": "mp5",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 182,
+      "stats": {
+        "mp5": 2
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_greater_sagacity": {
+      "name": "Enchant Off-Hand: Greater Sagacity",
+      "title": "Greater Sagacity",
+      "group": "off_hand",
+      "family": "sagacity",
+      "tier": 3,
+      "rank": 1,
+      "level": 38,
+      "skill": 184,
+      "stats": {
+        "intellect": 2,
+        "spirit": 2
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_superior_intellect": {
+      "name": "Enchant Off-Hand: Superior Intellect",
+      "title": "Superior Intellect",
+      "group": "off_hand",
+      "family": "int",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 229,
+      "stats": {
+        "intellect": 5
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_superior_spirit": {
+      "name": "Enchant Off-Hand: Superior Spirit",
+      "title": "Superior Spirit",
+      "group": "off_hand",
+      "family": "spi",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 231,
+      "stats": {
+        "spirit": 5
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_superior_spell_power": {
+      "name": "Enchant Off-Hand: Superior Spell Power",
+      "title": "Superior Spell Power",
+      "group": "off_hand",
+      "family": "sp",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 233,
+      "stats": {
+        "spell_power": 8
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_superior_healing": {
+      "name": "Enchant Off-Hand: Superior Healing",
+      "title": "Superior Healing",
+      "group": "off_hand",
+      "family": "heal",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 235,
+      "stats": {
+        "healing_power": 11
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_superior_mana_regeneration": {
+      "name": "Enchant Off-Hand: Superior Mana Regeneration",
+      "title": "Superior Mana Regeneration",
+      "group": "off_hand",
+      "family": "mp5",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 237,
+      "stats": {
+        "mp5": 2
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_superior_sagacity": {
+      "name": "Enchant Off-Hand: Superior Sagacity",
+      "title": "Superior Sagacity",
+      "group": "off_hand",
+      "family": "sagacity",
+      "tier": 4,
+      "rank": 1,
+      "level": 48,
+      "skill": 239,
+      "stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_major_intellect": {
+      "name": "Enchant Off-Hand: Major Intellect",
+      "title": "Major Intellect",
+      "group": "off_hand",
+      "family": "int",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 284,
+      "stats": {
+        "intellect": 7
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_major_spirit": {
+      "name": "Enchant Off-Hand: Major Spirit",
+      "title": "Major Spirit",
+      "group": "off_hand",
+      "family": "spi",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 286,
+      "stats": {
+        "spirit": 7
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_major_spell_power": {
+      "name": "Enchant Off-Hand: Major Spell Power",
+      "title": "Major Spell Power",
+      "group": "off_hand",
+      "family": "sp",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 288,
+      "stats": {
+        "spell_power": 10
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_major_healing": {
+      "name": "Enchant Off-Hand: Major Healing",
+      "title": "Major Healing",
+      "group": "off_hand",
+      "family": "heal",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 290,
+      "stats": {
+        "healing_power": 13
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_major_mana_regeneration": {
+      "name": "Enchant Off-Hand: Major Mana Regeneration",
+      "title": "Major Mana Regeneration",
+      "group": "off_hand",
+      "family": "mp5",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 292,
+      "stats": {
+        "mp5": 3
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_major_sagacity": {
+      "name": "Enchant Off-Hand: Major Sagacity",
+      "title": "Major Sagacity",
+      "group": "off_hand",
+      "family": "sagacity",
+      "tier": 5,
+      "rank": 1,
+      "level": 58,
+      "skill": 294,
+      "stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "hybrid": true
+    },
+    "enchant_off_hand_sovereign_intellect": {
+      "name": "Enchant Off-Hand: Sovereign Intellect",
+      "title": "Sovereign Intellect",
+      "group": "off_hand",
+      "family": "int",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 305,
+      "stats": {
+        "intellect": 7
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sovereign_spirit": {
+      "name": "Enchant Off-Hand: Sovereign Spirit",
+      "title": "Sovereign Spirit",
+      "group": "off_hand",
+      "family": "spi",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 307,
+      "stats": {
+        "spirit": 7
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sovereign_spell_power": {
+      "name": "Enchant Off-Hand: Sovereign Spell Power",
+      "title": "Sovereign Spell Power",
+      "group": "off_hand",
+      "family": "sp",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 309,
+      "stats": {
+        "spell_power": 10
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sovereign_healing": {
+      "name": "Enchant Off-Hand: Sovereign Healing",
+      "title": "Sovereign Healing",
+      "group": "off_hand",
+      "family": "heal",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 311,
+      "stats": {
+        "healing_power": 13
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sovereign_mana_regeneration": {
+      "name": "Enchant Off-Hand: Sovereign Mana Regeneration",
+      "title": "Sovereign Mana Regeneration",
+      "group": "off_hand",
+      "family": "mp5",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 313,
+      "stats": {
+        "mp5": 3
+      },
+      "hybrid": false
+    },
+    "enchant_off_hand_sovereign_sagacity": {
+      "name": "Enchant Off-Hand: Sovereign Sagacity",
+      "title": "Sovereign Sagacity",
+      "group": "off_hand",
+      "family": "sagacity",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 315,
+      "stats": {
+        "intellect": 3,
+        "spirit": 3
+      },
+      "hybrid": true
+    },
+    "enchant_shield_sovereign_stamina": {
+      "name": "Enchant Shield: Sovereign Stamina",
+      "title": "Sovereign Stamina",
+      "group": "shield",
+      "family": "sta",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 305,
+      "stats": {
+        "stamina": 8
+      },
+      "hybrid": false
+    },
+    "enchant_shield_sovereign_blocking": {
+      "name": "Enchant Shield: Sovereign Blocking",
+      "title": "Sovereign Blocking",
+      "group": "shield",
+      "family": "block",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 307,
+      "stats": {
+        "block_value": 16
+      },
+      "hybrid": false
+    },
+    "enchant_shield_sovereign_warding": {
+      "name": "Enchant Shield: Sovereign Warding",
+      "title": "Sovereign Warding",
+      "group": "shield",
+      "family": "warding",
+      "tier": 6,
+      "rank": 1,
+      "level": 60,
+      "skill": 309,
+      "stats": {
+        "stamina": 5,
+        "armor": 16
+      },
+      "hybrid": true
+    },
+    "enchant_weapon_greater_fiery": {
+      "name": "Enchant Weapon: Greater Fiery Weapon",
+      "title": "Greater Fiery Weapon",
+      "group": "weapon",
+      "family": "greater_fiery",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 306,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 0,
+        "damage_flat": 75,
+        "school": "fire",
+        "describe": "Your attacks have a chance to burn the target for 75 fire damage."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_bladesong": {
+      "name": "Enchant Weapon: Greater Bladesong",
+      "title": "Greater Bladesong",
+      "group": "weapon",
+      "family": "greater_bladesong",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 308,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 15,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_greater_bladesong",
+          "name": "Greater Bladesong",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "spell_power": 50
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to grant 50 spell power for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_spellblade": {
+      "name": "Enchant Weapon: Greater Spellblade",
+      "title": "Greater Spellblade",
+      "group": "weapon",
+      "family": "greater_spellblade",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 310,
+      "stats": {},
+      "proc": {
+        "trigger": "on_damage_cast",
+        "chance": 15,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_greater_spellblade",
+          "name": "Greater Spellblade",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "attack_power": 100
+          },
+          "on_target": false
+        },
+        "describe": "Your damaging spells have a chance to grant 100 attack power for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_lifestealing": {
+      "name": "Enchant Weapon: Greater Lifestealing",
+      "title": "Greater Lifestealing",
+      "group": "weapon",
+      "family": "greater_lifestealing",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 312,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 0,
+        "damage_flat": 55,
+        "school": "shadow",
+        "heal_flat": 55,
+        "describe": "Your attacks have a chance to steal 55 health from the target."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_spellsurge": {
+      "name": "Enchant Weapon: Greater Spellsurge",
+      "title": "Greater Spellsurge",
+      "group": "weapon",
+      "family": "greater_spellsurge",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 314,
+      "stats": {},
+      "proc": {
+        "trigger": "on_cast",
+        "chance": 10,
+        "icd": 3,
+        "grant_resource": {
+          "resource": "mana",
+          "amount": 100
+        },
+        "describe": "Your spells have a chance to give you back 100 mana."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_battlemaster": {
+      "name": "Enchant Weapon: Greater Battlemaster",
+      "title": "Greater Battlemaster",
+      "group": "weapon",
+      "family": "greater_battlemaster",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 316,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 10,
+        "icd": 2,
+        "heal_flat": 100,
+        "describe": "Your attacks have a chance to heal you for 100."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_mongoose": {
+      "name": "Enchant Weapon: Mongoose",
+      "title": "Mongoose",
+      "group": "weapon",
+      "family": "mongoose",
+      "tier": 5,
+      "rank": 0,
+      "level": 58,
+      "skill": 286,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_mongoose",
+          "name": "Lightning Speed",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": 60,
+            "haste": 15
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to grant 60 Agility and a little haste for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_lifeward": {
+      "name": "Enchant Weapon: Lifeward",
+      "title": "Lifeward",
+      "group": "weapon",
+      "family": "lifeward",
+      "tier": 5,
+      "rank": 0,
+      "level": 58,
+      "skill": 288,
+      "stats": {},
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 3,
+        "smart_heal_pct": 25,
+        "describe": "Your heals have a chance to send a quarter as much again to your most wounded ally."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_guardian": {
+      "name": "Enchant Weapon: Guardian",
+      "title": "Guardian",
+      "group": "weapon",
+      "family": "guardian",
+      "tier": 5,
+      "rank": 0,
+      "level": 58,
+      "skill": 289,
+      "stats": {},
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "ench_guardian",
+          "name": "Guardian",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor_pct": 10
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to raise your armour by 10% for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_crusader": {
+      "name": "Enchant Weapon: Greater Crusader",
+      "title": "Greater Crusader",
+      "group": "weapon",
+      "family": "greater_crusader",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 318,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 2,
+        "apply_effect": {
+          "effect_id": "ench_greater_crusader",
+          "name": "Greater Holy Strength",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "strength": 100
+          },
+          "on_target": false
+        },
+        "heal_flat": 70,
+        "describe": "Your attacks have a chance to heal you for 70 and grant 100 Strength for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_mongoose": {
+      "name": "Enchant Weapon: Greater Mongoose",
+      "title": "Greater Mongoose",
+      "group": "weapon",
+      "family": "greater_mongoose",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 320,
+      "stats": {},
+      "proc": {
+        "trigger": "on_weapon_swing",
+        "chance": 12,
+        "icd": 3,
+        "apply_effect": {
+          "effect_id": "ench_greater_mongoose",
+          "name": "Greater Lightning Speed",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "agility": 100,
+            "haste": 25
+          },
+          "on_target": false
+        },
+        "describe": "Your attacks have a chance to grant 100 Agility and some haste for 3 turns."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_lifeward": {
+      "name": "Enchant Weapon: Greater Lifeward",
+      "title": "Greater Lifeward",
+      "group": "weapon",
+      "family": "greater_lifeward",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 321,
+      "stats": {},
+      "proc": {
+        "trigger": "on_heal_cast",
+        "chance": 12,
+        "icd": 3,
+        "smart_heal_pct": 40,
+        "describe": "Your heals have a chance to send 40% as much again to your most wounded ally."
+      },
+      "hybrid": false
+    },
+    "enchant_weapon_greater_guardian": {
+      "name": "Enchant Weapon: Greater Guardian",
+      "title": "Greater Guardian",
+      "group": "weapon",
+      "family": "greater_guardian",
+      "tier": 6,
+      "rank": 0,
+      "level": 60,
+      "skill": 322,
+      "stats": {},
+      "proc": {
+        "trigger": "on_damage_taken",
+        "chance": 10,
+        "icd": 4,
+        "apply_effect": {
+          "effect_id": "ench_greater_guardian",
+          "name": "Greater Guardian",
+          "effect_type": "buff",
+          "duration": 3,
+          "stat_mods": {
+            "armor_pct": 18
+          },
+          "on_target": false
+        },
+        "describe": "When you're struck, you have a chance to raise your armour by 18% for 3 turns."
+      },
+      "hybrid": false
     }
   },
   "disenchant": [
