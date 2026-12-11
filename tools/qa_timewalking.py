@@ -116,6 +116,23 @@ def findings():
             bad.append(f"day {d}: the board shows {sorted(shown)}, the doors open {sorted(want)}")
     if rows and not all(o.get("timewalk") for q in rows for o in q["objectives"]):
         bad.append("a timewalking daily would count off a run that isn't timewalking")
+    # the door offers Timewalking only to a leader holding that run's notice (Kyle, 11 Dec 2026: "Time walking only is
+    # given as a choice if you have the quest"), and the board says its daily is once a day
+    from types import SimpleNamespace
+    from world.quest import QuestStatus
+    run = T.todays(3)[0]
+    clock = 3 * T.DAY_HOURS + 1
+    lead = SimpleNamespace(level=60)
+    notice = SimpleNamespace(callboard={"tab": "timewalk", "dungeon": run}, status=QuestStatus.ACTIVE)
+    other = SimpleNamespace(callboard={"tab": "timewalk", "dungeon": "Somewhere Else"}, status=QuestStatus.ACTIVE)
+    if T.offers(run, lead, clock, qm=SimpleNamespace(quests={})):
+        bad.append(f"the door offers Timewalking at {run} without its notice")
+    if T.offers(run, lead, clock, qm=SimpleNamespace(quests={"x": other})):
+        bad.append(f"another run's notice opens Timewalking at {run}")
+    if not T.offers(run, lead, clock, qm=SimpleNamespace(quests={"x": notice})):
+        bad.append(f"holding {run}'s notice doesn't open Timewalking at its door")
+    if CB.repeats("timewalk") != 1:
+        bad.append("the board says a timewalking daily can be done more than once a day")
     return bad
 
 

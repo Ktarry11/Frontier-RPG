@@ -120,10 +120,30 @@ def _members(party):
     return out
 
 
-def offers(dest_zone, leader, clock):
-    """True when a timewalking run of dest_zone is open today to this leader."""
+def offers(dest_zone, leader, clock, qm=None):
+    """True when a timewalking run of dest_zone is open today to this leader: it's one of today's runs, the leader is
+    60, and the leader holds the board's timewalking notice for it (Kyle, 11 Dec 2026: "Time walking only is given as
+    a choice if you have the quest")."""
     return (dest_zone in pool() and dest_zone in todays(day_of(clock))
-            and (getattr(leader, "level", 0) or 0) >= OPEN_LEVEL)
+            and (getattr(leader, "level", 0) or 0) >= OPEN_LEVEL and holds_notice(dest_zone, qm))
+
+
+def holds_notice(dest_zone, qm=None):
+    """True when the quest log holds an unfinished callboard timewalking notice for this dungeon."""
+    try:
+        if qm is None:
+            from world.quest_manager import get_quest_manager
+            qm = get_quest_manager()
+        from world import callboard
+        from world.quest import QuestStatus
+    except Exception:
+        return False
+    for q in (getattr(qm, "quests", {}) or {}).values():
+        cb = callboard.info(q)
+        if (cb and cb.get("tab") == "timewalk" and cb.get("dungeon") == dest_zone
+                and q.status == QuestStatus.ACTIVE):
+            return True
+    return False
 
 
 def locked_today(run, clock, tm=None):
