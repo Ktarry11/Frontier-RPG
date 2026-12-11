@@ -5744,11 +5744,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 14
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 38,
-        "crit_chance_physical": 14
+        "attack_power": 29,
+        "crit_chance_physical": 11
       },
       "armor_value": 0,
       "required_level": 60,
@@ -5768,11 +5768,11 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "spirit": 23,
-        "intellect": 23
+        "spirit": 20,
+        "intellect": 20
       },
       "secondary_stats": {
-        "healing_power": 62
+        "healing_power": 54
       },
       "armor_value": 139,
       "required_level": 60,
@@ -5792,11 +5792,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 27,
-        "stamina": 15
+        "strength": 22,
+        "stamina": 12
       },
       "secondary_stats": {
-        "attack_power": 70
+        "attack_power": 57
       },
       "armor_value": 446,
       "required_level": 60,
@@ -5816,11 +5816,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 16
+        "agility": 12
       },
       "secondary_stats": {
-        "attack_power": 43,
-        "crit_chance_physical": 16
+        "attack_power": 32,
+        "crit_chance_physical": 12
       },
       "armor_value": 193,
       "required_level": 60,
@@ -5840,11 +5840,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 20,
-        "stamina": 16
+        "agility": 16,
+        "stamina": 13
       },
       "secondary_stats": {
-        "attack_power": 59
+        "attack_power": 48
       },
       "armor_value": 236,
       "required_level": 60,
@@ -5864,10 +5864,10 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 16
+        "intellect": 11
       },
       "secondary_stats": {
-        "healing_power": 75
+        "healing_power": 50
       },
       "armor_value": 309,
       "required_level": 60,
@@ -5911,51 +5911,23 @@
       "weapon_type": "dagger",
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 24
+        "agility": 28,
+        "stamina": 16
       },
       "secondary_stats": {
-        "attack_power": 65,
-        "hit_rating": 24
+        "attack_power": 73
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 375000,
       "flavor_text": "A diver's short blade with a pearl in the pommel. She's opened ten thousand clams with it and never once cut a pearl.",
-      "identity": "assassin",
+      "identity": "agility",
       "icon_id": "gear_epic_dagger_2",
       "weapon_damage_min": 208,
       "weapon_damage_max": 282,
       "attack_speed": 1.9,
       "block_value": 0,
       "price": 3000000,
-      "faction": "deepcallers"
-    },
-    "dc_brass_salvage_gaff": {
-      "name": "Brass Salvage Gaff",
-      "slot": "main_hand",
-      "item_level": 68,
-      "rarity": "epic",
-      "armor_type": null,
-      "weapon_type": "polearm",
-      "stat_template": "str_physical",
-      "primary_stats": {
-        "strength": 28
-      },
-      "secondary_stats": {
-        "attack_power": 78,
-        "crit_chance_physical": 28
-      },
-      "armor_value": 0,
-      "required_level": 60,
-      "sell_price": 387500,
-      "flavor_text": "A long brass gaff for hooking wreckage out of the holds. It works on other things just as well.",
-      "identity": "strength_crit",
-      "icon_id": "gear_epic_polearm_2",
-      "weapon_damage_min": 281,
-      "weapon_damage_max": 381,
-      "attack_speed": 3.4,
-      "block_value": 0,
-      "price": 3100000,
       "faction": "deepcallers"
     },
     "dc_tide_speakers_conch": {
@@ -5967,17 +5939,17 @@
       "weapon_type": "tome",
       "stat_template": "spi_healer",
       "primary_stats": {
-        "intellect": 22,
-        "spirit": 17
+        "intellect": 19
       },
       "secondary_stats": {
-        "healing_power": 95
+        "healing_power": 68,
+        "mp5": 4
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 362500,
       "flavor_text": "Hold it to your ear and you'll hear the tide coming in, wherever you are.",
-      "identity": "high_healer",
+      "identity": "tide_healer",
       "icon_id": "gear_epic_tome_3",
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -5995,10 +5967,10 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 19
+        "intellect": 16
       },
       "secondary_stats": {
-        "spell_power": 43
+        "spell_power": 36
       },
       "armor_value": 0,
       "required_level": 60,
@@ -6018,10 +5990,10 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 31
+        "intellect": 26
       },
       "secondary_stats": {
-        "holy_spell_power": 84
+        "holy_spell_power": 72
       },
       "armor_value": 139,
       "required_level": 60,
@@ -6065,10 +6037,10 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 26
+        "intellect": 22
       },
       "secondary_stats": {
-        "arcane_spell_power": 71
+        "arcane_spell_power": 61
       },
       "armor_value": 118,
       "required_level": 60,
@@ -6088,10 +6060,10 @@
       "weapon_type": null,
       "stat_template": "int_caster",
       "primary_stats": {
-        "spirit": 21
+        "spirit": 18
       },
       "secondary_stats": {
-        "nature_spell_power": 58
+        "nature_spell_power": 50
       },
       "armor_value": 193,
       "required_level": 60,
@@ -6111,11 +6083,11 @@
       "weapon_type": null,
       "stat_template": "agi_int_hybrid",
       "primary_stats": {
-        "agility": 16,
-        "intellect": 13
+        "agility": 13,
+        "intellect": 11
       },
       "secondary_stats": {
-        "attack_power": 48
+        "attack_power": 39
       },
       "armor_value": 309,
       "required_level": 60,
@@ -6135,11 +6107,11 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 19,
-        "stamina": 11
+        "agility": 15,
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 47
+        "attack_power": 38
       },
       "armor_value": 193,
       "required_level": 60,
@@ -6157,19 +6129,19 @@
       "rarity": "epic",
       "armor_type": null,
       "weapon_type": "polearm",
-      "stat_template": "str_physical",
+      "stat_template": "agi_physical",
       "primary_stats": {
-        "strength": 28
+        "agility": 78,
+        "stamina": 64
       },
       "secondary_stats": {
-        "attack_power": 78,
-        "hit_rating": 28
+        "attack_power": 85
       },
       "armor_value": 0,
       "required_level": 60,
       "sell_price": 387500,
       "flavor_text": "Long, pale and patient. The wardens train for a century before they're trusted to carry one.",
-      "identity": "strength_hit",
+      "identity": "agility",
       "icon_id": "gear_epic_polearm_3",
       "weapon_damage_min": 281,
       "weapon_damage_max": 381,
@@ -6187,11 +6159,11 @@
       "weapon_type": "mace_1h",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 19
+        "intellect": 16
       },
       "secondary_stats": {
-        "spell_power": 72,
-        "spell_hit_rating": 28
+        "spell_power": 60,
+        "spell_hit_rating": 23
       },
       "armor_value": 0,
       "required_level": 60,
@@ -6215,11 +6187,11 @@
       "weapon_type": "wand",
       "stat_template": "int_caster",
       "primary_stats": {
-        "intellect": 14
+        "intellect": 12
       },
       "secondary_stats": {
-        "arcane_spell_power": 62,
-        "crit_chance_spell": 21
+        "arcane_spell_power": 52,
+        "crit_chance_spell": 18
       },
       "armor_value": 0,
       "required_level": 60,
@@ -6233,6 +6205,34 @@
       "block_value": 0,
       "price": 2800000,
       "faction": "oaren"
+    },
+    "dc_brass_salvage_hook": {
+      "name": "Brass Salvage Hook",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": null,
+      "weapon_type": "axe_1h",
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 28
+      },
+      "secondary_stats": {
+        "attack_power": 76,
+        "haste": 24
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 387500,
+      "flavor_text": "A heavy brass hook for dragging wreckage out of the holds. It works on other things just as well.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_axe_1h_2",
+      "weapon_damage_min": 208,
+      "weapon_damage_max": 282,
+      "attack_speed": 2.7,
+      "block_value": 0,
+      "price": 3100000,
+      "faction": "deepcallers"
     }
   }
 }
