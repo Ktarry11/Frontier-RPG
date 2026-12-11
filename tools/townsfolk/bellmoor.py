@@ -4,8 +4,9 @@ claude/underwater_zone_brief.md, the finishing list's step 3).
 Kyle, 10 Dec 2026: "underwater towns are mostly all Oaren people. Some surface dwellers are allowed down there but very
 few". So the crowd is Oaren, with a handful of Deepcallers who moored their bells here as guests: a goblin riveter in
 Fizzik's workshop, an Earthborn welder, and two of the Leeward Star's castaways in their hull. The Oaren speak in light,
-so what they say is what their light says, the way the surface folk have learned to read it. None of them gives a
-quest, sells or trains. The Earthborn carry "_earth" in the id.
+so what they say is what their light says, the way the surface folk have learned to read it. None of them sells or
+trains. Since the second tide (11 Dec 2026) eight of them give quests (tools/sea_kelp_quests.py), so seven more live
+here to keep the town full. The Earthborn carry "_earth" in the id.
 """
 M, F = "male", "female"
 
@@ -77,4 +78,26 @@ PEOPLE = [
     ("bm_tf_oaren_greeter", "Greeter at the Strand", "oaren", M, "The Landing Strand",
      "Everyone who comes up the strand gets greeted, whatever they are. It's an old rule, older than the town, and "
      "it's kept us company for a very long time."),
+    # ---- the second tide's seven (11 Dec 2026): the town stays full with eight of its people giving quests
+    ("bm_tf_oaren_mat_mender", "Mat-Mender", "oaren", F, "The Weavers' Mat",
+     "The young ones walk across the mats like they're running from something, and the mats remember every step. I "
+     "follow them round with a needle of bone and mend whatever they've hurried over."),
+    ("bm_tf_oaren_dozing_elder", "Dozing Elder", "oaren", M, "The Lightwell",
+     "I'm not asleep, I'm thinking slowly, which looks the same from outside. The young ones say I snore in light, "
+     "and I say they should be so lucky."),
+    ("bm_tf_oaren_bell_polisher", "Bell-Polisher", "oaren", M, "The Mooring",
+     "The goblins never polish their bells, so I do it for them at night. They think the sea keeps them shiny, and "
+     "I'm not going to tell them otherwise."),
+    ("bm_tf_oaren_frond_child", "Frond-Child", "oaren", M, "The Weavers' Mat",
+     "Glimmer says she's the brightest in Bellmoor, but I can glow green and she can't. Watch, I'm doing it now. "
+     "I'm doing it now as hard as I can."),
+    ("bm_tf_oaren_market_crier", "Market-Crier", "oaren", F, "The Light Market",
+     "I glow the prices across the market so everyone can see them at once. The goblin trader stands next to me and "
+     "shouts his, and between us nobody can hear themselves think."),
+    ("bm_tf_oaren_raft_tender", "Raft-Tender", "oaren", F, "The Castaways' Raft",
+     "The surface folk's hull leaks a little every night, and I seal it with resin while they sleep. They don't know "
+     "I do it, and they're happier not knowing their home's held together by a stranger."),
+    ("bm_tf_earth_deckhand", "Moana Tuilagi", "human", F, "The Landing Strand",
+     "I was the Leeward Star's youngest deckhand, and now I run the supply strand with the goblins. They go too fast "
+     "and I go too slow, and somehow the crates still get here."),
 ]
