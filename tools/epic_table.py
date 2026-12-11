@@ -858,9 +858,37 @@ MIX = {
     "Nightstalker's Recurve": {"agility": 9, "stamina": 5, "hit_rating": 5},                       # Hunter
     "Felhide Cowl": {"agility": 9, "intellect": 7, "stamina": 8},                                   # Felsworn
     "Idol of the Glade": {"spirit": 12, "intellect": 10, "healing_power": 16},                      # Resto Druid
+    # INCOHERENT LINES FIXED (11 Dec 2026, the world epics pass; Kyle: "general epics should feel different and fun"):
+    # the generator rolled lines no spec wants from these templates, a healer staff with only Spirit, a plate chest
+    # with only Intellect, strength beside spirit, agility beside spirit. Each now has a line that fits its template.
+    "Scavenger's Honest Grip": {"agility": 10, "attack_power": 12, "crit_chance_physical": 5},
+    "Ashwood Bindings": {"intellect": 8, "spirit": 6, "healing_power": 12},
+    "Gutripper": {"agility": 15, "attack_power": 18, "crit_chance_physical": 6},
+    "Sandstride Boots": {"intellect": 10, "spirit": 8, "healing_power": 16},
+    "Bracers of the Deadwind Watch": {"agility": 18, "attack_power": 20, "hit_rating": 6},
+    "Girdle of the Moonglade Wakened": {"intellect": 12, "spirit": 10, "healing_power": 20},
+    "Mace of the Tempest Priest": {"intellect": 12, "spirit": 10, "healing_power": 30},
+    "Treads of the Starfall": {"strength": 14, "intellect": 10, "stamina": 12},
+    "Requiem": {"intellect": 22, "spirit": 18, "healing_power": 60},
+    "The Highland Gavel": {"strength": 10, "intellect": 8, "stamina": 9},
+    "Vestments of the Final Dawn": {"intellect": 24, "stamina": 14, "spell_power": 30},
+    "Vambraces of the Laid-On Hand": {"intellect": 14, "spirit": 8, "healing_power": 26},
+    "Pauldrons of the Updraft": {"agility": 18, "intellect": 14, "attack_power": 20},
+    "Shoulders of the Cistern": {"agility": 16, "intellect": 12, "attack_power": 18},
+    "The Corrected Edition": {"strength": 16, "intellect": 12, "stamina": 14},
+    "The Unlisted Name": {"agility": 14, "intellect": 10, "attack_power": 16},
+    "The Deep Bloom's Root": {"intellect": 18, "spirit": 14, "healing_power": 44},
+    "The Scarlet Commander's Breastplate": {"strength": 20, "stamina": 16, "crit_chance_physical": 8},
+    "The Dry Well": {"intellect": 10, "spirit": 8, "healing_power": 18},
+    "Zhir'ak's Second Scythe": {"agility": 26, "attack_power": 30, "crit_chance_physical": 10},
+    "Heartplate of the First Warship": {"agility": 24, "intellect": 18, "attack_power": 26},
+    "Tidecrown of Zin-Azshari": {"agility": 24, "intellect": 18, "attack_power": 26},
+    "Sash of the Mesa Healer": {"intellect": 10, "spirit": 6, "healing_power": 18},
+    "Tidewrack Sandals": {"intellect": 10, "spirit": 8, "healing_power": 18},
 }
 
-#: Trinkets at 50 and up do something (Kyle, 10 Nov: "trinkets over 50+ WILL AND MUST start to actually do stuff").
+#: Trinkets at 50 and up do something (Kyle, 10 Nov: "trinkets over 50+ WILL AND MUST start to actually do stuff"), and
+#: since 11 Dec some of the other world epics too.
 NEW_PROCS = {
     # A miner's luck charm: slipping a blow in the dark is what it's for.
     "Talisman of the Black Strand": {
@@ -885,5 +913,47 @@ NEW_PROCS = {
         "apply_effect": {"effect_id": "glassmaw_crystal_skin", "name": "Crystal Skin", "effect_type": "buff",
                          "duration": 3, "stat_mods": {"armor": 450, "dodge_rating": 20}, "on_target": False},
         "describe": "When you are hit, you have a chance to gain 450 armour and 20 dodge rating for 3 turns.",
+    },
+    # THE WORLD EPICS PASS (11 Dec 2026; Kyle: "general epics should feel different and fun", "Not everything needs
+    # to be wild. But not everything needs to be a boring ass stat stick"): eight of the level 55-60 world epics that
+    # were plain stat lines get a proc that suits their stats, exact numbers, % chance and cooldown.
+    "Dawnbreaker": {
+        "trigger": "on_crit", "chance": 15, "icd": 3, "damage_flat": 120, "school": "holy",
+        "describe": "Your critical strikes have a chance to Break the Dawn for 120 holy damage.",
+    },
+    "Rimefang": {
+        "trigger": "on_weapon_swing", "chance": 10, "icd": 0, "damage_flat": 70, "school": "frost",
+        "describe": "Your attacks have a chance to Rimebite for 70 frost damage.",
+    },
+    "Requiem": {
+        "trigger": "on_heal_cast", "chance": 10, "icd": 5, "smart_heal_pct": 30,
+        "describe": "Your heals have a chance to sing the Last Rites, sending 30% as much again to your most wounded "
+                    "ally.",
+    },
+    "Staff of the Bitter Reaches": {
+        "trigger": "on_damage_cast", "chance": 10, "icd": 3, "damage_flat": 90, "school": "frost",
+        "describe": "Your damaging spells have a chance to bring the Bitter Cold for 90 frost damage.",
+    },
+    "The Last Argument": {
+        "trigger": "on_crit", "chance": 15, "icd": 4,
+        "apply_effect": {"effect_id": "last_argument_word", "name": "The Final Word", "effect_type": "buff",
+                         "duration": 3, "stat_mods": {"attack_power": 120}, "on_target": False},
+        "describe": "Your critical strikes have a chance to have The Final Word: 120 attack power for 3 turns.",
+    },
+    "Bulwark of the Dead Sun": {
+        "trigger": "on_block", "chance": 15, "icd": 4,
+        "apply_effect": {"effect_id": "dead_sun_shelter", "name": "The Dead Sun's Shelter", "effect_type": "buff",
+                         "duration": 3, "stat_mods": {"armor_pct": 15}, "on_target": False},
+        "describe": "When you block, you have a chance to take The Dead Sun's Shelter: 15% more armour for 3 turns.",
+    },
+    "Quietwater Staff": {
+        "trigger": "on_heal_cast", "chance": 10, "icd": 4, "grant_resource": {"resource": "mana", "amount": 100},
+        "describe": "Your heals have a chance to draw on Still Water, restoring 100 mana.",
+    },
+    "Crown of the Fallen Kingdom": {
+        "trigger": "on_damage_cast", "chance": 8, "icd": 4,
+        "apply_effect": {"effect_id": "fallen_majesty", "name": "Fallen Majesty", "effect_type": "buff",
+                         "duration": 3, "stat_mods": {"spell_power": 80}, "on_target": False},
+        "describe": "Your damaging spells have a chance to grant Fallen Majesty: 80 spell power for 3 turns.",
     },
 }

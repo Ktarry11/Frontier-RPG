@@ -200,6 +200,9 @@ def main():
     # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
     from qa_boss_loot_spread import findings as spread_findings
     bad += [f"boss loot spread: {x}" for x in spread_findings()]
+    # The level 60 world epics (tools/qa_world_epics.py)
+    from qa_world_epics import findings as world_epic_findings
+    bad += [f"world epics: {x}" for x in world_epic_findings()]
     # Party feasts (tools/qa_party_feasts.py)
     from qa_party_feasts import findings as feast_findings
     bad += [f"party feasts: {x}" for x in feast_findings()]
