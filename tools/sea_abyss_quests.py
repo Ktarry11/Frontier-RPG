@@ -184,7 +184,7 @@ def build():
         "Dere are divers walkin' on da plains, mon, divers from Pearlwatch who went down years ago and never came "
         "up. Da whisper drowned dem and kept dem, and now dey walk da Sinkholes wit' deir knives still in deir "
         "hands. Nenek knew some of dem by name, and I've seen deir faces in da pictures on her wall. Dey can't rest, "
-        "and dey'll take anyone who comes near. Go to da "
+        "and dey'll take anyone who comes near. Swim south to da "
         "Sinkholes and put da Drowned Deepcallers to rest.",
         [k("Drowned Deepcaller", 8, PLAINS)],
         "Don't look at deir faces too long. Some of dem you might know from da pictures in Pearlwatch.",
@@ -208,7 +208,7 @@ def build():
         "Everything down here glows for a reason, to hunt or to hide or to find a mate. In the trench there are "
         "lights with no reason at all, no body under them, drifting and turning to follow you. I watched one lead a "
         "lanternfish off a ledge, and it didn't even eat it. That's not biology, and I don't have a word for what it "
-        "is. Go down into the trench and destroy the Whisper Wisps.",
+        "is. Go south and down into the trench, to the Descent, and destroy the Whisper Wisps.",
         [k("Whisper Wisp", 8, TRENCH)],
         "They'll try to lead you off the ledges. Keep your eyes on your feet.",
         "Gone, and the trench is darker for it, which is a strange thing to be glad of. I've started a new chapter "
@@ -226,7 +226,7 @@ def build():
     a(Q("db_up_from_below", "Up From Below", TIKKA, "Deepward",
         "Somet'ing's sendin' t'ings up da trench, mon. Little ones dat whisper, all mouths and arms, and big ones "
         "dat crawl up da ledges and pull divers off. Dey come from below da Whisperin' Ledges, and dey come more "
-        "every night. Da loa won't answer me down here, so I'm askin' you instead. Go down to da Whisperin' Ledges "
+        "every night. Da loa won't answer me down here, so I'm askin' you instead. Swim south, all da way down to da Whisperin' Ledges, "
         "and kill da Whisperspawn and da Trench Horrors.",
         [k("Whisperspawn", 8, TRENCH), k("Trench Horror", 4, TRENCH)],
         "Da horrors come up from under da ledges, so don't stand near da edge when you fight dem.",
@@ -235,8 +235,8 @@ def build():
     a(Q("db_kept", "Kept", TIKKA, "Thrallbreaker",
         "In da trench dere are more drowned, and dese ones are older, mon, much older dan Pearlwatch. Sailors, "
         "fishermen, folk from ships dat sank before anybody up dere was born. Da whisper kept dem all dis time, "
-        "walkin' up and down da ledges like dey're on watch. Dat's da cruelest t'ing I've ever seen. Go down da "
-        "trench and set da Drowned Thralls free.",
+        "walkin' up and down da ledges like dey're on watch. Dat's da cruelest t'ing I've ever seen. Go south, down da "
+        "trench to da Trench Mouth, and set da Drowned Thralls free.",
         [k("Drowned Thrall", 10, TRENCH)],
         "Dey don't feel pain no more, so don't wait for dem to fall, just keep swingin'.",
         "Free, every one of dem, after all dis time. I'll sing for dem tonight, de old way, even if da loa don't "

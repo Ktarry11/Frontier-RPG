@@ -265,7 +265,7 @@ def build():
         "They've pulled back behind the first trench, and none of them have come up the wall today. That's a good "
         "trade for a morning's work.", zone=MARCH, requires_quests=IN))
     a(Q("cw_the_eel_masters", "The Eel-Masters", JAHMU, "Eelbreaker",
-        "Da naga breed eels in pens on da west side of deir ground, and da eel-masters train dem wit' whips. Dey "
+        "Da naga breed eels in pens on da south side of deir ground, and da eel-masters train dem wit' whips. Dey "
         "grow 'em big and give 'em crowns of gold, and den dey set 'em on anyt'ing dey don't like. Dat's us, mon. "
         "Zabari says a troll who leaves da beasts alive and kills only da master is a fool. Go into da Spawning "
         "Pens and kill da Brine Court Eelmasters and da Crowned Eels.",
@@ -276,7 +276,7 @@ def build():
     a(Q("cw_the_tidecallers_song", "The Tidecallers' Song", JAHMU, "Songbreaker",
         "Da tidecallers sing on da Crowned Way every night, and it's da same song dat was in da shell. Da queen's "
         "words on top, and da whisper underneat'. Dey don't know what dey're singin', I t'ink, or dey wouldn't sing "
-        "it so loud. Dat song's callin' somet'ing, and I want it stopped. Go down da Crowned Way and kill da Brine "
+        "it so loud. Dat song's callin' somet'ing, and I want it stopped. Swim south to da Crowned Way and kill da Brine "
         "Court Tidecallers.",
         [k("Brine Court Tidecaller", 8, MARCH)],
         "Stop up your ears if dey start singin'. I mean it, mon.",
@@ -340,7 +340,7 @@ def build():
         "Every light in the sea means something, and our whole speech is built on knowing what. The pale things "
         "Jahmu's been hunting give off a light that means nothing, a slow grey pulse that isn't a word in any tongue "
         "we know. That frightens me more than teeth do. When it doesn't die with them, it can be held and studied. "
-        "Bring me Bleached Light from the Pallid Polyps, so I can learn what it's trying to say.",
+        "They grow on the Lightless Shelf, south-east of here. Bring me Bleached Light from the Pallid Polyps, so I can learn what it's trying to say.",
         [fetch("kcq_bleached_light", 5, "Bleached Light")],
         "It's not dangerous to carry, as far as I know. Don't stare into it for long, all the same.",
         "It's a pattern, and it repeats, and it isn't ours. Something taught the polyps to glow this way. I'll "

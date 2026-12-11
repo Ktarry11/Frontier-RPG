@@ -294,7 +294,7 @@ def build():
     a(Q("kf_murloc_weaving", "Murloc Weaving", WEAVER, "Weaver's",
         "Don't laugh, but the murlocs in the Tangle weave better than half the surface folk I've met. Their huts are "
         "knotted in a pattern we've never seen, tighter than ours, and it holds even when the current pulls. If I "
-        "could learn it, our mats would last twice as long. Rangi says you've been among them already. Bring me "
+        "could learn it, our mats would last twice as long. Rangi says you've been among them already. Their huts stand in the Sunshafts, south-east of here. Bring me "
         "pieces of Tangle Weave from the Kelpstrider Murlocs.",
         [fetch("kfq_tangle_weave", 6, "Tangle Weave")],
         "They carry scraps of it everywhere. I'm sure they won't miss a few, though they'll complain loudly.",
