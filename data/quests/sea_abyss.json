@@ -2121,6 +2121,1266 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_drawings_of_the_deep",
+      "title": "Drawings of the Deep",
+      "giver_npc_id": "lg_tf_earth_photographer",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I photographed the deep sea for a museum in Tokyo, and none of my cameras work down here. So I draw everything instead, and the Oaren glow at the drawings, which I've decided to take as praise. I've drawn Lastglow a hundred times, but I've never been out on the plains long enough to draw them properly. Would you go and look at the Vent Fields, the Rift and the Sinkholes for me, and remember them well? Come back and describe them, and I'll draw what you saw.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 124,
+          "target_y": 38,
+          "radius": 5,
+          "label": "Look hard at the Vent Fields"
+        },
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 84,
+          "target_y": 60,
+          "radius": 5,
+          "label": "Look hard at the Rift"
+        },
+        {
+          "type": "explore",
+          "target": "glow_plains",
+          "target_x": 84,
+          "target_y": 92,
+          "radius": 5,
+          "label": "Look hard at the Sinkholes"
+        }
+      ],
+      "accept_text": "Notice the colours first and the shapes after. Shapes I can guess, but I can't guess colours down here.",
+      "turn_in_text": "Orange vents in black smoke, a blue rift like a crack in glass, and sinkholes with nothing at the bottom. I've drawn all three, and I've put you in the corner of each one, small, for scale.",
+      "next_quest_id": "db_the_one_that_got_away",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sketcher's Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_19"
+        },
+        {
+          "name": "Sketcher's Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_17"
+        },
+        {
+          "name": "Sketcher's Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_06"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_one_that_got_away",
+      "title": "The One That Got Away",
+      "giver_npc_id": "lg_tf_earth_photographer",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I went out to draw the Rift myself, because your description made me brave, and a Gulper Eel came up out of the dark and swallowed my sketchbook whole. Not me, the sketchbook, which I'm told is lucky. Three months of drawings were in it, including the only good one of the Watchfire I've ever done. The Oaren say the gulpers keep what they swallow for a long while. Please go to the Rift, kill the Gulper Eels and see if one of them still has my sketchbook.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Gulper Eel",
+          "count": 8,
+          "zone": "glow_plains"
+        },
+        {
+          "type": "fetch",
+          "target": "kdq_sketchbook",
+          "count": 1,
+          "label": "Kenji's Sketchbook"
+        }
+      ],
+      "accept_text": "It's oilskin, so it'll have kept, probably. It's got a red cord round it, if that helps.",
+      "turn_in_text": "Every page is still there, and the Watchfire's the best it's ever been, because it's been inside an eel and come out again. I've drawn the eel too, the one that had it, and it looks very surprised.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "db_drawings_of_the_deep"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Sketchbound Cap",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 16,
+            "agility": 11
+          },
+          "secondary_stats": {
+            "dodge_rating": 8
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "bear",
+          "icon_id": "gear_inv_helmet_33"
+        },
+        {
+          "name": "Sketchbound Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 4
+          },
+          "secondary_stats": {
+            "healing_power": 23
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_jewelry_ring_24"
+        },
+        {
+          "name": "Sketchbound Gauntlets",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "str_int_hybrid",
+          "primary_stats": {
+            "strength": 8,
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "earthen",
+          "icon_id": "gear_inv_gauntlets_32"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_what_the_trench_hums",
+      "title": "What the Trench Hums",
+      "giver_npc_id": "lg_tf_goblin_listener",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Fizzik's mother sent me down to listen for leaks in the Last Bell, and now I listen to the trench instead. It hums all night, and I'm the only goblin who'll admit it. The hum's not the same everywhere, though. It's different on the Trench Lip, different on the Descent and different again on the Whispering Ledges, like three notes of the same song. Go and listen at each one for me, and tell me which is loudest.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 73,
+          "target_y": 12,
+          "radius": 5,
+          "label": "Listen on the Trench Lip"
+        },
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 64,
+          "target_y": 48,
+          "radius": 5,
+          "label": "Listen on the Descent"
+        },
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 73,
+          "target_y": 105,
+          "radius": 5,
+          "label": "Listen on the Whispering Ledges"
+        }
+      ],
+      "accept_text": "Don't hum back. I did that once, and I couldn't stop for a whole day.",
+      "turn_in_text": "Loudest on the ledges, quietest on the Lip, and the middle one changes when you're not looking at it. I've written it down. Fizzik's mother will think I've gone strange, and she's probably right.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Listener's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 26
+          },
+          "secondary_stats": {
+            "spell_power": 58
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_goldfeathered_01",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Listener's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_04"
+        },
+        {
+          "name": "Listener's Waistguard",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_32"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_an_arms_light",
+      "title": "An Arm's Light",
+      "giver_npc_id": "lg_tf_oaren_wounded_warden",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Something came up the trench last month and took my arm's light with it. The menders say it'll come back, and I've stopped believing them, but I'd like to know the thing that did it can't do it to anyone else. It was one of the Trench Horrors, from the Whispering Ledges, and they come up the trench in the dark when the vigil's thinnest. My spear arm doesn't work, so I can't go. Go down to the ledges and kill the horrors there for me.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Horror",
+          "count": 8,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "They reach for your light first. If you've got any to spare, keep it covered.",
+      "turn_in_text": "Something odd happened while you were down there, and I don't want to say it too loudly in case it stops. My arm's glowing again, just a little, at the fingertips. The menders are insufferable about it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Mender's Mantle",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_shoulder_28"
+        },
+        {
+          "name": "Mender's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "agility",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Mender's Vambraces",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "tank",
+          "icon_id": "gear_inv_bracer_09"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_count_goes_up",
+      "title": "The Count Goes Up",
+      "giver_npc_id": "lg_tf_oaren_counter",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I count the lights that move in the trench every night, and I carve the count on a shell. The count's gone up every year for nine years, and this year it's gone up faster. Most of the new lights are Whisper Wisps and Whisperspawn, coming up from below the ledges where nobody goes. I don't know what to do about the count except make it smaller. Go down into the trench and kill the wisps and the whisperspawn, so tonight's shell has a smaller number on it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisperspawn",
+          "count": 8,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "kill",
+          "target": "Whisper Wisp",
+          "count": 6,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "Count them as you go, if you like. I won't, because I've counted enough this year.",
+      "turn_in_text": "A smaller number than last night, for the first time in nine years. I've carved it very carefully. It'll go up again, but I've got one shell that went the other way, and I'll keep it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Counter's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 22,
+            "haste": 6
+          },
+          "armor_value": 285,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 33
+        },
+        {
+          "name": "Counter's Greaves",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_05"
+        },
+        {
+          "name": "Counter's Robe",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 12,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "healing_power": 30
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_chest_cloth_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_they_were_happy",
+      "title": "They Were Happy",
+      "giver_npc_id": "lg_tf_oaren_stone_reader",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "These old stones were laid by Oaren who lived down here before the vigil, and the carvings say they were happy. They don't say what happened next. The Drowned Thralls that climb up the trench carry carved stones like these, clutched against their chests, and nobody's ever taken one to see what it says. I'd like to read them. Go down to the trench, put the thralls to rest, and bring me the Carved Old Stones they carry.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Thrall",
+          "count": 8,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "fetch",
+          "target": "kdq_carved_stone",
+          "count": 5,
+          "label": "Carved Old Stones"
+        }
+      ],
+      "accept_text": "Don't drop them. They've been carried a long way by someone who couldn't let go.",
+      "turn_in_text": "They say the same as mine, that they were happy, over and over. Not one of them says what happened next. I think whoever carved them couldn't bear to.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Stonereader's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_14",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Stonereader's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_12"
+        },
+        {
+          "name": "Stonereader's Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_12"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_the_long_walk_down",
+      "title": "The Long Walk Down",
+      "giver_npc_id": "lg_tf_oaren_lamp_bearer",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I carry the watch-light's flame down to the trench's lip every night and back up every morning. It's a long walk in the dark, and I sing the whole way. This month the Trench Hagfish have taken to waiting on the Lip for whatever comes down with a light, and twice now they've nearly had the flame out of my hands. If the flame goes out, the vigil goes blind for a night. Go down ahead of me, clear the hagfish off the Lip, and wait there till you see me coming.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Hagfish",
+          "count": 8,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 73,
+          "target_y": 12,
+          "radius": 5,
+          "label": "Wait for the lamp-bearer on the Trench Lip"
+        }
+      ],
+      "accept_text": "You'll hear me before you see me. I sing badly, but I sing loudly.",
+      "turn_in_text": "Down and back up with the flame still burning, and not a single hagfish. I sang you a verse on the way, a rude one, and I hope you didn't understand it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lampwalker's Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_spear_05",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.2,
+          "block_value": 0
+        },
+        {
+          "name": "Lampwalker's Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_50"
+        },
+        {
+          "name": "Lampwalker's Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_21"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_relieve_the_vigil",
+      "title": "Relieve the Vigil",
+      "giver_npc_id": "lg_vigil_warden",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The vigil holds the trench in shifts, a month at a time, and the wardens on the Ghost's Hollow watch have had a long one. The Whisper Wisps gather in the Hollow whenever the Ghost is away, and they drift up toward the wardens' lights and drink them dim. A warden with a dim light can't see what's coming. I'd like to send a fresh watch down, but first the Hollow needs clearing. Go down and kill the wisps, so the new watch starts bright.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisper Wisp",
+          "count": 10,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "If the motes go dark all at once, it's the Ghost coming home. Leave the Hollow when they do.",
+      "turn_in_text": "The fresh watch went down bright and came back up brighter. The old watch is asleep in the Wardens' Hall, every one of them, and I'm letting them stay that way.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Vigilant Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_wolf"
+        },
+        {
+          "name": "Vigilant Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_02"
+        },
+        {
+          "name": "Vigilant Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_pressing_from_below",
+      "title": "Pressing From Below",
+      "giver_npc_id": "lg_ward_keeper",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "These pearls circling me hold the watch-light's ward, and I've held it for two hundred years without a break. Something presses on it from below, harder every month, and when the Whisperspawn gather on the Whispering Ledges, the pressing gets worse. I can feel them leaning on it like a crowd against a door. I won't let go, but I'd like to breathe easier. Go down to the ledges and scatter the Whisperspawn.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisperspawn",
+          "count": 10,
+          "zone": "lantern_trench"
+        }
+      ],
+      "accept_text": "Don't stand in the middle of the ledges. That's where the ward feels thinnest, and they know it.",
+      "turn_in_text": "The pressure eased the moment you started, and I took my first deep breath in a month. It's still there, underneath, but it's leaning a little less. I'll take that.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Wardholder's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_10",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.7,
+          "block_value": 0
+        },
+        {
+          "name": "Wardholder's Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_06"
+        },
+        {
+          "name": "Wardholder's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_21"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_a_gift_for_the_guests",
+      "title": "A Gift for the Guests",
+      "giver_npc_id": "lg_guest_keeper",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Two surface folk keep the vigil with us on the Guest Stones, and they don't have to. Kenji draws, and Vex listens, and neither of them has a light of their own, so they sit in the dark when the Watchfire's low. I'd like to give them each a light to keep, and a host shouldn't give a gift that cost nothing. The Abyssal Lanternfish on the plains carry little lamps that glow for a month. Bring me A Soft Light from each of several lanternfish, and I'll make the gift.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Abyssal Lanternfish",
+          "count": 6,
+          "zone": "glow_plains"
+        },
+        {
+          "type": "fetch",
+          "target": "kdq_soft_light",
+          "count": 4,
+          "label": "Soft Lights from the lanternfish"
+        }
+      ],
+      "accept_text": "The gold ones are the kindest. The white ones are bright, but they're not kind.",
+      "turn_in_text": "Kenji cried, a little, and drew his light straight away. Vex held his to his ear, which I didn't understand, and said it was quieter than the trench. They're both sitting in the light now.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Host's Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate02"
+        },
+        {
+          "name": "Host's Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_03"
+        },
+        {
+          "name": "Host's Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_names_nobody_remembers",
+      "title": "Names Nobody Remembers",
+      "giver_npc_id": "lg_mourner",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "We grieve the ones the deep took, and lately we've begun to grieve your people too. The Drowned Deepcallers in the Sinkholes were divers once, from the surface, and they came down here looking for something and stayed. Nobody in Lastglow knew their names, so nobody mourned them, and that's a sad thing to have happened twice. I can't give them names, but I can give them rest. Go to the Sinkholes and lay the drowned Deepcallers to rest.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Deepcaller",
+          "count": 10,
+          "zone": "glow_plains"
+        }
+      ],
+      "accept_text": "Be still for a moment after each one. That's what we'd do, if we could go there ourselves.",
+      "turn_in_text": "I dimmed my light for each of them on the Steps tonight, one at a time. It took a long while, and it was worth it. Somebody's mourned them now, even if it's only us.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Mourner's Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_05",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Mourner's Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_39"
+        },
+        {
+          "name": "Mourner's Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_10"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "db_still_quiet",
+      "title": "Still Quiet",
+      "giver_npc_id": "lg_door_keeper",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every season I ask someone to go down to the Lantern Floor and tell me whether the door is still quiet. It's been quiet for longer than Lastglow has stood, and I've asked every season all the same. The Drowned Thralls wander the Floor these days, more than there used to be, and they gather close to the door as if they're waiting for it. I'd like them gone from it. Go down to the Floor, put the thralls there to rest, and listen at the door before you come back.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Thrall",
+          "count": 6,
+          "zone": "lantern_trench"
+        },
+        {
+          "type": "explore",
+          "target": "lantern_trench",
+          "target_x": 70,
+          "target_y": 136,
+          "radius": 5,
+          "label": "Listen at the sealed door"
+        }
+      ],
+      "accept_text": "You're only to listen. If you knock, I'll know, and so will whatever's behind it.",
+      "turn_in_text": "It's still quiet, then. You said it the way I hoped you would, and I'll carve it on the season's shell. The thralls will come back, but the door is quiet, and that's what matters to me.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Doorwarden's Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_01",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.9,
+          "block_value": 0
+        },
+        {
+          "name": "Doorwarden's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_13"
+        },
+        {
+          "name": "Doorwarden's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kdq_come_home",
+      "title": "Come Home",
+      "giver_npc_id": "item:kdq_engraved_ring",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The ring is old silver, black with tarnish, and it fits a big hand. Inside the band someone has engraved To Tomas, come home, and signed it with a single letter. Whoever Tomas was, he wore it all the way down to the Sinkholes and never took it off. Hana Kaito keeps a list of every diver the plains have taken, from the Deepcallers' oldest records to now. She'll know if Tomas is on it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kdq_engraved_ring",
+          "count": 1,
+          "label": "The ring shown to Hana Kaito"
+        }
+      ],
+      "accept_text": "Hana's at the Last Bell, at the foot of the shelf. She keeps the list in a tin by her bunk.",
+      "turn_in_text": "Tomas Reyes, lost with Captain Cole's expedition, forty years ago. His wife was Maria, and she waited at Pearlwatch until she died. I'll send the ring up to Nenek, and Nenek will know where Maria's buried.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "db_ama_hana",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Homeward-Bound Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_6",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Homeward-Bound Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_09"
+        },
+        {
+          "name": "Homeward-Bound Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_21"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
     }
   ]
 }

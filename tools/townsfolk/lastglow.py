@@ -4,7 +4,8 @@ claude/underwater_zone_brief.md, the finishing list's step 3).
 Kyle, 10 Dec 2026: "underwater towns are mostly all Oaren people. Some surface dwellers are allowed down there but very
 few". Lastglow is a vigil, not a home, so its Oaren are the ones who keep watch, the ones who mourn and the ones who
 can't stay away, with two surface folk on the Guest Stones. The Oaren speak in light, so what they say is what their
-light says. None of them gives a quest, sells or trains. The Earthborn carry "_earth" in the id.
+light says. None of them sells or trains; since the second tide (11 Dec 2026) six give
+quests (tools/sea_abyss_quests.py), so five more live here to keep the vigil full. The Earthborn carry "_earth" in the id.
 """
 M, F = "male", "female"
 
@@ -67,4 +68,20 @@ PEOPLE = [
     ("lg_tf_oaren_guest_watcher", "Guest-Watcher", "oaren", M, "The Guest Stones",
      "The two surface folk on these stones keep the vigil with us, and they don't have to. We gave them a stone each "
      "to sit on, and that's a great honour."),
+    # ---- the second tide's five (11 Dec 2026)
+    ("lg_tf_oaren_flame_keeper", "Flame-Keeper", "oaren", F, "The Watchfire",
+     "Every night I hand the flame to the lamp-bearer and take it back every morning. In between I worry, which is "
+     "the main part of the job."),
+    ("lg_tf_oaren_new_warden", "New Warden", "oaren", M, "The Wardens' Hall",
+     "They sent me down from Tidelight last week, and I haven't stopped shaking yet. The old wardens say the shaking "
+     "is how you know you're paying attention."),
+    ("lg_tf_oaren_step_sitter", "Step-Sitter", "oaren", F, "The Mourners' Steps",
+     "Nobody in particular is mine to mourn. I sit on the Steps so the ones who do don't have to sit alone, and that "
+     "seems to help them."),
+    ("lg_tf_oaren_silt_brusher", "Silt-Brusher", "oaren", M, "The Old Stones",
+     "The sweeper misses some of the silt, so I brush it off the stones with a brush made of my own shed fins. The carvings are "
+     "softer every century, and I like to think the brushing slows it."),
+    ("lg_tf_oaren_window_child", "Window-Child", "oaren", F, "The Trench Window",
+     "The Window's off limits to me, but I can see the trench go all the way down from here. Don't tell the "
+     "Lip-Watcher, because she'll glow at me."),
 ]
