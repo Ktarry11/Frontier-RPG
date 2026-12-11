@@ -275,15 +275,24 @@ def mix(weights):
 
 
 def stats_for(slot, weights, purple, quality, costs=None):
-    """Whole-number stats worth the slot's points. A purple with an extra stat spends a fifth of its points on it."""
+    """Whole-number stats worth the slot's points. A purple is worth 1.3 times its blue, and every stat the blue has
+    grows (at least a point, about 15% on the big ones); what's left buys the purple's extra stat (Kyle: "purple
+    will give more stats than blue and sometimes even an additional stat"), or the proc, or more of the same."""
     costs = costs or _costs()
-    pts = LEVEL * 0.36 * 1.3 * SHARES[slot] * (EPIC if quality == "epic" else 1.0)
-    w = dict(weights)
-    if quality == "epic" and isinstance(purple, str):
-        w[ABBR[purple]] = w.get(ABBR[purple], 0) + sum(weights.values()) / 4
-    if quality == "epic" and isinstance(purple, tuple):
-        pts *= PROC_TAKES
-    return {k: max(1, round(pts * share / costs.get(k, 1.0))) for k, share in mix(w).items()}
+    pts = LEVEL * 0.36 * 1.3 * SHARES[slot]
+    m = mix(weights)
+    blue = {k: max(1, round(pts * sh / costs.get(k, 1.0))) for k, sh in m.items()}
+    if quality != "epic":
+        return blue
+    if purple is None:
+        return {k: max(v + 1, round(pts * EPIC * m[k] / costs.get(k, 1.0))) for k, v in blue.items()}
+    grown = {k: max(v + 1, round(v * 1.15)) for k, v in blue.items()}
+    if isinstance(purple, tuple):
+        return grown                    # the proc is the rest
+    extra = ABBR[purple]
+    left = pts * EPIC - sum(v * costs.get(k, 1.0) for k, v in grown.items())
+    grown[extra] = grown.get(extra, 0) + max(1, round(left / costs.get(extra, 1.0)))
+    return grown
 
 
 def slug(title):
