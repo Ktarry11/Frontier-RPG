@@ -8,7 +8,7 @@ THE BULWARK is its own town map now (tools/handbuilt_bulwark.py, docs/plagueland
 the Tirisfal border, with the Order of the Pale Flame camped inside it. The Order came down from SORROW HILL, which is
 graves again (Kyle, 16 Nov 2026: "Remove Sorrow Hill and Move these people into the Bulwark. We don't need 2 flight
 paths in one zone wtf"). One inn and one flight master in the Bulwark: the Forsaken's. The Order brought its cook and
-its hawks, but the beds and the flights are the Forsaken's, so Priya and Anders offer neither now.
+its hawks, but the beds and the flights are the Forsaken's, so Lakshmi and Anders offer neither now.
 
 The apothecaries give the cauldron quests (Kyle: "Keep the similar cauldron quests"), and they want samples, not ashes.
 Kyle on the Order: "the leader and top fighters are FROM EARTH ... they recruited defects from The Scarlet Crusade and
@@ -76,7 +76,7 @@ AMBIENT = {
                            "world ended the Crusade were the only ones killing what was killing us. Then I saw what "
                            "else they were killing, so I scraped the red off and walked out. We hunt the mindless "
                            "dead here, and nobody else."),
-    "wpl_pf_innkeeper": ("Priya Raman", "human", F, 4, "down",
+    "wpl_pf_innkeeper": ("Lakshmi Menon", "human", F, 4, "down",
                          "I ran a guesthouse in Kochi before all this, and I kept the inn on Sorrow Hill. The "
                          "Forsaken have the beds here, so I've got the Order's kitchen, and nobody goes hungry."),
     "wpl_pf_bat_keeper": ("Anders Holm", "human", M, 3, "right",

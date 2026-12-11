@@ -16,10 +16,10 @@ keep beside Uther's Tomb, led by Earth transplants who walked out of the Crusade
                      horrors), Surgeon Halbert Grey (snapjaw shell and Old Darrowjaw).
   THE ORDER (22)      Flamekeeper Rory Callahan (the Order's rule, the Scarlet patrols, Hearthglen's orders, Caer
                      Darrow), Drillmaster Kofi Mensah (Andorhal's dead), Chaplain Odile Marchand (Uther's rest, the
-                     Haunt, the drowned of the lake), Innkeeper Priya Raman (the kitchen, and letters home by way of
+                     Haunt, the drowned of the lake), Innkeeper Lakshmi Menon (the kitchen, and letters home by way of
                      Sun Rock), Roostkeeper Anders Holm (the sky and the hawks), Scout Agata Wrobel (eyes on
                      Andorhal), Ser Aldren Holt (his old company).
-  OUT                Sun Rock in Stonetalon (Vesk's samples to Merrow Vane, Priya's letters to Dr. Lindqvist), the
+  OUT                Sun Rock in Stonetalon (Vesk's samples to Merrow Vane, Lakshmi's letters to Dr. Lindqvist), the
                      Undercity (Rook's report to Deathstalker Rhyne), the Pale Watch in North WPL (the Crusade's orders).
   IN                 Undercity (Marwen's reagents to Vesk), Brill (Wexley's notice to Kofi), Tarren Mill (Blackwood's
                      letter to Odile): the way into the Plaguelands from the Forsaken's own country.
@@ -118,7 +118,7 @@ FETCH_DROPS = {
     "Andorhal Abomination": [("pl_q_stitching", "Abomination Stitching", "A length of the thick black thread that "
                               "holds an abomination together. It's tougher than wire.")],
     "Diseased Black Bear": [("pl_q_bear_flank", "Plague-Free Bear Flank", "A cut of bear from the back of the leg, "
-                             "where the sickness hadn't reached. Priya says it's safe. Mostly.")],
+                             "where the sickness hadn't reached. Lakshmi says it's safe. Mostly.")],
     "Scarlet Outrider": [("pl_q_survey_map", "Andorhal Survey Map", "A Crusade surveyor's map of Andorhal, with the "
                           "Scourge's strong points marked in red and the Forsaken's in black.", 1.0)],
 }
@@ -372,7 +372,7 @@ def build():
         [("shoulder", "armor", "leather", "bruiser"), ("feet", "armor", "cloth", "caster"),
          ("main_hand", "weapon", "axe_1h", "wildheart")]))
 
-    # ---- Innkeeper Priya Raman
+    # ---- Innkeeper Lakshmi Menon
     A(Q("pls_bear_stew", "Bear Stew", PRIYA, 51, 52, "Sorrow Hill",
         None,
         [fetch("pl_q_bear_flank", 6)],

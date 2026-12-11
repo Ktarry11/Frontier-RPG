@@ -18,7 +18,7 @@ Two quarters, because the two sides don't love each other:
                           They came down from Sorrow Hill when the hill went back to the dead.
     the east gate ....... (100,40): out onto South WPL
 
-One inn (the Forsaken's) and one flight master (the bats). The Order brought its cook and its hawks: Priya feeds the
+One inn (the Forsaken's) and one flight master (the bats). The Order brought its cook and its hawks: Lakshmi feeds the
 Order's quarter and Anders's hawks carry its letters, but the beds and the flights are the Forsaken's.
 
 HARD CONTRACTS (world/portal_manager.py)
@@ -92,7 +92,7 @@ NPC_POSITIONS = {
     "wpl_pf_quartermaster":      (42, 68),    # Quartermaster Hollis Burke, at the hall
     "wpl_pf_drillmaster":        (46, 50),    # Drillmaster Kofi Mensah, in the training yard
     "wpl_pf_scout":              (84, 55),    # Scout Agata Wrobel, by the stable
-    "wpl_pf_innkeeper":          (25, 63),    # Priya Raman, who cooks for the Order now, at the tents
+    "wpl_pf_innkeeper":          (25, 63),    # Lakshmi Menon, who cooks for the Order now, at the tents
     "wpl_pf_bat_keeper":         (80, 60),    # Anders Holm and the Order's hawks, by the stable
 }
 CHESTS = [(96, 22), (24, 63)]

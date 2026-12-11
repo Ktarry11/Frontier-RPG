@@ -268,7 +268,7 @@ VOICE.update({
         "around. My recruits see one and forget everything I've taught them.\n\nI want them dead, and I want their "
         "stitching. The thread that holds them together is tougher than wire, and our armourers can use it to bind "
         "plate.\n\nThey lumber round the middle of Andorhal. They're slow and they hit like a cart. Cut the thread "
-        "out afterward, and wash your hands before you eat. Priya will check.",
+        "out afterward, and wash your hands before you eat. Lakshmi will check.",
         "That's some ugly thread. Thank you, I think.\n\nThe recruits can do the rest of Andorhal. You've earned a "
         "rest."),
     "pls_shades_of_caer_darrow": V(
@@ -319,10 +319,10 @@ VOICE.update({
         "I'll say their names tonight, the ones Ser Aldren remembers.\n\nWe had a lake at home too, Lac d'Annecy. I "
         "swam in it every summer. I don't think I'll swim in this one."),
 
-    # ---------------------------------------------------------------- Priya Raman, the Order's kitchen
+    # ---------------------------------------------------------------- Lakshmi Menon, the Order's kitchen
     "pls_bear_stew": V(
         "Take Plague-Free Bear Flanks from the Diseased Black Bears along the King's Road.",
-        "I'm Priya, and I cook for the Order, and the Order's eaten the last of the meat.\n\nThe Diseased Black Bears out "
+        "I'm Lakshmi, and I cook for the Order, and the Order's eaten the last of the meat.\n\nThe Diseased Black Bears out "
         "there are sick, but not all the way through. I've found that a cut from the back of the leg comes out "
         "clean, if you're careful and you're quick. It's not the worst thing I've cooked here. It's not even the "
         "worst thing I've cooked this week.\n\nThe bears keep to the trees along the King's Road, east of the gate. "
@@ -1169,9 +1169,9 @@ VOICE.update({
         "That's a week of stew, and nobody needs to know where it came from.\n\nThe newcomers eat anything, have you "
         "noticed? I like cooking for them."),
     "ple_a_barrel_for_sorrow_hill": V(
-        "Carry the Barrel of Crown Guard Ale to Priya Raman in the Order's quarter of the Bulwark.",
+        "Carry the Barrel of Crown Guard Ale to Lakshmi Menon in the Order's quarter of the Bulwark.",
         "I brew a dark ale out of whatever the wagons bring, and the woman who cooks for the Order of the Pale "
-        "Flame, Priya Raman, wrote to say she'd trade me a recipe for a barrel. Nobody's ever offered me a recipe "
+        "Flame, Lakshmi Menon, wrote to say she'd trade me a recipe for a barrel. Nobody's ever offered me a recipe "
         "for ale before.\n\nI'd like the barrel taken west, and the recipe brought back in your head. Don't write "
         "it down. Recipes get stolen.\n\nThe Order's camped inside the Bulwark now, at the far west of the "
         "Plaguelands where the road comes in from Tirisfal. It's a long way, so fly if you can. And don't drink it "

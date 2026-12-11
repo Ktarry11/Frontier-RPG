@@ -426,7 +426,7 @@ AMBIENT = {
                   "Mister Narm says the spirits are sleeping now, so I'm allowed to play outside the lodge."),
     "bt_folk_8": ("bloodhoof", "Brave Highcloud", "tauren", M, 6, "down",
                   "The Horn took me in the day I walked through the gate. I'll go up the bluffs when Torvah does."),
-    "bt_folk_9": ("bloodhoof", "Priya Nair", "human", F, 3, "down",
+    "bt_folk_9": ("bloodhoof", "Sneha Kulkarni", "human", F, 3, "down",
                   "I taught maths in Pune. There are eleven children in this town now, and I've started a class in "
                   "the old council lodge."),
     "bt_folk_10": ("bloodhoof", "Tunka Earthsong", "tauren", M, 3, "down",
@@ -537,7 +537,7 @@ AMBIENT.update({
     "et_market_1": ("camp", "Trader Ossa Brightmane", "tauren", F, 4, "down",
                     "Bloodhoof's buying, Eclipsed Taurajo's selling, and the road between them is almost safe. I "
                     "haven't been this busy since before the eclipse."),
-    "et_market_2": ("camp", "Kofi Mensah", "human", M, 3, "down",
+    "et_market_2": ("camp", "Kwadwo Darko", "human", M, 3, "down",
                     "I used to run a market stall in Kumasi, and now I run one under a dark sun. Same haggling, "
                     "stranger customers."),
     "et_market_3": ("camp", "Grizzle Tinwhistle", "goblin", F, 5, "down",

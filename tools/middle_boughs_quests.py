@@ -8,7 +8,7 @@ hollows", and on the ascent, "a crashed scout construct, still twitching"):
   The watch: Shadow Hunter Vokra holds Heartwatch because of the Heartwood Hollow at its back. The rot climbs out of it
     along the Rotting Bough; her chain pushes it back to Old Barkrot, and ends listening at the sealed split.
   The tree's voice: Loa-Speaker Ganjo hears the tree groaning, and listens at the first climbers' stones.
-  The cure: Bark-Doctor Ezzi cuts the rot out where she can, and Dr. Priya Raman, a plant pathologist from Bengaluru,
+  The cure: Bark-Doctor Ezzi cuts the rot out where she can, and Dr. Ananya Rao, a plant pathologist from Bengaluru,
     works out what it is. It behaves like a fungus she knows from home, except that it's hungry. Her chain goes into
     Shriekhollow, to what the harpies feed at the bottom of it.
   The harpies: Huntmaster Raz'gul's chain on the Hollow Bough, Old Raggedwing, and into Shriekhollow after Matron Vyssa.
@@ -17,7 +17,7 @@ hollows", and on the ascent, "a crashed scout construct, still twitching"):
   The first climbers: Stonekeeper Jo'than keeps their terraces and their names, and the old owl that hunts them.
 
 VOICE (Kyle): whole sentences the way a person says them, contractions, no dashes, no sentence of one or two words,
-the useful thing first, every kill target named, no count beside an objective word. Earth comes up more again (Priya,
+the useful thing first, every kill target named, no count beside an objective word. Earth comes up more again (Ananya,
 and the trolls' word for what happened, "the merge").
 """
 from tools.build_durotar_quests import kill, fetch  # noqa: F401
@@ -205,10 +205,10 @@ def build():
         "That's good wood, and it'll hold.\n\nThe newcomer doctor says a tree back where she's from heals the same "
         "way, it just doesn't take a whole bough to do it.", nxt="mbq_splinters_for_the_doctor"))
     A(Q("mbq_splinters_for_the_doctor", "Splinters for the Doctor", EZZI, 46, 47, "Heartsplinter",
-        "Ezzi wants splinters of rotted heartwood from the Rotheart Treants on the Rotting Bough taken to Dr. Priya "
+        "Ezzi wants splinters of rotted heartwood from the Rotheart Treants on the Rotting Bough taken to Dr. Ananya "
         "Raman, who's been trying to work out what the rot is.",
         [fetch("mb_q_rot_splinter", 6)],
-        "Priya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are "
+        "Ananya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are "
         "rotten right through, so their splinters will do. Bring them to her, not me, she knows what to look for.",
         "These are perfect, and look at the white threads running through them.\n\nThat's mycelium, all of it. It's a fungus, "
         "or something that grows like one. Ezzi was right to send these to me.",
@@ -216,7 +216,7 @@ def build():
 
     # =================================================================================== 4. THE PATHOLOGIST
     A(Q("mbq_spore_samples", "Spore Samples", PRIYA, 46, 46, "Pathologist's",
-        "Dr. Priya Raman is a plant pathologist from Bengaluru, and she wants spores from the Rotspore Clouds to see "
+        "Dr. Ananya Rao is a plant pathologist from Bengaluru, and she wants spores from the Rotspore Clouds to see "
         "how the rot travels.",
         [fetch("mb_q_spore_sac", 6)],
         "Back home in Bengaluru I'd culture the spores to find out what I'm dealing with. I haven't got a lab up here, "
@@ -226,7 +226,7 @@ def build():
         "be a fungus. Here it's a fungus that's hungry, and that's not a thing fungi are supposed to be.",
         nxt="mbq_where_its_spreading"))
     A(Q("mbq_where_its_spreading", "Where It's Spreading", PRIYA, 46, 47, "Fieldwork",
-        "Priya wants to see the rot's far end on the Rotting Bough for herself, but she's not a fighter. She'd like "
+        "Ananya wants to see the rot's far end on the Rotting Bough for herself, but she's not a fighter. She'd like "
         "someone to go first and tell her what's there.",
         [explore(*ROT_END, "Look at the rot's far end on the Rotting Bough"), k("Sap-Blight Ooze", 5)],
         "Back home in Bengaluru I'd have a field team for this. Here I've got you, and I need to know if the rot's spreading out along the bough or just deeper into it. I'd go myself, but the "
@@ -235,7 +235,7 @@ def build():
         "Deeper, not wider. It's going straight down into the bough, toward the trunk.\n\nThat's not how a rot "
         "spreads. That's how something feeds.", nxt="mbq_what_the_harpies_feed"))
     A(Q("mbq_what_the_harpies_feed", "What the Harpies Feed", PRIYA, 47, 47, "Rotdark",
-        "Priya thinks the rot is coming from somewhere inside the trunk. The harpies in Shriekhollow have been "
+        "Ananya thinks the rot is coming from somewhere inside the trunk. The harpies in Shriekhollow have been "
         "carrying grubs down into the hollow, and Scout Ree'na says they won't go past the eyrie.",
         [k("Rotdark Crawler", 6, zone=SH), boss("Old Splinterheart", zone=SH)],
         "The harpies carry grubs down into Shriekhollow and drop them past the eyrie, but they never follow. "
@@ -244,15 +244,15 @@ def build():
         "A treant that grew inside the trunk, in the dark, on the rot, and the harpies kept it fed.\n\nOn Earth I'd "
         "have called it an opportunist. It wasn't the cause, I don't think. It was a symptom that got big enough to have a name.", nxt="mbq_notes_for_the_watch"))
     A(Q("mbq_notes_for_the_watch", "Notes for the Watch", PRIYA, 47, 47, "Watchkeeper's",
-        "Priya has written up everything she knows about the rot, and she wants it in Shadow Hunter Vokra's hands "
+        "Ananya has written up everything she knows about the rot, and she wants it in Shadow Hunter Vokra's hands "
         "before the tribes decide what to do about the Heartwood Hollow.",
-        [deliver("mb_q_priyas_notes", "Take Priya's notes to Shadow Hunter Vokra at Heartwatch")],
+        [deliver("mb_q_priyas_notes", "Take Ananya's notes to Shadow Hunter Vokra at Heartwatch")],
         "I've written down everything, the spores, the splinters, the way it goes down instead of out. Vokra's the one "
         "who'll have to go through that door one day. Take her my notes, she'll want them more than I do.",
         "A fungus that eats like an animal, feeding something under the heartwood. I hoped the newcomer doctor "
         "would tell me I was wrong.\n\nThis goes to the High Chieftain tonight. Thank you for carrying it, and thank her for writing it.",
         turn_in_npc_id=VOKRA, requires_quests=["mbq_what_the_harpies_feed", "mbq_sealed_for_now"],
-        grant_items=carry("mb_q_priyas_notes", "Priya's Notes on the Rot", "Pages of small, neat handwriting with "
+        grant_items=carry("mb_q_priyas_notes", "Ananya's Notes on the Rot", "Pages of small, neat handwriting with "
                           "sketches of spores and splinters, and one line underlined twice: it goes down, not out.")))
 
     # =================================================================================== 5. THE HARPIES

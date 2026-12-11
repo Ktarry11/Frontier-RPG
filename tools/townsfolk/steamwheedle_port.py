@@ -34,7 +34,7 @@ PEOPLE = [
      "Five kids in the stacked houses, and every one of them can count change faster than the bank clerks. That's not bragging, that's an investment."),
     ("swp_tf_tauren_caravan", "Caravan Guard Kanuna", "tauren", M, "The Upper Yard",
      "The desert caravans hire tauren because the sand doesn't slow us down. The heat does, and the goblins pay extra for the water I drink."),
-    ("swp_tf_earth_engineer", "Priya Nair", "human", F, "The Upper Yard",
+    ("swp_tf_earth_engineer", "Kavitha Subramanian", "human", F, "The Upper Yard",
      "Desalination plants in Chennai were my whole career, and the cartel can't believe somebody knows how to make sea water drinkable. Neither can I, with these parts."),
     # ---- the Scrap End
     ("swp_tf_scrap_picker", "Picker Junka", "goblin", F, "The Scrap End",
