@@ -800,10 +800,12 @@ class QuestJournalScreen(BaseScreen):
             if f.tier_index() >= f.tier_index(tid):
                 (self._shadowed_text if shadow else self.renderer.draw_text)(screen, title, (20, y), color=COLOR_GOLD)
                 y += 30
-                y = self._draw_wrapped_text(screen, text, (20, y), max_width=width,
-                                            color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
-                                            shadow=shadow)
-                y += 22
+                for para in ([text] if isinstance(text, str) else list(text)):
+                    y = self._draw_wrapped_text(screen, para, (20, y), max_width=width,
+                                                color=(226, 226, 232) if shadow else (185, 185, 190), line_height=22,
+                                                shadow=shadow)
+                    y += 12
+                y += 10
             else:
                 y = self._draw_wrapped_text(screen, f"More of their story opens at {title}.", (20, y),
                                             max_width=width, color=(150, 150, 160) if shadow else (120, 120, 128),
