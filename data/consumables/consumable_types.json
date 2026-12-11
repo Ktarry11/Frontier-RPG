@@ -4342,6 +4342,42 @@
         "spirit": 12,
         "stamina": 12
       }
+    },
+    {
+      "consumable_id": "dc_salvagers_grog",
+      "name": "Salvager's Grog",
+      "consumable_type": "elixir",
+      "description": "Rum, lime and something Grindla won't name, out of a dented brass flask. +22 Stamina for 30 minutes. Guardian elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 8000,
+      "sell_price": 80,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 22
+      }
+    },
+    {
+      "consumable_id": "oa_glowwater",
+      "name": "Glowwater",
+      "consumable_type": "elixir",
+      "description": "Water from the Lightwell, sealed in a shell. It tastes of nothing and makes your thoughts very clear. +22 Intellect for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 8000,
+      "sell_price": 80,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "intellect": 22
+      }
     }
   ],
   "food": [

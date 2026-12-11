@@ -56,6 +56,9 @@ class TravelManager:
         self.riding_rank = 0                # 0 none, 1 apprentice, 2 journeyman, 3 master
         self.owned_mounts = []              # mount ids
         self.active_mount = None            # mount id the player prefers/summons
+        self.active_sea_mount = None        # the one R summons underwater (sea mounts only swim)
+        self.riding_id = None               # the mount actually under you right now
+        self.in_sea = False                 # the current map is underwater (ZoneManager.change_zone keeps it)
         self.mounted = False
         # THE COLLECTION (world/collection.py, docs/collection_design.md): the second hearthstone's own bind and
         # cooldown, each portable service's last use in market hours, and the form the leader walks in.
@@ -243,47 +246,96 @@ class TravelManager:
         rows = [m for m in (self.get_mount(i) for i in self.all_mounts()) if m]
         return sorted(rows, key=lambda m: (-m["tier"], m["name"]))
 
-    def choose_mount(self, mount_id, in_cave):
+    # THE SEA (Kyle, 10 Dec 2026): "Sea only, faster there", and "Ground mounts don't work underwater". A sea mount
+    # (its collection entry's effect has "sea": true) can only be summoned on an underwater map, a ground mount only
+    # on dry land, and a sea mount swims SEA_SPEED times what the riding skill gives. Each kind remembers its own
+    # pick, so R summons the right one on either side of the surface.
+    SEA_SPEED = 1.25
+
+    @staticmethod
+    def is_sea_mount(m):
+        return bool(m and m.get("sea"))
+
+    def _fits(self, m, in_sea):
+        return m is not None and self.is_sea_mount(m) == bool(in_sea)
+
+    def mount_for_here(self, in_sea):
+        """The mount R summons here: the pick for this side of the surface, else the best one that fits, else None."""
+        pick = self.active_sea_mount if in_sea else self.active_mount
+        m = self.get_mount(pick) if pick and pick in self.all_mounts() else None
+        if self._fits(m, in_sea):
+            return m
+        fits = [x for x in self.owned() if self._fits(x, in_sea)]
+        return fits[0] if fits else None
+
+    def choose_mount(self, mount_id, in_cave, in_sea=None):
         """Kyle, 16 Nov 2026: "for mounts we need a way to select the mount - as when we buy them it just replaces
-        the old mount with the new ones". Pick one you own to ride: it becomes the one R summons, and you're on it
-        now if you can ride here. Returns (mounted_now, message)."""
+        the old mount with the new ones". Pick one you own to ride: it becomes the one R summons (on its side of the
+        surface), and you're on it now if you can ride here. Returns (mounted_now, message)."""
+        in_sea = self.in_sea if in_sea is None else in_sea
         m = self.get_mount(mount_id)
         if m is None or mount_id not in self.all_mounts():
             return self.mounted, "You don't own that mount."
-        self.active_mount = mount_id
-        reason = self.mount_block_reason(in_cave)
+        if self.is_sea_mount(m):
+            self.active_sea_mount = mount_id
+        else:
+            self.active_mount = mount_id
+        reason = self.mount_block_reason(in_cave, in_sea, m)
         if reason:
             self.mounted = False
+            self.riding_id = None
             return False, f"{m['name']} will be the one you ride. {reason}"
-        self.mounted = True
+        self.mounted, self.riding_id, self.in_sea = True, mount_id, bool(in_sea)
         return True, f"You mount your {m['name']}."
 
     def current_mount(self):
-        return self.get_mount(self.active_mount) if self.active_mount else None
+        rid = self.riding_id if self.mounted and self.riding_id else self.active_mount
+        return self.get_mount(rid) if rid else None
 
-    def mount_block_reason(self, in_cave):
+    def mount_block_reason(self, in_cave, in_sea=None, mount=None):
+        in_sea = self.in_sea if in_sea is None else in_sea
         if self.riding_rank < 1:
             return "You haven't learned to ride yet. Find a riding trainer (level 20)."
         if not self.all_mounts():
             return "You don't own a mount. Buy one from a mount vendor."
         if in_cave:
             return "You can't ride in a cave or dungeon."
+        if mount is not None:
+            if in_sea and not self.is_sea_mount(mount):
+                return "Ground mounts can't swim. Down here you need a sea mount."
+            if not in_sea and self.is_sea_mount(mount):
+                return "Sea mounts only swim. It'll wait for you in the water."
+        elif self.mount_for_here(in_sea) is None:
+            return ("Ground mounts can't swim. Down here you need a sea mount." if in_sea
+                    else "You only have sea mounts, and they only swim.")
         return None
 
-    def toggle_mount(self, in_cave):
+    def toggle_mount(self, in_cave, in_sea=None):
         """Returns (mounted_now, message)."""
+        in_sea = self.in_sea if in_sea is None else in_sea
         if self.mounted:
             self.mounted = False
+            self.riding_id = None
             return False, "You dismount."
-        reason = self.mount_block_reason(in_cave)
+        reason = self.mount_block_reason(in_cave, in_sea)
         if reason:
             return False, reason
-        self.mounted = True
-        return True, f"You mount your {self.current_mount()['name']}."
+        m = self.mount_for_here(in_sea)
+        self.mounted, self.riding_id, self.in_sea = True, m["id"], bool(in_sea)
+        return True, f"You mount your {m['name']}."
+
+    def entered_map(self, in_sea):
+        """A map change: the surface is a hard line, so the mount under you comes off if it can't go where you went."""
+        self.in_sea = bool(in_sea)
+        if self.mounted and not self._fits(self.current_mount(), in_sea):
+            self.force_dismount()
+            return True
+        return False
 
     def force_dismount(self):
         was = self.mounted
         self.mounted = False
+        self.riding_id = None
         return was
 
     def _skill_for_mount(self):
@@ -302,7 +354,10 @@ class TravelManager:
 
     def speed_mult(self):
         skill = self._skill_for_mount()
-        return skill["speed_mult"] if skill else 1.0
+        if not skill:
+            return 1.0
+        sea = self.SEA_SPEED if (self.in_sea and self.is_sea_mount(self.current_mount())) else 1.0
+        return skill["speed_mult"] * sea
 
     def encounter_mult(self):
         skill = self._skill_for_mount()
@@ -371,6 +426,9 @@ class TravelManager:
             "riding_rank": self.riding_rank,
             "owned_mounts": list(self.owned_mounts),
             "active_mount": self.active_mount,
+            "active_sea_mount": self.active_sea_mount,
+            "riding_id": self.riding_id,
+            "in_sea": self.in_sea,
             "mounted": self.mounted,
             "bind2": dict(self.bind2) if self.bind2 else None,
             "hearth2_steps_left": self.hearth2_steps_left,
@@ -415,7 +473,14 @@ class TravelManager:
         self.active_mount = data.get("active_mount") if self.get_mount(data.get("active_mount")) else None
         if self.active_mount is None and self.owned_mounts:
             self.active_mount = self.owned_mounts[-1]
-        self.mounted = bool(data.get("mounted")) and self.riding_rank >= 1 and self.active_mount is not None
+        sea = data.get("active_sea_mount")
+        self.active_sea_mount = sea if self.get_mount(sea) else None
+        self.in_sea = bool(data.get("in_sea"))
+        rid = data.get("riding_id") or self.active_mount
+        self.riding_id = rid if self.get_mount(rid) else None
+        self.mounted = bool(data.get("mounted")) and self.riding_rank >= 1 and self.riding_id is not None
+        if not self.mounted:
+            self.riding_id = None
         b2 = data.get("bind2")
         self.bind2 = ({"zone": b2["zone"], "x": int(b2.get("x", 0)), "y": int(b2.get("y", 0)),
                        "name": b2.get("name", b2["zone"])} if b2 and b2.get("zone") else None)

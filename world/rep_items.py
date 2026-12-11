@@ -60,6 +60,14 @@ def _table():
                                 need[key] = (fid, tier)
                     elif entry.startswith("inscription_"):
                         need[entry] = (fid, tier)
+                    elif entry.startswith("collection:"):
+                        # a mount on a faction's shelf before Exalted (the sea's, 10 Dec 2026): bought for standing,
+                        # so never sold on or mailed, the same as an Exalted mount
+                        cid = entry[len("collection:"):]
+                        need[f"collectable_{cid}"] = (fid, tier)
+                        col = _collectable_names().get(cid)
+                        if col:
+                            need[col] = (fid, tier)
                     elif entry in recipes:
                         _prof, r = recipes[entry]
                         rep.add(entry)
@@ -79,6 +87,13 @@ def _table():
     except Exception:                                            # noqa: BLE001
         pass
     return need, frozenset(rep)
+
+
+def _collectable_names():
+    try:
+        return {e["id"]: e["name"] for e in (_load("data/collection/collectables.json").get("collectables") or [])}
+    except Exception:                                            # noqa: BLE001
+        return {}
 
 
 def _keys(obj):

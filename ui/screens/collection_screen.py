@@ -115,8 +115,9 @@ class CollectionScreen(BaseScreen):
         if kind == "mount":
             if tm.riding_rank < 1:
                 return "Learned. Every character can ride it once they've learned to ride.", GREEN, []
-            if tm.active_mount == cid:
-                return "Learned. It's the mount R summons.", GREEN, []
+            if cid in (tm.active_mount, getattr(tm, "active_sea_mount", None)):
+                where = " in the sea" if cid == getattr(tm, "active_sea_mount", None) else ""
+                return f"Learned. It's the mount R summons{where}.", GREEN, []
             return "Learned.", GREEN, [("Ride", "ride")]
         if kind == "form" and C.look_of(cid):
             base = C.look_of(cid)

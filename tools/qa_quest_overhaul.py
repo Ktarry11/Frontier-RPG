@@ -179,6 +179,9 @@ def main():
     # The sea's way in: the letter at 60, the salvage boat, the breath-pearl's dive (tools/qa_sea_shallows.py)
     from qa_sea_shallows import findings as sea_findings
     bad += [f"sea: {x}" for x in sea_findings()]
+    # The sea's factions: shelves, mounts that only swim, quest rep, the faction dailies (tools/qa_sea_factions.py)
+    from qa_sea_factions import findings as sea_faction_findings
+    bad += [f"sea factions: {x}" for x in sea_faction_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]

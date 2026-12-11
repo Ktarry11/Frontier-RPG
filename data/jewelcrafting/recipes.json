@@ -8935,6 +8935,112 @@
       "source": "trainer",
       "sea": true,
       "tool": "jewelers_kit"
+    },
+    "rep_dc_lagoon_pearl_signet": {
+      "name": "Lagoon Pearl Signet",
+      "inputs": {
+        "bar_brinesilver": 3,
+        "gem_lagoon_pearl": 2,
+        "ore_giant_clam": 2
+      },
+      "skill_required": 310,
+      "output": {
+        "kind": "armor",
+        "slot": "ring",
+        "stat_template": "int_caster",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "sylvanite",
+        "identity": "precise_caster",
+        "flavor": "A white pearl pressed into a brinesilver seal. Danilo stamps the tally with one.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Lagoon Pearl Signet",
+          "slot": "ring",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 36,
+            "spell_hit_rating": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 13709,
+          "flavor_text": "A white pearl pressed into a brinesilver seal. Danilo stamps the tally with one.",
+          "identity": "precise_caster",
+          "icon_id": "gear_inv_jewelry_ring_26"
+        }
+      },
+      "skill_range": [
+        310,
+        315,
+        320,
+        325
+      ],
+      "source": "vendor",
+      "faction": "deepcallers",
+      "sea": true
+    },
+    "rep_oa_darklight_pendant": {
+      "name": "Darklight Pendant",
+      "inputs": {
+        "bar_deepfire": 3,
+        "gem_darklight_pearl": 2,
+        "tide_essence": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "neck",
+        "stat_template": "int_caster",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "sylvanite",
+        "identity": "haste_caster",
+        "flavor": "A darklight pearl on a cord of sea silk. It glows brightest a moment before you need it.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": null,
+        "item": {
+          "name": "Darklight Pendant",
+          "slot": "neck",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "spell_power": 53,
+            "haste": 14
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25300,
+          "flavor_text": "A darklight pearl on a cord of sea silk. It glows brightest a moment before you need it.",
+          "identity": "haste_caster",
+          "icon_id": "gear_epic_neck_2"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "oaren",
+      "sea": true
     }
   }
 }

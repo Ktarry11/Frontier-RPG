@@ -25,7 +25,14 @@ HOME = zone_key(KC.NAME)
 SERVICES = {"td_guest_keeper": ["inn"]}    # the Guest Mat is the city's inn
 
 #: vendor_id -> (name, race, gender, variant, facing, gear_level, sells_gear, stock, greeting)
-VENDORS = {}
+VENDORS = {
+    # the Oaren's quartermaster (tools/build_sea_factions.py writes the faction and the shelf)
+    "td_oaren_quartermaster": ("Keeper of Gifts", "oaren", F, 38, "down", 60, True,
+                               ["healing_potion_major", "mana_potion_major"],
+                               "We don't sell, the way your people sell. We give to those who've given to us, and I "
+                               "keep count, slowly and carefully. Your light's still new to me, but it's getting "
+                               "brighter."),
+}
 #: npc_id -> (name, race, gender, variant, facing, greeting); variant is the place in race_registry._OAREN_VARIANTS
 AMBIENT = {
     "td_first_light": ("The First Light", "oaren", F, 47, "down",
@@ -50,6 +57,9 @@ AMBIENT = {
     "td_light_mage": ("Light-Mage of the Well", "oaren", F, 36, "down",
                       "The Lightwell holds the city's oldest light, and I keep it from going out. It flickered last "
                       "month for the first time in a thousand years, and nobody on the council will say why."),
+    "td_day_warden": ("Warden of the Day's Watch", "oaren", M, 33, "down",
+                      "Every morning I'm told where the city needs hands, and every morning I pass it on to whoever "
+                      "comes to the Ring. Come back to me each day, and there'll be something worth your light."),
     "td_guest_keeper": ("Keeper of the Guest Mat", "oaren", M, 16, "down",
                         "The surface folk who stay in Tidelight stay on this mat, and I look after them. They're loud "
                         "and quick and they mean well, and most of them don't know they're shouting."),

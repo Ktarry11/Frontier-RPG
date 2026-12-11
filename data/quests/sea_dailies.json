@@ -1,0 +1,746 @@
+{
+  "quests": [
+    {
+      "quest_id": "sd_dc_scouts_on_the_reef",
+      "title": "Scouts on the Reef",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Brine Court's sent scouts up onto the Outer Reef again, and they're counting our divers. I've watched them from the spurs with Kojo, and they don't fight, they just watch and write. The sea-witches go with them to keep the currents quiet so we don't hear them coming. I'd rather the queen got no letters from the reef tonight. Thin them out for me, and the divers can work the drop-off without looking over their shoulders.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Scout",
+          "count": 8,
+          "zone": "outer_reef",
+          "label": "Brine Court Scouts on the Outer Reef"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Sea-Witch",
+          "count": 4,
+          "zone": "outer_reef",
+          "label": "Brine Court Sea-Witches on the Outer Reef"
+        }
+      ],
+      "accept_text": "Take the spurs from the west, where the light's behind you. They look up when they're nervous, so swim low.",
+      "turn_in_text": "Nobody counted our divers today, and Ika dived the drop-off twice before lunch. The Deepcallers owe you a meal and a little silver, and I've written your name in the tally.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_the_holdfast_line",
+      "title": "The Holdfast Line",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The myrmidons have pushed their line up the Root-Stair, and the Air-Bell's tethers run right past it. Fizzik had to cut one loose last night, and he says the bell rang for an hour afterwards. The sirens sing behind the line, and anyone who listens too long swims toward it. I need that line pushed back down where it was. Kill the myrmidons, and keep your ears full of something else while you deal with the sirens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Myrmidon",
+          "count": 6,
+          "zone": "holdfasts",
+          "label": "Brine Court Myrmidons in the Holdfasts"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Siren",
+          "count": 4,
+          "zone": "holdfasts",
+          "label": "Brine Court Sirens in the Holdfasts"
+        }
+      ],
+      "accept_text": "Hum something while you work, anything at all. Pete swears by sea shanties, but he can't carry a tune.",
+      "turn_in_text": "The tethers are safe again, and the bell's stopped ringing on its own. That's a day's wage, and the Deepcallers won't forget who earned it.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_tidehunters",
+      "title": "Hunting the Hunters",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The tidehunters have taken to riding the currents up from the floor and picking off anyone alone in the kelp. Rangi lost a net-boy's catch to them yesterday, and very nearly the net-boy too. They're fast in open water and slow on the floor, so fight them where the silt is. I've no patience left for hunters who hunt children. Bring me eight of them, and the kelp's a safer place for a while.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Tidehunter",
+          "count": 8,
+          "zone": "holdfasts",
+          "label": "Brine Court Tidehunters in the Holdfasts"
+        }
+      ],
+      "accept_text": "Draw them down into the silt fields, where they can't turn. Don't chase them up into the open.",
+      "turn_in_text": "Eight fewer hunters in the kelp, and the net-boy's back at work with a new knife. That's what this work is for, and here's what it pays.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_the_royal_guard",
+      "title": "The Queen's Own",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The queen keeps her royal guard in the Barracks of the Crowned Eel, and lately she's been sending them out. Malia saw a column of them on the Crowned Way, marching toward the wall like they meant to stay. The sentinels along the way are older than the Court, and they don't sleep. It's dangerous work, so take friends if you've got them. Break up the column before it reaches the wall, and Sythara will have to think again.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Royal Guard",
+          "count": 6,
+          "zone": "brine_marches",
+          "label": "Royal Guard in the Brine Marches"
+        },
+        {
+          "type": "kill",
+          "target": "Throne Sentinel",
+          "count": 2,
+          "zone": "brine_marches",
+          "label": "Throne Sentinels on the Crowned Way"
+        }
+      ],
+      "accept_text": "The sentinels hit hard and slowly, so step back when they wind up. The guard won't give you that chance.",
+      "turn_in_text": "No column on the Crowned Way this evening, only bits of armour drifting in the trenches. Sythara will be furious, and I'm delighted. Here's your pay, and the tally's got your name in it twice.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_eelmasters",
+      "title": "Eels and Their Masters",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "brine_marches",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every crowned eel in the Marches answers to an eelmaster, and every eelmaster answers to the queen. Totes says they've been loosing the eels on the Wall-Bell's chains at night, and the eels bite through iron if they're given long enough. I'd sooner lose an eelmaster than a chain. Kill the masters first if you can, and the eels get stupid without them. Five of each will keep the chains whole until tomorrow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Eelmaster",
+          "count": 5,
+          "zone": "brine_marches",
+          "label": "Brine Court Eelmasters in the Marches"
+        },
+        {
+          "type": "kill",
+          "target": "Crowned Eel",
+          "count": 5,
+          "zone": "brine_marches",
+          "label": "Crowned Eels in the Marches"
+        }
+      ],
+      "accept_text": "The masters carry hooked rods, and the eels follow the rods. Break those and the eels won't know what to do.",
+      "turn_in_text": "The chains held all night, and Totes has stopped muttering at the winch. That's a good day for the Wall-Bell, and here's your share of it.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_lurkers_in_the_wrecks",
+      "title": "What Lives in the Wrecks",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "outer_reef",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The lurkers keep crawling back into the Brass Graveyard, and Grindla's salvagers won't go into the holds while they're there. I don't blame them, because you can hear the whispering through the hulls even from the boat. Nobody knows what the lurkers are listening to, and I'd rather not find out by accident. Clear the wrecks for the salvagers today. If you hear anything in the holds, don't answer it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Wreck Lurker",
+          "count": 6,
+          "zone": "outer_reef",
+          "label": "Wreck Lurkers in the Brass Graveyard"
+        },
+        {
+          "type": "kill",
+          "target": "Barnacled Lurker",
+          "count": 4,
+          "zone": "outer_reef",
+          "label": "Barnacled Lurkers on the Outer Reef"
+        }
+      ],
+      "accept_text": "Work quickly in the holds, and don't stay in any one wreck too long. That's Grindla's rule, and it's a good one.",
+      "turn_in_text": "The salvagers got two loads of brass out before the tide turned, and nobody heard a thing. That's worth paying for, so here's your wage.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "naga"
+      }
+    },
+    {
+      "quest_id": "sd_dc_brinesilver",
+      "title": "Silver for the Bells",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every bell we've hung under the sea is held together with brinesilver, and every one of them needs mending. Fizzik's crew goes through more of it than the goblins can haul up. It's in the lagoon rock and the reef, green with tarnish, and it's heavy enough to sink a lazy diver. I'll pay for twelve pieces, and the bells will thank you in their own way. Bring it to me here, and I'll see it goes where it's needed.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:ore_brinesilver",
+          "count": 12,
+          "label": "Brinesilver Ore (Mining)"
+        }
+      ],
+      "accept_text": "Look for the green streaks in the rock. If it's shining, somebody's already been at it.",
+      "turn_in_text": "Twelve pieces of good brinesilver, and Fizzik will be glad of every one. That's your pay, and thank you.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_dc_sharkskin",
+      "title": "Hides for the Harness-Makers",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The harness-makers on Pearlwatch can't cut new straps for the divers without reef shark hide. Kojo's been bringing in what he can, but he won't hunt more than he needs, and I respect him for it. The sharks on the Reef Wall are thick this season, though, and they've started following our divers. Ten hides will keep the harness-makers busy for a week. Skin them clean, because a torn hide's no good to anyone.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:leather_reefshark_hide",
+          "count": 10,
+          "label": "Reefshark Hide (Skinning)"
+        }
+      ],
+      "accept_text": "Skin them where they fall, before the crabs get to them. The crabs are faster than you'd think.",
+      "turn_in_text": "Ten good hides, cut clean, and the harness-makers are already arguing over them. Here's your pay.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_dc_pearls_for_the_tally",
+      "title": "Pearls for the Tally",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Danilo keeps the tally of every pearl that comes up out of the lagoon, and lately the tally's been short. The divers are spending their days fighting instead of diving, and the clam beds are going untended. I'd like five good lagoon pearls in the tally box by tonight. Open the giant clams gently, because a cracked shell doesn't grow back. Danilo will read every one of them, so bring him good ones.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:gem_lagoon_pearl",
+          "count": 5,
+          "label": "Lagoon Pearls (Mining, from the giant clams)"
+        }
+      ],
+      "accept_text": "Danilo can tell a hurried pearl from a patient one, so take your time with the clams.",
+      "turn_in_text": "Five lagoon pearls, and Danilo says every one of them was opened kindly. The tally's square again, and here's your pay.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_dc_ironkelp",
+      "title": "Stalks for the Scaffolds",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Bellmoor's growing faster than anyone planned, and every new platform needs ironkelp for its frame. The stalks grow as stiff as timber up on the Sunlit Canopy, and they never rot in the water. The Oaren show us which ones to cut, and they get upset if we cut the wrong ones. I'll pay for twelve good stalks. Cut them low, and the kelp grows back by the next moon.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_ironkelp_stalk",
+          "count": 12,
+          "label": "Ironkelp Stalks (Woodcutting)"
+        }
+      ],
+      "accept_text": "Cut close to the holdfast and leave the young fronds. The Weaver will notice if you don't.",
+      "turn_in_text": "Twelve stalks, cut the way the Oaren like, and the scaffolds will go up by the end of the week. That's your pay, and well earned.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_dc_coral_trout",
+      "title": "Supper for the Bells",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "There are a lot of mouths to feed in the bells, and Marta's kitchen in Bellmoor runs on coral trout. The divers have been too busy to fish, and the stores are running low. The trout bite off the reef edge at any hour, and they're red enough to see from the surface. I'll take ten of them, fresh, and Marta will do the rest. Nobody fights well on an empty stomach, and that holds just as true down there.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:fish_coral_trout",
+          "count": 10,
+          "label": "Coral Trout (Fishing)"
+        }
+      ],
+      "accept_text": "Fish off the reef edge where the water goes blue. The trout like the drop as much as the divers do.",
+      "turn_in_text": "Ten coral trout, and Marta's already got the pot on. The bells eat well tonight, and here's your pay.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_dc_sea_silk",
+      "title": "Silk Off the Naga",
+      "giver_npc_id": "pw_tide_captain",
+      "turn_in_npc_id": "pw_tide_captain",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Brine Court's naga weave sea silk, and they carry it on them, bolts of it wound round their armour. The divers have learned to swim in it, because it dries the moment you surface and it never tangles. I'm not proud of where it comes from, but it's the best cloth under the sea. Bring me twelve lengths of it from the Court's soldiers. The tailors on Pearlwatch will turn it into something the queen would hate to see us wear.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:cloth_sea_silk",
+          "count": 12,
+          "label": "Sea Silk (from the Brine Court and the deep's other humanoids)"
+        }
+      ],
+      "accept_text": "The naga in the Holdfasts and the Marches carry the most of it. Their scouts barely carry any.",
+      "turn_in_text": "Twelve lengths of sea silk, and the tailors are delighted. I'll make sure the queen hears who's wearing it. Here's your pay.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "deepcallers",
+        "giver": "pw_tide_captain",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_oa_thorns_in_the_garden",
+      "title": "Thorns in the Garden",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The devourers crawl over the tended beds at night and eat the coral down to white bone. We've tended those beds for longer than your people have had cities, and it takes a whole season to grow back one branch. I've been told the Pearl Light's beds lost three rows last night. We don't like to kill, but we like losing the gardens less. Ten of them will give the beds a few quiet nights to grow.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Crown-of-Thorns Devourer",
+          "count": 10,
+          "zone": "coral_gardens",
+          "label": "Crown-of-Thorns Devourers in the Coral Gardens"
+        }
+      ],
+      "accept_text": "Turn them over before you strike, because their spines are full of poison. The underside is soft.",
+      "turn_in_text": "The Pearl Light's beds were whole this morning, and the elder's light was very bright at the council. You've given us something, so we'll give you something back, slowly and gladly.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "tending"
+      }
+    },
+    {
+      "quest_id": "sd_oa_pale_growth",
+      "title": "The Pale Growth",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The pallid polyps grow where the light never reaches, and now they're growing into the gardens. They glow in a pattern that isn't ours, and when I look at them for too long my own light starts to copy it. The Light-Mage says that's the most frightening thing she's ever seen. We have to cut them out before they spread any further. Eight of them will slow it, and that's all any of us can do today.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pallid Polyp",
+          "count": 8,
+          "zone": "coral_gardens",
+          "label": "Pallid Polyps in the Coral Gardens"
+        }
+      ],
+      "accept_text": "Don't look at their glow while you work. If you find yourself counting, stop and look away.",
+      "turn_in_text": "Eight of the pale ones cut out, and the gardens' light is our own again for now. Thank you for not looking.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "tending"
+      }
+    },
+    {
+      "quest_id": "sd_oa_lamp_thieves",
+      "title": "The Lamp Thieves",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The garden octopuses have learned to steal the lamp-pearls out of our light-posts, and they're very clever about it. They wait for a warden to swim past, and then they're gone with a pearl in each arm. The bumpheads aren't clever at all, but they smash the beds with their heads looking for food. Between them, the Grove's had a very hard month. Six of the thieves and four of the brutes will give it some peace.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Garden Octopus",
+          "count": 6,
+          "zone": "coral_gardens",
+          "label": "Garden Octopuses in the Coral Gardens"
+        },
+        {
+          "type": "kill",
+          "target": "Bumphead Brute",
+          "count": 4,
+          "zone": "coral_gardens",
+          "label": "Bumphead Brutes in the Coral Gardens"
+        }
+      ],
+      "accept_text": "The octopuses hide in the rubble where the light's poor. Bring your own light, and they'll come to it.",
+      "turn_in_text": "The light-posts are full again, and the beds are standing. The wardens have asked me to tell you they're grateful, and that they're sorry they didn't catch the octopuses themselves.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "tending"
+      }
+    },
+    {
+      "quest_id": "sd_oa_the_cutters_again",
+      "title": "The Cutters Again",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Brine Court's coral-cutters came back to the gardens last night, with saws and baskets. They cut our coral and take it down to the Marches to build with, and they don't care what grows back. The wardens drove them off at dawn, but they'll be back by dark. I've learned that the Court only listens to losses. Eight of the cutters will make their captains think about it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Coral-Cutter",
+          "count": 8,
+          "zone": "coral_gardens",
+          "label": "Brine Court Coral-Cutters in the Coral Gardens"
+        }
+      ],
+      "accept_text": "They work in pairs, one cutting and one watching. Take the watcher first, and the cutter will run.",
+      "turn_in_text": "Eight cutters fewer, and the Court's baskets went home empty. The gardens are very quiet this evening, which is how we like them.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "tending"
+      }
+    },
+    {
+      "quest_id": "sd_oa_whispers_on_the_ledges",
+      "title": "Whispers on the Ledges",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Lastglow's wardens hold the trench, but they're tired, and the whispering's louder every night. The wisps drift up the ledges and the whisperspawn follow them, and they're getting closer to the vigil. Our people remember things about the trench that we don't say out loud. I'd like you to help the vigil keep its edge today. Eight wisps and four of the spawn will push the whispering back down for a while.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Whisper Wisp",
+          "count": 8,
+          "zone": "lantern_trench",
+          "label": "Whisper Wisps in the Lantern Trench"
+        },
+        {
+          "type": "kill",
+          "target": "Whisperspawn",
+          "count": 4,
+          "zone": "lantern_trench",
+          "label": "Whisperspawn in the Lantern Trench"
+        }
+      ],
+      "accept_text": "Keep your light low in the trench. The wisps come toward bright things, and so does whatever they serve.",
+      "turn_in_text": "The vigil says the whispering dropped by nightfall, and the ward held without a single flicker. That's a great gift, and the Oaren remember gifts.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "watch"
+      }
+    },
+    {
+      "quest_id": "sd_oa_the_drowned",
+      "title": "The Drowned Ones",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Some of the drowned in the trench were Deepcallers once, and some of them were ours, long ago. They walk the ledges now with something else behind their eyes, and they don't know their own names. The mourners on the Steps light a lamp for every one they recognise. I'd rather they had fewer lamps to light. Put eight of them to rest, gently if you can, and the mourners will sing for them tonight.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Drowned Thrall",
+          "count": 8,
+          "zone": "lantern_trench",
+          "label": "Drowned Thralls in the Lantern Trench"
+        }
+      ],
+      "accept_text": "Don't wait for them to speak, because they won't say anything you want to hear. Be quick and be kind.",
+      "turn_in_text": "Eight of the drowned are at rest, and the mourners lit eight new lamps on the Steps. They asked me to give you this, and to tell you they'll remember your light.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "watch"
+      }
+    },
+    {
+      "quest_id": "sd_oa_hagfish",
+      "title": "Hagfish and Worse",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "lantern_trench",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The hagfish swarm on the ledges wherever something's died, and something's always dying in the trench now. They foul the water so badly the wardens can't see their own lights. The horrors come up behind them to eat whatever the hagfish leave. The Deep-Hunter can't clear them alone, and the vigil can't spare anyone else. Eight hagfish and two horrors will clear the water for the wardens.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Trench Hagfish",
+          "count": 8,
+          "zone": "lantern_trench",
+          "label": "Trench Hagfish in the Lantern Trench"
+        },
+        {
+          "type": "kill",
+          "target": "Trench Horror",
+          "count": 2,
+          "zone": "lantern_trench",
+          "label": "Trench Horrors in the Lantern Trench"
+        }
+      ],
+      "accept_text": "The horrors are slow to turn and very quick to bite. Stay behind them, and stay out of the slime.",
+      "turn_in_text": "The water's clear on the ledges, and the wardens can see each other's lights again. That matters more down there than you'd think, so thank you.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "watch"
+      }
+    },
+    {
+      "quest_id": "sd_oa_siphonophores",
+      "title": "The Long Glowing Ones",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The siphonophores drift over the Glow Plains like ropes of light, and they've started drifting into our paths. They sting anything that touches them, and our young ones don't know yet to keep away. Two of them came home from the plains this week with burns along their arms. The siphonophores aren't cruel, but they're in the wrong place. Eight of them cleared out of the paths will keep our young ones safe.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Darklight Siphonophore",
+          "count": 8,
+          "zone": "glow_plains",
+          "label": "Darklight Siphonophores on the Glow Plains"
+        }
+      ],
+      "accept_text": "Cut them in the middle and both halves die. Cut them at the end and you'll have two of them.",
+      "turn_in_text": "The paths across the plains are clear, and the young ones went out again this morning. Their parents asked me to thank you very slowly, which is the most thanks an Oaren gives.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "watch"
+      }
+    },
+    {
+      "quest_id": "sd_oa_staghorn",
+      "title": "Coral for the Terraces",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "reef_wall",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Weavers' Terraces are framed in staghorn coral, and the frames are wearing thin. We only take staghorn that's already fallen or growing where it shouldn't, and that takes patience to find. Our people can't search the whole Reef Wall the way you can. Bring me ten good branches, and the weavers will be grateful. Please only take from the wall itself, not from the tended beds.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:wood_staghorn_coral",
+          "count": 10,
+          "label": "Staghorn Coral (Woodcutting)"
+        }
+      ],
+      "accept_text": "Take the branches that hang out over the drop. They'd break off in the next storm anyway.",
+      "turn_in_text": "Ten branches, and none of them from the beds. The weavers have already started cutting new frames, and they asked me to give you this.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_oa_kelpheart",
+      "title": "Kelpheart for the Healers",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Our healers make a salve from kelpheart resin, and they've used nearly all of it on the wardens this month. The giant kelp holds the resin in its core, and you can take it without killing the stalk if you're careful. The kelp halls are dangerous now, with the coil and the lurkers, and our healers aren't fighters. I'll ask for ten pieces of it. The wardens who come back hurt will thank you without knowing your name.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:herb_kelpheart",
+          "count": 10,
+          "label": "Kelpheart (Herbalism)"
+        }
+      ],
+      "accept_text": "Tap the stalk low, near the holdfast, and let the resin come to you. Don't cut it open.",
+      "turn_in_text": "Ten pieces of kelpheart, all taken gently, and the healers are already warming the pots. That's a kind thing you've done, and here's our thanks for it.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_oa_black_lip",
+      "title": "Dark Pearls for the Light",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The light-posts in Tidelight each hold a dark pearl at their heart, and the pearl's what holds the light. Some of them have cracked this year, more than in any year I can remember. We need four new black-lip pearls to replace them before the city goes dim in places. The oysters grow along the deeper reef, and they close very tight when they're frightened. Be patient with them, and they'll open.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:gem_black_lip_pearl",
+          "count": 4,
+          "label": "Black-lip Pearls (Mining, from the black-lip oysters)"
+        }
+      ],
+      "accept_text": "Wait for the oyster to relax before you open it. A frightened pearl doesn't hold light well.",
+      "turn_in_text": "Four black-lip pearls, all calm and whole. The Lamp-Lighter's already setting them, and the city's a little brighter tonight because of you.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "gather"
+      }
+    },
+    {
+      "quest_id": "sd_oa_darklight_lilies",
+      "title": "Lilies from the Plains",
+      "giver_npc_id": "td_day_warden",
+      "turn_in_npc_id": "td_day_warden",
+      "zone": "glow_plains",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The darklight lilies grow on the Glow Plains, and the Light-Mage uses them to feed the Lightwell. It flickered again last week, and she says the lilies are the only thing that steadies it. They glow brightest just before they close, so you'll want to pick them quickly. I'll need ten of them for the well tonight. Bring them to me, and I'll carry them up myself.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:herb_darklight_lily",
+          "count": 10,
+          "label": "Darklight Lilies (Herbalism)"
+        }
+      ],
+      "accept_text": "Pick them while they're open and glowing. A closed lily's just a weed.",
+      "turn_in_text": "Ten lilies, still glowing, and the well's steady again. The Light-Mage says she owes you a light, and she doesn't say that to anyone.",
+      "repeatable": true,
+      "reward_gold": 15000,
+      "reward_exp": 0,
+      "faction_daily": {
+        "faction": "oaren",
+        "giver": "td_day_warden",
+        "kind": "gather"
+      }
+    }
+  ]
+}

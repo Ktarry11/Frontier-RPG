@@ -633,6 +633,48 @@ for fid, cid, name, blurb in EXALTED_MOUNTS:
         needs_art=True)
     ITEMS[-1].update(found_only=True, source=f"exalted:{fid}")
 
+# ---------------------------------------------------------------- the sea's mounts
+# Kyle, 9-10 Dec 2026: three to four mounts per sea faction; "Sea only, faster there", "Ground mounts don't work
+# underwater", and "Some from initial quests". A sea mount ("sea": true) is summoned only on an underwater map and swims
+# faster there (world/travel_manager.SEA_SPEED). One per faction comes from an early quest, so nobody's stuck swimming;
+# the other three sit on the quartermaster's shelf at Honored, Revered and Exalted (tools/build_sea_factions.py
+# SHELF_MOUNTS). Art: Kyle's SM1 (the Deepcallers') and SM2 (the Oaren's).
+#: (faction, id, name, gold, rarity, blurb, how you get it: "quest:<id>" or the standing it's sold at). A quest's mount
+#: still carries a price, the collection's rule (2-750g), though it's given and never sold.
+SEA_MOUNTS = (
+    ("deepcallers", "deepcallers_green_sea_turtle", "Green Sea Turtle", 40, "rare",
+     "Nenek's old turtle, olive and amber, with a woven pandanus saddle and a string of cowries at the bridle. "
+     "Slow to look at, and the fastest thing in the lagoon.", "quest:pw_down_the_anchor_line"),
+    ("deepcallers", "deepcallers_bottlenose_dolphin", "Bottlenose Dolphin", 60, "rare",
+     "A grey bottlenose in a turquoise and white sash who laughs at everything, including you.", "honored"),
+    ("deepcallers", "deepcallers_salvage_skiff", "Salvage Skiff", 80, "epic",
+     "A goblin outrigger patched with brass, a glass bubble over the seat and a propeller that shouldn't work "
+     "underwater, but does.", "revered"),
+    ("deepcallers", "deepcallers_tame_reef_shark", "Tame Reef Shark", 100, "epic",
+     "A black-tipped reef shark raised by Kojo's people, under a troll saddle hung with beads and tusk charms. It "
+     "bites everybody but you.", "exalted"),
+    ("oaren", "oaren_great_seahorse", "Great Seahorse", 40, "rare",
+     "A teal seahorse as tall as a horse, its frills lit at the edges, with a seat of sea silk behind its head. The "
+     "Oaren lend one to every guest they trust.", "quest:cw_the_city_of_light"),
+    ("oaren", "oaren_lantern_jellyfish", "Lantern Jellyfish", 60, "rare",
+     "A great jellyfish lit gold from inside, with a sea-silk saddle netted onto its bell.", "honored"),
+    ("oaren", "oaren_whale_calf", "Whale-Calf", 80, "epic",
+     "A young humpback with glowing freckles along its flanks. It follows the Oaren's light the way it would follow "
+     "its mother.", "revered"),
+    ("oaren", "oaren_glowing_manta", "Glowing Manta", 100, "epic",
+     "A great manta written over in lines of cyan light, the Oaren's own script. Only their oldest friends ride one.",
+     "exalted"),
+)
+_SEA_NAMES = {"deepcallers": "the Deepcallers", "oaren": "the Oaren"}
+for fid, cid, name, gold, rar, blurb, how in SEA_MOUNTS:
+    where = (" Given by a quest." if how.startswith("quest:")
+             else f" Sold at {how.title()} with {_SEA_NAMES[fid]}.")
+    add(cid, f"Reins of the {name}", "mount", gold, rar, f"{blurb} Swims only, and swims fast.{where}",
+        {"mount_id": cid, "mount_name": name, "tier": 1, "sea": True},
+        f"col_reins_{cid}" if (ROOT / f"assets/icons/collection/col_reins_{cid}.png").exists() else "qi_trophy_cord",
+        needs_art=True)
+    ITEMS[-1].update(found_only=True, source=how if how.startswith("quest:") else f"rep:{fid}:{how}")
+
 # ---------------------------------------------------------------- keepsakes
 # Kyle, 19 Nov 2026: "a new collection tab. Each sworn member will give something that goes there. it's personal to
 # them and i have plans for it later." One per recruit, from data/npcs/keepsakes.json (written from each Wave 1
@@ -725,6 +767,11 @@ ITEMS[-1].update(found_only=True, source="quest:mq7_the_horn", art="col_keepsake
 
 # ---------------------------------------------------------------- the icons (Sheet D, delivered 18 Nov 2026)
 UNIQUE_REINS = {"bone_white_kodo": "kodo", "steamwheedle_runabout": "runabout", "tidecaller_sea_turtle": "turtle",
+                # the sea's mounts until SM1 and SM2 bring their own reins
+                "deepcallers_green_sea_turtle": "turtle", "deepcallers_bottlenose_dolphin": "tide",
+                "deepcallers_salvage_skiff": "runabout", "deepcallers_tame_reef_shark": "abyssal_lurker",
+                "oaren_great_seahorse": "tide", "oaren_lantern_jellyfish": "spring", "oaren_whale_calf": "tide",
+                "oaren_glowing_manta": "twilight",
                 "dread_elk_of_felwood": "elk", "sunreach_hawkstrider": "hawkstrider", "ashen_nightmare": "nightmare",
                 # the fishing mounts' reins, on the harvest finds sheet H1 (docs/archive/harvest_fishing_art_prompts.md)
                 "brine_crab": "brine_crab", "river_otter": "river_otter", "glimmer_frog": "glimmer_frog",
