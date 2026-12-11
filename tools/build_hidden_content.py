@@ -5082,7 +5082,8 @@ def sea_hidden_quests():
           nxt="hz_ryugu_monsters"),
         Q("hz_ryugu_monsters", "The Monk and the Shark", "hz_ryugu_taro", "ryugus_ruin", L,
           [{"type": "kill", "target": "The Umibozu", "count": 1}, {"type": "kill", "target": "The Isonade", "count": 1}],
-          "Two of the old stories came through with the palace, and neither of them is a kind one. The Umibozu rises "
+          "My mother told me two of the old stories when I was small, and they both came through with the palace, and "
+          "neither of them is a kind one. The Umibozu rises "
           "out of black water like a shaven monk and asks for a barrel, and if you give it one it fills your boat and "
           "sinks you. The Isonade hooks men off the deck with its tail, and nobody ever sees what took them. Between "
           "them they've made the ruin a grave. Kill the Umibozu on the Dragon's Seat and the Isonade in its moat, and "
@@ -5145,8 +5146,8 @@ def sea_hidden_quests():
           "counting, and it's no Oaren light. I don't think they're what's really down here, but they're what's "
           "between us and it. Silence the Bloop, the Hadal King and the Deepest Light.",
           "Go together, and go carefully. Nobody's ever come back from this deep to tell anyone what it was like.",
-          "It's quiet. For the first time since I came down, it's quiet.\n\nNo, listen. Under the quiet. Something "
-          "else is still there, and it heard us.",
+          "It's gone quiet now, for the first time since I came down, and I can hear the water again.\n\nBut listen "
+          "under the quiet, because something else is still down there, and I think it heard us.",
           R(L, ("Crown of the Bottom", "head", "of the Sorcerer", "cloth", None, "Cloth Head (Int/SP)"),
             ("Deepest-Diver's Helm", "head", "of the Tiger", "leather", None, "Leather Head (Agi/Crit)"),
             ("Helm of the Unanswered", "head", "of the Defender", "plate", None, "Plate Head (Sta/Def)"),

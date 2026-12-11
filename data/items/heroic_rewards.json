@@ -89,7 +89,12 @@
     "The Old Jaguar": "hh_old_jaguars_fang",
     "Old Harpia": "hh_harpia_crest",
     "Mallku": "hh_mallkus_condor_cloak",
-    "The Ash-Flow": "hh_ash_flow_greaves"
+    "The Ash-Flow": "hh_ash_flow_greaves",
+    "The Abaia": "hh_abaias_coil",
+    "The Bakunawa": "hh_moon_eaters_grips",
+    "The Umibozu": "hh_sea_monks_bindings",
+    "The Taniwha": "hh_taniwha_scale_legguards",
+    "The Bloop": "hh_hush_of_the_hadal_deep"
   },
   "sets": {
     "fq_starcrossed": {
@@ -9133,6 +9138,134 @@
       "identity": "strength",
       "icon_id": "gear_epic_hh_ash_flow_greaves",
       "heroic_only": "The Ash-Flow",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_abaias_coil": {
+      "name": "Abaia's Coil",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 20
+      },
+      "secondary_stats": {
+        "spell_power": 55,
+        "crit_chance_spell": 10
+      },
+      "armor_value": 449,
+      "required_level": 60,
+      "sell_price": 23192,
+      "flavor_text": "Eel-hide wound three times round, and it still flexes when there's water near.",
+      "identity": "mail_caster",
+      "icon_id": "gear_epic_hh_abaia_s_coil",
+      "heroic_only": "The Abaia",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_moon_eaters_grips": {
+      "name": "Moon-Eater's Grips",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "leather",
+      "weapon_type": null,
+      "stat_template": "agi_int_hybrid",
+      "primary_stats": {
+        "agility": 23,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "attack_power": 46
+      },
+      "armor_value": 281,
+      "required_level": 60,
+      "sell_price": 27408,
+      "flavor_text": "Pale scale on the palms, and they're never warmer than moonlight.",
+      "identity": "wildheart",
+      "icon_id": "gear_epic_hh_moon_eater_s_grips",
+      "heroic_only": "The Bakunawa",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_sea_monks_bindings": {
+      "name": "Sea-Monk's Bindings",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 69
+      },
+      "armor_value": 140,
+      "required_level": 60,
+      "sell_price": 21083,
+      "flavor_text": "Black silk that never dries, and the ink comes off on your hands.",
+      "identity": "shadow",
+      "icon_id": "gear_epic_hh_sea_monk_s_bindings",
+      "heroic_only": "The Umibozu",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_taniwha_scale_legguards": {
+      "name": "Taniwha-Scale Legguards",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "epic",
+      "armor_type": "plate",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 87,
+        "mp5": 5
+      },
+      "armor_value": 974,
+      "required_level": 60,
+      "sell_price": 42167,
+      "flavor_text": "Green as pounamu, and no current has ever moved them an inch.",
+      "identity": "plate_healer",
+      "icon_id": "gear_epic_hh_taniwha_scale_legguards",
+      "heroic_only": "The Taniwha",
+      "hidden_heroic": true,
+      "bound": true,
+      "never_on_shelf": true
+    },
+    "hh_hush_of_the_hadal_deep": {
+      "name": "Hush of the Hadal Deep",
+      "slot": "chest",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 39
+      },
+      "secondary_stats": {
+        "frost_spell_power": 106
+      },
+      "armor_value": 215,
+      "required_level": 60,
+      "sell_price": 43479,
+      "flavor_text": "Cold enough to hold a sound in, and now and then it lets one out.",
+      "identity": "frost",
+      "icon_id": "gear_epic_hh_hush_of_the_hadal_deep",
+      "heroic_only": "The Bloop",
       "hidden_heroic": true,
       "bound": true,
       "never_on_shelf": true
