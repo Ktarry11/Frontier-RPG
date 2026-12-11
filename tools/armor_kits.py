@@ -22,10 +22,11 @@ MATS = ROOT / "data/gathering/materials.json"
 
 GROUP = ("armor_kit", {"label": "Armor Kit", "share": 0.5})
 #: id -> (title, tier, level, armor, description)
+# 8x the gear price of armour (world/enchanting.ENCHANT_ARMOR_SCALE, Kyle 11 Dec 2026)
 KITS = {
-    "upgrade_kit_light_armor": ("Light Armor Kit", 0, 5, 6, "Stitched leather padding."),
-    "upgrade_kit_medium_armor": ("Medium Armor Kit", 1, 16, 19, "Layered leather panels."),
-    "upgrade_kit_thick_armor": ("Thick Armor Kit", 2, 31, 36, "Dense plates of thick leather riveted together."),
+    "upgrade_kit_light_armor": ("Light Armor Kit", 0, 5, 47, "Stitched leather padding."),
+    "upgrade_kit_medium_armor": ("Medium Armor Kit", 1, 16, 150, "Layered leather panels."),
+    "upgrade_kit_thick_armor": ("Thick Armor Kit", 2, 31, 290, "Dense plates of thick leather riveted together."),
 }
 SLOTS = ("chest", "legs", "hands", "feet")
 

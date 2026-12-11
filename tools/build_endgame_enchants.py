@@ -62,27 +62,27 @@ def _swing_buff(eid, name, stats, chance=12, icd=3, dur=3, heal=0):
 #: (family, title, tier, skill, inputs beyond the tier's, proc, describe)
 PROCS = [
     ("greater_fiery", "Greater Fiery Weapon", 6, 306, {"crystal_emberglass": 3, "mob_cauldron_slag_glass": 2},
-     {"trigger": "on_weapon_swing", "chance": 15, "icd": 0, "damage_flat": 75, "school": "fire"},
-     "Your attacks have a chance to burn the target for 75 fire damage."),
+     {"trigger": "on_weapon_swing", "chance": 15, "icd": 0, "damage_flat": 110, "school": "fire"},
+     "Your attacks have a chance to burn the target for 110 fire damage."),
     ("greater_bladesong", "Greater Bladesong", 6, 308, {"crystal_azure": 3, "mob_leyline_essence": 2},
      {"trigger": "on_weapon_swing", "chance": 15, "icd": 3,
       "apply_effect": {"effect_id": "ench_greater_bladesong", "name": "Greater Bladesong", "effect_type": "buff",
-                       "duration": 3, "stat_mods": {"spell_power": 50}, "on_target": False}},
-     "Your attacks have a chance to grant 50 spell power for 3 turns."),
+                       "duration": 3, "stat_mods": {"spell_power": 70}, "on_target": False}},
+     "Your attacks have a chance to grant 70 spell power for 3 turns."),
     ("greater_spellblade", "Greater Spellblade", 6, 310, {"crystal_arcane": 2, "mob_aether_cell": 2},
      {"trigger": "on_damage_cast", "chance": 15, "icd": 3,
       "apply_effect": {"effect_id": "ench_greater_spellblade", "name": "Greater Spellblade", "effect_type": "buff",
-                       "duration": 3, "stat_mods": {"attack_power": 100}, "on_target": False}},
-     "Your damaging spells have a chance to grant 100 attack power for 3 turns."),
+                       "duration": 3, "stat_mods": {"attack_power": 150}, "on_target": False}},
+     "Your damaging spells have a chance to grant 150 attack power for 3 turns."),
     ("greater_lifestealing", "Greater Lifestealing", 6, 312, {"crystal_voidglass": 3, "mob_putrid_ichor": 2},
-     {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 55, "school": "shadow", "heal_flat": 55},
-     "Your attacks have a chance to steal 55 health from the target."),
+     {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 85, "school": "shadow", "heal_flat": 85},
+     "Your attacks have a chance to steal 85 health from the target."),
     ("greater_spellsurge", "Greater Spellsurge", 6, 314, {"crystal_tideglass": 3, "mob_meltwater_core": 2},
-     {"trigger": "on_cast", "chance": 10, "icd": 3, "grant_resource": {"resource": "mana", "amount": 100}},
-     "Your spells have a chance to give you back 100 mana."),
+     {"trigger": "on_cast", "chance": 10, "icd": 3, "grant_resource": {"resource": "mana", "amount": 150}},
+     "Your spells have a chance to give you back 150 mana."),
     ("greater_battlemaster", "Greater Battlemaster", 6, 316, {"herb_golden_sansam": 6, "mob_ogre_knucklebone": 2},
-     {"trigger": "on_weapon_swing", "chance": 10, "icd": 2, "heal_flat": 100},
-     "Your attacks have a chance to heal you for 100."),
+     {"trigger": "on_weapon_swing", "chance": 10, "icd": 2, "heal_flat": 150},
+     "Your attacks have a chance to heal you for 150."),
     ("mongoose", "Mongoose", 5, 286, {"herb_golden_sansam": 2, "mob_hydra_bile": 1},
      _swing_buff("ench_mongoose", "Lightning Speed", {"agility": 60, "haste": 15}),
      "Your attacks have a chance to grant 60 Agility and 15 Haste Rating for 3 turns."),
@@ -95,19 +95,19 @@ PROCS = [
                        "stat_mods": {"armor_pct": 10}, "on_target": False}},
      "When you're struck, you have a chance to raise your armour by 10% for 3 turns."),
     ("greater_crusader", "Greater Crusader", 6, 318, {"herb_black_lotus": 2, "mob_scarlet_insignia": 2},
-     _swing_buff("ench_greater_crusader", "Greater Holy Strength", {"strength": 100}, icd=2, heal=70),
-     "Your attacks have a chance to heal you for 70 and grant 100 Strength for 3 turns."),
+     _swing_buff("ench_greater_crusader", "Greater Holy Strength", {"strength": 140}, icd=2, heal=110),
+     "Your attacks have a chance to heal you for 110 and grant 140 Strength for 3 turns."),
     ("greater_mongoose", "Greater Mongoose", 6, 320, {"herb_black_lotus": 1, "mob_scorchglass_scale": 2},
-     _swing_buff("ench_greater_mongoose", "Greater Lightning Speed", {"agility": 100, "haste": 25}),
-     "Your attacks have a chance to grant 100 Agility and 25 Haste Rating for 3 turns."),
+     _swing_buff("ench_greater_mongoose", "Greater Lightning Speed", {"agility": 140, "haste": 35}),
+     "Your attacks have a chance to grant 140 Agility and 35 Haste Rating for 3 turns."),
     ("greater_lifeward", "Greater Lifeward", 6, 321, {"herb_black_lotus": 1, "mob_court_pearl_comb": 2},
      {"trigger": "on_heal_cast", "chance": 12, "icd": 3, "smart_heal_pct": 40},
      "Your heals have a chance to send 40% as much again to your most wounded ally."),
     ("greater_guardian", "Greater Guardian", 6, 322, {"herb_black_lotus": 1, "mob_frost_giant_rime": 2},
      {"trigger": "on_damage_taken", "chance": 10, "icd": 4,
       "apply_effect": {"effect_id": "ench_greater_guardian", "name": "Greater Guardian", "effect_type": "buff",
-                       "duration": 3, "stat_mods": {"armor_pct": 18}, "on_target": False}},
-     "When you're struck, you have a chance to raise your armour by 18% for 3 turns."),
+                       "duration": 3, "stat_mods": {"armor_pct": 22}, "on_target": False}},
+     "When you're struck, you have a chance to raise your armour by 22% for 3 turns."),
 ]
 
 
@@ -164,6 +164,8 @@ def main():
                 want = level * 0.36 * 1.3 * share * vmult
                 stats = {k: max(1, round(want * w / sum(weights.values()) / costs.get(k, 1.0)))
                          for k, w in weights.items()}
+                from world.enchanting import fill_armor          # armour at the enchantment price (8x)
+                fill_armor(stats, want)
                 title = f"{prefix} {fname}".strip()
                 label = en["groups"][group]["label"]
                 eid = f"enchant_{group}_{(prefix + '_') if prefix else ''}{B.slug(fname)}".lower()

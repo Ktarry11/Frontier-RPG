@@ -1007,7 +1007,7 @@
       "level": 8,
       "skill": 7,
       "stats": {
-        "armor": 4
+        "armor": 33
       },
       "hybrid": false
     },
@@ -1021,7 +1021,7 @@
       "level": 28,
       "skill": 114,
       "stats": {
-        "armor": 14
+        "armor": 115
       },
       "hybrid": false
     },
@@ -1035,7 +1035,7 @@
       "level": 48,
       "skill": 223,
       "stats": {
-        "armor": 25
+        "armor": 198
       },
       "hybrid": false
     },
@@ -1049,7 +1049,7 @@
       "level": 58,
       "skill": 276,
       "stats": {
-        "armor": 30
+        "armor": 239
       },
       "hybrid": false
     },
@@ -1106,7 +1106,7 @@
       "skill": 182,
       "stats": {
         "stamina": 2,
-        "armor": 8
+        "armor": 76
       },
       "hybrid": true
     },
@@ -1121,7 +1121,7 @@
       "skill": 284,
       "stats": {
         "stamina": 4,
-        "armor": 12
+        "armor": 79
       },
       "hybrid": true
     },
@@ -1645,7 +1645,7 @@
       "skill": 153,
       "stats": {
         "stamina": 2,
-        "armor": 7
+        "armor": 67
       },
       "hybrid": true
     },
@@ -1660,7 +1660,7 @@
       "skill": 253,
       "stats": {
         "stamina": 4,
-        "armor": 13
+        "armor": 92
       },
       "hybrid": true
     },
@@ -1675,7 +1675,7 @@
       "skill": 291,
       "stats": {
         "stamina": 5,
-        "armor": 15
+        "armor": 104
       },
       "hybrid": true
     },
@@ -2556,7 +2556,7 @@
       "skill": 1,
       "stats": {
         "stamina": 9,
-        "armor": 23
+        "armor": 183
       },
       "hybrid": false,
       "faction": "argent_dawn"
@@ -2638,7 +2638,7 @@
       "level": 5,
       "skill": 1,
       "stats": {
-        "armor": 6
+        "armor": 47
       },
       "hybrid": false
     },
@@ -2652,7 +2652,7 @@
       "level": 16,
       "skill": 1,
       "stats": {
-        "armor": 19
+        "armor": 150
       },
       "hybrid": false
     },
@@ -2666,7 +2666,7 @@
       "level": 31,
       "skill": 1,
       "stats": {
-        "armor": 36
+        "armor": 290
       },
       "hybrid": false
     },
@@ -2758,7 +2758,7 @@
       "skill": 315,
       "stats": {
         "stamina": 8,
-        "armor": 30
+        "armor": 240
       },
       "hybrid": true
     },
@@ -3711,7 +3711,7 @@
       "skill": 309,
       "stats": {
         "stamina": 5,
-        "armor": 16
+        "armor": 114
       },
       "hybrid": true
     },
@@ -3729,9 +3729,9 @@
         "trigger": "on_weapon_swing",
         "chance": 15,
         "icd": 0,
-        "damage_flat": 75,
+        "damage_flat": 110,
         "school": "fire",
-        "describe": "Your attacks have a chance to burn the target for 75 fire damage."
+        "describe": "Your attacks have a chance to burn the target for 110 fire damage."
       },
       "hybrid": false
     },
@@ -3755,11 +3755,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "spell_power": 50
+            "spell_power": 70
           },
           "on_target": false
         },
-        "describe": "Your attacks have a chance to grant 50 spell power for 3 turns."
+        "describe": "Your attacks have a chance to grant 70 spell power for 3 turns."
       },
       "hybrid": false
     },
@@ -3783,11 +3783,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "attack_power": 100
+            "attack_power": 150
           },
           "on_target": false
         },
-        "describe": "Your damaging spells have a chance to grant 100 attack power for 3 turns."
+        "describe": "Your damaging spells have a chance to grant 150 attack power for 3 turns."
       },
       "hybrid": false
     },
@@ -3805,10 +3805,10 @@
         "trigger": "on_weapon_swing",
         "chance": 12,
         "icd": 0,
-        "damage_flat": 55,
+        "damage_flat": 85,
         "school": "shadow",
-        "heal_flat": 55,
-        "describe": "Your attacks have a chance to steal 55 health from the target."
+        "heal_flat": 85,
+        "describe": "Your attacks have a chance to steal 85 health from the target."
       },
       "hybrid": false
     },
@@ -3828,9 +3828,9 @@
         "icd": 3,
         "grant_resource": {
           "resource": "mana",
-          "amount": 100
+          "amount": 150
         },
-        "describe": "Your spells have a chance to give you back 100 mana."
+        "describe": "Your spells have a chance to give you back 150 mana."
       },
       "hybrid": false
     },
@@ -3848,8 +3848,8 @@
         "trigger": "on_weapon_swing",
         "chance": 10,
         "icd": 2,
-        "heal_flat": 100,
-        "describe": "Your attacks have a chance to heal you for 100."
+        "heal_flat": 150,
+        "describe": "Your attacks have a chance to heal you for 150."
       },
       "hybrid": false
     },
@@ -3949,12 +3949,12 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "strength": 100
+            "strength": 140
           },
           "on_target": false
         },
-        "heal_flat": 70,
-        "describe": "Your attacks have a chance to heal you for 70 and grant 100 Strength for 3 turns."
+        "heal_flat": 110,
+        "describe": "Your attacks have a chance to heal you for 110 and grant 140 Strength for 3 turns."
       },
       "hybrid": false
     },
@@ -3978,12 +3978,12 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "agility": 100,
-            "haste": 25
+            "agility": 140,
+            "haste": 35
           },
           "on_target": false
         },
-        "describe": "Your attacks have a chance to grant 100 Agility and 25 Haste Rating for 3 turns."
+        "describe": "Your attacks have a chance to grant 140 Agility and 35 Haste Rating for 3 turns."
       },
       "hybrid": false
     },
@@ -4026,11 +4026,11 @@
           "effect_type": "buff",
           "duration": 3,
           "stat_mods": {
-            "armor_pct": 18
+            "armor_pct": 22
           },
           "on_target": false
         },
-        "describe": "When you're struck, you have a chance to raise your armour by 18% for 3 turns."
+        "describe": "When you're struck, you have a chance to raise your armour by 22% for 3 turns."
       },
       "hybrid": false
     }
