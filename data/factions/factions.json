@@ -3763,9 +3763,10 @@
       },
       "_lore_note": "Kyle, 19 Nov 2026: Feralas gets the Feathermoon Sentinels as its new faction; Mojache pays Orgrimmar. docs/feralas_brief.md.",
       "lore": [
-        "The Sentinels have kept Feathermoon Stronghold on its island off the Forgotten Coast for longer than most nations on Earth have existed. Shandris Feathermoon, General of the Sentinel Army, commands it herself.",
-        "When the worlds merged, a forest from somewhere else grew up on the coast in a single night, and a few of the people who came with it built a hollow under its trees. The Sentinels watched them from the walls for two years before they decided what to make of them.",
-        "Now the Hatecrest naga come up the beaches at night to dig in the old Highborne ruins, the Gordunni dig at Isildien, and the Sentinels have more coast to hold than they have sisters to hold it. Transplants are factionless, so Shandris lets them land and work, and remembers who does it well."
+        "The Sentinels have kept Feathermoon Stronghold on its island off the Forgotten Coast for longer than most nations on Earth have existed. Shandris Feathermoon, General of the Sentinel Army, commands it herself, and she has held it through wars the rest of the world has since forgotten. Sentinel Aerith has carried a glaive on its walls for three hundred years and considers herself one of the newer veterans.",
+        "When the worlds came together, a forest from somewhere else grew up on the coast in a single night: towering, moss-hung, dripping trees from the far side of the Earth, older than they had any right to be. The night elves' druids can speak to every tree in Feralas, and these don't answer. The people who came through with them built a hollow under their branches, and they do.",
+        "The Sentinels watched those people from the walls for two years before deciding what to make of them. Now transplants are allowed to land, and plenty have, and Shandris remembers who works well. She's fair to them and not warm, and nobody on the island expects her to be.",
+        "The coast has grown restless since the merge. The Hatecrest naga come up the beaches at night, not to raid but to dig in the old Highborne ruins, the Gordunni ogres dig at Isildien, and the chimaeras on the Isle of Dread have started going for the boats. The Sentinels have more coast to hold than they have sisters to hold it with."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_feralas_quests.py).",
@@ -3855,8 +3856,18 @@
         ],
         "quests": {}
       },
-      "lore_revered": "Shandris Feathermoon spent two years watching the forest from somewhere else before she decided what to make of its people, and the decision wasn't hers alone. Tyrande sent word to let them stay. Shandris has never been told why, and she doesn't like not knowing. She tells the Sentinels' most trusted friends, because she's begun to suspect the High Priestess knows something about the change that the general doesn't.",
-      "lore_exalted": "The Hatecrest aren't digging at random. Shandris has mapped every hole they've opened in the old Highborne ruins, and they're following a route, the same route the Highborne used to carry something from the coast inland ten thousand years ago. Whatever it was, the naga think it's still there. Shandris means to reach it first, and she's asking the people she trusts most to be on the coast with her when she does."
+      "lore_revered": [
+        "Shandris spent two years watching the strange forest's people before she decided what to make of them, and in the end the decision wasn't hers. Word came from the High Priestess to let them stay, without a reason given, and the Sentinels obeyed, because they always do. Shandris was raised by Tyrande Whisperwind and has served her for ten thousand years, and that was the first order from her she has ever not understood.",
+        "She tells the Sentinels' most trusted friends about it, because she's begun to suspect the High Priestess knows something about the change that the general doesn't, and it isn't a feeling she's used to.",
+        "Kindal Moonweaver has spent three years trying to speak to the trees of the strange forest. They've never answered her, but she has noticed that they lean toward the sea, and that their roots run under the beach and out beneath the water, far deeper than any tree's should. The people living under them say their forest did that back home too, and that it means nothing. Kindal has stopped believing them.",
+        "Latronicus Moonspear keeps the record of the Highborne ruins along the coast: what still stands and what has been taken. For ten thousand years the first list was the long one. Since the merge, the second has been growing faster than he can write it down."
+      ],
+      "lore_exalted": [
+        "The Hatecrest aren't digging at random. Shandris has mapped every hole they've opened in the Highborne ruins, and they're following a route, the same road the Highborne used ten thousand years ago to carry something from the sea inland to Feralas, before Zin-Azshari went under.",
+        "The Hatecrest were Highborne once themselves. They went down with Azshara's city and came back as naga, and the ruin-diggers wrap whatever they find in kelp as though it were holy. Shandris believes they're opening the road so that whatever the Highborne carried inland can be carried back to the sea, and that whoever is waiting at the bottom of it is the one who sent them.",
+        "She has also noticed that the strange forest's roots run out under the sea along the same line as the Highborne road. Nobody on the island can tell her whether that's chance. The forest's people insist it can't be anything else. Kindal says nothing has been chance since the merge.",
+        "Shandris means to reach whatever lies at the end of the road first. She has written twice to the High Priestess to ask what she knows, and had no answer either time. She has asked the people she trusts most to be on the coast with her when she goes, and she has told them plainly that if Tyrande won't tell the Sentinels what they're walking into, they'll find out for themselves."
+      ]
     },
     "highbough_tribes": {
       "name": "The Highbough Tribes",
@@ -3872,9 +3883,10 @@
       },
       "_lore_note": "Kyle, 19 Nov 2026: the World Tree's town and faction are the trolls'. docs/worldtree_brief.md.",
       "lore": [
-        "Three years ago a seed split the reef off Stranglethorn's west coast, and the tree that came out of it has never stopped growing. Its roots drink the sea, its branches carry whole villages, and its crown has gone up through the clouds into Caelora, the Aetherians' sky.",
-        "Stranglethorn's trolls, squeezed between Grom'gol, the Bloodsail and their own feuding tribes, were the first to climb it. Darkspear kin and the tribes who'd broken with the Gurubashi feuds, with a few Skullsplitter and Bloodscalp who turned their backs on their own, built a landing at its roots and a city in its heart.",
-        "They call the tree a loa that answered them when nothing else would. The Highbough Tribes hold it now, allied to the Horde without answering to it, and they remember who helps them keep it."
+        "Three years ago a seed split the reef off Stranglethorn's west coast, and the tree that came out of it has never stopped growing. Its roots drink the sea, its branches carry whole villages, and its crown has gone up through the clouds into a sky that nobody on the ground knew was inhabited.",
+        "Stranglethorn's trolls were the first to climb it. They were squeezed between Grom'gol, the Bloodsail and their own feuding tribes, and the tree looked like a way out of all three. Darkspear kin, tribes that had broken with the Gurubashi feuds, and a few Skullsplitter and Bloodscalp who turned their backs on their own built a landing at its roots and a city in its heart, and they called themselves the Highbough Tribes.",
+        "The Great Settlement is three years old and already loud. There's a market, a bank, a tea house run by a family from Kyoto who kept one for four generations, and a goblin who has discovered that trolls love hats. Grandmother Ozai was the first to sleep in her ward, back when it was three huts and a rope, and she says the young ones don't remember the jungle at all, and she's glad.",
+        "They call the tree a loa that answered them when nothing else would. The tribes are allied to the Horde without answering to it, and Orgrimmar's envoy has been waiting a year for the High Chieftain to call the tree Horde ground. He's been given a room and a very good view. The tribes remember who helps them keep the tree, and they're very clear about whose tree it is."
       ],
       "quest_rep": {
         "_comment": "Per quest, paid by giver (tools/build_rootwater_quests.py, tools/build_lower_boughs_quests.py, tools/build_great_settlement_quests.py, tools/build_middle_boughs_quests.py, tools/build_upper_boughs_quests.py).",
@@ -4071,8 +4083,18 @@
         ],
         "quests": {}
       },
-      "lore_revered": "High Chieftain Zan'kaji doesn't believe the tree came by chance. The oldest witch doctors among the tribes say a loa that answers has to be called, and nobody in Stranglethorn called this one. The witch doctors can't explain that, and Zan'kaji tells the people who've helped the tribes most, because a loa nobody called is either a gift or a debt, and he doesn't yet know which.",
-      "lore_exalted": "The tree is still growing, and it's growing toward something. The tribes' climbers have found that its crown is reaching for one place in the sky above the clouds, and that the Aetherians' oldest ruins lie in that direction. Zan'kaji believes the tree came to join the ground to the sky again, the way things were once, long before any troll remembers. He tells only his closest allies, because if he's right, the Ascendancy will want the tree even more."
+      "lore_revered": [
+        "Things fall from the sky over the tree: bronze, crystal, gears finer than any goblin makes, and lately whole blocks of carved stone, and the pieces get bigger every season. Scholar Yenvaa keeps the best of them on a wall in the market, and Archivist Tel'zan keeps a record of every one. Somebody above the clouds is losing a great deal of something, and the trolls were the first people in the world to notice.",
+        "The tree isn't as healthy as it looks. The higher the lifts go, the worse the bark gets, and in the Middle Boughs the old shrines stand on wood that has begun to grey. The waterfall from the highest branch has never once stopped, and it tastes faintly sweet, like sap, and the watersingers have started to wonder whether the tree is bleeding.",
+        "High Chieftain Zan'kaji doesn't believe the tree came by chance. The oldest witch doctors among the tribes say a loa that answers has to be called, and nobody in Stranglethorn called this one. Zan'kaji tells the people who've helped the tribes most, because a loa nobody called is either a gift or a debt, and he doesn't yet know which.",
+        "When the first Aetherians came down out of the clouds, they called the trolls climbers and the Great Settlement a camp. The tribes haven't forgotten it. A good many of the younger warriors want to carry the fight up the tree to the sky before the sky brings it down to them, and Zan'kaji hasn't told them no."
+      ],
+      "lore_exalted": [
+        "The tree is still growing, and it's growing toward something. The tribes' climbers have found that its crown reaches for one place in the sky above the clouds, and that the oldest ruins in Caelora lie in that direction.",
+        "At the very top of the tree, where climbers have reached only twice, there's a wall the tree grew around rather than through. It's carved with three peoples working side by side: tall figures with crystal at their brows, winged figures with talons, and giants made of stone, all of them holding up a world of floating islands together. None of the sky's three peoples will admit that it shows anything that ever happened.",
+        "Zan'kaji believes the tree came to join the ground to the sky again, the way things were once, long before any troll remembers, and that the loa answered the tribes because they were the ones willing to climb. He also believes that whoever carved that wall knew how the sky's world was kept alive, and that the sky is dying now because they stopped.",
+        "He tells only his closest allies. If he's right, the Ascendancy will want the tree more than anything else in either world, and the tribes will have to choose whether they're its keepers or its gatekeepers. Zan'kaji has already chosen. The tree answered the trolls, and the trolls are going to keep it."
+      ]
     },
     "aetherians": {
       "name": "The Aetherians",
