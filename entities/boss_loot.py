@@ -172,11 +172,11 @@ try:
 except (OSError, ValueError):
     pass
 # THE LEVIATHANS, raid level (tools/build_leviathan_raids.py; Kyle, 11 Dec 2026: "Make leviathan raid level perhaps"):
-# two of their eight a kill, every piece epic at item level 75.
+# three of their eleven a kill (Kyle, 11 Dec: "about 3 items at once from a pool of maybe 10-12"), epic at 75.
 try:
     _LEV = _json.loads((_Path(__file__).resolve().parent.parent / "data/loot/sea_leviathan_loot.json")
                        .read_text(encoding="utf-8"))
-    MULTI_DROP.update({b: 2 for b in _LEV if not b.startswith("_")})
+    MULTI_DROP.update({b: 3 for b in _LEV if not b.startswith("_")})
 except (OSError, ValueError):
     pass
 

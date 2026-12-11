@@ -15,7 +15,7 @@ them. A raid-level fight can't ambush a party that's out gathering, so:
     Lastglow's Deep-Hunter (the Lure and the Ghost). Each pays 250 standing, the quest cap.
   * THE STORY QUESTS SCOUT instead of kill (tools/sea_kelp_quests.py, sea_coral_quests.py, sea_abyss_quests.py): find the
     lair and learn its ways, and the weekly opens after. Nothing later in the story waits on a raid kill.
-  * RAID LOOT. Item level 75, every piece epic (T1's level), two of eight a kill, spread across armour types, roles and
+  * RAID LOOT. Item level 75, every piece epic (T1's level), three of eleven a kill, spread across armour types, roles and
     weapon kinds (data/loot/sea_leviathan_loot.json; entities/boss_loot.MULTI_DROP reads it).
   * RAID MECHANICS. combat/encounters/leviathans.py: three phases, six or seven mechanics each.
   * RAID NUMBERS. Their health and damage ("tune" in creatures.json) are fitted with tools/sim_quest_fight.py: a party in
@@ -112,7 +112,7 @@ WEEKLIES = {
         "heard all week."),
 }
 
-#: leviathan -> eight hand-built epics (name, slot, kind, type, identity for the base, flavour, mix, proc or None).
+#: leviathan -> 10 to 12 hand-built epics (name, slot, kind, type, identity for the base, flavour, mix, proc or None).
 #: Kyle, 11 Dec 2026, showing an Elemental Mage Staff (two schools, two resistances, spell penetration): "when I'm
 #: thinking cool epics I think like this. Like wild shit". So no identity stat lines here: each piece has its own mix
 #: (shares of its budget, priced by world/jewelcrafting.stat_costs, then fitted to the item level curve), a resistance
@@ -178,6 +178,17 @@ LOOT_ROWS = {
          {"spell_power": .45, "crit_chance_spell": .3, "spell_penetration": .25, "nature_resistance": 6},
          {"trigger": "on_crit", "chance": 20, "icd": 3, "grant_resource": {"resource": "mana", "amount": 90},
           "describe": "Your critical strikes have a chance to restore 90 mana as the Eye looks back."}),
+        ("The Hundred-Year Heart", "trinket", A, None, "tank",
+         "Her heart, or a stone that grew where it used to be. It beats about once an hour.",
+         {"stamina": .6, "defense_rating": .4, "nature_resistance": 6},
+         {"trigger": "on_damage_taken", "chance": 10, "icd": 6, "heal_flat": 300,
+          "describe": "When you're struck, you have a chance to take a Slow, Old Breath that heals you for 300."}),
+        ("Coilback Spaulders", "shoulder", A, "mail", "earthen",
+         "Two of her ridge-plates, still green at the edges where the kelp grew into them.",
+         {"agility": .35, "intellect": .25, "attack_power": .25, "haste": .15, "nature_resistance": 8}, None),
+        ("Bellmoor Mourning Cuffs", "wrist", A, "cloth", "spirit_caster",
+         "Bellmoor's weavers wore these to ring the drowned bell. They'd like you to keep them now.",
+         {"spell_power": .45, "intellect": .3, "spirit": .25, "nature_resistance": 5}, None),
     ],
     SHARK: [
         ("Pale Hunter's Spear", "main_hand", W, "polearm", "trailblazer",
@@ -223,6 +234,19 @@ LOOT_ROWS = {
          {"agility": .35, "attack_power": .3, "crit_chance_physical": .25, "stamina": .1, "frost_resistance": 5},
          {"trigger": "on_crit", "chance": 20, "icd": 3, "damage_flat": 70, "school": "physical",
           "describe": "Your critical strikes have a chance to open a Bleeding Bite for 70 physical damage."}),
+        ("Ampulla of the Pale Shark", "trinket", A, None, "rogue_crit",
+         "The little jelly-filled pore she felt your heartbeat through. Now it feels theirs.",
+         {"attack_power": .6, "hit_rating": .4, "frost_resistance": 4},
+         dict(_buff("lev_smell_blood", "Smell Blood", "on_crit", 15, 6, {"crit_chance_physical": 60}),
+              describe="Your critical strikes have a chance to make you Smell Blood: 60 Crit Rating for 3 turns.")),
+        ("Reef Wall Legplates", "legs", A, "plate", "strength_crit",
+         "Cut to climb the wall in. The knees are scraped white from a hundred switchbacks.",
+         {"strength": .4, "stamina": .3, "crit_chance_physical": .3, "frost_resistance": 10}, None),
+        ("Finless Grips", "hands", A, "cloth", "frost",
+         "Sewn from the stub where the Deepcallers took her fin. They're never quite warm.",
+         {"frost_spell_power": .5, "crit_chance_spell": .3, "intellect": .2, "frost_resistance": 6},
+         {"trigger": "on_kill", "chance": 100, "icd": 2, "grant_resource": {"resource": "mana", "amount": 200},
+          "describe": "Your killing blows restore 200 mana as you feed."}),
     ],
     LURE: [
         ("The Lure's Own Light", "off_hand", W, "tome", "arcane_crit",
@@ -262,6 +286,19 @@ LOOT_ROWS = {
          {"spell_power": .4, "haste": .35, "spell_penetration": .25, "arcane_resistance": 5},
          {"trigger": "on_cast", "chance": 8, "icd": 4, "grant_resource": {"resource": "mana", "amount": 150},
           "describe": "Your spells have a chance to give back 150 mana of Borrowed Light."}),
+        ("The Second Light", "trinket", A, None, "healer",
+         "She had two. Nobody ever saw the second one, because everybody who did was already swimming toward it.",
+         {"healing_power": .6, "mp5": .4, "arcane_resistance": 4},
+         dict(_buff("lev_flicker_faster", "Flicker Faster", "on_heal_cast", 12, 5, {"haste": 60}),
+              describe="Your heals have a chance to make you Flicker Faster: 60 Haste Rating for 3 turns.")),
+        ("Angler's Veil", "head", A, "cloth", "arcane",
+         "A hood of her lit skin. Lastglow's children say whoever wears it is easy to find in the dark.",
+         {"arcane_spell_power": .45, "intellect": .25, "spell_penetration": .3, "arcane_resistance": 8},
+         {"trigger": "on_damage_cast", "chance": 8, "icd": 4, "grant_resource": {"resource": "mana", "amount": 100},
+          "describe": "Your damaging spells have a chance to light a Lamp in the Dark, restoring 100 mana."}),
+        ("Filament Needle", "main_hand", W, "dagger", "haste_caster",
+         "A single lit thread from her lure, hardened in deepglass. It hums when you cast.",
+         {"spell_power": .5, "haste": .3, "intellect": .2, "arcane_resistance": 5}, None),
     ],
     GHOST: [
         ("Ghostbone Greatsword", "main_hand", W, "sword_2h", "vanguard",
@@ -305,6 +342,19 @@ LOOT_ROWS = {
         ("Pale Lamp Band", "ring", A, None, "strength_hit",
          "A ring of her bone round a speck of Oaren light that she swallowed and never put out.",
          {"strength": .4, "hit_rating": .35, "attack_power": .25, "shadow_resistance": 5}, None),
+        ("Lantern Swallowed Whole", "trinket", A, None, "shadow",
+         "The Oaren lamp she swallowed, still burning in a twist of her gut. It's warmer than you'd think.",
+         {"spell_power": .6, "spell_penetration": .4, "shadow_resistance": 4},
+         {"trigger": "on_damage_cast", "chance": 10, "icd": 4, "damage_flat": 120, "school": "shadow",
+          "describe": "Your damaging spells have a chance to let out the Swallowed Light for 120 shadow damage."}),
+        ("Pale Ribcage Pauldrons", "shoulder", A, "plate", "tank",
+         "Two of her ribs, bent round a steel frame. When something hits them, they close.",
+         {"stamina": .5, "defense_rating": .25, "block_value": .25, "frost_resistance": 6, "shadow_resistance": 6},
+         dict(_buff("lev_ribs_close", "The Ribs Close", "on_block", 15, 4, {"armor_pct": 20}, 2),
+              describe="When you block, you have a chance to close The Ribs: 20% more armour for 2 turns.")),
+        ("Trench-Walker Breeches", "legs", A, "leather", "spirit_healer",
+         "Lastglow's wardens wear them to walk the trench floor. They've never been dry.",
+         {"healing_power": .5, "intellect": .25, "spirit": .25, "shadow_resistance": 8}, None),
     ],
 }
 
@@ -317,6 +367,27 @@ def save(p, d):
     p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def _template(mix):
+    """The stat family an epic's own mix leans toward, so its sockets and socket bonus suit it (a healer's shield
+    took +5 Strength from its base's line): healing first, then caster, agility, strength; a stamina piece with no
+    main stat (a tank's cloak, a tank's trinket) takes the stamina bonus."""
+    g = mix.get
+    if g("healing_power") or g("mp5") or g("spirit", 0) >= .2 and not g("strength"):
+        return "spi_healer"
+    caster = g("intellect", 0) + sum(v for k, v in mix.items() if k.endswith("spell_power"))
+    if g("strength") and g("intellect"):
+        return "str_int_hybrid"
+    if g("agility") and g("intellect", 0) >= .2:
+        return "agi_int_hybrid"
+    if caster >= max(g("agility", 0), g("strength", 0), .01):
+        return "int_caster"
+    if g("agility"):
+        return "agi_physical"
+    if g("strength"):
+        return "str_physical"
+    return "str_int_hybrid" if g("stamina") else "str_physical"
+
+
 def build_loot(bad):
     import build_crafted_gear as C
     import build_faction_rewards as BFR
@@ -327,8 +398,8 @@ def build_loot(bad):
     C.PICKER = Picker()
     out, names = {}, set()
     for lev, rows in LOOT_ROWS.items():
-        if len(rows) != 8:
-            bad.append(f"{lev}: eight pieces, not {len(rows)}")
+        if not 10 <= len(rows) <= 12:
+            bad.append(f"{lev}: 10 to 12 pieces (Kyle), not {len(rows)}")
         built = []
         for (name, slot, kind, typ, ident, flavour, mix, proc) in rows:
             if name in names:
@@ -356,6 +427,7 @@ def build_loot(bad):
             d["secondary_stats"] = {k: 100 * v / costs[k] for k, v in shares.items() if k not in PRIMARY}
             if proc:
                 d["proc"] = dict(proc)
+            d["stat_template"] = _template(shares)
             unclash(d)
             target = PROC_TAKES if proc else 1.0
             fit_to_curve(d, target)
@@ -417,7 +489,7 @@ def main():
         f.setdefault("quest_rep", {}).setdefault("capstones", {})[qid] = 250
     save(FACTIONS, fac)
 
-    save(LOOT, dict({"_notes": "The leviathans, raid level (tools/build_leviathan_raids.py): two of eight a kill, every "
+    save(LOOT, dict({"_notes": "The leviathans, raid level (tools/build_leviathan_raids.py): three of eleven a kill, every "
                                "piece epic at item level 75."}, **loot))
     # the armour line (fit_to_curve sets the stats; the curve pass sets armour the way every other item's is)
     import subprocess
