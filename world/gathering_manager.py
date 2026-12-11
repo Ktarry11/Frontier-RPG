@@ -607,6 +607,14 @@ class GatheringNodeManager:
                 return gem_id
         return None
 
+    def skill_needed(self, material_id):
+        """The skill a node of this material needs before it can be gathered: the start of its skill range (its
+        orange). Kyle, 11 Dec 2026: "a lvl 1 fishing skill shouldn't work in a lvl 60 zone". Each tier past 300
+        starts below the one before it goes grey, so the ladder is always climbable from a trainer's cap."""
+        data = self.get_material_def(material_id) or {}
+        rng = data.get("skill_range")
+        return int(rng[0]) if rng else 0
+
     def roll_skill_up(self, material_id, current_skill):
         """Roll whether gathering this material grants a skill-up, using
         the material's skill_range (see materials.json's _comment for the

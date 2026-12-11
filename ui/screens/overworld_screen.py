@@ -1463,6 +1463,11 @@ class OverworldScreen(BaseScreen):
         if not player.knows_profession("fishing"):
             self._gather_node(node)          # says "you need to learn Fishing first"
             return
+        need = self.zone_manager.gathering_manager.skill_needed(node.material_id)
+        if player.profession_skills.get("fishing", 0) < need:
+            self._notify(f"Requires Fishing ({need}) to fish here. Your skill is "
+                         f"{player.profession_skills.get('fishing', 0)}.", (220, 120, 100))
+            return
         zm = self.zone_manager
         self._cast = {"node": node, "t": 0.0, "at": (zm.player_x, zm.player_y)}
 
@@ -1573,6 +1578,12 @@ class OverworldScreen(BaseScreen):
             if prof and not player.knows_profession(prof):
                 label = prof.title()
                 self._notify(f"You need to learn {label} first - find a trainer.", (220, 160, 80))
+                return
+            # GATHERING TIERS (Kyle, 11 Dec 2026): a node asks for its material's skill, like WoW's red nodes
+            need = gathering_manager.skill_needed(node.material_id)
+            have = player.profession_skills.get(prof, 0)
+            if prof and have < need:
+                self._notify(f"Requires {prof.title()} ({need}). Your skill is {have}.", (220, 120, 100))
                 return
 
         material_id = self.zone_manager.gather_node(node)
