@@ -244,10 +244,10 @@
       },
       {
         "trade": "leatherworking",
-        "recipe": "lw_medium_stint_spaulders",
-        "name": "Ironweald Spaulders",
+        "recipe": "path_le_leather_agi_int_hybrid_head_17",
+        "name": "Juju-Stitched Cap",
         "count": 1,
-        "skill": 87
+        "skill": 80
       },
       {
         "trade": "blacksmithing",
@@ -258,10 +258,10 @@
       },
       {
         "trade": "blacksmithing",
-        "recipe": "bs300_tin_axe_1h",
-        "name": "Tin Hatchet",
+        "recipe": "path_bl_leather_agi_int_hybrid_weapon_17",
+        "name": "Juju-Stitched Cudgel",
         "count": 1,
-        "skill": 85
+        "skill": 80
       }
     ],
     "mob_dreadmist_ichor": [
@@ -290,24 +290,24 @@
     "mob_crocolisk_scale": [
       {
         "trade": "leatherworking",
-        "recipe": "lw_light_str_vest",
-        "name": "Roughhide Vest",
-        "count": 1,
-        "skill": 65
-      },
-      {
-        "trade": "leatherworking",
-        "recipe": "lw_light_int_vest",
-        "name": "Spirithide Vest",
-        "count": 1,
-        "skill": 68
-      },
-      {
-        "trade": "leatherworking",
         "recipe": "lw_ratchet_tinker_vest",
         "name": "Copper-Seam Leather Vest",
         "count": 1,
         "skill": 75
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "path_le_leather_int_caster_chest_17",
+        "name": "Wildmoon Tunic",
+        "count": 1,
+        "skill": 80
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "path_le_mail_agi_int_hybrid_chest_17",
+        "name": "Fuse-Scaled Hauberk",
+        "count": 1,
+        "skill": 80
       },
       {
         "trade": "blacksmithing",
@@ -544,10 +544,10 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_gold_str_physical",
-        "name": "Carnelian Pendant",
+        "recipe": "jewe_x29r_waking_20",
+        "name": "Dull Waking Stone",
         "count": 1,
-        "skill": 160
+        "skill": 95
       }
     ],
     "mob_thick_yeti_fur": [
@@ -717,10 +717,10 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_gold_int_caster",
-        "name": "Citrine Choker",
+        "recipe": "jc_neck_gold_str_physical",
+        "name": "Carnelian Pendant",
         "count": 1,
-        "skill": 165
+        "skill": 160
       },
       {
         "trade": "alchemy",
@@ -814,10 +814,10 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_ring_gold_int_caster",
-        "name": "Citrine Loop",
+        "recipe": "jc_neck_gold_int_caster",
+        "name": "Citrine Choker",
         "count": 1,
-        "skill": 170
+        "skill": 165
       },
       {
         "trade": "jewelcrafting",
@@ -851,17 +851,17 @@
       },
       {
         "trade": "jewelcrafting",
+        "recipe": "jc_ring_gold_int_caster",
+        "name": "Citrine Loop",
+        "count": 1,
+        "skill": 170
+      },
+      {
+        "trade": "jewelcrafting",
         "recipe": "jc_ring_gold_spi_healer",
         "name": "Rime Opal Circle",
         "count": 1,
         "skill": 175
-      },
-      {
-        "trade": "jewelcrafting",
-        "recipe": "jc_neck_mithril_str_physical",
-        "name": "Star Ruby Pendant",
-        "count": 1,
-        "skill": 195
       }
     ],
     "mob_moor_adder_venom": [
@@ -1040,10 +1040,10 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_mithril_int_caster",
-        "name": "Topaz Choker",
+        "recipe": "jc_neck_mithril_str_physical",
+        "name": "Star Ruby Pendant",
         "count": 1,
-        "skill": 200
+        "skill": 195
       },
       {
         "trade": "enchanting",
@@ -1063,24 +1063,24 @@
     "mob_crustback_plate": [
       {
         "trade": "leatherworking",
-        "recipe": "lw_thick_int_mail_vest",
-        "name": "Mistscale Mail Vest",
+        "recipe": "path_le_leather_agi_int_hybrid_chest_36",
+        "name": "Felbrand Tunic",
         "count": 1,
-        "skill": 173
+        "skill": 175
       },
       {
         "trade": "leatherworking",
-        "recipe": "lw_razorboar_mail_helm",
-        "name": "Razorboar Mail Helm",
+        "recipe": "path_le_leather_agi_int_hybrid_legs_36",
+        "name": "Felbrand Leggings",
         "count": 1,
-        "skill": 180
+        "skill": 175
       },
       {
         "trade": "leatherworking",
-        "recipe": "lw_razorfang_leather_vest",
-        "name": "Razorfang Leather Vest",
+        "recipe": "path_le_leather_int_caster_legs_36",
+        "name": "Dreamhide Leggings",
         "count": 1,
-        "skill": 178
+        "skill": 175
       },
       {
         "trade": "blacksmithing",
@@ -1114,13 +1114,43 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_mithril_spi_healer",
-        "name": "Aquamarine Locket",
+        "recipe": "jc_neck_mithril_int_caster",
+        "name": "Topaz Choker",
         "count": 1,
-        "skill": 205
+        "skill": 200
       }
     ],
     "mob_sunstone_shard": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_ring_45_0",
+        "name": "Goldspun Spellband",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_neck_45_1",
+        "name": "Goldspun Warchain",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_ring_45_2",
+        "name": "Goldspun Mending Band",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_lesser_nether_wand",
+        "name": "Lesser Nether Wand",
+        "count": 1,
+        "skill": 215
+      }
+    ],
+    "mob_saltscale_pearl": [
       {
         "trade": "jewelcrafting",
         "recipe": "jc_ring_mithril_int_caster",
@@ -1137,40 +1167,10 @@
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_truesilver_str_physical",
-        "name": "Black Diamond Pendant",
+        "recipe": "jc_neck_mithril_spi_healer",
+        "name": "Aquamarine Locket",
         "count": 1,
-        "skill": 240
-      },
-      {
-        "trade": "enchanting",
-        "recipe": "ench_lesser_nether_wand",
-        "name": "Lesser Nether Wand",
-        "count": 1,
-        "skill": 215
-      }
-    ],
-    "mob_saltscale_pearl": [
-      {
-        "trade": "jewelcrafting",
-        "recipe": "jc_ring_truesilver_str_physical",
-        "name": "Black Diamond Signet",
-        "count": 1,
-        "skill": 240
-      },
-      {
-        "trade": "jewelcrafting",
-        "recipe": "jc_ring_truesilver_agi_physical",
-        "name": "Black Diamond Band",
-        "count": 1,
-        "skill": 245
-      },
-      {
-        "trade": "jewelcrafting",
-        "recipe": "jc_ring_truesilver_spi_healer",
-        "name": "Blue Sapphire Circle",
-        "count": 1,
-        "skill": 255
+        "skill": 205
       },
       {
         "trade": "tailoring",
@@ -1559,10 +1559,10 @@
     "mob_sludge_gel": [
       {
         "trade": "leatherworking",
-        "recipe": "lw_light_agint_leggings",
-        "name": "Hexhide Leggings",
+        "recipe": "lw_light_int_vest",
+        "name": "Spirithide Vest",
         "count": 1,
-        "skill": 60
+        "skill": 68
       },
       {
         "trade": "leatherworking",
@@ -1580,24 +1580,24 @@
       },
       {
         "trade": "alchemy",
-        "recipe": "alch_elixir_of_holy_fury",
-        "name": "Elixir of Holy Fury",
+        "recipe": "alch_x29r_antivenom_15",
+        "name": "Weak Anti-Venom",
         "count": 1,
-        "skill": 65
+        "skill": 70
       }
     ],
     "mob_rock_core": [
       {
         "trade": "blacksmithing",
-        "recipe": "bs_copper_runic_leggings",
-        "name": "Copper Runic Leggings",
+        "recipe": "path_bl_plate_str_int_hybrid_head_17",
+        "name": "Vowkeeper Helm",
         "count": 1,
-        "skill": 75
+        "skill": 80
       },
       {
         "trade": "blacksmithing",
-        "recipe": "bs300_tin_feet",
-        "name": "Tin Sabatons",
+        "recipe": "path_bl_plate_spi_healer_head_17",
+        "name": "Devout Helm",
         "count": 1,
         "skill": 80
       },
@@ -1769,17 +1769,17 @@
     "mob_resonant_seam_crystal": [
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_truesilver_int_caster",
-        "name": "Moonsilver Zircon Choker",
+        "recipe": "jc_ring_truesilver_str_physical",
+        "name": "Black Diamond Signet",
         "count": 1,
-        "skill": 245
+        "skill": 240
       },
       {
         "trade": "jewelcrafting",
-        "recipe": "jc_neck_truesilver_spi_healer",
-        "name": "Blue Sapphire Locket",
+        "recipe": "jc_neck_truesilver_str_physical",
+        "name": "Black Diamond Pendant",
         "count": 1,
-        "skill": 250
+        "skill": 240
       },
       {
         "trade": "enchanting",
@@ -1859,17 +1859,17 @@
     "mob_fel_seepage": [
       {
         "trade": "alchemy",
-        "recipe": "alch_major_healing",
-        "name": "Major Healing Potion",
+        "recipe": "spc_elixir_arcane_mind",
+        "name": "Elixir of the Arcane Mind",
         "count": 1,
-        "skill": 260
+        "skill": 255
       },
       {
         "trade": "alchemy",
-        "recipe": "alch_x16r_calm_50",
-        "name": "Superior Draught of Calm",
+        "recipe": "spc_elixir_sages",
+        "name": "Elixir of the Sages",
         "count": 1,
-        "skill": 245
+        "skill": 255
       },
       {
         "trade": "leatherworking",
@@ -1884,6 +1884,1051 @@
         "name": "Netherdrake Belt",
         "count": 1,
         "skill": 275
+      }
+    ],
+    "mob_dragonmaw_chain_link": [
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs_iron_mail_belt",
+        "name": "Iron Scale Belt",
+        "count": 1,
+        "skill": 152
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs_moonhowl_mail_vest",
+        "name": "Moonhowl Mail Vest",
+        "count": 1,
+        "skill": 148
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng_trinket_mechanical_dragonling",
+        "name": "Mechanical Dragonling",
+        "count": 1,
+        "skill": 132
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng_trinket_tidewrights_astrolabe",
+        "name": "Tidewright's Astrolabe",
+        "count": 1,
+        "skill": 150
+      }
+    ],
+    "mob_red_whelp_scale": [
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_heavy_wrist",
+        "name": "Heavy Bracers",
+        "count": 1,
+        "skill": 165
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_dredged_hands",
+        "name": "Dredged Gloves",
+        "count": 1,
+        "skill": 165
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_ring_truesilver_spi_healer",
+        "name": "Blue Sapphire Circle",
+        "count": 1,
+        "skill": 255
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jewe_x29r_waking_40",
+        "name": "Clear Waking Stone",
+        "count": 1,
+        "skill": 195
+      }
+    ],
+    "mob_ogre_knucklebone": [
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_rugged_leather_gloves",
+        "name": "Rugged Leather Gloves",
+        "count": 1,
+        "skill": 195
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_thick_hands",
+        "name": "Thick Gloves",
+        "count": 1,
+        "skill": 205
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_bloodiron_hands",
+        "name": "Bloodiron Gauntlets",
+        "count": 1,
+        "skill": 205
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "path_bl_plate_spi_healer_hands_36",
+        "name": "Sanctified Gauntlets",
+        "count": 1,
+        "skill": 175
+      }
+    ],
+    "mob_titan_rune_chip": [
+      {
+        "trade": "enchanting",
+        "recipe": "ench_boots_greater_vigor",
+        "name": "Enchant Boots: Greater Vigor",
+        "count": 1,
+        "skill": 194
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_weapon_greater_spell_power",
+        "name": "Enchant Weapon: Greater Spell Power",
+        "count": 1,
+        "skill": 196
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_neck_52_3",
+        "name": "Filigree Fang Pendant",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_ring_52_4",
+        "name": "Filigree Bulwark Ring",
+        "count": 1,
+        "skill": 260
+      }
+    ],
+    "mob_scar_drake_scale": [
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_rot_scale_mail_vest",
+        "name": "Rotscale Mail Vest",
+        "count": 1,
+        "skill": 215
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_hydra_feet",
+        "name": "Hydra Boots",
+        "count": 1,
+        "skill": 215
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs_plague_iron_helm",
+        "name": "Plagued Iron Helm",
+        "count": 1,
+        "skill": 210
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_bloodiron_waist",
+        "name": "Bloodiron Girdle",
+        "count": 1,
+        "skill": 210
+      }
+    ],
+    "mob_silkwood_thread": [
+      {
+        "trade": "tailoring",
+        "recipe": "tai_plagueweave_robe",
+        "name": "Plagueweave Robe",
+        "count": 1,
+        "skill": 208
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "tai_virulentthread_gloves",
+        "name": "Virulent-Thread Gloves",
+        "count": 1,
+        "skill": 205
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_rugged_leather_pants",
+        "name": "Rugged Leather Pants",
+        "count": 1,
+        "skill": 205
+      }
+    ],
+    "mob_bloodscalp_juju": [
+      {
+        "trade": "enchanting",
+        "recipe": "ench_weapon_greater_healing",
+        "name": "Enchant Weapon: Greater Healing",
+        "count": 1,
+        "skill": 205
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_2h_greater_valor",
+        "name": "Enchant 2H Weapon: Greater Valor",
+        "count": 1,
+        "skill": 207
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_flask_mending_drop",
+        "name": "Flask of Mending",
+        "count": 1,
+        "skill": 200
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_shadow_protection_40",
+        "name": "Shadow Protection Potion",
+        "count": 1,
+        "skill": 195
+      }
+    ],
+    "mob_zukkash_carapace": [
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_stonebound_vest",
+        "name": "Stonebound Vest",
+        "count": 1,
+        "skill": 215
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_rugged_str_vest",
+        "name": "Ironhide Vest",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs_rotboned_shield",
+        "name": "Rotboned Bulwark",
+        "count": 1,
+        "skill": 208
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_bloodiron_legs",
+        "name": "Bloodiron Legplates",
+        "count": 1,
+        "skill": 215
+      }
+    ],
+    "mob_meltwater_core": [
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_calm_45",
+        "name": "Greater Draught of Calm",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "spc_potion_concentrated_mana",
+        "name": "Concentrated Mana Potion",
+        "count": 1,
+        "skill": 245
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_superior_stamina",
+        "name": "Enchant Bracer: Superior Stamina",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_weapon_bladesong",
+        "name": "Enchant Weapon: Bladesong",
+        "count": 1,
+        "skill": 220
+      }
+    ],
+    "mob_dark_iron_rivet": [
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_felslag_wrist",
+        "name": "Felslag Bracers",
+        "count": 1,
+        "skill": 205
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_bloodiron_feet",
+        "name": "Bloodiron Sabatons",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng300_voidglass_targeting_scope",
+        "name": "Voidglass Targeting Scope",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng_x16_gun_44_bear_weapon",
+        "name": "Bastion Bombard",
+        "count": 1,
+        "skill": 215
+      }
+    ],
+    "mob_rotspore_pod": [
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_nature_protection_40",
+        "name": "Nature Protection Potion",
+        "count": 1,
+        "skill": 195
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "spc_cure_panacea",
+        "name": "Panacea",
+        "count": 1,
+        "skill": 235
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_greater_devotion",
+        "name": "Enchant Bracer: Greater Devotion",
+        "count": 1,
+        "skill": 215
+      }
+    ],
+    "mob_hatecrest_coral": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_ring_truesilver_agi_physical",
+        "name": "Black Diamond Band",
+        "count": 1,
+        "skill": 245
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_neck_truesilver_int_caster",
+        "name": "Moonsilver Zircon Choker",
+        "count": 1,
+        "skill": 245
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_clarity_45",
+        "name": "Greater Tonic of Clarity",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_fury_45",
+        "name": "Greater Tonic of Fury",
+        "count": 1,
+        "skill": 220
+      }
+    ],
+    "mob_hydra_bile": [
+      {
+        "trade": "alchemy",
+        "recipe": "spc_elixir_striking_serpent",
+        "name": "Elixir of the Striking Serpent",
+        "count": 1,
+        "skill": 235
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "spc_elixir_giants",
+        "name": "Elixir of Giants",
+        "count": 1,
+        "skill": 235
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_dredged_shoulders",
+        "name": "Dredged Leather Spaulders",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_rugged_int_vest",
+        "name": "Archdruid Vest",
+        "count": 1,
+        "skill": 225
+      }
+    ],
+    "mob_thunderhawk_quill": [
+      {
+        "trade": "woodworking",
+        "recipe": "spx_bowyer_ranged_45_0",
+        "name": "Heartstring Longbow",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "woodworking",
+        "recipe": "spx_bowyer_ranged_45_1",
+        "name": "Ironwood Arbalest",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_shadowsilk_head",
+        "name": "Shadowsilk Hood",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "spx_moonweaver_back_45_2",
+        "name": "Moonsilk Shawl",
+        "count": 1,
+        "skill": 225
+      }
+    ],
+    "mob_walkers_heartwood": [
+      {
+        "trade": "woodworking",
+        "recipe": "p300_wo_bloodwood_bow",
+        "name": "Bloodwood Longbow",
+        "count": 1,
+        "skill": 220
+      },
+      {
+        "trade": "woodworking",
+        "recipe": "spx_carver_main_hand_45_0",
+        "name": "Rune-Etched Staff",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_cloak_superior_protection",
+        "name": "Enchant Cloak: Superior Protection",
+        "count": 1,
+        "skill": 223
+      }
+    ],
+    "mob_ascendancy_gear_spring": [
+      {
+        "trade": "engineering",
+        "recipe": "eng_x16_gun_46_rogue_crit",
+        "name": "Mithril Repeater",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng_x16_wrist_leather_46",
+        "name": "Dynamo Wristguards",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_deepearth_wrist",
+        "name": "Deepearth Wristguards",
+        "count": 1,
+        "skill": 235
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_dark_iron_waist",
+        "name": "Dark Iron Girdle",
+        "count": 1,
+        "skill": 235
+      }
+    ],
+    "mob_crystalback_shard": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_neck_truesilver_spi_healer",
+        "name": "Blue Sapphire Locket",
+        "count": 1,
+        "skill": 250
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "spx_goldsmith_trinket_52_5",
+        "name": "Filigree Orrery Charm",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_truesilver_shoulder",
+        "name": "Truesilver Pauldrons",
+        "count": 1,
+        "skill": 235
+      }
+    ],
+    "mob_cloud_jelly_membrane": [
+      {
+        "trade": "tailoring",
+        "recipe": "spx_shadowweaver_chest_45_0",
+        "name": "Gloamweave Robe",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "spx_spellweaver_chest_45_0",
+        "name": "Spellfire Robe",
+        "count": 1,
+        "skill": 225
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_clarity_50",
+        "name": "Superior Tonic of Clarity",
+        "count": 1,
+        "skill": 245
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_calm_50",
+        "name": "Superior Draught of Calm",
+        "count": 1,
+        "skill": 245
+      }
+    ],
+    "mob_cauldron_slag_glass": [
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_dark_iron_hands",
+        "name": "Dark Iron Gauntlets",
+        "count": 1,
+        "skill": 230
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_dark_iron_legs",
+        "name": "Dark Iron Legplates",
+        "count": 1,
+        "skill": 240
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_superior_spirit",
+        "name": "Enchant Bracer: Superior Spirit",
+        "count": 1,
+        "skill": 237
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_shield_superior_spirit",
+        "name": "Enchant Shield: Superior Spirit",
+        "count": 1,
+        "skill": 233
+      }
+    ],
+    "mob_black_whelp_emberscale": [
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_netherdrake_legs",
+        "name": "Netherdrake Pants",
+        "count": 1,
+        "skill": 280
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "spx_elemental_feet_52_4",
+        "name": "Emberscale Greaves",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_major_healing",
+        "name": "Major Healing Potion",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_fire_protection_55",
+        "name": "Major Fire Protection Potion",
+        "count": 1,
+        "skill": 270
+      }
+    ],
+    "mob_kurgan_grave_gold": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_ring_thorium_str_physical",
+        "name": "Heartsblood Garnet Signet",
+        "count": 1,
+        "skill": 275
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_neck_thorium_str_physical",
+        "name": "Heartsblood Garnet Pendant",
+        "count": 1,
+        "skill": 275
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_gloves_superior_valor",
+        "name": "Enchant Gloves: Superior Valor",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_brilliant_mana_oil",
+        "name": "Brilliant Mana Oil",
+        "count": 1,
+        "skill": 260
+      }
+    ],
+    "mob_aether_cell": [
+      {
+        "trade": "engineering",
+        "recipe": "eng300_thorium_shellguard",
+        "name": "Thorium Shellguard",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng_x16_gun_54_tide_healer",
+        "name": "Lifespark Auto-Injector",
+        "count": 1,
+        "skill": 265
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_boots_superior_stormcaller",
+        "name": "Enchant Boots: Superior Stormcaller",
+        "count": 1,
+        "skill": 258
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_chest_superior_devotion",
+        "name": "Enchant Chest: Superior Devotion",
+        "count": 1,
+        "skill": 262
+      }
+    ],
+    "mob_scarlet_insignia": [
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_soulcloth_back",
+        "name": "Soulcloth Cloak",
+        "count": 1,
+        "skill": 285
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_windwool_chest",
+        "name": "Windwool Robe",
+        "count": 1,
+        "skill": 290
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_elementium_head",
+        "name": "Elementium Helm",
+        "count": 1,
+        "skill": 290
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_ashen_steel_shield",
+        "name": "Ashen Steel Bulwark",
+        "count": 1,
+        "skill": 280
+      }
+    ],
+    "mob_putrid_ichor": [
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_shadow_protection_55",
+        "name": "Major Shadow Protection Potion",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "spc_cure_greater_panacea",
+        "name": "Greater Panacea",
+        "count": 1,
+        "skill": 285
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_duskfang_boots",
+        "name": "Duskfang Leather Boots",
+        "count": 1,
+        "skill": 282
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_netherdrake_feet",
+        "name": "Netherdrake Boots",
+        "count": 1,
+        "skill": 285
+      }
+    ],
+    "mob_legash_fel_blood": [
+      {
+        "trade": "alchemy",
+        "recipe": "alch_major_mana",
+        "name": "Major Mana Potion",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_arcane_protection_55",
+        "name": "Major Arcane Protection Potion",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_superior_mana_regeneration",
+        "name": "Enchant Bracer: Superior Mana Regeneration",
+        "count": 1,
+        "skill": 257
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_2h_superior_wildheart",
+        "name": "Enchant 2H Weapon: Superior Wildheart",
+        "count": 1,
+        "skill": 263
+      }
+    ],
+    "mob_leyline_essence": [
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_superior_valor",
+        "name": "Enchant Bracer: Superior Valor",
+        "count": 1,
+        "skill": 265
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_bracer_superior_wildheart",
+        "name": "Enchant Bracer: Superior Wildheart",
+        "count": 1,
+        "skill": 267
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_windwool_head",
+        "name": "Windwool Hood",
+        "count": 1,
+        "skill": 280
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_windwool_shoulder",
+        "name": "Windwool Mantle",
+        "count": 1,
+        "skill": 285
+      }
+    ],
+    "mob_court_pearl_comb": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_ring_thorium_spi_healer",
+        "name": "Skyglass Diamond Circle",
+        "count": 1,
+        "skill": 290
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_neck_thorium_int_caster",
+        "name": "Large Opal Choker",
+        "count": 1,
+        "skill": 280
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_felcloth_wrist",
+        "name": "Felcloth Cuffs",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "spx_spellweaver_head_52_3",
+        "name": "Spellfire Hood",
+        "count": 1,
+        "skill": 260
+      }
+    ],
+    "mob_azure_dragonscale": [
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_netherdrake_back",
+        "name": "Netherdrake Cloak",
+        "count": 1,
+        "skill": 290
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "spx_scaleworker_feet_52_4",
+        "name": "Drakehide Greaves",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "jc_ring_thorium_agi_physical",
+        "name": "Heartsblood Garnet Band",
+        "count": 1,
+        "skill": 280
+      }
+    ],
+    "mob_glowsac_venom": [
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_calm_55",
+        "name": "Mighty Draught of Calm",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "alchemy",
+        "recipe": "alch_x16r_nature_protection_55",
+        "name": "Major Nature Protection Potion",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_savage_head",
+        "name": "Savage Helm",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_rugged_shoulder",
+        "name": "Rugged Spaulders",
+        "count": 1,
+        "skill": 260
+      }
+    ],
+    "mob_spectral_ink": [
+      {
+        "trade": "tailoring",
+        "recipe": "spx_shadowweaver_shoulder_52_4",
+        "name": "Nightshroud Mantle",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "spx_spellweaver_shoulder_52_4",
+        "name": "Rimeweave Mantle",
+        "count": 1,
+        "skill": 260
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_weapon_superior_stormcaller",
+        "name": "Enchant Weapon: Superior Stormcaller",
+        "count": 1,
+        "skill": 270
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_greater_eternal_wand",
+        "name": "Greater Eternal Wand",
+        "count": 1,
+        "skill": 295
+      }
+    ],
+    "mob_winterfall_spirit_bead": [
+      {
+        "trade": "enchanting",
+        "recipe": "ench_boots_major_stamina",
+        "name": "Enchant Boots: Major Stamina",
+        "count": 1,
+        "skill": 275
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_weapon_superior_battlemage",
+        "name": "Enchant Weapon: Superior Battlemage",
+        "count": 1,
+        "skill": 268
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_mossback_hands",
+        "name": "Mossback Gloves",
+        "count": 1,
+        "skill": 295
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "spx_elemental_hands_52_3",
+        "name": "Gloomhide Gloves",
+        "count": 1,
+        "skill": 260
+      }
+    ],
+    "mob_frost_giant_rime": [
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_arcanite_feet",
+        "name": "Arcanite Sabatons",
+        "count": 1,
+        "skill": 295
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_elementium_shoulder",
+        "name": "Elementium Pauldrons",
+        "count": 1,
+        "skill": 295
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_cloak_major_agility",
+        "name": "Enchant Cloak: Major Agility",
+        "count": 1,
+        "skill": 280
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_chest_major_intellect",
+        "name": "Enchant Chest: Major Intellect",
+        "count": 1,
+        "skill": 280
+      }
+    ],
+    "mob_scorchglass_scale": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "m60_glacier_ring",
+        "name": "Glacier Sapphire Ring",
+        "count": 1,
+        "skill": 300
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "rep_tp_magma_set_pendant",
+        "name": "Magma-Set Pendant",
+        "count": 1,
+        "skill": 300
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_arcanite_shield",
+        "name": "Arcanite Bulwark",
+        "count": 1,
+        "skill": 300
+      },
+      {
+        "trade": "blacksmithing",
+        "recipe": "bs300_elementium_chest",
+        "name": "Elementium Breastplate",
+        "count": 1,
+        "skill": 300
+      }
+    ],
+    "mob_fading_starglass": [
+      {
+        "trade": "jewelcrafting",
+        "recipe": "m60_glacier_pendant",
+        "name": "Glacier Sapphire Pendant",
+        "count": 1,
+        "skill": 302
+      },
+      {
+        "trade": "jewelcrafting",
+        "recipe": "m60_frostforged_band",
+        "name": "Frostforged Band",
+        "count": 1,
+        "skill": 304
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_boots_major_agility",
+        "name": "Enchant Boots: Major Agility",
+        "count": 1,
+        "skill": 279
+      },
+      {
+        "trade": "enchanting",
+        "recipe": "ench_gloves_major_agility",
+        "name": "Enchant Gloves: Major Agility",
+        "count": 1,
+        "skill": 280
+      }
+    ],
+    "mob_hookwright_seamwire": [
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_felcloth_hands",
+        "name": "Felcloth Gloves",
+        "count": 1,
+        "skill": 275
+      },
+      {
+        "trade": "tailoring",
+        "recipe": "p300_ta_imperial_silk_hands",
+        "name": "Imperial Silk Gloves",
+        "count": 1,
+        "skill": 290
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng300_arcanite_longrifle",
+        "name": "Arcanite Longrifle",
+        "count": 1,
+        "skill": 295
+      },
+      {
+        "trade": "engineering",
+        "recipe": "eng300_elementium_siege_harness",
+        "name": "Elementium Siege Harness",
+        "count": 1,
+        "skill": 300
+      }
+    ],
+    "mob_bramble_barb": [
+      {
+        "trade": "leatherworking",
+        "recipe": "lw_bloodtanned_vest",
+        "name": "Bloodtanned Jerkin",
+        "count": 1,
+        "skill": 292
+      },
+      {
+        "trade": "leatherworking",
+        "recipe": "p300_le_emberscale_chest",
+        "name": "Emberscale Vest",
+        "count": 1,
+        "skill": 295
+      },
+      {
+        "trade": "woodworking",
+        "recipe": "p300_wo_stormoak_staff",
+        "name": "Stormoak Staff",
+        "count": 1,
+        "skill": 285
+      },
+      {
+        "trade": "woodworking",
+        "recipe": "p300_wo_stormoak_bow",
+        "name": "Stormoak Longbow",
+        "count": 1,
+        "skill": 290
       }
     ]
   }
