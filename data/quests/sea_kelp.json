@@ -2016,7 +2016,7 @@
       "zone": "kelp_halls",
       "level_min": 60,
       "level_max": 60,
-      "description": "Da Coil had a place she rested, mon, a hollow at da south of da halls where da kelp grows thin. I tracked her dere once and found her old skins piled up like a heap of sails. Since she's gone, somet'ing else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go down to da Hollow in da Kelp Halls and tell me what's dere.",
+      "description": "Da Coil had a place she rested, mon, a hollow at da south of da halls where da kelp grows thin. I tracked her dere once and found her old skins piled up like a heap of sails. Since she moved her bed to da Serpent's Coil, somet'ing else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go down to da Hollow in da Kelp Halls and tell me what's dere.",
       "objectives": [
         {
           "type": "explore",
@@ -2193,6 +2193,1278 @@
           "sell_price": 12910,
           "identity": "spirit_healer",
           "icon_id": "gear_inv_chest_cloth_24"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_bladder_cake",
+      "title": "Bladder Cake",
+      "giver_npc_id": "bm_tf_oaren_child",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The goblin cook gives me bladder cake every time I flash at her, and I've never given her anything back. My mother says a gift that only goes one way is a current with no return, and that's a sad sort of current. So I'm going to make a cake for her, a big one, and it needs the gas from inside the bladders to make it rise. The Bladder Jellies swallow the sacs whole up in the fields, and I'm not allowed up there on my own yet. Please bring me Bladder Gas Sacs, and don't tell Marta, because it's a surprise!",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_gas_sac",
+          "count": 6,
+          "label": "Bladder Gas Sacs"
+        }
+      ],
+      "accept_text": "Hold them tight or they'll float off to the surface. I lost one once, and I cried for an hour.",
+      "turn_in_text": "It rose like a little sun. It's lopsided and it's mostly gas, and Marta laughed so hard she had to sit down. She ate the whole slice anyway, and then she glowed at me, which surface folk can't do, so she did it with her face.",
+      "next_quest_id": "kf_too_bright_to_whisper",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Glimmer's Shield",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 10,
+            "strength": 4
+          },
+          "secondary_stats": {
+            "block_value": 10
+          },
+          "armor_value": 475,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "shield_tank",
+          "icon_id": "gear_inv_shield_13",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 55
+        },
+        {
+          "name": "Glimmer's Breeches",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 18,
+            "agility": 13
+          },
+          "secondary_stats": {
+            "dodge_rating": 10
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "bear",
+          "icon_id": "gear_inv_pants_03"
+        },
+        {
+          "name": "Glimmer's Gloves",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 10
+          },
+          "secondary_stats": {
+            "arcane_spell_power": 28
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "arcane",
+          "icon_id": "gear_inv_gauntlets_19"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_too_bright_to_whisper",
+      "title": "Too Bright to Whisper",
+      "giver_npc_id": "bm_tf_oaren_child",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Everybody says my light's too bright, and my mother says it's because I was born in the Sunshafts, where the light comes all the way down from the top. I've never been back to see them. The Frond Rays dive at anything small that glows up there, and I'm small, and I glow a lot. Could you clear the rays out of the Sunshafts and see if it's as bright as Mother says? Then I'll know what I'm supposed to look like when I'm grown.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Frond Ray",
+          "count": 8,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "explore",
+          "target": "sunlit_canopy",
+          "target_x": 70,
+          "target_y": 84,
+          "radius": 5,
+          "label": "See the light in the Sunshafts"
+        }
+      ],
+      "accept_text": "Look straight up when you get there. Mother says that's where the brightness lives.",
+      "turn_in_text": "As bright as that? Then I'm not too bright at all, I'm exactly right, and I'm telling everyone. I'm going to whisper it, but they'll all see anyway.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_bladder_cake"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Brightling Spear",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "polearm",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_weapon_halberd_11",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Brightling Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_helmet_06"
+        },
+        {
+          "name": "Brightling Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "feral",
+          "icon_id": "gear_inv_gauntlets_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_tucker_on_the_canopy",
+      "title": "Tucker on the Canopy",
+      "giver_npc_id": "bm_tf_earth_chef",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The Oaren won't eat a thing I cook, mate, but they sit round the fire every night and watch it like it's a play. I reckon if I can make something smell good enough, one of them will crack and have a taste. The Kelp Crabs up on the canopy are sweet as anything, sweeter than any mud crab I ever pulled out of a Queensland creek. Get up to the Landing and bring me the big claws, and kill as many of the crabs as you like while you're at it. Tonight's the night, I can feel it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelp Crab",
+          "count": 8,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "fetch",
+          "target": "kfq_sweet_crab",
+          "count": 6,
+          "label": "Sweet Kelp Crab claws"
+        }
+      ],
+      "accept_text": "Big claws only, mate. The little ones are all shell, and they're a disappointment.",
+      "turn_in_text": "Chilli crab on a goblin stove, and an old Oaren called the Haggler took a bite. He thought about it for about an hour, and then he glowed something the others said was rude. He's having another bit tomorrow.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Galleyhand's Legguards",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 18
+          },
+          "secondary_stats": {
+            "nature_spell_power": 33,
+            "haste": 11
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "storm",
+          "icon_id": "gear_inv_pants_10"
+        },
+        {
+          "name": "Galleyhand's Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_misc_cape_21"
+        },
+        {
+          "name": "Galleyhand's Pauldrons",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 310,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "strength",
+          "icon_id": "gear_inv_shoulder_29"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_plotting_the_halls",
+      "title": "Plotting the Halls",
+      "giver_npc_id": "bm_tf_earth_navigator",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I was the Leeward Star's navigator, and I can't abide a place I can't chart. The Kelp Halls are the worst I've ever met, because every hall looks like the last one and the walls move with the current. The Oaren taught me to read their light, and they've hung little lamps at the ends of some of the halls, so if I can fix where those lamps are, I can draw the rest. Swim to the Gate of Stalks, the Long Hall and the Bladder Grotto and note what the lamps are doing at each. Your eyes are my sextant today.",
+      "objectives": [
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 24,
+          "target_y": 17,
+          "radius": 5,
+          "label": "Fix the lamp at the Gate of Stalks"
+        },
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 131,
+          "target_y": 40,
+          "radius": 5,
+          "label": "Fix the lamp in the Long Hall"
+        },
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 29,
+          "target_y": 72,
+          "radius": 5,
+          "label": "Fix the lamp in the Bladder Grotto"
+        }
+      ],
+      "accept_text": "Count your strokes between halls. I'll turn the counts into distances, which is half the fun of my job.",
+      "turn_in_text": "Gate to Grotto is shorter than anybody thought, and the Long Hall bends north, not east. I've drawn the first true chart of the halls, and I've put a little ship in the corner, because every chart needs one.",
+      "next_quest_id": "kf_a_course_for_home",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Navigator's Staff",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "agility",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 44,
+          "weapon_damage_max": 60,
+          "attack_speed": 3.5,
+          "block_value": 0
+        },
+        {
+          "name": "Navigator's Belt",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "agility",
+          "icon_id": "gear_inv_belt_29"
+        },
+        {
+          "name": "Navigator's Band",
+          "slot": "ring",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_ring_29"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_a_course_for_home",
+      "title": "A Course for Home",
+      "giver_npc_id": "bm_tf_earth_navigator",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I've plotted a course to everywhere in this sea except home, and that's because home isn't in this sea, or this world. At night on the Star I'd fix our place by the stars, and down here I can't see a single one. The Sunshafts are where the sun comes through, and if I watch where it crosses over a day, I can work out which way is east, at least. Every Bladder Jelly in the shafts drifts about stinging anyone who sits still long enough to watch. Clear them out and sit in the Sunshafts a while for me, and I'll do the sums.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Bladder Jelly",
+          "count": 8,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "explore",
+          "target": "sunlit_canopy",
+          "target_x": 70,
+          "target_y": 84,
+          "radius": 5,
+          "label": "Watch the sun cross in the Sunshafts"
+        }
+      ],
+      "accept_text": "Note the time the light's brightest. That's noon, and noon's where every course starts.",
+      "turn_in_text": "East is that way, through the kelp, past Pearlwatch and a long way further. It doesn't get me home, but I know which way home would be, and a navigator can live on that for a good while.",
+      "next_quest_id": null,
+      "requires_quests": [
+        "kf_plotting_the_halls"
+      ],
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Homeward Breastplate",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 40
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_chest_plate06"
+        },
+        {
+          "name": "Homeward Slippers",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "caster",
+          "icon_id": "gear_inv_boots_plate_02"
+        },
+        {
+          "name": "Homeward Wristguards",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 10,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_bracer_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_pressure_welds",
+      "title": "Pressure Welds",
+      "giver_npc_id": "bm_tf_earth_welder",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I welded oil platforms off Brazil for twenty years, and I never once welded anything this deep. A weld underwater spits and pops, and the sparks burn through any glove I've got. The crawlers on the forest floor have flat plates on their backs that don't burn, and they're light enough to strap to a forearm. Fizzik wants the bell's new tanks sealed by the end of the week, and I'm not losing another glove to it. Go down to the Holdfasts and bring me Crawler Back-Plates, and kill the Silt Eels that keep biting my cables while you're there.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "kfq_crawler_plate",
+          "count": 6,
+          "label": "Crawler Back-Plates"
+        },
+        {
+          "type": "kill",
+          "target": "Silt Eel",
+          "count": 6,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "The Holdfast Crawlers have the flat ones. Leave the curved leg plates, they're no good for this.",
+      "turn_in_text": "Strapped on and tested, and I held a weld for a full minute without feeling a thing. The tanks are sealed. My mother still wouldn't believe me, but at least I've got proof now.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Welder's Longbow",
+          "slot": "ranged",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "bow",
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 7,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "hunter",
+          "icon_id": "gear_inv_weapon_bow_12",
+          "weapon_damage_min": 69,
+          "weapon_damage_max": 93,
+          "attack_speed": 2.5,
+          "block_value": 0
+        },
+        {
+          "name": "Welder's Coif",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_helmet_62"
+        },
+        {
+          "name": "Welder's Leggings",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 15
+          },
+          "secondary_stats": {
+            "spell_power": 33
+          },
+          "armor_value": 76,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "caster",
+          "icon_id": "gear_inv_pants_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_every_rivet",
+      "title": "Every Rivet by My Hand",
+      "giver_npc_id": "bm_tf_goblin_riveter",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every rivet in Bellmoor went in by my hand, and I stamp every one of them with my mark, a little pocket. So you can imagine how I felt when Pete brought back a naga shield with my rivets filed into scales on the front of it. The Brine Court Myrmidons have been raiding the supply strand for them, a pouch at a time. A rivet that's in a naga's shield isn't in my bell, and my bell needs every one. Go down to the Crowned Eel Camp and get my rivets back off the myrmidons.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Myrmidon",
+          "count": 8,
+          "zone": "holdfasts"
+        },
+        {
+          "type": "fetch",
+          "target": "kfq_bell_rivets",
+          "count": 5,
+          "label": "Pouches of Bell-Rivets"
+        }
+      ],
+      "accept_text": "If you see one with my mark on its armour, hit that one first. I'll know, somehow.",
+      "turn_in_text": "Most of them are still good, and the rest will melt down. The Oaren watched me count them back into the box, and they glowed when I got to the last one. Sparks or no sparks, they like a happy goblin.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Riveter's Knife",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "dagger",
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 11,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 27
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "agility",
+          "icon_id": "gear_inv_weapon_shortblade_22",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 1.6,
+          "block_value": 0
+        },
+        {
+          "name": "Riveter's Shoulderpads",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 129,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "healer",
+          "icon_id": "gear_inv_shoulder_10"
+        },
+        {
+          "name": "Riveter's Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "strength",
+          "icon_id": "gear_inv_boots_plate_01"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_louder_than_the_sirens",
+      "title": "Louder Than the Sirens",
+      "giver_npc_id": "bm_tf_oaren_light_singer",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "At night we sing in light round the Lightwell, and the whole town glows with it. For a month now the sirens down at the Crowned Eel Camp have sung over us, and their song pulls at the young ones until they lose the tune. A light-song with a gap becomes a broken thing, and it hurts to sing. I'd like one night of singing with nothing underneath it. Go down to the Holdfasts and silence the Brine Court Sirens, and the Brine Court Tidehunters who guard them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Siren",
+          "count": 8,
+          "zone": "holdfasts"
+        },
+        {
+          "type": "kill",
+          "target": "Brine Court Tidehunter",
+          "count": 6,
+          "zone": "holdfasts"
+        }
+      ],
+      "accept_text": "Stop your ears if you have to. Their song works on surface folk too, it's just slower.",
+      "turn_in_text": "We sang the whole night through, every verse, and not one young one lost the tune. You were asleep, I think, but the light got through your eyelids. That's how we wanted you to hear it.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lightsinger's Tome",
+          "slot": "off_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "tome",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "healer",
+          "icon_id": "gear_inv_tome_5",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 0
+        },
+        {
+          "name": "Lightsinger's Handguards",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_gauntlets_30"
+        },
+        {
+          "name": "Lightsinger's Girdle",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 8,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 169,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "hunter",
+          "icon_id": "gear_inv_belt_33"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_someone_who_went_down",
+      "title": "Someone Who Went Down",
+      "giver_npc_id": "bm_tf_oaren_mourner",
+      "zone": "holdfasts",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "My light's dim because I'm mourning, and we mourn for a long time. The one I loved went down past the edge of the forest, over the Brink, and didn't come back up. I can't go to the edge myself, because the naga patrol it now, and because I'm afraid of what I'd do when I got there. Would you go to the Brink for me and stand at the edge a while? Kill the Brine Court Myrmidons who walk it, so nobody disturbs you.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Brine Court Myrmidon",
+          "count": 6,
+          "zone": "holdfasts"
+        },
+        {
+          "type": "explore",
+          "target": "holdfasts",
+          "target_x": 96,
+          "target_y": 104,
+          "radius": 5,
+          "label": "Stand a while at the Brink"
+        }
+      ],
+      "accept_text": "You don't have to do anything there. Just be still for a moment, and look down.",
+      "turn_in_text": "Thank you for standing where I couldn't. My light's a little brighter tonight, and I'll let it stay that way for a day or two.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Mourner's Mace",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "mace_1h",
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 7,
+            "intellect": 6
+          },
+          "secondary_stats": {
+            "healing_power": 32
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12264,
+          "identity": "healer",
+          "icon_id": "gear_inv_mace_05",
+          "weapon_damage_min": 81,
+          "weapon_damage_max": 109,
+          "attack_speed": 2.4,
+          "block_value": 0
+        },
+        {
+          "name": "Mourner's Jerkin",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 14,
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "wildheart",
+          "icon_id": "gear_inv_chest_leather_06"
+        },
+        {
+          "name": "Mourner's Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 7,
+            "stamina": 4
+          },
+          "secondary_stats": {
+            "attack_power": 20
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "strength",
+          "icon_id": "gear_inv_jewelry_necklace_05"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_the_long_strand",
+      "title": "The Long Strand",
+      "giver_npc_id": "bm_weaver",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I'm weaving a strand from Bellmoor all the way down to the Gate of Stalks, so the young ones can follow it into the halls and back without getting lost. It's the longest strand anyone's woven since my mother's time, and it'll take a year. The Hall Morays bite through it as fast as I tie it, and the Kelp Lurkers sit at the end of it and listen. Clear them from the halls so I can finish the last stretch. My mother would have done it faster, but she was always showing off.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hall Moray",
+          "count": 8,
+          "zone": "kelp_halls"
+        },
+        {
+          "type": "kill",
+          "target": "Kelp Lurker",
+          "count": 6,
+          "zone": "kelp_halls"
+        }
+      ],
+      "accept_text": "Swim along the strand, not across it. If you tangle it, I'll know, and I'll glow at you.",
+      "turn_in_text": "The strand reaches the Gate now, glowing all the way down. The young ones have already used it to get lost on purpose, just to find their way back. That's exactly what it's for.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Strandwoven Greatsword",
+          "slot": "main_hand",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": null,
+          "weapon_type": "sword_2h",
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 24,
+            "stamina": 13
+          },
+          "secondary_stats": {
+            "attack_power": 59
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 16137,
+          "identity": "strength",
+          "icon_id": "gear_inv_sword_42",
+          "weapon_damage_min": 109,
+          "weapon_damage_max": 148,
+          "attack_speed": 3.4,
+          "block_value": 0
+        },
+        {
+          "name": "Strandwoven Bracers",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "agility",
+          "icon_id": "gear_inv_bracer_09"
+        },
+        {
+          "name": "Strandwoven Hood",
+          "slot": "head",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 12
+          },
+          "secondary_stats": {
+            "spell_power": 28
+          },
+          "armor_value": 64,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "caster",
+          "icon_id": "gear_inv_helmet_63"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_a_lamp_for_the_hollow",
+      "title": "A Lamp for the Hollow",
+      "giver_npc_id": "bm_well_keeper",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Every lamp in Bellmoor was lit from the Lightwell, and every hall in the forest used to have one of our lamps at its end. The Hollow's lamp went out a season ago, and nobody has been brave enough to relight it. The Kelp Stalkers have made the Hollow their own since then, and a dark hall full of naga is a hall we've lost. I'd like it back. Go down to the Hollow, kill the stalkers there, and stand where the lamp used to hang so I know the way is open.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelp Stalker",
+          "count": 8,
+          "zone": "kelp_halls"
+        },
+        {
+          "type": "explore",
+          "target": "kelp_halls",
+          "target_x": 70,
+          "target_y": 104,
+          "radius": 5,
+          "label": "Stand where the Hollow's lamp used to hang"
+        }
+      ],
+      "accept_text": "The old lamp-post's still there, a stalk with a ring of shell round it. Stand beside it and I'll know.",
+      "turn_in_text": "I felt it the moment you got there, a little warmth at the end of the dark. I'll send a lamp down tomorrow with the young ones, and they'll go together, because that's how we relight things.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Lamplit Hauberk",
+          "slot": "chest",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 244,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "hunter",
+          "icon_id": "gear_inv_chest_chain_08"
+        },
+        {
+          "name": "Lamplit Sash",
+          "slot": "waist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 23
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "caster",
+          "icon_id": "gear_inv_belt_33"
+        },
+        {
+          "name": "Lamplit Sabatons",
+          "slot": "feet",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "stamina": 14,
+            "strength": 6
+          },
+          "secondary_stats": {
+            "defense_rating": 12
+          },
+          "armor_value": 254,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "tank",
+          "icon_id": "gear_inv_boots_07"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kf_slow_down_goblins",
+      "title": "Slow Down, Goblins",
+      "giver_npc_id": "bm_tf_oaren_strand_warden",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "I watch the strand down to the canopy so nobody falls off it, and mostly I glow very brightly at the goblins until they slow down. They don't slow down. They race the supply crates down the strand at a speed I can only call disrespectful, and now the murlocs have learned to wait at the bottom and knock them off. Half the crates end up in the Tangle, and the Kelpstrider Murlocs and Murloc Bladdercallers open them like presents. Go to the Tangle and teach the murlocs some manners, and I'll keep working on the goblins.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Kelpstrider Murloc",
+          "count": 8,
+          "zone": "sunlit_canopy"
+        },
+        {
+          "type": "kill",
+          "target": "Murloc Bladdercaller",
+          "count": 6,
+          "zone": "sunlit_canopy"
+        }
+      ],
+      "accept_text": "Don't tell the goblins I asked for this. They'll take it as permission to go faster.",
+      "turn_in_text": "Three crates arrived whole today, and one goblin actually slowed down at the bottom. I glowed at him so warmly that he fell off anyway, but that's progress.",
+      "next_quest_id": null,
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Strandwarden's Grips",
+          "slot": "hands",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 8,
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 22
+          },
+          "armor_value": 105,
+          "required_level": 60,
+          "sell_price": 8391,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_01"
+        },
+        {
+          "name": "Strandwarden's Spaulders",
+          "slot": "shoulder",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 8
+          },
+          "secondary_stats": {
+            "healing_power": 34
+          },
+          "armor_value": 207,
+          "required_level": 60,
+          "sell_price": 10328,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_22"
+        },
+        {
+          "name": "Strandwarden's Pendant",
+          "slot": "neck",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "spell_power": 21
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 7746,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_necklace_08"
+        }
+      ],
+      "gear_reward_gear_level": 61,
+      "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "kfq_counted",
+      "title": "Counted",
+      "giver_npc_id": "item:kfq_stalker_tally",
+      "zone": "kelp_halls",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "The stick is black coral, notched along its whole length, with a crowned eel carved into the end. There are a great many notches, and the newest ones are fresh and pale. The stalker was counting something, and the count stops just short of the end of the stick. Shadow-Hunter Ama'zuri knows the Court's stalkers better than anyone in Bellmoor. Take it back to her and see what she makes of it.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "kfq_stalker_tally",
+          "count": 1,
+          "label": "The tally-stick shown to Shadow-Hunter Ama'zuri"
+        }
+      ],
+      "accept_text": "Ama'zuri's in Bellmoor, near the Lightwell. Keep the stick out of the water's light if you can.",
+      "turn_in_text": "Dey be countin' us, mon, every diver who goes down da Root-Stair. One notch each. Dis is how da Court knows how many of us dere are. I'll keep dis, and I'll start countin' dem back.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "kb_shadow_hunter",
+      "reward_exp": 4440,
+      "reward_gold": 17400,
+      "unique_item_defs": [
+        {
+          "name": "Tally-Breaker Cloak",
+          "slot": "back",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 5
+          },
+          "secondary_stats": {
+            "attack_power": 19,
+            "hit_rating": 5
+          },
+          "armor_value": 47,
+          "required_level": 60,
+          "sell_price": 7100,
+          "identity": "physical",
+          "icon_id": "gear_inv_misc_cape_20"
+        },
+        {
+          "name": "Tally-Breaker Cuffs",
+          "slot": "wrist",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 6,
+            "intellect": 5
+          },
+          "secondary_stats": {
+            "healing_power": 26
+          },
+          "armor_value": 52,
+          "required_level": 60,
+          "sell_price": 6455,
+          "identity": "healer",
+          "icon_id": "gear_inv_bracer_19"
+        },
+        {
+          "name": "Tally-Breaker Legplates",
+          "slot": "legs",
+          "item_level": 61,
+          "rarity": "uncommon",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 13,
+            "stamina": 7
+          },
+          "secondary_stats": {
+            "attack_power": 32
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 12910,
+          "identity": "strength",
+          "icon_id": "gear_inv_pants_11"
         }
       ],
       "gear_reward_gear_level": 61,

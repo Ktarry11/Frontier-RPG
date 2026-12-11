@@ -27,7 +27,12 @@ NENEK, DANILO = "pw_elder_diver", "pw_pearl_reader"
 FIZZIK, RANGI, AMAZURI, PETE = "kb_bellwright", "kb_diver_rangi", "kb_shadow_hunter", "kb_bosun"
 #: Bellmoor's own Oaren (tools/build_sea_kelp_people.py); Bellmoor is the Kelp's town, so they give in a hub
 WEAVER, WELL_KEEPER = "bm_weaver", "bm_well_keeper"
-HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE, WEAVER, WELL_KEEPER}
+#: Bellmoor's townsfolk who give the second tide's quests (11 Dec 2026)
+GLIMMER, LACHIE, ERIN, DIEGO = "bm_tf_oaren_child", "bm_tf_earth_chef", "bm_tf_earth_navigator", "bm_tf_earth_welder"
+POCKET, SINGER, QUIET_ONE = "bm_tf_goblin_riveter", "bm_tf_oaren_light_singer", "bm_tf_oaren_mourner"
+STRAND_WARDEN = "bm_tf_oaren_strand_warden"
+HUB_GIVERS = {NENEK, DANILO, FIZZIK, RANGI, AMAZURI, PETE, WEAVER, WELL_KEEPER, GLIMMER, LACHIE, ERIN, DIEGO, POCKET,
+              SINGER, QUIET_ONE, STRAND_WARDEN}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
@@ -73,14 +78,23 @@ FETCH_DROPS = {
     "Kelp Lurker": [("kfq_wreck_salvage", "Wreck Salvage", "A fistful of brass from a wreck's fittings, green with "
                      "age. Something's scratched marks into it, over and over.", 0.6)],
     "Holdfast Crawler": [("kfq_kelpheart_resin", "Kelpheart Resin", "A lump of amber resin from the heart of a "
-                          "holdfast, warm, sticky and smelling of the sea.")],
+                          "holdfast, warm, sticky and smelling of the sea."),
+                         ("kfq_crawler_plate", "Crawler Back-Plate", "A broad, flat plate off a crawler's back, light "
+                          "as cork and too hot to hold for long after a spark hits it.")],
+    # the second tide (11 Dec 2026)
+    "Kelp Crab": [("kfq_sweet_crab", "Sweet Kelp Crab", "A canopy crab's big claw, still in the shell, as sweet as "
+                   "anything that lives up where the light is.")],
+    "Brine Court Myrmidon": [("kfq_bell_rivets", "A Pouch of Bell-Rivets", "A pouch of Bellmoor's own copper rivets, "
+                              "every head stamped with Pocket's little mark. Someone's been filing them into scales.")],
 }
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
     "Brine Court Siren": [("kfq_song_shell", "A Siren's Song-Shell", "A spiral shell that hums when you hold it to "
                            "your ear. Under the hum, a woman's voice is speaking.", 0.12)],
+    "Kelp Stalker": [("kfq_stalker_tally", "A Stalker's Tally-Stick", "A stick of black coral notched along its whole "
+                      "length, a notch for each of something, with a crowned eel cut into the end.", 0.12)],
 }
-STARTER_IDS = {"kfq_song_shell": "kfq_the_queens_voice"}
+STARTER_IDS = {"kfq_song_shell": "kfq_the_queens_voice", "kfq_stalker_tally": "kfq_counted"}
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 except ImportError:
@@ -334,8 +348,8 @@ def build():
         "asking.", requires_quests=["kf_air_for_the_bell"]))
     a(Q("kf_the_hollow", "The Hollow", AMAZURI, "Hollowtracker",
         "Da Coil had a place she rested, mon, a hollow at da south of da halls where da kelp grows thin. I "
-        "tracked her dere once and found her old skins piled up like a heap of sails. Since she's gone, somet'ing "
-        "else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go "
+        "tracked her dere once and found her old skins piled up like a heap of sails. Since she moved her bed to da "
+        "Serpent's Coil, somet'ing else has been usin' it, and it don't leave tracks I know. Dat worries me more dan da Coil ever did. Go "
         "down to da Hollow in da Kelp Halls and tell me what's dere.",
         [explore(HOLLOW, "The Hollow", HALLS)],
         "It's south of da Cathedral, past da chasms. Go quiet, and don't touch da skins.",
@@ -351,4 +365,144 @@ def build():
         "They hide in the kelp walls and grab whoever's passing. Keep your back to the open water.",
         "The same count on every one, and it's going down, not up. I don't know what it's counting to, and I don't "
         "want to be here when it gets there.", zone=HALLS, requires_quests=["kf_what_the_bosun_saw"]))
+
+    # =================================================================== THE SECOND TIDE (11 Dec 2026)
+    # Kyle: "abundant quests. Things to do... I want the zones to be fun". Bellmoor's townsfolk, in their own voices.
+    a(Q("kf_bladder_cake", "Bladder Cake", GLIMMER, "Glimmer's",
+        "The goblin cook gives me bladder cake every time I flash at her, and I've never given her anything back. "
+        "My mother says a gift that only goes one way is a current with no return, and that's a sad sort of current. "
+        "So I'm going to make a cake for her, a big one, and it needs the gas from inside the bladders to make it "
+        "rise. The Bladder Jellies swallow the sacs whole up in the fields, and I'm not allowed up there on my own "
+        "yet. Please bring me Bladder Gas Sacs, and don't tell Marta, because it's a surprise!",
+        [fetch("kfq_gas_sac", 6, "Bladder Gas Sacs")],
+        "Hold them tight or they'll float off to the surface. I lost one once, and I cried for an hour.",
+        "It rose like a little sun. It's lopsided and it's mostly gas, and Marta laughed so hard she had to sit down. She ate the "
+        "whole slice anyway, and then she glowed at me, which surface folk can't do, so she did it with her face.",
+        zone=CAN, nxt="kf_too_bright_to_whisper"))
+    a(Q("kf_too_bright_to_whisper", "Too Bright to Whisper", GLIMMER, "Brightling",
+        "Everybody says my light's too bright, and my mother says it's because I was born in the Sunshafts, where "
+        "the light comes all the way down from the top. I've never been back to see them. The Frond Rays dive at "
+        "anything small that glows up there, and I'm small, and I glow a lot. Could you clear the rays out of the "
+        "Sunshafts and see if it's as bright as Mother says? Then I'll know what I'm supposed to look like when "
+        "I'm grown.",
+        [k("Frond Ray", 8, CAN), explore(SUNSHAFTS, "See the light in the Sunshafts", CAN)],
+        "Look straight up when you get there. Mother says that's where the brightness lives.",
+        "As bright as that? Then I'm not too bright at all, I'm exactly right, and I'm telling everyone. I'm "
+        "going to whisper it, but they'll all see anyway.", zone=CAN, requires_quests=["kf_bladder_cake"]))
+    a(Q("kf_tucker_on_the_canopy", "Tucker on the Canopy", LACHIE, "Galleyhand's",
+        "The Oaren won't eat a thing I cook, mate, but they sit round the fire every night and watch it like it's "
+        "a play. I reckon if I can make something smell good enough, one of them will crack and have a taste. The "
+        "Kelp Crabs up on the canopy are sweet as anything, sweeter than any mud crab I ever pulled out of a "
+        "Queensland creek. Get up to the Landing and bring me the big claws, and kill as many of the crabs as you "
+        "like while you're at it. Tonight's the night, I can feel it.",
+        [k("Kelp Crab", 8, CAN), fetch("kfq_sweet_crab", 6, "Sweet Kelp Crab claws")],
+        "Big claws only, mate. The little ones are all shell, and they're a disappointment.",
+        "Chilli crab on a goblin stove, and an old Oaren called the Haggler took a bite. He thought about it for "
+        "about an hour, and then he glowed something the others said was rude. He's having another bit tomorrow.",
+        zone=CAN))
+    a(Q("kf_plotting_the_halls", "Plotting the Halls", ERIN, "Navigator's",
+        "I was the Leeward Star's navigator, and I can't abide a place I can't chart. The Kelp Halls are the worst "
+        "I've ever met, because every hall looks like the last one and the walls move with the current. The Oaren "
+        "taught me to read their light, and they've hung little lamps at the ends of some of the halls, so if I "
+        "can fix where those lamps are, I can draw the rest. Swim to the Gate of Stalks, the Long Hall and the "
+        "Bladder Grotto and note what the lamps are doing at each. Your eyes are my sextant today.",
+        [explore((24, 17), "Fix the lamp at the Gate of Stalks", HALLS),
+         explore((131, 40), "Fix the lamp in the Long Hall", HALLS),
+         explore((29, 72), "Fix the lamp in the Bladder Grotto", HALLS)],
+        "Count your strokes between halls. I'll turn the counts into distances, which is half the fun of my job.",
+        "Gate to Grotto is shorter than anybody thought, and the Long Hall bends north, not east. I've drawn the "
+        "first true chart of the halls, and I've put a little ship in the corner, because every chart needs one.",
+        zone=HALLS, nxt="kf_a_course_for_home"))
+    a(Q("kf_a_course_for_home", "A Course for Home", ERIN, "Homeward",
+        "I've plotted a course to everywhere in this sea except home, and that's because home isn't in this sea, "
+        "or this world. At night on the Star I'd fix our place by the stars, and down here I can't see a single "
+        "one. The Sunshafts are where the sun comes through, and if I watch where it crosses over a day, I can work "
+        "out which way is east, at least. Every Bladder Jelly in the shafts drifts about stinging anyone who sits "
+        "still long enough to watch. Clear them out and sit in the Sunshafts a while for me, and I'll do the sums.",
+        [k("Bladder Jelly", 8, CAN), explore(SUNSHAFTS, "Watch the sun cross in the Sunshafts", CAN)],
+        "Note the time the light's brightest. That's noon, and noon's where every course starts.",
+        "East is that way, through the kelp, past Pearlwatch and a long way further. It doesn't get me home, but "
+        "I know which way home would be, and a navigator can live on that for a good while.", zone=CAN,
+        requires_quests=["kf_plotting_the_halls"]))
+    a(Q("kf_pressure_welds", "Pressure Welds", DIEGO, "Welder's",
+        "I welded oil platforms off Brazil for twenty years, and I never once welded anything this deep. A weld "
+        "underwater spits and pops, and the sparks burn through any glove I've got. The crawlers on the forest "
+        "floor have flat plates on their backs that don't burn, and they're light enough to strap to a forearm. "
+        "Fizzik wants the bell's new tanks sealed by the end of the week, and I'm not losing another glove to it. "
+        "Go down to the Holdfasts and bring me Crawler Back-Plates, and kill the Silt Eels that keep biting my "
+        "cables while you're there.",
+        [fetch("kfq_crawler_plate", 6, "Crawler Back-Plates"), k("Silt Eel", 6, HOLD)],
+        "The Holdfast Crawlers have the flat ones. Leave the curved leg plates, they're no good for this.",
+        "Strapped on and tested, and I held a weld for a full minute without feeling a thing. The tanks are sealed. "
+        "My mother still wouldn't believe me, but at least I've got proof now.", zone=HOLD))
+    a(Q("kf_every_rivet", "Every Rivet by My Hand", POCKET, "Riveter's",
+        "Every rivet in Bellmoor went in by my hand, and I stamp every one of them with my mark, a little pocket. "
+        "So you can imagine how I felt when Pete brought back a naga shield with my rivets filed into scales on the "
+        "front of it. The Brine Court Myrmidons have been raiding the supply strand for them, a pouch at a time. "
+        "A rivet that's in a naga's shield isn't in my bell, and my bell needs every one. Go down to the Crowned Eel "
+        "Camp and get my rivets back off the myrmidons.",
+        [k("Brine Court Myrmidon", 8, HOLD), fetch("kfq_bell_rivets", 5, "Pouches of Bell-Rivets")],
+        "If you see one with my mark on its armour, hit that one first. I'll know, somehow.",
+        "Most of them are still good, and the rest will melt down. The Oaren watched me count them back into the "
+        "box, and they glowed when I got to the last one. Sparks or no sparks, they like a happy goblin.",
+        zone=HOLD))
+    a(Q("kf_louder_than_the_sirens", "Louder Than the Sirens", SINGER, "Lightsinger's",
+        "At night we sing in light round the Lightwell, and the whole town glows with it. For a month now the "
+        "sirens down at the Crowned Eel Camp have sung over us, and their song pulls at the young ones until they "
+        "lose the tune. A light-song with a gap becomes a broken thing, and it hurts to sing. I'd like one night "
+        "of singing with nothing underneath it. Go down to the Holdfasts and silence the Brine Court Sirens, and the "
+        "Brine Court Tidehunters who guard them.",
+        [k("Brine Court Siren", 8, HOLD), k("Brine Court Tidehunter", 6, HOLD)],
+        "Stop your ears if you have to. Their song works on surface folk too, it's just slower.",
+        "We sang the whole night through, every verse, and not one young one lost the tune. You were asleep, I "
+        "think, but the light got through your eyelids. That's how we wanted you to hear it.", zone=HOLD))
+    a(Q("kf_someone_who_went_down", "Someone Who Went Down", QUIET_ONE, "Mourner's",
+        "My light's dim because I'm mourning, and we mourn for a long time. The one I loved went down past the edge "
+        "of the forest, over the Brink, and didn't come back up. I can't go to the edge myself, because the naga "
+        "patrol it now, and because I'm afraid of what I'd do when I got there. Would you go to the Brink for me "
+        "and stand at the edge a while? Kill the Brine Court Myrmidons who walk it, so nobody disturbs you.",
+        [k("Brine Court Myrmidon", 6, HOLD), explore(BRINK, "Stand a while at the Brink", HOLD)],
+        "You don't have to do anything there. Just be still for a moment, and look down.",
+        "Thank you for standing where I couldn't. My light's a little brighter tonight, and I'll let it stay that "
+        "way for a day or two.", zone=HOLD))
+    a(Q("kf_the_long_strand", "The Long Strand", WEAVER, "Strandwoven",
+        "I'm weaving a strand from Bellmoor all the way down to the Gate of Stalks, so the young ones can follow it "
+        "into the halls and back without getting lost. It's the longest strand anyone's woven since my mother's "
+        "time, and it'll take a year. The Hall Morays bite through it as fast as I tie it, and the Kelp Lurkers "
+        "sit at the end of it and listen. Clear them from the halls so I can finish the last stretch. My mother "
+        "would have done it faster, but she was always showing off.",
+        [k("Hall Moray", 8, HALLS), k("Kelp Lurker", 6, HALLS)],
+        "Swim along the strand, not across it. If you tangle it, I'll know, and I'll glow at you.",
+        "The strand reaches the Gate now, glowing all the way down. The young ones have already used it to get "
+        "lost on purpose, just to find their way back. That's exactly what it's for.", zone=HALLS))
+    a(Q("kf_a_lamp_for_the_hollow", "A Lamp for the Hollow", WELL_KEEPER, "Lamplit",
+        "Every lamp in Bellmoor was lit from the Lightwell, and every hall in the forest used to have one of our "
+        "lamps at its end. The Hollow's lamp went out a season ago, and nobody has been brave enough to relight "
+        "it. The Kelp Stalkers have made the Hollow their own since then, and a dark hall full of naga is a hall "
+        "we've lost. I'd like it back. Go down to the Hollow, kill the stalkers there, and stand where the lamp "
+        "used to hang so I know the way is open.",
+        [k("Kelp Stalker", 8, HALLS), explore(HOLLOW, "Stand where the Hollow's lamp used to hang", HALLS)],
+        "The old lamp-post's still there, a stalk with a ring of shell round it. Stand beside it and I'll know.",
+        "I felt it the moment you got there, a little warmth at the end of the dark. I'll send a lamp down "
+        "tomorrow with the young ones, and they'll go together, because that's how we relight things.", zone=HALLS))
+    a(Q("kf_slow_down_goblins", "Slow Down, Goblins", STRAND_WARDEN, "Strandwarden's",
+        "I watch the strand down to the canopy so nobody falls off it, and mostly I glow very brightly at the "
+        "goblins until they slow down. They don't slow down. They race the supply crates down the strand at a speed "
+        "I can only call disrespectful, and now the murlocs have learned to wait at the bottom and knock them off. "
+        "Half the crates end up in the Tangle, and the Kelpstrider Murlocs and Murloc Bladdercallers open them like "
+        "presents. Go to the Tangle and teach the murlocs some manners, and I'll keep working on the goblins.",
+        [k("Kelpstrider Murloc", 8, CAN), k("Murloc Bladdercaller", 6, CAN)],
+        "Don't tell the goblins I asked for this. They'll take it as permission to go faster.",
+        "Three crates arrived whole today, and one goblin actually slowed down at the bottom. I glowed at him so "
+        "warmly that he fell off anyway, but that's progress.", zone=CAN))
+    a(Q("kfq_counted", "Counted", "item:kfq_stalker_tally", "Tally-Breaker",
+        "The stick is black coral, notched along its whole length, with a crowned eel carved into the end. There "
+        "are a great many notches, and the newest ones are fresh and pale. The stalker was counting something, and "
+        "the count stops just short of the end of the stick. Shadow-Hunter Ama'zuri knows the Court's stalkers "
+        "better than anyone in Bellmoor. Take it back to her and see what she makes of it.",
+        [deliver("kfq_stalker_tally", "The tally-stick shown to Shadow-Hunter Ama'zuri")],
+        "Ama'zuri's in Bellmoor, near the Lightwell. Keep the stick out of the water's light if you can.",
+        "Dey be countin' us, mon, every diver who goes down da Root-Stair. One notch each. Dis is how da Court "
+        "knows how many of us dere are. I'll keep dis, and I'll start countin' dem back.",
+        turn_in_npc_id=AMAZURI, zone=HALLS))
     return out
