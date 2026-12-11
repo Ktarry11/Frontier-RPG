@@ -33,7 +33,14 @@ SPEAKER = "oa_light_speaker"
 FIRST_LIGHT, WAR_LEADER, CAPTAIN = "td_first_light", "td_war_leader", "td_warden_captain"
 LIGHT_MAGE, ELDER_PEARL = "td_light_mage", "td_council_pearl"
 #: the town rule: a town on its own map is a hub (Kyle: about 70% of a tier's quests given in one)
-HUB_GIVERS = {NENEK, DANILO, MALIA, JAHMU, HALIA, TOTES, FIRST_LIGHT, WAR_LEADER, CAPTAIN, LIGHT_MAGE, ELDER_PEARL}
+#: the second tide (11 Dec 2026): two more of the council, the guest keeper and Tidelight's townsfolk
+ELDER_INDIGO, ELDER_TABLET, GUEST_KEEPER = "td_council_indigo", "td_council_tablet", "td_guest_keeper"
+RECRUIT, OLD_WARDEN, SILK_WEAVER = "td_tf_oaren_recruit", "td_tf_oaren_veteran", "td_tf_oaren_silk_weaver"
+CLAM_SINGER, OWUSU, ZINNY, KWAME = ("td_tf_oaren_clam_singer", "td_tf_earth_linguist", "td_tf_goblin_pearl_broker",
+                                    "td_tf_troll_seer")
+HUB_GIVERS = {NENEK, DANILO, MALIA, JAHMU, HALIA, TOTES, FIRST_LIGHT, WAR_LEADER, CAPTAIN, LIGHT_MAGE, ELDER_PEARL,
+              ELDER_INDIGO, ELDER_TABLET, GUEST_KEEPER, RECRUIT, OLD_WARDEN, SILK_WEAVER, CLAM_SINGER, OWUSU, ZINNY,
+              KWAME}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
@@ -83,14 +90,23 @@ FETCH_DROPS = {
                         "it, tucked away in an octopus's den with a heap of shells.", 0.6)],
     "Crown-of-Thorns Devourer": [("kcq_seed_pearl", "Seed-Pearl", "A tiny pearl the Oaren plant in the beds to grow "
                                   "coral round. This one's been swallowed and spat up, and it's still whole.", 0.6)],
+    # the second tide (11 Dec 2026)
+    "Brine Court Royal Guard": [("kcq_stolen_silk", "Stolen Sea-Silk Sash", "An Oaren sash of sea-silk, rewoven by "
+                                 "naga hands into something lumpy. The light-dye still shows through.", 0.6)],
+    "Brine Court Tidecaller": [("kcq_stolen_silk", "Stolen Sea-Silk Sash", "An Oaren sash of sea-silk, rewoven by "
+                                "naga hands into something lumpy. The light-dye still shows through.", 0.6)],
+    "Throne Sentinel": [("kcq_carved_chip", "Carved Sentinel Chip", "A chip of pale stone off a sentinel, carved with a "
+                         "shallow spiral that catches the light.", 0.6)],
 }
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
+    "Pallid Polyp": [("kcq_bleached_pearl", "A Pearl Gone White", "A pearl as white as bone, cold to the touch. Inside "
+                      "it, very faintly, a light is flickering in a pattern that never quite repeats.", 0.1)],
     "Throne Sentinel": [("kcq_sentinel_sigil", "A Sentinel's Sigil", "A disc of pearl from a sentinel's chest, "
                          "carved with a crowned eel. Underneath the eel, scratched out but still there, is an older "
                          "carving, and it glows faintly when you turn it in the light.", 0.12)],
 }
-STARTER_IDS = {"kcq_sentinel_sigil": "kcq_older_than_the_court"}
+STARTER_IDS = {"kcq_sentinel_sigil": "kcq_older_than_the_court", "kcq_bleached_pearl": "kcq_a_pearl_gone_white"}
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 except ImportError:
@@ -397,4 +413,146 @@ def build():
         "So it's still standing, and they've hung their eel over every door. Thank you for looking, when none of us "
         "could bear to. Don't ask me why we left it, friend, because that's the one thing I can't tell you.",
         zone=MARCH, requires_quests=["cw_sentinels_of_a_stolen_door"]))
+
+    # =================================================================== THE SECOND TIDE (11 Dec 2026)
+    # Kyle: "abundant quests. Things to do... I want the zones to be fun". Tidelight's townsfolk and its quieter elders.
+    a(Q("cw_armour_too_big", "Armour Too Big", RECRUIT, "Recruit's",
+        "My armour's too big, my spear's too long, and tomorrow's my first watch at the Garden Gate. The captain "
+        "says I'll grow into both, but I won't grow by tomorrow, and the Bumphead Brutes at the Gate are the size "
+        "of a council hall. My light flickers when I'm frightened, and they'll see me flickering from across the "
+        "gardens. Could you go to the Gate first and make it a little less frightening? Kill the bumpheads and the "
+        "Garden Octopuses round my post, and stand where I'll be standing, so I know somebody has.",
+        [k("Bumphead Brute", 6, GARD), k("Garden Octopus", 6, GARD),
+         explore((11, 59), "Stand the recruit's post at the Garden Gate", GARD)],
+        "My post's the light-post with the dent in it. Somebody before me must have been frightened too.",
+        "I stood my whole watch, and my light only flickered twice, both times at a fish. The captain glowed at me "
+        "afterwards, a short one, and Halia says it means adequate. That's the best word I've ever been called.",
+        zone=GARD))
+    a(Q("cw_four_hundred_years", "Four Hundred Years", OLD_WARDEN, "Veteran's",
+        "The last time the naga came as far as the Pickets, my light was as bright as that recruit's. That was four "
+        "hundred years ago, and I held the line there for a season with a spear and a shield of shell. My spear arm's "
+        "slow now, and the captain won't put me on the Marches, and she's right not to. Somebody still ought to "
+        "stand where I stood. Go to the Pickets and break the Brine Court Royal Guard who hold them now, for an old "
+        "warden who can't.",
+        [k("Brine Court Royal Guard", 8, MARCH), explore(PICKETS, "Stand where the old warden stood at the Pickets",
+                                                          MARCH)],
+        "They'll come at you in pairs and leave a gap on the left, the same gap I found when my light was young.",
+        "Still the gap on the left? Then they've learned nothing, and neither have we, but we're still here. I'll "
+        "sleep tonight like a young warden, which means badly and with my spear beside me.", zone=MARCH))
+    a(Q("cw_stolen_silk", "Stolen Silk", SILK_WEAVER, "Silkwoven",
+        "Sea-silk comes from a little shell that spins it, and it takes a year to gather enough for one sash. The "
+        "naga steal our sashes from the terraces, unpick them and weave them again into something for themselves, "
+        "badly. The Brine Court Royal Guard wear them as rank-sashes, and the Brine Court Tidecallers wind them round "
+        "their staves. It's like watching someone wear your grandmother's best robe inside out. Bring the sashes back "
+        "from the Marches, and I'll unpick them properly and begin again.",
+        [fetch("kcq_stolen_silk", 6, "Stolen Sea-Silk Sashes")],
+        "Don't cut them off. Silk that's been cut remembers it, and it never lies flat again.",
+        "A whole season's silk, and the light-dye still there under the naga knots. I'll unpick them slowly, and "
+        "one of the new sashes will say your name when its wearer sleeps.", zone=MARCH))
+    a(Q("cw_songs_for_the_clams", "Songs for the Clams", CLAM_SINGER, "Clamsung",
+        "The clams open wider when you glow at them gently, so I glow at them all day. Lately they've been closing "
+        "up tight, even for me, and I didn't understand why until I saw the Garden Octopuses on the terraces. They "
+        "prise the clams open while they're listening and eat what's inside, so now no clam in the gardens will "
+        "listen to anyone. A clam that won't listen won't grow a pearl. Clear the octopuses off the Spawning "
+        "Terraces, and I'll start singing again from the beginning.",
+        [k("Garden Octopus", 10, GARD)],
+        "They hide in the coral with their colour changed. Look for coral that's breathing.",
+        "Three clams opened for me this morning, just a little, like they were checking. I sang them the oldest "
+        "song I know, and they stayed open till noon. That's the start of a pearl, a hundred years from now.",
+        zone=GARD))
+    a(Q("cw_a_grammar_of_light", "A Grammar of Light", OWUSU, "Grammarian's",
+        "I taught linguistics in Accra, and now I'm writing down a language made of light, and Halia's beating me "
+        "at it. I've worked out that the Oaren glow differently in different places, the way a person speaks "
+        "differently at a funeral and a market. The grove, the beds and the terraces each have their own manner. "
+        "If I know what each place sounds like, I'll be able to read the rest. Swim to the Lantern Grove, the Tended "
+        "Beds and the Spawning Terraces, watch the Oaren there and tell me what their light is doing.",
+        [explore(GROVE, "Watch the light in the Lantern Grove", GARD),
+         explore((74, 25), "Watch the light in the Tended Beds", GARD),
+         explore((107, 92), "Watch the light on the Spawning Terraces", GARD)],
+        "Watch the edges of their glow, not the middle. The edges are where the grammar lives, I'm nearly sure.",
+        "Slow and warm in the grove, quick and bright in the beds, and in pulses on the terraces. That's three "
+        "registers, and I'd guessed two. Halia owes me a drink, and she knows it.", zone=GARD,
+        nxt="cw_the_word_for_home"))
+    a(Q("cw_the_word_for_home", "The Word for Home", OWUSU, "Homeword",
+        "There's one word I can't read, and it's on every old carving the Oaren have, from the grove to the "
+        "Marches. The Oaren won't say it aloud, or glow it, or tell me what it means. The Throne Sentinels on the "
+        "Crowned Way are carved all over with it, under the Court's eels. If I had chips of the carving to put side "
+        "by side, I could work it out without asking anyone. Bring me Carved Sentinel Chips from the Throne "
+        "Sentinels, and don't tell Halia, because I want to beat her to this one.",
+        [k("Throne Sentinel", 6, MARCH), fetch("kcq_carved_chip", 5, "Carved Sentinel Chips")],
+        "Keep the carved faces up. The spirals are so shallow that a scratch'll change a word.",
+        "The word on every carving means home, and the Brine Court is sitting on all of them. I've told "
+        "nobody but you, and I'm not sure I'm going to tell Halia after all.", zone=MARCH,
+        requires_quests=["cw_a_grammar_of_light"]))
+    a(Q("cw_sitting_for_a_pearl", "Sitting for a Pearl", ZINNY, "Broker's",
+        "The Oaren won't sell me a single pearl, not for any price, and I've tried prices that would buy Booty Bay. "
+        "They'll give me one if I sit with them for a day, though, and I've learned to sit, which nobody in my "
+        "family has ever managed. The trouble is that the octopuses keep stealing the lamp-pearls out of the posts, "
+        "and every Oaren I sit with spends the day worrying about it. A worried Oaren doesn't give presents. Get the "
+        "Stolen Lamp-Pearls back from the Garden Octopuses, and I'll sit with them while they're in a better mood.",
+        [k("Garden Octopus", 6, GARD), fetch("kcq_lamp_pearl", 5, "Stolen Lamp-Pearls")],
+        "I don't want them for me. They go back in the posts, every one. I'm a broker, not a thief.",
+        "I sat with the Pearl-Keeper for a whole day while the lamps were relit, and she gave me a pearl at sunset. "
+        "It's the first thing I've ever been given that I couldn't sell. I'm not going to try.", zone=GARD))
+    a(Q("cw_the_quiet_loa", "Da Quiet Loa", KWAME, "Loa-Listener",
+        "Da loa be quiet down here, mon, quieter dan anywhere I've ever been, and I've been to some very quiet "
+        "places. At first I t'ought dey just didn't like da deep. Now I t'ink dey be keepin' quiet because "
+        "somet'ing else is talkin', and it's comin' up out of da Lightless Shelf in da Pallid Polyps. I want da "
+        "polyps cut back, so I can hear if da loa start talkin' again. Go to da Shelf and kill dem for me.",
+        [k("Pallid Polyp", 10, GARD)],
+        "Don't listen to what dey murmur, mon. Don't even try to make out da words.",
+        "One loa spoke to me last night, just a whisper, and den it went quiet again like it was scared. Dat's "
+        "more dan I've had in a month. Somet'ing down dere is louder dan gods, and I don't like it.", zone=GARD))
+    a(Q("cw_patience", "Patience", ELDER_INDIGO, "Patient",
+        "I sit on the council because I'm old enough to remember why we made the rules, and most of them are about "
+        "patience. The petitioner in the Court has waited eleven days to ask us about the coral-cutters, and I "
+        "already know what the council will say. We'll say patience, because we always do, and the cutters will "
+        "take more branches while we're being patient. I'd like to give the petitioner a different answer for once. "
+        "Go to the Tended Beds and kill the Brine Court Coral-Cutters, so I can tell her it's been dealt with.",
+        [k("Brine Court Coral-Cutter", 10, GARD)],
+        "Don't tell the other elders I asked. They'll call it impatience, and they'll be right.",
+        "I told the petitioner, and she glowed so brightly that two elders woke up. The council has called it a "
+        "most irregular answer. I've never been prouder of anything I've done in council.", zone=GARD))
+    a(Q("cw_the_carved_tablets", "The Carved Tablets", ELDER_TABLET, "Tabletkeeper",
+        "Everything we remember is carved on our tablets, in spirals of light, and some of them were carved on the "
+        "Marches before we left them. The old columns along the Crowned Way and the walls of the Barracks have our "
+        "carvings on them still, under the Court's paint. I'd like to know if they can still be read. Swim to the "
+        "Crowned Way and the Barracks of the Crowned Eel, look closely at the old carvings, and tell me what's left. "
+        "Don't touch them, and don't let the Court see you looking.",
+        [explore((80, 69), "Read the carvings on the Crowned Way", MARCH),
+         explore(BARRACKS, "Read the carvings at the Barracks", MARCH)],
+        "Look for spirals under the paint. If the paint's flaking, the spiral underneath is still bright.",
+        "Still bright under the paint, on both. Then we haven't forgotten them, and they haven't forgotten us. I'll "
+        "carve that on a new tablet, slowly, so it lasts.", zone=MARCH))
+    a(Q("cw_loud_guests", "Loud Guests", GUEST_KEEPER, "Guestwarden's",
+        "The surface folk who stay on the Guest Mat are loud and quick and kind, and most of them don't know "
+        "they're shouting. They've started shouting more since the Bumphead Brutes took to crunching coral outside "
+        "the gardens all night. The crunching keeps them awake, so they talk, and the talking keeps everyone else "
+        "awake. I'd like a quiet night on the mat for everyone, my guests included. Go to the Coral Gardens and see "
+        "to the bumpheads, and to the Crown-of-Thorns Devourers they follow about.",
+        [k("Bumphead Brute", 8, GARD), k("Crown-of-Thorns Devourer", 6, GARD)],
+        "Please don't tell my guests why. They'd apologise for an hour, loudly.",
+        "Silence on the Guest Mat, all night long, and the surface folk woke up surprised to have slept. One of them "
+        "thanked me at a whisper. I think it was the first whisper of his life.", zone=GARD))
+    a(Q("cw_lights_on_the_wall", "Lights on the Wall", OLD_WARDEN, "Lightbearer's",
+        "Before the Deepcallers came, our wardens set little light-posts on the ledges of the great wall, so the "
+        "young ones swimming up could see the way. I set three of them myself, a long time ago. The Banded Sea "
+        "Kraits nest round the posts now, and the Ledge Lionfish sit on the ledges in front of them, so nobody goes "
+        "near enough to see if they're lit. A post that nobody sees is a post that might as well be dark. Go to the Reef Wall, clear the kraits and lionfish, and see whether my "
+        "posts on the Fan Ledges still glow.",
+        [k("Banded Sea Krait", 6, WALL), k("Ledge Lionfish", 6, WALL),
+         explore(FAN_LEDGES, "Look for the old warden's light-posts on the Fan Ledges", WALL)],
+        "Small and pale, at the back of the ledge. If one's still lit, it'll be very faint.",
+        "Two still lit after all this time. My light's gone slow, but they haven't. Tell the recruit, will you? "
+        "She'll want to know that what you set down can last.", zone=WALL))
+    a(Q("kcq_a_pearl_gone_white", "A Pearl Gone White", "item:kcq_bleached_pearl", "Whitepearl",
+        "The pearl's as white as bone and cold enough to ache. There's a light inside it, flickering in a pattern "
+        "that almost repeats and never quite does. It isn't the Oaren's gold or blue, and it isn't any colour you'd "
+        "call a colour. The Light-Mage of the Well has been studying the pallid light, so she'll want to see this. "
+        "Take it to her in Tidelight.",
+        [deliver("kcq_bleached_pearl", "The white pearl shown to the Light-Mage of the Well")],
+        "The Light-Mage keeps to the Lightwell in Tidelight. Keep the pearl wrapped till you're there.",
+        "It's the same pattern as the polyps, the same as the bleached light, only stronger. Something is speaking "
+        "through it, and it isn't speaking to us. I'll keep it in the dark, where it can't talk to anyone.",
+        turn_in_npc_id=LIGHT_MAGE, zone=GARD))
     return out

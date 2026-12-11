@@ -30,7 +30,11 @@ HANA, INES, TIKKA = "db_ama_hana", "db_surgeon_ines", "db_bone_seer"
 LG = "lastglow"
 GUEST, HUNTER, WARDEN = "lg_guest_keeper", "lg_deep_hunter", "lg_vigil_warden"
 WARD, MOURNER, SCOUT, DOOR = "lg_ward_keeper", "lg_mourner", "lg_scout", "lg_door_keeper"
-HUB_GIVERS = {NENEK, TOTES, HANA, INES, TIKKA, GUEST, HUNTER, WARDEN, WARD, MOURNER, SCOUT, DOOR}
+#: the second tide (11 Dec 2026): Lastglow's townsfolk
+KENJI, VEX, WOUNDED = "lg_tf_earth_photographer", "lg_tf_goblin_listener", "lg_tf_oaren_wounded_warden"
+COUNTER, STONE_READER, LAMP_BEARER = "lg_tf_oaren_counter", "lg_tf_oaren_stone_reader", "lg_tf_oaren_lamp_bearer"
+HUB_GIVERS = {NENEK, TOTES, HANA, INES, TIKKA, GUEST, HUNTER, WARDEN, WARD, MOURNER, SCOUT, DOOR, KENJI, VEX, WOUNDED,
+              COUNTER, STONE_READER, LAMP_BEARER}
 #: the Deepcallers' faction comes with the factions; until then nothing pays rep
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
@@ -73,6 +77,13 @@ FETCH_DROPS = {
                                 "still. Held near the Watchfire's ward, it hums faintly.", 0.5)],
     "Whisper Wisp": [("kdq_stolen_light", "Stolen Light", "A flicker of true Oaren light the wisp was carrying, "
                       "soft and blue-gold, cupped in your hands like a moth.", 0.6)],
+    # the second tide (11 Dec 2026)
+    "Gulper Eel": [("kdq_sketchbook", "Kenji's Sketchbook", "A waterproofed sketchbook, very slightly digested. The "
+                    "drawings inside are beautiful, and one of them is of the eel that swallowed it.", 0.5)],
+    "Drowned Thrall": [("kdq_carved_stone", "Carved Old Stone", "A flat stone carved with Oaren spirals, worn soft. "
+                        "The thralls carry them up from somewhere below, clutched like they mean something.", 0.6)],
+    "Abyssal Lanternfish": [("kdq_soft_light", "A Soft Light", "The little lamp from a lanternfish's brow, still "
+                             "glowing a warm, kind gold.", 0.6)],
 }
 #: the golden "!": a dropped item that starts its own quest
 STARTER_DROPS = {
@@ -80,7 +91,9 @@ STARTER_DROPS = {
                         "stuck together. The last entry is in a shaking hand, and it says the same three words over "
                         "and over.", 0.12)],
 }
-STARTER_IDS = {"kdq_divers_log": "kdq_the_last_entry"}
+STARTER_DROPS["Drowned Deepcaller"] = [("kdq_engraved_ring", "An Engraved Ring", "A diver's ring of tarnished "
+                                        "silver, engraved inside the band: To Tomas, come home. M.", 0.12)]
+STARTER_IDS = {"kdq_divers_log": "kdq_the_last_entry", "kdq_engraved_ring": "kdq_come_home"}
 try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
     from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 except ImportError:
@@ -350,4 +363,141 @@ def build():
         "Still shut, and still quiet. That's what I needed to hear. One day it'll open, and on that day I hope "
         "it's you standing there, because you came back when I asked.", zone=TRENCH,
         requires_quests=["db_the_lantern_floor", "db_the_trench_window"]))
+
+    # =================================================================== THE SECOND TIDE (11 Dec 2026)
+    # Kyle: "abundant quests. Things to do... I want the zones to be fun". Lastglow's townsfolk and its vigil.
+    a(Q("db_drawings_of_the_deep", "Drawings of the Deep", KENJI, "Sketcher's",
+        "I photographed the deep sea for a museum in Tokyo, and none of my cameras work down here. So I draw "
+        "everything instead, and the Oaren glow at the drawings, which I've decided to take as praise. I've drawn "
+        "Lastglow a hundred times, but I've never been out on the plains long enough to draw them properly. "
+        "Would you go and look at the Vent Fields, the Rift and the Sinkholes for me, and remember them well? "
+        "Come back and describe them, and I'll draw what you saw.",
+        [explore(VENTS, "Look hard at the Vent Fields", PLAINS),
+         explore((84, 60), "Look hard at the Rift", PLAINS),
+         explore((84, 92), "Look hard at the Sinkholes", PLAINS)],
+        "Notice the colours first and the shapes after. Shapes I can guess, but I can't guess colours down here.",
+        "Orange vents in black smoke, a blue rift like a crack in glass, and sinkholes with nothing at the "
+        "bottom. I've drawn all three, and I've put you in the corner of each one, small, for scale.", zone=PLAINS,
+        nxt="db_the_one_that_got_away"))
+    a(Q("db_the_one_that_got_away", "The One That Got Away", KENJI, "Sketchbound",
+        "I went out to draw the Rift myself, because your description made me brave, and a Gulper Eel came up out of "
+        "the dark and swallowed my sketchbook whole. Not me, the sketchbook, which I'm told is lucky. Three months "
+        "of drawings were in it, including the only good one of the Watchfire I've ever done. The Oaren say the "
+        "gulpers keep what they swallow for a long while. Please go to the Rift, kill the Gulper Eels and see if "
+        "one of them still has my sketchbook.",
+        [k("Gulper Eel", 8, PLAINS), fetch("kdq_sketchbook", 1, "Kenji's Sketchbook")],
+        "It's oilskin, so it'll have kept, probably. It's got a red cord round it, if that helps.",
+        "Every page is still there, and the Watchfire's the best it's ever been, because it's been inside an eel and "
+        "come out again. I've drawn the eel too, the one that had it, and it looks very surprised.", zone=PLAINS,
+        requires_quests=["db_drawings_of_the_deep"]))
+    a(Q("db_what_the_trench_hums", "What the Trench Hums", VEX, "Listener's",
+        "Fizzik's mother sent me down to listen for leaks in the Last Bell, and now I listen to the trench instead. "
+        "It hums all night, and I'm the only goblin who'll admit it. The hum's not the same everywhere, though. It's "
+        "different on the Trench Lip, different on the Descent and different again on the Whispering Ledges, like "
+        "three notes of the same song. Go and listen at each one for me, and tell me which is loudest.",
+        [explore((73, 12), "Listen on the Trench Lip", TRENCH), explore((64, 48), "Listen on the Descent", TRENCH),
+         explore((73, 105), "Listen on the Whispering Ledges", TRENCH)],
+        "Don't hum back. I did that once, and I couldn't stop for a whole day.",
+        "Loudest on the ledges, quietest on the Lip, and the middle one changes when you're not looking at it. I've "
+        "written it down. Fizzik's mother will think I've gone strange, and she's probably right.", zone=TRENCH))
+    a(Q("db_an_arms_light", "An Arm's Light", WOUNDED, "Mender's",
+        "Something came up the trench last month and took my arm's light with it. The menders say it'll come back, "
+        "and I've stopped believing them, but I'd like to know the thing that did it can't do it to anyone else. "
+        "It was one of the Trench Horrors, from the Whispering Ledges, and they come up the trench in the dark "
+        "when the vigil's thinnest. My spear arm doesn't work, so I can't go. Go down to the ledges and kill the "
+        "horrors there for me.",
+        [k("Trench Horror", 8, TRENCH)],
+        "They reach for your light first. If you've got any to spare, keep it covered.",
+        "Something odd happened while you were down there, and I don't want to say it too loudly in case it stops. "
+        "My arm's glowing again, just a little, at the fingertips. The menders are insufferable about it.",
+        zone=TRENCH))
+    a(Q("db_the_count_goes_up", "The Count Goes Up", COUNTER, "Counter's",
+        "I count the lights that move in the trench every night, and I carve the count on a shell. The count's gone "
+        "up every year for nine years, and this year it's gone up faster. Most of the new lights are Whisper Wisps "
+        "and Whisperspawn, coming up from below the ledges where nobody goes. I don't know what to do about the "
+        "count except make it smaller. Go down into the trench and kill the wisps and the whisperspawn, so tonight's "
+        "shell has a smaller number on it.",
+        [k("Whisperspawn", 8, TRENCH), k("Whisper Wisp", 6, TRENCH)],
+        "Count them as you go, if you like. I won't, because I've counted enough this year.",
+        "A smaller number than last night, for the first time in nine years. I've carved it very carefully. It'll "
+        "go up again, but I've got one shell that went the other way, and I'll keep it.", zone=TRENCH))
+    a(Q("db_they_were_happy", "They Were Happy", STONE_READER, "Stonereader's",
+        "These old stones were laid by Oaren who lived down here before the vigil, and the carvings say they were "
+        "happy. They don't say what happened next. The Drowned Thralls that climb up the trench carry carved "
+        "stones like these, clutched against their chests, and nobody's ever taken one to see what it says. I'd "
+        "like to read them. Go down to the trench, put the thralls to rest, and bring me the Carved Old Stones "
+        "they carry.",
+        [k("Drowned Thrall", 8, TRENCH), fetch("kdq_carved_stone", 5, "Carved Old Stones")],
+        "Don't drop them. They've been carried a long way by someone who couldn't let go.",
+        "They say the same as mine, that they were happy, over and over. Not one of them says what happened next. "
+        "I think whoever carved them couldn't bear to.", zone=TRENCH))
+    a(Q("db_the_long_walk_down", "The Long Walk Down", LAMP_BEARER, "Lampwalker's",
+        "I carry the watch-light's flame down to the trench's lip every night and back up every morning. It's a "
+        "long walk in the dark, and I sing the whole way. This month the Trench Hagfish have taken to waiting on "
+        "the Lip for whatever comes down with a light, and twice now they've nearly had the flame out of my hands. "
+        "If the flame goes out, the vigil goes blind for a night. Go down ahead of me, clear the hagfish off the "
+        "Lip, and wait there till you see me coming.",
+        [k("Trench Hagfish", 8, TRENCH), explore((73, 12), "Wait for the lamp-bearer on the Trench Lip", TRENCH)],
+        "You'll hear me before you see me. I sing badly, but I sing loudly.",
+        "Down and back up with the flame still burning, and not a single hagfish. I sang you a verse on the way, "
+        "a rude one, and I hope you didn't understand it.", zone=TRENCH))
+    a(Q("db_relieve_the_vigil", "Relieve the Vigil", WARDEN, "Vigilant",
+        "The vigil holds the trench in shifts, a month at a time, and the wardens on the Ghost's Hollow watch have "
+        "had a long one. The Whisper Wisps gather in the Hollow whenever the Ghost is away, and they drift up toward "
+        "the wardens' lights and drink them dim. A warden with a dim light can't see what's coming. I'd like to send "
+        "a fresh watch down, but first the Hollow needs clearing. Go down and kill the wisps, so the new watch starts "
+        "bright.",
+        [k("Whisper Wisp", 10, TRENCH)],
+        "If the motes go dark all at once, it's the Ghost coming home. Leave the Hollow when they do.",
+        "The fresh watch went down bright and came back up brighter. The old watch is asleep in the Wardens' Hall, "
+        "every one of them, and I'm letting them stay that way.", zone=TRENCH))
+    a(Q("db_pressing_from_below", "Pressing From Below", WARD, "Wardholder's",
+        "These pearls circling me hold the watch-light's ward, and I've held it for two hundred years without a "
+        "break. Something presses on it from below, harder every month, and when the Whisperspawn gather on the "
+        "Whispering Ledges, the pressing gets worse. I can feel them leaning on it like a crowd against a door. I "
+        "won't let go, but I'd like to breathe easier. Go down to the ledges and scatter the Whisperspawn.",
+        [k("Whisperspawn", 10, TRENCH)],
+        "Don't stand in the middle of the ledges. That's where the ward feels thinnest, and they know it.",
+        "The pressure eased the moment you started, and I took my first deep breath in a month. It's still there, "
+        "underneath, but it's leaning a little less. I'll take that.", zone=TRENCH))
+    a(Q("db_a_gift_for_the_guests", "A Gift for the Guests", GUEST, "Host's",
+        "Two surface folk keep the vigil with us on the Guest Stones, and they don't have to. Kenji draws, and Vex "
+        "listens, and neither of them has a light of their own, so they sit in the dark when the Watchfire's low. "
+        "I'd like to give them each a light to keep, and a host shouldn't give a gift that cost nothing. The "
+        "Abyssal Lanternfish on the plains carry little lamps that glow for a month. Bring me A Soft Light from each "
+        "of several lanternfish, and I'll make the gift.",
+        [k("Abyssal Lanternfish", 6, PLAINS), fetch("kdq_soft_light", 4, "Soft Lights from the lanternfish")],
+        "The gold ones are the kindest. The white ones are bright, but they're not kind.",
+        "Kenji cried, a little, and drew his light straight away. Vex held his to his ear, which I didn't "
+        "understand, and said it was quieter than the trench. They're both sitting in the light now.", zone=PLAINS))
+    a(Q("db_names_nobody_remembers", "Names Nobody Remembers", MOURNER, "Mourner's",
+        "We grieve the ones the deep took, and lately we've begun to grieve your people too. The Drowned Deepcallers "
+        "in the Sinkholes were divers once, from the surface, and they came down here looking for something and "
+        "stayed. Nobody in Lastglow knew their names, so nobody mourned them, and that's a sad thing to have "
+        "happened twice. I can't give them names, but I can give them rest. Go to the Sinkholes and lay the drowned "
+        "Deepcallers to rest.",
+        [k("Drowned Deepcaller", 10, PLAINS)],
+        "Be still for a moment after each one. That's what we'd do, if we could go there ourselves.",
+        "I dimmed my light for each of them on the Steps tonight, one at a time. It took a long while, and it was "
+        "worth it. Somebody's mourned them now, even if it's only us.", zone=PLAINS))
+    a(Q("db_still_quiet", "Still Quiet", DOOR, "Doorwarden's",
+        "Every season I ask someone to go down to the Lantern Floor and tell me whether the door is still quiet. "
+        "It's been quiet for longer than Lastglow has stood, and I've asked every season all the same. The Drowned "
+        "Thralls wander the Floor these days, more than there used to be, and they gather close to the door as if "
+        "they're waiting for it. I'd like them gone from it. Go down to the Floor, put the thralls there to rest, and "
+        "listen at the door before you come back.",
+        [k("Drowned Thrall", 6, TRENCH), explore(LANTERN_FLOOR, "Listen at the sealed door", TRENCH)],
+        "You're only to listen. If you knock, I'll know, and so will whatever's behind it.",
+        "It's still quiet, then. You said it the way I hoped you would, and I'll carve it on the season's shell. The thralls "
+        "will come back, but the door is quiet, and that's what matters to me.", zone=TRENCH))
+    a(Q("kdq_come_home", "Come Home", "item:kdq_engraved_ring", "Homeward-Bound",
+        "The ring is old silver, black with tarnish, and it fits a big hand. Inside the band someone has engraved To "
+        "Tomas, come home, and signed it with a single letter. Whoever Tomas was, he wore it all the way down to the "
+        "Sinkholes and never took it off. Hana Kaito keeps a list of every diver the plains have taken, from the "
+        "Deepcallers' oldest records to now. She'll know if Tomas is on it.",
+        [deliver("kdq_engraved_ring", "The ring shown to Hana Kaito")],
+        "Hana's at the Last Bell, at the foot of the shelf. She keeps the list in a tin by her bunk.",
+        "Tomas Reyes, lost with Captain Cole's expedition, forty years ago. His wife was Maria, and she waited at "
+        "Pearlwatch until she died. I'll send the ring up to Nenek, and Nenek will know where Maria's buried.",
+        turn_in_npc_id=HANA, zone=PLAINS))
     return out
