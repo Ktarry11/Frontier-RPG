@@ -5020,6 +5020,368 @@
         ],
         "quests": {}
       }
+    },
+    "deepcallers": {
+      "name": "The Deepcallers",
+      "description": "Pearlwatch's people, all of them together: the Earthborn pearl divers, Grindla's goblin salvagers, Zabari's coastal trolls and the castaways off the Leeward Star, who hang bells under the sea and go down after whatever's in it.",
+      "home_zone": "pearlwatch",
+      "home_name": "Pearlwatch",
+      "leader": {
+        "title": "Eldest of the Divers",
+        "name": "Nenek Sari Laut",
+        "npc_id": "pw_elder_diver",
+        "location": "The Diving Platform, Pearlwatch",
+        "line": "We didn't choose each other. The sea threw us onto the same atoll, and we decided not to drown out of spite. That's a Deepcaller."
+      },
+      "_lore_note": "Kyle, 9 Dec 2026: two factions, the Deepcallers (Pearlwatch's) and the Oaren, met deeper.",
+      "lore": [
+        "The Deepcallers aren't one people. They're the divers, the goblins, the trolls and the castaways who all washed up on the same atoll, and found that the only way any of them would get under the sea was together.",
+        "They take their name from the bells. Every one they hang under the water calls the next diver down: the Air-Bell in the kelp, the Wall-Bell on the reef, and the Last Bell at the foot of the shelf.",
+        "Nenek Sari Laut speaks for them because she's the oldest and because she taught the rest to breathe. Grindla runs the money, Zabari reads the tides, and Captain Marsh keeps everyone fed.",
+        "The Brine Court wants the sea for its queen. The Deepcallers just want to keep diving, and they've found they'll have to fight for that."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/sea_faction_map.py); dailies by capstone.",
+        "default": 250,
+        "boss": 250,
+        "capstones": {
+          "sd_dc_scouts_on_the_reef": 150,
+          "sd_dc_the_holdfast_line": 150,
+          "sd_dc_tidehunters": 150,
+          "sd_dc_the_royal_guard": 150,
+          "sd_dc_eelmasters": 150,
+          "sd_dc_lurkers_in_the_wrecks": 150,
+          "sd_dc_brinesilver": 150,
+          "sd_dc_sharkskin": 150,
+          "sd_dc_pearls_for_the_tally": 150,
+          "sd_dc_ironkelp": 150,
+          "sd_dc_coral_trout": 150,
+          "sd_dc_sea_silk": 150
+        },
+        "zones": [],
+        "also": [
+          "pw_a_berth_east",
+          "pw_the_divers_eldest",
+          "pw_a_pearl_chosen",
+          "pw_first_breath",
+          "pw_down_the_anchor_line",
+          "pw_pearlthieves",
+          "pw_cracking_the_crackers",
+          "pw_stung_in_the_grass",
+          "pw_the_holes_hum",
+          "pw_jelly_glass",
+          "pw_ray_wing_supper",
+          "pw_the_brass_graveyard",
+          "pw_brass_and_barnacles",
+          "pw_what_whispers_in_the_hull",
+          "pw_spur_runners",
+          "pw_shell_for_the_pilings",
+          "pw_scales_at_the_drop",
+          "pwq_the_crowned_eel",
+          "pw_the_edge_of_the_shallows",
+          "pw_the_second_breath",
+          "kf_down_the_long_drop",
+          "kf_air_for_the_bell",
+          "kf_tether_cutters",
+          "kf_light_in_the_sunshafts",
+          "kf_the_tangle_tribe",
+          "kf_into_the_halls",
+          "kf_stalkers_in_the_stalks",
+          "kf_morays_and_coilspawn",
+          "kf_grandmother_coil",
+          "kf_what_the_bosun_saw",
+          "kf_the_crowned_eel_camp",
+          "kf_the_tide_spire",
+          "kfq_the_queens_voice",
+          "kf_the_brink",
+          "kf_the_third_breath",
+          "kf_stinging_weather",
+          "kf_the_hollow",
+          "kf_wreck_salvage",
+          "cw_the_wall_bell",
+          "cw_mapping_the_ledges",
+          "cw_sharks_on_the_run",
+          "cw_the_pale_shark",
+          "cw_chains_and_kraits",
+          "cw_grouper_trouble",
+          "cw_good_morning_in_light",
+          "cw_thorns_in_the_beds",
+          "cw_the_coral_cutters",
+          "cw_something_pale",
+          "cw_the_lightless_shelf",
+          "cw_the_fourth_breath",
+          "cw_the_pickets",
+          "cw_the_eel_masters",
+          "cw_the_tidecallers_song",
+          "cw_the_throne_door",
+          "db_the_last_bell",
+          "db_lights_in_the_dark",
+          "db_the_rift_crossings",
+          "db_the_lure",
+          "db_specimens_from_the_vents",
+          "db_smoke_and_fire",
+          "db_the_drowned_deepcallers",
+          "db_a_spark_of_the_glow",
+          "db_things_that_shouldnt_glow",
+          "db_the_lantern_floor",
+          "db_up_from_below",
+          "db_kept",
+          "db_the_trench_ghost",
+          "kdq_the_last_entry"
+        ]
+      },
+      "dungeon_rep": {
+        "_comment": "The Coral Throne, the Brine Court's stronghold, when it's built.",
+        "per_boss": 75,
+        "dungeons": [
+          "The Coral Throne"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "10 a kill, to the standing named (tools/build_sea_factions.py)."
+        ],
+        "creatures": {
+          "Brine Court Scout": [
+            10,
+            "honored"
+          ],
+          "Brine Court Sea-Witch": [
+            10,
+            "honored"
+          ],
+          "Brine Court Myrmidon": [
+            10,
+            "honored"
+          ],
+          "Brine Court Siren": [
+            10,
+            "honored"
+          ],
+          "Brine Court Tidehunter": [
+            10,
+            "honored"
+          ],
+          "Wreck Lurker": [
+            10,
+            "honored"
+          ],
+          "Kelp Lurker": [
+            10,
+            "honored"
+          ],
+          "Brine Court Eelmaster": [
+            10,
+            "revered"
+          ],
+          "Brine Court Royal Guard": [
+            10,
+            "revered"
+          ],
+          "Brine Court Tidecaller": [
+            10,
+            "revered"
+          ],
+          "Throne Sentinel": [
+            10,
+            "revered"
+          ],
+          "Crowned Eel": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "pw_deepcallers_quartermaster": {
+            "friendly": [
+              "unique:tabard_deepcallers",
+              "dc_salvagers_grog"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:dc_cowrie_string",
+              "rep_dc_lagoon_pearl_signet",
+              "collection:deepcallers_bottlenose_dolphin"
+            ],
+            "revered": [
+              "unique:dc_pearl_divers_wrap",
+              "unique:dc_salvagers_harness",
+              "unique:dc_shark_tooth_bracers",
+              "unique:dc_castaways_oilskin",
+              "unique:dc_tide_speakers_sash",
+              "unique:dc_pressure_plated_gauntlets",
+              "rep_dc_salvaged_brass_bracers",
+              "rep_dc_net_menders_gloves",
+              "collection:deepcallers_salvage_skiff"
+            ],
+            "exalted": [
+              "unique:dc_nenek_s_pearl_knife",
+              "unique:dc_brass_salvage_gaff",
+              "unique:dc_tide_speakers_conch",
+              "rep_dc_wreck_divers_helm",
+              "rep_dc_sharkskin_reef_walkers",
+              "collection:deepcallers_tame_reef_shark"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_sea_factions.py, 10 Dec 2026): friendly the tabard and the faction's supply, honored a neck piece, a pattern and a mount, revered six blues, two patterns and a mount, exalted three epics, two recipes and the showpiece mount."
+        ],
+        "quests": {}
+      }
+    },
+    "oaren": {
+      "name": "The Oaren",
+      "description": "The deep's own people: slow, long-lived and bioluminescent, who speak in light, tend the coral gardens and keep a watch over the trench that they won't explain.",
+      "home_zone": "tidelight",
+      "home_name": "Tidelight, in the Deep Coral",
+      "leader": {
+        "title": "Eldest of the Oaren",
+        "name": "The First Light",
+        "npc_id": "td_first_light",
+        "location": "The Court of Light, Tidelight",
+        "line": "You're quick and loud and very new, and you mean well. We've decided that's enough, for now."
+      },
+      "_lore_note": "Kyle, 9 Dec 2026: a brand-new people, old and gentle, who speak in light.",
+      "lore": [
+        "The Oaren were in the deep before anyone on the surface had a word for it. They live slowly, for a very long time, and they speak in patterns of light that the surface folk are only just learning to read.",
+        "They tend the coral gardens the way other people farm, and they light their city with pearls that hold the glow. A dark light-post in Tidelight is a sorrow, and they mourn it.",
+        "Once they lived where the Brine Court sits now. They left for a reason the council won't name, and some of them went further down and sealed themselves behind a door on the Lantern Floor.",
+        "They don't trust quickly, and they don't forget. A friend of the Oaren is a friend for a very long time."
+      ],
+      "quest_rep": {
+        "_comment": "Per quest, paid by giver (tools/sea_faction_map.py); dailies by capstone.",
+        "default": 250,
+        "boss": 250,
+        "capstones": {
+          "sd_oa_thorns_in_the_garden": 150,
+          "sd_oa_pale_growth": 150,
+          "sd_oa_lamp_thieves": 150,
+          "sd_oa_the_cutters_again": 150,
+          "sd_oa_whispers_on_the_ledges": 150,
+          "sd_oa_the_drowned": 150,
+          "sd_oa_hagfish": 150,
+          "sd_oa_siphonophores": 150,
+          "sd_oa_staghorn": 150,
+          "sd_oa_kelpheart": 150,
+          "sd_oa_black_lip": 150,
+          "sd_oa_darklight_lilies": 150
+        },
+        "zones": [],
+        "also": [
+          "kf_threads_of_light",
+          "kf_murloc_weaving",
+          "kf_silt_in_the_well",
+          "kf_roots_of_the_holdfasts",
+          "kcq_older_than_the_court",
+          "cw_the_city_of_light",
+          "cw_bumpheads_in_the_beds",
+          "cw_ink_in_the_grove",
+          "cw_the_pale_light",
+          "cw_the_wells_pearls",
+          "cw_seed_pearls",
+          "cw_the_court_at_the_gate",
+          "cw_sentinels_of_a_stolen_door",
+          "cw_what_the_court_took",
+          "db_the_trench_window",
+          "db_dim_your_light",
+          "db_hagfish_on_the_ledges",
+          "db_the_eastern_crossing",
+          "db_beads_for_the_ward",
+          "db_lights_for_the_lost",
+          "db_the_ghosts_hollow",
+          "db_at_the_sealed_door"
+        ]
+      },
+      "dungeon_rep": {
+        "_comment": "The Drowned Lantern, the Oaren's sealed city, when it's built.",
+        "per_boss": 75,
+        "dungeons": [
+          "The Drowned Lantern"
+        ]
+      },
+      "kill_rep": {
+        "_comment": [
+          "10 a kill, to the standing named (tools/build_sea_factions.py)."
+        ],
+        "creatures": {
+          "Crown-of-Thorns Devourer": [
+            10,
+            "honored"
+          ],
+          "Pallid Polyp": [
+            10,
+            "honored"
+          ],
+          "Brine Court Coral-Cutter": [
+            10,
+            "honored"
+          ],
+          "Garden Octopus": [
+            10,
+            "honored"
+          ],
+          "Whisper Wisp": [
+            10,
+            "revered"
+          ],
+          "Whisperspawn": [
+            10,
+            "revered"
+          ],
+          "Trench Horror": [
+            10,
+            "revered"
+          ],
+          "Drowned Thrall": [
+            10,
+            "revered"
+          ]
+        }
+      },
+      "rewards": {
+        "vendor_stock": {
+          "td_oaren_quartermaster": {
+            "friendly": [
+              "unique:tabard_oaren",
+              "oa_glowwater"
+            ],
+            "honored": [
+              "flask_mending",
+              "unique:oa_lantern_pearl",
+              "rep_oa_sea_silk_sash",
+              "collection:oaren_lantern_jellyfish"
+            ],
+            "revered": [
+              "unique:oa_sea_silk_vestments",
+              "unique:oa_wardens_scaled_legguards",
+              "unique:oa_glow_script_mantle",
+              "unique:oa_bed_tenders_gloves",
+              "unique:oa_current_riders_boots",
+              "unique:oa_lightwell_cord",
+              "rep_oa_staghorn_light_wand",
+              "rep_oa_stingray_ward_vest",
+              "collection:oaren_whale_calf"
+            ],
+            "exalted": [
+              "unique:oa_glaive_of_the_slow_wardens",
+              "unique:oa_rod_of_the_first_light",
+              "unique:oa_lantern_keepers_wand",
+              "rep_oa_lightweave_cowl",
+              "rep_oa_darklight_pendant",
+              "collection:oaren_glowing_manta"
+            ]
+          }
+        },
+        "_comment": [
+          "Gates, not a displayed ladder (the faction panel stays information only).",
+          "TBC-style shelf (tools/build_sea_factions.py, 10 Dec 2026): friendly the tabard and the faction's supply, honored a neck piece, a pattern and a mount, revered six blues, two patterns and a mount, exalted three epics, two recipes and the showpiece mount."
+        ],
+        "quests": {}
+      }
     }
   }
 }

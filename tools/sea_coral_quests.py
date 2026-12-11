@@ -35,7 +35,10 @@ LIGHT_MAGE, ELDER_PEARL = "td_light_mage", "td_council_pearl"
 #: the town rule: a town on its own map is a hub (Kyle: about 70% of a tier's quests given in one)
 HUB_GIVERS = {NENEK, DANILO, MALIA, JAHMU, HALIA, TOTES, FIRST_LIGHT, WAR_LEADER, CAPTAIN, LIGHT_MAGE, ELDER_PEARL}
 #: the Deepcallers' faction comes in build order step 5; until then nothing pays rep
-FACTION_BY_GIVER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_GIVER  # noqa: E402
 
 # ---- places (each one is checked walkable from its map's way in)
 WALL_BELL, FAN_LEDGES = (32, 18), (104, 42)
@@ -88,7 +91,10 @@ STARTER_DROPS = {
                          "carving, and it glows faintly when you turn it in the light.", 0.12)],
 }
 STARTER_IDS = {"kcq_sentinel_sigil": "kcq_older_than_the_court"}
-FACTION_BY_STARTER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 
 _cyc = [419]
 
@@ -307,7 +313,9 @@ def build():
         [explore(COURT_OF_LIGHT, "The Court of Light", TIDE)],
         "The path leaves the gardens past the Tended Beds. When the ground turns to pale stone, you're nearly there.",
         "So you're the guest whose light the grove keeps talking about. Be welcome in Tidelight, and don't mind the "
-        "children staring at you. Surface folk are louder than they know, and the little ones think it's wonderful.",
+        "children staring at you. Surface folk are louder than they know, and the little ones think it's wonderful. "
+        "We'll lend you one of our seahorses while you're with us, so you don't have to swim everywhere like a fish "
+        "that's lost its way.",
         turn_in_npc_id=FIRST_LIGHT, zone=TIDE, requires_quests=["cw_good_morning_in_light"]))
     CITY = ["cw_the_city_of_light"]
     a(Q("cw_bumpheads_in_the_beds", "Bumpheads in the Beds", CAPTAIN, "Bedwarden",

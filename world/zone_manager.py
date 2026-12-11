@@ -510,6 +510,10 @@ class ZoneManager:
             return ("subzone", sz["table_key"])
         return ("open_zone", None)
 
+    def is_underwater(self):
+        """True on a sea map (world/underwater_effects.apply marks them): only sea mounts work here."""
+        return bool(getattr(self.current_zone, "underwater", None))
+
     def is_in_cave(self):
         """True if the current map is a cave rather than an overworld zone."""
         return self.current_zone.name in self.cave_names
@@ -633,9 +637,11 @@ class ZoneManager:
                              and spawn_x is not None and spawn_y is not None)
 
             self.current_zone = new_zone
+            from world.travel_manager import get_travel_manager
             if new_zone.name in self.cave_names:
-                from world.travel_manager import get_travel_manager
                 get_travel_manager().force_dismount()   # no riding in caves/dungeons
+            # the surface is a hard line: ground mounts don't swim, sea mounts don't walk (Kyle, 10 Dec 2026)
+            get_travel_manager().entered_map(self.is_underwater())
             # Same prewarm as __init__/reset_to_start - see that call's
             # comment. This is the path that actually matters most in
             # practice (every portal/cave transition during real play),

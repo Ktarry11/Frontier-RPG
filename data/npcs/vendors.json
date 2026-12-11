@@ -44554,6 +44554,50 @@
         "drink_honeyed_mead",
         "meal_spiced_haunch"
       ]
+    },
+    {
+      "vendor_id": "pw_deepcallers_quartermaster",
+      "name": "Quartermaster Ayu Wulandari",
+      "zone": "pearlwatch",
+      "x": 32,
+      "y": 46,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "human",
+      "gender": "female",
+      "appearance_variant": 3,
+      "facing": "down",
+      "greeting": "I keep the Deepcallers' stores: the divers' knives, the goblins' brass and the trolls' beads, all on one shelf. Earn a name with us down there and I'll open the good boxes for you.",
+      "sells": [
+        "healing_potion_major",
+        "mana_potion_major",
+        "heavy_arrows",
+        "heavy_bolts"
+      ]
+    },
+    {
+      "vendor_id": "td_oaren_quartermaster",
+      "name": "Keeper of Gifts",
+      "zone": "tidelight",
+      "x": 60,
+      "y": 50,
+      "tile_sprite": "npc",
+      "buys_from_player": true,
+      "faction": "neutral",
+      "gear_level": 60,
+      "sells_gear": true,
+      "race": "oaren",
+      "gender": "female",
+      "appearance_variant": 38,
+      "facing": "down",
+      "greeting": "We don't sell, the way your people sell. We give to those who've given to us, and I keep count, slowly and carefully. Your light's still new to me, but it's getting brighter.",
+      "sells": [
+        "healing_potion_major",
+        "mana_potion_major"
+      ]
     }
   ]
 }

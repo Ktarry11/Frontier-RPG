@@ -32,7 +32,10 @@ GUEST, HUNTER, WARDEN = "lg_guest_keeper", "lg_deep_hunter", "lg_vigil_warden"
 WARD, MOURNER, SCOUT, DOOR = "lg_ward_keeper", "lg_mourner", "lg_scout", "lg_door_keeper"
 HUB_GIVERS = {NENEK, TOTES, HANA, INES, TIKKA, GUEST, HUNTER, WARDEN, WARD, MOURNER, SCOUT, DOOR}
 #: the Deepcallers' faction comes with the factions; until then nothing pays rep
-FACTION_BY_GIVER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_GIVER  # noqa: E402
 
 # ---- places (each one is checked walkable from its map's way in)
 LAST_BELL, CROSSING, VENTS = (62, 10), (44, 66), (124, 38)
@@ -78,7 +81,10 @@ STARTER_DROPS = {
                         "and over.", 0.12)],
 }
 STARTER_IDS = {"kdq_divers_log": "kdq_the_last_entry"}
-FACTION_BY_STARTER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 
 _cyc = [541]
 

@@ -33,7 +33,10 @@ OTTILIE, COOKIE = "pw_castaway_captain", "pw_castaway_cook"
 RAFIQ, HANA = "pt_pw_trade", "pt_pw_fish"
 HUB_GIVERS = {GRINDLA, RIZZLE, PAZZIK, NOKKO, NENEK, DANILO, IKA, LOLO, ZABARI, KOJO, OTTILIE, COOKIE, RAFIQ, HANA}
 #: the Deepcallers' faction comes with the sea's other factions (build order step 5); until then nothing pays rep
-FACTION_BY_GIVER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_GIVER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_GIVER  # noqa: E402
 
 # ---- places (each one is checked walkable from its map's way in)
 DIVING_PLATFORM = (70, 49)
@@ -84,7 +87,10 @@ STARTER_DROPS = {
 }
 #: the starter items: the dropped order, and the letter the post brings at level 60 (data/quests/mail_starters.json)
 STARTER_IDS = {"pwq_brine_order": "pwq_the_crowned_eel", "pwq_salvage_letter": "pw_a_berth_east"}
-FACTION_BY_STARTER = {}
+try:                                    # the Deepcallers and the Oaren (tools/sea_faction_map.py)
+    from sea_faction_map import FACTION_BY_STARTER  # noqa: E402
+except ImportError:
+    from tools.sea_faction_map import FACTION_BY_STARTER  # noqa: E402
 
 _cyc = [211]
 
@@ -201,7 +207,8 @@ def build():
         [explore(CLAM_BEDS, "The Clam Beds", LAGOON), explore(BLUE_HOLE_LIP, "The lip of a blue hole", LAGOON)],
         "Breathe out on the way down. The pearl'll do the rest, if you let it.",
         "You looked down the hole, didn't you, and it looked back up. Good, because now you'll respect it. The "
-        "clam beds need you more than the holes do, so start there.", zone=LAGOON))
+        "clam beds need you more than the holes do, so start there. Take my old turtle, too, because your horse won't "
+        "swim and she knows every current in the lagoon.", zone=LAGOON))
     a(Q("pw_pearlthieves", "Pearlthieves", DANILO, "Tallykeeper's",
         "My tally's been short every week for a month, and it isn't the divers. Murlocs have come into the Clam "
         "Beds, prying the clams open with spears and leaving them gaping to die. A clam that's pried doesn't grow "

@@ -19322,6 +19322,111 @@
       ],
       "source": "trainer",
       "sea": true
+    },
+    "rep_dc_sharkskin_reef_walkers": {
+      "name": "Sharkskin Reef-Walkers",
+      "inputs": {
+        "leather_stingray": 10,
+        "leather_leviathan_scale": 4,
+        "tide_essence": 2
+      },
+      "skill_required": 320,
+      "output": {
+        "kind": "armor",
+        "slot": "feet",
+        "stat_template": "agi_physical",
+        "item_level": 68,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "physical",
+        "flavor": "Rough on the sole and smooth on top, so the coral can't cut you and the current can't grab you.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Sharkskin Reef-Walkers",
+          "slot": "feet",
+          "item_level": 68,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 19
+          },
+          "secondary_stats": {
+            "attack_power": 79,
+            "hit_rating": 19
+          },
+          "armor_value": 281,
+          "required_level": 60,
+          "sell_price": 27408,
+          "flavor_text": "Rough on the sole and smooth on top, so the coral can't cut you and the current can't grab you.",
+          "identity": "physical",
+          "icon_id": "gear_epic_feet_leather_1"
+        }
+      },
+      "skill_range": [
+        320,
+        325,
+        330,
+        335
+      ],
+      "source": "vendor",
+      "faction": "deepcallers",
+      "sea": true
+    },
+    "rep_oa_stingray_ward_vest": {
+      "name": "Stingray Ward-Vest",
+      "inputs": {
+        "leather_stingray": 12,
+        "bar_reefiron": 2
+      },
+      "skill_required": 315,
+      "output": {
+        "kind": "armor",
+        "slot": "chest",
+        "stat_template": "agi_physical",
+        "item_level": 66,
+        "rarity": "rare",
+        "material_tier": "chimera",
+        "identity": "hunter_crit",
+        "flavor": "Pale stingray leather over mail, the way the trench scouts wear it on the long watch.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "mail",
+        "item": {
+          "name": "Stingray Ward-Vest",
+          "slot": "chest",
+          "item_level": 66,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 23
+          },
+          "secondary_stats": {
+            "attack_power": 62,
+            "crit_chance_physical": 23
+          },
+          "armor_value": 446,
+          "required_level": 60,
+          "sell_price": 22849,
+          "flavor_text": "Pale stingray leather over mail, the way the trench scouts wear it on the long watch.",
+          "identity": "hunter_crit",
+          "icon_id": "gear_inv_chest_chain_10"
+        }
+      },
+      "skill_range": [
+        315,
+        320,
+        325,
+        330
+      ],
+      "source": "vendor",
+      "faction": "oaren",
+      "sea": true
     }
   }
 }

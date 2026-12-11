@@ -28092,6 +28092,158 @@
       "needs_art": false,
       "found_only": true,
       "source": "quest:mq7_the_horn"
+    },
+    {
+      "id": "deepcallers_green_sea_turtle",
+      "name": "Reins of the Green Sea Turtle",
+      "kind": "mount",
+      "price": 400000,
+      "rarity": "rare",
+      "blurb": "Nenek's old turtle, olive and amber, with a woven pandanus saddle and a string of cowries at the bridle. Slow to look at, and the fastest thing in the lagoon. Swims only, and swims fast. Given by a quest.",
+      "effect": {
+        "mount_id": "deepcallers_green_sea_turtle",
+        "mount_name": "Green Sea Turtle",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_turtle",
+      "art": "col_deepcallers_green_sea_turtle",
+      "needs_art": true,
+      "found_only": true,
+      "source": "quest:pw_down_the_anchor_line"
+    },
+    {
+      "id": "deepcallers_bottlenose_dolphin",
+      "name": "Reins of the Bottlenose Dolphin",
+      "kind": "mount",
+      "price": 600000,
+      "rarity": "rare",
+      "blurb": "A grey bottlenose in a turquoise and white sash who laughs at everything, including you. Swims only, and swims fast. Sold at Honored with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_bottlenose_dolphin",
+        "mount_name": "Bottlenose Dolphin",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_tide",
+      "art": "col_deepcallers_bottlenose_dolphin",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:deepcallers:honored"
+    },
+    {
+      "id": "deepcallers_salvage_skiff",
+      "name": "Reins of the Salvage Skiff",
+      "kind": "mount",
+      "price": 800000,
+      "rarity": "epic",
+      "blurb": "A goblin outrigger patched with brass, a glass bubble over the seat and a propeller that shouldn't work underwater, but does. Swims only, and swims fast. Sold at Revered with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_salvage_skiff",
+        "mount_name": "Salvage Skiff",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_runabout",
+      "art": "col_deepcallers_salvage_skiff",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:deepcallers:revered"
+    },
+    {
+      "id": "deepcallers_tame_reef_shark",
+      "name": "Reins of the Tame Reef Shark",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A black-tipped reef shark raised by Kojo's people, under a troll saddle hung with beads and tusk charms. It bites everybody but you. Swims only, and swims fast. Sold at Exalted with the Deepcallers.",
+      "effect": {
+        "mount_id": "deepcallers_tame_reef_shark",
+        "mount_name": "Tame Reef Shark",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_abyssal_lurker",
+      "art": "col_deepcallers_tame_reef_shark",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:deepcallers:exalted"
+    },
+    {
+      "id": "oaren_great_seahorse",
+      "name": "Reins of the Great Seahorse",
+      "kind": "mount",
+      "price": 400000,
+      "rarity": "rare",
+      "blurb": "A teal seahorse as tall as a horse, its frills lit at the edges, with a seat of sea silk behind its head. The Oaren lend one to every guest they trust. Swims only, and swims fast. Given by a quest.",
+      "effect": {
+        "mount_id": "oaren_great_seahorse",
+        "mount_name": "Great Seahorse",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_tide",
+      "art": "col_oaren_great_seahorse",
+      "needs_art": true,
+      "found_only": true,
+      "source": "quest:cw_the_city_of_light"
+    },
+    {
+      "id": "oaren_lantern_jellyfish",
+      "name": "Reins of the Lantern Jellyfish",
+      "kind": "mount",
+      "price": 600000,
+      "rarity": "rare",
+      "blurb": "A great jellyfish lit gold from inside, with a sea-silk saddle netted onto its bell. Swims only, and swims fast. Sold at Honored with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_lantern_jellyfish",
+        "mount_name": "Lantern Jellyfish",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_spring",
+      "art": "col_oaren_lantern_jellyfish",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:oaren:honored"
+    },
+    {
+      "id": "oaren_whale_calf",
+      "name": "Reins of the Whale-Calf",
+      "kind": "mount",
+      "price": 800000,
+      "rarity": "epic",
+      "blurb": "A young humpback with glowing freckles along its flanks. It follows the Oaren's light the way it would follow its mother. Swims only, and swims fast. Sold at Revered with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_whale_calf",
+        "mount_name": "Whale-Calf",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_tide",
+      "art": "col_oaren_whale_calf",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:oaren:revered"
+    },
+    {
+      "id": "oaren_glowing_manta",
+      "name": "Reins of the Glowing Manta",
+      "kind": "mount",
+      "price": 1000000,
+      "rarity": "epic",
+      "blurb": "A great manta written over in lines of cyan light, the Oaren's own script. Only their oldest friends ride one. Swims only, and swims fast. Sold at Exalted with the Oaren.",
+      "effect": {
+        "mount_id": "oaren_glowing_manta",
+        "mount_name": "Glowing Manta",
+        "tier": 1,
+        "sea": true
+      },
+      "icon_id": "col_reins_twilight",
+      "art": "col_oaren_glowing_manta",
+      "needs_art": true,
+      "found_only": true,
+      "source": "rep:oaren:exalted"
     }
   ]
 }

@@ -51,6 +51,8 @@ COLOURS = {
     "thorium_brotherhood": ((45, 40, 40), (210, 120, 40)),   # the Brotherhood's soot black with forge orange
     "nine_banners": ((235, 230, 215), (70, 120, 190)),       # the Banners' white felt with sky-blue silk
     "unbroken_horn": ((90, 30, 110), (160, 30, 40)),
+    "deepcallers": ((30, 120, 140), (235, 225, 190)),       # the lagoon's turquoise with pearl-white trim
+    "oaren": ((25, 45, 95), (120, 220, 230)),               # the deep's midnight blue with the Oaren's cyan light
 }
 #: keys a tabard's own builder sets that this one must keep (the Horn's is guild-only, tools/build_unbroken_horn.py)
 KEEP = ("guild_only", "guild_rate", "flavor_text", "name")
