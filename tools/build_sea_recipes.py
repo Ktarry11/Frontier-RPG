@@ -10,7 +10,8 @@ who dives can make something of every depth:
   * curing the hides (leatherworking), cutting the sea stones (jewelcrafting), the Pressure Valve (engineering) and
     grinding Mother-of-Pearl into Pearl Dust (enchanting). Disenchanting item level 66 and up already gives Mulgore's
     dust (world/enchanting.T1_BAND), so the sea's dust is ground, not disenchanted;
-  * four enchantments a step under the Unbroken Horn's reputation ones, on boots, cloak, bracer and gloves.
+  * twenty enchantments a step under the Unbroken Horn's reputation ones, on every slot enchanting reaches: eight
+    taught, twelve found on the sea caves' bosses (four weapon procs among them).
   * brewing and cooking, twelve consumables on Kyle's C1 sheet (tools/slice_sea_materials.py), a step under the Horn's
     reputation ones: potions, elixirs and flasks off the sea's herbs and Ambergris, and meals off the fish you cast for
     off the ledges.
@@ -151,6 +152,67 @@ ENCHANTS = {
         {"name": "Enchant Gloves: Darklight", "title": "Darklight", "group": "gloves", "family": "sea_darklight",
          "tier": 6, "rank": 1, "level": 60, "skill": 322, "stats": {"spell_power": 14}, "hybrid": True},
         None, {"pearl_dust": 12, "tide_essence": 3}),
+    # THE SEA'S ENCHANTING, filled out (11 Dec 2026; Kyle: "Then do enchanting expansion"): only four of enchanting's
+    # high recipes used the sea's own materials. Sixteen more, still a step under the Unbroken Horn's: four taught
+    # by the trainer, twelve found on the sea caves' bosses (SEA_ENCHANT_FOUND), the four weapon procs on each cave's
+    # last boss, so a cave pays the enchanter who dives it.
+    "enchant_bracer_kelpgrip": (
+        {'name': 'Enchant Bracer: Kelpgrip', 'title': 'Kelpgrip', 'group': 'bracer', 'family': 'sea_kelpgrip', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 308, 'stats': {'stamina': 6, 'agility': 6}, 'hybrid': True},
+        None, {'pearl_dust': 8, 'gem_abalone_inlay': 1}),
+    "enchant_boots_tideglide": (
+        {'name': 'Enchant Boots: Tideglide', 'title': 'Tideglide', 'group': 'boots', 'family': 'sea_tideglide', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 312, 'stats': {'intellect': 6, 'mp5': 2}, 'hybrid': True},
+        None, {'pearl_dust': 8, 'gem_lagoon_pearl': 1}),
+    "enchant_ring_abyssal_sight": (
+        {'name': 'Enchant Ring: Abyssal Sight', 'title': 'Abyssal Sight', 'group': 'ring', 'family': 'sea_abyssal_sight', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'hit_rating': 10}, 'hybrid': True},
+        "enchant_scroll_gloves_agi_greater", {'pearl_dust': 10, 'gem_deepglass_lens': 1}),
+    "enchant_chest_brineguard": (
+        {'name': 'Enchant Chest: Brineguard', 'title': 'Brineguard', 'group': 'chest', 'family': 'sea_brineguard', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 320, 'stats': {'stamina': 10, 'defense_rating': 10}, 'hybrid': True},
+        None, {'pearl_dust': 12, 'leather_leviathan_scale': 1}),
+    "enchant_gloves_harpooner": (
+        {'name': 'Enchant Gloves: Harpooner', 'title': 'Harpooner', 'group': 'gloves', 'family': 'sea_harpooner', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 314, 'stats': {'attack_power': 14, 'hit_rating': 6}, 'hybrid': True},
+        None, {'pearl_dust': 10, 'gem_red_coral_cabochon': 1}),
+    "enchant_cloak_lanternlight": (
+        {'name': 'Enchant Cloak: Lanternlight', 'title': 'Lanternlight', 'group': 'cloak', 'family': 'sea_lanternlight', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 314, 'stats': {'spell_power': 9, 'intellect': 4}, 'hybrid': True},
+        None, {'pearl_dust': 10, 'tide_essence': 2}),
+    "enchant_ring_pearl_patience": (
+        {'name': 'Enchant Ring: Pearl of Patience', 'title': 'Pearl of Patience', 'group': 'ring', 'family': 'sea_pearl_patience', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'healing_power': 8, 'mp5': 2}, 'hybrid': True},
+        "enchant_scroll_bracer_heal_greater", {'pearl_dust': 10, 'gem_black_lip_pearl': 1}),
+    "enchant_shield_coralback": (
+        {'name': 'Enchant Shield: Coralback', 'title': 'Coralback', 'group': 'shield', 'family': 'sea_coralback', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 316, 'stats': {'block_value': 14, 'stamina': 4}, 'hybrid': True},
+        None, {'pearl_dust': 10, 'gem_red_coral_cabochon': 1}),
+    "enchant_off_hand_darklight_focus": (
+        {'name': 'Enchant Off-Hand: Darklight Focus', 'title': 'Darklight Focus', 'group': 'off_hand', 'family': 'sea_darklight_focus', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 318, 'stats': {'spell_power': 9, 'spell_penetration': 8}, 'hybrid': True},
+        "enchant_scroll_weapon_sp_greater", {'pearl_dust': 10, 'gem_darklight_pearl': 1}),
+    "enchant_chest_deep_current": (
+        {'name': 'Enchant Chest: Deep Current', 'title': 'Deep Current', 'group': 'chest', 'family': 'sea_deep_current', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 318, 'stats': {'healing_power': 18, 'mp5': 3}, 'hybrid': True},
+        None, {'pearl_dust': 12, 'tide_essence': 2, 'gem_lagoon_pearl': 1}),
+    "enchant_2h_leviathans_wake": (
+        {'name': "Enchant 2H Weapon: Leviathan's Wake", 'title': "Leviathan's Wake", 'group': '2h', 'family': 'sea_leviathans_wake', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 320, 'stats': {'attack_power': 38, 'stamina': 8}, 'hybrid': True},
+        None, {'pearl_dust': 14, 'leather_leviathan_scale': 2, 'mob_ambergris': 1}),
+    "enchant_shield_pearlwall": (
+        {'name': 'Enchant Shield: Pearlwall', 'title': 'Pearlwall', 'group': 'shield', 'family': 'sea_pearlwall', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 320, 'stats': {'stamina': 6, 'armor': 120}, 'hybrid': True},
+        None, {'pearl_dust': 10, 'gem_abalone_inlay': 1}),
+    "enchant_weapon_riptide": (
+        {'name': 'Enchant Weapon: Riptide', 'title': 'Riptide', 'group': 'weapon', 'family': 'sea_riptide', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 322, 'stats': {}, 'hybrid': False, 'proc': {'trigger': 'on_weapon_swing', 'chance': 12, 'icd': 3, 'apply_effect': {'effect_id': 'ench_sea_riptide', 'name': 'Riptide', 'effect_type': 'buff', 'duration': 3, 'stat_mods': {'haste': 60, 'attack_power': 60}, 'on_target': False}, 'describe': 'Your attacks have a chance to catch the Riptide: 60 Haste Rating and 60 attack power for 3 turns.'}},
+        None, {'pearl_dust': 14, 'tide_essence': 3, 'mob_ambergris': 1}),
+    "enchant_weapon_lure_light": (
+        {'name': 'Enchant Weapon: Lure-Light', 'title': 'Lure-Light', 'group': 'weapon', 'family': 'sea_lure_light', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 322, 'stats': {}, 'hybrid': False, 'proc': {'trigger': 'on_damage_cast', 'chance': 10, 'icd': 4, 'apply_effect': {'effect_id': 'ench_sea_lure_light', 'name': 'Lure-Light', 'effect_type': 'buff', 'duration': 3, 'stat_mods': {'spell_power': 90}, 'on_target': False}, 'describe': 'Your damaging spells have a chance to kindle the Lure-Light: 90 spell power for 3 turns.'}},
+        None, {'pearl_dust': 14, 'tide_essence': 3, 'gem_darklight_pearl': 1}),
+    "enchant_weapon_swell_of_the_tide": (
+        {'name': 'Enchant Weapon: Swell of the Tide', 'title': 'Swell of the Tide', 'group': 'weapon', 'family': 'sea_swell_tide', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 322, 'stats': {}, 'hybrid': False, 'proc': {'trigger': 'on_heal_cast', 'chance': 10, 'icd': 4, 'apply_effect': {'effect_id': 'ench_sea_swell_tide', 'name': 'Swell of the Tide', 'effect_type': 'buff', 'duration': 3, 'stat_mods': {'healing_power': 80}, 'on_target': False}, 'describe': 'Your heals have a chance to bring the Swell of the Tide: 80 healing power for 3 turns.'}},
+        None, {'pearl_dust': 14, 'tide_essence': 3, 'gem_lagoon_pearl': 2}),
+    "enchant_weapon_undertow": (
+        {'name': 'Enchant Weapon: Undertow', 'title': 'Undertow', 'group': 'weapon', 'family': 'sea_undertow', 'tier': 6, 'rank': 1, 'level': 60, 'skill': 322, 'stats': {}, 'hybrid': False, 'proc': {'trigger': 'on_avoid', 'chance': 20, 'icd': 3, 'apply_effect': {'effect_id': 'ench_sea_undertow', 'name': 'Undertow', 'effect_type': 'buff', 'duration': 3, 'stat_mods': {'armor_pct': 15}, 'on_target': False}, 'describe': 'When you dodge or parry, you have a chance to drag your attacker into the Undertow: 15% more armour for 3 turns.'}},
+        None, {'pearl_dust': 14, 'tide_essence': 3, 'leather_leviathan_scale': 1}),
+}
+#: enchantment -> the cave boss it's found on (tools/build_recipe_finds.py places "found_on" by hand); the rest train
+SEA_ENCHANT_FOUND = {
+    "enchant_gloves_harpooner": "Old Bluejaw", "enchant_cloak_lanternlight": "Mrrgle the Hum-Struck",
+    "enchant_ring_pearl_patience": "Gaspgill, Keeper of the Bladders", "enchant_shield_coralback": "Mother Swell",
+    "enchant_off_hand_darklight_focus": "The Glowing Count", "enchant_chest_deep_current": "The Bleached Matron",
+    "enchant_2h_leviathans_wake": "Gnawmaw the Hagfish Queen", "enchant_shield_pearlwall": "Morrow, the Last Flenser",
+    "enchant_weapon_riptide": "What Ate the Whale", "enchant_weapon_lure_light": "The Pallid Heart",
+    "enchant_weapon_swell_of_the_tide": "The Sleeping Note", "enchant_weapon_undertow": "The Listener in the Stem",
 }
 
 
@@ -315,6 +377,8 @@ def build(bad):
             "name": rec["name"], "inputs": dict(inputs), "skill_required": s,
             "output": {"kind": "material", "material_id": eid}, "tool": ["runed_arcanite_rod"],
             "skill_range": [s, s + 5, s + 10, s + 15], "source": "trainer", "sea": True}
+        if eid in SEA_ENCHANT_FOUND:
+            _book(docs, "enchanting")["sea_" + eid].update(source="drop", found_on=SEA_ENCHANT_FOUND[eid])
     # brewing and cooking
     cd = load("data/consumables/consumable_types.json")
     from world.consumable_prices import floor_for
