@@ -3212,6 +3212,106 @@
       ],
       "gear_reward_gear_level": 61,
       "gear_reward_rarity": "uncommon"
+    },
+    {
+      "quest_id": "pw_the_humming_hole",
+      "title": "The Humming Hole (Elite)",
+      "giver_npc_id": "pw_net_mender",
+      "zone": "pearl_lagoon",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Three of my nets have gone down the blue hole this month, and the murlocs who took them went down after them and never came back up. I dived to the lip to look, and I could feel a hum in my teeth that I can't shake even now. The murlocs down there sway to it like they're drunk, and the morays have come up out of the walls to feed on them. The Sleeping Note sits at the bottom, and it's been asleep a long time, humming in its sleep. Go down the crack in the Blue Holes, kill the Hum-Drunk Murlocs and put it to rest for good.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Hum-Drunk Murloc",
+          "count": 8,
+          "zone": "humming_hole"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Sleeping Note",
+          "count": 1,
+          "zone": "humming_hole"
+        }
+      ],
+      "accept_text": "Take a party, and plug your ears with wax if you've got any. I wish I'd had some.",
+      "turn_in_text": "The hum's stopped, and I can think straight for the first time in a month. I'll be mending nets for a week, but at least they'll stay where I put them.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Holemender Shield",
+          "slot": "off_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "shield",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "spell_power": 31,
+            "haste": 9
+          },
+          "armor_value": 412,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "haste_caster",
+          "icon_id": "gear_inv_shield_02",
+          "weapon_damage_min": 0,
+          "weapon_damage_max": 0,
+          "attack_speed": 0.0,
+          "block_value": 48
+        },
+        {
+          "name": "Holemender Greaves",
+          "slot": "feet",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "agi_int_hybrid",
+          "primary_stats": {
+            "agility": 11,
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "attack_power": 30
+          },
+          "armor_value": 245,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "hunter",
+          "icon_id": "gear_inv_boots_wolf"
+        },
+        {
+          "name": "Holemender Robe",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "cloth",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "spirit": 16,
+            "intellect": 16
+          },
+          "secondary_stats": {
+            "healing_power": 44
+          },
+          "armor_value": 110,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "spirit_healer",
+          "icon_id": "gear_inv_shirt_02"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

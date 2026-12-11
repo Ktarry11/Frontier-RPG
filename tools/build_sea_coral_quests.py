@@ -51,8 +51,9 @@ MAPS = {
     SQ.MARCH: ("tools.handbuilt_sea_brine_marches", "START", ("The Brine Marches",)),
     SQ.PW: ("tools.handbuilt_pearlwatch", "START", None),                   # the town: reachability only
     SQ.TIDE: ("tools.handbuilt_sea_tidelight", "START", None),              # Tidelight: reachability only
+    "pale_meander": ("tools.handbuilt_sea_caves", None, ("The Coral Gardens", "The Pale Meander")),   # its cave (tools/handbuilt_sea_caves.py)
 }
-CAVES = set()
+CAVES = {"pale_meander"}
 #: the hidden doors: none in the Coral yet (Kyle: never point at hidden content)
 HIDDEN = {}
 HIDDEN_CLEAR = 16

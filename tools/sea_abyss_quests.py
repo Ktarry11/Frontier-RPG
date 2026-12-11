@@ -500,4 +500,16 @@ def build():
         "Tomas Reyes, lost with Captain Cole's expedition, forty years ago. His wife was Maria, and she waited at "
         "Pearlwatch until she died. I'll send the ring up to Nenek, and Nenek will know where Maria's buried.",
         turn_in_npc_id=HANA, zone=PLAINS))
+    # THE WHALE FALL (11 Dec 2026, Kyle: "build some caves"): the Abyss's cave (tools/handbuilt_sea_caves.py)
+    a(Q("db_the_whale_fall", "The Whale Fall", KENJI, "Bonewalker",
+        "There's a whale on the Whispering Ledges that sank before Lastglow was built, and I've wanted to photograph "
+        "it since the day I got here. A whole ecosystem eats it, hagfish and bone-worms and things that don't have "
+        "names, and it's the best picture this sea has. The trouble is that something else is in there now, "
+        "something big enough to have eaten whatever ate the whale. The drowned whalers who came for its ambergris "
+        "still work the carcass, and they don't like visitors. Go in through the tail, kill the Drowned Flensers, "
+        "and kill What Ate the Whale so I can get my shot.",
+        [k("Drowned Flenser", 8, "whale_fall"), boss("What Ate the Whale", "whale_fall")],
+        "Bring a light and a party, because the ribs make a maze in there and the dark between them's always moving.",
+        "I got it, the whole skeleton lit from the skull end. It's the best photo I've ever taken, and I'm going to "
+        "put your name on the back.", zone=TRENCH, elite=True))
     return out

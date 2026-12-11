@@ -405,6 +405,7 @@ class PortalManager:
                 (70, 52): ("The Pearl Lagoon", 70, 56),          # the dive, off the Diving Platform
             },
             "The Pearl Lagoon": {
+                (104, 33): ("The Humming Hole", 50, 6),          # down the crack in the blue hole: a cave
                 (70, 52): ("Pearlwatch", 66, 52),                # up the anchor line to the platform
                 (138, 56): ("The Outer Reef", 6, 60),            # out through the lagoon's mouth
             },
@@ -414,6 +415,7 @@ class PortalManager:
                 (24, 100): ("The Drowned Fleet", 100, 144),      # into the wrecks: the heroic-only dungeon
             },
             "The Sunlit Canopy": {
+                (69, 29): ("The Bladder Grotto", 6, 56),         # into the stems under the bladders: a cave
                 (1, 60): ("The Outer Reef", 124, 62),            # back up the wall to the Drop-off
                 (12, 44): ("Bellmoor", 55, 76),                  # up the strand to Bellmoor, the Kelp's town
                 (118, 116): ("The Kelp Halls", 24, 6),           # the Way Down, into the halls
@@ -437,6 +439,7 @@ class PortalManager:
                 (80, 116): ("The Coral Throne", 85, 184),        # through the Throne Door: the heroic-only dungeon
             },
             "The Coral Gardens": {
+                (127, 97): ("The Pale Meander", 8, 6),           # into the brain coral off the shelf: a cave
                 (1, 60): ("The Reef Wall", 152, 108),            # back west to the foot of the wall
                 (84, 46): ("Tidelight", 60, 82),                 # through the Lantern Grove to the Oaren's city
                 (146, 88): ("The Glow Plains", 60, 6),           # off the Lightless Shelf into the dark (the fourth breath)
@@ -447,6 +450,11 @@ class PortalManager:
                 (110, 128): ("The Lantern Trench", 70, 6),       # down into the trench
                 (158, 22): ("The Black Chimneys", 20, 154),      # under the vents: the heroic-only dungeon
             },
+            # THE SEA'S FOUR CAVES (tools/handbuilt_sea_caves.py), level 60: one door each, back out to its map
+            "The Humming Hole": {(50, 2): ("The Pearl Lagoon", 104, 30)},
+            "The Bladder Grotto": {(2, 56): ("The Sunlit Canopy", 69, 26)},
+            "The Pale Meander": {(8, 2): ("The Coral Gardens", 127, 94)},
+            "The Whale Fall": {(2, 46): ("The Lantern Trench", 87, 102)},
             # THE SEA'S FIVE DUNGEONS (tools/handbuilt_sea_dungeons.py), heroic only: a door and a fast exit each,
             # both out to the map they open off
             "The Drowned Fleet": {(100, 148): ("The Outer Reef", 24, 97), (186, 8): ("The Outer Reef", 24, 97)},
@@ -465,6 +473,7 @@ class PortalManager:
                 (55, 82): ("The Sunlit Canopy", 14, 48),         # down the Landing Strand to the canopy
             },
             "The Lantern Trench": {
+                (87, 105): ("The Whale Fall", 6, 46),            # in through the whale's tail: a cave
                 (70, 1): ("The Glow Plains", 110, 122),          # back up to the plains
                 (70, 148): ("The Drowned Lantern", 95, 184),     # through the sealed door: the heroic-only dungeon
             },

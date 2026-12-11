@@ -51,8 +51,9 @@ MAPS = {
     SQ.HALLS: ("tools.handbuilt_sea_kelp_halls", "START", ("The Kelp Halls",)),
     SQ.HOLD: ("tools.handbuilt_sea_holdfasts", "START", ("The Holdfasts",)),
     SQ.PW: ("tools.handbuilt_pearlwatch", "START", None),                   # the town: reachability only
+    "bladder_grotto": ("tools.handbuilt_sea_caves", None, ("The Sunlit Canopy", "The Bladder Grotto")),   # its cave (tools/handbuilt_sea_caves.py)
 }
-CAVES = set()
+CAVES = {"bladder_grotto"}
 #: the hidden doors: none in the Kelp yet (Kyle: never point at hidden content)
 HIDDEN = {}
 HIDDEN_CLEAR = 16

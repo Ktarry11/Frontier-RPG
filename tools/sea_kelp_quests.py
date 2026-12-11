@@ -519,4 +519,17 @@ def build():
         "So it sleeps with its head toward Bellmoor, and it hasn't moved in a month. That's a comfort and a worry at "
         "once. Riveter Pocket wants the plates off its shell, and she'll pay a war party every week to go and take "
         "them.", zone=HOLD, requires_quests=["kf_roots_of_the_holdfasts"], elite=True))
+    # THE BLADDER GROTTO (11 Dec 2026, Kyle: "build some caves"): the Kelp's cave (tools/handbuilt_sea_caves.py)
+    a(Q("kf_the_bladder_grotto", "The Bladder Grotto", SINGER, "Combsinger",
+        "When I sing to the canopy, the bladders hum back, every one of them, and I know them all by their note. "
+        "Lately the big ones under the Bladder Fields have gone quiet, as if something inside them is listening "
+        "instead of singing. The murlocs have hollowed them into a comb down there, and they don't come up to the "
+        "light any more. I sang into the split in the stems and something sang my own song back to me, a breath "
+        "behind. The Listener in the Stem is down there, in the heart of the comb. Go down into "
+        "the Bladder Grotto, kill the Comb Bladdercallers, and end it.",
+        [k("Comb Bladdercaller", 8, "bladder_grotto"),
+         boss("The Listener in the Stem", "bladder_grotto")],
+        "Don't sing while you're down there. It learns your voice, and then it uses it.",
+        "The bladders sang back to me this morning, every one of them, and none of them were a breath behind. "
+        "Thank you. I'll sing something for you tonight, and I'll sing it well.", zone=CAN, elite=True))
     return out

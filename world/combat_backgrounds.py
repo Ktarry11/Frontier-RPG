@@ -551,6 +551,11 @@ ZONE_BACKGROUND.update({
     "The Drowned Fleet": ("nautical", "Flooded"),
     "The Tide-Spire": ("nautical", "Flooded"),
     "The Coral Throne": ("nautical", "Flooded"),
+    # the sea's four caves (tools/handbuilt_sea_caves.py)
+    "The Humming Hole": ("nautical", "Flooded"),
+    "The Bladder Grotto": ("nautical", "Flooded"),
+    "The Pale Meander": ("nautical", "Flooded"),
+    "The Whale Fall": ("nautical", "Flooded"),
     "The Black Chimneys": ("nautical", "Flooded"),
     "The Drowned Lantern": ("nautical", "Flooded"),
     "The Bakunawa's Cradle": ("nautical", "Flooded"),

@@ -6480,6 +6480,9 @@ def _build_all_zones():
     from tools import handbuilt_sea_dungeons as dseadg       # the sea's five dungeons, heroic only, item level 69
     for _floor in dseadg.FLOORS:
         zones[_floor] = dseadg.generate_floor(_floor)
+    from tools import handbuilt_sea_caves as dseacv          # the sea's four caves, level 60
+    for _cave in dseacv.CAVES:
+        zones[_cave] = dseacv.generate(_cave)
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)

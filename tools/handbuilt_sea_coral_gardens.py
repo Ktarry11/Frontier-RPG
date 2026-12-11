@@ -37,8 +37,8 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(1, 60): "The Reef Wall", (146, 88): "The Glow Plains", (84, 46): "Tidelight"}
-ARRIVALS = [(6, 60), (140, 86), (84, 50)]
+PORTALS = {(1, 60): "The Reef Wall", (146, 88): "The Glow Plains", (84, 46): "Tidelight", (127, 97): "The Pale Meander"}
+ARRIVALS = [(6, 60), (140, 86), (84, 50), (127, 94)]
 LATER_PORTALS = {}
 START = (6, 60)
 
@@ -178,6 +178,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Pale Meander (tools/handbuilt_sea_caves.py): a groove into a brain coral, bleached at the lip
+    P(SEA, "dc_bleached_cluster", 123, 97, 3, solid=False)
+    P(SEA, "dc_brain_coral_ring", 131, 98, 4, solid=False)
 
     # ---- the Tended Beds (Kyle's CP1): shell-edged beds and fans trained flat on shell frames, in rows
     for row_y, x0, x1 in [(18, 28, 60), (26, 32, 58), (14, 66, 86), (94, 26, 58), (102, 46, 74), (22, 92, 110)]:

@@ -36,8 +36,8 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(70, 1): "The Glow Plains", (70, 148): "The Drowned Lantern"}
-ARRIVALS = [(70, 6), (70, 145)]
+PORTALS = {(70, 1): "The Glow Plains", (70, 148): "The Drowned Lantern", (87, 105): "The Whale Fall"}
+ARRIVALS = [(70, 6), (70, 145), (87, 102)]
 #: the Drowned Lantern, the Oaren's sealed city: a heroic dungeon (built after all the sea's zones)
 LATER_PORTALS = {}
 START = (70, 6)
@@ -189,6 +189,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Whale Fall (tools/handbuilt_sea_caves.py): the whale's tail on the ledge, bones and tube worms round it
+    P(SEA, "ab_bones_helmet", 83, 105, 2, solid=False)
+    P(SEA, "ab_tube_worms", 91, 106, 3, solid=False)
 
     # ---- the Trench Lip: the last of the plains' glow (Kyle's AP1)
     for (x, y, n, h) in [(30, 10, "ab_glow_anemones", 4), (96, 10, "ab_sea_pen", 5), (118, 14, "ab_deep_clam", 3),
