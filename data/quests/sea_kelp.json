@@ -3570,6 +3570,104 @@
       ],
       "gear_reward_gear_level": 62,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "kf_the_bladder_grotto",
+      "title": "The Bladder Grotto (Elite)",
+      "giver_npc_id": "bm_tf_oaren_light_singer",
+      "zone": "sunlit_canopy",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "When I sing to the canopy, the bladders hum back, every one of them, and I know them all by their note. Lately the big ones under the Bladder Fields have gone quiet, as if something inside them is listening instead of singing. The murlocs have hollowed them into a comb down there, and they don't come up to the light any more. I sang into the split in the stems and something sang my own song back to me, a breath behind. The Listener in the Stem is down there, in the heart of the comb. Go down into the Bladder Grotto, kill the Comb Bladdercallers, and end it.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Comb Bladdercaller",
+          "count": 8,
+          "zone": "bladder_grotto"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Listener in the Stem",
+          "count": 1,
+          "zone": "bladder_grotto"
+        }
+      ],
+      "accept_text": "Don't sing while you're down there. It learns your voice, and then it uses it.",
+      "turn_in_text": "The bladders sang back to me this morning, every one of them, and none of them were a breath behind. Thank you. I'll sing something for you tonight, and I'll sing it well.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Combsinger Staff",
+          "slot": "main_hand",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": null,
+          "weapon_type": "staff",
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 37
+          },
+          "secondary_stats": {
+            "spell_power": 84
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 25047,
+          "identity": "caster",
+          "icon_id": "gear_inv_staff_11",
+          "weapon_damage_min": 64,
+          "weapon_damage_max": 86,
+          "attack_speed": 3.0,
+          "block_value": 0
+        },
+        {
+          "name": "Combsinger Jerkin",
+          "slot": "chest",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "str_physical",
+          "primary_stats": {
+            "strength": 17,
+            "stamina": 10
+          },
+          "secondary_stats": {
+            "attack_power": 45
+          },
+          "armor_value": 221,
+          "required_level": 60,
+          "sell_price": 20037,
+          "identity": "strength",
+          "icon_id": "gear_inv_chest_leather_07"
+        },
+        {
+          "name": "Combsinger Waistguard",
+          "slot": "waist",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "plate",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 9
+          },
+          "secondary_stats": {
+            "healing_power": 39
+          },
+          "armor_value": 367,
+          "required_level": 60,
+          "sell_price": 11021,
+          "identity": "plate_healer",
+          "icon_id": "gear_inv_belt_17"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

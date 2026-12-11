@@ -50,8 +50,9 @@ MAPS = {
     SQ.LAGOON: ("tools.handbuilt_sea_pearl_lagoon", "START", ("The Pearl Lagoon",)),
     SQ.REEF: ("tools.handbuilt_sea_outer_reef", "START", ("The Outer Reef",)),
     SQ.PW: ("tools.handbuilt_pearlwatch", "START", None),                   # the town: reachability only
+    "humming_hole": ("tools.handbuilt_sea_caves", None, ("The Pearl Lagoon", "The Humming Hole")),   # its cave (tools/handbuilt_sea_caves.py)
 }
-CAVES = set()
+CAVES = {"humming_hole"}
 #: the hidden doors: none in the Shallows yet (Kyle: never point at hidden content)
 HIDDEN = {}
 HIDDEN_CLEAR = 16

@@ -38,8 +38,8 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(70, 52): "Pearlwatch", (138, 56): "The Outer Reef"}
-ARRIVALS = [(70, 56), (134, 56)]
+PORTALS = {(70, 52): "Pearlwatch", (138, 56): "The Outer Reef", (104, 33): "The Humming Hole"}
+ARRIVALS = [(70, 56), (134, 56), (104, 30)]
 LATER_PORTALS = {}
 START = (70, 56)
 
@@ -181,6 +181,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Humming Hole (tools/handbuilt_sea_caves.py): the crack in the blue hole's floor, two barnacled rocks either side
+    P(SEA, "sea_barnacle_rock", 100, 33, 3, solid=False)
+    P(SEA, "sea_barnacle_rock", 108, 33, 3, solid=False)
 
     # ---- the Anchor Line: the platform's anchor, its chain going up into the light
     P(SP, "stv_anchor", 74, 50, 3)

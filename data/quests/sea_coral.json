@@ -3954,6 +3954,100 @@
       ],
       "gear_reward_gear_level": 62,
       "gear_reward_rarity": "rare"
+    },
+    {
+      "quest_id": "cw_the_pale_meander",
+      "title": "The Pale Meander (Elite)",
+      "giver_npc_id": "td_light_mage",
+      "zone": "coral_gardens",
+      "level_min": 60,
+      "level_max": 60,
+      "description": "Off the Lightless Shelf there's a brain coral as big as a hill, and the pallid polyps have grown into its grooves so thickly that it glows. I've studied our lights my whole life, and that glow isn't ours. It counts, I think, though I couldn't tell you what, and the count goes up each time I look. Something at the far end of the folds is feeding it, and I'd rather not wait to find out what the count is counting toward. The Pallid Heart sits at the end of the last fold. Go into the Pale Meander, kill the Pallid Blooms in the folds, and put it out.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "Pallid Bloom",
+          "count": 8,
+          "zone": "pale_meander"
+        },
+        {
+          "type": "kill_boss",
+          "target": "The Pallid Heart",
+          "count": 1,
+          "zone": "pale_meander"
+        }
+      ],
+      "accept_text": "Don't count along with it. I did, for a moment, and it was a very long night after.",
+      "turn_in_text": "The folds are dark again, and the right kind of dark. I still don't know what it was counting, and I've decided I don't want to.",
+      "next_quest_id": null,
+      "elite": true,
+      "reward_exp": 6660,
+      "reward_gold": 26100,
+      "unique_item_defs": [
+        {
+          "name": "Foldwarden Grips",
+          "slot": "hands",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "agility": 12,
+            "stamina": 6
+          },
+          "secondary_stats": {
+            "attack_power": 31
+          },
+          "armor_value": 153,
+          "required_level": 60,
+          "sell_price": 13024,
+          "identity": "agility",
+          "icon_id": "gear_inv_gauntlets_02"
+        },
+        {
+          "name": "Foldwarden Spaulders",
+          "slot": "shoulder",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "mail",
+          "weapon_type": null,
+          "stat_template": "spi_healer",
+          "primary_stats": {
+            "intellect": 11
+          },
+          "secondary_stats": {
+            "healing_power": 48
+          },
+          "armor_value": 299,
+          "required_level": 60,
+          "sell_price": 16030,
+          "identity": "tide_healer",
+          "icon_id": "gear_inv_shoulder_02"
+        },
+        {
+          "name": "Foldwarden Pendant",
+          "slot": "neck",
+          "item_level": 62,
+          "rarity": "rare",
+          "armor_type": "accessory",
+          "weapon_type": null,
+          "stat_template": "int_caster",
+          "primary_stats": {
+            "intellect": 13
+          },
+          "secondary_stats": {
+            "spell_power": 29
+          },
+          "armor_value": 0,
+          "required_level": 60,
+          "sell_price": 12022,
+          "identity": "caster",
+          "icon_id": "gear_inv_jewelry_amulet_05"
+        }
+      ],
+      "gear_reward_gear_level": 62,
+      "gear_reward_rarity": "rare"
     }
   ]
 }

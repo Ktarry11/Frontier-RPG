@@ -1,0 +1,959 @@
+{
+  "_notes": "Boss loot for the sea's four caves (level 60). ONE item per kill from the boss's pool; item level 67, 68 on each cave's last boss. Hand-authored in tools/build_sea_caves_content.py.",
+  "Old Bluejaw": [
+    {
+      "name": "Bluejaw's Jawbone Club",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "mace_1h",
+      "primary_stats": {
+        "strength": 31
+      },
+      "secondary_stats": {
+        "hit_rating": 13,
+        "crit_chance_physical": 13
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 2.6,
+      "stat_template": "str_physical",
+      "item_id": "seacave_bluejaws_jawbone_club"
+    },
+    {
+      "name": "Sinkhole Diver's Hauberk",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38,
+        "agility": 22
+      },
+      "secondary_stats": {
+        "dodge_rating": 21
+      },
+      "armor_type": "mail",
+      "armor_value": 473,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_sinkhole_divers_hauberk"
+    },
+    {
+      "name": "Lagoon-Glass Circlet",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 36,
+        "intellect": 9
+      },
+      "secondary_stats": {
+        "healing_power": 31
+      },
+      "armor_type": "cloth",
+      "armor_value": 125,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_lagoon_glass_circlet"
+    },
+    {
+      "name": "Blue-Hole Mantle",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "frost_spell_power": 41,
+        "fire_spell_power": 41
+      },
+      "armor_type": "cloth",
+      "armor_value": 125,
+      "stat_template": "int_caster",
+      "item_id": "seacave_blue_hole_mantle"
+    }
+  ],
+  "Mrrgle the Hum-Struck": [
+    {
+      "name": "Mrrgle's Listening Shell",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "stamina": 24,
+        "intellect": 24
+      },
+      "secondary_stats": {
+        "healing_power": 24
+      },
+      "stat_template": "spi_healer",
+      "item_id": "seacave_mrrgles_listening_shell"
+    },
+    {
+      "name": "Hum-Struck Sandals",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 21,
+        "intellect": 21
+      },
+      "secondary_stats": {
+        "attack_power": 22
+      },
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "seacave_hum_struck_sandals"
+    },
+    {
+      "name": "Brinecaller's Scale Bracers",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 32
+      },
+      "secondary_stats": {
+        "defense_rating": 13,
+        "dodge_rating": 9
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "seacave_brinecallers_scale_bracers"
+    },
+    {
+      "name": "Mrrgle's Humming Wand",
+      "slot": "ranged",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "arcane_spell_power": 30,
+        "nature_spell_power": 30
+      },
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 175,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "seacave_mrrgles_humming_wand"
+    }
+  ],
+  "The Sleeping Note": [
+    {
+      "name": "The Sleeping Note's Coil",
+      "slot": "waist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 33
+      },
+      "secondary_stats": {
+        "dodge_rating": 18,
+        "parry_rating": 15
+      },
+      "armor_type": "leather",
+      "armor_value": 217,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_the_sleeping_notes_coil"
+    },
+    {
+      "name": "Deep Note Greatstaff",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {
+        "intellect": 41
+      },
+      "secondary_stats": {
+        "healing_power": 114,
+        "mp5": 10
+      },
+      "weapon_damage_min": 88,
+      "weapon_damage_max": 119,
+      "attack_speed": 3.2,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_deep_note_greatstaff"
+    },
+    {
+      "name": "Hum of the Deep",
+      "slot": "neck",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 25,
+        "crit_chance_spell": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "seacave_hum_of_the_deep"
+    },
+    {
+      "name": "Bottom-of-the-Hole Legplates",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 36
+      },
+      "secondary_stats": {
+        "attack_power": 38,
+        "hit_rating": 16
+      },
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_physical",
+      "item_id": "seacave_bottom_of_the_hole_legplates"
+    },
+    {
+      "name": "Undertow Longbow",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "bow",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 10
+      },
+      "weapon_damage_min": 137,
+      "weapon_damage_max": 185,
+      "attack_speed": 2.8,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_undertow_longbow"
+    }
+  ],
+  "Gaspgill, Keeper of the Bladders": [
+    {
+      "name": "Gaspgill's Bladder-Shield",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 41
+      },
+      "armor_value": 920,
+      "block_value": 107,
+      "stat_template": "str_physical",
+      "item_id": "seacave_gaspgills_bladder_shield"
+    },
+    {
+      "name": "Comb-Keeper's Robe",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 27,
+        "spirit": 27
+      },
+      "secondary_stats": {
+        "healing_power": 42
+      },
+      "armor_type": "cloth",
+      "armor_value": 148,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_comb_keepers_robe"
+    },
+    {
+      "name": "Gaspgill's Bubbling Staff",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "staff",
+      "primary_stats": {},
+      "secondary_stats": {
+        "fire_spell_power": 118,
+        "nature_spell_power": 118
+      },
+      "weapon_damage_min": 83,
+      "weapon_damage_max": 113,
+      "attack_speed": 3.2,
+      "stat_template": "int_caster",
+      "item_id": "seacave_gaspgills_bubbling_staff"
+    },
+    {
+      "name": "Comb-Runner's Leggings",
+      "slot": "legs",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 35
+      },
+      "secondary_stats": {
+        "hit_rating": 16,
+        "crit_chance_physical": 16
+      },
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_comb_runners_leggings"
+    }
+  ],
+  "Mother Swell": [
+    {
+      "name": "Bloated Bladder Girdle",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 40
+      },
+      "secondary_stats": {
+        "parry_rating": 7
+      },
+      "armor_type": "plate",
+      "armor_value": 491,
+      "stat_template": "str_physical",
+      "item_id": "seacave_bloated_bladder_girdle"
+    },
+    {
+      "name": "Drifter's Silk Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 29,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 26
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_drifters_silk_gloves"
+    },
+    {
+      "name": "Gas-Lit Coif",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25,
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "attack_power": 27
+      },
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_int_hybrid",
+      "item_id": "seacave_gas_lit_coif"
+    },
+    {
+      "name": "Swollen Signet",
+      "slot": "ring",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "spell_power": 24,
+        "spell_hit_rating": 7
+      },
+      "stat_template": "int_caster",
+      "item_id": "seacave_swollen_signet"
+    }
+  ],
+  "The Listener in the Stem": [
+    {
+      "name": "Stem-Listener's Chestguard",
+      "slot": "chest",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 39
+      },
+      "secondary_stats": {
+        "defense_rating": 30,
+        "dodge_rating": 21
+      },
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_physical",
+      "item_id": "seacave_stem_listeners_chestguard"
+    },
+    {
+      "name": "Whisper-Woven Wraps",
+      "slot": "wrist",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {
+        "healing_power": 22
+      },
+      "armor_type": "leather",
+      "armor_value": 217,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_whisper_woven_wraps"
+    },
+    {
+      "name": "Listener's Hollow Tome",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "nature_spell_power": 38,
+        "shadow_spell_power": 38
+      },
+      "stat_template": "int_caster",
+      "item_id": "seacave_listeners_hollow_tome"
+    },
+    {
+      "name": "Kelp-Stem Glaive",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "polearm",
+      "primary_stats": {
+        "strength": 53
+      },
+      "secondary_stats": {
+        "hit_rating": 40,
+        "crit_chance_physical": 40
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.3,
+      "stat_template": "str_physical",
+      "item_id": "seacave_kelp_stem_glaive"
+    },
+    {
+      "name": "Comb-Spun Cloak",
+      "slot": "back",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 20,
+        "stamina": 20
+      },
+      "secondary_stats": {
+        "attack_power": 20
+      },
+      "stat_template": "agi_physical",
+      "item_id": "seacave_comb_spun_cloak"
+    }
+  ],
+  "The Bleached Matron": [
+    {
+      "name": "Matron's Bleached Spaulders",
+      "slot": "shoulder",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 38
+      },
+      "secondary_stats": {
+        "dodge_rating": 20,
+        "parry_rating": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_matrons_bleached_spaulders"
+    },
+    {
+      "name": "Pale Fold Vestments",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 74,
+        "mp5": 6
+      },
+      "armor_type": "leather",
+      "armor_value": 296,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_pale_fold_vestments"
+    },
+    {
+      "name": "Bleached Coral Wand",
+      "slot": "ranged",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "holy_spell_power": 30,
+        "fire_spell_power": 30
+      },
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 175,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "seacave_bleached_coral_wand"
+    },
+    {
+      "name": "Thornback Knuckles",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "fist_weapon",
+      "primary_stats": {
+        "agility": 35
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.8,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_thornback_knuckles"
+    }
+  ],
+  "The Glowing Count": [
+    {
+      "name": "The Count's Ledger",
+      "slot": "off_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 29
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "spell_hit_rating": 10
+      },
+      "stat_template": "int_caster",
+      "item_id": "seacave_the_counts_ledger"
+    },
+    {
+      "name": "Glow-Pattern Sash",
+      "slot": "waist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 19,
+        "spirit": 19
+      },
+      "secondary_stats": {
+        "healing_power": 29
+      },
+      "armor_type": "mail",
+      "armor_value": 327,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_glow_pattern_sash"
+    },
+    {
+      "name": "Fold-Walker Boots",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 26,
+        "agility": 15
+      },
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_fold_walker_boots"
+    },
+    {
+      "name": "Pallid Choker",
+      "slot": "neck",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 23,
+        "intellect": 23
+      },
+      "secondary_stats": {},
+      "stat_template": "str_int_hybrid",
+      "item_id": "seacave_pallid_choker"
+    }
+  ],
+  "The Pallid Heart": [
+    {
+      "name": "Heart-Glow Crown",
+      "slot": "head",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 26
+      },
+      "secondary_stats": {
+        "holy_spell_power": 41,
+        "shadow_spell_power": 41
+      },
+      "armor_type": "cloth",
+      "armor_value": 132,
+      "stat_template": "int_caster",
+      "item_id": "seacave_heart_glow_crown"
+    },
+    {
+      "name": "Pallid Bulwark",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "shield",
+      "primary_stats": {
+        "stamina": 43
+      },
+      "armor_value": 975,
+      "block_value": 113,
+      "stat_template": "str_physical",
+      "item_id": "seacave_pallid_bulwark"
+    },
+    {
+      "name": "Brain-Coral Legguards",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 45,
+        "intellect": 11
+      },
+      "secondary_stats": {
+        "healing_power": 38
+      },
+      "armor_type": "mail",
+      "armor_value": 502,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_brain_coral_legguards"
+    },
+    {
+      "name": "Meander-Cut Gauntlets",
+      "slot": "hands",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "strength": 26
+      },
+      "secondary_stats": {
+        "attack_power": 26,
+        "hit_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 521,
+      "stat_template": "str_physical",
+      "item_id": "seacave_meander_cut_gauntlets"
+    },
+    {
+      "name": "Pale Fold Dirk",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 36
+      },
+      "secondary_stats": {
+        "attack_power": 27,
+        "hit_rating": 12
+      },
+      "weapon_damage_min": 161,
+      "weapon_damage_max": 218,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_pale_fold_dirk"
+    }
+  ],
+  "Gnawmaw the Hagfish Queen": [
+    {
+      "name": "Gnawmaw's Slime-Slick Treads",
+      "slot": "feet",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "agility": 25
+      },
+      "secondary_stats": {
+        "hit_rating": 11,
+        "crit_chance_physical": 11
+      },
+      "armor_type": "leather",
+      "armor_value": 204,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_gnawmaws_slime_slick_treads"
+    },
+    {
+      "name": "Hagfish Queen's Carapace",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 57
+      },
+      "secondary_stats": {
+        "parry_rating": 11
+      },
+      "armor_type": "plate",
+      "armor_value": 710,
+      "stat_template": "str_physical",
+      "item_id": "seacave_hagfish_queens_carapace"
+    },
+    {
+      "name": "Bone-Worm Bracers",
+      "slot": "wrist",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {},
+      "secondary_stats": {
+        "healing_power": 51,
+        "mp5": 4
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_bone_worm_bracers"
+    },
+    {
+      "name": "Whalebone Wand",
+      "slot": "ranged",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "wand",
+      "primary_stats": {
+        "intellect": 15
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 30,
+        "frost_spell_power": 30
+      },
+      "weapon_damage_min": 129,
+      "weapon_damage_max": 175,
+      "attack_speed": 1.9,
+      "stat_template": "int_caster",
+      "item_id": "seacave_whalebone_wand"
+    }
+  ],
+  "Morrow, the Last Flenser": [
+    {
+      "name": "Morrow's Flensing Knife",
+      "slot": "main_hand",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "dagger",
+      "primary_stats": {
+        "agility": 33
+      },
+      "secondary_stats": {
+        "attack_power": 27,
+        "hit_rating": 11
+      },
+      "weapon_damage_min": 152,
+      "weapon_damage_max": 206,
+      "attack_speed": 1.7,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_morrows_flensing_knife"
+    },
+    {
+      "name": "Last Flenser's Apron",
+      "slot": "chest",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 30,
+        "intellect": 30
+      },
+      "secondary_stats": {
+        "healing_power": 32
+      },
+      "armor_type": "mail",
+      "armor_value": 473,
+      "stat_template": "spi_healer",
+      "item_id": "seacave_last_flensers_apron"
+    },
+    {
+      "name": "Ambergris-Stained Gloves",
+      "slot": "hands",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "intellect": 25
+      },
+      "secondary_stats": {
+        "spell_power": 27,
+        "mp5": 3
+      },
+      "armor_type": "cloth",
+      "armor_value": 102,
+      "stat_template": "int_caster",
+      "item_id": "seacave_ambergris_stained_gloves"
+    },
+    {
+      "name": "Whaler's Oilskin Hood",
+      "slot": "head",
+      "item_level": 67,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 33,
+        "agility": 19
+      },
+      "secondary_stats": {
+        "dodge_rating": 17
+      },
+      "armor_type": "mail",
+      "armor_value": 400,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_whalers_oilskin_hood"
+    }
+  ],
+  "What Ate the Whale": [
+    {
+      "name": "Jaw of What Ate the Whale",
+      "slot": "main_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "axe_2h",
+      "primary_stats": {
+        "strength": 46
+      },
+      "secondary_stats": {
+        "attack_power": 92,
+        "hit_rating": 39
+      },
+      "weapon_damage_min": 217,
+      "weapon_damage_max": 294,
+      "attack_speed": 3.6,
+      "stat_template": "str_physical",
+      "item_id": "seacave_jaw_of_what_ate_the_whale"
+    },
+    {
+      "name": "Whale-Rib Greaves",
+      "slot": "legs",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "stamina": 48
+      },
+      "secondary_stats": {
+        "dodge_rating": 25,
+        "parry_rating": 22
+      },
+      "armor_type": "plate",
+      "armor_value": 753,
+      "stat_template": "str_physical",
+      "item_id": "seacave_whale_rib_greaves"
+    },
+    {
+      "name": "Spermaceti Candle",
+      "slot": "off_hand",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "tome",
+      "primary_stats": {
+        "intellect": 22
+      },
+      "secondary_stats": {
+        "shadow_spell_power": 38,
+        "fire_spell_power": 38
+      },
+      "stat_template": "int_caster",
+      "item_id": "seacave_spermaceti_candle"
+    },
+    {
+      "name": "Ambergris Locket",
+      "slot": "neck",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "primary_stats": {
+        "spirit": 28,
+        "intellect": 7
+      },
+      "secondary_stats": {
+        "healing_power": 23
+      },
+      "stat_template": "spi_healer",
+      "item_id": "seacave_ambergris_locket"
+    },
+    {
+      "name": "Baleen Harpoon Gun",
+      "slot": "ranged",
+      "item_level": 68,
+      "rarity": "rare",
+      "required_level": 60,
+      "weapon_type": "crossbow",
+      "primary_stats": {
+        "agility": 23
+      },
+      "secondary_stats": {
+        "attack_power": 23,
+        "hit_rating": 10
+      },
+      "weapon_damage_min": 137,
+      "weapon_damage_max": 185,
+      "attack_speed": 2.4,
+      "stat_template": "agi_physical",
+      "item_id": "seacave_baleen_harpoon_gun"
+    }
+  ]
+}

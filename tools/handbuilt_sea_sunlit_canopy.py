@@ -41,8 +41,8 @@ DP = "assets/tiles/dungeon_props/"
 CP = "assets/tiles/coastal_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 (claude/underwater_art_prompts.md, 9 Dec 2026)
 
-PORTALS = {(1, 60): "The Outer Reef", (118, 116): "The Kelp Halls", (12, 44): "Bellmoor"}
-ARRIVALS = [(6, 60), (118, 110), (14, 48)]
+PORTALS = {(1, 60): "The Outer Reef", (118, 116): "The Kelp Halls", (12, 44): "Bellmoor", (69, 29): "The Bladder Grotto"}
+ARRIVALS = [(6, 60), (118, 110), (14, 48), (69, 26)]
 LATER_PORTALS = {}
 START = (6, 60)
 
@@ -180,6 +180,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Bladder Grotto (tools/handbuilt_sea_caves.py): a split in the stems between two swollen bladders
+    P(SEA, "kf_gas_bladders", 65, 30, 4, solid=False)
+    P(SEA, "kf_gas_bladders", 73, 30, 4, solid=False)
 
     # ---- the Air-Bell (Kyle's KP1): the goblins' diving bell anchored to the kelp, its pump, the divers' platform
     P(SEA, "kf_air_bell", 14, 50, 7)

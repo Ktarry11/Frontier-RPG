@@ -50,8 +50,9 @@ MAPS = {
     SQ.TRENCH: ("tools.handbuilt_sea_lantern_trench", "START", ("The Lantern Trench",)),
     SQ.PW: ("tools.handbuilt_pearlwatch", "START", None),                   # the town: reachability only
     SQ.LG: ("tools.handbuilt_sea_lastglow", "START", None),                 # Lastglow: reachability only
+    "whale_fall": ("tools.handbuilt_sea_caves", None, ("The Lantern Trench", "The Whale Fall")),   # its cave (tools/handbuilt_sea_caves.py)
 }
-CAVES = set()
+CAVES = {"whale_fall"}
 #: the hidden doors: none in the Abyss yet (Kyle: never point at hidden content)
 HIDDEN = {}
 HIDDEN_CLEAR = 16
