@@ -17,6 +17,74 @@
         "icon": "qi_letter"
       },
       "delay_hours": 0
+    },
+    {
+      "id": "underdark_invite",
+      "quest_id": "mc_the_lights_below",
+      "trigger": {
+        "level": 31
+      },
+      "sender": "Watcher Kaelen Mornstride",
+      "subject": "There's a sky under the mountains",
+      "body": "You don't know me, but the Dawn Watch hears the names of everyone who's still alive past thirty, and yours came up. Under the Alterac foothills there's a cavern so big it has weather, and the crystals in its ceiling light it like a dawn that never finishes. I've stood watch at the top of it for three years, and I still stop every morning to look. The way down is the Frostward Descent, a long cold stair that starts in the hills of Eastern Hillsbrad. Bring this letter to the Dawn Watch on the shelf at the bottom, and I'll tell you what's living down here now.",
+      "item": {
+        "id": "mcq_mornstride_letter",
+        "name": "Mornstride's Letter",
+        "description": "A letter on cave-damp paper, sealed with a smear of glowing lichen. It's from a watcher at the bottom of the world.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
+    },
+    {
+      "id": "worldtree_invite",
+      "quest_id": "mc_a_tree_with_a_coast",
+      "trigger": {
+        "level": 41
+      },
+      "sender": "Fizzle Brasswinch",
+      "subject": "Biggest tree you'll ever climb (lifts extra)",
+      "body": "Name's Fizzle Brasswinch, and I build lifts, which is how I know there's a tree off the Stranglethorn coast so big it's got its own islands round the roots. The trolls call it the World Tree, and nobody's found the top of it yet, though I've built my way up a good bit of it. There's work up there for somebody who can handle trouble, because the Bloodsail have started treating my lifts like a free ride. Take the boat out from Grom'gol, or the long row from Zoram Strand if you're on that side. Ask for me at the winch on Rootwater Isle, and bring this so I know you're not Bloodsail.",
+      "item": {
+        "id": "mcq_brasswinch_letter",
+        "name": "Brasswinch's Letter",
+        "description": "A goblin's letter on oily paper, with a sketch of a lift-cage in the margin. It smells of sap and machine oil.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
+    },
+    {
+      "id": "abyssal_invite",
+      "quest_id": "mc_seven_months_standing",
+      "trigger": {
+        "level": 43
+      },
+      "sender": "Chief Surveyor Peska Vane",
+      "subject": "The desert south of Tanaris is falling in",
+      "body": "I'm the Chief Surveyor at Fourth Peg, which is a camp on a desert that keeps falling into holes nobody can find the bottom of. Three pegs went down before this one, and this one's stood for seven months, which out here counts as a city. Under the Abyssal Sands there's another country entirely, cut through with sinks and tunnels, and something's still moving down there. I need people who can fight to go where my rods can't. Take the one way south out of Northern Tanaris and follow the pegs to the northeast flat.",
+      "item": {
+        "id": "mcq_vane_letter",
+        "name": "Vane's Survey Letter",
+        "description": "A surveyor's letter with a grid ruled across the back and a hole marked in red ink. The sand in the fold isn't from Tanaris.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
+    },
+    {
+      "id": "tempest_invite",
+      "quest_id": "mc_the_boat_from_saltspur",
+      "trigger": {
+        "level": 51
+      },
+      "sender": "Bosun Grekka Sparfall",
+      "subject": "Passage to the Tempest Isle",
+      "body": "I run the jetty at Ashclaim Landing on the Tempest Isle, and I'm short of people who can hold a weapon and a rope at the same time. The isle's off the Arathi coast where the storms never quite stop, and the Ashclaim have been dug in on it longer than anybody's records go. There's a war in the ash further in, and the dead in the shallows don't stay down. Ride to Saltspur Landing on the east coast of Arathi and give this letter to Bosun Tidewright. He'll put you on the next boat over, and I'll be waiting at the end of the jetty.",
+      "item": {
+        "id": "mcq_sparfall_letter",
+        "name": "Sparfall's Letter",
+        "description": "A bosun's letter, stained with salt and something that might be ash, ordering a passage east.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
     }
   ]
 }

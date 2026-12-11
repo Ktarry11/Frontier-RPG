@@ -1,0 +1,97 @@
+{
+  "_doc": "Mail call-to-action quests (tools/build_mail_calls.py).",
+  "quests": [
+    {
+      "quest_id": "mc_the_lights_below",
+      "title": "The Lights Below",
+      "giver_npc_id": "item:mcq_mornstride_letter",
+      "zone": "the_crystalline_underdark",
+      "level_min": 31,
+      "level_max": 35,
+      "description": "You don't know me, but the Dawn Watch hears the names of everyone who's still alive past thirty, and yours came up. Under the Alterac foothills there's a cavern so big it has weather, and the crystals in its ceiling light it like a dawn that never finishes. I've stood watch at the top of it for three years, and I still stop every morning to look. The way down is the Frostward Descent, a long cold stair that starts in the hills of Eastern Hillsbrad. Bring this letter to the Dawn Watch on the shelf at the bottom, and I'll tell you what's living down here now.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "mcq_mornstride_letter",
+          "count": 1,
+          "label": "Mornstride's Letter handed back to Watcher Kaelen Mornstride"
+        }
+      ],
+      "accept_text": "The stair's cold and longer than you'll believe, so pack something warm before you start down.",
+      "turn_in_text": "You stopped at the edge, didn't you? Everyone does, and I've never once blamed them for it. That's the Crystalline Underdark, and it's bigger than any map we've managed to draw. Catch your breath, because there's plenty down here that won't wait for you to finish looking.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ud_dawn_watch",
+      "reward_exp": 2470,
+      "reward_gold": 9900
+    },
+    {
+      "quest_id": "mc_a_tree_with_a_coast",
+      "title": "A Tree With a Coast",
+      "giver_npc_id": "item:mcq_brasswinch_letter",
+      "zone": "rootwater_isle",
+      "level_min": 41,
+      "level_max": 45,
+      "description": "Name's Fizzle Brasswinch, and I build lifts, which is how I know there's a tree off the Stranglethorn coast so big it's got its own islands round the roots. The trolls call it the World Tree, and nobody's found the top of it yet, though I've built my way up a good bit of it. There's work up there for somebody who can handle trouble, because the Bloodsail have started treating my lifts like a free ride. Take the boat out from Grom'gol, or the long row from Zoram Strand if you're on that side. Ask for me at the winch on Rootwater Isle, and bring this so I know you're not Bloodsail.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "mcq_brasswinch_letter",
+          "count": 1,
+          "label": "Brasswinch's Letter handed back to Fizzle Brasswinch"
+        }
+      ],
+      "accept_text": "Grik'zul runs the boat out of Grom'gol, and he'll take a goblin's letter as fare if you smile.",
+      "turn_in_text": "You made it, and with all your fingers, which puts you ahead of the last three. That trunk you're looking at goes up past the clouds, and every bough of it has somebody living on it. Rootwater's the bottom step, so get your bearings here before you try the Root Stair.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "rw_dockhand",
+      "reward_exp": 3080,
+      "reward_gold": 12300
+    },
+    {
+      "quest_id": "mc_seven_months_standing",
+      "title": "Seven Months Standing",
+      "giver_npc_id": "item:mcq_vane_letter",
+      "zone": "the_abyssal_sands",
+      "level_min": 43,
+      "level_max": 47,
+      "description": "I'm the Chief Surveyor at Fourth Peg, which is a camp on a desert that keeps falling into holes nobody can find the bottom of. Three pegs went down before this one, and this one's stood for seven months, which out here counts as a city. Under the Abyssal Sands there's another country entirely, cut through with sinks and tunnels, and something's still moving down there. I need people who can fight to go where my rods can't. Take the one way south out of Northern Tanaris and follow the pegs to the northeast flat.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "mcq_vane_letter",
+          "count": 1,
+          "label": "Vane's Survey Letter handed back to Chief Surveyor Peska Vane"
+        }
+      ],
+      "accept_text": "It's the western pass out of Northern Tanaris, and if the ground sounds hollow, walk on the pegs.",
+      "turn_in_text": "Good, you found the pegs, and they're still standing, which is better news than you know. Every one of those holes out there goes down into the Dry Deep, and I've got a map of it that's mostly question marks. Get some water in you first, and then I'll show you where the ground's moving.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ab_surveyor",
+      "reward_exp": 3160,
+      "reward_gold": 12600
+    },
+    {
+      "quest_id": "mc_the_boat_from_saltspur",
+      "title": "The Boat From Saltspur",
+      "giver_npc_id": "item:mcq_sparfall_letter",
+      "zone": "tempest_shallows",
+      "level_min": 51,
+      "level_max": 55,
+      "description": "I run the jetty at Ashclaim Landing on the Tempest Isle, and I'm short of people who can hold a weapon and a rope at the same time. The isle's off the Arathi coast where the storms never quite stop, and the Ashclaim have been dug in on it longer than anybody's records go. There's a war in the ash further in, and the dead in the shallows don't stay down. Ride to Saltspur Landing on the east coast of Arathi and give this letter to Bosun Tidewright. He'll put you on the next boat over, and I'll be waiting at the end of the jetty.",
+      "objectives": [
+        {
+          "type": "deliver",
+          "target": "mcq_sparfall_letter",
+          "count": 1,
+          "label": "Sparfall's Letter handed back to Bosun Grekka Sparfall"
+        }
+      ],
+      "accept_text": "Saltspur's on the east coast of Arathi, and Tidewright's boat leaves when it's full, not before.",
+      "turn_in_text": "Mind the planks, some of them are loose and I've told everyone twice. Welcome to Ashclaim Landing, which is the only bit of the Tempest Isle that's safe, and only on a good day. You came at the right time, because I've got more work than hands.",
+      "next_quest_id": null,
+      "turn_in_npc_id": "ts_landing_bosun",
+      "reward_exp": 3800,
+      "reward_gold": 15000
+    }
+  ]
+}
