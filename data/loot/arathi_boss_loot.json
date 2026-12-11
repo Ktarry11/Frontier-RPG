@@ -1176,15 +1176,12 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "stamina": 11
+        "spirit": 8,
+        "intellect": 6
       },
       "secondary_stats": {
-        "defense_rating": 7,
-        "dodge_rating": 5
-      },
-      "identity": "tank_any",
-      "stat_template": "str_physical",
-      "spread_role": "tank"
+        "mp5": 2
+      }
     }
   ],
   "Thane Aldric's Shade": [
@@ -1515,15 +1512,16 @@
       "required_level": 40,
       "armor_type": "plate",
       "primary_stats": {
-        "stamina": 16,
-        "strength": 7
+        "intellect": 8
       },
       "secondary_stats": {
-        "defense_rating": 17
+        "healing_power": 30,
+        "mp5": 2
       },
       "armor_value": 338,
-      "identity": "tank",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Brinehardened Boots",
@@ -1550,15 +1548,12 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "spirit": 4,
-        "intellect": 4
+        "strength": 11,
+        "stamina": 7
       },
       "secondary_stats": {
-        "healing_power": 19
-      },
-      "identity": "healer",
-      "stat_template": "spi_healer",
-      "spread_role": "heal"
+        "attack_power": 6
+      }
     }
   ],
   "The Vault-Thing": [

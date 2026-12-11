@@ -733,16 +733,12 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "stamina": 14
+        "strength": 13,
+        "stamina": 13
       },
-      "secondary_stats": {
-        "defense_rating": 9,
-        "dodge_rating": 6
-      },
+      "secondary_stats": {},
       "stat_template": "str_physical",
-      "item_id": "fer_old_walkers_granite_heart",
-      "identity": "tank_any",
-      "spread_role": "tank"
+      "item_id": "fer_old_walkers_granite_heart"
     },
     {
       "name": "Moss-Grown Breastplate",
@@ -791,17 +787,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 7
+        "stamina": 14,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 20,
-        "hit_rating": 7
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
       "item_id": "fer_walkers_lichen_wraps",
-      "identity": "hunter_precise"
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "Rage Scar Old Bull": [
