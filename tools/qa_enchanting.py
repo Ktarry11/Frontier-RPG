@@ -76,7 +76,8 @@ def main():
         share = d["groups"][e["group"]]["share"]
         mult = 1.6 if e["family"] == "stats" else 1.0
         want = e["level"] * 0.36 * 1.3 * share * mult
-        costs = J.stat_costs()
+        costs = dict(J.stat_costs())
+        costs["armor"] = costs.get("armor", 1.0) / E.ENCHANT_ARMOR_SCALE      # armour on an enchantment, 8x
         got = sum(v * costs.get(k, 1.0) for k, v in e["stats"].items())
         # whole numbers: each stat is within half a point of its share either way
         slack = sum(costs.get(k, 1.0) * 0.5 for k in e["stats"]) + 0.01
@@ -241,8 +242,9 @@ def main():
     give("upgrade_kit_light_armor", 2)
     before_armor = vest.get_all_stat_bonuses().get("armor", 0)
     ok, msg = E.apply(hero, vest, "upgrade_kit_light_armor")
-    check(ok and E.stats(vest).get("armor") == 6, f"a Light Armor Kit didn't go on a vest: {msg}")
-    check(vest.get_all_stat_bonuses().get("armor", 0) == before_armor + 6, "the kit's armor never reaches the item")
+    kit = E.enchant("upgrade_kit_light_armor")["stats"]["armor"]
+    check(ok and E.stats(vest).get("armor") == kit, f"a Light Armor Kit didn't go on a vest: {msg}")
+    check(vest.get_all_stat_bonuses().get("armor", 0) == before_armor + kit, "the kit's armor never reaches the item")
     ok, _m = E.apply(hero, helm, "upgrade_kit_light_armor")
     check(not ok, "an armor kit went on a helm")
     # shoulders take the Plaguelands' faction inscriptions and nothing else (tools/plaguelands_inscriptions.py)
