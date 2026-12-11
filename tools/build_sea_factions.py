@@ -146,17 +146,17 @@ REVERED = {
 }
 EXALTED = {
     DEEPCALLERS: [
-        ("dc_nenek_s_pearl_knife", "Nenek's Pearl Knife", "main_hand", "weapon", "dagger", "assassin", 300,
+        ("dc_nenek_s_pearl_knife", "Nenek's Pearl Knife", "main_hand", "weapon", "dagger", "agility", 300,
          "A diver's short blade with a pearl in the pommel. She's opened ten thousand clams with it and never once "
          "cut a pearl."),
-        ("dc_brass_salvage_gaff", "Brass Salvage Gaff", "main_hand", "weapon", "polearm", "strength_crit", 310,
-         "A long brass gaff for hooking wreckage out of the holds. It works on other things just as well."),
-        ("dc_tide_speakers_conch", "Tide-Speaker's Conch", "off_hand", "weapon", "tome", "high_healer", 290,
+        ("dc_brass_salvage_hook", "Brass Salvage Hook", "main_hand", "weapon", "axe_1h", "strength_haste", 310,
+         "A heavy brass hook for dragging wreckage out of the holds. It works on other things just as well."),
+        ("dc_tide_speakers_conch", "Tide-Speaker's Conch", "off_hand", "weapon", "tome", "tide_healer", 290,
          "Hold it to your ear and you'll hear the tide coming in, wherever you are."),
     ],
     OAREN: [
         ("oa_glaive_of_the_slow_wardens", "Glaive of the Slow Wardens", "main_hand", "weapon", "polearm",
-         "strength_hit", 310,
+         "agility", 310,
          "Long, pale and patient. The wardens train for a century before they're trusted to carry one."),
         ("oa_rod_of_the_first_light", "Rod of the First Light", "main_hand", "weapon", "mace_1h", "precise_caster",
          290, "A rod of white coral with a light in the tip that's older than any city on the surface."),
@@ -207,14 +207,14 @@ CONSUMABLE = {
         "description": ("Rum, lime and something Grindla won't name, out of a dented brass flask. +22 Stamina for 30 "
                         "minutes. Guardian elixir: one at a time."),
         "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 60,
-        "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 8000, "sell_price": 80, "buff_category": "guardian",
+        "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 12000, "sell_price": 120, "buff_category": "guardian",
         "stat_bonuses": {"stamina": 22}}),
     OAREN: ("elixirs", {
         "consumable_id": "oa_glowwater", "name": "Glowwater", "consumable_type": "elixir",
         "description": ("Water from the Lightwell, sealed in a shell. It tastes of nothing and makes your thoughts "
                         "very clear. +22 Intellect for 30 minutes. Battle elixir: one at a time."),
         "effect_value": 0, "effect_duration": 1800, "level_multiplier": 0.0, "required_level": 60,
-        "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 8000, "sell_price": 80, "buff_category": "battle",
+        "cooldown_seconds": 5, "stack_limit": 20, "vendor_price": 12000, "sell_price": 120, "buff_category": "battle",
         "stat_bonuses": {"intellect": 22}}),
 }
 HONORED_SUPPLIES = ["flask_mending"]
@@ -357,6 +357,9 @@ def main():
     save("data/consumables/consumable_types.json", cd)
     for path, d in docs.items():
         path.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "tools/curve_pass.py")], check=True, cwd=ROOT,
+                   stdout=subprocess.DEVNULL)
     links = quest_links()
     print("the sea's factions: " + ", ".join(
         f"{FACTIONS[f]['name']} {len(links[f])} quests, {len([q for q in SD.DAILIES if q[1] == f])} dailies"
