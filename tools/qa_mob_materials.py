@@ -7,7 +7,7 @@ Kyle, 15 Nov 2026: "add some bro and add some of it to crafting requirements", "
 too", "the crafting will need to state where they are dropped", and one art sheet "for upwards of 48".
 
 CLAIMS
-  1. The sheet's 48 and the recolours, levels 1-58, each a "mob_reagent" in data/gathering/materials.json with an icon on disk.
+  1. The sheet's 48 and the recolours, levels 1-61, each a "mob_reagent" in data/gathering/materials.json with an icon on disk.
   2. Every source creature exists, spawns in a zone the material names, and is in no hidden zone; no hidden
      zone is ever named as a source.
   3. A kill rolls them: a source drops its material some of the time, a boss source every time.
@@ -48,8 +48,9 @@ def main():
         if not (ROOT / "assets/gathering_nodes/mob_reagents" / f"{m['icon_id']}.png").exists():
             bad.append(f"{mid}: no icon")
         lo, hi = d["levels"]
-        if lo < 1 or hi > 58:
-            bad.append(f"{mid}: levels {lo}-{hi} outside 1-58")
+        # 58 was sheet one's range; sheet two (Kyle, 11 Dec 2026) covers the 60 zones, Mulgore's 61s included
+        if lo < 1 or hi > 61:
+            bad.append(f"{mid}: levels {lo}-{hi} outside 1-61")
         for z in d["zones"]:
             if z in hidden:
                 bad.append(f"{mid}: names the hidden zone {z}")

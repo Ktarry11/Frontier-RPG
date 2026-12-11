@@ -1572,7 +1572,8 @@
       "inputs": {
         "leather_rugged": 5,
         "leather_stonebound": 2,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_ogre_knucklebone": 1
       },
       "skill_required": 195,
       "output": {
@@ -1620,7 +1621,8 @@
       "inputs": {
         "leather_rugged": 10,
         "leather_stonebound": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_silkwood_thread": 1
       },
       "skill_required": 205,
       "output": {
@@ -1667,7 +1669,8 @@
       "inputs": {
         "leather_stonebound": 10,
         "leather_rugged": 5,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_zukkash_carapace": 1
       },
       "skill_required": 215,
       "output": {
@@ -1750,7 +1753,8 @@
       "inputs": {
         "leather_dredged": 7,
         "leather_stonebound": 3,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_hydra_bile": 1
       },
       "skill_required": 225,
       "output": {
@@ -2127,7 +2131,8 @@
       "inputs": {
         "leather_duskfang": 7,
         "leather_mossback": 3,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_putrid_ichor": 1
       },
       "skill_required": 282,
       "output": {
@@ -2174,7 +2179,8 @@
       "inputs": {
         "leather_bloodtanned": 12,
         "leather_duskfang": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_bramble_barb": 1
       },
       "skill_required": 292,
       "output": {
@@ -2758,8 +2764,7 @@
       "source": "trainer",
       "inputs": {
         "leather_light": 8,
-        "thread_coarse": 1,
-        "mob_crocolisk_scale": 1
+        "thread_coarse": 1
       },
       "output": {
         "kind": "armor",
@@ -3069,7 +3074,7 @@
       "inputs": {
         "leather_light": 8,
         "thread_coarse": 1,
-        "mob_crocolisk_scale": 1
+        "mob_sludge_gel": 1
       },
       "output": {
         "kind": "armor",
@@ -3246,8 +3251,7 @@
       "source": "trainer",
       "inputs": {
         "leather_light": 7,
-        "thread_coarse": 1,
-        "mob_sludge_gel": 1
+        "thread_coarse": 1
       },
       "output": {
         "kind": "armor",
@@ -3980,8 +3984,7 @@
       "source": "trainer",
       "inputs": {
         "leather_heavy": 6,
-        "thread_coarse": 1,
-        "mob_bristleback_tusk": 1
+        "thread_coarse": 1
       },
       "output": {
         "kind": "armor",
@@ -4817,8 +4820,7 @@
       "source": "trainer",
       "inputs": {
         "leather_thick": 10,
-        "thread_fine": 1,
-        "mob_crustback_plate": 1
+        "thread_fine": 1
       },
       "output": {
         "kind": "armor",
@@ -4864,7 +4866,8 @@
       "source": "drop",
       "inputs": {
         "leather_rugged": 14,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_zukkash_carapace": 1
       },
       "output": {
         "kind": "armor",
@@ -4910,7 +4913,8 @@
       "source": "vendor",
       "inputs": {
         "leather_rugged": 14,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_hydra_bile": 1
       },
       "output": {
         "kind": "armor",
@@ -5566,8 +5570,7 @@
       "source": "drop",
       "inputs": {
         "leather_thick": 9,
-        "thread_fine": 1,
-        "mob_crustback_plate": 1
+        "thread_fine": 1
       },
       "output": {
         "kind": "armor",
@@ -5614,8 +5617,7 @@
       "source": "drop",
       "inputs": {
         "leather_thick": 12,
-        "thread_fine": 1,
-        "mob_crustback_plate": 1
+        "thread_fine": 1
       },
       "output": {
         "kind": "armor",
@@ -5805,7 +5807,8 @@
       "source": "drop",
       "inputs": {
         "leather_rugged": 12,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_scar_drake_scale": 1
       },
       "output": {
         "kind": "armor",
@@ -6841,7 +6844,8 @@
       "source": "trainer",
       "inputs": {
         "leather_heavy": 3,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_red_whelp_scale": 1
       },
       "output": {
         "kind": "armor",
@@ -6887,7 +6891,8 @@
       "source": "trainer",
       "inputs": {
         "leather_dredged": 4,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_red_whelp_scale": 1
       },
       "output": {
         "kind": "armor",
@@ -7299,7 +7304,8 @@
       "source": "trainer",
       "inputs": {
         "leather_thick": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_ogre_knucklebone": 1
       },
       "output": {
         "kind": "armor",
@@ -7437,7 +7443,8 @@
       "source": "trainer",
       "inputs": {
         "leather_hydra": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_scar_drake_scale": 1
       },
       "output": {
         "kind": "armor",
@@ -7943,7 +7950,8 @@
       "source": "vendor",
       "inputs": {
         "leather_savage": 6,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_glowsac_venom": 1
       },
       "output": {
         "kind": "armor",
@@ -7990,7 +7998,8 @@
       "source": "drop",
       "inputs": {
         "leather_rugged": 5,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_glowsac_venom": 1
       },
       "output": {
         "kind": "armor",
@@ -8224,7 +8233,8 @@
       "source": "trainer",
       "inputs": {
         "leather_netherdrake": 7,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_black_whelp_emberscale": 1
       },
       "output": {
         "kind": "armor",
@@ -8270,7 +8280,8 @@
       "source": "trainer",
       "inputs": {
         "leather_netherdrake": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_putrid_ichor": 1
       },
       "output": {
         "kind": "armor",
@@ -8317,7 +8328,8 @@
       "source": "trainer",
       "inputs": {
         "leather_netherdrake": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_azure_dragonscale": 1
       },
       "output": {
         "kind": "armor",
@@ -8458,7 +8470,8 @@
       "source": "drop",
       "inputs": {
         "leather_emberscale": 8,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_bramble_barb": 1
       },
       "output": {
         "kind": "armor",
@@ -8550,7 +8563,8 @@
       "source": "trainer",
       "inputs": {
         "leather_mossback": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_winterfall_spirit_bead": 1
       },
       "output": {
         "kind": "armor",
@@ -13082,7 +13096,8 @@
       "name": "Juju-Stitched Cap",
       "inputs": {
         "leather_medium": 6,
-        "thread_coarse": 1
+        "thread_coarse": 1,
+        "mob_bristleback_tusk": 1
       },
       "skill_required": 80,
       "skill_range": [
@@ -13382,7 +13397,8 @@
       "name": "Felbrand Tunic",
       "inputs": {
         "leather_thick": 12,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_crustback_plate": 1
       },
       "skill_required": 175,
       "skill_range": [
@@ -13433,7 +13449,8 @@
       "inputs": {
         "leather_thick": 9,
         "leather_cragscale": 3,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_crustback_plate": 1
       },
       "skill_required": 175,
       "skill_range": [
@@ -14231,7 +14248,8 @@
       "name": "Wildmoon Tunic",
       "inputs": {
         "leather_medium": 5,
-        "thread_coarse": 1
+        "thread_coarse": 1,
+        "mob_crocolisk_scale": 1
       },
       "skill_required": 80,
       "skill_range": [
@@ -14381,7 +14399,8 @@
       "inputs": {
         "leather_thick": 9,
         "leather_cragscale": 3,
-        "thread_fine": 1
+        "thread_fine": 1,
+        "mob_crustback_plate": 1
       },
       "skill_required": 175,
       "skill_range": [
@@ -14991,7 +15010,8 @@
       "name": "Fuse-Scaled Hauberk",
       "inputs": {
         "leather_heavy": 6,
-        "thread_coarse": 1
+        "thread_coarse": 1,
+        "mob_crocolisk_scale": 1
       },
       "skill_required": 80,
       "skill_range": [
@@ -16967,7 +16987,8 @@
       "inputs": {
         "leather_frostscale": 10,
         "leather_pristine": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_azure_dragonscale": 1
       },
       "skill_required": 260,
       "skill_range": [
@@ -18011,7 +18032,8 @@
       "name": "Gloomhide Gloves",
       "inputs": {
         "leather_rugged": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_winterfall_spirit_bead": 1
       },
       "skill_required": 260,
       "skill_range": [
@@ -18064,7 +18086,8 @@
       "inputs": {
         "leather_frostscale": 10,
         "leather_pristine": 4,
-        "thread_silken": 1
+        "thread_silken": 1,
+        "mob_black_whelp_emberscale": 1
       },
       "skill_required": 260,
       "skill_range": [
