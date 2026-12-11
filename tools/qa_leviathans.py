@@ -61,9 +61,10 @@ def findings():
             bad.append(f"{q['quest_id']}: doesn't wait on its scouting quest")
     if set(by_lev) != set(LEVS):
         bad.append(f"weeklies cover {sorted(by_lev)}")
-    from world.zone_manager import ZoneManager
-    with contextlib.redirect_stdout(io.StringIO()):
-        zm = ZoneManager()
+    # the world the sea's other QA already built (one ZoneManager for the whole gate, or it runs out of memory)
+    sys.path.insert(0, str(ROOT / "tools"))
+    from qa_sea_shallows import _zm
+    zm = _zm()
     for lev, q in by_lev.items():
         f = fights[q["objectives"][0]["target"]]
         with contextlib.redirect_stdout(io.StringIO()):
@@ -73,9 +74,9 @@ def findings():
             bad.append(f"{lev}: its lair {f['at']} in {f['zone']} isn't walkable")
     # the week: done this week -> not offered; next week -> offered again
     from world import faction_dailies as FD
-    from world.quest_manager import QuestManager
+    from world.quest_manager import get_quest_manager
     with contextlib.redirect_stdout(io.StringIO()):
-        qm = QuestManager()
+        qm = get_quest_manager()
     q = qm.quests.get("lev_wk_the_lure")
     if q is None:
         bad.append("lev_wk_the_lure isn't loaded")
