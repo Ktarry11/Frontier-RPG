@@ -260,7 +260,9 @@ def main():
     pieces_total = 0
     for sid, d in shipped.items():
         cls = str(d.get("class", "")).lower().replace(" ", "_")
-        if cls not in classes:
+        # a set with no class is for anyone in its armour (the Frontier jewellery sets; crafted sets, Kyle 11 Dec
+        # 2026: "not class specific ever")
+        if d.get("class") and cls not in classes:
             bad.append(f"{sid}: class {d.get('class')!r} does not exist")
         kinds = GS.variants(d) or {None: d}
         frames = d.get("slots") or {}

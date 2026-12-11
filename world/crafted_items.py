@@ -43,6 +43,9 @@ def build(recipe):
     if item is None:
         return None
     item.is_crafted = True
+    # a crafted set piece (tools/build_crafted_sets.py)
+    if out.get("set_id"):
+        item.set_id = out["set_id"]
     # which upgrade kit fits it (world/upgrade_manager.py matches kits by material)
     item.crafting_material = out.get("material_tier")
     return item
