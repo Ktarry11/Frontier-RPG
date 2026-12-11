@@ -71,6 +71,8 @@ class Faction:
         self.lore = d.get("lore", [])
         #: What a faction tells its trusted friends (backlog task 8): one paragraph that opens at Revered and one at
         #: Exalted. Shown on the faction page under the Background; a locked one shows only where it opens.
+        # what the faction tells its trusted friends: a paragraph or a list of them (Kyle, 11 Dec 2026: deeper at
+        # each step, four to six paragraphs at Revered and at Exalted)
         self.lore_revered = d.get("lore_revered", "")
         self.lore_exalted = d.get("lore_exalted", "")
         #: {title, name, npc_id, location, line} - who runs this faction. Shown on the detail panel.
