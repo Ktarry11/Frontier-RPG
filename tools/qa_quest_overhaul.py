@@ -191,6 +191,9 @@ def main():
     # Soul resonances, capstone pacts, living runes (tools/qa_rune_resonances.py)
     from qa_rune_resonances import findings as resonance_findings
     bad += [f"rune resonances: {x}" for x in resonance_findings()]
+    # Party feasts (tools/qa_party_feasts.py)
+    from qa_party_feasts import findings as feast_findings
+    bad += [f"party feasts: {x}" for x in feast_findings()]
     # Callboards: level 60 dailies (tools/qa_callboard.py)
     from qa_callboard import findings as callboard_findings
     bad += [f"callboard: {x}" for x in callboard_findings()]
