@@ -2474,6 +2474,10 @@ class StatusEffectMixin:
                 ids = spec.get("ability") or spec.get("abilities") or []
                 if isinstance(ids, str):
                     ids = [ids]
+                # "all": every ability on cooldown (a soul resonance belongs to no class, so it can't name one -
+                # tools/build_rune_resonances.py's The Reaper)
+                if spec.get("all"):
+                    ids = [_a.ability_id for _a in self.ability_book.get_all_abilities()]
                 turns = spec.get("turns")
                 hit = []
                 for _ab in self.ability_book.get_all_abilities():
