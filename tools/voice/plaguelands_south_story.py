@@ -96,7 +96,7 @@ STORY = {
         "Close the distance fast. They won't come to you.",
     ),
     'pls_the_abominations': (
-        "The Andorhal Abominations are the Scourge's stitched brutes, sewn together from whatever was lying around. My recruits see one and forget everything I've taught them.\n\nI want them dead, and I want their stitching. The thread that holds them together is tougher than wire, and our armourers can use it to bind plate.\n\nThey lumber round the middle of Andorhal. They're slow and they hit like a cart. Cut the thread out afterward, and wash your hands before you eat. Priya will check.",
+        "The Andorhal Abominations are the Scourge's stitched brutes, sewn together from whatever was lying around. My recruits see one and forget everything I've taught them.\n\nI want them dead, and I want their stitching. The thread that holds them together is tougher than wire, and our armourers can use it to bind plate.\n\nThey lumber round the middle of Andorhal. They're slow and they hit like a cart. Cut the thread out afterward, and wash your hands before you eat. Lakshmi will check.",
         'Cut the thread out afterwards, and wash your hands before you eat.',
     ),
     'pls_shades_of_caer_darrow': (
@@ -120,7 +120,7 @@ STORY = {
         "Stay on the shore if you can. They're stronger in the water.",
     ),
     'pls_bear_stew': (
-        "I'm Priya, and I cook for the Order, and the Order's eaten the last of the meat.\n\nThe Diseased Black Bears out there are sick, but not all the way through. I've found that a cut from the back of the leg comes out clean, if you're careful and you're quick. It's not the worst thing I've cooked here. It's not even the worst thing I've cooked this week.\n\nThe bears keep to the trees along the King's Road, east of the gate. Cut from the back of the leg, where it's still red. If it's grey, leave it.",
+        "I'm Lakshmi, and I cook for the Order, and the Order's eaten the last of the meat.\n\nThe Diseased Black Bears out there are sick, but not all the way through. I've found that a cut from the back of the leg comes out clean, if you're careful and you're quick. It's not the worst thing I've cooked here. It's not even the worst thing I've cooked this week.\n\nThe bears keep to the trees along the King's Road, east of the gate. Cut from the back of the leg, where it's still red. If it's grey, leave it.",
         "Cut from the back of the leg. If it's grey, leave it.",
     ),
     'pls_letters_home': (

@@ -10,7 +10,7 @@ or out to Orgrimmar. The threads:
   Horde ground: Orgrimmar's envoy has waited a year for an answer. Zan'kaji gives him one, and you carry it to Thrall.
   Sky-bones: the scholars' wall of things fallen from the clouds, and what's hidden in the Silkwood's webs.
   The ward: Grandmother Ozai's lanterns, and the bat handler's bat lost in the webs below.
-  Two transplants: Kofi Mensah wants a taste of home for the market, and Hana Sato wants a leaf that brews like tea.
+  Two transplants: Yaw Boateng wants a taste of home for the market, and Hana Sato wants a leaf that brews like tea.
 
 VOICE (Kyle): whole sentences the way a person says them, contractions, no dashes, no sentence of one or two words,
 the useful thing first, every kill target named, no count beside an objective word. Earth comes up from the two
@@ -206,7 +206,7 @@ def build():
 
     # =================================================================================== 5. TWO TRANSPLANTS
     A(Q("gsq_a_taste_of_home", "A Taste of Home", KOFI, 45, 46, "Market",
-        "Kofi Mensah ran a market stall in Accra before the merge, and he wants to cook something that tastes like "
+        "Yaw Boateng ran a market stall in Accra before the merge, and he wants to cook something that tastes like "
         "home for the Settlement's market day. The closest thing up here is the river fish below.",
         [gather("fish_redgill", 6, "Catch Redgill in the Great Bough's river")],
         "Back home I'd grill tilapia with pepper and onions every market day, and the whole street would come. The "

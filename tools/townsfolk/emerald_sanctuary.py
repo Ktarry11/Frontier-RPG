@@ -13,7 +13,7 @@ PEOPLE = [
      "Every Sentinel on the line eats from my pot before the night watch. Nothing from Felwood goes in it, so every ingredient comes in by hippogryph."),
     ("esn_tf_inn_regular", "Old Thalandor", "night_elf", M, "The Inn Glade",
      "Felwood was the most beautiful forest in Kalimdor when I was young. The inn's window faces south now, so I don't have to look at what it became."),
-    ("esn_tf_inn_volunteer", "Kofi Mensah", "human", M, "The Inn Glade",
+    ("esn_tf_inn_volunteer", "Kwesi Owusu", "human", M, "The Inn Glade",
      "A teacher from Accra, carrying water for druids in a poisoned forest. Every bucket from the clean spring is one more tree they can save, they tell me."),
     ("esn_tf_roost_feeder", "Feeder Lyssa", "night_elf", F, "The Roost",
      "The hippogryphs won't eat anything that grew in Felwood, and they're right not to. Their feed comes from Ashenvale, every sack of it."),

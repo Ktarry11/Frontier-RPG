@@ -72,7 +72,7 @@ AMBIENT = {
                    "Tel'zan sent me up from the Settlement after the thing on the Lichen Reach. It fell out of the "
                    "clouds a month ago and it hasn't stopped moving. I'd like to know what it's for before it "
                    "finishes whatever it's doing."),
-    "mb_transplant": ("Dr. Priya Raman", "human", F, 5, "right",
+    "mb_transplant": ("Dr. Ananya Rao", "human", F, 5, "right",
                       "I'm a plant pathologist from Bengaluru, and this is the biggest sick patient I've ever had. The "
                       "rot behaves like a fungus I know from home, except that it's hungry in a way fungi shouldn't be."),
     "mb_liftkeeper": ("Ropehand Dezza", "troll", F, 8, "down",

@@ -65,9 +65,9 @@ _S = {
         "Cut it fresh. Thornveil that's been lying on the bark won't take.",
     ),
     "mbq_splinters_for_the_doctor": (
-        "Priya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are "
+        "Ananya's been asking for proper samples of the rot, deep ones. The Rotheart Treants on the Rotting Bough are "
         "rotten right through, so their splinters will do. I can cut rot out of bark, but I can't tell you what it is. "
-        "She thinks she can, and I'd like to know. Bring the splinters to Dr. Priya Raman, not to me.",
+        "She thinks she can, and I'd like to know. Bring the splinters to Dr. Ananya Rao, not to me.",
         "She knows what to look for. I only know where to cut.",
     ),
     "mbq_spore_samples": (
