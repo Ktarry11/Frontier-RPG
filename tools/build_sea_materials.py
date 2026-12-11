@@ -159,13 +159,16 @@ CLAM_PEARLS = [["gem_lagoon_pearl", 0.3], ["gem_black_lip_pearl", 0.1], ["gem_da
 #: creature materials by name (entities/mob_materials.py reads this file beside mob_materials.json)
 SEA_DROPS = {
     "leather_leviathan_scale": {"creatures": ["Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost",
+                                              "The Walking Hill", "The Bell Mother", "The Boiling Fist",
                                               "The Vent King", "Gulper Eel", "Trench Hagfish"],
-                                "zones": ["The Kelp Halls", "The Reef Wall", "The Glow Plains", "The Lantern Trench"],
+                                "zones": ["The Kelp Halls", "The Reef Wall", "The Glow Plains", "The Lantern Trench",
+                                          "The Holdfasts", "The Coral Gardens", "The Brine Marches"],
                                 "levels": [60, 60], "chance": 0.04, "boss_qty": [2, 4]},
     "mob_ambergris": {"creatures": ["Grandmother Coil", "The Pale Shark", "The Lure", "The Trench Ghost",
+                                    "The Walking Hill", "The Bell Mother", "The Boiling Fist",
                                     "Bumphead Brute", "Wall Grouper"],
                       "zones": ["The Kelp Halls", "The Reef Wall", "The Coral Gardens", "The Glow Plains",
-                                "The Lantern Trench"],
+                                "The Lantern Trench", "The Holdfasts", "The Brine Marches"],
                       "levels": [60, 60], "chance": 0.03, "boss_qty": [1, 2]},
     "tide_essence": {"creatures": ["Darklight Siphonophore", "Whisper Wisp", "Smoker Elemental",
                                    "Abyssal Lanternfish"],

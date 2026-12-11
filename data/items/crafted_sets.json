@@ -4157,12 +4157,12 @@
         "feet": "strength"
       }
     },
-    "craft_iron_str_hybrid_3": {
-      "name": "Iron Warplate",
+    "craft_iron_strength_3": {
+      "name": "Iron Battlegear",
       "crafted": true,
       "armor_type": "plate",
       "material": "Iron",
-      "lean": "str_hybrid",
+      "lean": "strength",
       "required_level": 32,
       "pieces": {
         "legs": "Iron Crusader Leggings",
@@ -4173,21 +4173,30 @@
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 21
+            "attack_power": 30
           }
         },
         "3": {
           "stats": {
-            "intellect": 6
+            "hit_rating": 6
           }
         },
         "4": {
           "proc": {
-            "trigger": "on_damage_cast",
+            "trigger": "on_weapon_swing",
             "chance": 10,
             "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+            "apply_effect": {
+              "effect_id": "cs_craft_iron_strength_3",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 9,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
           }
         }
       },
@@ -4204,8 +4213,8 @@
         "hands": "strength"
       }
     },
-    "craft_iron_strength_3": {
-      "name": "Iron Battlegear",
+    "craft_iron_strength_3_2": {
+      "name": "Iron Warplate",
       "crafted": true,
       "armor_type": "plate",
       "material": "Iron",
@@ -4234,7 +4243,7 @@
             "chance": 10,
             "icd": 3,
             "apply_effect": {
-              "effect_id": "cs_craft_iron_strength_3",
+              "effect_id": "cs_craft_iron_strength_3_2",
               "name": "Deep Cut",
               "effect_type": "dot",
               "duration": 3,
@@ -4525,12 +4534,12 @@
         "feet": "strength"
       }
     },
-    "craft_truesilver_str_hybrid_4": {
-      "name": "Truesilver Warplate",
+    "craft_truesilver_strength_4": {
+      "name": "Truesilver Battlegear",
       "crafted": true,
       "armor_type": "plate",
       "material": "Truesilver",
-      "lean": "str_hybrid",
+      "lean": "strength",
       "required_level": 48,
       "pieces": {
         "head": "Truesilver Helm",
@@ -4541,21 +4550,30 @@
       "bonuses": {
         "2": {
           "stats": {
-            "attack_power": 32
+            "attack_power": 45
           }
         },
         "3": {
           "stats": {
-            "intellect": 10
+            "hit_rating": 10
           }
         },
         "4": {
           "proc": {
-            "trigger": "on_damage_cast",
+            "trigger": "on_weapon_swing",
             "chance": 10,
             "icd": 3,
-            "smart_heal_pct": 20,
-            "describe": "Your attacks have a chance to heal your most wounded ally for 20% of the damage they deal."
+            "apply_effect": {
+              "effect_id": "cs_craft_truesilver_strength_4",
+              "name": "Deep Cut",
+              "effect_type": "dot",
+              "duration": 3,
+              "potency": 13,
+              "damage_school": "physical",
+              "power_coef": 0.2,
+              "on_target": true
+            },
+            "describe": "Your attacks have a chance to open a wound that bleeds for 3 turns."
           }
         }
       },

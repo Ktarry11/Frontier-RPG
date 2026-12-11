@@ -20983,6 +20983,60 @@
       "source": "drop",
       "sea": true,
       "found_on": "Grandmother Coil"
+    },
+    "sea_raid_hillshell_legguards": {
+      "name": "Hillshell Legguards",
+      "inputs": {
+        "leather_leviathan_scale": 10,
+        "leather_stingray": 8,
+        "tide_essence": 6,
+        "mob_ambergris": 2
+      },
+      "skill_required": 325,
+      "output": {
+        "kind": "armor",
+        "slot": "legs",
+        "stat_template": "agi_physical",
+        "item_level": 72,
+        "rarity": "epic",
+        "material_tier": "chimera",
+        "identity": "bear",
+        "flavor": "Leather from under the Walking Hill's shell, plated with moss-grown scale. Bears love them.",
+        "fixed_item_level": true,
+        "required_level": 60,
+        "armor_type": "leather",
+        "item": {
+          "name": "Hillshell Legguards",
+          "slot": "legs",
+          "item_level": 72,
+          "rarity": "epic",
+          "armor_type": "leather",
+          "weapon_type": null,
+          "stat_template": "agi_physical",
+          "primary_stats": {
+            "stamina": 62,
+            "agility": 41
+          },
+          "secondary_stats": {
+            "dodge_rating": 31
+          },
+          "armor_value": 512,
+          "required_level": 60,
+          "sell_price": 47544,
+          "flavor_text": "Leather from under the Walking Hill's shell, plated with moss-grown scale. Bears love them.",
+          "identity": "bear",
+          "icon_id": "gear_epic_legs_leather_1"
+        }
+      },
+      "skill_range": [
+        325,
+        330,
+        335,
+        340
+      ],
+      "source": "drop",
+      "sea": true,
+      "found_on": "The Walking Hill"
     }
   }
 }

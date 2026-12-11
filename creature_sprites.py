@@ -72,6 +72,7 @@ SHEETS = {
                 'abyss_whisperspawn', 'abyss_drowned_thrall', 'abyss_whisper_wisp', 'abyss_trench_horror',
                 'abyss_the_hollow_diver'],
     'sea_lv1': ['lev_kelp_serpent', 'lev_ghost_shark', 'lev_abyssal_angler', 'lev_trench_ghost'],
+    'sea_lv2': ['lev_walking_hill', 'lev_bell_mother', 'lev_boiling_fist'],
     'badlands_ul1': ['uld_revelosh', 'uld_galgann_firehammer', 'uld_ironaya', 'uld_obsidian_sentinel',
                      'uld_the_archivist', 'uld_archaedas'],
     # ---- the Burning Steppes' cave bosses (claude/steppes_cave_boss_prompts.md, SB3, Kyle's art 9 Dec 2026)
@@ -749,6 +750,10 @@ _RULES = [
     (r"^brine\ court\ tidehunter$", "kelp_brine_court_tidehunter"),
     (r"^commander\ ithrissa$", "kelp_commander_ithrissa"),
     (r"^grandmother\ coil$", "lev_kelp_serpent"),
+    # the three more leviathans (tools/build_leviathan_raids.py NEW; Kyle's LV2, tools/slice_sea_sheets.py)
+    (r"^the\ walking\ hill$", "lev_walking_hill"),
+    (r"^the\ bell\ mother$", "lev_bell_mother"),
+    (r"^the\ boiling\ fist$", "lev_boiling_fist"),
     # ---- the sea: the Shallows (tools/build_sea_shallows_content.py; Kyle's SC1)
     (r"^clambed\ crab$", "sea_clambed_crab"),
     (r"^lagoon\ jelly$", "sea_lagoon_jelly"),
