@@ -160,12 +160,17 @@ SEA = {
     "cb_hide_grey": "pwq_ray_wing",
     "cb_brass_fitting": "pwq_brass_fitting",
     "qi_scroll": "pwq_brine_order",
+    # the Shallows' second tide (11 Dec 2026)
+    "qi_harpoon": "pwq_nenek_knife",
+    "qi_tablet": "pwq_lifeboat_plate pwq_names_board",
+    "qi_egg": "pwq_odd_fish",
+    "qi_chart": "pwq_old_drawing",
     # --- the Kelp
     "cb_resin_sac": "kfq_gas_sac",
     "qi_amber": "kfq_kelpheart_resin",
     "cb_songstone": "kfq_song_shell",
     "qi_gold_thread": "kfq_jelly_filament",
-    "cb_silk_spool": "kfq_tangle_weave",
+    "cb_silk_spool": "kfq_tangle_weave pwq_kelp_lashing",
     "cb_gear": "kfq_wreck_salvage",
     # --- the Coral and Tidelight
     "cb_ember_tin_dim": "kcq_bell_supplies",

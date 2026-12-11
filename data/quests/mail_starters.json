@@ -2,23 +2,6 @@
   "_notes": "Quests that start by mail (world/quest_mail.py). Each letter is posted once, the first time its trigger holds and its quest is still waiting to be taken; taking the item from the letter and right-clicking it starts the quest. Kyle, 9 Dec 2026: 'We can have quests starting via mail'. The underwater zone's Booty Bay boat at level 60 is the first planned use (claude/underwater_zone_brief.md).",
   "starters": [
     {
-      "id": "pearlwatch_invite",
-      "quest_id": "pw_a_berth_east",
-      "trigger": {
-        "level": 60
-      },
-      "sender": "Boss Grindla Sprocketsea",
-      "subject": "Work for somebody who can swim",
-      "body": "You don't know me, but half of Booty Bay knows you, and that's the half I listen to. There's a sea east of the Eastern Kingdoms that isn't on anybody's charts, and an atoll in it called Pearlwatch where I run the salvage. Under the water there are wrecks older than any map and things living round them that the divers won't name. I need hands that can fight, and the divers need somebody who can go deeper than they can. My boat ties up at the end of Booty Bay's long quay, and this letter is your berth. Show it to Rizzle's mate and he'll take you out.",
-      "item": {
-        "id": "pwq_salvage_letter",
-        "name": "Grindla's Letter",
-        "description": "A goblin's letter on oilcloth, offering a berth on the salvage run east to a place called Pearlwatch. It smells of brine and engine grease.",
-        "icon": "qi_letter"
-      },
-      "delay_hours": 0
-    },
-    {
       "id": "underdark_invite",
       "quest_id": "mc_the_lights_below",
       "trigger": {
@@ -82,6 +65,23 @@
         "id": "mcq_sparfall_letter",
         "name": "Sparfall's Letter",
         "description": "A bosun's letter, stained with salt and something that might be ash, ordering a passage east.",
+        "icon": "qi_letter"
+      },
+      "delay_hours": 0
+    },
+    {
+      "id": "pearlwatch_invite",
+      "quest_id": "pw_a_berth_east",
+      "trigger": {
+        "level": 60
+      },
+      "sender": "Boss Grindla Sprocketsea",
+      "subject": "Work for somebody who can swim",
+      "body": "You don't know me, but half of Booty Bay knows you, and that's the half I listen to. There's a sea east of the Eastern Kingdoms that isn't on anybody's charts, and an atoll in it called Pearlwatch where I run the salvage. Under the water there are wrecks older than any map and things living round them that the divers won't name. I need hands that can fight, and the divers need somebody who can go deeper than they can. My boat ties up at the end of Booty Bay's long quay, and this letter is your berth. Show it to Rizzle's mate and he'll take you out.",
+      "item": {
+        "id": "pwq_salvage_letter",
+        "name": "Grindla's Letter",
+        "description": "A goblin's letter on oilcloth, offering a berth on the salvage run east to a place called Pearlwatch. It smells of brine and engine grease.",
         "icon": "qi_letter"
       },
       "delay_hours": 0
