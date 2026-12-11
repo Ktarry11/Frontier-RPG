@@ -161,6 +161,8 @@ def open_the_drop(L):
     for y, x in zip(*np.nonzero(drop_mask(L))):
         z.set_tile(int(x), int(y), "grass", "base")
         z.set_tile(int(x), int(y), "cliff", "collision")
+    # the open blue, for fishing: you cast off a ledge into it (world/gathering_manager.is_water)
+    z.sea_drop = {(int(x), int(y)) for y, x in zip(*np.nonzero(drop_mask(L)))}
 
 
 def build_layout():

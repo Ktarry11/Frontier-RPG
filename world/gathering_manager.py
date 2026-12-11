@@ -669,6 +669,13 @@ class GatheringNodeManager:
 WATER_TILES = ("shallow_water", "deep_water")
 
 
+def is_water(tilemap, x, y):
+    """Water you can cast into: a water tile, or a sea map's open blue (tilemap.sea_drop, set where each sea map opens
+    its drop): down there you fish off a ledge into the deep (claude/underwater_zone_brief.md)."""
+    base = tilemap.base_layer
+    return base[y][x] in WATER_TILES or (x, y) in getattr(tilemap, "sea_drop", ())
+
+
 def _water_beside(tilemap, x, y):
     """The water tile next to a shore tile that is furthest out: the neighbour with the most water
     round it, so the pool sits in the water and not half on the bank. None if there is none."""
@@ -678,11 +685,11 @@ def _water_beside(tilemap, x, y):
     best, best_n = None, -1
     for dx, dy in ((0, 1), (1, 0), (-1, 0), (0, -1)):
         wx, wy = x + dx, y + dy
-        if not (0 <= wx < tilemap.width and 0 <= wy < tilemap.height) or base[wy][wx] not in WATER_TILES:
+        if not (0 <= wx < tilemap.width and 0 <= wy < tilemap.height) or not is_water(tilemap, wx, wy):
             continue
         n = sum(1 for ax in (-1, 0, 1) for ay in (-1, 0, 1)
                 if 0 <= wx + ax < tilemap.width and 0 <= wy + ay < tilemap.height
-                and base[wy + ay][wx + ax] in WATER_TILES)
+                and is_water(tilemap, wx + ax, wy + ay))
         if n > best_n:
             best, best_n, step = (wx, wy), n, (dx, dy)
     if best is not None:
@@ -696,7 +703,7 @@ def _water_beside(tilemap, x, y):
             gx, gy = fx + step[0], fy + step[1]
             if not (0 <= gx < tilemap.width and 0 <= gy < tilemap.height):
                 break
-            if base[fy][fx] not in WATER_TILES or base[gy][gx] not in WATER_TILES:
+            if not is_water(tilemap, fx, fy) or not is_water(tilemap, gx, gy):
                 break
             best = (fx, fy)
     return best
@@ -712,10 +719,10 @@ def shore_tiles(tilemap):
     for y in range(1, h - 1):
         row = base[y]
         for x in range(1, w - 1):
-            if row[x] in WATER_TILES or not tilemap.is_walkable(x, y):
+            if is_water(tilemap, x, y) or not tilemap.is_walkable(x, y):
                 continue
-            if (base[y][x - 1] in WATER_TILES or base[y][x + 1] in WATER_TILES
-                    or base[y - 1][x] in WATER_TILES or base[y + 1][x] in WATER_TILES):
+            if (is_water(tilemap, x - 1, y) or is_water(tilemap, x + 1, y)
+                    or is_water(tilemap, x, y - 1) or is_water(tilemap, x, y + 1)):
                 out.append((x, y))
     return out
 

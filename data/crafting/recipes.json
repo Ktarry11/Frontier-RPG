@@ -5375,6 +5375,153 @@
           ],
           "source": "vendor",
           "faction": "unbroken_horn"
+        },
+        "sea_brew_potion_sunweed": {
+          "name": "Sunweed Healing Potion",
+          "inputs": {
+            "herb_sunweed": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_potion_sunweed"
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_potion_kelpheart": {
+          "name": "Kelpheart Mana Potion",
+          "inputs": {
+            "herb_kelpheart": 2,
+            "herb_sunweed": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_potion_kelpheart"
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_elixir_tides": {
+          "name": "Elixir of the Tides",
+          "inputs": {
+            "herb_sunweed": 3,
+            "vial_crystal": 1
+          },
+          "skill_required": 310,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_elixir_tides"
+          },
+          "skill_range": [
+            310,
+            315,
+            320,
+            325
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_elixir_deep_sight": {
+          "name": "Elixir of Deep Sight",
+          "inputs": {
+            "herb_darklight_lily": 2,
+            "herb_kelpheart": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_elixir_deep_sight"
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_flask_deep": {
+          "name": "Flask of the Deep",
+          "inputs": {
+            "herb_kelpheart": 4,
+            "herb_darklight_lily": 2,
+            "mob_ambergris": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_flask_deep"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_flask_darklight": {
+          "name": "Flask of Darklight",
+          "inputs": {
+            "herb_darklight_lily": 4,
+            "herb_kelpheart": 2,
+            "mob_ambergris": 1,
+            "vial_crystal": 1
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_flask_darklight"
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_brew_tonic_ambergris": {
+          "name": "Ambergris Tonic",
+          "inputs": {
+            "mob_ambergris": 1,
+            "herb_sunweed": 2,
+            "vial_crystal": 1
+          },
+          "skill_required": 318,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_tonic_ambergris"
+          },
+          "skill_range": [
+            318,
+            323,
+            328,
+            333
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     },
@@ -46605,6 +46752,116 @@
           ],
           "source": "vendor",
           "faction": "unbroken_horn"
+        },
+        "sea_cook_sunweed_tea": {
+          "name": "Sunweed Tea",
+          "inputs": {
+            "herb_sunweed": 2,
+            "salt": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_drink_sunweed_tea",
+            "count": 2
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_cook_coral_trout": {
+          "name": "Grilled Coral Trout",
+          "inputs": {
+            "fish_coral_trout": 2,
+            "salt": 1
+          },
+          "skill_required": 305,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_meal_coral_trout",
+            "count": 2
+          },
+          "skill_range": [
+            305,
+            310,
+            315,
+            320
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_cook_trevally_steak": {
+          "name": "Trevally Steak",
+          "inputs": {
+            "fish_giant_trevally": 2,
+            "cook_spice": 1
+          },
+          "skill_required": 315,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_meal_trevally_steak",
+            "count": 2
+          },
+          "skill_range": [
+            315,
+            320,
+            325,
+            330
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_cook_lanternfish_chowder": {
+          "name": "Lanternfish Chowder",
+          "inputs": {
+            "fish_abyssal_lanternfish": 2,
+            "herb_kelpheart": 1,
+            "cook_water": 1
+          },
+          "skill_required": 320,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_meal_lanternfish_chowder",
+            "count": 2
+          },
+          "skill_range": [
+            320,
+            325,
+            330,
+            335
+          ],
+          "source": "trainer",
+          "sea": true
+        },
+        "sea_cook_deepcaller_feast": {
+          "name": "Deepcaller's Feast",
+          "inputs": {
+            "fish_coral_trout": 3,
+            "fish_giant_trevally": 2,
+            "fish_abyssal_lanternfish": 2,
+            "herb_sunweed": 2,
+            "mob_ambergris": 1,
+            "cook_spice": 2
+          },
+          "skill_required": 322,
+          "output": {
+            "kind": "consumable",
+            "consumable_id": "sea_feast_deepcaller",
+            "count": 5
+          },
+          "skill_range": [
+            322,
+            327,
+            332,
+            337
+          ],
+          "source": "trainer",
+          "sea": true
         }
       }
     }

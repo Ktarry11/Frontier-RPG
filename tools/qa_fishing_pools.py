@@ -37,7 +37,7 @@ def main():
     pygame.display.set_mode((64, 64))
     from slice_fishing_pools import NAMES, OUT
     from world import fishing_pools as FP
-    from world.gathering_manager import GatheringNodeManager, WATER_TILES
+    from world.gathering_manager import GatheringNodeManager, WATER_TILES, is_water
     from world.zone_manager import ZoneManager
 
     bad = []
@@ -84,7 +84,7 @@ def main():
                 continue
             wx, wy = n.pool_tile
             straight = (wx == n.x or wy == n.y) and 1 <= abs(wx - n.x) + abs(wy - n.y) <= gm.POOL_MAX_OUT
-            if zone.base_layer[wy][wx] not in WATER_TILES or not straight:
+            if not is_water(zone, wx, wy) or not straight:           # a sea map's open blue counts
                 bad.append(f"{name}: pool for {(n.x, n.y)} drawn at {(wx, wy)}, which is not water beside it")
             # you can cast from the bank tile, and from a step either side of it
             for sx, sy in ((n.x, n.y), (n.x + 1, n.y), (n.x - 1, n.y), (n.x, n.y + 1)):

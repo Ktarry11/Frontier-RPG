@@ -19325,6 +19325,57 @@
       "sell_price": 2400,
       "icon_id": "enchant_scroll_gloves_agi_greater",
       "description": "A scroll holding an enchantment for glovess. Read it onto gear with the Enchant button in your bags."
+    },
+    "fish_coral_trout": {
+      "name": "Coral Trout",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        302,
+        320,
+        335,
+        350
+      ],
+      "sell_price": 90,
+      "stack_limit": 20,
+      "icon_id": "coral_trout",
+      "description": "Orange-red with tiny blue spots, and the best eating on the reef.",
+      "sea": true
+    },
+    "fish_giant_trevally": {
+      "name": "Giant Trevally",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        315,
+        335,
+        350,
+        365
+      ],
+      "sell_price": 130,
+      "stack_limit": 20,
+      "icon_id": "giant_trevally",
+      "description": "A heavy silver hunter with a dark blue back. It fights the whole way up.",
+      "sea": true
+    },
+    "fish_abyssal_lanternfish": {
+      "name": "Abyssal Lanternfish",
+      "material_type": "fish",
+      "profession": "fishing",
+      "tier": "endgame",
+      "skill_range": [
+        325,
+        345,
+        360,
+        375
+      ],
+      "sell_price": 180,
+      "stack_limit": 20,
+      "icon_id": "abyssal_lanternfish",
+      "description": "A small dark fish with rows of blue lights along its side. They stay lit for hours.",
+      "sea": true
     }
   }
 }

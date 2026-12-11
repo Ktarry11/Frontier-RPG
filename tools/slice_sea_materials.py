@@ -32,8 +32,17 @@ M2 = (ROOT / "assets/source_art/sea/sea_materials_m2.png", 5, 3, [
 ])
 
 
+#: C1, the brewing and cooking (claude/underwater_consumables_art_prompts.md), into assets/icons/consumables/, each named
+#: for its consumable id (entities/consumable_icons.icon_for finds a file named after the consumable)
+C1 = (ROOT / "assets/source_art/sea/sea_consumables_c1.png", 4, 3, ["../icons/consumables/" + c for c in [
+    "sea_potion_sunweed", "sea_potion_kelpheart", "sea_elixir_tides", "sea_elixir_deep_sight",
+    "sea_flask_deep", "sea_flask_darklight", "sea_drink_sunweed_tea", "sea_tonic_ambergris",
+    "sea_meal_coral_trout", "sea_meal_trevally_steak", "sea_meal_lanternfish_chowder", "sea_feast_deepcaller",
+]])
+
+
 def main():
-    n = sum(slice_sheet(*s) for s in (M1, M2))
+    n = sum(slice_sheet(*s) for s in (M1, M2, C1))
     print(f"{n} sea material icons -> {GN}")
 
 

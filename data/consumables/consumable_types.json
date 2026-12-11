@@ -306,6 +306,21 @@
       "vendor_price": 9875,
       "sell_price": 900,
       "buff_category": null
+    },
+    {
+      "consumable_id": "sea_potion_sunweed",
+      "name": "Sunweed Healing Potion",
+      "consumable_type": "health_potion",
+      "description": "Golden as the shallows it came from, and it brings you back almost as fast as the Horn's.",
+      "effect_value": 1800,
+      "effect_duration": 0,
+      "level_multiplier": 2.2,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 800,
+      "buff_category": null
     }
   ],
   "mana_potions": [
@@ -614,6 +629,21 @@
       "stack_limit": 20,
       "vendor_price": 9875,
       "sell_price": 900,
+      "buff_category": null
+    },
+    {
+      "consumable_id": "sea_potion_kelpheart",
+      "name": "Kelpheart Mana Potion",
+      "consumable_type": "mana_potion",
+      "description": "A bead of kelpheart resin hangs in the middle and never sinks.",
+      "effect_value": 1800,
+      "effect_duration": 0,
+      "level_multiplier": 2.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 9875,
+      "sell_price": 800,
       "buff_category": null
     }
   ],
@@ -4212,6 +4242,105 @@
       "buff_category": "battle",
       "stat_bonuses": {
         "agility": 22
+      }
+    },
+    {
+      "consumable_id": "sea_elixir_tides",
+      "name": "Elixir of the Tides",
+      "consumable_type": "elixir",
+      "description": "+18 Strength and +18 Agility for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 240,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 18,
+        "agility": 18
+      }
+    },
+    {
+      "consumable_id": "sea_elixir_deep_sight",
+      "name": "Elixir of Deep Sight",
+      "consumable_type": "elixir",
+      "description": "+30 Spell Power and +10 Intellect for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 240,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "spell_power": 30,
+        "intellect": 10
+      }
+    },
+    {
+      "consumable_id": "sea_flask_deep",
+      "name": "Flask of the Deep",
+      "consumable_type": "elixir",
+      "description": "+50 Stamina and +18 Defense Rating for 30 minutes. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2200,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "stamina": 50,
+        "defense_rating": 18
+      }
+    },
+    {
+      "consumable_id": "sea_flask_darklight",
+      "name": "Flask of Darklight",
+      "consumable_type": "elixir",
+      "description": "+75 Spell Power and +75 Healing and +10 Intellect for 30 minutes. Flask (guardian).",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 39750,
+      "sell_price": 2200,
+      "buff_category": "guardian",
+      "stat_bonuses": {
+        "spell_power": 75,
+        "healing_power": 75,
+        "intellect": 10
+      }
+    },
+    {
+      "consumable_id": "sea_tonic_ambergris",
+      "name": "Ambergris Tonic",
+      "consumable_type": "elixir",
+      "description": "+12 to Strength, Agility, Intellect, Spirit and Stamina for 30 minutes. Battle elixir: one at a time.",
+      "effect_value": 0,
+      "effect_duration": 1800,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 5,
+      "stack_limit": 20,
+      "vendor_price": 13875,
+      "sell_price": 900,
+      "buff_category": "battle",
+      "stat_bonuses": {
+        "strength": 12,
+        "agility": 12,
+        "intellect": 12,
+        "spirit": 12,
+        "stamina": 12
       }
     }
   ],
@@ -9611,6 +9740,85 @@
         "strength": 22,
         "agility": 22
       }
+    },
+    {
+      "consumable_id": "sea_meal_coral_trout",
+      "name": "Grilled Coral Trout",
+      "consumable_type": "meal",
+      "description": "Charred on a leaf with a squeeze of lime, the way Pearlwatch does it. Restores health over 30 seconds while you rest, and leaves you well fed (+20 Stamina, +20 Spirit) for 30 minutes.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "stamina": 20,
+        "spirit": 20
+      }
+    },
+    {
+      "consumable_id": "sea_meal_trevally_steak",
+      "name": "Trevally Steak",
+      "consumable_type": "meal",
+      "description": "A thick seared steak off the reef's hardest fighter. Restores health over 30 seconds while you rest, and leaves you well fed (+20 Strength, +20 Agility) for 30 minutes.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 20,
+        "agility": 20
+      }
+    },
+    {
+      "consumable_id": "sea_meal_lanternfish_chowder",
+      "name": "Lanternfish Chowder",
+      "consumable_type": "meal",
+      "description": "The little fish keep glowing in the bowl, which puts some people off. Not divers. Restores health over 30 seconds while you rest, and leaves you well fed (+30 Spell Power, +12 Intellect) for 30 minutes.",
+      "effect_value": 2200,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "spell_power": 30,
+        "intellect": 12
+      }
+    },
+    {
+      "consumable_id": "sea_feast_deepcaller",
+      "name": "Deepcaller's Feast",
+      "consumable_type": "meal",
+      "description": "Enough for the whole bell: three kinds of fish, golden seaweed and ambergris butter. Restores health over 30 seconds while you rest, and leaves you well fed (+18 Strength, +18 Agility, +18 Intellect, +18 Spirit, +18 Stamina) for 30 minutes.",
+      "effect_value": 2600,
+      "effect_duration": 30,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 130,
+      "buff_category": "food",
+      "stat_bonuses": {
+        "strength": 18,
+        "agility": 18,
+        "intellect": 18,
+        "spirit": 18,
+        "stamina": 18
+      }
     }
   ],
   "lures": [
@@ -11313,6 +11521,25 @@
       "stat_bonuses": {
         "spirit": 16,
         "mp5": 6
+      }
+    },
+    {
+      "consumable_id": "sea_drink_sunweed_tea",
+      "name": "Sunweed Tea",
+      "consumable_type": "drink",
+      "description": "Golden and a little salty. Restores mana over 36 seconds while you rest, and leaves you refreshed (+14 Spirit, +5 Mana per turn) for 30 minutes. A drink's buff stacks with a meal's.",
+      "effect_value": 2400,
+      "effect_duration": 36,
+      "level_multiplier": 0.0,
+      "required_level": 60,
+      "cooldown_seconds": 2,
+      "stack_limit": 20,
+      "vendor_price": 0,
+      "sell_price": 120,
+      "buff_category": "drink",
+      "stat_bonuses": {
+        "spirit": 14,
+        "mp5": 5
       }
     }
   ],
