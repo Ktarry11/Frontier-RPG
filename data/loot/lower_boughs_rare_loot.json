@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 10
+        "stamina": 19,
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 25,
-        "hit_rating": 10
+        "dodge_rating": 10
       },
       "armor_type": "leather",
       "armor_value": 157,
       "stat_template": "agi_physical",
       "item_id": "lbi_sunscale_hide_vest",
-      "identity": "assassin"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Coiled Python Girdle",
@@ -89,17 +90,18 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "strength": 7
+        "stamina": 14,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 7
+        "defense_rating": 11
       },
       "armor_type": "plate",
       "armor_value": 261,
       "stat_template": "str_physical",
       "item_id": "lbi_goldtooths_knuckle_wraps",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Silverback Mantle",
@@ -273,17 +275,18 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 10
+        "stamina": 19,
+        "agility": 13
       },
       "secondary_stats": {
-        "attack_power": 25,
-        "hit_rating": 10
+        "dodge_rating": 10
       },
       "armor_type": "leather",
       "armor_value": 157,
       "stat_template": "agi_physical",
       "item_id": "lbi_climbers_hide_leggings",
-      "identity": "hunter_precise"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Bloodscalp Bone Bracers",

@@ -68,16 +68,17 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 9,
-        "stamina": 5
+        "stamina": 15
       },
       "secondary_stats": {
-        "attack_power": 23
+        "defense_rating": 10,
+        "dodge_rating": 7
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "kli_unrelieved_watch_band",
       "armor_value": null,
-      "identity": "agility"
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "The Keel-Heart": [
@@ -88,14 +89,16 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "intellect": 12,
-        "stamina": 12
+        "stamina": 15
       },
       "secondary_stats": {
-        "spell_power": 12
+        "defense_rating": 10,
+        "dodge_rating": 7
       },
-      "stat_template": "int_caster",
-      "item_id": "kli_keel_heart_crystal"
+      "stat_template": "str_physical",
+      "item_id": "kli_keel_heart_crystal",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Keel-Forged Chestguard",

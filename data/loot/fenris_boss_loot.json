@@ -8,16 +8,17 @@
       "rarity": "rare",
       "required_level": 21,
       "primary_stats": {
-        "strength": 5
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "crit_chance_physical": 5
+        "healing_power": 19
       },
       "armor_type": "leather",
       "armor_value": 78,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ironclaw of the Isle",
@@ -180,12 +181,17 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "stamina": 9,
-        "spirit": 9
+        "spirit": 4,
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 17
+      },
       "armor_type": "leather",
-      "armor_value": 69
+      "armor_value": 69,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Spectral Logbook Charm",
@@ -232,18 +238,19 @@
       "required_level": 22,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 10
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "hit_rating": 5,
-        "defense_rating": 5
+        "healing_power": 18
       },
       "weapon_damage_min": 48,
       "weapon_damage_max": 66,
       "attack_speed": 2.8,
       "armor_value": null,
-      "identity": "tank_weapon",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Packmaster's Studded Collar",
@@ -412,16 +419,17 @@
       "rarity": "rare",
       "required_level": 22,
       "primary_stats": {
-        "intellect": 3
+        "stamina": 7,
+        "agility": 5
       },
       "secondary_stats": {
-        "spell_power": 9,
-        "crit_chance_spell": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 56,
-      "identity": "caster_crit",
-      "stat_template": "int_caster"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Pendant of the Last Rite",
@@ -490,16 +498,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "strength": 5
+        "stamina": 11,
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "hit_rating": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 88,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Greaves of the Howling Dark",

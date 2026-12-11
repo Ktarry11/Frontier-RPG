@@ -86,17 +86,18 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "strength": 4
+        "stamina": 7,
+        "strength": 3
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "haste": 6
+        "defense_rating": 5
       },
       "armor_type": "plate",
       "armor_value": 125,
       "stat_template": "str_physical",
       "item_id": "cri_rim_chewed_greaves",
-      "identity": "strength_haste"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Ring of Grinding Teeth",

@@ -169,17 +169,18 @@
       "required_level": 42,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 8
+        "stamina": 10,
+        "strength": 4
       },
       "armor_value": 275,
       "block_value": 32,
       "stat_template": "str_physical",
       "item_id": "uld_ironayas_stair_key",
       "secondary_stats": {
-        "attack_power": 22,
-        "haste": 7
+        "block_value": 9
       },
-      "identity": "strength_haste"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Stone-Keeper's Girdle",
@@ -448,17 +449,18 @@
       "rarity": "rare",
       "required_level": 45,
       "primary_stats": {
-        "agility": 9,
-        "stamina": 6
+        "stamina": 13,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 19
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 109,
       "stat_template": "agi_physical",
       "item_id": "uld_khazmul_stoneguard_boots",
-      "identity": "agility"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Signet of the Other Record",

@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 15
+        "stamina": 25,
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 41,
-        "haste": 13
+        "defense_rating": 20
       },
       "armor_type": "plate",
       "armor_value": 448,
       "stat_template": "str_physical",
       "item_id": "plc_szaraks_carapace",
-      "identity": "strength_haste"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Burrowlord's Grips",
@@ -147,18 +148,18 @@
       "rarity": "rare",
       "required_level": 54,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 4
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "crit_chance_physical": 6
+        "defense_rating": 13
       },
       "armor_type": "plate",
       "armor_value": 310,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "plc_silk_bound_girdle",
-      "identity": "crusader_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     }
   ],
   "The Weeper": [
@@ -347,14 +348,18 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "agility": 24,
-        "stamina": 24
+        "stamina": 24,
+        "agility": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 12
+      },
       "armor_type": "leather",
       "armor_value": 196,
       "stat_template": "agi_physical",
-      "item_id": "plc_gravediggers_coat"
+      "item_id": "plc_gravediggers_coat",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Crypt-Key Girdle",
@@ -504,14 +509,18 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "spirit": 8,
+        "intellect": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34
+      },
       "armor_type": "leather",
       "armor_value": 153,
-      "stat_template": "agi_physical",
-      "item_id": "plc_miners_marrow_boots"
+      "stat_template": "spi_healer",
+      "item_id": "plc_miners_marrow_boots",
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Pit Boss's Bulwark",
@@ -591,14 +600,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "intellect": 10
+        "stamina": 17
       },
       "secondary_stats": {
-        "spell_power": 25,
-        "crit_chance_spell": 6
+        "defense_rating": 12,
+        "dodge_rating": 8
       },
-      "stat_template": "int_caster",
-      "item_id": "plc_bonecasters_band"
+      "stat_template": "str_physical",
+      "item_id": "plc_bonecasters_band",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ]
 }

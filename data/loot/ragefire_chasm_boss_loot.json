@@ -173,15 +173,18 @@
       "required_level": 16,
       "weapon_type": "dagger",
       "primary_stats": {
-        "intellect": 10
+        "agility": 4,
+        "stamina": 2
       },
       "secondary_stats": {
-        "spell_power": 3,
-        "haste": 5
+        "attack_power": 11
       },
       "weapon_damage_min": 39,
       "weapon_damage_max": 53,
-      "attack_speed": 1.6
+      "attack_speed": 1.6,
+      "identity": "agility",
+      "stat_template": "agi_physical",
+      "spread_role": "phys"
     }
   ],
   "Bazzalan": [
@@ -305,14 +308,17 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "stamina": 7,
-        "agility": 4
+        "spirit": 3,
+        "intellect": 3
       },
       "secondary_stats": {
-        "dodge_rating": 5
+        "healing_power": 14
       },
       "armor_type": "leather",
-      "armor_value": 55
+      "armor_value": 55,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sootblack Miner's Cap",
@@ -402,12 +408,17 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "agility": 5,
-        "spirit": 5
+        "stamina": 5
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
       "armor_type": "cloth",
-      "armor_value": 19
+      "armor_value": 19,
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Emberclaw Grips",
@@ -416,12 +427,17 @@
       "rarity": "rare",
       "required_level": 16,
       "primary_stats": {
-        "strength": 5,
-        "agility": 5
+        "spirit": 2,
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 10
+      },
       "armor_type": "leather",
-      "armor_value": 43
+      "armor_value": 43,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Salamander-Tooth Spear",

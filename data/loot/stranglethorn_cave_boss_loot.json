@@ -50,16 +50,17 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 5
+        "stamina": 11,
+        "agility": 7
       },
       "secondary_stats": {
-        "attack_power": 18
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 84,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Outflow Warden's Hauberk",
@@ -148,16 +149,17 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "strength": 11
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 26,
-        "haste": 9
+        "defense_rating": 13
       },
       "armor_type": "plate",
       "armor_value": 291,
-      "identity": "strength_haste",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Veilspeaker Zul'Rath": [
@@ -210,16 +212,17 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "intellect": 10
+        "intellect": 7,
+        "spirit": 6
       },
       "secondary_stats": {
-        "spell_power": 29,
-        "haste": 8
+        "healing_power": 31
       },
       "armor_type": "cloth",
       "armor_value": 65,
-      "identity": "haste_caster",
-      "stat_template": "int_caster"
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Shrinekeeper's Spaulders",
@@ -356,16 +359,17 @@
       "rarity": "rare",
       "required_level": 42,
       "primary_stats": {
-        "agility": 7
+        "stamina": 13,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 18,
-        "hit_rating": 7
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 102,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Sanctum Guard's Pauldrons",
@@ -412,16 +416,17 @@
       "rarity": "rare",
       "required_level": 42,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 7
+        "stamina": 15,
+        "agility": 10
       },
       "secondary_stats": {
-        "attack_power": 24
+        "dodge_rating": 8
       },
       "armor_type": "leather",
       "armor_value": 124,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Deep Hall Chain",

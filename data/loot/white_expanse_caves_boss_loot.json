@@ -8,13 +8,18 @@
       "rarity": "rare",
       "required_level": 4,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 1,
+        "spirit": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5
+      },
       "armor_type": "cloth",
       "armor_value": 9,
-      "stat_template": "int_caster",
-      "item_id": "wec_queens_shard_crown"
+      "stat_template": "spi_healer",
+      "item_id": "wec_queens_shard_crown",
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Brood-Chitin Hauberk",

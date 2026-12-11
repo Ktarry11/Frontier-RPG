@@ -110,18 +110,18 @@
       "rarity": "rare",
       "required_level": 32,
       "primary_stats": {
-        "strength": 7,
-        "intellect": 3
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 5
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 233,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "wetc_dig_foremans_helm",
-      "identity": "crusader_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Grisk's Powder-Burned Gloves",
@@ -170,17 +170,18 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "agility": 5
+        "stamina": 9,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "hit_rating": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 77,
       "stat_template": "agi_physical",
       "item_id": "wetc_lurker_hide_boots",
-      "identity": "hunter_precise"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Slime-Slick Leggings",
@@ -350,17 +351,18 @@
       "rarity": "rare",
       "required_level": 35,
       "primary_stats": {
-        "strength": 7
+        "stamina": 10,
+        "strength": 4
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "haste": 6
+        "defense_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 207,
       "stat_template": "str_physical",
       "item_id": "wetc_handlers_chain_girdle",
-      "identity": "strength_haste"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Grukhar's Whipcord Gloves",
@@ -412,17 +414,18 @@
       "rarity": "rare",
       "required_level": 35,
       "primary_stats": {
-        "strength": 6,
-        "intellect": 6
+        "stamina": 11,
+        "strength": 4
       },
       "secondary_stats": {
-        "attack_power": 14
+        "defense_rating": 8
       },
       "armor_type": "plate",
       "armor_value": 207,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "wetc_chainscale_bracers",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Drake-Fire Cowl",

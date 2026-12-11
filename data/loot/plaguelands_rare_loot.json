@@ -11,10 +11,11 @@
       "weapon_type": null,
       "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 16,
-        "strength": 16
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
+        "defense_rating": 14,
         "frost_resistance": 3
       },
       "armor_value": 366,
@@ -47,7 +48,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_cauldron_stained_gloves",
@@ -202,13 +205,14 @@
       "rarity": "rare",
       "armor_type": "cloth",
       "weapon_type": null,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 10,
-        "spirit": 7,
-        "intellect": 9
+        "stamina": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 8,
+        "dodge_rating": 6
+      },
       "armor_value": 56,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -239,7 +243,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_barn_loft_treads",
@@ -1231,13 +1237,13 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "strength": 16
+        "intellect": 7
       },
       "secondary_stats": {
-        "armor_penetration_pct": 15,
-        "attack_power": 15
+        "healing_power": 25,
+        "mp5": 1
       },
       "armor_value": 316,
       "weapon_damage_min": 0,
@@ -1269,7 +1275,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "pl_timberline_cowl",
@@ -1623,13 +1631,13 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "stamina": 12,
-        "intellect": 9
+        "stamina": 15,
+        "strength": 6
       },
       "secondary_stats": {
-        "healing_power": 15
+        "defense_rating": 12
       },
       "armor_value": 321,
       "weapon_damage_min": 0,
@@ -1661,7 +1669,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "item_id": "pl_pyrewatch_girdle",

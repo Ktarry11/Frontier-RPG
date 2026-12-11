@@ -23,14 +23,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "stamina": 5,
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 6
+        "dodge_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 38
+      "armor_value": 38,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Pack-Mother's Charm",
@@ -115,12 +118,17 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 7
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 12,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 118
+      "armor_value": 118,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Bloodhoof the Lamed": [
@@ -146,14 +154,17 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "agility": 3,
-        "intellect": 3
+        "stamina": 4,
+        "agility": 3
       },
       "secondary_stats": {
-        "attack_power": 4
+        "dodge_rating": 5
       },
       "armor_type": "leather",
-      "armor_value": 34
+      "armor_value": 34,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Hoofbeat Greaves",
@@ -191,13 +202,17 @@
       "required_level": 10,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 3,
-        "stamina": 5
+        "intellect": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 7
+      },
       "weapon_damage_min": 29,
       "weapon_damage_max": 40,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Sowbelly's Silk Shawl",
@@ -281,13 +296,17 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "intellect": 4
+        "intellect": 2,
+        "spirit": 1
       },
       "secondary_stats": {
-        "spell_power": 6
+        "healing_power": 8
       },
       "armor_type": "cloth",
-      "armor_value": 15
+      "armor_value": 15,
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Pearl of the Net-Cutter",

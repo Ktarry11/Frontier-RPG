@@ -508,14 +508,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "intellect": 18,
-        "spirit": 18
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 32,
+        "mp5": 2
+      },
       "armor_type": "mail",
       "armor_value": 231,
       "stat_template": "spi_healer",
-      "item_id": "azw_ward_bound_girdle"
+      "item_id": "azw_ward_bound_girdle",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "The Weeping Duchess": [

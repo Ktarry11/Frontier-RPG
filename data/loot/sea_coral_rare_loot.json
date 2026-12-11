@@ -26,14 +26,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 36,
-        "stamina": 36
+        "stamina": 36,
+        "agility": 24
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 18
+      },
       "armor_type": "leather",
       "armor_value": 296,
       "stat_template": "agi_physical",
-      "item_id": "coral_sharkskin_ledge_runners_vest"
+      "item_id": "coral_sharkskin_ledge_runners_vest",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Wall-Diver's Wrap",

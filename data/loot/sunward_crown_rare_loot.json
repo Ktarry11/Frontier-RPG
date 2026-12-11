@@ -162,17 +162,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "stamina": 18,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 27
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 346,
       "stat_template": "str_physical",
       "item_id": "sci_centurions_crested_helm",
-      "identity": "strength"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Line-Holder's Shield",
@@ -285,17 +286,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "agility": 7
+        "stamina": 14,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 19,
-        "crit_chance_physical": 7
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 118,
       "stat_template": "agi_physical",
       "item_id": "sci_riders_crystal_bracers",
-      "identity": "rogue_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Captain's Signet",
@@ -324,17 +326,18 @@
       "rarity": "rare",
       "required_level": 49,
       "primary_stats": {
-        "strength": 10
+        "stamina": 15,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 24,
-        "haste": 8
+        "defense_rating": 12
       },
       "armor_type": "plate",
       "armor_value": 283,
       "stat_template": "str_physical",
       "item_id": "sci_seal_wardens_girdle",
-      "identity": "strength_haste"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Kharad Runestone",

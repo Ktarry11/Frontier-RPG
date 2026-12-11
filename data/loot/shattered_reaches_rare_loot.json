@@ -25,14 +25,18 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "strength": 3,
-        "stamina": 3
+        "stamina": 3,
+        "strength": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5
+      },
       "armor_type": "plate",
       "armor_value": 59,
       "stat_template": "str_physical",
-      "item_id": "sri_mortar_caked_gauntlets"
+      "item_id": "sri_mortar_caked_gauntlets",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Keystone Pendant",
@@ -123,14 +127,18 @@
       "rarity": "rare",
       "required_level": 9,
       "primary_stats": {
-        "agility": 5,
-        "spirit": 5
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 9,
+        "mp5": 1
+      },
       "armor_type": "mail",
       "armor_value": 63,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "sri_shriek_scarred_hauberk"
+      "stat_template": "spi_healer",
+      "item_id": "sri_shriek_scarred_hauberk",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "The Sundered Warden": [
@@ -174,14 +182,18 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "intellect": 4,
-        "stamina": 5
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 8,
+        "mp5": 1
+      },
       "armor_type": "mail",
       "armor_value": 57,
-      "stat_template": "str_int_hybrid",
-      "item_id": "sri_pylon_light_circlet"
+      "stat_template": "spi_healer",
+      "item_id": "sri_pylon_light_circlet",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Rune-Etched Bracers",
@@ -207,14 +219,18 @@
       "rarity": "rare",
       "required_level": 11,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 4
+        "stamina": 4,
+        "agility": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
       "armor_value": 31,
       "stat_template": "agi_physical",
-      "item_id": "sri_chain_link_cord"
+      "item_id": "sri_chain_link_cord",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Snapped Link Ring",

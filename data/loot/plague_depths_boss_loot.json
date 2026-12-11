@@ -47,16 +47,17 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "agility": 5
+        "stamina": 10,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "crit_chance_physical": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 77,
-      "identity": "hunter_crit",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Wand of Slow Rot",
@@ -316,16 +317,17 @@
       "rarity": "rare",
       "required_level": 33,
       "primary_stats": {
-        "stamina": 13,
-        "strength": 6
+        "intellect": 6
       },
       "secondary_stats": {
-        "defense_rating": 10
+        "healing_power": 22,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 239,
-      "identity": "tank",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Gut-Ward Buckler",

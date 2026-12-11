@@ -197,6 +197,9 @@ def main():
     # The sea's playability pass: quest floors, boards, weeklies, sets and patterns (tools/qa_sea_playability.py)
     from qa_sea_playability import findings as seaplay_findings
     bad += [f"sea playability: {x}" for x in seaplay_findings()]
+    # Every boss's drops spread across the roles (tools/qa_boss_loot_spread.py; Kyle: "dont pigeon hole people")
+    from qa_boss_loot_spread import findings as spread_findings
+    bad += [f"boss loot spread: {x}" for x in spread_findings()]
     # Party feasts (tools/qa_party_feasts.py)
     from qa_party_feasts import findings as feast_findings
     bad += [f"party feasts: {x}" for x in feast_findings()]

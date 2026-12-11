@@ -116,16 +116,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 3
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 10,
-        "hit_rating": 5
+        "healing_power": 14,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 98,
-      "identity": "physical",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Elder's Spore Pendant",
@@ -134,12 +135,14 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 7,
-        "spirit": 7
+        "intellect": 5
       },
       "secondary_stats": {
-        "haste": 5
-      }
+        "spell_power": 12
+      },
+      "identity": "caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     }
   ]
 }

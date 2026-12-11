@@ -207,17 +207,18 @@
       "rarity": "rare",
       "required_level": 47,
       "primary_stats": {
-        "agility": 9,
-        "stamina": 5
+        "stamina": 14,
+        "agility": 10
       },
       "secondary_stats": {
-        "attack_power": 23
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 113,
       "stat_template": "agi_physical",
       "item_id": "sgc_slave_drivers_grips",
-      "identity": "agility"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Last Link Signet",
@@ -247,17 +248,18 @@
       "rarity": "rare",
       "required_level": 50,
       "primary_stats": {
-        "strength": 8,
-        "intellect": 8
+        "stamina": 16,
+        "strength": 6
       },
       "secondary_stats": {
-        "attack_power": 22
+        "defense_rating": 12
       },
       "armor_type": "plate",
       "armor_value": 289,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "sgc_emberwyrm_scale_bracers",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Wyrm-Tube Cowl",

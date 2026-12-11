@@ -8,14 +8,18 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "strength": 6,
-        "stamina": 6
+        "stamina": 6,
+        "strength": 3
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5
+      },
       "armor_type": "plate",
       "armor_value": 118,
       "stat_template": "str_physical",
-      "item_id": "gci_barkjaws_grove_shell"
+      "item_id": "gci_barkjaws_grove_shell",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Mandible Cleaver",
@@ -109,11 +113,16 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "agility": 6
+        "stamina": 4
       },
-      "secondary_stats": {},
-      "stat_template": "agi_physical",
-      "item_id": "gci_golden_fang_necklace"
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
+      "stat_template": "str_physical",
+      "item_id": "gci_golden_fang_necklace",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Sap-Stiffened Gloves",
@@ -139,14 +148,18 @@
       "rarity": "rare",
       "required_level": 14,
       "primary_stats": {
-        "intellect": 6,
-        "spirit": 6
+        "intellect": 3,
+        "spirit": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 11
+      },
       "armor_type": "cloth",
       "armor_value": 23,
       "stat_template": "spi_healer",
-      "item_id": "gci_crown_of_gold_blossoms"
+      "item_id": "gci_crown_of_gold_blossoms",
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Queen's Thorned Lash",

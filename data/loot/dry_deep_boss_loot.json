@@ -796,10 +796,12 @@
       "weapon_type": null,
       "stat_template": "spi_healer",
       "primary_stats": {
-        "stamina": 20,
-        "spirit": 16
+        "intellect": 8,
+        "spirit": 6
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34
+      },
       "armor_value": 82,
       "weapon_damage_min": 0,
       "weapon_damage_max": 0,
@@ -830,7 +832,9 @@
       "recipe_id": null,
       "recipe_profession": null,
       "proc": null,
-      "power_scale": 3
+      "power_scale": 3,
+      "identity": "high_healer",
+      "spread_role": "heal"
     },
     {
       "item_id": "dd_crawlerhide_cowl",

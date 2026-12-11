@@ -260,17 +260,18 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "strength": 10
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 27,
-        "haste": 9
+        "healing_power": 28,
+        "mp5": 2
       },
       "armor_type": "plate",
       "armor_value": 294,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "cei_citadel_stone_treads",
-      "identity": "strength_haste"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Bell-Bronze Hauberk",
@@ -439,17 +440,18 @@
       "rarity": "rare",
       "required_level": 51,
       "primary_stats": {
-        "agility": 10,
-        "intellect": 8
+        "intellect": 9
       },
       "secondary_stats": {
-        "attack_power": 29
+        "healing_power": 32,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 239,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "spi_healer",
       "item_id": "cei_perch_watch_spaulders",
-      "identity": "hunter"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Vesk's Crystal Longbow",

@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "stamina": 9
+        "spirit": 10,
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 37,
-        "hit_rating": 9
+        "healing_power": 43
       },
       "armor_type": "leather",
       "armor_value": 193,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "cit_intake_wardens_coat",
-      "identity": "physical"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Rod of the South Gate",
@@ -89,18 +90,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 4
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 21,
-        "crit_chance_physical": 6
+        "defense_rating": 13
       },
       "armor_type": "plate",
       "armor_value": 321,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "cit_slagborn_greaves",
-      "identity": "crusader_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Cooling Crust Girdle",
@@ -447,14 +448,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "agility": 18,
-        "stamina": 18
+        "stamina": 18,
+        "agility": 12
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 9
+      },
       "armor_type": "leather",
       "armor_value": 144,
       "stat_template": "agi_physical",
-      "item_id": "cit_gantry_chiefs_hover_boots"
+      "item_id": "cit_gantry_chiefs_hover_boots",
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Bomb-Crystal Launcher",
@@ -823,14 +828,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 19,
-        "spirit": 19
+        "intellect": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 34,
+        "mp5": 2
+      },
       "armor_type": "mail",
       "armor_value": 259,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cit_lancer_commanders_spurs"
+      "stat_template": "spi_healer",
+      "item_id": "cit_lancer_commanders_spurs",
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Crystal Wing Cloak",
@@ -1068,14 +1077,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 28,
-        "agility": 28
+        "stamina": 28,
+        "agility": 19
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 14
+      },
       "armor_type": "leather",
       "armor_value": 234,
       "stat_template": "agi_physical",
-      "item_id": "cit_interrogators_leggings"
+      "item_id": "cit_interrogators_leggings",
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "The Aegis Engine": [
@@ -1086,12 +1099,16 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 17,
-        "stamina": 17
+        "stamina": 18
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
       "stat_template": "str_physical",
-      "item_id": "cit_aegis_core_pendant"
+      "item_id": "cit_aegis_core_pendant",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Dome-Projector Pauldrons",
@@ -1230,14 +1247,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "strength": 19,
-        "stamina": 19
+        "stamina": 20,
+        "strength": 8
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 16
+      },
       "armor_type": "plate",
       "armor_value": 389,
       "stat_template": "str_physical",
-      "item_id": "cit_corvos_bulwark_belt"
+      "item_id": "cit_corvos_bulwark_belt",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Honour Guard's Greatblade",
@@ -1266,14 +1287,18 @@
       "rarity": "rare",
       "required_level": 60,
       "primary_stats": {
-        "agility": 23,
-        "spirit": 23
+        "intellect": 14
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "spell_power": 38,
+        "crit_chance_spell": 7
+      },
       "armor_type": "mail",
       "armor_value": 317,
-      "stat_template": "agi_int_hybrid",
-      "item_id": "cit_exarchs_guard_mantle"
+      "stat_template": "int_caster",
+      "item_id": "cit_exarchs_guard_mantle",
+      "identity": "mail_caster",
+      "spread_role": "cast"
     },
     {
       "name": "Band of the Sworn Guard",

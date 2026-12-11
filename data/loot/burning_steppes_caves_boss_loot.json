@@ -188,17 +188,18 @@
       "rarity": "rare",
       "required_level": 53,
       "primary_stats": {
-        "agility": 12
+        "stamina": 23,
+        "agility": 15
       },
       "secondary_stats": {
-        "attack_power": 30,
-        "hit_rating": 12
+        "dodge_rating": 11
       },
       "armor_type": "leather",
       "armor_value": 183,
       "stat_template": "agi_physical",
       "item_id": "bsc_dreadmaul_warlords_jerkin",
-      "identity": "assassin"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Spiral-Deep Leggings",
@@ -345,17 +346,18 @@
       "rarity": "rare",
       "required_level": 55,
       "primary_stats": {
-        "strength": 9,
-        "intellect": 9
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 24
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 316,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "bsc_stampede_greaves",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Buried Rider's Mantle",
@@ -487,14 +489,18 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 20,
-        "stamina": 20
+        "stamina": 21,
+        "strength": 9
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 17
+      },
       "armor_type": "plate",
       "armor_value": 423,
       "stat_template": "str_physical",
-      "item_id": "bsc_scaldmaw_scale_spaulders"
+      "item_id": "bsc_scaldmaw_scale_spaulders",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Clutchkeeper's Wraps",
@@ -607,12 +613,16 @@
       "rarity": "rare",
       "required_level": 58,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 15
+        "stamina": 16
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 11,
+        "dodge_rating": 7
+      },
       "stat_template": "str_physical",
-      "item_id": "bsc_buffeting_wind_cloak"
+      "item_id": "bsc_buffeting_wind_cloak",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Vaelathra, Brood of the Scorch": [
@@ -675,12 +685,16 @@
       "rarity": "rare",
       "required_level": 59,
       "primary_stats": {
-        "intellect": 17,
-        "spirit": 17
+        "stamina": 18
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "bsc_heart_of_the_scorch"
+      "secondary_stats": {
+        "defense_rating": 12,
+        "dodge_rating": 8
+      },
+      "stat_template": "str_physical",
+      "item_id": "bsc_heart_of_the_scorch",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ]
 }

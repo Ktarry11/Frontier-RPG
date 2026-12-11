@@ -30,17 +30,18 @@
       "rarity": "rare",
       "required_level": 30,
       "primary_stats": {
-        "agility": 7
+        "stamina": 14,
+        "agility": 9
       },
       "secondary_stats": {
-        "attack_power": 19,
-        "crit_chance_physical": 7
+        "dodge_rating": 7
       },
       "armor_type": "leather",
       "armor_value": 108,
       "stat_template": "agi_physical",
       "item_id": "sm_questioners_apron",
-      "identity": "rogue_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Cell-Keeper's Ring",
@@ -91,17 +92,18 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 6
+        "stamina": 11,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "hit_rating": 6
+        "defense_rating": 9
       },
       "armor_type": "plate",
       "armor_value": 185,
       "stat_template": "str_physical",
       "item_id": "sm_grave_iron_gauntlets",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Bonelinked Belt",
@@ -110,17 +112,18 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "agility": 5
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "hit_rating": 5
+        "healing_power": 17,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 123,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "sm_bonelinked_belt",
-      "identity": "assassin"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "Azshir the Sleepless": [
@@ -131,17 +134,18 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "intellect": 5,
-        "stamina": 5
+        "stamina": 9
       },
       "secondary_stats": {
-        "spell_power": 11
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_type": "cloth",
       "armor_value": 34,
-      "stat_template": "int_caster",
+      "stat_template": "str_physical",
       "item_id": "sm_sleepless_shroud",
-      "identity": "sturdy_caster"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Grave-Grasp Handwraps",
@@ -212,17 +216,18 @@
       "rarity": "rare",
       "required_level": 31,
       "primary_stats": {
-        "strength": 6
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "hit_rating": 6
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 226,
       "stat_template": "str_physical",
       "item_id": "sm_tomb_rusted_pauldrons",
-      "identity": "strength_hit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Last Vigil Bracers",
@@ -398,17 +403,18 @@
       "rarity": "rare",
       "required_level": 34,
       "primary_stats": {
-        "agility": 8
+        "spirit": 6,
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 19,
-        "hit_rating": 8
+        "healing_power": 28
       },
       "armor_type": "leather",
       "armor_value": 121,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "sm_kennelmasters_jerkin",
-      "identity": "assassin"
+      "identity": "healer",
+      "spread_role": "heal"
     },
     {
       "name": "Leash-Hand Gauntlets",
@@ -439,16 +445,16 @@
       "required_level": 35,
       "weapon_type": "tome",
       "primary_stats": {
-        "spirit": 7,
-        "intellect": 7
+        "intellect": 9
       },
       "secondary_stats": {
-        "healing_power": 18
+        "spell_power": 20
       },
-      "stat_template": "spi_healer",
+      "stat_template": "int_caster",
       "item_id": "sm_the_archivists_ledger",
       "armor_value": null,
-      "identity": "spirit_healer"
+      "identity": "caster",
+      "spread_role": "cast"
     },
     {
       "name": "Hood of the Closed Stacks",
@@ -656,17 +662,18 @@
       "rarity": "rare",
       "required_level": 36,
       "primary_stats": {
-        "strength": 10
+        "intellect": 8
       },
       "secondary_stats": {
-        "attack_power": 27,
-        "haste": 9
+        "healing_power": 28,
+        "mp5": 2
       },
       "armor_type": "plate",
       "armor_value": 307,
-      "stat_template": "str_physical",
+      "stat_template": "spi_healer",
       "item_id": "sm_parade_ground_greaves",
-      "identity": "strength_haste"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "The Sergeant's Whistle",
@@ -710,17 +717,18 @@
       "required_level": 37,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 7
+        "stamina": 9,
+        "strength": 3
       },
       "armor_value": 244,
       "block_value": 28,
       "stat_template": "str_physical",
       "item_id": "sm_quartermasters_tower_shield",
       "secondary_stats": {
-        "attack_power": 20,
-        "haste": 6
+        "block_value": 8
       },
-      "identity": "strength_haste"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Inventory-Keeper's Gauntlets",
@@ -729,17 +737,18 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "strength": 6,
-        "intellect": 6
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 17
+        "healing_power": 20,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 218,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "spi_healer",
       "item_id": "sm_inventory_keepers_gauntlets",
-      "identity": "crusader"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Armoury Chain Coif",
@@ -791,17 +800,18 @@
       "rarity": "rare",
       "required_level": 37,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 26
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 315,
       "stat_template": "str_physical",
       "item_id": "sm_forge_apron_chestguard",
-      "identity": "strength"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Quenching Gloves",
@@ -853,17 +863,18 @@
       "rarity": "rare",
       "required_level": 38,
       "primary_stats": {
-        "agility": 8
+        "stamina": 17,
+        "agility": 11
       },
       "secondary_stats": {
-        "attack_power": 23,
-        "crit_chance_physical": 8
+        "dodge_rating": 8
       },
       "armor_type": "leather",
       "armor_value": 134,
       "stat_template": "agi_physical",
       "item_id": "sm_duellists_leggings",
-      "identity": "rogue_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Pike's Parrying Bracers",
@@ -872,17 +883,18 @@
       "rarity": "rare",
       "required_level": 38,
       "primary_stats": {
-        "agility": 6,
-        "intellect": 5
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 19
+        "healing_power": 21,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 149,
-      "stat_template": "agi_int_hybrid",
+      "stat_template": "spi_healer",
       "item_id": "sm_pikes_parrying_bracers",
-      "identity": "hunter"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     }
   ],
   "Herod": [
@@ -933,16 +945,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "agility": 7,
-        "stamina": 4
+        "stamina": 12
       },
       "secondary_stats": {
-        "attack_power": 18
+        "defense_rating": 8,
+        "dodge_rating": 5
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "sm_band_of_the_champions_hall",
       "armor_value": null,
-      "identity": "agility"
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Brother Garrick Thorne": [
@@ -975,17 +988,18 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "spirit": 10,
-        "intellect": 10
+        "stamina": 17,
+        "agility": 12
       },
       "secondary_stats": {
-        "healing_power": 27
+        "dodge_rating": 9
       },
       "armor_type": "leather",
       "armor_value": 137,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "item_id": "sm_thorn_woven_vest",
-      "identity": "spirit_healer"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Signet of the Chapel Gardens",
@@ -1015,17 +1029,18 @@
       "required_level": 40,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 8
+        "stamina": 9,
+        "strength": 3
       },
       "armor_value": 263,
       "block_value": 30,
       "stat_template": "str_physical",
       "item_id": "sm_chapel_guards_kite_shield",
       "secondary_stats": {
-        "attack_power": 21,
-        "haste": 7
+        "block_value": 8
       },
-      "identity": "strength_haste"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     },
     {
       "name": "Captain's Plate Greaves",
@@ -1074,17 +1089,18 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "agility": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "crit_chance_physical": 6
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 97,
       "stat_template": "agi_physical",
       "item_id": "sm_cell_wardens_wristguards",
-      "identity": "hunter_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Unburied Girdle",
@@ -1093,18 +1109,18 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 7,
-        "intellect": 3
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "crit_chance_physical": 5
+        "healing_power": 23,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 234,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "spi_healer",
       "item_id": "sm_unburied_girdle",
-      "identity": "crusader_crit"
+      "identity": "plate_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Inquisitor's Grave-Cloak",
@@ -1175,17 +1191,18 @@
       "rarity": "rare",
       "required_level": 41,
       "primary_stats": {
-        "spirit": 5,
-        "intellect": 4
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "healing_power": 23
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 99,
-      "stat_template": "spi_healer",
+      "stat_template": "agi_physical",
       "item_id": "sm_pew_worn_boots",
-      "identity": "healer"
+      "identity": "bear",
+      "spread_role": "tank"
     }
   ],
   "High Inquisitor Whitemane": [
@@ -1280,17 +1297,18 @@
       "rarity": "rare",
       "required_level": 42,
       "primary_stats": {
-        "strength": 10,
-        "stamina": 6
+        "stamina": 17,
+        "strength": 7
       },
       "secondary_stats": {
-        "attack_power": 26
+        "defense_rating": 14
       },
       "armor_type": "plate",
       "armor_value": 299,
       "stat_template": "str_physical",
       "item_id": "sm_crimson_commanders_pauldrons",
-      "identity": "strength"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Chancel-Guard Leggings",

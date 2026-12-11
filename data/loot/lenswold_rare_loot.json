@@ -209,17 +209,18 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
+        "stamina": 7,
         "strength": 3
       },
       "secondary_stats": {
-        "attack_power": 6,
-        "crit_chance_physical": 5
+        "defense_rating": 6
       },
       "armor_type": "plate",
       "armor_value": 119,
       "stat_template": "str_physical",
       "item_id": "lzi_hollow_chitin_boots",
-      "identity": "strength_crit"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Crystal-Grit Ring",
@@ -247,15 +248,17 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "strength": 3
+        "stamina": 6
       },
       "secondary_stats": {
-        "attack_power": 11
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "lzi_daces_requisition_seal",
       "armor_value": null,
-      "identity": "crusader_crit"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Confiscated Scholar's Staff",

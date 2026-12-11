@@ -238,20 +238,21 @@
       "rarity": "rare",
       "armor_type": "plate",
       "weapon_type": null,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "primary_stats": {
-        "strength": 14,
-        "intellect": 14
+        "stamina": 26,
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 36
+        "defense_rating": 21
       },
       "armor_value": 464,
       "required_level": 60,
       "sell_price": 11424,
-      "identity": "crusader",
+      "identity": "tank",
       "icon_id": "gear_inv_bracer_08",
-      "item_id": "searare_widows_brass_bracers"
+      "item_id": "searare_widows_brass_bracers",
+      "spread_role": "tank"
     },
     {
       "name": "Hold-Dweller's Hood",
@@ -891,18 +892,19 @@
       "weapon_type": null,
       "stat_template": "agi_physical",
       "primary_stats": {
-        "agility": 17
+        "stamina": 35,
+        "agility": 23
       },
       "secondary_stats": {
-        "attack_power": 47,
-        "crit_chance_physical": 17
+        "dodge_rating": 18
       },
       "armor_value": 279,
       "required_level": 60,
       "sell_price": 22849,
-      "identity": "rogue_crit",
+      "identity": "bear",
       "icon_id": "gear_inv_chest_leather_08",
-      "item_id": "searare_grotto_jerkin"
+      "item_id": "searare_grotto_jerkin",
+      "spread_role": "tank"
     },
     {
       "name": "Court Huntress's Cloak",
@@ -2002,20 +2004,21 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 24,
-        "stamina": 14
+        "spirit": 17,
+        "intellect": 14
       },
       "secondary_stats": {
-        "attack_power": 64
+        "healing_power": 75
       },
       "armor_value": 313,
       "required_level": 60,
       "sell_price": 24327,
-      "identity": "agility",
+      "identity": "healer",
       "icon_id": "gear_inv_chest_leather_10",
-      "item_id": "searare_captains_drowned_greatcoat"
+      "item_id": "searare_captains_drowned_greatcoat",
+      "spread_role": "heal"
     },
     {
       "name": "Sinkhole Plate Boots",

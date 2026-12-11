@@ -64,16 +64,17 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "agility": 4,
-        "stamina": 3
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 14
+        "healing_power": 16
       },
       "armor_type": "leather",
       "armor_value": 61,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Old Icehide": [
@@ -144,10 +145,15 @@
       "rarity": "rare",
       "required_level": 24,
       "primary_stats": {
-        "stamina": 7,
-        "spirit": 7
+        "spirit": 3,
+        "intellect": 2
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "healing_power": 13
+      },
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     }
   ],
   "Bloodtide Harpooner": [
@@ -179,16 +185,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 19
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 91,
-      "identity": "feral",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Daggerspine Siren's Sash",
@@ -255,11 +262,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "spirit": 19
+        "intellect": 5,
+        "spirit": 4
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 23
+      },
       "armor_type": "cloth",
-      "armor_value": 47
+      "armor_value": 47,
+      "identity": "high_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Press-Gang Shackles",
@@ -286,15 +299,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "strength": 3
+        "stamina": 8
       },
       "secondary_stats": {
-        "attack_power": 10,
-        "hit_rating": 5
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_value": null,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "The Tidewrack": [
@@ -480,15 +494,16 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "intellect": 3
+        "stamina": 8
       },
       "secondary_stats": {
-        "spell_power": 10,
-        "crit_chance_spell": 5
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
       "armor_value": null,
-      "identity": "caster_crit",
-      "stat_template": "int_caster"
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Vein-Chaser's Lamp",
@@ -684,16 +699,17 @@
       "rarity": "rare",
       "required_level": 25,
       "primary_stats": {
-        "strength": 5
+        "stamina": 10,
+        "agility": 6
       },
       "secondary_stats": {
-        "attack_power": 13,
-        "hit_rating": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 77,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Bone-Fetish Totem",
@@ -762,16 +778,17 @@
       "rarity": "rare",
       "required_level": 26,
       "primary_stats": {
-        "agility": 6
+        "stamina": 12,
+        "agility": 8
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 6
+        "dodge_rating": 6
       },
       "armor_type": "leather",
       "armor_value": 95,
-      "identity": "rogue_crit",
-      "stat_template": "agi_physical"
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Stolen Dalaran Seal",
@@ -837,16 +854,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 4
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 20
+        "healing_power": 22,
+        "mp5": 1
       },
       "armor_type": "plate",
       "armor_value": 236,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Keep-Warden's Gorget",
@@ -912,16 +930,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 4
+        "spirit": 4,
+        "intellect": 3
       },
       "secondary_stats": {
-        "attack_power": 11,
-        "crit_chance_physical": 5
+        "healing_power": 17
       },
       "armor_type": "leather",
       "armor_value": 68,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Thick-Skull Helm",
@@ -978,18 +997,19 @@
       "required_level": 27,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 5
+        "spirit": 4,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 15,
-        "hit_rating": 5
+        "healing_power": 20
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
       "attack_speed": 2.4,
       "armor_value": null,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ironbeard's Garrison Plate",
@@ -1140,16 +1160,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 6
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 18,
-        "crit_chance_physical": 6
+        "healing_power": 23,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 157,
-      "identity": "rogue_crit",
-      "stat_template": "agi_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Marksman's Eye Glass",
@@ -1158,10 +1179,15 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "agility": 8,
-        "stamina": 8
+        "stamina": 9
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "defense_rating": 6,
+        "dodge_rating": 5
+      },
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Barracks Drill Belt",
@@ -1191,18 +1217,19 @@
       "required_level": 27,
       "weapon_type": "mace_1h",
       "primary_stats": {
+        "spirit": 4,
         "intellect": 3
       },
       "secondary_stats": {
-        "spell_power": 14,
-        "spell_hit_rating": 6
+        "healing_power": 19
       },
       "weapon_damage_min": 56,
       "weapon_damage_max": 77,
       "attack_speed": 2.4,
       "armor_value": null,
-      "identity": "precise_caster",
-      "stat_template": "int_caster"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Shrine-Keeper's Vestments",
@@ -1281,16 +1308,17 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "strength": 6
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 6
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 244,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Crypt-Warden's Crown",
@@ -1357,16 +1385,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 7,
-        "stamina": 5
+        "stamina": 13,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 19
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 236,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Sergeant's Whistle",
@@ -1427,16 +1456,17 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "agility": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 18,
-        "hit_rating": 6
+        "healing_power": 24
       },
       "armor_type": "leather",
       "armor_value": 101,
-      "identity": "assassin",
-      "stat_template": "agi_physical"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Sable's Houndhorn",
@@ -1477,18 +1507,19 @@
       "required_level": 28,
       "weapon_type": "staff",
       "primary_stats": {
-        "intellect": 9
+        "spirit": 10,
+        "intellect": 8
       },
       "secondary_stats": {
-        "spell_power": 34,
-        "crit_chance_spell": 14
+        "healing_power": 45
       },
       "weapon_damage_min": 32,
       "weapon_damage_max": 43,
       "attack_speed": 3.1,
       "armor_value": null,
-      "identity": "caster_crit",
-      "stat_template": "int_caster"
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Syndicate Magister's Robes",
@@ -1515,15 +1546,16 @@
       "rarity": "rare",
       "required_level": 28,
       "primary_stats": {
-        "intellect": 5
+        "stamina": 9
       },
       "secondary_stats": {
-        "spell_power": 14,
-        "haste": 6
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_value": null,
-      "identity": "haste_caster",
-      "stat_template": "int_caster"
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Yvaine's Ledger Clasp",
@@ -1592,15 +1624,16 @@
       "rarity": "rare",
       "required_level": 29,
       "primary_stats": {
-        "strength": 5,
-        "stamina": 3
+        "stamina": 9
       },
       "secondary_stats": {
-        "attack_power": 13
+        "defense_rating": 6,
+        "dodge_rating": 5
       },
       "armor_value": null,
-      "identity": "strength",
-      "stat_template": "str_physical"
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Baron Aliden Perenolde": [
@@ -1729,16 +1762,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 6
+        "intellect": 6
       },
       "secondary_stats": {
-        "attack_power": 17,
-        "hit_rating": 6
+        "healing_power": 22,
+        "mp5": 1
       },
       "armor_type": "mail",
       "armor_value": 157,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "tide_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Thoradin Wall-Crossbow",

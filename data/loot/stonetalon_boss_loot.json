@@ -909,20 +909,21 @@
       "rarity": "rare",
       "armor_type": "leather",
       "weapon_type": null,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "primary_stats": {
-        "agility": 6
+        "spirit": 5,
+        "intellect": 4
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "crit_chance_physical": 6
+        "healing_power": 23
       },
       "armor_value": 97,
       "required_level": 33,
       "sell_price": 4824,
-      "identity": "rogue_crit",
+      "identity": "healer",
       "icon_id": "gear_inv_shoulder_07",
-      "item_id": "st_kezziks_spider_leg_spaulders"
+      "item_id": "st_kezziks_spider_leg_spaulders",
+      "spread_role": "heal"
     },
     {
       "name": "Overdrive Goggles",

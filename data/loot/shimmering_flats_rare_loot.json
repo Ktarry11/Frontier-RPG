@@ -100,16 +100,17 @@
       "rarity": "rare",
       "required_level": 38,
       "primary_stats": {
-        "strength": 6
+        "stamina": 12,
+        "strength": 5
       },
       "secondary_stats": {
-        "attack_power": 16,
-        "hit_rating": 6
+        "defense_rating": 10
       },
       "armor_type": "plate",
       "armor_value": 223,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Scrapper's Breeches",
@@ -253,16 +254,17 @@
       "rarity": "rare",
       "required_level": 39,
       "primary_stats": {
-        "strength": 9
+        "stamina": 19,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 24,
-        "crit_chance_physical": 9
+        "defense_rating": 15
       },
       "armor_type": "plate",
       "armor_value": 330,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Spitter's Resin Mantle",
@@ -330,16 +332,17 @@
       "rarity": "rare",
       "required_level": 40,
       "primary_stats": {
-        "strength": 9
+        "stamina": 19,
+        "strength": 8
       },
       "secondary_stats": {
-        "attack_power": 24,
-        "crit_chance_physical": 9
+        "defense_rating": 15
       },
       "armor_type": "plate",
       "armor_value": 338,
-      "identity": "strength_crit",
-      "stat_template": "str_physical"
+      "identity": "tank",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Swallowed Jerkin",

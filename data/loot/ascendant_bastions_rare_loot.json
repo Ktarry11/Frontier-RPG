@@ -78,17 +78,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 13,
-        "intellect": 13
+        "stamina": 25,
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 35
+        "defense_rating": 20
       },
       "armor_type": "plate",
       "armor_value": 464,
-      "stat_template": "str_int_hybrid",
+      "stat_template": "str_physical",
       "item_id": "abi_unlaunched_keel_plate",
-      "identity": "crusader"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Broadside Gauntlets",
@@ -180,17 +181,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "strength": 15,
-        "stamina": 8
+        "stamina": 25,
+        "strength": 10
       },
       "secondary_stats": {
-        "attack_power": 37
+        "defense_rating": 20
       },
       "armor_type": "plate",
       "armor_value": 464,
       "stat_template": "str_physical",
       "item_id": "abi_never_unseated_greaves",
-      "identity": "strength"
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Proving Grounds Spaulders",
@@ -199,17 +201,18 @@
       "rarity": "rare",
       "required_level": 56,
       "primary_stats": {
-        "agility": 10
+        "intellect": 10
       },
       "secondary_stats": {
-        "attack_power": 28,
-        "hit_rating": 10
+        "healing_power": 36,
+        "mp5": 2
       },
       "armor_type": "mail",
       "armor_value": 262,
-      "stat_template": "agi_physical",
+      "stat_template": "spi_healer",
       "item_id": "abi_proving_grounds_spaulders",
-      "identity": "hunter_precise"
+      "identity": "tide_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Rider's Crystal Pendant",
@@ -240,19 +243,20 @@
       "required_level": 56,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "spirit": 13,
-        "intellect": 10
+        "strength": 12,
+        "stamina": 7
       },
       "secondary_stats": {
-        "healing_power": 31
+        "attack_power": 32
       },
       "weapon_damage_min": 103,
       "weapon_damage_max": 139,
       "attack_speed": 2.4,
-      "stat_template": "spi_healer",
+      "stat_template": "str_physical",
       "item_id": "abi_censors_redacting_rod",
       "armor_value": null,
-      "identity": "spirit_healer"
+      "identity": "strength",
+      "spread_role": "phys"
     },
     {
       "name": "Robe of the Unwritten",
@@ -371,14 +375,16 @@
       "rarity": "rare",
       "required_level": 57,
       "primary_stats": {
-        "intellect": 13,
-        "stamina": 13
+        "stamina": 17
       },
       "secondary_stats": {
-        "spell_power": 13
+        "defense_rating": 11,
+        "dodge_rating": 8
       },
-      "stat_template": "int_caster",
-      "item_id": "abi_every_gun_loaded"
+      "stat_template": "str_physical",
+      "item_id": "abi_every_gun_loaded",
+      "identity": "tank_any",
+      "spread_role": "tank"
     }
   ],
   "Old Thunderhead": [

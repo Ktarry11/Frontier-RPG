@@ -8,17 +8,18 @@
       "rarity": "rare",
       "required_level": 19,
       "primary_stats": {
-        "agility": 4
+        "stamina": 8,
+        "agility": 5
       },
       "secondary_stats": {
-        "attack_power": 9,
-        "crit_chance_physical": 5
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 61,
       "stat_template": "agi_physical",
       "item_id": "cli_emperors_antler_crown",
-      "identity": "rogue_crit"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Stag-Hide Cloak",
@@ -127,17 +128,18 @@
       "rarity": "rare",
       "required_level": 20,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 2
+        "stamina": 7,
+        "agility": 4
       },
       "secondary_stats": {
-        "attack_power": 9
+        "dodge_rating": 5
       },
       "armor_type": "leather",
       "armor_value": 52,
       "stat_template": "agi_physical",
       "item_id": "cli_coiled_girdle",
-      "identity": "agility"
+      "identity": "bear",
+      "spread_role": "tank"
     },
     {
       "name": "Overgrowth Sabatons",
@@ -345,16 +347,17 @@
       "rarity": "rare",
       "required_level": 23,
       "primary_stats": {
-        "agility": 6,
-        "stamina": 2
+        "stamina": 7
       },
       "secondary_stats": {
-        "attack_power": 9
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "stat_template": "agi_physical",
+      "stat_template": "str_physical",
       "item_id": "cli_bastide_keyring",
       "armor_value": null,
-      "identity": "agility"
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Valcrest Tabard-Robe",
@@ -465,17 +468,18 @@
       "required_level": 24,
       "weapon_type": "shield",
       "primary_stats": {
-        "strength": 5
+        "stamina": 6,
+        "strength": 2
       },
       "armor_value": 165,
       "block_value": 19,
       "stat_template": "str_physical",
       "item_id": "cli_no_one_passes_bulwark",
       "secondary_stats": {
-        "attack_power": 12,
-        "haste": 5
+        "block_value": 5
       },
-      "identity": "strength_haste"
+      "identity": "shield_tank",
+      "spread_role": "tank"
     }
   ]
 }

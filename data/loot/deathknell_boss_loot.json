@@ -37,10 +37,15 @@
       "rarity": "rare",
       "required_level": 3,
       "primary_stats": {
-        "strength": 2,
-        "stamina": 2
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {}
+      "secondary_stats": {
+        "healing_power": 4
+      },
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Plaguebitten Wristwraps",
@@ -66,13 +71,18 @@
       "required_level": 4,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "strength": 2,
-        "stamina": 3
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 5
+      },
       "weapon_damage_min": 20,
       "weapon_damage_max": 27,
-      "attack_speed": 2.4
+      "attack_speed": 2.4,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Ossric's Burial Shroud",
@@ -153,12 +163,17 @@
       "rarity": "rare",
       "required_level": 5,
       "primary_stats": {
-        "agility": 2,
-        "spirit": 2
+        "stamina": 2,
+        "agility": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 18
+      "armor_value": 18,
+      "identity": "bear",
+      "stat_template": "agi_physical",
+      "spread_role": "tank"
     },
     {
       "name": "Webstrand Gloves",
@@ -255,12 +270,17 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "agility": 2,
-        "stamina": 2
+        "spirit": 1,
+        "intellect": 1
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 4
+      },
       "armor_type": "cloth",
-      "armor_value": 9
+      "armor_value": 9,
+      "identity": "healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Burnt Farmer's Gauntlets",
@@ -314,11 +334,17 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "strength": 5
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 59
+      "armor_value": 59,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Picket's Stout Boots",
@@ -458,12 +484,17 @@
       "rarity": "rare",
       "required_level": 6,
       "primary_stats": {
-        "agility": 2,
-        "spirit": 2
+        "stamina": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
+      },
       "armor_type": "leather",
-      "armor_value": 9
+      "armor_value": 9,
+      "identity": "tank_any",
+      "stat_template": "str_physical",
+      "spread_role": "tank"
     }
   ],
   "Broodmother Nesh'ka": [
@@ -570,12 +601,17 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "strength": 2,
-        "stamina": 4
+        "intellect": 2
       },
-      "secondary_stats": {},
+      "secondary_stats": {
+        "healing_power": 6,
+        "mp5": 1
+      },
       "armor_type": "plate",
-      "armor_value": 59
+      "armor_value": 59,
+      "identity": "plate_healer",
+      "stat_template": "spi_healer",
+      "spread_role": "heal"
     },
     {
       "name": "Skullkeeper's Cowl",
@@ -616,15 +652,18 @@
       "required_level": 8,
       "weapon_type": "mace_1h",
       "primary_stats": {
-        "stamina": 3,
-        "spirit": 3
+        "strength": 3,
+        "stamina": 1
       },
       "secondary_stats": {
-        "healing_power": 5
+        "attack_power": 7
       },
       "weapon_damage_min": 26,
       "weapon_damage_max": 36,
-      "attack_speed": 2.5
+      "attack_speed": 2.5,
+      "identity": "strength",
+      "stat_template": "str_physical",
+      "spread_role": "phys"
     },
     {
       "name": "Penitent's Hood",
