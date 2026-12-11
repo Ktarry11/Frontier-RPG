@@ -613,6 +613,23 @@ def stock_rows(late=False):
             for r in rows for n in [r[0]]]
 
 
+#: the sea's heroic-only dungeons' last bosses -> (item id, name, slot, kind, type, identity, flavour): epic at 69
+SEA_HEROIC_ONLY = {
+    "Admiral Halloway Grey": ("hb_greys_sealed_orders", "Grey's Sealed Orders", "neck", "armor", None,
+                              "strength_haste", "A sealed letter in an oilskin pouch on a chain. Nobody's opened it, "
+                              "and the wax still looks fresh."),
+    "Lady Iskarra, the Queen's Hand": ("hb_hand_of_the_queen", "Hand of the Queen", "hands", "armor", "cloth",
+                                       "caster_crit", "Gloves of gold scale, cut for four hands and taken in for "
+                                       "two."),
+    "Queen Sythara": ("hb_crown_eels_coil", "The Crowned Eel's Coil", "waist", "armor", "mail", "hunter_precise",
+                      "A belt of black and gold eel-skin, and the eel's crest is still on the buckle."),
+    "Kettleheart, the Vent's Core": ("hb_pressure_born_signet", "Pressure-Born Signet", "ring", "armor", None,
+                                     "tank_any", "A ring of black glass the vents squeezed out of nothing. It's "
+                                     "warm all the way through."),
+    "The First Lantern": ("hb_light_the_oaren_kept", "The Light the Oaren Kept", "back", "armor", None,
+                          "spirit_healer", "A cloak woven round a single pearl of cold light. It hums, very "
+                          "quietly, like something counting."),
+}
 #: dungeon's last boss -> (item id, name, slot, kind, armour or weapon type, stat identity, flavour, icon or None).
 #: Kyle, 4 Dec 2026: "then make sure things are different bro". Each item names its own build_crafted_gear identity
 #: (crit, hit, haste, a school, a tank or bear profile) so no two read the same; a plain template name still works.
@@ -805,6 +822,15 @@ def build_items():
         bad += b
     for row in stock_rows(late=True):
         frontier_piece(*row)
+    # THE SEA'S FIVE HEROIC-ONLY DUNGEONS (world/heroic.HEROIC_ONLY, 10 Dec 2026): every run there is heroic, so the
+    # last boss's heroic-only piece is an epic at their own item level, 69, above the dungeon's own blues
+    for boss, (iid, name, slot, kind, typ, mix, flav) in SEA_HEROIC_ONLY.items():
+        d, b = author_unique(iid, name, slot, kind, typ, mix, 69, "epic", flav, 0)
+        d.pop("price", None)
+        d.update(heroic_only=boss, bound=True)
+        items[iid] = d
+        bad += b
+        audit.append((name, slot, kind, typ, C.IDENTITIES[mix][1]))
     keep_off_epics(items)
     own_epic_icons(items)
     return items, bad, audit
@@ -1022,6 +1048,7 @@ def main():
                 "unique:<id> for Frontier Marks) and each dungeon's heroic-only item (heroic_only: its last boss).",
         "mark": MARK, "heroic_only_chance": HEROIC_ONLY_CHANCE,
         "heroic_only": {**{boss: row[0] for boss, row in HEROIC_ONLY.items()},
+                        **{boss: row[0] for boss, row in SEA_HEROIC_ONLY.items()},
                         **{boss: row[0] for boss, row in __import__("hidden_heroic_only").HIDDEN_HEROIC_ONLY.items()}},
         "sets": jewel_set_defs(),
         "items": items}, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

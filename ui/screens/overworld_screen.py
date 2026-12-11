@@ -487,6 +487,15 @@ class OverworldScreen(BaseScreen):
                     if turned_away:
                         # a level-gated zone (world/zone_gates.py): the walk west into Mulgore needs 60
                         self._notify(turned_away, (240, 170, 120), duration=4.0)
+                    elif dest and heroic.walks_in_heroic_only(dest[0], here, self.state_manager.player):
+                        # the sea's dungeons are heroic only: the door starts the run itself (world/heroic.HEROIC_ONLY)
+                        from world import timewalking as _tw
+                        _party = self.state_manager.get_party()
+                        _tm = self._travel_manager()
+                        _ok, _msg = heroic.walk_in_heroic_only(dest[0], heroic.market_clock(_party), _tm)
+                        _tw.leave(_party, _tm)
+                        self._notify(_msg, (230, 170, 90))
+                        self.zone_manager.try_use_portal()
                     elif dest and heroic.offers_choice(dest[0], here, self.state_manager.player):
                         self.heroic_door = dest
                     else:

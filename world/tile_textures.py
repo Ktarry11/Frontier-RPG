@@ -500,6 +500,11 @@ ZONE_BIOME = {
     "Tidelight": "tropical",
     "Lastglow": "tropical",                    # the atoll's stilt village (painted ground; the biome names the fallback)
     'The White Reef': "tropical",
+    "The Drowned Fleet": "tropical",
+    "The Tide-Spire": "tropical",
+    "The Coral Throne": "tropical",
+    "The Black Chimneys": "tropical",
+    "The Drowned Lantern": "tropical",
     "The Bakunawa's Cradle": "tropical",
     "Ryugu's Ruin": "tropical",
     "The Taniwha's Deep": "tropical",

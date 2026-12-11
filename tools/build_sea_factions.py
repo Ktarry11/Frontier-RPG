@@ -64,8 +64,8 @@ FACTIONS = {
         ],
         "quest_rep": {"_comment": "Per quest, paid by giver (tools/sea_faction_map.py); dailies by capstone.",
                       "default": QUEST_REP, "boss": QUEST_REP, "capstones": {}, "zones": []},
-        "dungeon_rep": {"_comment": "The Coral Throne, the Brine Court's stronghold, when it's built.",
-                        "per_boss": 75, "dungeons": ["The Coral Throne"]},
+        "dungeon_rep": {"_comment": "The Drowned Fleet, the Tide-Spire and the Coral Throne (tools/build_sea_dungeons.py).",
+                        "per_boss": 75, "dungeons": ["The Drowned Fleet", "The Tide-Spire", "The Coral Throne"]},
     },
     OAREN: {
         "name": "The Oaren",
@@ -90,8 +90,8 @@ FACTIONS = {
         ],
         "quest_rep": {"_comment": "Per quest, paid by giver (tools/sea_faction_map.py); dailies by capstone.",
                       "default": QUEST_REP, "boss": QUEST_REP, "capstones": {}, "zones": []},
-        "dungeon_rep": {"_comment": "The Drowned Lantern, the Oaren's sealed city, when it's built.",
-                        "per_boss": 75, "dungeons": ["The Drowned Lantern"]},
+        "dungeon_rep": {"_comment": "The Black Chimneys and the Drowned Lantern (tools/build_sea_dungeons.py).",
+                        "per_boss": 75, "dungeons": ["The Black Chimneys", "The Drowned Lantern"]},
     },
 }
 QM = {DEEPCALLERS: "pw_deepcallers_quartermaster", OAREN: "td_oaren_quartermaster"}

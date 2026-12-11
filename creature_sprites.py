@@ -2778,9 +2778,28 @@ def _quest_sprites():
     return _QUEST
 
 
+_SEA_DG = None
+
+
+def _sea_dungeon_sprites():
+    """Exact names -> sprite for the sea's five dungeons (data/creatures/sea_dungeon_sprites.json, written by
+    tools/build_sea_dungeons.py): Kyle's DG sheets where they've landed, a sea stand-in where they haven't."""
+    global _SEA_DG
+    if _SEA_DG is None:
+        import json
+        try:
+            _SEA_DG = json.loads((Path(__file__).resolve().parent / "data/creatures/sea_dungeon_sprites.json")
+                                 .read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _SEA_DG = {}
+    return _SEA_DG
+
+
 def _sprite_for(name, template=None):
     if name in _hidden_sprites():
         return _hidden_sprites()[name]
+    if name in _sea_dungeon_sprites():
+        return _sea_dungeon_sprites()[name]
     if name in _quest_sprites():
         return _quest_sprites()[name]
     fam = None

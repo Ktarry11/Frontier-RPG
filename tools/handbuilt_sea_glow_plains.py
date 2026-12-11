@@ -40,8 +40,8 @@ AZ = "assets/tiles/azshara/props/"
 DP = "assets/tiles/dungeon_props/"
 SEA = "assets/tiles/sea/props/"        # Kyle's PP1 and KP1
 
-PORTALS = {(60, 1): "The Coral Gardens", (110, 128): "The Lantern Trench", (90, 12): "Lastglow"}
-ARRIVALS = [(60, 6), (110, 122), (90, 16)]
+PORTALS = {(60, 1): "The Coral Gardens", (110, 128): "The Lantern Trench", (90, 12): "Lastglow", (158, 22): "The Black Chimneys"}
+ARRIVALS = [(60, 6), (110, 122), (90, 16), (158, 19)]
 LATER_PORTALS = {}
 START = (60, 6)
 
@@ -186,6 +186,10 @@ def dress(L):
         kw.setdefault("solid", "core")
         kw.setdefault("nudge", 2)
         return L.prop(n, x, y, h, path_dir=d, **kw)
+
+    # the Black Chimneys' door (tools/handbuilt_sea_dungeons.py): smokers either side of the way under the vents
+    P(SEA, "ab_black_smoker", 154, 21, 7, solid=False)
+    P(SEA, "ab_black_smoker", 162, 21, 7, solid=False)
 
     # ---- the Last Bell: the Deepcallers' third bell, at the foot of the shelf (Kyle's KP1)
     P(SEA, "kf_air_bell", 66, 8, 7)

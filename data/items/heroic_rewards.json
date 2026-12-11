@@ -46,6 +46,11 @@
     "Old Ironshell": "hb_grotto_pearl_ring",
     "The Underjaw": "hb_underjaw_chain_belt",
     "Archmagister Solenne": "hb_solennes_founding_seal",
+    "Admiral Halloway Grey": "hb_greys_sealed_orders",
+    "Lady Iskarra, the Queen's Hand": "hb_hand_of_the_queen",
+    "Queen Sythara": "hb_crown_eels_coil",
+    "Kettleheart, the Vent's Core": "hb_pressure_born_signet",
+    "The First Lantern": "hb_light_the_oaren_kept",
     "The Furnace Heart": "hh_coalheart_greathelm",
     "Vel'dran the Unwaking": "hh_dreamers_drowse",
     "The Archmage's Shade": "hh_shade_stitched_mantle",
@@ -9477,6 +9482,126 @@
       "frontier_price": 30,
       "bound": true,
       "never_drops": true
+    },
+    "hb_greys_sealed_orders": {
+      "name": "Grey's Sealed Orders",
+      "slot": "neck",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "strength": 22
+      },
+      "secondary_stats": {
+        "attack_power": 59,
+        "haste": 18
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A sealed letter in an oilskin pouch on a chain. Nobody's opened it, and the wax still looks fresh.",
+      "identity": "strength_haste",
+      "icon_id": "gear_epic_neck_2",
+      "heroic_only": "Admiral Halloway Grey",
+      "bound": true
+    },
+    "hb_hand_of_the_queen": {
+      "name": "Hand of the Queen",
+      "slot": "hands",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "int_caster",
+      "primary_stats": {
+        "intellect": 13
+      },
+      "secondary_stats": {
+        "spell_power": 52,
+        "crit_chance_spell": 21
+      },
+      "armor_value": 149,
+      "required_level": 60,
+      "sell_price": 28262,
+      "flavor_text": "Gloves of gold scale, cut for four hands and taken in for two.",
+      "identity": "caster_crit",
+      "icon_id": "gear_inv_gauntlets_14",
+      "heroic_only": "Lady Iskarra, the Queen's Hand",
+      "bound": true
+    },
+    "hb_crown_eels_coil": {
+      "name": "The Crowned Eel's Coil",
+      "slot": "waist",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "mail",
+      "weapon_type": null,
+      "stat_template": "agi_physical",
+      "primary_stats": {
+        "agility": 19
+      },
+      "secondary_stats": {
+        "attack_power": 49,
+        "hit_rating": 19
+      },
+      "armor_value": 476,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "A belt of black and gold eel-skin, and the eel's crest is still on the buckle.",
+      "identity": "hunter_precise",
+      "icon_id": "gear_inv_belt_15",
+      "heroic_only": "Queen Sythara",
+      "bound": true
+    },
+    "hb_pressure_born_signet": {
+      "name": "Pressure-Born Signet",
+      "slot": "ring",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "accessory",
+      "weapon_type": null,
+      "stat_template": "str_physical",
+      "primary_stats": {
+        "stamina": 36
+      },
+      "secondary_stats": {
+        "defense_rating": 24,
+        "dodge_rating": 17
+      },
+      "armor_value": 0,
+      "required_level": 60,
+      "sell_price": 26088,
+      "flavor_text": "A ring of black glass the vents squeezed out of nothing. It's warm all the way through.",
+      "identity": "tank_any",
+      "icon_id": "gear_epic_ring_3",
+      "heroic_only": "Kettleheart, the Vent's Core",
+      "bound": true
+    },
+    "hb_light_the_oaren_kept": {
+      "name": "The Light the Oaren Kept",
+      "slot": "back",
+      "item_level": 69,
+      "rarity": "epic",
+      "armor_type": "cloth",
+      "weapon_type": null,
+      "stat_template": "spi_healer",
+      "primary_stats": {
+        "spirit": 19,
+        "intellect": 19
+      },
+      "secondary_stats": {
+        "healing_power": 49
+      },
+      "armor_value": 132,
+      "required_level": 60,
+      "sell_price": 23914,
+      "flavor_text": "A cloak woven round a single pearl of cold light. It hums, very quietly, like something counting.",
+      "identity": "spirit_healer",
+      "icon_id": "gear_epic_back_cloth_1",
+      "heroic_only": "The First Lantern",
+      "bound": true
     }
   }
 }

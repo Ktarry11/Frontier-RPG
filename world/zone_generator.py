@@ -6477,6 +6477,9 @@ def _build_all_zones():
     from tools import handbuilt_black_ordu as dordu           # the Burning Steppes' home-brew dungeon, 55-58, two floors
     for _floor in dordu.FLOORS:
         zones[_floor] = dordu.generate_floor(_floor)
+    from tools import handbuilt_sea_dungeons as dseadg       # the sea's five dungeons, heroic only, item level 69
+    for _floor in dseadg.FLOORS:
+        zones[_floor] = dseadg.generate_floor(_floor)
     from tools import handbuilt_meridian_athenaeum as dmath     # the Lenswold's dungeon, 18-23, two floors
     for _floor in dmath.FLOORS:
         zones[_floor] = dmath.generate_floor(_floor)

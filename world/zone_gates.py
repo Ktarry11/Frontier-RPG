@@ -31,6 +31,11 @@ ZONE_MIN_LEVEL = {
     "Tidelight": 60,
     "Lastglow": 60,
     'The White Reef': 60,
+    "The Drowned Fleet": 60,                              # a sea dungeon, heroic only
+    "The Tide-Spire": 60,                              # a sea dungeon, heroic only
+    "The Coral Throne": 60,                              # a sea dungeon, heroic only
+    "The Black Chimneys": 60,                              # a sea dungeon, heroic only
+    "The Drowned Lantern": 60,                              # a sea dungeon, heroic only
     "The Bakunawa's Cradle": 60,
     "Ryugu's Ruin": 60,
     "The Taniwha's Deep": 60,
@@ -62,6 +67,11 @@ ZONE_FALLBACK = {
     "Tidelight": ("Booty Bay", 97, 36),
     "Lastglow": ("Booty Bay", 97, 36),
     'The White Reef': ("Booty Bay", 97, 36),
+    "The Drowned Fleet": ("Booty Bay", 97, 36),
+    "The Tide-Spire": ("Booty Bay", 97, 36),
+    "The Coral Throne": ("Booty Bay", 97, 36),
+    "The Black Chimneys": ("Booty Bay", 97, 36),
+    "The Drowned Lantern": ("Booty Bay", 97, 36),
     "The Bakunawa's Cradle": ("Booty Bay", 97, 36),
     "Ryugu's Ruin": ("Booty Bay", 97, 36),
     "The Taniwha's Deep": ("Booty Bay", 97, 36),
