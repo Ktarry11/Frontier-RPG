@@ -25,7 +25,7 @@
       "rarity": "rare",
       "required_level": 8,
       "primary_stats": {
-        "stamina": 3,
+        "stamina": 2,
         "strength": 1
       },
       "secondary_stats": {
@@ -130,7 +130,7 @@
         "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 9,
+        "healing_power": 8,
         "mp5": 1
       },
       "armor_type": "mail",
@@ -185,7 +185,7 @@
         "intellect": 2
       },
       "secondary_stats": {
-        "healing_power": 8,
+        "healing_power": 7,
         "mp5": 1
       },
       "armor_type": "mail",
@@ -220,11 +220,9 @@
       "required_level": 11,
       "primary_stats": {
         "stamina": 4,
-        "agility": 3
+        "agility": 4
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 31,
       "stat_template": "agi_physical",
@@ -238,13 +236,15 @@
       "item_level": 14,
       "rarity": "rare",
       "required_level": 11,
-      "primary_stats": {
-        "intellect": 3,
-        "spirit": 4
+      "primary_stats": {},
+      "secondary_stats": {
+        "defense_rating": 5,
+        "dodge_rating": 5
       },
-      "secondary_stats": {},
-      "stat_template": "spi_healer",
-      "item_id": "sri_snapped_link_ring"
+      "stat_template": "str_physical",
+      "item_id": "sri_snapped_link_ring",
+      "identity": "tank_any",
+      "spread_role": "tank"
     },
     {
       "name": "Gnawed-Haft Spear",

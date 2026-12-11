@@ -14,7 +14,7 @@ caster's). The piece keeps its name, item level, slot, type, weapon damage, armo
 extra such as a resistance. Its role stats are replaced by the matching identity's line from
 tools/build_crafted_gear.IDENTITIES, then scaled back to exactly the budget ratio it had (entities/item_budget).
 
-Never touched: a piece with a proc (those are hand-built around their role), a set piece, a legendary, a piece whose
+Never touched: a piece with a proc or a named effect (data/items/item_effects.json) (those are hand-built around their role), a set piece, a legendary, a piece whose
 name says its role ("Bulwark", "Spellweaver"...), a keepsake named for someone, a piece marked "role_locked",
 data/loot/epic_drops.json, secret_uniques.json and hidden_boss_loot.json. A re-roled piece records "spread_role" so a rerun leaves it alone.
 
@@ -105,7 +105,23 @@ def identity_for(item, role, k=0):
     }.get(at, {}).get(role)
 
 
+def _effect_names():
+    """Items given an on-use or equip effect by name (data/items/item_effects.json); the effect suits their role."""
+    global _EFFECTS
+    if _EFFECTS is None:
+        try:
+            _EFFECTS = set(json.loads((ROOT / "data/items/item_effects.json").read_text(encoding="utf-8")))
+        except (OSError, ValueError):
+            _EFFECTS = set()
+    return _EFFECTS
+
+
+_EFFECTS = None
+
+
 def movable(item):
+    if item.get("name") in _effect_names():
+        return False
     if not _equip(item) or item.get("proc") or item.get("set_id") or item.get("rarity") == "legendary":
         return False
     if item.get("role_locked") or item.get("spread_role") or KEEPSAKE.search(item.get("name", "")):

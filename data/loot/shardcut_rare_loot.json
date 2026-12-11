@@ -9,11 +9,9 @@
       "required_level": 10,
       "primary_stats": {
         "stamina": 4,
-        "agility": 3
+        "agility": 4
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 29,
       "stat_template": "agi_physical",
@@ -42,14 +40,16 @@
       "rarity": "rare",
       "required_level": 10,
       "primary_stats": {
-        "strength": 4,
-        "stamina": 4
+        "stamina": 4,
+        "strength": 3
       },
       "secondary_stats": {},
       "armor_type": "plate",
       "armor_value": 70,
       "stat_template": "str_physical",
-      "item_id": "sci_mite_chewed_sabatons"
+      "item_id": "sci_mite_chewed_sabatons",
+      "identity": "tank",
+      "spread_role": "tank"
     },
     {
       "name": "Seamlight Wand",
@@ -111,12 +111,10 @@
       "rarity": "rare",
       "required_level": 12,
       "primary_stats": {
-        "stamina": 4,
+        "stamina": 5,
         "agility": 3
       },
-      "secondary_stats": {
-        "dodge_rating": 5
-      },
+      "secondary_stats": {},
       "armor_type": "leather",
       "armor_value": 34,
       "stat_template": "agi_physical",
@@ -203,10 +201,9 @@
       "rarity": "rare",
       "required_level": 13,
       "primary_stats": {
-        "stamina": 4
+        "stamina": 2
       },
       "secondary_stats": {
-        "defense_rating": 5,
         "dodge_rating": 5
       },
       "stat_template": "str_physical",
