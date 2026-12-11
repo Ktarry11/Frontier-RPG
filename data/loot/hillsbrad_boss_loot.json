@@ -1179,15 +1179,10 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
+        "agility": 8,
         "stamina": 8
       },
-      "secondary_stats": {
-        "defense_rating": 5,
-        "dodge_rating": 5
-      },
-      "identity": "tank_any",
-      "stat_template": "str_physical",
-      "spread_role": "tank"
+      "secondary_stats": {}
     },
     {
       "name": "Barracks Drill Belt",
@@ -1196,16 +1191,17 @@
       "rarity": "rare",
       "required_level": 27,
       "primary_stats": {
-        "strength": 5
+        "intellect": 5
       },
       "secondary_stats": {
-        "attack_power": 12,
-        "hit_rating": 5
+        "spell_power": 12,
+        "crit_chance_spell": 5
       },
       "armor_type": "mail",
       "armor_value": 109,
-      "identity": "strength_hit",
-      "stat_template": "str_physical"
+      "identity": "mail_caster",
+      "stat_template": "int_caster",
+      "spread_role": "cast"
     }
   ],
   "Shrine-Keeper Morgrin": [
