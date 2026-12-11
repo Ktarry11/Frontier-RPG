@@ -113,6 +113,14 @@ def holders():
 
     for z, t in enc.items():
         walk(t, z, False)
+    # rares placed from their own side ("rare_in": the sea's second and third, tools/build_sea_more_rares.py)
+    # (only the sea's: Mulgore's bounty elites are rare_in too, and Mulgore's 60s are left alone)
+    sea = {"The Pearl Lagoon", "The Outer Reef", "The Sunlit Canopy", "The Kelp Halls", "The Holdfasts",
+           "The Reef Wall", "The Coral Gardens", "The Brine Marches", "The Glow Plains", "The Lantern Trench"}
+    for n, d in cr.items():
+        for z, _sub in d.get("rare_in") or ():
+            if z in sea:
+                where[n].add((z, False))
     hk = creature_kinds()
     db = set(dungeon_bosses())
     out = []
