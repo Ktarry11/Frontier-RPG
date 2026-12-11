@@ -1,42 +1,6 @@
 {
   "_doc": "Crafted gear sets, 20-60: three or four pieces from one material, never for one class. Built by tools/build_crafted_sets.py.",
   "sets": {
-    "craft_bloodsilk_caster_5": {
-      "name": "Bloodsilk Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_bloodsilk",
-      "lean": "caster",
-      "required_level": 50,
-      "pieces": {
-        "legs": "Bloodsilk Leggings",
-        "feet": "Bloodsilk Slippers",
-        "head": "Bloodsilk Hood"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 27,
-            "healing_power": 23
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 50,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Bloodsilk for 50 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "legs": "p300_ta_bloodsilk_legs",
-        "feet": "p300_ta_bloodsilk_feet",
-        "head": "p300_ta_bloodsilk_head"
-      }
-    },
     "craft_dreamsilk_caster_6": {
       "name": "Dreamsilk Regalia",
       "crafted": true,
@@ -77,10 +41,16 @@
         "hands": "m60_dreamsilk_gloves",
         "head": "m60_dreamsilk_hood",
         "legs": "m60_dreamsilk_leggings"
+      },
+      "roles": {
+        "wrist": "caster",
+        "hands": "caster",
+        "head": "caster",
+        "legs": "caster"
       }
     },
     "craft_dreamsilk_caster_6_2": {
-      "name": "Dreamsilk Regalia of the Grandmaster",
+      "name": "Dreamsilk Vestments",
       "crafted": true,
       "armor_type": "cloth",
       "material": "bolt_dreamsilk",
@@ -119,170 +89,12 @@
         "chest": "m60_dreamsilk_robe",
         "waist": "m60_dreamsilk_sash",
         "feet": "m60_dreamsilk_slippers"
-      }
-    },
-    "craft_felcloth_healer_5": {
-      "name": "Felcloth Raiment",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_felcloth",
-      "lean": "healer",
-      "required_level": 54,
-      "pieces": {
-        "chest": "Felcloth Robe",
-        "wrist": "Felcloth Cuffs",
-        "hands": "Felcloth Gloves"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "healing_power": 50,
-            "spell_power": 14
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_heal_cast",
-            "chance": 10,
-            "icd": 3,
-            "splash_heal": {
-              "pct": 0.2,
-              "max_targets": 1
-            },
-            "describe": "Your heals have a chance to wash over one other ally for 20% as much."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "p300_ta_felcloth_chest",
-        "wrist": "p300_ta_felcloth_wrist",
-        "hands": "p300_ta_felcloth_hands"
-      }
-    },
-    "craft_frostweave_caster_3": {
-      "name": "Frostweave Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_frostweave",
-      "lean": "caster",
-      "required_level": 35,
-      "pieces": {
-        "hands": "Frostweave Gloves",
-        "waist": "Frostweave Sash",
-        "legs": "Frostweave Leggings",
-        "feet": "Frostweave Slippers"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 19
-          }
-        },
-        "3": {
-          "stats": {
-            "healing_power": 33
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 35,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Frostweave for 35 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "p300_ta_frostweave_hands",
-        "waist": "p300_ta_frostweave_waist",
-        "legs": "p300_ta_frostweave_legs",
-        "feet": "p300_ta_frostweave_feet"
-      }
-    },
-    "craft_imperial_caster_5": {
-      "name": "Imperial Silk Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_imperial_silk",
-      "lean": "caster",
-      "required_level": 59,
-      "pieces": {
-        "hands": "Imperial Silk Gloves",
-        "waist": "Imperial Silk Sash",
-        "feet": "Imperial Silk Slippers",
-        "legs": "Imperial Silk Leggings"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 31
-          }
-        },
-        "3": {
-          "stats": {
-            "healing_power": 55
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 59,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Imperial Silk for 59 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "hands": "p300_ta_imperial_silk_hands",
-        "waist": "p300_ta_imperial_silk_waist",
-        "feet": "p300_ta_imperial_silk_feet",
-        "legs": "p300_ta_imperial_silk_legs"
-      }
-    },
-    "craft_moonsilk_caster_4": {
-      "name": "Moonsilk Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_moonsilk",
-      "lean": "caster",
-      "required_level": 41,
-      "pieces": {
-        "wrist": "Moonsilk Cuffs",
-        "hands": "Moonsilk Gloves",
-        "waist": "Moonsilk Sash",
-        "legs": "Moonsilk Leggings"
-      },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 22
-          }
-        },
-        "3": {
-          "stats": {
-            "healing_power": 38
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 41,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Moonsilk for 41 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "wrist": "p300_ta_moonsilk_wrist",
-        "hands": "p300_ta_moonsilk_hands",
-        "waist": "p300_ta_moonsilk_waist",
-        "legs": "p300_ta_moonsilk_legs"
+      "roles": {
+        "shoulder": "caster",
+        "chest": "caster",
+        "waist": "caster",
+        "feet": "caster"
       }
     },
     "craft_netherweave_caster_3": {
@@ -291,12 +103,11 @@
       "armor_type": "cloth",
       "material": "bolt_netherweave",
       "lean": "caster",
-      "required_level": 32,
+      "required_level": 31,
       "pieces": {
         "head": "Netherweave Hood",
         "shoulder": "Netherweave Mantle",
-        "chest": "Netherweave Robe",
-        "wrist": "Netherweave Cuffs"
+        "chest": "Netherweave Robe"
       },
       "bonuses": {
         "2": {
@@ -305,62 +116,25 @@
           }
         },
         "3": {
-          "stats": {
-            "healing_power": 30
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_damage_cast",
             "chance": 8,
             "icd": 4,
-            "damage_flat": 32,
+            "damage_flat": 31,
             "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Netherweave for 32 arcane damage."
+            "describe": "Your damaging spells have a chance to loose a spark of Netherweave for 31 arcane damage."
           }
         }
       },
       "recipes": {
         "head": "p300_ta_netherweave_head",
         "shoulder": "p300_ta_netherweave_shoulder",
-        "chest": "p300_ta_netherweave_chest",
-        "wrist": "p300_ta_netherweave_wrist"
-      }
-    },
-    "craft_shadowsilk_caster_4": {
-      "name": "Shadowsilk Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_shadowsilk",
-      "lean": "caster",
-      "required_level": 44,
-      "pieces": {
-        "feet": "Shadowsilk Slippers",
-        "head": "Shadowsilk Hood",
-        "shoulder": "Shadowsilk Mantle"
+        "chest": "p300_ta_netherweave_chest"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 23,
-            "healing_power": 21
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 44,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Shadowsilk for 44 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "feet": "p300_ta_shadowsilk_feet",
-        "head": "p300_ta_shadowsilk_head",
-        "shoulder": "p300_ta_shadowsilk_shoulder"
+      "roles": {
+        "head": "caster",
+        "shoulder": "caster",
+        "chest": "caster"
       }
     },
     "craft_silk_caster_2": {
@@ -403,48 +177,12 @@
         "wrist": "tail_silk_bracers",
         "hands": "tail_silk_gloves",
         "chest": "tail_silk_robe"
-      }
-    },
-    "craft_windwool_caster_5": {
-      "name": "Windwool Regalia",
-      "crafted": true,
-      "armor_type": "cloth",
-      "material": "bolt_windwool",
-      "lean": "caster",
-      "required_level": 58,
-      "pieces": {
-        "head": "Windwool Hood",
-        "shoulder": "Windwool Mantle",
-        "chest": "Windwool Robe",
-        "wrist": "Windwool Cuffs"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 31
-          }
-        },
-        "3": {
-          "stats": {
-            "healing_power": 54
-          }
-        },
-        "4": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 58,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Windwool for 58 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "head": "p300_ta_windwool_head",
-        "shoulder": "p300_ta_windwool_shoulder",
-        "chest": "p300_ta_windwool_chest",
-        "wrist": "p300_ta_windwool_wrist"
+      "roles": {
+        "waist": "caster",
+        "wrist": "caster",
+        "hands": "caster",
+        "chest": "caster"
       }
     },
     "craft_darkweave_caster_2": {
@@ -480,6 +218,11 @@
         "shoulder": "tai_wool_agint_spaulders",
         "head": "tai_wool_agint_helm",
         "chest": "tai_wool_agint_vest"
+      },
+      "roles": {
+        "shoulder": "caster",
+        "head": "caster",
+        "chest": "caster"
       }
     },
     "craft_bloodtanned_agi_hybrid_5": {
@@ -514,6 +257,11 @@
         "chest": "p300_le_bloodtanned_chest",
         "head": "p300_le_bloodtanned_head",
         "shoulder": "p300_le_bloodtanned_shoulder"
+      },
+      "roles": {
+        "chest": "agi_hybrid",
+        "head": "agi_hybrid",
+        "shoulder": "agility"
       }
     },
     "craft_duskfang_agility_5": {
@@ -555,6 +303,12 @@
         "legs": "p300_le_duskfang_legs",
         "waist": "p300_le_duskfang_waist",
         "wrist": "p300_le_duskfang_wrist"
+      },
+      "roles": {
+        "hands": "agi_hybrid",
+        "legs": "agility",
+        "waist": "agility",
+        "wrist": "agility"
       }
     },
     "craft_fiendish_agi_hybrid_3": {
@@ -589,6 +343,11 @@
         "head": "p300_le_fiendish_head",
         "shoulder": "p300_le_fiendish_shoulder",
         "chest": "p300_le_fiendish_chest"
+      },
+      "roles": {
+        "head": "agi_hybrid",
+        "shoulder": "agility",
+        "chest": "agi_hybrid"
       }
     },
     "craft_heavy_agility_3": {
@@ -630,6 +389,12 @@
         "hands": "lw_heavy_leather_gloves",
         "legs": "lw_heavy_leather_pants",
         "chest": "lw_heavy_leather_vest"
+      },
+      "roles": {
+        "feet": "agility",
+        "hands": "agility",
+        "legs": "agility",
+        "chest": "agility"
       }
     },
     "craft_manticore_agility_6": {
@@ -671,10 +436,16 @@
         "feet": "m60_manticore_boots",
         "wrist": "m60_manticore_bracers",
         "hands": "m60_manticore_grips"
+      },
+      "roles": {
+        "waist": "agility",
+        "feet": "agility",
+        "wrist": "agility",
+        "hands": "agility"
       }
     },
     "craft_manticore_agility_6_2": {
-      "name": "Manticore Hide Harness of the Grandmaster",
+      "name": "Manticore Hide Gear",
       "crafted": true,
       "armor_type": "leather",
       "material": "leather_manticore",
@@ -712,6 +483,12 @@
         "legs": "m60_manticore_leggings",
         "shoulder": "m60_manticore_spaulders",
         "chest": "m60_manticore_tunic"
+      },
+      "roles": {
+        "head": "agility",
+        "legs": "agility",
+        "shoulder": "agility",
+        "chest": "agility"
       }
     },
     "craft_primal_agility_6": {
@@ -746,6 +523,11 @@
         "legs": "m60_spx_tribal_legs_60_7",
         "shoulder": "m60_spx_tribal_shoulder_60_9",
         "waist": "m60_spx_tribal_waist_60_10"
+      },
+      "roles": {
+        "legs": "agility",
+        "shoulder": "agility",
+        "waist": "agi_hybrid"
       }
     },
     "craft_soulbrand_agi_hybrid_6": {
@@ -780,6 +562,11 @@
         "hands": "m60_path_le_leather_agi_int_hybrid_hands_60",
         "shoulder": "m60_path_le_leather_agi_int_hybrid_shoulder_60",
         "waist": "m60_path_le_leather_agi_int_hybrid_waist_60"
+      },
+      "roles": {
+        "hands": "agi_hybrid",
+        "shoulder": "agi_hybrid",
+        "waist": "agi_hybrid"
       }
     },
     "craft_evergrove_caster_6": {
@@ -822,6 +609,12 @@
         "feet": "m60_path_le_leather_int_caster_feet_60",
         "hands": "m60_path_le_leather_int_caster_hands_60",
         "legs": "m60_path_le_leather_int_caster_legs_60"
+      },
+      "roles": {
+        "chest": "caster",
+        "feet": "caster",
+        "hands": "caster",
+        "legs": "caster"
       }
     },
     "craft_lifebinder_healer_6": {
@@ -859,6 +652,11 @@
         "feet": "m60_path_le_leather_spi_healer_feet_60",
         "head": "m60_path_le_leather_spi_healer_head_60",
         "wrist": "m60_path_le_leather_spi_healer_wrist_60"
+      },
+      "roles": {
+        "feet": "healer",
+        "head": "healer",
+        "wrist": "healer"
       }
     },
     "craft_bloodhorn_strength_6": {
@@ -909,6 +707,12 @@
         "head": "m60_path_le_leather_str_physical_head_60",
         "shoulder": "m60_path_le_leather_str_physical_shoulder_60",
         "waist": "m60_path_le_leather_str_physical_waist_60"
+      },
+      "roles": {
+        "hands": "strength",
+        "head": "strength",
+        "shoulder": "strength",
+        "waist": "strength"
       }
     },
     "craft_medium_agility_2": {
@@ -950,6 +754,12 @@
         "chest": "lw_medium_leather_vest",
         "head": "lw_medium_leather_helm",
         "shoulder": "lw_medium_leather_shoulders"
+      },
+      "roles": {
+        "legs": "agility",
+        "chest": "agility",
+        "head": "agility",
+        "shoulder": "agility"
       }
     },
     "craft_pristine_agility_4": {
@@ -991,6 +801,12 @@
         "wrist": "p300_le_pristine_wrist",
         "hands": "p300_le_pristine_hands",
         "waist": "p300_le_pristine_waist"
+      },
+      "roles": {
+        "chest": "agility",
+        "wrist": "agi_hybrid",
+        "hands": "agility",
+        "waist": "agility"
       }
     },
     "craft_rugged_agility_4": {
@@ -1025,6 +841,11 @@
         "feet": "lw_rugged_leather_boots",
         "hands": "lw_rugged_leather_gloves",
         "legs": "lw_rugged_leather_pants"
+      },
+      "roles": {
+        "feet": "agility",
+        "hands": "agility",
+        "legs": "agility"
       }
     },
     "craft_savage_agility_5": {
@@ -1059,6 +880,11 @@
         "legs": "p300_le_savage_legs",
         "feet": "p300_le_savage_feet",
         "head": "p300_le_savage_head"
+      },
+      "roles": {
+        "legs": "agility",
+        "feet": "agi_hybrid",
+        "head": "agility"
       }
     },
     "craft_felbrand_agi_hybrid_3": {
@@ -1100,6 +926,12 @@
         "feet": "path_le_leather_agi_int_hybrid_feet_36",
         "hands": "path_le_leather_agi_int_hybrid_hands_36",
         "head": "path_le_leather_agi_int_hybrid_head_36"
+      },
+      "roles": {
+        "chest": "agi_hybrid",
+        "feet": "agi_hybrid",
+        "hands": "agi_hybrid",
+        "head": "agi_hybrid"
       }
     },
     "craft_thick_agility_3": {
@@ -1141,6 +973,12 @@
         "feet": "lw_thick_leather_boots",
         "hands": "lw_thick_leather_gloves",
         "legs": "lw_thick_leather_pants"
+      },
+      "roles": {
+        "waist": "agility",
+        "feet": "agility",
+        "hands": "agility",
+        "legs": "agility"
       }
     },
     "craft_thick_agility_4": {
@@ -1182,6 +1020,12 @@
         "hands": "p300_le_thick_hands",
         "waist": "p300_le_thick_waist",
         "legs": "p300_le_thick_legs"
+      },
+      "roles": {
+        "wrist": "agility",
+        "hands": "agi_hybrid",
+        "waist": "agility",
+        "legs": "agi_hybrid"
       }
     },
     "craft_ashen_agi_hybrid_5": {
@@ -1216,6 +1060,11 @@
         "shoulder": "bs300_ashen_steel_shoulder",
         "chest": "bs300_ashen_steel_chest",
         "wrist": "bs300_ashen_steel_wrist"
+      },
+      "roles": {
+        "shoulder": "agi_hybrid",
+        "chest": "agi_hybrid",
+        "wrist": "agi_hybrid"
       }
     },
     "craft_iron_agility_3": {
@@ -1257,6 +1106,12 @@
         "feet": "bs_iron_mail_boots",
         "hands": "bs_iron_mail_gloves",
         "legs": "bs_iron_mail_leggings"
+      },
+      "roles": {
+        "waist": "agility",
+        "feet": "agility",
+        "hands": "agility",
+        "legs": "agility"
       }
     },
     "craft_deepearth_agi_hybrid_4": {
@@ -1298,6 +1153,12 @@
         "shoulder": "bs300_deepearth_shoulder",
         "chest": "bs300_deepearth_chest",
         "wrist": "bs300_deepearth_wrist"
+      },
+      "roles": {
+        "head": "agi_hybrid",
+        "shoulder": "agi_hybrid",
+        "chest": "agility",
+        "wrist": "agi_hybrid"
       }
     },
     "craft_wavecaller_healer_4": {
@@ -1335,6 +1196,11 @@
         "chest": "path_bl_mail_spi_healer_chest_46",
         "head": "path_bl_mail_spi_healer_head_46",
         "legs": "path_bl_mail_spi_healer_legs_46"
+      },
+      "roles": {
+        "chest": "healer",
+        "head": "healer",
+        "legs": "healer"
       }
     },
     "craft_tidemother_healer_6": {
@@ -1372,6 +1238,11 @@
         "hands": "m60_path_bl_mail_spi_healer_hands_60",
         "head": "m60_path_bl_mail_spi_healer_head_60",
         "wrist": "m60_path_bl_mail_spi_healer_wrist_60"
+      },
+      "roles": {
+        "hands": "healer",
+        "head": "healer",
+        "wrist": "healer"
       }
     },
     "craft_living_healer_2": {
@@ -1382,7 +1253,6 @@
       "lean": "healer",
       "required_level": 25,
       "pieces": {
-        "hands": "Living Copper Grips",
         "waist": "Living Copper Belt",
         "legs": "Living Copper Leggings",
         "feet": "Living Copper Boots"
@@ -1394,11 +1264,6 @@
           }
         },
         "3": {
-          "stats": {
-            "spell_power": 13
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1412,10 +1277,14 @@
         }
       },
       "recipes": {
-        "hands": "bs300_living_copper_hands",
         "waist": "bs300_living_copper_waist",
         "legs": "bs300_living_copper_legs",
         "feet": "bs300_living_copper_feet"
+      },
+      "roles": {
+        "waist": "healer",
+        "legs": "healer",
+        "feet": "healer"
       }
     },
     "craft_verdant_caster_3": {
@@ -1424,40 +1293,38 @@
       "armor_type": "mail",
       "material": "bar_verdant_iron",
       "lean": "caster",
-      "required_level": 35,
+      "required_level": 34,
       "pieces": {
         "hands": "Verdant Iron Grips",
         "waist": "Verdant Iron Belt",
-        "legs": "Verdant Iron Leggings",
-        "feet": "Verdant Iron Boots"
+        "legs": "Verdant Iron Leggings"
       },
       "bonuses": {
         "2": {
           "stats": {
-            "spell_power": 19
+            "spell_power": 18
           }
         },
         "3": {
-          "stats": {
-            "healing_power": 33
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_damage_cast",
             "chance": 8,
             "icd": 4,
-            "damage_flat": 35,
+            "damage_flat": 34,
             "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Verdant Iron for 35 arcane damage."
+            "describe": "Your damaging spells have a chance to loose a spark of Verdant Iron for 34 arcane damage."
           }
         }
       },
       "recipes": {
         "hands": "bs300_verdant_iron_hands",
         "waist": "bs300_verdant_iron_waist",
-        "legs": "bs300_verdant_iron_legs",
-        "feet": "bs300_verdant_iron_feet"
+        "legs": "bs300_verdant_iron_legs"
+      },
+      "roles": {
+        "hands": "caster",
+        "waist": "caster",
+        "legs": "caster"
       }
     },
     "craft_dredged_healer_3": {
@@ -1468,7 +1335,6 @@
       "lean": "healer",
       "required_level": 35,
       "pieces": {
-        "hands": "Dredged Gloves",
         "waist": "Dredged Belt",
         "legs": "Dredged Pants",
         "feet": "Dredged Boots"
@@ -1480,11 +1346,6 @@
           }
         },
         "3": {
-          "stats": {
-            "spell_power": 19
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1498,10 +1359,14 @@
         }
       },
       "recipes": {
-        "hands": "p300_le_dredged_hands",
         "waist": "p300_le_dredged_waist",
         "legs": "p300_le_dredged_legs",
         "feet": "p300_le_dredged_feet"
+      },
+      "roles": {
+        "waist": "healer",
+        "legs": "healer",
+        "feet": "healer"
       }
     },
     "craft_emberscale_agility_5": {
@@ -1543,6 +1408,12 @@
         "shoulder": "p300_le_emberscale_shoulder",
         "chest": "p300_le_emberscale_chest",
         "wrist": "p300_le_emberscale_wrist"
+      },
+      "roles": {
+        "head": "agility",
+        "shoulder": "agi_hybrid",
+        "chest": "agility",
+        "wrist": "agi_hybrid"
       }
     },
     "craft_frostscale_caster_5": {
@@ -1578,6 +1449,11 @@
         "feet": "p300_le_frostscale_feet",
         "head": "p300_le_frostscale_head",
         "shoulder": "p300_le_frostscale_shoulder"
+      },
+      "roles": {
+        "feet": "caster",
+        "head": "caster",
+        "shoulder": "caster"
       }
     },
     "craft_heavy_agility_3_2": {
@@ -1619,6 +1495,12 @@
         "shoulder": "p300_le_heavy_shoulder",
         "chest": "p300_le_heavy_chest",
         "wrist": "p300_le_heavy_wrist"
+      },
+      "roles": {
+        "head": "agility",
+        "shoulder": "agi_hybrid",
+        "chest": "agility",
+        "wrist": "agi_hybrid"
       }
     },
     "craft_detonator_agi_hybrid_6": {
@@ -1653,6 +1535,11 @@
         "hands": "m60_path_le_mail_agi_int_hybrid_hands_60",
         "shoulder": "m60_path_le_mail_agi_int_hybrid_shoulder_60",
         "waist": "m60_path_le_mail_agi_int_hybrid_waist_60"
+      },
+      "roles": {
+        "hands": "agi_hybrid",
+        "shoulder": "agi_hybrid",
+        "waist": "agi_hybrid"
       }
     },
     "craft_dragonscale_agility_6": {
@@ -1687,6 +1574,11 @@
         "chest": "m60_spx_scaleworker_chest_60_6",
         "legs": "m60_spx_scaleworker_legs_60_7",
         "shoulder": "m60_spx_scaleworker_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "agility",
+        "legs": "agility",
+        "shoulder": "agi_hybrid"
       }
     },
     "craft_manticore_scale_agi_hybrid_6": {
@@ -1728,6 +1620,12 @@
         "head": "m60_manticore_coif",
         "hands": "m60_manticore_gauntlets",
         "legs": "m60_manticore_legguards"
+      },
+      "roles": {
+        "chest": "agi_hybrid",
+        "head": "agi_hybrid",
+        "hands": "agility",
+        "legs": "agi_hybrid"
       }
     },
     "craft_manticore_scale_agility_6": {
@@ -1762,42 +1660,11 @@
         "chest": "m60_manticore_brigandine",
         "wrist": "m60_manticore_scale_bracers",
         "shoulder": "m60_manticore_scale_spaulders"
-      }
-    },
-    "craft_manticore_scale_caster_6": {
-      "name": "Manticore-Scale Regalia",
-      "crafted": true,
-      "armor_type": "mail",
-      "material": "leather_manticore",
-      "lean": "caster",
-      "required_level": 60,
-      "pieces": {
-        "waist": "Manticore-Scale Girdle",
-        "chest": "Manticore-Scale Hauberk",
-        "feet": "Manticore-Scale Sabatons"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 32,
-            "healing_power": 28
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 60,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Manticore for 60 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "waist": "m60_manticore_girdle",
-        "chest": "m60_manticore_hauberk",
-        "feet": "m60_manticore_sabatons"
+      "roles": {
+        "chest": "agility",
+        "wrist": "agility",
+        "shoulder": "agility"
       }
     },
     "craft_ironweave_caster_2": {
@@ -1833,6 +1700,11 @@
         "waist": "lw_heavy_int_mail_belt",
         "hands": "lw_heavy_int_mail_gloves",
         "head": "lw_heavy_int_mail_helm"
+      },
+      "roles": {
+        "waist": "caster",
+        "hands": "caster",
+        "head": "caster"
       }
     },
     "craft_mossback_healer_5": {
@@ -1845,7 +1717,6 @@
       "pieces": {
         "hands": "Mossback Gloves",
         "feet": "Mossback Boots",
-        "legs": "Mossback Pants",
         "waist": "Mossback Belt"
       },
       "bonuses": {
@@ -1855,11 +1726,6 @@
           }
         },
         "3": {
-          "stats": {
-            "spell_power": 31
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1875,8 +1741,12 @@
       "recipes": {
         "hands": "p300_le_mossback_hands",
         "feet": "p300_le_mossback_feet",
-        "legs": "p300_le_mossback_legs",
         "waist": "p300_le_mossback_waist"
+      },
+      "roles": {
+        "hands": "healer",
+        "feet": "healer",
+        "waist": "healer"
       }
     },
     "craft_wyrmscale_agility_4": {
@@ -1911,6 +1781,11 @@
         "chest": "spx_scaleworker_chest_45_0",
         "hands": "spx_scaleworker_hands_45_2",
         "legs": "spx_scaleworker_legs_45_1"
+      },
+      "roles": {
+        "chest": "agility",
+        "hands": "agi_hybrid",
+        "legs": "agility"
       }
     },
     "craft_arcanite_healer_5": {
@@ -1921,7 +1796,6 @@
       "lean": "healer",
       "required_level": 58,
       "pieces": {
-        "hands": "Arcanite Gauntlets",
         "waist": "Arcanite Girdle",
         "legs": "Arcanite Legplates",
         "feet": "Arcanite Sabatons"
@@ -1933,11 +1807,6 @@
           }
         },
         "3": {
-          "stats": {
-            "spell_power": 31
-          }
-        },
-        "4": {
           "proc": {
             "trigger": "on_heal_cast",
             "chance": 10,
@@ -1951,10 +1820,14 @@
         }
       },
       "recipes": {
-        "hands": "bs300_arcanite_hands",
         "waist": "bs300_arcanite_waist",
         "legs": "bs300_arcanite_legs",
         "feet": "bs300_arcanite_feet"
+      },
+      "roles": {
+        "waist": "healer",
+        "legs": "healer",
+        "feet": "healer"
       }
     },
     "craft_bloodiron_strength_4": {
@@ -2005,6 +1878,12 @@
         "waist": "bs300_bloodiron_waist",
         "legs": "bs300_bloodiron_legs",
         "feet": "bs300_bloodiron_feet"
+      },
+      "roles": {
+        "hands": "strength",
+        "waist": "str_hybrid",
+        "legs": "strength",
+        "feet": "strength"
       }
     },
     "craft_nightfall_caster_3": {
@@ -2040,6 +1919,51 @@
         "chest": "path_bl_plate_int_caster_chest_36",
         "head": "path_bl_plate_int_caster_head_36",
         "legs": "path_bl_plate_int_caster_legs_36"
+      },
+      "roles": {
+        "chest": "caster",
+        "head": "caster",
+        "legs": "caster"
+      }
+    },
+    "craft_lunar_etched_caster_2": {
+      "name": "Lunar-Etched Regalia",
+      "crafted": true,
+      "armor_type": "plate",
+      "material": "bar_bronze",
+      "lean": "caster",
+      "required_level": 26,
+      "pieces": {
+        "chest": "Lunar-Etched Breastplate",
+        "head": "Lunar-Etched Helm",
+        "legs": "Lunar-Etched Legplates"
+      },
+      "bonuses": {
+        "2": {
+          "stats": {
+            "spell_power": 14
+          }
+        },
+        "3": {
+          "proc": {
+            "trigger": "on_damage_cast",
+            "chance": 8,
+            "icd": 4,
+            "damage_flat": 26,
+            "school": "arcane",
+            "describe": "Your damaging spells have a chance to loose a spark of Bronze for 26 arcane damage."
+          }
+        }
+      },
+      "recipes": {
+        "chest": "path_bl_plate_int_caster_chest_26",
+        "head": "path_bl_plate_int_caster_head_26",
+        "legs": "path_bl_plate_int_caster_legs_26"
+      },
+      "roles": {
+        "chest": "caster",
+        "head": "caster",
+        "legs": "caster"
       }
     },
     "craft_sanctified_healer_3": {
@@ -2077,41 +2001,11 @@
         "hands": "path_bl_plate_spi_healer_hands_36",
         "head": "path_bl_plate_spi_healer_head_36",
         "legs": "path_bl_plate_spi_healer_legs_36"
-      }
-    },
-    "craft_lunar_etched_caster_2": {
-      "name": "Lunar-Etched Regalia",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_bronze",
-      "lean": "caster",
-      "required_level": 26,
-      "pieces": {
-        "chest": "Lunar-Etched Breastplate",
-        "head": "Lunar-Etched Helm",
-        "legs": "Lunar-Etched Legplates"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 14
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 26,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Bronze for 26 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "chest": "path_bl_plate_int_caster_chest_26",
-        "head": "path_bl_plate_int_caster_head_26",
-        "legs": "path_bl_plate_int_caster_legs_26"
+      "roles": {
+        "hands": "healer",
+        "head": "healer",
+        "legs": "healer"
       }
     },
     "craft_iron_strength_3": {
@@ -2162,10 +2056,16 @@
         "feet": "bs_iron_plate_boots",
         "wrist": "bs_iron_plate_bracers",
         "hands": "bs_iron_plate_gloves"
+      },
+      "roles": {
+        "legs": "str_hybrid",
+        "feet": "strength",
+        "wrist": "strength",
+        "hands": "strength"
       }
     },
     "craft_iron_strength_3_2": {
-      "name": "Iron Battlegear of the Expert",
+      "name": "Iron Warplate",
       "crafted": true,
       "armor_type": "plate",
       "material": "bar_bronze",
@@ -2212,6 +2112,12 @@
         "shoulder": "bs_iron_plate_spaulders",
         "chest": "bs_iron_plate_cuirass",
         "head": "bs_iron_crusader_helm"
+      },
+      "roles": {
+        "legs": "strength",
+        "shoulder": "strength",
+        "chest": "strength",
+        "head": "str_hybrid"
       }
     },
     "craft_bronze_strength_2": {
@@ -2262,6 +2168,12 @@
         "waist": "bs_bronze_crusader_belt",
         "head": "bs_bronze_plate_helm",
         "shoulder": "bs_bronze_plate_spaulders"
+      },
+      "roles": {
+        "hands": "strength",
+        "waist": "str_hybrid",
+        "head": "strength",
+        "shoulder": "strength"
       }
     },
     "craft_bronze_str_hybrid_2": {
@@ -2296,6 +2208,11 @@
         "head": "bs_bronze_crusader_helm",
         "wrist": "bs_bronze_plate_bracers",
         "feet": "bs_bronze_crusader_boots"
+      },
+      "roles": {
+        "head": "str_hybrid",
+        "wrist": "strength",
+        "feet": "str_hybrid"
       }
     },
     "craft_bronze_tank_2": {
@@ -2330,6 +2247,11 @@
         "hands": "bs_bronze_crusader_gloves",
         "feet": "bs_bronze_plate_boots",
         "shoulder": "bs_bronze_crusader_spaulders"
+      },
+      "roles": {
+        "hands": "tank",
+        "feet": "tank",
+        "shoulder": "tank"
       }
     },
     "craft_dark_strength_4": {
@@ -2380,6 +2302,12 @@
         "waist": "bs300_dark_iron_waist",
         "legs": "bs300_dark_iron_legs",
         "feet": "bs300_dark_iron_feet"
+      },
+      "roles": {
+        "hands": "strength",
+        "waist": "strength",
+        "legs": "strength",
+        "feet": "str_hybrid"
       }
     },
     "craft_elementium_strength_5": {
@@ -2430,6 +2358,12 @@
         "shoulder": "bs300_elementium_shoulder",
         "chest": "bs300_elementium_chest",
         "wrist": "bs300_elementium_wrist"
+      },
+      "roles": {
+        "head": "strength",
+        "shoulder": "strength",
+        "chest": "strength",
+        "wrist": "str_hybrid"
       }
     },
     "craft_felslag_strength_4": {
@@ -2480,6 +2414,12 @@
         "shoulder": "bs300_felslag_shoulder",
         "chest": "bs300_felslag_chest",
         "wrist": "bs300_felslag_wrist"
+      },
+      "roles": {
+        "head": "strength",
+        "shoulder": "str_hybrid",
+        "chest": "strength",
+        "wrist": "str_hybrid"
       }
     },
     "craft_astral_caster_6": {
@@ -2522,6 +2462,12 @@
         "feet": "m60_path_bl_plate_int_caster_feet_60",
         "hands": "m60_path_bl_plate_int_caster_hands_60",
         "legs": "m60_path_bl_plate_int_caster_legs_60"
+      },
+      "roles": {
+        "chest": "caster",
+        "feet": "caster",
+        "hands": "caster",
+        "legs": "caster"
       }
     },
     "craft_dawnsworn_str_hybrid_6": {
@@ -2563,6 +2509,12 @@
         "hands": "m60_path_bl_plate_str_int_hybrid_hands_60",
         "waist": "m60_path_bl_plate_str_int_hybrid_waist_60",
         "wrist": "m60_path_bl_plate_str_int_hybrid_wrist_60"
+      },
+      "roles": {
+        "feet": "str_hybrid",
+        "hands": "str_hybrid",
+        "waist": "str_hybrid",
+        "wrist": "str_hybrid"
       }
     },
     "craft_frostforged_str_hybrid_6": {
@@ -2604,6 +2556,12 @@
         "head": "m60_crusader_helm",
         "legs": "m60_crusader_legplates",
         "wrist": "m60_frostforged_bracers"
+      },
+      "roles": {
+        "chest": "str_hybrid",
+        "head": "str_hybrid",
+        "legs": "str_hybrid",
+        "wrist": "strength"
       }
     },
     "craft_frostforged_strength_6": {
@@ -2654,10 +2612,16 @@
         "hands": "m60_frostforged_gauntlets",
         "waist": "m60_frostforged_girdle",
         "head": "m60_frostforged_helm"
+      },
+      "roles": {
+        "chest": "strength",
+        "hands": "strength",
+        "waist": "str_hybrid",
+        "head": "strength"
       }
     },
     "craft_frostforged_strength_6_2": {
-      "name": "Frostforged Battlegear of the Grandmaster",
+      "name": "Frostforged Warplate II",
       "crafted": true,
       "armor_type": "plate",
       "material": "bar_frostforged_silver",
@@ -2697,6 +2661,11 @@
         "legs": "m60_frostforged_legplates",
         "shoulder": "m60_frostforged_pauldrons",
         "feet": "m60_frostforged_sabatons"
+      },
+      "roles": {
+        "legs": "strength",
+        "shoulder": "strength",
+        "feet": "strength"
       }
     },
     "craft_unbroken_tank_6": {
@@ -2731,6 +2700,11 @@
         "chest": "m60_spx_armorsmith_chest_60_6",
         "legs": "m60_spx_armorsmith_legs_60_7",
         "shoulder": "m60_spx_armorsmith_shoulder_60_9"
+      },
+      "roles": {
+        "chest": "tank",
+        "legs": "tank",
+        "shoulder": "tank"
       }
     },
     "craft_thorium_strength_5": {
@@ -2774,6 +2748,11 @@
         "waist": "bs300_thorium_waist",
         "legs": "bs300_thorium_legs",
         "feet": "bs300_thorium_feet"
+      },
+      "roles": {
+        "waist": "str_hybrid",
+        "legs": "strength",
+        "feet": "strength"
       }
     },
     "craft_stonewarden_tank_5": {
@@ -2808,42 +2787,11 @@
         "feet": "spx_armorsmith_feet_52_5",
         "hands": "spx_armorsmith_hands_52_4",
         "head": "spx_armorsmith_head_52_3"
-      }
-    },
-    "craft_truesilver_caster_4": {
-      "name": "Truesilver Regalia",
-      "crafted": true,
-      "armor_type": "plate",
-      "material": "bar_truesilver",
-      "lean": "caster",
-      "required_level": 48,
-      "pieces": {
-        "head": "Truesilver Helm",
-        "chest": "Truesilver Breastplate",
-        "wrist": "Truesilver Bracers"
       },
-      "bonuses": {
-        "2": {
-          "stats": {
-            "spell_power": 26,
-            "healing_power": 22
-          }
-        },
-        "3": {
-          "proc": {
-            "trigger": "on_damage_cast",
-            "chance": 8,
-            "icd": 4,
-            "damage_flat": 48,
-            "school": "arcane",
-            "describe": "Your damaging spells have a chance to loose a spark of Truesilver for 48 arcane damage."
-          }
-        }
-      },
-      "recipes": {
-        "head": "bs300_truesilver_head",
-        "chest": "bs300_truesilver_chest",
-        "wrist": "bs300_truesilver_wrist"
+      "roles": {
+        "feet": "tank",
+        "hands": "tank",
+        "head": "tank"
       }
     }
   }
