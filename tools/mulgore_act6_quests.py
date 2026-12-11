@@ -287,7 +287,7 @@ def build():
         requires_quests=["mq6_the_thing_under_baeldun"], excludes_quests=["mq6_bury_the_heart"]))
     A(Q("mq6_bury_the_heart", "Bury the Heart", HALYNA,
         "That heart's a rupture with a pulse, and I've buried ruptures before. Help me seal it where it lies, the way "
-        "Sasha would have, with stakes round the rim and the pit closed over. Mykola's crew will set up in Bloodhoof "
+        "Sasha would have, with stakes round the rim and the pit closed over. Mykola Hrytsenko's crew will set up in Bloodhoof "
         "with wards and potions and Sasha's enchanting notes, for anyone who stands near a rift. Caelith will sulk. "
         "Let him, because the dead out there will have one less thing to rise for.",
         [explore(PIT_FLOOR, "Drive the first seal stake at the bottom of Bael'dun", zone=WE),

@@ -402,7 +402,7 @@ def build():
     A(Q("mq3_sashas_good_day", "Sasha's Good Day", SASHA,
         "The pit's sealed, the needles are flat, and Chief Bondar's given my crew the night off for the first time "
         "since we came west. We're having a party at the pyres, if you can call it that, with whatever the cook will "
-        "spare and a bottle Mykola's been hiding since the summer. The watch keeps Kharkiv time tonight, which means "
+        "spare and a bottle Mykola Hrytsenko's been hiding since the summer. The watch keeps Kharkiv time tonight, which means "
         "we're an hour ahead of everybody and we don't care. Come and sit with us. You're the reason we've got anything "
         "to celebrate.",
         [dialogue("half_past_three", "the_party", "after_bloodhoof")],
