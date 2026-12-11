@@ -162,7 +162,7 @@ DAILIES = [
      "The pallid polyps grow where the light never reaches, and now they're growing into the gardens. They glow in "
      "a pattern that isn't ours, and when I look at them for too long my own light starts to copy it. The Light-Mage "
      "says that's the most frightening thing she's ever seen. We have to cut them out before they spread any "
-     "further. Eight of them will slow it, and that's all any of us can do today.",
+     "further. They're thickest on the Lightless Shelf, south-east of the gardens. Eight of them will slow it, and that's all any of us can do today.",
      "Don't look at their glow while you work. If you find yourself counting, stop and look away.",
      "Eight of the pale ones cut out, and the gardens' light is our own again for now. Thank you for not looking."),
     ("sd_oa_lamp_thieves", "oaren", "tending", "The Lamp Thieves", "The Coral Gardens",

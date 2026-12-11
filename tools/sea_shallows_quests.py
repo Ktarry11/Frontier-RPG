@@ -160,8 +160,8 @@ def build():
     a(Q("pw_the_divers_eldest", "The Divers' Eldest", GRINDLA, "Platform",
         "I run the salvage and the goblins, but I don't run the water, and anybody who thinks I do ends up "
         "floating. The water belongs to the divers, and the divers belong to Nenek Sari Laut. She's the oldest of "
-        "them and the best, and she decides who goes under and who stays on the boardwalks. Walk out along the "
-        "boardwalk to the Diving Platform in the middle of the lagoon. Find Nenek and tell her I sent you, and "
+        "them and the best, and she decides who goes under and who stays on the boardwalks. Walk out north-east along the "
+        "boardwalk to the Diving Platform. Find Nenek and tell her I sent you, and "
         "don't call her ma'am.",
         [explore(DIVING_PLATFORM, "The Diving Platform", PW, radius=4)],
         "Straight out along the west boardwalk, and you'll see her on the platform mending a cord.",
