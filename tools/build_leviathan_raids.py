@@ -112,79 +112,199 @@ WEEKLIES = {
         "heard all week."),
 }
 
-#: leviathan -> eight (name, slot, kind, type, identity, flavour); all epic at ILVL, two a kill
+#: leviathan -> eight hand-built epics (name, slot, kind, type, identity for the base, flavour, mix, proc or None).
+#: Kyle, 11 Dec 2026, showing an Elemental Mage Staff (two schools, two resistances, spell penetration): "when I'm
+#: thinking cool epics I think like this. Like wild shit". So no identity stat lines here: each piece has its own mix
+#: (shares of its budget, priced by world/jewelcrafting.stat_costs, then fitted to the item level curve), a resistance
+#: that suits the beast it came off, and most carry an Equip: proc with exact numbers. A piece with a proc is fitted a
+#: little under the curve (PROC_TAKES) to pay for it. Procs suit the stats (frontier loot rules).
+PROC_TAKES = 0.9
+#: what a flat point of resistance costs a piece out of the rest of its stats
+RES_PRICE = 1.5
+
+
+def _buff(eid, name, trig, chance, icd, stats, turns=3):
+    return {"trigger": trig, "chance": chance, "icd": icd,
+            "apply_effect": {"effect_id": eid, "name": name, "effect_type": "buff", "duration": turns,
+                             "stat_mods": stats, "on_target": False}}
+
+
 LOOT_ROWS = {
     COIL: [
         ("Grandmother's Patience", "main_hand", W, "staff", "nature",
-         "Cut from a stalk she'd coiled round for a hundred years. It still bends toward warm water."),
-        ("Fang of the Coil", "main_hand", W, "dagger", "assassin",
-         "One of her front teeth. She has others."),
+         "Cut from a stalk she'd coiled round for a hundred years. It still bends toward warm water.",
+         {"nature_spell_power": .5, "intellect": .2, "haste": .15, "spell_penetration": .15, "nature_resistance": 10},
+         {"trigger": "on_damage_cast", "chance": 5, "icd": 8, "reset_cooldown": {"all": True},
+          "describe": "Your damaging spells have a chance to finish every cooldown you have waiting. She waited a "
+                      "hundred years, so you needn't."}),
+        ("Fang of the Coil", "main_hand", W, "dagger", "assassin", "One of her front teeth. She has others.",
+         {"agility": .4, "attack_power": .3, "hit_rating": .15, "crit_chance_physical": .15, "nature_resistance": 5},
+         {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 90, "school": "nature",
+          "heal_flat": 45, "describe": "Your attacks have a chance to inject Ancient Venom for 90 nature damage and "
+                                      "heal you for 45 as she feeds."}),
         ("Coilbreaker Greataxe", "main_hand", W, "axe_2h", "strength_crit",
-         "Ama'zuri says the blade went into her neck and came out notched. The notch is still there."),
+         "Ama'zuri says the blade went into her neck and came out notched. The notch is still there.",
+         {"strength": .35, "attack_power": .3, "crit_chance_physical": .2, "stamina": .15, "nature_resistance": 8},
+         {"trigger": "on_kill", "chance": 100, "icd": 2,
+          "apply_effect": {"effect_id": "lev_coilbreaker", "name": "Grandmother's Hunger", "effect_type": "buff",
+                           "duration": 4, "stat_mods": {"strength": 160, "haste": 30}, "on_target": False},
+          "describe": "Your killing blows fill you with Grandmother's Hunger: 160 Strength and 30 Haste Rating for 4 "
+                      "turns."}),
         ("Coilscale Battleplate", "chest", A, "plate", "tank",
-         "Her scales overlap the way good plate should, and they've taken worse hits than yours."),
+         "Her scales overlap the way good plate should, and they've taken worse hits than yours.",
+         {"stamina": .45, "defense_rating": .2, "parry_rating": .2, "block_value": .15, "nature_resistance": 10},
+         dict(_buff("lev_old_scales", "The Coil Closes", "on_damage_taken", 10, 4, {"armor_pct": 15,
+                                                                                    "damage_taken_pct": -0.08}),
+              describe="When you're struck, you have a chance to coil up: 15% more armour and 8% less damage taken "
+                       "for 3 turns.")),
         ("Coil-Hide Leggings", "legs", A, "leather", "healer",
-         "Soft as kelp and as tough as her. Healers who wear them say the halls feel smaller."),
+         "Soft as kelp and as tough as her. Healers who wear them say the halls feel smaller.",
+         {"healing_power": .5, "spirit": .2, "intellect": .15, "mp5": .15, "nature_resistance": 10},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 3, "smart_heal_pct": 25,
+          "describe": "Your heals have a chance to coil out to your most wounded ally for 25% as much again."}),
         ("Kelpwoven Coil Vestments", "chest", A, "cloth", "high_healer",
-         "Bellmoor's weavers used her shed skin for the lining. They wouldn't take money for it."),
+         "Bellmoor's weavers used her shed skin for the lining. They wouldn't take money for it.",
+         {"healing_power": .55, "intellect": .25, "mp5": .2, "nature_resistance": 10},
+         {"trigger": "on_heal_cast", "chance": 10, "icd": 3, "grant_resource": {"resource": "mana", "amount": 120},
+          "describe": "Your heals have a chance to restore 120 mana."}),
         ("Shed Skin of the Coil", "back", A, None, "wildheart",
-         "A whole season's shed skin, light enough to swim in and old enough to remember the bell going down."),
+         "A whole season's shed skin, light enough to swim in and old enough to remember the bell going down.",
+         {"agility": .35, "intellect": .25, "stamina": .25, "haste": .15, "nature_resistance": 12},
+         {"trigger": "on_damage_taken", "chance": 8, "icd": 5, "heal_flat": 160,
+          "describe": "When you're struck, you have a chance to slough the wound off like an old skin, healing you "
+                      "for 160."}),
         ("Eye of the Old Serpent", "neck", A, None, "caster_crit",
-         "Pearl-white and as big as a fist. If you look into it long enough, it looks back."),
+         "Pearl-white and as big as a fist. If you look into it long enough, it looks back.",
+         {"spell_power": .45, "crit_chance_spell": .3, "spell_penetration": .25, "nature_resistance": 6},
+         {"trigger": "on_crit", "chance": 20, "icd": 3, "grant_resource": {"resource": "mana", "amount": 90},
+          "describe": "Your critical strikes have a chance to restore 90 mana as the Eye looks back."}),
     ],
     SHARK: [
         ("Pale Hunter's Spear", "main_hand", W, "polearm", "trailblazer",
-         "The old Deepcallers' boat-spear that killed her once. They fished it out of her the second time."),
+         "The old Deepcallers' boat-spear that killed her once. They fished it out of her the second time.",
+         {"agility": .4, "attack_power": .3, "crit_chance_physical": .2, "stamina": .1, "frost_resistance": 8},
+         dict(_buff("lev_blood_in_the_water", "Blood in the Water", "on_crit", 25, 3, {"haste": 45,
+                                                                                         "attack_power": 90}),
+              describe="Your critical strikes have a chance to put Blood in the Water: 45 Haste Rating and 90 attack "
+                       "power for 3 turns.")),
         ("Shark-Jaw Knuckles", "main_hand", W, "fist_weapon", "agility",
-         "Two rows of her teeth riveted to brass. The goblins call them the dentist."),
+         "Two rows of her teeth riveted to brass. The goblins call them the dentist.",
+         {"agility": .45, "attack_power": .3, "hit_rating": .15, "stamina": .1, "frost_resistance": 5},
+         {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 80, "school": "physical",
+          "describe": "Your attacks have a chance to bite with Rows of Teeth for 80 physical damage."}),
         ("Sharkskin Bulwark", "off_hand", W, "shield", "shield_tank",
-         "Pale hide stretched on a reefiron frame. Blades slide off it the way they slid off her."),
+         "Pale hide stretched on a reefiron frame. Blades slide off it the way they slid off her.",
+         {"stamina": .5, "block_value": .3, "defense_rating": .2, "frost_resistance": 8},
+         {"trigger": "on_block", "chance": 20, "icd": 3, "damage_flat": 70, "school": "physical",
+          "describe": "When you block, you have a chance to rake your attacker with sharkskin for 70 physical "
+                      "damage."}),
         ("Ghost-Shark Hauberk", "chest", A, "mail", "hunter",
-         "Scale as white as she was. On the wall it's very hard to see the wearer against the blue."),
+         "Scale as white as she was. On the wall it's very hard to see the wearer against the blue.",
+         {"agility": .35, "attack_power": .25, "intellect": .2, "hit_rating": .2, "frost_resistance": 10},
+         {"trigger": "on_kill", "chance": 100, "icd": 2, "heal_flat": 220,
+          "describe": "Your killing blows set off a Feeding Frenzy that heals you for 220."}),
         ("Ampullae Circlet", "head", A, "mail", "mail_caster",
-         "Set with the little pores she felt you through. The wearer feels the water move before anything comes."),
+         "Set with the little pores she felt you through. The wearer feels the water move before anything comes.",
+         {"spell_power": .4, "intellect": .2, "crit_chance_spell": .2, "haste": .2, "frost_resistance": 8},
+         dict(_buff("lev_ampullae", "Feel the Water Move", "on_damage_cast", 10, 3, {"crit_chance_spell": 45}),
+              describe="Your damaging spells have a chance to grant 45 Spell Crit Rating for 3 turns.")),
         ("Pale Fin Mantle", "shoulder", A, "cloth", "frost",
-         "Two fin-tips of a shark the length of a boat, and they're still cold."),
+         "Two fin-tips of a shark the length of a boat, and they're still cold.",
+         {"frost_spell_power": .5, "intellect": .25, "spell_penetration": .25, "frost_resistance": 8},
+         {"trigger": "on_damage_cast", "chance": 10, "icd": 2, "damage_flat": 75, "school": "frost",
+          "describe": "Your damaging spells have a chance to drag a Cold Wake behind them for 75 frost damage."}),
         ("Wallrunner Treads", "feet", A, "leather", "bear",
-         "Made for the switchbacks on the wall, so you can stand on a ledge and not be knocked off it."),
-        ("Shark's-Tooth Choker", "neck", A, None, "rogue_crit",
-         "Three teeth on a sealskin cord. Malia wears the fourth."),
+         "Made for the switchbacks on the wall, so you can stand on a ledge and not be knocked off it.",
+         {"stamina": .4, "agility": .3, "dodge_rating": .3, "frost_resistance": 8},
+         dict(_buff("lev_off_the_wall", "Off the Wall", "on_avoid", 20, 3, {"agility": 90}),
+              describe="When you dodge or parry, you have a chance to kick Off the Wall for 90 Agility over 3 "
+                       "turns.")),
+        ("Shark's-Tooth Choker", "neck", A, None, "rogue_crit", "Three teeth on a sealskin cord. Malia wears the fourth.",
+         {"agility": .35, "attack_power": .3, "crit_chance_physical": .25, "stamina": .1, "frost_resistance": 5},
+         {"trigger": "on_crit", "chance": 20, "icd": 3, "damage_flat": 70, "school": "physical",
+          "describe": "Your critical strikes have a chance to open a Bleeding Bite for 70 physical damage."}),
     ],
     LURE: [
         ("The Lure's Own Light", "off_hand", W, "tome", "arcane_crit",
-         "The lamp off her stalk, bound in black coral. It still glows like an Oaren saying hello."),
+         "The lamp off her stalk, bound in black coral. It still glows like an Oaren saying hello.",
+         {"arcane_spell_power": .45, "intellect": .25, "crit_chance_spell": .3, "arcane_resistance": 8},
+         {"trigger": "on_damage_cast", "chance": 10, "icd": 3, "damage_flat": 100, "school": "arcane",
+          "describe": "Your damaging spells have a chance to make the Lure Flicker for 100 arcane damage."}),
         ("Deeplight Wand", "ranged", W, "wand", "arcane",
-         "A filament from the lure's edge, sealed in deepglass. It points at whatever is hiding."),
+         "A filament from the lure's edge, sealed in deepglass. It points at whatever is hiding.",
+         {"arcane_spell_power": .5, "spell_penetration": .3, "intellect": .2, "arcane_resistance": 5}, None),
         ("Abyssal Crossbow", "ranged", W, "crossbow", "deadeye",
-         "Strung with her jaw sinew. It has never once missed a light in the dark."),
+         "Strung with her jaw sinew. It has never once missed a light in the dark.",
+         {"agility": .4, "attack_power": .35, "hit_rating": .25, "arcane_resistance": 5},
+         dict(_buff("lev_lure_sighted", "Lure-Sighted", "on_weapon_swing", 12, 3, {"attack_power": 140}),
+              describe="Your attacks have a chance to grant 140 attack power for 3 turns.")),
         ("Lanternfish Aegis", "off_hand", W, "shield", "mender",
-         "A shield of her lit scales. Allies standing behind it glow a little warmer."),
+         "A shield of her lit scales. Allies standing behind it glow a little warmer.",
+         {"healing_power": .55, "intellect": .25, "mp5": .2, "arcane_resistance": 8},
+         {"trigger": "on_heal_cast", "chance": 12, "icd": 3, "smart_heal_pct": 30,
+          "describe": "Your heals have a chance to send 30% as much again to your most wounded ally."}),
         ("Anglerhide Jerkin", "chest", A, "leather", "skirmisher",
-         "Black hide that drinks light. In the Abyss the wearer is a shadow among shadows."),
-        ("Gulf-Jaw Greaves", "legs", A, "plate", "plate_healer",
-         "Hinged like her jaw, so they open wide and close tight."),
+         "Black hide that drinks light. In the Abyss the wearer is a shadow among shadows.",
+         {"agility": .4, "attack_power": .35, "hit_rating": .25, "arcane_resistance": 10},
+         dict(_buff("lev_into_the_dark", "Into the Dark", "on_avoid", 20, 3, {"attack_power": 120,
+                                                                              "crit_chance_physical": 30}),
+              describe="When you dodge or parry, you have a chance to slip Into the Dark for 120 attack power and 30 "
+                       "Crit Rating over 3 turns.")),
+        ("Gulf-Jaw Greaves", "legs", A, "plate", "plate_healer", "Hinged like her jaw, so they open wide and close tight.",
+         {"healing_power": .5, "intellect": .3, "mp5": .2, "arcane_resistance": 10},
+         dict(_buff("lev_open_wide", "Open Wide", "on_heal_cast", 10, 3, {"haste": 45}),
+              describe="Your heals have a chance to grant 45 Haste Rating for 3 turns.")),
         ("Bait-Line Cord", "waist", A, "mail", "tide_healer",
-         "The stalk she dangled her light from, braided into a belt that never tangles."),
+         "The stalk she dangled her light from, braided into a belt that never tangles.",
+         {"healing_power": .55, "intellect": .25, "haste": .2, "arcane_resistance": 6}, None),
         ("Lure-Lit Signet", "ring", A, None, "haste_caster",
-         "A tiny lit pearl from her throat. It flickers faster when there's danger."),
+         "A tiny lit pearl from her throat. It flickers faster when there's danger.",
+         {"spell_power": .4, "haste": .35, "spell_penetration": .25, "arcane_resistance": 5},
+         {"trigger": "on_cast", "chance": 8, "icd": 4, "grant_resource": {"resource": "mana", "amount": 150},
+          "describe": "Your spells have a chance to give back 150 mana of Borrowed Light."}),
     ],
     GHOST: [
         ("Ghostbone Greatsword", "main_hand", W, "sword_2h", "vanguard",
-         "A spar of her pale bone, ground to an edge. It's lighter than it looks, which is unsettling."),
+         "A spar of her pale bone, ground to an edge. It's lighter than it looks, which is unsettling.",
+         {"strength": .4, "attack_power": .3, "hit_rating": .2, "stamina": .1, "frost_resistance": 6,
+          "shadow_resistance": 6},
+         {"trigger": "on_weapon_swing", "chance": 12, "icd": 0, "damage_flat": 110, "school": "frost",
+          "describe": "Your attacks have a chance to cut with the Pale Edge for 110 frost damage."}),
         ("Ghost-Light Glaives", "ranged", W, "thrown", "sharpshooter",
-         "Thin bone blades that whistle in water. She never made a sound, and these are louder than she was."),
+         "Thin bone blades that whistle in water. She never made a sound, and these are louder than she was.",
+         {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "shadow_resistance": 5},
+         {"trigger": "on_crit", "chance": 15, "icd": 3, "reset_cooldown": {"all": True, "turns": 2},
+          "describe": "Your critical strikes have a chance to knock 2 turns off every cooldown you have."}),
         ("Translucent Shroud", "chest", A, "cloth", "shadow",
-         "You can see through it, mostly. What you can't see through moves."),
+         "You can see through it, mostly. What you can't see through moves.",
+         {"shadow_spell_power": .4, "frost_spell_power": .25, "intellect": .15, "spell_penetration": .2,
+          "shadow_resistance": 8, "frost_resistance": 8},
+         dict(_buff("lev_through_the_veil", "Through the Veil", "on_damage_cast", 10, 3, {"spell_power": 90,
+                                                                                            "spell_penetration": 20}),
+              describe="Your damaging spells have a chance to pull you Through the Veil: 90 spell power and 20 "
+                       "spell penetration for 3 turns.")),
         ("Trench-Ghost Visage", "head", A, "plate", "crusader",
-         "A helm cut from the front of her skull. The eye-holes were her eye-holes."),
+         "A helm cut from the front of her skull. The eye-holes were her eye-holes.",
+         {"strength": .3, "intellect": .25, "attack_power": .25, "crit_chance_physical": .2, "shadow_resistance": 8},
+         {"trigger": "on_weapon_swing", "chance": 10, "icd": 2, "heal_flat": 100,
+          "describe": "Your attacks have a chance to mend you with Ghostly Light for 100."}),
         ("Hollowed Grips", "hands", A, "leather", "rogue_crit",
-         "Cold, always, as cold as the bottom of the trench. Your hands get used to it."),
+         "Cold, always, as cold as the bottom of the trench. Your hands get used to it.",
+         {"agility": .4, "attack_power": .35, "crit_chance_physical": .25, "frost_resistance": 6},
+         {"trigger": "on_weapon_swing", "chance": 10, "icd": 0, "damage_flat": 60, "school": "frost",
+          "describe": "Your attacks have a chance to leave Trench-Cold in the wound for 60 frost damage."}),
         ("Trench Warden's Gauntlets", "hands", A, "mail", "earthen",
-         "Lastglow's wardens made them from her fin-bones, and they gave them away because nobody would wear them."),
+         "Lastglow's wardens made them from her fin-bones, and they gave them away because nobody would wear them.",
+         {"strength": .35, "attack_power": .35, "intellect": .3, "frost_resistance": 8}, None),
         ("Cold-Water Cloak", "back", A, None, "tank_any",
-         "A sheet of her torn-sail fin. Water runs off it, and so do most other things."),
+         "A sheet of her torn-sail fin. Water runs off it, and so do most other things.",
+         {"stamina": .6, "dodge_rating": .4, "frost_resistance": 7, "shadow_resistance": 7},
+         dict(_buff("lev_fade", "Fade Into the Trench", "on_damage_taken", 8, 5, {"damage_taken_pct": -0.2}, 2),
+              describe="When you're struck, you have a chance to Fade Into the Trench and take 20% less damage for 2 "
+                       "turns.")),
         ("Pale Lamp Band", "ring", A, None, "strength_hit",
-         "A ring of her bone round a speck of Oaren light that she swallowed and never put out."),
+         "A ring of her bone round a speck of Oaren light that she swallowed and never put out.",
+         {"strength": .4, "hit_rating": .35, "attack_power": .25, "shadow_resistance": 5}, None),
     ],
 }
 
@@ -210,7 +330,7 @@ def build_loot(bad):
         if len(rows) != 8:
             bad.append(f"{lev}: eight pieces, not {len(rows)}")
         built = []
-        for (name, slot, kind, typ, ident, flavour) in rows:
+        for (name, slot, kind, typ, ident, flavour, mix, proc) in rows:
             if name in names:
                 bad.append(f"{name}: twice")
             names.add(name)
@@ -222,8 +342,35 @@ def build_loot(bad):
             d["item_id"] = iid
             d["flavor_text"] = flavour
             d["sell_price"] = max(d.get("sell_price", 0), ILVL * 80)
+            # the hand-built mix in place of the identity's line: shares of the budget, each stat bought at its own
+            # price; a resistance is a flat number (its price is steep, so it comes out of the rest of the budget)
+            from world import jewelcrafting as J
+            from entities.item_budget import PRIMARY, budget_ratio
+            costs = J.stat_costs()
+            res = {k: v for k, v in mix.items() if k.endswith("_resistance")}
+            shares = {k: v for k, v in mix.items() if k not in res}
+            bad += [f"{name}: no price for {k}" for k in shares if k not in costs]
+            if abs(sum(shares.values()) - 1.0) > 0.01:
+                bad.append(f"{name}: the mix comes to {sum(shares.values()):.2f}")
+            d["primary_stats"] = {k: 100 * v / costs[k] for k, v in shares.items() if k in PRIMARY}
+            d["secondary_stats"] = {k: 100 * v / costs[k] for k, v in shares.items() if k not in PRIMARY}
+            if proc:
+                d["proc"] = dict(proc)
             unclash(d)
-            fit_to_curve(d)
+            target = PROC_TAKES if proc else 1.0
+            fit_to_curve(d, target)
+            full = sum(v * costs.get(k, 1.0) for g in ("primary_stats", "secondary_stats") for k, v in d[g].items())
+            # the item curve doesn't price resistances (entities/item_budget: "not priced"), and the stat table's 10
+            # a point is the price of a resistance gem; a raid epic's flavour resistance is charged RES_PRICE a point
+            taken = sum(n * RES_PRICE for k, n in res.items())
+            if taken > 0.3 * full:
+                bad.append(f"{name}: its resistances take {taken / full:.0%} of the budget")
+            f = (full - taken) / full
+            for grp in ("primary_stats", "secondary_stats"):
+                d[grp] = {k: v * f for k, v in d[grp].items()}
+            d["secondary_stats"].update(res)
+            for grp in ("primary_stats", "secondary_stats"):
+                d[grp] = {k: int(round(v)) for k, v in d[grp].items()}
             built.append(d)
         out[lev] = built
     return out
