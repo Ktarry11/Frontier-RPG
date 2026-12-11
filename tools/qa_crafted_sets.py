@@ -49,7 +49,17 @@ def findings():
             if o.get("slot") != slot:
                 bad.append(f"{sid}: {rid} is not a {slot}")
             arms.add(o.get("armor_type"))
-        roles = set((s.get("roles") or {}).values())
+        # roles from the items crafting makes, never the recipe's label (the two can disagree)
+        sys.path.insert(0, str(ROOT / "tools"))
+        import build_crafted_gear as C
+        import build_crafted_sets as B
+        roles = set()
+        for rid in s["recipes"].values():
+            ident = ((recs.get(rid) or {}).get("output") or {}).get("item", {}).get("identity")
+            if ident in C.IDENTITIES:
+                roles.add(B.role_of(ident, C.IDENTITIES[ident][1]))
+        if len({B.FAMILY.get(r) for r in roles}) > 1:
+            bad.append(f"{sid}: its pieces lean different ways {sorted(roles)}")
         if "caster" in roles and "healer" in roles:
             bad.append(f"{sid}: mixes caster and healer pieces")
         if len(arms) != 1:
