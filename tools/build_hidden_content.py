@@ -1894,11 +1894,11 @@ def write_people():
         zone, x, y = GIVERS[nid]
         lst.append({"npc_id": nid, "name": n["name"], "zone": zone.lower().replace(" ", "_").replace("'", ""),
                     "x": x, "y": y, "greeting": n["greeting"], "facing": "down", "race": n["race"],
-                    "gender": n["gender"], "appearance_variant": 3})
+                    "gender": n["gender"], "appearance_variant": n.get("variant", 3)})
     p.write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     fresh = (quests() + plaguelands_quests() + worldtree_quests() + caelora_quests() + lowfold_quests() + sky124_quests()
              + winterspring_quests() + wetlands_hidden_quests() + badlands_hidden_quests() + gorge_hidden_quests()
-             + steppes_hidden_quests())
+             + steppes_hidden_quests() + sea_hidden_quests())
     try:
         prev = json.loads((DATA / "quests/hidden_zones.json").read_text(encoding="utf-8"))["quests"]
     except (OSError, ValueError, KeyError):
@@ -3737,7 +3737,7 @@ def write_node_pools():
 def _fit_fish(pool, zone):
     """Fish a skull zone's levels can catch: (lo-15)*5 <= skill <= hi*5, nearest fish swapped in."""
     fishing = pool.get("fishing")
-    if not fishing:
+    if not fishing or pool.get("sea"):      # the sea's fish are its own, at its 300-325 (tools/build_sea_materials.py)
         return
     lo, hi = registry_levels(zone)
     s_lo, s_hi = max(0, (lo - 15) * 5), hi * 5
@@ -4735,6 +4735,425 @@ def winterspring_quests():
     ]
 
 
+# ============================================================================ THE SEA (10 Dec 2026, step 7)
+# One skull map per depth and the frontier behind the Abyss's, placed blind (tools/build_sea_secrets.py cuts the doors:
+# Kyle is never told where). Built as sea maps (tools/handbuilt_sea_<key>.py), all pure 60. Each one carries a sea
+# legend the way the Steppes carried the Almas: the Moha-Moha and the Abaia, the Bakunawa and the Siyokoy, the Umibozu
+# and the Isonade, the Taniwha and the Ponaturi, and at the bottom of everything the Bloop. The bosses are on their
+# own art, Kyle's SS1 and SS2 (claude/underwater_hidden_boss_prompts.md, tools/slice_sea_sheets.py).
+_SEA = (60, 60)
+
+ZONES["The White Reef"] = dict(
+    kind="skull", parent="The Outer Reef", levels=_SEA,
+    creatures={
+        "Bleached Reef Shark": _creature("beast_fast", 60, False, "coral_reef_shark", DMG("Bite"),
+                                         DMG("Circle and Strike", 1.5, 3), DEB("Blood in the Water", armor=-50)),
+        "Bone-White Polyp": _creature("elemental_caster", 60, False, "coral_pallid_polyp", DMG("Bleach", sch="nature"),
+                                      DOT("Stinging Dust", 0.45, sch="nature"), DEB("Whiteout", agility=-18, intellect=-18)),
+        "Shell-Picker Crab": _creature("beast_large", 60, False, "sea_spur_crab", DMG("Pincer", 1.05),
+                                       BUF("Bleached Shell", armor=90), DMG("Crush", 1.5, 3)),
+        "Pale Stingray": _creature("beast_fast", 60, False, "kelp_frond_ray", DMG("Barb"),
+                                   DOT("Barb Venom", 0.45, sch="nature"), DEB("Numbing Sting", agility=-18)),
+        "The Moha-Moha": _creature("beast_large", 60, True, "ss_moha_moha",
+            DMG("Turtle's Beak"), DMG("Shell Slam", 1.9, 3), BUF("Plated Back", armor=140),
+            DEB("Stirs the Sand", agility=-24, intellect=-24), DMG("Rolls Over the Reef", 1.0, 5)),
+        "The Abaia": _creature("beast_fast", 60, True, "ss_abaia",
+            DMG("Eel's Jaw"), DMG("The Flood Comes", 1.0, 5, "frost"), DOT("Drowning Coils", 0.6, sch="frost", d=4),
+            DEB("Guards the Pool", armor=-80), DMG("Pulls You Under", 1.9, 3)),
+    },
+    encounters=_skull_table("The White Reef", {"Bleached Reef Shark": 2, "Shell-Picker Crab": 2}, {
+        "The White Flats": {"Shell-Picker Crab": 3, "Pale Stingray": 2},
+        "The Bone Garden": {"Bone-White Polyp": 3, "Shell-Picker Crab": 2},
+        "The Moha-Moha's Shallows": {"Pale Stingray": 3, "Bleached Reef Shark": 2, "The Moha-Moha": 0},
+        "The Abaia's Pool": {"Bleached Reef Shark": 3, "Bone-White Polyp": 2, "The Abaia": 0},
+        "The Last Living Bommie": {"Pale Stingray": 2, "Bleached Reef Shark": 2}}),
+    weights={},
+    loot={
+        "The Moha-Moha": [
+            ("Moha-Moha's Shell Guard", "off_hand", "of the Defender", "Somebody saw this off Fraser Island in 1890 and nobody believed them.", None, "shield", "epic"),
+            ("Reef-Grazer's Girdle", "waist", "of the Bear", "Worn smooth by a long, slow life of grazing.", "plate", None),
+            ("Bone Garden Wraps", "wrist", "of the Prophet", "White as the coral they were found in.", "cloth", None),
+            ("Sand-Stirrer Boots", "feet", "of the Monkey", "They leave no tracks on the flats.", "leather", None),
+            ("Shellback Pauldrons", "shoulder", "of the Hunt", "Plates like a turtle's, and nearly as old.", "mail", None),
+        ],
+        "The Abaia": [
+            ("Fang of the Abaia", "main_hand", "of the Tiger", "The pool's guardian kept the water clean. Whoever's holding this should do the same.", None, "dagger", "epic"),
+            ("Floodwater Leggings", "legs", "of the Invoker", "They're always slightly damp, whatever you do.", "cloth", None),
+            ("Eel-Skin Jerkin", "chest", "of the Monkey", "Slick and dark, and it slides off a blade.", "leather", None),
+            ("Pool-Keeper's Hauberk", "chest", "of the Physician", "The scales overlap like still water.", "mail", None),
+            ("Ring of the Clean Pool", "ring", "of the Sorcerer", "Look into the stone and the water's always clear.", None, None),
+        ],
+    },
+)
+
+ZONES["The Bakunawa's Cradle"] = dict(
+    kind="skull", parent="The Sunlit Canopy", levels=_SEA,
+    creatures={
+        "Moon-Hungry Eel": _creature("beast_fast", 60, False, "kelp_silt_eel", DMG("Bite"),
+                                     DMG("Lunge at the Light", 1.5, 3), DEB("Swallowed Glow", intellect=-20)),
+        "Siyokoy Raider": _creature("humanoid_warrior", 60, False, "kelp_kelpstrider_murloc", DMG("Scale-Edged Spear"),
+                                    DMG("Gills Flare", 1.5, 3), BUF("Finned Hide", armor=80)),
+        "Siyokoy Shellcaller": _creature("humanoid_caster", 60, False, "kelp_murloc_bladdercaller",
+                                         DMG("Conch Blast", sch="frost"), HEAL("Tide Song"),
+                                         DEB("Dragged by the Current", agility=-20)),
+        "Cradle Lurker": _creature("beast_large", 60, False, "kelp_kelp_lurker", DMG("Grab", 1.05),
+                                   DMG("Wrapped in Kelp", 1.4, 3), BUF("Hidden in the Fronds", armor=90)),
+        "The Bakunawa": _creature("beast_large", 60, True, "ss_bakunawa",
+            DMG("Serpent's Jaws"), DMG("Swallows the Moon", 2.2, 4, "shadow"), DOT("Moonless Dark", 0.55, sch="shadow", d=5),
+            BUF("Seven Moons Eaten", armor=120, magic_resistance=40), DMG("Coils Tighten", 1.0, 5)),
+        "Siyokoy Chief Dalisay": _creature("humanoid_warrior", 60, True, "ss_dalisay",
+            DMG("Chief's Trident"), DMG("Rally the Village", 1.0, 5), HEAL("Tide Song", 2.0, 5),
+            DEB("Net of Kelp", agility=-26, strength=-26), DMG("Strike From Below", 1.9, 3)),
+    },
+    encounters=_skull_table("The Bakunawa's Cradle", {"Moon-Hungry Eel": 2, "Cradle Lurker": 2}, {
+        "The Moon-Pool": {"Moon-Hungry Eel": 3, "Cradle Lurker": 1, "The Bakunawa": 0},
+        "The Siyokoy Village": {"Siyokoy Raider": 3, "Siyokoy Shellcaller": 2, "Siyokoy Chief Dalisay": 0},
+        "The Coiled Halls": {"Cradle Lurker": 3, "Moon-Hungry Eel": 2},
+        "The Drowned Shrine": {"Siyokoy Shellcaller": 3, "Moon-Hungry Eel": 2},
+        "The Kelp Gate": {"Siyokoy Raider": 2, "Cradle Lurker": 2}}),
+    weights={},
+    loot={
+        "The Bakunawa": [
+            ("Moon-Eater's Fang", "main_hand", "of the Vanquisher", "The old stories say it swallowed six moons, and they were right.", None, "sword_2h", "epic"),
+            ("Moonless Cowl", "head", "of the Sorcerer", "It's always the dark of the moon under this hood.", "cloth", None),
+            ("Seven-Coil Belt", "waist", "of the Champion", "Seven scales, one for each moon it ate.", "plate", None),
+            ("Eclipse-Watcher's Wraps", "wrist", "of the Owl", "The village banged pots to make it give the moon back.", "leather", None),
+            ("Serpent-Scale Greaves", "legs", "of the Hunt", "They catch the light like a scale catches the moon.", "mail", None),
+        ],
+        "Siyokoy Chief Dalisay": [
+            ("Dalisay's Trident", "main_hand", "of the Champion", "Three prongs, one for each tide the village has kept.", None, "polearm", "epic"),
+            ("Finned Tunic", "chest", "of the Monkey", "Cut for swimming, and it's better for it.", "leather", None),
+            ("Shellcaller's Robe", "chest", "of the Prophet", "Every seam's sewn with a tiny shell.", "cloth", None),
+            ("Village-Guard Gauntlets", "hands", "of the Defender", "Scarred on the knuckles from a hundred raids.", "plate", None),
+            ("Conch of the Tides", "neck", "of the Invoker", "Hold it to your ear and you'll hear the village singing.", None, None),
+        ],
+    },
+)
+
+ZONES["Ryugu's Ruin"] = dict(
+    kind="skull", parent="The Reef Wall", levels=_SEA,
+    creatures={
+        "Isonade Pup": _creature("beast_fast", 60, False, "coral_reef_shark", DMG("Bite"),
+                                 DMG("Barbed Tail", 1.5, 3), DOT("Hooked", 0.45, d=3)),
+        "Palace Octopus": _creature("beast_fast", 60, False, "coral_garden_octopus", DMG("Grasp"),
+                                    DEB("Ink Cloud", agility=-20, intellect=-20), DMG("Eight Arms", 1.4, 3)),
+        "Drowned Courtier": _creature("undead_warrior", 60, False, "abyss_drowned_deepcaller", DMG("Court Blade"),
+                                      DEB("A Courtier's Bow", armor=-50), DMG("Long-Kept Grudge", 1.5, 3)),
+        "Red Coral Warden": _creature("elemental_bruiser", 60, False, "coral_throne_sentinel", DMG("Coral Fist"),
+                                      BUF("Palace Stone", armor=110), DMG("The Gate Closes", 1.4, 3)),
+        "The Umibozu": _creature("elemental_bruiser", 60, True, "ss_umibozu",
+            DMG("The Monk's Bow"), DMG("Asks for a Barrel", 1.0, 5, "frost"), DOT("Fills Your Lungs", 0.55, sch="frost", d=4),
+            BUF("Black as the Sea", armor=110, magic_resistance=40), DMG("Capsizes the Boat", 2.2, 4, "frost")),
+        "The Isonade": _creature("beast_large", 60, True, "ss_isonade",
+            DMG("Barbed Tail"), DMG("Hooks You Off the Deck", 1.9, 3), DOT("Flayed", 0.55, d=4),
+            DEB("Unseen in the Swell", agility=-24), DMG("Thrashing in the Moat", 1.0, 5)),
+    },
+    encounters=_skull_table("Ryugu's Ruin", {"Palace Octopus": 2, "Isonade Pup": 2}, {
+        "The Outer Gate": {"Red Coral Warden": 2, "Palace Octopus": 2},
+        "The Court of Red Coral": {"Drowned Courtier": 3, "Red Coral Warden": 2},
+        "The Turtle Halls": {"Palace Octopus": 3, "Drowned Courtier": 2},
+        "The Isonade's Moat": {"Isonade Pup": 3, "Palace Octopus": 1, "The Isonade": 0},
+        "The Dragon's Seat": {"Drowned Courtier": 3, "Red Coral Warden": 2, "The Umibozu": 0}}),
+    weights={},
+    loot={
+        "The Umibozu": [
+            ("Umibozu's Bottomless Ladle", "main_hand", "of the Sorcerer", "Give it a ladle and it fills your boat. Give it one with a hole and it can't.", None, "mace_1h", "epic"),
+            ("Black Sea Vestments", "chest", "of the Invoker", "Calm one moment and heaving the next.", "cloth", None),
+            ("Shaven Monk's Hood", "head", "of the Owl", "Smooth as the head that rose out of the sea.", "leather", None),
+            ("Capsized Hull Breastplate", "chest", "of the Juggernaut", "Planks of a boat, beaten into plate.", "plate", None),
+            ("Barrel-Hoop Bracers", "wrist", "of the Hunt", "Iron hoops off the barrels the fishermen threw it.", "mail", None),
+        ],
+        "The Isonade": [
+            ("Isonade's Barbed Tail", "ranged", "of the Hunt", "It hooked men off the deck and nobody ever saw what took them.", None, "bow", "epic"),
+            ("Moat-Stalker Treads", "feet", "of the Tiger", "You don't hear them coming.", "leather", None),
+            ("Sharkskin Pauldrons of Ryugu", "shoulder", "of the Champion", "Hard as the palace walls.", "plate", None),
+            ("Swell-Watcher's Gloves", "hands", "of the Physician", "Woven by someone who watched the sea every day.", "cloth", None),
+            ("Dragon Palace Signet", "ring", "of the Defender", "The seal of a palace that fell before anyone remembers.", None, None),
+        ],
+    },
+)
+
+ZONES["The Taniwha's Deep"] = dict(
+    kind="skull", parent="The Lantern Trench", levels=_SEA,
+    creatures={
+        "Ponaturi Raider": _creature("humanoid_warrior", 60, False, "abyss_drowned_thrall", DMG("Bone Patu"),
+                                     DMG("Night Raid", 1.5, 3), DEB("Hates the Light", intellect=-20)),
+        "Ponaturi Night-Caller": _creature("humanoid_caster", 60, False, "abyss_drowned_deepcaller",
+                                           DMG("Dark Chant", sch="shadow"), DOT("Night Without Dawn", 0.45, sch="shadow"),
+                                           HEAL("Call the House")),
+        "Guardian-Spawn": _creature("beast_large", 60, False, "abyss_gulper_eel", DMG("Jaws", 1.05),
+                                    DMG("Coil the Shelf", 1.5, 3), BUF("Old Scales", armor=90)),
+        "Glowless Hagfish": _creature("beast_fast", 60, False, "abyss_trench_hagfish", DMG("Rasp"),
+                                      DOT("Slime", 0.45, sch="nature"), DEB("Blinding Slime", agility=-18, intellect=-18)),
+        "The Taniwha": _creature("beast_large", 60, True, "ss_taniwha",
+            DMG("Guardian's Jaws"), DMG("Rises From the Deep", 2.2, 4), DOT("Pulled Down", 0.55, sch="frost", d=5),
+            BUF("Kaitiaki", armor=130, magic_resistance=40), DMG("The Whole Shelf Shakes", 1.0, 5)),
+        "The Ponaturi Matriarch": _creature("humanoid_caster", 60, True, "ss_ponaturi_matriarch",
+            DMG("Mother's Curse", sch="shadow"), DMG("Shut Out the Dawn", 1.0, 5, "shadow"), HEAL("The House Sleeps", 2.0, 5),
+            DOT("Dark Houses", 0.6, sch="shadow", d=4), DEB("Fear of the Light", intellect=-26, spirit=-26)),
+    },
+    encounters=_skull_table("The Taniwha's Deep", {"Glowless Hagfish": 2, "Guardian-Spawn": 2}, {
+        "The Guardian's Shelf": {"Guardian-Spawn": 3, "Glowless Hagfish": 2, "The Taniwha": 0},
+        "The Ponaturi Houses": {"Ponaturi Raider": 3, "Ponaturi Night-Caller": 2, "The Ponaturi Matriarch": 0},
+        "The Dark Gardens": {"Glowless Hagfish": 3, "Ponaturi Night-Caller": 2},
+        "The Long Fall": {"Guardian-Spawn": 3, "Ponaturi Raider": 2},
+        "The Kaitiaki's Stone": {"Glowless Hagfish": 2, "Guardian-Spawn": 1}}),
+    weights={},
+    loot={
+        "The Taniwha": [
+            ("Tooth of the Guardian", "main_hand", "of the Champion", "It guarded this water before anyone was here to name it. It still does.", None, "axe_2h", "epic"),
+            ("Kaitiaki's Cloak", "back", "of the Defender", "Whoever wears it is keeping watch over something.", None, None),
+            ("Deep-Shelf Greaves", "legs", "of the Juggernaut", "Heavy enough to stand on the shelf when it shakes.", "plate", None),
+            ("Guardian-Scale Vest", "chest", "of the Hunt", "Each scale's the size of a hand.", "mail", None),
+            ("Pounamu of the Deep", "neck", "of the Physician", "Greenstone, warm, and older than it looks.", None, None),
+        ],
+        "The Ponaturi Matriarch": [
+            ("Matriarch's Dark House Staff", "main_hand", "of the Invoker", "It goes cold at dawn, and so does whoever holds it.", None, "staff", "epic"),
+            ("Night-Raid Leggings", "legs", "of the Monkey", "Dark, quiet and quick.", "leather", None),
+            ("Shut-Window Mantle", "shoulder", "of the Prophet", "Woven to keep out every bit of light.", "cloth", None),
+            ("House-Door Gauntlets", "hands", "of the Champion", "Strong enough to hold a door shut until morning.", "plate", None),
+            ("Ring of the Long Night", "ring", "of the Sorcerer", "The stone is black until it's held up to a light.", None, None),
+        ],
+    },
+)
+
+ZONES["The Challenger Deep"] = dict(
+    kind="frontier", frontier_type="open", parent="The Taniwha's Deep", region="The Lantern Trench", levels=_SEA,
+    creatures={
+        "Hadal Snailfish": _creature("beast_fast", 60, False, "abyss_abyssal_lanternfish", DMG("Soft Bite"),
+                                     DEB("Pressure", armor=-60), DMG("Too Deep to Kill", 1.4, 3)),
+        "Amphipod Swarm": _creature("beast_large", 60, False, "abyss_vent_crawler", DMG("Thousand Mouths", 1.05),
+                                    DOT("Stripped to the Bone", 0.5, d=3), BUF("Endless", armor=80)),
+        "Pressure Wraith": _creature("elemental_caster", 60, False, "ss_pressure_wraith", DMG("Crush", sch="frost"),
+                                     DOT("Eleven Thousand Metres", 0.5, sch="frost"), DEB("Lungs Like Lead", agility=-22, intellect=-22)),
+        "Xenophyophore": _creature("elemental_bruiser", 60, False, "abyss_smoker_elemental", DMG("Engulf"),
+                                   BUF("One Cell, Very Large", armor=110), DMG("Settle", 1.4, 3)),
+        "The Bloop": _creature("beast_large", 60, True, "ss_bloop",
+            DMG("Heard Across the Ocean"), DMG("Ultra-Low Frequency", 1.0, 5, "frost"), DOT("The Sound Goes Through You", 0.6, sch="frost", d=5),
+            BUF("Bigger Than a Whale", armor=140, magic_resistance=50), DMG("It Answers", 2.4, 4, "frost")),
+        "The Hadal King": _creature("beast_fast", 60, True, "ss_hadal_king",
+            DMG("King's Jaw"), DMG("Lives Where Nothing Lives", 1.9, 3), DOT("Pressure Wound", 0.55, d=4),
+            BUF("Soft as Glass", armor=110), DEB("Crush Depth", armor=-90)),
+        "The Deepest Light": _creature("elemental_caster", 60, True, "ss_deepest_light",
+            DMG("A Light Not Ours", sch="arcane"), DMG("Counted", 1.0, 5, "arcane"), DOT("Lured Down", 0.6, sch="arcane", d=5),
+            HEAL("Burns Without Fuel", 2.0, 5), DEB("You Can't Look Away", intellect=-28, spirit=-28)),
+    },
+    encounters=_skull_table("The Challenger Deep", {"Hadal Snailfish": 2, "Amphipod Swarm": 2}, {
+        "The Listening Ledge": {"Hadal Snailfish": 2, "Pressure Wraith": 1},
+        "The Hadal Plain": {"Amphipod Swarm": 3, "Xenophyophore": 2},
+        "The Snailfish Shoals": {"Hadal Snailfish": 4, "Pressure Wraith": 1, "The Hadal King": 0},
+        "The Sound's Hollow": {"Pressure Wraith": 3, "Xenophyophore": 2, "The Bloop": 0},
+        "The Last Light": {"Pressure Wraith": 3, "Amphipod Swarm": 2, "The Deepest Light": 0}}),
+    weights={},
+    loot={
+        "The Bloop": [
+            ("Hydrophone of the Bloop", "main_hand", "of the Sorcerer", "In 1997 the whole Pacific heard this. Now you're holding it.", None, "staff", "epic"),
+            ("Ultra-Low Mantle", "shoulder", "of the Juggernaut", "You feel it in your chest before you hear it.", "plate", None),
+            ("Four-Thousand-Mile Leggings", "legs", "of the Hunt", "Whatever wore these was heard from very far away.", "mail", None),
+            ("Sound-Proofed Gloves", "hands", "of the Monkey", "They make no sound at all, which down here is a comfort.", "leather", None),
+            ("Signet of the Unknown Source", "ring", "of the Invoker", "Nobody ever found out what made the sound.", None, None),
+        ],
+        "The Hadal King": [
+            ("Hadal Glass Edge", "main_hand", "of the Tiger", "Soft as jelly in the deep and hard as glass when it's brought up.", None, "sword_1h", "epic"),
+            ("Crush-Depth Breastplate", "chest", "of the Champion", "Eleven thousand metres of sea pressed into one plate.", "plate", None),
+            ("Snailfish-Silk Robe", "chest", "of the Physician", "Pale and nearly see-through, like the fish.", "cloth", None),
+            ("Trench-Floor Treads", "feet", "of the Monkey", "Nothing has ever walked where these walked.", "leather", None),
+            ("King's Pale Choker", "neck", "of the Defender", "It glows faintly, and only when it's very dark.", None, None),
+        ],
+        "The Deepest Light": [
+            ("The Light Not Ours", "off_hand", "of the Owl", "The Lastglow scout counted it every night for nine years.", None, "tome", "epic"),
+            ("Lure-Lit Cowl", "head", "of the Invoker", "Something in it wants you to go deeper.", "cloth", None),
+            ("Counted-Light Hauberk", "chest", "of the Physician", "Each scale's marked with a number.", "mail", None),
+            ("Lightless Girdle", "waist", "of the Juggernaut", "Black, and it stays black whatever light you hold to it.", "plate", None),
+            ("Pendant of the Last Light", "neck", "of the Sorcerer", "Hold it up and you'll see the trench below you, lit from the bottom.", None, None),
+        ],
+    },
+)
+
+NPCS["hz_whitereef_calloway"] = dict(name="Dr. Ruth Calloway", zone="The White Reef", race="human", gender="female",
+                                     greeting="Careful where you put your hands, the dead coral cuts. I've spent twenty "
+                                              "years watching reefs go white, and I never thought I'd get to live on one.")
+NPCS["hz_cradle_teodoro"] = dict(name="Lolo Teodoro", zone="The Bakunawa's Cradle", race="human", gender="male",
+                                 greeting="When I was a boy on Samar, we banged pots when the moon went dark so the "
+                                          "serpent would spit it back. I've brought a pot. I'm not ashamed.")
+NPCS["hz_ryugu_taro"] = dict(name="Old Taro", zone="Ryugu's Ruin", race="human", gender="male",
+                             greeting="Come in out of the current, and mind the box on the shelf. My grandfather's "
+                                      "grandfather was told never to open it, and I'm not going to be the one who does.")
+NPCS["hz_taniwha_moana"] = dict(name="Whaea Moana", zone="The Taniwha's Deep", race="human", gender="female",
+                                greeting="Kia ora, and keep your voice down. I came down here to speak with the "
+                                         "guardian, not to fight it, and it hasn't decided what it thinks of me yet.")
+NPCS["hz_challenger_listener"] = dict(name="The Last Listener", zone="The Challenger Deep", race="oaren",
+                                      gender="male", variant=30,
+                                      greeting="My light's almost out so the sound can't find me, and I've been "
+                                               "listening to it for a very long time. You can hear it too, can't you? "
+                                               "Low, under everything.")
+DROPS["Bone-White Polyp"] = ("whitereef_living_coral", "Last Living Polyp", "A thumb of coral still holding its "
+                                                                          "colour, pried out from under the bleach.", 0.75)
+DROPS["Siyokoy Shellcaller"] = ("cradle_moon_shell", "Moon-Shell", "A pale shell the Siyokoy sing the moon down "
+                                                                  "with. It's cold, the way moonlight is.", 0.75)
+DROPS["Drowned Courtier"] = ("ryugu_palace_seal", "Palace Seal", "A seal of red coral, carved with a dragon. The "
+                                                                 "courtiers carry them like they still mean something.",
+                             0.75)
+DROPS["Ponaturi Night-Caller"] = ("taniwha_stolen_pounamu", "Stolen Pounamu", "A greenstone pendant, taken from "
+                                                                             "somebody who came down here before you.",
+                                  0.75)
+DROPS["Pressure Wraith"] = ("challenger_held_breath", "A Held Breath", "A bubble of air from somewhere far above, "
+                                                                     "caught in the wraith and still round.", 0.75)
+NODE_PARENT.update({"The White Reef": "outer_reef", "The Bakunawa's Cradle": "kelp_halls",
+                    "Ryugu's Ruin": "coral_gardens", "The Taniwha's Deep": "lantern_trench",
+                    "The Challenger Deep": "lantern_trench"})
+SEA_LEVELS = {z: list(_SEA) for z in ("The White Reef", "The Bakunawa's Cradle", "Ryugu's Ruin", "The Taniwha's Deep",
+                                       "The Challenger Deep")}
+
+
+def sea_hidden_quests():
+    L = _SEA[0]
+    return [
+        Q("hz_whitereef_living", "The Last Living Coral", "hz_whitereef_calloway", "the_white_reef", L,
+          [{"type": "fetch", "target": "whitereef_living_coral", "count": 6}],
+          "I studied the Great Barrier Reef out of Townsville for twenty years, and I watched it bleach three summers "
+          "running. When the sky changed, this whole reef came through dead, every branch of it white. The polyps that "
+          "grow over it now aren't coral at all, but under their bleach there are still a few bits of the real thing "
+          "holding on. If I can get enough of them together, I can start a nursery on this bommie. Bring me the Last "
+          "Living Polyps out of the Bone-White Polyps in the Bone Garden.",
+          "Pry them out gently if you can. They've been through enough.",
+          "Six of them, and every one's still got colour. I've grown reefs from less.\n\nIt'll take years, and I've "
+          "got years. Thank you.",
+          R(L, ("Reef-Nursery Gloves", "hands", "of the Physician", "cloth", None, "Cloth Gloves (Int/Spi)"),
+            ("Bommie-Walker Boots", "feet", "of the Monkey", "leather", None, "Leather Boots (Agi/Sta)"),
+            ("Coral-Cut Gauntlets", "hands", "of the Champion", "plate", None, "Plate Gloves (Str/Sta)")),
+          nxt="hz_whitereef_guardians"),
+        Q("hz_whitereef_guardians", "What the Reef Remembers", "hz_whitereef_calloway", "the_white_reef", L,
+          [{"type": "kill", "target": "The Moha-Moha", "count": 1}, {"type": "kill", "target": "The Abaia", "count": 1}],
+          "Two things came through with this reef that I can't explain, and I'm a scientist, so that bothers me more "
+          "than it should. There's a turtle out on the shallows the size of a boat, with a head like nothing alive, "
+          "and an eel in the pool that floods the flats whenever anyone goes near. They're tearing up the only "
+          "ground where my nursery could grow. I don't want them dead for the sake of it, but I can't share a reef "
+          "with them. Put down the Moha-Moha and the Abaia, and take friends, because you'll need them.",
+          "The turtle grazes the shallows to the north-east. The eel never leaves its pool.",
+          "The flats are still, and the nursery's got room to grow. Somebody saw that turtle off Fraser Island in "
+          "1890 and wrote it down, and everyone laughed at him.\n\nI'll write it down too.",
+          R(L, ("Calloway's Field Coat", "chest", "of the Prophet", "cloth", None, "Cloth Chest (Int/Spi)"),
+            ("Reef-Survey Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int)"),
+            ("White Flats Breastplate", "chest", "of the Champion", "plate", None, "Plate Chest (Str/Sta)"),
+            rarity="epic"), elite=True),
+        Q("hz_cradle_shells", "Sing the Moon Down", "hz_cradle_teodoro", "the_bakunawas_cradle", L,
+          [{"type": "fetch", "target": "cradle_moon_shell", "count": 6}],
+          "Back on Samar, when the moon went dark, my lola said the Bakunawa had swallowed it, and we'd bang pots "
+          "until it spat it back out. I thought that was a story for children. Now I'm living under the serpent's "
+          "own moon-pool, and the Siyokoy are singing the moon down into it every night with their shells. If they "
+          "sing it all the way down, I don't think it'll come back up. Take the Moon-Shells off the Siyokoy "
+          "Shellcallers, and I'll smash every one of them.",
+          "The shellcallers keep to the shrine and the village. They'll heal each other, so take them quickly.",
+          "Six shells, and listen to that, no singing tonight. The moon's staying where it is.\n\nI'll still bang my "
+          "pot, though. It can't hurt.",
+          R(L, ("Moonwatcher's Sandals", "feet", "of the Owl", "cloth", None, "Cloth Boots (Int/Spi)"),
+            ("Pot-Banger's Grips", "hands", "of the Monkey", "leather", None, "Leather Gloves (Agi/Sta)"),
+            ("Kelp Gate Girdle", "waist", "of the Hunt", "mail", None, "Mail Belt (Agi/Int)")),
+          nxt="hz_cradle_serpent"),
+        Q("hz_cradle_serpent", "The Seventh Moon", "hz_cradle_teodoro", "the_bakunawas_cradle", L,
+          [{"type": "kill", "target": "The Bakunawa", "count": 1},
+           {"type": "kill", "target": "Siyokoy Chief Dalisay", "count": 1}],
+          "The stories say the Bakunawa swallowed six of the seven moons, and the gods let us keep the last one. The "
+          "Siyokoy's chief has been feeding it, and the serpent's been rising out of the pool a little further every "
+          "night. If it gets the seventh moon, it won't matter how many pots we bang. I'm an old fisherman and I "
+          "can't fight it, but you can, if you bring help. Kill the Bakunawa in the Moon-Pool and Chief Dalisay in "
+          "the village.",
+          "The serpent comes up when the moonlight's brightest in the pool. Don't stand in the light.",
+          "It's quiet down there, and the moon's still in the sky where it belongs. My lola would've liked you.\n\n"
+          "She'd have made you eat something first, mind.",
+          R(L, ("Seventh Moon Robe", "chest", "of the Invoker", "cloth", None, "Cloth Chest (Int/SP)"),
+            ("Serpent-Slayer's Jerkin", "chest", "of the Tiger", "leather", None, "Leather Chest (Agi/Crit)"),
+            ("Moon-Keeper's Breastplate", "chest", "of the Defender", "plate", None, "Plate Chest (Sta/Def)"),
+            rarity="epic"), elite=True),
+        Q("hz_ryugu_seals", "The Palace Seals", "hz_ryugu_taro", "ryugus_ruin", L,
+          [{"type": "fetch", "target": "ryugu_palace_seal", "count": 6}],
+          "My family fished out of Tango for three hundred years, and every one of us was told the story of the man "
+          "who rode a turtle to the dragon's palace under the sea. He came home with a box he mustn't open, and he "
+          "opened it, and he was old in a breath. Now the palace is here, and it's a ruin, and the drowned courtiers "
+          "still carry its seals as if the court were sitting. I'd like those seals out of dead hands. Bring me the "
+          "Palace Seals off the Drowned Courtiers.",
+          "The courtiers hold the court and the turtle halls. They bow before they strike, so watch for it.",
+          "Six seals, and I'll keep them on the shelf beside the box. Neither of them gets opened.\n\nMy grandfather's "
+          "grandfather would be very pleased with me.",
+          R(L, ("Courtier's Silk Sash", "waist", "of the Prophet", "cloth", None, "Cloth Belt (Int/Spi)"),
+            ("Turtle-Hall Bracers", "wrist", "of the Monkey", "leather", None, "Leather Bracers (Agi/Sta)"),
+            ("Red Coral Vambraces", "wrist", "of the Champion", "plate", None, "Plate Bracers (Str/Sta)")),
+          nxt="hz_ryugu_monsters"),
+        Q("hz_ryugu_monsters", "The Monk and the Shark", "hz_ryugu_taro", "ryugus_ruin", L,
+          [{"type": "kill", "target": "The Umibozu", "count": 1}, {"type": "kill", "target": "The Isonade", "count": 1}],
+          "Two of the old stories came through with the palace, and neither of them is a kind one. The Umibozu rises "
+          "out of black water like a shaven monk and asks for a barrel, and if you give it one it fills your boat and "
+          "sinks you. The Isonade hooks men off the deck with its tail, and nobody ever sees what took them. Between "
+          "them they've made the ruin a grave. Kill the Umibozu on the Dragon's Seat and the Isonade in its moat, and "
+          "don't give the monk anything it asks for.",
+          "If the monk asks you for a ladle, give it nothing. That's the whole of the trick.",
+          "The water's calm in the moat, and nothing's sitting on the dragon's seat. I'll light my lantern and keep "
+          "the gate a while longer.\n\nYou'd better not open the box on your way out.",
+          R(L, ("Dragon's Seat Vestments", "chest", "of the Sorcerer", "cloth", None, "Cloth Chest (Int/SP)"),
+            ("Moat-Diver's Hauberk", "chest", "of the Hunt", "mail", None, "Mail Chest (Agi/Int)"),
+            ("Palace Guard Breastplate", "chest", "of the Juggernaut", "plate", None, "Plate Chest (Str/Crit)"),
+            rarity="epic"), elite=True),
+        Q("hz_taniwha_pounamu", "What the Ponaturi Took", "hz_taniwha_moana", "the_taniwhas_deep", L,
+          [{"type": "fetch", "target": "taniwha_stolen_pounamu", "count": 6}],
+          "My people say a taniwha guards deep water, and you show it respect, or you don't come home. The Ponaturi "
+          "are another story, sea-folk who come out of their dark houses at night and hate the dawn. Divers came down "
+          "here before me, and the Ponaturi took their pounamu off them, greenstone their families gave them for "
+          "protection. I want to give it back to those families. Take the Stolen Pounamu off the Ponaturi "
+          "Night-Callers in the houses.",
+          "The night-callers keep to the dark houses and the gardens. A light makes them flinch.",
+          "Six of them, and I know whose family that one belongs to, and that one too. They'll go home.\n\nRangi "
+          "Tawhiri's mother will cry when she gets hers.",
+          R(L, ("Kaitiaki's Wraps", "wrist", "of the Physician", "cloth", None, "Cloth Bracers (Int/Spi)"),
+            ("Dark House Leggings", "legs", "of the Monkey", "leather", None, "Leather Legs (Agi/Sta)"),
+            ("Shelf-Warden Greaves", "legs", "of the Defender", "plate", None, "Plate Legs (Sta/Def)")),
+          nxt="hz_taniwha_guardian"),
+        Q("hz_taniwha_guardian", "Respect for the Guardian", "hz_taniwha_moana", "the_taniwhas_deep", L,
+          [{"type": "kill", "target": "The Ponaturi Matriarch", "count": 1},
+           {"type": "kill", "target": "The Taniwha", "count": 1}],
+          "I came down to speak to the guardian, and it listened, and then the Ponaturi's matriarch got into it. She "
+          "sings to it in the dark, and it's forgotten what it guards and started guarding her. A taniwha that's lost "
+          "its purpose is the most dangerous thing in any water. It breaks my heart to ask, but it can't come back "
+          "from that. Kill the Ponaturi Matriarch in her house first, and then lay the Taniwha to rest on its shelf.",
+          "Go to the matriarch first. Once her song stops, the guardian's only grief.",
+          "It's done, and I sang it home the way my grandmother taught me. It'll guard better water now.\n\nThank "
+          "you for doing it properly.",
+          R(L, ("Guardian's Rest Robe", "chest", "of the Physician", "cloth", None, "Cloth Chest (Int/Heal)"),
+            ("Pounamu-Bound Jerkin", "chest", "of the Monkey", "leather", None, "Leather Chest (Agi/Sta)"),
+            ("Shelf-Breaker Breastplate", "chest", "of the Champion", "plate", None, "Plate Chest (Str/Sta)"),
+            rarity="epic"), elite=True),
+        Q("hz_challenger_breath", "A Breath From Above", "hz_challenger_listener", "the_challenger_deep", L,
+          [{"type": "fetch", "target": "challenger_held_breath", "count": 6}],
+          "I came down here because the sound was calling, and I've stayed to listen to it, because somebody should. "
+          "The pressure wraiths are what's left of things that were crushed on the way down, and they've each kept "
+          "the last breath they took. The breaths are from the surface, from a sky I haven't seen in longer than you've "
+          "been alive. I'd like to hold one before my light goes out. Bring me the Held Breaths out of the Pressure "
+          "Wraiths.",
+          "The wraiths drift round the ledge and the hollow. Don't let them close on you, they're heavy.",
+          "Air, from up there. It smells of rain.\n\nThank you. Now listen with me a moment, and you'll hear it, "
+          "the sound, low under everything.",
+          R(L, ("Listener's Hood", "head", "of the Owl", "cloth", None, "Cloth Head (Int/Spi)"),
+            ("Pressure-Proof Helm", "head", "of the Juggernaut", "plate", None, "Plate Head (Str/Crit)"),
+            ("Hadal Diver's Coif", "head", "of the Hunt", "mail", None, "Mail Head (Agi/Int)")),
+          nxt="hz_challenger_sound"),
+        Q("hz_challenger_sound", "The Sound at the Bottom", "hz_challenger_listener", "the_challenger_deep", L,
+          [{"type": "kill", "target": "The Bloop", "count": 1}, {"type": "kill", "target": "The Hadal King", "count": 1},
+           {"type": "kill", "target": "The Deepest Light", "count": 1}],
+          "Your people heard the sound once, the surface folk tell me, on a machine that listened to the whole sea, and "
+          "they never found what made it. It's here, in the hollow, and it's bigger than anything has a right to be. "
+          "The snailfish king guards the shoals, and there's a light at the very bottom that the Lastglow scout's been "
+          "counting, and it's no Oaren light. I don't think they're what's really down here, but they're what's "
+          "between us and it. Silence the Bloop, the Hadal King and the Deepest Light.",
+          "Go together, and go carefully. Nobody's ever come back from this deep to tell anyone what it was like.",
+          "It's quiet. For the first time since I came down, it's quiet.\n\nNo, listen. Under the quiet. Something "
+          "else is still there, and it heard us.",
+          R(L, ("Crown of the Bottom", "head", "of the Sorcerer", "cloth", None, "Cloth Head (Int/SP)"),
+            ("Deepest-Diver's Helm", "head", "of the Tiger", "leather", None, "Leather Head (Agi/Crit)"),
+            ("Helm of the Unanswered", "head", "of the Defender", "plate", None, "Plate Head (Sta/Def)"),
+            rarity="epic"), elite=True),
+    ]
+
+
 def main():
     kits, creatures, loot, registry, enc = build()
     _check_names(creatures)
@@ -4774,6 +5193,7 @@ def main():
     lv["zones"].update(BADLANDS_LEVELS)
     lv["zones"].update(GORGE_LEVELS)
     lv["zones"].update(STEPPES_LEVELS)
+    lv["zones"].update(SEA_LEVELS)
     lp.write_text(json.dumps(lv, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     write_people()
     write_node_pools()

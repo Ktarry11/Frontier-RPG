@@ -11807,6 +11807,757 @@
         }
       ],
       "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_whitereef_living",
+      "title": "The Last Living Coral",
+      "giver_npc_id": "hz_whitereef_calloway",
+      "zone": "the_white_reef",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "I studied the Great Barrier Reef out of Townsville for twenty years, and I watched it bleach three summers running. When the sky changed, this whole reef came through dead, every branch of it white. The polyps that grow over it now aren't coral at all, but under their bleach there are still a few bits of the real thing holding on. If I can get enough of them together, I can start a nursery on this bommie. Bring me the Last Living Polyps out of the Bone-White Polyps in the Bone Garden.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "whitereef_living_coral",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "Pry them out gently if you can. They've been through enough.",
+      "turn_in_text": "Six of them, and every one's still got colour. I've grown reefs from less.\n\nIt'll take years, and I've got years. Thank you.",
+      "unique_item_defs": [
+        {
+          "name": "Reef-Nursery Gloves",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 17,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Gloves (Int/Spi)"
+        },
+        {
+          "name": "Bommie-Walker Boots",
+          "slot": "feet",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 21,
+            "stamina": 21
+          },
+          "armor_type": "leather",
+          "armor_value": 172,
+          "label": "Leather Boots (Agi/Sta)"
+        },
+        {
+          "name": "Coral-Cut Gauntlets",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 18,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 413,
+          "label": "Plate Gloves (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_whitereef_guardians"
+    },
+    {
+      "quest_id": "hz_whitereef_guardians",
+      "title": "What the Reef Remembers (Elite)",
+      "giver_npc_id": "hz_whitereef_calloway",
+      "zone": "the_white_reef",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "Two things came through with this reef that I can't explain, and I'm a scientist, so that bothers me more than it should. There's a turtle out on the shallows the size of a boat, with a head like nothing alive, and an eel in the pool that floods the flats whenever anyone goes near. They're tearing up the only ground where my nursery could grow. I don't want them dead for the sake of it, but I can't share a reef with them. Put down the Moha-Moha and the Abaia, and take friends, because you'll need them.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Moha-Moha",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Abaia",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "The turtle grazes the shallows to the north-east. The eel never leaves its pool.",
+      "turn_in_text": "The flats are still, and the nursery's got room to grow. Somebody saw that turtle off Fraser Island in 1890 and wrote it down, and everyone laughed at him.\n\nI'll write it down too.",
+      "unique_item_defs": [
+        {
+          "name": "Calloway's Field Coat",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 24,
+            "spirit": 24
+          },
+          "secondary_stats": {
+            "healing_power": 54
+          },
+          "armor_type": "cloth",
+          "armor_value": 160,
+          "label": "Cloth Chest (Int/Spi)"
+        },
+        {
+          "name": "Reef-Survey Hauberk",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_type": "mail",
+          "armor_value": 514,
+          "label": "Mail Chest (Agi/Int)"
+        },
+        {
+          "name": "White Flats Breastplate",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 31,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 19
+          },
+          "armor_type": "plate",
+          "armor_value": 772,
+          "label": "Plate Chest (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_cradle_shells",
+      "title": "Sing the Moon Down",
+      "giver_npc_id": "hz_cradle_teodoro",
+      "zone": "the_bakunawas_cradle",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "Back on Samar, when the moon went dark, my lola said the Bakunawa had swallowed it, and we'd bang pots until it spat it back out. I thought that was a story for children. Now I'm living under the serpent's own moon-pool, and the Siyokoy are singing the moon down into it every night with their shells. If they sing it all the way down, I don't think it'll come back up. Take the Moon-Shells off the Siyokoy Shellcallers, and I'll smash every one of them.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "cradle_moon_shell",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "The shellcallers keep to the shrine and the village. They'll heal each other, so take them quickly.",
+      "turn_in_text": "Six shells, and listen to that, no singing tonight. The moon's staying where it is.\n\nI'll still bang my pot, though. It can't hurt.",
+      "unique_item_defs": [
+        {
+          "name": "Moonwatcher's Sandals",
+          "slot": "feet",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 21,
+            "spirit": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Boots (Int/Spi)"
+        },
+        {
+          "name": "Pot-Banger's Grips",
+          "slot": "hands",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 21,
+            "stamina": 21
+          },
+          "armor_type": "leather",
+          "armor_value": 172,
+          "label": "Leather Gloves (Agi/Sta)"
+        },
+        {
+          "name": "Kelp Gate Girdle",
+          "slot": "waist",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 17,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "attack_power": 21
+          },
+          "armor_type": "mail",
+          "armor_value": 275,
+          "label": "Mail Belt (Agi/Int)"
+        }
+      ],
+      "next_quest_id": "hz_cradle_serpent"
+    },
+    {
+      "quest_id": "hz_cradle_serpent",
+      "title": "The Seventh Moon (Elite)",
+      "giver_npc_id": "hz_cradle_teodoro",
+      "zone": "the_bakunawas_cradle",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "The stories say the Bakunawa swallowed six of the seven moons, and the gods let us keep the last one. The Siyokoy's chief has been feeding it, and the serpent's been rising out of the pool a little further every night. If it gets the seventh moon, it won't matter how many pots we bang. I'm an old fisherman and I can't fight it, but you can, if you bring help. Kill the Bakunawa in the Moon-Pool and Chief Dalisay in the village.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Bakunawa",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "Siyokoy Chief Dalisay",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "The serpent comes up when the moonlight's brightest in the pool. Don't stand in the light.",
+      "turn_in_text": "It's quiet down there, and the moon's still in the sky where it belongs. My lola would've liked you.\n\nShe'd have made you eat something first, mind.",
+      "unique_item_defs": [
+        {
+          "name": "Seventh Moon Robe",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "spell_power": 51,
+            "crit_chance_spell": 14
+          },
+          "armor_type": "cloth",
+          "armor_value": 160,
+          "label": "Cloth Chest (Int/SP)"
+        },
+        {
+          "name": "Serpent-Slayer's Jerkin",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 38,
+            "agility": 38
+          },
+          "armor_type": "leather",
+          "armor_value": 321,
+          "label": "Leather Chest (Agi/Crit)"
+        },
+        {
+          "name": "Moon-Keeper's Breastplate",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 43
+          },
+          "secondary_stats": {
+            "defense_rating": 25,
+            "dodge_rating": 17
+          },
+          "armor_type": "plate",
+          "armor_value": 772,
+          "label": "Plate Chest (Sta/Def)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_ryugu_seals",
+      "title": "The Palace Seals",
+      "giver_npc_id": "hz_ryugu_taro",
+      "zone": "ryugus_ruin",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "My family fished out of Tango for three hundred years, and every one of us was told the story of the man who rode a turtle to the dragon's palace under the sea. He came home with a box he mustn't open, and he opened it, and he was old in a breath. Now the palace is here, and it's a ruin, and the drowned courtiers still carry its seals as if the court were sitting. I'd like those seals out of dead hands. Bring me the Palace Seals off the Drowned Courtiers.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "ryugu_palace_seal",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "The courtiers hold the court and the turtle halls. They bow before they strike, so watch for it.",
+      "turn_in_text": "Six seals, and I'll keep them on the shelf beside the box. Neither of them gets opened.\n\nMy grandfather's grandfather would be very pleased with me.",
+      "unique_item_defs": [
+        {
+          "name": "Courtier's Silk Sash",
+          "slot": "waist",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 15,
+            "spirit": 15
+          },
+          "secondary_stats": {
+            "healing_power": 28
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Belt (Int/Spi)"
+        },
+        {
+          "name": "Turtle-Hall Bracers",
+          "slot": "wrist",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 21,
+            "stamina": 21
+          },
+          "armor_type": "leather",
+          "armor_value": 172,
+          "label": "Leather Bracers (Agi/Sta)"
+        },
+        {
+          "name": "Red Coral Vambraces",
+          "slot": "wrist",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 18,
+            "stamina": 22
+          },
+          "secondary_stats": {
+            "defense_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 413,
+          "label": "Plate Bracers (Str/Sta)"
+        }
+      ],
+      "next_quest_id": "hz_ryugu_monsters"
+    },
+    {
+      "quest_id": "hz_ryugu_monsters",
+      "title": "The Monk and the Shark (Elite)",
+      "giver_npc_id": "hz_ryugu_taro",
+      "zone": "ryugus_ruin",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "Two of the old stories came through with the palace, and neither of them is a kind one. The Umibozu rises out of black water like a shaven monk and asks for a barrel, and if you give it one it fills your boat and sinks you. The Isonade hooks men off the deck with its tail, and nobody ever sees what took them. Between them they've made the ruin a grave. Kill the Umibozu on the Dragon's Seat and the Isonade in its moat, and don't give the monk anything it asks for.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Umibozu",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Isonade",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "If the monk asks you for a ladle, give it nothing. That's the whole of the trick.",
+      "turn_in_text": "The water's calm in the moat, and nothing's sitting on the dragon's seat. I'll light my lantern and keep the gate a while longer.\n\nYou'd better not open the box on your way out.",
+      "unique_item_defs": [
+        {
+          "name": "Dragon's Seat Vestments",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 32,
+            "stamina": 32
+          },
+          "secondary_stats": {
+            "spell_power": 31
+          },
+          "armor_type": "cloth",
+          "armor_value": 160,
+          "label": "Cloth Chest (Int/SP)"
+        },
+        {
+          "name": "Moat-Diver's Hauberk",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 28,
+            "intellect": 28
+          },
+          "secondary_stats": {
+            "attack_power": 41
+          },
+          "armor_type": "mail",
+          "armor_value": 514,
+          "label": "Mail Chest (Agi/Int)"
+        },
+        {
+          "name": "Palace Guard Breastplate",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 59
+          },
+          "secondary_stats": {
+            "parry_rating": 19
+          },
+          "armor_type": "plate",
+          "armor_value": 772,
+          "label": "Plate Chest (Str/Crit)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_taniwha_pounamu",
+      "title": "What the Ponaturi Took",
+      "giver_npc_id": "hz_taniwha_moana",
+      "zone": "the_taniwhas_deep",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "My people say a taniwha guards deep water, and you show it respect, or you don't come home. The Ponaturi are another story, sea-folk who come out of their dark houses at night and hate the dawn. Divers came down here before me, and the Ponaturi took their pounamu off them, greenstone their families gave them for protection. I want to give it back to those families. Take the Stolen Pounamu off the Ponaturi Night-Callers in the houses.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "taniwha_stolen_pounamu",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "The night-callers keep to the dark houses and the gardens. A light makes them flinch.",
+      "turn_in_text": "Six of them, and I know whose family that one belongs to, and that one too. They'll go home.\n\nRangi Tawhiri's mother will cry when she gets hers.",
+      "unique_item_defs": [
+        {
+          "name": "Kaitiaki's Wraps",
+          "slot": "wrist",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 17,
+            "intellect": 17
+          },
+          "secondary_stats": {
+            "healing_power": 21
+          },
+          "armor_type": "cloth",
+          "armor_value": 86,
+          "label": "Cloth Bracers (Int/Spi)"
+        },
+        {
+          "name": "Dark House Leggings",
+          "slot": "legs",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 31,
+            "stamina": 31
+          },
+          "armor_type": "leather",
+          "armor_value": 248,
+          "label": "Leather Legs (Agi/Sta)"
+        },
+        {
+          "name": "Shelf-Warden Greaves",
+          "slot": "legs",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 18,
+            "dodge_rating": 12
+          },
+          "armor_type": "plate",
+          "armor_value": 596,
+          "label": "Plate Legs (Sta/Def)"
+        }
+      ],
+      "next_quest_id": "hz_taniwha_guardian"
+    },
+    {
+      "quest_id": "hz_taniwha_guardian",
+      "title": "Respect for the Guardian (Elite)",
+      "giver_npc_id": "hz_taniwha_moana",
+      "zone": "the_taniwhas_deep",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "I came down to speak to the guardian, and it listened, and then the Ponaturi's matriarch got into it. She sings to it in the dark, and it's forgotten what it guards and started guarding her. A taniwha that's lost its purpose is the most dangerous thing in any water. It breaks my heart to ask, but it can't come back from that. Kill the Ponaturi Matriarch in her house first, and then lay the Taniwha to rest on its shelf.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Ponaturi Matriarch",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Taniwha",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "Go to the matriarch first. Once her song stops, the guardian's only grief.",
+      "turn_in_text": "It's done, and I sang it home the way my grandmother taught me. It'll guard better water now.\n\nThank you for doing it properly.",
+      "unique_item_defs": [
+        {
+          "name": "Guardian's Rest Robe",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 29,
+            "intellect": 29
+          },
+          "secondary_stats": {
+            "healing_power": 41
+          },
+          "armor_type": "cloth",
+          "armor_value": 160,
+          "label": "Cloth Chest (Int/Heal)"
+        },
+        {
+          "name": "Pounamu-Bound Jerkin",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 38,
+            "stamina": 38
+          },
+          "armor_type": "leather",
+          "armor_value": 321,
+          "label": "Leather Chest (Agi/Sta)"
+        },
+        {
+          "name": "Shelf-Breaker Breastplate",
+          "slot": "chest",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 31,
+            "stamina": 37
+          },
+          "secondary_stats": {
+            "defense_rating": 19
+          },
+          "armor_type": "plate",
+          "armor_value": 772,
+          "label": "Plate Chest (Str/Sta)"
+        }
+      ],
+      "next_quest_id": null
+    },
+    {
+      "quest_id": "hz_challenger_breath",
+      "title": "A Breath From Above",
+      "giver_npc_id": "hz_challenger_listener",
+      "zone": "the_challenger_deep",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": false,
+      "description": "I came down here because the sound was calling, and I've stayed to listen to it, because somebody should. The pressure wraiths are what's left of things that were crushed on the way down, and they've each kept the last breath they took. The breaths are from the surface, from a sky I haven't seen in longer than you've been alive. I'd like to hold one before my light goes out. Bring me the Held Breaths out of the Pressure Wraiths.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "challenger_held_breath",
+          "count": 6
+        }
+      ],
+      "reward_exp": 6554,
+      "reward_gold": 25080,
+      "accept_text": "The wraiths drift round the ledge and the hollow. Don't let them close on you, they're heavy.",
+      "turn_in_text": "Air, from up there. It smells of rain.\n\nThank you. Now listen with me a moment, and you'll hear it, the sound, low under everything.",
+      "unique_item_defs": [
+        {
+          "name": "Listener's Hood",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 26,
+            "spirit": 26
+          },
+          "armor_type": "cloth",
+          "armor_value": 105,
+          "label": "Cloth Head (Int/Spi)"
+        },
+        {
+          "name": "Pressure-Proof Helm",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 41
+          },
+          "secondary_stats": {
+            "parry_rating": 9
+          },
+          "armor_type": "plate",
+          "armor_value": 504,
+          "label": "Plate Head (Str/Crit)"
+        },
+        {
+          "name": "Hadal Diver's Coif",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "rare",
+          "required_level": 60,
+          "primary_stats": {
+            "agility": 20,
+            "intellect": 20
+          },
+          "secondary_stats": {
+            "attack_power": 26
+          },
+          "armor_type": "mail",
+          "armor_value": 336,
+          "label": "Mail Head (Agi/Int)"
+        }
+      ],
+      "next_quest_id": "hz_challenger_sound"
+    },
+    {
+      "quest_id": "hz_challenger_sound",
+      "title": "The Sound at the Bottom (Elite)",
+      "giver_npc_id": "hz_challenger_listener",
+      "zone": "the_challenger_deep",
+      "level_min": 60,
+      "level_max": 62,
+      "elite": true,
+      "description": "Your people heard the sound once, the surface folk tell me, on a machine that listened to the whole sea, and they never found what made it. It's here, in the hollow, and it's bigger than anything has a right to be. The snailfish king guards the shoals, and there's a light at the very bottom that the Lastglow scout's been counting, and it's no Oaren light. I don't think they're what's really down here, but they're what's between us and it. Silence the Bloop, the Hadal King and the Deepest Light.",
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "The Bloop",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Hadal King",
+          "count": 1
+        },
+        {
+          "type": "kill",
+          "target": "The Deepest Light",
+          "count": 1
+        }
+      ],
+      "reward_exp": 11400,
+      "reward_gold": 45600,
+      "accept_text": "Go together, and go carefully. Nobody's ever come back from this deep to tell anyone what it was like.",
+      "turn_in_text": "It's quiet. For the first time since I came down, it's quiet.\n\nNo, listen. Under the quiet. Something else is still there, and it heard us.",
+      "unique_item_defs": [
+        {
+          "name": "Crown of the Bottom",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "intellect": 27,
+            "stamina": 27
+          },
+          "secondary_stats": {
+            "spell_power": 27
+          },
+          "armor_type": "cloth",
+          "armor_value": 136,
+          "label": "Cloth Head (Int/SP)"
+        },
+        {
+          "name": "Deepest-Diver's Helm",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "strength": 32,
+            "agility": 32
+          },
+          "armor_type": "leather",
+          "armor_value": 272,
+          "label": "Leather Head (Agi/Crit)"
+        },
+        {
+          "name": "Helm of the Unanswered",
+          "slot": "head",
+          "item_level": 64,
+          "rarity": "epic",
+          "required_level": 60,
+          "primary_stats": {
+            "stamina": 36
+          },
+          "secondary_stats": {
+            "defense_rating": 21,
+            "dodge_rating": 15
+          },
+          "armor_type": "plate",
+          "armor_value": 653,
+          "label": "Plate Head (Sta/Def)"
+        }
+      ],
+      "next_quest_id": null
     }
   ]
 }

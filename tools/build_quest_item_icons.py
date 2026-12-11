@@ -159,7 +159,6 @@ SEA = {
     "cb_cut_crystal": "pwq_jelly_lens",
     "cb_hide_grey": "pwq_ray_wing",
     "cb_brass_fitting": "pwq_brass_fitting",
-    "cb_scale_pale": "pwq_spur_shell",
     "qi_scroll": "pwq_brine_order",
     # --- the Kelp
     "cb_resin_sac": "kfq_gas_sac",
@@ -172,7 +171,6 @@ SEA = {
     "cb_ember_tin_dim": "kcq_bell_supplies",
     "cb_pearl_storm": "kcq_well_pearl kcq_lamp_pearl",
     "cb_phantom_lace": "kcq_pallid_tissue",
-    "qi_coral": "kcq_lightless_coral",
     "cb_mote": "kcq_bleached_light",
     "qi_ward_seal": "kcq_sentinel_sigil",
     # --- the Abyss and Lastglow
@@ -181,6 +179,12 @@ SEA = {
     "hf_kelp_journal": "kdq_divers_log",
     "qi_prayer_beads": "kdq_ward_bead",
     "cb_wisp_jar": "kdq_stolen_light",
+    # --- the sea's hidden maps (tools/build_hidden_content.py, step 7)
+    "qi_coral": "kcq_lightless_coral whitereef_living_coral",
+    "cb_scale_pale": "pwq_spur_shell cradle_moon_shell",
+    "qi_signet": "ryugu_palace_seal",
+    "qi_heart_stone": "taniwha_stolen_pounamu",
+    "cb_sealed_jar_pale": "challenger_held_breath",
 }
 for _icon, _ids in TANARIS.items():
     GROUPS[_icon] = (GROUPS.get(_icon, "") + " " + _ids).strip()

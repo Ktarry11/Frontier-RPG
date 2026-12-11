@@ -735,6 +735,83 @@
       ],
       "multi_drop": 2,
       "epic_chance": 0.08
+    },
+    "The White Reef": {
+      "kind": "skull",
+      "parent": "The Outer Reef",
+      "levels": [
+        60,
+        60
+      ],
+      "region": null,
+      "bosses": [
+        "The Moha-Moha",
+        "The Abaia"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Bakunawa's Cradle": {
+      "kind": "skull",
+      "parent": "The Sunlit Canopy",
+      "levels": [
+        60,
+        60
+      ],
+      "region": null,
+      "bosses": [
+        "The Bakunawa",
+        "Siyokoy Chief Dalisay"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "Ryugu's Ruin": {
+      "kind": "skull",
+      "parent": "The Reef Wall",
+      "levels": [
+        60,
+        60
+      ],
+      "region": null,
+      "bosses": [
+        "The Umibozu",
+        "The Isonade"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Taniwha's Deep": {
+      "kind": "skull",
+      "parent": "The Lantern Trench",
+      "levels": [
+        60,
+        60
+      ],
+      "region": null,
+      "bosses": [
+        "The Taniwha",
+        "The Ponaturi Matriarch"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.05
+    },
+    "The Challenger Deep": {
+      "kind": "frontier",
+      "parent": "The Taniwha's Deep",
+      "levels": [
+        60,
+        60
+      ],
+      "region": "The Lantern Trench",
+      "frontier_type": "open",
+      "bosses": [
+        "The Bloop",
+        "The Hadal King",
+        "The Deepest Light"
+      ],
+      "multi_drop": 2,
+      "epic_chance": 0.08
     }
   }
 }

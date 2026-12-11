@@ -5869,6 +5869,11 @@ def _build_all_zones():
     from tools import handbuilt_sea_bellmoor as dsbl
     from tools import handbuilt_sea_tidelight as dstl
     from tools import handbuilt_sea_lastglow as dslg
+    from tools import handbuilt_sea_white_reef as dswr            # the sea's hidden maps (world/hidden_zones.py)
+    from tools import handbuilt_sea_bakunawa_cradle as dsbc
+    from tools import handbuilt_sea_ryugu_ruin as dsrr
+    from tools import handbuilt_sea_taniwha_deep as dstd
+    from tools import handbuilt_sea_challenger_deep as dscd
     from tools import handbuilt_the_cauldron as dcau
     from tools import handbuilt_east_steppes as dbse
     from tools import handbuilt_flame_crest as dflc
@@ -6133,6 +6138,12 @@ def _build_all_zones():
         "Bellmoor": dsbl.generate_sea_bellmoor(),                 # the Kelp's town: goblin bells moored to the kelp mats
         "Tidelight": dstl.generate_sea_tidelight(),               # the Coral's town: the Oaren's city
         "Lastglow": dslg.generate_sea_lastglow(),                 # the Abyss's town: the Oaren's vigil over the trench
+        # the sea's hidden maps: a skull zone per depth and the frontier behind the Abyss's (doors: secrets.json)
+        "The White Reef": dswr.generate_sea_white_reef(),
+        "The Bakunawa's Cradle": dsbc.generate_sea_bakunawa_cradle(),
+        "Ryugu's Ruin": dsrr.generate_sea_ryugu_ruin(),
+        "The Taniwha's Deep": dstd.generate_sea_taniwha_deep(),
+        "The Challenger Deep": dscd.generate_sea_challenger_deep(),
         "The Gorge Rim": dsgr.generate_gorge_rim(),
         "The East Steppes": dbse.generate_east_steppes(),     # tools/handbuilt_east_steppes.py, the golden half, 51-54
         "Flame Crest": dflc.generate_flame_crest(),             # the Horde's ridge fortress, the Steppes' one town
