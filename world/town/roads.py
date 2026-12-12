@@ -232,3 +232,23 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
     CACHE.mkdir(parents=True, exist_ok=True)
     Image.fromarray(np.clip(result, 0, 255).astype("uint8")).save(out, "WEBP", quality=90)
     return str(out)
+
+
+#: one-click road upgrades as the town grows (Kyle, 12 Dec 2026: "roads that... upgrade as you rank up (dirt -> gravel
+#: -> cobble)"; it's your call when, so it's a button on the Town panel, never automatic): from, to, the rank it opens
+UPGRADES = [("dirt", "gravel", 3), ("dirt", "cobble", 5), ("gravel", "cobble", 5), ("cobble", "flagstone", 7)]
+
+
+def upgrades(state):
+    """[(from, to, change, cost)] the town can do now: surfaces on disk, rank reached, and some road to change."""
+    from world.town.rank import rank
+    r = rank(state)
+    have = set(available())
+    out = []
+    for a, b, need in UPGRADES:
+        if r < need or b not in have:
+            continue
+        change = {k: b for k, v in state.roads.items() if v == a}
+        if change:
+            out.append((a, b, change, cost(state, change)[0]))
+    return out
