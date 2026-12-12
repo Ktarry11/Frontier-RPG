@@ -3,6 +3,8 @@
 The room stays on screen as it is, and a panel down the right holds the furniture by tab. Pick a piece and click the
 floor to put it down (its bottom-centre goes where you click); M mirrors it; right-click a piece to take it away and get
 its goods back. [ and ] or the tab buttons change tab. Esc or Z when you're done. A settler's home is theirs to furnish.
+The Walls tab builds walls inside the room, a tile at a time by dragging, to split it into as many rooms as you like
+(Kyle: "Let players make walls too"); right-drag takes them down and gives the goods back.
 The box at the top names the building (Kyle: "let players name the buildings they can enter"); Enter keeps the name.
 """
 import pygame
@@ -28,7 +30,8 @@ class InteriorBuild:
         self.wallet = E.Wallet(sm.get_party(), sm.player)
         from world.town.state import get_town
         self.state = get_town()
-        self.tab = I.TABS[0]
+        self.tab = I.TABS[1]
+        self.painting = None         # "build" or "take" while dragging walls
         self.picked = None
         self.mirror = False
         self.scroll = 0
@@ -83,6 +86,13 @@ class InteriorBuild:
             return None
         if event.type == pygame.MOUSEMOTION:
             self.mouse = event.pos
+            if self.painting and self.ow.viewport_rect.collidepoint(event.pos) and self._allowed():
+                self._wall_at(*self._tile(event.pos), self.painting)
+            return None
+        if event.type == pygame.MOUSEBUTTONUP:
+            if self.painting:
+                self.painting = None
+                self._rebuild()
             return None
         if event.type == pygame.MOUSEWHEEL:
             self.scroll = max(0, self.scroll - event.y)
@@ -110,6 +120,14 @@ class InteriorBuild:
             self._say("This is a settler's home, and they furnish it themselves.")
             return None
         x, y = self._tile(pos)
+        if self.picked == I.WALL_TOOL and event.button in (1, 3):
+            self.painting = "build" if event.button == 1 else "take"
+            self._wall_at(x, y, self.painting)
+            return None
+        if event.button == 3 and (x, y) in I.walls(self.rec, self.state, self.floor):
+            self._wall_at(x, y, "take")
+            self._rebuild()
+            return None
         if event.button == 1 and self.picked:
             bad = I.place(self.rec, self.picked, x, y, self.mirror, self.state, self.wallet, self.floor)
             self._say(bad or f"{I.prop(self.picked)[0]} placed.")
@@ -121,6 +139,15 @@ class InteriorBuild:
                 self._say(f"{I.prop(q['prop'])[0]} taken away, and its goods are back in your bags.")
                 self._rebuild()
         return None
+
+    def _wall_at(self, x, y, how):
+        if how == "build":
+            bad = I.build_wall(self.rec, x, y, self.state, self.wallet, self.floor)
+            if bad and bad != "There's already a wall there.":
+                self._say(bad)
+        else:
+            I.take_down_wall(self.rec, x, y, self.state, self.wallet, self.floor)
+        self._rebuild()
 
     def _tile(self, pos):
         vr = self.ow.viewport_rect
@@ -139,7 +166,8 @@ class InteriorBuild:
     def _icon(self, pid):
         if pid not in self.icons:
             try:
-                img = pygame.image.load(I.sprite(pid)).convert_alpha()
+                path = str(I.wall_art(self.rec)[0]) if pid == I.WALL_TOOL else I.sprite(pid)
+                img = pygame.image.load(path).convert_alpha()
                 k = (ICON - 6) / max(img.get_width(), img.get_height())
                 self.icons[pid] = pygame.transform.smoothscale(
                     img, (max(1, int(img.get_width() * k)), max(1, int(img.get_height() * k))))
@@ -180,7 +208,7 @@ class InteriorBuild:
             self.tab_rects.append((rect, tab))
         top = panel.y + 80 + ((len(I.TABS) + 2) // 3) * 26
         # the tab's furniture
-        ids = [pid for pid, v in I.props().items() if v[3] == self.tab]
+        ids = [I.WALL_TOOL] if self.tab == "Walls" else [pid for pid, v in I.props().items() if v[3] == self.tab]
         cols = 6
         self.item_rects = []
         for j, pid in enumerate(ids[self.scroll * cols:]):
@@ -196,7 +224,13 @@ class InteriorBuild:
             self.item_rects.append((rect, pid))
         # what's picked or hovered, and what it costs
         show = next((pid for rect, pid in self.item_rects if rect.collidepoint(self.mouse)), self.picked)
-        if show:
+        if show == I.WALL_TOOL:
+            need = I.wall_cost(self.rec)
+            line = ", ".join(f"{n} {E.GOODS[g]['name']}" for g, n in need.items()) + " a tile"
+            r.draw_text(screen, "Wall: drag to build, right-drag to take down", (panel.x + 14, panel.bottom - 84),
+                        color=(236, 214, 158))
+            r.draw_text(screen, line, (panel.x + 14, panel.bottom - 62), color=(190, 190, 195), size="small")
+        elif show:
             need = I.cost(show)
             line = ", ".join(f"{n} {E.GOODS[g]['name']}" for g, n in need.items())
             short = self.wallet.short(goods=need)
@@ -212,6 +246,16 @@ class InteriorBuild:
 
     def _ghost(self, screen):
         if not self.picked or not self.ow.viewport_rect.collidepoint(self.mouse):
+            return
+        if self.picked == I.WALL_TOOL:
+            x, y = self._tile(self.mouse)
+            ts = self.ow.tilemap_renderer.tile_size
+            vr = self.ow.viewport_rect
+            sx, sy = self.ow.camera.world_to_screen(x, y, ts)
+            bad = I.wall_why_not(self.rec, x, y, self.state, self.floor)
+            box = pygame.Surface((ts, ts), pygame.SRCALPHA)
+            box.fill((240, 120, 120, 110) if bad else (240, 215, 160, 110))
+            screen.blit(box, (int(sx + vr.x), int(sy + vr.y)))
             return
         x, y = self._tile(self.mouse)
         p = {"prop": self.picked, "x": x, "y": y}
