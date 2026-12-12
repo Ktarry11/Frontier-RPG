@@ -368,6 +368,7 @@ def findings():
     bad += _everything_moves()
     bad += _water()
     bad += _scenes()
+    bad += _own_complaints()
     return bad
 
 
@@ -923,6 +924,37 @@ def _water():
     return bad
 
 
+def _own_complaints():
+    """Settlers who have their own complaints written use them, naming the neighbour and the building."""
+    from world.town import happiness as H, settlers as S
+    from world.town.state import TownState
+    bad = []
+    t = TownState()
+    real = H._neighbours
+    try:
+        H._neighbours = lambda rid, st: ([], ["faris_shaman"])
+        got = H._own_line("tarek_templar", "rival", t)
+        if not got or "Faris" not in got or "{name}" in got:
+            bad.append(f"Tarek's rival complaint doesn't name Faris: {got!r}")
+        if H._own_line("tarek_templar", "work_sawmill", t) != S.lines()["tarek_templar"]["complain"]["work"].replace(
+                "{building}", "a sawmill"):
+            bad.append("Tarek's work complaint doesn't name the sawmill")
+        if H._own_line("tarek_templar", "cabin", t) != S.lines()["tarek_templar"]["complain"]["home"]:
+            bad.append("a settler who wants a bigger home doesn't use their own home complaint")
+        H._neighbours = lambda rid, st: ([], [])
+        if H._own_line("tarek_templar", "rival", t) is not None:
+            bad.append("a rival complaint was used with no neighbour who grates")
+        plain = next((r for r, w in S.lines().items() if not w.get("complain")), None)
+        if plain and H._own_line(plain, "inn", t) is not None:
+            bad.append(f"{plain} has no complaints written but got an own line")
+        for key in H.WANTS:
+            if key.startswith("work_") and not H._own_line("kourosh_mage", key, t):
+                bad.append(f"Kourosh's work complaint can't name {key}")
+    finally:
+        H._neighbours = real
+    return bad
+
+
 def _scenes():
     """Settlers talking to each other where they gather (world/town/scenes.py)."""
     import copy
@@ -1059,6 +1091,7 @@ def _settlers():
     bad = []
     bm = get_bond_manager()
     need = ("yes", "no_room", "move_in", "home", "sworn_home", "errand_back")
+    COMPLAIN_KEYS = ("rival", "inn", "home", "market", "well", "work", "small")
     # Kyle, 12 Dec: no insects in town writing. Álvaro keeps his bee colony; Diego's tin beetle is his keepsake toy.
     bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|mosquito\w*|"
                       r"locusts?|termites?|caterpillars?|butterfl\w*|grasshoppers?|maggots?|fleas?|swarm\w*)\b", re.I)
@@ -1081,7 +1114,17 @@ def _settlers():
             bad.append(f"{rid} is warm enough to ask but has no letter")
         text = " ".join([w.get("ask_subject", ""), w.get("ask_body", ""), w.get("yes", ""), w.get("no_room", ""),
                          w.get("move_in", ""), w.get("sworn_home", "")] + list(w.get("home", []))
-                        + list((w.get("errand_back") or {}).values()))
+                        + list((w.get("errand_back") or {}).values())
+                        + list((w.get("complain") or {}).values()))
+        own = w.get("complain") or {}
+        if own:
+            if set(own) != set(COMPLAIN_KEYS):
+                bad.append(f"{rid}'s complaints should cover {COMPLAIN_KEYS}, they have {sorted(own)}")
+            if "{name}" not in own.get("rival", "{name}"):
+                bad.append(f"{rid}'s rival complaint doesn't name the neighbour ({{name}})")
+            if "{building}" not in own.get("work", "{building}"):
+                bad.append(f"{rid}'s work complaint doesn't name the building ({{building}})")
+            text = text.replace("{name}", "Tarek").replace("{building}", "a sawmill")
         low = text.lower()
         hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, low)]
         if hits:
@@ -1560,7 +1603,8 @@ def _settlers():
         bad.append(f"a settler in a grown town with no inn isn't unhappy about the inn ({Hp.score(rid, tp)})")
     tp.settlers[rid]["said"] = 1
     moans = [S.talk(rid) for _ in range(4)]
-    if sum(m in Hp.mood_lines()["inn"] for m in moans) != 2:
+    inn_lines = list(Hp.mood_lines()["inn"]) + [((S.lines().get(rid) or {}).get("complain") or {}).get("inn")]
+    if sum(m in inn_lines for m in moans) != 2:
         bad.append("an unhappy settler didn't complain every other visit")
     if Hp.town_share(tp) >= len(tp.settlers):
         bad.append("an unhappy settler still pays full rent")
