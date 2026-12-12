@@ -130,6 +130,10 @@ def parts(rid, state=None):
     knocks = sum(int(h["points"]) for h in getattr(t, "mood_hits", []) if int(h["until"]) >= today)
     if knocks:
         out.append(("raid", knocks))           # shaken or unsettled by a raid (world/town/raids.py)
+    from world.town.events import mood as _event_mood
+    lift = _event_mood(t)
+    if lift:
+        out.append(("festival", lift))        # a festival, a smaller event or a rank-up party today (events.py)
     liked, grating = _neighbours(rid, t)
     out.append(("liked", min(LIKE_CAP, LIKE * len(liked))))
     if grating:

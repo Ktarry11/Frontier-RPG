@@ -377,6 +377,7 @@ def findings():
     bad += _weather()
     bad += _five_town()
     bad += _town_mailbox()
+    bad += _events()
     return bad
 
 
@@ -1241,6 +1242,155 @@ def _town_mailbox():
         if not any(r.get("is_mailbox") for r in town.home_npcs(t)):
             bad.append("the town mailbox isn't among the town's people")
     finally:
+        town.reset_town()
+    return bad
+
+
+def _events():
+    """The town's calendar (world/town/events.py): three events a season on days 1, 11 and 21, each planned on its
+    day, gathering where it's held, lifting the mood, putting up its decor and sending its parcel."""
+    import random as _r
+    from world import town
+    from world.town import events as Ev, seasons as Se, festival as Fe, settlers as S, visitors as V, scenes as Sc
+    from world.town import happiness as H
+    from world.town.catalog import get as item
+    from world.bond_manager import get_bond_manager
+    import world.town.works as _Wk
+    bad = []
+    if Se.LENGTH != 30:
+        bad.append(f"a season should be 30 market days (Kyle), it's {Se.LENGTH}")
+    for season in Se.NAMES:
+        days = sorted(int(e["day"]) for e in Ev.data().values() if e["season"] == season)
+        if days != [0, 10, 20]:
+            bad.append(f"{season} should have events on days 1, 11 and 21, it has {[d + 1 for d in days]}")
+        if sum(1 for e in Ev.data().values() if e["season"] == season and e.get("big")) != 1:
+            bad.append(f"{season} should open with exactly one big festival")
+    farming = re.compile(r"\b(farm\w*|plough\w*|plow\w*|sow\w*|seeds?|crops?|planting)\b", re.I)
+    for eid, e in Ev.data().items():
+        text = " ".join([e.get("welcome", ""), e.get("gift", "")] + list(e.get("lines") or []) + list(e.get("game_lines") or []))
+        short = [x for x in re.split(r"(?<=[.!?])\s+", text) if x and len(x.split()) <= 2]
+        hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())]
+        if short or hits or "\u2014" in text or "\u2013" in text or " - " in text:
+            bad.append(f"{eid}'s writing breaks the rules: {short or hits or 'a dash'}")
+        if farming.search(text):
+            bad.append(f"{eid} talks about farming (Kyle: no farming): {farming.findall(text)}")
+        if len(Ev.lines(eid)) < 4:
+            bad.append(f"{eid} has fewer than four lines to say")
+        if e.get("place") not in ("square", "inn"):
+            bad.append(f"{eid} is held somewhere settlers don't gather: {e.get('place')}")
+        missing = [p for p in e.get("decor") or [] if not item(p)]
+        if missing:
+            bad.append(f"{eid}'s decor isn't in the catalog: {missing}")
+        if e.get("big") and not e.get("parcel", {}).get("dish"):
+            bad.append(f"{eid} is a festival with no festival dish")
+        if e.get("game") and e["game"] not in Ev.GAMES and any(ln in Ev.lines(eid) for ln in e.get("game_lines") or []):
+            bad.append(f"{eid} talks about its {e['game']} before the game exists")
+    bm = get_bond_manager()
+    real_now = _Wk.now
+    keep_stage = {}
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        for i in range(4):
+            t.place("cabin", -24 + i * 7, -8)
+        t.place("inn_timber", 12, 14)
+        rids = [r for r in S.lines() if bm.get(r) is not None and not bm.get(r).in_party][:3]
+        for r in rids:
+            keep_stage[r] = bm.get(r).stage
+            bm.get(r).stage = max(bm.get(r).stage, S.FRIEND)
+            S.offer(r)
+        t.festival = None                  # moving in raised the rank; its party isn't what's being tested here
+        class _Mail:
+            def __init__(self): self.got = []
+            def deliver(self, letter): self.got.append(letter)
+        class _Hero: level = 40
+        class _Party: player = _Hero()
+        # spring's day 11 is the Paddy's Day Crawl, held at the inn
+        news = Se.plan(24.0 * 10 + 8, t)
+        if not news or t.festival.get("event") != "paddys_crawl":
+            bad.append(f"the Paddy's Day Crawl wasn't planned on spring's day 11: {news!r} {t.festival}")
+        if Se.plan(24.0 * 10 + 9, t) is not None:
+            bad.append("the same day's event was announced twice")
+        if Se.plan(24.0 * 11 + 8, t) is not None:
+            bad.append("an event was planned on a day with none")
+        _Wk.now = lambda: 24.0 * 10 + 19
+        if Fe.on(_Wk.now(), t):
+            bad.append("the crawl gathered people at the waystone instead of the inn")
+        lift = dict(H.parts(rids[0], t)).get("festival") if rids else None
+        if lift != Ev.SMALL_MOOD:
+            bad.append(f"the crawl didn't lift the mood by {Ev.SMALL_MOOD}: {lift}")
+        mail = _Mail()
+        got = Fe.gifts(_Wk.now(), _Party(), mail, _r.Random(2)) or {}
+        if len(mail.got) != 1 or "roasted_meat" not in got:
+            bad.append(f"the crawl's hangover breakfast didn't come with the right food for level 40: {sorted(got)}")
+        Fe.gifts(_Wk.now(), _Party(), mail, _r.Random(2))
+        if len(mail.got) != 1:
+            bad.append("an event's parcel came twice")
+        # spring's day 21 is Carnaval, round the waystone, with decor and no parcel
+        Se.plan(24.0 * 20 + 8, t)
+        _Wk.now = lambda: 24.0 * 20 + 19
+        if t.festival.get("event") != "carnaval" or not Fe.on(_Wk.now(), t):
+            bad.append("settlers don't gather at the waystone for Carnaval")
+        dec = Ev.decor(t)
+        if not dec:
+            bad.append("Carnaval put up no decor")
+        from world.town.build import _reserved
+        if any((x, y) in set(_reserved(t)) for _p, x, y in dec):
+            bad.append("event decor stands in front of the waystone")
+        from world.town.town_map import build
+        tm = build(t, _Wk.now())
+        if sum(1 for lm in tm.landmarks if lm.get("event_decor")) != len(dec):
+            bad.append("the town map doesn't draw today's decor")
+        mail = _Mail()
+        Fe.gifts(_Wk.now(), _Party(), mail, _r.Random(2))
+        if mail.got:
+            bad.append("Carnaval sent a parcel, and it has none")
+        # a festival: the Midsummer Bonfire, with its dish
+        Se.plan(24.0 * 30 + 8, t)
+        _Wk.now = lambda: 24.0 * 30 + 19
+        mail = _Mail()
+        got = Fe.gifts(_Wk.now(), _Party(), mail, _r.Random(3)) or {}
+        if t.festival.get("event") != "midsummer_bonfire" or "roasted_meat" not in got:
+            bad.append(f"the Midsummer Bonfire's parcel had no roast meat for a level-40 hero: {sorted(got)}")
+        if dict(H.parts(rids[0], t)).get("festival") != Ev.BIG_MOOD:
+            bad.append("a big festival didn't lift the mood by the festival amount")
+        # Brewfest brings the merchant on a day he wouldn't come (autumn's day 11 is day 70)
+        from world.town.rank import rank
+        Se.plan(24.0 * 70 + 8, t)
+        wk, wd = V.week_of(24.0 * 70 + 12)
+        if t.festival.get("event") != "brewfest":
+            bad.append(f"day 71 isn't Brewfest: {t.festival}")
+        elif wd < V.WEEK - V.STAY and rank(t) >= V.FROM_RANK and V.here(24.0 * 70 + 12, t) is None:
+            bad.append("Brewfest didn't bring the merchant")
+        # a rank-up party on the same evening wins
+        t.festival = {"rank": 3, "day": 110}
+        Se.plan(24.0 * 110 + 8, t)
+        if t.festival.get("event"):
+            bad.append("an event took the evening from a rank-up party")
+        # chatter: somebody at the gathering says one of the event's lines
+        Se.plan(24.0 * 140 + 8, t)               # Carnaval, the second year
+        _Wk.now = lambda: 24.0 * 140 + 19
+        from world.banter_manager import get_banter_manager
+        said = []
+        real_say = get_banter_manager().say
+        get_banter_manager().say = lambda rid, name, text, hold=6.0: said.append(text)
+        try:
+            groups = Sc.gatherings(None, t)
+            for i in range(20):
+                Sc._event_line(groups, t, _r.Random(i))
+        finally:
+            get_banter_manager().say = real_say
+        if not groups:
+            bad.append("nobody gathered at the waystone at Carnaval for the chatter test")
+        elif not said or any(s.strip('"') not in Ev.lines("carnaval") for s in said):
+            bad.append(f"settlers at Carnaval didn't say its lines: {said[:2]}")
+        elif len(said) != len(set(said)):
+            bad.append("a Carnaval line was said twice in one day")
+    finally:
+        _Wk.now = real_now
+        for r, st in keep_stage.items():
+            bm.get(r).stage = st
         town.reset_town()
     return bad
 

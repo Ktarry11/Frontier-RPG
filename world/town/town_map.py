@@ -93,7 +93,20 @@ def build(state, at=None):
     _wilds(tm, state, biome)
     for rec in state.placed:
         add_placed(tm, rec, at)
+    _event_decor(tm, state, at)
     return tm
+
+
+def _event_decor(tm, state, at):
+    """Today's event decor round the waystone (world/town/events.py): drawn, but nobody's in its way."""
+    from world.town.events import decor
+    from world.town.catalog import get as item
+    for pid, x, y in decor(state, at):
+        it = item(pid)
+        rec = {"uid": -100, "item": pid, "x": x, "y": y}
+        ax, ay, w, h = box(rec)
+        tm.add_landmark(it["sprite"], ax, ay, w, h, solid=False)
+        tm.landmarks[-1]["event_decor"] = pid
 
 
 def _ground(tm, state):
