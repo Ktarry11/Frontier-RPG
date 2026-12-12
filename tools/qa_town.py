@@ -369,6 +369,7 @@ def findings():
     bad += _water()
     bad += _scenes()
     bad += _own_complaints()
+    bad += _fantasy_meadows()
     return bad
 
 
@@ -400,7 +401,7 @@ def _roads():
         def count(self, g): return self.goods.get(g, 0)
     w = _W()
     b = Builder(t, on_change=lambda: None, wallet=w)
-    missing = [k for k in R.SURFACES if k not in R.available() and "road_" + k not in R.RD2_PENDING
+    missing = [k for k in R.SURFACES if k not in R.available(locked=True) and "road_" + k not in R.RD2_PENDING
                and k not in R.MF1_PENDING]
     if missing:
         bad.append(f"road surfaces with no texture: {missing}")
@@ -952,6 +953,61 @@ def _own_complaints():
                 bad.append(f"Kourosh's work complaint can't name {key}")
     finally:
         H._neighbours = real
+    return bad
+
+
+def _fantasy_meadows():
+    """The fantasy meadows (MF2) are locked until earned, then paintable for good, with a news line once."""
+    from world import town
+    from world.town import roads as R
+    from world.town.build import Builder
+    bad = []
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        missing = [k for k in R.FANTASY if not (R.ROOT / R.SURFACES[k][1]).exists()]
+        if missing:
+            bad.append(f"fantasy meadows with no texture: {missing}")
+        if len(R.FANTASY) != 16:
+            bad.append(f"there should be sixteen fantasy meadows, there are {len(R.FANTASY)}")
+        for k, (name, (what, need), hint) in R.FANTASY.items():
+            if what not in ("rank", "raids", "seasons", "envoys", "settlers", "sworn") or need < 1:
+                bad.append(f"{k} has an unknown unlock {what}")
+            if len(hint.split()) < 3 or not hint.endswith("."):
+                bad.append(f"{k}'s locked line should be a full sentence: {hint!r}")
+        fl = "f_flame_lily"
+        if R.earned(fl, t) or fl in R.available(t):
+            bad.append("Flame lilies were paintable before any raid was won")
+        if fl not in R.available(t, locked=True):
+            bad.append("a locked fantasy meadow isn't shown dimmed in the Ground tab")
+        b = Builder(t, on_change=lambda: None)
+        why = b.paint_roads([(3, 3)], fl)
+        if not why or "isn't yours yet" not in why or t.roads:
+            bad.append(f"a locked fantasy meadow could be painted: {why!r}")
+        t.raids_won = 1
+        if not R.earned(fl, t):
+            bad.append("Flame lilies didn't unlock after a raid was won")
+        said = R.newly_earned(t)
+        if not said or "Flame lilies" not in said:
+            bad.append(f"the town's news didn't say Flame lilies were earned: {said!r}")
+        if R.newly_earned(t):
+            bad.append("the news about a new meadow came twice")
+        t.raids_won = 0
+        if not R.earned(fl, t):
+            bad.append("an earned fantasy meadow was lost again")
+        if b.paint_roads([(3, 3)], fl) or t.roads.get(R.key(3, 3)) != fl:
+            bad.append("an earned fantasy meadow couldn't be painted")
+        from world.town.state import TownState
+        t2 = TownState()
+        if t2 is not None:
+            t2.load_dict(t.to_dict())
+            if fl not in t2.covers_earned:
+                bad.append("earned fantasy meadows weren't saved")
+        if R.earned("f_sky_lotus", t):
+            bad.append("Sky lotus was earned in a brand new town")
+    finally:
+        town.reset_town()
     return bad
 
 

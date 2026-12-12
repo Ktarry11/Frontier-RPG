@@ -74,6 +74,9 @@ class TownState:
         self.envoy_last = None
         #: factions whose envoys have visited: their banners are in build mode (world/town/catalog.BANNERS)
         self.envoys_seen = []
+        self.raids_won = 0             # for the fantasy meadows (world/town/roads.py FANTASY)
+        self.seasons_seen = 0
+        self.covers_earned = []        # fantasy meadows earned (world/town/roads.py FANTASY)
         #: the last week an envoy was announced, and the last day their faction's standing was raised
         self.envoy_week = -1
         self.envoy_day = -1
@@ -147,7 +150,7 @@ class TownState:
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
                 "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
-                "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen)}
+                "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen), "raids_won": self.raids_won, "seasons_seen": self.seasons_seen, "covers_earned": list(self.covers_earned)}
 
     def load_dict(self, d):
         self.reset()
@@ -190,6 +193,9 @@ class TownState:
         self.trainers_told = list(d.get("trainers_told") or [])
         self.envoy_last = d.get("envoy_last")
         self.envoys_seen = list(d.get("envoys_seen") or [])
+        self.raids_won = int(d.get("raids_won") or 0)
+        self.seasons_seen = int(d.get("seasons_seen") or 0)
+        self.covers_earned = list(d.get("covers_earned") or [])
 
 
 _TOWN = None

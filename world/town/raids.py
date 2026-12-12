@@ -321,6 +321,7 @@ def won(clock, party, mail, rng=random):
     """The leader's down: spoils by mail, and the raid's over."""
     t = get_town()
     t.raid = None
+    t.raids_won = int(getattr(t, "raids_won", 0) or 0) + 1
     _register(t)
     t.news = (list(t.news) + ["You beat the raiders back. The spoils are in your mail."])[-8:]
     if mail is None:

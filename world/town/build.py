@@ -264,7 +264,9 @@ class Builder:
     def paint_roads(self, tiles, surface):
         """Lay a road surface (None takes road up) over these world tiles, as one undoable stroke. Returns None, or
         why it can't."""
-        from world.town.roads import apply, changes
+        from world.town.roads import apply, changes, earned, FANTASY
+        if surface and not earned(surface, self.state):
+            return f"{FANTASY[surface][0]} isn't yours yet. {FANTASY[surface][2]}"
         change = changes(self.state, tiles, surface)
         before = {k: self.state.roads.get(k) for k in change}
         why = apply(self.state, change, self.wallet)

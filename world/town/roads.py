@@ -104,6 +104,78 @@ for _k, (_n, _p) in COVERS.items():
 #: covers still waiting on their sheet; the QA lets these be missing until they come
 MF1_PENDING = {k for k in MF1 if not (ROOT / COVERS[k][1]).exists()}
 
+#: FANTASY MEADOWS (Kyle, 12 Dec 2026: "I wanted fantasy ones that can be unlocked"), sheet MF2. Each is a ground
+#: cover like the rest, earned by how the town's doing: (name, what earns it, the line the Ground tab shows while
+#: it's locked). Once earned it stays earned (TownState.covers_earned), even if a settler moves out.
+FANTASY = {
+    "f_starlily": ("Azure starlilies", ("rank", 3), "Reach Steading (town rank 3)."),
+    "f_twilight_lily": ("Twilight lilies", ("seasons", 1), "See your first season's festival."),
+    "f_flame_lily": ("Flame lilies", ("raids", 1), "Beat back your first raid."),
+    "f_glowcap": ("Glowcap meadow", ("settlers", 4), "Have four settlers living in town."),
+    "f_sunfire_lily": ("Sunfire lilies", ("rank", 4), "Reach Hamlet (town rank 4)."),
+    "f_pearl_lily": ("Pearl lilies", ("envoys", 2), "Welcome envoys from two factions."),
+    "f_moonbell": ("Moonbells", ("settlers", 8), "Have eight settlers living in town."),
+    "f_starlight_lily": ("Starlight lilies", ("rank", 5), "Reach Village (town rank 5)."),
+    "f_bloodrose": ("Bloodroses", ("raids", 3), "Beat back three raids."),
+    "f_fey_plume": ("Fey plumes", ("sworn", 1), "Have a settler you're Sworn with."),
+    "f_arcane_wisp": ("Arcane wisps", ("envoys", 5), "Welcome envoys from five factions."),
+    "f_storm_iris": ("Storm irises", ("rank", 6), "Reach Town (town rank 6)."),
+    "f_silverfrost_lily": ("Silverfrost lilies", ("seasons", 4), "See a whole year of festivals."),
+    "f_emberbud": ("Emberbuds", ("rank", 7), "Reach Market Town (town rank 7)."),
+    "f_duskheart": ("Duskheart blooms", ("raids", 10), "Beat back ten raids."),
+    "f_sky_lotus": ("Sky lotus", ("rank", 8), "Reach Borough (town rank 8)."),
+}
+for _k, (_n, _w, _h) in FANTASY.items():
+    COVERS[_k] = (_n, NEW_ART + "cover_" + _k[2:] + ".png")
+    SURFACES[_k] = (_n, COVERS[_k][1], 192, {})
+
+
+def _progress(what, t):
+    if what == "rank":
+        from world.town.rank import rank
+        return rank(t)
+    if what == "raids":
+        return int(getattr(t, "raids_won", 0) or 0)
+    if what == "seasons":
+        return int(getattr(t, "seasons_seen", 0) or 0)
+    if what == "envoys":
+        return len(getattr(t, "envoys_seen", None) or [])
+    if what == "settlers":
+        return len(t.settlers)
+    if what == "sworn":
+        from world.town.settlers import SWORN
+        from world.bond_manager import get_bond_manager
+        bm = get_bond_manager()
+        return sum(1 for r in t.settlers if bm.get(r) is not None and bm.get(r).stage >= SWORN)
+    return 0
+
+
+def earned(surface, state=None):
+    """Whether a surface can be painted: everything but the fantasy meadows always can, and those once earned."""
+    if surface not in FANTASY:
+        return True
+    from world.town.state import get_town
+    t = state or get_town()
+    if surface in (getattr(t, "covers_earned", None) or []):
+        return True
+    what, need = FANTASY[surface][1]
+    return bool(t.founded) and _progress(what, t) >= need
+
+
+def newly_earned(state=None):
+    """Record the fantasy meadows earned since the last market day and return a news line for them, or None."""
+    from world.town.state import get_town
+    t = state or get_town()
+    if getattr(t, "covers_earned", None) is None:
+        t.covers_earned = []
+    new = [k for k in FANTASY if k not in t.covers_earned and earned(k, t)]
+    if not new:
+        return None
+    t.covers_earned += new
+    names = [FANTASY[k][0] for k in new]
+    said = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+    return f"New ground to paint in build mode: {said}. You'll find {'it' if len(new) == 1 else 'them'} under Ground."
+
 #: painted like a road but not one (world/town/roads.py bake_chunk; town_map marks it unwalkable)
 WATER = "water"
 #: what a pond is drawn with: shallows near the bank, deep water in the middle, and a muddy bank
@@ -113,9 +185,10 @@ BANK = ("assets/tiles/ashenvale/materials/av_lake_mud.png", 192)
 PAD_TILES = 4
 
 
-def available():
-    """Surface ids whose texture is on disk, in SURFACES order."""
-    return [k for k, v in SURFACES.items() if (ROOT / v[1]).exists()]
+def available(state=None, locked=False):
+    """Surface ids whose texture is on disk, in SURFACES order. Fantasy meadows not yet earned are left out, unless
+    locked is set (the Ground tab shows them dimmed, with what earns them)."""
+    return [k for k, v in SURFACES.items() if (ROOT / v[1]).exists() and (locked or earned(k, state))]
 
 
 def key(wx, wy):

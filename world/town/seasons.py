@@ -40,6 +40,7 @@ def plan(clock, state=None):
     if not t.founded or not first_day(clock) or getattr(t, "season_day", -1) == day:
         return None
     t.season_day = day
+    t.seasons_seen = int(getattr(t, "seasons_seen", 0) or 0) + 1
     f = t.festival
     if f and f.get("day") in (None, day):
         return None
