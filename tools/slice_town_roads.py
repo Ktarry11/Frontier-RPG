@@ -25,6 +25,11 @@ SHEETS = {
                    "road_shell", "road_sandstone", "road_pine", "road_autumn",
                    "road_reed", "road_ash", "road_glowmoss", "road_moonstone",
                    "road_orcish", "road_frostslate", "road_mosaic", "road_overgrown"]),
+    # MF1 (Kyle, 12 Dec 2026: sixteen meadows and flower beds to paint as ground covers, world/town/roads.py COVERS)
+    "mf1": (4, 4, ["cover_poppies", "cover_lupines", "cover_cornflowers", "cover_forget_me_nots",
+                   "cover_tulips", "cover_pansies", "cover_dandelions", "cover_fireweed",
+                   "cover_blossom_petals", "cover_marigolds", "cover_wild_roses", "cover_edelweiss",
+                   "cover_moonflowers", "cover_frost_flowers", "cover_desert_bloom", "cover_crocus"]),
 }
 INSET = 6
 
