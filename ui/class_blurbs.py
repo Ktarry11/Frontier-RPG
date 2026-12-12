@@ -2,13 +2,17 @@
 
 Kyle, 11 Dec 2026: "it's a big box showing only HP and Mana. With 30 classes, a one-line role and fantasy summary
 would help a lot... include potential specs for each class bro. potential specs and what they are... some lore... no
-AI tics, full sentences", then of the Witch Hunter sample, "Can we say what style theyll use? Like physical, shadow,
-holy, nature", and "dont forget enhancement can tank, and also frost mage can be a healer too".
+AI tics, full sentences", then "Can we say what style theyll use? Like physical, shadow, holy, nature", "dont forget
+enhancement can tank, and also frost mage can be a healer too", "make sure everything is proper bro... Put some
+quality into it", and "take them in small sections to avoid stupid sounding stuff".
 
-Each class has its roles, the kinds of damage it deals, a paragraph on how it plays, a paragraph of lore, and its
-specialisations in talent tree order (data/talents/<class>_*.json). Each specialisation has its name, what it does in
-a party, the kinds of damage it deals (from the ability tags in data/abilities and the trees themselves), and a short
-paragraph on how it plays.
+SOURCES, so this stays true to the game: armour from data/items/armor_types.json, weapons and dual wielding from
+data/items/weapon_types.json, resources from combat/abilities.py, and each specialisation from its own talent tree
+(data/talents/<class>_<spec>.json: the abilities it teaches and its top talents). Ability names in the text are real
+abilities the spec learns. Damage types come from the ability tags in data/abilities where they exist, and otherwise
+from what the spec's abilities deal.
+
+Written in batches (classic classes, then the rest a few at a time) and checked against the trees batch by batch.
 """
 
 #: colour for each kind of damage, as the panel draws its tags
@@ -17,636 +21,743 @@ SCHOOL_COLOURS = {
     "Frost": (130, 200, 245), "Nature": (130, 210, 110), "Arcane": (225, 140, 230),
 }
 
-BLURBS = {
+BLURBS = {}
+
+# ---------------------------------------------------------------------------------------------- batch 1: classic
+BLURBS.update({
     "Warrior": {
         "roles": "Tank or melee damage", "schools": ["Physical"],
-        "summary": "Warriors are the heavily armoured fighters at the front of every party. They build up rage by "
-                   "hitting things and being hit, and they spend it on powerful strikes, shouts that strengthen the "
-                   "party, and defensive stances that keep them alive. They wear plate and can use almost any weapon.",
+        "summary": "Warriors fight in plate at the front of the party and can use almost any weapon. They build rage "
+                   "by dealing and taking damage, then spend it on heavy strikes, shouts and defensive moves. A "
+                   "warrior is easy to pick up, and there's a lot of depth in learning when to spend rage and when "
+                   "to hold it.",
         "lore": "Every army that has ever marched across these lands has been built around its warriors. The orcs of "
                 "Durotar still test their young in the Valley of Trials, and plenty of people who woke up here with "
                 "nothing found out quickly that a shield was the most useful thing they could hold.",
         "specs": [
             ("Arms", "Melee damage", ["Physical"],
-             "You fight with a two-handed weapon and land a small number of very heavy blows. Your strikes open "
-             "wounds and weaken the target, and your best moves come when the enemy is already badly hurt."),
+             "Arms warriors use a two-handed weapon. Mortal Strike hits hard and cuts the healing the target "
+             "receives, Sweeping Strikes carries your next blows into a second enemy, and Bladestorm spins you "
+             "through everything nearby. Sudden Death sometimes lets you Execute a target that isn't low yet."),
             ("Fury", "Melee damage", ["Physical"],
-             "You carry a weapon in each hand and attack quickly and constantly. The angrier you get, the faster "
-             "you swing, and your damage keeps climbing for as long as you can stay on the target."),
+             "Fury warriors learn to wield a weapon in each hand at level 20. Bloodthirst is the strike you'll use "
+             "most, and Death Wish raises your damage for a few turns while you take a little more yourself. It's a "
+             "fast, aggressive spec that wants to stay on one target and keep swinging."),
             ("Protection", "Tank", ["Physical"],
-             "You fight with a one-handed weapon and a shield, and your job is to keep every enemy attacking you "
-             "instead of your friends. You block, absorb and shrug off punishment, and you have a taunt for anything "
-             "that wanders off."),
+             "Protection warriors carry a shield and keep enemies attacking them instead of the party. Devastate "
+             "builds threat by tearing through armour, Shockwave and Concussion Blow stun enemies, and Last Stand "
+             "raises your maximum health when a fight starts going wrong."),
         ],
     },
     "Rogue": {
         "roles": "Melee damage", "schools": ["Physical", "Nature"],
-        "summary": "Rogues are quick, lightly armoured fighters who rely on energy rather than mana. Their attacks "
-                   "build combo points on a target, and they spend those points on finishing moves that deal heavy "
-                   "damage or cripple the enemy. They coat their blades in poison and can slip into stealth to choose "
-                   "how a fight begins.",
+        "summary": "Rogues wear leather and fight with energy, which refills quickly but runs out if you spend it "
+                   "carelessly. Their attacks build combo points on the target, and finishing moves spend those points "
+                   "for big damage. Every rogue can wield a weapon in each hand from level 20, and stealth lets them "
+                   "choose how a fight starts.",
         "lore": "Rogues work for whoever pays, and in a world that's still being stitched together there's always "
                 "somebody paying. The goblin ports of the south coast are full of them, and so are the halls of the "
                 "Undercity.",
         "specs": [
             ("Assassination", "Melee damage", ["Physical", "Nature"],
-             "You lean on poisons and bleeds that pile up on a target over time. Your finishing moves get stronger "
-             "the more of your poison is already working, so a patient Assassination rogue kills very efficiently."),
+             "Assassination rogues fight with poisons and daggers. Mutilate strikes with both weapons at once, Cold "
+             "Blood makes your next attack a certain critical strike, and Hunger For Blood raises your damage for a "
+             "few turns."),
             ("Combat", "Melee damage", ["Physical"],
-             "You fight in the open with fast, relentless weapon work. You gain energy more quickly than the other "
-             "rogues and spend it on a steady stream of attacks, so your damage stays high in long fights."),
+             "Combat rogues fight in the open with a steady stream of attacks. Blade Flurry lets your swings hit a "
+             "second enemy, Adrenaline Rush floods you with energy, and Killing Spree is a run of rapid strikes. "
+             "Riposte strikes back and weakens whoever attacked you."),
             ("Subtlety", "Melee damage", ["Physical"],
-             "You work from the shadows, opening fights from stealth with enormous hits. Your talents reward "
-             "slipping back into hiding and striking again, which gives you the biggest bursts of any rogue."),
+             "Subtlety rogues fight from the shadows. Premeditation gives you combo points before the first blow, "
+             "Shadow Dance lets you strike as if from stealth in the middle of a fight, and Preparation brings back "
+             "Vanish, Evasion and Sprint so you can disappear again."),
         ],
     },
     "Hunter": {
         "roles": "Ranged damage", "schools": ["Physical", "Arcane", "Nature", "Fire"],
-        "summary": "Hunters fight from range with a bow, a crossbow or a gun, and they never go anywhere without "
-                   "their pet. The pet holds enemies in place or protects you while you shoot, and you can lay traps "
-                   "on the ground for anything that gets too close. Hunters wear mail and use mana for their shots "
-                   "and stings.",
+        "summary": "Hunters wear mail and fight from range with a bow, crossbow or gun, spending mana on their shots and "
+                   "stings. Every hunter has a tamed pet fighting beside them, and traps on the ground deal with "
+                   "anything that gets close. Hunters can also wield a weapon in each hand from level 20.",
         "lore": "The Barrens and the forests of Ashenvale feed whole towns through their hunters. When the worlds "
                 "came together the animals changed faster than the people did, and the hunters were the first to "
                 "notice and the first to adapt.",
         "specs": [
             ("Beast Mastery", "Ranged damage", ["Physical"],
-             "Your pet is the sharper half of the partnership, and most of your talents make it stronger, faster "
-             "and harder to kill. You still shoot, but much of your damage comes from the animal at your side."),
+             "Beast Mastery hunters build everything around their pet. Bestial Wrath makes your pet deal half again "
+             "as much damage for a few turns, and Intimidation has it stun the target. Your shots still matter, but "
+             "the animal is the bigger threat."),
             ("Marksmanship", "Ranged damage", ["Physical", "Arcane"],
-             "You're a precise shot who does the most damage from long range. Your talents improve your aimed "
-             "shots and your arcane shots, and you're at your best against a single target that can't reach you."),
-            ("Survival", "Ranged damage", ["Physical", "Nature", "Fire"],
-             "You rely on traps, stings and instinct to stay alive and keep enemies where you want them. Fire and "
-             "frost traps, poisons and quick reactions make you the hardest hunter to pin down."),
+             "Marksmanship hunters rely on careful shots. Aimed Shot is slow and heavy, Chimera Shot refreshes your "
+             "sting as it hits, and Silencing Shot and Scatter Shot stop an enemy from acting. Trueshot Aura raises "
+             "the attack power of the whole party."),
+            ("Survival", "Ranged damage", ["Physical", "Fire", "Nature"],
+             "Survival hunters fight with traps, stings and quick reactions. Explosive Shot detonates inside the "
+             "target, Black Arrow weakens it, Wyvern Sting puts an enemy to sleep, and Counterattack lets you strike "
+             "back and pin anything that reaches you."),
         ],
     },
     "Mage": {
         "roles": "Ranged damage or healer", "schools": ["Arcane", "Fire", "Frost"],
-        "summary": "Mages are cloth-wearing spellcasters who deal huge damage from the back row. They command arcane "
-                   "magic, fire and frost, and they have plenty of ways to slow, freeze or move enemies so that "
-                   "nothing reaches them. Their spells use a lot of mana, so a mage has to manage it carefully in a "
-                   "long fight.",
+        "summary": "Mages wear cloth and cast arcane, fire and frost spells from the back of the party. They deal some "
+                   "of the highest damage in the game but go through mana quickly, so a long fight tests how well you "
+                   "pace yourself. They have plenty of ways to slow and freeze enemies before they get close.",
         "lore": "Magic here can be studied like any other subject, and the mages who study it hardest have been "
                 "doing so for centuries. A surprising number of newcomers took to it straight away, since it rewards "
                 "the kind of careful reading most of them already knew how to do.",
         "specs": [
             ("Arcane", "Ranged damage", ["Arcane"],
-             "You draw on raw magical power, turning your intellect into armour, a deeper pool of mana and "
-             "devastating arcane spells. It's the most mana-hungry style of mage and the hardest hitting when it's "
-             "managed well."),
+             "Arcane mages build charges with Arcane Blast and spend them all at once on Arcane Barrage. Arcane Power "
+             "raises your spell damage for a few turns at a steep mana cost, and Presence of Mind makes your next "
+             "spell instant. Slow makes an enemy act far more slowly."),
             ("Fire", "Ranged damage", ["Fire"],
-             "You set things alight and keep them burning. Your critical strikes leave lasting fire on the target "
-             "and power up your next spells, so a good run of luck turns into a very large explosion."),
+             "Fire mages chase critical strikes. Hot Streak makes your spells hit harder after a critical, Pyroblast "
+             "hurls an enormous fireball, Living Bomb burns over several turns, and Combustion turns a good run of "
+             "criticals into a huge burst. Dragon's Breath and Blast Wave deal with groups."),
             ("Frost", "Ranged damage or healer", ["Frost", "Holy"],
-             "Most frost mages slow and freeze their enemies and break them apart while they can't move. Some learn "
-             "to hold the Light in frozen form instead, and those mages can heal the party with it."),
+             "Most frost mages slow and freeze their enemies with Deep Freeze, Blizzard, Icy Veins and a summoned "
+             "Water Elemental. A frost mage can also learn to heal with frozen Light. Cryotherapy makes your "
+             "Frostbolt heal your most wounded ally, Icy Penance strikes an enemy while healing, and Frostfall "
+             "damages every enemy and heals the whole party at once."),
         ],
     },
     "Warlock": {
         "roles": "Ranged damage", "schools": ["Shadow", "Fire"],
-        "summary": "Warlocks are cloth-wearing casters who deal damage with curses, shadow magic and fire. They "
-                   "always have a summoned demon fighting beside them, and they can trade their own health for mana "
-                   "when they run low. Their damage tends to build slowly and then never stop.",
+        "summary": "Warlocks wear cloth and fight with curses, shadow magic and fire. Every warlock has a summoned demon "
+                   "at their side, and they can trade their own health for mana when they run low. Their damage tends "
+                   "to start slowly and keep climbing.",
         "lore": "Warlocks make bargains that other casters won't, and most of them would tell you the price was worth "
                 "it. The Burning Legion taught this world to fear demons, and the warlocks decided to learn from them "
                 "instead.",
         "specs": [
             ("Affliction", "Ranged damage", ["Shadow"],
-             "You cover your enemies in curses and corruption that deal damage over a long time. Once your spells "
-             "are working you can move between targets and let them all suffer at once."),
+             "Affliction warlocks cover enemies in curses and lasting shadow magic. Unstable Affliction burns slowly "
+             "through the target, Haunt makes it take more damage, and Curse of Exhaustion slows it down. Once your "
+             "spells are working you can spread them across several enemies."),
             ("Demonology", "Ranged damage", ["Shadow", "Fire"],
-             "Your demon is stronger and you're tougher for having it. You borrow its power and pay for it in "
-             "flesh, which makes you the hardest warlock to kill and lets the demon do a great deal of the work."),
+             "Demonology warlocks lean on their demon. Summon Felguard brings an axe-wielding demon into the fight, "
+             "Demonic Empowerment makes it stronger, and Soul Link cuts the damage you take. Metamorphosis turns you "
+             "into a demon yourself for a few turns."),
             ("Destruction", "Ranged damage", ["Shadow", "Fire"],
-             "You throw shadow and fire as fast as you can and spend everything at once. It's the quickest damage "
-             "a warlock can deal, though it leaves you with little in reserve when the burst is over."),
+             "Destruction warlocks deal their damage up front. Conflagrate consumes your Immolate for a burst of "
+             "fire, Chaos Bolt can't be resisted, Shadowburn finishes off a wounded enemy, and Shadowfury stuns "
+             "everything near the target."),
         ],
     },
     "Priest": {
         "roles": "Healer or ranged damage", "schools": ["Holy", "Shadow"],
-        "summary": "Priests are cloth-wearing casters who serve the Light, and most parties want one along. Two of "
-                   "their specialisations heal, one by preventing damage and one by restoring it, while the third "
-                   "turns away from the Light and fights with shadow magic.",
+        "summary": "Priests wear cloth and serve the Light. Two of their specialisations heal, one by stopping damage "
+                   "with shields and the other by restoring health, and the third turns to shadow magic and deals "
+                   "damage instead. Most parties are glad to have one.",
         "lore": "Priests answer to the Light, and some of them have started answering to something darker. The "
                 "Forsaken kept their priests when they lost almost everything else, which tells you how much faith "
                 "matters to people who have nothing left.",
         "specs": [
             ("Discipline", "Healer", ["Holy"],
-             "You stop damage before it lands by wrapping your allies in shields. You heal as well, but your "
-             "strength is preventing harm, so the party takes less in the first place."),
+             "Discipline priests stop damage before it lands. Your critical heals leave a protective shield behind, "
+             "Penance can heal an ally or strike an enemy, and Pain Suppression cuts the damage one ally takes by "
+             "almost half for two turns. Power Infusion speeds up an ally's spells."),
             ("Holy", "Healer", ["Holy"],
-             "You're the Light's own healer, with powerful direct heals, healing over time and spells that restore "
-             "the whole group at once. No other priest heals as much when things go badly."),
+             "Holy priests are the strongest straight healers among priests. Circle of Healing mends everyone around "
+             "your target, Renew heals over time, and Guardian Spirit makes one ally receive much more healing for a "
+             "few turns. Desperate Prayer heals you instantly when you're the one in trouble."),
             ("Shadow", "Ranged damage", ["Shadow"],
-             "You leave the Light behind and attack with creeping shadow magic. Your spells deal damage over time "
-             "and wear down the mind, and you heal yourself a little with every hit."),
+             "Shadow priests leave the Light behind. Shadowform strengthens your shadow spells, Vampiric Touch and "
+             "Mind Flay wear down the target, and Mind Sear hits everything around it. Vampiric Embrace turns your "
+             "damage into healing for your allies, and Dispersion protects you while restoring mana."),
         ],
     },
     "Druid": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Nature", "Arcane", "Physical"],
-        "summary": "Druids are shapeshifters who can fill almost any role in a party. They take the form of a bear to "
-                   "tank, a cat to fight up close, or a moonkin to cast spells, and in their own form they heal with "
-                   "slow, steady nature magic. They wear leather and use mana, rage or energy depending on their form.",
+        "summary": "Druids wear leather and change shape to suit the fight. Bear form tanks, cat form fights up close, "
+                   "moonkin form casts spells, and in their own shape they heal. Few classes can switch roles as "
+                   "easily, though each form takes some learning.",
         "lore": "The druids of Moonglade and Thunder Bluff have kept the balance of the wild for longer than anyone "
                 "can remember. The joining of the worlds threw that balance badly out, and they've been working "
                 "without rest to put it right ever since.",
         "specs": [
             ("Balance", "Ranged damage", ["Arcane", "Nature"],
-             "You fight from range with the light of the sun and the moon. Your spells move between nature and "
-             "arcane, and each one makes the next stronger, so your damage builds in waves."),
+             "Balance druids cast from range in Moonkin Form. Starfire and Wrath do most of the work, Insect Swarm "
+             "wears the target down, and critical strikes with Starfire raise your damage through Eclipse. Starfall "
+             "brings the stars down on every enemy nearby, and Force of Nature calls three treants to fight for you."),
             ("Feral Combat", "Tank or melee damage", ["Physical"],
-             "You change into a bear to tank or a cat to deal damage, and you stop talking and start biting. The "
-             "same talents serve both forms, so a feral druid can switch roles from one fight to the next."),
+             "Feral druids fight in animal form, as a bear to tank or as a cat to deal damage. Dire Bear Form makes "
+             "you much tougher, Mangle opens a wound that won't close, and Berserk is a short burst of total "
+             "abandon. Feral Charge closes the distance and pins an enemy in place."),
             ("Restoration", "Healer", ["Nature"],
-             "You heal with nature magic that grows over time. Your heals keep working long after you've cast them, "
-             "so you keep the whole party standing by staying ahead of the damage."),
+             "Restoration druids heal with spells that keep working over time. Wild Growth heals the whole party at "
+             "once, Swiftmend spends a heal over time for an instant burst, and Tree of Life form roots you in place "
+             "so you can heal more. Nature's Swiftness makes one heal instant when it can't wait."),
         ],
     },
     "Shaman": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Nature", "Fire", "Frost", "Physical"],
-        "summary": "Shamans call on earth, fire, water and air, and they set totems on the ground that strengthen the "
-                   "party or harm their enemies. They can throw lightning from range, imbue their weapons with the "
-                   "elements and fight up close, or heal with the tide. They wear mail and carry a shield when they "
-                   "need one.",
+        "summary": "Shamans wear mail and call on earth, fire, water and air. They place totems that strengthen the "
+                   "party or harm enemies, imbue their weapons with the elements, and can carry a shield. A shaman can "
+                   "cast from range, fight up close, tank or heal.",
         "lore": "Shamans speak with the elements, and the spirits listen to them when they ask respectfully. Since "
                 "the worlds joined the elements have been restless, and the shamans of Durotar and Mulgore are kept "
                 "busier than they've ever been.",
         "specs": [
             ("Elemental", "Ranged damage", ["Nature", "Fire", "Frost"],
-             "You fight from range with lightning, lava and frost, and your totems feed your spells. Your shocks hit "
-             "instantly and your lightning bolts hit hard, which makes you a strong caster in any party."),
+             "Elemental shamans cast lightning, lava and frost from range. Totem of Wrath raises the spell power of "
+             "the whole party, Elemental Mastery makes your next spell stronger, and Thunderstorm calls down "
+             "lightning around you and refills your mana."),
             ("Enhancement", "Melee damage or tank", ["Physical", "Nature", "Fire", "Frost"],
-             "You fight with your weapons charged by the elements, striking like a warrior with fire and frost "
-             "behind every blow. Take up the Earthen Guardian and you can stand as the earth itself and tank, "
-             "holding enemies on you while your shocks keep their attention."),
+             "Enhancement shamans fight with weapons imbued with the elements and can wield one in each hand from "
+             "level 20. Stormstrike hits with both weapons, Lava Lash adds fire, and Feral Spirit calls two spirit "
+             "wolves to your side. The same spec can tank by taking up Earthen Guardian, which holds enemies on you "
+             "while Earth Shock strikes several of them at once."),
             ("Restoration", "Healer", ["Nature"],
-             "You heal with the tide, using chains of healing that leap between allies and totems that keep the "
-             "party topped up. You're also good at shielding allies before the damage comes."),
+             "Restoration shamans heal with water and the spirits. Riptide heals at once and keeps healing, Earth "
+             "Shield protects one ally and heals them when they're hit, and Chain Heal jumps between allies. Mana "
+             "Tide Totem restores mana to the whole party."),
         ],
     },
     "Paladin": {
         "roles": "Tank, healer or melee damage", "schools": ["Holy", "Physical"],
-        "summary": "Paladins are holy warriors in plate who can tank, heal or fight with equal skill. They place "
-                   "blessings on their allies, wear protective auras, and bring the Light down on their enemies with "
-                   "heavy weapons. Every paladin uses mana, even the ones at the front of the fight.",
+        "summary": "Paladins are holy warriors in plate who can tank, heal or fight. They bless their allies one at a "
+                   "time, wear protective auras and bring the Light down on their enemies through heavy weapons. Every "
+                   "paladin uses mana, including the ones fighting at the front.",
         "lore": "Paladins swear themselves to the Light and carry it into battle in heavy armour. The Argent orders "
                 "took in anyone willing to take the oath after the worlds joined, and more newcomers took it than "
                 "anyone expected.",
         "specs": [
             ("Holy", "Healer", ["Holy"],
-             "You pour strong, steady healing into one ally at a time. You're at your best keeping a tank alive "
-             "through heavy damage, and your plate lets you survive mistakes that would drop a cloth healer."),
+             "Holy paladins heal one ally at a time, and they do it very well. Beacon of Light makes every heal you "
+             "cast on someone else heal your Beacon too, Holy Shock can mend an ally or strike an enemy, and Divine "
+             "Illumination halves the cost of your spells for a few turns."),
             ("Protection", "Tank", ["Holy", "Physical"],
-             "You fight with a shield of the Light, absorbing and blocking blows while holy damage keeps enemies "
-             "fixed on you. You're especially good at holding many enemies at once."),
+             "Protection paladins tank with a shield and holy magic. Holy Shield raises your block and burns anyone "
+             "who strikes you, Avenger's Shield leaps between enemies, and Hammer of the Righteous hits three at "
+             "once. Blessing of Kings, the strongest blessing, belongs to this spec."),
             ("Retribution", "Melee damage", ["Holy", "Physical"],
-             "You fight with a two-handed weapon and deliver holy damage at the end of it. Your seals and "
-             "judgements turn each swing into a burst of the Light."),
+             "Retribution paladins fight with a two-handed weapon. Seal of Command adds holy damage to every strike, "
+             "Divine Storm hits everything nearby and heals your allies as it does, and Repentance takes an enemy out "
+             "of the fight for a while."),
         ],
     },
+})
+
+# ------------------------------------------------------- batch 2: Stormbringer, Tinker, Venomancer, Primalist,
+# ------------------------------------------------------- Runemaster, Cultist, Starcaller
+BLURBS.update({
     "Stormbringer": {
         "roles": "Ranged damage or support", "schools": ["Nature", "Frost"],
-        "summary": "Stormbringers are casters who take hold of the weather and point it at their enemies. Instead of "
-                   "spending mana freely, many of their spells build up a charge that they release all at once, and "
-                   "they have to judge how far to push it before it bursts. Like shamans, they wear mail.",
+        "summary": "Stormbringers wear cloth and command the weather. As well as using mana, their spells build Static, "
+                   "and their strongest storm magic spends it. If Static builds all the way up it can discharge on its "
+                   "own, so a stormbringer has to judge how long to hold it before letting go.",
         "lore": "Stormbringers learned their craft on the open coasts, where the weather is the most dangerous thing "
                 "in the world. They don't ask the storm for help the way a shaman would. They take hold of it and "
                 "point it where they want it to go.",
         "specs": [
             ("Lightning", "Ranged damage", ["Nature"],
-             "You build static with every spell and release it in one huge thunderclap. It's a style of big, "
-             "carefully timed hits, where knowing when to discharge is the whole skill."),
+             "Lightning stormbringers fight with pure electricity. Forked Lightning jumps between enemies and builds "
+             "Static, Charge gives you a sudden surge of it, and Ride the Lightning spends it on a blast through "
+             "every enemy in your path. Lightning Cage makes your spells hit harder for a few turns."),
             ("Maelstrom", "Ranged damage", ["Frost", "Nature"],
-             "You drown the battlefield in frost and flood, hitting many enemies at once. Your intellect makes you "
-             "faster, so the more you invest in it the more often you get to cast."),
+             "Maelstrom stormbringers fight with water and storm together. Torrential Wrath is your main spell, and "
+             "Stormcloud makes the target take more spell damage after it lands. Drown cuts the healing an enemy "
+             "receives and calls a creature up from the depths, and Megawatt Missile is a slow, crushing bolt that "
+             "builds Static."),
             ("Wind", "Support", ["Nature"],
-             "You're a support caster whose winds carry the whole party. An air elemental fights beside you, and "
-             "your spells speed up and strengthen your allies as well as harming your enemies."),
+             "Wind stormbringers fight alongside an air elemental and spend their Static on the party. Tailwind "
+             "speeds everyone up, Kiss of the Clouds shields the whole party, Aerodynamics raises their attack and "
+             "spell power, and Clear Skies helps them land their hits. Aeroblast and Freewind do your own damage."),
         ],
     },
     "Tinker": {
         "roles": "Healer, ranged or melee damage", "schools": ["Fire", "Physical"],
-        "summary": "Tinkers are engineers who fight with the machines they build. They throw bombs and napalm, patch "
-                   "up their friends with field repairs, or climb into a powered suit and wade in. They wear mail and "
-                   "run their devices on mana.",
+        "summary": "Tinkers wear mail and fight with the machines they build, from guns and bombs to drones and powered "
+                   "suits, all running on mana. A tinker can bombard enemies from range, keep the party alive with "
+                   "field repairs, or climb into a Mechsuit and fight up close.",
         "lore": "The goblins built the first tinker kits for profit, and the gnomes improved them out of spite. "
                 "Newcomers who'd worked with machines back home took to tinkering faster than almost anyone, and some "
                 "of their ideas have made the goblins very nervous.",
         "specs": [
             ("Demolition", "Ranged damage", ["Fire"],
-             "You stack napalm on a target and then set the whole pile alight at once. The more you've built up "
-             "before the detonation, the bigger the bang."),
+             "Demolition tinkers bombard their enemies. Bomb Toss burns the target over several turns, Rocket "
+             "Launcher fires a heavy rocket, and a Spider Bomb walks into a group before it goes off. Hyperblast "
+             "Barrage empties everything you have into a crowd at once."),
             ("Invention", "Healer", ["Fire"],
-             "You're a field engineer who repairs one ally at a time, and anything you over-heal washes across the "
-             "rest of the party. You heal well and you're hard to catch without something clever in your bag."),
+             "Invention tinkers heal with gadgets. The ZIGGI-6K drone heals your allies until you dismiss it, "
+             "Nanobot Reconstruction repairs an ally over several turns, and Healing Radiator spreads that repair to "
+             "the rest of the party. My Greatest Invention heals everyone over several turns."),
             ("Mechanics", "Melee damage", ["Physical", "Fire"],
-             "You fight from inside a powered Mechsuit with a construct at your side. You're a bruiser in the thick "
-             "of the fight, hitting hard and taking a beating that would flatten most engineers."),
+             "Mechanics tinkers fight from inside a Mechsuit, and your abilities change while you're in it. The suit "
+             "fires a Laser Beam and can vent its whole reactor with Combustion, while your construct fights beside "
+             "you. Shield Beacon raises the armour of the whole party."),
         ],
     },
     "Venomancer": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Nature", "Shadow", "Physical"],
-        "summary": "Venomancers follow the spider loa and fight with poison and chitin. They take the shape of a "
-                   "beetle to tank or a spider to hunt, poison enemies from a distance, or heal with the loa's "
-                   "blessing. Their poisons work slowly, and a venomancer wins long fights.",
-        "lore": "Venomancers follow Shadra, the spider loa of the trolls, and they're not welcome in most polite "
-                "company. They've never much cared about that. Their poisons heal as well as kill, and a party that "
-                "travels with one rarely complains for long.",
+        "summary": "Venomancers wear mail and follow Shadra, the spider loa of the trolls. They fight with poison and "
+                   "rot, and each specialisation has a form of its own, from a beetle that tanks to a spider that "
+                   "hunts. Their poisons work slowly, so they're at their best in long fights.",
+        "lore": "Venomancers aren't welcome in most polite company, and they've never much cared about that. Their "
+                "poisons heal as well as kill, and a party that travels with one rarely complains for long.",
         "specs": [
             ("Fortitude", "Tank", ["Nature", "Physical"],
-             "You take beetle form and turn every blow you take into rage. Your hard chitin soaks up damage, and "
-             "the rage you build pays for strikes that punish anything attacking you."),
+             "Fortitude venomancers tank in Beetle Form, where taking hits builds rage. Harden toughens your "
+             "carapace, Carapace Crash damages everything around you, and Toxic Sludge poisons the whole enemy line. "
+             "Barbed Stinger hooks into an enemy and can be ripped back out."),
             ("Stalking", "Melee damage", ["Shadow", "Nature"],
-             "You take spider form and hunt up close with shadow venom. Your finishing moves leave poison that rots "
-             "a target from within long after you've moved on."),
+             "Stalking venomancers hunt up close in spider form. Nerubian Sting stacks a shadow poison on the target, "
+             "Rotfang rots it from the inside, and your finishing moves leave you enraged and faster for a few turns. "
+             "When your rots run their course they burst onto nearby enemies."),
             ("Venom", "Ranged damage", ["Nature", "Shadow"],
-             "You're a poison caster who attacks from range with rot and spores. Your intellect becomes both damage "
-             "and speed, so the poisons spread faster the stronger you get."),
+             "Venom venomancers cast from range in Weaver Form. Spore poisons an enemy and drops a mushroom that "
+             "explodes later, Web Wrap binds a target in poisoned webbing, and Venoxis Fang blasts it with toxic "
+             "venom. Sporelord makes your spores spread to nearby enemies."),
             ("Vizier", "Healer", ["Nature"],
-             "You heal with Shadra's grace, and your intellect makes your heals both stronger and more likely to "
-             "land as critical heals. You're an unusual healer, and a very effective one."),
+             "Vizier venomancers heal in Vizier Form with Shadra's blessing. Unity heals the whole party, and your "
+             "poisons keep working on enemies while you heal. Mycosis halves the healing an enemy can receive, which "
+             "makes the vizier useful against anything that heals itself."),
         ],
     },
     "Primalist": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Nature", "Physical", "Fire"],
-        "summary": "Primalists draw on the oldest powers of the land, the stone, the beasts and the deep green "
-                   "places. They wear plate and can fill any role, calling up the earth from range, healing with "
-                   "hammer blows, standing as a living mountain, or hunting with a beast beside them.",
+        "summary": "Primalists wear plate and draw on the oldest powers of the land, the stone, the beasts and the "
+                   "growing things. Every primalist can wield a weapon in each hand. They can call up the earth from "
+                   "range, heal with every hammer blow, stand as a living mountain, or hunt with a beast at their side.",
         "lore": "Primalists draw on powers older than the spirits the shamans speak to. The dwarves of the mountains "
                 "and the tauren of the plains both claim to have taught the first of them, and neither side will let "
                 "the argument go.",
         "specs": [
-            ("Geomancy", "Ranged damage", ["Nature", "Fire"],
-             "You shape the earth from range, building up momentum with every spell and spending it on one target "
-             "in a single crushing blow. You're a caster in plate, which makes you very hard to stop."),
+            ("Geomancy", "Ranged damage", ["Nature", "Physical", "Fire"],
+             "Geomancers shape the earth from range and build it up before spending it. Terrasurge spends everything "
+             "you've built on one target, Magma Fissure sends molten stone through the enemy line, and Quake shakes "
+             "the ground under a whole group. Golem Form turns you to stone for a few turns."),
             ("Grovekeeper", "Healer", ["Nature", "Physical"],
-             "You fight with a hammer and heal with every blow you land. Your heals in turn make your next hits "
-             "stronger, so a grovekeeper stays in the fight instead of hanging back."),
+             "Grovekeepers heal while they fight, so every blow you land mends the party and every heal strikes your "
+             "enemies. Sacred Grove heals everyone standing in it, Primal Pulse heals up to five allies, and "
+             "Earthmother's Binding keeps one ally mending for several turns."),
             ("Mountain King", "Tank", ["Physical", "Nature"],
-             "You're a stone-clad thane who turns every dodged blow into rage. You grow faster the longer a fight "
-             "goes on, and you hold enemies on you with sheer stubbornness."),
+             "Mountain Kings tank behind stone. Dodging blows builds Earth's Rage, Rock Barrier and Stoneguard soak up "
+             "damage, and Mountain Hammer leaves the target reeling. At full Earth's Rage you become the mountain, "
+             "and every blow you block sheds stone onto the enemies around you."),
             ("Wildwalker", "Melee damage", ["Physical", "Nature"],
-             "You hunt in the thick of the fight with a beast at your heel. Together you open wounds that keep "
-             "bleeding, and you turn those bleeds into even more damage."),
+             "Wildwalkers fight beside a beast. Primal Shred has your pet tear into several enemies at once, Rylak's "
+             "Bite has the two of you maul one together, and Totemic Smash strikes a target and everything near it. "
+             "Nature's Call lets you taunt enemies when the party needs a hand."),
         ],
     },
     "Runemaster": {
         "roles": "Ranged or melee damage", "schools": ["Frost", "Fire", "Nature", "Arcane", "Physical"],
-        "summary": "Runemasters carve power into their weapons and into the air around them. Their attacks build "
-                   "runes of frost, fire and air, and they spend those runes on powerful strikes that take on the "
-                   "element of the runes they used. Runemasters wear mail and carry their runes on their weapons.",
+        "summary": "Runemasters wear leather and carve elemental runes into their weapons and the air around them. "
+                   "Their attacks build runes of frost, fire or air, and their strongest attacks spend those runes "
+                   "and take on their element. A Weapon Engraving decides which element your weapon favours.",
         "lore": "Runemasters carve power into stone, steel and skin, and the oldest runes are older than any of the "
                 "kingdoms. Most of them learned from fragments and guesswork, because the people who once knew the "
                 "craft properly have been gone a very long time.",
         "specs": [
             ("Engravement", "Melee damage", ["Frost", "Fire", "Nature", "Physical"],
-             "You fight up close, weaving ordinary attacks with rune strikes that set off bursts of elemental power. "
-             "Your weapon carries an engraving that decides which element it favours."),
+             "Engravement runemasters can wield a weapon in each hand from level 20. Fist of the Ancients strikes two "
+             "enemies and sets off your engravings, Runic Brand marks a target for your Runeblade to detonate, and "
+             "Zenith makes your engravings go off far more often for a few turns."),
             ("Glyphic", "Ranged damage", ["Arcane", "Frost", "Fire"],
-             "You're a caster who chains frost, fire and arcane glyphs together, and the chain ends in a huge burst "
-             "of damage. Getting the order of your glyphs right is the heart of the spec."),
+             "Glyphic runemasters are casters who build up frost, fire and arcane glyphs and then unleash them. "
+             "Glyphic Ruin releases your active glyph in a burst of damage, Frigid Blast stores up damage before it "
+             "detonates, and Runic Obliteration fires a barrage where every missile grants another glyph."),
             ("Riftblade", "Melee damage", ["Frost", "Fire", "Nature", "Physical"],
-             "You swing a two-handed runeblade and weave elemental strikes between your swings. It's a heavy, "
-             "rhythmic style that hits hard once the runes are flowing."),
+             "Riftblades swing a two-handed runeblade and weave elemental strikes between their swings. Smolder "
+             "burns, Fracture is a certain critical against a frozen target, Hoarfrost cleaves and freezes, and "
+             "Hurricane strikes again and again with the wind. Primordial Fury is your big cooldown."),
         ],
     },
     "Cultist": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Shadow", "Physical"],
-        "summary": "Cultists draw power from the void and build up Insanity as they fight. The more Insanity they "
-                   "carry, the harder they hit, but pushing it too far is dangerous, and a cultist has to know when "
-                   "to spend it. They can fill any role in a party.",
+        "summary": "Cultists wear plate and draw on the Void. As they fight they build Insanity, and their spending "
+                   "abilities grow stronger the higher it climbs. They can tank, heal, cast or fight in melee, and "
+                   "nobody quite trusts them in any of those roles.",
         "lore": "Cultists listen to voices that come from very deep and very far away, and they've learned to use "
                 "what they hear. Nobody trusts them, which suits them perfectly. They fight as hard as anyone when it "
                 "counts, and the voices seem to approve.",
         "specs": [
             ("Corruption", "Ranged damage", ["Shadow"],
-             "You're a ranged caster who builds Insanity with shadow spells and spends it on devastating ones. Your "
-             "damage climbs as your Insanity does, and timing the spend is what separates a good corruptor from a "
-             "dead one."),
+             "Corruption cultists cast shadow magic from range. Darkwither and Ancient Curse wear the target down "
+             "while you build Insanity, Obliteration Beam hits harder above 60 Insanity, and Eldritch Devastation "
+             "chains through a group. Summon: Faceless Servant raises the critical strike chance of the party."),
             ("Dreadnought", "Tank", ["Shadow", "Physical"],
-             "You tank with a sword and shield, and your blocks and strikes feed the void. You spend your Insanity "
-             "on strikes that hold enemies on you and keep you standing."),
+             "Dreadnoughts tank with a sword and shield. Blocking and striking build Insanity, which you spend on "
+             "Void Strikes. Dreadfall charges through enemies, Test of Pride taunts one, Horrifying Presence taunts "
+             "everything nearby, and Strength of the Black Empire turns you into a Void Monstrosity."),
             ("Godblade", "Melee damage", ["Shadow", "Physical"],
-             "You're a shadow bruiser with a heavy weapon, turning Insanity into crushing strikes. You can take a "
-             "beating and give one back."),
+             "Godblades fight with a heavy weapon wreathed in the Void. Voidforged Edge makes your ordinary attacks "
+             "deal shadow damage and build Insanity, Empire's Grasp pulls an enemy to you, and Summon: Faceless "
+             "Destroyer brings an ally to fight beside you."),
             ("Heretic", "Healer", ["Shadow"],
-             "You heal by harming. The shadow you turn on your enemies mends the allies around them, so you're "
-             "always attacking while you keep the party alive."),
+             "Heretics heal by harming. Malevolence damages an enemy and heals the allies around it, Void Shield "
+             "protects one ally, and Forbidden Ritual shields the whole party. Ritual of Awakening can raise a fallen "
+             "ally once the fighting is over."),
         ],
     },
     "Starcaller": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Arcane", "Physical", "Frost"],
-        "summary": "Starcallers serve the moon and fight with starlight. Many of their abilities run on energy and "
-                   "build up stars that power their stronger moves, and they can fill any role, from a moonlit "
-                   "guardian at the front to an archer at the back.",
+        "summary": "Starcallers wear plate and serve the moon. They fight with mana and energy together, and many of "
+                   "their attacks scatter stars that power their stronger abilities. A starcaller can guard the party, "
+                   "heal it, shoot from range or fight up close with glaives.",
         "lore": "Starcallers are servants of the moon, most of them trained by the night elves of Ashenvale and "
                 "Teldrassil. They watch the sky for omens, and lately the sky has been giving them a great deal to "
                 "watch.",
         "specs": [
             ("Moon Guard", "Tank", ["Arcane", "Physical"],
-             "You guard the party behind starlight and strike back with it. You build up and spend stars on two "
-             "separate tracks, one for holding enemies and one for protecting yourself."),
-            ("Moon Priest", "Healer", ["Arcane"],
-             "You heal with moonlight, and your energy feeds both healing spells and ranged attacks that help your "
-             "allies. You're a healer who's never quite out of the fight."),
+             "Moon Guards tank with a shield and starlight. Starburst smashes up to eight enemies and slows their "
+             "attacks, Moonlit Bulwark shields you for as much as your mana, and Chosen of the Moon taunts everything "
+             "nearby. Vengeance of Elune can only be used after you parry, and it can't be avoided."),
+            ("Moon Priest", "Healer", ["Arcane", "Frost"],
+             "Moon Priests heal with moonwater. Prayer of Elune heals several allies and removes harmful magic, Pond "
+             "creates a pool that heals the party every turn, and Aegis of Neptulon wraps an ally in a bubble of "
+             "water. You also make energy-fuelled attacks between heals, and they win back the mana you spend."),
             ("Sentinel", "Ranged damage", ["Arcane", "Physical"],
-             "You're a ranged hunter who looses arrows of starlight. Your shots build up scattered stars and mana, "
-             "and you spend both on your strongest attacks."),
+             "Sentinels fight from range with a bow. Huntress Shot and Moon Arrow build scattered stars and mana, "
+             "and your bigger shots spend them. Starlight fires a beam that slows enemies, Rain of Comets bombards an area, and "
+             "Moonflow heals the whole party when they need it."),
             ("Warden", "Melee damage", ["Arcane", "Physical"],
-             "You fight fast and close with twin blades, draining your enemies' magic as you go. It's a quick, "
-             "aggressive style that rewards keeping up the pressure."),
+             "Wardens fight up close with glaives. Astral Blade and Sentinel Glaive grow stronger the more mana you "
+             "carry, Halt interrupts a spell, and Vigil of the Moon reveals hidden enemies. Avatar of Vengeance "
+             "transforms you and lets Astral Blade carry you straight to your target."),
         ],
     },
+})
+
+# ------------------------------------------------------- batch 3: Sun Cleric, Guardian, Witch Hunter, Templar,
+# ------------------------------------------------------- Reaper, Witch Doctor, Ranger
+BLURBS.update({
     "Sun Cleric": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Holy", "Fire"],
-        "summary": "Sun Clerics worship the sun and fight with its light and heat. They can bless and heal their "
-                   "allies, sear their enemies from range, hold the line behind a shield, or fight up close with "
-                   "fists of light. Their faith is old and it's growing again.",
+        "summary": "Sun Clerics wear plate and worship the sun, fighting with its light and its heat. They can bless "
+                   "and heal their allies, burn enemies from range, hold the line behind a shield, or fight up close "
+                   "with the strength of the dawn behind them.",
         "lore": "Sun Clerics worship the sun itself, and their temples once stood in lands that are now mostly sand. "
                 "Their faith survived the empires that built those temples. It has survived the joining of the "
                 "worlds as well.",
         "specs": [
             ("Blessings", "Healer", ["Holy"],
-             "You bless one ally, and through that blessing you unlock a second set of healing spells. You're a "
-             "focused healer who keeps one person, usually the tank, alive through almost anything."),
+             "Blessings clerics bless one ally, and that blessing unlocks a second set of spells cast through them. "
+             "Daybreak and Sunshine heal, Radiant Cascade bounces between allies, and Solar Embrace heals the whole "
+             "party. Blessing of Retribution turns aside the next harmful spell aimed at your blessed ally."),
             ("Piety", "Ranged damage", ["Holy", "Fire"],
-             "You're a caster who moves between sunrise and sunset. Your spells lock you into one or the other, "
-             "searing enemies with holy light or burning them with solar fire."),
+             "Piety clerics cast from range and move between sunrise and sunset. Dawnsear sets which one you're in, "
+             "so your spells lean towards holy light or solar fire. Radiant Flame burns over several turns, and "
+             "Rapture pierces every immunity and hits the enemies around your target as well."),
             ("Seraphim", "Tank", ["Holy", "Physical"],
-             "You tank with a one-handed weapon and a shield, blocking blows and sustaining yourself with holy "
-             "light. You heal yourself through damage rather than simply avoiding it."),
+             "Seraphim clerics tank with a weapon and shield. Justicar's Wrath builds a lot of threat, Gavel of Light "
+             "heals you as it strikes, and Hammer of Kings burns every enemy near you. Injunction taunts a single "
+             "enemy, and Solar Prayer heals you for a large amount in an emergency."),
             ("Valkyrie", "Melee damage", ["Holy", "Fire"],
-             "You fight up close, and your strikes build solar power that you pay out in judgement. It's a "
-             "hard-hitting style with a lot of holy fire behind it."),
+             "Valkyries fight up close and can wield a weapon in each hand from level 20. Your attacks build Solar "
+             "Power towards the Dawn, and once Dawn comes you can use Sunslam, which stuns with every hit. Valkyr's "
+             "Calling leaps you onto a target and bursts with holy light when you land."),
         ],
     },
     "Guardian": {
-        "roles": "Tank, melee damage or support", "schools": ["Physical"],
-        "summary": "Guardians come from the old city watches and caravan companies, and their whole job is keeping "
-                   "people alive. They fight in mail with a sword, a shield or a spear, and some of them fight with "
-                   "songs that carry the whole party.",
+        "roles": "Tank, melee damage or support", "schools": ["Physical", "Arcane"],
+        "summary": "Guardians wear plate and come out of the old city watches and caravan companies, where keeping "
+                   "people alive was the whole job. They fight with energy rather than rage. A guardian can hold the "
+                   "line, duel with a weapon and shield, or lead the party with songs and banners.",
         "lore": "Guardians are as likely to sing as to fight, and their songs have carried more than one broken party "
                 "home. Most of them started out guarding something ordinary, a wall or a wagon, and found out they "
                 "were good at it.",
         "specs": [
             ("Gladiator", "Melee damage", ["Physical"],
-             "You're a duellist with a sword, a shield and a spear, and you turn your blocking into attack power. "
-             "You deal good damage while staying much harder to kill than most damage dealers."),
-            ("Inspiration", "Support", ["Physical"],
-             "You're a battle bard whose songs and banners make the whole party stronger. You still fight, but your "
-             "real value is in how much better everyone around you becomes."),
+             "Gladiators fight with a one-handed weapon and a shield, and they train with swords, axes, maces and "
+             "polearms. Centurion Strike and Press the Attack deal heavy blows, Broad Sweep hits three enemies, and "
+             "Spear Throw reaches anything that runs. Final Verdict is ready again after every kill."),
+            ("Inspiration", "Support", ["Physical", "Arcane"],
+             "Inspiration guardians are battle bards. Your songs, presences and banners strengthen the whole party, "
+             "and Soldier's Decree and Spellcaster's Decree help fighters and casters alike. Ballad of the "
+             "Dragonslayer strikes every enemy with arcane force, and Voice of an Angel resets your cooldowns."),
             ("Vanguard", "Tank", ["Physical"],
-             "You hold a formation with your shield and turn every block into threat, armour and retaliation. "
-             "You're a steady, dependable tank who gets stronger the more you're hit."),
+             "Vanguards tank with a shield and turn every block into threat and retaliation. Bastion and Fortified "
+             "Bulwark cut the damage you take, Bastion Slam hits three enemies with your shield, and Lionheart heals "
+             "you. Final Verdict hits hard and heals you, but only when you're below a quarter of your health."),
         ],
     },
     "Witch Hunter": {
         "roles": "Ranged or melee damage", "schools": ["Physical", "Shadow", "Fire", "Holy"],
-        "summary": "Witch Hunters are monster hunters who fight with whatever the job calls for. Depending on your "
-                   "specialisation, you'll carry a two-handed greatsword, a burning blade in each hand, a heavy "
-                   "crossbow, or a musket with a pack of hounds at your heels. All four are at their best against a "
-                   "single dangerous target.",
+        "summary": "Witch Hunters wear mail and fight with Focus. Depending on the specialisation, you'll carry a "
+                   "two-handed weapon, a burning blade in each hand, crossbows, or a musket with a pack of hounds at "
+                   "your heels. All four are at their best against a single dangerous target.",
         "lore": "Witch Hunters track down the things that hide among ordinary people, from cultists and the risen "
                 "dead to creatures nobody has a name for yet. The order was small before the worlds joined, and it was "
                 "used to working quietly. Since then there's been far more work than there are hunters to do it, so "
                 "they've stopped being fussy about who they take on.",
         "specs": [
             ("Black Knight", "Melee damage", ["Physical", "Shadow"],
-             "You fight with a two-handed weapon and mark your enemies with a shadow brand that weakens them as you "
-             "work. Your power costs you health, and much of the spec is about drinking that health back from the "
-             "people you hit."),
+             "Black Knights fight with a two-handed weapon. Shadow Brand burns an enemy with shadow over several "
+             "turns, Noctis Blade strikes and heals you, and Gaze of the Black Knight shields you when the fight "
+             "turns against you. Much of the spec is about drinking back the health your power costs you."),
             ("Boltslinger", "Ranged damage", ["Physical"],
-             "You carry a heavy crossbow and build everything toward one enormous shot. When that bolt kills, you "
-             "take a large part of what you spent back from the body, so a good Boltslinger chains kill after kill."),
+             "Boltslingers fight with crossbows and can carry one in each hand from level 20. Heartseeking Bolt, "
+             "Collect Bounty and Grimshade Arbalest are heavy shots, and the spec builds towards landing them one "
+             "after another. Killing a target gives you back much of what you spent on it."),
             ("Houndmaster", "Ranged damage", ["Physical", "Shadow"],
-             "You fight with a musket and a pack of hunting hounds bred in shadow. The hounds go in first and harry "
-             "your enemies, and you shoot whatever they drive out into the open."),
+             "Houndmasters fight with a musket and a pack of shadow-bred hounds. Unleash the Hounds sends the pack "
+             "in, Houndmaster's Call strikes with shadow, Quickdraw builds Focus, and Witchblaster is a heavy blast "
+             "from your gun. Darkfeast lets you heal yourself between kills."),
             ("Inquisition", "Melee damage", ["Fire", "Holy"],
-             "You fight with a blade in each hand, both of them burning with holy fire. Your strikes keep that fire "
-             "burning on your targets, and you spend the fight feeding it and keeping it going."),
+             "Inquisitors fight with a burning blade in each hand from level 20. Purifier's Edge burns a single "
+             "enemy, Fiery Judgement burns up to four, and Smite Evil strikes up to three with holy light. The spec "
+             "rewards keeping the fire going for the whole fight."),
         ],
     },
     "Templar": {
         "roles": "Tank or melee damage", "schools": ["Holy", "Physical"],
-        "summary": "Templars are oathbound warriors who fight with holy power. Their attacks chain together, with "
-                   "an opener leading into a follow-up and then a finishing blow, so a templar thinks a few moves "
-                   "ahead. They wear plate and can tank or deal damage.",
+        "summary": "Templars wear leather and fight with holy power. Their attacks chain together, with an opener "
+                   "leading into a follow-up and then a finishing blow, so a templar is always thinking a few moves "
+                   "ahead. They can tank or deal damage.",
         "lore": "Templars swear an oath to a cause rather than a king, and they keep it whatever it costs them. Many "
                 "of them serve with the Argent orders, though they'll tell you their oath came first and the order "
                 "came second.",
         "specs": [
             ("Crusader", "Melee damage", ["Holy", "Physical"],
-             "Your strikes echo in holy light, and you build them into long combinations of blows. You're a steady, "
-             "hard-hitting fighter who rewards getting the order of your attacks right."),
+             "Crusaders build their combinations around holy strikes. Argent Blade builds your chain and heals you, "
+             "Crusader's Brand makes an enemy's own attacks burn it, and Titanstrike finishes off wounded enemies. "
+             "Testament of Strength lets Titanstrike hit any target for a few turns."),
             ("Oathkeeper", "Tank", ["Holy", "Physical"],
-             "You tank with a two-handed warstaff and turn your intellect into dodging. You avoid blows rather than "
-             "blocking them, which makes you an unusual and very slippery tank."),
+             "Oathkeepers tank with a two-handed warstaff, parrying and dodging blows rather than blocking them. "
+             "Sacred Swing builds threat and raises a guard that absorbs damage, each parry makes the next one more "
+             "likely, and Tome of Light cuts all the damage you take."),
             ("Zealot", "Melee damage", ["Holy"],
-             "Your strikes call holy fire down of their own accord. The more you attack, the more often the sky "
-             "joins in, so a zealot does best by never letting up."),
+             "Zealots call down holy fire with their strikes. Vindication builds your chain, Divine Fury strikes "
+             "every enemy at once, and Norgannon's Wrath doubles the power of the holy fire your attacks bring down."),
         ],
     },
     "Reaper": {
         "roles": "Tank or melee damage", "schools": ["Shadow", "Physical", "Frost"],
-        "summary": "Reapers walk the line between the living and the dead, gathering the souls that are left behind "
-                   "when something dies. They spend those souls on their strongest attacks, and they wear plate and "
-                   "fight with scythes, two-handers or a blade in each hand.",
+        "summary": "Reapers wear mail and walk the line between the living and the dead. They gather souls from the "
+                   "fight, and their strongest attacks spend those souls. A reaper can tank with an army of spirits "
+                   "behind them or deal heavy damage up close.",
         "lore": "Most people find reapers unsettling. The Forsaken find them rather good company, and it was in the "
                 "Undercity that the first of them learned to gather souls without being taken by them.",
         "specs": [
             ("Domination", "Tank", ["Shadow", "Physical"],
-             "You turn every parried blow into a soul, and every soul into something that fights for you. You're a "
-             "tank who gets stronger and more crowded the longer the fight goes on."),
+             "Domination reapers tank, and every blow they parry becomes a soul. Dominion claims every soul on the "
+             "field and triples your threat, Spectral Warden summons a guardian from the souls you've taken, and "
+             "Soulshroud and Jailer's Bargain protect you when things get bad."),
             ("Harvest", "Melee damage", ["Physical", "Shadow"],
-             "You fight with a two-handed weapon and hit hardest on a target that's already wounded. You're the "
-             "reaper who finishes things."),
+             "Harvest reapers finish what's already dying. Slaughter can only be used on wounded enemies and builds "
+             "a lot of souls, Cull leaps in with a spinning scythe that hits every enemy, and Harvest Time and Blood "
+             "Frenzy are your big cooldowns."),
             ("Soul", "Melee damage", ["Shadow", "Frost"],
-             "You fight with a blade in each hand and use souls as ammunition. You spend the dead to kill the "
-             "living, and your damage depends on keeping a steady supply."),
+             "Soul reapers spend souls as fast as they gather them. Deathchaser and Corporeal Flay deal lasting "
+             "shadow and frost damage, Soulspear hurls a spear of souls at one enemy, and Death's Presence sharpens "
+             "the whole party."),
         ],
     },
     "Witch Doctor": {
-        "roles": "Healer or ranged damage", "schools": ["Shadow", "Nature", "Physical", "Fire"],
-        "summary": "Witch doctors brew, hex and heal, and their magic draws on spirits, potions and effigies. They "
-                   "can keep a party alive with thrown concoctions, hunt from range with a bow and a serpent, or curse "
-                   "their enemies with voodoo.",
+        "roles": "Healer or ranged damage", "schools": ["Shadow", "Nature", "Physical"],
+        "summary": "Witch doctors wear leather and draw on the loa, the spirits the trolls pray to. They brew potions, "
+                   "hex their enemies and call on spirits for help. A witch doctor can keep a party alive with thrown "
+                   "brews, hunt with spirit glaives, or curse enemies with voodoo.",
         "lore": "The witch doctors of the Darkspear trolls have kept their people alive through more disasters than "
                 "anyone else on Kalimdor. They treat the joining of the worlds as one more storm to wait out.",
         "specs": [
             ("Brewing", "Healer", ["Nature"],
-             "You heal by throwing potions, and your spirit becomes healing power. Your brews splash across groups "
-             "of allies, which makes you excellent when the whole party is taking damage."),
-            ("Shadowhunting", "Ranged damage", ["Physical", "Shadow"],
-             "You hunt from range with a bow, a glaive and a serpent, turning your intellect into attack power. You "
-             "gather spirits as you fight and spend them on your strongest shots."),
+             "Brewers heal by throwing potions. Soothing Juju heals the whole party, Revitalize and Mojo Beam keep "
+             "healing over several turns, and ingredients like Frog Bones and Bloodthistle add protection to your "
+             "brews. Master Mixologist makes your healing far stronger for a few turns."),
+            ("Shadowhunting", "Ranged damage", ["Shadow", "Physical"],
+             "Shadowhunters fight with spirit glaives and the help of the loa. Spirit Glaive and Spirit Eclipse hit "
+             "several enemies with shadow, Rage of Bethekk and Hexing Strike call on the loa for heavy weapon blows, "
+             "and Strike a Deal pays Bwonsamdi in blood for mana."),
             ("Voodoo", "Ranged damage", ["Shadow", "Nature"],
-             "You hex your enemies and work through effigies, turning spirit into spell damage. Your magic leaves "
-             "threads in everything it touches, and you pull on those threads to finish the job."),
+             "Voodoo witch doctors hex their enemies. Bad Juju and Hexfire are your main curses, Shadowflare is the "
+             "heavy hit, and Shadow Puppets keeps shadow damage running on a target. Dark Effigy spreads Bad Juju "
+             "and Hexfire to more enemies, and War Golem protects you from magic."),
         ],
     },
     "Ranger": {
         "roles": "Ranged damage, melee damage or support", "schools": ["Physical", "Nature"],
-        "summary": "Rangers are wilderness fighters who guard the long roads and the edges of the map. They're "
-                   "skilled with a bow and with blades, and some of them fight with horns and trained falcons that "
-                   "help the whole party. They wear leather and fight with focus and patience.",
+        "summary": "Rangers wear leather and guard the long roads and the edges of the map. They fight with Archery "
+                   "Points, which they build with quick attacks and spend on bigger ones. Every ranger can wield a "
+                   "weapon in each hand from level 20, and they're as comfortable with a bow as with a blade.",
         "lore": "The elves trained the first rangers, and these days the rangers train anyone who can walk quietly and "
                 "shoot straight. They go where the patrols stop, and they're usually the first to know when "
                 "something's wrong out there.",
         "specs": [
             ("Archery", "Ranged damage", ["Physical"],
-             "You take long shots with a bow and open wounds that keep bleeding. Your finishing shot only works on "
-             "a target that's nearly dead, so you plan each fight around landing it."),
+             "Archers fight with a bow. Hunting Shot hits three enemies and builds Archery Points, Serrated Shot "
+             "leaves a lasting wound, and Power Shot is a heavy draw. Deadshot only works on a dying enemy, so the "
+             "spec is about bringing a target low and then finishing it."),
             ("Brigand", "Melee damage", ["Physical"],
-             "You fight up close with dirty blades and bleeds, and you have a counterpunch for anything that misses "
-             "you. You're a scrappy, hard-to-kill skirmisher."),
+             "Brigands fight up close and dirty. Viper's Bite builds points, Venom Blade strikes with a poisoned "
+             "edge, and Knockout stuns an enemy and stops whatever it was casting. Cannon Blast fires a cannonball "
+             "at point-blank range."),
             ("Farstrider", "Ranged damage or support", ["Physical", "Nature"],
-             "You fight with horns, falcons and poisoned arrows, and much of what you do makes the whole party hit "
-             "harder. You deal solid damage yourself while lifting everyone around you."),
+             "Farstriders fight with falcons, horns and poisoned arrows. Battle Screech raises the attack and spell "
+             "power of the whole party, Horn of Perseverance cuts the damage they take, and Falconstrike sends your "
+             "bird after a target."),
         ],
     },
+})
+
+# ------------------------------------------------------- batch 4: Pyromancer, Necromancer, Knight of Xoroth,
+# ------------------------------------------------------- Felsworn, Chronomancer, Bloodmage, Barbarian
+BLURBS.update({
     "Pyromancer": {
         "roles": "Healer or ranged damage", "schools": ["Fire"],
-        "summary": "Pyromancers think the mages are too careful with fire. They stack burns on their enemies and "
-                   "detonate them, cast spells that echo like a dragon's, or heal with the flame of the phoenix. Every "
-                   "pyromancer fights with fire, whatever else they do with it.",
+        "summary": "Pyromancers wear cloth and fight with fire, far more recklessly than any mage would. They can "
+                   "stack burns on their enemies and detonate them, cast the fire of the dragon aspects, or heal with "
+                   "the flame of the phoenix. Every pyromancer spell is fire of one kind or another.",
         "lore": "The mages think the pyromancers are going to burn down a city one day, and the pyromancers think the "
                 "mages lack ambition. Both are probably right. The dragon aspects are said to have taught the first of "
                 "them.",
         "specs": [
             ("Draconic", "Ranged damage", ["Fire"],
-             "You cast the fire of the dragon aspects, and your biggest spells echo themselves. Landing a large spell "
-             "often means landing it twice."),
+             "Draconic pyromancers cast the fire of the dragon aspects. Echo of Nozdormu strikes and shortens your "
+             "cooldowns, Dragonfire and Dragon's Wrath deal heavy fire damage, and Burning Brand makes an enemy "
+             "explode into the ones around it. Inner Flame blesses the whole party."),
             ("Flameweaving", "Healer", ["Fire"],
-             "You're a phoenix keeper who heals with fire, turning your spirit into critical heals. Your healing "
-             "comes in bright, sudden bursts."),
+             "Flameweavers heal with phoenix fire. Cinderheart heals an ally, Kael's Command sends your Phoenix "
+             "dormant to radiate healing across the party, and Sunstrider Array gives you a short window of much "
+             "stronger healing. Your heals also leave a shield on whoever you heal."),
             ("Incineration", "Ranged damage", ["Fire"],
-             "You stack lasting burns on a target and then detonate the whole lot at once. The longer you build "
-             "before you set it off, the bigger the finish, and very little survives a full stack."),
+             "Incinerators stack burns and then set them off. Scalding Brand and Pillar of Flame keep fire burning on "
+             "your targets, Explode detonates them, and Firefall and Firebomb hit whole groups. Flames of the "
+             "Firelord makes all your damage much stronger for a few turns."),
         ],
     },
     "Necromancer": {
         "roles": "Ranged damage", "schools": ["Shadow", "Frost", "Physical"],
-        "summary": "Necromancers command the dead. They raise minions to fight for them, spread disease, and kill "
-                   "with a cold that feeds on itself, and they draw on a pool of life force to keep their servants "
-                   "standing. They wear cloth and stay behind their army.",
+        "summary": "Necromancers wear cloth and command the dead. They draw on Life Force to raise and keep their "
+                   "minions, spread plague and kill with a deathly cold. A necromancer stays behind their servants and "
+                   "lets the dead take the blows.",
         "lore": "Necromancy is outlawed almost everywhere and practised almost everywhere anyway. Since the Scourge "
                 "fell, the necromancers who stayed behind have been trying to prove the craft can be used for "
                 "something other than conquest. They haven't convinced many people yet.",
         "specs": [
             ("Animation", "Ranged damage", ["Shadow", "Physical"],
-             "Your army does the work. Your talents make your raised minions stronger, cheaper to keep and faster to "
-             "call, and you direct them while staying out of reach."),
+             "Animators build an army. Raise: Abomination, Animate: Bone Wraith and Animate: Tomb King each call a "
+             "different servant, and your talents make them stronger and cheaper to raise. Bone Tithe drains your "
+             "minions into a shield for you, and Foul Invocation turns you into a monstrosity for a few turns."),
             ("Death", "Ranged damage", ["Shadow"],
-             "You use plague as a weapon. Your diseases last a long time and hit harder the closer the target is to "
-             "dying, so your damage builds toward the end of a fight."),
+             "Death necromancers spread plague. Noxious Corpserot and Virulency are lasting diseases, Lichplague "
+             "makes them worse, and Plaguebomb spreads sickness across every enemy. Lich Bolt is your heavy single "
+             "hit, and your diseases do more as the target weakens."),
             ("Rime", "Ranged damage", ["Frost"],
-             "You kill with a cold that feeds on itself, and every critical strike pays you back in life force. "
-             "It's a fast, punishing style of necromancy."),
+             "Rime necromancers kill with frost. Glacial Impact hits hard, Soulfreeze spreads frost through a target "
+             "when you land a critical, and Animate: Frost Wyrm breathes on a whole group. Lich Form strengthens your "
+             "frost spells, and Frigid Ward shields an ally."),
         ],
     },
     "Knight of Xoroth": {
         "roles": "Tank or melee damage", "schools": ["Fire", "Shadow", "Physical"],
-        "summary": "Knights of Xoroth are demon knights who took the warlock's bargain into plate armour. They fight "
-                   "with shadowflame and brimstone, summon swarms of imps, and ride dreadsteeds bound from the fires "
-                   "of Xoroth. They can tank or deal damage in melee.",
+        "summary": "Knights of Xoroth wear plate and took the warlock's bargain onto the battlefield. They fight with "
+                   "rage and build Deathfire, which they spend on their strongest attacks. They summon imps and "
+                   "demons, burn their enemies with shadowflame, and can tank or deal damage.",
         "lore": "The Knights of Xoroth are feared on every battlefield they ride onto, and most of them like it that "
                 "way. They claim they control the fire they carry, and so far most of them have been right.",
         "specs": [
             ("Defiance", "Tank", ["Fire", "Shadow"],
-             "You tank behind a wall of summoned imps and hellfire. Your demons share the punishment with you, and "
-             "the fire around you holds enemies close."),
+             "Defiance knights tank behind a shield and a swarm of imps. Shieldgore builds a lot of threat, Call: "
+             "Hellfire Abyssal brings a demon to fight beside you, and Suffuse and Sacrificial Circle heal you. "
+             "Legion's Presence raises the damage of the whole party."),
             ("Hellfire", "Melee damage", ["Fire", "Shadow"],
-             "You fight with shadowflame and imps, and your intellect becomes your attack power. You're a demon "
-             "knight who hits like a caster."),
+             "Hellfire knights fight with shadowflame. Hellmaw strikes and keeps burning, Flamewrath swings a weapon "
+             "wreathed in fire, and Unseal tears open a rift of shadow on an enemy. Demon Heart restores rage and "
+             "builds Deathfire."),
             ("War", "Melee damage", ["Physical", "Fire"],
-             "You fight with gore and brimstone, building up deathfire and spending it on butchery. It's the most "
-             "brutal of the three, all heavy blows and burning."),
+             "War knights are butchers. Gore is a quick strike that banks Deathfire, and Brimstone Bludgeon and "
+             "Skulltaker spend it on heavy blows. Fury of Xoroth sometimes makes your strikes hit a second time "
+             "with fire."),
         ],
     },
     "Felsworn": {
         "roles": "Tank, ranged or melee damage", "schools": ["Fire", "Shadow", "Physical"],
-        "summary": "The Felsworn took fel magic into their own bodies and hunt demons with the power they stole. They "
-                   "fight with shadowflame, twin glaives or demonic strength, and they build up fury as they fight. "
-                   "They wear leather and can tank or deal damage.",
+        "summary": "The Felsworn wear leather and took fel magic into their own bodies so they could hunt demons with "
+                   "it. They fight with Felfury, which builds as they fight and pays for their strongest moves. They "
+                   "can cast shadowflame, fight with glaives, or tank as a demon.",
         "lore": "The fel changed the Felsworn in ways they can't undo, and they don't apologise for the price. They "
                 "go where the demons are, which since the worlds joined has meant almost everywhere.",
         "specs": [
             ("Infernal", "Ranged damage", ["Fire", "Shadow"],
-             "You cast shadowflame that banks its own fury, and your critical strikes call down infernals. You're a "
-             "caster who grows more dangerous as the fight heats up."),
+             "Infernal felsworn cast shadowflame. Immolation Aura burns everything around you, Bane of Chaos ruins a "
+             "target slowly, and Annihilation sharply raises your chance of a critical strike for a short time. Your "
+             "critical strikes can call down infernals."),
             ("Slayer", "Melee damage", ["Physical", "Fire"],
-             "You fight with two glaives and no patience. Your critical strikes feed themselves, and your best "
-             "cooldown resets when you keep landing them."),
+             "Slayers fight with a glaive in each hand from level 20. Fury of the Illidari and Felhoof Charge build "
+             "Felfury, Annihilan Strike lands one huge blow, and Chaos Storm spins through every enemy. Oblivion "
+             "keeps raising your damage for as long as your critical strikes keep landing."),
             ("Tyrant", "Tank", ["Physical", "Shadow"],
-             "You're a demon that gets paid for being hit. Every attack you avoid turns into felfury, and you spend "
-             "that fury on everything else."),
+             "Tyrants tank as a demon that gets stronger every time it's attacked. Avoiding blows builds Felfury and "
+             "heals you, Tyrannical Resolve builds threat, and Hateforged Barrier shields you. Whispers of the Pit "
+             "stuns and interrupts up to five enemies."),
         ],
     },
     "Chronomancer": {
         "roles": "Healer or ranged damage", "schools": ["Arcane"],
-        "summary": "Chronomancers bend time to their will. They fight with strange devices and wands, let decay do "
-                   "their work over many turns, or heal by undoing wounds rather than closing them. They wear cloth "
-                   "and fight with arcane power.",
+        "summary": "Chronomancers wear cloth and bend time with arcane magic. They can fight with a wand and strange "
+                   "devices, let decay work on a target across many turns, or heal by undoing wounds rather than "
+                   "closing them.",
         "lore": "Chronomancers learned their art from the bronze dragons of the Caverns of Time, or claim they did. "
                 "They talk about the past as if it were somewhere they'd recently visited, and some of them are "
                 "probably telling the truth.",
         "specs": [
             ("Artificer", "Ranged damage", ["Arcane"],
-             "You fight with a wand and a workshop, empowering your ranged attacks with Continuum devices one at a "
-             "time. You choose which device to run, and that choice shapes your whole fight."),
+             "Artificers fight with a wand and the Continuum devices they build, running one device at a time. "
+             "Singularity Core empowers your wand, Flux Emitter spreads its attacks wide, and Paradox Cannon restores "
+             "your mana. Crystal Cannon and Shatter Echo add extra wand strikes."),
             ("Infinite", "Ranged damage", ["Arcane"],
-             "You rot a target over a dozen turns and let the decay do the work. It's a patient style that pays off "
-             "handsomely in long fights."),
+             "Infinite chronomancers rot their targets through time. Melt Reality and Timerend deal damage over many "
+             "turns, Clasp of Infinity slows enemies to a crawl, and Gravity Bomb hits a group. Incarnation of Chaos "
+             "turns you into chaos itself for a short time."),
             ("Time", "Healer", ["Arcane"],
-             "You heal by undoing wounds instead of closing them, and your mending runs long. You're a healer who "
-             "stays ahead of the damage rather than chasing it."),
+             "Time chronomancers heal by undoing wounds. Epoch is your main heal, and your Aeons change how it "
+             "works, turning it into a shield, into healing that keeps arriving, or into one hard burst. Fabric of "
+             "Time reaches back to reverse an ally's damage, and Fortify Timeline heals the whole party."),
         ],
     },
     "Bloodmage": {
         "roles": "Tank, healer, ranged or melee damage", "schools": ["Shadow", "Physical"],
-        "summary": "Bloodmages pay for their power with their own blood and take it back from their enemies. They "
-                   "can bleed enemies up close, refuse to die as a tank, heal by hurting, or cast spells paid for from "
-                   "their own veins. Health is a resource for them, and they spend it freely.",
+        "summary": "Bloodmages wear leather and pay for their power in blood. They fight with rage and draw on their "
+                   "own vitality, then take blood back from their enemies to keep going. A bloodmage can fight up "
+                   "close, tank, heal or cast.",
         "lore": "Blood magic began among the blood elves of Quel'Thalas and has spread further than its founders ever "
                 "meant it to. Most bloodmages will tell you it's no more dangerous than any other magic, and most of "
                 "them have the scars to argue otherwise.",
         "specs": [
             ("Accursed", "Melee damage", ["Shadow", "Physical"],
-             "You fight up close as a cursed thing, opening veins and keeping everything bleeding, yourself "
-             "included. Your damage depends on how much blood is in the air."),
+             "Accursed bloodmages fight up close in cursed forms. Veinburst builds rage, Aortic Assault strikes "
+             "everything around you, Reave finishes off wounded enemies, and Finger of Death deals heavy shadow "
+             "damage. Your strikes heal you as they land."),
             ("Eternal", "Tank", ["Shadow", "Physical"],
-             "You're the thing that won't die. Every blow that lands on you makes the next one hurt less, so you "
-             "grow harder to kill as the fight goes on."),
+             "Eternal bloodmages tank by refusing to die. Being struck shields you, Bloodfang Bite returns rage and "
+             "heals you, and Blood Howl sharply raises your threat. Apotheosis cuts the damage you take and raises "
+             "the healing you receive."),
             ("Fleshweaver", "Healer", ["Shadow"],
-             "You heal by hurting. You open a vein in an enemy and the party drinks from it, so your healing comes "
-             "from the damage you deal."),
+             "Fleshweavers heal by hurting. The damage you deal spills onto your allies as healing, Crimson Tide "
+             "bleeds a group of enemies while making your next spells stronger, and Bloodthorns hardens an ally's "
+             "armour."),
             ("Sanguine", "Ranged damage", ["Shadow"],
-             "You're a caster who pays for every spell from your own veins and takes the blood back with interest. "
-             "It's a risky style that hits very hard when it's managed well."),
+             "Sanguine bloodmages cast blood magic from range. Malediction makes a target take more spell damage, "
+             "Atherann's Anguish hits up to five enemies over time, and Vampiric Fang drains a target to heal you."),
         ],
     },
     "Barbarian": {
         "roles": "Ranged damage, melee damage or support", "schools": ["Physical", "Frost"],
-        "summary": "Barbarians fight with big weapons and bigger tempers. They're at home in the cold north and in "
-                   "the middle of a brawl, and they can crush enemies with critical strikes, rally a whole warband, or "
-                   "throw spears and axes from range. They wear mail and fight with rage.",
+        "summary": "Barbarians wear leather and fight with energy and a short temper. They can use almost any weapon, "
+                   "thrown ones included. A barbarian can crush enemies up close, rally the whole warband with ale and "
+                   "the cold of the north, or throw spears and axes from range.",
         "lore": "The barbarian clans of the north fight the way their ancestors did, loudly and all at once. They drink "
                 "to the dead before every battle and after it as well, and they've never seen a reason to change "
                 "either habit.",
         "specs": [
             ("Ancestry", "Melee damage or support", ["Physical", "Frost"],
-             "You call on ale, your ancestors and the frost of the north to make the whole warband hit harder. "
-             "You're a strong fighter and an even better person to have beside you."),
+             "Ancestry barbarians make the whole warband stronger. Splash Zone and Clanlord's Totem raise the party's "
+             "damage, Hodir's Wrath and Breath of the North hit groups with frost, and Ancestor's Call summons a "
+             "spirit to fight beside you."),
             ("Brutality", "Melee damage", ["Physical"],
-             "You fight with big weapons and a short temper. Your critical strikes pay for themselves, and you have "
-             "a finisher for anything that's badly wounded."),
+             "Brutality barbarians can wield a weapon in each hand from level 20. Savage Strike and Hullbreaker hit "
+             "hard, Brutal Swing hits three enemies, and Decapitate finishes off the wounded. Outrage makes you "
+             "faster and deadlier for a few turns, but you take more damage while it lasts."),
             ("Headhunting", "Ranged damage", ["Physical"],
-             "You throw spears and axes from range, and your bleeds stack on the target. Your favourite throw keeps "
-             "coming back to your hand, so you never run out of things to hurl."),
+             "Headhunters throw spears and axes. Gutspiller and Berserker Axe deal lasting damage, your throws "
+             "sometimes send a second weapon flying, and Ancestral Keg sets down a keg the whole party drinks from "
+             "to heal."),
         ],
     },
-}
+})
 
 
 def info(class_name):
