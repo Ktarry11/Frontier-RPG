@@ -15,8 +15,8 @@ The goods are materials like the Frontier Mark, but they live here rather than i
 """
 GOLD = 10000      # copper per gold
 
-#: id -> material record. Each has its own icon at assets/gathering_nodes/reagents/<id>.png: stand-ins copied from a
-#: plank, a whetstone, a cloth bolt, an iron bar and a crystal until the town's icon sheet replaces the files.
+#: id -> material record. Each has its own icon at assets/gathering_nodes/reagents/<id>.png (sheet TI1,
+#: claude/town_goods_icon_prompt.md, 11 Dec 2026).
 GOODS = {
     "town_timber": {"name": "Timber",
                     "description": "Rough-sawn beams and boards, the bones of every building in your town."},
