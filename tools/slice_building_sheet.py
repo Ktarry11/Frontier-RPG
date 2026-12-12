@@ -1030,6 +1030,10 @@ _set("town_tb4", 6, 4, "assets/buildings", """
 for _k in ("town_tb2", "town_tb3", "town_tb4"):
     _c, _r, _o, _n = SETS[_k]
     SETS[_k + "_night"] = (_c, _r, _o, [n + "_night" for n in _n])
+_set("town_tb1_night", 4, 3, "assets/buildings", """
+    tb_first_tent_night tb_cabin_night tb_house_night tb_manor_night
+    tb_waystone_night tb_unmapped_gate_night tb_workshop_night tb_mailbox_night
+    tb_town_board_night tb_scaffold_small_night tb_scaffold_large_night tb_cleared_marker_night""")
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
