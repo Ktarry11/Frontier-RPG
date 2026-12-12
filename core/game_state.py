@@ -246,6 +246,9 @@ class GameStateManager:
     def describe_save(self, filename="character.json"):
         return self._save_system().describe_save(filename)
 
+    def save_card(self, filename="character.json"):
+        return self._save_system().save_card(filename)
+
     @property
     def needs_save_slot(self):
         """True when there is a character to save and nowhere to put it.
