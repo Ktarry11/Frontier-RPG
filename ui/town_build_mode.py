@@ -29,8 +29,10 @@ from world.town.town_map import box, base_tiles, footprint, to_map, to_world, SI
 PANEL_W = 360
 ZOOMS = [10, 14, 20, 28]
 THUMB = 74
-TAB_LABELS = {"buildings": "Buildings", "street": "Street", "nature": "Nature", "furniture": "Furniture",
-              "trophies": "Trophies"}
+TAB_LABELS = {"buildings": "Build", "street": "Street", "roads": "Roads", "nature": "Nature",
+              "furniture": "Furnish", "trophies": "Trophy"}
+#: the panel's tabs: the catalogue's own, with Roads (painted, world/town/roads.py) after Street
+PANEL_TABS = ["buildings", "street", "roads", "nature", "furniture", "trophies"]
 
 
 class BuildMode:
@@ -583,12 +585,12 @@ class BuildMode:
         # tabs
         self.tab_rects = []
         tx = p.x + 10
-        for tab in C.TABS:
-            w = 66
+        for tab in PANEL_TABS:
+            w = 55
             rect = pygame.Rect(tx, 50, w, 28)
-            r.draw_button(screen, rect, TAB_LABELS[tab][:9], color=(90, 70, 35) if tab == self.tab else (45, 45, 55))
+            r.draw_button(screen, rect, TAB_LABELS[tab], color=(90, 70, 35) if tab == self.tab else (45, 45, 55))
             self.tab_rects.append((rect, tab))
-            tx += w + 3
+            tx += w + 2
         # search and style
         self.search_rect = pygame.Rect(p.x + 10, 86, 200, 28)
         r.draw_rect(screen, self.search_rect, (40, 40, 48))
@@ -632,8 +634,11 @@ class BuildMode:
         # roads, at the top of the Street tab
         self.road_rects = []
         top = 196
-        if self.tab == "street" and not self.search:
-            top = self._draw_road_row(screen, p, top)
+        if self.tab == "roads":
+            self._draw_road_row(screen, p, top)
+            self.item_rects_prev = list(self.item_rects)
+            self._draw_footer(screen, p)
+            return
         # the list
         items = C.in_tab(self.tab, self.style, self.search)
         cols = 4
@@ -649,7 +654,11 @@ class BuildMode:
         if not items:
             msg = {"furniture": "Furniture comes with interiors.", "trophies": "Trophies come from your victories."}
             r.draw_text(screen, msg.get(self.tab, "Nothing matches."), (p.x + 14, top + 10), color=(150, 150, 150))
-        # footer
+        self._draw_footer(screen, p)
+        self.item_rects_prev = list(self.item_rects)
+
+    def _draw_footer(self, screen, p):
+        r = self.renderer
         hint = "Click to place. M mirror, Esc let go." if self.picked else \
             "Click a thing to move it. Shift-drag to select."
         r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86 - 0), color=(170, 170, 170), size="small")
@@ -681,7 +690,19 @@ class BuildMode:
             r.draw_rect(screen, rect, (240, 200, 110) if sel else (80, 80, 90), fill=False)
             self.road_rects.append((rect, surface))
         rows = (len(R.available()) + 1 + 6) // 7
-        return y + rows * 48 + 8
+        end = y + rows * 48 + 8
+        names = {"town_stone": "Stone", "town_timber": "Timber", "town_cloth": "Cloth", "town_iron": "Iron"}
+        for rect, surface in self.road_rects:
+            if rect.collidepoint(pygame.mouse.get_pos()) or (surface == self.road and surface):
+                if surface:
+                    name, _p, _s, cost = R.SURFACES[surface]
+                    what = ", ".join(f"{n} {names.get(g, g)}" for g, n in cost.items()) or "free"
+                    line = f"{name}: {what} a tile"
+                else:
+                    line = "Take road up: any goods it cost come back"
+                r.draw_text(screen, line, (p.x + 12, end), color=(240, 215, 150), size="small")
+                break
+        return end + 24
 
     def _cost_parts(self, iid):
         """[(text, have it)] for a thing's cost: what you can't pay is drawn red (Kyle, 12 Dec 2026)."""
