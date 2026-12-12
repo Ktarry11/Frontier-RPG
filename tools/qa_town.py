@@ -678,6 +678,13 @@ def _settlers():
             h = Image.open(ROOT / it["sprite"]).size[1]
             if h < it["height"] * 34 - 1:
                 bad.append(f"{iid} is drawn taller than its picture ({h}px for {it['height']} tiles)")
+    # night (world/town/night.py): every round-2 building has lit art, and the night curve is day at noon
+    from world.town import night as Nt
+    for _id, _l, pic, *_r in Ca.ROUND2:
+        if not Nt.night_art(f"assets/buildings/{pic}.png"):
+            bad.append(f"{pic} has no night art")
+    if Nt.darkness(12) != 0 or Nt.darkness(1) != 1 or not 0 < Nt.darkness(19) < 1:
+        bad.append("the town's night comes at the wrong hours")
     tp = town.reset_town()
     tp.deed = True
     tp.found("forest")
