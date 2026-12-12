@@ -73,8 +73,9 @@ def home_of(rid, state=None):
 
 
 def lived_in(uid, state=None):
+    """Somebody lives here: a settler, or townsfolk (world/town/townsfolk.py)."""
     t = state or get_town()
-    return any(s["home"] == uid for s in t.settlers.values())
+    return any(s["home"] == uid for s in t.settlers.values()) or any(f["home"] == uid for f in t.folk)
 
 
 def free_home(state=None):
@@ -95,6 +96,12 @@ def doors(state=None, ignore=()):
         if s["home"] in ignore:
             continue
         r = next((p for p in t.placed if p["uid"] == s["home"]), None)
+        if r is not None:
+            out.add(door(r))
+    for f in t.folk:
+        if f["home"] in ignore:
+            continue
+        r = next((p for p in t.placed if p["uid"] == f["home"]), None)
         if r is not None:
             out.add(door(r))
     return out
@@ -118,6 +125,10 @@ def offer(rid, clock=0.0):
         return False, ""
     t = get_town()
     home = free_home(t)
+    if home is None:
+        # recruits come first (Kyle, 12 Dec 2026): the newest townsperson moves on to make room
+        from world.town.townsfolk import make_room
+        home = make_room(_name(rid), t)
     if home is None:
         return False, lines()[rid]["no_room"]
     t.settlers[rid] = {"home": home["uid"], "since": float(clock), "met": False, "said": 0}

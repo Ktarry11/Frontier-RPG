@@ -136,6 +136,30 @@ def party_now(party):
     return "There's a party round the waystone tonight."
 
 
+def townsperson_now(party):
+    """A townsperson comes to look round today, ready to move in tomorrow (world/town/townsfolk.py). Needs an empty
+    home and a trade building nobody's working."""
+    from world.town import townsfolk as F
+    from world.town.settlers import free_home
+    t = get_town()
+    if not t.founded:
+        return "Found the town first."
+    if free_home(t) is None:
+        return "Nobody comes without an empty home to show them. Build one first."
+    open_ = F.open_trades(t)
+    if not open_:
+        return "Nobody comes without a building to work. Build a bakery, a farm or the like first."
+    m = _market(party)
+    day = int(float(m.clock) // 24)
+    fam = F._family(day * 977 + 3, open_[day % len(open_)])
+    fam["day"] = day
+    t.folk_caller = fam
+    t.folk_day = day
+    if not F.hour_ok(m.clock):
+        m.clock = day * 24.0 + 10.0
+    return f"{F.full_name(fam)}, a {F.trades()[fam['trade']]['title']}, is looking round. Skip a day to see them move in."
+
+
 def reset():
     from world import town
     town.reset_town()

@@ -1,0 +1,309 @@
+{
+  "_about": "Townsfolk families who move into your town (world/town/townsfolk.py, Kyle 12 Dec 2026: would-be settlers are non-recruit townsfolk who work a building and have short chats; no children). Each trade names the kinds of building it works, what they say while they're looking round, and three lines once they live there. No dashes, no one- or two-word sentences, no insects.",
+  "trades": {
+    "baker": {
+      "title": "baker",
+      "works": [
+        "bakery"
+      ],
+      "looking": "We heard there's an oven here with nobody at it. My bread's good, and I'm up before the sun every day of the year.",
+      "lines": [
+        "Bread's out at first light. If you want the good loaves, don't come at noon.",
+        "The oven here draws better than the one I had back home. I think it likes the town.",
+        "I keep the crusts for the children. They think it's a treat, and I let them think so."
+      ]
+    },
+    "brewer": {
+      "title": "brewer",
+      "works": [
+        "brewery"
+      ],
+      "looking": "There's a brewhouse here going to waste, and that's a crime where I come from. Is it true there's a home free?",
+      "lines": [
+        "This batch wants another week. Good ale doesn't care how thirsty you are.",
+        "The water out here's soft and clean. It makes a lovely pale.",
+        "I set a cask aside for the next party. Don't tell the innkeeper."
+      ]
+    },
+    "cook": {
+      "title": "cook",
+      "works": [
+        "cookhouse"
+      ],
+      "looking": "I've cooked for an army and for a duke, and I'd rather cook for a town. Somebody said you've got a kitchen standing idle.",
+      "lines": [
+        "There's stew on if you want it. There's always stew on.",
+        "I can tell how the town's doing by what people ask for. Today it's all pie, so we're doing well.",
+        "Bring me anything you've hunted and I'll make something of it."
+      ]
+    },
+    "smoker": {
+      "title": "smoker",
+      "works": [
+        "smokehouse"
+      ],
+      "looking": "Fish, ham, sausage, cheese, I'll smoke anything that holds still. Is that smokehouse spoken for?",
+      "lines": [
+        "It's applewood today, and you can smell it from the gate, can't you?",
+        "Smoked meat keeps through the worst winter. Nobody here will go hungry if I can help it.",
+        "I've got a ham hanging that'll be ready by the next festival. I check on it more than my own children."
+      ]
+    },
+    "guard": {
+      "title": "guard",
+      "works": [
+        "barracks",
+        "watchtower",
+        "gatehouse"
+      ],
+      "looking": "I've stood watch on worse walls than yours. A town out this far needs somebody awake at night, and I'm a light sleeper.",
+      "lines": [
+        "It was a quiet night. I like them quiet, but I don't trust them.",
+        "If raiders come, get the children indoors first. I'll handle the rest until you're here.",
+        "I walk the edge of town at dusk. The land out there keeps changing when you're not looking."
+      ]
+    },
+    "teacher": {
+      "title": "teacher",
+      "works": [
+        "schoolhouse"
+      ],
+      "looking": "A schoolhouse with nobody to teach in it is a sad thing to see. I've got my letters and my numbers and a great deal of patience.",
+      "lines": [
+        "The children can count to a hundred now. Most of them can, anyway.",
+        "I teach them the names of the stars. Out here they're brighter than anywhere I've lived.",
+        "If you've a story from your travels, come and tell it to the class. They'd talk about it for a month."
+      ]
+    },
+    "healer": {
+      "title": "healer",
+      "works": [
+        "healer_house"
+      ],
+      "looking": "Wherever people build, somebody falls off a roof. I'd like to be close by when it happens here.",
+      "lines": [
+        "Mind your back when you lift timber. I've had three sore backs this week already.",
+        "I keep the kettle on and the bandages rolled. Most days I only need the kettle.",
+        "You come home with more cuts than anyone in town. Sit down and let me look at them."
+      ]
+    },
+    "stablehand": {
+      "title": "stablehand",
+      "works": [
+        "stable"
+      ],
+      "looking": "Horses are easier than people, and I'm good with both. Do you need somebody to muck out that stable?",
+      "lines": [
+        "The grey mare's in a mood today. She'll come round by supper.",
+        "Good straw and clean water, that's all a horse wants. People could learn from them.",
+        "If you ever want a mount looked after while you're away, leave it with me."
+      ]
+    },
+    "miller": {
+      "title": "miller",
+      "works": [
+        "windmill",
+        "watermill",
+        "granary"
+      ],
+      "looking": "I can hear that mill from the road, and it's turning with nobody to mind it. That's a waste of good wind.",
+      "lines": [
+        "Flour on my sleeves, flour in my hair. I don't even notice anymore.",
+        "The stones need dressing every spring. It's slow work, but the bread's better for it.",
+        "A good harvest means a long week for me. I'm not complaining, mind you."
+      ]
+    },
+    "farmer": {
+      "title": "farmer",
+      "works": [
+        "farm"
+      ],
+      "looking": "We've worked other people's fields all our lives. We'd like to work yours, if it'll have us.",
+      "lines": [
+        "The ground's rich here. I've never seen flax come up so fast.",
+        "There's rain coming tonight. My knee's never wrong about rain.",
+        "I'm up with the light and in with the dark. The fields don't care what day it is."
+      ]
+    },
+    "fisher": {
+      "title": "fisher",
+      "works": [
+        "dock"
+      ],
+      "looking": "I go where the fish are, and they told me the fish are here. Is there room on your dock for one more boat?",
+      "lines": [
+        "Good catch this morning. There's something big out past the reef, and I'll have it one day.",
+        "The tide turns twice a day, and so does my luck.",
+        "If you see my net drying on the dock, leave it be. It's got a temper."
+      ]
+    },
+    "woodcutter": {
+      "title": "woodcutter",
+      "works": [
+        "woodcutter"
+      ],
+      "looking": "That yard's got good timber all round it and nobody swinging an axe. I can fix that by tomorrow.",
+      "lines": [
+        "I only take the old trees. Leave the young ones and there's always more.",
+        "Mind the stacks by the yard. They roll if you lean on them.",
+        "There's a smell to fresh pine that I'll never get tired of."
+      ]
+    },
+    "miner": {
+      "title": "miner",
+      "works": [
+        "mine"
+      ],
+      "looking": "I've been underground more than I've been above it. Your mine's got a good seam, and I can hear it from here.",
+      "lines": [
+        "Found a vein running north this morning. It goes deeper than I thought.",
+        "It's quiet down there. Some days I don't want to come up.",
+        "Keep the children away from the shaft. I tell them there's a troll at the bottom, and they believe me."
+      ]
+    },
+    "quarrier": {
+      "title": "quarrier",
+      "works": [
+        "quarry"
+      ],
+      "looking": "Stone doesn't cut itself, and that quarry's had nobody at it for a while by the look of it. I'd like the job.",
+      "lines": [
+        "This stone splits clean. Whoever made this land did a good job of it.",
+        "Half the town's standing on blocks I cut. I like walking past and knowing that.",
+        "I've had dust in my lungs for twenty years. The air out here's helping."
+      ]
+    },
+    "sawyer": {
+      "title": "sawyer",
+      "works": [
+        "sawmill"
+      ],
+      "looking": "Logs come in, planks go out, and somebody has to stand in the middle. I'd like that somebody to be me.",
+      "lines": [
+        "Straight grain today. It's a pleasure to cut.",
+        "I can tell an oak from an ash by the sound of the blade. Ask me to show you sometime.",
+        "Everything you build here starts on my bench. I take that seriously."
+      ]
+    },
+    "smith": {
+      "title": "smith",
+      "works": [
+        "smithy"
+      ],
+      "looking": "I'd know a cold forge from a mile off, and yours has been cold too long. Let me light it.",
+      "lines": [
+        "Nails, hinges, horseshoes. It isn't glamorous, but the town would fall apart without it.",
+        "If your blade's got a nick in it, leave it with me overnight.",
+        "The forge keeps me warm all winter. I feel sorry for everyone else."
+      ]
+    },
+    "tanner": {
+      "title": "tanner",
+      "works": [
+        "tannery"
+      ],
+      "looking": "Nobody wants to live next to a tannery, I know. But somebody's got to work it, and I don't mind the smell.",
+      "lines": [
+        "Bring me hides and I'll bring you leather. It takes a while, so be patient.",
+        "I wash twice before supper. My wife says it isn't enough.",
+        "Good leather outlasts the one who wears it. Mine certainly will."
+      ]
+    },
+    "weaver": {
+      "title": "weaver",
+      "works": [
+        "tailor_loft"
+      ],
+      "looking": "I saw that loft and the looms just sitting there. My fingers started itching before I'd put my bags down.",
+      "lines": [
+        "I'm weaving a blanket for the inn. It's taking forever, but it'll be beautiful.",
+        "Flax makes good linen if you're patient with it. I'm very patient.",
+        "If your cloak's torn, bring it by. I'll have it mended before you've finished your ale."
+      ]
+    },
+    "carpenter": {
+      "title": "carpenter",
+      "works": [
+        "carpenter"
+      ],
+      "looking": "Every new town needs doors that shut and chairs that don't wobble. I make both, and I make them well.",
+      "lines": [
+        "I'm making a cradle for the miller's sister. Don't tell her, it's a surprise.",
+        "Measure twice and cut once. My father said it every day of his life, and he was right.",
+        "Half the furniture at the inn is mine now. Sit on any of it and you'll see why."
+      ]
+    },
+    "bathkeeper": {
+      "title": "bathkeeper",
+      "works": [
+        "bathhouse"
+      ],
+      "looking": "A bathhouse with nobody keeping the water hot is just a cold pond with a roof. I can fix that.",
+      "lines": [
+        "The water's hot by midday. Come and soak, you look like you need it.",
+        "People talk in the bath. I hear everything, and I tell nobody.",
+        "I scrub the tiles every morning. It's the most peaceful part of my day."
+      ]
+    },
+    "shrinekeeper": {
+      "title": "shrinekeeper",
+      "works": [
+        "shrine"
+      ],
+      "looking": "A shrine needs somebody to sweep it and light the candles. I've done it all my life, and I'd like to do it here.",
+      "lines": [
+        "I lit a candle for you this morning. You're out there more than anyone.",
+        "People come by to sit quietly. I don't ask why, and they don't tell me.",
+        "The flowers by the door were left by one of the children. I haven't had the heart to move them."
+      ]
+    },
+    "innkeeper": {
+      "title": "innkeeper",
+      "works": [
+        "inn"
+      ],
+      "looking": "I've poured ale in a dozen towns, and I can tell a good one by its inn. Yours needs somebody behind the bar.",
+      "lines": [
+        "First drink's on the house for whoever built the place. That's you, so sit down.",
+        "I know everybody's usual by now. Yours is whatever's left at the end of the night.",
+        "If the settlers are grumbling, the inn's where I hear it first. Mostly it's about the weather."
+      ]
+    },
+    "stallholder": {
+      "title": "stallholder",
+      "works": [
+        "market"
+      ],
+      "looking": "A market's only as good as the people at the stalls. I've got a cart full of goods and nowhere to put them.",
+      "lines": [
+        "Fresh greens today, and a few pots I got cheap. Have a look.",
+        "The merchants who come through think they can haggle with me, and they're always wrong.",
+        "I know what everyone in town needs before they do. That's half the trade."
+      ]
+    },
+    "hunter": {
+      "title": "hunter",
+      "works": [
+        "hunting_lodge"
+      ],
+      "looking": "There's good game round your land, and that lodge is empty. I'd keep the town in meat and hides.",
+      "lines": [
+        "Tracks by the river this morning. Something big came down to drink in the night.",
+        "I only take what we need. The wild out here has been generous, and I mean to keep it that way.",
+        "If you see a stag with a white blaze, leave him be, because he's mine."
+      ]
+    },
+    "herbalist": {
+      "title": "herbalist",
+      "works": [
+        "herb_garden"
+      ],
+      "looking": "That herb garden's going to seed with nobody to tend it. I know every plant in it by smell.",
+      "lines": [
+        "Mint's coming up everywhere. I'll be giving it away for weeks.",
+        "Chew a leaf of this if your head aches. Don't chew the purple one.",
+        "Things grow strangely well here. I've stopped asking why and started being grateful."
+      ]
+    }
+  }
+}
