@@ -18,7 +18,7 @@ from ui.scrollbar import ScrollBar, GUTTER
 
 TABS = [("travel", "Travel"), ("recruits", "Recruits"), ("gold", "Gold & Levels"),
         ("professions", "Professions"), ("materials", "Materials"), ("switches", "Switches"),
-        ("collection", "Collection"), ("friends", "Friendship")]
+        ("collection", "Collection"), ("friends", "Friendship"), ("town", "Town & Unmapped")]
 ON = (150, 60, 60)
 TOP = 124
 BTN = (40, 44, 62)
@@ -288,6 +288,37 @@ class TestingScreen(BaseScreen):
         self._button(screen, pygame.Rect(20, y, 420, 44), "Sit in the barber's chair", self._barber, BTN)
         self.renderer.draw_text(screen, "What a character sees on loading when their look is gone. Escape leaves it.",
                                 (460, y + 12), color=(170, 170, 185))
+
+    def _tab_town(self, screen):
+        """Your town and the Unmapped (world/town/testing.py)."""
+        from world.town import testing as TT
+        from world.town.state import get_town
+        party, hero = self._party(), self._player()
+        t = get_town()
+        info = (f"{t.name}: {t.biome or 'not founded'}, {len(t.chunks)} stretches of land, {len(t.placed)} things "
+                f"placed, {len(t.settlers)} settlers.")
+        self.renderer.draw_text(screen, info, (20, TOP), color=(200, 225, 170))
+        rows = [
+            [("Found the town (forest)", lambda: TT.found("forest")), ("Add goods, Fragments and gold",
+                                                                    lambda: TT.give_goods(party, hero)),
+             ("Finish all building now", lambda: TT.finish_building(party, hero))],
+            [("Skip a market day", lambda: TT.skip_days(party, 1)), ("Skip a week", lambda: TT.skip_days(party, 7)),
+             ("Open land 7 x 7", lambda: TT.open_land(3))],
+            [("Make it noon", lambda: TT.set_hour(party, 12)), ("Make it dusk", lambda: TT.set_hour(party, 19)),
+             ("Make it midnight", lambda: TT.set_hour(party, 0))],
+            [("Move 5 recruits in", lambda: TT.move_in(party, 5)), ("Bring the merchant", lambda: TT.merchant_now(party)),
+             ("Throw a party tonight", lambda: TT.party_now(party))],
+            [("Reset the town", TT.reset)],
+        ]
+        for j, row in enumerate(rows):
+            for i, (label, fn) in enumerate(row):
+                colour = (120, 50, 50) if label.startswith("Reset") else BTN
+                self._button(screen, pygame.Rect(20 + i * 320, TOP + 36 + j * 52, 300, 42), label,
+                             lambda f=fn: self._do(f), colour)
+        y = TOP + 36 + len(rows) * 52 + 20
+        self.renderer.draw_text(screen, "The Unmapped", (20, y), color=(220, 195, 130), size="large")
+        self.renderer.draw_text(screen, "Run tools (start at a depth, skip a depth, bank, force a wipe) arrive with "
+                                        "the Unmapped itself.", (20, y + 34), color=(170, 170, 185))
 
     def _tab_collection(self, screen):
         from world import testing as T

@@ -1,0 +1,143 @@
+"""Town test tools for the Testing menu's Town tab (Kyle, 12 Dec 2026: a tab "for building our town and the unknown
+runs. So we can QA or troubleshoot it"). TEST ONLY: everything here skips the town's rules on purpose. Each returns
+a line saying what it did.
+"""
+from world.town.state import get_town
+
+
+def _market(party):
+    from world.market.market import market_of
+    return market_of(party)
+
+
+def _install():
+    try:
+        from world import town
+        from world.market.market import _LIVE
+        town.install(_LIVE.get("zone_manager"))
+    except Exception:          # noqa: BLE001
+        pass
+
+
+def found(biome="forest"):
+    t = get_town()
+    t.deed = True
+    if t.founded:
+        return f"{t.name} is already founded, on {t.biome}."
+    t.found(biome)
+    _install()
+    return f"Founded {t.name} on {biome}. Use the waystone in any capital to go there."
+
+
+def give_goods(party, hero, n=200):
+    from world.town.economy import Wallet, GOODS
+    w = Wallet(party, hero)
+    w.give({g: n for g in GOODS if g != "charted_fragment"})
+    w.give({"charted_fragment": 100})
+    party.add_currency(1000 * 10000) if hasattr(party, "add_currency") else None
+    return f"Added {n} of every town good, 100 Charted Fragments and 1000 gold."
+
+
+def finish_building(party, hero):
+    """Every plan paid for (free) and every building finished now."""
+    from world.town import works
+    t = get_town()
+    n = 0
+    for r in t.placed:
+        if r.get("plan") or r.get("done_at") is not None:
+            r.pop("plan", None)
+            r["done_at"] = None
+            n += 1
+    for k in list(t.clearing):
+        cx, cy = (int(v) for v in k.split(","))
+        t.chunks.add((cx, cy))
+        del t.clearing[k]
+        n += 1
+    from world.town.rank import settle
+    settle(t)
+    _install()
+    return f"Finished {n} thing{'s' if n != 1 else ''}."
+
+
+def skip_days(party, days=1):
+    m = _market(party)
+    m.clock = float(m.clock) + 24.0 * days
+    from world import town
+    town.tick()
+    return f"Skipped {days} market day{'s' if days != 1 else ''}. It's now day {int(m.clock // 24)}."
+
+
+def set_hour(party, hour):
+    m = _market(party)
+    day = int(float(m.clock) // 24)
+    m.clock = day * 24.0 + hour + (24.0 if hour < float(m.clock) % 24 else 0.0)
+    return f"It's now {int(hour):02d}:00."
+
+
+def open_land(radius=3):
+    t = get_town()
+    before = len(t.chunks)
+    for cy in range(-radius, radius + 1):
+        for cx in range(-radius, radius + 1):
+            t.chunks.add((cx, cy))
+    _install()
+    return f"Opened {len(t.chunks) - before} stretches of land."
+
+
+def move_in(party=None, n=5):
+    """Make n recruits Friends and give each a finished cabin, then move them in."""
+    from world.town import settlers as S
+    from world.bond_manager import get_bond_manager
+    t = get_town()
+    if not t.founded:
+        return "Found the town first."
+    bm = get_bond_manager()
+    done = 0
+    for rid in S.lines():
+        if done >= n:
+            break
+        if rid in t.settlers:
+            continue
+        b = bm.get(rid)
+        if b is None:
+            continue
+        b.stage = max(b.stage, S.FRIEND)
+        if S.free_home(t) is None:
+            placed = None
+            for y in range(-20, 21, 3):
+                for x in range(-20, 21, 4):
+                    placed = t.place("cabin", x, y)
+                    if placed:
+                        break
+                if placed:
+                    break
+            if placed is None:
+                break
+        ok, _said = S.offer(rid, clock=0.0)
+        done += 1 if ok else 0
+    _install()
+    return f"Moved {done} recruit{'s' if done != 1 else ''} in."
+
+
+def merchant_now(party):
+    from world.town import visitors as V
+    m = _market(party)
+    week = int(float(m.clock) // 24) // V.WEEK
+    m.clock = (week * V.WEEK + V.WEEK - V.STAY) * 24.0 + 10.0
+    return "Moved the clock to the merchant's days."
+
+
+def party_now(party):
+    t = get_town()
+    m = _market(party)
+    from world.town.rank import rank
+    t.festival = {"rank": max(2, rank(t)), "day": int(float(m.clock) // 24)}
+    m.clock = int(float(m.clock) // 24) * 24.0 + 18.0
+    return "There's a party round the waystone tonight."
+
+
+def reset():
+    from world import town
+    town.reset_town()
+    _install()
+    return "Your town is gone. The deed will come again at level 25."
