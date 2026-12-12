@@ -742,6 +742,31 @@ def _envoy_requests():
         if got is None or got[0] != fid or f.standing <= before + V.ENVOY_REP:
             bad.append("an envoy's request didn't raise their faction's standing")
         f.standing = before
+        # faction banners: the envoy's gift (world/town/catalog.BANNERS)
+        from world.town import catalog as Cat
+        from world.faction_manager import get_faction_manager as _gfm
+        every = {k for k, f in _gfm().factions.items() if not f.secret and f.home_zone}
+        missing = sorted(every - set(Cat.BANNERS))
+        if missing:
+            bad.append(f"factions that can send envoys but have no banner: {missing}")
+        ae = "aetherians"
+        if Cat.get(f"banner_{ae}") is None:
+            bad.append("an existing faction banner isn't in the catalog")
+        else:
+            t.envoys_seen = []
+            if any(it["id"] == f"banner_{ae}" for it in Cat.in_tab("trophies")):
+                bad.append("a faction's banner shows before their envoy has visited")
+            V.envoys_possible = lambda: [ae]
+            t.envoy_day = -1
+            V.envoy_pay(day * 24 + 10, t)
+            if not any(it["id"] == f"banner_{ae}" for it in Cat.in_tab("trophies")):
+                bad.append("a faction's banner didn't show after their envoy visited")
+            from world.town.build import Builder
+            paying = Builder(t, lambda: None, wallet=object())
+            if paying.unlock_cost(f"banner_{ae}") != 0:
+                bad.append("a faction's banner costs Fragments to unlock")
+            if paying.unlock_cost("p_dh_anvil") == 0 and "p_dh_anvil" not in t.unlocked:
+                bad.append("the free-banner rule made every prop free")
         if F.town_board(t) is not None:
             bad.append("there's a town board with none built")
         t.placed.append({"uid": t._next_uid, "item": "town_board", "x": 3, "y": 6, "rot": 0, "mirror": False})
