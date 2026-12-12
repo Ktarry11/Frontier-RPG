@@ -170,7 +170,7 @@ class TownOverview:
             else:
                 _rec, why = S.place_of(rid, None, self.state)
                 where = {"home": "at home", "work": "at work", "market": "at the market",
-                         "inn": "at the inn"}.get(why, "at home")
+                         "inn": "at the inn", "festival": "at the celebration"}.get(why, "at home")
             from world.town import happiness as Hp
             mood = Hp.band(rid, self.state)
             r.draw_text(screen, name, (x, y), color=(235, 225, 200))
