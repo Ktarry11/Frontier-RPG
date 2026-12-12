@@ -398,7 +398,8 @@ def _roads():
         def count(self, g): return self.goods.get(g, 0)
     w = _W()
     b = Builder(t, on_change=lambda: None, wallet=w)
-    missing = [k for k in R.SURFACES if k not in R.available() and "road_" + k not in R.RD2_PENDING]
+    missing = [k for k in R.SURFACES if k not in R.available() and "road_" + k not in R.RD2_PENDING
+               and k not in R.MF1_PENDING]
     if missing:
         bad.append(f"road surfaces with no texture: {missing}")
     if min(len(R.brush(0, 0, n)) for n in R.BRUSHES) < 4 or R.BRUSHES[0] < 2:
@@ -893,6 +894,22 @@ def _water():
     if not any("road_" in str(c.get("sprite_key", c)) for c in getattr(tm2, "ground_chunks", [])) and \
             not any("road_" in str(c) for c in getattr(tm2, "ground_chunks", [])):
         pass                                   # the bake itself is checked by the roads QA's cache test
+    # ground covers (flowers, moss, leaves): walkable, built on, never painted over water, replaced by a road
+    meadow = R.stroke((-14, -8), (-6, -8), 3)
+    if B.paint_roads(meadow, "c_wildflowers"):
+        bad.append("a wildflower meadow couldn't be painted")
+    if not build(t).is_walkable(*to_map(-10, -8)):
+        bad.append("you can't walk through a meadow")
+    if B.place("cabin", -10, -7)[0] is None:
+        bad.append("a cabin couldn't be built on a meadow")
+    B.paint_roads(pond, "c_daisies")
+    if not R.is_water(t, 8, -6):
+        bad.append("flowers were painted over the pond")
+    B.paint_roads(R.stroke((-14, -11), (-6, -11), 2), "cobble")
+    if t.roads.get(R.key(-12, -11)) != "cobble":
+        bad.append("a road didn't replace the meadow it was laid across")
+    if any(k not in R.SURFACES for k in R.COVERS) or any(R.SURFACES[k][3] for k in R.COVERS):
+        bad.append("a ground cover isn't paintable, or costs goods")
     # filling it in gives the ground back, and undo digs it again
     if B.paint_roads(pond, None):
         bad.append("the pond couldn't be filled in")

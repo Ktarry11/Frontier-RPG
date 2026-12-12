@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data" / "saves" / "town_cache"
-VERSION = 11
+VERSION = 13
 TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
@@ -66,6 +66,44 @@ SURFACES = {
     # a stream with the same brush. It's free, it can't be walked on or built on, and taking it "up" fills it back in.
     "water": ("Water (a pond or a stream)", "assets/tiles/silverpine/materials/sp_river_deep.png", 256, {}),
 }
+#: GROUND COVERS (Kyle, 12 Dec 2026: "flowers and alternative ground could work?"): painted with the same brush,
+#: free, walkable and built on like any ground. They blend in with soft, irregular edges and no worn rim, sit under
+#: any road, and a road painted across one simply replaces it there.
+COVERS = {
+    "c_wildflowers": ("Wildflower meadow", "assets/tiles/aspen/materials/asp_wildflower.png"),
+    "c_violets": ("Violet meadow", "assets/tiles/moonglade/ground/mg_wildflowers.png"),
+    "c_heather": ("Lavender heather", "assets/tiles/sky/ground/sk_heather.png"),
+    "c_buttercups": ("Buttercups", "assets/tiles/sky/ground/sk_gold_flowers.png"),
+    "c_bluebells": ("Bluebells", "assets/tiles/sky/ground/sk_skyflower_meadow.png"),
+    "c_daisies": ("Daisies", "assets/tiles/sky/ground/sk_blossom_grass.png"),
+    "c_white_clover": ("White clover", "assets/tiles/sky/ground/sk_clover.png"),
+    "c_starflowers": ("Starflowers", "assets/tiles/moonglade/ground/mg_star_flowers.png"),
+    "c_violet_carpet": ("Violet carpet", "assets/tiles/moonglade/ground/mg_petal_carpet.png"),
+    "c_clover": ("Clover", "assets/tiles/moonglade/ground/mg_clover.png"),
+    "c_moss": ("Moss", "assets/tiles/moonglade/ground/mg_moss.png"),
+    "c_summer_grass": ("Summer grass", "assets/tiles/aspen/materials/asp_grass_summer.png"),
+    "c_dry_grass": ("Dry highland grass", "assets/tiles/silverpine/materials/sp_highland_meadow.png"),
+    "c_leaves": ("Fallen leaves", "assets/tiles/frontier_town/ground/ft_autumn_leaves.png"),
+    "c_forest_floor": ("Forest floor", "assets/tiles/frontier_town/ground/ft_peat_moss.png"),
+    "c_snow": ("Snow", "assets/tiles/frontier_town/ground/ft_snow_powder.png"),
+}
+#: MF1 (Kyle, 12 Dec 2026: "another variety of 16 absolutely stunning meadows and flowers"): each shows up in the
+#: Ground tab once its texture is in (claude/town_meadows_mf1_prompt.md, tools/slice_town_roads.py mf1)
+MF1 = {
+    "c_poppies": "Poppy field", "c_lupines": "Lupines", "c_cornflowers": "Cornflowers and poppies",
+    "c_forget_me_nots": "Forget-me-nots", "c_tulips": "Tulip bed", "c_pansies": "Pansies",
+    "c_dandelions": "Dandelion meadow", "c_fireweed": "Fireweed", "c_blossom_petals": "Fallen blossom",
+    "c_marigolds": "Marigolds", "c_wild_roses": "Wild roses", "c_edelweiss": "Alpine edelweiss",
+    "c_moonflowers": "Moonflowers", "c_frost_flowers": "Frost flowers", "c_desert_bloom": "Desert bloom",
+    "c_crocus": "Autumn crocus",
+}
+for _k, _n in MF1.items():
+    COVERS[_k] = (_n, NEW_ART + "cover_" + _k[2:] + ".png")
+for _k, (_n, _p) in COVERS.items():
+    SURFACES[_k] = (_n, _p, 192, {})
+#: covers still waiting on their sheet; the QA lets these be missing until they come
+MF1_PENDING = {k for k in MF1 if not (ROOT / COVERS[k][1]).exists()}
+
 #: painted like a road but not one (world/town/roads.py bake_chunk; town_map marks it unwalkable)
 WATER = "water"
 #: what a pond is drawn with: shallows near the bank, deep water in the middle, and a muddy bank
@@ -200,17 +238,19 @@ def _texture(surface):
 
 
 def _noise():
-    """A tileable 256 px field of soft noise, the same everywhere, for ragged road edges."""
+    """A seamless 256 px field of soft noise, the same everywhere, for ragged edges. It wraps cleanly (built from a
+    tiled 3 x 3 field and cut from the middle), so stretching it for slow wobbles never leaves a straight seam."""
     global _NOISE
     if _NOISE is None:
         import numpy as np
-        rng = np.random.default_rng(7)
-        n = rng.random((32, 32)).astype(np.float32)
         from PIL import Image
-        big = np.asarray(Image.fromarray((n * 255).astype("uint8")).resize((256, 256), Image.BICUBIC), np.float32)
-        fine = rng.random((64, 64)).astype(np.float32)
-        fine = np.asarray(Image.fromarray((fine * 255).astype("uint8")).resize((256, 256), Image.BICUBIC), np.float32)
-        _NOISE = (big * 0.7 + fine * 0.3) / 255.0 - 0.5
+        rng = np.random.default_rng(7)
+
+        def wrapped(cells):
+            n = rng.random((cells, cells)).astype(np.float32)
+            big = Image.fromarray((np.tile(n, (3, 3)) * 255).astype("uint8")).resize((768, 768), Image.BICUBIC)
+            return np.asarray(big, np.float32)[256:512, 256:512]
+        _NOISE = (wrapped(32) * 0.7 + wrapped(64) * 0.3) / 255.0 - 0.5
     return _NOISE
 
 
@@ -224,8 +264,8 @@ def _weight(state, x, y, surface):
                 break
             n += 1
         return n
-    if surface == WATER:
-        return 255                       # a pond doesn't taper like a road's end
+    if surface == WATER or surface in COVERS:
+        return 255                       # a pond or a meadow doesn't taper like a road's end
     axes = [(run(1, 0), run(-1, 0)), (run(0, 1), run(0, -1))]
     a, b = max(axes, key=lambda p: p[0] + p[1])      # the way the road runs
     return int(255 * (0.3 + 0.7 * min(a, b) / 3))
@@ -247,7 +287,7 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
     near = chunk_roads(state, wx0, wy0, size, pad=PAD_TILES)
     inside = [p for p in near if wx0 <= p[0] < wx0 + size and wy0 <= p[1] < wy0 + size]
     # a pond's bank and wobble reach a little past its own tiles, so a chunk near water is painted too
-    if not inside and WATER not in near.values():
+    if not inside and not any(v == WATER or v in COVERS for v in near.values()):
         return None
     sig = hashlib.sha1(repr((VERSION, str(ground_path), wx0, wy0, size, sorted(near.items()))).encode()).hexdigest()
     out = CACHE / f"road_{sig[:20]}.webp"
@@ -264,7 +304,8 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
     result = ground.copy()
     rim_total = np.zeros((px, px), np.float32)
     pad = PAD_TILES * TILE
-    for surface in sorted(set(near.values())):
+    order = lambda s_: (0 if s_ in COVERS else 2 if s_ == WATER else 1, s_)      # noqa: E731
+    for surface in sorted(set(near.values()), key=order):
         # the mask: every tile of this surface, a little fattened, blurred, then given a ragged noisy edge
         m = Image.new("L", (px + 2 * pad, px + 2 * pad), 0)
         d = ImageDraw.Draw(m)
@@ -276,6 +317,16 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
         raw = m
         m = m.filter(ImageFilter.GaussianBlur(10)).crop((pad, pad, pad + px, pad + px))
         a = np.asarray(m, np.float32) / 255.0
+        if surface in COVERS:
+            # a cover blends into the ground: a wider, softer, more irregular edge, and no worn rim
+            soft = np.asarray(raw.filter(ImageFilter.GaussianBlur(16)).crop((pad, pad, pad + px, pad + px)),
+                              np.float32) / 255.0
+            big = _noise()[(ys // 2) % 256, (xs // 2) % 256]
+            a = np.clip((soft - 0.45 + big * 1.1 + noise * 0.5) * 2.0 + 0.5, 0.0, 1.0) * (soft > 0.02)
+            tex = _texture(surface)
+            t = tex[ys % tex.shape[0], xs % tex.shape[1]]
+            result = result * (1.0 - a[..., None]) + t * a[..., None]
+            continue
         a = np.clip((a - 0.45 + noise * 0.9) * 2.4 + 0.5, 0.0, 1.0)
         tex = _texture(surface)
         t = tex[ys % tex.shape[0], xs % tex.shape[1]]
