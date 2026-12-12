@@ -113,6 +113,14 @@ def offer(rid, clock=0.0):
         return False, lines()[rid]["no_room"]
     t.settlers[rid] = {"home": home["uid"], "since": float(clock), "met": False, "said": 0}
     t.news.append(f"{_name(rid)} has moved into a {home['item']} in town.")
+    from world.town.rank import settle as _rank_up
+    if _rank_up(t):
+        try:                                  # new land: redraw the town now, not at the next market hour
+            from world.market.market import _LIVE
+            from world import town as _town
+            _town.install(_LIVE.get("zone_manager"))
+        except Exception:                     # noqa: BLE001
+            pass
     return True, lines()[rid]["yes"]
 
 
