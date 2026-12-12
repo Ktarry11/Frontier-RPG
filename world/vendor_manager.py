@@ -274,6 +274,10 @@ class VendorManager:
         """Get all vendors in a specific zone (accepts display name or slug), less any the story hasn't brought yet or
         has taken away (appears_after / gone_after, read the same way as world/ambient_npc_manager's)."""
         out = self.vendors_by_zone.get(self._zone_key(zone), [])
+        from world.town.town_map import TOWN_ZONE
+        if self._zone_key(zone) == self._zone_key(TOWN_ZONE):
+            from world.town.visitors import vendors as _visitors      # a travelling merchant's week in your town
+            out = list(out) + _visitors()
         if not any(getattr(v, "appears_after", None) or getattr(v, "gone_after", None) for v in out):
             return out
         from world.ambient_npc_manager import AmbientNPCManager

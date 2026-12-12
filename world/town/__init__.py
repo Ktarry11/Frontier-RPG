@@ -127,6 +127,10 @@ def tick(zone_manager=None, wallet=None):
     party_news = _party(works.now(), t)
     if party_news:
         said.append(party_news)
+    from world.town.visitors import news as _visitor
+    came = _visitor(works.now(), t)
+    if came:
+        said.append(came)
     # rent, once a market day (world/town/rent.py)
     from world.town import rent as _rent
     w = wallet or works.live_wallet()
