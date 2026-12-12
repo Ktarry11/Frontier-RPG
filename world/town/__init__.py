@@ -121,6 +121,8 @@ def tick(zone_manager=None, wallet=None):
         return []
     from world.town import works
     said = works.tick(t, wallet)
+    from world.town.rank import settle as _rank_up
+    said += _rank_up(t)
     from world.town.intro import refresh_quests
     refresh_quests()
     if said:

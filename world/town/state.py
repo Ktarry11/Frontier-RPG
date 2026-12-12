@@ -50,6 +50,8 @@ class TownState:
         self.asked = []
         #: settlers out on errands: {rid: {"kind", "back_at", "chunk"?}} (world/town/errands.py)
         self.errands = {}
+        #: the highest rank the town has reached, so each rank's land opens once (world/town/rank.py)
+        self.rank_reached = 0
 
     @property
     def founded(self):
@@ -59,6 +61,7 @@ class TownState:
         """Found the town: the first clearing opens and the first tent goes up."""
         self.biome = biome_id
         self.chunks = set(START_CHUNKS)
+        self.rank_reached = max(self.rank_reached, 1)
         if not any(p["item"] == "first_tent" for p in self.placed):
             self.place("first_tent", *TENT_AT)
 
@@ -90,7 +93,8 @@ class TownState:
                 "recent": list(self.recent), "favourites": list(self.favourites), "clearing": dict(self.clearing),
                 "unlocked": list(self.unlocked), "news": list(self.news),
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
-                "errands": {k: dict(v) for k, v in self.errands.items()}}
+                "errands": {k: dict(v) for k, v in self.errands.items()},
+                "rank_reached": self.rank_reached}
 
     def load_dict(self, d):
         self.reset()
@@ -111,6 +115,7 @@ class TownState:
         self.settlers = {k: dict(v) for k, v in (d.get("settlers") or {}).items()}
         self.asked = list(d.get("asked") or [])
         self.errands = {k: dict(v) for k, v in (d.get("errands") or {}).items()}
+        self.rank_reached = int(d.get("rank_reached") or 0)
 
 
 _TOWN = None
