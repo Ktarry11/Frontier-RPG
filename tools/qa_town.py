@@ -27,8 +27,9 @@ os.chdir(ROOT)
 os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
 os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
 
-ARCHIVE_WORDS = ("archive", "catalog", "record", "ledger", "library", "shelf", "index", "theodoric", "wish",
-                 "primordial")
+# Kyle, 12 Dec 2026: "people can wish". The embargo is on the wish as lore, not on the everyday word, so "wish" isn't
+# in this list.
+ARCHIVE_WORDS = ("archive", "catalog", "record", "ledger", "library", "shelf", "index", "theodoric", "primordial")
 
 
 def _reach(walk, start):
