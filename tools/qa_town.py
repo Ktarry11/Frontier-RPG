@@ -468,6 +468,15 @@ def _townsfolk():
     kinds = {kind_of(i) for i in BUILDINGS}
     bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|flies|fly|"
                       r"locusts?|caterpillars?|butterfl\w*|maggots?|fleas?|swarm\w*)\b", re.I)
+    from world.town.townsfolk import trades as _tr
+    _mats = json.loads((ROOT / "data" / "gathering" / "materials.json").read_text(encoding="utf-8"))["materials"]
+    for trade, tr in _tr().items():
+        for iid in tr.get("sells") or []:
+            if not (_mats.get(iid) or {}).get("vendor_price"):
+                bad.append(f"the {trade} sells {iid}, which isn't a vendor supply")
+    for want in ("thread_coarse", "cook_spice", "flux_weak", "vial_empty"):
+        if not any(want in (tr.get("sells") or []) for tr in _tr().values()):
+            bad.append(f"no townsperson sells {want}")
     if "kids" in F.data():
         bad.append("townsfolk still have children's lines (Kyle: no kids)")
     for trade, tr in F.trades().items():
@@ -527,15 +536,26 @@ def _townsfolk():
             if F.jobs(t).get(fid) != bakery["uid"]:
                 bad.append("the new baker isn't working the bakery")
             clock["t"] = 24.0 * 5 + 10
-            me = next((p for p in F.people() if p["npc_id"] == f"town_folk_{fid}"), None)
+            shop = next((v for v in F.vendors() if v.vendor_id == f"town_folk_{fid}"), None)
             from world.town.town_map import to_map
             bx, by = to_map(bakery["x"], bakery["y"])
-            if me is None or abs(me["x"] - bx) > 4 or abs(me["y"] - by) > 3:
-                bad.append("the baker isn't at the bakery in working hours")
+            if shop is None or abs(shop.x - bx) > 4 or abs(shop.y - by) > 3:
+                bad.append("the baker isn't keeping shop at the bakery in working hours")
+            elif shop.sells != F.trades()["baker"]["sells"]:
+                bad.append("the baker's shop doesn't sell the baker's supplies")
+            if any(p["npc_id"] == f"town_folk_{fid}" for p in F.people()):
+                bad.append("the baker is standing twice, as a shop and as a person")
+            from world.vendor_manager import get_vendor_manager
+            from world.town.town_map import TOWN_ZONE
+            if not any(getattr(v, "vendor_id", "") == f"town_folk_{fid}"
+                       for v in get_vendor_manager().get_vendors_in_zone(TOWN_ZONE)):
+                bad.append("the town's vendors don't include the baker's shop")
             clock["t"] = 24.0 * 5 + 20
             me = next((p for p in F.people() if p["npc_id"] == f"town_folk_{fid}"), None)
             if me is None or (me["x"], me["y"]) != to_map(*S.door(cabin)):
                 bad.append("the baker isn't on their doorstep in the evening")
+            if F.vendors():
+                bad.append("a townsperson's shop is open after working hours")
             if Rn.due(40, t) != 40 * F.FOLK_RENT:
                 bad.append(f"townsfolk rent is wrong: {Rn.due(40, t)}")
             from world.town.chimneys import smokes

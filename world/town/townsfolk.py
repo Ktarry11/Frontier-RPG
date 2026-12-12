@@ -7,6 +7,9 @@ Kyle's calls, 12 Dec 2026:
   * a family's grown-up works a building (a baker at the bakery, a guard at the barracks) and it counts like a
     settler's work where the building makes something (production.WORKED);
   * they have short chats, written by trade (data/town/townsfolk.json);
+  * the ones whose trade has supplies keep a shop while they're at work (vendors): thread and dye from the weaver,
+    spices from the cook, flux, settings and rods from the smith, vials from the healer, and a general store at the
+    market stall;
   * no children (Kyle: "Actually no kids"). Nobody walks.
 They don't count towards rank. They pay a little rent (FOLK_RENT, under the same cap as everyone else's).
 
@@ -208,8 +211,31 @@ def people(at=None):
            tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
            tuple((r["uid"], r["x"], r["y"]) for r in t.placed))
     if _CACHE["key"] != key:
-        _CACHE["key"], _CACHE["people"] = key, _people(t, when)
+        _CACHE["key"], _CACHE["all"] = key, _people(t, when)
+        _CACHE["people"] = [r for r in _CACHE["all"] if not r.get("shop")]
+        _CACHE["vendors"] = None
     return _CACHE["people"]
+
+
+def vendors(at=None):
+    """Townsfolk keeping a shop right now (a trade with "sells", at work), as VendorNPCs: thread from the weaver,
+    spices from the cook, flux from the smith (Kyle, 12 Dec 2026: "Vendors for sure so we can get thread, spices
+    etc"). world/vendor_manager.get_vendors_in_zone adds them to the town. Out of working hours the shop's shut and
+    they're just people again."""
+    people(at)
+    if _CACHE.get("vendors") is None:
+        from world.vendor_manager import VendorNPC
+        out = []
+        for r in _CACHE.get("all") or []:
+            if not r.get("shop"):
+                continue
+            v = VendorNPC(r["npc_id"], r["name"], r["zone"], r["x"], r["y"], "npc", list(r["shop"]), True, "neutral",
+                          sells_gear=False, race=r["race"], gender=r["gender"],
+                          appearance_variant=r["appearance_variant"], greeting=r["greeting"])
+            v.townsfolk = True
+            out.append(v)
+        _CACHE["vendors"] = out
+    return _CACHE["vendors"]
 
 
 def _taken(t, when):
@@ -264,8 +290,11 @@ def _people(t, when):
             if spot is not None:
                 taken.add(spot)
         if spot is not None:
-            out.append(_npc(f"town_folk_{f['id']}", full_name(f), spot[0], spot[1], greet, f["adult"]["gender"],
-                            f["adult"]["look"]))
+            rec = _npc(f"town_folk_{f['id']}", full_name(f), spot[0], spot[1], greet, f["adult"]["gender"],
+                       f["adult"]["look"])
+            if place is not None and tr.get("sells"):
+                rec["shop"] = list(tr["sells"])         # open for business while they're at work
+            out.append(rec)
     c = calling(day, t)
     if c and ARRIVE <= hour < LEAVE:
         host = _host(t)
