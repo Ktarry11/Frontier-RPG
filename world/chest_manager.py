@@ -259,6 +259,11 @@ class ChestManager:
             return self._roll_chest(loot_gen, effective_level, player_level, is_boss_chest)
 
     def _roll_chest(self, loot_gen, effective_level, player_level, is_boss_chest):
+        # THE ZONE'S LEVEL ALL THE WAY THROUGH (Kyle, 11 Dec 2026: "chests drop level appropriate gear. I am getting
+        # lvl 3 whites from The Black Strand"). The loot generator caps an item's level at the opener's level plus a
+        # small lead and rolls rarity off the opener too, so a low-level character opening a chest in a level 50
+        # zone was handed level 3 gear. A chest belongs to its zone (Kyle, 10 Nov), so it rolls as the zone would.
+        player_level = effective_level
         if is_boss_chest:
             return loot_gen.generate_boss_loot(
                 creature_level=effective_level,
