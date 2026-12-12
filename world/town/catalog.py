@@ -63,6 +63,79 @@ for _kind, _vs in VARIANTS.items():
             "name": f"{KIND_NAMES[_kind]} ({_style.replace('_', ' ').replace('orcish troll', 'orcish').title()})",
             "sprite": B + _pic + ".png", "height": _h, "solid": 0.5, "style": _style, "kind": _kind}
 
+#: ROUND 2 (sheets TB2 to TB4, claude/town_buildings_tb2_tb4_prompts.md, Kyle 12 Dec 2026: "close to 100" buildings,
+#: "fully fleshed out"). Each is (id, name, sprite, kind, style); homes carry a size (1 to 4). Heights are worked out
+#: from the picture (HIGH_PX a tile) so nothing is ever drawn bigger than it was painted, and the sheets kept their
+#: relative scale, so a cottage still stands smaller than a large house.
+HIGH_PX = 36
+HOME_SIZE_NAMES = {1: "Cottage", 2: "Family House", 3: "Two-Storey House", 4: "Large House"}
+_HOME_STYLES = [("stone", "Stone"), ("adobe", "Adobe"), ("stilted", "Stilted"), ("frost", "Frost-Hewn"),
+                ("orcish", "Orcish"), ("elven", "Elven")]
+_STYLE_ID = {"stone": "stone", "adobe": "adobe", "stilted": "stilted", "frost": "frost_hewn",
+             "orcish": "orcish_troll", "elven": "elven", "timber": "timber"}
+ROUND2 = []
+for _tag, _label in _HOME_STYLES:
+    for _n in (1, 2, 3, 4):
+        ROUND2.append((f"home_{_tag}_{_n}", f"{_label} {HOME_SIZE_NAMES[_n]}", f"tb_home_{_tag}_{_n}", "home",
+                       _STYLE_ID[_tag], {"size": _n}))
+for _n, _label in ((1, "Timber Hut"), (3, "Timber Two-Storey House"), (4, "Timber Large House")):
+    ROUND2.append((f"home_timber_{_n}", _label, f"tb_home_timber_{_n}", "home", "timber", {"size": _n}))
+#: a hall for every profession (blacksmithing's is the smithy)
+HALLS = {"alchemist_lab": ("Alchemist's Lab", "alchemy"), "tailor_loft": ("Tailor's Loft", "tailoring"),
+         "tannery": ("Tannery", "leatherworking"), "carpenter": ("Carpenter's Shop", "woodworking"),
+         "engineer_shop": ("Engineer's Workshop", "engineering"), "jeweller": ("Jeweller's Workshop", "jewelcrafting"),
+         "enchanter_tower": ("Enchanter's Tower", "enchanting"), "rune_yard": ("Runecrafter's Yard", "runecrafting"),
+         "cookhouse": ("Cookhouse", "cooking"), "smokehouse": ("Smokehouse", "fishing"),
+         "hunting_lodge": ("Hunting Lodge", "skinning"), "herb_garden": ("Herbalist's Garden", "herbalism"),
+         "mine": ("Mine", "mining"), "woodcutter": ("Woodcutter's Yard", "woodcutting")}
+for _id, (_label, _prof) in HALLS.items():
+    ROUND2.append((_id, _label, f"tb_{_id}", _id, "timber", {"profession": _prof}))
+for _id, _label, _style in (("apiary", "Apiary", "timber"), ("windmill", "Windmill", "stone"),
+                            ("granary", "Granary", "timber"), ("bakery", "Bakery", "stone"),
+                            ("brewery", "Brewery", "timber"), ("stable", "Stable", "timber"),
+                            ("watermill", "Watermill", "stone"), ("town_hall", "Town Hall", "timber"),
+                            ("watchtower", "Watchtower", "timber"), ("barracks", "Guard Barracks", "timber"),
+                            ("gatehouse", "Gatehouse", "stone"), ("bathhouse", "Bathhouse", "stone"),
+                            ("shrine", "Shrine", "stone"), ("schoolhouse", "Schoolhouse", "timber"),
+                            ("healer_house", "Healer's House", "stone"), ("stage", "Open-Air Stage", "timber"),
+                            ("bandstand", "Bandstand", "timber"), ("warehouse", "Warehouse", "timber"),
+                            ("strongroom", "Strongroom", "stone"), ("lighthouse", "Lighthouse", "stone"),
+                            ("sparring_ring", "Sparring Ring", "timber"),
+                            ("festival_pavilion", "Festival Pavilion", None), ("gazebo", "Garden Gazebo", "timber"),
+                            ("unmapped_outpost", "Unmapped Outpost", None), ("wall_of_runs", "Wall of Runs", None),
+                            ("um_cottage", "Unmapped Cottage", "unmapped"), ("um_house", "Unmapped House", "unmapped"),
+                            ("um_hall", "Unmapped Hall", "unmapped"), ("seam_tower", "Seam-Glass Tower", "unmapped"),
+                            ("floating_shrine", "Floating-Stone Shrine", "unmapped"),
+                            ("um_inn", "Unmapped Inn", "unmapped")):
+    _extra = {}
+    if _id in ("um_cottage", "um_house"):
+        _extra = {"size": 2 if _id == "um_cottage" else 3}
+    _kind = {"um_cottage": "home", "um_house": "home", "um_inn": "inn", "floating_shrine": "shrine"}.get(_id, _id)
+    ROUND2.append((_id, _label, f"tb_{_id}", _kind, _style, _extra))
+#: only ever one of these in a town
+ONE_ONLY = {"town_hall", "wall_of_runs", "unmapped_outpost"}
+#: nothing in these has a mirror-safe picture (symbols carved on the wall)
+NO_MIRROR = {"wall_of_runs"}
+
+
+def _px_height(path):
+    try:
+        from PIL import Image
+        with Image.open(Path(__file__).resolve().parents[2] / path) as im:
+            return im.height
+    except OSError:
+        return HIGH_PX * 5
+
+
+for _id, _label, _pic, _kind, _style, _extra in ROUND2:
+    _path = B + _pic + ".png"
+    BUILDINGS[_id] = dict({"name": _label, "sprite": _path, "height": round(_px_height(_path) / HIGH_PX, 1),
+                           "solid": 0.5, "style": _style, "kind": _kind}, **_extra)
+    if _id in ONE_ONLY:
+        BUILDINGS[_id]["unique"] = True
+    if _id in NO_MIRROR:
+        BUILDINGS[_id]["mirror"] = False
+
 _ITEMS = None
 
 

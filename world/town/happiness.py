@@ -8,7 +8,8 @@ It isn't stored. It's worked out fresh from the town as it stands, so building t
 straight away, and nothing you do can leave a settler stuck unhappy.
 
     BASE                         45   (Kyle: starting neutral is fine, so a new settler in a cabin is content)
-    their home                   cabin +5, house +10 (bigger homes, more; the manor is yours alone)
+    their home                   cottage +4, cabin +5, family house +6, house or two-storey +10, large house +14
+                                 (bigger homes, happier settlers; the manor is yours alone)
     the inn                      +8   (they all spend their evenings there, world/town/settlers.DAY)
     a market stall               +5   (and their middays)
     a well                       +3
@@ -31,6 +32,15 @@ from world.town.state import get_town
 
 BASE = 45
 HOME = {"cabin": 5, "house": 10}
+#: round-2 homes by size: a bigger home, a happier settler (Kyle, 12 Dec 2026)
+HOME_SIZE = {1: 4, 2: 6, 3: 10, 4: 14}
+
+
+def home_points(item_id):
+    if item_id in HOME:
+        return HOME[item_id]
+    from world.town.catalog import get
+    return HOME_SIZE.get((get(item_id) or {}).get("size"), 5)
 PLACES = {"inn": 8, "market": 5, "well": 3}
 #: as the town grows, people start to expect these: from this rank on, not having one costs MISSING points
 EXPECT = {"inn": 3, "market": 4, "well": 5}
@@ -98,7 +108,7 @@ def parts(rid, state=None):
     out = [("base", BASE)]
     home = home_of(rid, t)
     if home is not None:
-        out.append(("home", HOME.get(home["item"], 0)))
+        out.append(("home", home_points(home["item"])))
     standing = _kinds_standing(t)
     r = rank(t)
     for kind, pts in PLACES.items():
@@ -147,7 +157,7 @@ def worst(rid, state=None):
     if got.get("inn", 0) <= 0:
         return "inn"
     if got.get("home", 0) < HOME["house"]:
-        return "cabin"
+        return "cabin"                       # wants a bigger home
     if got.get("market", 0) <= 0:
         return "market"
     if "favourite" in got and got["favourite"] == 0:

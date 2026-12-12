@@ -1006,6 +1006,25 @@ _set("mulgore_ap1", 4, 2, "assets/tiles/mulgore/props", """
     ft_broken_horns""")
 _set("mulgore_ak1", 2, 1, "/tmp/ak1", "col_keepsake_grennas_badge the_unbroken_horn")
 
+#: YOUR TOWN, round 2 (claude/town_buildings_tb2_tb4_prompts.md, Kyle 12 Dec 2026): settler homes in six styles and
+#: four sizes, a hall for every profession and the working buildings, then the civic buildings and the first
+#: Unmapped-style pieces.
+_set("town_tb2", 6, 4, "assets/buildings", """
+    tb_home_stone_1 tb_home_adobe_1 tb_home_stilted_1 tb_home_frost_1 tb_home_orcish_1 tb_home_elven_1
+    tb_home_stone_2 tb_home_adobe_2 tb_home_stilted_2 tb_home_frost_2 tb_home_orcish_2 tb_home_elven_2
+    tb_home_stone_3 tb_home_adobe_3 tb_home_stilted_3 tb_home_frost_3 tb_home_orcish_3 tb_home_elven_3
+    tb_home_stone_4 tb_home_adobe_4 tb_home_stilted_4 tb_home_frost_4 tb_home_orcish_4 tb_home_elven_4""")
+_set("town_tb3", 6, 4, "assets/buildings", """
+    tb_alchemist_lab tb_tailor_loft tb_tannery tb_carpenter tb_engineer_shop tb_jeweller
+    tb_enchanter_tower tb_rune_yard tb_cookhouse tb_smokehouse tb_hunting_lodge tb_herb_garden
+    tb_apiary tb_windmill tb_granary tb_bakery tb_brewery tb_stable
+    tb_mine tb_woodcutter tb_home_timber_1 tb_home_timber_3 tb_home_timber_4 tb_watermill""")
+_set("town_tb4", 6, 4, "assets/buildings", """
+    tb_town_hall tb_watchtower tb_barracks tb_gatehouse tb_bathhouse tb_shrine
+    tb_schoolhouse tb_healer_house tb_stage tb_bandstand tb_warehouse tb_strongroom
+    tb_lighthouse tb_sparring_ring tb_festival_pavilion tb_gazebo tb_unmapped_outpost tb_wall_of_runs
+    tb_um_cottage tb_um_house tb_um_hall tb_seam_tower tb_floating_shrine tb_um_inn""")
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
