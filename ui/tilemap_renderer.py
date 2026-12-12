@@ -1129,7 +1129,8 @@ class TilemapRenderer:
                 prop = getattr(npc, "prop", None)
                 if prop:
                     # a thing, not a person (a mailbox): its own image, about a tile and a half tall
-                    sprite = self._prop_sprite(prop, int(self.tile_size * 1.5))
+                    sprite = self._prop_sprite(prop, int(self.tile_size * 1.5
+                                                         * float(getattr(npc, "sprite_scale", 1.0) or 1.0)))
                     if sprite is not None:
                         sx = screen_x + (self.tile_size - sprite.get_width()) // 2
                         sy = screen_y + self.tile_size - sprite.get_height() + 2

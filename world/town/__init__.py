@@ -1,0 +1,107 @@
+"""The player's town (claude/unmapped_town_design.md). The glue between the town and the rest of the game.
+
+  * the deed letter at level 25 (deliver_deed, run beside the quest letters on the market clock);
+  * the waystones: one beside the mailbox in each capital, and one in the town that takes you back (WAYSTONES,
+    added to the ambient NPCs by world/ambient_npc_manager.py, the way the five's barrel is);
+  * putting the town's map into the zone manager (install), which happens on load, on founding and whenever the
+    land changes, because the town is built at runtime and never lives in the ready world.
+
+Art: the town's own sheet (claude/town_art_prompts_round1.md, TB1) replaces the stand-ins in art() the moment its
+pictures are in assets/buildings/.
+"""
+import os
+
+from world.town.state import get_town, reset_town, WAYSTONE_AT          # noqa: F401
+from world.town.town_map import TOWN_ZONE, to_map
+
+#: level the deed comes at
+DEED_LEVEL = 25
+
+#: The capitals' waystones, beside each one's mailbox (picked 11 Dec 2026: walkable, clear of people and doors).
+CAPITAL_WAYSTONES = {
+    "Orgrimmar": (92, 52),
+    "Undercity": (122, 135),
+    "Aurelion": (138, 218),
+    "Booty Bay": (26, 34),
+}
+
+#: What each waystone says if anything ever asks it to talk (pressing Space uses it instead). One line each.
+WAYSTONE_LINES = {
+    "Orgrimmar": "A standing stone beside the mailbox with a brass compass in its face. The orcs walk round it and don't ask.",
+    "Undercity": "A standing stone by the post, warm in a city where nothing else is, its brass compass glowing.",
+    "Aurelion": "A rough standing stone that looks out of place among the houses' fine stonework, a brass compass in its face.",
+    "Booty Bay": "A standing stone by the mailbox with a brass compass in its face. Somebody's tried to pry the brass off it.",
+    "home": "Your own waystone, its brass compass glowing warm. It knows the way back to wherever you came from.",
+}
+
+_STAND_IN = {
+    "tb_waystone": "assets/tiles/cave_entrances/ent_side_mulgore_waystone_a.png",
+    "tb_first_tent": "assets/buildings/dw_canvas_tent.png",
+}
+
+
+def art(sprite_id):
+    """The town's own art if it's in, else the stand-in."""
+    own = f"assets/buildings/{sprite_id}.png"
+    return own if os.path.exists(own) else _STAND_IN.get(sprite_id, own)
+
+
+def waystones():
+    """The waystones as ambient-NPC records."""
+    out = []
+    for zone, (x, y) in CAPITAL_WAYSTONES.items():
+        out.append({"npc_id": f"town_waystone_{zone.lower().replace(' ', '_')}", "name": "Waystone", "zone": zone,
+                    "x": x, "y": y, "greeting": WAYSTONE_LINES[zone], "prop": art("tb_waystone"), "town_waystone": "capital",
+                    "sprite_scale": 2.0})
+    hx, hy = to_map(*WAYSTONE_AT)
+    out.append({"npc_id": "town_waystone_home", "name": "Waystone", "zone": TOWN_ZONE, "x": hx, "y": hy,
+                "greeting": WAYSTONE_LINES["home"], "prop": art("tb_waystone"), "town_waystone": "home", "sprite_scale": 2.0})
+    return out
+
+
+def install(zone_manager):
+    """Build the town's map from its state and put it in the zone manager. Before founding there's no map."""
+    town = get_town()
+    if zone_manager is None:
+        return None
+    if not town.founded:
+        zone_manager.zones.pop(TOWN_ZONE, None)
+        return None
+    from world.town.town_map import build
+    tm = build(town)
+    was_here = zone_manager.current_zone is not None and zone_manager.current_zone.name == TOWN_ZONE
+    zone_manager.zones[TOWN_ZONE] = {"tilemap": tm}
+    if was_here:
+        zone_manager.current_zone = tm
+    return tm
+
+
+def arrival_tile():
+    """Where you land: just south of the waystone."""
+    x, y = to_map(*WAYSTONE_AT)
+    return x, y + 2
+
+
+# ---------------------------------------------------------------------- the deed
+DEED_SENDER = "T."
+DEED_SUBJECT = "A deed, and a place to put it"
+DEED_BODY = (
+    "This deed is yours. It names a stretch of ground past the edge of every map you've seen, where the land is "
+    "still being made. Nobody has a claim on it, and now you do.\n\n"
+    "There's a waystone beside the mailbox in every great city. Put your hand on it and it'll take you there, and "
+    "the one waiting on your land will bring you back.\n\n"
+    "Build what you like. Bring whoever you like. The ground goes further than you'll think it does.")
+
+
+def deliver_deed(clock, party, mail):
+    """Post the deed once, the first time the hero is level 25 or more."""
+    town = get_town()
+    if town.deed or mail is None:
+        return False
+    who = getattr(party, "player", None) or (getattr(party, "members", None) or [None])[0]
+    if int(getattr(who, "level", 0) or 0) < DEED_LEVEL:
+        return False
+    from world.mail import Letter
+    mail.deliver(Letter(DEED_SENDER, DEED_SUBJECT, DEED_BODY, kind="letter", sent_at=clock, sender_kind="npc"))
+    town.deed = True
+    return True

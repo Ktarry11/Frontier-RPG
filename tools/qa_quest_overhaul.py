@@ -33,6 +33,9 @@ def main():
     # memory before the rest of the gate is holding its own copy (tools/qa_five_lock.py)
     from qa_five_lock import findings as five_lock_findings
     early = [f"five lock: {x}" for x in five_lock_findings()]
+    # Your town (tools/qa_town.py): early too, for the same reason (it loads the world and lets it go)
+    from qa_town import findings as town_findings
+    early += [f"town: {x}" for x in town_findings()]
     world = A.World()
     bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))

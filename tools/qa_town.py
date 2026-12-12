@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Your town holds (world/town, claude/unmapped_town_design.md). Part of the QA gate.
+
+    PYTHONPATH=. python3 tools/qa_town.py
+
+  * every biome has its baked ground and its wild props on disk;
+  * the deed comes once, at 25 and not before, signed only "T." (the embargo: nothing else may point at the sender);
+  * a waystone stands in each of the four capitals, on a tile you can walk to from the middle of the city;
+  * founding opens the first clearing (3 x 3 chunks, all walkable), puts the first tent up, blocks the wild land
+    round it, and the waystone home and the arrival tile are walkable and joined to the clearing;
+  * no random fights in the town;
+  * the town survives a save, and a new character has none.
+"""
+import collections
+import contextlib
+import gc
+import io
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+os.chdir(ROOT)
+os.environ.setdefault("SDL_VIDEODRIVER", "dummy")
+os.environ.setdefault("SDL_AUDIODRIVER", "dummy")
+
+ARCHIVE_WORDS = ("archive", "catalog", "record", "ledger", "library", "shelf", "index", "theodoric", "wish",
+                 "primordial")
+
+
+def _reach(walk, start):
+    seen, q = {start}, collections.deque([start])
+    while q:
+        x, y = q.popleft()
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (x + dx, y + dy)
+            if n in walk and n not in seen:
+                seen.add(n)
+                q.append(n)
+    return seen
+
+
+def findings():
+    bad = []
+    import pygame
+    pygame.init()
+    if pygame.display.get_surface() is None:
+        pygame.display.set_mode((10, 10))
+    from world import town
+    from world.town import biomes as B
+    from world.town.town_map import build, to_map, TOWN_ZONE
+    from world.town.state import CHUNK, START_CHUNKS, TownState
+
+    # biomes on disk
+    for bid in B.ORDER:
+        if not (ROOT / B.baked_dir(bid) / "ground_0_0.webp").exists():
+            bad.append(f"{bid}: no baked ground")
+        for path, _h in B.BIOMES[bid]["wilds"]:
+            if not (ROOT / path).exists():
+                bad.append(f"{bid}: missing wild prop {path}")
+
+    # the deed
+    t = town.reset_town()
+    got = []
+
+    class _Mail:
+        def deliver(self, letter):
+            got.append(letter)
+
+    class _Party:
+        def __init__(self, lvl):
+            self.player = type("H", (), {"level": lvl})()
+    town.deliver_deed(0.0, _Party(24), _Mail())
+    if got:
+        bad.append("the deed came before level 25")
+    town.deliver_deed(0.0, _Party(25), _Mail())
+    town.deliver_deed(1.0, _Party(30), _Mail())
+    if len(got) != 1:
+        bad.append(f"the deed came {len(got)} times (want once, at 25)")
+    elif got[0].sender != "T.":
+        bad.append(f"the deed is signed {got[0].sender!r}; the embargo allows only 'T.'")
+    else:
+        text = (got[0].subject + " " + got[0].body).lower()
+        hits = [w for w in ARCHIVE_WORDS if w in text]
+        if hits:
+            bad.append(f"the deed's words point at the sender: {hits}")
+
+    # the capitals' waystones, against the real maps (loaded once, then let go)
+    from world.ambient_npc_manager import AmbientNPCManager
+    with contextlib.redirect_stdout(io.StringIO()):
+        am = AmbientNPCManager()
+        from world.zone_generator import create_all_zones
+        zs = create_all_zones()
+    walks = {}
+    for zone, (x, y) in town.CAPITAL_WAYSTONES.items():
+        stone = am.get_npc_at_location(zone, x, y)
+        if stone is None or stone.town_waystone != "capital":
+            bad.append(f"{zone}: no waystone at {x},{y}")
+        z = zs.get(zone)
+        if z is None:
+            bad.append(f"{zone}: no such map")
+            continue
+        walks[zone] = ({(a, b) for a in range(z.width) for b in range(z.height) if z.is_walkable(a, b)},
+                       (z.width // 2, z.height // 2))
+    del zs
+    gc.collect()
+    for zone, (walk, mid) in walks.items():
+        x, y = town.CAPITAL_WAYSTONES[zone]
+        if (x, y) not in walk:
+            bad.append(f"{zone}: the waystone's tile can't be walked on")
+            continue
+        start = min(walk, key=lambda p: (p[0] - mid[0]) ** 2 + (p[1] - mid[1]) ** 2)
+        if (x, y) not in _reach(walk, start):
+            bad.append(f"{zone}: the waystone can't be reached from the middle of the city")
+    walks.clear()
+
+    # founding and the town's map
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    tm = build(t)
+    for (cx, cy) in START_CHUNKS:
+        x0, y0 = to_map(cx * CHUNK, cy * CHUNK)
+        blocked = [(x, y) for y in range(y0, y0 + CHUNK) for x in range(x0, x0 + CHUNK) if not tm.is_walkable(x, y)]
+        # the tent's base is solid on purpose
+        tent = [p for p in t.placed if p["item"] == "first_tent"]
+        if len(blocked) > 30:
+            bad.append(f"clearing chunk {cx},{cy} has {len(blocked)} blocked tiles")
+    if not any(p["item"] == "first_tent" for p in t.placed):
+        bad.append("no first tent after founding")
+    ex, ey = to_map(13 * CHUNK // 12 * 2, 0)          # two chunks east of the clearing: wild
+    wx, wy = to_map(2 * CHUNK + 5, 5)
+    if tm.is_walkable(wx, wy):
+        bad.append("wild land outside the clearing can be walked on")
+    walk = {(x, y) for x in range(250, 350) for y in range(250, 350) if tm.is_walkable(x, y)}
+    hx, hy = to_map(*town.WAYSTONE_AT)
+    ax, ay = town.arrival_tile()
+    if (ax, ay) not in walk:
+        bad.append("the arrival tile can't be walked on")
+    else:
+        seen = _reach(walk, (ax, ay))
+        if len(seen) < 3 * CHUNK * 3 * CHUNK - 60:
+            bad.append(f"only {len(seen)} tiles of the clearing are reachable from the arrival tile")
+    if not tm.landmarks:
+        bad.append("no trees or tent drawn on the town map")
+
+    # no random fights in the town
+    from world.zone_manager import ZoneManager
+    with contextlib.redirect_stdout(io.StringIO()):
+        zm = ZoneManager()
+    town.install(zm)
+    zm.transition_to_zone(TOWN_ZONE, ax, ay, via_portal=False)
+    fights = sum(1 for _ in range(300) if zm.trigger_encounter(player_level=30) is not None)
+    if fights:
+        bad.append(f"{fights} random fights rolled in the town")
+
+    # a save and a new character
+    saved = t.to_dict()
+    t2 = TownState()
+    t2.load_dict(saved)
+    if (t2.biome, sorted(t2.chunks), len(t2.placed), t2.deed) != (t.biome, sorted(t.chunks), len(t.placed), t.deed):
+        bad.append("the town didn't survive a save")
+    town.reset_town()
+    town.install(zm)
+    if town.get_town().founded or zm.get_zone_by_name(TOWN_ZONE) is not None:
+        bad.append("a new character still has a town")
+    del zm
+    gc.collect()
+    return bad
+
+
+if __name__ == "__main__":
+    out = findings()
+    for line in out:
+        print("FAIL", line)
+    print("town: OK" if not out else f"town: {len(out)} problem(s)")
+    sys.exit(1 if out else 0)

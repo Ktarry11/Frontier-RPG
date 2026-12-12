@@ -484,6 +484,10 @@ class CharacterCreationScreen(BaseScreen):
         from world.faction_manager import reset_faction_manager
         reset_recruit_manager()
         reset_faction_manager()
+        # a new character has no town (world/town)
+        from world import town as _town
+        _town.reset_town()
+        _town.install(zone_manager)
         
         # Set the player FIRST, then save through the state manager so the
         # (empty) party, recruit state and starting position are all written
