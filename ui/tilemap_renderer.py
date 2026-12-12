@@ -47,6 +47,18 @@ def _landmark_key(lm):
             pass
     return lm["sprite_key"]
 
+
+def _recruit_pos(recruit):
+    """Where a recruit stands now: their spot, their home, or their doorstep in your town (world/town/settlers.py)."""
+    try:
+        from world.recruit_manager import get_recruit_manager
+        loc = get_recruit_manager().current_location(recruit)
+        if loc:
+            return loc[1], loc[2]
+    except Exception:          # noqa: BLE001
+        pass
+    return recruit.x, recruit.y
+
 class TilemapRenderer:
     """Renders tilemaps as textured (or flat-color fallback) grids with camera viewport."""
 
@@ -1058,7 +1070,8 @@ class TilemapRenderer:
         # distinct npc_color square if sprite resolution fails)
         if recruits:
             for recruit in recruits:
-                screen_x, screen_y = camera.world_to_screen(recruit.x, recruit.y, self.tile_size)
+                rx, ry = _recruit_pos(recruit)
+                screen_x, screen_y = camera.world_to_screen(rx, ry, self.tile_size)
                 
                 # Offset by viewport position on screen
                 screen_x += viewport_rect.x
@@ -1374,7 +1387,8 @@ class TilemapRenderer:
 
     def _draw_contact_shadows(self, screen, camera, viewport_rect, tilemap, player_pos, vendors, recruits, npcs):
         ts = self.tile_size
-        people = [(getattr(o, "x", None), getattr(o, "y", None)) for o in (vendors or []) + (recruits or []) + (npcs or [])]
+        people = [(getattr(o, "x", None), getattr(o, "y", None)) for o in (vendors or []) + (npcs or [])]
+        people += [_recruit_pos(r) for r in (recruits or [])]
         if player_pos:
             people.append((player_pos[0], player_pos[1]))
         body = self._shadow(int(ts * 0.95), int(ts * 0.38))

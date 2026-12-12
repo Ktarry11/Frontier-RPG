@@ -598,6 +598,11 @@ class RecruitManager:
         state = self.state_of(recruit.recruit_id)
         if state == self.IN_PARTY:
             return None
+        # living in your town (world/town/settlers.py): they're on their doorstep there
+        from world.town.settlers import location as _town_home
+        at_home = _town_home(recruit.recruit_id)
+        if at_home is not None:
+            return at_home
         if state == self.DISMISSED:
             if not recruit.has_home():
                 # No home defined: they wait where you first found them
