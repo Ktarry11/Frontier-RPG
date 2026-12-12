@@ -2,6 +2,7 @@
 """Slice the town's road surfaces sheet (RD1, claude/town_buildings_tb2_tb4_prompts.md) into seamless textures.
 
     python3 tools/slice_town_roads.py tools/tile_sheets/town_rd1.png
+    python3 tools/slice_town_roads.py tools/tile_sheets/town_rd2.png rd2
 
 A 4 x 2 grid of cells, left to right then top to bottom, named NAMES. Generated "seamless" textures rarely are, so
 each cell is made to tile here: the cell is laid over a copy of itself rolled by half in each direction, the copy
@@ -16,8 +17,15 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets/tiles/frontier_town/roads"
-NAMES = ["road_brick", "road_boardwalk", "road_gravel", "road_sand",
-         "road_snow", "road_terracotta", "road_elven", "road_seamglass"]
+SHEETS = {
+    "rd1": (4, 2, ["road_brick", "road_boardwalk", "road_gravel", "road_sand",
+                   "road_snow", "road_terracotta", "road_elven", "road_seamglass"]),
+    # RD2 (Kyle, 12 Dec 2026: "another 16 road options... variety is the spice of life")
+    "rd2": (4, 4, ["road_basalt", "road_limestone", "road_mud", "road_corduroy",
+                   "road_shell", "road_sandstone", "road_pine", "road_autumn",
+                   "road_reed", "road_ash", "road_glowmoss", "road_moonstone",
+                   "road_orcish", "road_frostslate", "road_mosaic", "road_overgrown"]),
+}
 INSET = 6
 
 
@@ -30,13 +38,14 @@ def seamless(a):
     return a * wgt + rolled * (1 - wgt)
 
 
-def main(sheet):
+def main(sheet, which="rd1"):
+    cols, rows, names = SHEETS[which]
     im = Image.open(sheet).convert("RGB")
     W, H = im.size
-    cw, ch = W / 4, H / 2
+    cw, ch = W / cols, H / rows
     OUT.mkdir(parents=True, exist_ok=True)
-    for i, name in enumerate(NAMES):
-        x0, y0 = int((i % 4) * cw) + INSET, int((i // 4) * ch) + INSET
+    for i, name in enumerate(names):
+        x0, y0 = int((i % cols) * cw) + INSET, int((i // cols) * ch) + INSET
         cell = im.crop((x0, y0, int(x0 + cw) - 2 * INSET, int(y0 + ch) - 2 * INSET))
         a = seamless(np.asarray(cell, np.float32))
         Image.fromarray(np.clip(a, 0, 255).astype("uint8")).save(OUT / f"{name}.png")
@@ -44,4 +53,4 @@ def main(sheet):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "rd1")

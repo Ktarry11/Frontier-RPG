@@ -393,7 +393,7 @@ def _roads():
         def count(self, g): return self.goods.get(g, 0)
     w = _W()
     b = Builder(t, on_change=lambda: None, wallet=w)
-    missing = [k for k in R.SURFACES if k not in R.available()]
+    missing = [k for k in R.SURFACES if k not in R.available() and "road_" + k not in R.RD2_PENDING]
     if missing:
         bad.append(f"road surfaces with no texture: {missing}")
     if min(len(R.brush(0, 0, n)) for n in R.BRUSHES) < 4 or R.BRUSHES[0] < 2:
