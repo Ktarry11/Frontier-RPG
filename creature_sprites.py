@@ -84,6 +84,13 @@ SHEETS = {
     # ---- the Flaming Cliffs, the Eight Lakes and Unegen (SB4, Kyle's art 9 Dec 2026)
     'steppes_sb4': ['sb4_almas', 'sb4_olgoi_khorkhoi', 'sb4_lus', 'sb4_savdag', 'sb4_taimen_king', 'sb4_unegen'],
     # ---- Winterspring's dungeon bosses and two cave bosses (docs/winterspring_dungeon_boss_prompts.md, WD1, 4 Dec 2026)
+    # ---- The Unmapped's own bosses and rares (claude/unmapped_originals_art.md): two sheets of ten, 11 Dec 2026.
+    'unmapped_um1': ['um_stitched_stag', 'um_mother_undertow', 'um_many_doored_man', 'um_kettleback', 'um_open_seam',
+                     'um_nest_of_wolves', 'um_weeping_orrery', 'um_lantern_shepherd', 'um_hanging_colossus',
+                     'um_twice_born_drake'],
+    'unmapped_um2': ['um_the_fault', 'um_sand_held_knight', 'um_maw_of_the_deep_trench', 'um_mirror_twins',
+                     'um_tolling_bell', 'um_salt_saint', 'um_bottled_storm', 'um_old_mother_thistle',
+                     'um_heron_of_seven_necks', 'um_sun_that_came_through'],
     'winterspring_wd1': ['wd_frostwarden_ylthas', 'wd_shardmother', 'wd_arcanist_neltheria', 'wd_hoardkeeper_rimescale',
                          'wd_azurmaw', 'wd_gatewarden_zhaarok', 'wd_the_whisperer', 'wd_grothak', 'wd_bound_watcher',
                          'wd_lord_ixarath', 'wd_high_chieftain_snowmaw', 'wd_matriarch_icemaw'],
