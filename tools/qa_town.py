@@ -627,6 +627,50 @@ def _settlers():
                 bad.append(f"{m['name']}'s greeting breaks the writing rules")
     else:
         bad.append(f"the test town is too small for visitors (rank {_rank(tp)})")
+    # faction envoys: from a faction you're Honored with, two days a week, supplies only, rep up to Revered
+    from world.faction_manager import get_faction_manager
+    fm = get_faction_manager()
+    keep_rep = {fid: f.standing for fid, f in fm.factions.items()}
+    saved_rank = Vi.ENVOY_RANK
+    try:
+        Vi.ENVOY_RANK = 0
+        for f in fm.factions.values():
+            f.standing = 0
+        if Vi.envoy_here(24 * 2 + 10, tp) is not None:
+            bad.append("an envoy came from a faction you're not Honored with")
+        org = fm.get("orgrimmar")
+        org.standing = next(x["at"] for x in org.tiers if x["id"] == "honored")
+        if Vi.envoy_here(24 * 2 + 10, tp) != "orgrimmar" or Vi.envoy_here(24 * 5 + 10, tp) is not None:
+            bad.append("the Honored faction's envoy didn't come on envoy days only")
+        vs = Vi.vendors(24 * 2 + 10, tp)
+        if len(vs) != 1 or not vs[0].vendor_id.startswith("visitor_envoy_") or vs[0].sells_gear:
+            bad.append("the envoy didn't set up a supplies shop")
+        else:
+            from entities.consumable_manager import get_consumable_manager
+            db = get_consumable_manager().consumables_db
+            off = [x for x in vs[0].sells if db.get(x, {}).get("consumable_type") not in Vi.SUPPLY_TYPES]
+            locked = {e for e, _f, _t in fm.vendor_locked_all()} if hasattr(fm, "vendor_locked_all") else set()
+            if off or not vs[0].sells or locked & set(vs[0].sells):
+                bad.append(f"the envoy's shelf isn't plain supplies ({off or vs[0].sells})")
+        tp.envoy_day = -1
+        before = org.standing
+        Vi.envoy_pay(24 * 2 + 10, tp)
+        Vi.envoy_pay(24 * 2 + 11, tp)
+        if org.standing - before != Vi.ENVOY_REP:
+            bad.append(f"the envoy's rep wasn't paid once a day ({org.standing - before})")
+        org.standing = next(x["at"] for x in org.tiers if x["id"] == "revered")
+        before = org.standing
+        Vi.envoy_pay(24 * 3 + 10, tp)
+        if org.standing != before:
+            bad.append("the envoy's rep went past Revered")
+        tp.envoy_week = -1
+        if "Orgrimmar" not in (Vi.news(24 * 2 + 10, tp) or "") or Vi.news(24 * 2 + 12, tp):
+            bad.append("the envoy's arrival wasn't news exactly once")
+    finally:
+        Vi.ENVOY_RANK = saved_rank
+        for fid, n in keep_rep.items():
+            fm.factions[fid].standing = n
+        tp.envoy_day = tp.envoy_week = -1
     # happiness (world/town/happiness.py): worked out from the town, cuts rent and hauls, hints when low
     from world.town import happiness as Hp
     for key, pool in Hp.mood_lines().items():
