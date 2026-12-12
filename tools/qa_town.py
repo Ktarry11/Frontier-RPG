@@ -590,6 +590,43 @@ def _settlers():
     if t3.festival != tp.festival:
         bad.append("a planned party didn't survive a save")
     tp.festival = None
+    # visitors (world/town/visitors.py): a travelling merchant the last two days of each market week, from rank 2
+    from world.town import visitors as Vi
+    from world.vendor_manager import get_vendor_manager
+    from world.town.town_map import TOWN_ZONE
+    from world.town.rank import rank as _rank
+    if _rank(tp) >= Vi.FROM_RANK:
+        if Vi.here(24 * 3 + 10, tp) is not None or Vi.here(24 * 5 + 10, tp) is None:
+            bad.append("the merchant came on the wrong days")
+        if Vi.here(24 * 12 + 10, tp) == Vi.here(24 * 5 + 10, tp):
+            bad.append("the same merchant came two weeks running")
+        vs = Vi.vendors(24 * 5 + 10, tp)
+        if len(vs) != 1 or vs[0].x is None:
+            bad.append("the merchant didn't set up anywhere")
+        else:
+            v = vs[0]
+            if any(g not in v.sells for g in Vi.GOODS_PRICE) or len(v.sells) <= len(Vi.GOODS_PRICE):
+                bad.append(f"the merchant's pack is wrong ({v.sells})")
+            if v.sells_gear or v.price_by_id.get("town_timber") != Vi.GOODS_PRICE["town_timber"]:
+                bad.append("the merchant sells gear or doesn't name the goods' prices")
+            from world.town.build import occupied, _reserved
+            if (v.x, v.y) in occupied(tp) or (v.x, v.y) in _reserved():
+                bad.append("the merchant set up on a building or the waystone")
+            from world.town.works import now as _now
+            got = [x for x in get_vendor_manager().get_vendors_in_zone(TOWN_ZONE) if x.vendor_id.startswith("visitor_")]
+            if (Vi.here(_now(), tp) is None) != (not got):
+                bad.append("the town's vendors don't follow the merchant's week")
+        tp.visitor_week = -1
+        said = Vi.news(24 * 5 + 10, tp)
+        if not said or Vi.news(24 * 5 + 11, tp) or Vi.news(24 * 3, tp):
+            bad.append("the merchant's arrival wasn't news exactly once")
+        for m in Vi.MERCHANTS:
+            text = m["greeting"]
+            if [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())] or \
+                    [x for x in re.split(r"(?<=[.!?])\s+", text) if len(x.split()) <= 2] or " - " in text:
+                bad.append(f"{m['name']}'s greeting breaks the writing rules")
+    else:
+        bad.append(f"the test town is too small for visitors (rank {_rank(tp)})")
     # happiness (world/town/happiness.py): worked out from the town, cuts rent and hauls, hints when low
     from world.town import happiness as Hp
     for key, pool in Hp.mood_lines().items():
