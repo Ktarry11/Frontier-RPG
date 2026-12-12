@@ -26,6 +26,10 @@ TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
 NEW_ART = "assets/tiles/frontier_town/roads/"
+#: sheet RD2 isn't drawn yet; the QA lets these be missing until it is
+RD2_PENDING = {"road_basalt", "road_limestone", "road_mud", "road_corduroy", "road_shell", "road_sandstone",
+               "road_pine", "road_autumn", "road_reed", "road_ash", "road_glowmoss", "road_moonstone",
+               "road_orcish", "road_frostslate", "road_mosaic", "road_overgrown"}
 
 #: id: (name, texture, repeat in pixels on the map, cost per tile)
 SURFACES = {
@@ -43,6 +47,23 @@ SURFACES = {
     "terracotta": ("Terracotta", NEW_ART + "road_terracotta.png", 192, {"town_stone": 2}),
     "elven": ("Elven paving", NEW_ART + "road_elven.png", 192, {"town_stone": 3}),
     "seamglass": ("Seam-glass", NEW_ART + "road_seamglass.png", 192, {"town_stone": 3}),
+    # RD2 (not drawn yet): each is offered once its file exists
+    "basalt": ("Basalt cobbles", NEW_ART + "road_basalt.png", 192, {"town_stone": 2}),
+    "limestone": ("Limestone setts", NEW_ART + "road_limestone.png", 192, {"town_stone": 2}),
+    "mud": ("Mud and straw", NEW_ART + "road_mud.png", 192, {}),
+    "corduroy": ("Log road", NEW_ART + "road_corduroy.png", 192, {"town_timber": 2}),
+    "shell": ("Crushed shell", NEW_ART + "road_shell.png", 192, {}),
+    "sandstone": ("Sandstone slabs", NEW_ART + "road_sandstone.png", 192, {"town_stone": 2}),
+    "pine": ("Pine-needle path", NEW_ART + "road_pine.png", 192, {}),
+    "autumn": ("Leafy path", NEW_ART + "road_autumn.png", 192, {}),
+    "reed": ("Woven reed", NEW_ART + "road_reed.png", 192, {"town_cloth": 1}),
+    "ash": ("Black ash gravel", NEW_ART + "road_ash.png", 192, {"town_stone": 1}),
+    "glowmoss": ("Glowmoss path", NEW_ART + "road_glowmoss.png", 192, {}),
+    "moonstone": ("Moonstone pavers", NEW_ART + "road_moonstone.png", 192, {"town_stone": 3}),
+    "orcish": ("Orcish planks", NEW_ART + "road_orcish.png", 192, {"town_timber": 2, "town_iron": 1}),
+    "frostslate": ("Frost slate", NEW_ART + "road_frostslate.png", 192, {"town_stone": 2}),
+    "mosaic": ("Mosaic tiles", NEW_ART + "road_mosaic.png", 192, {"town_stone": 3}),
+    "overgrown": ("Overgrown cobbles", NEW_ART + "road_overgrown.png", 192, {"town_stone": 1}),
 }
 
 
