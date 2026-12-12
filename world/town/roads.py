@@ -26,10 +26,8 @@ TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
 NEW_ART = "assets/tiles/frontier_town/roads/"
-#: sheet RD2 isn't drawn yet; the QA lets these be missing until it is
-RD2_PENDING = {"road_basalt", "road_limestone", "road_mud", "road_corduroy", "road_shell", "road_sandstone",
-               "road_pine", "road_autumn", "road_reed", "road_ash", "road_glowmoss", "road_moonstone",
-               "road_orcish", "road_frostslate", "road_mosaic", "road_overgrown"}
+#: sheets still to be drawn; the QA lets these be missing until they are
+RD2_PENDING = set()
 
 #: id: (name, texture, repeat in pixels on the map, cost per tile)
 SURFACES = {
@@ -47,7 +45,7 @@ SURFACES = {
     "terracotta": ("Terracotta", NEW_ART + "road_terracotta.png", 192, {"town_stone": 2}),
     "elven": ("Elven paving", NEW_ART + "road_elven.png", 192, {"town_stone": 3}),
     "seamglass": ("Seam-glass", NEW_ART + "road_seamglass.png", 192, {"town_stone": 3}),
-    # RD2 (not drawn yet): each is offered once its file exists
+    # RD2 (Kyle, 12 Dec 2026: sixteen more)
     "basalt": ("Basalt cobbles", NEW_ART + "road_basalt.png", 192, {"town_stone": 2}),
     "limestone": ("Limestone setts", NEW_ART + "road_limestone.png", 192, {"town_stone": 2}),
     "mud": ("Mud and straw", NEW_ART + "road_mud.png", 192, {}),

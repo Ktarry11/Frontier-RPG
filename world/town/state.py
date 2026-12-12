@@ -65,6 +65,8 @@ class TownState:
         self.envoy_day = -1
         #: painted road, {"x,y" world tile: surface id} (world/town/roads.py)
         self.roads = {}
+        #: the last market day a season's festival was planned (world/town/seasons.py)
+        self.season_day = -1
 
     @property
     def founded(self):
@@ -109,7 +111,8 @@ class TownState:
                 "errands": {k: dict(v) for k, v in self.errands.items()},
                 "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
                 "festival": dict(self.festival) if self.festival else None, "visitor_week": self.visitor_week,
-                "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads)}
+                "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
+                "season_day": self.season_day}
 
     def load_dict(self, d):
         self.reset()
@@ -138,6 +141,7 @@ class TownState:
         self.envoy_week = int(d.get("envoy_week", -1))
         self.envoy_day = int(d.get("envoy_day", -1))
         self.roads = {str(k): str(v) for k, v in (d.get("roads") or {}).items()}
+        self.season_day = int(d.get("season_day", -1))
 
 
 _TOWN = None
