@@ -1,0 +1,170 @@
+{
+  "_about": "Envoy requests on your town's board (world/callboard.py TOWN_BOARD; world/town/visitors.py). Kyle's design: faction envoys bring short town quests for their faction. Two a day while an envoy is in town; each pays a little gold and reputation with that envoy's faction, up to Revered.",
+  "zones": {
+    "frontier_claim": "Frontier Claim"
+  },
+  "quests": [
+    {
+      "quest_id": "cbt_envoy_timber",
+      "title": "Timber for the Envoy",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "A note pinned to the town board in a neat, careful hand: the envoy's people back home are putting up a new watch post, and the timber they were promised never came. Twenty good lengths from your town would see it built before the weather turns. The envoy will make sure their people know where it came from.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_timber",
+          "count": 20,
+          "label": "Timber"
+        }
+      ],
+      "accept_text": "Bring the timber to the town board while the envoy is still in town. The envoy will see that it's sent home.",
+      "turn_in_text": "The envoy counts the lengths and nods. \"That'll do the job nicely. I'll make sure they know who to thank.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    },
+    {
+      "quest_id": "cbt_envoy_stone",
+      "title": "Stone for a Shrine",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "The envoy has pinned up a request: a shrine at home lost half its wall to a storm, and they'd like to rebuild it with stone from somewhere that's never seen a war. Your town's stone would suit them, and twenty blocks would finish the job.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_stone",
+          "count": 20,
+          "label": "Stone"
+        }
+      ],
+      "accept_text": "Bring the stone to the town board before the envoy leaves.",
+      "turn_in_text": "The envoy runs a hand over the top block. \"It's good stone. They'll be glad of it, and they'll remember where it came from.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    },
+    {
+      "quest_id": "cbt_envoy_cloth",
+      "title": "Cloth for the Winter",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "A short note in the envoy's hand: there are families at home who'll need warm bedding before winter, and the weavers can't keep up. Twelve bolts of your town's cloth would go a long way, and nobody would forget it.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_cloth",
+          "count": 12,
+          "label": "Cloth"
+        }
+      ],
+      "accept_text": "Bring the cloth to the town board while the envoy is still here.",
+      "turn_in_text": "The envoy folds the cloth over one arm. \"This will keep a lot of people warm. Thank you for thinking of them.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    },
+    {
+      "quest_id": "cbt_envoy_iron",
+      "title": "Fittings for the Forge",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "The envoy's request is short and to the point: their smiths are short of good hinges, nails and brackets, and the last shipment rusted on the road. Six sets of your town's iron fittings would keep their forge going until the next one comes.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_iron",
+          "count": 6,
+          "label": "Iron Fittings"
+        }
+      ],
+      "accept_text": "Bring the fittings to the town board before the envoy goes.",
+      "turn_in_text": "The envoy weighs a bracket in one hand. \"Well made, and it won't rust on the way. I'll see it gets home.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    },
+    {
+      "quest_id": "cbt_envoy_logs",
+      "title": "Firewood for the Road",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "A note on the town board: the envoy's escort needs firewood for the road home, and they'd rather buy it here than cut it from the wild along the way. Thirty logs would see them all the way back.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_logs",
+          "count": 30,
+          "label": "Logs"
+        }
+      ],
+      "accept_text": "Bring the logs to the town board while the envoy is still in town.",
+      "turn_in_text": "The envoy's escort loads the logs onto the cart. \"That's every night on the road taken care of, and we're grateful for it.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    },
+    {
+      "quest_id": "cbt_envoy_flax",
+      "title": "Flax for the Weavers",
+      "giver_npc_id": "callboard",
+      "turn_in_npc_id": "callboard",
+      "zone": "frontier_claim",
+      "level_min": 25,
+      "level_max": 60,
+      "description": "The envoy has pinned up a request for the weavers at home: they've heard the flax out here grows long and strong, and they'd like to try some. Twenty-four bundles would give them enough to find out.",
+      "objectives": [
+        {
+          "type": "fetch",
+          "target": "mat:town_flax",
+          "count": 24,
+          "label": "Flax"
+        }
+      ],
+      "accept_text": "Bring the flax to the town board before the envoy leaves.",
+      "turn_in_text": "The envoy pulls a strand from the bundle and tests it. \"They were right about this flax. The weavers will be delighted.\"",
+      "repeatable": true,
+      "reward_gold": 2500,
+      "reward_exp": 0,
+      "callboard": {
+        "tab": "envoy",
+        "marks": 0
+      }
+    }
+  ]
+}
