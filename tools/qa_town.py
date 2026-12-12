@@ -1039,6 +1039,13 @@ def _weather():
             bad.append(f"weather is set for {zone}, which isn't a zone")
         if key not in Wt.ZONE_TABLES or not (0 < dens <= 0.06):
             bad.append(f"{zone}'s weather ({key}, {dens}) isn't a table or is too heavy")
+    from world.hidden_zones import is_hidden
+    for zone in Wt.ZONES:
+        if is_hidden(zone):
+            bad.append(f"weather is set for a hidden zone ({zone})")
+    for none in ("Durotar", "Undercity", "North Felwood", "The Kelp Halls", "Wailing Caverns"):
+        if Wt.for_zone(none) is not None:
+            bad.append(f"{none} has weather it shouldn't")
     if Wt.for_zone("Orgrimmar") is not None:
         bad.append("Orgrimmar has weather nobody asked for")
     w = Wt.Weather(_r.Random(8))

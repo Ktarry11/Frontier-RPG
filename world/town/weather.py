@@ -65,6 +65,15 @@ ZONE_TABLES = {
                   ("ice_crystals", "fall", 0.4, None), ("frost_sparkles", "twinkle", 0.6, None),
                   ("snow_swirl", "wisp", 0.2, None), ("snow_mist", "wisp", 0.2, None),
                   ("snow_mist_2", "wisp", 0.2, None), ("frost_mist", "wisp", 0.15, None)],
+    "woodland": [("green_leaves", "fall", 3, None), ("spring_leaves", "fall", 3, None), ("dew_glints", "twinkle", 1, None),
+                 ("pollen_haze", "wisp", 0.1, None)],
+    "falling_leaves": [("autumn_leaves", "fall", 4, None), ("maple_leaves", "fall", 3, None), ("red_leaves", "fall", 2, None),
+                       ("twigs", "fall", 0.3, None), ("wind_swirl", "wisp", 0.15, None)],
+    "plains": [("dandelion_seeds", "float", 3, None), ("white_seeds", "float", 2, None), ("glint_seeds", "float", 1, None),
+               ("grass_blades", "fall", 0.8, None), ("tall_grass", "fall", 0.4, None), ("pollen_haze", "wisp", 0.1, None)],
+    "gloom": [("autumn_leaves", "fall", 0.6, None), ("mist_clouds", "wisp", 0.3, None), ("frost_mist", "wisp", 0.2, None)],
+    "sky": [("twinkles", "twinkle", 1, None), ("star_twinkles", "twinkle", 1, None), ("cherry_petals", "fall", 0.5, None),
+            ("mist_clouds", "wisp", 0.3, None), ("sparkle_streak", "wisp", 0.2, None)],
     "moonlit": [("twinkles", "twinkle", 2, None), ("star_twinkles", "twinkle", 2, None), ("motes", "glow", 2, None),
                 ("dew_glints", "twinkle", 1, None), ("violet_petals", "fall", 0.6, None),
                 ("sparkle_streak", "wisp", 0.12, None)],
@@ -75,6 +84,34 @@ ZONES = {
     "Everlook": ("deep_snow", 0.03),
     "Moonglade": ("moonlit", 0.008),
 }
+#: the rest of the world, by what the land is (12 Dec 2026, a pass over every visible overworld zone). Lighter than a
+#: town's season: the zone's own art carries it, and this only moves the air a little. Left out on purpose: the deserts
+#: (they want dust or sand art), the cities, Felwood and Jaedenar, everything underwater, and every cave and dungeon.
+_BY_LAND = {
+    ("woodland", 0.006): ["Ashenvale West", "Ashenvale East", "Astranaar", "Emerald Sanctuary", "Duskfall Woods", "Dawnrest",
+                          "Firstlight Spire", "The High Wilderness", "Stonetalon West", "West Azshara", "Central Azshara",
+                          "Talrendis Landing", "Feathermoon Stronghold", "Camp Mojache", "The Forgotten Coast",
+                          "The Twin Colossals", "Splintertree Post", "Zoram Strand", "Wetlands North", "Wetlands South",
+                          "Menethil Harbor", "Western Hillsbrad", "Eastern Hillsbrad", "Southshore", "Tarren Mill",
+                          "Arathi West", "Arathi Central", "Arathi East", "Northern Stranglethorn", "Central Stranglethorn",
+                          "Southern Stranglethorn", "Grom'gol", "Echo Isles", "Rootwater Isle", "The Lower Boughs",
+                          "The Middle Boughs", "The Upper Boughs", "Mossroof", "Heartwatch", "Highrest", "Spearhold",
+                          "Lenswatch"],
+    ("falling_leaves", 0.008): ["The Aspen Wilderness", "Amberleaf Glade"],
+    ("plains", 0.006): ["Central Barrens", "Northern Barrens", "Southern Barrens", "Crossroads", "Camp Taurajo", "Narache",
+                        "The Bloodhoof Approach", "The Fallen Bluff Approach", "Western Mulgore", "The Quillboar Ground",
+                        "The East Steppes", "The West Steppes"],
+    ("gloom", 0.003): ["Western Plaguelands North", "Western Plaguelands South", "Eastern Plaguelands West",
+                       "Eastern Plaguelands East", "Eastern Tirisfal", "Western Tirisfal", "Brill", "Deathknell",
+                       "Silverpine North", "Silverpine South", "Deadwind West", "Deadwind East", "Fenris Isle",
+                       "The Bulwark", "The Pale Watch", "Light's Hope Chapel", "Ariden's Watch"],
+    ("sky", 0.004): ["The Cloudbreak", "The Sunward Crown", "The Celestial Expanse", "Halcyon Rest", "The White Expanse",
+                     "Lumen Reach", "The Shattered Reaches", "Anchorhold", "The Gilded Canopy", "Lowstair", "The Lenswold",
+                     "The Coffer Ring"],
+}
+for _prof, _zones in _BY_LAND.items():
+    for _z in _zones:
+        ZONES.setdefault(_z, _prof)
 #: pieces per visible tile, by season (a 30 by 20 view: about 7 in spring, 6 in summer, 8 in autumn, 22 in winter)
 DENSITY = {"spring": 0.012, "summer": 0.010, "autumn": 0.013, "winter": 0.036}
 #: the big overlays are few whatever the season
