@@ -53,11 +53,22 @@ def waystones():
         out.append({"npc_id": f"town_waystone_{zone.lower().replace(' ', '_')}", "name": "Waystone", "zone": zone,
                     "x": x, "y": y, "greeting": WAYSTONE_LINES[zone], "prop": art("tb_waystone"), "town_waystone": "capital",
                     "sprite_scale": 2.0})
+    # your own waystone and Mabry beside it go wherever you move the stone, so they're made from the town as it
+    # stands (home_npcs, added by world/town/townsfolk.people), not listed here once at startup
+    return out
+
+
+def home_npcs(state=None):
+    """Your waystone, used from the ground in front of it (the stone you built is the picture), and Mabry beside it."""
+    t = state or get_town()
+    if not t.founded:
+        return []
+    wx, wy = t.waystone_at()
+    hx, hy = to_map(wx, wy + 1)
+    out = [{"npc_id": "town_waystone_home", "name": "Waystone", "zone": TOWN_ZONE, "x": hx, "y": hy,
+            "greeting": WAYSTONE_LINES["home"], "town_waystone": "home", "invisible": True}]
     from world.town.intro import mabry
-    out.append(mabry())                    # the first settler (world/town/intro.py)
-    hx, hy = to_map(*WAYSTONE_AT)
-    out.append({"npc_id": "town_waystone_home", "name": "Waystone", "zone": TOWN_ZONE, "x": hx, "y": hy,
-                "greeting": WAYSTONE_LINES["home"], "prop": art("tb_waystone"), "town_waystone": "home", "sprite_scale": 2.0})
+    out.append(mabry(t))                   # the first settler (world/town/intro.py)
     return out
 
 
@@ -80,8 +91,8 @@ def install(zone_manager):
 
 
 def arrival_tile():
-    """Where you land: just south of the waystone."""
-    x, y = to_map(*WAYSTONE_AT)
+    """Where you land: just in front of your waystone, wherever it stands."""
+    x, y = to_map(*get_town().waystone_at())
     return x, y + 2
 
 

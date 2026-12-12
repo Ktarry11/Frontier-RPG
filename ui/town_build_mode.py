@@ -473,11 +473,6 @@ class BuildMode:
                 ax, ay, w, h = box(rec)
                 r = pygame.Rect(*self._tile_to_screen(ax, ay), w * z, h * z)
                 pygame.draw.rect(screen, (250, 210, 90) if rec["uid"] in self.selected else (200, 200, 200), r, 2)
-        # the waystone home (an ambient prop, not a landmark)
-        hx, hy = to_map(*T.WAYSTONE_AT)
-        spr = get_landmark_sprite(T.art("tb_waystone"), int(1.6 * z), int(3 * z))
-        if spr is not None:
-            screen.blit(spr, self._tile_to_screen(hx - 0.3, hy - 2))
         # plans: the building they'll be, faint, over their survey stake
         for rec in self.state.placed:
             if rec.get("plan"):

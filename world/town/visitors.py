@@ -202,11 +202,10 @@ def pack(week, level):
 
 def _pitch(state):
     from world.town.build import occupied, _reserved
-    from world.town.state import WAYSTONE_AT
     from world.town.town_map import to_map
-    taken, reserved = occupied(state), _reserved()
+    taken, reserved = occupied(state), _reserved(state)
     for dx, dy in PITCH:
-        wx, wy = WAYSTONE_AT[0] + dx, WAYSTONE_AT[1] + dy
+        wx, wy = state.waystone_at()[0] + dx, state.waystone_at()[1] + dy
         m = to_map(wx, wy)
         if state.is_open(wx, wy) and m not in taken and m not in reserved:
             return m

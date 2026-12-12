@@ -28,6 +28,10 @@ _SQUARE = {"uid": -1, "item": "waystone", "x": _W[0], "y": _W[1]}
 
 
 def square():
+    """The waystone as a gathering place, wherever it stands now."""
+    from world.town.state import get_town
+    # one record, moved with the stone: settlers find who's at the same place by identity (settlers._location)
+    _SQUARE["x"], _SQUARE["y"] = get_town().waystone_at()
     return _SQUARE
 
 

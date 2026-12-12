@@ -365,6 +365,7 @@ def findings():
     bad += _townsfolk()
     bad += _trainers_and_recall()
     bad += _envoy_requests()
+    bad += _everything_moves()
     return bad
 
 
@@ -777,6 +778,65 @@ def _envoy_requests():
     finally:
         _RkM.rank, V.envoys_possible = real_rank, real_possible
         town.reset_town()
+    return bad
+
+
+def _everything_moves():
+    """Kyle, 12 Dec 2026: "Ensure the stone, gate, starting house...everything is movable." The waystone is a placed
+    thing you move like any other (never removed or built twice); everything that stood by it follows it."""
+    from world import town
+    from world.town.state import TownState
+    from world.town.build import Builder
+    from world.town import festival as Fe, catalog as Cat
+    from world.town.town_map import to_map
+    bad = []
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    stone = [p for p in t.placed if p["item"] == "waystone"]
+    if len(stone) != 1:
+        return bad + ["founding didn't set down one waystone"]
+    B = Builder(t)
+    if B.move(stone[0]["uid"], 10, 8) is not None:
+        bad.append("the waystone couldn't be moved to open ground")
+    if t.waystone_at() != (10, 8):
+        bad.append("the waystone didn't move")
+    if town.arrival_tile() != (to_map(10, 8)[0], to_map(10, 8)[1] + 2):
+        bad.append("you don't arrive in front of the waystone where it stands now")
+    if (Fe.square()["x"], Fe.square()["y"]) != (10, 8):
+        bad.append("parties don't gather where the waystone stands now")
+    home = {n["npc_id"]: n for n in town.home_npcs(t)}
+    if (home.get("town_waystone_home") or {}).get("x") != to_map(10, 9)[0] or \
+            (home.get("town_waystone_home") or {}).get("y") != to_map(10, 9)[1]:
+        bad.append("you can't use the waystone where it stands now")
+    m = home.get("town_settler_mabry")
+    if m is None or abs(m["x"] - to_map(10, 8)[0]) > 5 or abs(m["y"] - to_map(10, 8)[1]) > 6:
+        bad.append("Mabry didn't follow the waystone")
+    if B.remove(stone[0]["uid"]):
+        bad.append("the waystone could be removed")
+    if B.place("waystone", -6, 6)[0] is not None:
+        bad.append("a second waystone could be built")
+    if any(it["id"] == "waystone" for tab in Cat.TABS for it in Cat.in_tab(tab)):
+        bad.append("the waystone is in the build panel")
+    if B.place("cabin", 10, 10)[0] is not None:
+        bad.append("something was built on the ground in front of the waystone")
+    tent = next(p for p in t.placed if p["item"] == "first_tent")
+    if B.move(tent["uid"], -8, -6) is not None:
+        bad.append("the first tent couldn't be moved")
+    gate, why = B.place("unmapped_gate", -6, 8)
+    if gate is None or B.move(gate["uid"], 14, -4) is not None:
+        bad.append(f"the Unmapped gate couldn't be placed or moved ({why})")
+    if not B.remove(tent["uid"]):
+        bad.append("the first tent couldn't be removed")
+    # an older save, from before the waystone was something you could move, gets one where it always stood
+    old = t.to_dict()
+    old["placed"] = [p for p in old["placed"] if p["item"] != "waystone"]
+    t2 = TownState()
+    t2.load_dict(old)
+    from world.town.state import WAYSTONE_AT
+    if t2.waystone_at() != WAYSTONE_AT or sum(p["item"] == "waystone" for p in t2.placed) != 1:
+        bad.append("an older save's town didn't get its waystone back")
+    town.reset_town()
     return bad
 
 

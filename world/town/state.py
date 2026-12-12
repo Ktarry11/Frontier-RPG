@@ -99,6 +99,17 @@ class TownState:
         self.rank_reached = max(self.rank_reached, 1)
         if not any(p["item"] == "first_tent" for p in self.placed):
             self.place("first_tent", *TENT_AT)
+        self._ensure_waystone()
+
+    def _ensure_waystone(self):
+        """Your waystone is a placed thing you can move (an older save's town gets one where it always stood)."""
+        if self.biome is not None and not any(p["item"] == "waystone" for p in self.placed):
+            self.place("waystone", *WAYSTONE_AT)
+
+    def waystone_at(self):
+        """Where your waystone stands now (world tiles, the middle of its base)."""
+        rec = next((p for p in self.placed if p["item"] == "waystone"), None)
+        return (rec["x"], rec["y"]) if rec is not None else WAYSTONE_AT
 
     def place(self, item_id, x, y, rot=0):
         rec = {"uid": self._next_uid, "item": item_id, "x": int(x), "y": int(y), "rot": int(rot) % 4}
@@ -170,6 +181,7 @@ class TownState:
         self.raid_last = int(d.get("raid_last", -100))
         self.raid_rolled = int(d.get("raid_rolled", -1))
         self.mood_hits = [dict(h) for h in d.get("mood_hits") or []]
+        self._ensure_waystone()
         self.guest_day = int(d.get("guest_day", -1))
         self.folk = [dict(f) for f in d.get("folk") or []]
         self.folk_next = int(d.get("folk_next") or (max((f["id"] for f in self.folk), default=0) + 1))

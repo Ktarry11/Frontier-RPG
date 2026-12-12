@@ -236,11 +236,12 @@ def spot(state=None):
     """Where raiders gather: just south of everything you've built, on your land, in line with the waystone (world
     tiles). A town that's only its clearing has them at the clearing's southern edge."""
     t = state or get_town()
-    from world.town.state import CHUNK, WAYSTONE_AT
-    x = WAYSTONE_AT[0]
+    from world.town.state import CHUNK
+    wx0, wy0 = t.waystone_at()
+    x = wx0
     built = [r["y"] for r in t.placed]
     y = max(built + [CHUNK + CHUNK // 2]) + 5
-    while y > WAYSTONE_AT[1] + 3 and not t.is_open(x, y):
+    while y > wy0 + 3 and not t.is_open(x, y):
         y -= 1
     return x, y
 
