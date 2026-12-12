@@ -53,15 +53,25 @@ BUILD = {
     "town_board": {"gold": 10, "goods": {"town_timber": 20, "town_cloth": 5}, "days": 1},
     "cleared_marker": {"gold": 0, "goods": {"town_timber": 5}, "days": 0.5},
     "unmapped_gate": {"gold": 0, "goods": {}, "days": 0},
+    # working and public buildings (world/town/production.py), in every style the catalogue offers
+    "inn": {"gold": 60, "goods": {"town_timber": 100, "town_stone": 50, "town_cloth": 30, "town_iron": 10}, "days": 4},
+    "farm": {"gold": 20, "goods": {"town_timber": 40, "town_stone": 10, "town_iron": 4}, "days": 2},
+    "sawmill": {"gold": 20, "goods": {"town_timber": 30, "town_stone": 20, "town_iron": 6}, "days": 2},
+    "quarry": {"gold": 20, "goods": {"town_timber": 35, "town_iron": 8}, "days": 2},
+    "smithy": {"gold": 40, "goods": {"town_timber": 40, "town_stone": 40, "town_iron": 15}, "days": 3},
+    "dock": {"gold": 30, "goods": {"town_timber": 60, "town_stone": 10, "town_iron": 10}, "days": 3},
+    "market": {"gold": 15, "goods": {"town_timber": 30, "town_cloth": 15}, "days": 1.5},
+    "well": {"gold": 10, "goods": {"town_stone": 30, "town_iron": 2}, "days": 1},
 }
 
 
 def build_cost(item_id):
-    return BUILD.get(item_id)
+    from world.town.catalog import kind_of
+    return BUILD.get(item_id) or BUILD.get(kind_of(item_id))
 
 
 def is_building(item_id):
-    return item_id in BUILD
+    return build_cost(item_id) is not None
 
 
 # ---------------------------------------------------------------------- props
