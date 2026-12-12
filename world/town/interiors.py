@@ -35,7 +35,7 @@ CACHE = ROOT / "data" / "saves" / "town_cache"
 ZONE_PREFIX = "Frontier Claim: inside "
 #: pixels per tile in the baked room picture (it's drawn at the game's tile size, so this is detail, not scale)
 PX = 64
-VERSION = 2
+VERSION = 3
 
 #: which buildings have an inside
 ENTERABLE = {"home", "house", "cabin", "manor", "inn", "first_tent",
@@ -160,7 +160,9 @@ for _s, _sn in _STYLE_NAMES.items():
                           (f"ip_{_s}_chair", f"{_sn} Chair", 1.6, 0.4), (f"ip_{_s}_wardrobe", f"{_sn} Wardrobe", 2.4, 0.4),
                           (f"ip_{_s}_hearth", f"{_sn} Hearth", 2.3, 0.5), (f"ip_{_s}_rug", f"{_sn} Rug", 1.4, 0.0)])
 
-TABS = []
+#: the first tab is for walls (WALL_TOOL), the rest are furniture
+WALL_TOOL = "wall"
+TABS = ["Walls"]
 for _v in _P.values():
     if _v[3] not in TABS:
         TABS.append(_v[3])
@@ -389,6 +391,7 @@ def build(rec, state=None, floor=0):
     tm.add_ground_chunk(str(bake(rec, floor)), 0, 0, W, H)
     for p in furniture(rec, t, floor):
         _place(tm, p)
+    _place_walls(tm, rec, t, floor)
     if tm.stairs_tile:
         tm.collision_layer[tm.stairs_tile[1]][tm.stairs_tile[0]] = None
     return tm
@@ -631,6 +634,8 @@ def why_not(rec, p, state=None, ignore=None, floor=0):
             continue
         if base & set(prop_base(q)):
             return "Something's already there."
+    if base & walls(rec, t, floor):
+        return "There's a wall there."
     return None
 
 
@@ -679,6 +684,110 @@ def piece_at(rec, x, y, state=None, floor=0):
             if best is None or q["y"] > best["y"]:
                 best = q
     return best
+
+
+# ---------------------------------------------------------------------- walls you build (Kyle: "Let players make walls
+# too. So they can segment rooms as much as they want")
+#: what a length of wall costs, one tile of it, by the room's walls
+WALL_COST = {"stone": {"town_stone": 1}, "hall": {"town_stone": 1}, "shrine": {"town_stone": 1},
+             "adobe": {"town_stone": 1}}
+WALL_COST_DEFAULT = {"town_timber": 1}
+
+
+def wall_cost(rec):
+    return dict(WALL_COST.get(looks(rec)[0], WALL_COST_DEFAULT))
+
+
+def walls(rec, state=None, floor=0):
+    """The wall tiles you've built on this floor, as a set."""
+    t = state or get_town()
+    return {tuple(w) for w in t.interior_walls.get(room_key(rec, floor), [])}
+
+
+def wall_why_not(rec, x, y, state=None, floor=0):
+    W, H, x0, y0, fw, fh, dx, dw = frame(rec)
+    if not (x0 <= x < x0 + fw and y0 <= y < y0 + fh):
+        return "Walls go on the floor."
+    if not floor and dx - 1 <= x < dx + dw + 1 and y == y0 + fh - 1:
+        return "That would block the door."
+    st = stairs_tile(rec, floor)
+    if st and abs(x - st[0]) <= 1 and y == st[1]:
+        return "That would block the stairs."
+    t = state or get_town()
+    if (x, y) in walls(rec, t, floor):
+        return "There's already a wall there."
+    for q in furniture(rec, t, floor):
+        if (x, y) in set(prop_base(q)):
+            return "Something's in the way."
+    return None
+
+
+def build_wall(rec, x, y, state=None, wallet=None, floor=0):
+    """Put up one tile of wall. Returns None, or why not."""
+    t = state or get_town()
+    bad = wall_why_not(rec, x, y, t, floor)
+    if bad:
+        return bad
+    need = wall_cost(rec)
+    if wallet is not None:
+        short = wallet.short(goods=need)
+        if short:
+            return f"You need {short}."
+        wallet.pay(goods=need)
+    t.interior_walls.setdefault(room_key(rec, floor), []).append([int(x), int(y)])
+    return None
+
+
+def take_down_wall(rec, x, y, state=None, wallet=None, floor=0):
+    t = state or get_town()
+    lst = t.interior_walls.get(room_key(rec, floor), [])
+    if [x, y] in lst:
+        lst.remove([x, y])
+        if wallet is not None:
+            wallet.give(wall_cost(rec))
+        return True
+    return False
+
+
+def wall_art(rec):
+    """Two small pictures for a built wall, cut from the room's own wall kit and cached: a run across the room (the
+    back wall's face, a tile wide and a tile and a half tall, under the front wall's top) and a run down it (the side
+    wall's top)."""
+    style = looks(rec)[0]
+    out_h = CACHE / f"pwall_{VERSION}_{style}_h.png"
+    out_v = CACHE / f"pwall_{VERSION}_{style}_v.png"
+    if out_h.exists() and out_v.exists():
+        return out_h, out_v
+    from PIL import Image
+    CACHE.mkdir(parents=True, exist_ok=True)
+    face = Image.open(ROOT / ART_WALLS / f"wall_{style}_back.png").convert("RGBA")
+    # one tile's width out of the middle of the face, with its top edge, a tile and a half tall
+    w = face.width // 2
+    face = face.crop((face.width // 4, 0, face.width // 4 + w, face.height)).resize((PX, int(PX * 1.5)))
+    face.save(out_h)
+    side = Image.open(ROOT / ART_WALLS / f"wall_{style}_side.png").convert("RGBA")
+    tile = Image.new("RGBA", (PX, int(PX * 1.5)), (0, 0, 0, 0))
+    sw = int(PX * 0.7)
+    strip = side.resize((sw, int(PX * 1.5)))
+    tile.alpha_composite(strip, ((PX - sw) // 2, 0))
+    tile.save(out_v)
+    return out_h, out_v
+
+
+def _place_walls(tm, rec, t, floor):
+    ws = walls(rec, t, floor)
+    if not ws:
+        return
+    art_h, art_v = wall_art(rec)
+    for (x, y) in sorted(ws, key=lambda w: (w[1], w[0])):
+        across = (x - 1, y) in ws or (x + 1, y) in ws
+        down = (x, y - 1) in ws or (x, y + 1) in ws
+        key = str(art_v) if (down and not across) else str(art_h)
+        if not across and not down:
+            key = str(art_v)
+        tm.add_landmark(key, x, y - 1, 1, 2, solid=False)
+        tm.landmarks[-1]["interior_wall"] = (x, y)
+        tm.collision_layer[y][x] = "landmark"
 
 
 # ---------------------------------------------------------------------- the town's side
