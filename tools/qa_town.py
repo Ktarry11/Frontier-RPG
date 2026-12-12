@@ -693,6 +693,22 @@ def _settlers():
             h = Image.open(ROOT / it["sprite"]).size[1]
             if h < it["height"] * 34 - 1:
                 bad.append(f"{iid} is drawn taller than its picture ({h}px for {it['height']} tiles)")
+    # seasons (world/town/seasons.py): four in turn, a festival the first evening of each, once
+    from world.town import seasons as Se
+    if [Se.season(d * 24 * Se.LENGTH) for d in range(5)] != ["spring", "summer", "autumn", "winter", "spring"]:
+        bad.append("the seasons don't turn in order")
+    ts = town.reset_town()
+    ts.deed = True
+    ts.found("forest")
+    said = Se.plan(24 * Se.LENGTH + 9, ts)
+    if not said or ts.festival.get("season") != "summer" or Se.plan(24 * Se.LENGTH + 10, ts):
+        bad.append(f"summer's festival wasn't planned once ({ts.festival})")
+    if Se.plan(24 * (Se.LENGTH + 2) + 9, ts):
+        bad.append("a festival was planned mid-season")
+    ts.festival = {"rank": 4, "day": 2 * Se.LENGTH}
+    Se.plan(24 * 2 * Se.LENGTH + 9, ts)
+    if ts.festival.get("rank") != 4:
+        bad.append("a season's festival took a rank-up party's evening")
     # crafting halls (world/town/halls.py): a hall for every profession; the bonus only in your own town
     from world.town import halls as Ha
     import json as _json
