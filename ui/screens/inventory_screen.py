@@ -1156,6 +1156,9 @@ class InventoryScreen(BaseScreen):
         if hovered_item and self.pending_destroy_item is None:
             in_bag = any(hovered_item is it for it in bag.inventory)
             worn_now = list(self._equipped_to_compare(hovered_item)) if in_bag else []
+            # some cards (recipe scrolls, simple bag items) don't report their box; never read a stale or missing one
+            # (Kyle's crash, 11 Dec 2026: "'InventoryScreen' object has no attribute 'last_tooltip_rect'")
+            self.last_tooltip_rect = None
             self._draw_item_tooltip(screen, hovered_item, mouse_pos, show_sell_price=in_bag,
                                     compare_to=worn_now[:1])
             # WHAT IT WOULD REPLACE (Kyle, 23 Nov 2026: "when hovering over gear in backpack, it should also show
@@ -1671,6 +1674,7 @@ class InventoryScreen(BaseScreen):
                 pygame.draw.rect(screen, lines[0][1] if lines else (120, 110, 70), box_rect, 1)
                 for i, (text, color) in enumerate(lines):
                     self.renderer.draw_text(screen, text, (x + 8, y + 8 + i * 20), color=color)
+                self.last_tooltip_rect = box_rect
                 return
             # Recipe scrolls get a richer tooltip showing profession, skill gate, and state.
             if getattr(item, "recipe_id", None):
