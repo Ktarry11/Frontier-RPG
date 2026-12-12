@@ -1,13 +1,13 @@
 """Seasons in your town (claude/unmapped_town_design.md, 3.7: "seasonal festivals on an in-game season cycle (a season
 every N market days)").
 
-A season lasts LENGTH market days, so the year runs spring, summer, autumn, winter over four weeks of the market
-clock, the same weeks the visitors keep. The season tints the town a little (TINT, a multiply colour laid over the
+A season lasts LENGTH market days (Kyle, 12 Dec 2026: "Like 15 to 20 days"), so a full year of spring, summer,
+autumn and winter is 72 market days. The season tints the town a little (TINT, a multiply colour laid over the
 ground and everything on it, with winter's chill added on top), and the first evening of each season is a seasonal
 festival: everyone gathers round the waystone, the same as a rank-up party, and brings a small gift
 (world/town/festival.py). A rank-up party on the same evening wins.
 """
-LENGTH = 7
+LENGTH = 18
 NAMES = ["spring", "summer", "autumn", "winter"]
 #: (multiply, add) per season: gentle, so a biome still looks like itself
 TINT = {"spring": ((236, 252, 232), (0, 0, 0)), "summer": ((255, 248, 228), (0, 0, 0)),
