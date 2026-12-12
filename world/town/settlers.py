@@ -246,6 +246,11 @@ def talk(rid):
     if not pool:
         return None
     s["said"] = int(s.get("said", 0)) + 1
+    if s["said"] % 2 == 0:            # an unhappy settler tells you what's wrong every other visit
+        from world.town.happiness import complaint
+        moan = complaint(rid, t)
+        if moan:
+            return moan
     return pool[(s["said"] - 1) % len(pool)]
 
 

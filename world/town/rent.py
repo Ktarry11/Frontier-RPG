@@ -3,8 +3,8 @@
 Kyle: "taxes or rent give a small gold trickle that grows with the town", capped so it "never beats the open world:
 rent tops out around what one level-60 callboard daily pays" (about 1.1 gold at 60, data/quests/callboard.json).
 
-Once per market day: each settler pays PER_SETTLER copper per hero level, and the town's rank adds PER_RANK per level
-on top, never more than CAP_PER_LEVEL per level (so about 1.14 gold a day at 60, and proportionally less below). It's
+Once per market day: each settler pays PER_SETTLER copper per hero level (less if they're unhappy, see
+world/town/happiness.py), and the town's rank adds PER_RANK per level on top, never more than CAP_PER_LEVEL per level (so about 1.14 gold a day at 60, and proportionally less below). It's
 paid straight into your purse and noted in the town's news, so you hear about it next time you're home.
 """
 from world.town.state import get_town
@@ -20,8 +20,9 @@ def due(level, state=None):
     t = state or get_town()
     if not t.founded or not t.settlers:
         return 0
+    from world.town.happiness import town_share
     level = max(1, int(level or 1))
-    owed = level * (PER_SETTLER * len(t.settlers) + PER_RANK * rank(t))
+    owed = int(round(level * (PER_SETTLER * town_share(t) + PER_RANK * rank(t))))
     return min(owed, level * CAP_PER_LEVEL)
 
 

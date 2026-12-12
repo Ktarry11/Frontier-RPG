@@ -183,6 +183,11 @@ def process(clock, party, mail, rng=None):
                                 sender_kind="recruit"))
         else:
             got, copper = haul(kind, level, rng)
+            from world.town.happiness import share
+            cut = share(rid, t)
+            if cut < 1.0:                     # an unhappy settler brings back less (world/town/happiness.py)
+                got = {m: max(1, int(n * cut)) for m, n in got.items()}
+                copper = int(copper * cut)
             mail.deliver(Letter(_name(rid), f"Back from the {KINDS[kind]['name'].lower()}", body=said,
                                 copper=copper, goods=_parcel(got), kind="parcel", sent_at=clock,
                                 sender_kind="recruit"))
