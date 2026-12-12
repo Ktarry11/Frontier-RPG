@@ -207,7 +207,7 @@ def people(at=None):
     if not t.founded:
         return []
     when = _now(at)
-    key = (round(when, 1), id(t), t._next_uid, len(t.placed), len(t.folk), len(t.settlers), str(t.folk_caller and t.folk_caller["day"]),
+    key = (round(when, 1), id(t), t._next_uid, len(t.placed), len(t.folk), len(t.settlers), t.waystone_at(), str(t.folk_caller and t.folk_caller["day"]),
            tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
            tuple((r["uid"], r["x"], r["y"]) for r in t.placed))
     if _CACHE["key"] != key:
@@ -291,7 +291,10 @@ def _people(t, when):
     hour = when % 24.0
     day = int(when // 24)
     taken = _taken(t, when)
-    out = []
+    from world.town import home_npcs              # your waystone and Mabry, wherever the stone stands now
+    out = home_npcs(t)
+    for r in out:
+        taken.add((r["x"], r["y"]))
     work = jobs(t)
     for f in t.folk:
         tr = trades().get(f["trade"], {})

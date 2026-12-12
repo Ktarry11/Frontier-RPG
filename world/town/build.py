@@ -17,10 +17,11 @@ from world.town.town_map import base_tiles, to_map, to_world
 UNDO_DEPTH = 100
 
 
-def _reserved():
-    """Tiles that must stay clear: the waystone home and the ground round where you arrive."""
-    hx, hy = to_map(*WAYSTONE_AT)
-    return {(hx + dx, hy + dy) for dx in (-1, 0, 1) for dy in (-1, 0, 1, 2, 3)}
+def _reserved(state=None):
+    """Tiles that must stay clear: the ground in front of your waystone, where you arrive and where you use it."""
+    from world.town.state import get_town
+    hx, hy = to_map(*(state or get_town()).waystone_at())
+    return {(hx + dx, hy + dy) for dx in (-1, 0, 1) for dy in (1, 2, 3)}
 
 
 def occupied(state, ignore=()):
@@ -50,7 +51,18 @@ def why_not(state, rec, ignore=()):
         ax, ay, w, h = box(rec)
         tiles = [(ax + w // 2, ay + h - 1)]
     taken = occupied(state, ignore) if base_tiles(rec) else {}
-    reserved = _reserved()
+    reserved = _reserved(state)
+    if rec.get("item") == "waystone":
+        reserved = set()                 # the waystone may stand anywhere the ground in front of it is clear
+        busy = occupied(state, ignore)
+        hx, hy = to_map(rec["x"], rec["y"])
+        for dx in (-1, 0, 1):
+            for dy in (1, 2, 3):
+                wx, wy = to_world(hx + dx, hy + dy)
+                if not state.is_open(wx, wy):
+                    return "keep the ground in front of the waystone on your land"
+                if (hx + dx, hy + dy) in busy:
+                    return "keep the ground in front of the waystone clear"
     # settlers' doorsteps stay clear, and a lived-in home moved somewhere keeps its own doorstep open
     from world.town import settlers as S
     steps = {to_map(*d) for d in S.doors(state, ignore=(rec.get("uid"),))} if base_tiles(rec) else set()
@@ -192,6 +204,9 @@ class Builder:
     def remove(self, uid):
         rec = self.find(uid)
         if rec is None:
+            return False
+        if (item(rec["item"]) or {}).get("fixed"):
+            self.last_note = "your waystone stays, though you can move it"
             return False
         from world.town.settlers import lived_in
         if lived_in(uid, self.state):

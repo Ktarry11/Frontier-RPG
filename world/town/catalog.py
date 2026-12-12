@@ -31,6 +31,10 @@ BUILDINGS = {
                    "style": "timber", "mirror": False},
     "unmapped_gate": {"name": "The Unmapped Gate", "sprite": B + "tb_unmapped_gate.png", "height": 6, "solid": 0.35,
                       "style": None, "unique": True},
+    # YOUR WAYSTONE (Kyle, 12 Dec 2026: "the stone, gate, starting house...everything is movable"): set down when the
+    # town is founded, moved like anything else, never removed or built twice. You use it from its doorstep.
+    "waystone": {"name": "Your Waystone", "sprite": B + "tb_waystone.png", "height": 3.2, "solid": 0.3,
+                 "style": None, "unique": True, "mirror": False, "fixed": True},
     "cleared_marker": {"name": "Survey Stake", "sprite": B + "tb_cleared_marker.png", "height": 3, "solid": 0.2,
                        "style": None},
 }
@@ -208,7 +212,7 @@ def in_tab(tab, style=None, search=""):
     s = (search or "").lower().strip()
     return [it for it in items().values()
             if it["tab"] == tab and (style is None or it.get("style") == style) and (not s or s in it["name"].lower())
-            and earned(it)]
+            and earned(it) and not it.get("fixed")]
 
 
 def what_it_does(item_id):

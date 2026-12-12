@@ -63,6 +63,7 @@ BUILD = {
     "town_board": {"gold": 10, "goods": {"town_timber": 20, "town_cloth": 5}, "days": 1},
     "cleared_marker": {"gold": 0, "goods": {"town_timber": 5}, "days": 0.5},
     "unmapped_gate": {"gold": 0, "goods": {}, "days": 0},
+    "waystone": {"gold": 0, "goods": {}, "days": 0},
     # working and public buildings (world/town/production.py), in every style the catalogue offers
     "inn": {"gold": 60, "goods": {"town_timber": 100, "town_stone": 50, "town_cloth": 30, "town_iron": 10}, "days": 4},
     "farm": {"gold": 20, "goods": {"town_timber": 40, "town_stone": 10, "town_iron": 4}, "days": 2},
