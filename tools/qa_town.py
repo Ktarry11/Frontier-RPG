@@ -1266,8 +1266,31 @@ def _events():
         if sum(1 for e in Ev.data().values() if e["season"] == season and e.get("big")) != 1:
             bad.append(f"{season} should open with exactly one big festival")
     farming = re.compile(r"\b(farm\w*|plough\w*|plow\w*|sow\w*|seeds?|crops?|planting)\b", re.I)
+    # every year's text (Kyle: different words each year, round again after year 5)
+    seen = {}
     for eid, e in Ev.data().items():
-        text = " ".join([e.get("welcome", ""), e.get("gift", "")] + list(e.get("lines") or []) + list(e.get("game_lines") or []))
+        years = list(e.get("years") or [])
+        if years and len(years) != Ev.CYCLE - 1:
+            bad.append(f"{eid} has {len(years) + 1} years of text, not {Ev.CYCLE}")
+        for n, y in enumerate([e] + years, 1):
+            if not y.get("welcome") or len(y.get("lines") or []) < 4:
+                bad.append(f"{eid}'s year {n} needs a welcome and at least four lines")
+            if e.get("game") and len(y.get("game_lines") or []) < 2:
+                bad.append(f"{eid}'s year {n} needs lines about its {e['game']}")
+            if e.get("parcel") and not y.get("gift"):
+                bad.append(f"{eid}'s year {n} has no note for its parcel")
+            for ln in [y.get("welcome", ""), y.get("gift", "")] + list(y.get("lines") or []) + list(y.get("game_lines") or []):
+                if ln and ln in seen and seen[ln] != (eid, n):
+                    bad.append(f"the same words come back in {eid} year {n} and {seen[ln][0]} year {seen[ln][1]}: {ln[:50]}")
+                seen.setdefault(ln, (eid, n))
+    if Ev.text("carnaval", 0)["welcome"] == Ev.text("carnaval", 120)["welcome"]:
+        bad.append("Carnaval's second year says the same as its first")
+    if Ev.text("carnaval", 0) != Ev.text("carnaval", 600):
+        bad.append("year 6 doesn't start again from year 1's text")
+    for eid, e in Ev.data().items():
+        ys = [e] + list(e.get("years") or [])
+        text = " ".join(x for y in ys for x in [y.get("welcome", ""), y.get("gift", "")] + list(y.get("lines") or [])
+                        + list(y.get("game_lines") or []))
         short = [x for x in re.split(r"(?<=[.!?])\s+", text) if x and len(x.split()) <= 2]
         hits = [x for x in ARCHIVE_WORDS if re.search(r"\b" + x, text.lower())]
         if short or hits or "\u2014" in text or "\u2013" in text or " - " in text:
@@ -1383,7 +1406,7 @@ def _events():
             get_banter_manager().say = real_say
         if not groups:
             bad.append("nobody gathered at the waystone at Carnaval for the chatter test")
-        elif not said or any(s.strip('"') not in Ev.lines("carnaval") for s in said):
+        elif not said or any(s.strip('"') not in Ev.lines("carnaval", 140) for s in said):
             bad.append(f"settlers at Carnaval didn't say its lines: {said[:2]}")
         elif len(said) != len(set(said)):
             bad.append("a Carnaval line was said twice in one day")
