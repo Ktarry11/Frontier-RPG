@@ -1,5 +1,5 @@
 {
-  "_about": "The town's calendar (world/town/events.py; Kyle, 12 Dec 2026: seasons of 30 market days, with a few events in each). Every season opens with its big festival on day 1 and has two smaller events on days 11 and 21. 'day' counts from 0 within the season. 'place' is where settlers gather that evening: 'square' (round the waystone, from 17:00) or 'inn' (their usual evening there). 'lines' are said by settlers at the gathering; 'game_lines' only once that event's mini-game exists. 'parcel' is what the town sends you by mail: 'gathered' kinds and (lo, hi) per settler, 'goods' true for a few town goods each (or a list of the goods to give), and 'dish' the best of these foods your level can eat, 'dish_n' of them. 'decor' goes up round the waystone for the day. 'merchant' brings the travelling merchant for the day. 'years' holds the event's words for years 2 to 5 (welcome, lines, game_lines and gift); year 6 starts again from year 1.",
+  "_about": "The town's calendar (world/town/events.py; Kyle, 12 Dec 2026: seasons of 30 market days, with a few events in each). Every season opens with its big festival on day 1 and has two smaller events on days 11 and 21. 'day' counts from 0 within the season. 'place' is where settlers gather that evening: 'square' (round the waystone, from 17:00) or 'inn' (their usual evening there). 'lines' are said by settlers at the gathering; 'game_lines' only once that event's mini-game exists. 'parcel' is what the town sends you by mail: 'gathered' kinds and (lo, hi) per settler, 'goods' true for a few town goods each (or a list of the goods to give), and 'dish' the best of these foods your level can eat, 'dish_n' of them. 'decor' goes up round the waystone for the day. 'merchant' brings the travelling merchant for the day. 'years' holds the event's words for years 2 to 7 (welcome, lines, game_lines and gift); year 8 starts again from year 1.",
   "events": {
     "blossom_fair": {
       "season": "spring",
@@ -114,6 +114,40 @@
             "The footrace has a trophy now. It's a boot somebody lost on the course three years ago, painted gold, and everybody wants it."
           ],
           "gift": "This year's fair parcel has a bit of everything in it, from everybody, with honeyed fruit on top. Eat that first, because it doesn't keep."
+        },
+        {
+          "welcome": "It's the Blossom Fair, and the town's been waiting for it since the first thaw. The waystone's in flowers, the barrels are out, and the old tree where the blossom couple married is the busiest spot in the square.",
+          "lines": [
+            "The blossom couple are celebrating their first anniversary under the same tree. Everybody's left them alone for about four minutes, which is a town record.",
+            "Mabry's taken the judging stand back. He says his replacement lacked vision, and his replacement says Mabry never left.",
+            "Somebody carried a pressed daisy from home all the way here, and now there are real daisies by the inn. Nobody knows how they got there, and three people cried.",
+            "I've been coming to this fair since it was ten people and a barrel. Now it's the whole town and twelve barrels, and I'm just as drunk.",
+            "The pink well water's back again this year. The healers have stopped warning people, because it's never hurt anybody and it's very pretty.",
+            "Back home I'd have taken a photo of the blossom and never looked at it again. Here I just sit under it, which turns out to be better."
+          ],
+          "game_lines": [
+            "The golden boot trophy's gone missing. There's a reward out for it, and everybody's looking at last year's loser.",
+            "The footrace has a new route this year that goes through the inn, in one door and out the other. The innkeeper agreed to it, and she's already regretting it.",
+            "I've been training for the footrace all winter, properly this time. I've still never beaten the man who runs barefoot."
+          ],
+          "gift": "Everybody chipped in for your Blossom Fair parcel, the way we always do, with honeyed fruit from the fair. There's a daisy pressed inside, from the ones by the inn."
+        },
+        {
+          "welcome": "The Blossom Fair's here again. The whole town's out under the trees, the flowers are everywhere, and somebody's already standing on a barrel making a speech nobody asked for.",
+          "lines": [
+            "The blossom couple are expecting, and they've told the whole fair from the top of the judging stand. Mabry's been weeping into his sash.",
+            "Mabry's announced that this is his last year judging the crowns, for real this time. Nobody believes him, and he's ordered a new sash anyway.",
+            "The onion crown is still hanging in the inn after all these years. It's gone hard and brown, and it's officially a relic now.",
+            "Somebody's counted every spring we've had here and carved the number on the waystone. It looks bigger than it feels, and smaller than it should.",
+            "The daisies from home have spread all along the road. In a few years the whole town will be daisies, and I'm all for it.",
+            "Back home I never knew my neighbours' names. Here I know their names, their drinks and what they're like at three in the morning."
+          ],
+          "game_lines": [
+            "The golden boot turned up again, inside the inn's chimney. Nobody's confessed, and the innkeeper wants a word with whoever it was.",
+            "The barefoot man finally lost the footrace this year, to a gnome on stilts. There's been an appeal, and the appeal's been lost.",
+            "The footrace has twenty rules now, and a referee, and the referee's already been bribed by four people."
+          ],
+          "gift": "Here's your Blossom Fair share, with something from everybody and the honeyed fruit. Somebody's wrapped it in a page from the footrace rules, and it's rule fourteen, the one nobody understands."
         }
       ]
     },
@@ -196,6 +230,30 @@
             "Every place in town is pouring tonight, even the ones that don't usually pour. Even the smithy's got a barrel."
           ],
           "gift": "Somebody left you a hangover breakfast with a green ribbon round it. We can't tell you who, but they were singing when they left it, badly."
+        },
+        {
+          "welcome": "It's the Paddy's Day Crawl. The Irish have their green on, the map of every place that pours is pinned to the inn door, and the first round's being poured as we speak.",
+          "lines": [
+            "The locals who went hunting for leprechauns last year came back with a gnome. He's furious, he's not a leprechaun, and he's drinking for free all night.",
+            "Somebody's printed little cards with the crawl's route on them. By the third stop, everybody's lost theirs, and by the fifth they've lost each other.",
+            "I promised my other half I'd be sensible tonight. I'm saying that out loud now so I can remember what it sounded like later.",
+            "The Irish have written a new song about the town. It's got forty verses, and every one of them is about somebody here who made a mistake.",
+            "There's a pint of green at every stop and a bucket by every door. The planning committee thought of everything this year.",
+            "Back home the Irish pubs had fake Irish decor. Here the decor's fake too, but the Irish are real, and they're very loud."
+          ],
+          "gift": "There's a hangover breakfast on your step from somebody who knows exactly how you feel. The gnome signed the note too, and he's still angry."
+        },
+        {
+          "welcome": "The Paddy's Day Crawl is on again. The route's longer than last year, the green's stronger than last year, and the healers have set up a tent at the halfway mark.",
+          "lines": [
+            "The gnome from last year has joined the crawl properly this time. He's wearing green, he's leading the singing and he's not angry any more.",
+            "Somebody's started a tradition of kissing the waystone for luck at the last stop. The waystone's had a very busy night.",
+            "The forty verse song's grown to fifty this year. There's a new verse about me, and I'm not happy with the rhyme.",
+            "This is the night the Irish in town tell stories about home. Some of them are true, most of them aren't, and I love all of them.",
+            "I made it to the end of the crawl for the first time ever. I don't remember the middle, but I've got a badge that says I finished.",
+            "Somebody's asked whether Patrick ever came to this world. The Irish all said yes, at once, and none of them could say when."
+          ],
+          "gift": "A hangover breakfast's waiting on your step with a note in three different handwritings. One of them is very small, so the gnome's been at it again."
         }
       ]
     },
@@ -262,6 +320,28 @@
             "Back home the parade went past and you watched it. Here the parade is everybody, so you can't watch, you have to join in.",
             "A local asked me what we're celebrating. I said being alive, and she said that's a good one and started dancing.",
             "Mabry's danced every dance since dusk. He's going to be in bed for a week, and he says it's worth it."
+          ]
+        },
+        {
+          "welcome": "Carnaval's in the square again. The drums are going, the feathers are out, and the whole town's been rehearsing a dance that nobody's going to do properly.",
+          "lines": [
+            "Mabry's pot crown went missing a week before Carnaval. He's made a new one out of a colander, and he says it's better ventilated.",
+            "The Brazilians have taught the locals the actual steps this year. It's still chaos, but it's chaos in rhythm, and that feels like progress.",
+            "There's a float built like the inn this year, with people dancing on the roof. The real inn's watching, and it looks jealous.",
+            "I've been dancing since sundown, and my legs have stopped asking me questions. They just go now.",
+            "Somebody's made a giant puppet of the waystone, and it's dancing. It's the strangest thing I've seen here, and I've seen a lot.",
+            "Back home I'd have been too self conscious to dance in public. Here nobody's watching, because everybody's dancing."
+          ]
+        },
+        {
+          "welcome": "It's Carnaval, and the drummers have been at it since noon. The costumes are wilder than ever, and the waystone square is about to become the loudest place in the zone.",
+          "lines": [
+            "Mabry's handed his colander crown to the youngest drummer in the line. He made a speech about it, and it was very moving, and nobody could hear it over the drums.",
+            "The old pot crown was found in the river, and it's been put on the waystone where it belongs. Everybody's bowing to it as they pass.",
+            "The locals have their own drum line now, separate from ours. They're competing, it's getting very loud, and nobody's going to sleep.",
+            "Somebody came as Carnaval itself this year. It's a costume made of everyone else's dropped feathers, and it's magnificent.",
+            "I've got glitter in my ears again. It's been one year since the last lot came out, and I was almost glitter free.",
+            "Back home Carnaval ended when the money ran out. Here it ends when the drummers fall over, and they're not falling yet."
           ]
         }
       ]
@@ -380,6 +460,40 @@
             "The dwarf who beat the apple woman has had his name painted on the inn wall instead of chalked. She's already practising for next year, and she's terrifying."
           ],
           "gift": "Here's your share of the Midsummer haul, with something from everybody and a slab of the roast. We kept it away from the green part of the fire."
+        },
+        {
+          "welcome": "The Midsummer Bonfire's lit again by the waystone, and the Midsummer tree beside it is taller than the fire this year. The barrels are rolled out, and nobody's going home before sunrise.",
+          "lines": [
+            "The one eyebrow man jumped the fire again this year and kept both eyebrows. He's been showing everybody, and they're very good eyebrows.",
+            "The Midsummer tree's grown so tall that the lantern in it lights up half the square. Somebody's put a bench under it, and it's never empty.",
+            "I threw last year's regrets on the fire, and it burned for a long time. It was a long year.",
+            "The locals have started bringing their own wood for the fire, each from their own trees. It burns in different colours, and it smells like the whole zone.",
+            "Somebody's playing the same fiddle tune that was played at the first bonfire. Half the town knows the words now, and the other half is humming.",
+            "Back home I spent midsummer working late in an office with no windows. I'd forgotten that the sun could feel like this."
+          ],
+          "game_lines": [
+            "The apple woman and the dwarf have a rivalry now, and it's the best part of the night. They've shot ten rounds each, and they're dead level.",
+            "The arrow from the inn sign has finally fallen out. Somebody's framed it, and it's hanging over the bar.",
+            "Somebody's added a target on a raft in the pond this year. Most arrows go in the water, and the fish are very nervous."
+          ],
+          "gift": "Everybody put in for your Midsummer parcel, with roast off the fire and a share of everything else. There's a leaf from the Midsummer tree tucked in too."
+        },
+        {
+          "welcome": "It's Midsummer again. The bonfire's going up by the waystone, the Midsummer tree's in full leaf beside it, and the whole town's settling in for the shortest night of the year.",
+          "lines": [
+            "The apple woman and the dwarf got married this spring. They're shooting as a team tonight, and everybody else has decided to just watch.",
+            "The Midsummer tree's big enough to climb now. Somebody's up in it already, and he says he's not coming down until autumn.",
+            "Mabry's told the story of the first bonfire again, and this year there were two dragons. The story's better every time, and further from the truth.",
+            "I came to this town with a bag and no idea what I was doing. I'm sitting by the fire with people I love, and I still don't know what I'm doing.",
+            "The one eyebrow man has retired from jumping the fire. He's handed the title to a young woman who's already lost a sleeve.",
+            "Back home the sun set at ten and everybody went to bed. Here the sun sets late and nobody goes to bed, and I'm a lot happier."
+          ],
+          "game_lines": [
+            "The apple woman and the dwarf have chalked their names on the leaderboard together. They've drawn one crown between them.",
+            "Somebody hit the raft target three times in a row and sank it. They're getting a ribbon and a bill for the raft.",
+            "The archery's got a juniors' round this year, for anybody who's never won anything. It's the most competitive round of the night."
+          ],
+          "gift": "Your Midsummer parcel's here, with something from everybody and roast straight off the bonfire. It's wrapped in a ribbon from the Midsummer tree."
         }
       ]
     },
@@ -460,6 +574,30 @@
             "The derby's the only day of the year the river's louder than the inn. The fish must be furious."
           ],
           "gift": "There's a share of the derby's catch in here for you, cleaned and ready to cook. Somebody wrapped it in a page of their fishing diary, so don't read the back."
+        },
+        {
+          "welcome": "It's the Fishing Derby again, and the bank's lined with chairs from first light. Everybody's got a rod, a flask and a plan to catch the giant catfish this year.",
+          "lines": [
+            "Somebody hooked the giant catfish this morning. It dragged him along the bank and halfway into the water before the line snapped.",
+            "The man who got dragged in is showing everybody his scraped knees like medals. The catfish is still out there, and now it's angry.",
+            "The derby's got a junior category this year, for anybody who's never caught a fish. Somebody's entered at fifty five years old, and he's taking it very seriously.",
+            "I've got a new rod this year, carved by somebody in town. It's beautiful, it's very expensive, and I've caught exactly what I caught with the old one.",
+            "Somebody's selling bait out of a bucket. I've bought some, and I'm fairly sure it's just mud with a worm in it.",
+            "Back home I'd go fishing to be alone. Here I go fishing with the whole town, and I'm never lonely, and I never catch anything."
+          ],
+          "gift": "There's a share of the derby's catch on your step, cleaned and ready. There's also a strand of catfish whisker in there, which somebody swears is from the big one."
+        },
+        {
+          "welcome": "The Fishing Derby's on. The whole town's on the water before sunrise, the flasks are full, and everybody's waiting to see if this is the year somebody finally lands the giant catfish.",
+          "lines": [
+            "Somebody landed the giant catfish this afternoon. It took six people, two ropes and a lot of shouting, and it's as big as a canoe.",
+            "They weighed the catfish at the waystone, and then they let it go. Nobody had the heart to keep it, and everybody cheered as it swam away.",
+            "The man who got dragged in last year was one of the six who brought it in. He's crying, and it's happy crying, and his knees are fine.",
+            "Somebody's painting a picture of the catfish for the inn wall. It's getting bigger every time they tell the story.",
+            "I caught a little fish this morning, my first ever at the derby. I'm entering it, and I don't care that it fits in a spoon.",
+            "Back home a fishing story was something your uncle told at Christmas. Here we've all got the same story, and we're going to tell it for years."
+          ],
+          "gift": "We saved you some of the derby's catch, cleaned and wrapped. The big one isn't in there, because we let it go, but there's a sketch of it on the wrapping."
         }
       ]
     },
@@ -521,6 +659,28 @@
             "My big song from home went down so badly that the dog left the room. The dog's back now, so I'm going again.",
             "Somebody asked what karaoke means. Nobody knew, so we told them it means people who can't sing, and they believed us.",
             "Mabry's been practising one song all year, and when he finally sang it, the whole inn joined in for the last chorus."
+          ]
+        },
+        {
+          "welcome": "It's Karaoke Night at the inn. The songs from home are getting old, the voices are getting worse, and the whole town's turned up to sing anyway.",
+          "lines": [
+            "Mabry's boy band finally happened. There are five of them, none of them can sing, and the crowd's going absolutely wild.",
+            "Somebody sang a song in a language none of us knew. It turned out to be a local song, and the locals sang it back to them, and it was beautiful.",
+            "I've had enough drinks to sing the song I've been saving since I got here. I'll do it in an hour, or two, or next year.",
+            "The water elemental from the bar sang a song tonight. It was very wet and very sad, and there wasn't a dry eye or a dry floor.",
+            "There's a woman who sings the same song every year, and every year it's worse. Everybody waits for it, and everybody sings along.",
+            "Back home karaoke was in a room with strangers and a screen. Here it's in a room full of friends with no screen, and nobody needs one."
+          ]
+        },
+        {
+          "welcome": "Karaoke Night is back at the inn. The boy band's announced a reunion tour, the queue to sing goes out the door, and the barman's hidden all the breakable things.",
+          "lines": [
+            "Mabry's boy band is doing their reunion show, which is a strange thing to call it after one year. They've got matching outfits this time, and they're all slightly too small.",
+            "The song I've been saving since I got here finally got sung. I sang it badly, and the whole inn sang it with me, and I'm not over it yet.",
+            "Somebody brought a drum from Carnaval, and now every song has a samba beat. It's improved most of them.",
+            "The locals have started requesting our songs by name now. They get the names wrong, and they get the tunes right.",
+            "There's a duet competition this year, and the winning pair didn't even know each other before tonight. They're engaged now, which is moving fast.",
+            "Back home I sang in the car where nobody could hear me. Now the whole town's heard me, and they keep asking for more, which I don't understand."
           ]
         }
       ]
@@ -640,6 +800,40 @@
             "Somebody's challenged the married champions to a cook off, and they've accepted together, holding hands. It's sweet, and it's also deeply menacing."
           ],
           "gift": "Everybody pitched in for your share of the Harvest Feast, the way we do. There's a hot dish from the long table in there, and some leftovers we hid from the cook."
+        },
+        {
+          "welcome": "It's the Harvest Feast, and the long tables are out round the waystone, both of them, end to end. Everybody's brought their best dish, and the married champions have brought two.",
+          "lines": [
+            "The married cooks lost the challenge last year, to a goblin who cooks with explosives. They've taken him on as an apprentice, and the kitchen's now fireproof.",
+            "The second table's got names carved on it now too, starting from the end of the first. Somebody's carved a little bridge between them.",
+            "The empty seat for the ones who didn't make it has a whole row now. People bring their best dish to that row first, before they eat anything.",
+            "Somebody's made a pie from every fruit that grows in the zone. It's purple, it's enormous and it tastes like the whole year.",
+            "I've been put in charge of the gravy this year. It's a great honour, and I've already burnt the first two batches.",
+            "Back home I used to dread this holiday for weeks. Here I've been looking forward to it since spring."
+          ],
+          "game_lines": [
+            "The goblin apprentice has entered the cooking contest on his own. His dish has already exploded once, and the judges are wearing helmets.",
+            "There's a rule now that the judges have to eat everything. One of them has asked for his will to be read before the final round.",
+            "The married cooks are judging this year instead of competing. They've already disagreed on everything, and they're loving it."
+          ],
+          "gift": "Everybody brought something to the Harvest Feast for you, with a hot dish off the long tables. The goblin made one of them, and it's only a little bit singed."
+        },
+        {
+          "welcome": "The Harvest Feast is on by the waystone. The tables reach from the inn to the well, everybody's here, and the cooks have been up since before the sun making sure there's too much of everything.",
+          "lines": [
+            "The goblin apprentice won the cooking contest last year, and he's been unbearable ever since. He's got his own apron now, and it's fireproof.",
+            "The names on the tables run all the way to the well now. Somebody read every single one out loud tonight, and it took nearly an hour, and nobody left.",
+            "The married cooks have written down all their recipes in a book for the town. They've left the last pages blank for whoever comes next.",
+            "Mabry's speech was short this year, for the first time ever. He just said thank you, and sat down, and everybody stood up.",
+            "I've eaten so much I've had to lie down on the bench. Somebody's covered me with a blanket, and somebody else has put a plate on my chest.",
+            "Back home the holidays were about where you came from. Here they're about who's sitting next to you, and I'll take that every time."
+          ],
+          "game_lines": [
+            "The goblin's defending his title against his old teachers this year. The judges have asked everybody to stand well back.",
+            "Somebody entered a dish that's just bread and butter, done perfectly. The judges have gone very quiet, and one of them is crying.",
+            "The cooking contest's got so many entries this year that it runs from dusk to midnight. Nobody's complaining, because they all get to eat the entries."
+          ],
+          "gift": "Here's your share of the Harvest Feast, with something from everybody and a hot dish from the long tables. There's a recipe card in there from the married cooks' book."
         }
       ]
     },
@@ -725,6 +919,30 @@
             "I've been toasted by a goblin, a dwarf and a man I owe money to. I've toasted them all back, and I still owe him money."
           ],
           "gift": "You've got food from the Brewfest benches waiting for you, packed with plenty of bread. Whoever packed it was singing, so the bread's a bit squashed."
+        },
+        {
+          "welcome": "It's Brewfest, and the Germans have finally stopped arguing about the name, mostly. The barrels are tapped, the trader's back for the crowd, and the dwarves have brought the unnamed barrel out again.",
+          "lines": [
+            "The dwarves have finally named their barrel after three years. They've called it the Quiet, because that's what happens to everybody who drinks it.",
+            "Somebody's brewed a beer in town that the Germans actually like. They've only said it once, and very quietly, but we all heard it.",
+            "There's a stein race with a full stein balanced on your head. Nobody's finished it dry, and the ground round the course is very muddy.",
+            "Back home I'd pay a fortune for a festival beer. Here the brewer knows my name and won't take my money, which is dangerous.",
+            "The oompah band's grown to six now, with two horns and a goblin on a drum made from a cooking pot.",
+            "Mabry's been put in charge of the pretzels this year. He's eaten about half of them, and he says it's quality control."
+          ],
+          "gift": "There's food from the Brewfest benches waiting on your step, packed with extra bread. Somebody's added a note that says never drink the Quiet, and it's underlined three times."
+        },
+        {
+          "welcome": "Brewfest is back round the waystone. The trader's set up for the crowd, the town's best brews are lined up on the benches, and the Germans have dug out their leather shorts one more time.",
+          "lines": [
+            "The town's own brew won the tasting this year, beating the dwarves for the first time. The dwarves have demanded a recount, and there's nothing to recount.",
+            "Somebody's taught the locals to raise their steins and shout the same word all at once. They don't know what it means, and they shout it beautifully.",
+            "The Quiet's been banned from the benches after last year. The dwarves are drinking it anyway, in a corner, very quietly.",
+            "There's a man here who's been to every Brewfest since the first. He's got a stein for every year, and he's lined them all up on the table.",
+            "I've drunk enough that the oompah band sounds good. That's how I know it's time to slow down, and I won't.",
+            "Back home this festival meant being squashed into a tent with strangers. Here I'm squashed onto a bench with friends, which is a big improvement."
+          ],
+          "gift": "Somebody's packed you food from the Brewfest benches with plenty of bread to soak it up. There's also a tiny stein in there with this year's date scratched on it."
         }
       ]
     },
@@ -790,6 +1008,28 @@
             "Somebody's dressed as the innkeeper, and he's pouring drinks. The real innkeeper's furious, and also a bit impressed.",
             "There's a story going round about a figure in a white mask nobody's seen before. Everybody's pretending it's funny.",
             "Mabry's come as a dragon this year. He made the costume himself, it took months, and he can't fit through the inn door."
+          ]
+        },
+        {
+          "welcome": "It's the Night of Masks. The lanterns round the waystone are carved, everybody's disguised, and people keep glancing over their shoulders for the figure in the white mask.",
+          "lines": [
+            "The figure in the white mask was seen again tonight, standing by the well. Somebody went over to say hello, and there was nobody there, just a puddle of candlewax.",
+            "Mabry's come as the figure in the white mask, to make people feel better. It's made everybody feel much worse.",
+            "Somebody's come dressed as last year's dragon costume, which was Mabry. Mabry's furious, and also very flattered.",
+            "The masked confessions have become a whole tradition. There's a list of everything confessed on the inn wall, with no names, and it's very long.",
+            "I came as a sheep this year, as a tribute to Conjurers' Night. Mabry's thanked me personally, and he's very emotional about it.",
+            "Back home I always wanted a costume party where everybody went all in. I had to change worlds to find one."
+          ]
+        },
+        {
+          "welcome": "The Night of Masks is here. The town's hidden behind its masks again, the lanterns are grinning by the waystone, and the figure in the white mask has been seen three times since dusk.",
+          "lines": [
+            "At midnight the figure in the white mask walked into the middle of the square and took a bow. Then the lanterns all blew out at once, and when they came back on, it was gone.",
+            "Somebody found the white mask on the waystone the next morning, cleaned and folded. It's in the inn now, and nobody will touch it.",
+            "The masked confessions list has its first confession about the white mask. It says it was me, and nobody believes it, and that's the point.",
+            "Somebody's come as the whole town, with a little mask of every settler sewn onto their coat. It's incredible, and they can't sit down.",
+            "Mabry's come as nothing this year. He's wearing his normal clothes, and he says he's in disguise as a man who isn't hiding anything.",
+            "Back home this night was for scary stories. Here we've made our own, and nobody's sure any more which bits we made up."
           ]
         }
       ]
@@ -909,6 +1149,40 @@
             "There's a rumour the lantern hider's been somebody in town all along. Everybody suspects everybody, and it's making the night much more fun."
           ],
           "gift": "Your Lantern Night parcel's here, with a share from everybody and a hot dish wrapped in a scarf. Keep the scarf, because whoever packed it says they've got plenty."
+        },
+        {
+          "welcome": "Lantern Night's here, and the town's lit up from end to end. The big lantern's on the waystone, the cider's mulled, and everybody's out in the snow hoping to finally catch the lantern hider.",
+          "lines": [
+            "There's a lantern for everybody who's ever lived in this town and left. It takes a whole row of the square now, and it's the brightest row.",
+            "The river lanterns go further every year. Somebody followed them once, and they came back very quiet and wouldn't say what they found.",
+            "Mabry's lantern town has grown to every building in the square. He's put them on the roof of the inn, and from the hill it looks like a second town.",
+            "The cider's been brewed specially for tonight, from a recipe written on the back of a lantern. Nobody knows who wrote it, and it's very good.",
+            "Somebody brought a sledge, and now everybody's sledging down the hill into the snowbanks. The healers are setting up at the bottom.",
+            "Back home I'd have spent this night in a queue at a shop. I'm spending it on a sledge, and it's much better."
+          ],
+          "game_lines": [
+            "Somebody's finally caught the lantern hider in a trap, by the well. It was Mabry, and he's been caught in the traps twice before, and now everybody knows why.",
+            "Mabry's admitted he's been hiding the lanterns every year since the first. He says he wanted everybody to have something to look for, and half the town's crying.",
+            "The lantern hunt's still on this year, because Mabry says getting caught doesn't mean he's stopping. He's just hidden them all again, and he's grinning."
+          ],
+          "gift": "Everybody pitched in for your Lantern Night parcel, with a hot dish to keep the cold out. There's a little lantern in there too, and Mabry's signed it."
+        },
+        {
+          "welcome": "It's Lantern Night. The snow's settled, the big lantern's glowing on the waystone, and this year the whole town's helping Mabry hide the lanterns before the night begins.",
+          "lines": [
+            "The whole town helped hide the lanterns this year, which means nobody knows where any of them are. It's chaos, and Mabry says it's perfect.",
+            "Somebody's lit a lantern for the town itself, next to the big one, for all the years we've had. It's bigger than the first one, and it's still growing.",
+            "The row of lanterns for those who left has a gap in it. We keep it there for anybody who comes back, and some of them have.",
+            "I lit a lantern for the person I was when I got here. She'd be surprised, and I think she'd be pleased.",
+            "The choir that couldn't sing has learned how, a bit. They sang the snow song from last year, and the whole square went quiet.",
+            "Back home winter meant waiting for spring. Here winter means this, and I'm in no hurry at all."
+          ],
+          "game_lines": [
+            "The lantern hunt's turned into the whole town hunting for the lanterns the whole town hid. Everybody's found their own, and nobody's found anybody else's.",
+            "Mabry's started training an apprentice lantern hider. Nobody knows who it is, and Mabry's very proud of that.",
+            "Somebody found a lantern inside the old white mask in the inn. Nobody put it there, according to everybody, and I'm choosing to believe them."
+          ],
+          "gift": "Here's your Lantern Night share, with something from everybody and a hot dish wrapped against the snow. There's a lantern in there with your name on it."
         }
       ]
     },
@@ -975,6 +1249,28 @@
             "I was pulled up on stage and sawn in half. I've been put back together, mostly in the right order, and I'm walking slightly differently.",
             "The locals have started calling this the Night of Real Tricks. They think the card trick man's the real magic, and the mages are just showing off.",
             "Mabry's been a sheep at every Conjurers' Night since the first one. The mage has started giving him a little bell to wear, and he loves the bell."
+          ]
+        },
+        {
+          "welcome": "It's Conjurers' Night again. The stage by the waystone is bigger this year, the casters have been rehearsing for months, and the card trick man is headlining for the first time.",
+          "lines": [
+            "The card trick man's headlining the show this year, with no magic at all. The mages are his opening act, and they're fine with it, mostly.",
+            "The water elemental that runs the bar has done its own show this year. It made the fountain dance, and then it went back to work.",
+            "Somebody summoned a whole flock of birds made of light. They flew over the town and spelled out a name, and the name was the barman's, and he went red.",
+            "A priest did a resurrection on a fish that died during the derby. The fish is fine, and very confused, and it's living in the well now.",
+            "I've stopped volunteering after what happened in the past few years. I'm sitting at the back with a cider, and I'm loving it.",
+            "Mabry's sheep bell has become a town treasure. He rings it at the start of every show, and everybody baas back at him."
+          ]
+        },
+        {
+          "welcome": "Conjurers' Night is here. The casters, the card trick man and the water elemental are all on the bill, and the healers have put up a tent so big it has its own fire.",
+          "lines": [
+            "The card trick man showed the whole town how his trick works tonight, at last. It's so simple that everybody's furious, and nobody can do it.",
+            "The mage who couldn't work out the trick for years has done it on stage, perfectly. The card trick man stood up and clapped, and so did everybody else.",
+            "The fish in the well did a trick this year, which nobody taught it. It jumped through a ring of light and landed back in the well with a bow.",
+            "Somebody made it snow upwards for the finale. It's still going, very slowly, and it's beautiful.",
+            "The locals say this show's become the best magic in the zone, and they're right. People have come from three towns over to watch it.",
+            "Mabry's been a sheep for so many years now that the mage has given him a permanent woolly hat. He's very proud of it, and he wears it everywhere."
           ]
         }
       ]
@@ -1061,6 +1357,30 @@
             "Back home midnight was the end of something. Here it's always felt like the start, and I'm only just working out why."
           ],
           "gift": "These turned up on your step after midnight, from everybody, with a note. It says thank you for another year, and it's signed by the whole town."
+        },
+        {
+          "welcome": "It's New Year's Eve, more or less, by the calendar from home. The barrel's tapped at the waystone, the box of resolutions is out, and Mabry's training an apprentice to light the firework this year.",
+          "lines": [
+            "Mabry's passed the firework on to an apprentice, with a speech and a pair of fireproof gloves. The apprentice is very nervous, and Mabry's even more nervous.",
+            "The resolutions box was opened tonight, and somebody read out the very first ones. Most people had kept at least one, and we cheered every single one.",
+            "The barman and his husband are hosting the countdown. They're doing it as a double act, and they've already been heckled by the water elemental.",
+            "I've got a resolution this year that I'm actually going to keep. I'm going to tell the people here how much they mean to me, starting with you.",
+            "Somebody's lit the year lanterns on the waystone again, one for every year. There are so many now that they light the whole square.",
+            "Back home I spent every midnight wishing I was somewhere else. I've stopped wishing, because I'm exactly where I want to be."
+          ],
+          "gift": "These turned up on your step after midnight, with a note from everybody. It says here's to more years of this, and it's got a little drawing of a firework on it."
+        },
+        {
+          "welcome": "New Year's Eve has come round again by the old reckoning. The whole town's at the waystone for the countdown, the year lanterns are lit, and the apprentice is standing by the firework looking very pale.",
+          "lines": [
+            "The apprentice lit the firework this year, and it was perfect. Mabry stood beside them with his hand on their shoulder the whole time, and he didn't say a word.",
+            "The resolutions box is so full they've built a little shelf for it at the inn. Somebody's started a second box, just for the promises.",
+            "At midnight we shouted the names of everybody we've lost, and then the names of everybody we've found. The second list was much longer.",
+            "Somebody asked how long we've been here now. Nobody could agree, and then everybody agreed it didn't matter.",
+            "I'm staying up until the sun comes up this year, and I mean it. I've got a cider, a blanket and the best view in the world.",
+            "Back home a new year was a number changing. Here it's another year of this town, these people and this life, and I'd sign up for a hundred more."
+          ],
+          "gift": "These were left on your step after midnight with a note that says happy new year from all of us, again. There's a coin taped to it for the well, the way there always is."
         }
       ]
     }
