@@ -60,6 +60,8 @@ class TownState:
         self.festival = None
         #: the last market week a travelling merchant was announced (world/town/visitors.py)
         self.visitor_week = -1
+        #: the last market day the town was told who'd come to look round (world/town/guests.py)
+        self.guest_day = -1
         #: the last week an envoy was announced, and the last day their faction's standing was raised
         self.envoy_week = -1
         self.envoy_day = -1
@@ -120,7 +122,7 @@ class TownState:
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
                 "season_day": self.season_day, "raid": dict(self.raid) if self.raid else None,
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
-                "mood_hits": [dict(h) for h in self.mood_hits]}
+                "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day}
 
     def load_dict(self, d):
         self.reset()
@@ -154,6 +156,7 @@ class TownState:
         self.raid_last = int(d.get("raid_last", -100))
         self.raid_rolled = int(d.get("raid_rolled", -1))
         self.mood_hits = [dict(h) for h in d.get("mood_hits") or []]
+        self.guest_day = int(d.get("guest_day", -1))
 
 
 _TOWN = None

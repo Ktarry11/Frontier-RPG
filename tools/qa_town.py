@@ -598,6 +598,36 @@ def _settlers():
         bad.append("a lived-in home could be removed")
     if B.place("workshop", 8, 0)[0] is not None:
         bad.append("something was built on a settler's doorstep")
+    # would-be settlers come to look round while a home stands empty (world/town/guests.py)
+    from world.town import guests as G
+    from world.town.works import now as _now_g
+    if G.today(state=t):
+        bad.append("would-be settlers came with no empty home to show them")
+    others = [r for r in S.lines() if r != rid and bm.get(r) is not None][:3]
+    kept_g = {r: bm.get(r).stage for r in others}
+    for r in others:
+        bm.get(r).stage = 3
+    t.placed.append({"uid": t._next_uid, "item": "cabin", "x": -10, "y": -2, "rot": 0, "mirror": False})
+    t._next_uid += 1
+    day_g = int(_now_g() // 24)
+    who = G.today(day_g, t)
+    if not who or len(who) > G.MAX or rid in who:
+        bad.append(f"the wrong would-be settlers came to look round: {who}")
+    elif rec is not None:
+        g_rec = rm.recruits.get(who[0])
+        noon = day_g * 24 + 12
+        spot = G.location(who[0], noon)
+        if spot is None or G.location(who[0], day_g * 24 + 22) is not None:
+            bad.append("a would-be settler isn't in town by day, or stays the night")
+        elif spot in {S.location(x, noon) for x in t.settlers}:
+            bad.append("a would-be settler stands on a settler")
+        if g_rec is not None and G.news(noon, t) is None:
+            bad.append("the town wasn't told who'd come to look round")
+        if G.news(noon + 1, t) is not None:
+            bad.append("the town was told twice in one day who'd come")
+    t.placed.pop()
+    for r, st in kept_g.items():
+        bm.get(r).stage = st
     first = S.talk(rid)
     if first != S.lines()[rid]["move_in"] or S.talk(rid) == first:
         bad.append("the move-in talk doesn't come first, once")
