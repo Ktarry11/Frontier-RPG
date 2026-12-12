@@ -151,11 +151,28 @@ class AmbientNPCManager:
     def get_npcs_in_zone(self, zone):
         """All ambient NPCs in a zone (accepts display name or slug). Trainers of other classes are not listed."""
         npcs = self.npcs_by_zone.get(self._zone_key(zone), [])
+        npcs = npcs + self._townsfolk(zone)
         viewer = getattr(self, "viewer_class", None)
         # "*" is a UNIVERSAL class trainer - one per town, teaches everybody - so it is always shown.
         # The per-class records this filter was written for are gone; it stays for older save data.
         return [n for n in npcs
                 if (not n.trains_class or n.trains_class == "*" or n.trains_class == viewer) and self._arrived(n)]
+
+    def _townsfolk(self, zone):
+        """The townsfolk living in your town (world/town/townsfolk.py): where they stand follows the market clock, so
+        they're made fresh from the town whenever it moves on, not loaded with everyone else."""
+        try:
+            from world.town.town_map import TOWN_ZONE
+            if self._zone_key(zone) != self._zone_key(TOWN_ZONE):
+                return []
+            from world.town.townsfolk import people
+            recs = people()
+        except Exception:          # noqa: BLE001
+            return []
+        cache = self.__dict__.setdefault("_folk_cache", {"src": None, "npcs": []})
+        if cache["src"] is not recs:
+            cache["src"], cache["npcs"] = recs, [AmbientNPC(r) for r in recs]
+        return cache["npcs"]
 
     @staticmethod
     def _arrived(npc):

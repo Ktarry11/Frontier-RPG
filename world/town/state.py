@@ -62,6 +62,12 @@ class TownState:
         self.visitor_week = -1
         #: the last market day the town was told who'd come to look round (world/town/guests.py)
         self.guest_day = -1
+        #: townsfolk who've moved in (world/town/townsfolk.py): [{id, trade, surname, adult, home, since}]
+        self.folk = []
+        self.folk_next = 1
+        #: a townsperson looking round today ({..., "day": d}), and the last day one was sent
+        self.folk_caller = None
+        self.folk_day = -1
         #: the last week an envoy was announced, and the last day their faction's standing was raised
         self.envoy_week = -1
         self.envoy_day = -1
@@ -122,7 +128,9 @@ class TownState:
                 "envoy_week": self.envoy_week, "envoy_day": self.envoy_day, "roads": dict(self.roads),
                 "season_day": self.season_day, "raid": dict(self.raid) if self.raid else None,
                 "raid_last": self.raid_last, "raid_rolled": self.raid_rolled,
-                "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day}
+                "mood_hits": [dict(h) for h in self.mood_hits], "guest_day": self.guest_day,
+                "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
+                "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day}
 
     def load_dict(self, d):
         self.reset()
@@ -157,6 +165,10 @@ class TownState:
         self.raid_rolled = int(d.get("raid_rolled", -1))
         self.mood_hits = [dict(h) for h in d.get("mood_hits") or []]
         self.guest_day = int(d.get("guest_day", -1))
+        self.folk = [dict(f) for f in d.get("folk") or []]
+        self.folk_next = int(d.get("folk_next") or (max((f["id"] for f in self.folk), default=0) + 1))
+        self.folk_caller = dict(d["folk_caller"]) if d.get("folk_caller") else None
+        self.folk_day = int(d.get("folk_day", -1))
 
 
 _TOWN = None

@@ -3,7 +3,7 @@
 Every town building whose picture has a chimney has the top of it marked here, as a share of the picture's width and
 height (read off the art: tools rough-marked by eye, then snapped to the topmost pixel of the stack). NOT EVERY CHIMNEY SMOKES (Kyle, 12 Dec 2026: "Not every building gets a chimney or that'd be a lot of smoke pollution").
 Smoke means somebody's fire is lit, so:
-  * a home smokes only while a settler lives there and is at home (early morning, evening and night); empty homes
+  * a home smokes only while a settler or townsperson lives there and is at home (early morning, evening and night); empty homes
     are cold, and the manor smokes in the evening;
   * the fire trades (smithy, bakery, cookhouse, smokehouse, brewery, alchemist) smoke in working hours;
   * an inn smokes in the evening;
@@ -112,6 +112,10 @@ def smokes(rec, hour, state=None):
         from world.town.state import get_town
         t = state or get_town()
         who = [rid for rid, s in t.settlers.items() if s["home"] == rec["uid"]]
+        if any(f["home"] == rec["uid"] for f in t.folk):      # townsfolk are home outside working hours
+            from world.town.townsfolk import WORK as FOLK_WORK
+            if not _within(hour, FOLK_WORK):
+                return True
         if not who:
             return False
         from world.town.settlers import place_of
@@ -154,7 +158,7 @@ def lit(state=None):
     from world.town.works import now
     t = state or get_town()
     when = float(now())
-    key = (round(when, 1), id(t), t._next_uid, len(t.placed), tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
+    key = (round(when, 1), id(t), t._next_uid, len(t.placed), tuple(sorted(t.settlers)), tuple(sorted(t.errands)), len(t.folk),
            sum(1 for r in t.placed if r.get("plan") or r.get("done_at") is not None))
     if _LIT["key"] != key:
         hour = when % 24.0
