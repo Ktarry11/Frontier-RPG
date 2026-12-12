@@ -66,6 +66,18 @@ class TownOverview:
                 return "close"
             if self.rects.get("rename") and self.rects["rename"].collidepoint(pos):
                 self.renaming, self.draft = True, self.state.name
+            elif self.rects.get("road_up") and self.rects["road_up"].collidepoint(pos):
+                from world.town import roads as Rd
+                ups = Rd.upgrades(self.state)
+                if ups:
+                    a, b, change, _c = ups[0]
+                    why = Rd.apply(self.state, change, self.wallet)
+                    self.note = (f"Every {Rd.SURFACES[a][0].lower()} road is now {Rd.SURFACES[b][0].lower()}."
+                                 if why is None else f"Can't pave them yet: {why}.")
+                    if why is None:
+                        from world import town as _T
+                        from world.market.market import _LIVE
+                        _T.install(_LIVE.get("zone_manager"))
             elif self.rects.get("refound") and self.rects["refound"].collidepoint(pos):
                 if self.wallet.count("charted_fragment") < REFOUND_COST:
                     self.note = f"Moving the town to another land costs {REFOUND_COST} Charted Fragments."
@@ -191,6 +203,15 @@ class TownOverview:
 
         # re-founding
         fy = panel.bottom - 56
+        from world.town import roads as Rd
+        ups = Rd.upgrades(self.state)
+        self.rects["road_up"] = None
+        if ups:
+            a, b, change, c = ups[0]
+            price = ", ".join(f"{n} {GOODS[g]['name']}" for g, n in c.items()) or "free"
+            self.rects["road_up"] = pygame.Rect(x + 316, fy, 380, 36)
+            r.draw_button(screen, self.rects["road_up"],
+                          f"Pave {Rd.SURFACES[a][0].lower()} roads as {Rd.SURFACES[b][0].lower()} ({price})")
         self.rects["refound"] = pygame.Rect(x, fy, 300, 36)
         r.draw_button(screen, self.rects["refound"], f"Move to another land ({REFOUND_COST} Fragments)")
         if self.note:

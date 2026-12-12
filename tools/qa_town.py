@@ -416,6 +416,18 @@ def _roads():
     if t2.roads != t.roads:
         bad.append("roads didn't survive a save")
     from world.town.town_map import build, GROUND_CHUNK, to_world
+    import world.town.rank as _Rk
+    _real = _Rk.rank
+    try:
+        _Rk.rank = lambda s=None: 1
+        if R.upgrades(t):
+            bad.append("road paving was offered before the town reached its rank")
+        _Rk.rank = lambda s=None: 9
+        ups = R.upgrades(t)
+        if any(a not in t.roads.values() or b not in R.available() for a, b, _c, _p in ups):
+            bad.append("a road upgrade was offered for roads or art that aren't there")
+    finally:
+        _Rk.rank = _real
     from world.zone_levels import banner
     t.name = "Brightwater"
     if "Brightwater" not in banner("Frontier Claim"):
