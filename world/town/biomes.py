@@ -58,8 +58,7 @@ BIOMES = {
     },
     "swamp": {
         "name": "Swamp", "blurb": "Black water, mud and trees standing in it.",
-        "ground": [("silverpine/materials/sp_bog_mud", 1.0), ("stranglethorn/materials/stv_fern", 0.5),
-                   ("silverpine/materials/sp_cold_grass", 0.45)],
+        "ground": [("frontier_town/ground/ft_peat_moss", 1.0), ("frontier_town/ground/ft_bog_mud", 0.55), ("frontier_town/ground/ft_marsh_grass", 0.5), ("frontier_town/ground/ft_algae_mud", 0.35)],
         "trees": [(TP + "stranglethorn/props/stv_mangrove.png", 7), (TP + "barrens/props/nb_fen_willow.png", 7)],
         "rocks": [(TP + "stranglethorn/props/stv_boulder_mossy.png", 2)],
         "debris": [(TP + "stranglethorn/props/stv_stump_fungus.png", 2), (TP + "feralas/props/fe_reeds.png", 2)],
@@ -76,8 +75,7 @@ BIOMES = {
     },
     "tundra": {
         "name": "Tundra", "blurb": "Packed snow, frozen pines and a long white quiet.",
-        "ground": [("underdark/materials/ud_snow_pack", 1.0), ("aspen/materials/asp_snow_packed", 0.5),
-                   ("aspen/materials/asp_pond_ice", 0.25)],
+        "ground": [("frontier_town/ground/ft_snow_powder", 1.0), ("frontier_town/ground/ft_snow_wind", 0.6), ("frontier_town/ground/ft_frost_grass", 0.4), ("frontier_town/ground/ft_snow_soil", 0.3)],
         "trees": [(TP + "plaguelands_secrets/props/ps_snow_pines.png", 9), (TP + "aspen/props/asp_pine_krummholz.png", 5)],
         "rocks": [(TP + "aspen/props/asp_boulder_lichen.png", 2)],
         "debris": [(TP + "plaguelands_secrets/props/ps_frozen_dead_tree.png", 5)],
@@ -94,8 +92,7 @@ BIOMES = {
     },
     "autumn": {
         "name": "Autumn", "blurb": "Red and gold woods, and leaves that never stop falling.",
-        "ground": [("aspen/materials/asp_duff_gold", 1.0), ("aspen/materials/asp_grass_dry", 0.55),
-                   ("aspen/materials/asp_duff_brown", 0.4)],
+        "ground": [("frontier_town/ground/ft_autumn_grass", 1.0), ("frontier_town/ground/ft_autumn_leaves", 0.6), ("aspen/materials/asp_duff_gold", 0.3)],
         "trees": [(TP + "azshara/props/az_autumn_tree.png", 8), (TP + "azshara/props/az_gold_tree.png", 8), (TP + "azshara/props/az_birch_trio.png", 7)],
         "rocks": [(TP + "azshara/props/az_lichen_boulder.png", 2)],
         "debris": [(TP + "azshara/props/az_autumn_log.png", 2), (TP + "azshara/props/az_crimson_bush.png", 2)],
@@ -104,8 +101,7 @@ BIOMES = {
     # four more that open later (Kyle, 11 Dec 2026: "a few more unlocks"), by Unmapped depth or by town rank
     "glowcap": {
         "name": "Glowcap Hollow", "blurb": "Glowing mushrooms and crystals under a cavern sky.", "opens_depth": 25,
-        "ground": [("underdark/materials/ud_dim_ground", 1.0), ("underdark/materials/ud_cavern_dark", 0.55),
-                   ("underdark/materials/ud_bloom_dark", 0.3)],
+        "ground": [("frontier_town/ground/ft_cavern_loam", 1.0), ("frontier_town/ground/ft_glow_lichen_stone", 0.5), ("frontier_town/ground/ft_crystal_grit", 0.4), ("frontier_town/ground/ft_mycelium_mat", 0.3)],
         "trees": [(TP + "underdark/props/ud_shroom_canopy.png", 8), (TP + "underdark/props/ud_shroom_cluster_blue.png", 4), (TP + "underdark/props/ud_fungal_shelf.png", 3)],
         "rocks": [(TP + "underdark/props/ud_crystal_spire.png", 6), (TP + "underdark/props/ud_crystal_violet.png", 4), (TP + "underdark/props/ud_lichen_boulder.png", 2)],
         "debris": [(TP + "underdark/props/ud_masonry_rubble.png", 2)],
@@ -131,8 +127,7 @@ BIOMES = {
     },
     "canopy": {
         "name": "Canopy Bough", "blurb": "A broad branch of a tree so vast it has its own weather.", "opens_rank": 6,
-        "ground": [("stonetalon/materials/st_bark_litter", 1.0), ("stonetalon/materials/st_wet_moss", 0.5),
-                   ("stonetalon/materials/st_mossy_roots", 0.35)],
+        "ground": [("frontier_town/ground/ft_bark_floor", 1.0), ("frontier_town/ground/ft_bark_moss", 0.5)],
         "trees": [(TP + "worldtree/props/wt_leaf_crown.png", 8)],
         "rocks": [(TP + "worldtree/props/wt_fork_boulder.png", 3)],
         "debris": [(TP + "worldtree/props/wt_fallen_branch.png", 3), (TP + "worldtree/props/wt_bromeliads.png", 2), (TP + "worldtree/props/wt_dead_stub.png", 3), (TP + "worldtree/props/wt_lightning_stump.png", 4)],
