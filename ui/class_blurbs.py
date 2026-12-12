@@ -476,7 +476,7 @@ BLURBS.update({
     "Witch Hunter": {
         "roles": "Ranged or melee damage", "schools": ["Physical", "Shadow", "Fire", "Holy"],
         "summary": "Witch Hunters wear mail and fight with Focus. Depending on the specialisation, you'll carry a "
-                   "two-handed weapon, a burning blade in each hand, crossbows, or a musket with a pack of hounds at "
+                   "two-handed weapon, a burning blade in each hand, a heavy crossbow, or a musket with a pack of hounds at "
                    "your heels. All four are at their best against a single dangerous target.",
         "lore": "Witch Hunters track down the things that hide among ordinary people, from cultists and the risen "
                 "dead to creatures nobody has a name for yet. The order was small before the worlds joined, and it was "
@@ -488,7 +488,7 @@ BLURBS.update({
              "turns, Noctis Blade strikes and heals you, and Gaze of the Black Knight shields you when the fight "
              "turns against you. Much of the spec is about drinking back the health your power costs you."),
             ("Boltslinger", "Ranged damage", ["Physical"],
-             "Boltslingers fight with crossbows and can carry one in each hand from level 20. Heartseeking Bolt, "
+             "Boltslingers fight with a heavy crossbow. Heartseeking Bolt, "
              "Collect Bounty and Grimshade Arbalest are heavy shots, and the spec builds towards landing them one "
              "after another. Killing a target gives you back much of what you spent on it."),
             ("Houndmaster", "Ranged damage", ["Physical", "Shadow"],
