@@ -1,5 +1,5 @@
 {
-  "_about": "Townsfolk families who move into your town (world/town/townsfolk.py, Kyle 12 Dec 2026: would-be settlers are non-recruit townsfolk who work a building and have short chats; no children). Each trade names the kinds of building it works, what they say while they're looking round, and three lines once they live there. No dashes, no one- or two-word sentences, no insects.",
+  "_about": "Townsfolk families who move into your town (world/town/townsfolk.py, Kyle 12 Dec 2026: would-be settlers are non-recruit townsfolk who work a building and have short chats; no children). Each trade names the kinds of building it works, what they say while they're looking round, and three lines once they live there. No dashes, no one- or two-word sentences, no insects. A trade with \"sells\" keeps a shop of crafting supplies while they're at work (Kyle, 12 Dec: \"Vendors for sure so we can get thread, spices etc\").",
   "trades": {
     "baker": {
       "title": "baker",
@@ -11,6 +11,13 @@
         "Bread's out at first light. If you want the good loaves, don't come at noon.",
         "The oven here draws better than the one I had back home. I think it likes the town.",
         "I keep the crusts for the children. They think it's a treat, and I let them think so."
+      ],
+      "sells": [
+        "cook_flour",
+        "cook_water",
+        "cook_honey",
+        "cook_fruit",
+        "salt"
       ]
     },
     "brewer": {
@@ -23,6 +30,12 @@
         "This batch wants another week. Good ale doesn't care how thirsty you are.",
         "The water out here's soft and clean. It makes a lovely pale.",
         "I set a cask aside for the next party. Don't tell the innkeeper."
+      ],
+      "sells": [
+        "cook_ale",
+        "cook_honey",
+        "cook_water",
+        "cook_fruit"
       ]
     },
     "cook": {
@@ -35,6 +48,18 @@
         "There's stew on if you want it. There's always stew on.",
         "I can tell how the town's doing by what people ask for. Today it's all pie, so we're doing well.",
         "Bring me anything you've hunted and I'll make something of it."
+      ],
+      "sells": [
+        "cook_flour",
+        "cook_water",
+        "cook_roots",
+        "cook_fruit",
+        "cook_spice",
+        "cook_honey",
+        "cook_mushroom",
+        "cook_cheese",
+        "cook_ale",
+        "salt"
       ]
     },
     "smoker": {
@@ -47,6 +72,11 @@
         "It's applewood today, and you can smell it from the gate, can't you?",
         "Smoked meat keeps through the worst winter. Nobody here will go hungry if I can help it.",
         "I've got a ham hanging that'll be ready by the next festival. I check on it more than my own children."
+      ],
+      "sells": [
+        "salt",
+        "curing_salt",
+        "cook_spice"
       ]
     },
     "guard": {
@@ -73,6 +103,9 @@
         "The children can count to a hundred now. Most of them can, anyway.",
         "I teach them the names of the stars. Out here they're brighter than anywhere I've lived.",
         "If you've a story from your travels, come and tell it to the class. They'd talk about it for a month."
+      ],
+      "sells": [
+        "parchment"
       ]
     },
     "healer": {
@@ -85,6 +118,12 @@
         "Mind your back when you lift timber. I've had three sore backs this week already.",
         "I keep the kettle on and the bandages rolled. Most days I only need the kettle.",
         "You come home with more cuts than anyone in town. Sit down and let me look at them."
+      ],
+      "sells": [
+        "vial_empty",
+        "vial_leaded",
+        "vial_crystal",
+        "parchment"
       ]
     },
     "stablehand": {
@@ -159,6 +198,10 @@
         "Found a vein running north this morning. It goes deeper than I thought.",
         "It's quiet down there. Some days I don't want to come up.",
         "Keep the children away from the shaft. I tell them there's a troll at the bottom, and they believe me."
+      ],
+      "sells": [
+        "coal",
+        "flux_weak"
       ]
     },
     "quarrier": {
@@ -195,6 +238,31 @@
         "Nails, hinges, horseshoes. It isn't glamorous, but the town would fall apart without it.",
         "If your blade's got a nick in it, leave it with me overnight.",
         "The forge keeps me warm all winter. I feel sorry for everyone else."
+      ],
+      "sells": [
+        "flux_weak",
+        "flux_medium",
+        "flux_strong",
+        "coal",
+        "whetstone",
+        "setting_ring_copper",
+        "setting_necklace_copper",
+        "setting_ring_silver",
+        "setting_necklace_silver",
+        "setting_ring_gold",
+        "setting_necklace_gold",
+        "setting_ring_mithril",
+        "setting_necklace_mithril",
+        "setting_ring_truesilver",
+        "setting_necklace_truesilver",
+        "setting_ring_thorium",
+        "setting_necklace_thorium",
+        "jewelers_kit",
+        "runed_copper_rod",
+        "runed_silver_rod",
+        "runed_golden_rod",
+        "runed_truesilver_rod",
+        "runed_arcanite_rod"
       ]
     },
     "tanner": {
@@ -207,6 +275,14 @@
         "Bring me hides and I'll bring you leather. It takes a while, so be patient.",
         "I wash twice before supper. My wife says it isn't enough.",
         "Good leather outlasts the one who wears it. Mine certainly will."
+      ],
+      "sells": [
+        "salt",
+        "curing_salt",
+        "tanning_reagent",
+        "sinew",
+        "bleach",
+        "dye_mild"
       ]
     },
     "weaver": {
@@ -219,6 +295,14 @@
         "I'm weaving a blanket for the inn. It's taking forever, but it'll be beautiful.",
         "Flax makes good linen if you're patient with it. I'm very patient.",
         "If your cloak's torn, bring it by. I'll have it mended before you've finished your ale."
+      ],
+      "sells": [
+        "thread_coarse",
+        "thread_fine",
+        "thread_silken",
+        "dye_mild",
+        "dye_bright",
+        "bleach"
       ]
     },
     "carpenter": {
@@ -231,6 +315,12 @@
         "I'm making a cradle for the miller's sister. Don't tell her, it's a surprise.",
         "Measure twice and cut once. My father said it every day of his life, and he was right.",
         "Half the furniture at the inn is mine now. Sit on any of it and you'll see why."
+      ],
+      "sells": [
+        "glue",
+        "resin",
+        "fletching",
+        "component_string"
       ]
     },
     "bathkeeper": {
@@ -267,6 +357,12 @@
         "First drink's on the house for whoever built the place. That's you, so sit down.",
         "I know everybody's usual by now. Yours is whatever's left at the end of the night.",
         "If the settlers are grumbling, the inn's where I hear it first. Mostly it's about the weather."
+      ],
+      "sells": [
+        "cook_ale",
+        "cook_water",
+        "cook_cheese",
+        "cook_spice"
       ]
     },
     "stallholder": {
@@ -279,6 +375,22 @@
         "Fresh greens today, and a few pots I got cheap. Have a look.",
         "The merchants who come through think they can haggle with me, and they're always wrong.",
         "I know what everyone in town needs before they do. That's half the trade."
+      ],
+      "sells": [
+        "thread_coarse",
+        "dye_mild",
+        "bleach",
+        "flux_weak",
+        "whetstone",
+        "salt",
+        "vial_empty",
+        "parchment",
+        "glue",
+        "fletching",
+        "component_string",
+        "cook_flour",
+        "cook_water",
+        "cook_spice"
       ]
     },
     "hunter": {
@@ -291,6 +403,12 @@
         "Tracks by the river this morning. Something big came down to drink in the night.",
         "I only take what we need. The wild out here has been generous, and I mean to keep it that way.",
         "If you see a stag with a white blaze, leave him be, because he's mine."
+      ],
+      "sells": [
+        "component_string",
+        "fletching",
+        "sinew",
+        "salt"
       ]
     },
     "herbalist": {
@@ -303,6 +421,11 @@
         "Mint's coming up everywhere. I'll be giving it away for weeks.",
         "Chew a leaf of this if your head aches. Don't chew the purple one.",
         "Things grow strangely well here. I've stopped asking why and started being grateful."
+      ],
+      "sells": [
+        "vial_empty",
+        "vial_leaded",
+        "vial_crystal"
       ]
     }
   }

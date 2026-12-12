@@ -278,6 +278,8 @@ class VendorManager:
         if self._zone_key(zone) == self._zone_key(TOWN_ZONE):
             from world.town.visitors import vendors as _visitors      # a travelling merchant's week in your town
             out = list(out) + _visitors()
+            from world.town.townsfolk import vendors as _shops          # townsfolk keeping a shop while they work
+            out = out + _shops()
         if not any(getattr(v, "appears_after", None) or getattr(v, "gone_after", None) for v in out):
             return out
         from world.ambient_npc_manager import AmbientNPCManager
