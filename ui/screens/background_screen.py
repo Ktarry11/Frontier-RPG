@@ -68,7 +68,9 @@ class BackgroundScreen(BaseScreen):
         pass
 
     def render(self, screen):
-        screen.fill((18, 18, 24))
+        # a painted room behind it and their portrait beside the words (Kyle, 11 Dec 2026: the screen felt empty)
+        from ui import backdrops as _bd
+        _bd.fill(screen, _bd.talk_for(self), (18, 18, 24))
 
         if self.character is None:
             msg = "No companion selected."
@@ -111,18 +113,32 @@ class BackgroundScreen(BaseScreen):
 
     def _render_content(self, screen):
         panel = pygame.Rect(self.PANEL_X, self.PANEL_Y, self.PANEL_WIDTH, self.PANEL_HEIGHT)
-        pygame.draw.rect(screen, (28, 28, 36), panel)
-        pygame.draw.rect(screen, (70, 70, 85), panel, 2)
+        shade = pygame.Surface(panel.size, pygame.SRCALPHA)
+        shade.fill((16, 17, 26, 215))
+        screen.blit(shade, panel.topleft)
+        pygame.draw.rect(screen, (130, 112, 72), panel, 2)
+        text_x = panel.x + 24
+        rid = getattr(self.character, "recruit_id", None)
+        portrait = None
+        if rid:
+            from ui.recruit_portrait import get_recruit_portrait
+            portrait = get_recruit_portrait(rid, 260)
+        if portrait is not None:
+            px, py = panel.x + 20, panel.y + 20
+            screen.blit(portrait, (px, py))
+            pygame.draw.rect(screen, (130, 112, 72), (px - 2, py - 2, portrait.get_width() + 4,
+                                                       portrait.get_height() + 4), 2)
+            text_x = px + portrait.get_width() + 28
 
         text = self.character.get_background_section(self.active_tab)
         if not text:
             placeholder = "Not yet written."
             self.renderer.draw_text(screen, placeholder,
-                                    (panel.x + 24, panel.y + 24),
+                                    (text_x, panel.y + 24),
                                     font_size=16, color=COLOR_DARK_GRAY)
             return
 
-        self._draw_wrapped(screen, text, panel.x + 24, panel.y + 24, panel.width - 48)
+        self._draw_wrapped(screen, text, text_x, panel.y + 24, panel.right - 24 - text_x)
 
     def _draw_wrapped(self, screen, text, x, y, max_width, font_size=17, line_height=26, color=COLOR_WHITE):
         """Real word wrap, measured and drawn with the SAME font (the

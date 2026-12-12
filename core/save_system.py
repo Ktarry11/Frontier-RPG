@@ -171,6 +171,34 @@ class SaveSystem:
             summary += f" (+{companions})"
         return summary
 
+    _CARDS = {}
+
+    def save_card(self, filename="character.json"):
+        """What the slot picker shows for a save: name, level, class, looks, where they are and how many are with
+        them, or None for an empty slot. Read once per change of the file (cached on its modified time), since the
+        picker draws every frame."""
+        path = self.save_dir / filename
+        try:
+            stamp = path.stat().st_mtime
+        except OSError:
+            self._CARDS.pop(filename, None)
+            return None
+        hit = self._CARDS.get(filename)
+        if hit and hit[0] == stamp:
+            return hit[1]
+        data = self.load_full_save(filename)
+        card = None
+        if data:
+            char = data.get("character") or {}
+            party = data.get("party") or {}
+            card = {"name": char.get("name", "Unknown"), "level": char.get("level", 1),
+                    "class": char.get("class", "?"), "race": char.get("race", "human"),
+                    "gender": char.get("gender", "male"), "variant": char.get("appearance_variant", 0),
+                    "zone": (data.get("world") or {}).get("zone") or "",
+                    "companions": len(party.get("members", [])) + len(party.get("bench", []))}
+        self._CARDS[filename] = (stamp, card)
+        return card
+
     def delete_save(self, filename="character.json"):
         """Delete a save file. Returns True if a file was removed.
 

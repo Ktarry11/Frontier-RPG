@@ -113,7 +113,7 @@ class MenuScreen(BaseScreen):
         ever changes."""
         cols = max(1, SAVE_SLOT_COLUMNS)
         rows = -(-SAVE_SLOT_COUNT // cols)          # ceil, so a partial last row still fits
-        slot_height = 60
+        slot_height = 92
         gap = 12
         # Width comes from the column count rather than a fixed number, so the
         # picker stays on screen if the slot count or the columns ever change.
@@ -493,11 +493,18 @@ class MenuScreen(BaseScreen):
         - lets a player see what they're about to overwrite/load before
         clicking, same "don't make Load a blind click" principle the old
         single-slot summary line had."""
-        screen.fill((10, 10, 15))
+        # THE PICKER SITS ON ART (Kyle, 11 Dec 2026: "they feel empty... these feel incomplete, we can use art"):
+        # the title's moving vista, or the game itself when it's opened from the in-game menu, under a veil.
+        if self.in_game and self.world_shot is not None:
+            screen.blit(self.world_shot, (0, 0))
+        else:
+            self.backdrop.draw(screen)
+        veil = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
+        veil.fill((6, 6, 12, 175))
+        screen.blit(veil, (0, 0))
         title = "Load Game" if self.slot_mode == "load" else "Save Game"
-        self.renderer.draw_text(
-            screen, title, (SCREEN_WIDTH // 2 - 80, 40),
-            color=COLOR_WHITE, size="large")
+        self.renderer.draw_text(screen, title, (SCREEN_WIDTH // 2, 58), color=(240, 222, 170), size="large",
+                                center=True)
 
         # No way out while a new character still needs a home - backing out
         # would leave them alive with nowhere to save.
@@ -516,18 +523,17 @@ class MenuScreen(BaseScreen):
         for i, rect in enumerate(self.slot_rects):
             slot_number = i + 1
             filename = save_slot_filename(slot_number)
-            summary = self.state_manager.describe_save(filename)
-            occupied = summary is not None
+            card = self.state_manager.save_card(filename)
+            occupied = card is not None
+            hover = rect.collidepoint(pygame.mouse.get_pos())
 
-            pygame.draw.rect(screen, (30, 30, 38), rect)
+            shade = pygame.Surface(rect.size, pygame.SRCALPHA)
+            shade.fill((22, 22, 34, 235) if occupied else (16, 16, 22, 200))
+            screen.blit(shade, rect.topleft)
             pygame.draw.rect(screen,
-                             (140, 120, 70) if occupied else (70, 70, 78),
-                             rect, 2)
-
-            label = f"Slot {slot_number}"
-            self.renderer.draw_text(
-                screen, label, (rect.x + 12, rect.y + 7),
-                color=(220, 200, 140), font_size=15)
+                             (215, 185, 110) if (occupied and hover) else
+                             (150, 125, 72) if occupied else (70, 70, 78),
+                             rect, 2, border_radius=4)
 
             # DELETE, on occupied slots only. Top-right of the slot, well
             # clear of the row's centre so a click meant for "load this" does
@@ -541,14 +547,29 @@ class MenuScreen(BaseScreen):
                     "X", True, (240, 190, 185))
                 screen.blit(x_text, x_text.get_rect(center=del_rect.center))
 
-            body = summary if occupied else "Empty"
-            body_color = (210, 210, 215) if occupied else (120, 120, 128)
-            # Five columns puts a slot at 226px, so a long summary has to be
-            # cut rather than allowed to run into the slot beside it.
-            self.renderer.draw_text(
-                screen, self._fit(body, rect.width - 24, 13),
-                (rect.x + 12, rect.y + 32),
-                color=body_color, font_size=13)
+            if not occupied:
+                self.renderer.draw_text(screen, f"Slot {slot_number}", (rect.x + 12, rect.y + 10),
+                                        color=(150, 140, 110), font_size=15)
+                self.renderer.draw_text(screen, "Empty", (rect.x + 12, rect.y + 36), color=(110, 110, 120),
+                                        font_size=13)
+                continue
+            # the character as they look, then who they are and where they were
+            tx = rect.x + 12
+            sprite = self._slot_sprite(card, rect.height - 16)
+            if sprite is not None:
+                screen.blit(sprite, (rect.x + 8, rect.bottom - 8 - sprite.get_height()))
+                tx = rect.x + 16 + max(46, sprite.get_width())
+            room = rect.right - 30 - tx
+            self.renderer.draw_text(screen, self._fit(card["name"], room, 16), (tx, rect.y + 9),
+                                    color=(240, 220, 160), font_size=16)
+            self.renderer.draw_text(screen, self._fit(f"Level {card['level']} {card['class']}", room + 18, 13),
+                                    (tx, rect.y + 33), color=(215, 215, 222), font_size=13)
+            if card["zone"]:
+                self.renderer.draw_text(screen, self._fit(card["zone"], room + 18, 12), (tx, rect.y + 52),
+                                        color=(160, 170, 150), font_size=12)
+            extra = f"Slot {slot_number}" + (f", {card['companions']} with them" if card["companions"] else "")
+            self.renderer.draw_text(screen, self._fit(extra, room + 18, 12), (tx, rect.y + 69),
+                                    color=(130, 125, 115), font_size=12)
 
         # Drawn last so it sits on top of the grid it is asking about.
         if self.pending_overwrite is not None:
@@ -561,6 +582,22 @@ class MenuScreen(BaseScreen):
                 screen, self.pending_delete,
                 f"Delete slot {self.pending_delete[0]}?",
                 "This will permanently erase", "Delete")
+
+    def _slot_sprite(self, card, height):
+        """The saved character's own sprite, facing out, sized to the slot."""
+        key = (card["race"], card["gender"], card["variant"], height)
+        cache = self.__dict__.setdefault("_slot_sprites", {})
+        if key not in cache:
+            sprite = None
+            try:
+                from ui.sprite_loader import get_npc_sprite
+                from world.race_registry import sprite_base_path
+                sprite = get_npc_sprite(sprite_base_path(card["race"], card["gender"], card["variant"]), "down",
+                                        tile_height=height)
+            except Exception:  # noqa: BLE001 - a save from an old build still lists, just without a picture
+                sprite = None
+            cache[key] = sprite
+        return cache[key]
 
     def _fit(self, text, max_px, font_size):
         """Trim `text` with an ellipsis until it fits `max_px`."""
