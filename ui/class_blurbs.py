@@ -584,7 +584,7 @@ BLURBS.update({
              "Brigands fight up close and dirty. Viper's Bite builds points, Venom Blade strikes with a poisoned "
              "edge, and Knockout stuns an enemy and stops whatever it was casting. Cannon Blast fires a cannonball "
              "at point-blank range."),
-            ("Farstrider", "Ranged damage or support", ["Physical", "Nature"],
+            ("Farstrider", "Support", ["Physical", "Nature"],
              "Farstriders fight with falcons, horns and poisoned arrows. Battle Screech raises the attack and spell "
              "power of the whole party, Horn of Perseverance cuts the damage they take, and Falconstrike sends your "
              "bird after a target."),

@@ -15,6 +15,7 @@ import collections
 import contextlib
 import gc
 import io
+import json
 import os
 import sys
 from pathlib import Path
@@ -374,6 +375,17 @@ def _settlers():
     bad = []
     bm = get_bond_manager()
     need = ("yes", "no_room", "move_in", "home", "sworn_home", "errand_back")
+    # Kyle, 12 Dec: no insects in town writing. Álvaro keeps his bee colony; Diego's tin beetle is his keepsake toy.
+    bugs = re.compile(r"\b(bees?|hives?|honey\w*|wasps?|ants?|beetles?|insects?|bugs?|moths?|mosquito\w*|"
+                      r"locusts?|termites?|caterpillars?|butterfl\w*|grasshoppers?|maggots?|fleas?|swarm\w*)\b", re.I)
+    for rid, w in S.lines().items():
+        if rid in ("alvaro_venomancer",):
+            continue
+        found = set(m.lower() for m in bugs.findall(json.dumps(w, ensure_ascii=False)))
+        if rid == "diego_tinker":
+            found -= {"beetle"}
+        if found:
+            bad.append(f"{rid}'s town lines have insects in them: {sorted(found)}")
     for rid, w in S.lines().items():
         if bm.get(rid) is None:
             bad.append(f"settler lines for {rid}, who has no bond record")
@@ -592,19 +604,44 @@ def _settlers():
     inn = next(r for r in tp.placed if Ca.kind_of(r["item"]) == "inn")
     with_inn = dict(Hp.parts(rid, tp))["inn"]
     tp.placed.remove(inn)
+    saved_e, saved_m = dict(Hp.EXPECT), dict(Hp.MISSING)
+    Hp.EXPECT.update(inn=99, market=99, well=99)
     if with_inn - dict(Hp.parts(rid, tp))["inn"] != Hp.PLACES["inn"]:
         bad.append("an inn didn't make a settler happier")
+    if Hp.band(rid, tp) in ("unhappy", "miserable"):
+        bad.append(f"a settler in a small town with no inn started unhappy, not neutral ({Hp.score(rid, tp)})")
+    Hp.EXPECT["inn"], Hp.MISSING["inn"] = 0, 40      # a town big enough to expect an inn, made to bite
+    if dict(Hp.parts(rid, tp))["inn"] != -40:
+        bad.append("a grown town with no inn didn't cost happiness")
     if Hp.band(rid, tp) not in ("unhappy", "miserable") or Hp.worst(rid, tp) != "inn":
-        bad.append(f"a settler in a cabin with no inn isn't unhappy about the inn ({Hp.score(rid, tp)})")
+        bad.append(f"a settler in a grown town with no inn isn't unhappy about the inn ({Hp.score(rid, tp)})")
     tp.settlers[rid]["said"] = 1
     moans = [S.talk(rid) for _ in range(4)]
     if sum(m in Hp.mood_lines()["inn"] for m in moans) != 2:
         bad.append("an unhappy settler didn't complain every other visit")
     if Hp.town_share(tp) >= len(tp.settlers):
         bad.append("an unhappy settler still pays full rent")
+    Hp.EXPECT.clear(); Hp.EXPECT.update(saved_e); Hp.MISSING.clear(); Hp.MISSING.update(saved_m)
     tp.placed.append(inn)
     if Hp.complaint(rid, tp) is not None and Hp.band(rid, tp) in ("content", "happy"):
         bad.append("a content settler complained")
+    # party gifts: one parcel from everyone, once
+    class _Mail:
+        def __init__(self): self.got = []
+        def deliver(self, letter): self.got.append(letter)
+    class _P:
+        player = type("H", (), {"level": 40})()
+    pm = _Mail()
+    tp.festival = {"rank": 3, "day": 10}
+    if Fe.gifts(24 * 10 + 9.0, _P(), pm) is not None:
+        bad.append("party gifts came before the party")
+    sent = Fe.gifts(24 * 10 + 19.0, _P(), pm)
+    Fe.gifts(24 * 10 + 20.0, _P(), pm)
+    if not sent or len(pm.got) != 1 or not getattr(pm.got[0], "goods", None):
+        bad.append(f"the party's gifts didn't come once in one parcel ({len(pm.got)})")
+    elif not any(k.startswith("town_") for k in sent) or all(k.startswith("town_") for k in sent):
+        bad.append(f"party gifts weren't building and crafting materials both ({sent})")
+    tp.festival = None
     # re-founding (ui/town_overview.py): costs Fragments, changes only the land
     from ui.town_overview import TownOverview, REFOUND_COST
 
