@@ -89,6 +89,8 @@ class TownState:
         self.games = {}
         #: furniture you've placed inside buildings (world/town/interiors.py): {"<uid>": [{"id", "prop", "x", "y"}]}
         self.interiors = {}
+        #: walls you've built inside rooms to split them up: {"<room key>": [[x, y], ...]}
+        self.interior_walls = {}
         #: a raid waiting at the edge of town, the last day one came and was rolled for, and happiness knocks
         #: (world/town/raids.py)
         self.raid = None
@@ -157,7 +159,8 @@ class TownState:
                 "folk": [dict(f) for f in self.folk], "folk_next": self.folk_next,
                 "folk_caller": dict(self.folk_caller) if self.folk_caller else None, "folk_day": self.folk_day, "trainers_told": list(self.trainers_told), "envoy_last": self.envoy_last, "envoys_seen": list(self.envoys_seen), "raids_won": self.raids_won, "seasons_seen": self.seasons_seen, "covers_earned": list(self.covers_earned),
                 "games": {k: dict(v) for k, v in self.games.items()},
-                "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()}}
+                "interiors": {k: [dict(p) for p in v] for k, v in self.interiors.items()},
+                "interior_walls": {k: [list(w) for w in v] for k, v in self.interior_walls.items()}}
 
     def load_dict(self, d):
         self.reset()
@@ -206,6 +209,7 @@ class TownState:
         self.covers_earned = list(d.get("covers_earned") or [])
         self.games = {str(k): dict(v) for k, v in (d.get("games") or {}).items()}
         self.interiors = {str(k): [dict(p) for p in v] for k, v in (d.get("interiors") or {}).items()}
+        self.interior_walls = {str(k): [list(w) for w in v] for k, v in (d.get("interior_walls") or {}).items()}
 
 
 _TOWN = None
