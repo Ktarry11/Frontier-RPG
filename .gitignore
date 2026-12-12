@@ -29,3 +29,6 @@ assets/npcs_staging/
 
 # THE SAVED WORLD (world/zone_generator.create_all_zones): built on this machine, rebuilt when the code changes
 .cache/
+
+# painted town roads, baked per character at runtime (world/town/roads.py)
+data/saves/town_cache/
