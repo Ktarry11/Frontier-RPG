@@ -520,6 +520,65 @@ class TilemapRenderer:
                 cache[key] = puff
             screen.blit(puff, (int(sx + dx * ts - rad), int(sy + dy * ts - rad)))
 
+    def _draw_town_weather(self, screen, camera, viewport_rect, dark, season, density=None, is_town=True):
+        from world.town import weather as _w
+        from world.town.state import get_town
+        from world.town import night as _night
+        ts = self.tile_size
+        now = pygame.time.get_ticks() / 1000.0
+        last = self.__dict__.get("_weather_t")
+        self._weather_t = now
+        dt = 0.0 if last is None else now - last
+        x0, y0 = camera.camera_x / ts, camera.camera_y / ts
+        view = (x0, y0, x0 + viewport_rect.w / ts, y0 + viewport_rect.h / ts)
+        # the meadows in view are looked up once a second, not every frame
+        if not is_town:
+            self._weather_sheds = []
+        elif now - self.__dict__.get("_weather_shed_t", -9) > 1.0:
+            self._weather_shed_t = now
+            self._weather_sheds = _w.sheds_in_view(get_town(), view)
+        w = _w.get_weather()
+        if dt > 1.0:
+            w.pieces = []          # back after a while away (another zone, a menu): start fresh, fading in
+        w.step(dt, view, season, dark, self._weather_sheds, density)
+        night = _night.multiply(dark) if dark > 0 else None
+        cache = self.__dict__.setdefault("_weather_cache", {})
+        for p in w.pieces:
+            a = p.alpha()
+            if a <= 0.02:
+                continue
+            px = max(4, int(p.size * ts))
+            angle = int(p.angle) // 15 * 15 % 360
+            flap = round(p.flap(), 1)
+            dim = night if (night and not p.glows()) else None
+            key = (p.file, px, angle, flap, int(a * 10), dim)
+            img = cache.get(key)
+            if img is None:
+                if len(cache) > 1500:
+                    cache.clear()
+                raw = self.__dict__.setdefault("_weather_raw", {})
+                src = raw.get(p.file)
+                if src is None:
+                    try:
+                        src = raw[p.file] = pygame.image.load(str(_w.ROOT / p.file)).convert_alpha()
+                    except (pygame.error, FileNotFoundError):
+                        raw[p.file] = False
+                        continue
+                if src is False:
+                    continue
+                sw, sh = src.get_size()
+                scale = px / max(sw, sh)
+                img = pygame.transform.smoothscale(src, (max(1, int(sw * scale * flap)), max(1, int(sh * scale))))
+                if angle:
+                    img = pygame.transform.rotate(img, angle)
+                img = img.copy()
+                mul = dim or (255, 255, 255)
+                img.fill(tuple(mul) + (int(255 * min(1.0, int(a * 10) / 10)),), special_flags=pygame.BLEND_RGBA_MULT)
+                cache[key] = img
+            sx = viewport_rect.x + p.x * ts - camera.camera_x - img.get_width() / 2
+            sy = viewport_rect.y + p.y * ts - camera.camera_y - img.get_height() / 2
+            screen.blit(img, (int(sx), int(sy)))
+
     def _town_night_sprite(self, lm, sprite, w, h, dark, season_mul=(255, 255, 255)):
         """A town landmark at this darkness and season: tinted for the season and night blue, with its lit art faded
         over it if it has some."""
@@ -976,6 +1035,14 @@ class TilemapRenderer:
         # RAIDERS waiting at the edge of your town (world/town/raids.py): the first wave stands where the fight starts
         if getattr(tilemap, "is_player_town", False):
             self._draw_town_raiders(screen, camera, viewport_rect, creature_manager)
+
+        # WEATHER (world/town/weather.py): your town's season (petals, seeds, leaves, snow, and what its meadows shed),
+        # and a few zones of the wider world with their own, like Winterspring's snow
+        from world.town import weather as _weather
+        _is_town = getattr(tilemap, "is_player_town", False)
+        _wx = _weather.for_zone(getattr(tilemap, "name", None), _is_town)
+        if _wx:
+            self._draw_town_weather(screen, camera, viewport_rect, _dark, _wx[0], _wx[1], _is_town)
 
         # WAY-OUT MARKERS, ON TOP OF THE ART. A portal or boat tile is drawn as a purple square in
         # the per-tile pass above - and then the landmark pass just above this draws the
