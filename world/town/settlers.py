@@ -134,15 +134,98 @@ def out_on_errand(rid):
     return rid in get_town().errands
 
 
-def location(rid):
-    """(zone, x, y) on the town map, or None if they don't live in town or are out on an errand."""
-    if rid in get_town().errands:
-        return None
-    home = home_of(rid)
+#: A SETTLER'S DAY (design 3.7: "morning work, midday market, evening inn, night at home"), by market hour. Where
+#: there's no work, market or inn to go to, they stay home.
+DAY = [(6, 13, "work"), (13, 17, "market"), (18, 23, "inn")]
+#: where people gather round a building, relative to the middle of its base (the doorstep first)
+SPOTS = [(0, 1), (-1, 1), (1, 1), (-2, 1), (2, 1), (0, 2), (-1, 2), (1, 2), (-2, 2), (2, 2), (-3, 1), (3, 1)]
+
+
+def _hour(at=None):
+    from world.town.works import now
+    return float(now() if at is None else at) % 24.0
+
+
+def place_of(rid, at=None, state=None):
+    """The building they're at right now, and why: (record, "home" | "work" | "market" | "inn")."""
+    t = state or get_town()
+    home = home_of(rid, t)
     if home is None:
+        return None, None
+    h = _hour(at)
+    for start, end, what in DAY:
+        if start <= h < end:
+            if what == "work":
+                from world.town.production import job_of
+                job = job_of(rid, t)
+                if job is not None:
+                    return job, "work"
+            else:
+                from world.town.catalog import kind_of
+                from world.town.works import status
+                spots = sorted((r for r in t.placed if kind_of(r["item"]) == what and status(r) == "done"),
+                               key=lambda r: r["uid"])
+                if spots:
+                    return spots[0], what
+            break
+    return home, "home"
+
+
+def _free(t, wx, wy, taken):
+    from world.town.build import occupied, _reserved
+    from world.town.town_map import to_map
+    m = to_map(wx, wy)
+    return t.is_open(wx, wy) and m not in taken and m not in occupied(t) and m not in _reserved()
+
+
+_LOC = {"key": None, "where": {}}
+
+
+def location(rid, at=None):
+    """(zone, x, y) on the town map, or None if they don't live in town or are out on an errand. Where they stand
+    follows their day (place_of); people at the same building spread round it rather than stand on each other.
+
+    Asked every frame for every recruit (world/recruit_manager.current_location), so answers are kept until the
+    market clock moves on a tenth of an hour or the town changes."""
+    t = get_town()
+    if rid not in t.settlers:
+        return None
+    from world.town.works import now
+    when = float(now() if at is None else at)
+    key = (round(when, 1), id(t), t._next_uid, len(t.placed), tuple(sorted(t.settlers)), tuple(sorted(t.errands)),
+           sum(1 for r in t.placed if r.get("plan") or r.get("done_at") is not None),
+           tuple((r["uid"], r["x"], r["y"]) for r in t.placed))
+    if _LOC["key"] != key:
+        _LOC["key"], _LOC["where"] = key, {}
+    if rid not in _LOC["where"]:
+        _LOC["where"][rid] = _location(rid, when)
+    return _LOC["where"][rid]
+
+
+def _location(rid, at):
+    t = get_town()
+    if rid in t.errands:
+        return None
+    rec, why = place_of(rid, at, t)
+    if rec is None:
         return None
     from world.town.town_map import TOWN_ZONE, to_map
-    x, y = to_map(*door(home))
+    if why == "home":
+        x, y = to_map(*door(rec))
+        return TOWN_ZONE, x, y
+    # everyone at this building right now, in a fixed order, each on the next free spot round it
+    here = sorted(r for r in t.settlers if r not in t.errands and place_of(r, at, t)[0] is rec)
+    taken = set()
+    for who in here:
+        for dx, dy in SPOTS:
+            wx, wy = rec["x"] + dx, rec["y"] + dy
+            if _free(t, wx, wy, taken):
+                taken.add(to_map(wx, wy))
+                if who == rid:
+                    x, y = to_map(wx, wy)
+                    return TOWN_ZONE, x, y
+                break
+    x, y = to_map(*door(home_of(rid, t)))
     return TOWN_ZONE, x, y
 
 

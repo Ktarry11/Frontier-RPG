@@ -39,6 +39,9 @@ def why_not(state, rec, ignore=()):
     it = item(rec["item"])
     if not it:
         return "unknown item"
+    # docks need water (design 2: "docks only on island and coast")
+    if it.get("kind") == "dock" and state.biome not in ("island", "coast"):
+        return "docks only go on a coast or an island"
     tiles = base_tiles(rec)
     if not tiles:           # walk-through decor (flowers, ferns): only its foot needs to be on open land
         from world.town.town_map import box
