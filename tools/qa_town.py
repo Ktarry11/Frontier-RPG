@@ -376,6 +376,7 @@ def findings():
     bad += _fantasy_meadows()
     bad += _weather()
     bad += _five_town()
+    bad += _town_mailbox()
     return bad
 
 
@@ -1206,6 +1207,39 @@ def _five_town():
         Sc._STATE.clear(); Sc._STATE.update(sc)
         for r, (st, ip) in stages.items():
             bm.get(r).stage, bm.get(r).in_party = st, ip
+        town.reset_town()
+    return bad
+
+
+def _town_mailbox():
+    """Your town's mailbox opens your mail once it's finished, from the ground in front of it, wherever you move it."""
+    from world import town
+    from world.town.build import Builder
+    bad = []
+    try:
+        t = town.reset_town()
+        t.deed = True
+        t.found("forest")
+        t.place("mailbox", 4, 4)
+        rec = t.placed[-1]
+        rec["plan"] = True
+        if town.mailboxes(t):
+            bad.append("a mailbox that's only a plan opens the mail")
+        rec.pop("plan", None)
+        rec["done_at"] = None
+        got = town.mailboxes(t)
+        from world.town.town_map import to_map
+        if len(got) != 1 or not got[0].get("is_mailbox") or (got[0]["x"], got[0]["y"]) != to_map(4, 5):
+            bad.append(f"a finished town mailbox doesn't open the mail from in front of it: {got}")
+        b = Builder(t, on_change=lambda: None)
+        if not b.move(rec, 10, 4) and (rec["x"], rec["y"]) != (10, 4):
+            rec["x"], rec["y"] = 10, 4
+        got = town.mailboxes(t)
+        if not got or (got[0]["x"], got[0]["y"]) != to_map(rec["x"], rec["y"] + 1):
+            bad.append("the town mailbox's spot didn't follow it when it moved")
+        if not any(r.get("is_mailbox") for r in town.home_npcs(t)):
+            bad.append("the town mailbox isn't among the town's people")
+    finally:
         town.reset_town()
     return bad
 
