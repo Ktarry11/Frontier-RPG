@@ -29,8 +29,12 @@ os.chdir(ROOT)
 def main():
     import audit_quest_directions as A
     done = json.load(open("tools/quest_overhaul_done.json", encoding="utf-8"))
+    # The five's lock runs first: it loads the whole world for one map and frees it again, which only fits in
+    # memory before the rest of the gate is holding its own copy (tools/qa_five_lock.py)
+    from qa_five_lock import findings as five_lock_findings
+    early = [f"five lock: {x}" for x in five_lock_findings()]
     world = A.World()
-    bad = []
+    bad = list(early)
     findings, _seen, _judged = A.audit(world, list(done))
     for kind in ("WRONG", "SILENT"):
         for stem, title, why in findings[kind]:

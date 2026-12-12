@@ -60,6 +60,10 @@ class AmbientNPC:
         #: person: `prop` is the image (assets/ui/auction/icons/mailbox_<culture>.png until Kyle's prop sheet).
         self.is_mailbox = bool(data.get("is_mailbox", False))
         self.prop = data.get("prop")
+        #: Not on the map and no marker (map_screen skips hidden service NPCs); the five's barrel uses it.
+        self.hidden = bool(data.get("hidden", False))
+        #: Flips the five's lock for this character (world/five_lock.py).
+        self.toggles_five = bool(data.get("toggles_five", False))
         #: A thing you walk up to that plays a cutscene again (docs/crown_cutscene.md, "Watching it again"): the fallen
         #: piece of the mural on the Sunward Crown. A replay never moves you and never marks anything seen.
         self.plays_cutscene = data.get("plays_cutscene")
@@ -94,6 +98,14 @@ class AmbientNPCManager:
                 if key not in self.npcs_by_zone:
                     self.npcs_by_zone[key] = []
                 self.npcs_by_zone[key].append(npc)
+
+            # THE FIVE'S BARREL lives in code, not in ambient_npcs.json, so no builder that rewrites that file can
+            # drop it (world/five_lock.py).
+            from world.five_lock import BARREL
+            if BARREL["npc_id"] not in self.npcs:
+                npc = AmbientNPC(BARREL)
+                self.npcs[npc.npc_id] = npc
+                self.npcs_by_zone.setdefault(self._zone_key(npc.zone), []).append(npc)
 
             # GREETINGS REWRITTEN IN THE QUEST OVERHAUL live in data/npcs/greetings/<zone>.json
             # ({npc_id: text}) and are laid over the file above, the same way quest text has an

@@ -51,6 +51,7 @@ def findings():
     B.reset_bond_manager()
     bm = B.get_bond_manager()
     rm, g, cv = bm.rel, bm.rel.groups, C.get_conversations()
+    g.five_unlocked = True       # the five's scenes are tested as Kyle plays them, with the barrel pressed (world/five_lock.py)
     ids = sorted(x for x in g.lines if x in rm.traits)
     if len(ids) < 3:
         return bad + [f"group lines: only {len(ids)} recruits have group lines and pair traits"]
@@ -120,6 +121,7 @@ def findings():
     B.reset_bond_manager()
     bm = B.get_bond_manager()
     rm, g, cv = bm.rel, bm.rel.groups, C.get_conversations()
+    g.five_unlocked = True       # the five's scenes are tested as Kyle plays them, with the barrel pressed (world/five_lock.py)
     pools = {}
     for rid in ids:
         mine = set()
