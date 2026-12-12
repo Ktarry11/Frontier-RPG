@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "data" / "saves" / "town_cache"
-VERSION = 7
+VERSION = 11
 TILE = 32
 #: brush widths the tool offers, in tiles
 BRUSHES = (2, 3, 4)
@@ -62,7 +62,17 @@ SURFACES = {
     "frostslate": ("Frost slate", NEW_ART + "road_frostslate.png", 192, {"town_stone": 2}),
     "mosaic": ("Mosaic tiles", NEW_ART + "road_mosaic.png", 192, {"town_stone": 3}),
     "overgrown": ("Overgrown cobbles", NEW_ART + "road_overgrown.png", 192, {"town_stone": 1}),
+    # TERRAFORMING (Kyle, 12 Dec 2026: "We should be able to do some minor terraforming. Like water."): dig a pond or
+    # a stream with the same brush. It's free, it can't be walked on or built on, and taking it "up" fills it back in.
+    "water": ("Water (a pond or a stream)", "assets/tiles/silverpine/materials/sp_river_deep.png", 256, {}),
 }
+#: painted like a road but not one (world/town/roads.py bake_chunk; town_map marks it unwalkable)
+WATER = "water"
+#: what a pond is drawn with: shallows near the bank, deep water in the middle, and a muddy bank
+SHALLOW = ("assets/tiles/hillsbrad/materials/hb_river_shallow.png", 256)
+BANK = ("assets/tiles/ashenvale/materials/av_lake_mud.png", 192)
+#: how far past its own edge a ground chunk looks for road and water, so blurred edges meet without a seam
+PAD_TILES = 4
 
 
 def available():
@@ -106,14 +116,33 @@ def changes(state, tiles, surface):
     """{key: new surface or None} for laying `surface` (None to take up) on these tiles: open land only, and only the
     tiles it actually changes."""
     out = {}
+    blocked = _keep_dry(state) if surface == WATER else set()
     for (wx, wy) in tiles:
-        if not state.is_open(wx, wy):
+        if not state.is_open(wx, wy) or (wx, wy) in blocked:
             continue
         k = key(wx, wy)
+        if surface not in (None, WATER) and state.roads.get(k) == WATER:
+            continue                   # a road stops at the water's edge: fill the water in first
         if state.roads.get(k) != surface:
             if surface is None and k not in state.roads:
                 continue
             out[k] = surface
+    return out
+
+
+def is_water(state, wx, wy):
+    return state.roads.get(key(wx, wy)) == WATER
+
+
+def _keep_dry(state):
+    """World tiles water can't go: under anything solid you've built, on a doorstep, and in front of your waystone."""
+    from world.town.build import occupied, _reserved
+    from world.town.town_map import to_world
+    from world.town import settlers as S
+    out = {to_world(*m) for m in occupied(state)} | {to_world(*m) for m in _reserved(state)}
+    out |= set(S.doors(state))
+    from world.town.town_map import base_tiles
+    out |= {(r["x"], r["y"] + 1) for r in state.placed if base_tiles(r)}     # no door opens onto water
     return out
 
 
@@ -195,6 +224,8 @@ def _weight(state, x, y, surface):
                 break
             n += 1
         return n
+    if surface == WATER:
+        return 255                       # a pond doesn't taper like a road's end
     axes = [(run(1, 0), run(-1, 0)), (run(0, 1), run(0, -1))]
     a, b = max(axes, key=lambda p: p[0] + p[1])      # the way the road runs
     return int(255 * (0.3 + 0.7 * min(a, b) / 3))
@@ -213,9 +244,10 @@ def chunk_roads(state, wx0, wy0, size, pad=2):
 def bake_chunk(ground_path, state, wx0, wy0, size):
     """The ground chunk at world tile (wx0, wy0), `size` tiles square, with its roads painted on, as a cached file
     path; or None if there's no road on it."""
-    near = chunk_roads(state, wx0, wy0, size)
+    near = chunk_roads(state, wx0, wy0, size, pad=PAD_TILES)
     inside = [p for p in near if wx0 <= p[0] < wx0 + size and wy0 <= p[1] < wy0 + size]
-    if not inside:
+    # a pond's bank and wobble reach a little past its own tiles, so a chunk near water is painted too
+    if not inside and WATER not in near.values():
         return None
     sig = hashlib.sha1(repr((VERSION, str(ground_path), wx0, wy0, size, sorted(near.items()))).encode()).hexdigest()
     out = CACHE / f"road_{sig[:20]}.webp"
@@ -231,7 +263,7 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
     noise = _noise()[ys % 256, xs % 256]
     result = ground.copy()
     rim_total = np.zeros((px, px), np.float32)
-    pad = 2 * TILE
+    pad = PAD_TILES * TILE
     for surface in sorted(set(near.values())):
         # the mask: every tile of this surface, a little fattened, blurred, then given a ragged noisy edge
         m = Image.new("L", (px + 2 * pad, px + 2 * pad), 0)
@@ -241,17 +273,60 @@ def bake_chunk(ground_path, state, wx0, wy0, size):
                 continue
             sx, sy = (x - wx0) * TILE + pad, (y - wy0) * TILE + pad
             d.rectangle([sx - 3, sy - 3, sx + TILE + 2, sy + TILE + 2], fill=_weight(state, x, y, surface))
+        raw = m
         m = m.filter(ImageFilter.GaussianBlur(10)).crop((pad, pad, pad + px, pad + px))
         a = np.asarray(m, np.float32) / 255.0
         a = np.clip((a - 0.45 + noise * 0.9) * 2.4 + 0.5, 0.0, 1.0)
         tex = _texture(surface)
         t = tex[ys % tex.shape[0], xs % tex.shape[1]]
+        if surface == WATER:
+            result = _water(result, raw, pad, px, ys, xs, np, ImageFilter)
+            continue
         rim_total = np.maximum(rim_total, a * (1.0 - a) * 4.0)
         result = result * (1.0 - a[..., None]) + t * a[..., None]
     result *= (1.0 - 0.16 * rim_total)[..., None]              # a faint worn rim where road meets ground
     CACHE.mkdir(parents=True, exist_ok=True)
     Image.fromarray(np.clip(result, 0, 255).astype("uint8")).save(out, "WEBP", quality=90)
     return str(out)
+
+
+def _tex_of(path, size):
+    import numpy as np
+    from PIL import Image
+    k = ("_raw", path, size)
+    if k not in _TEX:
+        with Image.open(ROOT / path) as im:
+            _TEX[k] = np.asarray(im.convert("RGB").resize((size, size), Image.LANCZOS), dtype=np.float32)
+    return _TEX[k]
+
+
+def _water(result, raw, pad, px, ys, xs, np, ImageFilter):
+    """Paint a pond: a muddy bank a little way out from the water, shallows round its edge and deep water only in the
+    middle, with a wobbling natural shoreline and a soft dark line where water meets bank."""
+    big = _noise()[(ys // 3) % 256, (xs // 3) % 256]                       # slow wobble: bays and points
+    noise2 = _noise()[(ys * 2 + 97) % 256, (xs * 2 + 31) % 256]            # fine ragged detail
+    noise = big
+    box = (pad, pad, pad + px, pad + px)          # blurred before it's cut to the chunk, so chunks meet without seams
+    base = np.asarray(raw.filter(ImageFilter.GaussianBlur(10)).crop(box), np.float32) / 255.0
+    wide = np.asarray(raw.filter(ImageFilter.GaussianBlur(20)).crop(box), np.float32) / 255.0
+    deep_m = np.asarray(raw.filter(ImageFilter.GaussianBlur(30)).crop(box), np.float32) / 255.0
+    # the shoreline wobbles with two scales of noise, so it never follows the tiles it was painted on
+    # the wobble only works near the water's edge (it moves the shore, it never makes puddles in the grass)
+    near_edge = np.clip(wide * 2.5, 0.0, 1.0)
+    water = np.clip((base - 0.5 + (big * 1.3 + noise2 * 0.35) * near_edge) * 3.2 + 0.5, 0.0, 1.0) * (wide > 0.02)
+    bank = np.clip((wide - 0.22 + big * 0.7 * near_edge) * 3.0 + 0.5, 0.0, 1.0) * (wide > 0.01)
+    depth = np.clip((deep_m - 0.62) * 2.6, 0.0, 0.85)
+    b = _tex_of(*BANK)
+    sh = _tex_of(*SHALLOW)
+    d = _texture(WATER)
+    tb = b[ys % b.shape[0], xs % b.shape[1]]
+    ts = sh[ys % sh.shape[0], xs % sh.shape[1]]
+    td = d[ys % d.shape[0], xs % d.shape[1]]
+    out = result * (1.0 - 0.85 * bank[..., None]) + tb * (0.85 * bank[..., None])
+    wet = ts * (1.0 - depth[..., None]) + td * depth[..., None]
+    out = out * (1.0 - water[..., None]) + wet * water[..., None]
+    edge = water * (1.0 - water) * 4.0                                     # a dark wet line at the waterline
+    return out * (1.0 - 0.3 * edge)[..., None]
 
 
 #: one-click road upgrades as the town grows (Kyle, 12 Dec 2026: "roads that... upgrade as you rank up (dirt -> gravel

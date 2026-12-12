@@ -46,7 +46,8 @@ def mabry(state=None):
     from world.town.build import occupied
     taken = occupied(t)
     for dx, dy in ((0, 0), (-1, 0), (1, 0), (-2, 1), (0, 2), (-3, 0)):
-        if t.is_open(wx + dx, wy + dy) and to_map(wx + dx, wy + dy) not in taken:
+        from world.town.roads import is_water
+        if t.is_open(wx + dx, wy + dy) and not is_water(t, wx + dx, wy + dy) and to_map(wx + dx, wy + dy) not in taken:
             wx, wy = wx + dx, wy + dy
             break
     x, y = to_map(wx, wy)

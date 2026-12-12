@@ -207,7 +207,8 @@ def _pitch(state):
     for dx, dy in PITCH:
         wx, wy = state.waystone_at()[0] + dx, state.waystone_at()[1] + dy
         m = to_map(wx, wy)
-        if state.is_open(wx, wy) and m not in taken and m not in reserved:
+        from world.town.roads import is_water
+        if state.is_open(wx, wy) and not is_water(state, wx, wy) and m not in taken and m not in reserved:
             return m
     return None
 

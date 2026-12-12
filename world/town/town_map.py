@@ -83,6 +83,13 @@ def build(state, at=None):
                 if 0 <= x < SIZE and 0 <= y < SIZE:
                     tm.collision_layer[y][x] = None
     _ground(tm, state)
+    # water you've dug (world/town/roads.py WATER) can't be walked on
+    from world.town.roads import WATER, unkey
+    for k, s in state.roads.items():
+        if s == WATER:
+            mx, my = to_map(*unkey(k))
+            if 0 <= mx < SIZE and 0 <= my < SIZE:
+                tm.collision_layer[my][mx] = "water"
     _wilds(tm, state, biome)
     for rec in state.placed:
         add_placed(tm, rec, at)

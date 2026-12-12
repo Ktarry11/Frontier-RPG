@@ -202,7 +202,9 @@ def _free(t, wx, wy, taken):
     from world.town.build import occupied, _reserved
     from world.town.town_map import to_map
     m = to_map(wx, wy)
-    return t.is_open(wx, wy) and m not in taken and m not in occupied(t) and m not in _reserved(t)
+    from world.town.roads import is_water
+    return (t.is_open(wx, wy) and not is_water(t, wx, wy) and m not in taken and m not in occupied(t)
+            and m not in _reserved(t))
 
 
 _LOC = {"key": None, "where": {}}
