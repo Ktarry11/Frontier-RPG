@@ -245,9 +245,8 @@ class CharacterCreationScreen(BaseScreen):
     def _draw_start_picker(self, screen):
         """A card for every start: its painting, name, where it is, its levels and a paragraph of lore. A start that
         isn't built yet is shown locked."""
-        dim = pygame.Surface((SCREEN_WIDTH, SCREEN_HEIGHT), pygame.SRCALPHA)
-        dim.fill((8, 8, 12, 225))
-        screen.blit(dim, (0, 0))
+        # opaque: the creation screen's heading and Back button used to show through (Kyle, 11 Dec 2026)
+        screen.fill((8, 8, 12))
         self.renderer.draw_text(screen, "Where do you wake up?", (SCREEN_WIDTH // 2, 40), color=COLOR_GOLD,
                                 size="large", center=True)
         self.renderer.draw_button(screen, self.picker_close, "Close")
@@ -530,6 +529,37 @@ class CharacterCreationScreen(BaseScreen):
         """No updates needed."""
         pass
     
+    def _draw_class_preview(self, screen, class_name):
+        """The class you've picked: its name, the roles it can fill, what it's like to play, and its starting health
+        and resource (ui/class_blurbs.py; Kyle, 11 Dec 2026: "a one-line role and fantasy summary would help a lot")."""
+        from ui.class_blurbs import blurb
+        x, y = self.stats_preview_pos
+        rect = pygame.Rect(x, y, SCREEN_WIDTH - x - 20, 286)
+        self.renderer.draw_panel(screen, rect)
+        tx, tw = rect.x + 14, rect.width - 28
+        self.renderer.draw_text(screen, class_name, (tx, rect.y + 12), color=COLOR_GOLD, size="large")
+        roles, summary = blurb(class_name)
+        ty = rect.y + 56
+        for line in self.renderer.wrap_text(roles, tw, size="small"):
+            self.renderer.draw_text(screen, line, (tx, ty), color=(150, 210, 160), size="small")
+            ty += 18
+        ty += 8
+        for line in self.renderer.wrap_text(summary, tw):
+            self.renderer.draw_text(screen, line, (tx, ty), color=(225, 225, 232))
+            ty += 24
+        temp = Character("Preview", class_name)
+        try:
+            from combat.abilities import get_class_resource
+            res = get_class_resource(class_name, temp).value.replace("_", " ").title()
+        except Exception:      # noqa: BLE001
+            res = "Mana"
+        stat = f"Health {round(temp.health)}"
+        if res == "Mana":
+            stat += f"     Mana {round(temp.mana)}"
+        else:
+            stat += f"     {res}"
+        self.renderer.draw_text(screen, stat, (tx, rect.bottom - 30), color=(170, 170, 185), size="small")
+
     def render(self, screen):
         """Draw character creation screen."""
         # Title
@@ -584,8 +614,7 @@ class CharacterCreationScreen(BaseScreen):
         
         # Display selected class stats
         if 0 <= self.selected_class < len(self.classes):
-            temp_char = Character("Preview", self.classes[self.selected_class])
-            self.renderer.draw_character_box(screen, temp_char, self.stats_preview_pos)
+            self._draw_class_preview(screen, self.classes[self.selected_class])
         
         # Name field
         import pygame as _pg
