@@ -195,6 +195,79 @@ def findings():
         t3.load_dict(saved2)
         if not any(p.get("mirror") for p in t3.placed):
             bad.append("mirroring didn't survive a save")
+    # the economy (world/town/economy.py, works.py): pay and build, plan when short, the queue, unlock, clear, refund
+    from world.town import economy as Eco, works as Wk
+
+    class _Party:
+        copper = 200 * Eco.GOLD
+
+        def remove_currency(self, n):
+            self.copper -= n
+            return True
+
+        def add_currency(self, n):
+            self.copper += n
+
+    class _Hero:
+        def __init__(self):
+            self.m = {}
+
+        def get_material_quantity(self, g):
+            return self.m.get(g, 0)
+
+        def consume_material(self, g, n):
+            if self.m.get(g, 0) < n:
+                return False
+            self.m[g] -= n
+            return True
+
+        def add_material(self, mat):
+            self.m[mat.material_id] = self.m.get(mat.material_id, 0) + mat.quantity
+    te = TownState()
+    te.found("forest")
+    hero, party = _Hero(), _Party()
+    w = Eco.Wallet(party, hero)
+    w.give({"town_timber": 60, "town_stone": 20, "town_cloth": 10, "town_iron": 5, "charted_fragment": 10})
+    if w.count("town_timber") != 60:
+        bad.append("town goods can't be given (the gathering manager doesn't know them)")
+    be = Builder(te, wallet=w, clock=lambda: 100.0)
+    cab, why = be.place("cabin", 6, -4)
+    if cab is None or Wk.status(cab, 100.0) != "building":
+        bad.append(f"an affordable cabin didn't start building ({why}, {be.last_note})")
+    elif abs(float(cab["done_at"]) - (100.0 + 2.5 * 24)) > 0.01:
+        bad.append("a cabin doesn't take 2.5 market days")
+    man, _ = be.place("manor", -6, 8)
+    if man is None or Wk.status(man) != "plan":
+        bad.append("an unaffordable manor wasn't laid out as a plan")
+    if w.count("town_timber") != 20:
+        bad.append(f"the cabin didn't take its timber ({w.count('town_timber')} left of 60)")
+    lamp = next(i["id"] for i in Cat.in_tab("street", search="lamp"))
+    be.place(lamp, 2, 7)
+    if w.count("charted_fragment") != 10 - Eco.prop_fragments(Cat.get(lamp)) or lamp not in te.unlocked:
+        bad.append("a prop wasn't unlocked with Charted Fragments")
+    left = w.count("charted_fragment")
+    be.place(lamp, 4, 7)
+    if w.count("charted_fragment") != left:
+        bad.append("an unlocked prop cost Fragments again")
+    if Wk.begin_clearing(te, 2, 0, w, at=100.0) is not None:
+        bad.append("couldn't start clearing the chunk next door")
+    if Wk.begin_clearing(te, 5, 5, w, at=100.0) is None:
+        bad.append("cleared a chunk that doesn't touch your land")
+    said = Wk.tick(te, w, at=100.0 + 3 * 24)
+    if (2, 0) not in te.chunks or Wk.status(cab, 200.0) != "done":
+        bad.append(f"time passing didn't finish the cabin or the clearing ({said})")
+    if not any(w.count(g) for g in ("town_iron", "town_cloth")) and not w.count("town_stone"):
+        bad.append("clearing paid nothing")
+    t_before = w.count("town_timber")
+    be.remove(cab["uid"])
+    if w.count("town_timber") != t_before + 40:
+        bad.append("taking the cabin down didn't give its timber back")
+    w.give({"town_timber": 500, "town_stone": 500, "town_cloth": 100, "town_iron": 100, "charted_fragment": 200})
+    party.copper += 1000 * Eco.GOLD
+    Wk.tick(te, w, at=300.0)
+    if Wk.status(man, 300.0) != "building":
+        bad.append("the queue didn't start the manor once the goods came")
+
     # the catalogue: every picture there, nothing drawn past its own resolution, ids unique
     from PIL import Image
     for it in Cat.items().values():

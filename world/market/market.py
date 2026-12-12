@@ -866,6 +866,7 @@ class Market:
         try:
             from world import town
             town.deliver_deed(self.clock, self.party, self.mail)       # the town's deed at 25 (world/town)
+            town.tick()                                                  # building and clearing over time
         except Exception as e:          # nor the deed
             import logging
             logging.getLogger(__name__).warning("town deed: %s", e)

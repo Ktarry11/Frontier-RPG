@@ -68,7 +68,8 @@ def install(zone_manager):
         zone_manager.zones.pop(TOWN_ZONE, None)
         return None
     from world.town.town_map import build
-    tm = build(town)
+    from world.town.works import now
+    tm = build(town, now())
     was_here = zone_manager.current_zone is not None and zone_manager.current_zone.name == TOWN_ZONE
     zone_manager.zones[TOWN_ZONE] = {"tilemap": tm}
     if was_here:
@@ -105,3 +106,30 @@ def deliver_deed(clock, party, mail):
     mail.deliver(Letter(DEED_SENDER, DEED_SUBJECT, DEED_BODY, kind="letter", sent_at=clock, sender_kind="npc"))
     town.deed = True
     return True
+
+
+# ---------------------------------------------------------------------- time passing
+def tick(zone_manager=None, wallet=None):
+    """Pay for queued plans, finish buildings and clearing that are due (world/town/works.py). What happened is kept
+    in the town's news until you next arrive; the map is rebuilt if anything changed."""
+    t = get_town()
+    if not t.founded:
+        return []
+    from world.town import works
+    said = works.tick(t, wallet)
+    if said:
+        t.news = (list(getattr(t, "news", [])) + said)[-8:]
+        if zone_manager is None:
+            try:
+                from world.market.market import _LIVE
+                zone_manager = _LIVE.get("zone_manager")
+            except Exception:          # noqa: BLE001
+                zone_manager = None
+        install(zone_manager)
+    return said
+
+
+def take_news():
+    t = get_town()
+    news, t.news = list(getattr(t, "news", [])), []
+    return news
