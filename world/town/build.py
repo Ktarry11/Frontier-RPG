@@ -131,6 +131,10 @@ class Builder:
         elif kind == "mirror":
             rec = self._rec(action[1])
             rec["mirror"] = not rec.get("mirror", False)
+        elif kind == "roads":                  # ("roads", {key: new}, {key: old}) (world/town/roads.py)
+            from world.town.roads import apply
+            if apply(self.state, action[1], self.wallet) is not None:
+                apply(self.state, action[1], None)      # an undo always goes through, even if goods ran out
         if record:
             self.undo_stack.append(action)
             del self.undo_stack[:-UNDO_DEPTH]
@@ -146,6 +150,8 @@ class Builder:
             return ("place", action[1])
         if kind == "move":
             return ("move", action[1], action[3], action[2])
+        if kind == "roads":
+            return ("roads", action[2], action[1])
         return action                     # mirror undoes itself
 
     def _rec(self, uid):
@@ -230,6 +236,21 @@ class Builder:
         self.redo_stack.clear()
         self.on_change()
         return len(new)
+
+    def paint_roads(self, tiles, surface):
+        """Lay a road surface (None takes road up) over these world tiles, as one undoable stroke. Returns None, or
+        why it can't."""
+        from world.town.roads import apply, changes
+        change = changes(self.state, tiles, surface)
+        before = {k: self.state.roads.get(k) for k in change}
+        why = apply(self.state, change, self.wallet)
+        if why:
+            return why
+        self.undo_stack.append(("roads", change, before))
+        del self.undo_stack[:-UNDO_DEPTH]
+        self.redo_stack.clear()
+        self.on_change()
+        return None
 
     def undo(self):
         if not self.undo_stack:

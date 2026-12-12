@@ -1,0 +1,219 @@
+"""Roads in your town (Kyle, 12 Dec 2026: "we can do roads... drag and extend? Dirt, brick, etc." and "For roads we
+need to ensure they're not 1x1 tiles or they look hard on the eyes").
+
+PAINTED, NOT PLACED. A road isn't a row of tile pieces. You drag the road tool across your land with a brush BRUSH
+tiles wide (2 to 4, never 1), and the tiles it covers are marked with that surface in TownState.roads. When the town's
+map is built, every ground chunk with road in it is repainted (bake_chunk): the surface's seamless texture is sampled
+continuously in world pixels, so the pattern runs unbroken from tile to tile and chunk to chunk, and it's laid over
+the ground through a soft mask with a slightly ragged, noisy edge and a faint darkened rim. The result reads as one
+continuous road, not as squares. Painted chunks are kept in CACHE under a name made from what's in them, so only
+chunks that change are repainted.
+
+SURFACES. Each has a seamless texture and a cost per tile in town goods (SURFACES). Dirt and red earth are free;
+stone surfaces cost Stone. Taking a road up gives the goods back. The RD1 sheet
+(claude/town_buildings_tb2_tb4_prompts.md) adds brick, boardwalk, gravel, sand, snow, terracotta, elven and seam-glass;
+each of those shows up in the tool once its texture is on disk.
+
+Roads go only on open land. Buildings can stand on them; they're ground, and walkable like any open land.
+"""
+import hashlib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+CACHE = ROOT / "data" / "saves" / "town_cache"
+VERSION = 3
+TILE = 32
+#: brush widths the tool offers, in tiles
+BRUSHES = (2, 3, 4)
+NEW_ART = "assets/tiles/frontier_town/roads/"
+
+#: id: (name, texture, repeat in pixels on the map, cost per tile)
+SURFACES = {
+    "dirt": ("Dirt track", "assets/tiles/aspen/materials/asp_dirt_path.png", 192, {}),
+    "red_earth": ("Red earth", "assets/tiles/orgrimmar_city/materials/org_plaza.png", 192, {}),
+    "cobble": ("Cobbles", "assets/tiles/silverpine/materials/sp_old_cobble.png", 160, {"town_stone": 1}),
+    "mossy_cobble": ("Mossy cobbles", "assets/tiles/hillsbrad/materials/hb_cobble.png", 160, {"town_stone": 1}),
+    "flagstone": ("Flagstones", "assets/tiles/hillsbrad/materials/hb_flagstone.png", 192, {"town_stone": 2}),
+    # RD1 (not drawn yet): each is offered once its file exists
+    "brick": ("Red brick", NEW_ART + "road_brick.png", 192, {"town_stone": 2}),
+    "boardwalk": ("Boardwalk", NEW_ART + "road_boardwalk.png", 192, {"town_timber": 2}),
+    "gravel": ("Gravel", NEW_ART + "road_gravel.png", 192, {"town_stone": 1}),
+    "sand": ("Packed sand", NEW_ART + "road_sand.png", 192, {}),
+    "snow": ("Packed snow", NEW_ART + "road_snow.png", 192, {}),
+    "terracotta": ("Terracotta", NEW_ART + "road_terracotta.png", 192, {"town_stone": 2}),
+    "elven": ("Elven paving", NEW_ART + "road_elven.png", 192, {"town_stone": 3}),
+    "seamglass": ("Seam-glass", NEW_ART + "road_seamglass.png", 192, {"town_stone": 3}),
+}
+
+
+def available():
+    """Surface ids whose texture is on disk, in SURFACES order."""
+    return [k for k, v in SURFACES.items() if (ROOT / v[1]).exists()]
+
+
+def key(wx, wy):
+    return f"{int(wx)},{int(wy)}"
+
+
+def unkey(k):
+    x, y = k.split(",")
+    return int(x), int(y)
+
+
+def brush(wx, wy, width):
+    """The world tiles a brush of `width` covers, centred on (wx, wy): a rounded square, so strokes have soft ends."""
+    width = max(BRUSHES[0], int(width))
+    lo = -(width // 2)
+    out = set()
+    for dy in range(lo, lo + width):
+        for dx in range(lo, lo + width):
+            if width >= 4 and dx in (lo, lo + width - 1) and dy in (lo, lo + width - 1):
+                continue                    # round off a wide brush's corners
+            out.add((wx + dx, wy + dy))
+    return out
+
+
+def stroke(a, b, width):
+    """Every tile a brush covers dragged in a straight line from a to b (world tiles)."""
+    (x0, y0), (x1, y1) = a, b
+    n = max(abs(x1 - x0), abs(y1 - y0), 1)
+    out = set()
+    for i in range(n + 1):
+        out |= brush(round(x0 + (x1 - x0) * i / n), round(y0 + (y1 - y0) * i / n), width)
+    return out
+
+
+def changes(state, tiles, surface):
+    """{key: new surface or None} for laying `surface` (None to take up) on these tiles: open land only, and only the
+    tiles it actually changes."""
+    out = {}
+    for (wx, wy) in tiles:
+        if not state.is_open(wx, wy):
+            continue
+        k = key(wx, wy)
+        if state.roads.get(k) != surface:
+            if surface is None and k not in state.roads:
+                continue
+            out[k] = surface
+    return out
+
+
+def cost(state, change):
+    """(goods to pay, goods to give back) for a set of changes."""
+    pay, back = {}, {}
+    for k, new in change.items():
+        old = state.roads.get(k)
+        for g, n in (SURFACES.get(new, (0, 0, 0, {}))[3] if new else {}).items():
+            pay[g] = pay.get(g, 0) + n
+        for g, n in (SURFACES.get(old, (0, 0, 0, {}))[3] if old else {}).items():
+            back[g] = back.get(g, 0) + n
+    for g in list(pay):                  # swapping one stone road for another only charges the difference
+        both = min(pay[g], back.get(g, 0))
+        pay[g] -= both
+        if g in back:
+            back[g] -= both
+    return {g: n for g, n in pay.items() if n}, {g: n for g, n in back.items() if n}
+
+
+def apply(state, change, wallet=None):
+    """Make the changes, paying for them. Returns None, or why it can't (nothing is changed then)."""
+    if not change:
+        return "nothing to change there"
+    pay, back = cost(state, change)
+    if wallet is not None and pay:
+        short = wallet.short(0, pay)
+        if short:
+            return f"that needs {short} more"
+        wallet.pay(goods=pay)
+    if wallet is not None and back:
+        wallet.give(back)
+    for k, new in change.items():
+        if new is None:
+            state.roads.pop(k, None)
+        else:
+            state.roads[k] = new
+    return None
+
+
+# ---------------------------------------------------------------------------------------------------- painting
+_TEX = {}
+_NOISE = None
+
+
+def _texture(surface):
+    import numpy as np
+    from PIL import Image
+    if surface not in _TEX:
+        _name, path, size, _c = SURFACES[surface]
+        with Image.open(ROOT / path) as im:
+            _TEX[surface] = np.asarray(im.convert("RGB").resize((size, size), Image.LANCZOS), dtype=np.float32)
+    return _TEX[surface]
+
+
+def _noise():
+    """A tileable 256 px field of soft noise, the same everywhere, for ragged road edges."""
+    global _NOISE
+    if _NOISE is None:
+        import numpy as np
+        rng = np.random.default_rng(7)
+        n = rng.random((32, 32)).astype(np.float32)
+        from PIL import Image
+        big = np.asarray(Image.fromarray((n * 255).astype("uint8")).resize((256, 256), Image.BICUBIC), np.float32)
+        fine = rng.random((64, 64)).astype(np.float32)
+        fine = np.asarray(Image.fromarray((fine * 255).astype("uint8")).resize((256, 256), Image.BICUBIC), np.float32)
+        _NOISE = (big * 0.7 + fine * 0.3) / 255.0 - 0.5
+    return _NOISE
+
+
+def chunk_roads(state, wx0, wy0, size, pad=2):
+    """{(wx, wy): surface} of road in a square of `size` world tiles from (wx0, wy0), plus `pad` tiles round it."""
+    out = {}
+    for k, s in state.roads.items():
+        x, y = unkey(k)
+        if wx0 - pad <= x < wx0 + size + pad and wy0 - pad <= y < wy0 + size + pad:
+            out[(x, y)] = s
+    return out
+
+
+def bake_chunk(ground_path, state, wx0, wy0, size):
+    """The ground chunk at world tile (wx0, wy0), `size` tiles square, with its roads painted on, as a cached file
+    path; or None if there's no road on it."""
+    near = chunk_roads(state, wx0, wy0, size)
+    inside = [p for p in near if wx0 <= p[0] < wx0 + size and wy0 <= p[1] < wy0 + size]
+    if not inside:
+        return None
+    sig = hashlib.sha1(repr((VERSION, str(ground_path), wx0, wy0, size, sorted(near.items()))).encode()).hexdigest()
+    out = CACHE / f"road_{sig[:20]}.webp"
+    if out.exists():
+        return str(out)
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
+    px = size * TILE
+    with Image.open(ground_path) as g:
+        ground = np.asarray(g.convert("RGB").resize((px, px)), dtype=np.float32)
+    ys = (np.arange(px) + wy0 * TILE)[:, None]
+    xs = (np.arange(px) + wx0 * TILE)[None, :]
+    noise = _noise()[ys % 256, xs % 256]
+    result = ground.copy()
+    rim_total = np.zeros((px, px), np.float32)
+    pad = 2 * TILE
+    for surface in sorted(set(near.values())):
+        # the mask: every tile of this surface, a little fattened, blurred, then given a ragged noisy edge
+        m = Image.new("L", (px + 2 * pad, px + 2 * pad), 0)
+        d = ImageDraw.Draw(m)
+        for (x, y), s in near.items():
+            if s != surface:
+                continue
+            sx, sy = (x - wx0) * TILE + pad, (y - wy0) * TILE + pad
+            d.rectangle([sx - 3, sy - 3, sx + TILE + 2, sy + TILE + 2], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(10)).crop((pad, pad, pad + px, pad + px))
+        a = np.asarray(m, np.float32) / 255.0
+        a = np.clip((a - 0.45 + noise * 0.9) * 2.4 + 0.5, 0.0, 1.0)
+        tex = _texture(surface)
+        t = tex[ys % tex.shape[0], xs % tex.shape[1]]
+        rim_total = np.maximum(rim_total, a * (1.0 - a) * 4.0)
+        result = result * (1.0 - a[..., None]) + t * a[..., None]
+    result *= (1.0 - 0.16 * rim_total)[..., None]              # a faint worn rim where road meets ground
+    CACHE.mkdir(parents=True, exist_ok=True)
+    Image.fromarray(np.clip(result, 0, 255).astype("uint8")).save(out, "WEBP", quality=90)
+    return str(out)

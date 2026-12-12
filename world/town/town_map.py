@@ -100,7 +100,16 @@ def _ground(tm, state):
     for my in range(y0, min(SIZE, y1), GROUND_CHUNK):
         for mx in range(x0, min(SIZE, x1), GROUND_CHUNK):
             fx, fy = mx % GROUND_FIELD, my % GROUND_FIELD
-            tm.add_ground_chunk(f"{d}/ground_{fx}_{fy}.webp", mx, my, GROUND_CHUNK, GROUND_CHUNK)
+            path = f"{d}/ground_{fx}_{fy}.webp"
+            if state.roads:                       # painted road (world/town/roads.py) bakes onto its ground chunk
+                from world.chunk_paths import resolve
+                from world.town.roads import bake_chunk, ROOT
+                wx, wy = to_world(mx, my)
+                try:
+                    path = bake_chunk(resolve(ROOT / path), state, wx, wy, GROUND_CHUNK) or path
+                except OSError:
+                    pass
+            tm.add_ground_chunk(path, mx, my, GROUND_CHUNK, GROUND_CHUNK)
 
 
 def wild_chunks(state):

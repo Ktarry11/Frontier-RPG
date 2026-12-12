@@ -10,6 +10,8 @@ CONTROLS
          M            mirror           Del/X   remove           Ctrl+C       copy the selection, click to put it down
          Ctrl+Z/Y     undo / redo      WASD    pan              Esc          let go, or leave build mode
   panel: click a tab, a thing, the style button or the search box; F stars the thing under the mouse
+  roads: on the Street tab, pick a surface (or "Take up"), then drag on the map to paint it; [ and ] change the
+         brush width (2 to 4 tiles). Roads are painted onto the ground with soft edges (world/town/roads.py).
 
 The view draws the same ground chunks and landmarks the town map has (world/town/town_map.py), scaled down.
 """
@@ -55,6 +57,10 @@ class BuildMode:
         self.moving = None            # uid of a placed thing being moved
         self.group = None             # [uids] being copied, with its anchor
         self.blueprint = None         # a saved blueprint being laid down (world/town/blueprints.py)
+        self.road = None              # a road surface being painted, or "" to take road up (world/town/roads.py)
+        self.road_w = 2
+        self.road_stroke = None       # (last tile, {world tiles}) while dragging
+        self.road_rects = []
         self.bp_i = -1
         self.selected = set()
         self.box_start = None
@@ -140,8 +146,9 @@ class BuildMode:
                 self.scroll = 0
                 return None
             if event.key == pygame.K_ESCAPE:
-                if self.picked or self.moving or self.group or self.selected or self.clearing_tool or self.blueprint:
-                    self.picked = self.moving = self.group = self.blueprint = None
+                if self.picked or self.moving or self.group or self.selected or self.clearing_tool or self.blueprint \
+                        or self.road is not None:
+                    self.picked = self.moving = self.group = self.blueprint = self.road = None
                     self.clearing_tool = False
                     self.selected = set()
                 else:
@@ -160,6 +167,12 @@ class BuildMode:
                     self._say(f"Copying {len(self.group)}. Click where the copy goes.")
             elif event.key == pygame.K_b:
                 self._blueprint_key()
+            elif event.key in (pygame.K_LEFTBRACKET, pygame.K_RIGHTBRACKET) and self.road is not None:
+                from world.town.roads import BRUSHES
+                i = BRUSHES.index(self.road_w) if self.road_w in BRUSHES else 0
+                i = max(0, min(len(BRUSHES) - 1, i + (1 if event.key == pygame.K_RIGHTBRACKET else -1)))
+                self.road_w = BRUSHES[i]
+                self._say(f"Road brush {self.road_w} tiles wide.")
             elif event.key == pygame.K_m:
                 self._mirror_here()
             elif event.key in (pygame.K_DELETE, pygame.K_x, pygame.K_BACKSPACE):
@@ -181,8 +194,16 @@ class BuildMode:
         elif event.type == pygame.MOUSEBUTTONUP:
             if event.button == 3:
                 self.panning = None
+            elif event.button == 1 and self.road_stroke is not None:
+                self._finish_road()
             elif event.button == 1 and self.box_start:
                 self._finish_box(event.pos)
+        elif event.type == pygame.MOUSEMOTION and self.road_stroke is not None:
+            from world.town.roads import stroke
+            last, tiles = self.road_stroke
+            here = to_world(*self._screen_to_tile(event.pos))
+            tiles |= stroke(last, here, self.road_w)
+            self.road_stroke = (here, tiles)
         elif event.type == pygame.MOUSEMOTION and self.panning:
             (px, py), cx, cy = self.panning
             self.cx = cx - (event.pos[0] - px) / self.z
@@ -222,6 +243,11 @@ class BuildMode:
             if why is None:
                 self._rebuilt()
             return None
+        if self.road is not None:
+            from world.town.roads import brush
+            here = to_world(*tile)
+            self.road_stroke = (here, brush(*here, self.road_w))
+            return None
         if mods & pygame.KMOD_SHIFT:
             self.box_start = tile
             return None
@@ -258,6 +284,26 @@ class BuildMode:
             else:
                 self.selected = set()
         return None
+
+    def _finish_road(self):
+        _last, tiles = self.road_stroke
+        self.road_stroke = None
+        why = self.builder.paint_roads(tiles, self.road or None)
+        if why:
+            self._say(f"Can't {'lay that road' if self.road else 'take that up'}: {why}.")
+
+    def _pick_road(self, surface):
+        from world.town.roads import SURFACES
+        self.road = surface
+        self.picked = self.moving = self.group = self.blueprint = None
+        self.clearing_tool = False
+        if surface:
+            name, _p, _s, cost = SURFACES[surface]
+            names = {"town_stone": "Stone", "town_timber": "Timber", "town_cloth": "Cloth", "town_iron": "Iron"}
+            what = ", ".join(f"{n} {names.get(g, g)}" for g, n in cost.items()) or "free"
+            self._say(f"{name} ({what} a tile). Drag on your land to lay it; [ and ] for the brush, Esc to stop.")
+        else:
+            self._say("Drag over road to take it up; any goods it cost come back. Esc to stop.")
 
     def _blueprint_key(self):
         """B: with things selected, save them as a blueprint; otherwise pick up the next saved one."""
@@ -347,8 +393,13 @@ class BuildMode:
             self.scroll = 0
             return None
         self.search_focus = bool(self.search_rect and self.search_rect.collidepoint(pos))
+        for rect, surface in self.road_rects:
+            if rect.collidepoint(pos):
+                self._pick_road(surface)
+                return None
         for rect, iid in self.item_rects:
             if rect.collidepoint(pos):
+                self.road = None
                 self._pick(iid)
                 return None
         return None
@@ -467,6 +518,18 @@ class BuildMode:
         # the ghost
         if hover and (self.picked or self.moving is not None or self.group or self.blueprint):
             self._draw_ghost(screen, hover)
+        if self.road_stroke is not None:
+            shade = pygame.Surface((z, z), pygame.SRCALPHA)
+            shade.fill((230, 200, 120, 110) if self.road else (200, 70, 60, 110))
+            for (wx, wy) in self.road_stroke[1]:
+                if self.state.is_open(wx, wy):
+                    screen.blit(shade, self._tile_to_screen(*to_map(wx, wy)))
+        elif self.road is not None and hover:
+            from world.town.roads import brush
+            ring = pygame.Surface((z, z), pygame.SRCALPHA)
+            ring.fill((230, 200, 120, 70) if self.road else (200, 70, 60, 70))
+            for (wx, wy) in brush(*to_world(*hover), self.road_w):
+                screen.blit(ring, self._tile_to_screen(*to_map(wx, wy)))
         if self.box_start and hover:
             a = self._tile_to_screen(*self.box_start)
             b = self._tile_to_screen(*hover)
@@ -569,10 +632,14 @@ class BuildMode:
             rect = pygame.Rect(p.x + 10 + i * 48, 140, 44, 44)
             self._draw_thumb(screen, rect, iid, small=True)
             self.item_rects.append((rect, iid))
+        # roads, at the top of the Street tab
+        self.road_rects = []
+        top = 196
+        if self.tab == "street" and not self.search:
+            top = self._draw_road_row(screen, p, top)
         # the list
         items = C.in_tab(self.tab, self.style, self.search)
         cols = 4
-        top = 196
         rows_fit = (SCREEN_HEIGHT - top - 170) // (THUMB + 22)
         rows = (len(items) + cols - 1) // cols
         self.scroll = max(0, min(self.scroll, max(0, rows - rows_fit)))
@@ -596,6 +663,28 @@ class BuildMode:
         self.done_rect = pygame.Rect(SCREEN_WIDTH - 110, SCREEN_HEIGHT - 40 + 4, 96, 30)
         r.draw_button(screen, self.done_rect, "Done (Z)")
         self.item_rects_prev = list(self.item_rects)
+
+    def _draw_road_row(self, screen, p, top):
+        """The road surfaces you can paint, as swatches, and a "take up" swatch. Returns the y the list starts at."""
+        from world.town import roads as R
+        r = self.renderer
+        r.draw_text(screen, f"Roads (brush {self.road_w}, [ ] to change)", (p.x + 12, top - 2), color=(170, 160, 130),
+                    size="small")
+        y = top + 16
+        for n, surface in enumerate(R.available() + [""]):
+            rect = pygame.Rect(p.x + 10 + (n % 7) * 48, y + (n // 7) * 48, 44, 44)
+            sel = self.road == surface
+            if surface:
+                spr = get_landmark_sprite(R.SURFACES[surface][1], 40, 40)
+                if spr is not None:
+                    screen.blit(spr, (rect.x + 2, rect.y + 2))
+            else:
+                r.draw_rect(screen, rect, (40, 34, 30))
+                r.draw_text(screen, "Up", (rect.x + 12, rect.y + 13), color=(220, 190, 160), size="small")
+            r.draw_rect(screen, rect, (240, 200, 110) if sel else (80, 80, 90), fill=False)
+            self.road_rects.append((rect, surface))
+        rows = (len(R.available()) + 1 + 6) // 7
+        return y + rows * 48 + 8
 
     def _cost_line(self, iid):
         it = C.get(iid)

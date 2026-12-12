@@ -361,6 +361,77 @@ def findings():
     gc.collect()
     bad += _settlers()
     bad += _blueprints()
+    bad += _roads()
+    return bad
+
+
+def _roads():
+    """Painted roads (world/town/roads.py): brush strokes, costs and refunds, open land only, undo, soft baking."""
+    from world import town
+    from world.town import roads as R
+    from world.town.build import Builder
+    from world.town.state import TownState
+    bad = []
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+
+    class _W:
+        def __init__(self): self.goods = {"town_stone": 10}
+        def short(self, gold=0, goods=None, fragments=0):
+            miss = {g: n - self.goods.get(g, 0) for g, n in (goods or {}).items() if self.goods.get(g, 0) < n}
+            return ", ".join(f"{n} {g}" for g, n in miss.items()) or None
+        def pay(self, gold=0, goods=None, fragments=0):
+            if self.short(gold, goods):
+                return False
+            for g, n in (goods or {}).items():
+                self.goods[g] -= n
+            return True
+        def give(self, goods):
+            for g, n in goods.items():
+                self.goods[g] = self.goods.get(g, 0) + n
+        def count(self, g): return self.goods.get(g, 0)
+    w = _W()
+    b = Builder(t, on_change=lambda: None, wallet=w)
+    if min(len(R.brush(0, 0, n)) for n in R.BRUSHES) < 4 or R.BRUSHES[0] < 2:
+        bad.append("a road brush can be one tile wide")
+    line = R.stroke((-6, 0), (6, 0), 2)
+    if b.paint_roads(line, "dirt") is not None or len(t.roads) != len(line):
+        bad.append("a free dirt road didn't go down")
+    if b.paint_roads(R.stroke((-6, 5), (6, 5), 2), "cobble") is None:
+        bad.append("a cobble road went down without enough Stone")
+    if b.paint_roads(R.brush(0, 5, 2), "cobble") is not None or w.goods["town_stone"] != 6:
+        bad.append(f"a small cobble road didn't cost its Stone ({w.goods})")
+    wild = [(x, y) for x in range(40, 44) for y in range(40, 44)]
+    if not t.is_open(40, 40) and R.changes(t, wild, "dirt"):
+        bad.append("road could be laid on wild land")
+    b.undo()
+    if w.goods["town_stone"] != 10 or any(v == "cobble" for v in t.roads.values()):
+        bad.append(f"undoing a cobble road didn't give the Stone back ({w.goods})")
+    b.redo()
+    if b.paint_roads(R.brush(0, 5, 2), None) is not None or w.goods["town_stone"] != 10:
+        bad.append("taking a cobble road up didn't refund it")
+    t2 = TownState()
+    t2.load_dict(t.to_dict())
+    if t2.roads != t.roads:
+        bad.append("roads didn't survive a save")
+    from world.town.town_map import build, GROUND_CHUNK, to_world
+    tm = build(t)
+    baked = [c for c in tm.ground_chunks if "town_cache" in str(c["sprite_key"])]
+    if not baked:
+        bad.append("painted road didn't show on the town's ground")
+    else:
+        from PIL import Image
+        import numpy as np
+        ch = baked[0]
+        wx, wy = to_world(ch["anchor_x"], ch["anchor_y"])
+        a = np.asarray(Image.open(ch["sprite_key"]).convert("L"), np.float32)
+        row = (0 - wy) * R.TILE + R.TILE // 2
+        if 0 <= row < a.shape[0]:
+            edge = np.abs(np.diff(a[row - 40: row + 40, :].mean(axis=1)))
+            if edge.max() > 60:
+                bad.append("a road's edge is a hard line, not a soft one")
+    town.reset_town()
     return bad
 
 
