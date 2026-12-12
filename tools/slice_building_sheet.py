@@ -1055,11 +1055,32 @@ _set("town_fb1", 5, 4, "assets/buildings", """
     fb_orgrimmar fb_pale_flame fb_steamwheedle_cartel fb_sunreach_conclave fb_the_ashclaim
     fb_the_forsaken fb_the_liquidators fb_thorium_brotherhood fb_thunder_bluff fb_unbroken_horn""")
 
+#: the town's style-variant buildings lit for night (claude/town_variant_night_vn1_prompt.md): they reuse zone art, so
+#: their night art is a relit copy of a reference sheet laid out from the day pictures, in this order
+VN1_DAY = ["ek_village_inn", "forsaken_inn", "orc_inn", "mg_elf_inn", "gob_inn", "dw_inn", "gs_inn",
+           "cs_farmhouse", "cs_walled_farmhouse", "bd_seized_farmhouse", "ek_sawmill_shed", "kh_quarry_blocks",
+           "ek_smithy_forge", "di_smithy", "be_smithy", "dw_smithy", "moj_forge", "bd_dock_house", "gob_dock_office",
+           "bazaar_stall_row", "orc_market_stalls", "mg_market_stall", "gs_stall_spice", "cs_wellhouse",
+           "forsaken_well", "orc_town_well", "fm_well", "moj_well"]
+SETS["town_vn1"] = (7, 4, "assets/buildings", [n + "_night" for n in VN1_DAY])
+
+
+def fit_night_to_day(names, out_dir="assets/buildings"):
+    """A relit picture fades in over its day picture at the same size: make each _night file exactly its day file's
+    size, so the windows land on the windows."""
+    for n in names:
+        day, night = ROOT / out_dir / f"{n}.png", ROOT / out_dir / f"{n}_night.png"
+        if day.exists() and night.exists():
+            d = Image.open(day)
+            Image.open(night).convert("RGBA").resize(d.size, Image.LANCZOS).save(night)
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) < 2 or args[0] not in SETS:
         raise SystemExit(f"usage: slice_building_sheet.py <{'|'.join(SETS)}> <sheet.png> [--preview OUT]")
     pv = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     slice_sheet(args[0], args[1], preview=pv)
+    if args[0] == "town_vn1":
+        fit_night_to_day(VN1_DAY)
     if args[0] == "caelora_lk1":
         mirror_link_ribbons(args[1])
