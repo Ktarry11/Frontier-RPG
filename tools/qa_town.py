@@ -550,6 +550,34 @@ def _settlers():
     a, b2 = S.location(rid, 8.0), S.location(rid, 3.0)
     if a == b2:
         bad.append("a settler at work stands on their own doorstep")
+    # rank-up parties (world/town/festival.py): that evening (or the next, if late), round the waystone, once
+    from world.town import festival as Fe, rank as Rk
+    tp.festival = None
+    Fe.announce(1, tp)
+    if tp.festival is not None:
+        bad.append("founding the town threw a party")
+    Fe.announce(3, tp)
+    said = Fe.schedule(24 * 10 + 9.0, tp)
+    if tp.festival.get("day") != 10 or not said or "tonight" not in said or Fe.schedule(24 * 10 + 10.0, tp):
+        bad.append(f"a morning rank-up didn't plan one party for that evening ({tp.festival}, {said})")
+    if S.place_of(rid, 24 * 10 + 19.0, tp)[1] != "festival" or S.place_of(rid, 24 * 11 + 19.0, tp)[1] == "festival":
+        bad.append("settlers weren't at the party on its evening only")
+    zone_xy = S.location(rid, 24 * 10 + 19.5)
+    wx, wy = Fe.square()["x"], Fe.square()["y"]
+    from world.town.town_map import to_map as _tm
+    if zone_xy is None or abs(zone_xy[1] - _tm(wx, wy)[0]) > 5 or abs(zone_xy[2] - _tm(wx, wy)[1]) > 5:
+        bad.append(f"a settler at the party isn't round the waystone ({zone_xy})")
+    if S.place_of(rid, 24 * 10 + 12.0, tp)[1] == "festival":
+        bad.append("the party started before the evening")
+    tp.festival = None
+    Fe.announce(4, tp)
+    if Fe.schedule(24 * 12 + 21.0, tp) is None or tp.festival["day"] != 13:
+        bad.append("a late rank-up didn't move its party to the next evening")
+    t3 = TownState()
+    t3.load_dict(tp.to_dict())
+    if t3.festival != tp.festival:
+        bad.append("a planned party didn't survive a save")
+    tp.festival = None
     # happiness (world/town/happiness.py): worked out from the town, cuts rent and hauls, hints when low
     from world.town import happiness as Hp
     for key, pool in Hp.mood_lines().items():

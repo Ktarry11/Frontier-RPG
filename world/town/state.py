@@ -56,6 +56,8 @@ class TownState:
         self.rent_day = -1
         #: the last market day the working buildings made their goods (world/town/production.py)
         self.made_day = -1
+        #: a rank-up celebration: {"rank": r, "day": market day or None until it's set} (world/town/festival.py)
+        self.festival = None
 
     @property
     def founded(self):
@@ -98,7 +100,8 @@ class TownState:
                 "unlocked": list(self.unlocked), "news": list(self.news),
                 "settlers": {k: dict(v) for k, v in self.settlers.items()}, "asked": list(self.asked),
                 "errands": {k: dict(v) for k, v in self.errands.items()},
-                "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day}
+                "rank_reached": self.rank_reached, "rent_day": self.rent_day, "made_day": self.made_day,
+                "festival": dict(self.festival) if self.festival else None}
 
     def load_dict(self, d):
         self.reset()
@@ -122,6 +125,7 @@ class TownState:
         self.rank_reached = int(d.get("rank_reached") or 0)
         self.rent_day = int(d.get("rent_day", -1))
         self.made_day = int(d.get("made_day", -1))
+        self.festival = dict(d["festival"]) if d.get("festival") else None
 
 
 _TOWN = None

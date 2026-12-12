@@ -79,4 +79,6 @@ def settle(state=None):
                     f"east and west.")
     if said:
         t.news = (list(t.news) + said)[-8:]
+        from world.town.festival import announce
+        announce(t.rank_reached, t)
     return said
