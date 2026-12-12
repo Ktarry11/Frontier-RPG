@@ -54,6 +54,8 @@ class BuildMode:
         self.mirror = False           # the picked thing's mirror
         self.moving = None            # uid of a placed thing being moved
         self.group = None             # [uids] being copied, with its anchor
+        self.blueprint = None         # a saved blueprint being laid down (world/town/blueprints.py)
+        self.bp_i = -1
         self.selected = set()
         self.box_start = None
         self.panning = None
@@ -138,8 +140,8 @@ class BuildMode:
                 self.scroll = 0
                 return None
             if event.key == pygame.K_ESCAPE:
-                if self.picked or self.moving or self.group or self.selected or self.clearing_tool:
-                    self.picked = self.moving = self.group = None
+                if self.picked or self.moving or self.group or self.selected or self.clearing_tool or self.blueprint:
+                    self.picked = self.moving = self.group = self.blueprint = None
                     self.clearing_tool = False
                     self.selected = set()
                 else:
@@ -156,6 +158,8 @@ class BuildMode:
                     self.group = sorted(self.selected)
                     self.picked = self.moving = None
                     self._say(f"Copying {len(self.group)}. Click where the copy goes.")
+            elif event.key == pygame.K_b:
+                self._blueprint_key()
             elif event.key == pygame.K_m:
                 self._mirror_here()
             elif event.key in (pygame.K_DELETE, pygame.K_x, pygame.K_BACKSPACE):
@@ -231,6 +235,14 @@ class BuildMode:
                 self._say(f"Can't put it there: {why}.")
             else:
                 self.moving = None
+        elif self.blueprint:
+            from world.town import blueprints as BP
+            got = BP.lay(self.builder, self.blueprint, *to_world(*tile))
+            if isinstance(got, tuple):
+                extra = f" {got[1]} locked prop{'s were' if got[1] != 1 else ' was'} left out." if got[1] else ""
+                self._say(f"Laid down {self.blueprint['name']}: {got[0]} pieces.{extra}")
+            else:
+                self._say(f"Can't lay it there: {got}.")
         elif self.group:
             first = self.builder.find(self.group[0])
             if first:
@@ -247,6 +259,29 @@ class BuildMode:
                 self.selected = set()
         return None
 
+    def _blueprint_key(self):
+        """B: with things selected, save them as a blueprint; otherwise pick up the next saved one."""
+        from world.town import blueprints as BP
+        if self.selected:
+            recs = [r for r in self.state.placed if r["uid"] in self.selected]
+            bp = BP.make(BP.next_name(), recs)
+            if bp is None:
+                self._say("There's nothing in that selection a blueprint can carry.")
+                return
+            BP.save(bp)
+            self.selected = set()
+            self._say(f"Saved {bp['name']}, {len(bp['pieces'])} pieces. The file's in data/saves/blueprints to share.")
+            return
+        have = BP.saved()
+        if not have:
+            self._say("No blueprints yet. Shift-drag to select some things, then press B to save them.")
+            return
+        self.bp_i = (self.bp_i + 1) % len(have)
+        self.blueprint = have[self.bp_i]
+        self.picked = self.moving = self.group = None
+        self._say(f"{self.blueprint['name']} ({len(self.blueprint['pieces'])} pieces). Click to lay it down, "
+                  f"B for the next one, Esc to put it away.")
+
     def _finish_box(self, pos):
         a, b = self.box_start, self._screen_to_tile(pos)
         self.box_start = None
@@ -254,7 +289,7 @@ class BuildMode:
         y0, y1 = sorted((a[1], b[1]))
         self.selected = {r["uid"] for r in self.state.placed
                          if any(x0 <= x <= x1 and y0 <= y <= y1 for x, y in (base_tiles(r) or [to_map(r["x"], r["y"])]))}
-        self._say(f"{len(self.selected)} selected. Ctrl+C to copy, Del to remove, M to mirror.")
+        self._say(f"{len(self.selected)} selected. Ctrl+C to copy, B to save a blueprint, Del to remove, M to mirror.")
 
     def _targets(self):
         if self.selected:
@@ -430,7 +465,7 @@ class BuildMode:
         pygame.draw.circle(screen, (20, 20, 20), (px, py), max(4, z // 3) + 2)
         pygame.draw.circle(screen, (120, 220, 255), (px, py), max(4, z // 3))
         # the ghost
-        if hover and (self.picked or self.moving is not None or self.group):
+        if hover and (self.picked or self.moving is not None or self.group or self.blueprint):
             self._draw_ghost(screen, hover)
         if self.box_start and hover:
             a = self._tile_to_screen(*self.box_start)
@@ -448,6 +483,11 @@ class BuildMode:
             r = self.builder.find(self.moving)
             recs = [dict(r, **dict(zip(("x", "y"), to_world(*tile))))] if r else []
             ignore = (self.moving,)
+        elif self.blueprint:
+            fx, fy = to_world(*tile)
+            recs = [{"uid": -1, "item": p["item"], "x": fx + p["dx"], "y": fy + p["dy"], "rot": 0,
+                     "mirror": p["mirror"]} for p in self.blueprint["pieces"]]
+            ignore = ()
         else:
             first = self.builder.find(self.group[0])
             if not first:
@@ -549,7 +589,7 @@ class BuildMode:
         hint = "Click to place. M mirror, Esc let go." if self.picked else \
             "Click a thing to move it. Shift-drag to select."
         r.draw_text(screen, hint, (p.x + 12, SCREEN_HEIGHT - 86 - 0), color=(170, 170, 170), size="small")
-        r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   Wheel zoom", (p.x + 12, SCREEN_HEIGHT - 66),
+        r.draw_text(screen, "Ctrl+Z undo   Del remove   F star   B blueprint", (p.x + 12, SCREEN_HEIGHT - 66),
                     color=(140, 140, 140), size="small")
         self.town_rect = pygame.Rect(self.clear_rect.right + 8, SCREEN_HEIGHT - 40 + 4, 90, 30)
         r.draw_button(screen, self.town_rect, "Town (T)")

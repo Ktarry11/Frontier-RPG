@@ -360,6 +360,67 @@ def findings():
     del zm
     gc.collect()
     bad += _settlers()
+    bad += _blueprints()
+    return bad
+
+
+def _blueprints():
+    """Blueprints (world/town/blueprints.py): save a selection to a file, lay it down again, all or nothing."""
+    import tempfile
+    from world import town
+    from world.town import blueprints as BP
+    from world.town.build import Builder
+    bad = []
+    t = town.reset_town()
+    t.deed = True
+    t.found("forest")
+    b = Builder(t, on_change=lambda: None)
+    for iid in ("cabin", "well_stone", "market_timber"):
+        rec = None
+        for y in range(-15, 0, 2):
+            for x in range(-15, 0, 2):
+                rec, _why = b.place(iid, x, y)
+                if rec:
+                    break
+            if rec:
+                break
+        if rec is None:
+            bad.append(f"couldn't set up the blueprint test: {iid}")
+            return bad
+    tent = next(r for r in t.placed if r["item"] == "first_tent")
+    picked = [r for r in t.placed if r["item"] in ("cabin", "well_stone", "market_timber")] + [tent]
+    bp = BP.make("A Little Street", picked)
+    if bp is None or len(bp["pieces"]) != 3 or any(p["item"] == "first_tent" for p in bp["pieces"]):
+        bad.append("a blueprint carried a one-of-a-kind piece, or lost one")
+        return bad
+    if min(p["dx"] for p in bp["pieces"]) != 0 or min(p["dy"] for p in bp["pieces"]) != 0:
+        bad.append("a blueprint's pieces aren't measured from its top-left")
+    with tempfile.TemporaryDirectory() as tmp:
+        path = BP.save(bp, tmp)
+        path2 = BP.save(bp, tmp)
+        if path == path2:
+            bad.append("a second blueprint with the same name overwrote the first")
+        got = BP.saved(tmp)
+        if len(got) != 2 or got[0]["pieces"] != bp["pieces"]:
+            bad.append("a saved blueprint didn't load back the same")
+        (Path(tmp) / "junk.json").write_text("{not json", encoding="utf-8")
+        (Path(tmp) / "odd.json").write_text('{"pieces": [{"item": "no_such_thing", "dx": 0, "dy": 0}]}',
+                                            encoding="utf-8")
+        if len(BP.saved(tmp)) != 2:
+            bad.append("a broken or empty blueprint file showed up in the list")
+    before = len(t.placed)
+    over = BP.lay(b, bp, min(r["x"] for r in picked[:3]), min(r["y"] for r in picked[:3]))
+    if isinstance(over, tuple) or len(t.placed) != before:
+        bad.append("a blueprint was laid down on top of what it was copied from")
+    got = next((g for y in range(-15, 16, 3) for x in range(2, 16, 3)
+                for g in [BP.lay(b, bp, x, y)] if isinstance(g, tuple)), None)
+    if not isinstance(got, tuple) or got[0] != 3 or len(t.placed) != before + 3:
+        bad.append(f"a blueprint didn't lay down in open ground ({got})")
+    for _ in range(3):
+        b.undo()
+    if len(t.placed) != before:
+        bad.append("undo didn't take a laid blueprint back up")
+    town.reset_town()
     return bad
 
 
